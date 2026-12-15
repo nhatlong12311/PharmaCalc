@@ -1,3 +1,4 @@
+import {scoreGroups} from './scores/index.js';
 import renal from './renal.js';
 import pk from './pk.js';
 import dialysis from './dialysis.js';
@@ -17,7 +18,7 @@ function group(key,title,common,extra=[]){
   });
   return {key,title,items};
 }
-export const groups=[
+export const handbookGroups=[
   group('crrt','Lọc máu liên tục',['crrt']),
   group('renal','Thận và cân nặng',
     ['urine-crcl','ckd-epi-2021','body-size','kegfr'],
@@ -36,6 +37,7 @@ export const groups=[
     ['phenytoin','polymyxin-units','nitrogen-balance']),
   group('rounds','Đi buồng',['rounds'])
 ];
+export const groups=[...handbookGroups,...scoreGroups];
 export const calculators=groups.flatMap(g=>g.items).filter(c=>c.fields);
 export const toolsById=new Map([...calculators,colistin].map(c=>[c.id,c]));
 
@@ -43,14 +45,24 @@ function simplify(text){
   return text.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'')
     .replace(/đ/g,'d').replace(/[^a-z0-9]+/g,' ').trim();
 }
-export function matches(item,query,category=''){
-  const words=simplify(query).split(' ');
-  const haystack=simplify([category,item.title,item.keywords,item.section,item.table?.flat().join(' ')].join(' '));
-  return words.every(word=>haystack.includes(word));
+export function matchesText(text,query){
+  const haystack=simplify(text);
+  // Keep a scale's version number with its name (SOFA-2, CURB-65).
+  const words=simplify(query).replace(/([a-z]) (\d+)\b/g,'$1$2').split(' ');
+  return words.every(word=>haystack.includes(word)||haystack.replace(/([a-z]) (\d+)\b/g,'$1$2').includes(word));
 }
-export function searchGroups(query){
+export function matches(item,query,category=''){
+  if(!item.score)return matchesText([category,item.title,item.keywords,item.section,item.table?.flat().join(' ')].join(' '),query);
+  const title='Thang điểm lâm sàng '+category;
+  const label=[title,item.title,item.keywords,item.section].join(' ');
+  // Do not match unrelated words from two different rows in a long table.
+  return matchesText(label,query)||!!item.table?.slice(1).some(row=>matchesText(row.join(' '),query));
+}
+export function searchGroups(query,scope=groups){
+  if(!query.trim())return scope;
   // A search for the procedure itself opens a single workflow. More specific
   // queries can still find the separate guides for renal recovery or ECMO.
-  if(['crrt','loc mau lien tuc'].includes(simplify(query)))return groups.filter(g=>g.key==='crrt');
-  return groups.map(g=>({...g,items:g.items.filter(c=>matches(c,query,g.title))})).filter(g=>g.items.length);
+  if(['crrt','loc mau lien tuc'].includes(simplify(query)))return scope.filter(g=>g.key==='crrt');
+  return scope.map(g=>({...g,items:g.items.filter(c=>matches(c,query,g.title))})).filter(g=>g.items.length)
+    .sort((a,b)=>Number(b.items.some(i=>i.fields))-Number(a.items.some(i=>i.fields)));
 }

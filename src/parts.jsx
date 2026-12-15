@@ -39,11 +39,12 @@ export function Field({name,label,unit,placeholder='Nhập giá trị',integer,w
       {!!unit&&<span className="suffix" id={id+'-unit'}>{unit}</span>}</div>{children}</div>
   </div>
 }
-export function Select({name,label,options,wide=false,hint}) {
+export function Select({name,label,options,wide=false,hint,placeholder,optional}) {
   const {p,update,prefix=''}=useForm(),id=prefix+name;
   return <div className={'field '+(wide?'wide':'')}>
     <div className="label"><label htmlFor={id}>{label}</label>{hint&&<Hint label={label}>{hint}</Hint>}</div>
-    <div className={'select'+(prefix?' wrapping-select':'')}>{prefix&&<span aria-hidden="true">{options[p[name]??'']}</span>}<select name={name} id={id} value={p[name]??''} onChange={e=>update({[name]:e.target.value})}>
+    <div className={'select'+(prefix?' wrapping-select':'')}>{prefix&&<span aria-hidden="true">{options[p[name]??'']??placeholder}</span>}<select name={name} id={id} value={p[name]??''} aria-required={placeholder?!optional:undefined} onChange={e=>update({[name]:e.target.value})}>
+      {placeholder&&<option value="">{placeholder}</option>}
       {Object.entries(options).map(([value,text])=><option key={value} value={value}>{text}</option>)}
     </select><ChevronDown size={18}/></div>
   </div>

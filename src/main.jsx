@@ -47,6 +47,8 @@ function Help({onClose}){
     <p>Chọn phương thức lọc máu trước khi tính. Với người không lọc máu, chọn riêng đồng thuận 2019, Garonzik hoặc nhãn FDA. Xác nhận đơn vị của lọ thuốc và liều nạp đã dùng. Kết quả chưa phải chỉ định kê đơn.</p>
     <h3>Sổ tay ICU</h3>
     <p>Mở menu ☰ bên trái logo để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Nhấn <b>Xem thêm</b> trong mỗi nhóm để mở các mục ít dùng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>
+    <h3>Thang điểm lâm sàng</h3>
+    <p>Trong Sổ tay ICU, mở <b>Thang điểm lâm sàng</b> hoặc tìm trực tiếp tên thang. Chọn đủ từng tiêu chí trước khi tính. Mục có nhãn <b>Tra cứu</b> cung cấp bảng tóm tắt. Với các thang chỉ cộng điểm thành phần, cần chấm từng mục theo phiếu gốc. SOFA gốc và SOFA-2 dùng hai phiếu riêng.</p>
     <h3>Liều thuốc khi CRRT</h3>
     <p>Chọn Colistin hoặc polymyxin B để xem liều theo sổ tay. Với thuốc khác, chỉ ước tính tổng liều duy trì trong 24 giờ khi có liều chuẩn và thông số dược động học. Xem cách tính trong <b>Thông số chi tiết</b>. Không suy ra lịch dùng thuốc từ tổng liều.</p>
     <h3>Dữ liệu và lịch sử</h3>

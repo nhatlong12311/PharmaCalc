@@ -1,6 +1,6 @@
 import {useLayoutEffect, useRef} from 'react';
 import { Activity, ArrowLeftRight, BookOpen, Calculator, ChevronDown, CircleAlert, FlaskConical, Pill, Table2 } from 'lucide-react';
-import { Form, Field, FormHeader, Select, Submit, Heading } from '../parts.jsx';
+import { Form, Field, FormHeader, Select, Submit, Heading, useForm } from '../parts.jsx';
 import { initialValues, visibleFields, evaluate } from './core.js';
 import { sources } from './references.js';
 import { CrrtFields, CrrtNotes } from './Crrt.jsx';
@@ -14,7 +14,10 @@ function reading([,value,unit,d=1]){
   return nvi(value,d);
 }
 
-export function Source({section}){
+export function Source({section,score}){
+  if(score)return <p className="source-line">Sổ tay thang điểm lâm sàng cho dược sĩ hồi sức · Mục {section}
+    <span>Tài liệu học tập. Đối chiếu phiếu gốc và quy trình tại cơ sở. Chưa thẩm định lâm sàng.</span>
+  </p>;
   const citation=sources[section.split('.')[0]];
   return <p className="source-line">Sổ tay dược lâm sàng ICU người lớn · Mục {section}{citation&&<span>{citation}</span>}</p>
 }
@@ -48,7 +51,7 @@ function Explanations({calc,main}){
       <div className="explainer">{calc.formulas.map((line,i)=><p key={i}>{line}</p>)}
         {main&&<><p>IBW = 50 (nam) hoặc 45,5 (nữ) + 0,91 × (chiều cao cm − 152,4). AdjBW = IBW + 0,4 × (cân nặng thực − IBW).</p>
         <p>CG dùng AdjBW. Với SCr theo mg/dL, CrCl = (140 − tuổi) × AdjBW / (72 × SCr), nhân 0,85 ở nữ. Với µmol/L, CrCl = (140 − tuổi) × AdjBW × F / SCr. F là 1,23 ở nam và 1,04 ở nữ. Hai cách có thể hơi chênh nhau do làm tròn hệ số.</p></>}
-        <hr/>{calc.notes.map((line,i)=><p key={i}>{line}</p>)}<Source section={calc.section}/>
+        <hr/>{calc.notes.map((line,i)=><p key={i}>{line}</p>)}<Source section={calc.section} score={calc.score}/>
       </div>
     </details>
   </div>
@@ -89,6 +92,25 @@ function colistinDemo(calc,p) {
   if(p.method==='garonzik') return {...calc.example,method:'garonzik',target:2};
   return calc.example;
 }
+function ScoreField({field:f}){
+  const {p,update}=useForm();
+  if(!f.choices)return renderField(f);
+  const entries=Object.entries(f.choices);
+  const label=f.label+(f.optional?' (tùy chọn)':'');
+  // Keep short answers visible. Longer clinical descriptions wrap in the selector.
+  if(f.optional||entries.length>5||entries.some(([,text])=>text.length>(entries.length>3?3:14)))
+    return <Select name={f.key} label={label} options={f.choices} wide placeholder="Chọn đáp án" optional={f.optional}/>;
+  return <fieldset className="score-choice wide">
+    <legend className="label">{label}</legend>
+    <div>{entries.map(([value,text])=>{
+      const selected=String(p[f.key]??'')===value;
+      return <label key={value} className={selected?'selected':''}>
+        <input type="radio" name={f.key} value={value} checked={selected} required onChange={()=>update({[f.key]:value})}/>
+        {text}
+      </label>;
+    })}</div>
+  </fieldset>;
+}
 function renderField(f){
   const wide=f.wide||f.unit?.length>=10||!!(f.choices&&Object.values(f.choices).some(s=>s.length>18));
   const label=f.optional&&!/tùy chọn|tuỳ chọn/i.test(f.label)?f.label+' (tùy chọn)':f.label;
@@ -106,6 +128,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
       return;
     }
     const next={...p,...diff};
+    if((id==='sofa'||id==='sofa-2')&&!('sheet' in diff))delete next.sheet;
     // Discard inputs hidden by a mode change to avoid reviving stale lab values.
     for(const f of calc.fields) if(f.show&&!f.show(next)) delete next[f.key];
     for(const f of visibleFields(calc,next)) if(next[f.key]==null&&f.initial!=null) next[f.key]=f.initial;
@@ -133,7 +156,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   },[r,main]);
   const context={p,r,hasExample,error,submit,update,clear,prefix:main?'cms-':'icu-'};
   const fields=visibleFields(calc,p);
-  const description=main?'Colistimethat natri (CMS) ở người lớn. Kiểm tra kỹ đơn vị MIU và mg CBA.':crrt?'Lọc máu liên tục · Người lớn':'Mục '+calc.section+' · Người lớn';
+  const description=main?'Colistimethat natri (CMS) ở người lớn. Kiểm tra kỹ đơn vị MIU và mg CBA.':crrt?'Lọc máu liên tục · Người lớn':(calc.score?'Thang điểm · ':'')+'Mục '+calc.section+' · Người lớn';
   return <Form.Provider value={context}>
     <div className={main?'intro':'tool-intro'}>
       <div>{main?<h1>{calc.title}</h1>:<h2>{calc.title}</h2>}<p>{description}</p></div>
@@ -141,8 +164,11 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
     </div>
     <div className={main?'workspace cms-workspace':'tool-stack'}>
       <form ref={form} className="icu-form panel" noValidate onSubmit={submit} autoComplete="off">
-        <FormHeader title={main?'Thông tin tính liều':crrt?'Chọn thuốc':'Thông số đầu vào'} icon={main||crrt?Pill:Calculator}/>
-        {crrt?<CrrtFields fields={fields} renderField={renderField}/>:<div className="grid-fields">{fields.map(renderField)}</div>}
+        <FormHeader title={main?'Thông tin tính liều':crrt?'Chọn thuốc':calc.score?'Đánh giá':'Thông số đầu vào'} icon={main||crrt?Pill:Calculator}/>
+        {calc.score&&calc.lead&&<p className="method-note score-lead">{calc.lead}</p>}
+        {crrt?<CrrtFields fields={fields} renderField={renderField}/>:<div className="grid-fields">
+          {calc.score?fields.map(f=><ScoreField key={f.key} field={f}/>):fields.map(renderField)}
+        </div>}
         {main&&<MethodInfo p={p}/>}
         {(!crrt||p.drug)&&<Submit text={main?'Tính liều Colistin':crrt?p.drug==='model'?'Ước tính liều duy trì':'Xem liều tham khảo':'Tính kết quả'}/>}
       </form>
