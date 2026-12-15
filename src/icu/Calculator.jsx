@@ -1,0 +1,144 @@
+import {useLayoutEffect, useRef} from 'react';
+import { Activity, ArrowLeftRight, BookOpen, Calculator, ChevronDown, CircleAlert, ClipboardList, FlaskConical, Pill, Table2 } from 'lucide-react';
+import { Form, Field, FormHeader, Select, Submit, Heading } from '../parts.jsx';
+import { initialValues, visibleFields, evaluate } from './core.js';
+import { sources } from './references.js';
+import { cmsTable } from './colistin.js';
+
+const nvi=(n,digits=1)=>n.toLocaleString('vi-VN',{maximumFractionDigits:digits,useGrouping:false});
+function reading([,value,unit,d=1]){
+  if(typeof value!=='number')return value;
+  if(value!==0 && Math.abs(value)<0.5*10**(-d))return value.toPrecision(3).replace('.',',');
+  return nvi(value,d);
+}
+
+export function Source({section}){
+  const citation=sources[section.split('.')[0]];
+  return <p className="source-line">Sổ tay dược lâm sàng ICU người lớn · Mục {section}{citation&&<span>{citation}</span>}</p>
+}
+
+function ColistinTable(){
+  return <details className="icu-info">
+    <summary><Table2 size={18}/>Bảng liều theo CrCl<ChevronDown size={17}/></summary>
+    <div className="explainer">
+      <p>Đồng thuận 2019, ngoài nhãn. Người lớn không lọc máu, đích trung bình 2 mg/L.</p>
+      <table className="cms-table"><thead><tr><th>CrCl<br/>mL/phút</th><th>mg CBA<br/>mỗi ngày</th><th>MIU<br/>mỗi ngày</th></tr></thead>
+        <tbody>{cmsTable.map(([lower,dose,miu],i)=><tr key={lower}><th scope="row">{i===0?'≥90':lower===0?'0':lower+' đến <'+cmsTable[i-1][0]}</th><td>{dose}</td><td>{nvi(miu,2)}</td></tr>)}</tbody>
+      </table><p>Không có dòng cho CrCl lớn hơn 0 và dưới 5 mL/phút trong sổ tay. Không làm tròn CrCl để chọn hàng.</p>
+    </div>
+  </details>
+}
+function MethodInfo({p}){
+  const notes={
+    consensus:'Ngoài nhãn. Tra bảng theo CrCl với cân nặng hiệu chỉnh (AdjBW), đích trung bình 2 mg/L. Chỉ áp dụng khi creatinin ổn định.',
+    garonzik:'Tính liều nạp theo cân nặng và liều duy trì theo CrCl. Tách riêng phương trình 2011 với bảng đồng thuận.',
+    fda:'Chọn đúng phân nhóm chức năng thận ghi trên nhãn. Khi béo phì, nhập cân nặng lý tưởng. Không có liều nạp theo nhãn.',
+    ihd:'Liều nền 130 mg CBA/ngày. Cộng 40 mg CBA cho buổi lọc 3 giờ hoặc 50 mg CBA cho buổi lọc 4 giờ.',
+    sled:'Liều bổ sung bằng 10% liều nền mỗi giờ SLED. Chỉ nhập liều nền đã được xác nhận.',
+    crrt:'Đồng thuận 2019, ngoài nhãn. Xác nhận người bệnh đang lọc liên tục. Đánh giá lại khi ngừng hoặc chuyển phương thức.'
+  };
+  return <p className="method-note">{notes[p.rrt==='none'?p.method:p.rrt]}</p>
+}
+function Explanations({calc,main}){
+  return <div className="icu-notes">
+    {main&&<ColistinTable/>}
+    <details className="icu-info"><summary><BookOpen size={18}/>Công thức và lưu ý<ChevronDown size={17}/></summary>
+      <div className="explainer">{calc.formulas.map((line,i)=><p key={i}>{line}</p>)}
+        {main&&<><p>IBW = 50 (nam) hoặc 45,5 (nữ) + 0,91 × (chiều cao cm − 152,4). AdjBW = IBW + 0,4 × (cân nặng thực − IBW).</p>
+        <p>CG dùng AdjBW. Với SCr theo mg/dL, CrCl = (140 − tuổi) × AdjBW / (72 × SCr), nhân 0,85 ở nữ. Với µmol/L, CrCl = (140 − tuổi) × AdjBW × F / SCr. F là 1,23 ở nam và 1,04 ở nữ. Hai cách có thể hơi chênh nhau do làm tròn hệ số.</p></>}
+        <hr/>{calc.notes.map((line,i)=><p key={i}>{line}</p>)}<Source section={calc.section}/>
+      </div>
+    </details>
+  </div>
+}
+function Outcomes({calc,r,p,hasExample,main}){
+  const [first,...rest]=r.rows;
+  const caption=main?(p.rrt==='none'?calc.fields[1].choices[p.method]:calc.fields[0].choices[p.rrt]):calc.title;
+  return <section className="icu-result panel" aria-live="polite">
+      <div className="icu-output">
+        <div className="outcome-title"><Activity size={18}/><span>{caption}</span>
+          {hasExample&&<small>Ví dụ</small>}</div>
+        <p>{first[0]}</p>
+        <div className={'icu-number'+(String(reading(first)).length>13?' long':'')}>{reading(first)} {first[2]&&<span>{first[2]}</span>}</div>
+      </div>
+      {!!rest.length&&<dl>{rest.map((row,i)=><div key={i}><dt>{row[0]}</dt><dd>{reading(row)} {row[2]&&<span>{row[2]}</span>}</dd></div>)}</dl>}
+      {r.warnings.map((w,i)=><div className="note" key={i}><CircleAlert size={17}/><span>{w}</span></div>)}
+      {main&&<p className="clinical-note">Chỉ dùng để kiểm tra phép tính. Đối chiếu đơn vị, nhãn chế phẩm, tình trạng thận và quy trình tại cơ sở trước khi cân nhắc liều.</p>}
+    </section>
+}
+function colistinDemo(calc,p) {
+  if(p.rrt==='ihd') return {rrt:p.rrt,hours:'h4'};
+  if(p.rrt==='sled') return {rrt:p.rrt,base:130,duration:8};
+  if(p.rrt==='crrt') return {rrt:p.rrt};
+  if(p.method==='fda') return {method:'fda',category:'upper',basis:'actual',kg:70};
+  if(p.method==='garonzik') return {...calc.example,method:'garonzik',target:2};
+  return calc.example;
+}
+export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
+  const id=calc.id,main=id==='colistin', report=useRef(null),form=useRef(null);
+  const {p=initialValues(calc),r,hasExample=false,error=''}=forms[id]||{};
+  const save=data=>setForms(all=>({...all,[id]:data}));
+  const clear=()=>save({p:initialValues(calc)});
+  const update=diff=>{
+    const next={...p,...diff};
+    // Discard inputs hidden by a mode change to avoid reviving stale lab values.
+    for(const f of calc.fields) if(f.show&&!f.show(next)) delete next[f.key];
+    for(const f of visibleFields(calc,next)) if(next[f.key]==null&&f.initial!=null) next[f.key]=f.initial;
+    save({p:next,hasExample});
+  };
+  const sample=()=>save({p:{...initialValues(calc),...(main?colistinDemo(calc,p):calc.example)},hasExample:true});
+  function submit(e){
+    e.preventDefault();
+    if(document.activeElement?.tagName==='INPUT')document.activeElement.blur();
+    try{
+      const output=evaluate(calc,p);
+      save({p,r:output,hasExample});
+      const result=output.rows[0];
+      onRecord({at:Date.now(),page:main?'colistin':'icu',id,key:id,p,hasExample,title:calc.title,
+        subtitle:result[0]+' · '+reading(result)+' '+(result[2]||'')});
+      requestAnimationFrame(()=>report.current?.scrollIntoView({block:'nearest'}));
+    }catch(err){
+      save({p,hasExample,error:err.message||'Không thể tính. Kiểm tra lại các giá trị.'});
+      requestAnimationFrame(()=>form.current?.querySelector('[role="alert"]')?.scrollIntoView({block:'nearest'}));
+    }
+  }
+  useLayoutEffect(()=>{
+    if(r && (!main || matchMedia('(max-width:820px)').matches))
+      requestAnimationFrame(()=>report.current?.scrollIntoView({block:'start'}));
+  },[r,main]);
+  const context={p,r,hasExample,error,submit,update,clear,prefix:main?'cms-':'icu-'};
+  const fields=visibleFields(calc,p);
+  const description=main?'Colistimethat natri (CMS) ở người lớn. Kiểm tra kỹ đơn vị MIU và mg CBA.':'Mục '+calc.section+' · Người lớn';
+  return <Form.Provider value={context}>
+    <div className={main?'intro':'tool-intro'}>
+      <div>{main?<h1>{calc.title}</h1>:<h2>{calc.title}</h2>}<p>{description}</p></div>
+      <button type="button" className="example" onClick={sample}><FlaskConical size={17}/>Dùng ví dụ</button>
+    </div>
+    <div className={main?'workspace cms-workspace':'tool-stack'}>
+      <form ref={form} className="icu-form panel" noValidate onSubmit={submit} autoComplete="off">
+        <FormHeader title={main?'Thông tin tính liều':'Thông số đầu vào'} icon={main?Pill:Calculator}/>
+        <div className="grid-fields">
+          {fields.map(f=>{
+            const wide=f.wide||f.unit?.length>=10||!!(f.choices&&Object.values(f.choices).some(s=>s.length>18));
+            const label=f.optional&&!/tùy chọn|tuỳ chọn/i.test(f.label)?f.label+' (tùy chọn)':f.label;
+            return f.choices?<Select key={f.key} name={f.key} label={label} options={f.choices} wide={wide}/>:
+              <Field key={f.key} name={f.key} label={label} unit={f.unit} wide={wide} placeholder={f.placeholder||(f.optional?'Nếu có':'Nhập số')} integer={f.integer} optional={f.optional} signed={f.min<0}/>
+          })}
+        </div>
+        {main&&<MethodInfo p={p}/>}
+        <Submit text={main?'Tính liều Colistin':'Tính kết quả'}/>
+      </form>
+      <div className="result-stack clinical-result">
+        {r?<div className="report" ref={report}><Outcomes {...{calc,r,p,main,hasExample}}/></div>:main&&
+          <article className="panel cms-intro">
+            <Heading icon={ArrowLeftRight}>Đơn vị Colistin</Heading>
+            <div className="cms-eq">1 MIU ≈ 33 mg CBA ≈ 80 mg CMS</div>
+            <p>CBA là hoạt tính colistin base. CMS là khối lượng colistimethat natri. Kiểm tra thông tin trên lọ vì một số tài liệu dùng 30 mg CBA cho 1 MIU.</p>
+            <button className="link" onClick={()=>openTool('cms-units')}>Quy đổi đơn vị <ArrowLeftRight size={16}/></button>
+          </article>}
+        <Explanations calc={calc} main={main}/>
+        {!main&&<p className="clinical-note">Công cụ tham khảo theo sổ tay ICU. Chưa thẩm định để sử dụng lâm sàng.</p>}
+      </div>
+    </div>
+  </Form.Provider>
+}

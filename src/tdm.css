@@ -1,0 +1,134 @@
+.tdm-settings{display:flex;padding:13px 17px;justify-content:space-between;gap:15px;margin-bottom:20px;align-items:center;border-radius:16px}
+.drug-tabs{display:flex;align-items:stretch;gap:5px}
+.drug-tabs button{height:43px;font-size:15px;letter-spacing:-.25px;color:var(--muted);font-weight:570;padding:0 16px;border-radius:10px}
+.drug-tabs button[aria-pressed=true],.drug-tabs button:hover{background:var(--tint);color:var(--dark)}
+.tdm-settings select{min-height:43px;min-width:250px;font-size:14px}
+.page-tdm .workspace{grid-template-columns:minmax(0,.964fr) minmax(0,1.036fr)}
+.page-tdm .panel:not(.tdm-settings){padding:24px}
+.tdm-form .grid-fields{gap:15px}
+.tdm-form .form-heading{margin-bottom:20px}
+.tdm-form .entry,.tdm-form .select select,.tdm-form .sex button{min-height:45px}
+.tdm-form .entry input{height:43px}
+.tdm-form .toggle button{padding:0 10px}
+.tdm-form h3,.compare h3,.estimates h3{font-weight:655;font-size:16px;letter-spacing:-.3px;margin-bottom:15px}
+.tdm-form h3{border-top:1px solid var(--line);padding-top:19px;margin-top:21px}
+.timing{display:flex;gap:8px;font-size:13.5px;border-radius:10px;color:#2d595e;margin-bottom:14px;line-height:1.55;padding:11px 14px;background:#edf8f7}
+.timing svg{margin-top:2px}
+.extras{margin-top:21px}
+.check,.extras summary{list-style:none;display:flex;align-items:center;gap:9px;padding:12px 0;color:#374e64;font-weight:550;font-size:14px;border-top:1px solid var(--line);cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--teal);margin:0}
+.extras summary::-webkit-details-marker{display:none}
+.extras summary svg:last-child{margin-left:auto}
+.extras details[open] summary svg:last-child{transform:rotate(180deg)}
+.subfields{margin:5px 0 20px}
+.tdm-form .submit{margin-top:15px}
+.guide p,.awaiting p,.estimates p{font-size:14px;color:#566c82;margin-top:13px;line-height:1.65}
+.guide .link{margin-top:19px;gap:7px}
+.awaiting{display:flex;align-items:center;flex-direction:column;text-align:center;background:linear-gradient(120deg,#e0f6f3,#e4f8f6 40%,#dbf4f1);border-color:#cfebe7}
+.illustrated{display:grid;place-items:center;background:white;border-radius:17px;width:62px;height:62px;margin:5px 0 18px;color:var(--teal);box-shadow:0 4px 10px #0a8c7f10}
+.awaiting h2{color:#0a5b5b;font-size:18px}
+.awaiting p{max-width:360px;color:#426d74;margin:10px 0 6px}
+.metrics .sub{font-size:13px;color:var(--muted);margin:12px 0 17px}
+.metrics .note{margin-bottom:10px}
+.metrics dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 16px;margin:0}
+.metrics dl>div{border-top:1px solid var(--line);padding-top:11px}
+.metrics dt,.tiny{font-size:13px;color:#607387;line-height:1.6}
+.metrics dd{font-size:21px;color:var(--dark);font-weight:650;margin:1px 0 0;letter-spacing:-.45px;overflow-wrap:anywhere}
+.metrics dd small{font-size:13px;font-weight:530;color:#52667a}
+p.tiny{margin-top:13px}
+.compare-scroll{overflow:auto;margin:0 -6px}
+.compare table{border-collapse:collapse;font-size:13.5px;width:100%;font-variant-numeric:tabular-nums}
+.compare th,.compare td{padding:10px 7px;text-align:right;border-bottom:1px solid #e3eaf0}
+.compare th:first-child{text-align:left;min-width:92px}
+.compare th{font-weight:520;color:var(--text)}
+.compare td{font-weight:630;color:var(--ink);overflow-wrap:anywhere}
+.compare thead th{font-size:13px;background:#eef7f6;color:#226868;font-weight:650}
+@media(max-width:990px){
+ .page-tdm .panel:not(.tdm-settings){padding:18px}.tdm-form .toggle button{padding:0 8px;font-size:13px}.drug-tabs button{padding:0 10px}
+}
+@media(max-width:820px){
+ .tdm-settings{flex-direction:column;align-items:stretch;gap:10px;padding:10px 13px 13px;margin-bottom:15px}
+ .drug-tabs{justify-content:space-between;gap:3px}.drug-tabs button{flex:1;padding:0 6px;height:39px}
+ .tdm-settings select{min-width:0;font-size:16px}
+ .page-tdm .result-stack{gap:15px}
+}
+@media(max-width:490px){
+ .drug-tabs button{font-size:13px;padding:0 5px;letter-spacing:-.35px}
+ .page-tdm .panel:not(.tdm-settings){padding:16px}
+ .tdm-form .grid-fields{gap:14px 11px}
+ .tdm-form .entry{padding-right:7px}.tdm-form input{padding-left:9px}
+ .tdm-form input::placeholder,.tdm-form .suffix{font-size:12px}
+ .tdm-form .label{font-size:13px;letter-spacing:-.2px}
+ .tdm-form .entry:has(.suffix) input::placeholder{color:transparent}
+ .tdm-settings select{font-size:15px}
+ .compare table,.compare thead th{font-size:12px}.compare th,.compare td{padding:9px 5px}.compare th:first-child{min-width:80px}
+ .metrics dd{font-size:19px}.awaiting h2{font-size:16px}
+ .page-tdm .graph{padding-inline:14px}
+}
+@media(max-width:368px){
+ .drug-tabs button{font-size:12px;padding-inline:3px}.tdm-settings{padding-inline:8px}
+ .tdm-form .toggle button{font-size:12px;padding-inline:5px}
+ .tdm-form .label{font-size:12px}.tdm-form .select select{font-size:14px}
+ .tdm-form .entry input::placeholder{font-size:11px}
+ .metrics dd{font-size:17px}
+}
+.flagged{display:inline-flex;gap:2px;font-weight:690}
+.flagged.high{color:#bc4226}
+.flagged.low{color:#3761ae}
+.compare td{white-space:nowrap}
+.tdm-form .entry:has(.suffix) input[aria-required=false]::placeholder{color:#7e8d9d}
+
+
+/* TDM results show exposure and concentration together. */
+.page-tdm .tdm-result{gap:15px}
+.auc-summary{background:linear-gradient(120deg,#e0f7f3,#f1fbfa);border-color:#bfebe5;font-variant-numeric:tabular-nums;color:#174441}
+.auc-heading{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.auc-heading h2{font-size:17px;gap:8px;color:#075d58}
+.auc-heading svg{color:var(--teal)}
+.auc-demo{background:#fff;color:#416664;font-size:12px;font-weight:590;padding:3px 10px;border-radius:16px}
+.auc-title{font-size:15px;font-weight:630;letter-spacing:-.2px;margin:14px 0 8px}
+.auc-title span{font-size:13px;font-weight:510;color:#436966}
+.auc-main{display:flex;align-items:stretch;margin:8px 0 0}
+.auc-main>div{flex:1;min-width:0}
+.auc-main>div+div{border-left:1px solid #afdcd6;padding-left:20px}
+.auc-label,.auc-reference,.auc-origin{color:#416a67;font-size:13px;font-weight:520}
+.auc-main strong{display:block;color:#006f68;font-size:32px;line-height:1.16;letter-spacing:-1px;overflow-wrap:anywhere}
+.auc-main strong .flagged{display:inline;white-space:normal}
+.auc-main strong .flagged span{font-size:.69em;vertical-align:.15em;margin-left:2px}
+.auc-main.count-1>div{display:flex;align-items:center;gap:10px;flex-direction:row-reverse;justify-content:flex-end}
+.auc-main.count-1 strong{font-size:36px}
+.auc-reference{margin-top:7px}
+.auc-windows{margin-top:14px;border-collapse:collapse;font-size:13px;width:100%;text-align:right;line-height:1.4}
+.auc-windows thead{border-top:1px solid #bfdfdc}
+.auc-windows th{font-weight:550;color:#416a67}
+.auc-windows th:first-child{text-align:left}
+.auc-windows th,.auc-windows td{padding:4px 0 0 5px}
+.auc-windows th:first-child{padding-left:0}
+.auc-windows thead th{padding-top:10px;font-size:12px}
+.auc-windows td{font-weight:650;white-space:nowrap}
+.auc-origin{margin-top:6px;font-size:12px}
+.alerts{display:grid;gap:8px}
+.tdm-details>summary{display:flex;align-items:center;list-style:none;cursor:pointer;gap:10px;color:var(--dark);font-size:15px;font-weight:625;border:1px solid #d9e6ea;background:white;padding:17px 21px;box-shadow:0 2px 8px #1a3a5409;border-radius:15px}
+.tdm-details>summary::-webkit-details-marker{display:none}
+.tdm-details>summary:hover{border-color:#8ccbc4}
+.tdm-details>summary svg:last-child{margin-left:auto}
+.tdm-details[open]>summary svg:last-child{transform:rotate(180deg)}
+.tdm-details>.result-stack{margin-top:12px;gap:12px}
+@media(max-width:540px){
+ .page-tdm .tdm-result{gap:12px}
+ .tdm-details>summary{padding:14px 16px}
+ .auc-heading h2{font-size:16px}
+ .auc-title{font-size:14px;margin-top:10px}
+ .auc-main strong{font-size:29px}
+ .auc-main>div+div{padding-left:12px}
+ .auc-main.count-3 strong{font-size:23px}
+ .auc-main.count-3>div+div{padding-left:7px}
+ .auc-label,.auc-reference,.auc-windows{font-size:12px}
+ .auc-windows{margin-top:10px}
+ .auc-windows thead th{padding-top:8px;font-size:11.5px}
+}
+@media(max-width:369px){
+ .auc-main.count-3 strong{font-size:20px}
+ .auc-windows thead th{font-size:11px}
+ .auc-title,.auc-title span{font-size:13px}
+}

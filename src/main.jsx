@@ -1,0 +1,164 @@
+import { useEffect, useRef, useState } from 'react';
+import { createRoot } from 'react-dom/client';
+import { BookOpen, Menu, Calculator, ChartNoAxesCombined, ChevronRight, CircleHelp, Clock3, FlaskConical, History, Pill, ShieldCheck, Trash2, Download } from 'lucide-react';
+import { calculate, defaults, example, fmt, titles, drugs, isVanco } from './calculations.js';
+import { Form, Dialog } from './parts.jsx';
+import { CrclForm, CrclResult } from './crcl.jsx';
+import { TdmSettings, TdmInput } from './tdm.jsx';
+import { TdmReport } from './report.jsx';
+import {Drawer} from './icu/Drawer.jsx';
+import {IcuCalculator} from './icu/Calculator.jsx';
+import {toolsById} from './icu/catalog.js';
+import {evaluate} from './icu/core.js';
+import logo from '../public/mark.svg';
+import './style.css';
+import './tdm.css';
+import './chart.css';
+import './icu/styles.css';
+
+const routes = [
+  ['crcl',Calculator,'Tính CrCl'],['tdm',ChartNoAxesCombined,'TDM thuốc'],['colistin',Pill,'Liều Colistin']
+];
+const getRoute=()=>routes.find(([id])=>location.hash.slice(1)===id)?.[0] || 'crcl';
+
+function Header({page,open}){
+  return <header><div className="shell bar">
+    <div className="brand-block">
+    <button className="drawer-trigger" onClick={()=>open('icu')} title="Sổ tay ICU" aria-label="Mở sổ tay ICU" aria-haspopup="dialog"><Menu size={21}/></button>
+    <a href="#crcl" className="brand" aria-label="PharmaDesk"><img src={logo} width="39" height="39" alt=""/><span>Pharma<b>Desk</b></span></a></div>
+    <nav aria-label="Công cụ">{routes.map(([id,Icon,label])=>
+      <a key={id} href={'#'+id} aria-current={page===id?'page':undefined}><Icon size={19}/>{label}</a>)}
+    </nav>
+    <div className="tools">
+      <button className="quiet history-btn" aria-label="Lịch sử" onClick={()=>open('history')}><History size={20}/><span>Lịch sử</span></button>
+      <i/><button className="icon-btn" title="Hướng dẫn" aria-label="Hướng dẫn" onClick={()=>open('help')}><CircleHelp size={21}/></button>
+    </div>
+  </div></header>
+}
+function Help({onClose}){
+  return <Dialog title="Hướng dẫn" icon={BookOpen} onClose={onClose}>
+    <p>PharmaDesk là bản thử nghiệm cho nhân viên y tế. Chỉ dùng dữ liệu mô phỏng trong giai đoạn kiểm tra. Các kết quả chưa được thẩm định lâm sàng.</p>
+    <h3>Tính CrCl</h3>
+    <p>Chọn giới tính, nhập tuổi, cân nặng và creatinin huyết thanh. Kiểm tra đơn vị và loại cân nặng rồi nhấn Tính CrCl. Dùng dấu phẩy hoặc dấu chấm cho số thập phân.</p>
+    <h3>TDM thuốc</h3>
+    <p>Chọn thuốc và chế độ tính. Với hai nồng độ, nhập thời gian tính từ lúc <b>kết thúc</b> truyền vancomycin hoặc lúc <b>bắt đầu</b> truyền aminoglycosid. Hai mẫu phải thuộc cùng pha thải trừ.</p>
+    <p>Mỗi mô hình có thể dùng cân nặng tính CrCl khác nhau. Các ngưỡng, cách làm tròn và mô hình một ngăn lấy từ PharmaDesk gốc, tdm.py và ui/index.html, phiên bản 810388a. Kiểm tra lại với quy trình của cơ sở.</p>
+    <h3>Liều Colistin</h3>
+    <p>Chọn phương thức lọc máu trước khi tính. Với người không lọc máu, chọn riêng đồng thuận 2019, Garonzik hoặc nhãn FDA. Xác nhận đơn vị của lọ thuốc và liều nạp đã dùng. Kết quả chưa phải chỉ định kê đơn.</p>
+    <h3>Sổ tay ICU</h3>
+    <p>Mở menu ☰ bên trái logo để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Mỗi công thức có ví dụ và lưu ý riêng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>
+    <h3>Dữ liệu và lịch sử</h3>
+    <p>App tính ngay trên máy, không gửi thông tin nhập lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang để xóa mọi dữ liệu đã nhập.</p>
+    {location.protocol!=='file:'&&<><h3>Trên điện thoại</h3>
+    <p>Trong Safari trên iPhone, mở Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, mở menu ⋮ → Thêm vào màn hình chính. Liên kết xem thử có thể yêu cầu đăng nhập lại.</p></>}
+    {window.PHARMA_DOWNLOADS&&<div className="downloads"><a href="./PharmaDesk.html" download><Download size={17}/> Bản HTML độc lập</a><a href="./PharmaDesk.zip" download><Download size={17}/> Mã nguồn ZIP</a></div>}
+  </Dialog>
+}
+function HistoryList({entries,onClose,clear,restore}){
+  return <Dialog title="Lịch sử tính" icon={History} onClose={onClose}>
+    <p>Chỉ lưu trong bộ nhớ của trang. Tải lại trang sẽ xóa lịch sử.</p>
+    {!entries.length?<div className="empty-list"><Clock3/><div>Chưa có phép tính nào.</div></div>:
+      <><div className="log">{entries.map((item,i)=><button key={item.at} onClick={()=>restore(item)}>
+        <span><strong>{item.title}</strong><small>{item.hasExample?'Ví dụ · ':''}{item.subtitle}</small></span>
+        <time>{new Date(item.at).toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'})}</time><ChevronRight size={17}/>
+      </button>)}</div><button className="quiet clear-log" onClick={clear}><Trash2 size={16}/>Xóa lịch sử</button></>}
+  </Dialog>
+}
+function scrollToReport(ref){
+  if(!window.matchMedia('(max-width: 820px)').matches && ref.current?.getBoundingClientRect().top>=0)return;
+  const mobile=matchMedia('(max-width:820px)').matches;
+  requestAnimationFrame(()=>ref.current?.scrollIntoView({block:mobile?'center':'start',behavior:'instant'}));
+}
+
+function App(){
+  const [page,setPage]=useState(getRoute);
+  const [mode,setMode]=useState('v-emp'),[drug,setDrug]=useState('vanco');
+  const [forms,setForms]=useState({}),[modal,setModal]=useState('');
+  const [history,setHistory]=useState([]);
+  const [tool,choose]=useState(null);
+  const result=useRef();
+  const openTool=id=>{choose(toolsById.get(id)||null);setModal('icu')};
+  function record(entry) {
+    setHistory(h=>[entry,...h.filter(v=>v.id!==entry.id||JSON.stringify(v.p)!==JSON.stringify(entry.p))].slice(0,15));
+  }
+  const shared={forms,setForms,onRecord:record,openTool};
+  const isCrcl=page==='crcl', key=isCrcl?'crcl':mode;
+  const id=isCrcl?key:drug+key;
+  const {p=defaults(key,drug),r=null,error='',hasExample=false}=forms[id]||{};
+  const save=data=>setForms(all=>({...all,[id]:data}));
+  useEffect(()=>{
+    const jump=()=>{setPage(getRoute());setModal('');window.scrollTo(0,0)};
+    addEventListener('hashchange',jump);
+    return ()=>removeEventListener('hashchange',jump);
+  },[]);
+  const selectDrug=d=>{
+    setDrug(d);
+    if((d==='vanco')!==isVanco(mode))setMode(d==='vanco'?'v-emp':'a-start');
+  };
+  function update(values) {
+    const next={...p,...values};
+    if(key==='v-2' && !('intervening_dose' in values)&&Object.keys(values).some(k=>['steady','ndose','tinf1','tinf2','tau','t1','t2','dose1','dose2'].includes(k)))
+      next.intervening_dose='';
+    save({p:next,hasExample});
+  }
+  const sample=()=>save({p:example(key,drug),hasExample:true});
+  function submit(e){
+    e.preventDefault();
+    if (document.activeElement?.tagName==='INPUT') document.activeElement.blur();
+    try{
+      const data=calculate(key,p);
+      const title=isCrcl?'CrCl · '+fmt(data.value)+' mL/phút':drugs[drug]+' · '+titles[key];
+      const subtitle=isCrcl?p.age+' tuổi · '+p.weight+' kg · '+p.scr+' '+p.unit:
+        (data.patient?'CrCl '+fmt(data.patient.crcl)+' mL/phút': 'C₁ '+p.c1+' · C₂ '+p.c2+' mg/L');
+      save({p,r:data,hasExample});
+      const entry={at:Date.now(),page,key,drug,id,p,title,subtitle,hasExample};
+      record(entry);
+      requestAnimationFrame(()=>{
+        if(!isCrcl && result.current) result.current.scrollIntoView({block:'start'});
+        else scrollToReport(result);
+      });
+    }catch(err){
+      save({p,hasExample,error:err.message||'Không thể tính. Kiểm tra lại dữ liệu.'});
+      requestAnimationFrame(()=>document.querySelector('[role="alert"]')?.scrollIntoView({block:'nearest'}));
+    }
+  }
+  function restore(item){
+    setModal('');
+    const {page:next,drug:d,id:formId,key:k,p:values,hasExample:ex}=item;
+    if(next==='icu'||next==='colistin'){
+      const calc=toolsById.get(k);
+      setForms(all=>({...all,[formId]:{p:values,r:evaluate(calc,values),hasExample:ex}}));
+      if(next==='icu')openTool(k);
+      else {setPage(next);location.hash=next}
+      return;
+    }
+    if(next==='tdm'){setMode(k);setDrug(d)}
+    setForms(all=>({...all,[formId]:{p:values,r:calculate(k,values),hasExample:ex}}));
+    setPage(next);location.hash=next;
+    requestAnimationFrame(()=>requestAnimationFrame(()=>result.current?.scrollIntoView({block:'start'})));
+  }
+  const context={p,r,error,hasExample,update,clear:()=>save({p:defaults(key,drug)}),submit,mode:key,drug};
+  return <>
+    <Header page={page} open={name=>name==='icu'?openTool():setModal(name)}/>
+    <main className={'shell page-'+page}>
+    {page==='colistin'?<IcuCalculator calc={toolsById.get('colistin')} {...shared}/>: <Form.Provider value={context}>
+      <div className="intro">
+        <div><h1>{isCrcl?'Độ thanh thải creatinin (CrCl)':'Theo dõi nồng độ thuốc (TDM)'}</h1>
+          <p>{isCrcl?'Ước tính theo công thức Cockcroft–Gault cho người trưởng thành.':'Mô phỏng liều và nồng độ thuốc ở người trưởng thành.'}</p>
+        </div>
+        <button className="example" onClick={sample}><FlaskConical size={17}/>{' '}<span>Dùng ví dụ</span></button>
+      </div>
+      {!isCrcl&&<TdmSettings selectDrug={selectDrug} selectMode={setMode}/>}
+      <div className="workspace" key={id}>
+        {isCrcl?<CrclForm/>:<TdmInput/>}
+        <div className="report" ref={result}>{isCrcl?<CrclResult/>:<TdmReport/>}</div>
+      </div>
+    </Form.Provider>}
+    <footer><ShieldCheck size={17}/><span>Kết quả chỉ mang tính tham khảo, không thay thế đánh giá lâm sàng.</span></footer>
+    </main>
+    {modal==='icu'&&<Drawer {...shared} tool={tool} choose={choose} onClose={()=>setModal('')}/>}
+    {modal==='history'&&<HistoryList entries={history} clear={()=>setHistory([])} restore={restore} onClose={()=>setModal('')}/>}
+    {modal==='help'&&<Help onClose={()=>setModal('')}/>}
+  </>;
+}
+createRoot(document.getElementById('app')).render(<App/>);
