@@ -50,7 +50,7 @@ function Help({onClose}){
     <h3>Thang điểm lâm sàng</h3>
     <p>Trong Sổ tay ICU, mở <b>Thang điểm lâm sàng</b> hoặc tìm trực tiếp tên thang. Chọn đủ từng tiêu chí trước khi tính. Mục có nhãn <b>Tra cứu</b> cung cấp bảng tóm tắt. Với các thang chỉ cộng điểm thành phần, cần chấm từng mục theo phiếu gốc. SOFA gốc và SOFA-2 dùng hai phiếu riêng.</p>
     <h3>Liều thuốc khi CRRT</h3>
-    <p>Chọn Colistin hoặc polymyxin B để xem liều theo sổ tay. Với thuốc khác, chỉ ước tính tổng liều duy trì trong 24 giờ khi có liều chuẩn và thông số dược động học. Xem cách tính trong <b>Thông số chi tiết</b>. Không suy ra lịch dùng thuốc từ tổng liều.</p>
+    <p>Mở <b>Liều thuốc khi CRRT</b> và tìm hoạt chất. Tra hệ số, liều công bố và đích theo dõi của thuốc. Khi mô phỏng, chọn phương thức lọc, nhập dòng dịch khi máy chạy và CrCl niệu. Mở <b>Thông số chi tiết</b> để xem các thành phần thanh thải. Chọn <b>Dùng ví dụ</b> tại màn hình chọn thuốc để thử ca meropenem. Không suy ra lịch dùng từ tổng liều.</p>
     <h3>Dữ liệu và lịch sử</h3>
     <p>App tính ngay trên máy, không gửi thông tin nhập lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang để xóa mọi dữ liệu đã nhập.</p>
     {location.protocol!=='file:'&&<><h3>Trên điện thoại</h3>

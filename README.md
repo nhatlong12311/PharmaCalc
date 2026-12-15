@@ -55,7 +55,7 @@ Mở **☰** để vào sổ tay. **Liều thuốc khi CRRT** và **Thang điể
 
 ### Thang điểm lâm sàng
 
-Phần này có trong mã nguồn và sẽ xuất hiện trên giao diện sau lần build tiếp theo. Mở **☰ → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang trong ô tìm kiếm của sổ tay. Có 40 biểu mẫu và 17 mục tra cứu, dựa trên *Sổ tay thang điểm lâm sàng cho dược sĩ hồi sức (ICU)*.
+Mở **☰ → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang trong ô tìm kiếm của sổ tay. Có 40 biểu mẫu và 17 mục tra cứu, dựa trên *Sổ tay thang điểm lâm sàng cho dược sĩ hồi sức (ICU)*.
 
 - **Chấm gì, khi nào?** gợi ý các đánh giá hằng ngày và theo tình huống. Các nhóm bên dưới gồm an thần, ý thức, đau và sảng, suy tạng, tim mạch, dự phòng và đánh giá theo tình huống.
 - Trả lời đủ các mục bắt buộc. Ô chưa chọn không được tính là 0. Ví dụ, khi đặt ống và không đánh giá được lời nói, chọn **VT** để ghi các thành phần Glasgow. Khi đó biểu mẫu không tính tổng GCS hoặc GCS-P.
@@ -64,24 +64,25 @@ Phần này có trong mã nguồn và sẽ xuất hiện trên giao diện sau l
 
 ### Liều thuốc khi CRRT
 
-Chọn thuốc trong cùng một biểu mẫu. Các kết quả dựa trên *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Đây là bản thử nghiệm chưa thẩm định.
+Trong **☰ → Liều thuốc khi CRRT**, tìm tên hoạt chất hoặc mở danh mục 24 thuốc và nhóm thuốc. Dữ liệu lấy từ *Tính liều thuốc trong CRRT – công thức, bảng hệ số và mẫu nhập thông số* (mục 1–8) và *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Có 20 mục hệ số và 16 phác đồ để đối chiếu. Các giá trị điển hình và phác đồ trích dẫn chưa được thẩm định độc lập với từng nghiên cứu gốc. Chỉ dùng dữ liệu mô phỏng.
 
-| Lựa chọn | Dữ liệu cần nhập | Kết quả |
-| --- | --- | --- |
-| Colistin (CMS) | Xác nhận máy đang chạy liên tục | Liều duy trì mỗi 12 giờ và tổng ngày theo mục 6.1, kèm thông tin liều nạp |
-| Polymyxin B | Cân nặng thực tế | Khoảng liều duy trì, liều nạp và thời gian truyền theo đồng thuận 2019 ở mục 6.2 |
-| Thuốc khác | Thông số máy, chức năng thận tồn dư, liều chuẩn và thông số dược động học của thuốc | Tổng liều duy trì mô phỏng tính bằng mg/24 giờ theo mục 8 |
+| Lựa chọn | Cách dùng |
+| --- | --- |
+| Thuốc có mô hình hoặc **Thuốc khác** | Tách đối lưu và khuếch tán theo phương thức. Có thể chỉ tính CL quả lọc, CL toàn phần, hoặc ước tính liều duy trì theo đích hay tỷ lệ CL. |
+| Cefiderocol | Tra liều ban đầu theo [nhãn Fetroja Hoa Kỳ, mục 2.2, bảng 2](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75c0c785-38e0-4049-a6fb-b77581f5b35c#T2). Dùng Quf cho CVVH, chỉ Qd cho CVVHD và Quf + Qd cho CVVHDF. Không làm tròn để lấp khoảng trống của nhãn. |
+| Colistin (CMS), polymyxin B | Giữ cách tính riêng theo đồng thuận 2019. Xác nhận máy đang chạy liên tục với CMS. Nhập cân nặng thực tế với polymyxin B. |
+| Linezolid, echinocandin, ceftazidim/avibactam, voriconazol, ceftriaxon | Tra dữ liệu đã công bố. Không cộng hệ số của các hoạt chất trong chế phẩm phối hợp. |
+| Amikacin, teicoplanin | Tra liều và mục tiêu theo dõi. Cần kết quả đo nồng độ để quyết định liều tiếp theo. |
+| Mô hình giản lược | Giữ mô hình cũ của sổ tay mục 8 với một hệ số SC chung. Ưu tiên mô hình theo phương thức khi có đủ thông tin. |
 
-**Thuốc khác** áp dụng công thức suy diễn dựa trên độ thanh thải. Tổng liều ước tính bằng tổng liều duy trì khi thận bình thường nhân với tỷ lệ giữa thanh thải toàn phần trong CRRT và thanh thải thuốc khi thận bình thường.
+1. Chọn mục tiêu phù hợp. Css dành cho truyền liên tục. AUC là AUC toàn phần trong 24 giờ (mg·giờ/L), khác với AUC/MIC. Khi tính theo tỷ lệ CL, nhập tổng liều duy trì lúc chức năng thận bình thường theo đúng chỉ định.
+2. Chọn CVVH, CVVHD hoặc CVVHDF. Nhập Qb theo mL/phút, Hct theo phần trăm, các dòng dịch theo mL/giờ khi máy chạy. Cần Qb và Hct khi bù trước màng hoặc để tính FF. Nhập 1000 cho 1 L/giờ và 0 cho dòng dịch không sử dụng. Hệ số pha loãng chỉ tác động lên phần đối lưu. Thời gian chạy chỉ điều chỉnh CL qua quả lọc. Nếu có cân nặng, kết quả chi tiết có thêm liều lọc trung bình.
+3. Dùng CrCl niệu đo được hoặc tính từ mẫu nước tiểu có thời gian thu xác định. Chỉ chọn vô niệu khi đã xác nhận. CL thận tồn dư được ước tính theo CrCl tham chiếu 120 mL/phút. Nếu dùng phương trình Matzke cho vancomycin, không cộng thêm phần thận lần nữa.
+4. Xem **Bảng hệ số của thuốc**. Nút điền hệ số chỉ điền ô trống có giá trị cụ thể trong tài liệu hoặc ví dụ mục 7. Không tự chọn trung điểm của khoảng, CL chuẩn hóa theo diện tích da hay CL suy ra bằng phép trừ (‡). Khi thiếu SA, chỉ có thể chọn giả định SA = SC ở Qd ≤ 2000 mL/giờ. Khi thiếu SC, có thể ước tính từ tỷ lệ gắn protein. Các giả định này xuất hiện cùng kết quả.
+5. Liều nạp ước tính riêng bằng nồng độ đích nhân Vd (L). Nếu nhập Vd theo L/kg cần thêm cân nặng. Không nhân liều nạp hoặc phác đồ tra cứu với tỷ lệ CL. Ghi chú về chỉ định, MIC, phác đồ đang dùng, màng lọc và mẫu TDM chỉ để đối chiếu trong phiên làm việc.
+6. Mở **Thông số chi tiết** để xem Qp, Quf, FF, hệ số pha loãng, các thành phần thanh thải và đích đã dùng. Đối chiếu lại nồng độ thuốc, thời điểm lấy mẫu và quy trình tại cơ sở. Không suy ra liều mỗi lần, khoảng cách liều hay thời gian truyền từ tổng liều ngày. Bảng khi máy ngừng đúng 6 giờ là mức tối đa có thể giữ nguyên trong mô phỏng, không dùng để lập phác đồ.
 
-1. Nhập tổng lưu lượng dịch thải khi máy chạy hoặc nhập ba dòng dịch. Chỉ thành phần thanh thải qua màng lọc được hiệu chỉnh theo tiền pha loãng và thời gian chạy trong 24 giờ. Nếu nhập thêm cân nặng, kết quả chi tiết có liều lọc trung bình.
-2. Nhập CrCl niệu đo được hoặc tính từ thể tích, thời gian thu và cặp creatinin máu, niệu. Chọn đúng hệ đơn vị. Chỉ chọn vô niệu khi đã xác nhận. Không lấy CrCl hoặc eGFR từ thanh chính thay cho CrCl niệu.
-3. Nhập tổng liều chuẩn trong 24 giờ theo đúng chỉ định, thanh thải thuốc bình thường, thanh thải ngoài thận và hệ số sàng Sc. Khi còn chức năng thận, nhập thêm tỷ phần thải nguyên dạng qua thận fe và CrCl tham chiếu. Không có giá trị mặc định cho liều hoặc thông số thuốc.
-4. Mở **Thông số chi tiết** để xem CrCl niệu, dịch thải trung bình, các thành phần thanh thải và tỷ lệ liều. Ví dụ của biểu mẫu là dữ liệu mô phỏng, không đại diện cho thuốc cụ thể.
-
-Không áp dụng tỷ lệ trên cho liều nạp, Colistin hay polymyxin B. Tổng liều ước tính chưa xác định liều mỗi lần, khoảng cách liều, thời gian truyền hoặc giới hạn an toàn. Bảng meropenem và piperacillin khi máy ngừng đúng 6 giờ được giữ trong mục tra cứu riêng ở cuối biểu mẫu. Đây là mức tối đa có thể giữ nguyên trong mô phỏng, không dùng để lập phác đồ.
-
-Để bổ sung phác đồ tự động cho từng thuốc, cần tài liệu ghi rõ chỉ định, phương thức lọc, khoảng dịch thải, chức năng thận tồn dư, liều nạp, liều duy trì, khoảng cách liều, thời gian truyền và các giới hạn áp dụng. Khi có quy định riêng về ngừng lọc, MIC hoặc TDM, cần đối chiếu cả các quy định đó.
+**Kiểm tra ví dụ mục 7** bằng nút **Dùng ví dụ** trước khi chọn thuốc. Với meropenem CVVHDF, CL toàn phần xấp xỉ 97,77 mL/phút. Đích Css 8 và 16 mg/L lần lượt cho khoảng 1,13 và 2,25 g/24 giờ. Đây là ví dụ tính toán, chưa phải phác đồ điều trị.
 
 ### Lưu ý khi sử dụng các công cụ khác
 

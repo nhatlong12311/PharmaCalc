@@ -153,28 +153,59 @@
  .shortcut{font-size:14px;padding:12px;gap:8px}
  .shortcut small{font-size:12px}
 }
-.crrt-paths{display:grid;gap:9px}
-.crrt-paths label{display:flex;align-items:center;gap:11px;padding:12px 13px;border:1px solid var(--edge);border-radius:12px;font-size:14px;font-weight:640;cursor:pointer}
-.crrt-paths small{display:block;color:#546e83;font-size:12.5px;font-weight:450;line-height:1.45;margin-top:2px}
-.crrt-paths svg{color:var(--teal)}
-.crrt-paths input{accent-color:var(--teal);margin:0 0 0 auto;width:18px;height:18px;flex-shrink:0}
-.crrt-paths label:focus-within,.crrt-paths .selected{background:#effbf9;border-color:var(--teal);color:var(--dark)}
-.icu-form .method-note+.grid-fields{margin-top:17px}
+/* Liều thuốc khi CRRT */
+.crrt-list{margin-top:10px}
+.crrt-list button,.crrt-all,.crrt-custom,.crrt-selected,.crrt-suggest,.crrt-ref h3{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:615;text-align:left}
+.crrt-list button,.crrt-custom,.crrt-suggest{justify-content:flex-start;width:100%}
+.crrt-list button{padding:13px 3px;color:#254259;border-bottom:1px solid #e7edf2}
+.crrt-list button:hover,.crrt-legacy:hover{color:var(--teal)}
+.crrt-list small{margin-left:auto;text-align:right;color:#526e80;font-size:12px;font-weight:475}
+.crrt-list svg,.crrt-custom>svg:last-child{color:#7892a2}
+.crrt-all,.crrt-legacy{width:100%;color:var(--dark);font-size:13px;min-height:44px}
+.crrt-all[aria-expanded=true] svg{transform:rotate(180deg)}
+.crrt-custom,.crrt-selected,.crrt-suggest{margin-top:9px;border-radius:12px;color:var(--dark);background:#effaf8;border:1px solid #bee3df;padding:11px 13px}
+.crrt-custom:hover,.crrt-suggest:hover{border-color:var(--teal)}
+.crrt-custom>svg:last-child,.crrt-selected button{margin-left:auto}
+.crrt-custom small,.crrt-suggest small{display:block;font-size:12px;font-weight:470;color:#3f6568;margin-top:3px;line-height:1.5}
+.crrt-suggest{font-size:13px}
+.crrt-legacy{color:#597083;margin-top:5px;font-weight:520}
+.crrt-selected{margin-top:0;min-height:50px;padding-block:6px}
+.crrt-selected button{color:var(--dark);font-size:13px;flex-shrink:0}
+.crrt-selected strong{font-size:15px;overflow-wrap:anywhere}
+.crrt-sources .icu-info{border-radius:11px;background:var(--soft);overflow:visible}
+.crrt-sources .icu-info summary{font-size:13px;padding:12px}
+.crrt-sources .field+.field,.crrt-sources p{margin-top:10px}
+.crrt-sources .wrapping-select{background:#fff}
+.crrt-selected~.icu-info{margin-top:10px;border-radius:12px}
+.crrt-selected~.icu-info summary{padding:12px 13px;font-size:13.5px}
+.crrt-selected~.grid-fields{margin-top:18px}
+.crrt-case{display:block;margin-top:10px;font-size:13px;font-weight:570}
+.crrt-case input{display:block;border-radius:9px;border:1px solid var(--edge);width:100%;padding:8px 10px;font-size:16px;margin-top:6px}
+.crrt-pk{margin:0 0 13px}
+.crrt-pk>div{display:grid;grid-template-columns:36% 1fr;gap:10px;border-bottom:1px solid var(--line);padding:7px 0;font-size:13px}
+.crrt-pk dd{font-weight:590;margin:0}
+.crrt-pk dt{color:var(--muted)}
 .crrt-block{border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
 .crrt-block:first-child{border:0;margin:0;padding:0}
-.crrt-block h3{font-size:15px;color:var(--dark);letter-spacing:-.15px}
+.crrt-block h3,.crrt-ref h3{font-size:15px;color:var(--dark);letter-spacing:-.15px}
 .crrt-block p{font-size:12.5px;color:#50677d;line-height:1.5;margin-top:4px}
+.crrt-ref p{font-size:14px;line-height:1.6;color:#3b5268;margin-top:10px;overflow-wrap:anywhere}
+.crrt-ref .clinical-note,.crrt-ref .source-line{font-size:12.5px;color:#60748a}
+.crrt-ref .crrt-caution,.crrt-block .crrt-caution{color:#8c4e0b}
+.crrt-case input:focus-visible{outline:2px solid var(--teal)}
+@media(max-width:380px){
+ .crrt-list button{font-size:13px;gap:6px}
+ .crrt-list small{font-size:11px}
+ .crrt-selected{gap:6px;padding-inline:10px}
+ .crrt-selected strong{font-size:14px}
+ .crrt-selected~.grid-fields .field{grid-column:1/-1}
+}
 .icu-result .result-details{border:0;border-radius:0;border-top:1px solid var(--line);box-shadow:none}
 .icu-result .result-details:last-child{margin-bottom:0}
 .result-details summary{color:var(--dark)}
 .result-details dl{margin-top:0}
 .hold-row{border-top:1px solid var(--line);margin:13px 0;padding-top:13px;font-size:13px}
 .hold-row p+p{margin-top:1px}
-@media(max-width:360px){
- .crrt-paths label{gap:8px;padding:11px 10px}
- .crrt-paths small{font-size:12px}
-}
-
 /* Thang điểm lâm sàng */
 .shortcuts{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
 .shortcut-scores{background:#f7faff;border-color:#cfdef1;color:#264d7b}

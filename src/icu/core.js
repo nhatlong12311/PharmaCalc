@@ -20,6 +20,9 @@ export function evaluate(calc, raw={}) {
       parsed[f.key]=input;
       continue;
     }
+    // Reject ambiguous pasted values like "1.000" before converting them to 1.
+    if(f.noGrouping&&/^0*[1-9]\d*[.,]\d{3}$/.test(input))
+      throw Error(f.label+' có thể bị nhầm đơn vị. Nhập 1000 thay cho 1.000 hoặc 1,000'+suffix+'.');
     const n=Number(input.replace(',','.'));
     if(!/^-?(?:\d+(?:[.,]\d+)?|[.,]\d+)$/.test(input)||!Number.isFinite(n))throw Error(f.label+' phải là số. Không dùng dấu phân cách hàng nghìn.');
     if(f.integer && !Number.isSafeInteger(n))throw Error(f.label+' phải là số nguyên.');

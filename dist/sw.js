@@ -1,4 +1,4 @@
-const name="pharmadesk-ea61d3f57b1f";
+const name="pharmadesk-ccd81481ff1d";
 const files=['./','./index.html','./icon-180.png','./icon-192.png','./icon-512.png','./manifest.webmanifest','./PharmaDesk.html'];
 const urls=files.map(p=>new URL(p,self.registration.scope).href);
 self.addEventListener('install',e=>e.waitUntil(caches.open(name).then(c=>c.addAll(files)).then(()=>self.skipWaiting())));

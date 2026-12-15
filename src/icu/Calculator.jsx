@@ -4,7 +4,7 @@ import { Form, Field, FormHeader, Select, Submit, Heading, useForm } from '../pa
 import { initialValues, visibleFields, evaluate } from './core.js';
 import { sources } from './references.js';
 import { CrrtFields, CrrtNotes } from './Crrt.jsx';
-import { crrtExample } from './crrt-form.js';
+import { crrtExample, detailed, referenceOnly } from './crrt-form.js';
 import { cmsTable } from './colistin.js';
 
 const nvi=(n,digits=1)=>n.toLocaleString('vi-VN',{maximumFractionDigits:digits,useGrouping:false});
@@ -123,11 +123,17 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   const save=data=>setForms(all=>({...all,[id]:data}));
   const clear=()=>save({p:initialValues(calc)});
   const update=diff=>{
-    if(crrt&&diff.drug){
+    if(crrt&&'drug' in diff){
       save({p:{...initialValues(calc),drug:diff.drug}});
+      form.current?.closest('.drawer-content')?.scrollTo(0,0);
       return;
     }
     const next={...p,...diff};
+    // SA may differ between CVVHD and CVVHDF even for the same drug.
+    if(crrt&&'modality' in diff&&diff.modality!==p.modality){
+      delete next.sa;
+      next.saSource='input';
+    }
     if((id==='sofa'||id==='sofa-2')&&!('sheet' in diff))delete next.sheet;
     // Discard inputs hidden by a mode change to avoid reviving stale lab values.
     for(const f of calc.fields) if(f.show&&!f.show(next)) delete next[f.key];
@@ -160,17 +166,21 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   return <Form.Provider value={context}>
     <div className={main?'intro':'tool-intro'}>
       <div>{main?<h1>{calc.title}</h1>:<h2>{calc.title}</h2>}<p>{description}</p></div>
-      <button type="button" className="example" onClick={sample}><FlaskConical size={17}/>Dùng ví dụ</button>
+      {(!crrt||crrtExample(p.drug))&&
+        <button type="button" className="example" onClick={sample}><FlaskConical size={17}/>Dùng ví dụ</button>}
     </div>
     <div className={main?'workspace cms-workspace':'tool-stack'}>
       <form ref={form} className="icu-form panel" noValidate onSubmit={submit} autoComplete="off">
-        <FormHeader title={main?'Thông tin tính liều':crrt?'Chọn thuốc':calc.score?'Đánh giá':'Thông số đầu vào'} icon={main||crrt?Pill:Calculator}/>
+        {crrt&&!p.drug?<div className="form-heading"><Heading icon={Pill}>Chọn thuốc</Heading></div>:
+          <FormHeader title={main?'Thông tin tính liều':crrt?'Thuốc đã chọn':calc.score?'Đánh giá':'Thông số đầu vào'} icon={main||crrt?Pill:Calculator}/>}
         {calc.score&&calc.lead&&<p className="method-note score-lead">{calc.lead}</p>}
         {crrt?<CrrtFields fields={fields} renderField={renderField}/>:<div className="grid-fields">
           {calc.score?fields.map(f=><ScoreField key={f.key} field={f}/>):fields.map(renderField)}
         </div>}
         {main&&<MethodInfo p={p}/>}
-        {(!crrt||p.drug)&&<Submit text={main?'Tính liều Colistin':crrt?p.drug==='model'?'Ước tính liều duy trì':'Xem liều tham khảo':'Tính kết quả'}/>}
+        {(!crrt||(p.drug&&!referenceOnly(p)))&&<Submit text={main?'Tính liều Colistin':!crrt?'Tính kết quả':
+          ['filter','clearance'].includes(p.goal)?'Tính thanh thải':
+          detailed(p)||p.drug==='model'?'Ước tính liều':'Xem liều tham khảo'}/>}
       </form>
       <div className="result-stack clinical-result">
         {r?<div className="report" ref={report}><Outcomes {...{calc,r,p,main,hasExample}}/></div>:main&&
@@ -181,7 +191,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
             <button className="link" onClick={()=>openTool('cms-units')}>Quy đổi đơn vị <ArrowLeftRight size={16}/></button>
           </article>}
         {crrt?<CrrtNotes calc={calc} p={p} Source={Source}/>:<Explanations calc={calc} main={main}/>}
-        {!main&&<p className="clinical-note">Công cụ tham khảo theo sổ tay ICU. Chưa thẩm định để sử dụng lâm sàng.</p>}
+        {!main&&<p className="clinical-note">{crrt?'Chỉ dùng cho ca mô phỏng ở người lớn.':'Công cụ tham khảo theo sổ tay ICU.'} Chưa thẩm định để sử dụng lâm sàng.</p>}
       </div>
     </div>
   </Form.Provider>
