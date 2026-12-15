@@ -1,8 +1,10 @@
 import {useLayoutEffect, useRef} from 'react';
-import { Activity, ArrowLeftRight, BookOpen, Calculator, ChevronDown, CircleAlert, ClipboardList, FlaskConical, Pill, Table2 } from 'lucide-react';
+import { Activity, ArrowLeftRight, BookOpen, Calculator, ChevronDown, CircleAlert, FlaskConical, Pill, Table2 } from 'lucide-react';
 import { Form, Field, FormHeader, Select, Submit, Heading } from '../parts.jsx';
 import { initialValues, visibleFields, evaluate } from './core.js';
 import { sources } from './references.js';
+import { CrrtFields, CrrtNotes } from './Crrt.jsx';
+import { crrtExample } from './crrt-form.js';
 import { cmsTable } from './colistin.js';
 
 const nvi=(n,digits=1)=>n.toLocaleString('vi-VN',{maximumFractionDigits:digits,useGrouping:false});
@@ -51,9 +53,18 @@ function Explanations({calc,main}){
     </details>
   </div>
 }
+function Readings({rows}){
+  return <dl>{rows.map((row,i)=><div key={i}><dt>{row[0]}</dt><dd>{reading(row)} {row[2]&&<span>{row[2]}</span>}</dd></div>)}</dl>;
+}
+// Keep patient-facing results and safety warnings visible. Only fold the
+// intermediate terms explicitly selected for each calculation.
+const summarySize={'d3c':1,'kegfr':1,'arctic':2,'phenytoin':1,'free-water':1,
+  'adroguemadias':1,'nitrogen-balance':1,'cg-bmi':2,'ckd-epi-2021':2};
 function Outcomes({calc,r,p,hasExample,main}){
-  const [first,...rest]=r.rows;
-  const caption=main?(p.rrt==='none'?calc.fields[1].choices[p.method]:calc.fields[0].choices[p.rrt]):calc.title;
+  const limit=summarySize[calc.id]??r.rows.length;
+  const [first,...rest]=r.rows.slice(0,limit);
+  const details=r.details??r.rows.slice(limit);
+  const caption=main?(p.rrt==='none'?calc.fields[1].choices[p.method]:calc.fields[0].choices[p.rrt]):r.caption||calc.title;
   return <section className="icu-result panel" aria-live="polite">
       <div className="icu-output">
         <div className="outcome-title"><Activity size={18}/><span>{caption}</span>
@@ -61,8 +72,12 @@ function Outcomes({calc,r,p,hasExample,main}){
         <p>{first[0]}</p>
         <div className={'icu-number'+(String(reading(first)).length>13?' long':'')}>{reading(first)} {first[2]&&<span>{first[2]}</span>}</div>
       </div>
-      {!!rest.length&&<dl>{rest.map((row,i)=><div key={i}><dt>{row[0]}</dt><dd>{reading(row)} {row[2]&&<span>{row[2]}</span>}</dd></div>)}</dl>}
+      {r.caveat&&<p className="clinical-note">{r.caveat}</p>}
+      {!!rest.length&&<Readings rows={rest}/>}
       {r.warnings.map((w,i)=><div className="note" key={i}><CircleAlert size={17}/><span>{w}</span></div>)}
+      {!!details.length&&<details className={'icu-info result-details'+(calc.id==='crrt'?' crrt-details':'')}><summary><Activity size={17}/>Thông số chi tiết<ChevronDown size={17}/></summary>
+        <Readings rows={details}/>
+      </details>}
       {main&&<p className="clinical-note">Chỉ dùng để kiểm tra phép tính. Đối chiếu đơn vị, nhãn chế phẩm, tình trạng thận và quy trình tại cơ sở trước khi cân nhắc liều.</p>}
     </section>
 }
@@ -74,19 +89,29 @@ function colistinDemo(calc,p) {
   if(p.method==='garonzik') return {...calc.example,method:'garonzik',target:2};
   return calc.example;
 }
+function renderField(f){
+  const wide=f.wide||f.unit?.length>=10||!!(f.choices&&Object.values(f.choices).some(s=>s.length>18));
+  const label=f.optional&&!/tùy chọn|tuỳ chọn/i.test(f.label)?f.label+' (tùy chọn)':f.label;
+  return f.choices?<Select key={f.key} name={f.key} label={label} options={f.choices} wide={wide}/>:
+    <Field key={f.key} name={f.key} label={label} unit={f.unit} wide={wide} placeholder={f.placeholder||(f.optional?'Nếu có':'Nhập số')} integer={f.integer} optional={f.optional} signed={f.min<0}/>;
+}
 export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
-  const id=calc.id,main=id==='colistin', report=useRef(null),form=useRef(null);
+  const id=calc.id,main=id==='colistin',crrt=id==='crrt', report=useRef(null),form=useRef(null);
   const {p=initialValues(calc),r,hasExample=false,error=''}=forms[id]||{};
   const save=data=>setForms(all=>({...all,[id]:data}));
   const clear=()=>save({p:initialValues(calc)});
   const update=diff=>{
+    if(crrt&&diff.drug){
+      save({p:{...initialValues(calc),drug:diff.drug}});
+      return;
+    }
     const next={...p,...diff};
     // Discard inputs hidden by a mode change to avoid reviving stale lab values.
     for(const f of calc.fields) if(f.show&&!f.show(next)) delete next[f.key];
     for(const f of visibleFields(calc,next)) if(next[f.key]==null&&f.initial!=null) next[f.key]=f.initial;
     save({p:next,hasExample});
   };
-  const sample=()=>save({p:{...initialValues(calc),...(main?colistinDemo(calc,p):calc.example)},hasExample:true});
+  const sample=()=>save({p:{...initialValues(calc),...(main?colistinDemo(calc,p):crrt?crrtExample(p.drug):calc.example)},hasExample:true});
   function submit(e){
     e.preventDefault();
     if(document.activeElement?.tagName==='INPUT')document.activeElement.blur();
@@ -94,7 +119,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
       const output=evaluate(calc,p);
       save({p,r:output,hasExample});
       const result=output.rows[0];
-      onRecord({at:Date.now(),page:main?'colistin':'icu',id,key:id,p,hasExample,title:calc.title,
+      onRecord({at:Date.now(),page:main?'colistin':'icu',id,key:id,p,hasExample,title:crrt?'CRRT · '+output.caption:calc.title,
         subtitle:result[0]+' · '+reading(result)+' '+(result[2]||'')});
       requestAnimationFrame(()=>report.current?.scrollIntoView({block:'nearest'}));
     }catch(err){
@@ -108,7 +133,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   },[r,main]);
   const context={p,r,hasExample,error,submit,update,clear,prefix:main?'cms-':'icu-'};
   const fields=visibleFields(calc,p);
-  const description=main?'Colistimethat natri (CMS) ở người lớn. Kiểm tra kỹ đơn vị MIU và mg CBA.':'Mục '+calc.section+' · Người lớn';
+  const description=main?'Colistimethat natri (CMS) ở người lớn. Kiểm tra kỹ đơn vị MIU và mg CBA.':crrt?'Lọc máu liên tục · Người lớn':'Mục '+calc.section+' · Người lớn';
   return <Form.Provider value={context}>
     <div className={main?'intro':'tool-intro'}>
       <div>{main?<h1>{calc.title}</h1>:<h2>{calc.title}</h2>}<p>{description}</p></div>
@@ -116,17 +141,10 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
     </div>
     <div className={main?'workspace cms-workspace':'tool-stack'}>
       <form ref={form} className="icu-form panel" noValidate onSubmit={submit} autoComplete="off">
-        <FormHeader title={main?'Thông tin tính liều':'Thông số đầu vào'} icon={main?Pill:Calculator}/>
-        <div className="grid-fields">
-          {fields.map(f=>{
-            const wide=f.wide||f.unit?.length>=10||!!(f.choices&&Object.values(f.choices).some(s=>s.length>18));
-            const label=f.optional&&!/tùy chọn|tuỳ chọn/i.test(f.label)?f.label+' (tùy chọn)':f.label;
-            return f.choices?<Select key={f.key} name={f.key} label={label} options={f.choices} wide={wide}/>:
-              <Field key={f.key} name={f.key} label={label} unit={f.unit} wide={wide} placeholder={f.placeholder||(f.optional?'Nếu có':'Nhập số')} integer={f.integer} optional={f.optional} signed={f.min<0}/>
-          })}
-        </div>
+        <FormHeader title={main?'Thông tin tính liều':crrt?'Chọn thuốc':'Thông số đầu vào'} icon={main||crrt?Pill:Calculator}/>
+        {crrt?<CrrtFields fields={fields} renderField={renderField}/>:<div className="grid-fields">{fields.map(renderField)}</div>}
         {main&&<MethodInfo p={p}/>}
-        <Submit text={main?'Tính liều Colistin':'Tính kết quả'}/>
+        {(!crrt||p.drug)&&<Submit text={main?'Tính liều Colistin':crrt?p.drug==='model'?'Ước tính liều duy trì':'Xem liều tham khảo':'Tính kết quả'}/>}
       </form>
       <div className="result-stack clinical-result">
         {r?<div className="report" ref={report}><Outcomes {...{calc,r,p,main,hasExample}}/></div>:main&&
@@ -136,7 +154,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
             <p>CBA là hoạt tính colistin base. CMS là khối lượng colistimethat natri. Kiểm tra thông tin trên lọ vì một số tài liệu dùng 30 mg CBA cho 1 MIU.</p>
             <button className="link" onClick={()=>openTool('cms-units')}>Quy đổi đơn vị <ArrowLeftRight size={16}/></button>
           </article>}
-        <Explanations calc={calc} main={main}/>
+        {crrt?<CrrtNotes calc={calc} p={p} Source={Source}/>:<Explanations calc={calc} main={main}/>}
         {!main&&<p className="clinical-note">Công cụ tham khảo theo sổ tay ICU. Chưa thẩm định để sử dụng lâm sàng.</p>}
       </div>
     </div>

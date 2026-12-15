@@ -4,19 +4,40 @@ import dialysis from './dialysis.js';
 import electro from './electro.js';
 import cardio from './cardio.js';
 import colistin from './colistin.js';
+import crrt from './crrt-form.js';
 import { references } from './references.js';
 
-export const calculators=[...renal,...pk,...dialysis,...electro,...cardio];
-export const toolsById=new Map([...calculators,colistin].map(c=>[c.id,c]));
+// An explicit menu keeps intermediate calculations out of navigation and search.
+// Each secondary item lives under "Xem thêm" within its clinical group.
+const index=new Map([...renal,...pk,...dialysis,...electro,...cardio,...references,crrt].map(c=>[c.id,c]));
+function group(key,title,common,extra=[]){
+  const items=[...common,...extra].map(id=>{
+    if(!index.has(id)) throw Error('Không tìm thấy mục '+id);
+    return {...index.get(id),group:key,secondary:extra.includes(id)};
+  });
+  return {key,title,items};
+}
 export const groups=[
-  ['renal','Thể trạng và chức năng thận'],
-  ['pk','Dược động học và kháng sinh'],
-  ['dialysis','Lọc máu và ECMO'],
-  ['electro','Điện giải và toan kiềm'],
-  ['cardio','Tim mạch, hô hấp và vận mạch'],
-  ['nutrition','Quy đổi thuốc và dinh dưỡng'],
-  ['refs','Bảng tra và bảng kiểm']
-].map(([key,title])=>({key,title,items:key==='refs'?references:calculators.filter(c=>c.group===key)}));
+  group('crrt','Lọc máu liên tục',['crrt']),
+  group('renal','Thận và cân nặng',
+    ['urine-crcl','ckd-epi-2021','body-size','kegfr'],
+    ['d3c','cg-bmi','arctic','choose-renal','renal-recovery']),
+  group('pk','Kháng sinh và lọc máu',
+    ['ihd-drugs','polymyxin-dose','beta-lactam','ecmo-drugs'],
+    ['ihd-sled-supplement','ecmo-sedation']),
+  group('electro','Điện giải và toan kiềm',
+    ['na-glucose','free-water','adroguemadias','calcium','anion-gap','paco2'],
+    ['na-change','osmolality','delta-ratio','fena','feurea','potassium','magnesium']),
+  group('cardio','Tim mạch và hô hấp',
+    ['syringe-rate','norepinephrine-equivalent','map','qtc','pf-ratio'],
+    ['qtc-af','aa-gradient']),
+  group('nutrition','Quy đổi thuốc và dinh dưỡng',
+    ['cms-units','glucocorticoid','opioid-iv','drug-calories'],
+    ['phenytoin','polymyxin-units','nitrogen-balance']),
+  group('rounds','Đi buồng',['rounds'])
+];
+export const calculators=groups.flatMap(g=>g.items).filter(c=>c.fields);
+export const toolsById=new Map([...calculators,colistin].map(c=>[c.id,c]));
 
 function simplify(text){
   return text.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'')
@@ -27,7 +48,9 @@ export function matches(item,query,category=''){
   const haystack=simplify([category,item.title,item.keywords,item.section,item.table?.flat().join(' ')].join(' '));
   return words.every(word=>haystack.includes(word));
 }
-
 export function searchGroups(query){
+  // A search for the procedure itself opens a single workflow. More specific
+  // queries can still find the separate guides for renal recovery or ECMO.
+  if(['crrt','loc mau lien tuc'].includes(simplify(query)))return groups.filter(g=>g.key==='crrt');
   return groups.map(g=>({...g,items:g.items.filter(c=>matches(c,query,g.title))})).filter(g=>g.items.length);
 }

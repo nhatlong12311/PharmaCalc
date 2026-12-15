@@ -17,12 +17,12 @@
 .category,.icu-info{background:white;border-radius:15px;border:1px solid #dfe8ee;box-shadow:0 1px 4px #24435908}
 .cat-head,.cat-links button{width:100%;justify-content:flex-start;text-align:left;letter-spacing:-.2px}
 .cat-head{color:#243d54;gap:11px;font-weight:625;padding:13px;font-size:15px;line-height:1.35}
-.cat-head small{margin-left:auto;font-size:12px;font-weight:570;color:#648095}
+.cat-head>svg{margin-left:auto}
 .cat-head>svg,.cat-links svg,.icu-info summary>svg:last-child{color:#678093}
 .cat-head[aria-expanded=true]>svg,.icu-info[open] summary>svg:last-child{transform:rotate(180deg)}
 .cat-head[aria-expanded=true],.cat-head:hover,.cat-links button:hover,.icu-info summary:hover{color:var(--dark)}
-.cat-pk .tile,.cat-refs .tile{background:#eeedff;color:#6855bc}
-.cat-dialysis .tile,.cat-nutrition .tile{background:#eaf3ff;color:#3169ab}
+.cat-pk .tile{background:#eeedff;color:#6855bc}
+.cat-nutrition .tile{background:#eaf3ff;color:#3169ab}
 .cat-electro .tile{background:#fff1df;color:#ac6417}
 .cat-cardio .tile{background:#ffeaec;color:#be5160}
 .cat-links{padding:0 16px 3px}
@@ -106,7 +106,6 @@
  .drawer-top{padding:13px 19px;padding-top:max(13px,env(safe-area-inset-top))}
  .drawer-content{padding:17px 15px calc(20px + env(safe-area-inset-bottom))}
  .cat-head{font-size:14px;gap:8px;padding:12px}
- .cat-head small{font-size:11px}
  .tool-intro h2,.reference h2{font-size:18px}
  .tool-stack .panel,.reference .panel{padding:16px}
  .tool-stack .icu-result{padding:0}
@@ -139,4 +138,39 @@
  .icu-form .entry input{padding-left:7px}
  .icu-form .form-heading h2{font-size:14px}
  .cms-eq{font-size:15px}
+}
+.drawer-search+.categories{margin-top:16px}
+.shortcut{display:flex;text-align:left;justify-content:flex-start;width:100%;border-radius:15px;background:#fff;border:1px solid #dfe8ee;padding:13px;gap:11px;color:#243d54;font-weight:625;letter-spacing:-.2px}
+.shortcut>svg{margin-left:auto;color:#678093}
+.shortcut-crrt{background:linear-gradient(115deg,#dcf6f1,#f2fbfa);border-color:#b5e5dd;color:#006e69}
+.shortcut-crrt .tile{background:white;box-shadow:0 2px 6px #067e7312}
+.shortcut-crrt small{display:block;font-weight:470;color:#416965;font-size:13px;margin-top:2px}
+.shortcut:hover{border-color:#84c8bd}
+.shortcut-rounds .tile{background:#f2f5f9;color:#52748a}
+.cat-links .more-links{color:var(--dark);font-weight:610;font-size:13px}
+.more-links[aria-expanded=true] svg{transform:rotate(180deg)}
+@media(max-width:540px){
+ .shortcut{font-size:14px;padding:12px;gap:8px}
+ .shortcut-crrt small{font-size:12px}
+}
+.crrt-paths{display:grid;gap:9px}
+.crrt-paths label{display:flex;align-items:center;gap:11px;padding:12px 13px;border:1px solid var(--edge);border-radius:12px;font-size:14px;font-weight:640;cursor:pointer}
+.crrt-paths small{display:block;color:#546e83;font-size:12.5px;font-weight:450;line-height:1.45;margin-top:2px}
+.crrt-paths svg{color:var(--teal)}
+.crrt-paths input{accent-color:var(--teal);margin:0 0 0 auto;width:18px;height:18px;flex-shrink:0}
+.crrt-paths label:focus-within,.crrt-paths .selected{background:#effbf9;border-color:var(--teal);color:var(--dark)}
+.icu-form .method-note+.grid-fields{margin-top:17px}
+.crrt-block{border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
+.crrt-block:first-child{border:0;margin:0;padding:0}
+.crrt-block h3{font-size:15px;color:var(--dark);letter-spacing:-.15px}
+.crrt-block p{font-size:12.5px;color:#50677d;line-height:1.5;margin-top:4px}
+.icu-result .result-details{border:0;border-radius:0;border-top:1px solid var(--line);box-shadow:none}
+.icu-result .result-details:last-child{margin-bottom:0}
+.result-details summary{color:var(--dark)}
+.result-details dl{margin-top:0}
+.hold-row{border-top:1px solid var(--line);margin:13px 0;padding-top:13px;font-size:13px}
+.hold-row p+p{margin-top:1px}
+@media(max-width:360px){
+ .crrt-paths label{gap:8px;padding:11px 10px}
+ .crrt-paths small{font-size:12px}
 }

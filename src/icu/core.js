@@ -29,7 +29,7 @@ export function evaluate(calc, raw={}) {
     parsed[f.key]=n;
   }
   const result=calc.compute(parsed);
-  if(!result?.rows?.length || result.rows.some(([,v])=>!(typeof v==='string' && v.trim()) && !Number.isFinite(v)))
+  if(!result?.rows?.length || [...result.rows,...(result.details??[])].some(([,v])=>!(typeof v==='string' && v.trim()) && !Number.isFinite(v)))
     throw Error('Không thể tính với dữ liệu này. Hãy kiểm tra đơn vị và các giá trị đã nhập.');
   return {warnings:[],...result};
 }

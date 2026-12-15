@@ -51,11 +51,33 @@ Dựa trên mục 6.1 của *Sổ tay công thức dược lâm sàng ICU ngư�
 
 ## Sổ tay ICU
 
-Có 51 công cụ tính, 6 bảng tra và 1 bảng kiểm. Các nhóm gồm thể trạng và thận, dược động học và kháng sinh, lọc máu và ECMO, điện giải và toan kiềm, tim mạch và hô hấp, quy đổi thuốc và dinh dưỡng. Chọn **Dùng ví dụ** để thử một công thức. Mở **Công thức và lưu ý** để xem quy ước, giới hạn và mục tương ứng trong sổ tay.
+Mở **☰** để vào sổ tay. **Liều thuốc khi CRRT** nằm đầu danh sách, bên dưới là năm nhóm thực hành và bảng kiểm đi buồng. Có 22 công cụ tính trong danh sách thường dùng. Chọn **Xem thêm** trong từng nhóm hoặc tìm kiếm để truy cập 16 công cụ còn lại. Những phép tính dược động học cơ bản như hằng số thải trừ, liều nạp theo thể tích phân bố và ngoại suy nồng độ đã được ẩn khỏi giao diện. Liều nạp theo phác đồ cụ thể và các cảnh báo an toàn vẫn hiển thị.
+
+### Liều thuốc khi CRRT
+
+Chọn thuốc trong cùng một biểu mẫu. Các kết quả dựa trên *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Đây là bản thử nghiệm chưa thẩm định.
+
+| Lựa chọn | Dữ liệu cần nhập | Kết quả |
+| --- | --- | --- |
+| Colistin (CMS) | Xác nhận máy đang chạy liên tục | Liều duy trì mỗi 12 giờ và tổng ngày theo mục 6.1, kèm thông tin liều nạp |
+| Polymyxin B | Cân nặng thực tế | Khoảng liều duy trì, liều nạp và thời gian truyền theo đồng thuận 2019 ở mục 6.2 |
+| Thuốc khác | Thông số máy, chức năng thận tồn dư, liều chuẩn và thông số dược động học của thuốc | Tổng liều duy trì mô phỏng tính bằng mg/24 giờ theo mục 8 |
+
+**Thuốc khác** áp dụng công thức suy diễn dựa trên độ thanh thải. Tổng liều ước tính bằng tổng liều duy trì khi thận bình thường nhân với tỷ lệ giữa thanh thải toàn phần trong CRRT và thanh thải thuốc khi thận bình thường.
+
+1. Nhập tổng lưu lượng dịch thải khi máy chạy hoặc nhập ba dòng dịch. Chỉ thành phần thanh thải qua màng lọc được hiệu chỉnh theo tiền pha loãng và thời gian chạy trong 24 giờ. Nếu nhập thêm cân nặng, kết quả chi tiết có liều lọc trung bình.
+2. Nhập CrCl niệu đo được hoặc tính từ thể tích, thời gian thu và cặp creatinin máu, niệu. Chọn đúng hệ đơn vị. Chỉ chọn vô niệu khi đã xác nhận. Không lấy CrCl hoặc eGFR từ thanh chính thay cho CrCl niệu.
+3. Nhập tổng liều chuẩn trong 24 giờ theo đúng chỉ định, thanh thải thuốc bình thường, thanh thải ngoài thận và hệ số sàng Sc. Khi còn chức năng thận, nhập thêm tỷ phần thải nguyên dạng qua thận fe và CrCl tham chiếu. Không có giá trị mặc định cho liều hoặc thông số thuốc.
+4. Mở **Thông số chi tiết** để xem CrCl niệu, dịch thải trung bình, các thành phần thanh thải và tỷ lệ liều. Ví dụ của biểu mẫu là dữ liệu mô phỏng, không đại diện cho thuốc cụ thể.
+
+Không áp dụng tỷ lệ trên cho liều nạp, Colistin hay polymyxin B. Tổng liều ước tính chưa xác định liều mỗi lần, khoảng cách liều, thời gian truyền hoặc giới hạn an toàn. Bảng meropenem và piperacillin khi máy ngừng đúng 6 giờ được giữ trong mục tra cứu riêng ở cuối biểu mẫu. Đây là mức tối đa có thể giữ nguyên trong mô phỏng, không dùng để lập phác đồ.
+
+Để bổ sung phác đồ tự động cho từng thuốc, cần tài liệu ghi rõ chỉ định, phương thức lọc, khoảng dịch thải, chức năng thận tồn dư, liều nạp, liều duy trì, khoảng cách liều, thời gian truyền và các giới hạn áp dụng. Khi có quy định riêng về ngừng lọc, MIC hoặc TDM, cần đối chiếu cả các quy định đó.
+
+### Lưu ý khi sử dụng các công cụ khác
 
 - Mục **Cockcroft–Gault theo BMI** chọn cân nặng theo sổ tay. Mục **Tính CrCl** trên thanh chính cho phép tự chọn cân nặng. Hệ số làm tròn khi dùng µmol/L trong sổ tay và phép đổi qua mg/dL ở thanh chính có thể cho kết quả hơi khác nhau.
 - Ví dụ D3C ở mục 2.7 sử dụng hai cân nặng suy ra từ số liệu minh họa, 68,9 kg cho tốc độ sinh creatinin và 80 kg cho thể tích phân bố. Biểu mẫu tách hai trường và cảnh báo khi chúng khác nhau.
-- Ví dụ meropenem của công cụ **CL toàn phần và tỷ lệ liều** ở mục 8.3 giả định CrCl bình thường là 120 mL/phút vì tài liệu không cho giá trị này. Khi tự tính, phải nhập thông số này.
 - Công thức và các bảng tra là phần triển khai từ sổ tay. Cần rà soát với tài liệu gốc và quy trình tại cơ sở, đặc biệt với các ước tính suy diễn, sử dụng ngoài nhãn, diễn biến creatinin nhanh hoặc liệu pháp thay thế thận.
 
 ## Phát triển và kiểm thử

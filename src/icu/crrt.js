@@ -1,0 +1,92 @@
+// Sổ tay ICU §8.1–8.5. Mọi lưu lượng dịch tính bằng mL/giờ,
+// mọi thanh thải tính bằng mL/phút, liều duy trì tính bằng mg/24 giờ.
+function positive(n, label) {
+  if (!Number.isFinite(n) || n <= 0) throw Error(label + ' phải lớn hơn 0 và hữu hạn.');
+  return n;
+}
+
+function nonnegative(n, label, max = Infinity) {
+  if (!Number.isFinite(n) || n < 0) throw Error(label + ' phải là số hữu hạn không âm.');
+  if (n > max) throw Error(label + ' không được vượt quá ' + max + '.');
+  return n;
+}
+
+function runningFlow(p) {
+  if (p.flowMode === 'direct') return positive(p.effluent, 'Lưu lượng dịch thải');
+  if (p.flowMode !== 'parts') throw Error('Chọn cách nhập lưu lượng dịch thải.');
+  const sum = nonnegative(p.dialysate, 'Dịch thẩm tách') +
+    nonnegative(p.replacement, 'Dịch thay thế') + nonnegative(p.net, 'Dịch rút ròng');
+  return positive(sum, 'Tổng lưu lượng dịch thải');
+}
+
+function dilutionFactor(p, flow, warnings) {
+  if (p.dilution === 'post') return 1;
+  if (p.dilution !== 'pre') throw Error('Chọn vị trí pha loãng.');
+  positive(p.blood, 'Lưu lượng máu');
+  positive(p.hct, 'Hct');
+  positive(p.preFlow, 'Dịch tiền pha loãng');
+  if (p.hct >= 100) throw Error('Hct phải nhỏ hơn 100%.');
+  if (p.hct <= 1) warnings.push('Hct tính theo phần trăm. Kiểm tra lại nếu đã nhập 0,3 thay cho 30%.');
+  if (p.preFlow > flow) throw Error('Dịch tiền pha loãng vượt tổng dịch thải. Kiểm tra đơn vị mL/giờ.');
+  if (p.flowMode === 'parts' && p.preFlow > p.replacement)
+    throw Error('Dịch tiền pha loãng không được vượt tổng dịch thay thế.');
+
+  // Qp is in mL/min. Convert only preFlow from mL/h to mL/min here.
+  const qp = p.blood * (1 - p.hct / 100);
+  return positive(qp / (qp + p.preFlow / 60), 'Hệ số tiền pha loãng');
+}
+
+function urinaryCrcl(p, warnings) {
+  if (p.renal === 'anuria') return 0;
+  if (p.renal === 'known') return nonnegative(p.crcl, 'CrCl niệu đo được');
+  if (p.renal !== 'collection') throw Error('Chọn cách xác định chức năng thận tồn dư.');
+  positive(p.volume, 'Thể tích nước tiểu');
+  positive(p.duration, 'Thời gian thu nước tiểu');
+  positive(p.ucr, 'Creatinin niệu');
+  positive(p.scr, 'Creatinin máu');
+  if (p.duration < 2) throw Error('Thời gian thu nước tiểu phải từ 2 giờ trở lên.');
+  if (p.duration < 8) warnings.push('Mẫu nước tiểu dưới 8 giờ. Kiểm tra độ đầy đủ của mẫu và cân nhắc đo lại.');
+  return positive((p.ucr / p.scr) * p.volume / (60 * p.duration), 'CrCl niệu');
+}
+
+/**
+ * Mô phỏng tổng liều duy trì khi CRRT. Đầu vào đã qua core.evaluate().
+ * Không áp dụng cho liều nạp và không suy ra khoảng cách liều.
+ */
+export function estimateCrrt(p) {
+  const warnings = ['Mô hình suy diễn, chưa thẩm định riêng. Đối chiếu nồng độ thuốc và quy trình tại cơ sở trước khi chỉnh liều duy trì.'];
+  positive(p.daily, 'Liều duy trì bình thường trong 24 giờ');
+  positive(p.normal, 'CL thuốc bình thường');
+  nonnegative(p.outside, 'CL ngoài thận');
+  const sc = nonnegative(p.sc, 'Hệ số sàng Sc', 1);
+  positive(p.hours, 'Thời gian máy chạy');
+  if (p.hours > 24) throw Error('Thời gian máy chạy không được vượt quá 24 giờ.');
+  const uptime = p.hours / 24;
+  const downtime = 24 - p.hours;
+  const flow = runningFlow(p);
+  const meanFlow = positive(flow * uptime, 'Dịch thải trung bình');
+  const intensity = p.weight == null ? null :
+    positive(meanFlow / positive(p.weight, 'Cân nặng'), 'Liều lọc trung bình');
+  const factor = dilutionFactor(p, flow, warnings);
+  const onFilter = sc * flow / 60 * factor;
+  const membrane = onFilter * uptime;
+
+  const crcl = urinaryCrcl(p, warnings);
+  let residual = 0;
+  if (p.renal !== 'anuria') {
+    nonnegative(p.fe, 'Tỷ phần thải qua thận fe', 1);
+    positive(p.normalCrcl, 'CrCl bình thường');
+    residual = p.fe * p.normal * (crcl / p.normalCrcl);
+  }
+
+  // Only the filter clearance is time-weighted. Neither the residual renal
+  // component nor the extrarenal component stops when the machine does.
+  const total = positive(p.outside + residual + membrane, 'CL toàn phần');
+  const ratio = positive(total / p.normal, 'Tỷ lệ liều');
+  const dose24 = positive(p.daily * ratio, 'Liều duy trì mô phỏng trong 24 giờ');
+
+  if (p.hours <= 21.6) warnings.push('Máy ngừng ít nhất 10% thời gian trong ngày. Kiểm tra dịch thải thực nhận.');
+  if (downtime > 4) warnings.push('Máy ngừng trên 4 giờ. Mốc xem xét lại liều 4–6 giờ trong sổ tay dựa trên tổng quan nhi khoa.');
+  if (ratio > 1) warnings.push('Liều mô phỏng vượt liều duy trì bình thường. Kiểm tra lại các thành phần thanh thải và giới hạn liều của thuốc.');
+  return {dose24, ratio, total, residual, membrane, onFilter, flow, meanFlow, crcl, factor, sc, downtime, intensity, warnings};
+}

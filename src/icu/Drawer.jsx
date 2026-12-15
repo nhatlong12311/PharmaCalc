@@ -1,9 +1,9 @@
 import {useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {ArrowLeft,BookOpen,ChevronDown,ChevronRight,ClipboardCheck,Droplets,FlaskConical,HeartPulse,Pill,Search,SquareFunction,Weight,X} from 'lucide-react';
-import {groups,calculators,searchGroups} from './catalog.js';
+import {searchGroups} from './catalog.js';
 import {IcuCalculator,Source} from './Calculator.jsx';
 
-const icons={renal:Weight,pk:Pill,dialysis:Droplets,electro:FlaskConical,cardio:HeartPulse,nutrition:SquareFunction,refs:ClipboardCheck};
+const icons={renal:Weight,pk:Pill,crrt:Droplets,electro:FlaskConical,cardio:HeartPulse,nutrition:SquareFunction,rounds:ClipboardCheck};
 const normal=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
 function Reference({item}){
   const [checked,setChecked]=useState([]);
@@ -29,7 +29,8 @@ function Reference({item}){
 export function Drawer({onClose,tool,choose,...props}){
   const ref=useRef(null),body=useRef(null),main=useRef(null);
   const [query,setQuery]=useState(''),[current,setCurrent]=useState(null);
-  const filtered=searchGroups(query);
+  const [more,setMore]=useState(false);
+  const searching=!!query.trim(), filtered=searchGroups(query);
   useEffect(()=>{
     const el=ref.current;
     el.showModal();
@@ -51,16 +52,25 @@ export function Drawer({onClose,tool,choose,...props}){
       <div className="drawer-content" ref={body}>
       {tool?(tool.fields?<IcuCalculator key={tool.id} calc={tool} {...props}/>:<Reference item={tool}/>):<>
         <div className="drawer-search"><Search size={19}/><input type="search" value={query} placeholder="Tìm công thức, thuốc, chỉ số…" aria-label="Tìm trong sổ tay" onChange={e=>setQuery(e.target.value)}/></div>
-        <p className="drawer-count">{query?filtered.reduce((n,g)=>n+g.items.length,0)+' kết quả':calculators.length+' công cụ tính · '+groups.at(-1).items.length+' bảng tra và bảng kiểm'}</p>
+        {searching&&<p className="drawer-count" role="status">{filtered.reduce((n,g)=>n+g.items.length,0)} kết quả</p>}
         <div className="categories">
           {filtered.map(({key,title,items})=>{
-            const expanded=!!query||current===key, Icon=icons[key];
+            const Icon=icons[key], expanded=searching||current===key;
+            if(key==='crrt'||key==='rounds')return <button key={key} data-tool={key} className={'shortcut shortcut-'+key} onClick={()=>choose(items[0])}>
+              <span className="tile"><Icon size={21}/></span>
+              <span>{items[0].title}{key==='crrt'&&<small>Chọn thuốc và tính liều duy trì</small>}</span><ChevronRight size={19}/>
+            </button>;
+            const secondary=items.filter(item=>item.secondary);
             return <section className={'category cat-'+key} key={key}>
               <button aria-expanded={expanded} className="cat-head" onClick={()=>{
-                if(query){setQuery('');setCurrent(key)}else setCurrent(expanded?null:key)
-              }}><span className="tile"><Icon size={20}/></span><span>{title}</span><small>{items.length}</small><ChevronDown size={18}/></button>
+                setMore(false);
+                if(searching){setQuery('');setCurrent(key)}else setCurrent(expanded?null:key)
+              }}><span className="tile"><Icon size={20}/></span><span>{title}</span><ChevronDown size={18}/></button>
               {expanded&&<div className="cat-links">
-                {items.map(item=><button key={item.id} data-tool={item.id} onClick={()=>{setCurrent(key);choose(item)}}>{item.title}<ChevronRight size={16}/></button>)}
+                {items.filter(item=>searching||more||!item.secondary).map(item=><button key={item.id} data-tool={item.id} onClick={()=>{setCurrent(key);choose(item)}}>{item.title}<ChevronRight size={16}/></button>)}
+                {!searching&&!!secondary.length&&<button className="more-links" aria-expanded={more} onClick={()=>setMore(!more)}>
+                  {more?'Thu gọn':'Xem thêm ('+secondary.length+')'}<ChevronDown size={16}/>
+                </button>}
               </div>}
             </section>
           })}
