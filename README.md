@@ -112,33 +112,52 @@ Mở **☰ → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang tr
 
 ### Liều thuốc khi CRRT
 
-Chọn thuốc trong cùng một biểu mẫu. Công thức dựa trên *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)* và tài liệu vancomycin riêng bên dưới. Đây là bản thử nghiệm chưa thẩm định.
+Trong **☰ → Liều thuốc khi CRRT**, tìm tên hoạt chất hoặc mở danh mục 24 thuốc và nhóm thuốc. Dữ liệu lấy từ *Tính liều thuốc trong CRRT – công thức, bảng hệ số và mẫu nhập thông số* (mục 1–8) và *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Có 20 mục hệ số và 16 phác đồ để đối chiếu. Các giá trị điển hình và phác đồ trích dẫn chưa được thẩm định độc lập với từng nghiên cứu gốc. Chỉ dùng dữ liệu mô phỏng.
 
-| Lựa chọn | Dữ liệu cần nhập | Kết quả |
-| --- | --- | --- |
-| Vancomycin IV | Cách truyền, tình huống lọc, đích nồng độ hoặc AUC và dữ liệu tương ứng | Liều duy trì hoặc AUC₂₄ từ TDM, tốc độ bơm nếu có dữ liệu pha |
-| Colistin (CMS) | Xác nhận máy đang chạy liên tục | Liều duy trì mỗi 12 giờ và tổng ngày theo mục 6.1, kèm thông tin liều nạp |
-| Polymyxin B | Cân nặng thực tế | Khoảng liều duy trì, liều nạp và thời gian truyền theo đồng thuận 2019 ở mục 6.2 |
-| Thuốc khác | Thông số máy, chức năng thận tồn dư, liều chuẩn và thông số dược động học của thuốc | Tổng liều duy trì mô phỏng tính bằng mg/24 giờ theo mục 8 |
+| Lựa chọn | Cách dùng |
+| --- | --- |
+| Thuốc có mô hình hoặc **Thuốc khác** | Tách đối lưu và khuếch tán theo phương thức. Có thể chỉ tính CL quả lọc, CL toàn phần, hoặc ước tính liều duy trì theo đích hay tỷ lệ CL. |
+| Vancomycin | Chọn **Vancomycin** để mở mô hình theo phương thức lọc. Nhấn **Liều và TDM vancomycin** để tính theo cách truyền, nồng độ đo được hoặc tình huống bắt đầu và ngừng CRRT. |
+| Cefiderocol | Tra liều ban đầu theo [nhãn Fetroja Hoa Kỳ, mục 2.2, bảng 2](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=75c0c785-38e0-4049-a6fb-b77581f5b35c#T2). Dùng Quf cho CVVH, chỉ Qd cho CVVHD và Quf + Qd cho CVVHDF. Không làm tròn để lấp khoảng trống của nhãn. |
+| Colistin (CMS) | Xác nhận máy đang chạy liên tục để xem liều duy trì mỗi 12 giờ, tổng liều ngày và thông tin liều nạp theo đồng thuận 2019 ở mục 6.1. |
+| Polymyxin B | Nhập cân nặng thực tế để xem khoảng liều duy trì, liều nạp và thời gian truyền theo đồng thuận 2019 ở mục 6.2. |
+| Linezolid, echinocandin, ceftazidim/avibactam, voriconazol, ceftriaxon | Tra dữ liệu đã công bố. Không cộng hệ số của các hoạt chất trong chế phẩm phối hợp. |
+| Amikacin, teicoplanin | Tra liều và mục tiêu theo dõi. Cần kết quả đo nồng độ để quyết định liều tiếp theo. |
+| Mô hình giản lược | Giữ mô hình cũ của sổ tay mục 8 với một hệ số SC chung. Ưu tiên mô hình theo phương thức khi có đủ thông tin. |
+
+#### Tính theo phương thức lọc
+
+1. Chọn mục tiêu phù hợp. Css dành cho truyền liên tục. AUC là AUC toàn phần trong 24 giờ (mg·giờ/L), khác với AUC/MIC. Khi tính theo tỷ lệ CL, nhập tổng liều duy trì lúc chức năng thận bình thường theo đúng chỉ định.
+2. Chọn CVVH, CVVHD hoặc CVVHDF. Nhập Qb theo mL/phút, Hct theo phần trăm, các dòng dịch theo mL/giờ khi máy chạy. Cần Qb và Hct khi bù trước màng hoặc để tính FF. Nhập 1000 cho 1 L/giờ và 0 cho dòng dịch không sử dụng. Hệ số pha loãng chỉ tác động lên phần đối lưu. Thời gian chạy chỉ điều chỉnh CL qua quả lọc. Nếu có cân nặng, kết quả chi tiết có thêm liều lọc trung bình.
+3. Dùng CrCl niệu đo được hoặc tính từ mẫu nước tiểu có thời gian thu xác định. Chỉ chọn vô niệu khi đã xác nhận. CL thận tồn dư được ước tính theo CrCl tham chiếu 120 mL/phút. Nếu dùng phương trình Matzke cho vancomycin, không cộng thêm phần thận lần nữa.
+4. Xem **Bảng hệ số của thuốc**. Nút điền hệ số chỉ điền ô trống có giá trị cụ thể trong tài liệu hoặc ví dụ mục 7. Không tự chọn trung điểm của khoảng, CL chuẩn hóa theo diện tích da hay CL suy ra bằng phép trừ (‡). Khi thiếu SA, chỉ có thể chọn giả định SA = SC ở Qd ≤ 2000 mL/giờ. Khi thiếu SC, có thể ước tính từ tỷ lệ gắn protein. Các giả định này xuất hiện cùng kết quả.
+5. Liều nạp ước tính riêng bằng nồng độ đích nhân Vd (L). Nếu nhập Vd theo L/kg cần thêm cân nặng. Không nhân liều nạp hoặc phác đồ tra cứu với tỷ lệ CL. Ghi chú về chỉ định, MIC, phác đồ đang dùng, màng lọc và mẫu TDM chỉ để đối chiếu trong phiên làm việc.
+6. Mở **Thông số chi tiết** để xem Qp, Quf, FF, hệ số pha loãng, các thành phần thanh thải và đích đã dùng. Đối chiếu lại nồng độ thuốc, thời điểm lấy mẫu và quy trình tại cơ sở. Không suy ra liều mỗi lần, khoảng cách liều hay thời gian truyền từ tổng liều ngày. Bảng khi máy ngừng đúng 6 giờ là mức tối đa có thể giữ nguyên trong mô phỏng, không dùng để lập phác đồ.
+
+**Kiểm tra ví dụ mục 7** bằng nút **Dùng ví dụ** trước khi chọn thuốc. Với meropenem CVVHDF, CL toàn phần xấp xỉ 97,77 mL/phút. Đích Css 8 và 16 mg/L lần lượt cho khoảng 1,13 và 2,25 g/24 giờ. Đây là ví dụ tính toán, chưa phải phác đồ điều trị.
 
 #### Vancomycin khi CRRT
 
-Mở **☰ → Liều thuốc khi CRRT → Vancomycin**. Chọn **Truyền liên tục** hoặc **Truyền ngắt quãng**, sau đó chọn tình huống. Nút **Dùng ví dụ** điền dữ liệu mô phỏng cho lựa chọn hiện tại. Khi đổi cách truyền hoặc tình huống, ứng dụng xóa dữ liệu của biểu mẫu này để tránh dùng lại thông số cũ.
+Mở **☰ → Liều thuốc khi CRRT → Vancomycin** để ước tính thanh thải theo CVVH, CVVHD hoặc CVVHDF và mô phỏng liều duy trì theo AUC₂₄ hoặc tỷ lệ CL. Ô ghi chú mẫu TDM trong mô hình này chỉ lưu thông tin để đối chiếu.
+
+Nhấn **Liều và TDM vancomycin** để mở biểu mẫu riêng cho vancomycin tĩnh mạch. Chọn **Truyền liên tục** hoặc **Truyền ngắt quãng**, sau đó chọn tình huống. Nút **Dùng ví dụ** điền dữ liệu mô phỏng cho lựa chọn hiện tại. Khi đổi cách truyền hoặc tình huống, ứng dụng xóa dữ liệu của biểu mẫu này để tránh dùng lại thông số cũ.
+
+Khi cần ước tính CL qua màng, biểu mẫu riêng dùng một hệ số Sc cho tổng dịch thải. Kết quả có thể khác mô hình tách đối lưu và khuếch tán ở trên. Không cộng liều hoặc áp dụng thêm tỷ lệ CL giữa hai cách tính.
 
 - **Khởi đầu khi đang CRRT** tính liều nạp tham khảo theo cân nặng thực, giới hạn 3000 mg. Thông số chi tiết hiển thị thời gian truyền tối thiểu cho từng đầu khoảng liều nạp, có xét giới hạn 10 mg/phút. CL ngoài quả lọc theo Matzke đã bao gồm phần thận tồn dư. Chỉ CL qua màng được hiệu chỉnh theo tiền pha loãng và thời gian máy chạy. Nhập dịch thải bằng mL/giờ, CrCl niệu bằng mL/phút và hematocrit bằng phần trăm.
 - **Chỉnh liều theo nồng độ đo** yêu cầu ổn định và thanh thải không đổi. Khi truyền liên tục, dùng một mẫu Css từ vị trí khác nòng truyền. AUC₂₄ bằng Css nhân 24. Biểu đồ so sánh Css với đích 20–25 mg/L, tương ứng AUC₂₄ 480–600 mg·giờ/L. Trong khoảng này, ứng dụng hiển thị tốc độ hiện tại theo mục 4.3 của tài liệu. Nếu Css vượt 40 mg/L, ứng dụng yêu cầu kiểm tra lại mẫu. Khi truyền ngắt quãng, dùng hai mẫu trong cùng khoảng liều và đích AUC₂₄ 400–600 mg·giờ/L với giả định MIC 1 mg/L. Khi lấy mẫu thứ hai sớm, ứng dụng cho biết khoảng thời gian ngoại suy đến liều kế.
 - **Bắt đầu CRRT khi đang dùng thuốc** cộng CL qua màng vào CL từ TDM trước khi lọc. **Ngừng CRRT** dùng CrCl niệu có định giờ (ưu tiên thu mẫu 2–6 giờ trước khi ngừng) hoặc trừ CL qua màng khỏi CL thực đo trước ngừng. Không dùng Cockcroft–Gault hoặc CKD-EPI thay cho CrCl niệu.
 - **Phương án đối chiếu** chỉ xuất hiện khi tự nhập liều dự kiến. Ứng dụng dự báo phơi nhiễm ở cùng CL, tách biệt với kết quả tính theo đích. Để tính tốc độ bơm khi truyền liên tục, nhập lượng thuốc và thể tích cuối cùng sau pha. Thông số thanh thải và các bước trung gian nằm trong **Thông số chi tiết**.
 
-**Hai mốc lấy mẫu khác nhau.** Trong mục Vancomycin khi CRRT, nhập giờ kể từ **bắt đầu truyền**. Trong mục TDM thuốc trên thanh chính, hai mẫu vancomycin vẫn tính từ **kết thúc truyền** theo mô hình PharmaDesk gốc.
+**Mốc giờ lấy mẫu khi truyền ngắt quãng** phụ thuộc vào biểu mẫu. Trong **Liều và TDM vancomycin** khi CRRT, nhập giờ kể từ **bắt đầu truyền**. Trong **TDM thuốc** trên thanh chính, hai mẫu vancomycin vẫn tính từ **kết thúc truyền** theo mô hình PharmaDesk gốc.
 
 Nguồn là *Vancomycin khi lọc máu liên tục (CRRT) – công thức tính, truyền ngắt quãng và truyền liên tục*, mục 1–6 do người dùng cung cấp. Ví dụ ngắt quãng mục 6.1 dùng thời gian truyền 1 giờ, suy ra từ AUC pha truyền trong bảng. Giữ chính xác các bước cho AUC₂₄ khoảng 638,65 mg·giờ/L, so với 638,5 trong bảng minh họa. Ví dụ liên tục mục 6.2 cho AUC₂₄ 638,4 mg·giờ/L. Mức 1000 mg/24 giờ trong ví dụ là phương án đối chiếu do người dùng chọn, tách khỏi kết quả 992,48 mg/24 giờ theo tỷ lệ.
 
 Chưa kiểm chứng độc lập các nguồn lâm sàng trong tài liệu. Ứng dụng không tự chọn phác đồ nghiên cứu, tự làm tròn liều, chỉ định bolus hay lập lịch ngừng và khởi động lại bơm. Cần kiểm tra lại nồng độ sau thay đổi liều, trạng thái lọc hoặc chức năng thận.
 
-#### Mô phỏng cho thuốc khác
+#### Mô hình giản lược theo SC
 
-**Thuốc khác** áp dụng công thức suy diễn dựa trên độ thanh thải. Tổng liều ước tính bằng tổng liều duy trì khi thận bình thường nhân với tỷ lệ giữa thanh thải toàn phần trong CRRT và thanh thải thuốc khi thận bình thường.
+Chọn **Chỉ biết tổng dịch thải · Mô hình giản lược** ở cuối danh mục. Tổng liều ước tính bằng tổng liều duy trì khi thận bình thường nhân với tỷ lệ giữa thanh thải toàn phần trong CRRT và thanh thải thuốc khi thận bình thường.
 
 1. Nhập tổng lưu lượng dịch thải khi máy chạy hoặc nhập ba dòng dịch. Chỉ thành phần thanh thải qua màng lọc được hiệu chỉnh theo tiền pha loãng và thời gian chạy trong 24 giờ. Nếu nhập thêm cân nặng, kết quả chi tiết có liều lọc trung bình.
 2. Nhập CrCl niệu đo được hoặc tính từ thể tích, thời gian thu và cặp creatinin máu, niệu. Chọn đúng hệ đơn vị. Chỉ chọn vô niệu khi đã xác nhận. Không lấy CrCl hoặc eGFR từ thanh chính thay cho CrCl niệu.

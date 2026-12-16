@@ -77,7 +77,7 @@ export function Drawer({onClose,tool,choose,...props}){
             if(key==='crrt'||key==='rounds'||key==='daily')return <div className="shortcuts" key={key}>
               <button data-tool={items[0].id} className={'shortcut shortcut-'+key} onClick={()=>open(items[0])}>
                 <span className="tile"><Icon size={21}/></span>
-                <span>{items[0].title}{key==='crrt'&&<small>Chọn thuốc và tính liều duy trì</small>}</span><ChevronRight size={19}/>
+                <span>{items[0].title}{key==='crrt'&&<small>Tính theo phương thức lọc hoặc tra liều</small>}</span><ChevronRight size={19}/>
               </button>
               {key==='crrt'&&!searching&&<button className="shortcut shortcut-scores" onClick={()=>browseScores(true)}>
                 <span className="tile"><ClipboardList size={21}/></span>

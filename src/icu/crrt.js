@@ -1,11 +1,11 @@
 // Sổ tay ICU §8.1–8.5. Mọi lưu lượng dịch tính bằng mL/giờ,
 // mọi thanh thải tính bằng mL/phút, liều duy trì tính bằng mg/24 giờ.
-function positive(n, label) {
+export function positive(n, label) {
   if (!Number.isFinite(n) || n <= 0) throw Error(label + ' phải lớn hơn 0 và hữu hạn.');
   return n;
 }
 
-function nonnegative(n, label, max = Infinity) {
+export function nonnegative(n, label, max = Infinity) {
   if (!Number.isFinite(n) || n < 0) throw Error(label + ' phải là số hữu hạn không âm.');
   if (n > max) throw Error(label + ' không được vượt quá ' + max + '.');
   return n;
