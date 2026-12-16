@@ -77,6 +77,7 @@ function compute(p){
       warnings.push('SLED dùng liều nền do bạn nhập. Xác nhận lại liều nền và số giờ lọc thực tế.');
     }else{
       rows.push(...daily(440),['Mỗi 12 giờ',220,'mg CBA',0]);
+      warnings.push('Trong một nghiên cứu, 440 mg CBA/ngày cho nồng độ ổn định trung bình 8,07 mg/L, vượt ngưỡng độc được báo cáo (De Pascale 2024). Đối chiếu nồng độ đo được và nguy cơ độc tính.');
     }
     rows.push(...loading);
     warnings.push('Liều lọc máu theo đồng thuận 2019, ngoài nhãn. Tính lại ngay khi đổi phương thức lọc.');

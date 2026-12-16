@@ -187,8 +187,9 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   const context={p,r,hasExample,error,submit,update,clear,prefix:main?'cms-':'icu-'};
   const fields=visibleFields(calc,p);
   const description=main?'Colistimethat natri (CMS) ở người lớn. Kiểm tra kỹ đơn vị MIU và mg CBA.':crrt?'Lọc máu liên tục · Người lớn':(calc.score?'Thang điểm · ':'')+'Mục '+calc.section+' · Người lớn';
+  const circuit=crrt&&p.drug==='circuit';
   const submitLabel=main?'Tính liều Colistin':!crrt?'Tính kết quả':
-    p.drug==='vanco'?(p.vStage==='tdm'?'Tính AUC và liều':'Tính liều vancomycin'):
+    circuit?'Tính thông số máy':p.drug==='vanco'?(p.vStage==='tdm'?'Tính AUC và liều':'Tính liều vancomycin'):
     ['filter','clearance'].includes(p.goal)?'Tính thanh thải':
     detailed(p)||p.drug==='model'?'Ước tính liều':'Xem liều tham khảo';
   return <Form.Provider value={context}>
@@ -199,8 +200,8 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
     </div>
     <div className={main?'workspace cms-workspace':'tool-stack'}>
       <form ref={form} className="icu-form panel" noValidate onSubmit={submit} autoComplete="off">
-        {crrt&&!p.drug?<div className="form-heading"><Heading icon={Pill}>Chọn thuốc</Heading></div>:
-          <FormHeader title={main||(crrt&&p.drug==='vanco')?'Thông tin tính liều':crrt?'Thuốc đã chọn':calc.score?'Đánh giá':'Thông số đầu vào'} icon={main||crrt?Pill:Calculator}/>}
+        {crrt&&!p.drug?<div className="form-heading"><Heading icon={Pill}>Thuốc và máy lọc</Heading></div>:
+          <FormHeader title={main||(crrt&&p.drug==='vanco')?'Thông tin tính liều':circuit?'Thông số lọc':crrt?'Thuốc đã chọn':calc.score?'Đánh giá':'Thông số đầu vào'} icon={circuit?Activity:main||crrt?Pill:Calculator}/>}
         {calc.score&&calc.lead&&<p className="method-note score-lead">{calc.lead}</p>}
         {crrt?<CrrtFields fields={fields} renderField={renderField}/>:<div className="grid-fields">
           {calc.score?fields.map(f=><ScoreField key={f.key} field={f}/>):fields.map(renderField)}

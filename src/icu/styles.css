@@ -244,3 +244,21 @@
 }
 .auc-band-label{display:inline-block;border-radius:7px;padding:4px 8px;margin-top:7px;background:#fff;color:#076761;font-size:12px;font-weight:600}
 .auc-band-label.review{background:#fff2dc;color:#804208}
+
+/* Tra nhanh CRRT và so sánh vị trí bù dịch */
+.crrt-views{display:grid;grid-template-columns:1fr .7fr 1.12fr;gap:3px;padding:4px;background:#eff4f8;border-radius:12px;margin-bottom:12px}
+.crrt-views button{min-height:44px;line-height:1.35;font-weight:610;font-size:13px;color:#526980;border-radius:9px;padding:4px}
+.crrt-views button[aria-pressed=true]{background:white;box-shadow:0 1px 4px #17294419;color:var(--dark)}
+.crrt-lookup{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin-top:13px}
+.crrt-lookup .icu-info summary{font-size:13.5px;padding:12px}
+.crrt-lookup .explainer{font-size:13px;padding-inline:13px}
+.crrt-circuit{background:#f1f7ff;border-color:#cddfed;color:#28567b}
+.crrt-circuit small{color:#47647d}
+.crrt-compare{table-layout:fixed;font-variant-numeric:tabular-nums}
+.crrt-compare th,.crrt-compare td{padding:9px 4px;overflow-wrap:anywhere}
+.crrt-compare th:first-child{width:42%}
+.crrt-terms,.crrt-terms dd{margin:0}
+.crrt-terms dt{font-weight:650;color:var(--dark)}
+.crrt-terms>div+div{border-top:1px solid var(--line);margin-top:10px;padding-top:10px}
+.crrt-bibliography{font-size:13px;padding-left:20px;margin:12px 0 0}
+.crrt-bibliography li+li{margin-top:10px}

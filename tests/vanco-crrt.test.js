@@ -76,7 +76,22 @@ test('Vancomycin CRRT · hiệu chỉnh pha loãng và thời gian đúng một 
   near(details(r,'CL quả lọc trung bình'),1.47*8400/9400*20/24);
   near(details(r,'CL ngoài quả lọc (Matzke)'),(3.66+.689*15.625)*.06);
   assert.ok(r.warnings.some(s=>s.includes('ngừng')));
+  assert.match(r.warnings.join(' '),/SC.*pha loãng.*thẩm tách/);
+  assert.throws(()=>run('ci','initial',{dilution:'pre',blood:200,hct:'0,3',preFlow:1000}),/Hct/);
   near(details(run('ci','initial',{renal:'anuria',crcl:200}),'CL ngoài quả lọc (Matzke)'),.2196);
+});
+
+test('Vancomycin CRRT · không đọc dấu phân cách hàng nghìn thành dấu thập phân',()=>{
+  for(const [mode,stage,keys] of [
+    ['ci','start',['priorDose','priorAuc']],
+    ['ci','initial',['bagDose','bagVolume','planDaily']],
+    ['ii','tdm',['dose','planDose']]
+  ]){
+    for(const key of keys)for(const input of ['1.000','1,000','1.250'])
+      assert.throws(()=>run(mode,stage,{[key]:input}),/Nhập 1000/,key+' '+input);
+  }
+  const r=run('ci','initial',{bagDose:'1000',bagVolume:'250,0',sc:'0,700'});
+  near(number(r,'Tốc độ bơm tương ứng'),12.839772);
 });
 
 test('Vancomycin CRRT §5 · đổi trạng thái lọc không cộng hoặc trừ CL hai lần',()=>{

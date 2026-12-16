@@ -2,6 +2,7 @@ import colistin from './colistin.js';
 import pk from './pk.js';
 import {evaluate,visibleFields} from './core.js';
 import {estimateCrrt} from './crrt.js';
+import {circuitReadings} from './crrt-flow.js';
 import {doseReadings} from './crrt-dose.js';
 import {crrtDrugs} from './crrt-drugs.js';
 import {cefiderocolDose} from './crrt-cefiderocol.js';
@@ -11,7 +12,7 @@ import {vancomycinResult} from './vanco-crrt.js';
 const poly=pk.find(c=>c.id==='polymyxin-dose');
 export const options={
   ...Object.fromEntries(Object.entries(crrtDrugs).map(([id,d])=>[id,d.name])),
-  vanco:'Vancomycin',custom:'Thuốc khác',model:'Mô hình giản lược theo SC'
+  circuit:'Thông số máy và FF',vanco:'Vancomycin',custom:'Thuốc khác',model:'Mô hình giản lược theo SC'
 };
 export const detailed=p=>p.drug==='custom'||crrtDrugs[p.drug]?.kind==='model';
 export const referenceOnly=p=>['lookup','tdm'].includes(crrtDrugs[p.drug]?.kind);
@@ -29,7 +30,8 @@ const model=p=>p.drug==='model';
 const machine=p=>model(p)||usesFilter(p);
 const components=p=>machine(p)&&p.flowMode==='parts';
 const predilution=p=>machine(p)&&p.dilution==='pre';
-const specified=p=>detailed(p)||p.drug==='cefiderocol';
+const withCircuit=p=>detailed(p)||p.drug==='circuit';
+const specified=p=>withCircuit(p)||p.drug==='cefiderocol';
 const convection=p=>specified(p)&&['cvvh','cvvhdf'].includes(p.modality);
 const diffusion=p=>specified(p)&&['cvvhd','cvvhdf'].includes(p.modality);
 const hasSA=p=>detailed(p)&&diffusion(p);
@@ -61,16 +63,17 @@ const fields=[
   {key:'flowMode',label:'Dịch thải khi máy chạy',choices:{direct:'Nhập tổng lưu lượng',parts:'Tính từ các dòng dịch'},wide:true,initial:'direct',show:machine,heading:'Máy CRRT'},
   {key:'effluent',label:'Tổng dịch thải',...rate,min:1,show:p=>machine(p)&&p.flowMode==='direct'},
   {key:'dilution',label:'Pha loãng',choices:{'':'Chọn cách pha loãng',post:'Không tiền pha loãng',pre:'Có tiền pha loãng'},wide:true,initial:'',show:machine},
-  {key:'blood',label:'Lưu lượng máu Qb',unit:'mL/phút',optional:true,show:p=>detailed(p)||predilution(p)},
-  {key:'hct',label:'Hematocrit',unit:'%',max:100,placeholder:'Ví dụ 30',optional:true,show:p=>detailed(p)||predilution(p)},
+  {key:'blood',label:'Lưu lượng máu Qb',unit:'mL/phút',optional:true,show:p=>withCircuit(p)||predilution(p)},
+  {key:'hct',label:'Hematocrit',unit:'%',max:100,placeholder:'Ví dụ 30',optional:true,show:p=>withCircuit(p)||predilution(p)},
   {key:'replacement',label:'Tổng dịch thay thế',...rate,show:components},
   {key:'preFlow',label:'Bù trước màng',...rate,show:p=>convection(p)||predilution(p)},
   {key:'postFlow',label:'Bù sau màng',...rate,show:convection},
   {key:'dialysate',label:'Thẩm tách Qd',...rate,show:p=>diffusion(p)||components(p)},
-  {key:'net',label:'Rút ròng Qnet',...rate,show:p=>components(p)||convection(p)||(detailed(p)&&diffusion(p))},
-  {key:'hours',label:'Giờ chạy trong 24 giờ',unit:'giờ',max:24,show:p=>machine(p)||detailed(p)},
+  {key:'net',label:'Rút ròng Qnet',...rate,show:p=>components(p)||convection(p)||(withCircuit(p)&&diffusion(p))},
+  {key:'hours',label:'Giờ chạy trong 24 giờ',unit:'giờ',max:24,show:p=>machine(p)||withCircuit(p)},
   ...vancomycinFilterFields,
-  {key:'weight',label:'Cân nặng thực tế',unit:'kg',min:10,max:300,optional:true,show:p=>model(p)||detailed(p)},
+  {key:'weight',label:'Cân nặng thực tế',unit:'kg',min:10,max:300,optional:true,show:p=>model(p)||withCircuit(p)},
+  {key:'circuitSc',label:'Hệ số sàng SC',...fraction,wide:true,optional:true,show:p=>p.drug==='circuit'&&convection(p)},
 
   {key:'renal',label:'Cách xác định CrCl niệu',choices:{'':'Chọn dữ liệu hiện có',known:'Đã đo CrCl niệu',collection:'Tính từ mẫu nước tiểu',anuria:'Đã xác nhận vô niệu'},initial:'',wide:true,show:renalInput,heading:'Chức năng thận tồn dư'},
   {key:'crcl',label:'CrCl niệu đo được',unit:'mL/phút',min:0,wide:true,show:p=>renalInput(p)&&p.renal==='known'},
@@ -138,6 +141,8 @@ export const meropenemExample={drug:'meropenem',modality:'cvvhdf',goal:'css',css
   blood:180,hct:30,preFlow:1000,postFlow:0,dialysate:1000,net:100,hours:24,
   renal:'known',crcl:15.6,renalBasis:'fe',fe:0.7,normal:200,outside:50,sc:0.9,sa:0.9};
 export function crrtExample(drug,values){
+  // §2.5 illustrates the convective component only.
+  if(drug==='circuit')return {drug,modality:'cvvh',blood:180,hct:30,preFlow:1000,postFlow:0,net:100,circuitSc:0.9,hours:24};
   if(drug==='vanco')return vancomycinExample(values);
   if(drug==='colistin')return {drug,running:'yes'};
   if(drug==='polymyxin')return {drug,actual:80};
@@ -149,6 +154,7 @@ export function crrtExample(drug,values){
 const fmt=n=>n.toLocaleString('vi-VN',{maximumFractionDigits:3,useGrouping:false});
 const range=(low,high)=>fmt(low)+'–'+fmt(high);
 function compute(p){
+  if(p.drug==='circuit')return circuitReadings(p);
   if(p.drug==='colistin'){
     if(p.running!=='yes')throw Error('Chỉ tra liều này khi CRRT chạy liên tục. Cần đánh giá lại theo phương thức và thời gian lọc thực tế.');
     const r=evaluate(colistin,{rrt:'crrt'});
@@ -203,7 +209,7 @@ function compute(p){
 
 export default {
   id:'crrt',section:'8.1–8.5',title:'Liều thuốc khi CRRT',
-  keywords:'lọc máu liên tục CVVH CVVHD CVVHDF thanh thải SC SA dịch thải ngừng máy liều lọc phân suất lọc FF AUC Css truyền liên tục ngắt quãng TDM Matzke '+
+  keywords:'lọc máu liên tục CVVH CVVHD CVVHDF thanh thải SC SA dịch thải ngừng máy liều lọc phân suất lọc FF cô đặc Qb Qp Qd Quf Qnet Qeff Qr Hct hematocrit đối lưu khuếch tán bù trước màng bù sau màng tiền pha loãng thông số máy bảng hệ số liều công bố AUC Css truyền liên tục ngắt quãng TDM Matzke '+
     Object.values(crrtDrugs).map(d=>d.name+' '+(d.aliases||'')).join(' '),
   fields,example,compute,
   formulas:[

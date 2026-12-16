@@ -23,6 +23,7 @@ test('CRRT · các phác đồ cụ thể không nhân thêm tỷ lệ CL',()=>{
   const cms=calc({drug:'colistin',running:'yes',daily:0,effluent:0});
   assert.deepEqual(cms.rows[0].slice(0,3),['Duy trì mỗi 12 giờ',220,'mg CBA']);
   assert.equal(cms.rows[1][1],440);
+  assert.match(cms.warnings.join(' '),/440 mg CBA.ngày.*8,07 mg.L.*ngưỡng độc.*De Pascale 2024/);
   assert.equal(cms.details,undefined);
   assert.throws(()=>run({drug:'colistin',running:'no'}),/chạy liên tục/);
   assert.throws(()=>run({drug:'colistin'}),/Tình trạng/);

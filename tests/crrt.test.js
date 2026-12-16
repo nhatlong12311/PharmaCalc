@@ -44,6 +44,16 @@ test('CRRT · tiền pha loãng nhận Q máu theo phút, dịch bù theo giờ 
   assert.ok(r.warnings.every(x=>model.warnings.includes(x)));
 });
 
+test('CRRT · mô hình một SC chặn Hct dạng phân số và cảnh báo pha loãng phần thẩm tách', () => {
+  const parts = {...sample,...pre};
+  for (const hct of [0.3,1,100]) assert.throws(()=>filterKinetics({...parts,hct}),/Hct/);
+  const r = filterKinetics(parts);
+  close(r.onFilter,0.9*2100/60*8400/9400);
+  assert.match(r.warnings.join(' '),/SC.*pha loãng.*thẩm tách/);
+  for (const input of [sample,{...parts,dialysate:0},{...circuit,...pre}])
+    assert.doesNotMatch(filterKinetics(input).warnings.join(' '),/thẩm tách/);
+});
+
 test('CRRT · CrCl niệu cùng đơn vị mg/dL hoặc µmol/L cho giá trị như nhau', () => {
   const mg = {renal:'collection',duration:24,volume:900,ucr:40,scr:1.6};
   close(urinaryCrcl(mg),15.625);

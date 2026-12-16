@@ -25,11 +25,13 @@ function dilutionFactor(p, flow, warnings) {
   positive(p.blood, 'Lưu lượng máu');
   positive(p.hct, 'Hct');
   positive(p.preFlow, 'Dịch tiền pha loãng');
-  if (p.hct >= 100) throw Error('Hct phải nhỏ hơn 100%.');
-  if (p.hct <= 1) warnings.push('Hct tính theo phần trăm. Kiểm tra lại nếu đã nhập 0,3 thay cho 30%.');
+  if (p.hct <= 1 || p.hct >= 100)
+    throw Error('Hct phải lớn hơn 1% và dưới 100%. Nhập 30 cho 30%, không nhập 0,3.');
   if (p.preFlow > flow) throw Error('Dịch tiền pha loãng vượt tổng dịch thải. Kiểm tra đơn vị mL/giờ.');
   if (p.flowMode === 'parts' && p.preFlow > p.replacement)
     throw Error('Dịch tiền pha loãng không được vượt tổng dịch thay thế.');
+  if (p.flowMode === 'parts' && p.dialysate > 0)
+    warnings.push('Mô hình một hệ số SC áp dụng hệ số pha loãng cho cả phần thẩm tách. Đối chiếu với mô hình CVVHDF tách riêng đối lưu và khuếch tán.');
 
   // Qp is in mL/min. Convert only preFlow from mL/h to mL/min here.
   const qp = p.blood * (1 - p.hct / 100);

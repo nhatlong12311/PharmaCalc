@@ -22,14 +22,14 @@ export const vancomycinControls=[
 
   {key:'clSource',label:'Cách xác định thanh thải trước thay đổi',wide:true,initial:'auc',show:previous,heading:'Kết quả TDM trước đó',
     choices:{auc:'Từ tổng liều và AUC₂₄ đo được',cl:'Nhập CL thực đã tính từ TDM'}},
-  {key:'priorDose',label:'Tổng liều cũ',unit:'mg/24 giờ',show:p=>previous(p)&&p.clSource==='auc'},
-  {key:'priorAuc',label:'AUC₂₄ cũ',unit:'mg·giờ/L',show:p=>previous(p)&&p.clSource==='auc'},
+  {key:'priorDose',label:'Tổng liều cũ',unit:'mg/24 giờ',noGrouping:true,show:p=>previous(p)&&p.clSource==='auc'},
+  {key:'priorAuc',label:'AUC₂₄ cũ',unit:'mg·giờ/L',noGrouping:true,show:p=>previous(p)&&p.clSource==='auc'},
   {key:'priorCl',label:'CL thực trước thay đổi',unit:'L/giờ',wide:true,show:p=>previous(p)&&p.clSource==='cl'},
 
   {key:'rate',label:'Tốc độ đang truyền',unit:'mg/giờ',show:ciSample,heading:'Nồng độ và tốc độ hiện tại'},
   {key:'css',label:'Css đo được',unit:'mg/L',show:ciSample},
   {key:'vd',label:'Vd đã xác định',unit:'L',optional:true,wide:true,show:ciSample},
-  {key:'dose',label:'Liều mỗi lần',unit:'mg',show:iiSample,heading:'Phác đồ đang dùng'},
+  {key:'dose',label:'Liều mỗi lần',unit:'mg',noGrouping:true,show:iiSample,heading:'Phác đồ đang dùng'},
   {key:'interval',label:'Khoảng cách liều',unit:'giờ',show:iiSample},
   {key:'infusion',label:'Thời gian truyền mỗi liều',unit:'giờ',wide:true,show:iiSample},
   {key:'c1',label:'Nồng độ C₁',unit:'mg/L',show:iiSample,heading:'Hai mẫu trong cùng khoảng liều'},
@@ -49,10 +49,10 @@ export const vancomycinFilterFields=[
   {key:'serumLevel',label:'Huyết thanh',unit:'mg/L',show:p=>usesFilter(p)&&p.scMode==='sample'}
 ];
 export const vancomycinExtras=[
-  {key:'bagDose',label:'Thuốc trong túi',unit:'mg',optional:true,heading:'Quy đổi tốc độ bơm',show:continuous},
-  {key:'bagVolume',label:'Thể tích sau pha',unit:'mL',optional:true,show:continuous},
-  {key:'planDaily',label:'Tổng liều dự kiến',unit:'mg/24 giờ',optional:true,wide:true,heading:'Kiểm tra phương án khác',show:continuous},
-  {key:'planDose',label:'Liều dự kiến',unit:'mg/lần',optional:true,heading:'Kiểm tra phương án khác',show:p=>isVanco(p)&&!continuous(p)},
+  {key:'bagDose',label:'Thuốc trong túi',unit:'mg',noGrouping:true,optional:true,heading:'Quy đổi tốc độ bơm',show:continuous},
+  {key:'bagVolume',label:'Thể tích sau pha',unit:'mL',noGrouping:true,optional:true,show:continuous},
+  {key:'planDaily',label:'Tổng liều dự kiến',unit:'mg/24 giờ',noGrouping:true,optional:true,wide:true,heading:'Kiểm tra phương án khác',show:continuous},
+  {key:'planDose',label:'Liều dự kiến',unit:'mg/lần',noGrouping:true,optional:true,heading:'Kiểm tra phương án khác',show:p=>isVanco(p)&&!continuous(p)},
   {key:'planInterval',label:'Khoảng liều',unit:'giờ',optional:true,show:p=>isVanco(p)&&!continuous(p)}
 ];
 

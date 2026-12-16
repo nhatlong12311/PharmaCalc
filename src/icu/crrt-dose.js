@@ -1,6 +1,6 @@
 // Tính liều thuốc trong CRRT, mục 3–4. Inputs have been validated and
 // filtered by core.evaluate. No fallback to a population PK value here.
-import {calculateFlow} from './crrt-flow.js';
+import {calculateFlow,circuitDetails,dilutionComparison} from './crrt-flow.js';
 import {urinaryCrcl} from './crrt.js';
 
 export function calculateDose(p){
@@ -82,6 +82,7 @@ export function doseReadings(p,name){
     ['Dịch thải trung bình',m.meanFlow,'mL/giờ',1],
     ['Tỷ lệ thời gian chạy',100*p.hours/24,'%',2]);
   if(m.intensity!=null)details.push(['Liều lọc trung bình',m.intensity,'mL/kg/giờ',2]);
+  details.push(...circuitDetails(m));
   if(m.sc!=null)details.push(['Hệ số sàng SC',m.sc,'',4]);
   if(m.sa!=null)details.push(['Hệ số bão hòa SA',m.sa,'',4]);
   if(p.modality!=='cvvhd')details.push(['Hệ số pha loãng',m.factor,'',4],clearance('CL đối lưu khi chạy',m.convective));
@@ -100,5 +101,5 @@ export function doseReadings(p,name){
   if(m.load!=null)details.push(['Vd',m.volumeL,'L',3],['Đích cho liều nạp',p.loadTarget,'mg/L',3]);
   const caveat=m.dose24==null?'Chỉ ước tính thanh thải. Chưa tính liều dùng.':
     'Mô phỏng ban đầu, chưa thẩm định. Không suy ra lịch dùng từ tổng liều ngày. Xác nhận bằng nồng độ thuốc và quy trình tại cơ sở.';
-  return {caption:name+' · '+p.modality.toUpperCase(),rows,details,caveat,warnings:m.warnings};
+  return {caption:name+' · '+p.modality.toUpperCase(),rows,details,dilution:dilutionComparison(m,m.sc),caveat,warnings:m.warnings};
 }

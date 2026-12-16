@@ -30,6 +30,7 @@ export const crrtDrugs={
       normal:'207–257, trong đó phần thận 140',source:'Veiga và Paiva 2018, Awissi 2015, nhãn FDA'
     },
     regimen:{
+      name:'Piperacillin/tazobactam',
       dose:'Piperacillin/tazobactam 3,375 g mỗi 8 giờ, truyền 4 giờ. Khi CVVHDF từ 3 L/giờ, liều được báo cáo là 4,5 g mỗi 8 giờ.',
       target:'Các ngưỡng đáy piperacillin liên quan đến độc tính được báo cáo trong khoảng 157–360 mg/L.',
       source:'Hoff 2020, Abdul-Aziz 2020'
@@ -83,7 +84,7 @@ export const crrtDrugs={
   cefiderocol:{
     name:'Cefiderocol',kind:'cefiderocol',aliases:'Fetroja',
     pk:{
-      sc:'0,86–0,98 (in vitro)',sa:'0,78–0,94 (in vitro)',
+      sc:'0,86–0,98 (in vitro)',sa:'0,78–0,94 (in vitro). Khi tăng lưu lượng, SA giảm từ 0,90 xuống 0,67 ở 4 L/giờ (Wenzler 2022).',
       outside:'Chưa có số riêng. Mô hình theo nhãn dùng phần tự do 0,42 × lưu lượng dịch thải.',
       vd:'—',normal:'—',source:'Wei 2022, Wenzler 2022'
     },
@@ -226,7 +227,7 @@ export const crrtDrugs={
   },
   ceftriaxone:{
     name:'Ceftriaxon',kind:'lookup',aliases:'ceftriaxone',
-    note:'Tài liệu nêu SC 0,69 và thanh thải ngoài thận được bảo tồn (Kroh 1996). Không suy ra mức giảm liều từ SC đơn độc. Đối chiếu chỉ định và chức năng gan, thận.'
+    note:'Tài liệu nêu SC 0,69 và thanh thải ngoài thận được bảo tồn, không cần giảm liều chỉ vì CRRT (Kroh 1996). Không suy ra mức giảm liều từ SC đơn độc. Đối chiếu chỉ định và chức năng gan, thận.'
   },
   echinocandin:{
     name:'Echinocandin',kind:'lookup',aliases:'anidulafungin caspofungin micafungin',

@@ -114,7 +114,7 @@ Mở **☰ → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang tr
 
 ### Liều thuốc khi CRRT
 
-Trong **☰ → Liều thuốc khi CRRT**, tìm tên hoạt chất hoặc mở danh mục 24 thuốc và nhóm thuốc. Dữ liệu lấy từ *Tính liều thuốc trong CRRT – công thức, bảng hệ số và mẫu nhập thông số* (mục 1–8) và *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Có 20 mục hệ số và 16 phác đồ để đối chiếu. Các giá trị điển hình và phác đồ trích dẫn chưa được thẩm định độc lập với từng nghiên cứu gốc. Chỉ dùng dữ liệu mô phỏng.
+Trong **☰ → Liều thuốc khi CRRT**, tìm tên hoạt chất hoặc mở danh mục 24 thuốc và nhóm thuốc. Dữ liệu lấy từ *Tính liều thuốc trong CRRT – công thức, bảng hệ số và mẫu nhập thông số* (mục 1–9) và *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Chọn **Hệ số** để tra 20 mục thông số dược động học hoặc **Liều công bố** để đối chiếu 16 phác đồ. Có thể tìm theo tên thuốc trong từng mục. Các giá trị điển hình và phác đồ trích dẫn chưa được thẩm định độc lập với từng nghiên cứu gốc. Chỉ dùng dữ liệu mô phỏng.
 
 | Lựa chọn | Cách dùng |
 | --- | --- |
@@ -126,6 +126,12 @@ Trong **☰ → Liều thuốc khi CRRT**, tìm tên hoạt chất hoặc mở d
 | Linezolid, echinocandin, ceftazidim/avibactam, voriconazol, ceftriaxon | Tra dữ liệu đã công bố. Không cộng hệ số của các hoạt chất trong chế phẩm phối hợp. |
 | Amikacin, teicoplanin | Tra liều và mục tiêu theo dõi. Cần kết quả đo nồng độ để quyết định liều tiếp theo. |
 | Mô hình giản lược | Giữ mô hình cũ của sổ tay mục 8 với một hệ số SC chung. Ưu tiên mô hình theo phương thức khi có đủ thông tin. |
+
+#### Thông số máy và FF
+
+Trong **Chọn thuốc**, mở **Thông số máy và FF** để tính phân suất lọc mà không cần chọn hoạt chất. Nhập Qb (mL/phút), Hct (%), các dòng dịch (mL/giờ) và số giờ máy chạy thực tế trong 24 giờ. FF dùng lưu lượng huyết tương, còn tỷ số cô đặc dùng lưu lượng máu toàn phần. Nhập thêm cân nặng để xem liều lọc theo kg. Với CVVH và CVVHDF, chỉ khi nhập hệ số sàng SC mới có kết quả thanh thải đối lưu.
+
+**Dùng ví dụ** tại đây minh họa mục 2.5 với SC meropenem 0,9, giả định CVVH chạy đủ 24 giờ. Khi giữ nguyên tổng dịch bù và dịch rút ròng, bù hoàn toàn trước và sau màng lần lượt cho FF khoảng 12,9% và 14,6%, thanh thải đối lưu 14,6 và 16,5 mL/phút. Bảng chỉ mô phỏng ảnh hưởng của vị trí bù dịch. Nếu phương án chỉ bù sau màng cho FF ≥100%, bảng bỏ kết quả thanh thải của phương án đó. CVVHD không dùng dịch bù nên không có bảng so sánh.
 
 #### Tính theo phương thức lọc
 
