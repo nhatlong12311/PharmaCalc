@@ -32,7 +32,7 @@ export const references = [
       ],
       [
         "Đang CRRT hoặc vừa ngừng CRRT",
-        "CrCl niệu đo được; phương trình động học hai creatinin (mục 2.7)"
+        "Đo CrCl niệu nếu có thể. Chỉ dùng D3Ccreat (mục 2.7) sau ngừng CRRT, với mẫu máu ngay khi ngừng và sau 4 giờ."
       ]
     ]
   },

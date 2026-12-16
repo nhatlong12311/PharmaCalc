@@ -25,11 +25,15 @@ PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn tr�
 - **HTML và APK từ bản dựng công khai** · Dữ liệu đã mã hóa được nhúng sẵn. Mở `Kich-hoat.html` trong gói cá nhân, chọn **Kích hoạt bằng khóa** rồi dán mã vào ứng dụng lần đầu. Nếu thiết bị chặn lưu trữ, dùng bản cá nhân.
 - **Quản lý thiết bị** · Chọn **Thư viện → Quên kích hoạt trên thiết bị này** để xóa khóa cục bộ. Không xóa hoặc thay thế sách đã nhập trước đây khi kích hoạt. Người dùng chưa kích hoạt vẫn dùng được các công cụ tính và có thể chọn xem tám ví dụ tóm tắt nhãn DailyMed hoặc nhập sách riêng bằng trình duyệt. WebView Android chưa hỗ trợ chọn tệp.
 
+### Tra nhanh tiếng Việt
+
+Chọn **Tra nhanh tiếng Việt** ngay trên màn hình Tra thuốc để đọc 8 bản tóm tắt nhãn DailyMed, không cần mã. Khi đang đọc sách riêng, vào **Thư viện → Tra nhanh tiếng Việt** và dùng **Quay lại sách** để trở về. Các bản tóm tắt này độc lập với 1.825 chuyên luận của sổ tay tiếng Anh.
+
 ### Đọc toàn văn OCR
 
 - Tên nhóm dược lý, đường dùng, mục lục và tiêu đề phụ lục hiển thị bằng tiếng Việt. Tìm theo cụm từ như `khang sinh`, `toan than` hoặc `chuc nang than` trong phần tương ứng. Tiêu đề và tên gốc vẫn tìm được. Chọn **Đối chiếu tên và nhóm thuốc gốc** để kiểm tra bản gốc.
 - Nội dung trích từ sách tiếng Anh giữ nguyên ngôn ngữ nguồn, bao gồm bảng, liều và đơn vị. Nhãn **Nguồn tiếng Anh** chỉ xuất hiện với nguồn có khai báo tiếng Anh. Các nhãn tra cứu tiếng Việt chưa được thẩm định lâm sàng.
-- JSON hỗ trợ các trường tùy chọn `sourceLanguage` (mã ngôn ngữ BCP 47), `nameVi` và `groupVi` trên từng chuyên luận, `titleVi` trên từng trang. Trường gốc được giữ riêng để tra cứu và xuất dữ liệu. Tệp cũ không khai báo ngôn ngữ sẽ dùng ngôn ngữ giao diện cho trình đọc màn hình.
+- JSON hỗ trợ các trường tùy chọn `sourceLanguage` (mã ngôn ngữ BCP 47), `nameVi` và `groupVi` ở từng chuyên luận, `titleVi` và `textVi` ở từng mục (`records[].sections[]`) hoặc từng trang (`pages[]`). Giữ nguyên `title` và `text` gốc. Có thể tìm tiếng Việt không dấu và chuyển về bản gốc. Mục chưa có bản dịch hiển thị văn bản nguồn. Giới hạn 80 triệu ký tự tính cả hai ngôn ngữ.
 
 - Thử gõ `Vancocin` để mở Vancomycin. Bật **Tìm cả nội dung** để tìm trong chuyên luận. Đánh dấu các thuốc cần đọc lại trong phiên. Nút **Mở TDM** chỉ chuyển công cụ và chọn thuốc, không lấy dữ liệu OCR để tính liều.
 - Thiếu trang in 2438–2439 trong nguồn. Thiếu chuyên luận Tesamorelin và một phần Teriparatide, Testosterone. Hai trang in lặp 2452–2453 được bỏ qua khi chuyển trang. Đây là bản OCR chưa thẩm định, không phải thông tin thuốc cập nhật theo thời gian thực.
@@ -146,7 +150,7 @@ Mở **☰ → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang tr
 
 - **Chấm gì, khi nào?** gợi ý các đánh giá hằng ngày và theo tình huống. Các nhóm bên dưới gồm an thần, ý thức, đau và sảng, suy tạng, tim mạch, dự phòng và đánh giá theo tình huống.
 - Trả lời đủ các mục bắt buộc. Ô chưa chọn không được tính là 0. Ví dụ, khi đặt ống và không đánh giá được lời nói, chọn **VT** để ghi các thành phần Glasgow. Khi đó biểu mẫu không tính tổng GCS hoặc GCS-P.
-- Một số biểu mẫu như FOUR, Child-Pugh, 4T và Braden cộng điểm từng thành phần đã chấm theo phiếu gốc. **SOFA gốc** và **SOFA-2** yêu cầu đối chiếu riêng từng phiên bản. Mốc tiểu cầu 3 điểm trong bảng SOFA-2 của sổ tay cần được xác nhận.
+- Một số biểu mẫu như FOUR, Child-Pugh, 4T và Braden cộng điểm từng thành phần đã chấm theo phiếu gốc. **SOFA gốc** và **SOFA-2** yêu cầu đối chiếu riêng từng phiên bản. Với SOFA-2, tiểu cầu >50 đến ≤80 ×10³/µL được 3 điểm, ≤50 được 4 điểm. Chọn mức cao nhất cho từng cơ quan trong cùng 24 giờ. Xem [đối chiếu các bảng gốc](KIEM-TRA-CONG-THUC.md).
 - Các mục **Tra cứu** có thể lọc theo tên thang hoặc bệnh cảnh. Khi tài liệu chỉ nêu ngưỡng hoặc thiếu quy tắc tính, hãy tra phiếu gốc. Xem **Điểm dễ sai và nguồn tham khảo** để kiểm tra giới hạn áp dụng. Các nội dung này chưa được thẩm định lâm sàng.
 
 ### Liều thuốc khi CRRT
@@ -193,8 +197,9 @@ Khi cần ước tính CL qua màng, biểu mẫu riêng dùng một hệ số S
 
 - **Khởi đầu khi đang CRRT** tính liều nạp tham khảo theo cân nặng thực, giới hạn 3000 mg. Thông số chi tiết hiển thị thời gian truyền tối thiểu cho từng đầu khoảng liều nạp, có xét giới hạn 10 mg/phút. CL ngoài quả lọc theo Matzke đã bao gồm phần thận tồn dư. Chỉ CL qua màng được hiệu chỉnh theo tiền pha loãng và thời gian máy chạy. Nhập dịch thải bằng mL/giờ, CrCl niệu bằng mL/phút và hematocrit bằng phần trăm.
 - **Chỉnh liều theo nồng độ đo** yêu cầu ổn định và thanh thải không đổi. Khi truyền liên tục, dùng một mẫu Css từ vị trí khác nòng truyền. AUC₂₄ bằng Css nhân 24. Biểu đồ so sánh Css với đích 20–25 mg/L, tương ứng AUC₂₄ 480–600 mg·giờ/L. Trong khoảng này, ứng dụng hiển thị tốc độ hiện tại theo mục 4.3 của tài liệu. Nếu Css vượt 40 mg/L, ứng dụng yêu cầu kiểm tra lại mẫu. Khi truyền ngắt quãng, dùng hai mẫu trong cùng khoảng liều và đích AUC₂₄ 400–600 mg·giờ/L với giả định MIC 1 mg/L. Khi lấy mẫu thứ hai sớm, ứng dụng cho biết khoảng thời gian ngoại suy đến liều kế.
-- **Bắt đầu CRRT khi đang dùng thuốc** cộng CL qua màng vào CL từ TDM trước khi lọc. **Ngừng CRRT** dùng CrCl niệu có định giờ (ưu tiên thu mẫu 2–6 giờ trước khi ngừng) hoặc trừ CL qua màng khỏi CL thực đo trước ngừng. Không dùng Cockcroft–Gault hoặc CKD-EPI thay cho CrCl niệu.
-- **Phương án đối chiếu** chỉ xuất hiện khi tự nhập liều dự kiến. Ứng dụng dự báo phơi nhiễm ở cùng CL, tách biệt với kết quả tính theo đích. Để tính tốc độ bơm khi truyền liên tục, nhập lượng thuốc và thể tích cuối cùng sau pha. Thông số thanh thải và các bước trung gian nằm trong **Thông số chi tiết**.
+- **Bắt đầu CRRT khi đang dùng thuốc** cộng CL qua màng vào CL từ TDM trước khi lọc.
+- **Ngừng hẳn CRRT** chỉ áp dụng khi không chuyển sang phương thức thay thế thận khác. Dùng CrCl niệu có định giờ (sổ tay ưu tiên mẫu 2–6 giờ trước khi ngừng) hoặc trừ CL qua máy khỏi CL từ TDM cùng giai đoạn ổn định khi máy chạy liên tục. Không dùng D3C, Cockcroft–Gault hoặc eGFR để thay CrCl niệu. Nếu vô niệu hoặc CrCl bằng 0, nhánh CrCl niệu yêu cầu TDM. Không dùng biểu mẫu này cho máy tạm dừng vài giờ. Mọi kết quả sau ngừng đều là ngoại suy, cần đánh giá lại bằng TDM và không quy đổi sang tốc độ bơm.
+- **Phương án đối chiếu** chỉ xuất hiện khi tự nhập liều dự kiến. Ứng dụng dự báo phơi nhiễm ở cùng CL, tách biệt với kết quả tính theo đích. Khi truyền liên tục và chưa ngừng hẳn CRRT, để tính tốc độ bơm, nhập lượng thuốc và thể tích cuối cùng sau pha. Thông số thanh thải và các bước trung gian nằm trong **Thông số chi tiết**.
 
 **Mốc giờ lấy mẫu khi truyền ngắt quãng** phụ thuộc vào biểu mẫu. Trong **Liều và TDM vancomycin** khi CRRT, nhập giờ kể từ **bắt đầu truyền**. Trong **TDM thuốc** trên thanh chính, hai mẫu vancomycin vẫn tính từ **kết thúc truyền** ở cả chế độ sổ tay và mô hình gốc.
 
@@ -218,7 +223,7 @@ Không áp dụng tỷ lệ trên cho liều nạp hoặc các chế độ riên
 ### Lưu ý khi sử dụng các công cụ khác
 
 - Mục **Cockcroft–Gault theo BMI** và **Tính CrCl** trên thanh chính cùng chọn cân nặng theo sổ tay ở chế độ mặc định. Riêng bảng đồng thuận colistin dùng AdjBW theo mục 6.1.
-- Ví dụ D3C ở mục 2.7 sử dụng hai cân nặng suy ra từ số liệu minh họa, 68,9 kg cho tốc độ sinh creatinin và 80 kg cho thể tích phân bố. Biểu mẫu tách hai trường và cảnh báo khi chúng khác nhau.
+- **D3Ccreat sau ngừng CRRT** dùng một cân nặng cho Pcr và Vd, lấy trung bình nhân hai SCr. Mẫu nghiên cứu được lấy ngay khi ngừng và sau 4 giờ. Ví dụ minh họa cho 28,8 mL/phút. Chỉ 24% ước tính trong nghiên cứu lệch không quá 30% so với CrCl niệu. Không dùng riêng kết quả để chỉnh liều. Xem [phương trình, nguồn và giới hạn](KIEM-TRA-CONG-THUC.md).
 - Công thức và các bảng tra là phần triển khai từ sổ tay. Cần rà soát với tài liệu gốc và quy trình tại cơ sở, đặc biệt với các ước tính suy diễn, sử dụng ngoài nhãn, diễn biến creatinin nhanh hoặc liệu pháp thay thế thận.
 
 ## Phát triển và kiểm thử

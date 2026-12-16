@@ -93,8 +93,14 @@ export function doseReadings(p,name){
   if(p.modality!=='cvvhd')details.push(['Hệ số pha loãng',m.factor,'',4],clearance('CL đối lưu khi chạy',m.convective));
   if(p.modality!=='cvvh')details.push(clearance('CL khuếch tán khi chạy',m.diffusive));
   details.push(clearance('CL quả lọc khi chạy',m.onFilter));
-  if(m.total!=null)details.push(['CrCl niệu',m.crcl,'mL/phút',3],clearance('CL thận tồn dư',m.residual),
-    clearance('CL ngoài thận',m.outside),['CL toàn phần',m.litres,'L/giờ',3]);
+  if(m.total!=null){
+    details.push(['CrCl niệu',m.crcl,'mL/phút',3]);
+    // Regression coefficients are not two independently measured routes of elimination.
+    if(p.drug==='vancomycin'&&p.vancoCl==='matzke')
+      details.push(clearance('CL ngoài quả lọc (Matzke)',m.outside+m.residual));
+    else details.push(clearance('CL thận tồn dư',m.residual),clearance('CL ngoài thận',m.outside));
+    details.push(['CL toàn phần',m.litres,'L/giờ',3]);
+  }
   if(p.renalNormal!=null||p.fe!=null){
     if(p.fe!=null)details.push(['Tỷ phần thải qua thận fe',p.fe,'',3]);
     details.push(clearance('CL thận bình thường',p.renalNormal??p.fe*p.normal),clearance('CrCl tham chiếu',120));

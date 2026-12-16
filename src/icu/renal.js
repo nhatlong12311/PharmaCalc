@@ -210,28 +210,37 @@ export default [
   },
   {
     id:'d3c', group:'renal', section:'2.7', title:'CrCl sau ngừng CRRT (D3C)',
-    keywords:'Pieters 2024 động học hai creatinin hồi phục thận',
-    fields:[age,sex,{...weight,label:'Cân nặng tính V'},{...weight,key:'generationWeight',label:'Cân nặng tính sinh Cr'},
-      unit,...paired,{key:'hours',label:'Khoảng cách hai mẫu (ít nhất 4 giờ)',unit:'giờ',min:4,wide:true}],
-    example:{age:60,sex:'M',weight:80,generationWeight:68.9,unit:'mg',first:1.6,second:1.8,hours:4},
+    keywords:'Pieters 2020 2024 D3Ccreat động học hai creatinin hồi phục thận',
+    source:'Pieters và cộng sự (2024), phương trình 1, Hình 1 và Bảng 4. DOI 10.1038/s41598-024-72069-9. Phương pháp D3C gốc (2020), mục 2.3, phương trình 2, 3 và 5. DOI 10.1007/s40262-020-00893-z.',
+    fields:[age,sex,{...weight,wide:true},unit,
+      ...paired.map(f=>({...f,...cgLimits[f.key.endsWith('SI')?'si':'mg'],
+        label:f.key.startsWith('first')?'SCr ngay khi ngừng CRRT':'SCr lần 2 sau ngừng CRRT'})),
+      {key:'hours',label:'Khoảng cách hai mẫu (nghiên cứu dùng 4 giờ)',unit:'giờ',min:4,wide:true}],
+    example:{age:60,sex:'M',weight:80,unit:'mg',first:1.6,second:1.8,hours:4},
     compute:p=>{
-      const first=mgdl(p,'first'),second=mgdl(p,'second');
-      const generation=(140-p.age)*p.generationWeight*(p.sex==='F'?0.85:1)/7200;
-      const volume=0.6*p.weight*10;
-      const mean=(first+second)/200;
-      const rate=volume/(p.hours*60);
+      // Pieters 2020, Eq. 2–3 and 5. Work in µmol/L and hours until the last conversion.
+      const first=p.unit==='mg'?p.first*88.4:p.firstSI;
+      const second=p.unit==='mg'?p.second*88.4:p.secondSI;
+      const generation=(140-p.age)*p.weight*0.07362*(p.sex==='F'?0.85:1);
+      const volume=0.6*p.weight;
+      const mean=Math.sqrt(first*second);
+      const rate=volume/p.hours;
       const accumulation=second>first?atCutoff(rate*(second-first),generation,rate*second):rate*(second-first);
-      const value=(generation-accumulation)/mean;
+      const value=(generation-accumulation)/mean*1000/60;
       if(value<0) throw new Error('D3C cho CrCl âm. Kiểm tra thời điểm lấy mẫu, đơn vị và cân nặng. Không dùng kết quả này để chỉnh liều.');
       const warnings=value===0?[kineticWarning]:[];
-      if(p.weight!==p.generationWeight) warnings.push('Đã dùng '+String(p.generationWeight).replace('.',',')+' kg để tính tốc độ sinh creatinin và '+String(p.weight).replace('.',',')+' kg để tính thể tích. Kiểm tra lại hai cân nặng.');
-      return {rows:[['CrCl động học',value,perMinute,1],['Tốc độ sinh creatinin',generation,'mg/phút',3],
-        ['Thể tích phân bố (V)',volume,'dL',1],['Creatinin trung bình',mean,'mg/mL',4]],warnings};
+      if(p.hours!==4) warnings.push('Khoảng lấy mẫu khác 4 giờ. Nghiên cứu năm 2024 chỉ đối chiếu CrCl niệu với D3C từ mẫu ngay khi ngừng CRRT và sau 4 giờ.');
+      warnings.push('Chỉ 24% ước tính D3C trong nghiên cứu nằm trong khoảng ±30% so với CrCl niệu 4 giờ. Không dùng riêng kết quả này để chỉnh liều hoặc quyết định lọc máu.');
+      return {rows:[crclRow('CrCl động học (D3Ccreat)',value),['Tốc độ sinh creatinin (Pcr)',generation,'µmol/giờ',3],
+        ['Thể tích phân bố (Vd)',volume,'L',1],['Trung bình nhân của hai mẫu',mean,'µmol/L',3]],warnings};
     },
-    formulas:['CrCl = [tốc độ sinh creatinin − V × (SCr₂ − SCr₁) / Δt] / creatinin trung bình.',
-      'Tốc độ sinh creatinin (mg/phút) = (140 − tuổi) × cân nặng / 7200. Nhân thêm 0,85 nếu là nữ.',
-      'V (dL) = 0,6 × cân nặng (kg) × 10. Δt tính bằng phút. Chênh lệch SCr tính bằng mg/dL. Đổi SCr trung bình từ mg/dL sang mg/mL bằng cách chia 100.'],
-    notes:['Hai mẫu theo thứ tự thời gian, cách nhau ít nhất 4 giờ. Ví dụ trong sổ tay tương ứng với khoảng 68,9 kg khi tính tốc độ sinh và 80 kg khi tính V. Xác nhận cách chọn cân nặng theo quy trình cơ sở.',postFilter]
+    formulas:['CrCl (mL/phút) = [Pcr − Vd × (C₂ − C₁) / Δt] / √(C₁ × C₂) × 1000 / 60.',
+      'C₁ và C₂ là creatinin máu (SCr) theo µmol/L. Nhân giá trị mg/dL với 88,4 để quy đổi. Δt tính bằng giờ.',
+      'Pcr (µmol/giờ) = (140 − tuổi) × cân nặng (kg) × 0,07362. Nhân thêm 0,85 nếu là nữ.',
+      'Vd (L) = 0,6 × cùng cân nặng (kg) dùng cho Pcr. Kết quả là CrCl tuyệt đối, chưa chuẩn hóa theo diện tích da.'],
+    notes:['Chỉ dùng sau ngừng CRRT. Theo phần Phương pháp và Hình 1 năm 2024, hai mẫu lấy ngay khi ngừng và sau 4 giờ. Sổ tay mục 2.7 quy định khoảng cách ít nhất 4 giờ.',
+      'Bài năm 2024 không nêu rõ loại trung bình. Công cụ dùng trung bình nhân theo phương pháp D3C gốc năm 2020. Ví dụ trong sổ tay không khớp khi dùng cùng một cân nặng cho Pcr và Vd.',
+      'Nghiên cứu đối chiếu CrCl niệu ở 25 người lớn có ít nhất 20 mL nước tiểu trong 4 giờ. Mô hình giả định Vd ổn định. Teo cơ và phù có thể làm sai lệch ước tính.',postFilter]
   },
   {
     id:'creatinine-half-life', group:'renal', section:'2.7', title:'Bán thải creatinin sau CRRT',

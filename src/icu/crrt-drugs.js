@@ -100,7 +100,7 @@ export const crrtDrugs={
     name:'Vancomycin',kind:'model',
     pk:{
       sc:'0,7 (khoảng được báo cáo 0,71–0,89)',sa:'0,66',
-      outside:'3,66 + 0,689 × CrCl niệu. Một ước tính khác khi vô niệu là 14–17‡.',
+      outside:'3,66 + 0,689 × CrCl niệu. Khoảng 14–17‡ là ước tính từ dữ liệu nhóm, không thay thế hoặc cộng vào kết quả hồi quy.',
       vd:'0,4–1,4 L/kg',normal:'Khoảng 68',
       source:'Matzke 1984, Assadoon 2026, Li 2020, Chaijamorn 2011, Joy 1998, Rodvold 1988'
     },

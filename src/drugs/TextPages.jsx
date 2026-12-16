@@ -2,8 +2,8 @@ import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
 import {ArrowLeft,ArrowRight,BookOpen,ChevronLeft,ChevronRight,Search,X} from 'lucide-react';
 import {sourceLabel} from './titles.js';
-import {fold} from './catalog.js';
-import {Content,Marked} from './Reader.jsx';
+import {fold,indexPassage,matchPassage} from './catalog.js';
+import {Content,Marked,ReadingLanguage} from './Reader.jsx';
 import './text-pages.css';
 
 const batch=60;
@@ -11,11 +11,9 @@ const batch=60;
 // Build it in short batches on the first search and release it with the book.
 const index=new WeakMap();
 function find(page,needle){
-  if(!index.has(page))index.set(page,{title:fold(page.title)+(page.titleVi?'\n'+fold(page.titleVi):''),body:fold(page.text)});
-  const {title,body}=index.get(page);
-  if(title.includes(needle))return {page};
-  const at=body.indexOf(needle);
-  if(at!==-1)return {page,at};
+  if(!index.has(page))index.set(page,indexPassage(page));
+  const match=matchPassage(index.get(page),needle);
+  return match&&{page,...match};
 }
 function useMatches(pages,kind,query){
   const candidates=useMemo(()=>pages.filter(p=>!kind||p.kind===kind),[pages,kind]);
@@ -45,8 +43,13 @@ function useMatches(pages,kind,query){
 
 const refLabel=page=>page.printed?'Trang in '+page.printed:'Trang thứ '+page.number;
 
-function PageText({page,pages,query,open,language}){
+function PageText({page,pages,query,open,language,sourceHit,bilingual}){
   const {number,printed,title,warning,kind,duplicateOf}=page;
+  const [preference,setPreference]=useState(null);
+  const available=!!page.textVi;
+  const original=available&&(preference??sourceHit);
+  const translated=available&&!original;
+  const text=translated?page.textVi:page.text;
   function adjacent(step){
     let i=number-1+step;
     while(pages[i]?.duplicateOf)i+=step;
@@ -60,7 +63,8 @@ function PageText({page,pages,query,open,language}){
   return <div className="tp-reader">
     <div className="tp-scroll" key={number} tabIndex={0} role="region" aria-label="Văn bản trang sách">
       <p className="tp-citation">{kind} · Trang thứ {number}/{pages.length}{sourceLabel(language)&&' · '+sourceLabel(language)}</p>
-      <h3><Marked text={page.titleVi||title||refLabel(page)} query={query}/></h3>
+      <h3><Marked text={original?title:page.titleVi||title||refLabel(page)} query={query}/></h3>
+      <ReadingLanguage {...{available,original,language}} onChange={setPreference} localized={bilingual||page.titleVi}/>
       <div className="tp-caution">OCR có thể sai số, đơn vị và cột bảng. Đối chiếu sách gốc trước khi sử dụng.
         {page.table&&<p>Kiểm tra từng hàng và cột của bảng trên trang này.</p>}
         {warning&&<p>{warning}</p>}
@@ -68,7 +72,7 @@ function PageText({page,pages,query,open,language}){
         {duplicateOf&&<p>Trang này lặp lại trang thứ {duplicateOf} trong bộ tài liệu.</p>}
         {repeats&&<p>Khi chuyển trang, ứng dụng sẽ bỏ qua {next.number-number-1} trang lặp.</p>}
       </div>
-      {page.text.trim()?<div lang={language} className="tp-body"><Content text={page.text} query={query}/></div>:
+      {text.trim()?<div lang={translated?'vi':language} className="tp-body"><Content text={text} query={query}/></div>:
         <p>Không có văn bản đọc được ở trang này.</p>}
     </div>
     <div className="tp-nav">
@@ -79,7 +83,7 @@ function PageText({page,pages,query,open,language}){
   </div>;
 }
 
-export function TextPages({book,start=0,onClose}){
+export function TextPages({book,bilingual,start=0,onClose}){
   const {pages}=book;
   const [number,setNumber]=useState(start);
   const [query,setQuery]=useState(''),[kind,setKind]=useState('');
@@ -148,20 +152,22 @@ export function TextPages({book,start=0,onClose}){
             </div>
           </div>
           <div className="tp-list" ref={list}>
-            {matches?.slice(0,limit).map(({page:item,at})=>{
+            {matches?.slice(0,limit).map(({page:item,at,original})=>{
               const from=Math.max(0,(at??0)-22);
+              const text=original?item.text:item.textVi;
               return <button className="tp-item" key={item.number} onClick={()=>open(item)}
                 aria-current={page===item?'page':undefined}>
                 <small>{refLabel(item)} · {item.kind}{item.duplicateOf?' · Trang lặp':''}</small>
-                <strong><Marked text={item.titleVi||item.title||refLabel(item)} query={query}/></strong>
-                {at!==undefined&&<span lang={book.sourceLanguage}>{from?'…':''}<Marked text={item.text.slice(from,at+85)} query={query}/></span>}
+                <strong><Marked text={original?item.title:item.titleVi||item.title||refLabel(item)} query={query}/></strong>
+                {at!==undefined&&<span lang={original?book.sourceLanguage:'vi'}>{from?'…':''}<Marked text={text.slice(from,at+85)} query={query}/></span>}
               </button>;
             })}
             {matches?.length>limit&&<button className="tp-more" onClick={()=>setLimit(n=>n+batch)}>Xem thêm {Math.min(batch,matches.length-limit)} trang</button>}
             {matches?.length===0&&<p>Không có trang phù hợp. Thử từ khóa ngắn hơn hoặc chọn phần khác.</p>}
           </div>
         </div>
-        {page?<PageText {...{page,pages,query,open}} language={book.sourceLanguage}/>:
+        {page?<PageText key={query} {...{page,pages,query,open,bilingual}} language={book.sourceLanguage}
+          sourceHit={!!query&&!!matches?.find(m=>m.page===page)?.original}/>:
           <div className="tp-empty"><BookOpen size={30}/><p>Chọn một trang để đọc.</p></div>}
       </div>
     </div>

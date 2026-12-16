@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import scores from '../src/icu/scores/organs.js';
+import {organGuides} from '../src/icu/scores/guides.js';
 import {evaluate} from '../src/icu/core.js';
 
 const tool=id=>scores.find(c=>c.id===id);
@@ -42,14 +43,78 @@ test('SOFA · giữ riêng tiêu chí từng phiên bản và nhắc các ngư�
   assert.match(criterion(original,'respiratory',4),/≤100/);
   assert.match(criterion(updated,'respiratory',4),/≤75.*ECMO/);
   assert.match(criterion(original,'coagulation',3),/≤50/);
-  assert.match(criterion(updated,'coagulation',3),/≤80.*đối chiếu/);
+  assert.equal(criterion(updated,'coagulation',3),'3 · >50 đến ≤80');
   const one=evaluate(original,original.example);
   const two=evaluate(updated,updated.example);
   assert.match(one.warnings.join(' '),/12 mg.*5 mg/);
-  assert.match(two.warnings.join(' '),/tiểu cầu.*≤80/);
+  assert.match(two.warnings.join(' '),/24 giờ.*cao nhất/);
   assert.match(two.caveat,/Sepsis-3/);
   assert.deepEqual(values(one),[8]);
   assert.deepEqual(values(two),[9]);
+});
+
+test('SOFA-2 · tiểu cầu và bilirubin mỗi mốc chỉ thuộc một khoảng trên phiếu',()=>{
+  // Phiếu nhận điểm đã chấm. Kiểm tra trực tiếp các khoảng hiển thị trên phiếu.
+  const calc=tool('sofa-2');
+  const zero={...calc.example};
+  for(const f of calc.fields)if(f.key!=='sheet')zero[f.key]=0;
+  for(const [key,limits] of [
+    ['coagulation',[[0,4],[50,4],[50.1,3],[80,3],[80.1,2],[100,2],[100.1,1],[150,1],[150.1,0]]],
+    ['liver',[[1.2,0],[1.21,1],[3,1],[3.01,2],[6,2],[6.01,3],[12,3],[12.01,4]]]
+  ]){
+    const {choices}=calc.fields.find(f=>f.key===key);
+    for(const [x,n] of limits){
+      const matches=Object.keys(choices).filter(score=>
+        choices[score].split(' · ')[1].split(' đến ').every(bound=>{
+          const limit=Number(bound.slice(1).replace(',','.'));
+          return bound[0]==='>'?x>limit:bound[0]==='≤'&&x<=limit;
+        }));
+      assert.deepEqual(matches,[String(n)],key+' '+x);
+      assert.deepEqual(values(evaluate(calc,{...zero,[key]:matches[0]})),[n]);
+    }
+  }
+});
+
+test('SOFA-2 · bảng tra và phiếu dùng cùng tiêu chí đã đối chiếu, không trộn hai phiên bản',()=>{
+  const calc=tool('sofa-2');
+  const guide=organGuides.find(item=>item.id==='sofa-2-guide');
+  const notes=organGuides.find(item=>item.id==='sofa-notes');
+  assert.match(calc.source,/Ranzani.*10\.1001\/jama\.2025\.20516.*Moreno.*10\.1001\/jamanetworkopen\.2025\.45040/);
+  assert.match(calc.source,/10\.1001\/jamanetworkopen\.2025\.60466/);
+  assert.equal(guide.source,calc.source);
+  assert.equal(notes.source,calc.source);
+  for(const [i,[name,...criteria]] of guide.table.slice(1).entries()){
+    assert.equal(calc.fields[i].label,name);
+    assert.deepEqual(Object.values(calc.fields[i].choices),criteria.map((text,points)=>points+' · '+text));
+  }
+  const rule=prefix=>notes.table.find(([label])=>label.startsWith(prefix))[1];
+  assert.match(rule('An thần'),/trước an thần.*chấm 0.*ít nhất 1/);
+  assert.match(rule('SpO₂'),/SpO₂ <98%.*>250 đến ≤300.*>200 đến ≤250.*>120 đến ≤200.*≤120/);
+  assert.doesNotMatch(rule('SpO₂'),/mm *Hg/);
+  assert.match(rule('Ngoại lệ hô hấp'),/tối đa 2.*giới hạn điều trị/);
+  assert.match(rule('ECMO'),/suy hô hấp.*Không tính.*tim mạch.*4 điểm tim mạch và 4 điểm hô hấp/);
+  assert.match(rule('Ngoại lệ tim mạch'),/≥70.*60–69.*50–59.*40–49.*<40/);
+  assert.match(rule('Dopamin'),/≤20.*>20 đến ≤40.*>40/);
+  assert.match(rule('Điều trị thay thế'),/mạn tính.*ngày không lọc.*ngoài thận/);
+  assert.match(rule('Chưa điều trị'),/>1,2.*<0,3.*>6 giờ.*≥6 mmol\/L.*pH ≤7,20.*≤12 mmol\/L/);
+  assert.match(rule('Bilirubin'),/≤20,6.*≤51,3.*≤102,6.*≤205.*>205/);
+  assert.match(rule('Creatinin'),/≤110.*≤170.*≤300.*>300/);
+});
+
+test('SOFA-2 · ngưỡng hỗ trợ hô hấp, phối hợp vận mạch và thiểu niệu',()=>{
+  const choices=key=>tool('sofa-2').fields.find(f=>f.key===key).choices;
+  const resp=choices('respiratory'),cv=choices('cardiovascular'),renal=choices('renal');
+  assert.match(resp[1],/>225 đến ≤300/);
+  assert.match(resp[2],/>150 đến ≤225.*≤150.*không hỗ trợ/);
+  assert.match(resp[3],/>75 đến ≤150.*hỗ trợ/);
+  assert.match(resp[4],/≤75.*ECMO/);
+  assert.match(cv[2],/>0 đến ≤0,2 không kèm/);
+  assert.match(cv[3],/>0,2 đến ≤0,4 không kèm.*>0 đến ≤0,2 kèm/);
+  assert.match(cv[4],/>0,4.*>0,2 đến ≤0,4 kèm.*cơ học/);
+  assert.match(renal[1],/>1,2 đến ≤2.*<0,5.*6 đến <12 giờ/);
+  assert.match(renal[2],/>2 đến ≤3,5.*<0,5.*≥12 giờ/);
+  assert.match(renal[3],/>3,5.*<0,3.*≥24 giờ.*vô niệu ≥12 giờ/);
+  assert.match(renal[4],/thay thế thận.*đủ tiêu chí/);
 });
 
 test('qSOFA · ngưỡng từ 2, từng tiêu chí tính một lần',()=>{

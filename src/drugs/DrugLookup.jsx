@@ -10,10 +10,11 @@ import {Reader,Marked} from './Reader.jsx';
 import {TextPages} from './TextPages.jsx';
 import {Library} from './Library.jsx';
 
-const sample={label:'Dữ liệu mẫu',sample:true,records:demo,assets:new Map(),warnings:[]};
+const sample={label:'Tóm tắt tiếng Việt',sourceLanguage:'vi',sample:true,records:demo,assets:new Map(),warnings:[]};
 const batch=60;
 function initial(book=sample){
   return {book,index:indexBook(book.records),summary:describe(book.records),
+    bilingual:book.pages?.some(p=>p.textVi)||book.records.some(r=>r.sections.some(s=>s.textVi)),
     saved:new Set(),selected:null,query:'',full:!book.sample&&!book.scans&&!book.pages,onlySaved:false,limit:batch,reading:false};
 }
 
@@ -38,13 +39,28 @@ export function DrugLookup({library,setLibrary,goToTdm}){
   if(loading)return <Loading progress={progress}/>;
   if(library.locked)return <Unlock error={library.error} onCode={code=>setLibrary({code})}
     retry={()=>setLibrary(library.retryCode?{code:library.retryCode}:null)} onSample={()=>setLibrary(initial())}/>;
-  const {book}=library;
+  const {book,previous}=library;
+  const active=previous||library;
+  const patch=fields=>setLibrary(prev=>({...prev,...fields}));
+  function quick(){
+    setModal(false);
+    setLibrary({...initial(),previous:library,returnY:window.scrollY});
+    requestAnimationFrame(()=>window.scrollTo(0,0));
+  }
+  function resume(){
+    setLibrary(previous);
+    requestAnimationFrame(()=>window.scrollTo(0,library.returnY));
+  }
   return <>
     {book.temporaryKey&&<p className="note"><CircleAlert size={16}/>Trình duyệt không lưu được kích hoạt. Lần sau hãy mở lại liên kết riêng.</p>}
-    {openPage!==null&&book.pages&&<TextPages book={book} start={openPage} onClose={()=>setPage(null)}/>}
-    <Lookup showPage={setPage} key={book.label} state={library} goToTdm={goToTdm} open={()=>setModal(true)}
-      patch={fields=>setLibrary(prev=>({...prev,...fields}))}/>
-    {modal&&<Library book={book} onClose={()=>setModal(false)} onChange={value=>{
+    {openPage!==null&&book.pages&&<TextPages book={book} bilingual={library.bilingual} start={openPage} onClose={()=>setPage(null)}/>}
+    {previous&&<Lookup state={library} goToTdm={goToTdm} resume={resume} patch={patch}/>}
+    {/* Preserve the open sections, filters and language during a quick lookup. */}
+    <div hidden={!!previous}>
+      <Lookup showPage={setPage} key={active.book.label} state={active} goToTdm={goToTdm}
+        open={()=>setModal(true)} patch={patch}/>
+    </div>
+    {modal&&<Library book={book} onQuick={quick} onClose={()=>setModal(false)} onChange={value=>{
       setLibrary(value?initial(value):null);setModal(false);window.scrollTo(0,0);
     }} onActivate={()=>{setLibrary({locked:true});setModal(false)}}/>}
   </>
@@ -52,15 +68,16 @@ export function DrugLookup({library,setLibrary,goToTdm}){
 function secondary(record,result,query) {
   if(result.section>=0){
     const sec=record.sections[result.section];
-    const pos=fold(sec.text).indexOf(fold(query.trim()));
-    if(pos<0)return heading(sec.title);
+    const pos=result.at;
+    if(pos===undefined)return result.original?sec.title:sec.titleVi||heading(sec.title);
+    const text=result.original?sec.text:sec.textVi;
     const start=Math.max(0,pos-30);
-    return (start?'…':'')+sec.text.slice(start,pos+80);
+    return (start?'…':'')+text.slice(start,pos+80);
   }
   if(result.rank===1||result.rank===4)return record.aliases.find(a=>fold(a).includes(fold(query.trim())))||record.aliases.join(' · ');
   return record.groupVi || record.group || record.aliases[0] || record.source.split('/').pop();
 }
-function Lookup({state,goToTdm,open,patch,showPage}){
+function Lookup({state,goToTdm,open,patch,showPage,resume}){
   const {book,index,summary,saved,selected,query,full,onlySaved,limit,reading}=state;
   const {records}=book;
   const [mobile,setMobile]=useState(()=>matchMedia('(max-width:820px)').matches);
@@ -92,14 +109,16 @@ function Lookup({state,goToTdm,open,patch,showPage}){
     patch({reading:false});
     requestAnimationFrame(()=>window.scrollTo(0,scroll.current));
   };
+  const libraryButton=resume?<button className="example" onClick={resume}><BookOpen size={17}/>Quay lại sách</button>:
+    <button className="example" onClick={open}><FolderOpen size={18}/>Thư viện</button>;
   return <div className={'rx'+(reading?' rx-reading':'')}>
-    <div className={"rx-intro"+(book.pages?" rx-text-edition":"")}>
+    <div className={"rx-intro"+(book.pages?" rx-text-edition":resume?" rx-quick-intro":"")}>
       <div><h1>Tra cứu thuốc</h1>
         <p><span>{book.label}</span><span>{summary}</span></p>
       </div>
       <div className="rx-tools">
         {book.pages&&<button className="example" onClick={()=>showPage(0)}><BookOpen size={18}/>Tra theo trang</button>}
-        <button className="example" onClick={open}><FolderOpen size={18}/>Thư viện</button>
+        {(!mobile||!reading)&&libraryButton}
       </div>
     </div>
     <div className="rx-grid">
@@ -127,7 +146,7 @@ function Lookup({state,goToTdm,open,patch,showPage}){
             const r=records[item.id];
             return <button className="rx-row" key={item.id} aria-current={id===item.id?'true':undefined} onClick={()=>choose(item.id)}>
               <span><strong><Marked text={r.nameVi||r.name} query={query}/></strong>
-                <small><Marked text={secondary(r,item,query)} query={query}/></small></span>
+                <small lang={item.section<0?undefined:item.original?book.sourceLanguage:'vi'}><Marked text={secondary(r,item,query)} query={query}/></small></span>
               {saved.has(item.id)?<Bookmark size={15} fill="currentColor"/>:<ChevronRight size={17}/>}
             </button>
           })}
@@ -138,7 +157,9 @@ function Lookup({state,goToTdm,open,patch,showPage}){
             <button className="quiet" onClick={()=>filter({query:'',onlySaved:false})}>Xem tất cả</button></div>}
         </div>
       </div>
-      {mobile&&!reading?null:record?<Reader key={id} hit={matches.find(m=>m.id===id)?.section} {...{record,id,book,query,choose,back,goToTdm,showPage}} saved={saved.has(id)} onSave={bookmark}/>:
+      {mobile&&!reading?null:record?<Reader key={id+'-'+query} match={matches.find(m=>m.id===id)} bilingual={state.bilingual}
+        mobileTool={mobile&&libraryButton}
+        {...{record,id,book,query,choose,back,goToTdm,showPage}} saved={saved.has(id)} onSave={bookmark}/>:
         <div className="panel rx-placeholder"><BookOpen size={33}/><p>Chọn một kết quả để đọc chi tiết.</p></div>}
     </div>
   </div>

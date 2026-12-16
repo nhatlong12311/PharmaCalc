@@ -46,8 +46,8 @@ test('CRRT · AUC₂₄ nhân CL tính bằng L/giờ, Matzke chỉ tính phần
     sa:0.66,crcl:20,normal:'',outside:-1,fe:10,renalNormal:900};
   const r=run(p);
   const membrane=0.66*1100/60;
-  close(value(r,'CL ngoài thận'),3.66);
-  close(value(r,'CL thận tồn dư'),0.689*20);
+  close(value(r,'CL ngoài quả lọc (Matzke)'),3.66+0.689*20);
+  assert.ok(!r.details.some(([key])=>['CL ngoài thận','CL thận tồn dư'].includes(key)));
   close(r.rows[0][1],500*0.06*(3.66+0.689*20+membrane));
   assert.match(r.warnings.join(' '),/Matzke/);
   const manual=run({...p,vancoCl:'manual',renal:'anuria',outside:15});

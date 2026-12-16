@@ -1,0 +1,31 @@
+.rx-language{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:10px 0 15px}
+.rx-language [role=group]{display:flex;padding:3px;gap:2px;border:1px solid var(--line);border-radius:12px;background:var(--soft);max-width:100%}
+.rx-language [role=group] button{padding:6px 12px;min-height:38px;font-size:14px;font-weight:600;border-radius:9px;color:var(--dark)}
+.rx-language [role=group] button[aria-pressed=true]{color:white;background:var(--dark)}
+.rx-language p,.rx-reader p.rx-source-only,.tp-scroll .rx-source-only{font-size:13px;line-height:1.5;color:#526980}
+.rx-language p{flex:1 1 200px}
+.rx-reader p.rx-source-only,.tp-scroll .rx-source-only{margin:6px 0 12px}
+
+.panel.rx-access.rx-welcome{gap:14px;grid-template-columns:minmax(0,1fr);max-width:496px}
+.rx-welcome>p{color:var(--text)}
+.rx-welcome .rx-fulltext{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;border-top:1px solid var(--line);margin-top:8px;padding-top:21px}
+.rx-fulltext h2{font-size:17px;letter-spacing:-.25px;gap:8px}
+.rx-fulltext h2 svg{color:var(--muted)}
+.rx-fulltext>p{font-size:14px;color:#546d84}
+.rx-welcome .rx-fulltext form{margin:4px 0 2px;gap:8px}
+.rx-fulltext .example,.rx-library .rx-quick{min-height:44px;color:var(--dark);font-size:14px}
+.rx-library .rx-quick{background:var(--tint);border-color:#b9ded9}
+.rx-reader-tools{display:flex;align-items:center;justify-content:space-between;margin:-4px 0 14px;gap:6px}
+.rx-reader-tools .example{color:var(--dark);min-height:39px}
+.rx-reader.panel .rx-reader-tools .rx-back{margin:0;min-height:39px}
+@media(max-width:580px){
+  .panel.rx-access.rx-welcome{margin:0 auto;gap:12px}
+  .rx-welcome .rx-fulltext{gap:8px;padding-top:16px;margin-top:6px}
+  .rx-welcome .rx-fulltext form label{font-size:13px}
+  .rx-welcome .rx-fulltext small{font-size:12.5px}
+  .rx-welcome .rx-fulltext .entry input::placeholder{font-size:14px}
+}
+@media(max-width:420px){
+  .rx:not(.rx-reading) .rx-quick-intro.rx-intro{display:block}
+  .rx-quick-intro .rx-tools button{width:100%;margin-top:12px}
+}

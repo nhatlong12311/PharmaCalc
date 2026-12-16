@@ -69,7 +69,7 @@ export function urinaryCrcl(p, warnings = [], {beforeStop = false} = {}) {
   if (p.duration < 2) throw Error('Thời gian thu nước tiểu phải từ 2 giờ trở lên.');
   if (beforeStop) {
     // Vancomycin §5 specifies a shorter timed collection when stopping CRRT.
-    if (p.duration > 6) warnings.push('Thời gian thu nước tiểu vượt 6 giờ. Khi ngừng CRRT, tài liệu khuyến nghị thu trong 2–6 giờ, tốt nhất trước khi ngừng.');
+    if (p.duration > 6) warnings.push('Thời gian thu nước tiểu vượt 6 giờ. Sổ tay vancomycin mục 5 dùng mẫu 2–6 giờ, ưu tiên trước khi ngừng. Xác nhận mẫu còn phản ánh chức năng thận.');
   } else if (p.duration < 8) {
     warnings.push('Mẫu nước tiểu dưới 8 giờ. Kiểm tra độ đầy đủ của mẫu và cân nhắc đo lại.');
   }
@@ -80,18 +80,24 @@ export function urinaryCrcl(p, warnings = [], {beforeStop = false} = {}) {
 /**
  * flow và meanFlow dùng mL/giờ. onFilter (khi chạy) và membrane
  * (trung bình 24 giờ) dùng mL/phút. Nơi gọi nhân 0,06 nếu cần L/giờ.
+ * Khi ngừng hẳn, dùng CL lúc máy chạy trong giai đoạn TDM trước ngừng.
  */
-export function filterKinetics(p) {
+export function runningFilter(p) {
   const warnings = [];
   const sc = nonnegative(p.sc, 'Hệ số sàng Sc', 1);
-  positive(p.hours, 'Thời gian máy chạy');
-  if (p.hours > 24) throw Error('Thời gian máy chạy không được vượt quá 24 giờ.');
-  const uptime = p.hours / 24;
-  const downtime = 24 - p.hours;
   const flow = runningFlow(p);
-  const meanFlow = positive(flow * uptime, 'Dịch thải trung bình');
   const factor = dilutionFactor(p, flow, warnings);
   const onFilter = sc * flow / 60 * factor;
+  return {flow,factor,onFilter,sc,warnings};
+}
+
+export function filterKinetics(p) {
+  positive(p.hours, 'Thời gian máy chạy');
+  if (p.hours > 24) throw Error('Thời gian máy chạy không được vượt quá 24 giờ.');
+  const {flow,factor,onFilter,sc,warnings}=runningFilter(p);
+  const uptime = p.hours / 24;
+  const downtime = 24 - p.hours;
+  const meanFlow = positive(flow * uptime, 'Dịch thải trung bình');
   const membrane = onFilter * uptime;
   warnings.push(...downtimeWarnings(p.hours));
   return {flow, meanFlow, membrane, onFilter, downtime, sc, factor, warnings};

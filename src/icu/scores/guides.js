@@ -1,4 +1,4 @@
-import {sofaTable,sofa2Table} from './tables.js';
+import {sofaTable,sofa2Table,sofa2Rules,sofa2Source,sofa2Timing} from './tables.js';
 
 // Bảng tra theo Sổ tay thang điểm lâm sàng cho dược sĩ hồi sức.
 // Giữ thông tin tóm tắt riêng với các phép tính và phần diễn giải tự động.
@@ -67,22 +67,14 @@ export const organGuides=[
   },
   {
     id:"sofa-2-guide",section:"6.2",title:"SOFA-2 · Bảng điểm năm 2025",
-    lead:"Hàng tiểu cầu ở mức 3 điểm (≤80 × 10³/µL) chưa được xác nhận. Đối chiếu toàn bộ bảng với phiếu gốc. Không dùng thay SOFA gốc trong Sepsis-3.",
-    table:sofa2Table
+    lead:sofa2Timing+" Xem bảng “SOFA-2 · Hỗ trợ cơ quan và cách chấm” để kiểm tra các ngoại lệ. Không dùng thay SOFA gốc trong Sepsis-3.",
+    table:sofa2Table,source:sofa2Source
   },
   {
-    id:"sofa-notes",section:"6.2",title:"SOFA-2 · Vận mạch và hỗ trợ cơ quan",
-    keywords:"noradrenalin base",
-    lead:"Các lưu ý trong sổ tay liên quan đến thuốc và hỗ trợ hô hấp.",
-    table:[
-      ["Mục", "Lưu ý"],
-      ["Vận mạch", "Chỉ tính vận mạch khi truyền liên tục ít nhất 1 giờ."],
-      ["Noradrenalin dạng bazơ", "1 mg dạng bazơ = 2 mg bitartrat monohydrat = 1,89 mg bitartrat khan = 1,22 mg hydroclorid. Kiểm tra nhãn chế phẩm tại khoa."],
-      ["Dopamin đơn độc", "≤20 mcg/kg/phút được 2 điểm, >20 đến ≤40 được 3 điểm, >40 được 4 điểm."],
-      ["An thần", "Dùng Glasgow trước an thần. Nếu không rõ, sổ tay ghi 0 điểm cho thành phần thần kinh."],
-      ["Hỗ trợ hô hấp nâng cao", "Oxy lưu lượng cao, CPAP, BiPAP, thở máy không xâm nhập và xâm nhập."],
-      ["Phiên bản", "Khoảng một nửa số bệnh nhân có tổng điểm khác nhau giữa hai phiên bản. Ghi rõ phiên bản đang dùng."]
-    ]
+    id:"sofa-notes",section:"6.2",title:"SOFA-2 · Hỗ trợ cơ quan và cách chấm",
+    keywords:"noradrenalin base vận mạch RRT",
+    lead:sofa2Timing+" Dùng các chú thích này cùng bảng điểm SOFA-2 năm 2025.",
+    table:[["Mục", "Lưu ý"],...sofa2Rules],source:sofa2Source
   },
   {
     id:"severity-guide",section:"6.3",title:"Suy tạng và độ nặng · Các chỉ số",
@@ -274,7 +266,7 @@ export const reviewGuides=[
     lead:"Sổ tay là tài liệu học tập. Kiểm tra phiếu gốc trước khi dùng tại khoa, đặc biệt với các mục sau.",
     table:[
       ["Mục", "Lưu ý"],
-      ["SOFA-2, hàng tiểu cầu", "Mức 3 điểm (≤80 × 10³/µL) cần xác nhận từ bảng gốc."],
+      ["SOFA-2, hàng tiểu cầu", "Bảng 2 của Ranzani và cộng sự xác nhận 3 điểm khi tiểu cầu >50 đến ≤80 ×10³/µL. Đúng 50 được 4 điểm, đúng 80 được 3 điểm."],
       ["Caprini", "Mức \"rất thấp\" là 0 hay 0–1 khác nhau giữa các nguồn."],
       ["IMPROVE huyết khối", "Ngưỡng nguy cơ dùng ≥2 hoặc ≥3 tùy nguồn."],
       ["IMPROVE chảy máu", "Mục suy thận vừa ghi 30–50 hoặc 30–59."],
@@ -300,8 +292,8 @@ export const reviewGuides=[
       ["Wilson JE, et al", "\"Delirium.\" Nature Reviews Disease Primers, 2020."],
       ["Murray MJ, et al", "\"Clinical Practice Guidelines for Sustained Neuromuscular Blockade in the Adult Critically Ill Patient.\" Critical Care Medicine, 2016."],
       ["Singer M, et al", "\"The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3).\" JAMA, 2016."],
-      ["Ranzani OT, et al", "\"Development and Validation of the Sequential Organ Failure Assessment (SOFA)-2 Score.\" JAMA, 2025."],
-      ["Moreno R, et al", "\"Rationale and Methodological Approach Underlying the Development of the Sequential Organ Failure Assessment (SOFA)–2 Score: A Consensus Statement.\" JAMA Network Open, 2025."],
+      ["Ranzani OT, Singer M, Salluh JIF và cộng sự", "Development and Validation of the Sequential Organ Failure Assessment (SOFA)-2 Score. JAMA. 2025, 334(23), 2090–2103, bảng 2. DOI 10.1001/jama.2025.20516."],
+      ["Moreno R, Rhodes A, Ranzani O và cộng sự", "Rationale and Methodological Approach Underlying the Development of the Sequential Organ Failure Assessment (SOFA)–2 Score. JAMA Network Open. 2025, bảng 3. DOI 10.1001/jamanetworkopen.2025.45040. Đính chính bảng, DOI 10.1001/jamanetworkopen.2025.60466. Đính chính tên tác giả, DOI 10.1001/jamanetworkopen.2026.4615."],
       ["KDIGO", "\"Clinical Practice Guideline for Acute Kidney Injury.\" 2012."],
       ["ARDS Definition Task Force", "\"Acute Respiratory Distress Syndrome: The Berlin Definition.\" JAMA, 2012."],
       ["Van Gelder IC, et al", "\"2024 ESC Guidelines for the Management of Atrial Fibrillation.\" European Heart Journal, 2024."],

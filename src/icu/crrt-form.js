@@ -70,7 +70,7 @@ const fields=[
   {key:'postFlow',label:'Bù sau màng',...rate,show:convection},
   {key:'dialysate',label:'Thẩm tách Qd',...rate,show:p=>diffusion(p)||components(p)},
   {key:'net',label:'Rút ròng Qnet',...rate,show:p=>components(p)||convection(p)||(withCircuit(p)&&diffusion(p))},
-  {key:'hours',label:'Giờ chạy trong 24 giờ',unit:'giờ',max:24,show:p=>machine(p)||withCircuit(p)},
+  {key:'hours',label:'Giờ chạy trong 24 giờ',unit:'giờ',max:24,show:p=>(machine(p)&&!(isVanco(p)&&p.vStage==='stop'))||withCircuit(p)},
   ...vancomycinFilterFields,
   {key:'weight',label:'Cân nặng thực tế',unit:'kg',min:10,max:300,optional:true,show:p=>model(p)||withCircuit(p)},
   {key:'circuitSc',label:'Hệ số sàng SC',...fraction,wide:true,optional:true,show:p=>p.drug==='circuit'&&convection(p)},

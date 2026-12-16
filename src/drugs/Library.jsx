@@ -1,5 +1,5 @@
 import {useEffect, useRef, useState} from 'react';
-import {BookOpen, CircleAlert, Download, FolderOpen, HardDrive, LoaderCircle, Trash2} from 'lucide-react';
+import {BookOpen, CircleAlert, Download, FolderOpen, HardDrive, LoaderCircle, Search, Trash2} from 'lucide-react';
 import {Dialog} from '../parts.jsx';
 import {sourceLabel} from './titles.js';
 import {describe,exportBook} from './catalog.js';
@@ -26,7 +26,7 @@ function download(book){
   link.click();
   setTimeout(()=>URL.revokeObjectURL(url),60000);
 }
-export function Library({book,onClose,onChange,onActivate}){
+export function Library({book,onClose,onChange,onActivate,onQuick}){
   const input=useRef(),job=useRef();
   const [busy,setBusy]=useState(''),[error,setError]=useState(''),[pending,setPending]=useState(null);
   const [keep,setKeep]=useState(false),[remove,setRemove]=useState(false),[saving,setSaving]=useState(false);
@@ -74,6 +74,7 @@ export function Library({book,onClose,onChange,onActivate}){
         <button className="primary" onClick={()=>accept(pending)}><BookOpen size={18}/>Dùng thư viện này</button>
         <button className="quiet" onClick={()=>{setPending(null);setError('')}}>Bỏ qua</button></>:
       <>
+        {!book.sample&&<button className="example rx-quick" onClick={onQuick}><Search size={17}/>Tra nhanh tiếng Việt</button>}
         {window.PHARMA_PRIVATE&&<div className="rx-downloads">
           <a href="./PharmaDesk.html" download><Download size={17}/>Tải ứng dụng ngoại tuyến</a>
           <a href="./PharmaCalc-ca-nhan.zip" download><Download size={17}/>Bản cá nhân và công cụ kích hoạt</a>
@@ -86,7 +87,7 @@ export function Library({book,onClose,onChange,onActivate}){
         {book.remembered&&<button className="quiet clear-log" onClick={()=>setRemove('key')}><Trash2 size={16}/>Quên kích hoạt trên thiết bị này</button>}
         {book.temporary&&<button className="example" onClick={()=>onChange(null)}>Mở lại thư viện đi kèm</button>}
         {!bundled&&<button className="example" onClick={onActivate}>Kích hoạt thư viện OCR đi kèm</button>}
-        <p>{book.temporaryKey?'Quyền đọc chỉ có hiệu lực trong phiên này.':bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các ví dụ tiếng Việt chỉ tóm tắt một phần nhãn thuốc Hoa Kỳ. Chọn sách của bạn để thay thế dữ liệu mẫu.':
+        <p>{book.temporaryKey?'Quyền đọc chỉ có hiệu lực trong phiên này.':bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các bản tóm tắt tiếng Việt chỉ trình bày một phần nhãn thuốc Hoa Kỳ trên DailyMed. Bạn có thể mở sách riêng để tra cứu thêm.':
           book.persisted?'Sách được lưu cục bộ trong trình duyệt này.':'Sách chỉ dùng trong phiên này. Khi tải lại trang, bạn cần nhập lại tệp.'}</p>
         {book.pages&&<small>Toàn văn nằm trong thư viện. Chọn Tra theo trang để tìm trong phần giới thiệu, chuyên luận, phụ lục và chỉ mục. Hãy lưu trữ riêng tư bản tải xuống.</small>}
         {book.scans&&<small>Bản ngoại tuyến có sẵn văn bản. Để xem ảnh trang sách, chọn PDF gốc khi được nhắc. Hãy giữ riêng dữ liệu sách và bản ngoại tuyến.</small>}

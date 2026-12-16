@@ -1,9 +1,9 @@
 import {addScore,choice,points,total,yesNo,scoreDigits} from './fields.js';
-import {sofaTable,sofa2Table} from './tables.js';
+import {sofaTable,sofa2Table,sofa2Rules,sofa2Source,sofa2Timing} from './tables.js';
 
 // The handbook's ranges overlap and some cutoffs need the original sheet.
 // Use the table as a guide to entering scores, never to assign them from labs.
-function sofaScore({id,title,table,keys,warning,example,caveat,notes=[],...meta}){
+function sofaScore({id,title,table,keys,warning,example,caveat,notes=[],rule,...meta}){
   const organs=table.slice(1).map(([label,...criteria],i)=>
     choice(keys[i],label,Object.fromEntries(criteria.map((text,n)=>[n,n+' · '+text]))));
   const confirm=choice('sheet','Đối chiếu 6 điểm thành phần với phiếu '+title,{
@@ -11,10 +11,10 @@ function sofaScore({id,title,table,keys,warning,example,caveat,notes=[],...meta}
   });
   return {
     ...meta,id,title,fields:[...organs,confirm],example:{...example,sheet:id},
-    lead:'Chọn điểm đã chấm theo phiếu '+title+'. '+warning,
+    lead:'Chọn điểm đã chấm theo phiếu '+title+'. '+warning+(rule?' Xem ngoại lệ ở “Công thức và lưu ý”.':''),
     formulas:[
       'Cộng điểm 6 cơ quan, mỗi cơ quan từ 0 đến 4 điểm. Tổng từ 0 đến 24 điểm.',
-      'Các mô tả rút gọn có thể chồng lấp. Dùng cùng một phiên bản cho cả 6 cơ quan.'
+      rule??'Các mô tả rút gọn có thể chồng lấp. Dùng cùng một phiên bản cho cả 6 cơ quan.'
     ],
     notes:[warning,...notes,caveat],
     compute({sheet,...scores}){
@@ -38,19 +38,14 @@ const sofa=sofaScore({
 });
 
 const sofa2=sofaScore({
-  id:'sofa-2',title:'SOFA-2 (2025)',section:'6.2',table:sofa2Table,
-  keywords:'sofa2 suy đa tạng vận mạch noradrenalin Glasgow MAP PaO2 FiO2 tiểu cầu',
+  id:'sofa-2',title:'SOFA-2 (2025)',section:'6.2',table:sofa2Table,source:sofa2Source,
+  keywords:'sofa2 suy đa tạng vận mạch noradrenalin Glasgow MAP PaO2 SpO2 FiO2 tiểu cầu ECMO',
   keys:['neurologic','respiratory','cardiovascular','liver','renal','coagulation'],
   example:{neurologic:1,respiratory:2,cardiovascular:3,liver:1,renal:0,coagulation:2},
-  warning:'Cần kiểm tra mốc tiểu cầu ≤80 × 10³/µL cho 3 điểm với bảng SOFA-2 gốc.',
+  warning:sofa2Timing,
+  rule:'Xem các ngoại lệ dưới đây trước khi chấm điểm, nhất là khi thiếu dữ liệu, có hỗ trợ cơ quan hoặc giới hạn điều trị.',
   caveat:'Không dùng SOFA-2 thay cho SOFA gốc khi đánh giá mức tăng điểm theo Sepsis-3.',
-  notes:[
-    'Chỉ tính vận mạch truyền liên tục ít nhất 1 giờ. Các mốc liều tính bằng mcg/kg/phút. Cộng liều noradrenalin dạng bazơ và adrenalin.',
-    'Kiểm tra nhãn chế phẩm. 1 mg noradrenalin dạng bazơ tương đương 2 mg bitartrat monohydrat, 1,89 mg bitartrat khan hoặc 1,22 mg hydroclorid.',
-    'Nếu chỉ dùng dopamin, liều ≤20 mcg/kg/phút được 2 điểm, trên 20 đến 40 được 3 điểm, trên 40 được 4 điểm.',
-    'Khi an thần, dùng Glasgow trước an thần. Theo sổ tay, nếu không rõ thì chấm 0 điểm cho thành phần thần kinh.',
-    'Hỗ trợ hô hấp nâng cao gồm oxy lưu lượng cao, CPAP, BiPAP, thở máy không xâm nhập hoặc xâm nhập.'
-  ]
+  notes:sofa2Rules.map(([label,text])=>label+' · '+text)
 });
 
 const qsofa=addScore({

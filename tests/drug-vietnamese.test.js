@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {heading, headingIndex, sourceLabel} from '../src/drugs/titles.js';
-import {indexBook,search,readBook,exportBook} from '../src/drugs/catalog.js';
+import {indexBook,search,readBook,exportBook,indexPassage,matchPassage,contentSize} from '../src/drugs/catalog.js';
 import {importBook} from '../src/drugs/import.js';
 
 function fixture(){
@@ -51,4 +51,57 @@ test('Từ chối trường dịch và mã ngôn ngữ không hợp lệ, báo l
     assert.throws(()=>readBook(JSON.stringify(doc)));
   }
   assert.throws(()=>readBook('{'),/Không đọc được JSON/);
+});
+
+test('Giữ riêng bản dịch do thư viện cung cấp và từng ký tự OCR khi xuất, nhập lại',async()=>{
+  const doc=fixture(),section=doc.records[0].sections[0],page=doc.pages[0];
+  section.titleVi='Liều tham khảo';
+  section.textVi='Ví dụ 1.25 mg\t≥ 2\nDòng\tCột';
+  page.textVi='Nội dung trang mẫu\n'+section.textVi;
+  const book=await importBook(new File([JSON.stringify(doc)],'song-ngu.json'),()=>{},new AbortController().signal);
+  assert.deepEqual(JSON.parse(exportBook(book)),doc);
+  assert.equal(contentSize(section),section.title.length+section.text.length+section.titleVi.length+section.textVi.length);
+  const index=indexBook(book.records);
+  assert.equal(search(index,'lieu tham khao').length,0);
+  for(const [query,original,at] of [['lieu tham khao',false,undefined],['Dosing',true,undefined],
+    ['vi du 1.25 mg',false,0],['DONG COT',false,section.textVi.indexOf('Dòng')],['Example 1.25 mg',true,0]]){
+    const hit=search(index,query,true)[0];
+    assert.equal(hit.section,0);
+    assert.equal(hit.original,original);
+    assert.equal(hit.at,at);
+  }
+  assert.equal(search(index,'≥ 2 vi du',true).length,0);
+  const pageIndex=indexPassage(page);
+  assert.deepEqual(matchPassage(pageIndex,'noi dung trang'),{original:false,at:0});
+  assert.deepEqual(matchPassage(pageIndex,'example 1.25'),{original:true,at:0});
+  assert.deepEqual(matchPassage(pageIndex,'table of contents'),{original:true});
+  assert.deepEqual(matchPassage(pageIndex,'muc luc'),{original:false});
+});
+
+test('Chấp nhận bản dịch từng phần và tìm bản gốc khi chưa có bản dịch',()=>{
+  const doc=fixture();
+  doc.records[0].sections[0].titleVi='Liều tham khảo';
+  doc.records[0].sections.push({title:'Drug Interactions',text:'Original',textVi:'Đối chiếu'});
+  const copy=readBook(JSON.stringify(doc));
+  const index=indexBook(copy.records);
+  assert.equal(search(index,'example 1.25',true)[0].original,true);
+  assert.equal(search(index,'doi chieu',true)[0].section,1);
+  assert.equal(search(index,'tuong tac thuoc',true)[0].section,1);
+  assert.equal(copy.records[0].sections[0].textVi,undefined);
+  assert.equal(copy.pages[0].textVi,undefined);
+  assert.deepEqual(JSON.parse(exportBook(copy)),doc);
+});
+
+test('Từ chối bản dịch trống, sai kiểu và vượt giới hạn, vẫn yêu cầu trường gốc',()=>{
+  for(const [field,value] of [['titleVi',' '],['titleVi','x'.repeat(513)],['textVi',[]],
+    ['textVi',''],['textVi',null],['textVi',42],['text',undefined],['title',undefined]]){
+    const doc=fixture();
+    Object.assign(doc.records[0].sections[0],{textVi:'Bản dịch',[field]:value});
+    assert.throws(()=>readBook(JSON.stringify(doc)));
+  }
+  for(const value of [false,null,{},'  ','x'.repeat(2000001)]){
+    const doc=fixture();
+    doc.pages[0].textVi=value;
+    assert.throws(()=>readBook(JSON.stringify(doc)));
+  }
 });

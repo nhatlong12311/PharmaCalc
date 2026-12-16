@@ -91,18 +91,31 @@ test('Sổ tay 2.6 • ARCTIC chính xác tại các ngưỡng',()=>{
   assert.match(values('arctic',{age:50})[1],/≥6/);
 });
 
-test('Sổ tay 2.7 • D3C tách cân nặng sinh Cr và thể tích phân bố',()=>{
+test('D3Ccreat • Pieters 2020 và 2024, cùng cân nặng cho Pcr và Vd, trung bình nhân',()=>{
   const [crcl,rate,volume,mean]=values('d3c');
-  near(crcl,21.50326797);
-  near(rate,0.76555556);
-  near(volume,480);
-  near(mean,0.017);
-  near(values('d3c',{sex:'F'})[0],14.748366);
-  near(values('d3c',{unit:'umol',firstSI:141.44,secondSI:159.12})[0],crcl);
-  near(values('d3c',{generationWeight:80,first:1.8})[0],80*80/(72*1.8));
-  assert.match(run('d3c').warnings.join(' '),/68,9 kg.*80 kg/);
-  assert.equal(run('d3c',{generationWeight:80}).warnings.length,0);
+  near(crcl,28.7748732374);
+  near(rate,471.168);
+  near(volume,48);
+  near(mean,150.0197746965);
+  assert.deepEqual(run('d3c').rows.map(row=>row[2]),['mL/phút','µmol/giờ','L','µmol/L']);
+  assert.ok(!byId('d3c').fields.some(f=>f.key==='generationWeight'));
+  near(values('d3c',{weight:40})[0],crcl/2);
+  near(values('d3c',{sex:'F'})[0],20.9231083459);
+  near(values('d3c',{unit:'umol',firstSI:'141,44',secondSI:'159,12'})[0],crcl);
+  near(values('d3c',{first:1.8})[0],49.3514328808);
+  near(values('d3c',{first:1.8,second:1.6})[0],75.9153253165);
+});
+
+test('D3Ccreat • kiểm tra đơn vị, thời điểm và cảnh báo độ chính xác',()=>{
+  const warning=run('d3c').warnings.join(' ');
+  assert.match(warning,/24%.*±30%.*CrCl niệu/);
+  assert.doesNotMatch(warning,/khác 4 giờ/);
+  assert.match(run('d3c',{hours:5}).warnings.join(' '),/khác 4 giờ/);
   fails('d3c',{hours:3.99});
+  fails('d3c',{unit:'umol',firstSI:1.6,secondSI:1.8});
+  fails('d3c',{first:141.44,second:159.12});
+  fails('d3c',{first:0});
+  fails('d3c',{second:0});
   fails('d3c',{second:3});
 });
 
@@ -148,14 +161,12 @@ test('Sổ tay 2 • chặn dấu ngăn nghìn mơ hồ, chấp nhận số th�
 
 test('Sổ tay 2.5 và 2.7 • KeGFR và D3C bằng 0 cần cảnh báo, vượt ngưỡng thì từ chối',()=>{
   const ke={first:1.7,second:2.45,hours:12};
-  const d3c={weight:80,generationWeight:72,first:1.2,second:1.6,hours:4};
-  for(const [id,p] of [['kegfr',ke],['d3c',d3c]]){
+  const d3c={weight:80,unit:'umol',firstSI:100,secondSI:139.264,hours:4};
+  for(const [id,p,key] of [['kegfr',ke,'second'],['d3c',d3c,'secondSI']]){
     const result=run(id,p);
     assert.equal(result.rows[0][1],0);
     assert.match(result.warnings.join(' '),/không dương/);
-    fails(id,{...p,second:p.second+1e-7});
-    assert.ok(values(id,{...p,second:p.second-1e-7})[0]>0);
+    fails(id,{...p,[key]:p[key]+1e-7});
+    assert.ok(values(id,{...p,[key]:p[key]-1e-7})[0]>0);
   }
-  near(values('d3c',{generationWeight:80})[0],28.7581699346);
-  near(values('d3c',{generationWeight:68.8796})[0],21.4899346405);
 });

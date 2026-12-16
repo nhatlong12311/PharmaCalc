@@ -1,8 +1,23 @@
-import {headingIndex} from './titles.js';
+import {heading} from './titles.js';
 // Keep the display text intact. Vietnamese and English search share the same index.
 export const fold = text => text.toLowerCase().normalize('NFKD')
   .replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^\S ]/g,' ');
 const terms = text => fold(text).replace(/[\s\-‐–/]+/g,' ').trim();
+
+// Keep languages and fields separate. A match must not straddle two versions
+// of a sentence, and the reader must open the version that actually matched.
+export function indexPassage(item,section=false){
+  const titleVi=item.titleVi||(section?heading(item.title):'');
+  return {title:fold(item.title),titleVi:fold(titleVi),text:fold(item.text),textVi:fold(item.textVi||'')};
+}
+export function matchPassage(index,phrase){
+  if(index.titleVi.includes(phrase))return {original:false};
+  if(index.title.includes(phrase))return {original:true};
+  const vi=index.textVi.indexOf(phrase);
+  if(vi>=0)return {original:false,at:vi};
+  const at=index.text.indexOf(phrase);
+  if(at>=0)return {original:true,at};
+}
 
 export function indexBook(records) {
   return records.map((r,id)=>{
@@ -10,7 +25,7 @@ export function indexBook(records) {
     return {
       id, name:terms(r.name), nameVi:r.nameVi?terms(r.nameVi):'', aliases:r.aliases.map(terms),
       group:terms(r.group), groupVi:r.groupVi?terms(r.groupVi):'',
-      get body(){return body??=r.sections.map(s=>fold(headingIndex(s.title)+'\n'+s.text))}
+      get body(){return body??=r.sections.map(s=>indexPassage(s,true))}
     };
   });
 }
@@ -21,7 +36,7 @@ export function search(index, query, full=false, saved=null) {
   for(const entry of index){
     const {name,nameVi,aliases,id,group,groupVi}=entry;
     if(saved && !saved.has(id)) continue;
-    let section=-1, rank=0;
+    let section=-1, rank=0, hit;
     if(phrase) {
       if(needle && (name===needle||nameVi===needle)) rank=0;
       else if(needle && aliases.includes(needle)) rank=1;
@@ -29,10 +44,16 @@ export function search(index, query, full=false, saved=null) {
       else if(needle && (name.includes(needle)||nameVi.includes(needle))) rank=3;
       else if(needle && aliases.some(a=>a.includes(needle))) rank=4;
       else if(needle && (group.includes(needle)||groupVi.includes(needle))) rank=5;
-      else if(full && (section=entry.body.findIndex(s=>s.includes(phrase)))!==-1) rank=6;
-      else continue;
+      else if(full){
+        section=entry.body.findIndex(s=>{
+          hit=matchPassage(s,phrase);
+          return !!hit;
+        });
+        if(section<0)continue;
+        rank=6;
+      }else continue;
     }
-    results.push({id,rank,section});
+    results.push({id,rank,section,...hit});
   }
   return results.sort((a,b)=>a.rank-b.rank);
 }
@@ -45,6 +66,16 @@ function requireString(value,limit,required=false) {
   if(typeof value!=='string'||value.length>limit||required&&!value.trim())
     throw Error('Trường văn bản trống, quá dài hoặc sai kiểu.');
   return value;
+}
+// The same budget applies to a single JSON document and all files in a ZIP.
+export function contentSize(item){
+  return item.text.length+(item.textVi?.length||0)+(item.titleVi?.length||0)+item.title.length;
+}
+function readContent(item,titleLimit,textLimit){
+  const out={title:requireString(item.title,titleLimit,true),text:requireString(item.text,textLimit)};
+  if(item.titleVi!==undefined)out.titleVi=requireString(item.titleVi,titleLimit,true);
+  if(item.textVi!==undefined)out.textVi=requireString(item.textVi,textLimit,true);
+  return out;
 }
 // A scan reference is always a page number in a validated local file set.
 // No URLs or filenames from a book are used to fetch or open files.
@@ -76,14 +107,10 @@ function readScans(scans){
 function readPages(raw){
   const invalid=()=>{throw Error('Dữ liệu trang văn bản không hợp lệ.')};
   if(!Array.isArray(raw)||!raw.length||raw.length>30000)invalid();
-  let total=0;
   return raw.map((p,i)=>{
     if(!p||p.number!==i+1||p.printed!==null&&(!Number.isSafeInteger(p.printed)||p.printed<1))invalid();
     const page={number:p.number,printed:p.printed,kind:requireString(p.kind,256,true),
-      title:requireString(p.title,2048,true),text:requireString(p.text,2000000)};
-    if(p.titleVi!==undefined)page.titleVi=requireString(p.titleVi,2048,true);
-    total+=page.text.length;
-    if(total>80000000)invalid();
+      ...readContent(p,2048,2000000)};
     if(p.warning!==undefined)page.warning=requireString(p.warning,4096);
     if(p.table!==undefined){
       if(typeof p.table!=='boolean')invalid();
@@ -114,6 +141,7 @@ export function readBook(json) {
   const scans=doc.scans===undefined?null:readScans(doc.scans);
   const pages=doc.pages===undefined?null:readPages(doc.pages);
   if(pages&&scans)throw Error('Vui lòng nhập riêng từng phiên bản sách.');
+  let size=pages?.reduce((n,page)=>n+contentSize(page),0)||0;
   const records=doc.records.map((item,i)=>{
     try{
       if(!Array.isArray(item.sections)||!item.sections.length||item.sections.length>20000||
@@ -121,10 +149,9 @@ export function readBook(json) {
       const record={
         name:requireString(item.name,512,true), source:requireString(item.source,4096,true),
         aliases:item.aliases.map(a=>requireString(a,512)), group:requireString(item.group,1024),
-        sections:item.sections.map(s=>({
-          title:requireString(s.title,512,true),text:requireString(s.text,64*1024*1024)
-        }))
+        sections:item.sections.map(s=>readContent(s,512,64*1024*1024))
       };
+      size+=record.sections.reduce((n,section)=>n+contentSize(section),0);
       if(item.nameVi!==undefined)record.nameVi=requireString(item.nameVi,512,true);
       if(item.groupVi!==undefined)record.groupVi=requireString(item.groupVi,2048,true);
       if(item.warning!==undefined)record.warning=requireString(item.warning,4096,true);
@@ -159,6 +186,7 @@ export function readBook(json) {
       throw Error('Kiểm tra cấu trúc mục JSON thứ '+(i+1)+'.');
     }
   });
+  if(size>80000000)throw Error('Tổng số ký tự của bản gốc và bản dịch vượt quá 80 triệu.');
   return {records,...(sourceLanguage?{sourceLanguage}:{}),...(pages?{pages}:{}),...(scans?{scans:scans.data}:{}),label:requireString(doc.label,1024,true),
     warnings:Array.isArray(doc.warnings)?doc.warnings.slice(0,100).map(w=>requireString(w,8192)):[]};
 }

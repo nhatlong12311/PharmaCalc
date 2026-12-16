@@ -92,7 +92,8 @@ test('Thang điểm · các bảng tra đủ cột, đúng chủ đề và tách
   assert.equal(rows('score-sources').length,31);
   assert.match(rows('situation-guide').find(row=>row[1]==='Điểm Candida')[3],/loại trừ khi <3/);
   assert.match(rows('situation-guide').find(row=>row[1].includes('NIHSS'))[3],/đột quỵ/);
-  assert.match(rows('sofa-2-guide').at(-1)[4],/đối chiếu/);
+  assert.deepEqual(rows('sofa-2-guide').find(([name])=>name.includes('tiểu cầu')).slice(1),
+    ['>150','>100 đến ≤150','>80 đến ≤100','>50 đến ≤80','≤50']);
 });
 
 test('CPOT · khoảng trắng trong lựa chọn không làm mất tiêu chí theo đường thở',()=>{

@@ -147,6 +147,9 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
       next.stable='';
       next.line='';
     }
+    if(crrt&&p.drug==='vanco'&&p.vStage==='stop'&&p.stopSource==='measured'&&
+      Object.keys(diff).some(k=>['priorDose','priorAuc','priorCl','clSource','flowMode','effluent','dilution','blood','hct',
+        'replacement','preFlow','dialysate','net','scMode','sc','ufLevel','serumLevel'].includes(k)))next.priorMatched='';
     save({p:activeValues(calc,next),hasExample});
   };
   const sample=()=>save({p:{...initialValues(calc),...(main?colistinDemo(calc,p):crrt?crrtExample(p.drug,p):calc.exampleFor?.(p)??calc.example)},hasExample:true});

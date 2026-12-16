@@ -1,6 +1,6 @@
 import {documents} from './archive.js';
 import {parseText} from './text.js';
-import {readBook} from './catalog.js';
+import {readBook,contentSize} from './catalog.js';
 
 // Decode strictly: replacement characters can silently change a dose or a unit.
 async function decode(blob) {
@@ -43,7 +43,7 @@ export async function importBook(file,progress,signal){
         if(result.pages){
           if(pages||scans)throw Error('Hãy nhập riêng mỗi bộ trang văn bản.');
           pages=result.pages;
-          size+=pages.reduce((n,p)=>n+p.text.length,0);
+          size+=pages.reduce((n,p)=>n+contentSize(p),0);
         }
         if(result.scans){
           if(pages)throw Error('Hãy nhập riêng từng phiên bản sách.');
@@ -64,7 +64,7 @@ export async function importBook(file,progress,signal){
       continue;
     }
     for(const item of items){
-      size+=item.sections.reduce((n,s)=>n+s.title.length+s.text.length,0);
+      size+=item.sections.reduce((n,s)=>n+contentSize(s),0);
       if(records.length>=30000||size>80000000)throw Error('Sách quá lớn. Hãy chia thành phần nhỏ hơn 30.000 mục và 80 triệu ký tự.');
       records.push(item);
     }

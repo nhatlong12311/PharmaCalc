@@ -228,7 +228,7 @@ test('Vancomycin CRRT §6.3 · ngừng 4 giờ mỗi ngày với CL đo và CL d
   // trước khi áp dụng 20/24 cho phần lọc, không nhân hệ số vào CL toàn phần.
   const planDaily=41.7*24;
   const off=run('ci','stop',{stopSource:'measured',priorCl:1.88,clSource:'cl',
-    dilution:'post',hours:24,effluent:2100,sc:.7});
+    dilution:'post',priorMatched:'yes',effluent:2100,sc:.7});
   const measured=run('ci','start',{hours:20,clSource:'cl',priorCl:details(off,'CL sau tính toán'),planDaily});
   near(details(measured,'CL sau tính toán'),1.635);
   near(read(measured.comparison,'Css dự kiến'),25.504587155963307);
@@ -245,4 +245,47 @@ test('Vancomycin CRRT · hiển thị đúng phía của ngưỡng dù chỉ l�
   const r=run('ci','tdm',{css:22,rate:600.0001,bagDose:1250.02});
   assert.equal(reading(r.rows.find(row=>row[0]==='Tốc độ hiện tại')),'>600');
   assert.equal(reading(r.details.find(row=>row[0]==='Nồng độ sau pha')),'>5');
+});
+
+test('Ngừng hẳn CRRT · TDM phải cùng giai đoạn với CL máy, không dùng giờ chạy của ngày khác',()=>{
+  for(const vMode of ['ci','ii']){
+    const prior=crrtExample('vanco',{vMode,vStage:'stop',stopSource:'measured'});
+    assert.ok(!visibleFields(crrt,prior).some(f=>f.key==='hours'));
+    const stopped=evaluate(crrt,{...prior,hours:12,renal:'known',crcl:100});
+    near(details(stopped,'CL quả lọc khi chạy'),1.47);
+    near(details(stopped,'CL quả lọc sau ngừng'),0);
+    near(details(stopped,'CL sau tính toán'),.41);
+    near(stopped.rows[0][1],.41*(vMode==='ci'?22*24:500));
+    assert.match(stopped.warnings.join(' '),/Ngoại suy.*đo lại nồng độ/);
+    assert.throws(()=>evaluate(crrt,{...prior,priorMatched:''}),/TDM trước ngừng/);
+    assert.throws(()=>evaluate(crrt,{...prior,priorMatched:'no'}),/gián đoạn/);
+    const urine=run(vMode,'stop',{priorCl:1.88,hours:12,effluent:2100,sc:.7});
+    near(details(urine,'CL sau tính toán'),.864504);
+    assert.equal(details(urine,'CL quả lọc khi chạy'),undefined);
+  }
+});
+
+test('Ngừng hẳn CRRT · hệ số chặn Matzke ở CrCl 0 không tạo liều, bơm hoặc lịch dùng',()=>{
+  for(const mode of ['ci','ii'])for(const renal of ['anuria','known']){
+    const result=run(mode,'stop',{renal,crcl:0,planDaily:1000,planDose:500,planInterval:12});
+    assert.deepEqual(result.rows,[['Liều sau ngừng CRRT','Cần TDM']]);
+    assert.equal(result.comparison,undefined);
+    near(details(result,'CL sau tính toán'),.2196);
+    assert.match(result.caveat,/hệ số chặn/);
+  }
+});
+
+test('Ngừng hẳn CRRT · không quy đổi sang tốc độ bơm kể cả khi còn thông số túi từ bước trước',()=>{
+  for(const stopSource of ['urine','measured']){
+    const prior=crrtExample('vanco',{vMode:'ci',vStage:'stop',stopSource});
+    assert.ok(!visibleFields(crrt,prior).some(f=>['bagDose','bagVolume'].includes(f.key)));
+    assert.equal(prior.bagDose,undefined);
+    const result=evaluate(crrt,{...prior,priorCl:1.471,bagDose:1000,bagVolume:250,planDaily:500});
+    assert.equal(details(result,'Nồng độ sau pha'),undefined);
+    assert.ok(![...result.rows,...(result.comparison||[])].some(row=>row[2]==='mL/giờ'));
+    if(stopSource==='measured'){
+      near(details(result,'CL sau tính toán'),.001);
+      assert.match(result.warnings.join(' '),/sai số nhỏ/);
+    }
+  }
 });
