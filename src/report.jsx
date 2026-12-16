@@ -4,6 +4,8 @@ import { useForm, Heading } from './parts.jsx';
 import { drugs, titles, fmt } from './calculations.js';
 import { drawChart } from './chart.js';
 import { Guidance, targetFor } from './tdm.jsx';
+import { tdmBook } from './tdm-handbook.js';
+import { Outcomes } from './icu/Calculator.jsx';
 
 function Graph({spec,caption}){
   const box=useRef(null);
@@ -180,10 +182,24 @@ function Overview(){
   </>
 }
 
+function BookReport({book}){
+  const {r,p,hasExample,drug}=useForm();
+  return <div className="result-stack tdm-result">
+    {r&&<Outcomes calc={book} r={r} p={p} hasExample={hasExample}/>}
+    <article className="panel guide">
+      <Heading icon={ListFilter}>Sổ tay ICU · Mục {book.section}</Heading>
+      {book.formulas.map(line=><p key={line}>{line}</p>)}
+      <p className="tiny">Chỉ dùng để kiểm tra phép tính {drugs[drug]} ở người lớn. Đối chiếu phác đồ tại cơ sở.</p>
+    </article>
+  </div>
+}
+
 export function TdmReport(){
   const {r,mode,drug}=useForm();
   const details=useRef(null);
   useLayoutEffect(()=>{if(details.current) details.current.open=false},[r]);
+  const book=tdmBook(mode,drug);
+  if(book)return <BookReport book={book}/>;
   const Report={'v-emp':VancoStart,'v-2':VancoTwo,'a-start':AmgStart,'a-once':AmgTwo,'a-trad':AmgTwo}[mode];
   if(!r)return <div className="result-stack">
     <div className="awaiting panel">

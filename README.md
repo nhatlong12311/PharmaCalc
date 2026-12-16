@@ -4,6 +4,8 @@ Bản thử nghiệm tiếng Việt cho nhân viên y tế, dùng dữ liệu m�
 
 Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Colistin** và **Tra thuốc**. Mở **☰** bên trái tên ứng dụng để vào **Sổ tay ICU**, tìm theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
 
+[Xem báo cáo đối chiếu công thức với 5 sổ tay](KIEM-TRA-CONG-THUC.md) để kiểm tra từng ví dụ, các điểm chưa rõ và danh sách biểu mẫu đã thử.
+
 ## Mở ứng dụng
 
 - **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Gói thử nghiệm chạy ngoại tuyến từ lần mở đầu. Ứng dụng không yêu cầu quyền Internet. Liên kết PubMed mở riêng trong trình duyệt nếu có.
@@ -75,13 +77,29 @@ Sau khi chạy `npm run build`, dùng `node scripts/build-private.mjs --key-file
 
 ## Tính CrCl
 
-Dùng Cockcroft–Gault cho người trưởng thành có chức năng thận ổn định. Công thức trong `src/calculations.js` là (140 − tuổi) × cân nặng × K / (72 × SCr). Tuổi tính bằng năm, cân nặng tính bằng kg. K bằng 1 ở nam và 0,85 ở nữ. SCr tính bằng mg/dL, với 1 mg/dL tương đương 88,4 µmol/L. Kết quả tính bằng mL/phút, không chuẩn hóa theo 1,73 m².
+Dùng Cockcroft–Gault ở người lớn có creatinin ổn định. Cả tab chính và mục 2.2 trong Sổ tay ICU dùng chung phép tính trong `src/icu/renal.js`. Kết quả là mL/phút, chưa chuẩn hóa theo diện tích da.
 
-Mặc định dùng cân nặng thực. Có thể chọn IBW theo Devine hoặc cân nặng hiệu chỉnh bằng IBW + 0,4 × (cân nặng thực − IBW). Kiểm tra phương pháp theo hướng dẫn của từng thuốc. Cần đánh giá riêng khi creatinin biến động, suy thận cấp, lọc máu, thai kỳ hoặc khối cơ bất thường.
+- Khi nhập SCr theo mg/dL, CrCl = (140 − tuổi) × cân nặng / (72 × SCr), nhân thêm 0,85 ở nữ.
+- Khi nhập µmol/L, CrCl = (140 − tuổi) × cân nặng × F / SCr. Sổ tay dùng F bằng 1,23 ở nam và 1,04 ở nữ. Do hệ số đã làm tròn, kết quả có thể hơi khác khi đổi đơn vị bằng tỷ lệ 88,4.
+- Mặc định, BMI dưới 18,5 dùng cân nặng thực (TBW), từ 18,5 đến dưới 25 dùng cân nặng lý tưởng (IBW), từ 25 dùng cân nặng hiệu chỉnh (AdjBW). IBW theo Devine bằng 50 kg ở nam hoặc 45,5 kg ở nữ cộng 0,91 × (chiều cao cm − 152,4). AdjBW = IBW + 0,4 × (TBW − IBW).
+
+Có thể tự chọn cân nặng theo hướng dẫn của từng thuốc. Khi chọn riêng TBW, ứng dụng ẩn chiều cao. Khi chọn riêng IBW, ứng dụng ẩn cân nặng thực. Cần đánh giá riêng khi creatinin biến động, suy thận cấp, lọc máu, thai kỳ hoặc khối cơ bất thường.
 
 Tham khảo Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976, 16(1), 31–41. [PMID 1244564](https://pubmed.ncbi.nlm.nih.gov/1244564/).
 
 ## TDM
+
+### Sổ tay ICU
+
+Mặc định dùng các mục 3–5 trong sổ tay. Hai chế độ cho từng thuốc là khởi đầu và hai mẫu. Sau khi sửa dữ liệu, cần xác nhận lại điều kiện áp dụng ở các biểu mẫu có ô xác nhận. Kết quả được lưu kèm tên thuốc và mô hình trong lịch sử của phiên làm việc.
+
+- **Vancomycin** dùng CrCl tuyệt đối và cân nặng thực khi khởi đầu. Với hai mẫu ổn định, tính thời điểm từ **cuối truyền**. AUC trong khi truyền dùng diện tích hình thang. AUC sau truyền dùng đường thải trừ bậc nhất. Biểu đồ đổi cả hai thời điểm sang giờ kể từ **đầu truyền**.
+- **Gentamicin** khởi đầu theo Hartford ngoài nhãn, cần kiểm tra tiêu chuẩn loại trừ. **Amikacin** tách phác đồ theo nhãn với liều đầu trong sốc nhiễm khuẩn. Sổ tay không ấn định cách chọn cân nặng cho mục amikacin nên biểu mẫu yêu cầu cân nặng tính liều đã xác nhận.
+- **Hai mẫu aminoglycosid** tính thời gian từ **đầu truyền** liều đầu. Chỉ nhập MIC khi đã có kết quả. Các phép tính hai mẫu không tự chọn lịch dùng thuốc.
+
+### Mô hình PharmaDesk gốc
+
+Các mô hình mô phỏng cũ nằm ở nhóm riêng trong danh sách chế độ. Chúng có thể cho kết quả khác sổ tay do giả định dược động học khác nhau.
 
 Khi nhấn **Tính TDM**, ứng dụng hiển thị AUC₂₄ ở trạng thái ổn định và biểu đồ nồng độ theo thời gian. Với vancomycin, ứng dụng hiển thị thêm AUC 0–24 giờ và 24–48 giờ khi mô hình có đủ dữ liệu. Khoảng thời gian này tính từ đầu từng phác đồ. Khi dùng cùng liều duy trì, AUC₂₄ ổn định có thể giống nhau dù AUC ngày đầu khác nhau do liều nạp.
 
@@ -112,7 +130,15 @@ Dựa trên mục 6.1 của *Sổ tay công thức dược lâm sàng ICU ngư�
 
 ## Sổ tay ICU
 
-Mở **☰** để vào sổ tay. **Liều thuốc khi CRRT** và **Thang điểm lâm sàng** nằm đầu danh sách, tiếp đến là năm nhóm thực hành và bảng kiểm đi buồng. Ngoài phần thang điểm, có 22 công cụ tính trong danh sách thường dùng. Chọn **Xem thêm** trong từng nhóm hoặc tìm kiếm để truy cập 16 công cụ còn lại. Những phép tính dược động học cơ bản như hằng số thải trừ, liều nạp theo thể tích phân bố và ngoại suy nồng độ đã được ẩn khỏi giao diện. Liều nạp theo phác đồ cụ thể và các cảnh báo an toàn vẫn hiển thị.
+Mở **☰** để vào sổ tay. **Liều thuốc khi CRRT** và **Thang điểm lâm sàng** nằm đầu danh sách, tiếp đến là sáu nhóm thực hành và bảng kiểm đi buồng. Ngoài phần thang điểm, có 22 công cụ tính trong danh sách thường dùng. Chọn **Xem thêm** trong từng nhóm hoặc tìm kiếm để truy cập 16 công cụ còn lại. Những phép tính dược động học cơ bản như hằng số thải trừ, liều nạp theo thể tích phân bố và ngoại suy nồng độ đã được ẩn khỏi giao diện. Liều nạp theo phác đồ cụ thể và các cảnh báo an toàn vẫn hiển thị.
+
+Sau khi tính, các biểu mẫu trong sổ tay có ít nhất năm trường sẽ thu gọn. Nhấn **Xem và sửa thông số** hoặc **Xem và sửa tiêu chí** để kiểm tra lại. Thay đổi đầu vào sẽ xóa kết quả cũ. Cảnh báo nằm ngoài phần thông số chi tiết.
+
+### Bơm tiêm và chống đông
+
+Chọn chiều quy đổi, đơn vị liều và cách nhập nồng độ. Có thể nhập tổng lượng, số ống và hàm lượng hoặc nồng độ đã biết. Ví dụ điền theo lựa chọn hiện tại. Nhập 25000 cho hai mươi lăm nghìn đơn vị, không tách hàng nghìn.
+
+Chọn riêng **NEE Goradia**, **NEE Kotani** hoặc **VIS**. Vasopressin nhập theo đơn vị/phút. Khi tính VIS, ứng dụng chia cho cân nặng trước khi nhân hệ số. Không quy đổi lại dạng muối nếu nhãn đã ghi lượng tương đương bazơ. Hai mục **Tra cứu** trong **Xem thêm** tóm tắt các lưu ý về pha, tương kỵ và chống đông. Chúng không đánh giá tương hợp hay tự chỉnh liều theo xét nghiệm.
 
 ### Thang điểm lâm sàng
 
@@ -137,6 +163,8 @@ Trong **☰ → Liều thuốc khi CRRT**, tìm tên hoạt chất hoặc mở d
 | Linezolid, echinocandin, ceftazidim/avibactam, voriconazol, ceftriaxon | Tra dữ liệu đã công bố. Không cộng hệ số của các hoạt chất trong chế phẩm phối hợp. |
 | Amikacin, teicoplanin | Tra liều và mục tiêu theo dõi. Cần kết quả đo nồng độ để quyết định liều tiếp theo. |
 | Mô hình giản lược | Giữ mô hình cũ của sổ tay mục 8 với một hệ số SC chung. Ưu tiên mô hình theo phương thức khi có đủ thông tin. |
+
+Khi tính liều daptomycin, levofloxacin, ciprofloxacin, acyclovir hoặc ganciclovir, ứng dụng gắn cảnh báo ngoại suy. Mục 4 của tài liệu CRRT có hệ số nhưng mục 5 chưa xếp các thuốc này vào nhóm tính liều trực tiếp theo đích.
 
 #### Thông số máy và FF
 
@@ -168,7 +196,7 @@ Khi cần ước tính CL qua màng, biểu mẫu riêng dùng một hệ số S
 - **Bắt đầu CRRT khi đang dùng thuốc** cộng CL qua màng vào CL từ TDM trước khi lọc. **Ngừng CRRT** dùng CrCl niệu có định giờ (ưu tiên thu mẫu 2–6 giờ trước khi ngừng) hoặc trừ CL qua màng khỏi CL thực đo trước ngừng. Không dùng Cockcroft–Gault hoặc CKD-EPI thay cho CrCl niệu.
 - **Phương án đối chiếu** chỉ xuất hiện khi tự nhập liều dự kiến. Ứng dụng dự báo phơi nhiễm ở cùng CL, tách biệt với kết quả tính theo đích. Để tính tốc độ bơm khi truyền liên tục, nhập lượng thuốc và thể tích cuối cùng sau pha. Thông số thanh thải và các bước trung gian nằm trong **Thông số chi tiết**.
 
-**Mốc giờ lấy mẫu khi truyền ngắt quãng** phụ thuộc vào biểu mẫu. Trong **Liều và TDM vancomycin** khi CRRT, nhập giờ kể từ **bắt đầu truyền**. Trong **TDM thuốc** trên thanh chính, hai mẫu vancomycin vẫn tính từ **kết thúc truyền** theo mô hình PharmaDesk gốc.
+**Mốc giờ lấy mẫu khi truyền ngắt quãng** phụ thuộc vào biểu mẫu. Trong **Liều và TDM vancomycin** khi CRRT, nhập giờ kể từ **bắt đầu truyền**. Trong **TDM thuốc** trên thanh chính, hai mẫu vancomycin vẫn tính từ **kết thúc truyền** ở cả chế độ sổ tay và mô hình gốc.
 
 Nguồn là *Vancomycin khi lọc máu liên tục (CRRT) – công thức tính, truyền ngắt quãng và truyền liên tục*, mục 1–6 do người dùng cung cấp. Ví dụ ngắt quãng mục 6.1 dùng thời gian truyền 1 giờ, suy ra từ AUC pha truyền trong bảng. Giữ chính xác các bước cho AUC₂₄ khoảng 638,65 mg·giờ/L, so với 638,5 trong bảng minh họa. Ví dụ liên tục mục 6.2 cho AUC₂₄ 638,4 mg·giờ/L. Mức 1000 mg/24 giờ trong ví dụ là phương án đối chiếu do người dùng chọn, tách khỏi kết quả 992,48 mg/24 giờ theo tỷ lệ.
 
@@ -189,7 +217,7 @@ Không áp dụng tỷ lệ trên cho liều nạp hoặc các chế độ riên
 
 ### Lưu ý khi sử dụng các công cụ khác
 
-- Mục **Cockcroft–Gault theo BMI** chọn cân nặng theo sổ tay. Mục **Tính CrCl** trên thanh chính cho phép tự chọn cân nặng. Hệ số làm tròn khi dùng µmol/L trong sổ tay và phép đổi qua mg/dL ở thanh chính có thể cho kết quả hơi khác nhau.
+- Mục **Cockcroft–Gault theo BMI** và **Tính CrCl** trên thanh chính cùng chọn cân nặng theo sổ tay ở chế độ mặc định. Riêng bảng đồng thuận colistin dùng AdjBW theo mục 6.1.
 - Ví dụ D3C ở mục 2.7 sử dụng hai cân nặng suy ra từ số liệu minh họa, 68,9 kg cho tốc độ sinh creatinin và 80 kg cho thể tích phân bố. Biểu mẫu tách hai trường và cảnh báo khi chúng khác nhau.
 - Công thức và các bảng tra là phần triển khai từ sổ tay. Cần rà soát với tài liệu gốc và quy trình tại cơ sở, đặc biệt với các ước tính suy diễn, sử dụng ngoài nhãn, diễn biến creatinin nhanh hoặc liệu pháp thay thế thận.
 

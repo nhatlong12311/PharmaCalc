@@ -1,14 +1,19 @@
 import { vanco_empiric, vanco_two, amg_start, amg_two } from './tdm-engine.js';
+import { bookExample, calculateBook, tdmBook } from './tdm-handbook.js';
+import { initialValues } from './icu/core.js';
+import { bodySize, cgLimits, cockcroftGault, devine } from './icu/renal.js';
 
 export const micro = 'µmol/L', mg = 'mg/dL';
 export const isVanco = key => key.startsWith('v-');
-export const isInitial = key => key === 'v-emp' || key === 'a-start';
+export const isInitial = key => key === 'v-emp' || key === 'a-start' || key === 'v-book-start' || key === 'a-book-start';
 export const titles = {
+  'v-book-start':'Khởi đầu · Sổ tay ICU', 'v-book-two':'Hai mẫu · Sổ tay ICU',
+  'a-book-start':'Khởi đầu · Sổ tay ICU', 'a-book-two':'Hai mẫu · Sổ tay ICU',
   crcl: 'Độ thanh thải creatinin', 'v-emp': 'Liều khởi đầu', 'v-2': 'Hai nồng độ',
   'a-start': 'Liều khởi đầu', 'a-once': 'Một lần/ngày', 'a-trad': 'Truyền thống',
 };
 export const drugs = {vanco:'Vancomycin', gentamicin:'Gentamicin', amikacin:'Amikacin'};
-export const weightTypes = {real:'Cân nặng thực tế (ABW)', ideal:'Cân nặng lý tưởng (IBW)', adjusted:'Cân nặng hiệu chỉnh (AdjBW)'};
+export const weightTypes = {auto:'Theo BMI (sổ tay ICU)', real:'Cân nặng thực (TBW)', ideal:'Cân nặng lý tưởng (IBW)', adjusted:'Cân nặng hiệu chỉnh (AdjBW)'};
 export const num = raw => {
   let val = String(raw??'').trim().replace(',', '.');
   return /^(?:\d+(?:\.\d*)?|\.\d+)$/.test(val) && Number.isFinite(+val) ? +val : NaN;
@@ -29,28 +34,29 @@ function requireRange(p,key,label,min,max,units='') {
     throw new Error(label+' phải trong khoảng '+String(min).replace('.',',')+'–'+max+' '+units+'.');
   return n;
 }
-function demographics(p) {
+function demographics(p,needsWeight=true) {
   if (!['M','F'].includes(p.sex)) throw new Error('Vui lòng chọn giới tính.');
   const age = requireRange(p,'age','Tuổi',18,120,'tuổi');
   if (!Number.isInteger(age)) throw new Error('Nhập tuổi theo số năm tròn.');
-  const weight = requireRange(p,'weight','Cân nặng',10,300,'kg');
+  const weight = needsWeight ? requireRange(p,'weight','Cân nặng',10,300,'kg') : null;
   if (![micro,mg].includes(p.unit)) throw new Error('Hãy chọn đơn vị creatinin.');
   return {age,weight};
 }
 export function crcl(p) {
-  const {age,weight} = demographics(p);
-  const s = requireRange(p,'scr','Creatinin huyết thanh',p.unit===mg ? 0.1:8.84,p.unit===mg ? 25:2210,p.unit);
-  const scr = p.unit===mg ? s:s/88.4;
-  const k = p.sex==='M' ? 1:0.85;
-  let wt = weight, ibw = null;
-  if (!(p.weightType in weightTypes)) throw new Error('Hãy chọn loại cân nặng.');
-  if (p.weightType !== 'real') {
-    const h = requireRange(p,'height','Chiều cao',100,230,'cm');
-    ibw = (p.sex==='M'?50:45.5) + 2.3*(h-152.4)/2.54;
-    if (ibw <= 0) throw new Error('Cân nặng lý tưởng không hợp lệ. Kiểm tra chiều cao.');
-    wt = p.weightType==='ideal' ? ibw:ibw+0.4*(weight-ibw);
-  }
-  return {value:(140-age)*wt*k/(72*scr), wt, ibw, scr, k};
+  const {age,weight} = demographics(p,p.weightType!=='ideal');
+  const si=p.unit===micro;
+  const {min,max}=cgLimits[si?'si':'mg'];
+  const s = requireRange(p,'scr','Creatinin huyết thanh',min,max,p.unit);
+  if (!Object.prototype.hasOwnProperty.call(weightTypes,p.weightType)) throw new Error('Hãy chọn loại cân nặng.');
+  const measure=p.weightType==='ideal'?devine:bodySize;
+  const size = p.weightType==='real' ? null : measure({
+    height:requireRange(p,'height','Chiều cao',100,230,'cm'),weight,sex:p.sex
+  });
+  const [wt,kind] = {
+    real:[weight,'TBW'],ideal:[size?.ideal,'IBW'],adjusted:[size?.adjusted,'AdjBW'],auto:[size?.selected,size?.kind]
+  }[p.weightType];
+  return {...cockcroftGault({age,sex:p.sex,weight:wt,scr:s,si}),wt,kind,ibw:size?.ideal??null,
+    bmi:size?.bmi,warnings:size?.warnings??[],scr:si?s/88.4:s};
 }
 
 export function lateSample(p) {
@@ -62,6 +68,7 @@ const timingError = 'Thời gian truyền không được dài hơn khoảng cá
 export function calculate(mode, input) {
   const p = {...input};
   if(mode==='crcl') return crcl(p);
+  if(tdmBook(mode,p.tdrug))return calculateBook(mode,p);
   // Deactivated form sections must never influence a calculation.
   if (!p.manual) for (const k of Object.keys(p)) {
     if (/^(man_|new_)/.test(k)) delete p[k];
@@ -87,6 +94,8 @@ export function calculate(mode, input) {
   const nonNumbers = ['sex','unit','steady','intervening_dose','tdrug','tsite','mode','weightType'];
   for (const [key,x] of Object.entries(p)) {
     if (nonNumbers.includes(key) || x==='' || typeof x==='boolean') continue;
+    if (/^(dose[12]?|man_ld|man_md|man_dose|new_dose)$/.test(key)&&/^0*[1-9]\d*[.,]\d{3}$/.test(String(x).trim()))
+      throw new Error('Liều có thể bị nhầm đơn vị. Nhập 1000 thay cho 1.000 hoặc 1,000 mg.');
     if (!Number.isFinite(num(x))) throw new Error('Chỉ nhập số, dùng dấu phẩy hoặc dấu chấm cho phần thập phân.');
     p[key]=num(x);
   }
@@ -132,9 +141,11 @@ export function calculate(mode, input) {
   return r;
 }
 
-export function defaults(key,drug='vanco'){
-  if (key==='crcl') return {unit:micro,weightType:'real'};
+export function defaults(key,drug=key.startsWith('a-book-')?'gentamicin':'vanco'){
+  if (key==='crcl') return {unit:micro,weightType:'auto'};
   const v={tdrug:drug};
+  const book=tdmBook(key,drug);
+  if(book)return {...v,...initialValues(book)};
   if(key==='v-emp') return {...v,unit:mg,vd_kg:'0,7',target_auc:500,thr_peak:40,thr_trough:15,hours:48,man_tau:12};
   if(key==='v-2') return {...v,steady:'Y',ndose:'1',thr_peak:40,thr_trough:15};
   if(key==='a-start') return {...v,unit:micro,gentamicin_cmax:20,gentamicin_cmin:1,gentamicin_mic:1,
@@ -144,9 +155,10 @@ export function defaults(key,drug='vanco'){
 }
 
 export function example(key,drug) {
+  if(tdmBook(key,drug))return {...defaults(key,drug),...bookExample(key,drug)};
   const a = drug==='amikacin';
   const samples = {
-    crcl:{age:65,sex:'M',weight:70,scr:'88,4'},
+    crcl:{age:60,sex:'M',height:165,weight:80,scr:'1,4',unit:mg},
     'v-emp':{age:65,sex:'M',weight:70,height:165,scr:'1,0'},
     'v-2':{weight:70,dose1:1000,tinf1:1,tau:12,t1:'1,5',t2:9,c1:30,c2:14,manual:true,man_dose:750,man_tau:12,man_tinf:1},
     'a-start':{age:59,sex:'M',weight:65,height:160,scr:100,dose:a?750:320,tau:24},

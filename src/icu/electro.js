@@ -1,4 +1,6 @@
 // Sổ tay ICU người lớn, mục 11. Mỗi phép tính giữ nguyên đơn vị được ghi trên trường nhập.
+import {atCutoff} from './precision.js'
+
 const mmol = 'mmol/L'
 const mg = 'mg/dL'
 const osmol = 'mOsm/kg'
@@ -11,7 +13,7 @@ const si = p => p.unit === 'si'
 const us = p => p.unit === 'us'
 const glucose = [
   field('glucoseSI', 'Glucose máu', mmol, {show: si}),
-  field('glucose', 'Glucose máu', mg, {show: us})
+  field('glucose', 'Glucose máu', mg, {show: us, noGrouping:true})
 ]
 
 function albuminFields(optional = false) {
@@ -28,11 +30,12 @@ function deltaRows(ag, hco3) {
   if (hco3 >= 24 || ag <= 12) {
     throw new Error('Chỉ diễn giải tỷ số delta khi AG > 12 và HCO₃⁻ < 24 mmol/L.')
   }
-  const ratio = (ag - 12) / (24 - hco3)
+  const gap = 24 - hco3
+  const ratio = [1,2].reduce((v,limit)=>atCutoff(v,limit,Math.max(ag,24)/gap),(ag-12)/gap)
   const finding = ratio < 1 ? 'Có thể kèm toan chuyển hóa AG bình thường'
     : ratio <= 2 ? 'Phù hợp với toan tăng AG đơn thuần'
     : 'Có thể kèm kiềm chuyển hóa'
-  return [['Tỷ số delta', ratio, '', 2], ['Gợi ý', finding]]
+  return [['Tỷ số delta', ratio, '', 2, [1,2]], ['Gợi ý', finding]]
 }
 const deltaFormula = 'Tỷ số delta = (AG − 12) / (24 − HCO₃⁻)'
 const sodiumLimit = 'Khi chỉnh hạ natri mạn, sổ tay nêu giới hạn tăng 10–12 mmol/L trong 24 giờ, tối đa 8 mmol/L nếu nguy cơ hủy myelin cao. Đây là giới hạn, không phải mục tiêu.'
@@ -51,9 +54,9 @@ const creatinineFields = [
   choice('crUnit','Đơn vị creatinin máu và niệu',{
     mixed:'Máu µmol/L, niệu mmol/L', micro:'Cả hai µmol/L', mg:'Cả hai mg/dL'
   },'mixed'),
-  field('crBloodSI','Creatinin máu','µmol/L',{show:p => p.crUnit !== 'mg'}),
+  field('crBloodSI','Creatinin máu','µmol/L',{show:p => p.crUnit !== 'mg',noGrouping:true}),
   field('crUrineMilli','Creatinin niệu',mmol,{show:p => p.crUnit === 'mixed'}),
-  field('crUrineMicro','Creatinin niệu','µmol/L',{show:p => p.crUnit === 'micro'}),
+  field('crUrineMicro','Creatinin niệu','µmol/L',{show:p => p.crUnit === 'micro',noGrouping:true}),
   field('crBlood','Creatinin máu',mg,{show:p => p.crUnit === 'mg'}),
   field('crUrine','Creatinin niệu',mg,{show:p => p.crUnit === 'mg'})
 ]
@@ -111,9 +114,9 @@ const tools = [
     ],
     example:{na:138,cl:100,hco3:12,albuminUnit:'dl',albumin:2},
     compute(p) {
-      const ag = p.na - (p.cl + p.hco3)
+      const ag = atCutoff(p.na - (p.cl + p.hco3),12,p.na)
       const alb = albuminDL(p)
-      const used = alb == null ? ag : ag + 2.5 * (4 - alb)
+      const used = alb == null ? ag : atCutoff(ag + 2.5 * (4 - alb),12,p.na)
       const rows = [['AG',ag,mmol,2]]
       if (alb != null) rows.push(['AG hiệu chỉnh albumin',used,mmol,2])
       if (used > 12 && p.hco3 < 24) {
@@ -173,7 +176,7 @@ const tools = [
     fields:[choice('unit','Đơn vị glucose',{si:mmol,us:mg},'si'),sodium,...glucose],
     example:{unit:'us',na:128,glucose:600},
     compute(p) {
-      const glucoseMg = si(p) ? p.glucoseSI * 18 : p.glucose
+      const glucoseMg = si(p) ? atCutoff(atCutoff(p.glucoseSI * 18,100),400) : p.glucose
       if (glucoseMg < 100) throw new Error('Công thức dùng cho tăng đường huyết. Kiểm tra glucose và đơn vị.')
       const corrected = coefficient => p.na + coefficient * (glucoseMg - 100) / 100
       const rows = [['Na⁺ hiệu chỉnh (hệ số 1,6)',corrected(1.6),mmol,1]]
@@ -220,12 +223,13 @@ const tools = [
     fields:[field('start','Na⁺ ban đầu',mmol,{max:300}),field('end','Na⁺ sau 24 giờ',mmol,{max:300})],
     example:{start:112,end:121},
     compute(p) {
-      const change = p.end - p.start
+      const limits=[12,10,8]
+      const change=limits.reduce((v,limit)=>atCutoff(v,limit,p.end),p.end-p.start)
       const warnings = [sodiumLimit]
       if (change > 8) warnings.push('Mức tăng đã vượt giới hạn 8 mmol/L áp dụng cho nhóm nguy cơ hủy myelin cao.')
       if (change > 12) warnings.push('Mức tăng đã vượt 12 mmol/L trong 24 giờ.')
       else if (change > 10) warnings.push('Mức tăng đã vượt mốc 10 mmol/L trong 24 giờ.')
-      return {rows:[['Thay đổi Na⁺ trong 24 giờ',change,mmol,2]],warnings}
+      return {rows:[['Thay đổi Na⁺ trong 24 giờ',change,mmol,2,[-Infinity,limits.find(x=>change>x)??Infinity]]],warnings}
     },
     formulas:['ΔNa⁺ = Na⁺ sau 24 giờ − Na⁺ ban đầu'],
     notes:['Chỉ so sánh các mẫu cách nhau 24 giờ. Chênh lệch hai mẫu có thể bỏ sót mức tăng cao hơn giữa hai thời điểm.']
@@ -234,7 +238,7 @@ const tools = [
     id:'fena', title:'Phân suất thải natri (FENa)', keywords:'trước thận lợi tiểu nhiễm khuẩn huyết natri niệu creatinin',
     fields:[sodium,field('naUrine','Na⁺ niệu',mmol,{min:0}),...creatinineFields],
     example:{na:138,naUrine:15,crUnit:'mg',crBlood:2,crUrine:80},
-    compute:p => ({rows:[['FENa',100 * p.naUrine / p.na * crRatio(p),'%',2]],
+    compute:p => ({rows:[['FENa',atCutoff(100 * p.naUrine / p.na * crRatio(p),1),'%',2,[1,Infinity]]],
       warnings:['Lợi tiểu hoặc nhiễm khuẩn huyết có thể làm FENa kém tin cậy.']}),
     formulas:['FENa (%) = 100 × (Na⁺ niệu × creatinin máu) / (Na⁺ máu × creatinin niệu)'],
     notes:['FENa < 1% gợi ý nguyên nhân trước thận. Cần đối chiếu với bệnh cảnh.',feNote]
@@ -246,13 +250,13 @@ const tools = [
       field('ureaBloodSI','Urê máu',mmol,{show:p => p.ureaUnit === 'si'}),
       field('ureaUrineSI','Urê niệu',mmol,{min:0,show:p => p.ureaUnit === 'si'}),
       field('ureaBlood','Urê máu',mg,{show:p => p.ureaUnit === 'us'}),
-      field('ureaUrine','Urê niệu',mg,{min:0,show:p => p.ureaUnit === 'us'}),
+      field('ureaUrine','Urê niệu',mg,{min:0,show:p => p.ureaUnit === 'us',noGrouping:true}),
       ...creatinineFields
     ],
     example:{ureaUnit:'si',ureaBloodSI:10,ureaUrineSI:140,crUnit:'mg',crBlood:2,crUrine:80},
     compute(p) {
       const ratio = p.ureaUnit === 'si' ? p.ureaUrineSI / p.ureaBloodSI : p.ureaUrine / p.ureaBlood
-      return {rows:[['FEUrê',100 * ratio * crRatio(p),'%',2]]}
+      return {rows:[['FEUrê',atCutoff(100 * ratio * crRatio(p),35),'%',2,[0,35]]]}
     },
     formulas:['FEUrê (%) = 100 × (urê niệu × creatinin máu) / (urê máu × creatinin niệu)'],
     notes:['FEUrê ≤ 35% gợi ý nguyên nhân trước thận. Theo sổ tay, FEUrê không ưu thế hơn FENa.',

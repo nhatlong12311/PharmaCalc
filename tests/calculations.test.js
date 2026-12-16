@@ -31,35 +31,61 @@ test('Đổi đơn vị creatinin theo hệ số 88,4, không tự gán số cho
     near(num(convertUnit(convertUnit(n, micro, mg), mg, micro)), n, 1e-6)
 })
 
-test('CrCl Cockcroft–Gault theo cân nặng thực tế, giới tính và đơn vị', () => {
+test('CrCl Cockcroft–Gault theo cân nặng thực, hệ số riêng cho từng đơn vị và giới tính', () => {
   const r = crcl(adult)
-  near(r.value, 72.91666666666667)
+  near(r.value, 73.04864253393664)
   assert.equal(r.scr, 1)
   assert.equal(r.ibw, null)
+  assert.equal(r.kind, 'TBW')
   assert.equal(r.wt, 70)
-  assert.equal(r.k, 1)
-  assert.deepEqual(calculate('crcl', {...adult, unit: mg, scr: '1.0'}), r)
-  const female = crcl({...adult, sex: 'F'})
-  near(female.value, 61.97916666666667)
-  assert.equal(female.k, 0.85)
+  assert.equal(r.k, 1.23)
+  const female = crcl({...adult, sex:'F'})
+  near(female.value, 61.764705882352935)
+  assert.equal(female.k, 1.04)
   near(crcl({...adult, scr: 176.8}).value, r.value / 2)
+  // The SI coefficients printed in §2.2 are rounded. Do not infer them from mg/dL.
+  const metric = {...adult, unit:mg, scr:'1.0', height:'bỏ qua'}
+  near(calculate('crcl', metric).value, 72.91666666666667)
+  assert.equal(crcl(metric).k, 1)
+  near(crcl({...metric, sex:'F'}).value, 61.97916666666667)
+  assert.equal(crcl({...metric, sex:'F'}).k, 0.85)
 })
 
-test('CrCl theo cân nặng Devine và hiệu chỉnh 40% chênh lệch', () => {
-  // 177,8 cm = 70 inches. IBW = 50 + 10 × 2,3 = 73 kg for men.
-  const p = {...adult, age: 68, height: '177,8', weight: 100, weightType: 'ideal'}
+test('CrCl theo cân nặng Devine 0,91 kg/cm và hiệu chỉnh 40% chênh lệch', () => {
+  const p = {...adult, age:68, unit:mg, scr:1, height:'177,8', weight:100, weightType:'ideal'}
   const ideal = crcl(p)
-  near(ideal.ibw, 73)
-  near(ideal.wt, 73)
-  near(ideal.value, 73)
-  const adjusted = crcl({...p, weightType: 'adjusted'})
-  near(adjusted.ibw, 73)
-  near(adjusted.wt, 83.8)
-  near(adjusted.value, 83.8)
-  const female = crcl({...p, sex: 'F', weightType: 'adjusted'})
-  near(female.ibw, 68.5)
-  near(female.wt, 81.1)
-  near(female.value, 68.935)
+  near(ideal.ibw, 73.114)
+  near(ideal.wt, 73.114)
+  near(ideal.value, 73.114)
+  assert.deepEqual(crcl({...p, weight:''}), ideal)
+  assert.deepEqual(crcl({...p, weight:'bỏ qua'}), ideal)
+  const adjusted = crcl({...p, weightType:'adjusted'})
+  near(adjusted.ibw, 73.114)
+  near(adjusted.wt, 83.8684)
+  near(adjusted.value, 83.8684)
+  const female = crcl({...p, sex:'F', weightType:'adjusted'})
+  near(female.ibw, 68.614)
+  near(female.wt, 81.1684)
+  near(female.value, 68.99314)
+})
+
+test('CrCl mặc định theo BMI khớp mục 2.2, vẫn có thể chủ động đổi cân nặng', () => {
+  assert.equal(defaults('crcl').weightType, 'auto')
+  const p = example('crcl')
+  const r = calculate('crcl', p)
+  assert.equal(r.kind, 'AdjBW')
+  near(r.ibw, 61.466)
+  near(r.wt, 68.8796)
+  near(r.value, 54.6663492063492)
+  near(crcl({...p, weightType:'real'}).value, 63.49206349206349)
+  near(crcl({...p, sex:'F'}).value, 44.64496825396825)
+  near(crcl({...p, unit:micro, scr:124}).value, 80*68.8796*1.23/124)
+  near(crcl({...p, unit:micro, scr:124, sex:'F'}).value, 80*66.1796*1.04/124)
+  for(const [weight,kind] of [[44.44624,'TBW'],[44.44625,'IBW'],[60.06249,'IBW'],[60.0625,'AdjBW']])
+    assert.equal(crcl({...p, height:155, weight}).kind, kind)
+  assert.match(crcl({...p, height:155, weight:'96,1'}).warnings.join(' '), /LBW/)
+  assert.match(crcl({...p, height:'152,39'}).warnings.join(' '), /152,4/)
+  assert.throws(()=>crcl({...p, height:''}), /chiều cao/)
 })
 
 test('CrCl từ chối thiếu thông tin, đơn vị sai và giá trị ngoài giới hạn', () => {
@@ -67,15 +93,14 @@ test('CrCl từ chối thiếu thông tin, đơn vị sai và giá trị ngoài 
     {sex: ''}, {sex: 'unknown'}, {age: 17}, {age: 20.5}, {age: 121},
     {weight: ' '}, {weight: 9}, {weight: 301}, {unit: 'mg/L'}, {scr: 0},
     {scr: '8,83'}, {scr: 2211}, {scr: 'Infinity'}, {unit: mg, scr: 25.1},
-    {weightType: 'other'}, {weightType: 'ideal'}, {weightType: 'adjusted', height: 231},
+    {weightType: 'other'}, {weightType: 'toString'}, {weightType: 'ideal'}, {weightType: 'adjusted', height: 231},
     {weightType: 'ideal', sex: 'F', height: 100},
   ]) assert.throws(() => crcl({...adult, ...bad}), Error, JSON.stringify(bad))
   for (const edge of [{age: 18, scr: '8,84'}, {age: 120, scr: 2210}, {unit: mg, scr: 0.1}])
     assert.ok(crcl({...adult, ...edge}).value > 0)
 })
 
-test('Mẫu CrCl và tám tổ hợp thuốc, chế độ TDM chạy được và giữ nguyên dữ liệu nhập', () => {
-  assert.deepEqual(calculate('crcl', example('crcl')), crcl(adult))
+test('Ví dụ tám tổ hợp thuốc, chế độ TDM chạy được và giữ nguyên dữ liệu nhập', () => {
   for (const key of ['v-emp', 'v-2', 'a-start', 'a-once', 'a-trad']) {
     assert.equal(isVanco(key), ['v-emp', 'v-2'].includes(key))
     assert.equal(isInitial(key), ['v-emp', 'a-start'].includes(key))

@@ -83,3 +83,17 @@ test('Tisdale · số thuốc tính một lần, phân mức ở 6, 7, 10 và 11
   assert.deepEqual(calc({drugs:6,qtc:2,potassium:2}),[10,'Vừa']);
   assert.deepEqual(calc({drugs:6,qtc:2,potassium:2,diuretic:1}),[11,'Cao']);
 });
+
+test('Mục 7 · không hoán đổi hệ số giữa các tiêu chí có trọng số khác nhau',()=>{
+  const weights={
+    'cha2ds2-vasc':{age:[1,2],sex:1,heartFailure:1,hypertension:1,diabetes:1,stroke:2,vascular:1},
+    orbit:{anemia:2,bleeding:2,age:1,renal:1,antiplatelet:1},
+    'wells-pe':{dvt:3,likely:3,pulse:1.5,immobile:1.5,history:1.5,hemoptysis:1,cancer:1},
+    tisdale:{age:1,female:1,diuretic:1,potassium:2,qtc:2,infarction:2,sepsis:3,heartFailure:3,drugs:[3,6]}
+  };
+  for(const [id,criteria] of Object.entries(weights)){
+    for(const [key,points] of Object.entries(criteria)){
+      for(const value of [points].flat())assert.equal(values(id,{[key]:value})[0],value,id+' '+key);
+    }
+  }
+});

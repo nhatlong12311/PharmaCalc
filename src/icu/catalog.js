@@ -1,4 +1,5 @@
 import {scoreGroups} from './scores/index.js';
+import {infusionGuides,infusionSources} from './infusion.js';
 import renal from './renal.js';
 import pk from './pk.js';
 import dialysis from './dialysis.js';
@@ -10,11 +11,12 @@ import { references } from './references.js';
 
 // An explicit menu keeps intermediate calculations out of navigation and search.
 // Each secondary item lives under "Xem thêm" within its clinical group.
-const index=new Map([...renal,...pk,...dialysis,...electro,...cardio,...references,crrt].map(c=>[c.id,c]));
+const index=new Map([...renal,...pk,...dialysis,...electro,...cardio,...infusionGuides,...references,crrt].map(c=>[c.id,c]));
 function group(key,title,common,extra=[]){
   const items=[...common,...extra].map(id=>{
     if(!index.has(id)) throw Error('Không tìm thấy mục '+id);
-    return {...index.get(id),group:key,secondary:extra.includes(id)};
+    const item=index.get(id);
+    return {...item,source:item.source??infusionSources[id],group:key,secondary:extra.includes(id)};
   });
   return {key,title,items};
 }
@@ -29,8 +31,10 @@ export const handbookGroups=[
   group('electro','Điện giải và toan kiềm',
     ['na-glucose','free-water','adroguemadias','calcium','anion-gap','paco2'],
     ['na-change','osmolality','delta-ratio','fena','feurea','potassium','magnesium']),
+  group('infusion','Bơm tiêm và chống đông',
+    ['syringe-rate','norepinephrine-equivalent'],['infusion-safety','anticoagulation-review']),
   group('cardio','Tim mạch và hô hấp',
-    ['syringe-rate','norepinephrine-equivalent','map','qtc','pf-ratio'],
+    ['map','qtc','pf-ratio'],
     ['qtc-af','aa-gradient']),
   group('nutrition','Quy đổi thuốc và dinh dưỡng',
     ['cms-units','glucocorticoid','opioid-iv','drug-calories'],
@@ -52,8 +56,8 @@ export function matchesText(text,query){
   return words.every(word=>haystack.includes(word)||haystack.replace(/([a-z]) (\d+)\b/g,'$1$2').includes(word));
 }
 export function matches(item,query,category=''){
-  if(!item.score)return matchesText([category,item.title,item.keywords,item.section,item.table?.flat().join(' ')].join(' '),query);
-  const title='Thang điểm lâm sàng '+category;
+  if(!item.score&&item.group!=='infusion')return matchesText([category,item.title,item.keywords,item.section,item.table?.flat().join(' ')].join(' '),query);
+  const title=item.score?'Thang điểm lâm sàng '+category:category;
   const label=[title,item.title,item.keywords,item.section].join(' ');
   // Do not match unrelated words from two different rows in a long table.
   return matchesText(label,query)||!!item.table?.slice(1).some(row=>matchesText(row.join(' '),query));

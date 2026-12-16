@@ -84,7 +84,7 @@ const fields=[
   {key:'ucr',label:'Creatinin niệu',unit:'mg/dL',show:commonUnit},
   {key:'scr',label:'Creatinin máu',unit:'mg/dL',show:commonUnit},
   {key:'ucrSI',label:'Creatinin niệu',unit:'mmol/L',show:siUnit},
-  {key:'scrSI',label:'Creatinin máu',unit:'µmol/L',show:siUnit},
+  {key:'scrSI',label:'Creatinin máu',unit:'µmol/L',noGrouping:true,show:siUnit},
 
   {key:'daily',label:'Tổng liều duy trì khi thận bình thường',unit:'mg/24 giờ',noGrouping:true,wide:true,show:p=>model(p)||(detailed(p)&&p.goal==='ratio')},
   {key:'saSource',label:'Hệ số bão hòa (SA)',choices:{input:'Nhập SA',sc:'Thiếu SA · Giả định SA = SC khi Qd ≤ 2000 mL/giờ'},initial:'input',show:hasSA,wide:true},

@@ -76,7 +76,12 @@ test('CRRT · kiểm tra FF, tỷ số lưu lượng cùng đơn vị và thời
   assert.match(notes({preFlow:1801}),/dưới 6/);
   assert.equal(notes({modality:'cvvhd',dialysate:4320}),'');
   assert.match(notes({modality:'cvvhd',dialysate:4321}),/2,5/);
-  assert.equal(notes({hours:20}),'');
+  assert.doesNotMatch(notes({...post,postFlow:2699}),/Tỷ số cô đặc/);
+  assert.match(notes({...post,postFlow:2700}),/Tỷ số cô đặc/);
+  assert.equal(notes({hours:21.601}),'');
+  assert.match(notes({hours:21.6}),/10%/);
+  assert.match(notes({hours:20}),/10%/);
+  assert.doesNotMatch(notes({hours:20}),/4 giờ/);
   assert.match(notes({hours:19.5}),/4 giờ/);
   assert.doesNotMatch(notes({hours:19.5}),/80%/);
   assert.match(notes({hours:19.2}),/80%/);

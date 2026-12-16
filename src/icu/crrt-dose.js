@@ -2,9 +2,14 @@
 // filtered by core.evaluate. No fallback to a population PK value here.
 import {calculateFlow,circuitDetails,dilutionComparison} from './crrt-flow.js';
 import {urinaryCrcl} from './crrt.js';
+import {crrtDrugs} from './crrt-drugs.js';
 
 export function calculateDose(p){
   const warnings=[];
+  if(crrtDrugs[p.drug]?.inferredDose&&['ratio','auc','css'].includes(p.goal))
+    warnings.push('Phép tính liều này là ngoại suy. Mục 5 của tài liệu CRRT chưa xếp thuốc này vào nhóm tính liều theo công thức và đích.');
+  if(p.drug==='fluconazole'&&p.goal==='auc')
+    warnings.push('Phép tính dùng AUC₂₄ toàn phần. Đích AUC tự do/MIC ≥100 của fluconazol là một tỷ số, không dùng 100 thay cho AUC₂₄.');
   const needsSc=p.modality!=='cvvhd'||p.saSource==='sc';
   let sc=p.sc,sa=p.sa;
   if(needsSc&&p.scSource==='binding'){

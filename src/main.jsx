@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { BookOpen, Menu, Calculator, ChartNoAxesCombined, ChevronRight, CircleHelp, Clock3, FlaskConical, History, Pill, ShieldCheck, Trash2, Download } from 'lucide-react';
 import { calculate, defaults, example, fmt, titles, drugs, isVanco } from './calculations.js';
 import { Form, Dialog } from './parts.jsx';
-import { CrclForm, CrclResult } from './crcl.jsx';
+import { CrclForm, CrclResult, crclLabel } from './crcl.jsx';
 import { TdmSettings, TdmInput } from './tdm.jsx';
 import { TdmReport } from './report.jsx';
 import {activation} from './drugs/startup.js';
@@ -11,7 +11,7 @@ import {DrugLookup} from './drugs/DrugLookup.jsx';
 import {Drawer} from './icu/Drawer.jsx';
 import {IcuCalculator} from './icu/Calculator.jsx';
 import {toolsById} from './icu/catalog.js';
-import {evaluate} from './icu/core.js';
+import {evaluate,initialValues} from './icu/core.js';
 import {version} from '../package.json';
 import logo from '../public/mark.svg';
 import './style.css';
@@ -43,10 +43,10 @@ function Help({onClose}){
   return <Dialog title="Hướng dẫn" icon={BookOpen} onClose={onClose}>
     <p>PharmaDesk {version} là bản thử nghiệm cho nhân viên y tế. Chỉ dùng dữ liệu mô phỏng trong giai đoạn kiểm tra. Các kết quả chưa được thẩm định lâm sàng.</p>
     <h3>Tính CrCl</h3>
-    <p>Chọn giới tính, nhập tuổi, cân nặng và creatinin huyết thanh. Kiểm tra đơn vị và loại cân nặng rồi nhấn Tính CrCl. Dùng dấu phẩy hoặc dấu chấm cho số thập phân.</p>
+    <p>Mặc định chọn cân nặng theo BMI như mục 1 của sổ tay. Dưới 18,5 dùng cân nặng thực, từ 18,5 đến dưới 25 dùng cân nặng lý tưởng, từ 25 dùng cân nặng hiệu chỉnh. Kiểm tra chiều cao, đơn vị creatinin và loại cân nặng trước khi tính. Nhập số không tách hàng nghìn.</p>
     <h3>TDM thuốc</h3>
     <p>Chọn thuốc và chế độ tính. Với hai nồng độ, nhập thời gian tính từ lúc <b>kết thúc</b> truyền vancomycin hoặc lúc <b>bắt đầu</b> truyền aminoglycosid. Hai mẫu phải thuộc cùng pha thải trừ.</p>
-    <p>Mỗi mô hình có thể dùng cân nặng tính CrCl khác nhau. Các ngưỡng, cách làm tròn và mô hình một ngăn lấy từ PharmaDesk gốc, tdm.py và ui/index.html, phiên bản 810388a. Kiểm tra lại với quy trình của cơ sở.</p>
+    <p>Chế độ mặc định theo sổ tay ICU mục 4–5. Với hai mẫu vancomycin, AUC tính theo hình thang trong khi truyền và tích phân sau truyền. Mô hình PharmaDesk gốc có giả định và cách tính riêng. Kiểm tra điều kiện lấy mẫu và quy trình tại cơ sở trước khi diễn giải.</p>
     <h3>Liều Colistin</h3>
     <p>Chọn phương thức lọc máu trước khi tính. Với người không lọc máu, chọn riêng đồng thuận 2019, Garonzik hoặc nhãn FDA. Xác nhận đơn vị của lọ thuốc và liều nạp đã dùng. Kết quả chưa phải chỉ định kê đơn.</p>
     <h3>Tra thuốc</h3>
@@ -88,7 +88,7 @@ function scrollToReport(ref){
 
 function App(){
   const [page,setPage]=useState(getRoute);
-  const [mode,setMode]=useState('v-emp'),[drug,setDrug]=useState('vanco');
+  const [mode,setMode]=useState('v-book-start'),[drug,setDrug]=useState('vanco');
   const [forms,setForms]=useState({}),[modal,setModal]=useState('');
   const [history,setHistory]=useState([]);
   const [tool,choose]=useState(null);
@@ -114,10 +114,13 @@ function App(){
   },[]);
   const selectDrug=d=>{
     setDrug(d);
-    if((d==='vanco')!==isVanco(mode))setMode(d==='vanco'?'v-emp':'a-start');
+    if(d!==drug || (d==='vanco')!==isVanco(mode))setMode(d==='vanco'?'v-book-start':'a-book-start');
   };
   function update(values) {
     const next={...p,...values};
+    if(key.includes('-book-') && !('confirmed' in values))next.confirmed='';
+    if(isCrcl && values.weightType==='real')delete next.height;
+    if(isCrcl && values.weightType==='ideal')delete next.weight;
     if(key==='v-2' && !('intervening_dose' in values)&&Object.keys(values).some(k=>['steady','ndose','tinf1','tinf2','tau','t1','t2','dose1','dose2'].includes(k)))
       next.intervening_dose='';
     save({p:next,hasExample});
@@ -128,8 +131,9 @@ function App(){
     if (document.activeElement?.tagName==='INPUT') document.activeElement.blur();
     try{
       const data=calculate(key,p);
-      const title=isCrcl?'CrCl · '+fmt(data.value)+' mL/phút':drugs[drug]+' · '+titles[key];
-      const subtitle=isCrcl?p.age+' tuổi · '+p.weight+' kg · '+p.scr+' '+p.unit:
+      const title=isCrcl?'CrCl · '+crclLabel(data.value)+' mL/phút':drugs[drug]+' · '+titles[key];
+      const subtitle=isCrcl?p.age+' tuổi · '+data.kind+' '+fmt(data.wt,2)+' kg · '+p.scr+' '+p.unit:
+        data.summary||
         (data.patient?'CrCl '+fmt(data.patient.crcl)+' mL/phút': 'C₁ '+p.c1+' · C₂ '+p.c2+' mg/L');
       save({p,r:data,hasExample});
       const entry={at:Date.now(),page,key,drug,id,p,title,subtitle,hasExample};
@@ -147,8 +151,8 @@ function App(){
     setModal('');
     const {page:next,drug:d,id:formId,key:k,p:values,hasExample:ex}=item;
     if(next==='icu'||next==='colistin'){
-      const calc=toolsById.get(k);
-      setForms(all=>({...all,[formId]:{p:values,r:evaluate(calc,values),hasExample:ex}}));
+      const calc=toolsById.get(k), restored={...initialValues(calc),...values};
+      setForms(all=>({...all,[formId]:{p:restored,r:evaluate(calc,restored),hasExample:ex}}));
       if(next==='icu')openTool(k);
       else {setPage(next);location.hash=next}
       return;

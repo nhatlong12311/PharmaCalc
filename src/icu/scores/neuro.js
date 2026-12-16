@@ -26,7 +26,8 @@ const rass={
     return {rows:[['RASS',score,'điểm'],['Mức độ',term]],warnings:score<=-4?['Hoãn CAM-ICU. Không dùng thang đau hành vi ở mức an thần này.']:[]};
   },
   formulas:['Quan sát từ 0 đến +4, đáp ứng tiếng gọi từ −1 đến −3, kích thích cơ học từ −4 đến −5.'],
-  notes:['Đích an thần tùy người bệnh và quy trình của khoa. Các thử nghiệm trong PADIS 2018 dùng khoảng −2 đến +1 cho an thần nhẹ.']
+  notes:['Sổ tay chưa phân định trường hợp nhìn theo đúng 10 giây. Đối chiếu phiếu RASS của khoa.',
+    'Đích an thần tùy người bệnh và quy trình của khoa. Các thử nghiệm trong PADIS 2018 dùng khoảng −2 đến +1 cho an thần nhẹ.']
 };
 
 function graded(key,label,start,descriptions,extra){
@@ -145,7 +146,10 @@ const painad=addScore({
 
 // Visibility is evaluated on raw input, before core.evaluate parses decimal commas.
 const rawRass=p=>Number(String(p.rass??'').trim().replace(',','.') || NaN);
-const assessable=p=>rawRass(p)>=-3;
+const assessable=p=>{
+  const score=rawRass(p);
+  return Number.isInteger(score)&&score>=-3&&score<=4;
+};
 const camFeature={0:'Không',1:'Có'};
 const cam={
   id:'cam-icu',title:'CAM-ICU · Sàng lọc sảng',section:'5',keywords:'camicu mê sảng RASS',
@@ -153,8 +157,9 @@ const cam={
   fields:[
     {key:'rass',label:'RASS hiện tại (−5 đến +4)',min:-5,max:4,integer:true,wide:true},
     choice('acute','1. Khởi phát cấp hoặc diễn tiến dao động',camFeature,{show:assessable}),
-    choice('inattention','2. Mất chú ý (>2 lỗi với chuỗi chữ)',camFeature,{show:assessable}),
-    choice('thinking','4. Tư duy rối loạn (>1 lỗi với câu hỏi và mệnh lệnh)',camFeature,{show:p=>rawRass(p)===0})
+    choice('inattention','2. Mất chú ý (>2 lỗi với chuỗi chữ)',camFeature,{show:p=>assessable(p)&&p.acute==='1'}),
+    choice('thinking','4. Tư duy rối loạn (>1 lỗi với câu hỏi và mệnh lệnh)',camFeature,
+      {show:p=>rawRass(p)===0&&p.acute==='1'&&p.inattention==='1'})
   ],
   example:{rass:-2,acute:'1',inattention:'1'},
   compute:p=>{
@@ -166,7 +171,8 @@ const cam={
       warnings:positive && p.rass===-2?['An thần có thể ảnh hưởng kết quả. Chấm lại sau khi giảm an thần.']:[]
     };
   },
-  formulas:['Dương tính khi có cả mục 1 và 2, kèm mục 3 (RASS khác 0) hoặc mục 4. Chỉ cần nhập mục 4 khi RASS bằng 0.'],
+  formulas:['Dương tính khi có cả mục 1 và 2, kèm mục 3 (RASS khác 0) hoặc mục 4.',
+    'Dừng khi mục 1 hoặc 2 là “Không”. Chỉ hỏi mục 4 khi cả hai là “Có” và RASS bằng 0.'],
   notes:['Kết quả sàng lọc cần được đánh giá cùng bệnh cảnh lâm sàng.']
 };
 const icdsc=addScore({

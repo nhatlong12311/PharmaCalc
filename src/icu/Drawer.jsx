@@ -1,18 +1,18 @@
 import {useLayoutEffect, useRef, useState} from 'react';
-import {Activity,ArrowLeft,BookOpen,Brain,ClipboardList,ListChecks,ShieldCheck,Stethoscope,ChevronDown,ChevronRight,ClipboardCheck,Droplets,FlaskConical,HeartPulse,Pill,Search,SquareFunction,Weight,X} from 'lucide-react';
+import {Activity,ArrowLeft,BookOpen,Brain,ClipboardList,ListChecks,ShieldCheck,Stethoscope,ChevronDown,ChevronRight,ClipboardCheck,Droplets,FlaskConical,HeartPulse,Pill,Search,SquareFunction,Syringe,Weight,X} from 'lucide-react';
 import {handbookGroups,matchesText,searchGroups} from './catalog.js';
 import {scoreGroups} from './scores/index.js';
 import {useModal} from '../parts.jsx';
 import {IcuCalculator,Source} from './Calculator.jsx';
 
 const icons={
-  renal:Weight,pk:Pill,crrt:Droplets,electro:FlaskConical,cardio:HeartPulse,nutrition:SquareFunction,rounds:ClipboardCheck,
+  renal:Weight,infusion:Syringe,pk:Pill,crrt:Droplets,electro:FlaskConical,cardio:HeartPulse,nutrition:SquareFunction,rounds:ClipboardCheck,
   daily:ListChecks,neuro:Brain,organs:Activity,vascular:HeartPulse,prevention:ShieldCheck,situations:Stethoscope,review:BookOpen
 };
 function Reference({item,query}){
   const [checked,setChecked]=useState([]);
   const rows=item.table?.slice(1)??[];
-  const [filter,setFilter]=useState(()=>item.score&&rows.some(row=>matchesText(row.join(' '),query))?query:'');
+  const [filter,setFilter]=useState(()=>(item.score||item.source)&&rows.some(row=>matchesText(row.join(' '),query))?query:'');
   const visible=rows.filter(row=>matchesText(row.join(' '),filter));
   return <article className="reference">
     <h2>{item.title}</h2><p>{item.lead}</p>
@@ -29,7 +29,7 @@ function Reference({item,query}){
       {item.checks.map((label,i)=><label key={i}><input type="checkbox" checked={checked.includes(i)}
         onChange={e=>setChecked(e.target.checked?[...checked,i]:checked.filter(x=>x!==i))}/>{label}</label>)}
     </div>}
-    <Source section={item.section} score={item.score}/>
+    <Source section={item.section} score={item.score} source={item.source}/>
   </article>
 }
 export function Drawer({onClose,tool,choose,...props}){
@@ -91,7 +91,7 @@ export function Drawer({onClose,tool,choose,...props}){
                 if(searching){browseScores(!!items[0].score);setCurrent(key)}else setCurrent(expanded?null:key)
               }}><span className="tile"><Icon size={20}/></span><span>{title}</span><ChevronDown size={18}/></button>
               {expanded&&<div className="cat-links">
-                {items.filter(item=>searching||more||!item.secondary).map(item=><button key={item.id} data-tool={item.id} onClick={()=>{setCurrent(key);open(item)}}>{item.title}{item.score&&!item.fields&&<small>Tra cứu</small>}<ChevronRight size={16}/></button>)}
+                {items.filter(item=>searching||more||!item.secondary).map(item=><button key={item.id} data-tool={item.id} onClick={()=>{setCurrent(key);open(item)}}>{item.title}{item.table&&<small>Tra cứu</small>}<ChevronRight size={16}/></button>)}
                 {!searching&&!!secondary.length&&<button className="more-links" aria-expanded={more} onClick={()=>setMore(!more)}>
                   {more?'Thu gọn':'Xem thêm ('+secondary.length+')'}<ChevronDown size={16}/>
                 </button>}

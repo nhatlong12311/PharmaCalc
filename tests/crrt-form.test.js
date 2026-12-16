@@ -54,5 +54,7 @@ test('CRRT · thống nhất đơn vị giữa máu và niệu, bỏ qua dữ li
   assert.ok(Math.abs(field(a,'CrCl niệu')-field(b,'CrCl niệu'))<1e-10);
   assert.ok(Math.abs(a.rows[0][1]-b.rows[0][1])<1e-10);
   assert.throws(()=>calc({...p,creatinineUnit:'si'}),/Creatinin niệu/);
+  assert.throws(()=>calc({...p,creatinineUnit:'si',ucrSI:'3,536',scrSI:'1.000'}),/1000/);
+  close(field(calc({...p,creatinineUnit:'si',ucrSI:'3,536',scrSI:1000}),'CrCl niệu'),2.21);
   assert.throws(()=>calc({...p,duration:1}),/2 giờ/);
 });

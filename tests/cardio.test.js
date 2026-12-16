@@ -1,7 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import calculators from '../src/icu/cardio.js'
-import {evaluate} from '../src/icu/core.js'
+import {evaluate, initialValues, visibleFields} from '../src/icu/core.js'
+import {reading} from '../src/icu/reading.js'
 
 const run=(id,input)=>evaluate(calculators.find(c=>c.id===id),input)
 const values=out=>out.rows.map(row=>row[1])
@@ -56,6 +57,10 @@ test('P/F · FiO₂ dạng phần trăm, phân số và ranh giới oxy hóa khi
   assert.match(warnings(run('pf-ratio',frac)),/PEEP/)
   assert.throws(()=>run('pf-ratio',{...frac,oxygenFraction:40}))
   assert.throws(()=>run('pf-ratio',{pao2:80,oxygenPct:0.4}))
+  for(const limit of [100,200,300]){
+    const out=run('pf-ratio',{pao2:limit+0.01,oxygenPct:100,peep:5})
+    assert.equal(reading(out.rows[0]),'>'+limit)
+  }
 })
 
 test('Chênh áp A–a · áp suất theo nơi đo và mốc tuổi chỉ dành cho khí trời',()=>{
@@ -84,6 +89,41 @@ test('Noradrenalin tương đương · vasopressin tính bằng đơn vị/phút
   assert.throws(()=>calc({nor:-1}))
 })
 
+test('NEE · tách hệ số Goradia, Kotani và dạng muối noradrenalin',()=>{
+  const calc=p=>run('norepinephrine-equivalent',p)
+  const sample={nor:'0,3',epi:0.1,vaso:'0,03'}
+  for(const model of ['kotani','goradia'])near(values(calc({...sample,model}))[0],0.475)
+  const combo={...sample,dopa:8,phenyl:0.5,angII:22,terli:0.005}
+  near(values(calc({...combo,model:'kotani'}))[0],0.69)
+  near(values(calc({...combo,model:'goradia'}))[0],0.605)
+  for(const [norForm,nor] of [['tartrate',0.6],['bitartrate',0.567],['chloride',0.366]]){
+    const out=calc({...sample,nor,norForm})
+    near(values(out)[0],0.475)
+    near(values(out)[1],0.3)
+    assert.match(warnings(out),/hai lần/)
+  }
+  const over=calc({nor:0.50001})
+  assert.equal(reading(over.rows[0]),'>0,5')
+  assert.match(warnings(over),/kháng trị/)
+  near(values(calc({nor:'1,125'}))[0],1.125)
+  assert.throws(()=>calc({model:'goradia',angII:22}),/ít nhất/)
+  assert.throws(()=>calc({nor:1,norForm:'invalid'}),/Kiểm tra lựa chọn/)
+})
+
+test('VIS · quy vasopressin về đơn vị/kg/phút đúng một lần, bỏ thuốc thuộc NEE',()=>{
+  const calc=p=>run('norepinephrine-equivalent',{model:'vis',...p})
+  const out=calc({dopa:3,dobutamine:5,epi:0.1,nor:0.6,norForm:'tartrate',milrinone:0.4,
+    vaso:'0,03',vasoWeight:60,phenyl:2,angII:22,terli:0.005})
+  near(values(out)[0],57)
+  near(values(out)[1],0.0005)
+  assert.equal(out.rows[1][2],'đơn vị/kg/phút')
+  near(values(calc({vaso:0.03,vasoWeight:60}))[0],5)
+  near(values(calc({vaso:0,epi:0.1}))[0],10)
+  assert.throws(()=>calc({vaso:0.03}),/Cân nặng/)
+  assert.throws(()=>calc({vaso:0.03,vasoWeight:0}),/lớn hơn 0/)
+  assert.throws(()=>calc({phenyl:2}),/ít nhất/)
+})
+
 test('Bơm tiêm điện · 4 mg pha thành 50 mL tương đương 80 mcg/mL',()=>{
   const dose={dose:0.2,weight:80,amount:4,volume:50}
   const out=run('syringe-rate',dose)
@@ -91,6 +131,81 @@ test('Bơm tiêm điện · 4 mg pha thành 50 mL tương đương 80 mcg/mL',()
   assert.deepEqual(run('syringe-rate',{...dose,mix:'known',concentration:80,amount:0}),out)
   assert.throws(()=>run('syringe-rate',{...dose,volume:0}))
   assert.throws(()=>run('syringe-rate',{...dose,mix:'known',concentration:0}))
+})
+
+test('Bơm tiêm điện · từ số ống và tốc độ, đối chiếu bảng 50 mL ở 60 kg',()=>{
+  const calc=p=>run('syringe-rate',{direction:'dose',mix:'ampoules',ampoules:10,weight:60,
+    volume:50,pump:5,...p})
+  const cases=[
+    ['dose',1,5/18,200,1000/60],['dose',4,10/9,800,4000/60],
+    ['mgKgHour',5,1/12,1,5],['mcgKgHour','0,1',5/3,20,100]
+  ]
+  for(const [doseUnit,perAmpoule,dose,concentration,absolute] of cases){
+    const result=values(calc({doseUnit,perAmpoule}))
+    near(result[0],dose)
+    near(result[1],concentration)
+    near(result[2],absolute)
+  }
+  near(values(calc({perAmpoule:1,pump:7,weight:70}))[0],1/3)
+  near(values(calc({perAmpoule:1,direction:'rate',dose:0.25}))[0],4.5)
+  near(values(calc({doseUnit:'unitsKgHour',direction:'rate',unitsKgHour:2,
+    ampoules:1,unitsPerAmpoule:25000}))[0],0.24)
+  assert.throws(()=>calc({ampoules:1.5,perAmpoule:1}),/số nguyên/)
+  assert.throws(()=>calc({doseUnit:'unitsKgHour',ampoules:1,unitsPerAmpoule:'25.000'}),/nhầm đơn vị/)
+  assert.throws(()=>calc({doseUnit:'unitsKgHour',perAmpoule:1}),/mỗi ống/)
+})
+
+test('Bơm tiêm điện · bảng hệ số theo cân nặng và tốc độ heparin đầu',()=>{
+  const calc=p=>values(run('syringe-rate',{mix:'known',direction:'dose',pump:1,...p}))[0]
+  for(const [weight,nor,midazolam,fentanyl,heparin] of [
+    [40,0.083],[50,0.067,0.020,0.4,1.8],[60,0.056,0.017,0.33,2.16],
+    [70,0.048,0.014,0.29,2.52],[80,0.042,0.0125,0.25,2.88]
+  ]){
+    near(+calc({weight,concentration:200}).toFixed(3),nor)
+    if(weight===40)continue
+    near(+calc({weight,doseUnit:'mgKgHour',concentrationMg:1}).toFixed(weight===80?4:3),midazolam)
+    near(+calc({weight,doseUnit:'mcgKgHour',concentration:20}).toFixed(2),fentanyl)
+    near(calc({weight,direction:'rate',doseUnit:'unitsKgHour',unitsKgHour:18,
+      concentrationUnits:500}),heparin)
+  }
+})
+
+test('Bơm tiêm điện · đổi hai chiều theo 9 đơn vị, không dùng lại dữ liệu ẩn',()=>{
+  const calc=p=>run('syringe-rate',{mix:'known',...p})
+  for(const [doseUnit,dose,concentration,rate] of [
+    ['dose',0.25,{weight:60,concentration:200},4.5],['mcgMin',10,{concentration:200},3],
+    ['mgKgHour',0.05,{weight:60,concentrationMg:1},3],['mgHour',5,{concentrationMg:1},5],
+    ['mcgKgHour',1.4,{weight:60,concentration:20},4.2],['mcgHour',100,{concentration:20},5],
+    ['unitsKgHour',18,{weight:60,concentrationUnits:500},2.16],
+    ['unitsHour',1080,{concentrationUnits:500},2.16],['unitsMin',0.03,{concentrationUnits:1},1.8]
+  ]){
+    const input={doseUnit,[doseUnit]:dose,...concentration}
+    near(values(calc({...input,pump:-1,unitAmount:0}))[0],rate)
+    near(values(calc({...input,direction:'dose',pump:rate,[doseUnit]:-1}))[0],dose)
+  }
+  assert.throws(()=>calc({doseUnit:'mgHour',dose:0.2,weight:60,concentration:80}),/Liều/)
+  assert.throws(()=>calc({doseUnit:'mgHour',mgHour:2,concentration:80}),/Nồng độ/)
+  near(values(calc({dose:'1,125',weight:60,concentration:200}))[0],20.25)
+  near(values(calc({doseUnit:'mcgKgHour',mcgKgHour:'1,667',weight:60,concentration:20}))[0],5.001)
+  assert.throws(()=>calc({doseUnit:'unitsHour',unitsHour:'1,080',concentrationUnits:500}),/nhầm đơn vị/)
+  assert.throws(()=>calc({direction:'dose',doseUnit:'mcgMin',pump:0,concentration:200}),/lớn hơn 0/)
+})
+
+test('Bơm tiêm và NEE · ví dụ theo lựa chọn hiện tại có đủ dữ liệu hiển thị',()=>{
+  const pump=calculators.find(c=>c.id==='syringe-rate')
+  const choices=key=>Object.keys(pump.fields.find(f=>f.key===key).choices)
+  for(const direction of choices('direction'))for(const doseUnit of choices('doseUnit'))for(const mix of choices('mix')){
+    const p={...initialValues(pump),...pump.exampleFor({direction,doseUnit,mix})}
+    assert.equal(p.direction,direction)
+    assert.equal(p.doseUnit,doseUnit)
+    const visible=visibleFields(pump,p)
+    assert.ok(visible.every(f=>p[f.key]!=null))
+    assert.ok(values(evaluate(pump,p))[0]>0)
+  }
+  const nee=calculators.find(c=>c.id==='norepinephrine-equivalent')
+  for(const [model,n] of [['goradia',0.275],['kotani',0.475],['vis',45]]){
+    near(values(evaluate(nee,nee.exampleFor({model})))[0],n)
+  }
 })
 
 test('Glucocorticoid · quy đổi cả hai chiều và cảnh báo đường tiêm',()=>{

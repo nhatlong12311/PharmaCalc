@@ -1,14 +1,14 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {calculators,groups,searchGroups,toolsById} from '../src/icu/catalog.js';
-import {evaluate,visibleFields} from '../src/icu/core.js';
+import {activeValues,evaluate,visibleFields} from '../src/icu/core.js';
 import {scoreGroups} from '../src/icu/scores/index.js';
 
 test('Sổ tay chia theo nhu cầu sử dụng, mỗi mục xuất hiện một lần',()=>{
   const items=groups.flatMap(g=>g.items);
   assert.equal(calculators.filter(c=>!c.score).length,38);
   assert.equal(calculators.filter(c=>!c.score&&!c.secondary).length,22);
-  assert.equal(items.filter(i=>!i.score).length,44);
+  assert.equal(items.filter(i=>!i.score).length,46);
   assert.equal(items[0].id,'crrt');
   assert.ok(!items.some(c=>/^(pk-|crrt-)/.test(c.id)));
   assert.ok(!items.some(c=>['creatinine-half-life','ihd-sled-filter','ecmo'].includes(c.id)));
@@ -93,4 +93,51 @@ test('Thang điểm · các bảng tra đủ cột, đúng chủ đề và tách
   assert.match(rows('situation-guide').find(row=>row[1]==='Điểm Candida')[3],/loại trừ khi <3/);
   assert.match(rows('situation-guide').find(row=>row[1].includes('NIHSS'))[3],/đột quỵ/);
   assert.match(rows('sofa-2-guide').at(-1)[4],/đối chiếu/);
+});
+
+test('CPOT · khoảng trắng trong lựa chọn không làm mất tiêu chí theo đường thở',()=>{
+  const c=toolsById.get('cpot'), partial={airway:' tube ',face:1,movement:1,tone:0};
+  assert.ok(visibleFields(c,partial).some(f=>f.key==='vent'));
+  assert.throws(()=>evaluate(c,partial),/Vui lòng/);
+  assert.deepEqual(evaluate(c,{...partial,vent:1,voice:2}),evaluate(c,{...partial,airway:'tube',vent:1}));
+});
+
+test('Trường số · phân biệt 2.100 với phần thập phân hợp lệ theo ngưỡng của đơn vị',()=>{
+  const c={fields:[{key:'x',label:'SCr',noGrouping:true,groupingMax:2210}],compute:({x})=>({rows:[['SCr',x]]})};
+  for(const x of ['2.100','1,000'])assert.throws(()=>evaluate(c,{x}),/nhầm đơn vị/);
+  for(const x of ['338,572','0,123','2100'])assert.equal(evaluate(c,{x}).rows[0][1],Number(x.replace(',','.')));
+});
+
+test('Đổi đơn vị và đổi nhánh không làm xuất hiện lại trị số của nhánh cũ',()=>{
+  const c=toolsById.get('urine-crcl');
+  const si=activeValues(c,{...c.example,unit:'umol'});
+  assert.equal(si.scr,undefined);
+  const mg=activeValues(c,{...si,scrSI:124,unit:'mg'});
+  assert.equal(mg.scrSI,undefined);
+  assert.throws(()=>evaluate(c,mg),/Vui lòng/);
+  const score=toolsById.get('cpot');
+  assert.equal(activeValues(score,{...score.example,airway:'voice'}).vent,undefined);
+});
+
+test('Có thể tính lại toàn bộ ví dụ sau khi loại đầu vào bị ẩn',()=>{
+  for(const c of toolsById.values()){
+    const clean=activeValues(c,c.example);
+    assert.deepEqual(evaluate(c,clean),evaluate(c,c.example),c.id);
+  }
+});
+
+test('Bơm tiêm · tách bảng kiểm khỏi phép tính và tìm cặp thuốc trong cùng dòng',()=>{
+  const items=groups.find(g=>g.key==='infusion').items;
+  const guides=items.filter(c=>c.table);
+  assert.ok(items.every(c=>c.source));
+  assert.equal(guides.length,2);
+  assert.equal(guides[0].table.length-1,18);
+  for(const c of guides){
+    assert.ok(c.secondary&&!toolsById.has(c.id));
+    assert.ok(c.table.every(row=>row.length===c.table[0].length&&row.every(cell=>cell.trim())));
+  }
+  const hits=q=>searchGroups(q).flatMap(g=>g.items.map(i=>i.id));
+  assert.ok(hits('amiodaron heparin').includes('infusion-safety'));
+  assert.ok(!hits('ceftriaxon fentanyl').includes('infusion-safety'));
+  assert.ok(hits('heparin aptt').includes('anticoagulation-review'));
 });

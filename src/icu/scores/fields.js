@@ -17,14 +17,7 @@ export function total(p){
   return Object.values(p).reduce((sum,value)=>sum+Number(value),0);
 }
 
-// Show extra decimals if rounding would hide which side of a cutoff we are on.
-export function scoreDigits(value,digits,...cutoffs){
-  for(const cutoff of cutoffs){
-    if(Math.abs(value-cutoff)<=8*Number.EPSILON*cutoff)continue;
-    while(digits<8&&Number(value.toFixed(digits))===cutoff)digits++;
-  }
-  return digits;
-}
+export {digitsNear as scoreDigits} from '../precision.js';
 
 // For additive scales only. Each choice key is the actual contribution.
 export function addScore({fields,interpret,formulas=['Cộng điểm từng mục đã đánh giá.'],notes=[],...meta}){

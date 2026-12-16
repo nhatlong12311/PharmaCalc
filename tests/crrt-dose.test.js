@@ -165,3 +165,14 @@ test('CRRT · thiếu Qb và Hct chỉ chặn ước tính thanh thải khi có 
   }
   assert.throws(()=>run(missing),/Qb và Hct/);
 });
+
+test('CRRT §5 · tách mô phỏng ngoài nhóm tính liều theo đích khỏi phép tính CL',()=>{
+  const simulation={goal:'auc',auc:500};
+  for(const drug of ['daptomycin','levofloxacin','ciprofloxacin','acyclovir','ganciclovir']){
+    assert.match(run({drug,...simulation}).warnings.join(' '),/ngoại suy/,drug);
+    assert.doesNotMatch(run({drug,goal:'clearance'}).warnings.join(' '),/ngoại suy/,drug);
+  }
+  for(const drug of ['fluconazole','levetiracetam'])
+    assert.doesNotMatch(run({drug,...simulation}).warnings.join(' '),/ngoại suy/,drug);
+  assert.match(run({drug:'fluconazole',...simulation}).warnings.join(' '),/AUC tự do\/MIC/);
+});

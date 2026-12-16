@@ -2,6 +2,8 @@
 .drug-tabs{display:flex;align-items:stretch;gap:5px}
 .drug-tabs button{height:43px;font-size:15px;letter-spacing:-.25px;color:var(--muted);font-weight:570;padding:0 16px;border-radius:10px}
 .drug-tabs button[aria-pressed=true],.drug-tabs button:hover{background:var(--tint);color:var(--dark)}
+.tdm-settings>.select{min-width:0}
+.page-tdm .icu-result.panel:not(.tdm-settings){padding:0}
 .tdm-settings select{min-height:43px;min-width:250px;font-size:14px}
 .page-tdm .workspace{grid-template-columns:minmax(0,.964fr) minmax(0,1.036fr)}
 .page-tdm .panel:not(.tdm-settings){padding:24px}
@@ -16,7 +18,7 @@
 .timing svg{margin-top:2px}
 .extras{margin-top:21px}
 .check,.extras summary{list-style:none;display:flex;align-items:center;gap:9px;padding:12px 0;color:#374e64;font-weight:550;font-size:14px;border-top:1px solid var(--line);cursor:pointer}
-.check input{width:18px;height:18px;accent-color:var(--teal);margin:0}
+.check input{flex-shrink:0;width:18px;height:18px;accent-color:var(--teal);margin:0}
 .extras summary::-webkit-details-marker{display:none}
 .extras summary svg:last-child{margin-left:auto}
 .extras details[open] summary svg:last-child{transform:rotate(180deg)}

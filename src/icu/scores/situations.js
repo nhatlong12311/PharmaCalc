@@ -74,16 +74,18 @@ const naranjo={
     const unknown=questions.filter(({key})=>p[key]==='unknown').length;
     return {
       rows:[['Tổng điểm Naranjo',sum,'điểm'],['Theo thang Naranjo',level],['Số câu không rõ',unknown,'/ 10']],
-      details,caveat:'Đánh giá cùng bệnh cảnh và dữ liệu còn thiếu. Nếu nghi tổn thương gan do thuốc, ưu tiên RUCAM.'
+      details,
+      warnings:unknown?['Bảng trong sổ tay chỉ nêu điểm cho “Có” và “Không”. Ứng dụng quy ước “Không rõ” là 0 điểm. Cần đối chiếu phiếu gốc trước khi quy kết.']:[],
+      caveat:'Đánh giá cùng bệnh cảnh và dữ liệu còn thiếu. Nếu nghi tổn thương gan do thuốc, ưu tiên RUCAM.'
     };
   },
-  formulas:['Cộng điểm của 10 câu. Mỗi câu chưa rõ được tính 0 điểm.',
+  formulas:['Cộng điểm của 10 câu. Ứng dụng tính 0 điểm cho câu chọn “Không rõ”.',
     'Từ 9 điểm là chắc chắn, 5–8 nhiều khả năng, 1–4 có thể, từ 0 trở xuống nghi ngờ.'],
   notes:['Chỉ ghi nhận diễn biến đã quan sát được. Không dùng lại thuốc hoặc dùng giả dược để hoàn thành thang điểm.']
 };
 
-// Compare unrounded results, allowing for floating-point error at an exact cut-off.
-const atLeast=(value,limit)=>value>=limit*(1-8*Number.EPSILON);
+// Normalize arithmetic noise at exact cutoffs before both interpretation and display.
+const atCutoff=(value,limit)=>Math.abs(value-limit)<=8*Number.EPSILON*limit?limit:value;
 const maddrey={
   id:'maddrey',title:'Maddrey sửa đổi · Viêm gan do rượu',section:'9.2',
   keywords:'mDF discriminant function bilirubin PT prothrombin',
@@ -96,9 +98,9 @@ const maddrey={
   example:{pt:18,control:12,bilirubin:6},
   compute:p=>{
     const difference=p.pt-p.control;
-    const result=4.6*difference+p.bilirubin;
+    const result=atCutoff(4.6*difference+p.bilirubin,32);
     return {
-      rows:[['Maddrey sửa đổi',result,'điểm',scoreDigits(result,2,32)],['Ngưỡng 32 điểm',atLeast(result,32)?'Nặng':'Dưới ngưỡng nặng']],
+      rows:[['Maddrey sửa đổi',result,'điểm',scoreDigits(result,2,32)],['Ngưỡng 32 điểm',result>=32?'Nặng':'Dưới ngưỡng nặng']],
       details:[['PT người bệnh − PT chứng',difference,'giây',2]],
       warnings:difference<0?['PT người bệnh ngắn hơn PT chứng. Kiểm tra lại hai giá trị.']:[],
       caveat:'Phân loại theo giá trị trước khi làm tròn. Không dùng điểm số đơn độc để quyết định điều trị corticosteroid.'
@@ -114,15 +116,15 @@ const rsbi={
   keywords:'cai máy thở hô hấp thể tích khí lưu thông rapid shallow breathing index',
   fields:[
     rate,choice('volumeUnit','Đơn vị thể tích',{ml:'mL',l:'L'},{initial:'ml',wide:false}),
-    {key:'ml',label:'Thể tích khí lưu thông',unit:'mL',wide:true,min:1,show:p=>p.volumeUnit==='ml'},
-    {key:'litres',label:'Thể tích khí lưu thông',unit:'L',wide:true,max:10,show:p=>p.volumeUnit==='l'}
+    {key:'ml',label:'Thể tích khí lưu thông',unit:'mL',wide:true,min:1,max:10000,noGrouping:true,groupingMax:10000,show:p=>p.volumeUnit==='ml'},
+    {key:'litres',label:'Thể tích khí lưu thông',unit:'L',wide:true,min:0.001,max:10,show:p=>p.volumeUnit==='l'}
   ],
   example:{rr:24,ml:400},
   compute:p=>{
     const volume=p.volumeUnit==='ml'?p.ml/1000:p.litres;
-    const ratio=p.rr/volume;
+    const ratio=atCutoff(p.rr/volume,105);
     return {
-      rows:[['RSBI',ratio,'lần/phút/L',scoreDigits(ratio,2,105)],['Mốc tham khảo',atLeast(ratio,105)?'≥105':'<105']],
+      rows:[['RSBI',ratio,'lần/phút/L',scoreDigits(ratio,2,105)],['Mốc tham khảo',ratio>=105?'≥105':'<105']],
       details:[['Thể tích khí lưu thông',volume,'L',3]],
       caveat:'So sánh trước khi làm tròn. Không dùng riêng RSBI để quyết định cai máy.'
     };
@@ -144,9 +146,9 @@ const rox={
   example:{rr:30,spo2:94,oxygenPct:60},
   compute:p=>{
     const fio2=p.oxygenUnit==='percent'?p.oxygenPct/100:p.oxygenFraction;
-    const ratio=p.spo2/fio2/p.rr;
+    const ratio=atCutoff(p.spo2/fio2/p.rr,4.88);
     return {
-      rows:[['Chỉ số ROX',ratio,'',scoreDigits(ratio,3,4.88)],['Mốc tham khảo',atLeast(ratio,4.88)?'≥4,88 · Nguy cơ đặt ống thấp hơn':'<4,88']],
+      rows:[['Chỉ số ROX',ratio,'',scoreDigits(ratio,3,4.88)],['Mốc tham khảo',ratio>=4.88?'≥4,88 · Nguy cơ đặt ống thấp hơn':'<4,88']],
       details:[['SpO₂/FiO₂',p.spo2/fio2,'',2]],
       caveat:'So sánh trước khi làm tròn. Đánh giá cùng thời điểm đo, xu hướng và bệnh cảnh. Không dựa riêng vào ROX để quyết định đặt ống.'
     };

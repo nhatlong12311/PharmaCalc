@@ -1,7 +1,10 @@
 // Sổ tay ICU, mục 8–10. Nhập dịch thải theo mL/giờ và CL theo mL/phút
 // trừ khi nhãn trường nêu đơn vị khác. Không làm tròn kết quả trung gian.
+import {downtimeWarnings,preDilution} from './crrt.js';
+
 const hours = {key:'hours', label:'Máy chạy trong 24 giờ', unit:'giờ', min:0, max:24};
-const effluent = {key:'effluent', label:'Dịch thải khi máy chạy', unit:'mL/giờ'};
+const flowRate = {unit:'mL/giờ',noGrouping:true};
+const effluent = {key:'effluent', label:'Dịch thải khi máy chạy', ...flowRate};
 const sc = {key:'sc', label:'Hệ số sàng Sc', min:0, max:1, placeholder:'Từ 0 đến 1'};
 const crcl = {key:'crcl', label:'CrCl niệu đo được', unit:'mL/phút', min:0};
 const outside = {key:'outside', label:'CL ngoài thận', unit:'mL/phút', min:0};
@@ -15,9 +18,9 @@ const crrtDose = {
   id:'crrt-dose', section:'8.1', title:'Liều dịch thải CRRT',
   keywords:'liều lọc thực nhận kê đơn máy chạy hiệu suất ngừng máy KDIGO',
   fields:[
-    {key:'dialysate',label:'Dịch thẩm tách',unit:'mL/giờ',min:0},
-    {key:'replacement',label:'Dịch thay thế',unit:'mL/giờ',min:0},
-    {key:'net',label:'Dịch rút ròng',unit:'mL/giờ',min:0},
+    {key:'dialysate',label:'Dịch thẩm tách',...flowRate,min:0},
+    {key:'replacement',label:'Dịch thay thế',...flowRate,min:0},
+    {key:'net',label:'Dịch rút ròng',...flowRate,min:0},
     {key:'weight',label:'Cân nặng',unit:'kg'},
     {...hours,wide:true}
   ],
@@ -29,12 +32,13 @@ const crrtDose = {
     return {rows:[
       ['Liều trung bình 24 giờ',dose*ratio,'mL/kg/giờ',1],
       ['Liều kê khi máy chạy',dose,'mL/kg/giờ',1],
+      ['Tỷ lệ thực nhận ước tính',ratio*100,'%',1]
+    ],details:[
       ['Dịch thải khi máy chạy',flow,'mL/giờ',1],
       ['Dịch thải trung bình',flow*ratio,'mL/giờ',1],
-      ['Tỷ lệ thực nhận ước tính',ratio*100,'%',1],
       ['Thời gian ngừng máy',24-p.hours,'giờ',1],
       ['Tỷ lệ ngừng máy',(1-ratio)*100,'%',1]
-    ],warnings:p.hours<=21.6?['Máy ngừng ít nhất 10% thời gian trong ngày. Kiểm tra lượng dịch thải thực nhận.']:[]};
+    ],warnings:downtimeWarnings(p.hours)};
   },
   formulas:[
     'Dịch thải = dịch thẩm tách + dịch thay thế + dịch rút ròng.',
@@ -58,28 +62,24 @@ const filter = {
     effluent,
     {key:'dilution',label:'Vị trí pha loãng',choices:{post:'Hậu pha loãng',pre:'Tiền pha loãng'},initial:'post',wide:true},
     {...blood,show:pre},
-    {key:'hct',label:'Tỷ lệ thể tích hồng cầu (Hct)',unit:'%',max:100,show:pre},
-    {key:'preFlow',label:'Dịch tiền pha loãng',unit:'mL/giờ',wide:true,show:pre}
+    {key:'hct',label:'Tỷ lệ thể tích hồng cầu (Hct)',unit:'%',max:100,placeholder:'Ví dụ 30',show:pre},
+    {key:'preFlow',label:'Dịch tiền pha loãng',...flowRate,wide:true,show:pre}
   ],
   example:{source:'known',sc:0.8,effluent:2100,dilution:'pre',blood:200,hct:30,preFlow:1000},
   compute:p=>{
     const s=p.source==='measured'?p.uf/p.plasma:p.source==='binding'?1-p.binding/100:p.sc;
     if(s>1) throw new Error('Sc tính được vượt 1. Kiểm tra lại mẫu và đơn vị nồng độ.');
     const uncorrected=s*p.effluent/60;
-    const rows=[],warnings=[];
+    const rows=[],details=[],warnings=[];
     if(pre(p)){
-      if(p.hct>=100) throw new Error('Hct phải nhỏ hơn 100%.');
-      if(p.hct<=1) warnings.push('Hct nhập theo phần trăm. Kiểm tra lại nếu bạn đã nhập 0,3 thay cho 30%.');
-      if(p.preFlow>p.effluent) throw new Error('Dịch tiền pha loãng vượt tổng dịch thải. Kiểm tra đơn vị mL/giờ.');
-      const qp=p.blood*(1-p.hct/100);
-      const factor=qp/(qp+p.preFlow/60);
-      rows.push(['CL tiền pha loãng',uncorrected*factor,'mL/phút',2],
-        ['Lưu lượng huyết tương Qp',qp,'mL/phút',2],
+      const {qp,factor}=preDilution(p,p.effluent);
+      rows.push(['CL tiền pha loãng',uncorrected*factor,'mL/phút',2]);
+      details.push(['Lưu lượng huyết tương Qp',qp,'mL/phút',2],
         ['Hệ số pha loãng',factor,'',3]);
     }
     rows.push(['CL hậu pha loãng',uncorrected,'mL/phút',2],['Hệ số sàng Sc',s,'',3]);
     if(p.source==='binding')warnings.push('Ước tính Sc từ tỷ lệ gắn protein chỉ phù hợp với phân tử nhỏ.');
-    return {rows,warnings};
+    return {rows,details,warnings};
   },
   formulas:[
     'Sc = nồng độ dịch siêu lọc / nồng độ huyết tương. Với phân tử nhỏ, Sc ≈ 1 − % gắn protein / 100.',
@@ -100,7 +100,7 @@ const total = {
     crcl,
     {key:'normalCrcl',label:'CrCl bình thường',unit:'mL/phút'},
     outside,sc,effluent,
-    {key:'dose',label:'Liều duy trì bình thường',unit:'mg',optional:true,placeholder:'Tùy chọn'}
+    {key:'dose',label:'Liều duy trì bình thường',unit:'mg',noGrouping:true,optional:true,placeholder:'Tùy chọn'}
   ],
   example:{normal:200,fe:0.7,crcl:15.625,normalCrcl:120,outside:50,sc:0.9,effluent:2100},
   compute:p=>{
@@ -109,16 +109,17 @@ const total = {
     const cl=p.outside+kidney+membrane;
     const ratio=cl/p.normal;
     if(!cl) throw new Error('CL toàn phần bằng 0. Kiểm tra lại các thành phần thanh thải.');
-    const rows=[
-      ['CL toàn phần',cl,'mL/phút',2],
+    const rows=[['CL toàn phần',cl,'mL/phút',2],['Tỷ lệ liều so với bình thường',ratio,'',2]];
+    if(p.dose!==undefined)rows.push(['Liều duy trì mô phỏng',p.dose*ratio,'mg',2]);
+    const details=[
       ['CL thận tồn dư',kidney,'mL/phút',2],
       ['CL qua quả lọc',membrane,'mL/phút',2],
       ['Tỷ trọng của quả lọc',100*membrane/cl,'%',1],
-      ['Tỷ lệ liều so với bình thường',ratio,'',2],
-      ['Tỷ lệ nếu bỏ qua tồn dư',(cl-kidney)/p.normal,'',2]
+      ['Tỷ lệ nếu bỏ qua tồn dư',(p.outside+membrane)/p.normal,'',2]
     ];
-    if(p.dose!==undefined)rows.push(['Liều duy trì mô phỏng',p.dose*ratio,'mg',2]);
-    return {rows,warnings:[estimated]};
+    const warnings=[estimated];
+    if(ratio>1)warnings.push('CL toàn phần vượt CL bình thường. Kiểm tra lại các thành phần thanh thải và giới hạn liều của thuốc.');
+    return {rows,details,warnings};
   },
   formulas:[
     'CL thận tồn dư ≈ fe × CL thuốc bình thường × CrCl niệu / CrCl bình thường.',
@@ -126,7 +127,7 @@ const total = {
     'Tỷ lệ liều = CL toàn phần / CL thuốc bình thường. Liều mô phỏng = liều duy trì bình thường × tỷ lệ liều.'
   ],
   notes:[
-    'fe là phần thuốc thải nguyên dạng qua thận, nhập từ 0 đến 1. Ví dụ dùng CrCl bình thường giả định 120 mL/phút vì sổ tay chưa ghi giá trị này.',
+    'fe là phần thuốc thải nguyên dạng qua thận, nhập từ 0 đến 1. Ví dụ dùng CrCl tham chiếu 120 mL/phút theo mục 3 của tài liệu tính liều CRRT.',
     'Mô phỏng khi máy chạy liên tục, chưa hiệu chỉnh tiền pha loãng. Giữ cùng khoảng liều khi so sánh. Không áp dụng tỷ lệ cho liều nạp.',
     'Khi quả lọc chiếm hơn 25–30% CL toàn phần, cần lưu ý ảnh hưởng của lọc máu. CL ngoài thận có thể thay đổi theo thời gian.',stable
   ]
@@ -146,7 +147,7 @@ const quick = {
 const meropenem = {
   id:'crrt-meropenem', section:'8.3', title:'Thanh thải meropenem',
   keywords:'CRRT Ulldemolins 2015 nước tiểu 24 giờ',
-  fields:[{key:'urine',label:'Thể tích nước tiểu 24 giờ',unit:'mL',min:0,wide:true}],
+  fields:[{key:'urine',label:'Thể tích nước tiểu 24 giờ',unit:'mL',noGrouping:true,min:0,wide:true}],
   example:{urine:900},
   compute:p=>({rows:[['CL meropenem',3.68+0.22*p.urine/100,'L/giờ',2]]}),
   formulas:['CL meropenem (L/giờ) = 3,68 + 0,22 × (thể tích nước tiểu 24 giờ / 100).'],
@@ -159,14 +160,13 @@ const interrupted = {
   example:{outside:50,residual:18,effluent:2100,sc:0.9,hours:18},
   compute:p=>{
     const membrane=p.sc*p.effluent/60, mean=membrane*p.hours/24;
-    const warnings=[estimated];
-    if(24-p.hours>4)warnings.push('Máy đã ngừng trên 4 giờ. Sổ tay dẫn mốc xem xét lại liều 4–6 giờ từ tổng quan nhi khoa, chưa được xác nhận cho người lớn.');
     return {rows:[
       ['CL trung bình trong ngày',p.outside+p.residual+mean,'mL/phút',2],
-      ['CL qua quả lọc trung bình',mean,'mL/phút',2],
+      ['CL qua quả lọc trung bình',mean,'mL/phút',2]
+    ],details:[
       ['CL qua quả lọc khi máy chạy',membrane,'mL/phút',2],
       ['Thời gian ngừng máy',24-p.hours,'giờ',1]
-    ],warnings};
+    ],warnings:[estimated,...downtimeWarnings(p.hours)]};
   },
   formulas:['CL trung bình = CL ngoài thận + CL thận tồn dư + (Sc × dịch thải / 60) × số giờ máy chạy / 24.'],
   notes:['Dùng lưu lượng khi máy chạy. Không nhập lại giá trị đã hiệu chỉnh theo thời gian. Mô hình giả định các thành phần CL khác không đổi và chưa hiệu chỉnh tiền pha loãng.','Với vancomycin, sổ tay lưu ý đo nồng độ trước liều kế tiếp.']
@@ -192,7 +192,7 @@ const supplement = {
   id:'ihd-sled-supplement', section:'9.1', title:'Liều bổ sung sau lọc',
   keywords:'IHD SLED bù liều phần bị thải thẩm tách',
   fields:[
-    {key:'dose',label:'Liều đã dùng',unit:'mg'},
+    {key:'dose',label:'Liều đã dùng',unit:'mg',noGrouping:true},
     {key:'removed',label:'Tỷ lệ thải cả buổi',unit:'%',min:0,max:100}
   ],
   example:{dose:500,removed:40},

@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import calculators from '../src/icu/pk.js'
 import { evaluate } from '../src/icu/core.js'
+import {reading} from '../src/icu/reading.js'
 
 const get=(id,inputs)=>evaluate(calculators.find(calc=>calc.id===id),inputs)
 const values=(id,inputs)=>get(id,inputs).rows.map(([,value])=>value)
@@ -89,4 +90,21 @@ test('Beta-lactam · một mẫu không đủ tính fT>MIC',()=>{
   assert.throws(()=>get('beta-lactam',{mic:2,above:1}))
   assert.throws(()=>get('beta-lactam',{mic:2,interval:8,above:9}))
   assert.throws(()=>get('beta-lactam',{mic:0}))
+})
+
+test('PK · chặn nhầm đơn vị hàng nghìn và ngoại suy đáy về số 0 do tràn số',()=>{
+  for(const [id,p] of [
+    ['pk-css',{rate:'1,000',cl:5}],
+    ['cms-units',{unit:'cba',cba:'1.000'}],
+    ['cms-units',{unit:'cms',cms:'1,000'}],
+    ['polymyxin-units',{unit:'units',units:'500.000'}]
+  ])assert.throws(()=>get(id,p),/nhầm đơn vị|phân cách/)
+  assert.throws(()=>get('pk-extrapolation',{measured:15,ke:1,forward:1000}),/quá nhỏ/)
+  assert.equal(values('pk-css',{rate:1000,cl:5})[0],200)
+})
+
+test('Beta-lactam · fT>MIC chưa đủ toàn khoảng không hiện đạt 100%',()=>{
+  const percent=above=>reading(get('beta-lactam',{interval:8,mic:2,above}).rows.at(-1))
+  assert.equal(percent(8),'100')
+  assert.equal(percent(7.9999),'<100')
 })

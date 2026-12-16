@@ -54,7 +54,7 @@ const pk = [
   {
     id:'pk-css',section:'3',title:'Nồng độ khi truyền liên tục',
     keywords:'Css trạng thái ổn định CL tốc độ truyền',
-    fields:[{key:'rate',label:'Tốc độ truyền',unit:'mg/giờ'},{key:'cl',label:'Thanh thải (CL)',unit:'L/giờ'}],
+    fields:[{key:'rate',label:'Tốc độ truyền',unit:'mg/giờ',noGrouping:true},{key:'cl',label:'Thanh thải (CL)',unit:'L/giờ'}],
     example:{rate:100,cl:5},
     compute:p=>({rows:[['Nồng độ ổn định (Css)',p.rate/p.cl,'mg/L',3]]}),
     formulas:['Css = tốc độ truyền / CL.'],
@@ -77,7 +77,11 @@ const pk = [
         if(!Number.isFinite(peak))throw new Error('Giá trị ngoại suy quá lớn. Kiểm tra ke và đơn vị thời gian.')
         rows.push(['Đỉnh cuối truyền (Cmax)',peak,'mg/L',3])
       }
-      if(p.forward!==undefined)rows.push(['Đáy trước liều kế (Cmin)',p.measured*Math.exp(-p.ke*p.forward),'mg/L',3])
+      if(p.forward!==undefined){
+        const trough=p.measured*Math.exp(-p.ke*p.forward)
+        if(!trough)throw new Error('Giá trị ngoại suy quá nhỏ. Kiểm tra ke và đơn vị thời gian.')
+        rows.push(['Đáy trước liều kế (Cmin)',trough,'mg/L',3])
+      }
       return {rows}
     },
     formulas:['Cmax = C đo / exp(−ke × thời gian từ cuối truyền đến mẫu).','Cmin = C đo × exp(−ke × thời gian từ mẫu đến liều kế).'],
@@ -108,8 +112,8 @@ const pk = [
     fields:[
       {key:'unit',label:'Đơn vị trên chế phẩm',wide:true,choices:{miu:'MIU · triệu đơn vị',cba:'mg CBA · hoạt tính colistin dạng bazơ',cms:'mg CMS · colistimethat natri'},initial:'miu'},
       {key:'miu',label:'Số triệu đơn vị',wide:true,unit:'MIU',show:p=>p.unit==='miu'},
-      {key:'cba',label:'Hoạt tính colistin dạng bazơ',wide:true,unit:'mg CBA',show:p=>p.unit==='cba'},
-      {key:'cms',label:'Colistimethat natri',wide:true,unit:'mg CMS',show:p=>p.unit==='cms'}
+      {key:'cba',noGrouping:true,label:'Hoạt tính colistin dạng bazơ',wide:true,unit:'mg CBA',show:p=>p.unit==='cba'},
+      {key:'cms',noGrouping:true,label:'Colistimethat natri',wide:true,unit:'mg CMS',show:p=>p.unit==='cms'}
     ],
     example:{unit:'miu',miu:1},
     compute:p=>{
@@ -129,7 +133,7 @@ const pk = [
     fields:[
       {key:'unit',label:'Đơn vị đầu vào',choices:{mg:'Miligam',units:'Đơn vị'},wide:true,initial:'mg'},
       {key:'mg',label:'Khối lượng polymyxin B',unit:'mg',wide:true,show:p=>p.unit==='mg'},
-      {key:'units',label:'Hoạt lực polymyxin B',unit:'đơn vị',wide:true,show:p=>p.unit==='units'}
+      {key:'units',noGrouping:true,label:'Hoạt lực polymyxin B',unit:'đơn vị',wide:true,show:p=>p.unit==='units'}
     ],
     example:{unit:'units',units:500000},
     compute:p=>{
@@ -184,7 +188,7 @@ const pk = [
       if((p.interval===undefined)!==(p.above===undefined))throw new Error('Để tính fT>MIC, nhập cả thời gian trên MIC và khoảng liều, hoặc để trống cả hai.')
       if(p.interval!==undefined){
         if(p.above>p.interval)throw new Error('Thời gian trên MIC không thể dài hơn khoảng liều.')
-        rows.push(['fT>MIC',100*p.above/p.interval,'%',2])
+        rows.push(['fT>MIC',p.above===p.interval?100:100*p.above/p.interval,'%',2,[100,Infinity]])
       }
       return {rows,warnings:['Một mẫu đơn lẻ không xác định được fT>MIC. Chỉ nhập thời gian nồng độ tự do vượt MIC khi đã có dữ liệu theo thời gian.']}
     },

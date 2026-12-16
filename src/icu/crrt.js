@@ -19,23 +19,39 @@ function runningFlow(p) {
   return positive(sum, 'Tổng lưu lượng dịch thải');
 }
 
+// Qp giữ nguyên đơn vị của Qb. Chặn Hct dạng phân số ở tất cả các mẫu nhập %.
+export function plasmaFlow(qb, hct) {
+  if (!Number.isFinite(hct) || hct <= 1 || hct >= 100)
+    throw Error('Hct phải lớn hơn 1% và dưới 100%. Nhập 30 cho 30%, không nhập 0,3.');
+  return qb == null ? null : positive(qb * (100 - hct) / 100, 'Lưu lượng huyết tương');
+}
+
+export function preDilution(p, flow) {
+  const qp = plasmaFlow(positive(p.blood, 'Lưu lượng máu'), p.hct);
+  positive(p.preFlow, 'Dịch tiền pha loãng');
+  if (p.preFlow > flow) throw Error('Dịch tiền pha loãng vượt tổng dịch thải. Kiểm tra đơn vị mL/giờ.');
+  // Qp theo mL/phút, dịch bù nhập theo mL/giờ.
+  return {qp, factor:positive(qp / (qp + p.preFlow / 60), 'Hệ số tiền pha loãng')};
+}
+
 function dilutionFactor(p, flow, warnings) {
   if (p.dilution === 'post') return 1;
   if (p.dilution !== 'pre') throw Error('Chọn vị trí pha loãng.');
-  positive(p.blood, 'Lưu lượng máu');
-  positive(p.hct, 'Hct');
-  positive(p.preFlow, 'Dịch tiền pha loãng');
-  if (p.hct <= 1 || p.hct >= 100)
-    throw Error('Hct phải lớn hơn 1% và dưới 100%. Nhập 30 cho 30%, không nhập 0,3.');
-  if (p.preFlow > flow) throw Error('Dịch tiền pha loãng vượt tổng dịch thải. Kiểm tra đơn vị mL/giờ.');
+  const {factor} = preDilution(p, flow);
   if (p.flowMode === 'parts' && p.preFlow > p.replacement)
     throw Error('Dịch tiền pha loãng không được vượt tổng dịch thay thế.');
   if (p.flowMode === 'parts' && p.dialysate > 0)
     warnings.push('Mô hình một hệ số SC áp dụng hệ số pha loãng cho cả phần thẩm tách. Đối chiếu với mô hình CVVHDF tách riêng đối lưu và khuếch tán.');
 
-  // Qp is in mL/min. Convert only preFlow from mL/h to mL/min here.
-  const qp = p.blood * (1 - p.hct / 100);
-  return positive(qp / (qp + p.preFlow / 60), 'Hệ số tiền pha loãng');
+  return factor;
+}
+
+// §8.1 và §8.4. So sánh trực tiếp số giờ chạy để giữ đúng các mốc 90% và 80%.
+export function downtimeWarnings(hours) {
+  if (hours > 21.6) return [];
+  const quality = hours <= 19.2 ? ' Dịch thải thực nhận ước tính không quá 80% mức kê đơn.' : '';
+  const review = hours < 20 ? ' Máy ngừng trên 4 giờ. Mốc xem lại liều 4–6 giờ dựa trên tổng quan nhi khoa.' : '';
+  return ['Máy ngừng ít nhất 10% thời gian trong ngày.' + quality + review];
 }
 
 /**
@@ -77,8 +93,7 @@ export function filterKinetics(p) {
   const factor = dilutionFactor(p, flow, warnings);
   const onFilter = sc * flow / 60 * factor;
   const membrane = onFilter * uptime;
-  if (p.hours <= 21.6) warnings.push('Máy ngừng ít nhất 10% thời gian trong ngày. Kiểm tra dịch thải thực nhận.');
-  if (downtime > 4) warnings.push('Máy ngừng trên 4 giờ. Mốc xem xét lại liều 4–6 giờ trong sổ tay dựa trên tổng quan nhi khoa.');
+  warnings.push(...downtimeWarnings(p.hours));
   return {flow, meanFlow, membrane, onFilter, downtime, sc, factor, warnings};
 }
 

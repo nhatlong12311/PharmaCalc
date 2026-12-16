@@ -1,6 +1,8 @@
 // Tính liều thuốc trong CRRT, §4–5 và §8. Các chuỗi dành cho tra cứu.
 // CL tính bằng mL/phút trừ khi ghi rõ đơn vị khác. Vd có cả L và L/kg.
 // ‡ = CL toàn phần trừ CL quả lọc, có thể gồm một phần CL thận tồn dư.
+// inferredDose đánh dấu thuốc có hệ số ở mục 4 nhưng không được mục 5
+// xếp vào nhóm tính liều theo công thức và đích.
 export const crrtDrugs={
   meropenem:{
     name:'Meropenem',kind:'model',
@@ -132,7 +134,7 @@ export const crrtDrugs={
     }
   },
   daptomycin:{
-    name:'Daptomycin',kind:'model',
+    name:'Daptomycin',kind:'model',inferredDose:true,
     pk:{
       sc:'0,10–0,16',sa:'0,05–0,15 (in vitro)',outside:'Khoảng 5–6',vd:'0,23 L/kg',normal:'9–12',
       source:'Vilay 2011, Wenisch 2012, Gregoire 2021'
@@ -167,7 +169,7 @@ export const crrtDrugs={
     note:'1 MIU ≈ 33 mg CBA ≈ 80 mg CMS. Không kê theo mg CMS. Mức 440 mg CBA/ngày từng cho nồng độ ổn định trung bình 8,07 mg/L (De Pascale 2024). Màng AN69/PAN có thể hấp phụ colistin.'
   },
   levofloxacin:{
-    name:'Levofloxacin',kind:'model',
+    name:'Levofloxacin',kind:'model',inferredDose:true,
     pk:{
       sc:'0,77–0,96',sa:'0,76',outside:'Khoảng 26‡',vd:'0,9–1,5 L/kg',
       normal:'144–226, trong đó phần thận 96–142',source:'Hansen 2001, Guenter 2002, nhãn FDA'
@@ -179,7 +181,7 @@ export const crrtDrugs={
     note:'Màng AN69/PAN có thể hấp phụ levofloxacin.'
   },
   ciprofloxacin:{
-    name:'Ciprofloxacin',kind:'model',
+    name:'Ciprofloxacin',kind:'model',inferredDose:true,
     pk:{
       sc:'0,76',sa:'—',outside:'Chưa có số riêng. Quả lọc chiếm 21–32% của CL toàn phần 10,7–12,2 L/giờ.',
       vd:'1,25 L/kg',normal:'—',source:'Roberts DM 2015, Wallis 2001, Roger 2016'
@@ -194,7 +196,7 @@ export const crrtDrugs={
     regimen:{dose:'800 mg/ngày.',target:'AUC tự do/MIC ≥100.',source:'Muilwijk 2020'}
   },
   acyclovir:{
-    name:'Acyclovir',kind:'model',aliases:'aciclovir',
+    name:'Acyclovir',kind:'model',inferredDose:true,aliases:'aciclovir',
     pk:{
       sc:'0,92–0,98',sa:'—',outside:'29 (trên 1,73 m²)',vd:'—',normal:'327 (trên 1,73 m²)',
       source:'Boulieu 1997, nhãn FDA'
@@ -202,7 +204,7 @@ export const crrtDrugs={
     note:'Các giá trị CL đã chuẩn hóa theo diện tích da 1,73 m². Cần quy về mL/phút của bệnh nhân trước khi tính.'
   },
   ganciclovir:{
-    name:'Ganciclovir',kind:'model',
+    name:'Ganciclovir',kind:'model',inferredDose:true,
     pk:{
       sc:'0,76–0,95',sa:'—',outside:'Khoảng 20‡',vd:'0,64 L/kg',normal:'Khoảng 246',
       source:'Horvatits 2013, Bastien 1994, nhãn FDA'

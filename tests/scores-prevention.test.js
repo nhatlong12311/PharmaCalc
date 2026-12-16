@@ -96,3 +96,20 @@ test('Morse · đúng 45 điểm chưa vượt ngưỡng cao',()=>{
   assert.deepEqual(values(run('morse',{aid:30,iv:20})),[50,'Nguy cơ cao']);
   assert.throws(()=>run('morse',{aid:45}));
 });
+
+test('Mục 8 · kiểm tra trọng số từng yếu tố, kể cả lựa chọn cùng nhóm và nửa điểm',()=>{
+  // A correct maximum alone would not detect two swapped weights.
+  const weights={
+    padua:{cancer:3,vte:3,bed:3,thrombophilia:3,trauma:2,age:1,failure:1,ischemia:1,infection:1,bmi:1,hormones:1},
+    'improve-vte':{vte:3,thrombophilia:2,paralysis:2,cancer:2,bed:1,icu:1,age:1},
+    'icu-vte':{line:5,bed:4,vte:4,ventilation:2,hb:2,platelets:1},
+    khorana:{site:[1,2],platelets:1,hb:1,wbc:1,bmi:1},
+    'improve-bleeding':{ulcer:4.5,bleeding:4,platelets:4,age:[1.5,3.5],liver:2.5,renal:[1,2.5],icu:2.5,line:2,rheumatic:2,cancer:2,male:1},
+    morse:{falls:25,secondary:15,aid:[15,30],iv:20,gait:[10,20],awareness:15}
+  };
+  for(const [id,criteria] of Object.entries(weights)){
+    for(const [key,points] of Object.entries(criteria)){
+      for(const value of [points].flat())assert.equal(values(run(id,{[key]:value}))[0],value,id+' '+key);
+    }
+  }
+});

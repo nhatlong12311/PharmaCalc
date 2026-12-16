@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import calculators from '../src/icu/electro.js'
 import {evaluate} from '../src/icu/core.js'
+import {reading} from '../src/icu/reading.js'
 
 const byId = new Map(calculators.map(c => [c.id,c]))
 function run(id,inputs=byId.get(id).example) {
@@ -50,6 +51,15 @@ test('Khoảng trống anion · Tự động dùng AG hiệu chỉnh cho tỷ s�
   assert.throws(()=>run('delta-ratio',{ag:31,hco3:24}))
   assert.throws(()=>run('delta-ratio',{ag:12,hco3:12}))
 })
+test('Tỷ số delta · chính xác ở mốc thập phân, hiển thị bên ngoài ngưỡng khi làm tròn',()=>{
+  for(const [ag,hco3,ratio] of [[35.8,0.2,1],[43.2,8.4,2]]){
+    const rows=run('delta-ratio',{ag,hco3}).rows
+    assert.equal(rows[0][1],ratio)
+    assert.match(rows[1][1],/đơn thuần/)
+  }
+  assert.equal(reading(run('delta-ratio',{ag:23.99,hco3:12}).rows[0]),'<1')
+  assert.equal(reading(run('delta-ratio',{ag:36.01,hco3:12}).rows[0]),'>2')
+})
 test('PaCO₂ · Công thức Winter và kiềm chuyển hóa với giới hạn ±2 mmHg', () => {
   assert.deepEqual(run('paco2').rows.map(r=>r[1]),[26,24,28])
   near(value('paco2',{hco3:30,disorder:'alk'}),42)
@@ -72,6 +82,8 @@ test('Natri hiệu chỉnh · Trên 400 mg/dL hiển thị hai hệ số, tại 
   assert.equal(result.rows.length,1)
   near(result.rows[0][1],132.8)
   assert.throws(()=>run('na-glucose',{unit:'us',na:128,glucose:70}))
+  assert.throws(()=>run('na-glucose',{unit:'us',na:128,glucose:'1.200'}),/nhầm đơn vị/)
+  near(value('na-glucose',{unit:'us',na:128,glucose:'1200'}),154.4)
 })
 test('Nước tự do và Adrogué–Madias · Hệ số nước cơ thể, dịch NaCl 3%, K⁺ dịch', () => {
   near(value('free-water'),48/7)
@@ -91,6 +103,14 @@ test('Hạ natri mạn · So sánh trong 24 giờ, các mốc 8, 10 và 12 mmol/
     assert.equal(result.warnings.length,n)
     if (change>12) assert.match(result.warnings.at(-1),/vượt 12/)
   }
+  for(const [end,limit,n] of [[128.3,8,1],[130.3,10,2],[132.3,12,3]]){
+    const result=run('na-change',{start:'120,3',end})
+    assert.equal(result.rows[0][1],limit)
+    assert.equal(result.warnings.length,n)
+    const over=run('na-change',{start:120.3,end:end+0.001})
+    assert.equal(reading(over.rows[0]),'>'+limit)
+    assert.match(over.warnings.at(-1),new RegExp('vượt .*'+limit))
+  }
 })
 test('FENa, FEUrê · Creatinin cùng đơn vị và khác đơn vị, chia cho 0', () => {
   near(value('fena'),0.2717391304347826)
@@ -103,6 +123,10 @@ test('FENa, FEUrê · Creatinin cùng đơn vị và khác đơn vị, chia cho 
   }
   assert.throws(()=>run('fena',{na:138,naUrine:15,...mixed,crUrineMilli:0}))
   assert.throws(()=>run('feurea',{ureaBloodSI:0,ureaUrineSI:140,...mixed}))
+  assert.throws(()=>run('fena',{na:138,naUrine:15,...micro,crUrineMicro:'7.072'}),/nhầm đơn vị/)
+  near(value('fena',{na:138,naUrine:15,...mixed,crUrineMilli:'7,072'}),value('fena'))
+  assert.equal(reading(run('fena',{na:140,naUrine:55.99,...mixed}).rows[0]),'<1')
+  assert.equal(reading(run('feurea',{ureaBloodSI:10,ureaUrineSI:140.01,...mixed}).rows[0]),'>35')
 })
 test('KCl và MgSO₄ · Chỉ ước tính xuôi theo lượng đã biết', () => {
   assert.deepEqual(run('potassium').rows.map(r=>r[1]),[0.1,0.05])

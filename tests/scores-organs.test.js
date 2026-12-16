@@ -78,9 +78,16 @@ test('CURB-65 · giữ trống phân loại chưa nêu cho 2 điểm',()=>{
 test('Chỉ số sốc · xét ngưỡng trên tỷ số chưa làm tròn và không cho chia cho 0',()=>{
   const index=pulse=>values(run('shock-index',{pulse,sbp:100}));
   for(const pulse of [50,70])assert.match(index(pulse)[1],/Bình thường/);
-  assert.match(values(run('shock-index',{pulse:'70,7',sbp:101}))[1],/Bình thường/);
+  assert.deepEqual(values(run('shock-index',{pulse:'70,7',sbp:101})),[0.7,'Bình thường (0,5–0,7)']);
   for(const pulse of [49,71,'99,99'])assert.match(index(pulse)[1],/Chưa nêu/);
   assert.deepEqual(index(100),[1,'Bất thường (≥1)']);
   assert.throws(()=>run('shock-index',{pulse:80,sbp:0}));
   assert.throws(()=>run('shock-index',{pulse:-1,sbp:100}));
+});
+
+test('Chỉ số sốc · định dạng tiếng Việt không làm tròn 0,4995 thành mốc 0,5',()=>{
+  const {rows}=run('shock-index',{pulse:'99,9',sbp:200});
+  const [,ratio,,digits]=rows[0];
+  assert.match(rows[1][1],/Chưa nêu/);
+  assert.equal(ratio.toLocaleString('vi-VN',{maximumFractionDigits:digits}),'0,4995');
 });

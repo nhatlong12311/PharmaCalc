@@ -12,13 +12,13 @@ test('CRRT · liều lọc thực nhận ước tính, kể cả khi ngừng má
   const id='crrt-dose';
   const full=example(id);
   assert.equal(full.rows[0][1],26.25);
-  assert.equal(full.rows[2][1],2100);
+  assert.equal(full.details[0][1],2100);
   const part=example(id,{hours:18});
   assert.equal(part.rows[0][1],19.6875);
-  assert.equal(part.rows[3][1],1575);
-  assert.equal(part.rows[4][1],75);
-  assert.equal(part.rows[5][1],6);
-  assert.equal(part.rows[6][1],25);
+  assert.equal(part.details[1][1],1575);
+  assert.equal(part.rows[2][1],75);
+  assert.equal(part.details[2][1],6);
+  assert.equal(part.details[3][1],25);
   assert.ok(part.warnings.length);
   assert.equal(example(id,{hours:0}).rows[0][1],0);
   assert.throws(()=>example(id,{weight:0}));
@@ -27,14 +27,15 @@ test('CRRT · liều lọc thực nhận ước tính, kể cả khi ngừng má
 });
 
 test('CRRT · hiệu chỉnh tiền pha loãng bằng Qp và quy đổi phút sang giờ',()=>{
-  const id='crrt-filter', rows=example(id).rows;
+  const id='crrt-filter', {rows,details}=example(id);
   close(rows[0][1],25.02127659574468);
-  assert.equal(rows[1][1],140);
-  close(rows[2][1],8400/9400);
-  assert.equal(rows[3][1],28);
+  assert.equal(details[0][1],140);
+  close(details[1][1],8400/9400);
+  assert.equal(rows[1][1],28);
   const post=example(id,{dilution:'post',hct:100});
   assert.equal(post.rows[0][1],28);
-  assert.throws(()=>example(id,{hct:100}));
+  for(const hct of [100,1,'0,3','0.300'])assert.throws(()=>example(id,{hct}),/Hct/);
+  close(example(id,{hct:'30,0',sc:'0,800'}).rows[0][1],25.02127659574468);
   assert.throws(()=>example(id,{sc:1.5}));
   assert.throws(()=>example(id,{preFlow:3000}));
 });
@@ -54,20 +55,50 @@ test('CRRT · hệ số sàng từ hai mẫu hoặc gắn protein',()=>{
 
 test('CRRT · CL tồn dư, CL toàn phần và tỷ lệ liều chưa làm tròn',()=>{
   const id='crrt-total', baseline=example(id);
-  assert.equal(baseline.rows.length,6);
+  assert.equal(baseline.rows.length,2);
+  assert.equal(baseline.details.length,4);
   close(baseline.rows[0][1],99.72916666666667);
-  close(baseline.rows[1][1],18.229166666666668);
-  assert.equal(baseline.rows[2][1],31.5);
-  close(baseline.rows[4][1],0.49864583333333335);
-  close(baseline.rows[5][1],0.4075);
+  close(baseline.details[0][1],18.229166666666668);
+  assert.equal(baseline.details[1][1],31.5);
+  close(baseline.rows[1][1],0.49864583333333335);
+  close(baseline.details[3][1],0.4075);
   const adjusted=example(id,{crcl:0,dose:1000});
-  close(adjusted.rows[6][1],407.5);
+  close(adjusted.rows[2][1],407.5);
+  assert.match(example(id,{crcl:120}).warnings.join(' '),/CL toàn phần vượt/);
   assert.throws(()=>example(id,{normalCrcl:0}));
   assert.throws(()=>example(id,{fe:70}));
   assert.throws(()=>example(id,{crcl:0,outside:0,sc:0}));
   assert.equal(example('crrt-quick').rows[0][1],50.625);
   close(example('crrt-meropenem').rows[0][1],5.66);
   close(run('crrt-meropenem',{urine:0}).rows[0][1],3.68);
+});
+
+test('CRRT và IHD · từ chối số hàng nghìn dễ hiểu nhầm thành số thập phân',()=>{
+  const risks={
+    'crrt-dose':['dialysate','replacement','net'],
+    'crrt-filter':['effluent','preFlow'],
+    'crrt-total':['effluent','dose'],
+    'crrt-quick':['effluent'],
+    'crrt-meropenem':['urine'],
+    'crrt-interrupted':['effluent'],
+    'ihd-sled-supplement':['dose']
+  };
+  for(const [id,keys] of Object.entries(risks))for(const key of keys)
+    for(const n of ['2.100','2,100','1.000','1,000'])
+      assert.throws(()=>example(id,{[key]:n}),/1000/,id+' '+key);
+  assert.equal(example('crrt-filter',{dilution:'post',preFlow:'1.000',effluent:'2100'}).rows[0][1],28);
+});
+
+test('CRRT §8.1 và §8.4 · ba ngưỡng thời gian không dùng kết quả làm tròn',()=>{
+  for(const id of ['crrt-dose','crrt-interrupted']){
+    const notes=hours=>example(id,{hours}).warnings.join(' ');
+    assert.doesNotMatch(notes('21,601'),/10%/);
+    assert.match(notes('21,6'),/10%/);
+    assert.doesNotMatch(notes(20),/trên 4 giờ/);
+    assert.match(notes('19,999'),/trên 4 giờ.*nhi khoa/);
+    assert.doesNotMatch(notes('19,201'),/80%/);
+    assert.match(notes('19,2'),/80%/);
+  }
 });
 
 test('CRRT gián đoạn · chỉ giảm phần CL qua lọc theo thời gian',()=>{

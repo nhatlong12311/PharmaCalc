@@ -1,9 +1,10 @@
 import {useLayoutEffect, useRef} from 'react';
 import {drawChart} from '../chart.js';
+import {reading} from './reading.js';
 import '../chart.css';
 import './vanco-chart.css';
 
-const fmt = value => value.toLocaleString('vi-VN', {maximumFractionDigits: 3, useGrouping: false});
+const fmt = (value,bounds) => reading(['',value,'',3,bounds]);
 
 function IntermittentChart({chart}) {
   const host = useRef(null);
@@ -46,7 +47,7 @@ function ContinuousChart({css, cssTarget}) {
   return <figure className="vanco-chart">
     <figcaption>Nồng độ ổn định (Css)</figcaption>
     <div className="vanco-css-values">
-      <span><i className="vanco-obs"/>Đo được <b>{fmt(css)} mg/L</b></span>
+      <span><i className="vanco-obs"/>Đo được <b>{fmt(css,[20,25])} mg/L</b></span>
       <span><i className="vanco-target"/>Đích <b>{fmt(cssTarget)} mg/L</b></span>
     </div>
     <div className="vanco-css-scale" aria-hidden="true">

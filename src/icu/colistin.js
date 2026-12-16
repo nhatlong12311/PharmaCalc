@@ -1,5 +1,9 @@
 // Sổ tay ICU, §6.1. Keep the table's MIU values alongside CBA as printed.
 // A single conversion factor would not reproduce the original table.
+import {bodySize,cgLimits,cockcroftGault} from './renal.js';
+import {atCutoff} from './precision.js';
+import {nvi} from './reading.js';
+
 export const cmsTable=[
   [90,360,10.9],[80,340,10.3],[70,300,9],[60,275,8.35],[50,245,7.4],
   [40,220,6.65],[30,195,5.9],[20,175,5.3],[10,160,4.85],[5,145,4.4],[0,130,3.95]
@@ -11,6 +15,7 @@ const useCg=p=>normal(p)&&p.method!=='fda';
 const estimate=p=>useCg(p)&&p.input==='calc';
 const needsSize=p=>estimate(p)||(normal(p)&&p.method==='garonzik');
 const fda=p=>normal(p)&&p.method==='fda';
+const fdaWeight=p=>fda(p)&&!!p.category&&p.category!=='off';
 const fields=[
   {key:'rrt',label:'Phương thức lọc máu',choices:opts,initial:'none',wide:true},
   {key:'method',label:'Cách tính liều',choices:methods,initial:'consensus',wide:true,show:normal},
@@ -22,34 +27,34 @@ const fields=[
   {key:'age',label:'Tuổi',min:18,max:120,integer:true,unit:'tuổi',show:estimate},
   {key:'unit',label:'Đơn vị creatinin',choices:{mg:'mg/dL',si:'µmol/L'},initial:'mg',show:estimate},
   {key:'mg',label:'Creatinin huyết thanh',unit:'mg/dL',wide:true,show:p=>estimate(p)&&p.unit==='mg'},
-  {key:'si',label:'Creatinin huyết thanh',unit:'µmol/L',wide:true,show:p=>estimate(p)&&p.unit==='si'},
+  {key:'si',label:'Creatinin huyết thanh',unit:'µmol/L',wide:true,noGrouping:true,groupingMax:cgLimits.si.max,show:p=>estimate(p)&&p.unit==='si'},
   {key:'target',label:'Nồng độ đích',unit:'mg/L',show:p=>normal(p)&&p.method==='garonzik',wide:true},
   {key:'category',label:'Phân nhóm theo nhãn FDA',choices:{'':'Chọn nhóm chức năng thận',normal:'Chức năng thận bình thường',upper:'CrCl 50–79 mL/phút',middle:'CrCl 30–49 mL/phút',lower:'CrCl 10–29 mL/phút',off:'CrCl dưới 10 mL/phút'},initial:'',wide:true,show:fda},
-  {key:'basis',label:'Cân nặng theo nhãn',choices:{'':'Chọn loại cân nặng',actual:'Cân nặng thực tế',ideal:'IBW khi béo phì'},initial:'',wide:true,show:fda},
-  {key:'kg',label:'Cân nặng đã chọn',min:1,max:300,unit:'kg',show:fda,wide:true},
+  {key:'basis',label:'Cân nặng theo nhãn',choices:{'':'Chọn loại cân nặng',actual:'Cân nặng thực tế',ideal:'IBW khi béo phì'},initial:'',wide:true,show:fdaWeight},
+  {key:'kg',label:'Cân nặng đã chọn',min:1,max:300,unit:'kg',show:fdaWeight,wide:true},
   {key:'hours',label:'Lịch IHD trong ngày',choices:{'':'Chọn lịch lọc','off':'Ngày không lọc',h3:'Buổi lọc 3 giờ',h4:'Buổi lọc 4 giờ'},initial:'',wide:true,show:p=>p.rrt==='ihd'},
-  {key:'base',label:'Liều nền trước bù SLED',unit:'mg CBA/ngày',wide:true,show:p=>p.rrt==='sled'},
+  {key:'base',label:'Liều nền trước bù SLED',unit:'mg CBA/ngày',wide:true,noGrouping:true,show:p=>p.rrt==='sled'},
   {key:'duration',label:'Thời gian SLED trong ngày',unit:'giờ',max:24,wide:true,show:p=>p.rrt==='sled'}
 ];
-const display=x=>Number(x.toFixed(2)).toLocaleString('vi-VN',{useGrouping:false,maximumFractionDigits:2});
+const display=x=>nvi(x,2);
 const daily=(dose,miu=dose/33)=>[['Duy trì trong 24 giờ',dose,'mg CBA/ngày',2],['Tương đương khoảng',miu,'MIU/ngày',3]];
 const loading=[['Liều nạp theo đồng thuận','300 mg CBA (≈ 9 MIU)'],['Thời gian truyền liều nạp','0,5–1 giờ'],['Duy trì lần đầu','12–24 giờ sau liều nạp']];
 const noDose='Sổ tay không có liều tra bảng cho CrCl lớn hơn 0 và dưới 5 mL/phút.';
 // Correct floating point cancellation only within a few ULPs of a positive
 // lookup threshold. Never round an entered CrCl before selecting the row.
 function atBoundary(crcl){
-  const boundary=cmsTable.find(([x])=>x>0 && Math.abs(crcl-x)<=8*Number.EPSILON*x);
-  return boundary ? boundary[0] : crcl;
+  return cmsTable.reduce((value,[limit])=>atCutoff(value,limit),crcl);
 }
 function estimatedCrcl(p,adj,warnings){
   const inMg=p.unit==='mg',scr=p[p.unit];
   const unit=inMg?'mg/dL':'µmol/L';
   // Use the same input range as the main CrCl calculator as a warning only.
-  if(inMg ? scr<0.1||scr>25 : scr<8.84||scr>2210)
+  const {min,max}=cgLimits[p.unit];
+  if(scr<min||scr>max)
     warnings.push('Creatinin huyết thanh ngoài khoảng nhập của bộ tính CrCl. Có thể nhầm đơn vị mg/dL và µmol/L. Đối chiếu đơn vị đã chọn ('+unit+') với phiếu xét nghiệm.');
-  const factor=(140-p.age)*adj;
-  const mg=atBoundary(factor*((p.sex==='F'?0.85:1)/72)/(inMg?scr:scr/88.4));
-  const si=atBoundary(factor*(p.sex==='F'?1.04:1.23)/(inMg?scr*88.4:scr));
+  const params={age:p.age,sex:p.sex,weight:adj};
+  const mg=atBoundary(cockcroftGault({...params,scr:inMg?scr:scr/88.4,si:false}).value);
+  const si=atBoundary(cockcroftGault({...params,scr:inMg?scr*88.4:scr,si:true}).value);
   // Only the result for the selected unit enters the dose calculation.
   const selected=inMg?mg:si;
   if(p.method==='consensus'){
@@ -102,12 +107,13 @@ function compute(p){
   }
   let crcl=p.crcl,ibw;
   if(needsSize(p)){
-    ibw=(p.sex==='F'?45.5:50)+0.91*(p.height-152.4);
-    if(ibw<=0)throw Error('Kiểm tra chiều cao và cân nặng lý tưởng.');
+    const size=bodySize(p);
+    ibw=size.ideal;
     if(p.height<152.4)warnings.push('Chiều cao dưới 152,4 cm. Cần kiểm tra độ phù hợp của IBW.');
     info.push(['IBW theo sổ tay',ibw,'kg',2]);
     if(estimate(p)){
-      const adj=ibw+0.4*(p.weight-ibw);
+      // §6.1 specifies AdjBW regardless of the BMI rule in §2.2.
+      const adj=size.adjusted;
       crcl=estimatedCrcl(p,adj,warnings);
       info.push(['AdjBW tính CrCl',adj,'kg',2]);
     }
@@ -129,11 +135,11 @@ function compute(p){
     const range=lower===0?'0':index===0?'≥90':lower+' đến <'+cmsTable[index-1][0];
     const crclRow=info[info.length-1];
     // Make sure a value immediately below a threshold never looks like the next band.
-    if(index>0 && crcl>0 && Number(crcl.toFixed(3))>=cmsTable[index-1][0])
+    if(index>0 && crcl>0 && nvi(crcl,3)===nvi(cmsTable[index-1][0],3))
       crclRow[1]='<'+cmsTable[index-1][0];
     rows.push(...daily(dose,miu),['Mỗi 12 giờ',dose/2,'mg CBA',2],['Tương đương mỗi 12 giờ',miu/2,'MIU',3],...loading,...info,['Nhóm CrCl tra bảng',range,'mL/phút']);
     if(crcl>=80)warnings.push('Với CrCl ≥80 mL/phút, khả năng đạt nồng độ trung bình 2 mg/L còn thấp ngay cả ở liều cao nhất trong bảng.');
-    warnings.push('Đồng thuận 2019, ngoài nhãn. Xác nhận đã dùng liều nạp hay chưa trước khi xem xét phác đồ.');
+    warnings.push('Đồng thuận 2019, ngoài nhãn. '+(estimate(p)?'':'Kiểm tra CrCl đã tính với AdjBW. ')+'Xác nhận đã dùng liều nạp hay chưa trước khi xem xét phác đồ.');
   }
   return {rows,warnings};
 }

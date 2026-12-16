@@ -1,4 +1,6 @@
 // Sổ tay ICU người lớn, mục 12 và 13. Dùng số chưa làm tròn cho các bước trung gian.
+import {atCutoff} from './precision.js'
+
 const cardio = {group:'cardio', section:'12'}
 const nutrition = {group:'nutrition', section:'13'}
 const perKg = 'mcg/kg/phút'
@@ -88,15 +90,16 @@ const pf = {
   fields:[...oxygenFields,{key:'peep',label:'PEEP',unit:'cmH₂O',min:0,optional:true}],
   example:{oxygenPct:40,pao2:80,peep:5},
   compute:p=>{
-    const ratio=p.pao2/oxygen(p)
-    const rows=[['Tỷ số P/F',ratio,'mmHg',1]]
+    // Correct only floating-point noise at exact boundaries such as 57 / 0.57.
+    const raw=p.pao2/oxygen(p)
+    const limits=[300,200,100]
+    const ratio=limits.reduce((value,limit)=>atCutoff(value,limit),raw)
+    const rows=[['Tỷ số P/F',ratio,'mmHg',1,[0,limits.find(x=>ratio>x)??Infinity]]]
     const warnings=[]
     if(p.peep==null || p.peep<5){
       warnings.push('Chỉ đối chiếu các mức oxy hóa của ARDS khi có PEEP ≥ 5 cmH₂O.')
     } else {
-      // A decimal FiO₂ such as 57% can push an exact cut-off one ULP upwards.
-      const within=limit=>ratio<=limit*(1+2*Number.EPSILON)
-      const level=within(100)?'Nặng':within(200)?'Vừa':within(300)?'Nhẹ':'Trên 300 mmHg'
+      const level=ratio<=100?'Nặng':ratio<=200?'Vừa':ratio<=300?'Nhẹ':'Trên 300 mmHg'
       rows.push(['Mức theo tiêu chí oxy hóa',level])
       warnings.push('P/F và PEEP riêng lẻ chưa đủ để chẩn đoán ARDS. Cần đánh giá đầy đủ các tiêu chí Berlin.')
     }
@@ -135,47 +138,177 @@ const gradient = {
   notes:['Nhập áp suất khí quyển tại nơi đo. 760 mmHg là giá trị tham khảo ở mực nước biển.']
 }
 
+// Sổ tay bơm tiêm điện, mục 1.4 và 2. Không dùng chung hệ số giữa NEE và VIS.
+const models = {goradia:'NEE · Goradia 2021',kotani:'NEE · Kotani 2023',vis:'Điểm VIS'}
+const norForms = {base:'Bazơ hoặc đã quy về bazơ',tartrate:'Tartrat (÷ 2)',bitartrate:'Bitartrat (÷ 1,89)',chloride:'Hydroclorid (÷ 1,22)'}
+const saltFactors = {base:1,tartrate:2,bitartrate:1.89,chloride:1.22}
 const agents = [
-  ['nor','Noradrenalin dạng bazơ',1],['epi','Adrenalin',1],
-  ['phenyl','Phenylephrin',0.1],['dopa','Dopamin',0.01],['vaso','Vasopressin',2.5]
+  {key:'nor',label:'Noradrenalin'},
+  {key:'epi',label:'Adrenalin'},
+  {key:'dopa',label:'Dopamin'},
+  {key:'phenyl',label:'Phenylephrin',show:p=>p.model!=='vis'},
+  {key:'angII',label:'Angiotensin II',unit:'ng/kg/phút',show:p=>p.model==='kotani'},
+  {key:'terli',label:'Terlipressin',show:p=>p.model==='kotani'},
+  {key:'dobutamine',label:'Dobutamin',show:p=>p.model==='vis'},
+  {key:'milrinone',label:'Milrinon',show:p=>p.model==='vis'},
+  {key:'vaso',label:'Vasopressin · liều toàn thân',unit:'đơn vị/phút'}
 ]
+const positiveInput=value=>Number(String(value).replace(',','.'))>0
 const nee = {
-  ...cardio, id:'norepinephrine-equivalent', title:'Liều noradrenalin tương đương',
-  keywords:'nee ne norepinephrine epinephrine base bazơ vận mạch adrenalin phenylephrin dopamin vasopressin sốc',
-  fields:agents.map(([key,label])=>({key,label,unit:key==='vaso'?'đơn vị/phút':perKg,min:0,optional:true,wide:true})),
+  ...cardio, id:'norepinephrine-equivalent', title:'Noradrenalin tương đương (NEE) và VIS',
+  keywords:'nee vis ne norepinephrine epinephrine base bazơ muối tartrat vận mạch adrenalin phenylephrin dopamin vasopressin sốc kotani goradia angiotensin terlipressin dobutamin milrinon',
+  fields:[
+    {key:'model',label:'Công thức',choices:models,initial:'goradia',wide:true},
+    ...agents.flatMap(agent=>{
+      const field={unit:perKg,min:0,optional:true,wide:true,...agent}
+      if(agent.key!=='nor') return [field]
+      return [field,{key:'norForm',label:'Dạng noradrenalin đã nhập',choices:norForms,initial:'base',
+        show:p=>positiveInput(p.nor)}]
+    }),
+    {key:'vasoWeight',label:'Cân nặng để tính VIS',unit:'kg',show:p=>p.model==='vis'&&positiveInput(p.vaso)}
+  ],
   example:{nor:0.2,vaso:0.03},
-  compute:p=>{
-    const entered=agents.filter(([key])=>p[key]!=null)
-    if(!entered.length) throw new Error('Nhập ít nhất một tốc độ truyền thuốc vận mạch.')
-    const total=entered.reduce((sum,[key,,factor])=>sum+p[key]*factor,0)
-    const warnings=['Nhập noradrenalin theo khối lượng dạng bazơ. Kiểm tra nhãn vì khối lượng muối bitartrat có thể gấp khoảng hai lần khối lượng dạng bazơ.']
-    if(total>0.5+1e-12) warnings.push('Tổng liều vượt mốc 0,5 mcg/kg/phút của sổ tay. Cần đánh giá lâm sàng tình trạng sốc kháng trị.')
-    return {rows:[['Noradrenalin tương đương',total,perKg,4]],warnings}
+  exampleFor({model='goradia'}){
+    if(model==='goradia')return this.example
+    return {model,nor:0.3,epi:0.1,vaso:0.03,...(model==='vis'?{vasoWeight:60}:{})}
   },
-  formulas:['Tổng tương đương = noradrenalin dạng bazơ + adrenalin + phenylephrin / 10 + dopamin / 100 + vasopressin × 2,5.'],
-  notes:['Vasopressin tính bằng đơn vị/phút. Các thuốc còn lại tính bằng mcg/kg/phút. Chỉ cộng các thuốc đã nhập và đang truyền đồng thời.', 'Dùng để ước tính tổng mức hỗ trợ vận mạch. Không dùng trực tiếp làm liều thay thế từng thuốc.']
+  compute:p=>{
+    if(!agents.some(({key})=>p[key]!=null)) throw new Error('Nhập ít nhất một tốc độ truyền thuốc đang dùng.')
+    const {nor=0,epi=0,dopa=0,phenyl=0,angII=0,terli=0,dobutamine=0,milrinone=0,vaso=0}=p
+    const base=nor/saltFactors[p.norForm??'base']
+    const rows=[],warnings=[]
+    if(p.model==='vis'){
+      // Keep the pump input in units/min for all three models and normalize only here.
+      const vasoKg=vaso>0?vaso/p.vasoWeight:0
+      const vis=dopa+dobutamine+100*(epi+base)+10*milrinone+10000*vasoKg
+      rows.push(['Điểm VIS',vis,'điểm',3])
+      if(vaso>0){
+        rows.push(['Vasopressin theo cân nặng',vasoKg,'đơn vị/kg/phút',7])
+        warnings.push('VIS đã chia liều vasopressin toàn thân cho cân nặng. Chỉ nhập đơn vị/phút, không nhập đơn vị/kg/phút.')
+      }
+    } else {
+      const sum=base+epi+dopa/100+vaso*2.5+
+        (p.model==='kotani'?phenyl*0.06+angII*0.0025+terli*10:phenyl/10)
+      const total=atCutoff(sum,0.5)
+      rows.push([models[p.model],total,perKg,4,[0,0.5]])
+      if(p.model==='goradia'&&total>0.5)
+        warnings.push('Tổng liều vượt mốc 0,5 mcg/kg/phút của sổ tay. Cần đánh giá lâm sàng tình trạng sốc kháng trị.')
+      warnings.push('NEE ước tính mức hỗ trợ vận mạch. Không dùng trực tiếp làm liều thay thế từng thuốc.')
+    }
+    if(nor>0){
+      if(p.norForm!=='base') rows.push(['Noradrenalin quy về bazơ',base,perKg,5])
+      warnings.push('Đối chiếu dạng muối và lượng tương đương dạng bazơ trên nhãn. Hệ số muối chỉ gần đúng. Không quy đổi hai lần.')
+    }
+    if(vaso>0.07) warnings.push('Kiểm tra đơn vị vasopressin. Với sốc nhiễm khuẩn, dữ liệu trên 0,07 đơn vị/phút còn hạn chế.')
+    return {rows,warnings}
+  },
+  formulas:[
+    'NEE Goradia = noradrenalin + adrenalin + dopamin / 100 + phenylephrin / 10 + 2,5 × vasopressin.',
+    'NEE Kotani = noradrenalin + adrenalin + dopamin / 100 + 0,06 × phenylephrin + 2,5 × vasopressin + 0,0025 × angiotensin II + 10 × terlipressin.',
+    'VIS = dopamin + dobutamin + 100 × (adrenalin + noradrenalin) + 10 × milrinon + 10 000 × vasopressin theo kg.',
+    'Nhập vasopressin theo đơn vị/phút. Riêng VIS chia liều này cho cân nặng để có đơn vị/kg/phút. Angiotensin II dùng ng/kg/phút. Các thuốc khác dùng mcg/kg/phút.'
+  ],
+  notes:[
+    'Chỉ nhập các thuốc truyền đồng thời. Các hệ số NEE chưa được thẩm định theo kết cục lâm sàng.',
+    'Dùng noradrenalin dạng bazơ. Khi chỉ có hàm lượng muối, sổ tay ước tính bazơ bằng tartrat / 2, bitartrat / 1,89 hoặc hydroclorid / 1,22. Nếu nhãn đã ghi lượng tương đương bazơ thì dùng trực tiếp lượng này.'
+  ]
 }
 
+// Sổ tay bơm tiêm điện, mục 1. Khóa nhập riêng cho từng đơn vị để không
+// diễn giải lại liều cũ khi đổi giữa mg, mcg, đơn vị, phút, giờ và theo kg.
+const doseUnits = {
+  dose:{mass:'mcg',kg:true,minute:true},
+  mcgMin:{mass:'mcg',minute:true},
+  mgKgHour:{mass:'mg',kg:true},
+  mgHour:{mass:'mg',noGrouping:true},
+  mcgKgHour:{mass:'mcg',kg:true},
+  mcgHour:{mass:'mcg',noGrouping:true},
+  unitsKgHour:{mass:'đơn vị',kg:true},
+  unitsHour:{mass:'đơn vị',noGrouping:true},
+  unitsMin:{mass:'đơn vị',minute:true}
+}
+const doseLabel=({mass,kg,minute})=>mass+(kg?'/kg':'')+(minute?'/phút':'/giờ')
+const doseChoices=Object.fromEntries(Object.entries(doseUnits).map(([key,spec])=>[key,doseLabel(spec)]))
+const byUnits=p=>doseUnits[p.doseUnit]?.mass==='đơn vị'
+const concentrationKeys={mcg:'concentration',mg:'concentrationMg','đơn vị':'concentrationUnits'}
+
+// Liều, số ống, lượng mỗi ống (mg hoặc đơn vị). Mẫu 50 mL, 60 kg của sổ tay bơm tiêm.
+const pumpExamples={
+  dose:[0.25,10,1],mcgMin:[10,10,1],
+  mgKgHour:[0.05,10,5],mgHour:[5,10,5],
+  mcgKgHour:[1.4,10,0.1],mcgHour:[100,10,0.1],
+  unitsKgHour:[18,1,25000],unitsHour:[1080,1,25000]
+}
 const syringe = {
-  ...cardio, id:'syringe-rate', title:'Tốc độ bơm tiêm điện',keywords:'vận mạch truyền dịch bơm tiêm nồng độ pha ml giờ noradrenalin',
+  ...cardio, id:'syringe-rate', title:'Liều và tốc độ bơm tiêm điện',
+  keywords:'vận mạch truyền dịch bơm tiêm nồng độ pha ml giờ noradrenalin adrenalin midazolam fentanyl heparin vasopressin số ống',
   fields:[
-    {key:'dose',label:'Liều đã chỉ định',unit:perKg,wide:true},
-    {key:'weight',label:'Cân nặng tính liều',unit:'kg'},
-    {key:'mix',label:'Nồng độ thuốc',choices:{amount:'Từ cách pha',known:'Đã biết'},initial:'amount'},
-    {key:'amount',label:'Lượng thuốc',unit:'mg',show:p=>p.mix==='amount'},
-    {key:'volume',label:'Thể tích sau pha',unit:'mL',show:p=>p.mix==='amount'},
-    {key:'concentration',label:'Nồng độ sau pha',unit:'mcg/mL',show:p=>p.mix==='known'}
+    {key:'direction',label:'Cần tính',choices:{rate:'Tốc độ bơm',dose:'Liều đang truyền'},initial:'rate'},
+    {key:'doseUnit',label:'Đơn vị liều',choices:doseChoices,initial:'dose'},
+    ...Object.entries(doseChoices).map(([key,unit])=>({
+      key,label:'Liều đã chỉ định',unit,noGrouping:doseUnits[key].noGrouping,show:p=>p.direction==='rate'&&p.doseUnit===key
+    })),
+    {key:'pump',label:'Tốc độ đang chạy',unit:'mL/giờ',show:p=>p.direction==='dose'},
+    {key:'weight',label:'Cân nặng tính liều',unit:'kg',show:p=>doseUnits[p.doseUnit]?.kg},
+    {key:'mix',label:'Cách nhập nồng độ',choices:{amount:'Tổng lượng thuốc',ampoules:'Theo số ống',known:'Biết nồng độ'},initial:'amount'},
+    {key:'ampoules',label:'Số ống nguyên',integer:true,noGrouping:true,show:p=>p.mix==='ampoules'},
+    {key:'perAmpoule',label:'Hàm lượng mỗi ống',unit:'mg',noGrouping:true,show:p=>p.mix==='ampoules'&&!byUnits(p)},
+    {key:'unitsPerAmpoule',label:'Hàm lượng mỗi ống',unit:'đơn vị',noGrouping:true,show:p=>p.mix==='ampoules'&&byUnits(p)},
+    {key:'amount',label:'Tổng lượng thuốc',unit:'mg',noGrouping:true,show:p=>p.mix==='amount'&&!byUnits(p)},
+    {key:'unitAmount',label:'Tổng lượng thuốc',unit:'đơn vị',noGrouping:true,show:p=>p.mix==='amount'&&byUnits(p)},
+    {key:'volume',label:'Thể tích sau pha',unit:'mL',noGrouping:true,show:p=>p.mix!=='known'},
+    ...Object.entries(concentrationKeys).map(([mass,key])=>({
+      key,label:'Nồng độ sau pha',unit:mass+'/mL',noGrouping:true,show:p=>p.mix==='known'&&doseUnits[p.doseUnit]?.mass===mass
+    }))
   ],
   example:{dose:0.2,weight:80,amount:4,volume:50},
-  compute:p=>{
-    const concentration=p.mix==='amount'?p.amount*1000/p.volume:p.concentration
-    const rate=p.dose*p.weight*60/concentration
-    return {rows:[['Tốc độ bơm',rate,'mL/giờ',3],['Nồng độ sau pha',concentration,'mcg/mL',3]],
-      warnings:['Đối chiếu y lệnh, đơn vị, hàm lượng và thể tích cuối trước khi cài bơm. Liều và nồng độ phải cùng tính theo dạng bazơ hoặc cùng tính theo dạng muối.']}
+  exampleFor({direction='rate',doseUnit='dose',mix='amount'}){
+    if(direction==='rate'&&doseUnit==='dose'&&mix==='amount')return this.example
+    const result={direction,doseUnit,mix}
+    if(doseUnit==='unitsMin')return {...result,mix:'known',concentrationUnits:1,
+      ...(direction==='rate'?{unitsMin:0.03}:{pump:1.8})}
+    const [dose,ampoules,each]=pumpExamples[doseUnit]
+    const {mass,kg}=doseUnits[doseUnit]
+    if(kg)result.weight=60
+    if(direction==='rate')result[doseUnit]=dose
+    else result.pump=byUnits(result)?2.16:5
+    if(mix==='known')result[concentrationKeys[mass]]=ampoules*each*(mass==='mcg'?1000:1)/50
+    else {
+      result.volume=50
+      if(mix==='ampoules'){
+        result.ampoules=ampoules
+        result[byUnits(result)?'unitsPerAmpoule':'perAmpoule']=each
+      } else result[byUnits(result)?'unitAmount':'amount']=ampoules*each
+    }
+    return result
   },
-  formulas:['Nồng độ (mcg/mL) = lượng thuốc (mg) × 1.000 / thể tích sau pha (mL).',
-    'Tốc độ (mL/giờ) = liều (mcg/kg/phút) × cân nặng (kg) × 60 / nồng độ (mcg/mL).'],
-  notes:['Chỉ dùng cho y lệnh tính bằng mcg/kg/phút. Không nhập liều theo đơn vị/phút hoặc mcg/phút.']
+  compute:p=>{
+    const {mass,kg,minute}=doseUnits[p.doseUnit]
+    let concentration=p[concentrationKeys[mass]]
+    if(p.mix!=='known'){
+      const total=p.mix==='ampoules'?p.ampoules*(p.perAmpoule??p.unitsPerAmpoule):(p.amount??p.unitAmount)
+      concentration=total*(mass==='mcg'?1000:1)/p.volume
+    }
+    const factor=(kg?p.weight:1)*(minute?60:1)
+    const rows=p.direction==='rate'
+      ? [['Tốc độ bơm',p[p.doseUnit]*factor/concentration,'mL/giờ',3]]
+      : [['Liều đang truyền',p.pump*concentration/factor,doseChoices[p.doseUnit],5]]
+    rows.push(['Nồng độ sau pha',concentration,mass+'/mL',4])
+    if(p.direction==='dose'&&kg) rows.push(['Liều toàn thân',p.pump*concentration/(minute?60:1),doseLabel({mass,minute}),4])
+    const warnings=['Đối chiếu y lệnh, hàm lượng, thể tích cuối và quy trình pha của khoa trước khi cài bơm.']
+    if(mass==='mcg'&&minute)
+      warnings.push('Noradrenalin cần dùng cùng dạng bazơ cho cả liều và nồng độ. Nhãn adrenalin dùng cân nặng lý tưởng khi tính theo kg.')
+    return {rows,warnings}
+  },
+  formulas:[
+    'Nồng độ = tổng lượng thuốc / thể tích sau pha. Nếu dùng ống nguyên, tổng lượng = số ống × hàm lượng mỗi ống. Đổi mg sang mcg bằng cách nhân 1 000.',
+    'Liều = tốc độ bơm (mL/giờ) × nồng độ / hệ số. Tốc độ bơm = liều × hệ số / nồng độ.',
+    'Hệ số bắt đầu bằng 1. Nhân với cân nặng khi tính theo kg và nhân với 60 khi tính theo phút.'
+  ],
+  notes:[
+    'Nhập thể tích cuối, gồm cả thuốc và dung môi. Với ống lẻ, nhập tổng lượng thuốc thực dùng. Kiểm tra nhãn từng ống vì 10 ống 4 mg cho nồng độ gấp 4 lần 10 ống 1 mg ở cùng thể tích.',
+    'Nồng độ trong ví dụ chỉ để kiểm tra phép tính. Không dùng làm chuẩn pha thuốc tại khoa.'
+  ]
 }
 
 const steroids = {
@@ -188,7 +321,7 @@ const glucocorticoid = {
   keywords:'corticosteroid corticoid hydrocortison prednisolon methylprednisolon dexamethason',
   fields:[
     {key:'steroid',label:'Thuốc ban đầu',choices:Object.fromEntries(Object.entries(steroids).map(([k,[name]])=>[k,name])),initial:'hydrocortisone'},
-    {key:'dose',label:'Liều ban đầu',unit:'mg'}
+    {key:'dose',label:'Liều ban đầu',unit:'mg',noGrouping:true}
   ],
   example:{steroid:'hydrocortisone',dose:20},
   compute:p=>{
@@ -210,7 +343,7 @@ const opioid = {
   fields:[
     {key:'from',label:'Opioid IV ban đầu',choices:opioidChoices,initial:'morphine',wide:true},
     ...Object.entries(opioids).map(([key,[name,,unit]])=>({
-      key,label:'Liều '+name+' IV',unit,wide:true,show:p=>p.from===key
+      key,label:'Liều '+name+' IV',unit,wide:true,noGrouping:unit==='mcg',show:p=>p.from===key
     })),
     {key:'to',label:'Opioid IV đối chiếu',choices:opioidChoices,initial:'hydromorphone',wide:true}
   ],

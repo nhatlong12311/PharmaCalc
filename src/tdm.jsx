@@ -2,16 +2,24 @@ import { useState } from 'react';
 import { BookOpen, ChevronDown, Info, SlidersHorizontal, Syringe, Target } from 'lucide-react';
 import { useForm, Field, Sex, Select, Creatinine, FormHeader, Submit, Heading, Dialog } from './parts.jsx';
 import { drugs, titles, isInitial, isVanco, lateSample } from './calculations.js';
+import { tdmBook } from './tdm-handbook.js';
 
 export function TdmSettings({selectDrug,selectMode}){
   const {mode,drug}=useForm();
-  const modes=isVanco(mode)?['v-emp','v-2']:['a-start','a-once','a-trad'];
+  const van=isVanco(mode);
+  const models=van?['v-emp','v-2']:['a-start','a-once','a-trad'];
+  const handbook=van?['v-book-start','v-book-two']:['a-book-start','a-book-two'];
   return <div className="tdm-settings panel">
     <div className="drug-tabs" role="group" aria-label="Thuốc theo dõi">{Object.entries(drugs).map(([key,name])=>
       <button key={key} onClick={()=>selectDrug(key)} aria-pressed={drug===key}>{name}</button>)}</div>
     <div className="select">
       <select aria-label="Chế độ tính" value={mode} onChange={e=>selectMode(e.target.value)}>
-        {modes.map(k=><option key={k} value={k}>{isInitial(k)?'Liều khởi đầu':k==='v-2'?'Chỉnh liều theo 2 nồng độ':titles[k]+' · 2 nồng độ'}</option>)}
+        <optgroup label="Sổ tay ICU">
+          {handbook.map(k=><option key={k} value={k}>{titles[k]}</option>)}
+        </optgroup>
+        <optgroup label="Mô hình gốc · Mô phỏng">
+          {models.map(k=><option key={k} value={k}>{titles[k]} · Mô hình gốc</option>)}
+        </optgroup>
       </select><ChevronDown size={18}/>
     </div>
   </div>
@@ -120,12 +128,30 @@ function Extras(){
     </details>}
   </div>
 }
+function BookInput({book}){
+  const {p,update}=useForm();
+  return <>
+    <div className="timing"><Info size={17}/><span>{book.intro}</span></div>
+    <div className="grid-fields">{book.fields.map(({key,label,unit,optional,wide,choices,placeholder})=>
+      choices?<Select key={key} name={key} label={label} wide={wide} options={choices} placeholder="Chọn"/>:
+        <Field key={key} name={key} label={label} unit={unit} wide={wide} optional={optional} placeholder={placeholder}/>
+    )}</div>
+    {book.confirm&&<div className="extras"><label className="check">
+      <input type="checkbox" checked={p.confirmed===true} onChange={e=>update({confirmed:e.target.checked})}/>
+      <span>{book.confirm}</span>
+    </label></div>}
+  </>
+}
+
 export function TdmInput(){
-  const {mode,submit}=useForm();
+  const {mode,drug,submit}=useForm();
+  const book=tdmBook(mode,drug);
   return <form className="panel tdm-form" noValidate onSubmit={submit} autoComplete="off">
-    <FormHeader title={isInitial(mode)?'Thông tin bệnh nhân':'Phác đồ đang dùng'} icon={isInitial(mode)?undefined:Syringe}/>
-    {isInitial(mode)?<Initial/>:<Two/>}
-    <Extras/>
+    <FormHeader title={book?.title||(isInitial(mode)?'Thông tin bệnh nhân':'Phác đồ đang dùng')} icon={isInitial(mode)?undefined:Syringe}/>
+    {book?<BookInput book={book}/>:<>
+      {isInitial(mode)?<Initial/>:<Two/>}
+      <Extras/>
+    </>}
     <Submit text="Tính TDM"/>
   </form>
 }

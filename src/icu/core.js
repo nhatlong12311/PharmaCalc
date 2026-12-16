@@ -2,8 +2,23 @@
 export function initialValues(calc) {
   return Object.fromEntries(calc.fields.filter(f=>f.initial!=null).map(f=>[f.key,f.choices?String(f.initial):f.initial]));
 }
-export function visibleFields(calc, p) {
+// Visibility and validation must see the same choice, even for restored inputs.
+function normalizeChoices(calc, raw) {
+  const p={...raw};
+  for (const {key,choices} of calc.fields)
+    if(choices && p[key]!=null)p[key]=String(p[key]).trim();
+  return p;
+}
+export function visibleFields(calc, raw) {
+  const p=normalizeChoices(calc,raw);
   return calc.fields.filter(f=>!f.show||f.show(p));
+}
+// Do not reuse a lab value when its unit or clinical branch becomes visible again.
+// Apply defaults before checking nested fields so a newly visible choice has a value.
+export function activeValues(calc, raw) {
+  const current=normalizeChoices(calc,{...initialValues(calc),...raw});
+  for(const f of calc.fields)if(f.show&&!f.show(current))delete current[f.key];
+  return current;
 }
 const format=n=>String(n).replace('.',',');
 export function evaluate(calc, raw={}) {
@@ -21,8 +36,9 @@ export function evaluate(calc, raw={}) {
       continue;
     }
     // Reject ambiguous pasted values like "1.000" before converting them to 1.
-    if(f.noGrouping&&/^0*[1-9]\d*[.,]\d{3}$/.test(input))
-      throw Error(f.label+' có thể bị nhầm đơn vị. Nhập 1000 thay cho 1.000 hoặc 1,000'+suffix+'.');
+    if(f.noGrouping&&/^0*[1-9]\d*[.,]\d{3}$/.test(input) &&
+        (f.groupingMax==null || Number(input.replace(/[.,]/,''))<=f.groupingMax))
+      throw Error(f.label+' có thể bị nhầm đơn vị. Nhập 1000 thay cho 1.000 hoặc 1,000'+suffix+'. Nếu là số thập phân, thêm số 0 ở cuối, ví dụ 1,1250.');
     const n=Number(input.replace(',','.'));
     if(!/^-?(?:\d+(?:[.,]\d+)?|[.,]\d+)$/.test(input)||!Number.isFinite(n))throw Error(f.label+' phải là số. Không dùng dấu phân cách hàng nghìn.');
     if(f.integer && !Number.isSafeInteger(n))throw Error(f.label+' phải là số nguyên.');

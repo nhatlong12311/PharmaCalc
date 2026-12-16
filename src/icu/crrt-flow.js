@@ -1,6 +1,6 @@
 // Tính liều thuốc trong CRRT, §2–3. Lưu lượng tính bằng mL/giờ sau
 // khi đổi Qb. Các thành phần thanh thải trả về tính bằng mL/phút.
-import {positive,nonnegative} from './crrt.js';
+import {positive,nonnegative,plasmaFlow,downtimeWarnings} from './crrt.js';
 
 // The same circuit is used by the dosing model and by the drug-independent
 // FF worksheet. A missing drug coefficient must never imply zero clearance.
@@ -17,10 +17,7 @@ function circuitFlow(p) {
   if (pre > 0 && (p.blood == null || p.hct == null))
     throw Error('Có bù trước màng. Cần nhập lưu lượng máu Qb và Hct để tính hệ số pha loãng.');
   const qb = p.blood == null ? null : positive(p.blood, 'Lưu lượng máu') * 60;
-  if (p.hct != null && (!Number.isFinite(p.hct) || p.hct <= 1 || p.hct >= 100))
-    throw Error('Hct phải lớn hơn 1% và dưới 100%. Nhập 30 cho 30%, không nhập 0,3.');
-  const qp = qb == null || p.hct == null ? null :
-    positive(qb * (100 - p.hct) / 100, 'Lưu lượng huyết tương');
+  const qp = p.hct == null ? null : plasmaFlow(qb, p.hct);
   const quf = pre + post + net;
   const flow = positive(quf + qd, 'Tổng dịch thải');
   const inlet = qp == null ? null : positive(qp + pre, 'Tổng lưu lượng huyết tương và dịch bù trước màng');
@@ -48,13 +45,14 @@ function circuitFlow(p) {
   else if (ff >= 0.30) warnings.push('FF từ 30% trở lên. Kiểm tra nguy cơ cô đặc máu và đông màng theo quy trình tại cơ sở.');
   else if (p.modality === 'cvvh' && pre === 0 && ff > 0.25)
     warnings.push('FF vượt mốc tham khảo 25% của CVVH bù sau màng. Kiểm tra tình trạng quả lọc.');
+  if (concentrationRatio >= 0.25)
+    warnings.push('Tỷ số cô đặc từ 25% trở lên. Mốc tham khảo của Neri 2016 là dưới 20–25% theo lưu lượng máu toàn phần.');
   if (bloodToPre != null && bloodToPre < 6) warnings.push('Tỷ số Qb / lưu lượng bù trước màng dưới 6 sau khi quy đổi cùng đơn vị. Kiểm tra hiệu quả lọc.');
   if (bloodToDialysate != null && bloodToDialysate < 2.5)
     warnings.push('Tỷ số Qb / Qd trong CVVHD dưới 2,5 sau khi quy đổi cùng đơn vị. Kiểm tra hiệu quả lọc.');
   if (pre > 0 && post > 0)
     warnings.push('Bù cả trước và sau màng. Công thức áp dụng hệ số pha loãng cho toàn bộ phần đối lưu là suy luận từ hai cách bù riêng lẻ.');
-  if (downtime > 4) warnings.push((uptime <= 0.8 ? 'Dịch thải thực nhận ước tính không quá 80% mức kê đơn. ' : '') +
-    'Máy ngừng trên 4 giờ. Đánh giá lại dịch thải thực nhận và nồng độ thuốc.');
+  warnings.push(...downtimeWarnings(hours));
   return {qb,qp,quf,pre,post,qd,net,flow,meanFlow,intensity,factor,ff,uptime,downtime,
     concentrationRatio,bloodToPre,bloodToDialysate,warnings};
 }

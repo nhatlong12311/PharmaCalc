@@ -26,16 +26,16 @@ export const vancomycinControls=[
   {key:'priorAuc',label:'AUC₂₄ cũ',unit:'mg·giờ/L',noGrouping:true,show:p=>previous(p)&&p.clSource==='auc'},
   {key:'priorCl',label:'CL thực trước thay đổi',unit:'L/giờ',wide:true,show:p=>previous(p)&&p.clSource==='cl'},
 
-  {key:'rate',label:'Tốc độ đang truyền',unit:'mg/giờ',show:ciSample,heading:'Nồng độ và tốc độ hiện tại'},
+  {key:'rate',label:'Tốc độ đang truyền',unit:'mg/giờ',noGrouping:true,show:ciSample,heading:'Nồng độ và tốc độ hiện tại'},
   {key:'css',label:'Css đo được',unit:'mg/L',show:ciSample},
   {key:'vd',label:'Vd đã xác định',unit:'L',optional:true,wide:true,show:ciSample},
   {key:'dose',label:'Liều mỗi lần',unit:'mg',noGrouping:true,show:iiSample,heading:'Phác đồ đang dùng'},
   {key:'interval',label:'Khoảng cách liều',unit:'giờ',show:iiSample},
   {key:'infusion',label:'Thời gian truyền mỗi liều',unit:'giờ',wide:true,show:iiSample},
   {key:'c1',label:'Nồng độ C₁',unit:'mg/L',show:iiSample,heading:'Hai mẫu trong cùng khoảng liều'},
-  {key:'t1',label:'Giờ lấy mẫu 1',unit:'giờ',show:iiSample},
+  {key:'t1',label:'Mẫu 1 từ đầu truyền',unit:'giờ',show:iiSample},
   {key:'c2',label:'Nồng độ C₂',unit:'mg/L',show:iiSample},
-  {key:'t2',label:'Giờ lấy mẫu 2',unit:'giờ',show:iiSample},
+  {key:'t2',label:'Mẫu 2 từ đầu truyền',unit:'giờ',show:iiSample},
   {key:'stable',label:'Trạng thái ổn định và thanh thải không đổi',initial:'',wide:true,show:tdm,
     choices:{'':'Chọn để xác nhận',yes:'Đã xác nhận đủ điều kiện',no:'Chưa ổn định hoặc vừa đổi chế độ lọc'}},
   {key:'line',label:'Vị trí lấy mẫu',initial:'',wide:true,show:ciSample,
@@ -49,6 +49,7 @@ export const vancomycinFilterFields=[
   {key:'serumLevel',label:'Huyết thanh',unit:'mg/L',show:p=>usesFilter(p)&&p.scMode==='sample'}
 ];
 export const vancomycinExtras=[
+  {key:'initialVd',label:'Vd đã xác định',unit:'L',optional:true,wide:true,heading:'Ước tính theo Vd',show:initial},
   {key:'bagDose',label:'Thuốc trong túi',unit:'mg',noGrouping:true,optional:true,heading:'Quy đổi tốc độ bơm',show:continuous},
   {key:'bagVolume',label:'Thể tích sau pha',unit:'mL',noGrouping:true,optional:true,show:continuous},
   {key:'planDaily',label:'Tổng liều dự kiến',unit:'mg/24 giờ',noGrouping:true,optional:true,wide:true,heading:'Kiểm tra phương án khác',show:continuous},
@@ -66,5 +67,5 @@ export function vancomycinExample({vMode='ci',vStage='initial',stopSource='urine
     {dose:600,interval:12,infusion:1,c1:30,c2:22,t1:3,t2:11.5,planDose:500,planInterval:12})};
   if(vStage==='start')return {...base,...filter,clSource:'auc',priorDose:450,priorAuc:500};
   if(vStage==='stop')return {...base,stopSource,...(stopSource==='urine'?renal:{...filter,clSource:'cl',priorCl:1.88})};
-  return {...base,...filter,...renal,vWeight:80,...(ci?{planDaily:1200}:{planDose:600,planInterval:12})};
+  return {...base,...filter,...renal,vWeight:80,...(ci?{initialVd:51.5,planDaily:1200}:{planDose:600,planInterval:12})};
 }

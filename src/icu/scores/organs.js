@@ -115,9 +115,10 @@ const shockIndex={
   formulas:['Chỉ số sốc = mạch (lần/phút) / huyết áp tâm thu (mmHg).'],
   notes:['Dùng số đo tại cùng thời điểm. Sổ tay chỉ nêu khoảng bình thường 0,5–0,7 và ngưỡng bất thường ≥1.'],
   compute:({pulse,sbp})=>{
-    const ratio=pulse/sbp;
     // Decimal measurements like 70.7 / 101 can cross 0.7 by a single ULP.
-    const normal=ratio>=0.5&&ratio<=0.7+Number.EPSILON;
+    const raw=pulse/sbp;
+    const ratio=Math.abs(raw-0.7)<=Number.EPSILON?0.7:raw;
+    const normal=ratio>=0.5&&ratio<=0.7;
     const level=ratio>=1?'Bất thường (≥1)':normal?'Bình thường (0,5–0,7)':'Chưa nêu phân loại';
     return {
       rows:[['Chỉ số sốc',ratio,'',scoreDigits(ratio,3,0.5,0.7,1)],['Theo sổ tay',level]],

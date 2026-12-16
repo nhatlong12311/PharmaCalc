@@ -34,6 +34,7 @@ test('Colistin · ví dụ sổ tay, AdjBW và liều chia mỗi 12 giờ',()=>{
   close(value(r,'IBW theo sổ tay'),61.466)
   close(value(r,'AdjBW tính CrCl'),68.8796)
   close(value(r,'CrCl dùng để tính'),54.6663492063492)
+  assert.match(run({crcl:55}).warnings.join(' '),/AdjBW/)
   for(const sample of [r,run({crcl:55}),run({...book,unit:'si',si:124})]){
     assertDaily(sample,245,7.4)
     assert.equal(value(sample,'Mỗi 12 giờ'),122.5)
@@ -194,4 +195,18 @@ test('Colistin · thiếu dữ liệu, giá trị không hợp lệ và số 0 n
     {...book,unit:'si',si:0},{...book,weight:0},{...book,height:0},{...book,mg:0},
     {...gar,target:0},{...gar,target:''},{...gar,weight:0},{...gar,sex:'F',height:100}])
     assert.throws(()=>run(p),undefined,JSON.stringify(p))
+})
+
+test('Colistin · không hỏi cân nặng khi không có liều trên nhãn, chặn dấu ngăn nghìn mơ hồ',()=>{
+  assert.throws(()=>run({method:'fda',category:'off'}),/dưới 10/)
+  assert.throws(()=>run({...book,unit:'si',si:'1.000'}),/nhầm đơn vị/)
+  assert.throws(()=>run({rrt:'sled',base:'1,000',duration:8}),/nhầm đơn vị/)
+})
+
+test('Colistin · CrCl sát mốc hiển thị cùng bậc đã tra tại 0,0005 dưới ngưỡng',()=>{
+  for(const limit of [10,20,30,40,50,60,70,80,90]){
+    const r=run({crcl:limit-0.0005})
+    assert.equal(value(r,'CrCl dùng để tính'),'<'+limit)
+    assert.ok(value(r,'Nhóm CrCl tra bảng').endsWith('<'+limit))
+  }
 })

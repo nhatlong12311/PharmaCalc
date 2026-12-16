@@ -33,12 +33,15 @@ function predictedClearance(p,details,warnings){
     details.push(['CL quả lọc khi chạy',f.onFilter*0.06,clUnit,3],['CL quả lọc trung bình',filter,clUnit,3]);
     warnings.push(...f.warnings);
     if(sc<0.65||sc>0.8)warnings.push('Sc ngoài khoảng tham khảo 0,65–0,8 trong tài liệu. Kiểm tra lại hệ số và màng lọc.');
-    if(f.downtime>0)warnings.push('CL quả lọc đã tính theo thời gian chạy trung bình. Khi máy ngừng, nồng độ có thể tăng nếu bơm vẫn chạy. Cần đánh giá lại ngay.');
+    if(f.downtime>0)warnings.push('CL quả lọc đã hiệu chỉnh theo số giờ máy chạy. '+(continuous(p)
+      ?'Khi máy ngừng, nồng độ có thể tăng nếu bơm vẫn chạy. Cần đánh giá lại ngay.'
+      :'Đánh giá lại nồng độ nếu máy ngừng.'));
   }
   if(usesUrine(p)){
     const crcl=urinaryCrcl(p,warnings,{beforeStop:p.vStage==='stop'});
     base=(3.66+0.689*crcl)*0.06;
     details.push(['CrCl niệu',crcl,'mL/phút',2],['CL ngoài quả lọc (Matzke)',base,clUnit,4]);
+    if(crcl===0)warnings.push('Vô niệu hoặc CrCl bằng 0. Mô hình Matzke dùng 3,66 mL/phút. Bảng hệ số CRRT nêu 14–17 mL/phút ở người vô niệu. Cần đối chiếu nồng độ đo.');
   }else{
     base=positive(p.clSource==='cl'?p.priorCl:p.priorDose/p.priorAuc);
     details.push(['CL thực trước thay đổi',base,clUnit,4]);
@@ -48,7 +51,10 @@ function predictedClearance(p,details,warnings){
   // Matzke already includes residual renal and nonrenal clearance. Previous
   // TDM before stopping already includes the machine. Subtract it only once.
   const cl=positive(p.vStage==='stop'?base-filter:base+filter);
-  if(filter&&p.vStage!=='stop')details.push(['Tỷ trọng của quả lọc',100*filter/cl,'%',1]);
+  if(filter&&p.vStage!=='stop'){
+    details.push(['Tỷ trọng của quả lọc',100*filter/cl,'%',1],
+      ['Mốc xem xét chỉnh liều','Khi quả lọc chiếm trên 25–30% CL toàn phần.']);
+  }
   details.push(['CL sau tính toán',cl,clUnit,4]);
   return {cl,intensity};
 }
@@ -77,7 +83,7 @@ function solution(p,warnings,details){
   const strength=positive(p.bagDose/p.bagVolume);
   if(strength>10)throw Error('Dung dịch vượt 10 mg/mL. Kiểm tra lại lượng thuốc và thể tích sau pha.');
   if(strength>5)warnings.push('Nồng độ trên 5 mg/mL chỉ được đề cập khi cần hạn chế dịch, tăng nguy cơ phản ứng truyền và biến chứng đường ngoại vi.');
-  details.push(['Nồng độ sau pha',strength,'mg/mL',3]);
+  details.push(['Nồng độ sau pha',strength,'mg/mL',3,[0,5]]);
   return strength;
 }
 function alternative(p,ci,cl,strength,warnings){
@@ -87,17 +93,17 @@ function alternative(p,ci,cl,strength,warnings){
   const auc=positive(daily/cl);
   const rows=[['Tổng liều đối chiếu',daily,day,2]];
   if(ci){
-    if(daily/24>600)warnings.push('Tốc độ trong phương án đối chiếu vượt 10 mg/phút. Cần kiểm tra lại dữ liệu.');
-    rows.push(['Tốc độ đối chiếu',daily/24,rateUnit,2]);
-    if(strength)rows.push(['Bơm theo liều đối chiếu',daily/24/strength,'mL/giờ',2]);
-    rows.push(['Css dự kiến',auc/24,'mg/L',2]);
+    if(daily/24>600)warnings.push('Tốc độ trong phương án đối chiếu vượt 10 mg/phút. Không quy đổi sang tốc độ bơm. Kiểm tra lại dữ liệu.');
+    rows.push(['Tốc độ đối chiếu',daily/24,rateUnit,2,[0,600]]);
+    if(strength&&daily/24<=600)rows.push(['Bơm theo liều đối chiếu',daily/24/strength,'mL/giờ',2]);
+    rows.push(['Css dự kiến',auc/24,'mg/L',2,[20,25]]);
   }else{
     const minutes=minimumMinutes(p.planDose);
     if(minutes>=p.planInterval*60)throw Error('Thời gian truyền tối thiểu phải ngắn hơn khoảng liều dự kiến.');
     rows.push(['Phương án đã nhập',fmt(p.planDose)+' mg mỗi '+fmt(p.planInterval)+' giờ']);
     rows.push(['Truyền ít nhất mỗi lần',minutes,'phút',0]);
   }
-  rows.push(['AUC₂₄ dự kiến',auc,aucUnit,1]);
+  rows.push(['AUC₂₄ dự kiến',auc,aucUnit,1,[ci?480:400,auc>650?650:600]]);
   if(auc>650)warnings.push('Phương án đối chiếu có AUC₂₄ dự kiến trên 650 mg·giờ/L, liên quan đến nguy cơ tổn thương thận cấp.');
   else if(auc<(ci?480:400)||auc>600)warnings.push('Phương án đối chiếu nằm ngoài khoảng đích của cách truyền đã chọn.');
   return rows;
@@ -113,29 +119,38 @@ export function vancomycinResult(p){
   // The protocol keeps a stable in-range continuous infusion. The exact
   // point-target calculation is informational only in this case.
   const daily=within?r.daily:theoretical;
+  const excessRate=ci&&((tdm&&p.rate>600)||daily/24>600);
   const strength=ci?solution(p,warnings,details):null;
   let chart=null,aucStatus=null;
   if(tdm){
     const lower=ci?480:400;
     const band=r.auc<lower?'Dưới':r.auc>600?'Trên':'Trong';
     aucStatus={tone:band==='Trong'?'ok':'review',label:band+' khoảng '+lower+'–600 mg·giờ/L'};
-    rows.push(['AUC₂₄ từ nồng độ đo',r.auc,aucUnit,1,[lower,600]]);
+    rows.push(['AUC₂₄ từ nồng độ đo',r.auc,aucUnit,1,[lower,r.auc>650?650:600]]);
     chart=ci?{kind:'continuous',css:p.css,cssTarget:p.cssTarget}:
       {kind:'intermittent',peak:r.peak,trough:r.trough,ke:r.ke,interval:p.interval,infusion:p.infusion,c1:p.c1,c2:p.c2,t1:p.t1,t2:p.t2};
-    if(within)details.push(['Tốc độ lý thuyết theo Css đã chọn',theoretical/24,rateUnit,2]);
-
   }
-  rows.push([within?'Duy trì hiện tại trong đích':tdm?'Liều theo tỷ lệ đích':'Duy trì ước tính',daily,day,2]);
+  const dailyLabel=within ? (excessRate?'Liều hiện tại':'Duy trì hiện tại trong đích')
+    : tdm?'Liều theo tỷ lệ đích':'Duy trì ước tính';
+  rows.push([dailyLabel,daily,day,2]);
   if(ci){
-    rows.push([within?'Tốc độ hiện tại':'Tốc độ lý thuyết',daily/24,rateUnit,2]);
-    if(strength)rows.push(['Tốc độ bơm tương ứng',daily/24/strength,'mL/giờ',2]);
+    rows.push([within?'Tốc độ hiện tại':'Tốc độ lý thuyết',daily/24,rateUnit,2,[0,600]]);
+    if(within&&!excessRate&&theoretical/24<=600)
+      details.push(['Tốc độ lý thuyết theo Css đã chọn',theoretical/24,rateUnit,2]);
+    if(strength&&!excessRate)rows.push(['Tốc độ bơm tương ứng',daily/24/strength,'mL/giờ',2]);
     details.push(['Css đích',p.cssTarget,'mg/L',2],['AUC₂₄ tương ứng đích',target,aucUnit,1]);
-    if((tdm&&p.rate>600)||daily/24>600)warnings.push('Tốc độ vượt 10 mg/phút. Kiểm tra lại dữ liệu và giới hạn tốc độ truyền.');
+    if(excessRate)warnings.push('Tốc độ vượt 10 mg/phút. Không quy đổi sang tốc độ bơm. Kiểm tra lại dữ liệu và giới hạn tốc độ truyền.');
   }else details.push(['Đích AUC₂₄ đã chọn',target,aucUnit,1]);
   if(tdm&&!ci){
-    const perDose=daily*p.interval/24;
-    rows.push(['Nếu giữ khoảng '+fmt(p.interval)+' giờ',perDose,'mg/lần',2]);
-    if(perDose>600*p.infusion)warnings.push('Thời gian truyền cũ không đủ để giữ tốc độ trong giới hạn 10 mg/phút cho liều tính theo tỷ lệ.');
+    const perDose=positive(daily*p.interval/24),minutes=minimumMinutes(perDose);
+    if(minutes>=p.interval*60){
+      warnings.push('Không thể giữ khoảng liều cũ. Thời gian truyền tối thiểu theo liều lý thuyết bằng hoặc vượt khoảng liều. Kiểm tra lại dữ liệu.');
+    }else{
+      rows.push(['Nếu giữ khoảng '+fmt(p.interval)+' giờ',perDose,'mg/lần',2]);
+      details.push(['Truyền tối thiểu nếu giữ khoảng liều',minutes,'phút',0]);
+      if(p.infusion<1||perDose>600*p.infusion)
+        warnings.push('Thời gian truyền cũ quá ngắn cho liều theo tỷ lệ. Cần ít nhất '+minutes+' phút để bảo đảm tối thiểu 60 phút và không quá 10 mg/phút.');
+    }
   }
   if(initial){
     const low=Math.min(3000,20*p.vWeight), high=Math.min(3000,25*p.vWeight);
@@ -147,6 +162,18 @@ export function vancomycinResult(p){
       details.push(['Truyền nạp '+fmt(high)+' mg tối thiểu',minutes,'phút',0]);
       if(fullLoad)details.push(['Giới hạn khi nạp 25 mg/kg','Tài liệu nêu ít nhất 2–3 giờ. Kéo dài hơn nếu cần để không vượt 10 mg/phút.']);
     }
+    if(p.initialVd!=null){
+      const perKg=positive(p.initialVd/p.vWeight);
+      details.push(['Vd theo cân nặng',perKg,'L/kg',3,[0.4,1.4]],
+        ['Bán thải dự đoán',positive(0.693*p.initialVd/cl),'giờ',2]);
+      if(perKg<0.4||perKg>1.4)warnings.push('Vd nằm ngoài khoảng 0,4–1,4 L/kg trong tài liệu. Kiểm tra đơn vị L và cân nặng thực.');
+      if(ci){
+        const pkLoad=positive(p.cssTarget*p.initialVd);
+        details.push(['Css đích × Vd (chỉ đối chiếu)',pkLoad,'mg',2],
+          ['Cách dùng kết quả','Ưu tiên liều nạp theo cân nặng. Không cộng hai cách tính.']);
+        if(pkLoad>3000)warnings.push('Giá trị Css đích × Vd vượt giới hạn nạp 3000 mg. Chỉ dùng để đối chiếu.');
+      }
+    }
     if(high===3000)warnings.push('Đã áp dụng mức tối đa 3000 mg cho liều nạp.');
     if(!ci&&r.intensity>=20&&r.intensity<=25)
       details.push(['Tham khảo theo cân nặng ở mức lọc 20–25 mL/kg/giờ',range(7.5*p.vWeight,10*p.vWeight),'mg mỗi 12 giờ']);
@@ -156,7 +183,7 @@ export function vancomycinResult(p){
     warnings.push('Mô phỏng khi đổi trạng thái lọc. Chỉ áp dụng nếu thanh thải ngoài quả lọc còn phù hợp. Cần đo lại nồng độ sau thay đổi.');
   const comparison=alternative(p,ci,cl,strength,warnings);
   let caveat=ci?'Dùng nòng truyền riêng. Đo lại sau mỗi lần đổi tốc độ hoặc đổi dịch thải.':'Tổng liều lý thuyết theo AUC, giả định MIC 1 mg/L. Kiểm tra khoảng liều và thời gian truyền.';
-  if(within)caveat='Css đang trong khoảng 20–25 mg/L. Bảng theo dõi trong tài liệu giữ nguyên tốc độ và tiếp tục theo dõi.';
+  if(within&&!excessRate)caveat='Css đang trong khoảng 20–25 mg/L. Bảng theo dõi trong tài liệu giữ nguyên tốc độ và tiếp tục theo dõi.';
   if(tdm&&!ci)caveat='Ước tính ở trạng thái ổn định, giả định MIC 1 mg/L. Không áp dụng nếu có liều xen giữa hoặc thanh thải thay đổi.';
   const stage={initial:'Khởi đầu',tdm:'TDM',start:'Bắt đầu CRRT',stop:'Ngừng CRRT'}[p.vStage];
   return {caption:'Vancomycin · '+(ci?'Liên tục':'Ngắt quãng')+' · '+stage,rows,details,warnings,caveat,chart,aucStatus,comparison};

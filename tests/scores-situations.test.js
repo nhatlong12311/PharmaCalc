@@ -48,6 +48,8 @@ test('Naranjo · điểm hai chiều cho đủ 10 câu, không rõ được 0, �
   ])assert.deepEqual(run('naranjo',all(answer)).details.map(row=>row[1]),expected);
   assert.throws(()=>run('naranjo',{...all('yes'),q6:''}),/giả dược/);
   assert.deepEqual(values(run('naranjo',all('unknown'))),[0,'Nghi ngờ',10]);
+  assert.match(run('naranjo',{...all('yes'),q4:'unknown'}).warnings.join(' '),/quy ước.*0 điểm/);
+  assert.deepEqual(run('naranjo',all('no')).warnings,[]);
 });
 
 test('Naranjo · ranh giới quy kết từ −4 đến 13 điểm',()=>{
@@ -82,6 +84,21 @@ test('RSBI · mL và L cho cùng kết quả, đúng 105 chưa đạt mốc <105
   assert.throws(()=>run('rsbi',{...inLitres,litres:400}));
   assert.throws(()=>run('rsbi',{rr:28,ml:0}));
   assert.throws(()=>run('rsbi',{rr:0,ml:300}));
+});
+
+test('RSBI · kiểm tra cùng giới hạn nhập khi đổi đơn vị mL và L',()=>{
+  const millilitres=ml=>run('rsbi',{rr:20,volumeUnit:'ml',ml});
+  const litres=litres=>run('rsbi',{rr:20,volumeUnit:'l',litres});
+  assert.deepEqual(millilitres(1),litres('0,001'));
+  assert.deepEqual(millilitres(10000),litres(10));
+  assert.deepEqual(millilitres(1000),litres('1,000'));
+  for(const value of ['1.000','1,000','2.100']){
+    assert.throws(()=>millilitres(value),/nhầm|hàng nghìn/);
+  }
+  for(const ml of [0.5,10001]){
+    assert.throws(()=>millilitres(ml),/Thể tích khí lưu thông/);
+    assert.throws(()=>litres(ml/1000),/Thể tích khí lưu thông/);
+  }
 });
 
 test('ROX · SpO₂ theo %, FiO₂ theo % hoặc phân số, mốc 4,88',()=>{

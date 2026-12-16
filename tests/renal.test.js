@@ -40,6 +40,8 @@ test('Sổ tay 2.2 • chọn cân nặng khi BMI qua ngưỡng, không làm tr�
   fails('cg-bmi',{age:17});
   fails('cg-bmi',{scr:0});
   fails('cg-bmi',{unit:'umol'});
+  fails('cg-bmi',{unit:'umol',scrSI:1.4});
+  fails('cg-bmi',{scr:124});
 });
 
 test('Sổ tay 2.3 • CKD-EPI 2021, hai nhánh SCr và quy đổi BSA',()=>{
@@ -98,7 +100,7 @@ test('Sổ tay 2.7 • D3C tách cân nặng sinh Cr và thể tích phân bố'
   near(values('d3c',{sex:'F'})[0],14.748366);
   near(values('d3c',{unit:'umol',firstSI:141.44,secondSI:159.12})[0],crcl);
   near(values('d3c',{generationWeight:80,first:1.8})[0],80*80/(72*1.8));
-  assert.ok(run('d3c').warnings.length);
+  assert.match(run('d3c').warnings.join(' '),/68,9 kg.*80 kg/);
   assert.equal(run('d3c',{generationWeight:80}).warnings.length,0);
   fails('d3c',{hours:3.99});
   fails('d3c',{second:3});
@@ -110,4 +112,50 @@ test('Sổ tay 2.7 • bán thải creatinin và mốc 95% sau CRRT',()=>{
   near(t95,119.196);
   near(volume,48);
   fails('creatinine-half-life',{crcl:0});
+});
+
+test('Sổ tay 1 và 2.2 • không để sai số nhị phân hoặc làm tròn BMI đổi nhánh ở 18,5, 25 và 40',()=>{
+  for(const [weight,cutoff,kind] of [[44.44625,18.5,'IBW'],[60.0625,25,'AdjBW'],[96.1,40,'AdjBW']]){
+    const p={weight,height:155};
+    const rows=run('cg-bmi',p).rows;
+    assert.equal(rows[2][1],cutoff);
+    assert.ok(rows[1][0].includes('('+kind+')'));
+    const justUnder={...p,weight:weight-0.000001};
+    assert.equal(run('cg-bmi',justUnder).rows[2][4][0],cutoff);
+    assert.equal(run('body-size',justUnder).rows[0][4][0],cutoff);
+    assert.ok(values('body-size',justUnder)[0]<cutoff);
+  }
+});
+
+test('Sổ tay 2.4 • đúng ngưỡng ARC ở 130, giữ nhánh dưới mốc khi làm tròn sẽ thành 130',()=>{
+  const p={scr:'1,04',urine:'135,2',volume:480,hours:8,bsa:1.73};
+  assert.equal(values('urine-crcl',p)[2],130);
+  assert.match(values('urine-crcl',p)[3],/≥130/);
+  const below=run('urine-crcl',{...p,urine:135.199});
+  assert.ok(below.rows[2][1]<130);
+  assert.equal(below.rows[2][4][0],130);
+  assert.match(below.rows[3][1],/Dưới/);
+});
+
+test('Sổ tay 2 • chặn dấu ngăn nghìn mơ hồ, chấp nhận số thập phân của SCr quy đổi',()=>{
+  for (const volume of ['1.000','2,100']) fails('urine-crcl',{volume});
+  const p={unit:'umol',scrSI:'338,572',urineSI:3978};
+  near(values('urine-crcl',p)[0],3978*800/(338.572*480));
+  fails('urine-crcl',{...p,urineSI:'3.978'});
+  fails('cg-bmi',{...p,scrSI:'1.000'});
+  fails('kegfr',{...p,firstSI:'2,100',secondSI:200,baseSI:103});
+});
+
+test('Sổ tay 2.5 và 2.7 • KeGFR và D3C bằng 0 cần cảnh báo, vượt ngưỡng thì từ chối',()=>{
+  const ke={first:1.7,second:2.45,hours:12};
+  const d3c={weight:80,generationWeight:72,first:1.2,second:1.6,hours:4};
+  for(const [id,p] of [['kegfr',ke],['d3c',d3c]]){
+    const result=run(id,p);
+    assert.equal(result.rows[0][1],0);
+    assert.match(result.warnings.join(' '),/không dương/);
+    fails(id,{...p,second:p.second+1e-7});
+    assert.ok(values(id,{...p,second:p.second-1e-7})[0]>0);
+  }
+  near(values('d3c',{generationWeight:80})[0],28.7581699346);
+  near(values('d3c',{generationWeight:68.8796})[0],21.4899346405);
 });

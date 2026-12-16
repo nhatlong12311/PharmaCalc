@@ -78,6 +78,23 @@ test('CAM-ICU · hoãn khi RASS ≤−4, kiểm tra đủ tổ hợp và cảnh 
   assert.equal(values('cam-icu',{...p,rass:'0,0',thinking:1})[0],'Dương tính');
 });
 
+test('CAM-ICU · chỉ yêu cầu các câu còn ảnh hưởng đến kết quả',()=>{
+  const fields=input=>visibleFields(find('cam-icu'),input).map(f=>f.key);
+  for(const rass of ['',-5,-4,-2.5,5]){
+    assert.deepEqual(fields({rass,acute:1,inattention:1}),['rass']);
+  }
+  const first={rass:0,acute:0};
+  assert.deepEqual(fields(first),['rass','acute']);
+  assert.equal(values('cam-icu',first)[0],'Âm tính');
+  assert.throws(()=>run('cam-icu',{rass:0}),/Khởi phát/);
+  const second={rass:'0,0',acute:'1',inattention:'0'};
+  assert.deepEqual(fields(second),['rass','acute','inattention']);
+  assert.equal(values('cam-icu',{...second,thinking:1})[0],'Âm tính');
+  assert.throws(()=>run('cam-icu',{...second,inattention:''}),/Mất chú ý/);
+  assert.deepEqual(fields({...second,inattention:'1'}),['rass','acute','inattention','thinking']);
+  assert.equal(values('cam-icu',{rass:-3,acute:1,inattention:1})[0],'Dương tính');
+});
+
 test('TOF · đếm 0–4 đáp ứng kèm lưu ý về giãn cơ',()=>{
   for(const responses of [0,1,2,3,4]){
     const out=run('tof',{responses});
@@ -85,4 +102,13 @@ test('TOF · đếm 0–4 đáp ứng kèm lưu ý về giãn cơ',()=>{
     assert.match(out.warnings[0],/Không dựa vào TOF đơn độc/);
   }
   assert.throws(()=>run('tof',{responses:5}));
+});
+
+test('VAS · không hiển thị trùng mốc khi vượt 30 mm hoặc 54 mm',()=>{
+  for(const [input,display,level] of [['30,001','30,001','Ít nhất mức vừa'],['54,001','54,001','Nặng'],['54,00000000000001','54,00000000000001','Nặng']]){
+    const {rows}=run('vas',{distance:input});
+    const [,distance,,digits]=rows[0];
+    assert.equal(distance.toLocaleString('vi-VN',{maximumFractionDigits:digits}),display);
+    assert.equal(rows[1][1],level);
+  }
 });

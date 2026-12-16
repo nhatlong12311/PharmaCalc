@@ -46,7 +46,7 @@ function DrugPicker(){
     </div>:<>
     <div className="crrt-list">
       {ids.map(id=><button key={id} type="button" onClick={()=>update({drug:id})}>
-        <span>{options[id]}</span><small>{id==='vancomycin'?'Thanh thải và TDM':modes[crrtDrugs[id].kind]}</small><ChevronRight size={16}/>
+        <span>{options[id]}</span><small>{id==='vancomycin'?'Thanh thải và TDM':crrtDrugs[id].inferredDose?'Liều ngoại suy':modes[crrtDrugs[id].kind]}</small><ChevronRight size={16}/>
       </button>)}
       {!ids.length&&<p className="clinical-note">Không thấy thuốc trong danh mục. Kiểm tra tên hoạt chất.</p>}
     </div>
