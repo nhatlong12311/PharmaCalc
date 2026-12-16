@@ -1,0 +1,22 @@
+// One private library per origin. Replace only when the user accepts a completed import.
+// A single IndexedDB transaction keeps the previous library if the new one exceeds quota.
+function libraryStore(mode, action) {
+  return new Promise((resolve,reject)=>{
+    const open=indexedDB.open('pharmadesk-drug-library-v1',1);
+    open.onupgradeneeded=()=>open.result.createObjectStore('books');
+    open.onerror=()=>reject(open.error);
+    open.onsuccess=()=>{
+      const db=open.result;
+      try {
+        const tx=db.transaction('books',mode);
+        const request=action(tx.objectStore('books'));
+        tx.oncomplete=()=>resolve(request.result);
+        tx.onabort=()=>reject(tx.error);
+      }catch(err){reject(err)}
+      finally{db.close()}
+    };
+  });
+}
+
+export const readLibrary=()=>libraryStore('readonly',store=>store.get('current'));
+export const storeLibrary=book=>libraryStore('readwrite',store=>book?store.put(book,'current'):store.delete('current'));

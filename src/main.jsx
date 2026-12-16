@@ -6,6 +6,7 @@ import { Form, Dialog } from './parts.jsx';
 import { CrclForm, CrclResult } from './crcl.jsx';
 import { TdmSettings, TdmInput } from './tdm.jsx';
 import { TdmReport } from './report.jsx';
+import {DrugLookup} from './drugs/DrugLookup.jsx';
 import {Drawer} from './icu/Drawer.jsx';
 import {IcuCalculator} from './icu/Calculator.jsx';
 import {toolsById} from './icu/catalog.js';
@@ -16,9 +17,10 @@ import './style.css';
 import './tdm.css';
 import './chart.css';
 import './icu/styles.css';
+import './drugs/style.css';
 
 const routes = [
-  ['crcl',Calculator,'Tính CrCl'],['tdm',ChartNoAxesCombined,'TDM thuốc'],['colistin',Pill,'Liều Colistin']
+  ['crcl',Calculator,'Tính CrCl'],['tdm',ChartNoAxesCombined,'TDM thuốc'],['colistin',Pill,'Liều Colistin'],['drugs',BookOpen,'Tra thuốc']
 ];
 const getRoute=()=>routes.find(([id])=>location.hash.slice(1)===id)?.[0] || 'crcl';
 
@@ -46,6 +48,8 @@ function Help({onClose}){
     <p>Mỗi mô hình có thể dùng cân nặng tính CrCl khác nhau. Các ngưỡng, cách làm tròn và mô hình một ngăn lấy từ PharmaDesk gốc, tdm.py và ui/index.html, phiên bản 810388a. Kiểm tra lại với quy trình của cơ sở.</p>
     <h3>Liều Colistin</h3>
     <p>Chọn phương thức lọc máu trước khi tính. Với người không lọc máu, chọn riêng đồng thuận 2019, Garonzik hoặc nhãn FDA. Xác nhận đơn vị của lọ thuốc và liều nạp đã dùng. Kết quả chưa phải chỉ định kê đơn.</p>
+    <h3>Tra thuốc</h3>
+    <p>Tìm tên thuốc, biệt dược hoặc nhóm thuốc không dấu. Bật Tìm cả nội dung để tra cụm từ trong chuyên luận. Chọn Thư viện để nhập sách bạn có quyền sử dụng. Với PDF, đối chiếu trang gốc vì các dòng, cột hoặc ký hiệu trong văn bản trích xuất có thể bị sai.</p>
     <h3>Sổ tay ICU</h3>
     <p>Mở menu ☰ bên trái logo để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Nhấn <b>Xem thêm</b> trong mỗi nhóm để mở các mục ít dùng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>
     <h3>Thang điểm lâm sàng</h3>
@@ -54,7 +58,7 @@ function Help({onClose}){
     <p>Với <b>Vancomycin</b>, chọn truyền liên tục hoặc ngắt quãng và tình huống lọc máu. Khi chỉnh theo nồng độ, dùng Css ổn định hoặc hai mẫu trong cùng khoảng liều. Riêng biểu mẫu CRRT tính giờ lấy mẫu từ <b>lúc bắt đầu truyền</b>. Mục TDM thuốc trên thanh chính tính giờ lấy mẫu vancomycin từ lúc kết thúc truyền.</p>
     <p>Chọn Colistin hoặc polymyxin B để xem liều theo sổ tay. Với thuốc khác, chỉ ước tính tổng liều duy trì trong 24 giờ khi có liều chuẩn và thông số dược động học. Xem cách tính trong <b>Thông số chi tiết</b>. Không suy ra lịch dùng thuốc từ tổng liều.</p>
     <h3>Dữ liệu và lịch sử</h3>
-    <p>App tính ngay trên máy, không gửi thông tin nhập lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang hoặc thoát hẳn ứng dụng để xóa dữ liệu trong bộ nhớ.</p>
+    <p>App tính ngay trên máy, không gửi thông tin nhập lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang hoặc thoát hẳn ứng dụng để xóa dữ liệu biểu mẫu và lịch sử. Nếu bạn chọn lưu sách trên thiết bị, vào Tra thuốc → Thư viện để xóa sách.</p>
     {location.protocol!=='file:'&&<><h3>Trên điện thoại</h3>
     <p>Trong Safari trên iPhone, mở Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, mở menu ⋮ → Thêm vào màn hình chính. Liên kết xem thử có thể yêu cầu đăng nhập lại.</p></>}
     {window.PHARMA_DOWNLOADS&&<div className="downloads">
@@ -87,6 +91,7 @@ function App(){
   const [forms,setForms]=useState({}),[modal,setModal]=useState('');
   const [history,setHistory]=useState([]);
   const [tool,choose]=useState(null);
+  const [library,setLibrary]=useState(null);
   const result=useRef();
   const openTool=id=>{choose(toolsById.get(id)||null);setModal('icu')};
   function record(entry) {
@@ -152,7 +157,7 @@ function App(){
   return <>
     <Header page={page} open={name=>name==='icu'?openTool():setModal(name)}/>
     <main className={'shell page-'+page}>
-    {page==='colistin'?<IcuCalculator calc={toolsById.get('colistin')} {...shared}/>: <Form.Provider value={context}>
+    {page==='drugs'?<DrugLookup library={library} setLibrary={setLibrary} goToTdm={d=>{selectDrug(d);location.hash='tdm'}}/>:page==='colistin'?<IcuCalculator calc={toolsById.get('colistin')} {...shared}/>: <Form.Provider value={context}>
       <div className="intro">
         <div><h1>{isCrcl?'Độ thanh thải creatinin (CrCl)':'Theo dõi nồng độ thuốc (TDM)'}</h1>
           <p>{isCrcl?'Ước tính theo công thức Cockcroft–Gault cho người trưởng thành.':'Mô phỏng liều và nồng độ thuốc ở người trưởng thành.'}</p>

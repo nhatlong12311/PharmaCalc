@@ -8,7 +8,17 @@ const {outputFiles}=await build({
   entryPoints:['src/main.jsx'],bundle:true,jsx:'automatic',format:'iife',target:['safari15','chrome95'],
   define:{'process.env.NODE_ENV':'"production"'},write:false,outfile:'site.js',minify:true,charset:'utf8',
   loader:{'.woff2':'dataurl','.svg':'dataurl'},
-  plugins:[{name:'image-size',setup(b){ b.onLoad({filter:/kidneys\.png$/},async args=>({
+  plugins:[{
+    name:'pdf-worker',
+    setup(b){
+      b.onResolve({filter:/^pdfjs-dist\/legacy\/build\/pdf\.worker\.mjs\?raw$/},()=>{
+        return {path:import.meta.resolve('pdfjs-dist/legacy/build/pdf.worker.min.mjs'),namespace:'pdf-worker'};
+      });
+      b.onLoad({filter:/.*/,namespace:'pdf-worker'},async ({path})=>({
+        contents:await readFile(new URL(path)),loader:'text'
+      }));
+    }
+  },{name:'image-size',setup(b){ b.onLoad({filter:/kidneys\.png$/},async args=>({
     contents:await sharp(args.path).resize(600).webp({quality:92}).toBuffer(),loader:'dataurl'
   }))}}]
 });
@@ -21,7 +31,9 @@ for (const size of [180,192,512]) {
   await sharp({create:{width:size,height:size,channels:4,background:'#ffffff'}})
     .composite([{input:icon}]).png().toFile('dist/icon-'+size+'.png');
 }
-const licenses=(await Promise.all(['react','react-dom','scheduler','lucide-react','@fontsource-variable/inter'].map(async dep=>dep+'\n'+await readFile('node_modules/'+dep+'/LICENSE','utf8')))).join('\n');
+const licenses=(await Promise.all(['react','react-dom','scheduler','lucide-react','@fontsource-variable/inter',
+  '@zip.js/zip.js','pdfjs-dist','htmlparser2','domelementtype','domhandler','domutils',
+  'dom-serializer','entities','dom-serializer/node_modules/entities'].map(async dep=>dep+'\n'+await readFile('node_modules/'+dep+'/LICENSE','utf8')))).join('\n');
 await writeFile('dist/NOTICE.txt',licenses);
 const html=hosted=>`<!doctype html>
 <html lang="vi"><head>

@@ -1,0 +1,174 @@
+import {heading} from './titles.js';
+import {useEffect,useRef,useState} from 'react';
+import {Activity, ArrowLeft, BookMarked, Bookmark, ChartNoAxesCombined, ChevronLeft, ChevronRight,
+  CircleAlert, ExternalLink, FileText, List, Pill, ShieldAlert, Stethoscope, Waypoints, ZoomIn, ZoomOut} from 'lucide-react';
+import {ScanViewer} from './ScanViewer.jsx';
+import {fold} from './catalog.js';
+
+export function Marked({text,query}){
+  if(!query?.trim())return text;
+  const value=text.normalize('NFC'), key=fold(query.trim()), searchable=fold(value);
+  if(!key||searchable.length!==value.length)return text;
+  const out=[];
+  let start=0, match;
+  while((match=searchable.indexOf(key,start))>=0 && out.length<200){
+    out.push(value.slice(start,match),<mark key={match}>{value.slice(match,match+key.length)}</mark>);
+    start=match+key.length;
+  }
+  out.push(value.slice(start));
+  return out;
+}
+
+function Content({text,query}){
+  if(!text.includes('\t'))return <p><Marked text={text} query={query}/></p>;
+  const groups=[];
+  for(const row of text.split('\n')){
+    const table=row.includes('\t');
+    if(!groups.length||groups.at(-1).table!==table)groups.push({table,rows:[]});
+    groups.at(-1).rows.push(row);
+  }
+  return groups.map(({table,rows},i)=>table?<div className="rx-table" key={i} tabIndex="0"><table><tbody>
+    {rows.map((row,j)=><tr key={j}>{row.split('\t').map((cell,k)=>
+      <td key={k}><Marked text={cell} query={query}/></td>)}</tr>)}
+  </tbody></table></div>:<p key={i}><Marked text={rows.join('\n')} query={query}/></p>);
+}
+function Original({record,blob}){
+  const canvas=useRef();
+  const [state,setState]=useState('Đang mở trang…'),[zoom,setZoom]=useState(false),[image,setImage]=useState('');
+  useEffect(()=>{
+    if(!blob)return;
+    if(record.image){
+      const url=URL.createObjectURL(blob);
+      setImage(url);setState('');
+      return ()=>URL.revokeObjectURL(url);
+    }
+    const abort=new AbortController();
+    const timer=setTimeout(()=>import('./pdf.js').then(pdf=>pdf.renderPdfPage(blob,record.page,canvas.current,abort.signal))
+      .then(()=>setState('')).catch(()=>{if(!abort.signal.aborted)setState('Không hiển thị được trang. Hãy mở tệp gốc để đối chiếu.')}),180);
+    return ()=>{clearTimeout(timer);abort.abort()};
+  },[record,blob]);
+  if(!blob)return <div className="note">Nhập lại sách để xem bản gốc. Tệp JSON chỉ chứa chỉ mục và văn bản.</div>;
+  return <div className="rx-original">
+    {state?<p role="status">{state}</p>:<button className="quiet" onClick={()=>setZoom(!zoom)}>
+      {zoom?<ZoomOut size={16}/>:<ZoomIn size={16}/>}{zoom?'Thu nhỏ':'Phóng to trang'}</button>}
+    <div className={zoom?'rx-zoom':''}>
+      {record.image?image&&<img src={image} alt={record.name} onError={()=>setState('Không thể đọc ảnh này.')}/>:
+        <canvas hidden={!!state} ref={canvas} aria-label={'Bản gốc · Trang '+record.page}/>}
+    </div>
+  </div>
+}
+function sectionIcon(title){
+  const text=fold(title);
+  if(/canh bao|warning|chong chi dinh|contraindication/.test(text))return ShieldAlert;
+  if(/tuong tac|interaction/.test(text))return Waypoints;
+  if(/theo doi|monitor/.test(text))return Activity;
+  if(/chi dinh|indication/.test(text))return Stethoscope;
+  if(/lieu|dos(e|ing)/.test(text))return Pill;
+  return FileText;
+}
+
+function Sections({record,query}){
+  const refs=useRef([]);
+  return <>
+    {record.sections.length>4&&<label className="rx-jump"><List size={16}/>
+      <select aria-label="Đến mục" value="" onChange={e=>refs.current[e.target.value]?.scrollIntoView({block:'start'})}>
+        <option value="" disabled>Đến mục trong chuyên luận</option>
+        {record.sections.map((s,i)=><option key={i} value={i}>{heading(s.title)}</option>)}
+      </select>
+    </label>}
+    {record.sections.map(({title,text},i)=>{
+      const Icon=sectionIcon(title);
+      return <section key={i} className="rx-section" ref={el=>{refs.current[i]=el}}>
+        <h3><Icon size={18}/><span><Marked text={heading(title)} query={query}/></span></h3>
+        <Content text={text} query={query}/>
+      </section>
+    })}
+  </>
+}
+
+function ScanIndex({record,book,query,show,hit}){
+  const [expanded,setExpanded]=useState(null);
+  const [filter,setFilter]=useState('');
+  const selected=expanded??hit;
+  const priority=['Use','Dosing','Renal Impairment: Adult','Hepatic Impairment: Adult','Administration: Adult',
+    'Drug Interactions','Warnings/Precautions','Contraindications','Monitoring Parameters','Adverse Reactions'];
+  const rows=record.sections.map(({title,text,at},i)=>{
+    const parts=heading(title).split(' · ');
+    const position=priority.indexOf(title);
+    const page=at??record.scan[0];
+    const printed=page+(book.scans.offsets.filter(([start])=>page>=start).at(-1)?.[1]??0);
+    return {i,text,title,page,printed,label:parts[0],original:parts[1],order:i===hit?-1:position<0?priority.length:position};
+  }).filter(r=>fold(heading(r.title)).includes(fold(filter.trim()))).sort((a,b)=>a.order-b.order);
+  return <div className="rx-scan-list">
+    <div className="rx-section-tools">
+      <h3><List size={17}/>Các mục tra cứu</h3>
+      <input type="search" aria-label="Lọc mục chuyên luận" placeholder="Lọc mục…" value={filter} onChange={e=>setFilter(e.target.value)}/>
+    </div>
+    {rows.map(({i,title,text,page,printed,label,original})=>{
+      const Icon=sectionIcon(label);
+      const open=selected===i;
+      return <div key={i} className="rx-scan-item">
+        <div>
+          <button className="rx-scan-link" onClick={()=>show(page)} title="Xem trang gốc">
+            <Icon size={17}/><span><strong><Marked text={label} query={query}/></strong>
+              {original&&<small><Marked text={original} query={query}/></small>}</span>
+            <span>Tr. {printed}</span><ChevronRight size={15}/>
+          </button>
+          {!!text&&<button className="rx-ocr" aria-label={'Văn bản OCR · '+label} aria-expanded={open}
+            onClick={()=>setExpanded(open?-1:i)}>OCR</button>}
+        </div>
+        {open&&text&&<section className="rx-section">
+          <p className="rx-ocr-warning">Bản nhận dạng tự động có thể sai liều, đơn vị và cột bảng. Hãy kiểm tra trang gốc.</p>
+          <Content text={text} query={query}/>
+          <button className="quiet" onClick={()=>show(page)}><BookMarked size={15}/>Xem trang gốc</button>
+        </section>}
+      </div>
+    })}
+    {!rows.length&&<div className="rx-empty">Không có mục phù hợp. <button onClick={()=>setFilter('')}>Xem tất cả</button></div>}
+  </div>
+}
+
+export function Reader({record,id,book,query,hit=-1,saved,onSave,choose,back,goToTdm}){
+  const [scan,setScan]=useState(null);
+  const [more,setMore]=useState(false);
+  const paged=record.page||record.image;
+  const blob=record.indexOnly?null:book.assets.get(record.source);
+  const neighbor=delta=>{
+    const other=book.records[id+delta];
+    return record.image?other?.image:other?.source===record.source&&other?.page===record.page+delta;
+  };
+  const names=[...record.aliases];
+  if(query)names.sort((a,b)=>Number(fold(b).includes(fold(query.trim())))-Number(fold(a).includes(fold(query.trim()))));
+  const tdm=new Map([['vancomycin','vanco'],['gentamicin','gentamicin'],['amikacin','amikacin']]).get(fold(record.name).replace(/ \(systemic\)$/,''));
+  return <article className="panel rx-reader" aria-label="Chi tiết thuốc">
+    <button className="quiet rx-back" onClick={back}><ArrowLeft size={17}/>Danh sách</button>
+    <div className="rx-head">
+      <div className="rx-title"><h2><Marked text={record.name} query={query}/></h2>
+        {!!record.group&&<p><Marked text={record.group} query={query}/></p>}</div>
+      <button className="rx-save" title={saved?'Bỏ đánh dấu':'Đánh dấu'} aria-label={saved?'Bỏ đánh dấu':'Đánh dấu'} aria-pressed={saved} onClick={onSave}>
+        <Bookmark size={21} fill={saved?'currentColor':'none'}/></button>
+    </div>
+    {!!record.aliases.length&&<div className="rx-alias"><b>{paged?'Mục lục':'Tên khác'}</b> <Marked text={(more?names:names.slice(0,4)).join(' · ')} query={query}/>
+      {names.length>4&&<button className="quiet" onClick={()=>setMore(!more)}>{more?'Thu gọn':'+'+(names.length-4)+' tên'}</button>}</div>}
+    <div className="rx-meta">
+      {book.sample?<a href={record.url} target="_blank" rel="noreferrer"><BookMarked size={15}/>{record.source}<ExternalLink size={13}/></a>:
+        <span><BookMarked size={15}/>{record.source}</span>}
+      {record.scan&&<button className="quiet" onClick={()=>setScan(record.scan[0])}><BookMarked size={15}/>Xem trang gốc</button>}
+      {tdm?<button className="quiet" onClick={()=>goToTdm(tdm)}><ChartNoAxesCombined size={16}/>Mở TDM<ChevronRight size={14}/></button>:
+        ['Colistimethate sodium','Colistimethate'].includes(record.name)?<a href="#colistin"><Pill size={15}/>Liều Colistin<ChevronRight size={14}/></a>:null}
+    </div>
+    {record.warning&&<div className="note error" role="alert"><CircleAlert size={16}/>{record.warning}</div>}
+    {record.scan?<div className="note"><CircleAlert size={16}/>Chọn tên mục để xem trang gốc. OCR chỉ dùng để tìm kiếm, có thể sai số và đơn vị. Kiểm tra nguồn hiện hành trước khi dùng lâm sàng.</div>:
+    !book.sample&&<div className="note"><CircleAlert size={16}/>Dữ liệu trích tự động. Đối chiếu bản gốc để xác nhận tên thuốc, bảng liều và đơn vị.</div>}
+    {scan&&<ScanViewer {...{book,record}} start={scan} onClose={()=>setScan(null)}/>}
+    {record.scan?<ScanIndex key={query} {...{book,record,query,hit}} show={setScan}/>:paged?<><div className="rx-pages">
+      <button className="quiet" disabled={!neighbor(-1)} onClick={()=>choose(id-1)}><ChevronLeft size={16}/>Trang trước</button>
+      <button className="quiet" disabled={!neighbor(1)} onClick={()=>choose(id+1)}>Trang sau<ChevronRight size={16}/></button>
+    </div>
+    <Original record={record} blob={blob}/>
+    {record.page&&!!record.sections[0].text&&<details className="rx-transcript" open={!blob}>
+      <summary>Văn bản trích xuất để tìm kiếm</summary><Sections record={record} query={query}/>
+    </details>}</>:<Sections record={record} query={query}/>}
+    {book.sample&&<div className="rx-caption"><CircleAlert size={15}/>Tóm tắt mẫu, chưa thẩm định. Xem nhãn gốc để biết thông tin đầy đủ.</div>}
+  </article>
+}

@@ -2,7 +2,7 @@
 
 Bản thử nghiệm tiếng Việt cho nhân viên y tế, dùng dữ liệu mô phỏng của người lớn. Chưa được thẩm định lâm sàng. Không dùng kết quả làm căn cứ duy nhất để kê đơn, chỉnh liều hay đánh giá chức năng thận.
 
-Thanh chính có ba công cụ **Tính CrCl**, **TDM thuốc** và **Liều Colistin**. Mở **☰** bên trái logo để vào **Sổ tay ICU**, tìm theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
+Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Colistin** và **Tra thuốc**. Mở **☰** bên trái logo để vào **Sổ tay ICU**, tìm theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
 
 ## Mở ứng dụng
 
@@ -13,6 +13,52 @@ Thanh chính có ba công cụ **Tính CrCl**, **TDM thuốc** và **Liều Coli
 - Sau khi trình duyệt lưu xong tài nguyên của bản web, có thể mở lại ứng dụng khi mất mạng nếu trình duyệt hỗ trợ service worker và bộ nhớ đệm chưa bị xóa. Khi ngoại tuyến, ứng dụng dùng phiên bản được lưu gần nhất. Kết nối mạng và tải lại để nhận bản mới.
 - Chọn **Dùng ví dụ** rồi nhấn nút tính để kiểm tra. Chọn **Đặt lại** trước khi nhập một ca khác. Khi thay đổi phương thức lọc hoặc cách tính, hãy kiểm tra lại các trường đang hiển thị. Nút Đặt lại chỉ xóa biểu mẫu hiện hành.
 - Ứng dụng không yêu cầu thông tin định danh. Các giá trị nhập và lịch sử tối đa 15 phép tính được giữ trong bộ nhớ của trang. Tải lại trang sẽ xóa chúng. Nếu dùng Sao chép, nội dung đã sao chép thuộc bộ nhớ tạm của thiết bị, không bị xóa khi tải lại. Máy chủ chỉ cung cấp tệp tĩnh.
+
+## Tra thuốc
+
+Để nhập thư viện riêng và chọn PDF gốc, hãy dùng bản web hoặc tệp HTML trong trình duyệt. Trên Android có thể mở bản web bằng Chrome. Trình xem trong APK hiện chưa hỗ trợ chọn tệp.
+
+Mở **Tra thuốc** trên thanh chính hoặc truy cập `#drugs`. Bản dựng có tám ví dụ tiếng Việt tóm tắt từ nhãn từng chế phẩm trên DailyMed. Mỗi ví dụ có liên kết đến nhãn gốc. Các ví dụ không đại diện cho mọi dạng bào chế hay mọi chỉ định. Bản dựng không chứa nội dung sách của người dùng.
+
+1. Thử gõ `Tyzavan`, `acetaminophen` hoặc `dai thao duong`. Bật **Tìm cả nội dung** và thử `valproat`. Chọn biểu tượng đánh dấu để lọc nhanh trong phiên hiện tại.
+2. Mở **Thư viện → Chọn tệp sách**. Chọn trực tiếp ZIP hoặc EPUB trên thiết bị. Đọc số mục, tên vài mục đầu tiên và các cảnh báo. Chọn **Dùng thư viện này** khi đã kiểm tra. Thư viện được thay thế toàn bộ mỗi lần nhập.
+3. Với chuyên luận dài, dùng mục lục để đến từng phần. Một số tiêu đề tiếng Anh có thêm nhãn tiếng Việt để hỗ trợ tìm kiếm. Nội dung bên dưới giữ ngôn ngữ tài liệu. Tên, nhóm và biệt dược chỉ được nhận diện khi có đủ dữ liệu.
+4. Với PDF, tìm một cụm từ rồi mở trang gốc, phóng to và xem các trang liền kề. Số trang tính từ trang đầu tiên của tệp, có thể khác số in trên sách. Đối chiếu cả cột, dòng, chỉ định, đối tượng dùng và đơn vị. Bảng, ký hiệu toán học, ảnh và ranh giới chuyên luận có thể trích sai hoặc thiếu.
+5. Nút **Mở TDM** chỉ chuyển công cụ và chọn tên thuốc phù hợp. Không lấy liều, xét nghiệm hay thông số dược động học từ sách. Kiểm tra lại biểu mẫu và kết quả cũ khi chuyển công cụ.
+
+### Tra cứu theo chuyên luận và ảnh trang gốc
+
+- Với gói dữ liệu tách riêng, chọn trực tiếp `Data.zip` hoặc giải nén rồi nhập `book.json`. Phần mềm nhận biết gói có `book.json` và `PharmaDesk.sqlite` ở thư mục gốc. Mã nguồn và bản dựng chung chỉ kèm ví dụ. Lưu gói dữ liệu và bản HTML có nội dung sách ngoài repo công khai.
+- Tìm theo tên, tên khác hoặc nhóm thuốc. Trong chuyên luận, gõ `suy than` vào ô **Lọc mục** để tìm tiêu đề tiếng Việt hoặc `renal` để tìm tiêu đề tiếng Anh. Chọn tên mục để mở ảnh trang tương ứng. **OCR** mở văn bản nhận dạng tự động. Bật **Tìm cả nội dung** khi muốn tìm sâu hơn.
+- Khi được nhắc, chọn một hoặc nhiều phần PDF gốc. Ứng dụng so khớp SHA-256 trên thiết bị và chỉ giữ các tệp khớp trong phiên. Mỗi chuyên luận lưu khoảng trang PDF gộp trong `scan`. Trường `at` dẫn đến trang đầu của mỗi mục. Các mốc này bắt đầu từ 1. Phần `scans` trong JSON chứa danh sách tệp, các trang lặp cần bỏ qua và độ lệch so với số trang in.
+- Kiểm tra năm xuất bản, mục thiếu và cảnh báo ở **Thư viện**. Kết quả tìm kiếm và phân mục có thể thiếu, đặc biệt ở trang mờ hoặc có bảng. Đối chiếu tên, dạng thuốc, liều, ký hiệu và đơn vị với ảnh gốc và tài liệu cập nhật. Không tự động đưa kết quả OCR vào các công cụ tính.
+
+### Nhập dữ liệu và sử dụng ngoại tuyến
+
+| Dạng tệp | Cách xử lý |
+| --- | --- |
+| ZIP, EPUB | Đọc trong trình duyệt, tối đa 512 MiB mỗi gói và hai cấp nén lồng bên trong. Giới hạn 20.000 tệp, tổng giải nén 1 GiB. Không hỗ trợ DRM hoặc tệp cần mật khẩu. |
+| HTML, XHTML, TXT, Markdown | Tách theo tiêu đề và nhãn nhận diện. Khi thiếu cấu trúc, dùng đề mục hoặc tên tệp. Mỗi tệp tối đa 64 MiB. Hình trong XHTML có thể chỉ có tên hoặc văn bản thay thế. |
+| PDF | Tối đa 512 MiB và 12.000 trang mỗi PDF. Lập chỉ mục theo trang và dấu trang PDF. Một trang có thể chứa nhiều thuốc. |
+| JPEG, PNG, WebP | Xem ảnh riêng theo tên tệp, tối đa 32 MiB mỗi ảnh. Cần OCR riêng để có thể tìm nội dung trang quét. |
+| JSON | Đọc định dạng `pharmadesk.drugs.v1`, tối đa 128 MiB. Tệp xuất gồm tên sách, chỉ mục, cảnh báo, đường dẫn nguồn và văn bản. Bản xuất không chứa ảnh hoặc PDF gốc. |
+
+Thư viện giới hạn 30.000 mục và 80 triệu ký tự nội dung. Đây là giới hạn của bộ đọc. Bộ nhớ thiết bị hoặc dung lượng lưu của trình duyệt có thể thấp hơn. Nên thử sách lớn trên máy tính, kiểm tra một số thuốc ở đầu, giữa và cuối trước khi sử dụng trên điện thoại.
+
+Mặc định dữ liệu chỉ nằm trong phiên đang mở. Tích **Lưu sách trên trình duyệt này** để lưu bằng IndexedDB trên thiết bị riêng. Dữ liệu lưu gắn với địa chỉ và hồ sơ trình duyệt, không được mã hóa riêng. Khi tắt lưu, tải lại trang sẽ xóa sách trong phiên. **Thư viện → Xóa sách** xóa bản lưu của app, không xóa tệp đã tải về. Trình duyệt có thể tự thu hồi bộ nhớ. Giữ lại tài liệu gốc.
+
+Chỉ nhập tài liệu bạn có quyền sử dụng. Tệp được xử lý tại máy. Không đưa sách, bản xuất JSON hay dữ liệu người bệnh vào Git, thư mục `dist` hoặc máy chủ công khai. Các liên kết DailyMed cần kết nối mạng khi mở. Việc kiểm thử bộ đọc tệp chưa bao gồm thẩm định nội dung lâm sàng.
+
+### Tạo bản HTML riêng có chỉ mục
+
+Sau khi chạy `npm run build`, dùng `node scripts/build-private.mjs /duong-dan/book.json`. Thay đối số cuối bằng đường dẫn tới JSON đã giải nén. Lệnh ghi đè `private-library/PharmaDesk.html` và giữ nguyên `dist/`. Trang này mở sẵn thư viện khi tải lại, gồm văn bản và chỉ mục, không có các PDF gốc. Thư mục `private-library/` được loại khỏi Git. Chỉ dùng bản riêng trên thiết bị phù hợp với quyền sử dụng của bạn.
+
+### Cấu trúc cho tích hợp
+
+- `src/drugs/archive.js` đọc gói và thứ tự chương EPUB. `import.js` điều phối đọc tệp. `text.js` tách chuyên luận, `pdf.js` lập chỉ mục và hiển thị trang gốc bằng PDF.js đóng gói sẵn.
+- `src/drugs/catalog.js` lập chỉ mục tìm kiếm, xếp hạng kết quả và kiểm tra JSON. `titles.js` ánh xạ chính xác một số tiêu đề. `storage.js` quản lý bản lưu cục bộ.
+- `src/drugs/DrugLookup.jsx`, `Library.jsx`, `Reader.jsx` là phần giao diện. `src/main.jsx` đăng ký tab, giữ trạng thái khi chuyển sang công cụ khác và mở TDM. Trình đọc không sửa các phép tính.
+- Các kiểm thử trong `tests/drug-*.test.js` dùng dữ liệu tổng hợp. Tạo bản dựng bằng Node.js 24 với `npm ci`, `npm test` rồi `npm run build`. Dùng trình duyệt hiện đại để hỗ trợ ZIP, PDF và lưu cục bộ.
 
 ## Tính CrCl
 

@@ -11,3 +11,7 @@ node_modules/
 *.jks
 *.p12
 local.properties
+
+# Private reference material and exports belong outside the static app.
+private-library/
+PharmaDesk-thu-vien*.json
