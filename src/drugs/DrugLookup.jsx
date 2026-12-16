@@ -1,11 +1,11 @@
 import {heading} from './titles.js';
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {Bookmark, BookOpen, ChevronRight, CircleAlert, FolderOpen, Search, SearchX, X} from 'lucide-react';
+import {Bookmark, BookOpen, ChevronRight, CircleAlert, FolderOpen, LoaderCircle, Search, SearchX, X} from 'lucide-react';
 import {demo} from './demo.js';
 import {describe,fold,indexBook,search} from './catalog.js';
 import {DownloadError} from './bundle.js';
 import {openDefault} from './startup.js';
-import {Loading,Unlock} from './Unlock.jsx';
+
 import {Reader,Marked} from './Reader.jsx';
 import {TextPages} from './TextPages.jsx';
 import {Library} from './Library.jsx';
@@ -19,26 +19,26 @@ function initial(book=sample){
 }
 
 export function DrugLookup({library,setLibrary,goToTdm}){
-  const [progress,setProgress]=useState('Đang mở thư viện OCR…');
+  const [progress,setProgress]=useState('Đang mở thư viện thuốc…');
   const [modal,setModal]=useState(false);
   const [openPage,setPage]=useState(null);
   const loading=!library||!!library.code;
   useEffect(()=>{
     if(!loading)return;
-    setModal(false);setPage(null);setProgress('Đang mở thư viện OCR…');
+    setModal(false);setPage(null);setProgress('Đang mở thư viện thuốc…');
     const controller=new AbortController();
     const {signal}=controller;
     openDefault(library?.code,setProgress,signal).then(book=>{
-      if(!signal.aborted)setLibrary(book?initial(book):{locked:true});
+      if(!signal.aborted)setLibrary(initial(book||sample));
     }).catch(error=>{
-      if(!signal.aborted)setLibrary({locked:true,error:error.message,
+      if(!signal.aborted)setLibrary({...initial(),loadError:error.message,
         retryCode:error instanceof DownloadError?library?.code:null});
     });
     return ()=>controller.abort();
   },[loading,library?.code]);
-  if(loading)return <Loading progress={progress}/>;
-  if(library.locked)return <Unlock error={library.error} onCode={code=>setLibrary({code})}
-    retry={()=>setLibrary(library.retryCode?{code:library.retryCode}:null)} onSample={()=>setLibrary(initial())}/>;
+  if(loading)return <div className="panel rx-access" role="status">
+    <div className="rx-busy"><LoaderCircle size={22}/>{progress}</div>
+  </div>;
   const {book,previous}=library;
   const active=previous||library;
   const patch=fields=>setLibrary(prev=>({...prev,...fields}));
@@ -52,6 +52,10 @@ export function DrugLookup({library,setLibrary,goToTdm}){
     requestAnimationFrame(()=>window.scrollTo(0,library.returnY));
   }
   return <>
+    {library.loadError&&<div className="note" role="status">
+      <CircleAlert size={16}/><span>Chưa mở được sách riêng. Bạn vẫn có thể tra các tóm tắt tiếng Việt.</span>
+      <button className="quiet" onClick={()=>setLibrary(library.retryCode?{code:library.retryCode}:null)}>Thử lại</button>
+    </div>}
     {book.temporaryKey&&<p className="note"><CircleAlert size={16}/>Trình duyệt không lưu được kích hoạt. Lần sau hãy mở lại liên kết riêng.</p>}
     {openPage!==null&&book.pages&&<TextPages book={book} bilingual={library.bilingual} start={openPage} onClose={()=>setPage(null)}/>}
     {previous&&<Lookup state={library} goToTdm={goToTdm} resume={resume} patch={patch}/>}
@@ -62,7 +66,7 @@ export function DrugLookup({library,setLibrary,goToTdm}){
     </div>
     {modal&&<Library book={book} onQuick={quick} onClose={()=>setModal(false)} onChange={value=>{
       setLibrary(value?initial(value):null);setModal(false);window.scrollTo(0,0);
-    }} onActivate={()=>{setLibrary({locked:true});setModal(false)}}/>}
+    }}/>}
   </>
 }
 function secondary(record,result,query) {

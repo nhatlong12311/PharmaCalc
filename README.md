@@ -22,12 +22,12 @@ PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn tr�
 
 - **Bản cá nhân** · Mở `PharmaDesk.html` trong gói riêng. Tệp đã chứa thư viện và chạy ngoại tuyến từ lần đầu. Giữ riêng tệp này và mọi bản sao lưu.
 - **Bản web** · Đặt nguyên thư mục `dist/` trên một máy chủ HTTPS tin cậy. Trên mỗi trình duyệt, mở liên kết kích hoạt do chủ thư viện cung cấp một lần. Trình duyệt lưu khóa giải mã trong IndexedDB sau khi đọc thành công. Chờ tải xong bản web để dùng ngoại tuyến. Nếu xóa dữ liệu trang, chuyển trình duyệt hoặc thay đổi đường dẫn cài app, cần kích hoạt lại.
-- **HTML và APK từ bản dựng công khai** · Dữ liệu đã mã hóa được nhúng sẵn. Mở `Kich-hoat.html` trong gói cá nhân, chọn **Kích hoạt bằng khóa** rồi dán mã vào ứng dụng lần đầu. Nếu thiết bị chặn lưu trữ, dùng bản cá nhân.
+- **HTML và APK công khai** · Không có ô nhập mã. Gói OCR vẫn được mã hóa. Khi cần toàn văn trên thiết bị mới, dùng bản riêng có sẵn sách hoặc bản web qua liên kết riêng.
 - **Quản lý thiết bị** · Chọn **Thư viện → Quên kích hoạt trên thiết bị này** để xóa khóa cục bộ. Không xóa hoặc thay thế sách đã nhập trước đây khi kích hoạt. Người dùng chưa kích hoạt vẫn dùng được các công cụ tính và có thể chọn xem tám ví dụ tóm tắt nhãn DailyMed hoặc nhập sách riêng bằng trình duyệt. WebView Android chưa hỗ trợ chọn tệp.
 
 ### Tra nhanh tiếng Việt
 
-Chọn **Tra nhanh tiếng Việt** ngay trên màn hình Tra thuốc để đọc 8 bản tóm tắt nhãn DailyMed, không cần mã. Khi đang đọc sách riêng, vào **Thư viện → Tra nhanh tiếng Việt** và dùng **Quay lại sách** để trở về. Các bản tóm tắt này độc lập với 1.825 chuyên luận của sổ tay tiếng Anh.
+Nếu chưa có thư viện riêng, **Tra thuốc** mở thẳng 8 bản tóm tắt nhãn DailyMed bằng tiếng Việt. Ứng dụng không yêu cầu nhập mã. Khi đang đọc sách riêng, vào **Thư viện → Tra nhanh tiếng Việt** và dùng **Quay lại sách** để trở về. Các bản tóm tắt này độc lập với 1.825 chuyên luận của sổ tay tiếng Anh.
 
 ### Đọc toàn văn OCR
 

@@ -26,7 +26,7 @@ function download(book){
   link.click();
   setTimeout(()=>URL.revokeObjectURL(url),60000);
 }
-export function Library({book,onClose,onChange,onActivate,onQuick}){
+export function Library({book,onClose,onChange,onQuick}){
   const input=useRef(),job=useRef();
   const [busy,setBusy]=useState(''),[error,setError]=useState(''),[pending,setPending]=useState(null);
   const [keep,setKeep]=useState(false),[remove,setRemove]=useState(false),[saving,setSaving]=useState(false);
@@ -86,7 +86,6 @@ export function Library({book,onClose,onChange,onActivate,onQuick}){
         </div>}
         {book.remembered&&<button className="quiet clear-log" onClick={()=>setRemove('key')}><Trash2 size={16}/>Quên kích hoạt trên thiết bị này</button>}
         {book.temporary&&<button className="example" onClick={()=>onChange(null)}>Mở lại thư viện đi kèm</button>}
-        {!bundled&&<button className="example" onClick={onActivate}>Kích hoạt thư viện OCR đi kèm</button>}
         <p>{book.temporaryKey?'Quyền đọc chỉ có hiệu lực trong phiên này.':bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các bản tóm tắt tiếng Việt chỉ trình bày một phần nhãn thuốc Hoa Kỳ trên DailyMed. Bạn có thể mở sách riêng để tra cứu thêm.':
           book.persisted?'Sách được lưu cục bộ trong trình duyệt này.':'Sách chỉ dùng trong phiên này. Khi tải lại trang, bạn cần nhập lại tệp.'}</p>
         {book.pages&&<small>Toàn văn nằm trong thư viện. Chọn Tra theo trang để tìm trong phần giới thiệu, chuyên luận, phụ lục và chỉ mục. Hãy lưu trữ riêng tư bản tải xuống.</small>}
