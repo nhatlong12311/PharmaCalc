@@ -47,6 +47,7 @@ public final class MainActivity extends Activity {
         page.setSaveEnabled(false);
         WebSettings settings = page.getSettings();
         settings.setJavaScriptEnabled(true);
+        settings.setDomStorageEnabled(true);
         // Bundled android_asset resources are accessible even with file access off.
         settings.setAllowFileAccess(false);
         settings.setAllowContentAccess(false);

@@ -2,8 +2,10 @@ import {heading} from './titles.js';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {Bookmark, BookOpen, ChevronRight, CircleAlert, FolderOpen, Search, SearchX, X} from 'lucide-react';
 import {demo} from './demo.js';
-import {describe,fold,indexBook,search,readBook} from './catalog.js';
-import {readLibrary} from './storage.js';
+import {describe,fold,indexBook,search} from './catalog.js';
+import {DownloadError} from './bundle.js';
+import {openDefault} from './startup.js';
+import {Loading,Unlock} from './Unlock.jsx';
 import {Reader,Marked} from './Reader.jsx';
 import {TextPages} from './TextPages.jsx';
 import {Library} from './Library.jsx';
@@ -15,43 +17,36 @@ function initial(book=sample){
     saved:new Set(),selected:null,query:'',full:!book.sample&&!book.scans&&!book.pages,onlySaved:false,limit:batch,reading:false};
 }
 
-async function openLibrary(){
-  const embedded=document.getElementById('private-drugs');
-  if(embedded||window.PHARMA_PRIVATE===true){
-    const response=embedded?null:await fetch('./reference.json',{cache:'no-store'});
-    if(response&&!response.ok)throw Error();
-    const data=readBook(embedded?embedded.textContent:await response.text());
-    return {...data,assets:new Map(),embedded:true};
-  }
-  return readLibrary();
-}
-
 export function DrugLookup({library,setLibrary,goToTdm}){
-  const [loadError,setLoadError]=useState(false);
+  const [progress,setProgress]=useState('Đang mở thư viện OCR…');
   const [modal,setModal]=useState(false);
   const [openPage,setPage]=useState(null);
+  const loading=!library||!!library.code;
   useEffect(()=>{
-    let active=true;
-    if(!library)openLibrary().then(book=>{
-      if(active)setLibrary(initial(book));
-    }).catch(()=>{
-      if(active){setLoadError(true);setLibrary(initial())}
+    if(!loading)return;
+    setModal(false);setPage(null);setProgress('Đang mở thư viện OCR…');
+    const controller=new AbortController();
+    const {signal}=controller;
+    openDefault(library?.code,setProgress,signal).then(book=>{
+      if(!signal.aborted)setLibrary(book?initial(book):{locked:true});
+    }).catch(error=>{
+      if(!signal.aborted)setLibrary({locked:true,error:error.message,
+        retryCode:error instanceof DownloadError?library?.code:null});
     });
-    return ()=>{active=false};
-  },[!!library]);
-  if(!library)return <p role="status">Đang mở thư viện và lập chỉ mục thuốc…</p>;
-  if(loadError&&(window.PHARMA_PRIVATE||document.getElementById('private-drugs')))return <div className="note error" role="alert">
-    <CircleAlert size={16}/>Không tải được thư viện riêng. <button onClick={()=>location.reload()}>Thử lại</button>
-  </div>;
+    return ()=>controller.abort();
+  },[loading,library?.code]);
+  if(loading)return <Loading progress={progress}/>;
+  if(library.locked)return <Unlock error={library.error} onCode={code=>setLibrary({code})}
+    retry={()=>setLibrary(library.retryCode?{code:library.retryCode}:null)} onSample={()=>setLibrary(initial())}/>;
   const {book}=library;
   return <>
+    {book.temporaryKey&&<p className="note"><CircleAlert size={16}/>Trình duyệt không lưu được kích hoạt. Lần sau hãy mở lại liên kết riêng.</p>}
     {openPage!==null&&book.pages&&<TextPages book={book} start={openPage} onClose={()=>setPage(null)}/>}
     <Lookup showPage={setPage} key={book.label} state={library} goToTdm={goToTdm} open={()=>setModal(true)}
       patch={fields=>setLibrary(prev=>({...prev,...fields}))}/>
-    {loadError&&<p className="note"><CircleAlert size={16}/>Không truy cập được nơi lưu sách. Bạn vẫn có thể nhập tệp cho phiên này.</p>}
     {modal&&<Library book={book} onClose={()=>setModal(false)} onChange={value=>{
-      setLibrary(initial(value||sample));setLoadError(false);setModal(false);window.scrollTo(0,0);
-    }}/>}
+      setLibrary(value?initial(value):null);setModal(false);window.scrollTo(0,0);
+    }} onActivate={()=>{setLibrary({locked:true});setModal(false)}}/>}
   </>
 }
 function secondary(record,result,query) {

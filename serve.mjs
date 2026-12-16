@@ -2,7 +2,7 @@ import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 import {gzipSync} from 'node:zlib';
-const types={'/':'text/html','/index.html':'text/html','/sw.js':'application/javascript','/manifest.webmanifest':'application/manifest+json','/PharmaDesk.html':'text/html','/icon-180.png':'image/png','/icon-192.png':'image/png','/icon-512.png':'image/png'};
+const types={'/handbook.pack':'application/octet-stream','/':'text/html','/index.html':'text/html','/sw.js':'application/javascript','/manifest.webmanifest':'application/manifest+json','/PharmaDesk.html':'text/html','/icon-180.png':'image/png','/icon-192.png':'image/png','/icon-512.png':'image/png'};
 // Preview-only, opt-in downloads. Never serve arbitrary files from the build directory.
 const downloads={
   '/PharmaDesk.zip':process.env.PHARMA_ZIP,

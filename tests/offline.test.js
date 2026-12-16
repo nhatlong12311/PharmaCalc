@@ -1,17 +1,22 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {createHash, webcrypto} from 'node:crypto';
 import {readFileSync} from 'node:fs';
 import {runInNewContext} from 'node:vm';
 
 const source = readFileSync(new URL('../public/sw.js', import.meta.url), 'utf8');
 const scope = 'https://test.invalid/app/';
+const originalPack = new Uint8Array([0, 0xff, 0x1f, 0x8b, 0x7f]);
 
 // Run the actual classic worker against an in-memory HTTP server and Cache Storage.
 // Sharing storage between workers reproduces upgrades and parallel installations.
-function worker({revision='v1', root=scope, storage=new Map()}={}) {
+function worker({revision='v1', root=scope, storage=new Map(), pack=originalPack}={}) {
   const handlers = {};
-  const state = {skipped:false, claimed:false, requests:[], storage};
-  state.server = () => new Response(revision);
+  const digest = createHash('sha256').update(pack).digest('hex');
+  const packURL = root + 'handbook.pack?v=' + digest;
+  const shell = '<title>'+revision+'</title><script id="pharma-database" data-sha256="'+digest+'"></script>';
+  const state = {skipped:false, claimed:false, requests:[], storage, packURL, shell};
+  state.server = request => new Response(request.url === packURL ? pack : request.url === root ? shell : revision);
   async function fetch(request) {
     state.requests.push(request);
     return state.server(request);
@@ -25,6 +30,10 @@ function worker({revision='v1', root=scope, storage=new Map()}={}) {
           const response = await fetch(request);
           if (!response.ok) throw Error('HTTP '+response.status);
           entries.set(request.url, response);
+        },
+        async put(url, response) {
+          if (state.quotaExceeded) throw Error('Quota exceeded');
+          entries.set(url, response);
         }
       };
     },
@@ -38,7 +47,8 @@ function worker({revision='v1', root=scope, storage=new Map()}={}) {
     async skipWaiting() {state.skipped = true},
     clients:{async claim() {state.claimed = true}}
   };
-  runInNewContext(source.replace('BUILD_ID', revision), {self,caches,URL,Request,Response,fetch});
+  const built = source.replace('BUILD_ID', revision).replace('HANDBOOK_SHA256', digest);
+  runInNewContext(built, {self,caches,URL,Request,Response,fetch,crypto:webcrypto});
   function lifecycle(type) {
     let done;
     handlers[type]({waitUntil(p) {done = p}});
@@ -70,11 +80,13 @@ test('Offline shell supports the start URL, hash tabs and query strings', async 
   for (const path of ['./','./#crcl','./?source=mobile#tdm','index.html#tdm','index.html?x=1#colistin']) {
     const response = await sw.receive(path);
     assert.equal(response.status,200);
-    assert.equal(await response.text(),'v1');
+    assert.equal(await response.text(),sw.shell);
   }
-  for (const path of ['icon-180.png','icon-192.png','icon-512.png','manifest.webmanifest','PharmaDesk.html']) {
+  for (const path of ['icon-180.png','icon-192.png','icon-512.png','manifest.webmanifest']) {
     assert.equal((await sw.receive(path)).status,200);
   }
+  assert.ok(sw.requests.every(request => !request.url.endsWith('PharmaDesk.html')));
+  assert.equal(sw.receive('PharmaDesk.html'),undefined);
 });
 
 test('Network takes priority. Only a failed request or 5xx can use the cached copy', async () => {
@@ -89,7 +101,7 @@ test('Network takes priority. Only a failed request or 5xx can use the cached co
   }
   for (const code of [500,502,503,504]) {
     sw.server = status(code);
-    assert.equal(await (await sw.receive('./#tdm')).text(),'v1');
+    assert.equal(await (await sw.receive('./#tdm')).text(),sw.shell);
   }
   assert.equal(sw.receive('./','POST'),undefined);
   for (const path of ['api','sw.js','../','../other/','https://other.invalid/app/']) {
@@ -97,14 +109,14 @@ test('Network takes priority. Only a failed request or 5xx can use the cached co
   }
 });
 
-test('Offline installation survives missing downloads and icons, but requires the app shell', async () => {
+test('Offline installation survives missing icons, but requires the app shell', async () => {
   const sw = worker();
-  sw.server = request => request.url===scope ? new Response('shell') : status(404)();
+  sw.server = request => request.url===scope ? new Response(sw.shell)
+    : request.url===sw.packURL ? new Response(originalPack) : status(404)();
   await sw.install();
   assert.ok(sw.skipped);
   sw.server = status(503);
-  assert.equal(await (await sw.receive('index.html')).text(),'shell');
-  assert.equal((await sw.receive('PharmaDesk.html')).status,503);
+  assert.equal(await (await sw.receive('index.html')).text(),sw.shell);
   sw.server = offline;
   assert.equal((await sw.receive('icon-180.png')).type,'error');
 
@@ -112,7 +124,96 @@ test('Offline installation survives missing downloads and icons, but requires th
   next.server = status(503);
   await assert.rejects(next.install(),/HTTP 503/);
   assert.equal(next.skipped,false);
-  assert.equal(await (await sw.receive('./')).text(),'shell');
+  assert.equal(await (await sw.receive('./')).text(),sw.shell);
+});
+
+test('A stale or unrelated 200 shell cannot replace a working offline release', async () => {
+  const old = worker();
+  await old.install();
+  await old.activate();
+  old.server = offline;
+  for (const html of [old.shell, '<html>Sign in</html>']) {
+    const next = worker({storage:old.storage,revision:'v2',pack:new Uint8Array([3,2,1])});
+    const server = next.server;
+    next.server = request => request.url === scope ? new Response(html) : server(request);
+    await assert.rejects(next.install(), /shell does not match/);
+    assert.equal(next.skipped, false);
+    assert.equal(next.requests.length, 1);
+    assert.equal(old.storage.size, 1);
+    assert.equal(await (await old.receive('./')).text(), old.shell);
+    assert.deepEqual(new Uint8Array(await (await old.receive(old.packURL)).arrayBuffer()), originalPack);
+  }
+});
+
+test('The full binary is available offline and cache-first only for its exact version URL', async () => {
+  const sw = worker();
+  await sw.install();
+  await sw.activate();
+  assert.equal(sw.requests.filter(request => request.url === sw.packURL).length, 1);
+  sw.requests.length = 0;
+  for (const server of [status(404), offline]) {
+    sw.server = server;
+    const result = await sw.receive(sw.packURL);
+    assert.deepEqual(new Uint8Array(await result.arrayBuffer()), originalPack);
+  }
+  assert.equal(sw.requests.length, 0);
+  for (const path of ['handbook.pack', 'handbook.pack?v=other', sw.packURL+'&x=1', sw.packURL.replace('/app/', '/other/')]) {
+    assert.equal(sw.receive(path), undefined);
+  }
+  assert.equal(sw.receive(sw.packURL,'POST'), undefined);
+});
+
+test('Failed updates never activate a missing, partial, stale or uncached pack', async () => {
+  const old = worker();
+  await old.install();
+  await old.activate();
+  old.server = offline;
+  const storage = old.storage;
+  const nextPack = new Uint8Array([9,8,7,6]);
+  for (const [download, error] of [
+    [offline, /Offline/],
+    [status(404), /HTTP 404/],
+    [() => new Response(nextPack, {status:206}), /HTTP 206/],
+    [() => new Response(nextPack, {headers:{'Content-Range':'bytes 0-3/8'}}), /Incomplete/],
+    [() => new Response(nextPack.slice(0,2)), /checksum/],
+    [() => new Response(originalPack), /checksum/],
+    [() => new Response('<html>fallback</html>'), /checksum/],
+    [null, /Quota/]
+  ]) {
+    // A data-only update must be isolated even if the shell revision stays the same.
+    const next = worker({storage,pack:nextPack});
+    if (download) next.server = request => request.url === next.packURL ? download() : new Response(next.shell);
+    else next.quotaExceeded = true;
+    await assert.rejects(next.install(), error);
+    assert.equal(next.skipped, false);
+    assert.equal(storage.size, 1);
+    assert.equal(await (await old.receive('./')).text(), old.shell);
+    assert.deepEqual(new Uint8Array(await (await old.receive(old.packURL)).arrayBuffer()), originalPack);
+  }
+  const next = worker({storage,pack:nextPack});
+  await next.install();
+  assert.equal(storage.size, 2);
+  await next.activate();
+  next.server = offline;
+  assert.equal(storage.size, 1);
+  assert.equal(next.receive(old.packURL), undefined);
+  assert.deepEqual(new Uint8Array(await (await next.receive(next.packURL)).arrayBuffer()), nextPack);
+});
+
+test('An evicted pack can be restored online only from verified bytes', async () => {
+  const sw = worker();
+  await sw.install();
+  const server = sw.server;
+  sw.storage.clear();
+  sw.server = () => new Response('wrong version');
+  assert.equal((await sw.receive(sw.packURL)).type, 'error');
+  sw.server = server;
+  sw.quotaExceeded = true;
+  assert.deepEqual(new Uint8Array(await (await sw.receive(sw.packURL)).arrayBuffer()), originalPack);
+  sw.quotaExceeded = false;
+  await sw.receive(sw.packURL);
+  sw.server = offline;
+  assert.deepEqual(new Uint8Array(await (await sw.receive(sw.packURL)).arrayBuffer()), originalPack);
 });
 
 test('An update evicts only older versions in its own scope, including with nested paths', async () => {
@@ -127,7 +228,7 @@ test('An update evicts only older versions in its own scope, including with nest
   }
   assert.equal(storage.size,4);
   assert.ok(storage.has('pharmadesk-legacy') && storage.has('other-app'));
-  assert.equal(await (await next.receive('./')).text(),'v2');
-  assert.equal(await (await other.receive('./')).text(),'nested');
+  assert.equal(await (await next.receive('./')).text(),next.shell);
+  assert.equal(await (await other.receive('./')).text(),other.shell);
   assert.equal((await first.receive('./')).type,'error');
 });

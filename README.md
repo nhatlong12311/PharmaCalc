@@ -16,19 +16,17 @@ Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Coli
 
 ## Tra thuốc
 
-Để nhập thư viện riêng, hãy dùng bản web hoặc tệp HTML trong trình duyệt. Trên Android có thể mở bản web bằng Chrome. Trình xem trong APK hiện chưa hỗ trợ chọn tệp.
+PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn trực tiếp `#crcl`, `#tdm`, `#colistin` và `#drugs` vẫn hoạt động. Thư viện đi kèm là *Adult Drug Information Handbook*, ấn bản 30, © 2021. Có 1.825 chuyên luận và 2.772 trang OCR, gồm cả phụ lục và chỉ mục. Dữ liệu chỉ có văn bản, không cần chọn ZIP hay PDF để đọc.
 
-Mở **Tra thuốc** trên thanh chính hoặc truy cập `#drugs`. Bản dựng có tám ví dụ tiếng Việt tóm tắt từ nhãn từng chế phẩm trên DailyMed. Mỗi ví dụ có liên kết đến nhãn gốc. Các ví dụ không đại diện cho mọi dạng bào chế hay mọi chỉ định. Bản dựng không chứa nội dung sách của người dùng.
-
-1. Thử gõ `Tyzavan`, `acetaminophen` hoặc `dai thao duong`. Bật **Tìm cả nội dung** và thử `valproat`. Chọn biểu tượng đánh dấu để lọc nhanh trong phiên hiện tại.
-2. Mở **Thư viện → Chọn tệp sách**. Chọn trực tiếp ZIP hoặc EPUB trên thiết bị. Đọc số mục, tên vài mục đầu tiên và các cảnh báo. Chọn **Dùng thư viện này** khi đã kiểm tra. Thư viện được thay thế toàn bộ mỗi lần nhập.
-3. Với chuyên luận dài, dùng mục lục để đến từng phần. Một số tiêu đề tiếng Anh có thêm nhãn tiếng Việt để hỗ trợ tìm kiếm. Nội dung bên dưới giữ ngôn ngữ tài liệu. Tên, nhóm và biệt dược chỉ được nhận diện khi có đủ dữ liệu.
-4. Với PDF, tìm một cụm từ rồi mở trang gốc, phóng to và xem các trang liền kề. Số trang tính từ trang đầu tiên của tệp, có thể khác số in trên sách. Đối chiếu cả cột, dòng, chỉ định, đối tượng dùng và đơn vị. Bảng, ký hiệu toán học, ảnh và ranh giới chuyên luận có thể trích sai hoặc thiếu.
-5. Nút **Mở TDM** chỉ chuyển công cụ và chọn tên thuốc phù hợp. Không lấy liều, xét nghiệm hay thông số dược động học từ sách. Kiểm tra lại biểu mẫu và kết quả cũ khi chuyển công cụ.
+- **Bản cá nhân** · Mở `PharmaDesk.html` trong gói riêng. Tệp đã chứa thư viện và chạy ngoại tuyến từ lần đầu. Giữ riêng tệp này và mọi bản sao lưu.
+- **Bản web** · Đặt nguyên thư mục `dist/` trên một máy chủ HTTPS tin cậy. Trên mỗi trình duyệt, mở liên kết kích hoạt do chủ thư viện cung cấp một lần. Trình duyệt lưu khóa giải mã trong IndexedDB sau khi đọc thành công. Chờ tải xong bản web để dùng ngoại tuyến. Nếu xóa dữ liệu trang, chuyển trình duyệt hoặc thay đổi đường dẫn cài app, cần kích hoạt lại.
+- **HTML và APK từ bản dựng công khai** · Dữ liệu đã mã hóa được nhúng sẵn. Mở `Kich-hoat.html` trong gói cá nhân, chọn **Kích hoạt bằng khóa** rồi dán mã vào app lần đầu. Nếu thiết bị chặn lưu trữ, dùng bản cá nhân.
+- **Quản lý thiết bị** · Chọn **Thư viện → Quên kích hoạt trên thiết bị này** để xóa khóa cục bộ. Không xóa hoặc thay thế sách đã nhập trước đây khi kích hoạt. Người dùng chưa kích hoạt vẫn dùng được các công cụ tính và có thể chọn xem tám ví dụ tóm tắt nhãn DailyMed hoặc nhập sách riêng bằng trình duyệt. WebView Android chưa hỗ trợ chọn tệp.
 
 ### Đọc toàn văn OCR
 
-- Mở **Tra thuốc → Thư viện** rồi chọn `Thu-vien.zip`, `Data.zip` hoặc `book.json`. Chọn **Dùng thư viện này**. Mã nguồn công khai và bản dựng chung chỉ kèm ví dụ. Nếu trước đây đã lưu thư viện dựa trên ảnh, nhập gói OCR để thay thế bản cũ trên thiết bị.
+- Thử gõ `Vancocin` để mở Vancomycin. Bật **Tìm cả nội dung** để tìm trong chuyên luận. Đánh dấu các thuốc cần đọc lại trong phiên. Nút **Mở TDM** chỉ chuyển công cụ và chọn thuốc, không lấy dữ liệu OCR để tính liều.
+- Thiếu trang in 2438–2439 trong nguồn. Thiếu chuyên luận Tesamorelin và một phần Teriparatide, Testosterone. Hai trang in lặp 2452–2453 được bỏ qua khi chuyển trang. Đây là bản OCR chưa thẩm định, không phải thông tin thuốc cập nhật theo thời gian thực.
 - Tìm tên thuốc hoặc tên khác. Nhấn vào tiêu đề để mở văn bản, gõ `suy than` hoặc `renal` vào ô **Lọc mục**. Chọn **Mở tất cả** để đọc các mục đang lọc. Nút số trang sẽ mở nội dung OCR ở đầu mục tương ứng mà không yêu cầu tài liệu gốc.
 - **Tra theo trang** hỗ trợ tìm toàn văn cả phần giới thiệu, phụ lục và chỉ mục. Có thể lọc theo phần, nhập số trang in hoặc đọc liên tiếp. Các trang lặp có nhãn và được bỏ qua khi chuyển trang. Các trang thiếu được báo riêng.
 - Kiểm tra năm xuất bản và cảnh báo ở **Thư viện**. Các ký tự OCR, liều, dấu so sánh, ký hiệu, số thập phân, bảng và ranh giới chuyên luận có thể sai hoặc thiếu. Không tự động điền dữ liệu OCR vào các công cụ tính. Hãy đối chiếu với tài liệu chính thức hiện hành trước khi sử dụng thông tin lâm sàng.
@@ -47,20 +45,29 @@ Mở **Tra thuốc** trên thanh chính hoặc truy cập `#drugs`. Bản dựng
 
 Thư viện giới hạn 30.000 mục và 80 triệu ký tự nội dung. Đây là giới hạn của bộ đọc. Bộ nhớ thiết bị hoặc dung lượng lưu của trình duyệt có thể thấp hơn. Nên thử sách lớn trên máy tính, kiểm tra một số thuốc ở đầu, giữa và cuối trước khi sử dụng trên điện thoại.
 
-Mặc định dữ liệu chỉ nằm trong phiên đang mở. Tích **Lưu sách trên trình duyệt này** để lưu bằng IndexedDB trên thiết bị riêng. Dữ liệu lưu gắn với địa chỉ và hồ sơ trình duyệt, không được mã hóa riêng. Khi tắt lưu, tải lại trang sẽ xóa sách trong phiên. **Thư viện → Xóa sách** xóa bản lưu của app, không xóa tệp đã tải về. Trình duyệt có thể tự thu hồi bộ nhớ. Giữ lại tài liệu gốc.
+Với sách nhập thủ công, mặc định dữ liệu chỉ nằm trong phiên đang mở. Tích **Lưu sách trên trình duyệt này** để lưu bằng IndexedDB trên thiết bị riêng. Dữ liệu lưu gắn với địa chỉ và hồ sơ trình duyệt, không được mã hóa riêng. Khi tắt lưu, tải lại trang sẽ xóa sách trong phiên. **Thư viện → Xóa sách** xóa bản lưu của app, không xóa tệp đã tải về. Trình duyệt có thể tự thu hồi bộ nhớ. Giữ lại tài liệu gốc.
 
 Chỉ nhập tài liệu bạn có quyền sử dụng. Tệp được xử lý tại máy. Không đưa sách, bản xuất JSON hay dữ liệu người bệnh vào Git, thư mục `dist` hoặc máy chủ công khai. Các liên kết DailyMed cần kết nối mạng khi mở. Việc kiểm thử bộ đọc tệp chưa bao gồm thẩm định nội dung lâm sàng.
 
-### Tạo bản HTML riêng có chỉ mục
+### Quản lý bản riêng và liên kết kích hoạt
 
-Sau khi chạy `npm run build`, dùng `node scripts/build-private.mjs /duong-dan/book.json`. Thay đối số cuối bằng đường dẫn tới JSON đã giải nén. Lệnh ghi đè `private-library/PharmaDesk.html` và giữ nguyên `dist/`. Trang này mở sẵn thư viện khi tải lại, gồm văn bản và chỉ mục, không có các PDF gốc. Thư mục `private-library/` được loại khỏi Git. Chỉ dùng bản riêng trên thiết bị phù hợp với quyền sử dụng của bạn.
+Chỉ chủ thư viện cần làm bước này. Gói `public/handbook.pack` chứa bản ZIP được mã hóa bằng AES-256-GCM với nonce ngẫu nhiên 12 byte. `npm run build` sao chép bản mã vào `dist/`, nhúng vào HTML độc lập và ghi SHA-256 vào bản web và service worker. Khóa là 32 byte ngẫu nhiên ở dạng base64url, lưu bên ngoài Git. Không thể phục hồi khóa từ mã nguồn.
+
+Sau khi chạy `npm run build`, dùng `node scripts/build-private.mjs --key-file /duong-dan-rieng/handbook.key` để tạo hai tệp trong `private-library/` đã được Git bỏ qua.
+
+1. `PharmaDesk.html` chứa thư viện mở sẵn. Chỉ dùng trên thiết bị cá nhân. Để tạo APK cá nhân sau khi cài Android SDK, chạy `PHARMA_PRIVATE_HTML=1 node android/build.mjs`. APK này cũng nằm trong `private-library/`.
+2. Mở `Kich-hoat.html` ngoại tuyến, nhập đúng địa chỉ cuối cùng của bản web, kiểm tra tên miền và đường dẫn rồi tạo liên kết. Liên kết chứa khóa trong phần sau dấu `#`. Ứng dụng xóa phần chứa khóa khỏi thanh địa chỉ và chỉ lưu khóa giải mã ở dạng CryptoKey không cho phép xuất. Trang đích có thể đọc khóa nên chỉ dùng với máy chủ và mã nguồn tin cậy.
+
+**Giữ kín liên kết, tệp kích hoạt, khóa dự phòng và bản cá nhân.** Liên kết có thể dùng lại. Bất kỳ ai giữ liên kết đều có thể mở nội dung, kể cả sau khi bạn quên kích hoạt trên một thiết bị. Không chia sẻ qua dịch vụ rút gọn liên kết. Chỉ triển khai bản web trong `dist/`. Không thêm mã phân tích hoặc tập lệnh của bên thứ ba vào trang.
+
+Để đóng gói lại khi cập nhật dữ liệu, chạy `node scripts/pack-library.mjs /duong-dan-rieng/Thu-vien.zip /duong-dan-rieng/handbook.key`, sau đó `npm run build:web` và `npm test`. Gói ZIP nguồn chứa `book.json` có chỉ mục trang OCR. Dùng lại khóa để giữ kích hoạt trên các thiết bị hiện có. Lệnh `node scripts/build-private.mjs /duong-dan-rieng/book.json` vẫn tạo được HTML riêng trực tiếp từ JSON.
 
 ### Cấu trúc cho tích hợp
 
 - `src/drugs/archive.js` đọc gói và thứ tự chương EPUB. `import.js` điều phối đọc tệp. `text.js` tách chuyên luận, `pdf.js` lập chỉ mục và hiển thị trang gốc bằng PDF.js đóng gói sẵn.
 - `src/drugs/catalog.js` lập chỉ mục tìm kiếm, xếp hạng kết quả và kiểm tra JSON. `titles.js` ánh xạ chính xác một số tiêu đề. `storage.js` quản lý bản lưu cục bộ.
 - `src/drugs/DrugLookup.jsx`, `Library.jsx`, `Reader.jsx` là phần giao diện. `src/main.jsx` đăng ký tab, giữ trạng thái khi chuyển sang công cụ khác và mở TDM. Trình đọc không sửa các phép tính.
-- Các kiểm thử trong `tests/drug-*.test.js` dùng dữ liệu tổng hợp. Tạo bản dựng bằng Node.js 24 với `npm ci`, `npm test` rồi `npm run build`. Dùng trình duyệt hiện đại để hỗ trợ ZIP, PDF và lưu cục bộ.
+- Các kiểm thử trong `tests/drug-*.test.js` dùng dữ liệu tổng hợp và đối chiếu bản mã trong các tệp phát hành. Tạo bản dựng bằng Node.js 24 với `npm ci`, `npm test` rồi `npm run build`. Dùng trình duyệt hiện đại để hỗ trợ ZIP, PDF và lưu cục bộ.
 
 ## Tính CrCl
 
@@ -212,7 +219,7 @@ npm test
 npm run build:all
 ```
 
-APK dùng WebView để mở đúng tệp `dist/PharmaDesk.html` đã nhúng. Quá trình build kiểm tra chữ ký, căn chỉnh và so sánh từng byte HTML bên trong APK với bản độc lập. Có thể cài trên máy thử nghiệm kết nối qua Android Platform Tools bằng `adb install -r build/PharmaDesk.apk`. Kiểm tra cả ba mục chính, biểu đồ TDM, Sổ tay ICU, phím Quay lại và thao tác xoay màn hình khi ngắt mạng.
+APK dùng WebView để mở đúng tệp `dist/PharmaDesk.html` đã nhúng. Quá trình build kiểm tra chữ ký, căn chỉnh và so sánh từng byte HTML bên trong APK với bản độc lập. Có thể cài trên máy thử nghiệm kết nối qua Android Platform Tools bằng `adb install -r build/PharmaDesk.apk`. Kiểm tra cả bốn mục chính, biểu đồ TDM, Sổ tay ICU, phím Quay lại và thao tác xoay màn hình khi ngắt mạng.
 
 **Khóa ký** · Mặc định lần build đầu tạo chứng chỉ thử nghiệm và mật khẩu riêng trong `android/.signing/`. Thư mục này được Git bỏ qua. Không chia sẻ hoặc đưa vào tệp ZIP. Sao lưu ở nơi riêng tư nếu cần cập nhật đè lên bản đã cài. Hai APK ký bằng khóa khác nhau không cập nhật đè lên nhau. Có thể cung cấp khóa riêng bằng biến môi trường `PHARMA_KEYSTORE`, `PHARMA_KEY_ALIAS`, `PHARMA_STORE_PASSWORD` và `PHARMA_KEY_PASSWORD` nếu mật khẩu khóa khác mật khẩu kho. Tăng `android:versionCode` trong `android/AndroidManifest.xml` khi phát hành bản mới. Tên phiên bản lấy từ `package.json`.
 

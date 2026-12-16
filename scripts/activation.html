@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Kích hoạt thư viện · PharmaDesk</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f7fa;color:#14273c;font:15px/1.55 system-ui,-apple-system,sans-serif}
+main{width:min(600px,calc(100% - 28px));margin:clamp(20px,6vh,70px) auto}
+header,.brand,.actions,.confirm{display:flex;align-items:center;gap:9px}
+header{justify-content:space-between;margin:0 6px 18px}
+.brand{font-size:23px;font-weight:760;letter-spacing:-.8px}
+.brand b{color:#00857c}
+header small{background:#e1f5f1;color:#006e69;padding:4px 10px;border-radius:24px;font-weight:600}
+section{background:white;border:1px solid #dee6ed;border-radius:20px;box-shadow:0 4px 16px #1a3a5410;padding:clamp(16px,4vw,30px)}
+h1,p,dl,dd{margin:0}
+h1{font-size:clamp(21px,4vw,26px);letter-spacing:-.6px;line-height:1.25}
+p{color:#53697c;margin-top:8px;font-size:14px}
+label,summary{font-weight:620}
+label:not(.confirm){display:block;margin:19px 0 6px}
+input,textarea,button{font:inherit;min-width:0}
+input[type=url],textarea{width:100%;padding:11px 12px;border:1px solid #c8d5df;color:#14273c;border-radius:10px;font-size:16px}
+textarea{display:block;background:#f4f7fa;resize:vertical;font:14px/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
+:focus-visible{outline:3px solid #65c6be;outline-offset:2px}
+#check{margin-top:12px}
+dl{background:#f4f7fa;padding:11px 13px;border-radius:10px}
+dt{font-size:13px;color:#556a80}
+dd{font-weight:620;overflow-wrap:anywhere;color:#006e69}
+dd+dt{margin-top:6px}
+.confirm{align-items:flex-start;font-size:14px;font-weight:520;margin:13px 0}
+input[type=checkbox]{width:18px;height:18px;flex:none;margin:2px 0 0;accent-color:#00857c}
+button,summary,.confirm{cursor:pointer}
+button{color:#006e69;background:#e5f7f4;min-height:45px;border-radius:11px;padding:9px 15px;border:0;font-size:14px;font-weight:650}
+button.primary{background:#007a72;color:white;flex:1}
+button:enabled:hover{filter:brightness(.93)}
+button:disabled{opacity:.5;cursor:default}
+.actions{flex-wrap:wrap;margin-top:11px}
+#generate{width:100%}
+details{border-top:1px solid #dee6ed;margin-top:20px;padding-top:14px}
+summary{color:#006e69}
+details button{margin-top:10px}
+.warning{color:#805019;background:#fff6e6;border-radius:10px;padding:11px 13px;margin-top:16px}
+#problem,#missing{color:#a43023}
+#status{color:#006e69;font-weight:580}
+#status:empty,#problem:empty{display:none}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg width="37" height="37" viewBox="0 0 48 48" aria-hidden="true">
+        <path fill="#00857c" d="M16 7a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v9h9a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5h-9v9a5 5 0 0 1-5 5h-6a5 5 0 0 1-5-5v-9H7a5 5 0 0 1-5-5v-6a5 5 0 0 1 5-5h9z"/>
+        <path d="M7 25h9l4-9 6 16 5-11 2 4h8" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Pharma<b>Desk</b></span>
+    </div>
+    <small>Ngoại tuyến</small>
+  </header>
+  <section>
+    <h1>Kích hoạt thư viện thuốc</h1>
+    <p>Tạo liên kết mở thẳng mục Tra thuốc trên bản PharmaCalc do bạn quản lý. Tệp này xử lý mọi thao tác ngay trên thiết bị.</p>
+    <p class="warning"><strong>Giữ riêng tệp này, khóa và liên kết.</strong> Trang đích có thể đọc khóa khi bạn mở liên kết. Hãy kiểm tra chính xác tên miền và đường dẫn trước khi sao chép. Tránh dán vào tin nhắn hoặc trang rút gọn liên kết.</p>
+    <noscript>Hãy bật JavaScript trong trình duyệt để sử dụng tệp.</noscript>
+    <p id="missing" role="alert" hidden>Tệp này chưa có khóa hợp lệ. Hãy mở bản Kich-hoat.html riêng đã được tạo kèm thư viện.</p>
+    <div id="tool" hidden>
+      <label for="address">Địa chỉ bản PharmaCalc của bạn</label>
+      <input id="address" type="url" dir="ltr" placeholder="Dán địa chỉ HTTPS" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="tip problem">
+      <p id="tip">Dùng địa chỉ cuối cùng sau khi chuyển hướng. Các tham số và phần sau dấu # sẽ được bỏ đi.</p>
+      <p id="problem" role="alert"></p>
+      <div id="check" hidden>
+        <dl>
+          <dt>Tên miền và giao thức</dt><dd id="origin" dir="ltr"></dd>
+          <dt>Đường dẫn</dt><dd id="path" dir="ltr"></dd>
+        </dl>
+        <label class="confirm"><input id="verified" type="checkbox" autocomplete="off">Tôi đã kiểm tra đúng tên miền và đường dẫn của bản PharmaCalc mình tin cậy.</label>
+        <button id="generate" type="button" class="primary" disabled>Tạo liên kết</button>
+        <div id="result" hidden>
+          <label for="link">Liên kết riêng có chứa khóa</label>
+          <textarea id="link" rows="3" dir="ltr" readonly spellcheck="false" autocomplete="off"></textarea>
+          <div class="actions">
+            <button id="copy" type="button" class="primary">Sao chép liên kết</button>
+            <button id="clear" type="button">Xóa liên kết</button>
+          </div>
+          <p>Xóa liên kết ở đây không xóa nội dung đã sao chép trong bộ nhớ tạm.</p>
+        </div>
+      </div>
+      <details id="manual">
+        <summary>Kích hoạt bằng khóa</summary>
+        <p>Chỉ dán khóa vào ô kích hoạt của bản PharmaCalc bạn đã kiểm tra. Sau khi dùng, hãy sao chép nội dung khác để thay khóa trong bộ nhớ tạm.</p>
+        <button type="button" id="key-copy">Chỉ sao chép khóa</button>
+        <div id="fallback" hidden>
+          <label for="key-text">Khóa riêng</label>
+          <textarea id="key-text" rows="2" readonly spellcheck="false" autocomplete="off"></textarea>
+        </div>
+      </details>
+      <p id="status" role="status"></p>
+    </div>
+  </section>
+</main>
+<script>
+(()=>{
+  'use strict';
+  const key='__PRIVATE_KEY__';
+  const el=id=>document.getElementById(id);
+  if(!/^[A-Za-z0-9_-]{43}$/.test(key)){el('missing').hidden=false;return}
+  const address=el('address'),check=el('check'),verified=el('verified');
+  const result=el('result'),link=el('link'),status=el('status'),manual=el('manual');
+  const keyText=el('key-text'),generate=el('generate');
+  let target='';
+  function clearKey(){
+    keyText.value='';
+    el('fallback').hidden=true;
+  }
+  function clearLink(){
+    link.value='';
+    result.hidden=true;
+    generate.hidden=false;
+    status.textContent='';
+  }
+  function validate(){
+    clearLink();
+    target='';
+    verified.checked=false;
+    check.hidden=true;
+    generate.disabled=true;
+    el('problem').textContent='';
+    const raw=address.value.trim();
+    if(!raw)return;
+    try{
+      const authority=raw.match(/^https?:\/\/([^/?#]+)/i)?.[1];
+      if(!authority||authority.includes('@')||/[\\\u0000-\u001f\u007f]/.test(raw))throw Error();
+      const url=new URL(raw);
+      const local=/^(localhost|127\.0\.0\.1)(:\d+)?$/i.test(authority);
+      if(url.username||url.password||(url.protocol!=='https:'&&!local))throw Error();
+      url.search='';
+      url.hash='';
+      target=url.href;
+      el('origin').textContent=url.origin;
+      el('path').textContent=url.pathname;
+      check.hidden=false;
+    }catch{
+      el('problem').textContent='Nhập địa chỉ HTTPS đầy đủ, không kèm tên đăng nhập hoặc mật khẩu. HTTP chỉ dùng cho localhost hoặc 127.0.0.1.';
+    }
+  }
+  async function copy(field){
+    const secret=field===keyText;
+    const value=secret?key:link.value;
+    if(!value)return;
+    clearKey();
+    try{
+      await navigator.clipboard.writeText(value);
+      status.textContent=secret?'Đã sao chép khóa.':'Đã sao chép liên kết riêng.';
+    }catch{
+      if(secret){
+        if(!manual.open)return;
+        el('fallback').hidden=false;
+        keyText.value=key;
+      }else if(link.value!==value)return;
+      field.focus();
+      field.select();
+      status.textContent='Trình duyệt chặn sao chép tự động. Hãy chọn Sao chép cho đoạn đã tô sáng.';
+    }
+  }
+  address.oninput=validate;
+  verified.onchange=()=>{
+    clearLink();
+    generate.disabled=!verified.checked;
+  };
+  generate.onclick=()=>{
+    if(!verified.checked||!target)return;
+    link.value=target+'#drugs/'+key;
+    generate.hidden=true;
+    result.hidden=false;
+    el('copy').focus();
+  };
+  el('copy').onclick=()=>copy(link);
+  el('clear').onclick=()=>{
+    validate();
+    verified.focus();
+  };
+  el('key-copy').onclick=()=>copy(keyText);
+  manual.ontoggle=()=>{if(!manual.open)clearKey()};
+  window.addEventListener('pagehide',()=>{
+    address.value='';
+    validate();
+    clearKey();
+    manual.open=false;
+  });
+  el('tool').hidden=false;
+  validate();
+})();
+</script>
+</body>
+</html>

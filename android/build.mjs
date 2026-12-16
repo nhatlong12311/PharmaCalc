@@ -13,6 +13,7 @@ const {version}=JSON.parse(readFileSync('package.json','utf8'));
 const run=(file,args,env={})=>execFileSync(file,args,{stdio:'inherit',env:{...process.env,...env}});
 const android=(name,...args)=>run(join(tools,name),args);
 const manifest='android/AndroidManifest.xml';
+const standalone=process.env.PHARMA_PRIVATE_HTML==='1'?'private-library/PharmaDesk.html':'dist/PharmaDesk.html';
 const minSdk=readFileSync(manifest,'utf8').match(/android:minSdkVersion="(\d+)"/)[1];
 
 function signingKey(){
@@ -43,7 +44,7 @@ try {
   const compiled=join(temp,'res.zip'), base=join(temp,'base.apk'), aligned=join(temp,'aligned.apk'), apk=join(temp,'signed.apk');
   for(const dir of [assets,classes,dex,join(resource,'drawable-xxxhdpi')])mkdirSync(dir,{recursive:true});
   cpSync('android/res',resource,{recursive:true});
-  copyFileSync('dist/PharmaDesk.html',join(assets,'PharmaDesk.html'));
+  copyFileSync(standalone,join(assets,'PharmaDesk.html'));
   await sharp('public/mark.svg',{density:1200}).resize(256,256)
     .extend({top:88,bottom:88,left:88,right:88,background:'#00000000'}).png().toFile(join(resource,'drawable-xxxhdpi/mark.png'));
   android('aapt2','compile','--dir',resource,'-o',compiled);
@@ -60,11 +61,12 @@ try {
     '--out',apk,aligned],{STORE_PASS:store,KEY_PASS:key});
   android('apksigner','verify','--verbose','--print-certs',apk);
   android('zipalign','-c','4',apk);
-  const html=readFileSync('dist/PharmaDesk.html');
+  const html=readFileSync(standalone);
   const embedded=execFileSync('unzip',['-p',apk,'assets/PharmaDesk.html'],{maxBuffer:html.length+1024});
   if(!html.equals(embedded))throw Error('APK does not contain the current standalone HTML.');
-  renameSync(apk,'build/PharmaDesk.apk');
-  console.log('Android',version,'→ build/PharmaDesk.apk');
+  const output=process.env.PHARMA_PRIVATE_HTML==='1'?'private-library/PharmaDesk.apk':'build/PharmaDesk.apk';
+  renameSync(apk,output);
+  console.log('Android',version,'→',output);
 } finally {
   rmSync(temp,{recursive:true,force:true});
 }

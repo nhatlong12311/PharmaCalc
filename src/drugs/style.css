@@ -190,3 +190,12 @@
   .rx-chapter .rx-prose{padding-left:0}
   .rx-text .rx-section-tools input{font-size:16px}
 }
+
+.rx-access.panel{max-width:470px;margin:4vh auto;display:grid;gap:17px;font-size:15px;line-height:1.55}
+.rx-access-title{display:flex;align-items:center;gap:10px;color:var(--teal)}
+.rx-access h1{font-size:23px;color:var(--ink)}
+.rx-access form{display:grid;gap:10px}
+.rx-access form label{font-weight:600;font-size:14px}
+.rx-access form button:disabled{opacity:.55;cursor:default}
+.rx-access small{font-size:13px;color:var(--muted)}
+.rx-access .quiet{white-space:normal}

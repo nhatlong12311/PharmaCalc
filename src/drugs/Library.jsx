@@ -2,7 +2,7 @@ import {useEffect, useRef, useState} from 'react';
 import {BookOpen, CircleAlert, Download, FolderOpen, HardDrive, LoaderCircle, Trash2} from 'lucide-react';
 import {Dialog} from '../parts.jsx';
 import {describe,exportBook} from './catalog.js';
-import {storeLibrary} from './storage.js';
+import {storeLibrary,storeKey} from './storage.js';
 import {importBook} from './import.js';
 
 function Summary({book}){
@@ -24,7 +24,7 @@ function download(book){
   link.click();
   setTimeout(()=>URL.revokeObjectURL(url),60000);
 }
-export function Library({book,onClose,onChange}){
+export function Library({book,onClose,onChange,onActivate}){
   const input=useRef(),job=useRef();
   const [busy,setBusy]=useState(''),[error,setError]=useState(''),[pending,setPending]=useState(null);
   const [keep,setKeep]=useState(false),[remove,setRemove]=useState(false),[saving,setSaving]=useState(false);
@@ -44,15 +44,16 @@ export function Library({book,onClose,onChange}){
   async function accept(next){
     setSaving(true);setError('');
     try{
-      if(next&&keep)await storeLibrary({...next,persisted:true});
+      if(remove==='key')await storeKey(null);
+      else if(next&&keep)await storeLibrary({...next,persisted:true});
       else if(book.persisted)await storeLibrary(null);
-      onChange(next?{...next,persisted:keep}:null);
+      onChange(next?{...next,persisted:keep,temporary:bundled}:null);
     }catch{
-      setError(next&&keep?'Không lưu được sách. Kiểm tra dung lượng hoặc bỏ chọn lưu để dùng trong phiên này.':
+      setError(remove==='key'?'Không thể xóa kích hoạt trên thiết bị này.':next&&keep?'Không lưu được sách. Kiểm tra dung lượng hoặc bỏ chọn lưu để dùng trong phiên này.':
         'Không xóa được sách đã lưu. Hãy kiểm tra quyền lưu trữ của trình duyệt.');
     }finally{setSaving(false)}
   }
-  const bundled=!!(window.PHARMA_PRIVATE||document.getElementById('private-drugs'));
+  const bundled=book.embedded||book.temporary;
   return <Dialog icon={BookOpen} title="Thư viện thuốc" onClose={()=>{if(!saving)onClose()}}>
     <div className="rx-library">
       <Summary book={pending||book}/>
@@ -60,7 +61,7 @@ export function Library({book,onClose,onChange}){
       {saving?<div role="status">Đang cập nhật thư viện…</div>:
       busy?<><div className="rx-busy" role="status"><LoaderCircle size={19}/>{busy}</div>
         <button className="example" onClick={()=>job.current.abort()}>Hủy nhập</button></>:
-      remove?<><p>Xóa sách và chỉ mục khỏi PharmaDesk trên thiết bị này, rồi trở về dữ liệu mẫu? Tệp gốc của bạn vẫn được giữ nguyên.</p>
+      remove?<><p>{remove==='key'?'Quên kích hoạt trong trình duyệt này? Bạn sẽ cần liên kết riêng để mở lại thư viện OCR.':'Xóa sách và chỉ mục khỏi PharmaDesk trên thiết bị này? Tệp gốc của bạn vẫn được giữ nguyên.'}</p>
         <div className="flex-between"><button className="quiet" onClick={()=>setRemove(false)}>Quay lại</button>
         <button className="quiet clear-log" onClick={()=>accept(null)}><Trash2 size={16}/>Xác nhận xóa</button></div></>:
       pending?<><div><b>Kiểm tra trước khi dùng</b>
@@ -73,12 +74,17 @@ export function Library({book,onClose,onChange}){
       <>
         {window.PHARMA_PRIVATE&&<div className="rx-downloads">
           <a href="./PharmaDesk.html" download><Download size={17}/>Tải ứng dụng ngoại tuyến</a>
-          {book.pages&&<><a href="./Thu-vien.zip" download><Download size={17}/>Thư viện OCR để nhập vào PharmaCalc</a>
+          <a href="./PharmaCalc-ca-nhan.zip" download><Download size={17}/>Bản cá nhân và công cụ kích hoạt</a>
+          <a href="./PharmaDesk-web.zip" download><Download size={17}/>Bản web đã mã hóa</a>
+          {book.pages&&<><a href="./Thu-vien.zip" download><Download size={17}/>Sao lưu thư viện OCR · ZIP</a>
           <a href="./Toan-van.txt" download><Download size={17}/>Toàn văn theo trang · TXT</a></>}
           <a href="./Data.zip" download><Download size={17}/>Dữ liệu JSON, SQLite, TXT và báo cáo</a>
-          <a href="./PharmaDesk.zip" download><Download size={17}/>Mã nguồn PharmaCalc và bản vá</a>
+          <a href="./PharmaDesk.zip" download><Download size={17}/>Mã nguồn PharmaCalc</a>
         </div>}
-        <p>{bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các ví dụ tiếng Việt chỉ tóm tắt một phần nhãn thuốc Hoa Kỳ. Chọn sách của bạn để thay thế dữ liệu mẫu.':
+        {book.remembered&&<button className="quiet clear-log" onClick={()=>setRemove('key')}><Trash2 size={16}/>Quên kích hoạt trên thiết bị này</button>}
+        {book.temporary&&<button className="example" onClick={()=>onChange(null)}>Mở lại thư viện đi kèm</button>}
+        {!bundled&&<button className="example" onClick={onActivate}>Kích hoạt thư viện OCR đi kèm</button>}
+        <p>{book.temporaryKey?'Quyền đọc chỉ có hiệu lực trong phiên này.':bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các ví dụ tiếng Việt chỉ tóm tắt một phần nhãn thuốc Hoa Kỳ. Chọn sách của bạn để thay thế dữ liệu mẫu.':
           book.persisted?'Sách được lưu cục bộ trong trình duyệt này.':'Sách chỉ dùng trong phiên này. Khi tải lại trang, bạn cần nhập lại tệp.'}</p>
         {book.pages&&<small>Toàn văn nằm trong thư viện. Chọn Tra theo trang để tìm trong phần giới thiệu, chuyên luận, phụ lục và chỉ mục. Hãy lưu trữ riêng tư bản tải xuống.</small>}
         {book.scans&&<small>Bản ngoại tuyến có sẵn văn bản. Để xem ảnh trang sách, chọn PDF gốc khi được nhắc. Hãy giữ riêng dữ liệu sách và bản ngoại tuyến.</small>}

@@ -20,3 +20,8 @@ function libraryStore(mode, action) {
 
 export const readLibrary=()=>libraryStore('readonly',store=>store.get('current'));
 export const storeLibrary=book=>libraryStore('readwrite',store=>book?store.put(book,'current'):store.delete('current'));
+
+// A non-extractable CryptoKey is stored separately from manually imported books.
+const credential=()=> 'ocr-key:'+new URL('.',location.href).pathname;
+export const readKey=()=>libraryStore('readonly',store=>store.get(credential()));
+export const storeKey=key=>libraryStore('readwrite',store=>key?store.put(key,credential()):store.delete(credential()));

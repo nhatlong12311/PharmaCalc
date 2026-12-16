@@ -2,7 +2,7 @@ import {execFileSync} from 'node:child_process';
 import {mkdirSync,renameSync,mkdtempSync,rmSync} from 'node:fs';
 import {resolve} from 'node:path';
 
-const files=['index.html','PharmaDesk.html','manifest.webmanifest','sw.js','icon-180.png','icon-192.png','icon-512.png','NOTICE.txt'];
+const files=['index.html','handbook.pack','PharmaDesk.html','manifest.webmanifest','sw.js','icon-180.png','icon-192.png','icon-512.png','NOTICE.txt'];
 mkdirSync('build',{recursive:true});
 const temp=mkdtempSync('build/web-');
 try {
