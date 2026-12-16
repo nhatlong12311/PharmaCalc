@@ -5,13 +5,14 @@ import {demo} from './demo.js';
 import {describe,fold,indexBook,search,readBook} from './catalog.js';
 import {readLibrary} from './storage.js';
 import {Reader,Marked} from './Reader.jsx';
+import {TextPages} from './TextPages.jsx';
 import {Library} from './Library.jsx';
 
 const sample={label:'Dữ liệu mẫu',sample:true,records:demo,assets:new Map(),warnings:[]};
 const batch=60;
 function initial(book=sample){
   return {book,index:indexBook(book.records),summary:describe(book.records),
-    saved:new Set(),selected:null,query:'',full:!book.sample&&!book.scans,onlySaved:false,limit:batch,reading:false};
+    saved:new Set(),selected:null,query:'',full:!book.sample&&!book.scans&&!book.pages,onlySaved:false,limit:batch,reading:false};
 }
 
 async function openLibrary(){
@@ -28,6 +29,7 @@ async function openLibrary(){
 export function DrugLookup({library,setLibrary,goToTdm}){
   const [loadError,setLoadError]=useState(false);
   const [modal,setModal]=useState(false);
+  const [openPage,setPage]=useState(null);
   useEffect(()=>{
     let active=true;
     if(!library)openLibrary().then(book=>{
@@ -43,7 +45,8 @@ export function DrugLookup({library,setLibrary,goToTdm}){
   </div>;
   const {book}=library;
   return <>
-    <Lookup key={book.label} state={library} goToTdm={goToTdm} open={()=>setModal(true)}
+    {openPage!==null&&book.pages&&<TextPages book={book} start={openPage} onClose={()=>setPage(null)}/>}
+    <Lookup showPage={setPage} key={book.label} state={library} goToTdm={goToTdm} open={()=>setModal(true)}
       patch={fields=>setLibrary(prev=>({...prev,...fields}))}/>
     {loadError&&<p className="note"><CircleAlert size={16}/>Không truy cập được nơi lưu sách. Bạn vẫn có thể nhập tệp cho phiên này.</p>}
     {modal&&<Library book={book} onClose={()=>setModal(false)} onChange={value=>{
@@ -62,7 +65,7 @@ function secondary(record,result,query) {
   if(result.rank===1||result.rank===4)return record.aliases.find(a=>fold(a).includes(fold(query.trim())))||record.aliases.join(' · ');
   return record.group || record.aliases[0] || record.source.split('/').pop();
 }
-function Lookup({state,goToTdm,open,patch}){
+function Lookup({state,goToTdm,open,patch,showPage}){
   const {book,index,summary,saved,selected,query,full,onlySaved,limit,reading}=state;
   const {records}=book;
   const [mobile,setMobile]=useState(()=>matchMedia('(max-width:820px)').matches);
@@ -95,11 +98,14 @@ function Lookup({state,goToTdm,open,patch}){
     requestAnimationFrame(()=>window.scrollTo(0,scroll.current));
   };
   return <div className={'rx'+(reading?' rx-reading':'')}>
-    <div className="rx-intro">
+    <div className={"rx-intro"+(book.pages?" rx-text-edition":"")}>
       <div><h1>Tra cứu thuốc</h1>
         <p><span>{book.label}</span><span>{summary}</span></p>
       </div>
-      <button className="example" onClick={open}><FolderOpen size={18}/>Thư viện</button>
+      <div className="rx-tools">
+        {book.pages&&<button className="example" onClick={()=>showPage(0)}><BookOpen size={18}/>Tra theo trang</button>}
+        <button className="example" onClick={open}><FolderOpen size={18}/>Thư viện</button>
+      </div>
     </div>
     <div className="rx-grid">
       <div className="panel rx-catalog">
@@ -132,12 +138,12 @@ function Lookup({state,goToTdm,open,patch}){
           })}
           {matches.length>limit&&<button className="quiet rx-more" onClick={()=>patch({limit:limit+batch})}>Xem thêm {Math.min(batch,matches.length-limit)} mục</button>}
           {!matches.length&&<div className="rx-empty"><SearchX size={26}/>
-            {book.scans&&query&&!onlySaved&&book.warnings.filter(w=>fold(w).includes(fold(query.trim()))).map((w,i)=><div key={i} className="note">{w}</div>)}
+            {(book.scans||book.pages)&&query&&!onlySaved&&book.warnings.filter(w=>fold(w).includes(fold(query.trim()))).map((w,i)=><div key={i} className="note">{w}</div>)}
             <p>{onlySaved&&!saved.size?'Chưa có mục nào được đánh dấu.':'Không tìm thấy kết quả phù hợp.'}</p>
             <button className="quiet" onClick={()=>filter({query:'',onlySaved:false})}>Xem tất cả</button></div>}
         </div>
       </div>
-      {mobile&&!reading?null:record?<Reader key={id} hit={matches.find(m=>m.id===id)?.section} {...{record,id,book,query,choose,back,goToTdm}} saved={saved.has(id)} onSave={bookmark}/>:
+      {mobile&&!reading?null:record?<Reader key={id} hit={matches.find(m=>m.id===id)?.section} {...{record,id,book,query,choose,back,goToTdm,showPage}} saved={saved.has(id)} onSave={bookmark}/>:
         <div className="panel rx-placeholder"><BookOpen size={33}/><p>Chọn một kết quả để đọc chi tiết.</p></div>}
     </div>
   </div>

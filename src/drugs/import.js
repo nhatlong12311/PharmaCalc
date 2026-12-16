@@ -14,7 +14,7 @@ async function decode(blob) {
 }
 export async function importBook(file,progress,signal){
   const records=[],warnings=[],assets=new Map();
-  let scans,label=file.name,size=0,files=0,ignored=0,images=0;
+  let scans,pages,label=file.name,size=0,files=0,ignored=0,images=0;
   function warn(w){
     if(warnings.length<25)warnings.push(w.slice(0,600));
     else ignored++;
@@ -39,11 +39,17 @@ export async function importBook(file,progress,signal){
           sections:[{title:'Ảnh gốc',text:''}]}];
       }else if(kind==='json'){
         const result=readBook(await decode(blob));
+        if(result.pages){
+          if(pages||scans)throw Error('Hãy nhập riêng mỗi bộ trang văn bản.');
+          pages=result.pages;
+          size+=pages.reduce((n,p)=>n+p.text.length,0);
+        }
         if(result.scans){
+          if(pages)throw Error('Hãy nhập riêng từng phiên bản sách.');
           if(scans&&JSON.stringify(scans)!==JSON.stringify(result.scans))throw Error('Hãy nhập riêng từng bộ PDF.');
           scans=result.scans;
         }
-        if(file.name===source||result.scans)label=result.label;
+        if(file.name===source||result.scans||result.pages)label=result.label;
         result.warnings.forEach(warn);
         if(result.records.some(r=>r.page||r.image))warn('JSON chỉ có chỉ mục và văn bản. Nhập lại sách để xem trang gốc.');
         items=result.records.map(item=>item.page||item.image?{...item,indexOnly:true}:item);
@@ -66,5 +72,5 @@ export async function importBook(file,progress,signal){
   if(!records.length)throw Error(warnings[0]||'Không tìm thấy nội dung được hỗ trợ trong tệp.');
   if(images)warn('Ảnh chưa qua OCR. Chỉ tìm được theo tên tệp.');
   if(ignored)warnings.push('Còn '+ignored+' cảnh báo khác. Kiểm tra lại tệp gốc.');
-  return {label,records,warnings,assets,...(scans?{scans}:{})};
+  return {label,records,warnings,assets,...(pages?{pages}:{}),...(scans?{scans}:{})};
 }

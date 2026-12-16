@@ -1,7 +1,7 @@
 // Cache Storage is shared by every service worker on this origin.
 const scope = self.registration.scope;
 const prefix = 'pharmadesk:' + encodeURIComponent(scope) + ':';
-const cacheName = prefix + '848984ade0ee';
+const cacheName = prefix + '42cd8bb4042e';
 const absolute = path => new URL(path, scope).href;
 const shell = absolute('./');
 const index = absolute('./index.html');

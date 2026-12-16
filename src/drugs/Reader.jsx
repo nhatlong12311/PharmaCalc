@@ -19,12 +19,13 @@ export function Marked({text,query}){
   return out;
 }
 
-function Content({text,query}){
+export function Content({text,query}){
   if(!text.includes('\t'))return <p><Marked text={text} query={query}/></p>;
   const groups=[];
   for(const row of text.split('\n')){
     const table=row.includes('\t');
-    if(!groups.length||groups.at(-1).table!==table)groups.push({table,rows:[]});
+    const size=table?row.split('\t').length:0;
+    if(!groups.length||groups.at(-1).size!==size)groups.push({table,size,rows:[]});
     groups.at(-1).rows.push(row);
   }
   return groups.map(({table,rows},i)=>table?<div className="rx-table" key={i} tabIndex="0"><table><tbody>
@@ -86,6 +87,50 @@ function Sections({record,query}){
   </>
 }
 
+function TextSections({record,book,query,hit,showPage}){
+  const [filter,setFilter]=useState('');
+  const priority=['Use','Dosing','Renal Impairment: Adult','Hepatic Impairment: Adult','Administration: Adult',
+    'Drug Interactions','Warnings/Precautions','Contraindications','Monitoring Parameters','Adverse Reactions'];
+  const rows=record.sections.map((s,i)=>{
+    const label=heading(s.title);
+    const rank=priority.indexOf(s.title);
+    return {...s,i,label,rank:i===hit?-1:rank===-1?priority.length:rank};
+  }).sort((a,b)=>a.rank-b.rank);
+  const [expanded,setExpanded]=useState(()=>new Set([rows[0].i]));
+  const filtered=rows.filter(s=>fold(s.label).includes(fold(filter.trim())));
+  const all=filtered.every(s=>expanded.has(s.i));
+  function toggle(targets,open){
+    setExpanded(current=>{
+      const next=new Set(current);
+      for(const {i} of targets)open?next.add(i):next.delete(i);
+      return next;
+    });
+  }
+  return <div className="rx-text">
+    <div className="rx-section-tools">
+      <label><List size={17}/><input type="search" aria-label="Lọc mục chuyên luận" placeholder="Lọc mục, ví dụ suy thận…" value={filter} onChange={e=>setFilter(e.target.value)}/></label>
+      {filtered.length>0&&<button className="quiet" onClick={()=>toggle(filtered,!all)}>{all?'Thu gọn':'Mở tất cả'}</button>}
+    </div>
+    {filtered.map(s=>{
+      const {i,label,text,at}=s, Icon=sectionIcon(label);
+      const open=expanded.has(i),page=book.pages[at-1];
+      const [name,english]=label.split(' · ');
+      return <section key={i} className="rx-section rx-chapter">
+        <h3><button aria-expanded={open} onClick={()=>toggle([s],!open)}>
+          <Icon size={17}/><span><Marked text={name} query={query}/>
+          {english&&<small><Marked text={english} query={query}/></small>}</span><ChevronRight size={17}/></button></h3>
+        {open&&<div className="rx-prose">
+          {page&&<button className="rx-page-ref" onClick={()=>showPage(at)}><BookMarked size={14}/>
+            {page.printed?'Trang in '+page.printed:'Trang thứ '+at}</button>}
+          {text.includes('\t')&&<div className="rx-table-warning">OCR có thể đặt sai cột hoặc bỏ sót ô. Kiểm tra tài liệu chính thức trước khi sử dụng bảng.</div>}
+          {text?<div lang="en"><Content text={text} query={query}/></div>:<p>Không nhận dạng được chữ ở mục này.</p>}
+        </div>}
+      </section>
+    })}
+    {!filtered.length&&<div className="rx-empty">Không có mục phù hợp. <button onClick={()=>setFilter('')}>Xem tất cả</button></div>}
+  </div>
+}
+
 function ScanIndex({record,book,query,show,hit}){
   const [expanded,setExpanded]=useState(null);
   const [filter,setFilter]=useState('');
@@ -128,7 +173,7 @@ function ScanIndex({record,book,query,show,hit}){
   </div>
 }
 
-export function Reader({record,id,book,query,hit=-1,saved,onSave,choose,back,goToTdm}){
+export function Reader({record,id,book,query,hit=-1,showPage,saved,onSave,choose,back,goToTdm}){
   const [scan,setScan]=useState(null);
   const [more,setMore]=useState(false);
   const paged=record.page||record.image;
@@ -153,15 +198,18 @@ export function Reader({record,id,book,query,hit=-1,saved,onSave,choose,back,goT
     <div className="rx-meta">
       {book.sample?<a href={record.url} target="_blank" rel="noreferrer"><BookMarked size={15}/>{record.source}<ExternalLink size={13}/></a>:
         <span><BookMarked size={15}/>{record.source}</span>}
+      {record.range&&<button className="quiet" onClick={()=>showPage(record.range[0])}><BookMarked size={15}/>Đọc theo trang</button>}
       {record.scan&&<button className="quiet" onClick={()=>setScan(record.scan[0])}><BookMarked size={15}/>Xem trang gốc</button>}
       {tdm?<button className="quiet" onClick={()=>goToTdm(tdm)}><ChartNoAxesCombined size={16}/>Mở TDM<ChevronRight size={14}/></button>:
         ['Colistimethate sodium','Colistimethate'].includes(record.name)?<a href="#colistin"><Pill size={15}/>Liều Colistin<ChevronRight size={14}/></a>:null}
     </div>
     {record.warning&&<div className="note error" role="alert"><CircleAlert size={16}/>{record.warning}</div>}
-    {record.scan?<div className="note"><CircleAlert size={16}/>Chọn tên mục để xem trang gốc. OCR chỉ dùng để tìm kiếm, có thể sai số và đơn vị. Kiểm tra nguồn hiện hành trước khi dùng lâm sàng.</div>:
+    {record.range?<div className="note"><CircleAlert size={16}/>Văn bản OCR chưa thẩm định. Số, đơn vị, dấu so sánh và cột bảng có thể sai. Đối chiếu nguồn lâm sàng hiện hành trước khi sử dụng.</div>:
+    record.scan?<div className="note"><CircleAlert size={16}/>Chọn tên mục để xem trang gốc. OCR chỉ dùng để tìm kiếm, có thể sai số và đơn vị. Kiểm tra nguồn hiện hành trước khi dùng lâm sàng.</div>:
     !book.sample&&<div className="note"><CircleAlert size={16}/>Dữ liệu trích tự động. Đối chiếu bản gốc để xác nhận tên thuốc, bảng liều và đơn vị.</div>}
     {scan&&<ScanViewer {...{book,record}} start={scan} onClose={()=>setScan(null)}/>}
-    {record.scan?<ScanIndex key={query} {...{book,record,query,hit}} show={setScan}/>:paged?<><div className="rx-pages">
+    {record.range?<TextSections key={query} {...{book,record,query,hit,showPage}}/>:
+    record.scan?<ScanIndex key={query} {...{book,record,query,hit}} show={setScan}/>:paged?<><div className="rx-pages">
       <button className="quiet" disabled={!neighbor(-1)} onClick={()=>choose(id-1)}><ChevronLeft size={16}/>Trang trước</button>
       <button className="quiet" disabled={!neighbor(1)} onClick={()=>choose(id+1)}>Trang sau<ChevronRight size={16}/></button>
     </div>

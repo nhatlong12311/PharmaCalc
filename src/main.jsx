@@ -49,7 +49,7 @@ function Help({onClose}){
     <h3>Liều Colistin</h3>
     <p>Chọn phương thức lọc máu trước khi tính. Với người không lọc máu, chọn riêng đồng thuận 2019, Garonzik hoặc nhãn FDA. Xác nhận đơn vị của lọ thuốc và liều nạp đã dùng. Kết quả chưa phải chỉ định kê đơn.</p>
     <h3>Tra thuốc</h3>
-    <p>Tìm tên thuốc, biệt dược hoặc nhóm thuốc không dấu. Bật Tìm cả nội dung để tra cụm từ trong chuyên luận. Chọn Thư viện để nhập sách bạn có quyền sử dụng. Với PDF, đối chiếu trang gốc vì các dòng, cột hoặc ký hiệu trong văn bản trích xuất có thể bị sai.</p>
+    <p>Tìm tên thuốc, biệt dược hoặc nhóm thuốc không dấu. Bật Tìm cả nội dung để tra cụm từ trong chuyên luận. Chọn Thư viện để nhập sách bạn có quyền sử dụng. Với thư viện OCR, chọn tên mục để đọc trực tiếp hoặc chọn Tra theo trang để tìm trong toàn sách. Hãy kiểm tra ký hiệu, số và đơn vị trong tài liệu chuyên môn hiện hành.</p>
     <h3>Sổ tay ICU</h3>
     <p>Mở menu ☰ bên trái logo để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Nhấn <b>Xem thêm</b> trong mỗi nhóm để mở các mục ít dùng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>
     <h3>Thang điểm lâm sàng</h3>

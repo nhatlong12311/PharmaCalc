@@ -89,3 +89,34 @@ test('Bỏ trang lặp và từ chối mốc ngoài phạm vi PDF hoặc chuyên
   assert.throws(()=>make(5,[4,8],{...scans,offsets:[[7,-3],[1,-2]]}));
   assert.throws(()=>make(5,[4,8],{...scans,files:[{pages:8,sha256:'xyz'}]}));
 });
+
+function textEdition(){
+  return {schema:'pharmadesk.drugs.v1',label:'OCR',warnings:['Đọc kỹ'],
+    pages:[{number:1,printed:null,kind:'Bìa',title:'Bìa',text:''},
+      {number:2,printed:1,kind:'Nội dung',title:'Example',text:'Header\tValue\nA\tB',table:true,warning:'Kiểm tra'},
+      {number:3,printed:1,kind:'Nội dung',title:'Example',text:'A\tB',duplicateOf:2}],
+    records:[{name:'Example',group:'Test',aliases:[],source:'Tr. 1',range:[2,2],
+      sections:[{title:'Renal Impairment: Adult',text:'Header\tValue\nA\tB',at:2}]}]};
+}
+test('Thư viện toàn văn giữ bảng, cảnh báo, trang lặp và số trang mà không cần tệp ngoài',async()=>{
+  const original=textEdition();
+  const copy=await importBook(new File([JSON.stringify(original)],'book.json'),()=>{},new AbortController().signal);
+  assert.equal(copy.assets.size,0);
+  assert.equal(copy.scans,undefined);
+  assert.deepEqual(JSON.parse(exportBook(copy)),original);
+  assert.equal(search(indexBook(copy.records),'suy than',true)[0].section,0);
+  assert.equal(search(indexBook(copy.records),'header value',true)[0].section,0);
+});
+test('Từ chối liên kết sai, trang lặp vòng và trang văn bản không hợp lệ',()=>{
+  for(const mutate of [
+    b=>b.pages[1].number=1,b=>b.pages[0].printed=-1,b=>b.pages[1].text={},
+    b=>b.pages[2].duplicateOf=3,b=>b.pages[2].duplicateOf=1,b=>b.pages[1].duplicateOf=3,
+    b=>b.records[0].range=[1,3],b=>b.records[0].range=[0,2],
+    b=>b.records[0].sections[0].at=1,b=>b.records[0].sections[0].at='https://example.org',
+    b=>b.records[0].image=true,b=>b.records[0].page=2,b=>b.pages=[]
+  ]){
+    const doc=textEdition();
+    mutate(doc);
+    assert.throws(()=>readBook(JSON.stringify(doc)));
+  }
+});

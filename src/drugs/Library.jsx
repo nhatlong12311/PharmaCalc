@@ -8,7 +8,7 @@ import {importBook} from './import.js';
 function Summary({book}){
   return <div className="rx-summary">
     <strong>{book.label}</strong>
-    <span>{describe(book.records)}{book.persisted?' · Đã lưu trên thiết bị':book.sample?' · DailyMed':''}</span>
+    <span>{describe(book.records)}{book.pages&&' · '+book.pages.length.toLocaleString('vi')+' trang OCR'}{book.persisted?' · Đã lưu trên thiết bị':book.sample?' · DailyMed':''}</span>
     {!!book.warnings.length&&<details><summary>Thông tin nguồn và lưu ý ({book.warnings.length})</summary>
       <ul>{book.warnings.map((text,i)=><li key={i}>{text}</li>)}</ul></details>}
   </div>
@@ -72,21 +72,24 @@ export function Library({book,onClose,onChange}){
         <button className="quiet" onClick={()=>{setPending(null);setError('')}}>Bỏ qua</button></>:
       <>
         {window.PHARMA_PRIVATE&&<div className="rx-downloads">
-          <a href="./PharmaDesk.html" download><Download size={17}/>Tải bản ngoại tuyến kèm chỉ mục</a>
-          <a href="./Data.zip" download><Download size={17}/>Dữ liệu JSON, SQLite và báo cáo</a>
+          <a href="./PharmaDesk.html" download><Download size={17}/>Tải ứng dụng ngoại tuyến</a>
+          {book.pages&&<><a href="./Thu-vien.zip" download><Download size={17}/>Thư viện OCR để nhập vào PharmaCalc</a>
+          <a href="./Toan-van.txt" download><Download size={17}/>Toàn văn theo trang · TXT</a></>}
+          <a href="./Data.zip" download><Download size={17}/>Dữ liệu JSON, SQLite, TXT và báo cáo</a>
           <a href="./PharmaDesk.zip" download><Download size={17}/>Mã nguồn PharmaCalc và bản vá</a>
         </div>}
         <p>{bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các ví dụ tiếng Việt chỉ tóm tắt một phần nhãn thuốc Hoa Kỳ. Chọn sách của bạn để thay thế dữ liệu mẫu.':
           book.persisted?'Sách được lưu cục bộ trong trình duyệt này.':'Sách chỉ dùng trong phiên này. Khi tải lại trang, bạn cần nhập lại tệp.'}</p>
+        {book.pages&&<small>Toàn văn nằm trong thư viện. Chọn Tra theo trang để tìm trong phần giới thiệu, chuyên luận, phụ lục và chỉ mục. Hãy lưu trữ riêng tư bản tải xuống.</small>}
         {book.scans&&<small>Bản ngoại tuyến có sẵn văn bản. Để xem ảnh trang sách, chọn PDF gốc khi được nhắc. Hãy giữ riêng dữ liệu sách và bản ngoại tuyến.</small>}
         <input type="file" ref={input} hidden aria-label="Tệp sách" accept=".zip,.epub,.pdf,.htm,.html,.xhtml,.xht,.txt,.md,.markdown,.json,.jpg,.jpeg,.png,.webp"
           onChange={e=>{load(e.target.files[0]);e.target.value=''}}/>
         <button className="primary" onClick={()=>input.current.click()}><FolderOpen size={19}/>{book.sample?'Chọn tệp sách':'Chọn sách khác'}</button>
-        <small>ZIP, EPUB, PDF, HTML, TXT, Markdown, ảnh hoặc JSON của PharmaDesk. Với ZIP và PDF, giới hạn mỗi tệp là 512 MiB. Bản quét cần OCR để tìm trong nội dung.</small>
+        <small>{book.pages?'Chọn thư viện ZIP hoặc JSON của PharmaDesk. Để giữ các mục và bảng, nhập cả gói ZIP thay vì tệp TXT.':'ZIP, EPUB, PDF, HTML, TXT, Markdown, ảnh hoặc JSON của PharmaDesk. Với ZIP và PDF, giới hạn mỗi tệp là 512 MiB. Bản quét cần OCR để tìm trong nội dung.'}</small>
         {!book.sample&&<>
           <div className="flex-between"><button className="quiet" onClick={()=>{try{download(book)}catch(e){setError(e.message)}}}><Download size={16}/>Xuất JSON</button>
           {!bundled&&<button className="quiet clear-log" onClick={()=>setRemove(true)}><Trash2 size={16}/>Xóa sách</button>}</div>
-          <small>JSON chứa văn bản và chỉ mục, không kèm ảnh hay PDF gốc.</small>
+          <small>{book.pages?'Bản xuất giữ toàn bộ nội dung OCR và số trang.':'JSON chứa văn bản và chỉ mục, không kèm ảnh hay PDF gốc.'}</small>
         </>}
         <div className="rx-privacy"><HardDrive size={18}/><span>Tệp được xử lý trên thiết bị. Chỉ nhập tài liệu bạn có quyền sử dụng và giữ bản xuất ở nơi riêng tư.</span></div>
       </>}

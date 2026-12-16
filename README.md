@@ -16,7 +16,7 @@ Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Coli
 
 ## Tra thuốc
 
-Để nhập thư viện riêng và chọn PDF gốc, hãy dùng bản web hoặc tệp HTML trong trình duyệt. Trên Android có thể mở bản web bằng Chrome. Trình xem trong APK hiện chưa hỗ trợ chọn tệp.
+Để nhập thư viện riêng, hãy dùng bản web hoặc tệp HTML trong trình duyệt. Trên Android có thể mở bản web bằng Chrome. Trình xem trong APK hiện chưa hỗ trợ chọn tệp.
 
 Mở **Tra thuốc** trên thanh chính hoặc truy cập `#drugs`. Bản dựng có tám ví dụ tiếng Việt tóm tắt từ nhãn từng chế phẩm trên DailyMed. Mỗi ví dụ có liên kết đến nhãn gốc. Các ví dụ không đại diện cho mọi dạng bào chế hay mọi chỉ định. Bản dựng không chứa nội dung sách của người dùng.
 
@@ -26,12 +26,14 @@ Mở **Tra thuốc** trên thanh chính hoặc truy cập `#drugs`. Bản dựng
 4. Với PDF, tìm một cụm từ rồi mở trang gốc, phóng to và xem các trang liền kề. Số trang tính từ trang đầu tiên của tệp, có thể khác số in trên sách. Đối chiếu cả cột, dòng, chỉ định, đối tượng dùng và đơn vị. Bảng, ký hiệu toán học, ảnh và ranh giới chuyên luận có thể trích sai hoặc thiếu.
 5. Nút **Mở TDM** chỉ chuyển công cụ và chọn tên thuốc phù hợp. Không lấy liều, xét nghiệm hay thông số dược động học từ sách. Kiểm tra lại biểu mẫu và kết quả cũ khi chuyển công cụ.
 
-### Tra cứu theo chuyên luận và ảnh trang gốc
+### Đọc toàn văn OCR
 
-- Với gói dữ liệu tách riêng, chọn trực tiếp `Data.zip` hoặc giải nén rồi nhập `book.json`. Phần mềm nhận biết gói có `book.json` và `PharmaDesk.sqlite` ở thư mục gốc. Mã nguồn và bản dựng chung chỉ kèm ví dụ. Lưu gói dữ liệu và bản HTML có nội dung sách ngoài repo công khai.
-- Tìm theo tên, tên khác hoặc nhóm thuốc. Trong chuyên luận, gõ `suy than` vào ô **Lọc mục** để tìm tiêu đề tiếng Việt hoặc `renal` để tìm tiêu đề tiếng Anh. Chọn tên mục để mở ảnh trang tương ứng. **OCR** mở văn bản nhận dạng tự động. Bật **Tìm cả nội dung** khi muốn tìm sâu hơn.
-- Khi được nhắc, chọn một hoặc nhiều phần PDF gốc. Ứng dụng so khớp SHA-256 trên thiết bị và chỉ giữ các tệp khớp trong phiên. Mỗi chuyên luận lưu khoảng trang PDF gộp trong `scan`. Trường `at` dẫn đến trang đầu của mỗi mục. Các mốc này bắt đầu từ 1. Phần `scans` trong JSON chứa danh sách tệp, các trang lặp cần bỏ qua và độ lệch so với số trang in.
-- Kiểm tra năm xuất bản, mục thiếu và cảnh báo ở **Thư viện**. Kết quả tìm kiếm và phân mục có thể thiếu, đặc biệt ở trang mờ hoặc có bảng. Đối chiếu tên, dạng thuốc, liều, ký hiệu và đơn vị với ảnh gốc và tài liệu cập nhật. Không tự động đưa kết quả OCR vào các công cụ tính.
+- Mở **Tra thuốc → Thư viện** rồi chọn `Thu-vien.zip`, `Data.zip` hoặc `book.json`. Chọn **Dùng thư viện này**. Mã nguồn công khai và bản dựng chung chỉ kèm ví dụ. Nếu trước đây đã lưu thư viện dựa trên ảnh, nhập gói OCR để thay thế bản cũ trên thiết bị.
+- Tìm tên thuốc hoặc tên khác. Nhấn vào tiêu đề để mở văn bản, gõ `suy than` hoặc `renal` vào ô **Lọc mục**. Chọn **Mở tất cả** để đọc các mục đang lọc. Nút số trang sẽ mở nội dung OCR ở đầu mục tương ứng mà không yêu cầu tài liệu gốc.
+- **Tra theo trang** hỗ trợ tìm toàn văn cả phần giới thiệu, phụ lục và chỉ mục. Có thể lọc theo phần, nhập số trang in hoặc đọc liên tiếp. Các trang lặp có nhãn và được bỏ qua khi chuyển trang. Các trang thiếu được báo riêng.
+- Kiểm tra năm xuất bản và cảnh báo ở **Thư viện**. Các ký tự OCR, liều, dấu so sánh, ký hiệu, số thập phân, bảng và ranh giới chuyên luận có thể sai hoặc thiếu. Không tự động điền dữ liệu OCR vào các công cụ tính. Hãy đối chiếu với tài liệu chính thức hiện hành trước khi sử dụng thông tin lâm sàng.
+- Trong JSON, `pages` lưu văn bản của từng trang theo thứ tự từ 1, kèm `printed` là số in hoặc `null` và `duplicateOf` khi có bản lặp. Mỗi chuyên luận có `range` là hai đầu khoảng trang. Trường `at` trong mỗi mục liên kết với vị trí trang văn bản. Dấu tab phân cách các ô của từng hàng trong bảng. Gói mới không chứa ảnh, tham chiếu tệp hay `scans`.
+- Trình nhập cũ vẫn mở được sách khác và các chỉ mục dạng `scans`. Tính năng này hoạt động độc lập với bộ toàn văn.
 
 ### Nhập dữ liệu và sử dụng ngoại tuyến
 

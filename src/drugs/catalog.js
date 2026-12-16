@@ -38,7 +38,7 @@ export function search(index, query, full=false, saved=null) {
 
 const schema='pharmadesk.drugs.v1';
 export function exportBook(book) {
-  return JSON.stringify({schema,label:book.label,warnings:book.warnings,scans:book.scans,records:book.records});
+  return JSON.stringify({schema,label:book.label,warnings:book.warnings,scans:book.scans,pages:book.pages,records:book.records});
 }
 function requireString(value,limit,required=false) {
   if(typeof value!=='string'||value.length>limit||required&&!value.trim())
@@ -70,11 +70,40 @@ function readScans(scans){
   return {data:{files,offsets,skip:[...skip]},contains:n=>valid(n)&&!skip.has(n)};
 }
 
+// Text-only editions have a complete sequence of pages, including empty leaves.
+// Page positions are one-based. Printed numbers can skip or repeat.
+function readPages(raw){
+  const invalid=()=>{throw Error('Dữ liệu trang văn bản không hợp lệ.')};
+  if(!Array.isArray(raw)||!raw.length||raw.length>30000)invalid();
+  let total=0;
+  return raw.map((p,i)=>{
+    if(!p||p.number!==i+1||p.printed!==null&&(!Number.isSafeInteger(p.printed)||p.printed<1))invalid();
+    const page={number:p.number,printed:p.printed,kind:requireString(p.kind,256,true),
+      title:requireString(p.title,2048,true),text:requireString(p.text,2000000)};
+    total+=page.text.length;
+    if(total>80000000)invalid();
+    if(p.warning!==undefined)page.warning=requireString(p.warning,4096);
+    if(p.table!==undefined){
+      if(typeof p.table!=='boolean')invalid();
+      page.table=p.table;
+    }
+    if(p.duplicateOf!==undefined){
+      const target=raw[p.duplicateOf-1];
+      if(!Number.isSafeInteger(p.duplicateOf)||!target||target.printed!==p.printed||
+        target.duplicateOf!==undefined||p.duplicateOf===p.number)invalid();
+      page.duplicateOf=p.duplicateOf;
+    }
+    return page;
+  });
+}
+
 export function readBook(json) {
   const doc=JSON.parse(json);
   if(doc?.schema!==schema||!Array.isArray(doc.records)||!doc.records.length||doc.records.length>30000)
     throw Error('JSON phải dùng định dạng '+schema+'.');
   const scans=doc.scans===undefined?null:readScans(doc.scans);
+  const pages=doc.pages===undefined?null:readPages(doc.pages);
+  if(pages&&scans)throw Error('Vui lòng nhập riêng từng phiên bản sách.');
   const records=doc.records.map((item,i)=>{
     try{
       if(!Array.isArray(item.sections)||!item.sections.length||item.sections.length>20000||
@@ -87,6 +116,17 @@ export function readBook(json) {
         }))
       };
       if(item.warning!==undefined)record.warning=requireString(item.warning,4096,true);
+      if(item.range!==undefined){
+        const valid=n=>Number.isSafeInteger(n)&&n>0&&n<=pages.length&&!pages[n-1].duplicateOf;
+        if(!pages||!Array.isArray(item.range)||item.range.length!==2||item.range[0]>item.range[1]||
+           !item.range.every(valid)||item.page!==undefined||item.image||item.scan)throw Error();
+        record.range=item.range;
+        item.sections.forEach(({at},j)=>{
+          if(at===undefined)return;
+          if(!valid(at)||at<item.range[0]||at>item.range[1])throw Error();
+          record.sections[j].at=at;
+        });
+      }
       if(item.scan!==undefined){
         if(!scans||!Array.isArray(item.scan)||item.scan.length!==2||item.scan[0]>item.scan[1]||
           !item.scan.every(scans.contains)||item.page!==undefined||item.image)throw Error();
@@ -107,7 +147,7 @@ export function readBook(json) {
       throw Error('Kiểm tra cấu trúc mục JSON thứ '+(i+1)+'.');
     }
   });
-  return {records,...(scans?{scans:scans.data}:{}),label:requireString(doc.label,1024,true),
+  return {records,...(pages?{pages}:{}),...(scans?{scans:scans.data}:{}),label:requireString(doc.label,1024,true),
     warnings:Array.isArray(doc.warnings)?doc.warnings.slice(0,100).map(w=>requireString(w,8192)):[]};
 }
 
