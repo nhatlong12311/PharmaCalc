@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { estimateCrrt } from '../src/icu/crrt.js';
+import { estimateCrrt, filterKinetics, urinaryCrcl } from '../src/icu/crrt.js';
 
 // Input values for the §8.3 example. Reference CrCl and daily amount here
 // are test inputs only, not defaults in the model.
@@ -12,6 +12,62 @@ const sample = Object.freeze({
 const pre = {dilution:'pre', blood:200, hct:30, preFlow:1000};
 const calculate = overrides => estimateCrrt({...sample, ...overrides});
 const close = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-9, actual+' ≠ '+expected);
+
+const circuit = Object.freeze({flowMode:'direct',effluent:2100,dilution:'post',sc:0.7,hours:24});
+
+test('CRRT · ví dụ vancomycin, 2.100 mL/giờ cho CL 24,5 mL/phút hay 1,47 L/giờ', () => {
+  const r = filterKinetics(circuit);
+  assert.deepEqual(r, {
+    flow:2100, meanFlow:2100, membrane:24.5, onFilter:24.5,
+    downtime:0, sc:0.7, factor:1, warnings:[]
+  });
+  close(r.membrane * 0.06, 1.47);
+  const off = filterKinetics({...circuit,hours:20});
+  assert.equal(off.downtime,4);
+  assert.equal(off.meanFlow,1750);
+  assert.equal(off.onFilter,24.5);
+  close(off.membrane * 0.06, 1.225);
+  assert.ok(off.warnings.some(x=>x.includes('10%')));
+  assert.equal(filterKinetics({...circuit,sc:0}).membrane,0);
+});
+
+test('CRRT · tiền pha loãng nhận Q máu theo phút, dịch bù theo giờ và Hct theo %', () => {
+  const r = filterKinetics({flowMode:'parts',dialysate:1000,replacement:1000,net:100,
+    ...pre,sc:0.7,hours:18});
+  close(r.factor,8400/9400);
+  close(r.onFilter,24.5 * 8400/9400);
+  close(r.membrane * 0.06,1.47 * 8400/9400 * 0.75);
+  assert.equal(r.meanFlow,1575);
+  assert.ok(r.warnings.some(x=>x.includes('4–6')));
+  const model = calculate({...pre,sc:0.7,hours:18});
+  for (const [key,n] of Object.entries(r)) if(key!=='warnings') assert.equal(model[key],n);
+  assert.ok(r.warnings.every(x=>model.warnings.includes(x)));
+});
+
+test('CRRT · CrCl niệu cùng đơn vị mg/dL hoặc µmol/L cho giá trị như nhau', () => {
+  const mg = {renal:'collection',duration:24,volume:900,ucr:40,scr:1.6};
+  close(urinaryCrcl(mg),15.625);
+  close(urinaryCrcl({...mg,ucr:3536,scr:141.44}),15.625);
+  const short = {...mg,duration:2,volume:75};
+  close(urinaryCrcl(short),15.625);
+  const warnings = [];
+  close(urinaryCrcl(short,warnings),15.625);
+  assert.match(warnings[0],/dưới 8 giờ/);
+  assert.equal(urinaryCrcl({renal:'known',crcl:15.6}),15.6);
+  assert.equal(urinaryCrcl({renal:'anuria'}),0);
+});
+
+test('CRRT · hàm dùng chung từ chối dữ liệu máy lọc và mẫu nước tiểu không hợp lệ', () => {
+  for (const bad of [{flowMode:'?'},{effluent:0},{effluent:NaN},{sc:70},{sc:-1},{sc:undefined},
+    {hours:0},{hours:25},{dilution:'?'},{...pre,blood:0},{...pre,hct:100},{...pre,preFlow:2101},
+    {flowMode:'parts',dialysate:1000,replacement:800,net:0,...pre}]) {
+    assert.throws(()=>filterKinetics({...circuit,...bad}),Error,JSON.stringify(bad));
+  }
+  for (const bad of [{renal:'?'},{renal:'known',crcl:-1},{duration:1.99},{volume:0},
+    {scr:0},{ucr:NaN},{ucr:undefined},{scr:Infinity},{duration:0}]) {
+    assert.throws(()=>urinaryCrcl({...sample,...bad}),Error,JSON.stringify(bad));
+  }
+});
 
 test('CRRT · mẫu §8.3 tính CrCl, CL tồn dư và tổng liều không làm tròn giữa chừng', () => {
   const r = estimateCrrt(sample);

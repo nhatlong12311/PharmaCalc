@@ -55,7 +55,7 @@ Mở **☰** để vào sổ tay. **Liều thuốc khi CRRT** và **Thang điể
 
 ### Thang điểm lâm sàng
 
-Phần này có trong mã nguồn và sẽ xuất hiện trên giao diện sau lần build tiếp theo. Mở **☰ → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang trong ô tìm kiếm của sổ tay. Có 40 biểu mẫu và 17 mục tra cứu, dựa trên *Sổ tay thang điểm lâm sàng cho dược sĩ hồi sức (ICU)*.
+Mở **☰ → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang trong ô tìm kiếm của sổ tay. Có 40 biểu mẫu và 17 mục tra cứu, dựa trên *Sổ tay thang điểm lâm sàng cho dược sĩ hồi sức (ICU)*.
 
 - **Chấm gì, khi nào?** gợi ý các đánh giá hằng ngày và theo tình huống. Các nhóm bên dưới gồm an thần, ý thức, đau và sảng, suy tạng, tim mạch, dự phòng và đánh giá theo tình huống.
 - Trả lời đủ các mục bắt buộc. Ô chưa chọn không được tính là 0. Ví dụ, khi đặt ống và không đánh giá được lời nói, chọn **VT** để ghi các thành phần Glasgow. Khi đó biểu mẫu không tính tổng GCS hoặc GCS-P.
@@ -64,13 +64,31 @@ Phần này có trong mã nguồn và sẽ xuất hiện trên giao diện sau l
 
 ### Liều thuốc khi CRRT
 
-Chọn thuốc trong cùng một biểu mẫu. Các kết quả dựa trên *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Đây là bản thử nghiệm chưa thẩm định.
+Chọn thuốc trong cùng một biểu mẫu. Công thức dựa trên *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)* và tài liệu vancomycin riêng bên dưới. Đây là bản thử nghiệm chưa thẩm định.
 
 | Lựa chọn | Dữ liệu cần nhập | Kết quả |
 | --- | --- | --- |
+| Vancomycin IV | Cách truyền, tình huống lọc, đích nồng độ hoặc AUC và dữ liệu tương ứng | Liều duy trì hoặc AUC₂₄ từ TDM, tốc độ bơm nếu có dữ liệu pha |
 | Colistin (CMS) | Xác nhận máy đang chạy liên tục | Liều duy trì mỗi 12 giờ và tổng ngày theo mục 6.1, kèm thông tin liều nạp |
 | Polymyxin B | Cân nặng thực tế | Khoảng liều duy trì, liều nạp và thời gian truyền theo đồng thuận 2019 ở mục 6.2 |
 | Thuốc khác | Thông số máy, chức năng thận tồn dư, liều chuẩn và thông số dược động học của thuốc | Tổng liều duy trì mô phỏng tính bằng mg/24 giờ theo mục 8 |
+
+#### Vancomycin khi CRRT
+
+Mở **☰ → Liều thuốc khi CRRT → Vancomycin**. Chọn **Truyền liên tục** hoặc **Truyền ngắt quãng**, sau đó chọn tình huống. Nút **Dùng ví dụ** điền dữ liệu mô phỏng cho lựa chọn hiện tại. Khi đổi cách truyền hoặc tình huống, ứng dụng xóa dữ liệu của biểu mẫu này để tránh dùng lại thông số cũ.
+
+- **Khởi đầu khi đang CRRT** tính liều nạp tham khảo theo cân nặng thực, giới hạn 3000 mg. CL ngoài quả lọc theo Matzke đã bao gồm phần thận tồn dư. Chỉ CL qua màng được hiệu chỉnh theo tiền pha loãng và thời gian máy chạy. Nhập dịch thải bằng mL/giờ, CrCl niệu bằng mL/phút và hematocrit bằng phần trăm.
+- **Chỉnh liều theo nồng độ đo** yêu cầu ổn định và thanh thải không đổi. Khi truyền liên tục, dùng một mẫu Css từ vị trí khác nòng truyền. AUC₂₄ bằng Css nhân 24. Biểu đồ so sánh Css với đích 20–25 mg/L, tương ứng AUC₂₄ 480–600 mg·giờ/L. Trong khoảng này, ứng dụng hiển thị tốc độ hiện tại theo mục 4.3 của tài liệu. Nếu Css vượt 40 mg/L, ứng dụng yêu cầu kiểm tra lại mẫu. Khi truyền ngắt quãng, dùng hai mẫu trong cùng khoảng liều và đích AUC₂₄ 400–600 mg·giờ/L với giả định MIC 1 mg/L.
+- **Bắt đầu CRRT khi đang dùng thuốc** cộng CL qua màng vào CL từ TDM trước khi lọc. **Ngừng CRRT** dùng CrCl niệu có định giờ hoặc trừ CL qua màng khỏi CL thực đo trước ngừng. Không dùng Cockcroft–Gault hoặc CKD-EPI thay cho CrCl niệu.
+- **Phương án đối chiếu** chỉ xuất hiện khi tự nhập liều dự kiến. Ứng dụng dự báo phơi nhiễm ở cùng CL, tách biệt với kết quả tính theo đích. Để tính tốc độ bơm khi truyền liên tục, nhập lượng thuốc và thể tích cuối cùng sau pha. Thông số thanh thải và các bước trung gian nằm trong **Thông số chi tiết**.
+
+**Hai mốc lấy mẫu khác nhau.** Trong mục Vancomycin khi CRRT, nhập giờ kể từ **bắt đầu truyền**. Trong mục TDM thuốc trên thanh chính, hai mẫu vancomycin vẫn tính từ **kết thúc truyền** theo mô hình PharmaDesk gốc.
+
+Nguồn là *Vancomycin khi lọc máu liên tục (CRRT) – công thức tính, truyền ngắt quãng và truyền liên tục*, mục 1–6 do người dùng cung cấp. Ví dụ ngắt quãng mục 6.1 dùng thời gian truyền 1 giờ, suy ra từ AUC pha truyền trong bảng. Giữ chính xác các bước cho AUC₂₄ khoảng 638,65 mg·giờ/L, so với 638,5 trong bảng minh họa. Ví dụ liên tục mục 6.2 cho AUC₂₄ 638,4 mg·giờ/L. Mức 1000 mg/24 giờ trong ví dụ là phương án đối chiếu do người dùng chọn, tách khỏi kết quả 992,48 mg/24 giờ theo tỷ lệ.
+
+Chưa kiểm chứng độc lập các nguồn lâm sàng trong tài liệu. Ứng dụng không tự chọn phác đồ nghiên cứu, tự làm tròn liều, chỉ định bolus hay lập lịch ngừng và khởi động lại bơm. Cần kiểm tra lại nồng độ sau thay đổi liều, trạng thái lọc hoặc chức năng thận.
+
+#### Mô phỏng cho thuốc khác
 
 **Thuốc khác** áp dụng công thức suy diễn dựa trên độ thanh thải. Tổng liều ước tính bằng tổng liều duy trì khi thận bình thường nhân với tỷ lệ giữa thanh thải toàn phần trong CRRT và thanh thải thuốc khi thận bình thường.
 
@@ -79,7 +97,7 @@ Chọn thuốc trong cùng một biểu mẫu. Các kết quả dựa trên *S�
 3. Nhập tổng liều chuẩn trong 24 giờ theo đúng chỉ định, thanh thải thuốc bình thường, thanh thải ngoài thận và hệ số sàng Sc. Khi còn chức năng thận, nhập thêm tỷ phần thải nguyên dạng qua thận fe và CrCl tham chiếu. Không có giá trị mặc định cho liều hoặc thông số thuốc.
 4. Mở **Thông số chi tiết** để xem CrCl niệu, dịch thải trung bình, các thành phần thanh thải và tỷ lệ liều. Ví dụ của biểu mẫu là dữ liệu mô phỏng, không đại diện cho thuốc cụ thể.
 
-Không áp dụng tỷ lệ trên cho liều nạp, Colistin hay polymyxin B. Tổng liều ước tính chưa xác định liều mỗi lần, khoảng cách liều, thời gian truyền hoặc giới hạn an toàn. Bảng meropenem và piperacillin khi máy ngừng đúng 6 giờ được giữ trong mục tra cứu riêng ở cuối biểu mẫu. Đây là mức tối đa có thể giữ nguyên trong mô phỏng, không dùng để lập phác đồ.
+Không áp dụng tỷ lệ trên cho liều nạp hoặc các chế độ riêng của vancomycin, Colistin và polymyxin B. Tổng liều ước tính chưa xác định liều mỗi lần, khoảng cách liều, thời gian truyền hoặc giới hạn an toàn. Bảng meropenem và piperacillin khi máy ngừng đúng 6 giờ được giữ trong mục tra cứu riêng ở cuối biểu mẫu. Đây là mức tối đa có thể giữ nguyên trong mô phỏng, không dùng để lập phác đồ.
 
 Để bổ sung phác đồ tự động cho từng thuốc, cần tài liệu ghi rõ chỉ định, phương thức lọc, khoảng dịch thải, chức năng thận tồn dư, liều nạp, liều duy trì, khoảng cách liều, thời gian truyền và các giới hạn áp dụng. Khi có quy định riêng về ngừng lọc, MIC hoặc TDM, cần đối chiếu cả các quy định đó.
 

@@ -1,9 +1,12 @@
-import {BookOpen, ChevronDown, ClipboardCheck, Droplets, Pill, SlidersHorizontal} from 'lucide-react';
+import {useState} from 'react';
+import {VancoFields,VancoNotes} from './Vanco.jsx';
+import {Syringe,BookOpen, ChevronDown, ClipboardCheck, Droplets, Pill, SlidersHorizontal} from 'lucide-react';
 import {useForm} from '../parts.jsx';
 import {options} from './crrt-form.js';
 import {references} from './references.js';
 
 const paths={
+  vanco:[Syringe,'Truyền liên tục, ngắt quãng và TDM'],
   colistin:[Pill,'Liều theo đồng thuận 2019'],
   polymyxin:[Droplets,'Tính theo cân nặng thực tế'],
   model:[SlidersHorizontal,'Ước tính từ thông số máy, thận và thuốc']
@@ -20,16 +23,21 @@ const hints={
 };
 export function CrrtFields({fields,renderField}){
   const {p,update}=useForm();
+  const [list,setList]=useState(false);
+  const vanco=p.drug==='vanco';
+  const compact=vanco&&!list;
   return <>
-    <div className="crrt-paths" role="radiogroup" aria-label="Chọn thuốc hoặc cách tính">
+    {compact&&<div className="current-vanco"><Syringe size={19}/> Vancomycin <button type="button" onClick={()=>setList(true)}>Đổi thuốc</button></div>}
+    <div className="crrt-paths" style={compact?{display:'none'}:undefined} role="radiogroup" aria-label="Chọn thuốc hoặc cách tính">
       {Object.entries(options).map(([value,name])=>{
         const [Icon,note]=paths[value];
         return <label key={value} className={p.drug===value?'selected':''}>
           <Icon size={19}/><span>{name}<small>{note}</small></span>
-          <input type="radio" name="drug" value={value} checked={value===p.drug} onChange={()=>update({drug:value})}/>
+          <input type="radio" name="drug" value={value} checked={value===p.drug} onClick={()=>setList(false)} onChange={()=>update({drug:value})}/>
         </label>
       })}
     </div>
+    {vanco?<VancoFields fields={fields} renderField={renderField}/>:<>
     {p.drug&&<p className="method-note">{notes[p.drug]}</p>}
     <div className="grid-fields">
       {fields.filter(f=>f.key!=='drug').map(f=>[
@@ -38,12 +46,13 @@ export function CrrtFields({fields,renderField}){
         </div>,
         renderField(f)
       ])}
-    </div>
+    </div></>}
   </>;
 }
 
 const hold=references.find(r=>r.id==='crrt-hold');
 export function CrrtNotes({calc,p,Source}){
+  if(p.drug==='vanco')return <VancoNotes p={p}/>;
   const model=p.drug==='model';
   const poly=p.drug==='polymyxin';
   return <div className="icu-notes">
