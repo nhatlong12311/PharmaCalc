@@ -214,7 +214,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
           <article className="panel cms-intro">
             <Heading icon={ArrowLeftRight}>Đơn vị Colistin</Heading>
             <div className="cms-eq">1 MIU ≈ 33 mg CBA ≈ 80 mg CMS</div>
-            <p>CBA là hoạt tính colistin base. CMS là khối lượng colistimethat natri. Kiểm tra thông tin trên lọ vì một số tài liệu dùng 30 mg CBA cho 1 MIU.</p>
+            <p>CBA là hoạt tính colistin dạng bazơ. CMS là khối lượng colistimethat natri. Kiểm tra thông tin trên lọ vì một số tài liệu dùng 30 mg CBA cho 1 MIU.</p>
             <button className="link" onClick={()=>openTool('cms-units')}>Quy đổi đơn vị <ArrowLeftRight size={16}/></button>
           </article>}
         {crrt?<CrrtNotes calc={calc} p={p} Source={Source}/>:<Explanations calc={calc} main={main}/>}

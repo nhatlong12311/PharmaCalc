@@ -3,7 +3,7 @@ import {choice,yesNo,points,total,addScore,scoreDigits} from './fields.js';
 // Prefix keys to keep the clinical order (+4 down to −5) in the selector.
 const rassLevels=[
   [4,'Hung hãn','Bạo lực, nguy hiểm cho nhân viên'],
-  [3,'Rất kích động','Giật, rút ống hoặc catheter, hung hăng'],
+  [3,'Rất kích động','Hung hăng, giằng hoặc rút các ống, kể cả ống thông'],
   [2,'Kích động','Thường xuyên cử động không mục đích, chống máy'],
   [1,'Bồn chồn','Lo lắng, cử động không mạnh bạo'],
   [0,'Tỉnh, yên'],

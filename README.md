@@ -2,14 +2,14 @@
 
 Bản thử nghiệm tiếng Việt cho nhân viên y tế, dùng dữ liệu mô phỏng của người lớn. Chưa được thẩm định lâm sàng. Không dùng kết quả làm căn cứ duy nhất để kê đơn, chỉnh liều hay đánh giá chức năng thận.
 
-Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Colistin** và **Tra thuốc**. Mở **☰** bên trái logo để vào **Sổ tay ICU**, tìm theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
+Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Colistin** và **Tra thuốc**. Mở **☰** bên trái tên ứng dụng để vào **Sổ tay ICU**, tìm theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
 
 ## Mở ứng dụng
 
 - **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Gói thử nghiệm chạy ngoại tuyến từ lần mở đầu. Ứng dụng không yêu cầu quyền Internet. Liên kết PubMed mở riêng trong trình duyệt nếu có.
 - **Web** · Giải nén `PharmaDesk-web.zip` và đặt các tệp cùng thư mục trên máy chủ HTTPS. `index.html` nằm ngay ở thư mục gốc của gói.
 - Có thể mở `dist/PharmaDesk.html` trong trình duyệt cho phép chạy JavaScript từ tệp cục bộ. Tất cả mã, phông chữ, hình minh họa đều được nhúng sẵn.
-- Trong Safari trên iPhone, chọn Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn menu ⋮ → Thêm vào màn hình chính.
+- Trong Safari trên iPhone, chọn Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn ⋮ → Thêm vào màn hình chính.
 - Sau khi trình duyệt lưu xong tài nguyên của bản web, có thể mở lại ứng dụng khi mất mạng nếu trình duyệt hỗ trợ service worker và bộ nhớ đệm chưa bị xóa. Khi ngoại tuyến, ứng dụng dùng phiên bản được lưu gần nhất. Kết nối mạng và tải lại để nhận bản mới.
 - Chọn **Dùng ví dụ** rồi nhấn nút tính để kiểm tra. Chọn **Đặt lại** trước khi nhập một ca khác. Khi thay đổi phương thức lọc hoặc cách tính, hãy kiểm tra lại các trường đang hiển thị. Nút Đặt lại chỉ xóa biểu mẫu hiện hành.
 - Ứng dụng không yêu cầu thông tin định danh. Các giá trị nhập và lịch sử tối đa 15 phép tính được giữ trong bộ nhớ của trang. Tải lại trang sẽ xóa chúng. Nếu dùng Sao chép, nội dung đã sao chép thuộc bộ nhớ tạm của thiết bị, không bị xóa khi tải lại. Máy chủ chỉ cung cấp tệp tĩnh.
@@ -20,10 +20,14 @@ PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn tr�
 
 - **Bản cá nhân** · Mở `PharmaDesk.html` trong gói riêng. Tệp đã chứa thư viện và chạy ngoại tuyến từ lần đầu. Giữ riêng tệp này và mọi bản sao lưu.
 - **Bản web** · Đặt nguyên thư mục `dist/` trên một máy chủ HTTPS tin cậy. Trên mỗi trình duyệt, mở liên kết kích hoạt do chủ thư viện cung cấp một lần. Trình duyệt lưu khóa giải mã trong IndexedDB sau khi đọc thành công. Chờ tải xong bản web để dùng ngoại tuyến. Nếu xóa dữ liệu trang, chuyển trình duyệt hoặc thay đổi đường dẫn cài app, cần kích hoạt lại.
-- **HTML và APK từ bản dựng công khai** · Dữ liệu đã mã hóa được nhúng sẵn. Mở `Kich-hoat.html` trong gói cá nhân, chọn **Kích hoạt bằng khóa** rồi dán mã vào app lần đầu. Nếu thiết bị chặn lưu trữ, dùng bản cá nhân.
+- **HTML và APK từ bản dựng công khai** · Dữ liệu đã mã hóa được nhúng sẵn. Mở `Kich-hoat.html` trong gói cá nhân, chọn **Kích hoạt bằng khóa** rồi dán mã vào ứng dụng lần đầu. Nếu thiết bị chặn lưu trữ, dùng bản cá nhân.
 - **Quản lý thiết bị** · Chọn **Thư viện → Quên kích hoạt trên thiết bị này** để xóa khóa cục bộ. Không xóa hoặc thay thế sách đã nhập trước đây khi kích hoạt. Người dùng chưa kích hoạt vẫn dùng được các công cụ tính và có thể chọn xem tám ví dụ tóm tắt nhãn DailyMed hoặc nhập sách riêng bằng trình duyệt. WebView Android chưa hỗ trợ chọn tệp.
 
 ### Đọc toàn văn OCR
+
+- Tên nhóm dược lý, đường dùng, mục lục và tiêu đề phụ lục hiển thị bằng tiếng Việt. Tìm theo cụm từ như `khang sinh`, `toan than` hoặc `chuc nang than` trong phần tương ứng. Tiêu đề và tên gốc vẫn tìm được. Chọn **Đối chiếu tên và nhóm thuốc gốc** để kiểm tra bản gốc.
+- Nội dung trích từ sách tiếng Anh giữ nguyên ngôn ngữ nguồn, bao gồm bảng, liều và đơn vị. Nhãn **Nguồn tiếng Anh** chỉ xuất hiện với nguồn có khai báo tiếng Anh. Các nhãn tra cứu tiếng Việt chưa được thẩm định lâm sàng.
+- JSON hỗ trợ các trường tùy chọn `sourceLanguage` (mã ngôn ngữ BCP 47), `nameVi` và `groupVi` trên từng chuyên luận, `titleVi` trên từng trang. Trường gốc được giữ riêng để tra cứu và xuất dữ liệu. Tệp cũ không khai báo ngôn ngữ sẽ dùng ngôn ngữ giao diện cho trình đọc màn hình.
 
 - Thử gõ `Vancocin` để mở Vancomycin. Bật **Tìm cả nội dung** để tìm trong chuyên luận. Đánh dấu các thuốc cần đọc lại trong phiên. Nút **Mở TDM** chỉ chuyển công cụ và chọn thuốc, không lấy dữ liệu OCR để tính liều.
 - Thiếu trang in 2438–2439 trong nguồn. Thiếu chuyên luận Tesamorelin và một phần Teriparatide, Testosterone. Hai trang in lặp 2452–2453 được bỏ qua khi chuyển trang. Đây là bản OCR chưa thẩm định, không phải thông tin thuốc cập nhật theo thời gian thực.
@@ -96,11 +100,11 @@ Các mô hình TDM được chuyển từ `tdm.py` của PharmaDesk gốc, phiê
 
 Các mô hình khởi đầu tự chọn cân nặng để tính CrCl theo quy tắc riêng trong phần mềm gốc. Giá trị có thể khác mục CrCl độc lập. Hai mẫu cần cùng pha thải trừ, mẫu 2 lấy sau và có nồng độ thấp hơn mẫu 1. Không dùng mẫu có liều xen giữa. Ở vancomycin, nếu mẫu 2 ở hoặc sau giờ dự kiến dùng liều tiếp theo, cần xác nhận chưa dùng thêm liều. Ở aminoglycosid, chỉ cho tính nếu mẫu 2 nằm trong cùng khoảng liều.
 
-Tùy chọn mô phỏng liều mới không làm thay đổi các thông số đầu vào của liều đang dùng. Khi không nhập thời gian truyền hoặc khoảng cách liều mới, mô hình hai nồng độ giữ giá trị của phác đồ cũ. Ngưỡng vẽ biểu đồ vancomycin độc lập với phân loại trong bảng. Mô hình bolus chỉ là xấp xỉ tính toán. Không suy diễn thành hướng dẫn tiêm nhanh.
+Tùy chọn mô phỏng liều mới không làm thay đổi các thông số đầu vào của liều đang dùng. Khi không nhập thời gian truyền hoặc khoảng cách liều mới, mô hình hai nồng độ giữ giá trị của phác đồ cũ. Ngưỡng vẽ biểu đồ vancomycin độc lập với phân loại trong bảng. Giả định thuốc đi vào tuần hoàn tức thời chỉ dùng trong mô hình tính toán. Không suy diễn thành hướng dẫn tiêm nhanh.
 
 ## Liều Colistin
 
-Dựa trên mục 6.1 của *Sổ tay công thức dược lâm sàng ICU người lớn*. Chọn phương thức lọc máu trước. Đối chiếu đơn vị hoạt tính colistin base (mg CBA), triệu đơn vị quốc tế (MIU) và khối lượng colistimethat natri (mg CMS) trên nhãn chế phẩm.
+Dựa trên mục 6.1 của *Sổ tay công thức dược lâm sàng ICU người lớn*. Chọn phương thức lọc máu trước. Đối chiếu đơn vị hoạt tính colistin dạng bazơ (mg CBA), triệu đơn vị quốc tế (MIU) và khối lượng colistimethat natri (mg CMS) trên nhãn chế phẩm.
 
 - **Đồng thuận 2019** dùng bảng CrCl theo Cockcroft–Gault với AdjBW, giữ riêng các số MIU mà sổ tay đã làm tròn. Có thể tự nhập CrCl hoặc dùng công cụ tính trong biểu mẫu. Bảng có dòng cho CrCl bằng 0 và các khoảng từ 5 mL/phút trở lên. Ứng dụng dừng tra liều khi 0 < CrCl < 5 mL/phút. Không dùng CrCl đã làm tròn để chọn khoảng liều. Khi ước tính CrCl từ creatinin, ứng dụng giữ hệ số của sổ tay theo đơn vị đã chọn và cảnh báo nếu hệ số SI làm tròn làm thay đổi bậc liều. Kiểm tra lại đơn vị và quy trình của cơ sở khi có cảnh báo.
 - **Garonzik 2011** có công thức riêng cho liều nạp và duy trì, cần nhập nồng độ đích. **Nhãn FDA** dùng nhóm chức năng thận và loại cân nặng do người dùng chọn. Không phối hợp các phương pháp. Phần nhãn FDA mô phỏng bảng trong sổ tay, chưa đối chiếu trực tiếp với nhãn hiện hành.
@@ -168,7 +172,7 @@ Khi cần ước tính CL qua màng, biểu mẫu riêng dùng một hệ số S
 
 Nguồn là *Vancomycin khi lọc máu liên tục (CRRT) – công thức tính, truyền ngắt quãng và truyền liên tục*, mục 1–6 do người dùng cung cấp. Ví dụ ngắt quãng mục 6.1 dùng thời gian truyền 1 giờ, suy ra từ AUC pha truyền trong bảng. Giữ chính xác các bước cho AUC₂₄ khoảng 638,65 mg·giờ/L, so với 638,5 trong bảng minh họa. Ví dụ liên tục mục 6.2 cho AUC₂₄ 638,4 mg·giờ/L. Mức 1000 mg/24 giờ trong ví dụ là phương án đối chiếu do người dùng chọn, tách khỏi kết quả 992,48 mg/24 giờ theo tỷ lệ.
 
-Chưa kiểm chứng độc lập các nguồn lâm sàng trong tài liệu. Ứng dụng không tự chọn phác đồ nghiên cứu, tự làm tròn liều, chỉ định bolus hay lập lịch ngừng và khởi động lại bơm. Cần kiểm tra lại nồng độ sau thay đổi liều, trạng thái lọc hoặc chức năng thận.
+Chưa kiểm chứng độc lập các nguồn lâm sàng trong tài liệu. Ứng dụng không tự chọn phác đồ nghiên cứu, tự làm tròn liều, chỉ định dùng nhanh một liều hay lập lịch ngừng và khởi động lại bơm. Cần kiểm tra lại nồng độ sau thay đổi liều, trạng thái lọc hoặc chức năng thận.
 
 #### Mô hình giản lược theo SC
 

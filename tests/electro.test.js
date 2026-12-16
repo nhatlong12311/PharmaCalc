@@ -82,7 +82,7 @@ test('Nước tự do và Adrogué–Madias · Hệ số nước cơ thể, dị
   near(value('adroguemadias',{water:48,na:112,naFluid:513,kFluid:0}),401/49)
   near(value('adroguemadias',{water:40,na:150,naFluid:90,kFluid:19}),-1)
   assert.throws(()=>run('adroguemadias',{water:48,na:112,naFluid:513}))
-  assert.match(run('adroguemadias').warnings.join(' '),/bolus/)
+  assert.match(run('adroguemadias').warnings.join(' '),/Đo lại Na⁺ sau mỗi lần truyền nhanh/)
 })
 test('Hạ natri mạn · So sánh trong 24 giờ, các mốc 8, 10 và 12 mmol/L', () => {
   for(const [change,n] of [[8,1],[9,2],[10,2],[11,3],[12,3],[13,3]]) {

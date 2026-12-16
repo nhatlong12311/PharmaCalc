@@ -45,8 +45,8 @@ const sofa2=sofaScore({
   warning:'Cần kiểm tra mốc tiểu cầu ≤80 × 10³/µL cho 3 điểm với bảng SOFA-2 gốc.',
   caveat:'Không dùng SOFA-2 thay cho SOFA gốc khi đánh giá mức tăng điểm theo Sepsis-3.',
   notes:[
-    'Chỉ tính vận mạch truyền liên tục ít nhất 1 giờ. Các mốc liều tính bằng mcg/kg/phút. Cộng liều noradrenalin dạng base và adrenalin.',
-    'Kiểm tra nhãn chế phẩm. 1 mg noradrenalin base tương đương 2 mg bitartrat monohydrat, 1,89 mg bitartrat khan hoặc 1,22 mg hydroclorid.',
+    'Chỉ tính vận mạch truyền liên tục ít nhất 1 giờ. Các mốc liều tính bằng mcg/kg/phút. Cộng liều noradrenalin dạng bazơ và adrenalin.',
+    'Kiểm tra nhãn chế phẩm. 1 mg noradrenalin dạng bazơ tương đương 2 mg bitartrat monohydrat, 1,89 mg bitartrat khan hoặc 1,22 mg hydroclorid.',
     'Nếu chỉ dùng dopamin, liều ≤20 mcg/kg/phút được 2 điểm, trên 20 đến 40 được 3 điểm, trên 40 được 4 điểm.',
     'Khi an thần, dùng Glasgow trước an thần. Theo sổ tay, nếu không rõ thì chấm 0 điểm cho thành phần thần kinh.',
     'Hỗ trợ hô hấp nâng cao gồm oxy lưu lượng cao, CPAP, BiPAP, thở máy không xâm nhập hoặc xâm nhập.'

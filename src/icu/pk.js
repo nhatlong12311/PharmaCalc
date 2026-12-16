@@ -104,11 +104,11 @@ const pk = [
   },
   {
     id:'cms-units',section:'6.1',title:'Quy đổi đơn vị colistin',
-    keywords:'colistimethat natri CMS CBA MIU triệu đơn vị base',
+    keywords:'colistimethat natri CMS CBA MIU triệu đơn vị base bazơ',
     fields:[
-      {key:'unit',label:'Đơn vị trên chế phẩm',wide:true,choices:{miu:'MIU · triệu đơn vị',cba:'mg CBA · hoạt tính colistin base',cms:'mg CMS · colistimethat natri'},initial:'miu'},
+      {key:'unit',label:'Đơn vị trên chế phẩm',wide:true,choices:{miu:'MIU · triệu đơn vị',cba:'mg CBA · hoạt tính colistin dạng bazơ',cms:'mg CMS · colistimethat natri'},initial:'miu'},
       {key:'miu',label:'Số triệu đơn vị',wide:true,unit:'MIU',show:p=>p.unit==='miu'},
-      {key:'cba',label:'Hoạt tính colistin base',wide:true,unit:'mg CBA',show:p=>p.unit==='cba'},
+      {key:'cba',label:'Hoạt tính colistin dạng bazơ',wide:true,unit:'mg CBA',show:p=>p.unit==='cba'},
       {key:'cms',label:'Colistimethat natri',wide:true,unit:'mg CMS',show:p=>p.unit==='cms'}
     ],
     example:{unit:'miu',miu:1},
@@ -116,7 +116,7 @@ const pk = [
       const miu=p.unit==='miu'?p.miu:p.unit==='cba'?p.cba/33:p.cms/80
       return {rows:[
         ['Triệu đơn vị',miu,'MIU',3],
-        ['Hoạt tính colistin base',miu*33,'mg CBA',2],
+        ['Hoạt tính colistin dạng bazơ',miu*33,'mg CBA',2],
         ['Colistimethat natri',miu*80,'mg CMS',2]
       ],warnings:['Chỉ kê theo MIU hoặc mg CBA. Không thay mg CBA bằng mg CMS. Đối chiếu quy đổi trên nhãn chế phẩm.']}
     },

@@ -49,6 +49,8 @@ test('Thang điểm · tìm không dấu từ cả hai menu, phân biệt phiên
     ['sofa-2','sofa-2'],['sofa2','sofa-2'],['cha2ds2-vasc','cha2ds2-vasc'],
     ['rass','rass'],['thang diem Naranjo','naranjo'],['chay mau khi du phong','improve-bleeding'],
     ['ciwa ar','ciwa-ar'],['loet ti de','braden'],['camicu','cam-icu'],
+    ['diem Candida','situation-guide'],['Candida score','situation-guide'],
+    ['loet do cang thang sinh ly','stress-ulcer'],['loet do stress','stress-ulcer'],
     ['RUCAM','situation-guide'],['mnutric','severity-guide'],['Khorana','khorana']
   ]){
     assert.ok(ids(q).includes(id),q);
@@ -88,7 +90,7 @@ test('Thang điểm · các bảng tra đủ cột, đúng chủ đề và tách
   }
   const rows=id=>guides.find(item=>item.id===id).table.slice(1);
   assert.equal(rows('score-sources').length,31);
-  assert.match(rows('situation-guide').find(row=>row[1]==='Candida score')[3],/loại trừ khi <3/);
+  assert.match(rows('situation-guide').find(row=>row[1]==='Điểm Candida')[3],/loại trừ khi <3/);
   assert.match(rows('situation-guide').find(row=>row[1].includes('NIHSS'))[3],/đột quỵ/);
   assert.match(rows('sofa-2-guide').at(-1)[4],/đối chiếu/);
 });

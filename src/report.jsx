@@ -26,7 +26,9 @@ function Metrics(){
     <dl>{details.map(([label,value,unit,d])=><div key={label}><dt>{label}</dt>
       <dd>{fmt(value,d)} <small>{unit}</small></dd></div>)}</dl>
     {p.condition&&<p className="tiny">{p.condition}</p>}
-    {p.model&&<p className="tiny">Mô hình {p.model.toLowerCase()}{p.model==='Bolus'?' (giả định tính toán, vẫn truyền theo thời gian ghi trong bảng)':''}.</p>}
+    {p.model&&<p className="tiny">{p.model==='Bolus'
+      ?'Mô hình giả định toàn bộ liều vào tuần hoàn tức thời. Thời gian truyền vẫn theo bảng.'
+      :'Mô hình truyền ngắn.'}</p>}
   </article>
 }
 

@@ -1,11 +1,11 @@
 // Tính liều thuốc trong CRRT, mục 1–2 và 8–9. Các mốc theo từng nguồn
 // giúp đối chiếu khi đọc kết quả, không tự thay đổi thông số hoặc liều.
 export const flowTerms=[
-  ['Qb · Lưu lượng máu', 'Tốc độ bơm máu qua quả lọc (blood flow rate), thường 150–250 mL/phút ở người lớn. Dùng ở cả ba phương thức.'],
-  ['Qr · Dịch thay thế', 'Dịch bù vô khuẩn (replacement fluid) truyền vào đường máu ngoài cơ thể để bù lượng huyết tương đã siêu lọc trong CVVH và CVVHDF.'],
-  ['Qd · Dịch thẩm tách', 'Dịch thẩm tách (dialysate) chảy ngược chiều máu ở phía bên kia màng trong CVVHD và CVVHDF. Dịch này không trộn vào máu.'],
-  ['Qnet · Dịch rút ròng', 'Lượng dịch thực sự lấy khỏi người bệnh (net ultrafiltration) ở cả ba phương thức.'],
-  ['Qeff · Dịch thải', 'Tổng lưu lượng vào túi thải (effluent) ở cả ba phương thức. Qeff = bù trước màng + bù sau màng + Qd + Qnet.'],
+  ['Qb · Lưu lượng máu', 'Tốc độ bơm máu qua quả lọc, thường 150–250 mL/phút ở người lớn. Dùng ở cả ba phương thức.'],
+  ['Qr · Dịch thay thế', 'Dịch bù vô khuẩn truyền vào đường máu ngoài cơ thể để bù lượng huyết tương đã siêu lọc trong CVVH và CVVHDF.'],
+  ['Qd · Dịch thẩm tách', 'Dịch thẩm tách chảy ngược chiều máu ở phía bên kia màng trong CVVHD và CVVHDF. Dịch này không trộn vào máu.'],
+  ['Qnet · Dịch rút ròng', 'Lượng dịch thực sự lấy khỏi người bệnh ở cả ba phương thức.'],
+  ['Qeff · Dịch thải', 'Tổng lưu lượng vào túi thải ở cả ba phương thức. Qeff = bù trước màng + bù sau màng + Qd + Qnet.'],
   ['CVVH · Đối lưu', 'Chênh lệch áp lực đẩy nước huyết tương qua màng và kéo theo chất tan. CVVH cần dịch thay thế để bù lượng siêu lọc lớn.'],
   ['CVVHD · Khuếch tán', 'Chất tan đi từ máu sang dịch thẩm tách theo chênh lệch nồng độ. CVVHD không dùng dịch thay thế nên không có bù trước hoặc sau màng.'],
   ['CVVHDF · Kết hợp', 'Cả đối lưu và khuếch tán cùng tham gia lọc. Máy dùng cả dịch thay thế và dịch thẩm tách.'],
@@ -17,19 +17,19 @@ export const flowTerms=[
 
 // Mỗi hàng lần lượt là đặc điểm, bù trước màng, bù sau màng.
 export const dilutionRows=[
-  ['Vị trí truyền', 'Tiền pha loãng (pre-dilution). Bù dịch trước khi máu vào quả lọc.', 'Hậu pha loãng (post-dilution). Bù dịch khi máu đã ra khỏi quả lọc.'],
+  ['Vị trí truyền', 'Tiền pha loãng bằng cách bù dịch trước khi máu vào quả lọc.', 'Hậu pha loãng bằng cách bù dịch sau khi máu ra khỏi quả lọc.'],
   ['Nồng độ chất tan và thuốc lúc vào', 'Thấp hơn nồng độ trong huyết tương do pha loãng.', 'Bằng nồng độ trong huyết tương.'],
   ['Thanh thải với cùng lượng dịch', 'Thấp hơn. Cần nhiều dịch bù hơn để đạt cùng thanh thải.', 'Cao nhất. Thanh thải chất tan nhỏ gần bằng lưu lượng siêu lọc.'],
-  ['Hematocrit và protein', 'Giảm trước khi máu vào màng.', 'Tăng dần dọc quả lọc do cô đặc máu.'],
+  ['Tỷ lệ thể tích hồng cầu và nồng độ protein', 'Giảm trước khi máu vào màng.', 'Tăng dần dọc quả lọc do cô đặc máu.'],
   ['Đông màng và tắc lỗ màng', 'Nguy cơ có thể thấp hơn, bằng chứng còn hạn chế.', 'Nguy cơ cao hơn, nhất là khi phân suất lọc gần giới hạn.'],
-  ['Yếu tố giới hạn', 'Pha loãng làm giảm hiệu quả lọc. Cần lưu lượng máu cao.', 'Phân suất lọc và lưu lượng máu đạt được qua catheter.'],
+  ['Yếu tố giới hạn', 'Pha loãng làm giảm hiệu quả lọc. Cần lưu lượng máu cao.', 'Phân suất lọc và lưu lượng máu đạt được qua ống thông.'],
   ['Hệ số pha loãng', 'Nhân thanh thải đối lưu với Qp / (Qp + bù trước màng).', 'Hệ số bằng 1 khi chỉ bù sau màng.']
 ];
 
 export const flowLimits=[
   ['Hiệu quả khi bù trước màng', 'Với Qb ≤150 mL/phút và liều đích ≥25 mL/kg/giờ, hiệu quả lọc thường giảm 15–20% ở CVVHDF và ≥30% ở CVVH.'],
   ['Phân suất lọc (FF)', 'FF là tỷ lệ nước huyết tương bị rút khi máu qua quả lọc, phản ánh mức cô đặc máu. FF = Quf / (Qp + bù trước màng). Khi chỉ bù sau màng, mẫu số còn Qp nên FF cao hơn với cùng Quf.'],
-  ['Lưu lượng huyết tương (Qp)', 'Với Qb tính bằng mL/phút và hematocrit (Hct) nhập theo %, Qp (mL/giờ) = Qb × 60 × (1 − Hct/100).'],
+  ['Lưu lượng huyết tương (Qp)', 'Với Qb tính bằng mL/phút và tỷ lệ thể tích hồng cầu (Hct) nhập theo %, Qp (mL/giờ) = Qb × 60 × (1 − Hct/100).'],
   ['Tổng siêu lọc (Quf)', 'Quf = bù trước màng + bù sau màng + Qnet. Không cộng dịch thẩm tách vào Quf.'],
   ['Các mốc FF theo nguồn', 'CVVH chỉ bù sau màng có mốc FF ≤25% (Claure-Del Granado và Clark 2021). Các nguồn khác nêu FF <30% (Neri 2016, Neyra và Tolwani 2021) hoặc FF <20% (Mann 2022).'],
   ['Tỷ số cô đặc', 'Neri 2016 nêu Quf / (Qb + bù trước màng) dưới 20–25%. Tỷ số này dùng lưu lượng máu toàn phần. Đổi Qb sang mL/giờ trước khi tính.'],

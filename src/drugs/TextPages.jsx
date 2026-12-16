@@ -1,6 +1,7 @@
 import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
 import {ArrowLeft,ArrowRight,BookOpen,ChevronLeft,ChevronRight,Search,X} from 'lucide-react';
+import {sourceLabel} from './titles.js';
 import {fold} from './catalog.js';
 import {Content,Marked} from './Reader.jsx';
 import './text-pages.css';
@@ -10,7 +11,7 @@ const batch=60;
 // Build it in short batches on the first search and release it with the book.
 const index=new WeakMap();
 function find(page,needle){
-  if(!index.has(page))index.set(page,{title:fold(page.title),body:fold(page.text)});
+  if(!index.has(page))index.set(page,{title:fold(page.title)+(page.titleVi?'\n'+fold(page.titleVi):''),body:fold(page.text)});
   const {title,body}=index.get(page);
   if(title.includes(needle))return {page};
   const at=body.indexOf(needle);
@@ -22,16 +23,17 @@ function useMatches(pages,kind,query){
   const needle=fold(query.trim());
   useEffect(()=>{
     if(!needle||!candidates.length)return;
-    const rows=[];
+    // Prefer matches in either title, preserving page order within each set.
+    const titles=[],body=[];
     let position=0;
     function scan(){
       const deadline=performance.now()+8;
       do{
         const match=find(candidates[position++],needle);
-        if(match)rows.push(match);
+        if(match)(match.at===undefined?titles:body).push(match);
       }while(position<candidates.length&&performance.now()<deadline);
       if(position<candidates.length)timer=setTimeout(scan,0);
-      else setFound({needle,candidates,rows});
+      else setFound({needle,candidates,rows:titles.concat(body)});
     }
     let timer=setTimeout(scan,140);
     return ()=>clearTimeout(timer);
@@ -43,7 +45,7 @@ function useMatches(pages,kind,query){
 
 const refLabel=page=>page.printed?'Trang in '+page.printed:'Trang thứ '+page.number;
 
-function PageText({page,pages,query,open}){
+function PageText({page,pages,query,open,language}){
   const {number,printed,title,warning,kind,duplicateOf}=page;
   function adjacent(step){
     let i=number-1+step;
@@ -57,8 +59,8 @@ function PageText({page,pages,query,open}){
   const repeats=!duplicateOf&&next&&next.number>number+1;
   return <div className="tp-reader">
     <div className="tp-scroll" key={number} tabIndex={0} role="region" aria-label="Văn bản trang sách">
-      <p className="tp-citation">{kind} · Trang thứ {number}/{pages.length}</p>
-      <h3><Marked text={title||refLabel(page)} query={query}/></h3>
+      <p className="tp-citation">{kind} · Trang thứ {number}/{pages.length}{sourceLabel(language)&&' · '+sourceLabel(language)}</p>
+      <h3><Marked text={page.titleVi||title||refLabel(page)} query={query}/></h3>
       <div className="tp-caution">OCR có thể sai số, đơn vị và cột bảng. Đối chiếu sách gốc trước khi sử dụng.
         {page.table&&<p>Kiểm tra từng hàng và cột của bảng trên trang này.</p>}
         {warning&&<p>{warning}</p>}
@@ -66,7 +68,7 @@ function PageText({page,pages,query,open}){
         {duplicateOf&&<p>Trang này lặp lại trang thứ {duplicateOf} trong bộ tài liệu.</p>}
         {repeats&&<p>Khi chuyển trang, ứng dụng sẽ bỏ qua {next.number-number-1} trang lặp.</p>}
       </div>
-      {page.text.trim()?<div lang="en" className="tp-body"><Content text={page.text} query={query}/></div>:
+      {page.text.trim()?<div lang={language} className="tp-body"><Content text={page.text} query={query}/></div>:
         <p>Không có văn bản đọc được ở trang này.</p>}
     </div>
     <div className="tp-nav">
@@ -151,15 +153,15 @@ export function TextPages({book,start=0,onClose}){
               return <button className="tp-item" key={item.number} onClick={()=>open(item)}
                 aria-current={page===item?'page':undefined}>
                 <small>{refLabel(item)} · {item.kind}{item.duplicateOf?' · Trang lặp':''}</small>
-                <strong><Marked text={item.title||refLabel(item)} query={query}/></strong>
-                {at!==undefined&&<span>{from?'…':''}<Marked text={item.text.slice(from,at+85)} query={query}/></span>}
+                <strong><Marked text={item.titleVi||item.title||refLabel(item)} query={query}/></strong>
+                {at!==undefined&&<span lang={book.sourceLanguage}>{from?'…':''}<Marked text={item.text.slice(from,at+85)} query={query}/></span>}
               </button>;
             })}
             {matches?.length>limit&&<button className="tp-more" onClick={()=>setLimit(n=>n+batch)}>Xem thêm {Math.min(batch,matches.length-limit)} trang</button>}
             {matches?.length===0&&<p>Không có trang phù hợp. Thử từ khóa ngắn hơn hoặc chọn phần khác.</p>}
           </div>
         </div>
-        {page?<PageText {...{page,pages,query,open}}/>:
+        {page?<PageText {...{page,pages,query,open}} language={book.sourceLanguage}/>:
           <div className="tp-empty"><BookOpen size={30}/><p>Chọn một trang để đọc.</p></div>}
       </div>
     </div>

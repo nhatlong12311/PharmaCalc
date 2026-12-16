@@ -6,13 +6,13 @@ import {sofaTable,sofa2Table} from './tables.js';
 export const roundsGuides=[
   {
     id:"score-rounds",section:"1",title:"Chấm gì, khi nào?",
-    keywords:"mỗi ngày theo tình huống",
+    keywords:"mỗi ngày theo tình huống loét do stress",
     lead:"Gợi ý sắp xếp công việc của dược sĩ khi đi buồng. Tần suất thực tế tùy bệnh cảnh và quy trình của khoa.",
     table:[
       ["Nhóm", "Mỗi ngày", "Theo tình huống"],
       ["An thần – đau – sảng", "RASS (hoặc SAS) · CPOT, BPS hoặc NRS · CAM-ICU hoặc ICDSC", "Glasgow hoặc FOUR khi tổn thương não · TOF (và BIS) khi dùng giãn cơ"],
       ["Suy tạng – độ nặng", "SOFA, KDIGO, PaO₂/FiO₂, MAP – lactat – liều vận mạch", "APACHE II lúc nhập · Child-Pugh, MELD · CURB-65 · mNUTRIC · thanh thải thận tăng"],
-      ["Tim mạch – huyết khối – chảy máu", "QTc · nguy cơ huyết khối và chảy máu · chỉ định dự phòng loét do stress", "CHA₂DS₂-VASc, HAS-BLED, ORBIT · GRACE, TIMI, Killip · RCRI · Wells, sPESI · 4T · DIC, SIC"],
+      ["Tim mạch – huyết khối – chảy máu", "QTc · nguy cơ huyết khối và chảy máu · chỉ định dự phòng loét do căng thẳng sinh lý", "CHA₂DS₂-VASc, HAS-BLED, ORBIT · GRACE, TIMI, Killip · RCRI · Wells, sPESI · 4T · DIC, SIC"],
       ["Dự phòng khác", "Braden, nguy cơ té ngã, yếu tố nguy cơ sảng", "Mehran (trước can thiệp mạch vành), Khorana (hóa trị ngoại trú)"]
     ]
   }
@@ -72,11 +72,12 @@ export const organGuides=[
   },
   {
     id:"sofa-notes",section:"6.2",title:"SOFA-2 · Vận mạch và hỗ trợ cơ quan",
+    keywords:"noradrenalin base",
     lead:"Các lưu ý trong sổ tay liên quan đến thuốc và hỗ trợ hô hấp.",
     table:[
       ["Mục", "Lưu ý"],
       ["Vận mạch", "Chỉ tính vận mạch khi truyền liên tục ít nhất 1 giờ."],
-      ["Noradrenalin dạng base", "1 mg base = 2 mg bitartrat monohydrat = 1,89 mg bitartrat khan = 1,22 mg hydroclorid. Kiểm tra nhãn chế phẩm tại khoa."],
+      ["Noradrenalin dạng bazơ", "1 mg dạng bazơ = 2 mg bitartrat monohydrat = 1,89 mg bitartrat khan = 1,22 mg hydroclorid. Kiểm tra nhãn chế phẩm tại khoa."],
       ["Dopamin đơn độc", "≤20 mcg/kg/phút được 2 điểm, >20 đến ≤40 được 3 điểm, >40 được 4 điểm."],
       ["An thần", "Dùng Glasgow trước an thần. Nếu không rõ, sổ tay ghi 0 điểm cho thành phần thần kinh."],
       ["Hỗ trợ hô hấp nâng cao", "Oxy lưu lượng cao, CPAP, BiPAP, thở máy không xâm nhập và xâm nhập."],
@@ -85,7 +86,7 @@ export const organGuides=[
   },
   {
     id:"severity-guide",section:"6.3",title:"Suy tạng và độ nặng · Các chỉ số",
-    keywords:"ARC",
+    keywords:"ARC noradrenalin base",
     lead:"Tóm tắt để tra cứu. Với KDIGO, cần kiểm tra cả cửa sổ thời gian và lượng nước tiểu. MELD, APACHE II và mNUTRIC cần công cụ phù hợp với phiên bản sử dụng.",
     table:[
       ["Chỉ số", "Thành phần", "Ngưỡng", "Ý nghĩa với thuốc"],
@@ -99,7 +100,7 @@ export const organGuides=[
       ["APACHE II", "12 chỉ số sinh lý, tuổi, bệnh mạn", "0–71", "Tiên lượng · đầu vào của mNUTRIC"],
       ["mNUTRIC", "Tuổi, APACHE II, SOFA, bệnh kèm, số ngày nằm viện trước ICU", "≥5 nguy cơ cao", "Ưu tiên dinh dưỡng"],
       ["Thanh thải thận tăng", "Thanh thải creatinin niệu", "≥130 mL/phút/1,73 m²", "Nguy cơ thiếu liều beta-lactam, vancomycin"],
-      ["Liều vận mạch quy đổi theo noradrenalin", "Noradrenalin dạng base + adrenalin + phenylephrin/10 + dopamin/100 + vasopressin × 2,5. Dùng mcg/kg/phút, riêng vasopressin dùng đơn vị/phút.", "—", "Theo dõi độ nặng của sốc"],
+      ["Liều vận mạch quy đổi theo noradrenalin", "Noradrenalin dạng bazơ + adrenalin + phenylephrin/10 + dopamin/100 + vasopressin × 2,5. Dùng mcg/kg/phút, riêng vasopressin dùng đơn vị/phút.", "—", "Theo dõi độ nặng của sốc"],
       ["Tưới máu", "MAP, lactat, thời gian đổ đầy mao mạch", "MAP ≥65 mmHg, đổ đầy ≤3 giây. Lactat >2 mmol/L cần được đánh giá.", "Theo dõi tưới máu"],
       ["Chỉ số sốc", "Mạch / huyết áp tâm thu", "0,5–0,7 bình thường · ≥1 bất thường", "Tiên lượng"],
       ["NEWS2 (0–20)", "7 thông số sinh hiệu", "≥5 đánh giá khẩn · ≥7 gọi đội hồi sức", "Dùng ngoài ICU hoặc sau chuyển khoa"]
@@ -147,6 +148,7 @@ export const vascularGuides=[
 export const preventionGuides=[
   {
     id:"prevention-guide",section:"8.1",title:"Dự phòng · Chọn thang và ngưỡng",
+    keywords:"loét do stress",
     lead:"Các thang huyết khối phân biệt kém ở hồi sức. Theo sổ tay, ASH 2018 và CHEST 2012 không yêu cầu phải chấm thang trước khi đánh giá dự phòng ở bệnh nhân nặng. Cần cân nhắc cả nguy cơ chảy máu.",
     table:[
       ["Mục dự phòng", "Công cụ", "Ngưỡng", "Ý nghĩa"],
@@ -156,7 +158,7 @@ export const preventionGuides=[
       ["Huyết khối, riêng ICU", "ICU-VTE (0–18)", "0–8 thấp · 9–14 vừa · 15–18 cao", "Tỷ lệ 0,3%, 3,6% và 17,7%"],
       ["Huyết khối, hóa trị ngoại trú", "Khorana", "≥2", "Chưa thẩm định ở ICU"],
       ["Chảy máu khi dự phòng", "IMPROVE chảy máu", "≥7 nguy cơ cao", "Biện pháp cơ học đến khi nguy cơ giảm"],
-      ["Loét do stress", "3 yếu tố SCCM/ASHP 2024", "≥1 yếu tố", "PPI hoặc kháng H2 liều thấp · ngừng khi hết yếu tố"],
+      ["Loét do căng thẳng sinh lý", "3 yếu tố SCCM/ASHP 2024", "≥1 yếu tố", "PPI hoặc kháng H2 liều thấp · ngừng khi hết yếu tố"],
       ["Loét tì đè", "Braden (6–23)", "≤18 có nguy cơ", "Điểm càng thấp nguy cơ càng cao"],
       ["Té ngã", "Morse (0–125)", ">45 nguy cơ cao", "Rà soát thuốc an thần, hạ áp"],
       ["Sảng", "PRE-DELIRIC, E-PRE-DELIRIC", "Theo xác suất mô hình", "Ưu tiên biện pháp không dùng thuốc"],
@@ -166,21 +168,23 @@ export const preventionGuides=[
   },
   {
     id:"caprini",section:"8.5",title:"Caprini · Yếu tố nguy cơ ngoại khoa",
+    keywords:"catheter trung tâm",
     lead:"Chỉ dùng cho bệnh nhân ngoại khoa. Xác định tiêu chí và mức nguy cơ rất thấp (0 hoặc 0–1 tùy nguồn) bằng phiếu gốc. Sổ tay ghi 3–4 điểm là vừa, ≥5 là cao và lợi ích dự phòng bằng thuốc rõ ở 7–8 và trên 8 điểm.",
     table:[
       ["Điểm", "Yếu tố"],
       ["1 điểm", "Tuổi 41–60 • tiểu phẫu • BMI >25 • phù chân • giãn tĩnh mạch • thai kỳ hoặc hậu sản • thuốc tránh thai hoặc hormon • nhiễm khuẩn huyết, viêm phổi, suy tim trong 1 tháng • nhồi máu cơ tim cấp • viêm ruột • bệnh nội khoa nằm tại giường"],
-      ["2 điểm", "Tuổi 61–74 • phẫu thuật mở hoặc nội soi >45 phút • nội soi khớp • ung thư • nằm liệt giường >72 giờ • bó bột • catheter trung tâm"],
+      ["2 điểm", "Tuổi 61–74 • phẫu thuật mở hoặc nội soi >45 phút • nội soi khớp • ung thư • nằm liệt giường >72 giờ • bó bột • ống thông tĩnh mạch trung tâm"],
       ["3 điểm", "Tuổi ≥75 • tiền sử bản thân hoặc gia đình có huyết khối • yếu tố V Leiden • đột biến prothrombin • kháng đông lupus • kháng thể kháng cardiolipin • tăng homocystein • giảm tiểu cầu do heparin"],
       ["5 điểm", "Đột quỵ trong 1 tháng • thay khớp chương trình • gãy xương chậu, háng, chân • tổn thương tủy cấp"]
     ]
   },
   {
-    id:"other-prevention",section:"8.6",title:"Loét do stress, loét tì đè, té ngã và sảng",
+    id:"other-prevention",section:"8.6",title:"Loét do căng thẳng sinh lý, loét tì đè, té ngã và sảng",
+    keywords:"loét do stress",
     lead:"Đối chiếu hướng dẫn tại cơ sở. Hai mô hình dự báo sảng cần công cụ tính riêng.",
     table:[
       ["Chủ đề", "Ghi chú"],
-      ["Loét do stress · SCCM/ASHP 2024", "Yếu tố nguy cơ gồm rối loạn đông máu, sốc và bệnh gan mạn. Thở máy đơn thuần chưa có bằng chứng chắc chắn là yếu tố nguy cơ · nuôi ăn đường ruột có lẽ làm giảm xuất huyết."],
+      ["Loét do căng thẳng sinh lý · SCCM/ASHP 2024", "Yếu tố nguy cơ gồm rối loạn đông máu, sốc và bệnh gan mạn. Thở máy đơn thuần chưa có bằng chứng chắc chắn là yếu tố nguy cơ · nuôi ăn đường ruột có lẽ làm giảm xuất huyết."],
       ["Thời gian dự phòng", "Ngừng dự phòng khi hết bệnh nặng hoặc hết yếu tố nguy cơ, và trước khi chuyển khỏi ICU."],
       ["Rối loạn đông máu", "SCCM/ASHP không ấn định ngưỡng. AHA dùng tiểu cầu <50.000, INR >1,5 hoặc PTT >2 lần chứng."],
       ["Braden · Loét tì đè", "15–18 nhẹ, 13–14 vừa, 10–12 cao, ≤9 rất cao. Ở ICU ngưỡng 16 có độ nhạy cao nhưng độ đặc hiệu thấp. Sổ tay ghi nhận ngưỡng tối ưu được báo cáo là 13."],
@@ -194,6 +198,7 @@ export const preventionGuides=[
 export const situationGuides=[
   {
     id:"situation-guide",section:"9",title:"Thang điểm theo tình huống · Ngưỡng",
+    keywords:"ICH score Candida score cholinergic",
     lead:"Nhiều mục chỉ có ngưỡng tham khảo. Cần phiếu đầy đủ để đánh giá. Kiểm tra các tiêu chí và chống chỉ định trước khi cân nhắc điều trị.",
     table:[
       ["Nhóm", "Thang", "Ngưỡng", "Ý nghĩa với thuốc"],
@@ -208,10 +213,10 @@ export const situationGuides=[
       ["Bệnh não gan", "West Haven (0–4)", "Độ ≥2 là rõ", "Lactulose · thêm rifaximin · rà soát thuốc hướng thần"],
       ["Viêm gan do rượu", "Maddrey · Lille", "≥32 · ≥0,45", "Xem mục Cai rượu và viêm gan do rượu"],
       ["Viêm tụy cấp", "BISAP (0–5)", "≥3", "Tiên lượng suy tạng"],
-      ["Xuất huyết não", "ICH score (0–6)", "—", "Không dùng đơn độc để giới hạn điều trị"],
+      ["Xuất huyết não", "Điểm ICH (0–6)", "—", "Không dùng đơn độc để giới hạn điều trị"],
       ["Xuất huyết dưới nhện", "Hunt-Hess (1–5) · Fisher sửa đổi (0–4)", "—", "Tiên lượng, nguy cơ co thắt mạch"],
       ["Đột quỵ thiếu máu", "NIHSS (0–42)", "≥5 thường là khiếm khuyết gây tàn tật", "Đánh giá mức độ khiếm khuyết và chỉ định điều trị theo phác đồ đột quỵ."],
-      ["Nấm xâm lấn", "Candida score", "≥3", "Giá trị chủ yếu là loại trừ khi <3"],
+      ["Nấm xâm lấn", "Điểm Candida", "≥3", "Giá trị chủ yếu là loại trừ khi <3"],
       ["Nhiễm khuẩn huyết", "Pitt (0–14) · qPitt", "≥4 · ≥2", "Tiên lượng"],
       ["C. difficile", "Tiêu chí IDSA", "Bạch cầu ≥15.000 hoặc creatinin >1,5 mg/dL", "Nặng · tối cấp khi sốc, liệt ruột, phình đại tràng"],
       ["Viêm phổi thở máy", "CPIS", ">6", "IDSA/ATS gợi ý không dùng để quyết định ngừng kháng sinh"],
@@ -221,7 +226,7 @@ export const situationGuides=[
       ["Rút ống", "Nghiệm pháp rò bóng chèn", "Không rò", "Corticosteroid ít nhất 4 giờ trước rút ống"],
       ["Tổn thương gan do thuốc", "Tỷ số R · RUCAM", "R >5 tế bào gan · <2 ứ mật", "RUCAM ≥9 chắc chắn · 6–8 nhiều khả năng"],
       ["Hội chứng serotonin", "Tiêu chí Hunter", "Đủ 1 tiêu chí", "Độ nhạy 84%, đặc hiệu 97%"],
-      ["Gánh nặng kháng cholinergic", "ACB", "≥3", "Liên quan sảng, té ngã"],
+      ["Gánh nặng kháng cholin", "ACB", "≥3", "Liên quan sảng, té ngã"],
       ["Kháng kết tập kép", "PRECISE-DAPT · ARC-HBR", "≥25 · 1 tiêu chí chính hoặc 2 phụ", "Rút ngắn thời gian dùng kép"],
       ["Yếu cơ mắc phải tại ICU", "Tổng điểm MRC (0–60)", "<48 · <36 nặng", "Rà soát corticosteroid, giãn cơ, đường huyết"],
       ["Suy yếu", "Thang suy yếu lâm sàng", "≥5", "Tiên lượng ở người ≥65 tuổi"]
@@ -245,6 +250,7 @@ export const situationGuides=[
 export const reviewGuides=[
   {
     id:"score-pitfalls",section:"10",title:"Điểm dễ sai",
+    keywords:"noradrenalin base",
     lead:"Các tình huống có thể làm sai lệch kết quả hoặc thay đổi cách diễn giải.",
     table:[
       ["Mục", "Lưu ý"],
@@ -253,7 +259,7 @@ export const reviewGuides=[
       ["Glasgow ở bệnh nhân đặt ống", "Ghi VT, không cho V = 1."],
       ["CAM-ICU ở RASS −2", "Dương tính có thể do an thần · chấm lại sau khi giảm an thần."],
       ["CPOT và NRS", "Không quy đổi điểm."],
-      ["SOFA và SOFA-2", "Không trộn · liều noradrenalin tính theo base."],
+      ["SOFA và SOFA-2", "Không trộn · liều noradrenalin tính theo dạng bazơ."],
       ["Thang chảy máu", "Dùng để sửa yếu tố nguy cơ, không dùng để ngừng kháng đông."],
       ["Caprini", "Chỉ cho bệnh nhân ngoại khoa."],
       ["IMPROVE chảy máu ≥7", "Kém đặc hiệu ở ICU."],
@@ -264,6 +270,7 @@ export const reviewGuides=[
   },
   {
     id:"score-limits",section:"11",title:"Các mục cần đối chiếu bản gốc",
+    keywords:"ICH score Candida score",
     lead:"Sổ tay là tài liệu học tập. Kiểm tra phiếu gốc trước khi dùng tại khoa, đặc biệt với các mục sau.",
     table:[
       ["Mục", "Lưu ý"],
@@ -273,7 +280,7 @@ export const reviewGuides=[
       ["IMPROVE chảy máu", "Mục suy thận vừa ghi 30–50 hoặc 30–59."],
       ["Mehran", "Mức điểm thứ ba ghi 11–15 hoặc 11–16."],
       ["CPOT, BPS, PAINAD, FLACC, COMFORT-B", "Mô tả từng mục ở đây là tóm tắt."],
-      ["LANSS, NVPS sửa đổi, COWS, West Haven, BISAP, ICH score, Candida score, Pitt, HACOR, RUCAM", "Sổ tay chỉ ghi ngưỡng, chưa có bảng mục đầy đủ."],
+      ["LANSS, NVPS sửa đổi, COWS, West Haven, BISAP, điểm ICH, điểm Candida, Pitt, HACOR, RUCAM", "Sổ tay chỉ ghi ngưỡng, chưa có bảng mục đầy đủ."],
       ["PRE-DELIRIC, E-PRE-DELIRIC, GRACE, APACHE II, mNUTRIC, Lille", "Cần công cụ tính, không chấm tay được."]
     ]
   },

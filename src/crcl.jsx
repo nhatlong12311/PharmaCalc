@@ -61,7 +61,7 @@ function Explanation(){
       <WeightHelp/>
       <h3>Giới hạn áp dụng</h3>
       <p>Chỉ ước tính ở người lớn có creatinin ổn định. Tránh áp dụng trực tiếp khi suy thận cấp, đang lọc máu, mang thai, khối cơ hoặc thể trạng bất thường. Kiểm tra chỉ số chức năng thận mà hướng dẫn của từng thuốc yêu cầu.</p>
-      <p className="source">Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976, 16(1), 31–41. <a href="https://pubmed.ncbi.nlm.nih.gov/1244564/" target="_blank" rel="noreferrer">PubMed 1244564</a></p>
+      <p className="source" lang="en">Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976, 16(1), 31–41. <a href="https://pubmed.ncbi.nlm.nih.gov/1244564/" target="_blank" rel="noreferrer">PubMed 1244564</a></p>
     </Dialog>}
   </article>
 }

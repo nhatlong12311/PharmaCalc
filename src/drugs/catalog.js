@@ -1,4 +1,4 @@
-import {heading} from './titles.js';
+import {headingIndex} from './titles.js';
 // Keep the display text intact. Vietnamese and English search share the same index.
 export const fold = text => text.toLowerCase().normalize('NFKD')
   .replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/[^\S ]/g,' ');
@@ -8,8 +8,9 @@ export function indexBook(records) {
   return records.map((r,id)=>{
     let body;
     return {
-    id, name:terms(r.name), aliases:r.aliases.map(terms), group:terms(r.group),
-    get body(){return body??=r.sections.map(s=>fold(heading(s.title)+'\n'+s.text))}
+      id, name:terms(r.name), nameVi:r.nameVi?terms(r.nameVi):'', aliases:r.aliases.map(terms),
+      group:terms(r.group), groupVi:r.groupVi?terms(r.groupVi):'',
+      get body(){return body??=r.sections.map(s=>fold(headingIndex(s.title)+'\n'+s.text))}
     };
   });
 }
@@ -18,16 +19,16 @@ export function search(index, query, full=false, saved=null) {
   const needle=terms(query), phrase=fold(query.trim());
   const results=[];
   for(const entry of index){
-    const {name,aliases,id,group}=entry;
+    const {name,nameVi,aliases,id,group,groupVi}=entry;
     if(saved && !saved.has(id)) continue;
     let section=-1, rank=0;
     if(phrase) {
-      if(needle && name===needle) rank=0;
+      if(needle && (name===needle||nameVi===needle)) rank=0;
       else if(needle && aliases.includes(needle)) rank=1;
-      else if(needle && name.startsWith(needle)) rank=2;
-      else if(needle && name.includes(needle)) rank=3;
+      else if(needle && (name.startsWith(needle)||nameVi.startsWith(needle))) rank=2;
+      else if(needle && (name.includes(needle)||nameVi.includes(needle))) rank=3;
       else if(needle && aliases.some(a=>a.includes(needle))) rank=4;
-      else if(needle && group.includes(needle)) rank=5;
+      else if(needle && (group.includes(needle)||groupVi.includes(needle))) rank=5;
       else if(full && (section=entry.body.findIndex(s=>s.includes(phrase)))!==-1) rank=6;
       else continue;
     }
@@ -38,7 +39,7 @@ export function search(index, query, full=false, saved=null) {
 
 const schema='pharmadesk.drugs.v1';
 export function exportBook(book) {
-  return JSON.stringify({schema,label:book.label,warnings:book.warnings,scans:book.scans,pages:book.pages,records:book.records});
+  return JSON.stringify({schema,label:book.label,sourceLanguage:book.sourceLanguage,warnings:book.warnings,scans:book.scans,pages:book.pages,records:book.records});
 }
 function requireString(value,limit,required=false) {
   if(typeof value!=='string'||value.length>limit||required&&!value.trim())
@@ -80,6 +81,7 @@ function readPages(raw){
     if(!p||p.number!==i+1||p.printed!==null&&(!Number.isSafeInteger(p.printed)||p.printed<1))invalid();
     const page={number:p.number,printed:p.printed,kind:requireString(p.kind,256,true),
       title:requireString(p.title,2048,true),text:requireString(p.text,2000000)};
+    if(p.titleVi!==undefined)page.titleVi=requireString(p.titleVi,2048,true);
     total+=page.text.length;
     if(total>80000000)invalid();
     if(p.warning!==undefined)page.warning=requireString(p.warning,4096);
@@ -98,9 +100,17 @@ function readPages(raw){
 }
 
 export function readBook(json) {
-  const doc=JSON.parse(json);
+  let doc;
+  try{doc=JSON.parse(json)}
+  catch{throw Error('Không đọc được JSON. Hãy kiểm tra cấu trúc tệp thư viện.')}
   if(doc?.schema!==schema||!Array.isArray(doc.records)||!doc.records.length||doc.records.length>30000)
     throw Error('JSON phải dùng định dạng '+schema+'.');
+  let sourceLanguage;
+  if(doc.sourceLanguage!==undefined){
+    try {
+      [sourceLanguage]=Intl.getCanonicalLocales(requireString(doc.sourceLanguage,64,true));
+    }catch{throw Error('Mã ngôn ngữ nguồn không hợp lệ.')}
+  }
   const scans=doc.scans===undefined?null:readScans(doc.scans);
   const pages=doc.pages===undefined?null:readPages(doc.pages);
   if(pages&&scans)throw Error('Vui lòng nhập riêng từng phiên bản sách.');
@@ -115,6 +125,8 @@ export function readBook(json) {
           title:requireString(s.title,512,true),text:requireString(s.text,64*1024*1024)
         }))
       };
+      if(item.nameVi!==undefined)record.nameVi=requireString(item.nameVi,512,true);
+      if(item.groupVi!==undefined)record.groupVi=requireString(item.groupVi,2048,true);
       if(item.warning!==undefined)record.warning=requireString(item.warning,4096,true);
       if(item.range!==undefined){
         const valid=n=>Number.isSafeInteger(n)&&n>0&&n<=pages.length&&!pages[n-1].duplicateOf;
@@ -147,7 +159,7 @@ export function readBook(json) {
       throw Error('Kiểm tra cấu trúc mục JSON thứ '+(i+1)+'.');
     }
   });
-  return {records,...(pages?{pages}:{}),...(scans?{scans:scans.data}:{}),label:requireString(doc.label,1024,true),
+  return {records,...(sourceLanguage?{sourceLanguage}:{}),...(pages?{pages}:{}),...(scans?{scans:scans.data}:{}),label:requireString(doc.label,1024,true),
     warnings:Array.isArray(doc.warnings)?doc.warnings.slice(0,100).map(w=>requireString(w,8192)):[]};
 }
 

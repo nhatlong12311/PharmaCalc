@@ -1,6 +1,7 @@
 import {useEffect, useRef, useState} from 'react';
 import {BookOpen, CircleAlert, Download, FolderOpen, HardDrive, LoaderCircle, Trash2} from 'lucide-react';
 import {Dialog} from '../parts.jsx';
+import {sourceLabel} from './titles.js';
 import {describe,exportBook} from './catalog.js';
 import {storeLibrary,storeKey} from './storage.js';
 import {importBook} from './import.js';
@@ -9,6 +10,7 @@ function Summary({book}){
   return <div className="rx-summary">
     <strong>{book.label}</strong>
     <span>{describe(book.records)}{book.pages&&' · '+book.pages.length.toLocaleString('vi')+' trang OCR'}{book.persisted?' · Đã lưu trên thiết bị':book.sample?' · DailyMed':''}</span>
+    {sourceLabel(book.sourceLanguage)&&<span>{sourceLabel(book.sourceLanguage)}</span>}
     {!!book.warnings.length&&<details><summary>Thông tin nguồn và lưu ý ({book.warnings.length})</summary>
       <ul>{book.warnings.map((text,i)=><li key={i}>{text}</li>)}</ul></details>}
   </div>
@@ -65,7 +67,7 @@ export function Library({book,onClose,onChange,onActivate}){
         <div className="flex-between"><button className="quiet" onClick={()=>setRemove(false)}>Quay lại</button>
         <button className="quiet clear-log" onClick={()=>accept(null)}><Trash2 size={16}/>Xác nhận xóa</button></div></>:
       pending?<><div><b>Kiểm tra trước khi dùng</b>
-        <ol>{pending.records.slice(0,3).map((r,i)=><li key={i}>{r.name}</li>)}</ol>
+        <ol>{pending.records.slice(0,3).map((r,i)=><li key={i}>{r.nameVi||r.name}</li>)}</ol>
         <p>Hãy đối chiếu tên thuốc, ranh giới chuyên luận, bảng và đơn vị với bản gốc. Nội dung được tách tự động, chưa thẩm định.</p></div>
         {!book.sample&&!bundled&&<div className="note"><CircleAlert size={18}/>Thư viện mới sẽ thay thế sách hiện tại và xóa bản đã lưu của sách cũ.</div>}
         {!bundled&&<label><input type="checkbox" checked={keep} onChange={e=>setKeep(e.target.checked)}/>Lưu sách trên trình duyệt này để dùng lần sau</label>}

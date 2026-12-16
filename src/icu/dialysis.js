@@ -58,7 +58,7 @@ const filter = {
     effluent,
     {key:'dilution',label:'Vị trí pha loãng',choices:{post:'Hậu pha loãng',pre:'Tiền pha loãng'},initial:'post',wide:true},
     {...blood,show:pre},
-    {key:'hct',label:'Hematocrit (Hct)',unit:'%',max:100,show:pre},
+    {key:'hct',label:'Tỷ lệ thể tích hồng cầu (Hct)',unit:'%',max:100,show:pre},
     {key:'preFlow',label:'Dịch tiền pha loãng',unit:'mL/giờ',wide:true,show:pre}
   ],
   example:{source:'known',sc:0.8,effluent:2100,dilution:'pre',blood:200,hct:30,preFlow:1000},

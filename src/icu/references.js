@@ -147,8 +147,8 @@ export const references = [
       ],
       [
         "Colistin",
-        "Xem tab Liều Colistin",
-        "Xem tab Liều Colistin"
+        "Xem mục Liều Colistin",
+        "Xem mục Liều Colistin"
       ],
       [
         "Polymyxin B",

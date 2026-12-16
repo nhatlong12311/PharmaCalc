@@ -58,7 +58,7 @@ function secondary(record,result,query) {
     return (start?'…':'')+sec.text.slice(start,pos+80);
   }
   if(result.rank===1||result.rank===4)return record.aliases.find(a=>fold(a).includes(fold(query.trim())))||record.aliases.join(' · ');
-  return record.group || record.aliases[0] || record.source.split('/').pop();
+  return record.groupVi || record.group || record.aliases[0] || record.source.split('/').pop();
 }
 function Lookup({state,goToTdm,open,patch,showPage}){
   const {book,index,summary,saved,selected,query,full,onlySaved,limit,reading}=state;
@@ -126,7 +126,7 @@ function Lookup({state,goToTdm,open,patch,showPage}){
           {matches.slice(0,limit).map(item=>{
             const r=records[item.id];
             return <button className="rx-row" key={item.id} aria-current={id===item.id?'true':undefined} onClick={()=>choose(item.id)}>
-              <span><strong><Marked text={r.name} query={query}/></strong>
+              <span><strong><Marked text={r.nameVi||r.name} query={query}/></strong>
                 <small><Marked text={secondary(r,item,query)} query={query}/></small></span>
               {saved.has(item.id)?<Bookmark size={15} fill="currentColor"/>:<ChevronRight size={17}/>}
             </button>

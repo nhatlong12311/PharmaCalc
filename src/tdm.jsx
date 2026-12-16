@@ -145,12 +145,13 @@ function Guidance(){
     <Heading icon={BookOpen}>Lưu ý về mô hình</Heading>
     {isInitial(mode)?<p>CrCl ở đây dùng cân nặng do mô hình {van?'vancomycin':'aminoglycosid'} chọn dựa trên tỷ lệ so với cân nặng lý tưởng. Kết quả có thể khác mục Tính CrCl.</p>:
       <p>Mẫu 1 phải có nồng độ cao hơn mẫu 2. {van?'Tính số giờ sau khi kết thúc truyền của liều gần nhất.':mode==='a-once'?'Đo trên liều đầu tiên, tính số giờ từ khi bắt đầu truyền.':'Đo ở trạng thái ổn định, tính số giờ từ khi bắt đầu truyền.'}</p>}
-    {van?<p>Mốc đối chiếu AUC₂₄ trong PharmaDesk gốc là 400–600 mg·h/L. Nhãn “bolus” mô tả giả định toán học, không phải hướng dẫn tiêm nhanh.</p>:
+    {van?<p>Mốc đối chiếu AUC₂₄ trong PharmaDesk gốc là 400–600 mg·h/L. Giả định thuốc vào tuần hoàn tức thời chỉ dùng để tính toán. Không dùng giả định này làm hướng dẫn tiêm nhanh.</p>:
       !isInitial(mode)&&<p>Ngưỡng đối chiếu của {drugs[drug]} theo lựa chọn hiện tại là Cmax {target.peak.join('–')} mg/L và Cmin &lt; {target.low} mg/L.</p>}
     <p>Kiểm tra lại phác đồ và mục tiêu tại cơ sở. Chưa thẩm định để kê đơn hoặc sử dụng cho người bệnh lọc máu hay có chức năng thận biến động.</p>
     <button className="link" onClick={()=>setOpen(true)}><Target size={16}/> Xem mục tiêu TDM</button>
     {open&&<Dialog title="Mục tiêu TDM" icon={Target} onClose={()=>setOpen(false)}>
       <p>Các giá trị tham khảo lấy từ PharmaDesk gốc. Đơn vị nồng độ là mg/L.</p>
+      <p>AUC₂₄ là diện tích dưới đường cong nồng độ theo thời gian trong 24 giờ. Cmax và Cmin lần lượt là nồng độ đỉnh và nồng độ đáy. MIC là nồng độ ức chế tối thiểu.</p>
       <h3>Vancomycin</h3>
       <p>AUC₂₄ từ 400 đến 600 mg·h/L. Mốc đáy ở phần liều khởi đầu là 5–15 và ở phần hai nồng độ là 5–20. Mốc đỉnh là 40–50.</p>
       <h3>Aminoglycosid một lần/ngày</h3>

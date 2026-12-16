@@ -76,7 +76,7 @@ test('Noradrenalin tương đương · vasopressin tính bằng đơn vị/phút
   const out=calc({nor:'0,2',vaso:'0,03'})
   near(values(out)[0],0.275)
   assert.equal(out.rows[0][2],'mcg/kg/phút')
-  assert.match(warnings(out),/base/)
+  assert.match(warnings(out),/dạng bazơ/)
   const combo=calc({nor:0.1,epi:0.1,phenyl:1,dopa:10,vaso:0.04})
   near(values(combo)[0],0.5)
   assert.doesNotMatch(warnings(combo),/kháng trị/)

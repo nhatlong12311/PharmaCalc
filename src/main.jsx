@@ -50,18 +50,18 @@ function Help({onClose}){
     <h3>Liều Colistin</h3>
     <p>Chọn phương thức lọc máu trước khi tính. Với người không lọc máu, chọn riêng đồng thuận 2019, Garonzik hoặc nhãn FDA. Xác nhận đơn vị của lọ thuốc và liều nạp đã dùng. Kết quả chưa phải chỉ định kê đơn.</p>
     <h3>Tra thuốc</h3>
-    <p>Tìm tên thuốc, biệt dược hoặc nhóm thuốc không dấu. Bật Tìm cả nội dung để tra cụm từ trong chuyên luận. Bản cá nhân mở sẵn thư viện OCR. Với bản mã hóa, mở liên kết kích hoạt riêng một lần trong trình duyệt này. Sau đó chọn tên mục để đọc trực tiếp hoặc chọn Tra theo trang để tìm trong toàn sách. Hãy kiểm tra ký hiệu, số và đơn vị trong tài liệu chuyên môn hiện hành.</p>
+    <p>Tìm tên thuốc, biệt dược hoặc nhóm thuốc không dấu. Bật Tìm cả nội dung để tra cụm từ trong chuyên luận. Bản cá nhân mở sẵn thư viện OCR. Với bản mã hóa, mở liên kết kích hoạt riêng một lần trong trình duyệt này. Có thể tìm nhóm thuốc bằng tiếng Việt không dấu hoặc tên gốc. Chọn tên mục để đọc trực tiếp hoặc chọn Tra theo trang để tìm trong toàn sách. Hãy kiểm tra ký hiệu, số và đơn vị trong tài liệu chuyên môn hiện hành.</p>
     <h3>Sổ tay ICU</h3>
-    <p>Mở menu ☰ bên trái logo để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Nhấn <b>Xem thêm</b> trong mỗi nhóm để mở các mục ít dùng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>
+    <p>Chọn ☰ bên trái tên ứng dụng để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Nhấn <b>Xem thêm</b> trong mỗi nhóm để mở các mục ít dùng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>
     <h3>Thang điểm lâm sàng</h3>
     <p>Trong Sổ tay ICU, mở <b>Thang điểm lâm sàng</b> hoặc tìm trực tiếp tên thang. Chọn đủ từng tiêu chí trước khi tính. Mục có nhãn <b>Tra cứu</b> cung cấp bảng tóm tắt. Với các thang chỉ cộng điểm thành phần, cần chấm từng mục theo phiếu gốc. SOFA gốc và SOFA-2 dùng hai phiếu riêng.</p>
     <h3>Liều thuốc khi CRRT</h3>
     <p>Mở <b>Liều thuốc khi CRRT</b> và tìm hoạt chất. Chọn <b>Hệ số</b> hoặc <b>Liều công bố</b> để tra từng bảng. Chọn <b>Thông số máy và FF</b> để tính phân suất lọc và so sánh vị trí bù dịch khi chưa chọn thuốc. Khi mô phỏng, chọn phương thức lọc, nhập dòng dịch khi máy chạy và CrCl niệu. Mở <b>Thông số chi tiết</b> để xem các thành phần thanh thải. Chọn <b>Dùng ví dụ</b> tại màn hình chọn thuốc để thử ca meropenem. Không suy ra lịch dùng từ tổng liều.</p>
     <p>Trong <b>Vancomycin → Liều và TDM vancomycin</b>, chọn truyền liên tục hoặc ngắt quãng và tình huống lọc máu. Khi chỉnh theo nồng độ, dùng Css ổn định hoặc hai mẫu trong cùng khoảng liều. Riêng biểu mẫu CRRT tính giờ lấy mẫu từ <b>lúc bắt đầu truyền</b>. Mục TDM thuốc trên thanh chính tính giờ lấy mẫu vancomycin từ lúc kết thúc truyền.</p>
     <h3>Dữ liệu và lịch sử</h3>
-    <p>App tính ngay trên máy, không gửi thông tin nhập lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang hoặc thoát hẳn ứng dụng để xóa dữ liệu biểu mẫu và lịch sử. Vào Tra thuốc → Thư viện để quên kích hoạt hoặc xóa sách đã nhập và lưu trên thiết bị.</p>
+    <p>Ứng dụng tính ngay trên thiết bị, không gửi thông tin nhập lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang hoặc thoát hẳn ứng dụng để xóa dữ liệu biểu mẫu và lịch sử. Vào Tra thuốc → Thư viện để quên kích hoạt hoặc xóa sách đã nhập và lưu trên thiết bị.</p>
     {location.protocol!=='file:'&&<><h3>Trên điện thoại</h3>
-    <p>Trong Safari trên iPhone, mở Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, mở menu ⋮ → Thêm vào màn hình chính. Liên kết xem thử có thể yêu cầu đăng nhập lại.</p></>}
+    <p>Trong Safari trên iPhone, mở Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn ⋮ → Thêm vào màn hình chính. Liên kết xem thử có thể yêu cầu đăng nhập lại.</p></>}
     {window.PHARMA_DOWNLOADS&&<div className="downloads">
       {window.PHARMA_DOWNLOADS.apk&&<a href="./PharmaDesk.apk" download><Download size={17}/> APK thử nghiệm</a>}
       {window.PHARMA_DOWNLOADS.web&&<a href="./PharmaDesk-web.zip" download><Download size={17}/> Bản web ZIP</a>}

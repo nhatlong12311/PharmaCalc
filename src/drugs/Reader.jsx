@@ -1,4 +1,4 @@
-import {heading} from './titles.js';
+import {heading,headingIndex,sourceLabel} from './titles.js';
 import {useEffect,useRef,useState} from 'react';
 import {Activity, ArrowLeft, BookMarked, Bookmark, ChartNoAxesCombined, ChevronLeft, ChevronRight,
   CircleAlert, ExternalLink, FileText, List, Pill, ShieldAlert, Stethoscope, Waypoints, ZoomIn, ZoomOut} from 'lucide-react';
@@ -68,7 +68,7 @@ function sectionIcon(title){
   return FileText;
 }
 
-function Sections({record,query}){
+function Sections({record,query,language}){
   const refs=useRef([]);
   return <>
     {record.sections.length>4&&<label className="rx-jump"><List size={16}/>
@@ -81,7 +81,7 @@ function Sections({record,query}){
       const Icon=sectionIcon(title);
       return <section key={i} className="rx-section" ref={el=>{refs.current[i]=el}}>
         <h3><Icon size={18}/><span><Marked text={heading(title)} query={query}/></span></h3>
-        <Content text={text} query={query}/>
+        <div lang={language}><Content text={text} query={query}/></div>
       </section>
     })}
   </>
@@ -97,7 +97,7 @@ function TextSections({record,book,query,hit,showPage}){
     return {...s,i,label,rank:i===hit?-1:rank===-1?priority.length:rank};
   }).sort((a,b)=>a.rank-b.rank);
   const [expanded,setExpanded]=useState(()=>new Set([rows[0].i]));
-  const filtered=rows.filter(s=>fold(s.label).includes(fold(filter.trim())));
+  const filtered=rows.filter(s=>fold(headingIndex(s.title)).includes(fold(filter.trim())));
   const all=filtered.every(s=>expanded.has(s.i));
   function toggle(targets,open){
     setExpanded(current=>{
@@ -114,16 +114,14 @@ function TextSections({record,book,query,hit,showPage}){
     {filtered.map(s=>{
       const {i,label,text,at}=s, Icon=sectionIcon(label);
       const open=expanded.has(i),page=book.pages[at-1];
-      const [name,english]=label.split(' · ');
       return <section key={i} className="rx-section rx-chapter">
         <h3><button aria-expanded={open} onClick={()=>toggle([s],!open)}>
-          <Icon size={17}/><span><Marked text={name} query={query}/>
-          {english&&<small><Marked text={english} query={query}/></small>}</span><ChevronRight size={17}/></button></h3>
+          <Icon size={17}/><span><Marked text={label} query={query}/></span><ChevronRight size={17}/></button></h3>
         {open&&<div className="rx-prose">
           {page&&<button className="rx-page-ref" onClick={()=>showPage(at)}><BookMarked size={14}/>
             {page.printed?'Trang in '+page.printed:'Trang thứ '+at}</button>}
           {text.includes('\t')&&<div className="rx-table-warning">OCR có thể đặt sai cột hoặc bỏ sót ô. Kiểm tra tài liệu chính thức trước khi sử dụng bảng.</div>}
-          {text?<div lang="en"><Content text={text} query={query}/></div>:<p>Không nhận dạng được chữ ở mục này.</p>}
+          {text?<div lang={book.sourceLanguage}><Content text={text} query={query}/></div>:<p>Không nhận dạng được chữ ở mục này.</p>}
         </div>}
       </section>
     })}
@@ -138,25 +136,23 @@ function ScanIndex({record,book,query,show,hit}){
   const priority=['Use','Dosing','Renal Impairment: Adult','Hepatic Impairment: Adult','Administration: Adult',
     'Drug Interactions','Warnings/Precautions','Contraindications','Monitoring Parameters','Adverse Reactions'];
   const rows=record.sections.map(({title,text,at},i)=>{
-    const parts=heading(title).split(' · ');
     const position=priority.indexOf(title);
     const page=at??record.scan[0];
     const printed=page+(book.scans.offsets.filter(([start])=>page>=start).at(-1)?.[1]??0);
-    return {i,text,title,page,printed,label:parts[0],original:parts[1],order:i===hit?-1:position<0?priority.length:position};
-  }).filter(r=>fold(heading(r.title)).includes(fold(filter.trim()))).sort((a,b)=>a.order-b.order);
+    return {i,text,title,page,printed,label:heading(title),order:i===hit?-1:position<0?priority.length:position};
+  }).filter(r=>fold(headingIndex(r.title)).includes(fold(filter.trim()))).sort((a,b)=>a.order-b.order);
   return <div className="rx-scan-list">
     <div className="rx-section-tools">
       <h3><List size={17}/>Các mục tra cứu</h3>
       <input type="search" aria-label="Lọc mục chuyên luận" placeholder="Lọc mục…" value={filter} onChange={e=>setFilter(e.target.value)}/>
     </div>
-    {rows.map(({i,title,text,page,printed,label,original})=>{
+    {rows.map(({i,text,page,printed,label})=>{
       const Icon=sectionIcon(label);
       const open=selected===i;
       return <div key={i} className="rx-scan-item">
         <div>
           <button className="rx-scan-link" onClick={()=>show(page)} title="Xem trang gốc">
-            <Icon size={17}/><span><strong><Marked text={label} query={query}/></strong>
-              {original&&<small><Marked text={original} query={query}/></small>}</span>
+            <Icon size={17}/><span><strong><Marked text={label} query={query}/></strong></span>
             <span>Tr. {printed}</span><ChevronRight size={15}/>
           </button>
           {!!text&&<button className="rx-ocr" aria-label={'Văn bản OCR · '+label} aria-expanded={open}
@@ -164,7 +160,7 @@ function ScanIndex({record,book,query,show,hit}){
         </div>
         {open&&text&&<section className="rx-section">
           <p className="rx-ocr-warning">Bản nhận dạng tự động có thể sai liều, đơn vị và cột bảng. Hãy kiểm tra trang gốc.</p>
-          <Content text={text} query={query}/>
+          <div lang={book.sourceLanguage}><Content text={text} query={query}/></div>
           <button className="quiet" onClick={()=>show(page)}><BookMarked size={15}/>Xem trang gốc</button>
         </section>}
       </div>
@@ -182,22 +178,30 @@ export function Reader({record,id,book,query,hit=-1,showPage,saved,onSave,choose
     const other=book.records[id+delta];
     return record.image?other?.image:other?.source===record.source&&other?.page===record.page+delta;
   };
+  const source=sourceLabel(book.sourceLanguage);
   const names=[...record.aliases];
   if(query)names.sort((a,b)=>Number(fold(b).includes(fold(query.trim())))-Number(fold(a).includes(fold(query.trim()))));
   const tdm=new Map([['vancomycin','vanco'],['gentamicin','gentamicin'],['amikacin','amikacin']]).get(fold(record.name).replace(/ \(systemic\)$/,''));
   return <article className="panel rx-reader" aria-label="Chi tiết thuốc">
     <button className="quiet rx-back" onClick={back}><ArrowLeft size={17}/>Danh sách</button>
     <div className="rx-head">
-      <div className="rx-title"><h2><Marked text={record.name} query={query}/></h2>
-        {!!record.group&&<p><Marked text={record.group} query={query}/></p>}</div>
+      <div className="rx-title"><h2><Marked text={record.nameVi||record.name} query={query}/></h2>
+        {!!(record.groupVi||record.group)&&<p><Marked text={record.groupVi||record.group} query={query}/></p>}</div>
       <button className="rx-save" title={saved?'Bỏ đánh dấu':'Đánh dấu'} aria-label={saved?'Bỏ đánh dấu':'Đánh dấu'} aria-pressed={saved} onClick={onSave}>
         <Bookmark size={21} fill={saved?'currentColor':'none'}/></button>
     </div>
+    {(record.nameVi||record.groupVi)&&<details className="rx-origin">
+      <summary>Đối chiếu tên và nhóm thuốc gốc</summary>
+      <div lang={book.sourceLanguage}>
+        <strong><Marked text={record.name} query={query}/></strong>
+        {record.group&&<p><Marked text={record.group} query={query}/></p>}
+      </div>
+    </details>}
     {!!record.aliases.length&&<div className="rx-alias"><b>{paged?'Mục lục':'Tên khác'}</b> <Marked text={(more?names:names.slice(0,4)).join(' · ')} query={query}/>
       {names.length>4&&<button className="quiet" onClick={()=>setMore(!more)}>{more?'Thu gọn':'+'+(names.length-4)+' tên'}</button>}</div>}
     <div className="rx-meta">
       {book.sample?<a href={record.url} target="_blank" rel="noreferrer"><BookMarked size={15}/>{record.source}<ExternalLink size={13}/></a>:
-        <span><BookMarked size={15}/>{record.source}</span>}
+        <span><BookMarked size={15}/>{record.source}{source&&' · '+source}</span>}
       {record.range&&<button className="quiet" onClick={()=>showPage(record.range[0])}><BookMarked size={15}/>Đọc theo trang</button>}
       {record.scan&&<button className="quiet" onClick={()=>setScan(record.scan[0])}><BookMarked size={15}/>Xem trang gốc</button>}
       {tdm?<button className="quiet" onClick={()=>goToTdm(tdm)}><ChartNoAxesCombined size={16}/>Mở TDM<ChevronRight size={14}/></button>:
@@ -215,8 +219,8 @@ export function Reader({record,id,book,query,hit=-1,showPage,saved,onSave,choose
     </div>
     <Original record={record} blob={blob}/>
     {record.page&&!!record.sections[0].text&&<details className="rx-transcript" open={!blob}>
-      <summary>Văn bản trích xuất để tìm kiếm</summary><Sections record={record} query={query}/>
-    </details>}</>:<Sections record={record} query={query}/>}
+      <summary>Văn bản trích xuất để tìm kiếm</summary><Sections record={record} query={query} language={book.sourceLanguage}/>
+    </details>}</>:<Sections record={record} query={query} language={book.sourceLanguage}/>}
     {book.sample&&<div className="rx-caption"><CircleAlert size={15}/>Tóm tắt mẫu, chưa thẩm định. Xem nhãn gốc để biết thông tin đầy đủ.</div>}
   </article>
 }

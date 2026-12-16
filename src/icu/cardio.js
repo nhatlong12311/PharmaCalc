@@ -136,23 +136,23 @@ const gradient = {
 }
 
 const agents = [
-  ['nor','Noradrenalin (base)',1],['epi','Adrenalin',1],
+  ['nor','Noradrenalin dạng bazơ',1],['epi','Adrenalin',1],
   ['phenyl','Phenylephrin',0.1],['dopa','Dopamin',0.01],['vaso','Vasopressin',2.5]
 ]
 const nee = {
   ...cardio, id:'norepinephrine-equivalent', title:'Liều noradrenalin tương đương',
-  keywords:'nee ne norepinephrine epinephrine vận mạch adrenalin phenylephrin dopamin vasopressin sốc',
+  keywords:'nee ne norepinephrine epinephrine base bazơ vận mạch adrenalin phenylephrin dopamin vasopressin sốc',
   fields:agents.map(([key,label])=>({key,label,unit:key==='vaso'?'đơn vị/phút':perKg,min:0,optional:true,wide:true})),
   example:{nor:0.2,vaso:0.03},
   compute:p=>{
     const entered=agents.filter(([key])=>p[key]!=null)
     if(!entered.length) throw new Error('Nhập ít nhất một tốc độ truyền thuốc vận mạch.')
     const total=entered.reduce((sum,[key,,factor])=>sum+p[key]*factor,0)
-    const warnings=['Nhập noradrenalin theo lượng base. Kiểm tra nhãn vì khối lượng muối bitartrat có thể gấp khoảng hai lần lượng base.']
+    const warnings=['Nhập noradrenalin theo khối lượng dạng bazơ. Kiểm tra nhãn vì khối lượng muối bitartrat có thể gấp khoảng hai lần khối lượng dạng bazơ.']
     if(total>0.5+1e-12) warnings.push('Tổng liều vượt mốc 0,5 mcg/kg/phút của sổ tay. Cần đánh giá lâm sàng tình trạng sốc kháng trị.')
     return {rows:[['Noradrenalin tương đương',total,perKg,4]],warnings}
   },
-  formulas:['Tổng tương đương = noradrenalin base + adrenalin + phenylephrin / 10 + dopamin / 100 + vasopressin × 2,5.'],
+  formulas:['Tổng tương đương = noradrenalin dạng bazơ + adrenalin + phenylephrin / 10 + dopamin / 100 + vasopressin × 2,5.'],
   notes:['Vasopressin tính bằng đơn vị/phút. Các thuốc còn lại tính bằng mcg/kg/phút. Chỉ cộng các thuốc đã nhập và đang truyền đồng thời.', 'Dùng để ước tính tổng mức hỗ trợ vận mạch. Không dùng trực tiếp làm liều thay thế từng thuốc.']
 }
 
@@ -171,7 +171,7 @@ const syringe = {
     const concentration=p.mix==='amount'?p.amount*1000/p.volume:p.concentration
     const rate=p.dose*p.weight*60/concentration
     return {rows:[['Tốc độ bơm',rate,'mL/giờ',3],['Nồng độ sau pha',concentration,'mcg/mL',3]],
-      warnings:['Đối chiếu y lệnh, đơn vị, hàm lượng và thể tích cuối trước khi cài bơm. Liều và nồng độ phải cùng quy ước base hoặc muối.']}
+      warnings:['Đối chiếu y lệnh, đơn vị, hàm lượng và thể tích cuối trước khi cài bơm. Liều và nồng độ phải cùng tính theo dạng bazơ hoặc cùng tính theo dạng muối.']}
   },
   formulas:['Nồng độ (mcg/mL) = lượng thuốc (mg) × 1.000 / thể tích sau pha (mL).',
     'Tốc độ (mL/giờ) = liều (mcg/kg/phút) × cân nặng (kg) × 60 / nồng độ (mcg/mL).'],

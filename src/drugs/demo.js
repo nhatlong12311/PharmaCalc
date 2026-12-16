@@ -48,7 +48,7 @@ export const demo = [
     url: 'https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6d6e13e2-dc33-4b7b-84d0-66146a57c552',
     sections: [
       {title: 'Chỉ định', text: 'Dạng tiêm bắp hoặc tĩnh mạch dùng cho một số nhiễm khuẩn do trực khuẩn Gram âm nhạy cảm, đặc biệt là Pseudomonas aeruginosa.'},
-      {title: 'Cảnh báo', text: 'Suy thận làm tăng nguy cơ phong bế thần kinh cơ và ngừng thở. Nhãn Coly-Mycin M biểu thị hàm lượng theo hoạt tính colistin base (CBA), khác với khối lượng colistimethate sodium.'},
+      {title: 'Cảnh báo', text: 'Suy thận làm tăng nguy cơ phong bế thần kinh cơ và ngừng thở. Nhãn Coly-Mycin M biểu thị hàm lượng theo hoạt tính colistin dạng bazơ (CBA), khác với khối lượng colistimethat natri.'},
       {title: 'Tương tác', text: 'Succinylcholin và một số thuốc giãn cơ khác có thể làm tăng tác dụng phong bế thần kinh cơ.'},
       {title: 'Theo dõi', text: 'Theo dõi chức năng thận. Cân nhắc kiểm tra điện giải khi dùng đường tĩnh mạch vì đã có báo cáo hạ kali máu do tổn thương ống thận.'}
     ]

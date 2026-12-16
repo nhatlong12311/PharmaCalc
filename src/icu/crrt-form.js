@@ -64,7 +64,7 @@ const fields=[
   {key:'effluent',label:'Tổng dịch thải',...rate,min:1,show:p=>machine(p)&&p.flowMode==='direct'},
   {key:'dilution',label:'Pha loãng',choices:{'':'Chọn cách pha loãng',post:'Không tiền pha loãng',pre:'Có tiền pha loãng'},wide:true,initial:'',show:machine},
   {key:'blood',label:'Lưu lượng máu Qb',unit:'mL/phút',optional:true,show:p=>withCircuit(p)||predilution(p)},
-  {key:'hct',label:'Hematocrit',unit:'%',max:100,placeholder:'Ví dụ 30',optional:true,show:p=>withCircuit(p)||predilution(p)},
+  {key:'hct',label:'Tỷ lệ thể tích hồng cầu (Hct)',unit:'%',max:100,placeholder:'Ví dụ 30',optional:true,show:p=>withCircuit(p)||predilution(p)},
   {key:'replacement',label:'Tổng dịch thay thế',...rate,show:components},
   {key:'preFlow',label:'Bù trước màng',...rate,show:p=>convection(p)||predilution(p)},
   {key:'postFlow',label:'Bù sau màng',...rate,show:convection},
@@ -209,7 +209,7 @@ function compute(p){
 
 export default {
   id:'crrt',section:'8.1–8.5',title:'Liều thuốc khi CRRT',
-  keywords:'lọc máu liên tục CVVH CVVHD CVVHDF thanh thải SC SA dịch thải ngừng máy liều lọc phân suất lọc FF cô đặc Qb Qp Qd Quf Qnet Qeff Qr Hct hematocrit đối lưu khuếch tán bù trước màng bù sau màng tiền pha loãng thông số máy bảng hệ số liều công bố AUC Css truyền liên tục ngắt quãng TDM Matzke '+
+  keywords:'lọc máu liên tục CVVH CVVHD CVVHDF thanh thải SC SA dịch thải ngừng máy liều lọc phân suất lọc FF cô đặc Qb Qp Qd Quf Qnet Qeff Qr Hct hematocrit thể tích hồng cầu đối lưu khuếch tán bù trước màng bù sau màng tiền pha loãng thông số máy bảng hệ số liều công bố AUC Css truyền liên tục ngắt quãng TDM Matzke '+
     Object.values(crrtDrugs).map(d=>d.name+' '+(d.aliases||'')).join(' '),
   fields,example,compute,
   formulas:[

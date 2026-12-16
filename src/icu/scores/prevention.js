@@ -46,13 +46,13 @@ const improveVte=addScore({
 
 const icuVte=addScore({
   id:'icu-vte',section:'8.3',title:'ICU-VTE · Huyết khối ở hồi sức',
-  keywords:'dự phòng huyết khối tĩnh mạch icu vte',
+  keywords:'dự phòng huyết khối tĩnh mạch icu vte catheter ống thông tĩnh mạch trung tâm Hb huyết sắc tố',
   fields:[
-    yesNo('line','Catheter tĩnh mạch trung tâm',5),
+    yesNo('line','Ống thông tĩnh mạch trung tâm',5),
     yesNo('bed','Bất động ≥4 ngày',4),
     yesNo('vte','Tiền sử huyết khối tĩnh mạch',4),
     yesNo('ventilation','Thở máy',2),
-    yesNo('hb','Hemoglobin thấp nhất ≥9 g/dL',2),
+    yesNo('hb','Huyết sắc tố (Hb) thấp nhất ≥9 g/dL',2),
     yesNo('platelets','Tiểu cầu lúc nhập >250 × 10⁹/L')
   ],
   example:{line:5,bed:4,vte:0,ventilation:2,hb:2,platelets:0},
@@ -63,22 +63,22 @@ const icuVte=addScore({
 
 const khorana=addScore({
   id:'khorana',section:'8.3',title:'Khorana · Huyết khối khi hóa trị',
-  keywords:'dự phòng VTE ung thư hóa trị ngoại trú',
+  keywords:'dự phòng VTE ung thư hóa trị ngoại trú u lympho lymphoma Hb huyết sắc tố',
   lead:'Dành cho người bệnh ung thư hóa trị ngoại trú. Thang này chưa được thẩm định ở ICU.',
   fields:[
     choice('site','Loại ung thư',{
       0:'Khác · 0 điểm',
-      1:'Phổi, lymphoma, phụ khoa, bàng quang hoặc tinh hoàn · 1 điểm',
+      1:'Phổi, u lympho, phụ khoa, bàng quang hoặc tinh hoàn · 1 điểm',
       2:'Dạ dày hoặc tụy · 2 điểm'
     }),
     yesNo('platelets','Tiểu cầu ≥350 × 10⁹/L'),
-    yesNo('hb','Hemoglobin <10 g/dL hoặc dùng thuốc kích tạo hồng cầu'),
+    yesNo('hb','Huyết sắc tố (Hb) <10 g/dL hoặc dùng thuốc kích tạo hồng cầu'),
     yesNo('wbc','Bạch cầu >11 × 10⁹/L'),
     yesNo('bmi','BMI ≥35 kg/m²')
   ],
   example:{site:1,platelets:1,hb:0,wbc:0,bmi:0},
   formulas:['Cộng điểm loại ung thư và bốn yếu tố còn lại. Ngưỡng tham khảo của sổ tay là ≥2.'],
-  notes:['Hemoglobin thấp và thuốc kích tạo hồng cầu được tính chung tối đa 1 điểm.'],
+  notes:['Huyết sắc tố thấp và thuốc kích tạo hồng cầu được tính chung tối đa 1 điểm.'],
   interpret:n=>({
     rows:[['Ngưỡng ≥2 điểm',n>=2?'Đạt':'Chưa đạt']],
     warnings:['Chưa thẩm định ở ICU. Không dùng kết quả này để quyết định dự phòng ở người bệnh hồi sức.']
@@ -87,7 +87,7 @@ const khorana=addScore({
 
 const improveBleeding=addScore({
   id:'improve-bleeding',section:'8.4',title:'IMPROVE · Chảy máu khi dự phòng',
-  keywords:'xuất huyết bleeding huyết khối nội khoa',
+  keywords:'xuất huyết bleeding huyết khối nội khoa catheter ống thông tĩnh mạch trung tâm',
   fields:[
     yesNo('ulcer','Loét dạ dày – tá tràng đang hoạt động',4.5),
     yesNo('bleeding','Chảy máu trong 3 tháng trước nhập viện',4),
@@ -98,14 +98,14 @@ const improveBleeding=addScore({
       0:'≥60 · 0 điểm',1:'Từ 30 đến dưới 60 · 1 điểm',2.5:'Dưới 30 · 2,5 điểm'
     }),
     yesNo('icu','Nằm ICU hoặc đơn vị mạch vành',2.5),
-    yesNo('line','Catheter tĩnh mạch trung tâm',2),
+    yesNo('line','Ống thông tĩnh mạch trung tâm',2),
     yesNo('rheumatic','Bệnh thấp',2),
     yesNo('cancer','Ung thư hiện tại',2),
     yesNo('male','Nam giới')
   ],
   example:{ulcer:0,bleeding:0,platelets:0,age:1.5,liver:0,renal:0,icu:2.5,line:2,rheumatic:0,cancer:0,male:1},
   formulas:['Chỉ chọn một nhóm tuổi và một mức chức năng thận. Tổng ≥7 điểm là nguy cơ chảy máu cao.'],
-  notes:['Nam 40–84 tuổi nằm ICU và có catheter trung tâm đã đủ 7 điểm. Trong nghiên cứu thẩm định tiến cứu, AUC là 0,68 cho chảy máu có ý nghĩa lâm sàng và 0,73 cho chảy máu nặng.'],
+  notes:['Nam 40–84 tuổi nằm ICU và có ống thông tĩnh mạch trung tâm đã đủ 7 điểm. Trong nghiên cứu thẩm định tiến cứu, AUC là 0,68 cho chảy máu có ý nghĩa lâm sàng và 0,73 cho chảy máu nặng.'],
   interpret:(n,p)=>{
     const result=risk(n>=7?'Cao':'Dưới ngưỡng cao',
       'Ngưỡng ≥7 kém đặc hiệu ở ICU. Không dùng điểm này đơn độc để ngừng kháng đông.');
@@ -116,7 +116,7 @@ const improveBleeding=addScore({
 
 const stressFactor=(key,label)=>choice(key,label,{0:'Không',1:'Có'});
 const stressUlcer={
-  id:'stress-ulcer',section:'8.6',title:'Loét do stress · Yếu tố nguy cơ',
+  id:'stress-ulcer',section:'8.6',title:'Loét do căng thẳng sinh lý · Yếu tố nguy cơ',
   keywords:'dự phòng loét stress xuất huyết tiêu hóa SCCM ASHP',
   lead:'Bảng kiểm ba yếu tố nguy cơ theo SCCM/ASHP 2024.',
   fields:[

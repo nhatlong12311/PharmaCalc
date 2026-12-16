@@ -12,8 +12,8 @@ export function Unlock({error,onCode,retry,onSample}){
   return <section className="panel rx-access">
     <div className="rx-access-title"><LockKeyhole size={22}/><h1>Tra cứu thuốc</h1></div>
     <div className="rx-summary">
-      <strong>Adult Drug Information Handbook</strong>
-      <span>Ấn bản 30 · 2021 · OCR</span>
+      <strong>Sổ tay thông tin thuốc cho người lớn</strong>
+      <span>Ấn bản 30 · 2021 · Nguồn tiếng Anh</span>
     </div>
     <p>Mở liên kết kích hoạt riêng trên thiết bị này để đọc toàn văn. Trình duyệt sẽ ghi nhớ quyền truy cập.</p>
     {error&&<div role="alert" className="note error"><CircleAlert size={18}/>{error}</div>}

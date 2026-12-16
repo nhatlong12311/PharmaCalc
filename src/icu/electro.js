@@ -61,7 +61,7 @@ function crRatio(p) {
   if (p.crUnit === 'mg') return p.crBlood / p.crUrine
   return p.crBloodSI / (p.crUnit === 'mixed' ? p.crUrineMilli * 1000 : p.crUrineMicro)
 }
-const feNote = 'Dùng mẫu máu và nước tiểu lấy cùng thời điểm. App quy đổi creatinin niệu từ mmol/L sang µmol/L khi cần.'
+const feNote = 'Dùng mẫu máu và nước tiểu lấy cùng thời điểm. Ứng dụng quy đổi creatinin niệu từ mmol/L sang µmol/L khi cần.'
 
 const tools = [
   {
@@ -210,7 +210,7 @@ const tools = [
       return {rows:[
         ['ΔNa⁺ cho 1 L dịch',(sum - p.na) / (water + 1),mmol,2],
         ['Tổng nước cơ thể',water,'L',2],['Na⁺ + K⁺ trong dịch',sum,mmol,1]
-      ],warnings:['Mức tăng Na⁺ thực tế có thể vượt dự đoán. Đo lại Na⁺ sau mỗi bolus.',sodiumLimit]}
+      ],warnings:['Mức tăng Na⁺ thực tế có thể vượt dự đoán. Đo lại Na⁺ sau mỗi lần truyền nhanh.',sodiumLimit]}
     },
     formulas:['ΔNa⁺ cho 1 L dịch = (Na⁺ dịch + K⁺ dịch − Na⁺ máu) / (tổng nước cơ thể + 1)',waterFormula],
     notes:['Một lít là thể tích quy ước trong công thức, không phải thể tích truyền đề xuất. NaCl 3% chứa 513 mmol Na⁺/L.']
