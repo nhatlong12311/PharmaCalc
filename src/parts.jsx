@@ -4,14 +4,35 @@ import { micro, mg, convertUnit } from './calculations.js';
 
 export const Form = createContext(null);
 export const useForm = () => useContext(Form);
+// Safari 15.0–15.3 does not implement showModal. Keep the same close
+// controls, cancel event and blocking overlay in those versions.
+export function useModal(ref) {
+  useEffect(()=>{
+    const el=ref.current;
+    const native=typeof el.showModal==='function';
+    const escape=e=>{
+      if(e.key==='Escape')el.dispatchEvent(new Event('cancel',{cancelable:true}));
+    };
+    if(native)el.showModal();
+    else {
+      el.classList.add('modal-fallback');
+      document.body.classList.add('fallback-open');
+      el.setAttribute('open','');
+      el.setAttribute('aria-modal','true');
+      el.setAttribute('role','dialog');
+      document.addEventListener('keydown',escape);
+    }
+    document.body.classList.add('no-scroll');
+    return ()=>{
+      if(native)el.close();
+      else document.removeEventListener('keydown',escape);
+      document.body.classList.remove('no-scroll','fallback-open');
+    };
+  },[ref]);
+}
 export function Dialog({title,icon:Icon=CircleHelp,onClose,children}) {
   const entry=useRef(null);
-  useEffect(()=>{
-    const el=entry.current;
-    el.showModal();
-    document.body.classList.add('no-scroll');
-    return ()=>{el.close();document.body.classList.remove('no-scroll')};
-  },[]);
+  useModal(entry);
   return <dialog ref={entry} aria-labelledby="dialog-title" onCancel={onClose}
     onClick={e=>{if(e.target===entry.current)onClose()}}>
     <div className="dialog-in">

@@ -1,0 +1,28 @@
+.vanco-chart {
+  margin: 0;
+  padding: 16px clamp(14px, 4vw, 21px);
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.vanco-chart figcaption {font-size: 14px; font-weight: 650; letter-spacing: -.2px}
+.vanco-chart p {color: #50677d; font-size: 12px; margin-top: 8px}
+.vanco-chart .pdchart-plot {height: 145px; margin: 32px 8px 30px 33px}
+.vanco-chart .pdchart-legend {margin-top: 7px}
+.vanco-chart .pdchart-unit {bottom: calc(100% + 7px); white-space: nowrap}
+.vanco-chart-alt {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%)}
+.vanco-css-values {display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12px; color: #486175; margin-top: 9px}
+.vanco-css-values span, .vanco-css-legend {display: flex; align-items: center; gap: 5px}
+.vanco-css-values b {color: var(--ink); font-weight: 620}
+.vanco-target, .vanco-obs {display: block; flex: none}
+.vanco-target {height: 13px; width: 3px; border-radius: 2px; background: #006964}
+.vanco-obs {height: 10px; width: 10px; border-radius: 50%; background: #6254bc}
+.vanco-css-scale {height: 12px; background: #e8eef4; margin: 20px 7px 30px; border-radius: 8px; position: relative}
+.vanco-css-band, .vanco-css-legend::before {background: #8ddacc; border: 1px solid #55b7a7}
+.vanco-css-band {position: absolute; height: 100%}
+.vanco-css-scale i {position: absolute; top: 50%; transform: translate(-50%, -50%)}
+.vanco-css-scale .vanco-target {height: 25px}
+.vanco-css-scale .vanco-obs {width: 15px; height: 15px; border: 2px solid white; box-shadow: 0 1px 3px #18355040}
+.vanco-css-scale span {position: absolute; top: calc(100% + 7px); transform: translateX(-50%); color: #50677d; font-size: 11px; white-space: nowrap}
+.vanco-css-legend::before {content: ""; width: 13px; height: 7px; border-radius: 2px}

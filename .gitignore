@@ -3,3 +3,11 @@ node_modules/
 .env.*
 *.log
 .DS_Store
+/build/
+/android/.signing/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.p12
+local.properties

@@ -16,7 +16,7 @@ export function evaluate(calc, raw={}) {
       continue;
     }
     if(f.choices){
-      if(!Object.hasOwn(f.choices,input)) throw Error('Kiểm tra lựa chọn '+f.label+'.');
+      if(!Object.prototype.hasOwnProperty.call(f.choices,input)) throw Error('Kiểm tra lựa chọn '+f.label+'.');
       parsed[f.key]=input;
       continue;
     }
@@ -32,7 +32,7 @@ export function evaluate(calc, raw={}) {
     parsed[f.key]=n;
   }
   const result=calc.compute(parsed);
-  if(!result?.rows?.length || [...result.rows,...(result.details??[])].some(([,v])=>!(typeof v==='string' && v.trim()) && !Number.isFinite(v)))
+  if(!result?.rows?.length || [...result.rows,...(result.details??[]),...(result.comparison??[])].some(([,v])=>!(typeof v==='string' && v.trim()) && !Number.isFinite(v)))
     throw Error('Không thể tính với dữ liệu này. Hãy kiểm tra đơn vị và các giá trị đã nhập.');
   return {warnings:[],...result};
 }

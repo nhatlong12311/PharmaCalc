@@ -5,10 +5,17 @@ import { initialValues, visibleFields, evaluate } from './core.js';
 import { sources } from './references.js';
 import { CrrtFields, CrrtNotes } from './Crrt.jsx';
 import { crrtExample, detailed, referenceOnly } from './crrt-form.js';
+import { VancoChart } from './VancoChart.jsx';
 import { cmsTable } from './colistin.js';
 
 const nvi=(n,digits=1)=>n.toLocaleString('vi-VN',{maximumFractionDigits:digits,useGrouping:false});
-function reading([,value,unit,d=1]){
+function reading([,value,unit,d=1,bounds]){
+  // Avoid displaying an out-of-range AUC as exactly on the boundary.
+  if(bounds){
+    const [low,high]=bounds;
+    if(value<low && Number(value.toFixed(d))===low)return '<'+low;
+    if(value>high && Number(value.toFixed(d))===high)return '>'+high;
+  }
   if(typeof value!=='number')return value;
   if(value!==0 && Math.abs(value)<0.5*10**(-d))return value.toPrecision(3).replace('.',',');
   return nvi(value,d);
@@ -74,10 +81,16 @@ function Outcomes({calc,r,p,hasExample,main}){
           {hasExample&&<small>Ví dụ</small>}</div>
         <p>{first[0]}</p>
         <div className={'icu-number'+(String(reading(first)).length>13?' long':'')}>{reading(first)} {first[2]&&<span>{first[2]}</span>}</div>
+        {r.aucStatus&&<div className={'auc-band-label '+r.aucStatus.tone}>{r.aucStatus.label}</div>}
       </div>
-      {r.caveat&&<p className="clinical-note">{r.caveat}</p>}
+      {r.chart&&<div data-vanco-chart={r.chart.kind}><VancoChart chart={r.chart}/></div>}
       {!!rest.length&&<Readings rows={rest}/>}
       {r.warnings.map((w,i)=><div className="note" key={i}><CircleAlert size={17}/><span>{w}</span></div>)}
+      {r.caveat&&<p className="clinical-note">{r.caveat}</p>}
+      {!!r.comparison?.length&&<details className="icu-info result-details vanco-comparison">
+        <summary><FlaskConical size={17}/>Phương án đối chiếu<ChevronDown size={17}/></summary>
+        <Readings rows={r.comparison}/>
+      </details>}
       {!!details.length&&<details className={'icu-info result-details'+(calc.id==='crrt'?' crrt-details':'')}><summary><Activity size={17}/>Thông số chi tiết<ChevronDown size={17}/></summary>
         <Readings rows={details}/>
       </details>}
@@ -128,6 +141,10 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
       form.current?.closest('.drawer-content')?.scrollTo(0,0);
       return;
     }
+    if(crrt&&p.drug==='vanco'&&(diff.vMode||diff.vStage)){
+      save({p:{...initialValues(calc),drug:'vanco',vMode:p.vMode,vStage:p.vStage,...diff}});
+      return;
+    }
     const next={...p,...diff};
     // SA may differ between CVVHD and CVVHDF even for the same drug.
     if(crrt&&'modality' in diff&&diff.modality!==p.modality){
@@ -135,12 +152,17 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
       next.saSource='input';
     }
     if((id==='sofa'||id==='sofa-2')&&!('sheet' in diff))delete next.sheet;
+    if(crrt&&p.drug==='vanco'&&p.vStage==='tdm'&&
+      Object.keys(diff).some(k=>['c1','c2','t1','t2','interval','infusion','dose','css','rate'].includes(k))){
+      next.stable='';
+      next.line='';
+    }
     // Discard inputs hidden by a mode change to avoid reviving stale lab values.
     for(const f of calc.fields) if(f.show&&!f.show(next)) delete next[f.key];
     for(const f of visibleFields(calc,next)) if(next[f.key]==null&&f.initial!=null) next[f.key]=f.initial;
     save({p:next,hasExample});
   };
-  const sample=()=>save({p:{...initialValues(calc),...(main?colistinDemo(calc,p):crrt?crrtExample(p.drug):calc.example)},hasExample:true});
+  const sample=()=>save({p:{...initialValues(calc),...(main?colistinDemo(calc,p):crrt?crrtExample(p.drug,p):calc.example)},hasExample:true});
   function submit(e){
     e.preventDefault();
     if(document.activeElement?.tagName==='INPUT')document.activeElement.blur();
@@ -152,6 +174,8 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
         subtitle:result[0]+' · '+reading(result)+' '+(result[2]||'')});
       requestAnimationFrame(()=>report.current?.scrollIntoView({block:'nearest'}));
     }catch(err){
+      const more=form.current?.querySelector('.vanco-options');
+      if(more && [...more.querySelectorAll('input')].some(input=>input.value.trim()))more.open=true;
       save({p,hasExample,error:err.message||'Không thể tính. Kiểm tra lại các giá trị.'});
       requestAnimationFrame(()=>form.current?.querySelector('[role="alert"]')?.scrollIntoView({block:'nearest'}));
     }
@@ -163,6 +187,10 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   const context={p,r,hasExample,error,submit,update,clear,prefix:main?'cms-':'icu-'};
   const fields=visibleFields(calc,p);
   const description=main?'Colistimethat natri (CMS) ở người lớn. Kiểm tra kỹ đơn vị MIU và mg CBA.':crrt?'Lọc máu liên tục · Người lớn':(calc.score?'Thang điểm · ':'')+'Mục '+calc.section+' · Người lớn';
+  const submitLabel=main?'Tính liều Colistin':!crrt?'Tính kết quả':
+    p.drug==='vanco'?(p.vStage==='tdm'?'Tính AUC và liều':'Tính liều vancomycin'):
+    ['filter','clearance'].includes(p.goal)?'Tính thanh thải':
+    detailed(p)||p.drug==='model'?'Ước tính liều':'Xem liều tham khảo';
   return <Form.Provider value={context}>
     <div className={main?'intro':'tool-intro'}>
       <div>{main?<h1>{calc.title}</h1>:<h2>{calc.title}</h2>}<p>{description}</p></div>
@@ -172,15 +200,13 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
     <div className={main?'workspace cms-workspace':'tool-stack'}>
       <form ref={form} className="icu-form panel" noValidate onSubmit={submit} autoComplete="off">
         {crrt&&!p.drug?<div className="form-heading"><Heading icon={Pill}>Chọn thuốc</Heading></div>:
-          <FormHeader title={main?'Thông tin tính liều':crrt?'Thuốc đã chọn':calc.score?'Đánh giá':'Thông số đầu vào'} icon={main||crrt?Pill:Calculator}/>}
+          <FormHeader title={main||(crrt&&p.drug==='vanco')?'Thông tin tính liều':crrt?'Thuốc đã chọn':calc.score?'Đánh giá':'Thông số đầu vào'} icon={main||crrt?Pill:Calculator}/>}
         {calc.score&&calc.lead&&<p className="method-note score-lead">{calc.lead}</p>}
         {crrt?<CrrtFields fields={fields} renderField={renderField}/>:<div className="grid-fields">
           {calc.score?fields.map(f=><ScoreField key={f.key} field={f}/>):fields.map(renderField)}
         </div>}
         {main&&<MethodInfo p={p}/>}
-        {(!crrt||(p.drug&&!referenceOnly(p)))&&<Submit text={main?'Tính liều Colistin':!crrt?'Tính kết quả':
-          ['filter','clearance'].includes(p.goal)?'Tính thanh thải':
-          detailed(p)||p.drug==='model'?'Ước tính liều':'Xem liều tham khảo'}/>}
+        {(!crrt||(p.drug&&!referenceOnly(p)))&&<Submit text={submitLabel}/>}
       </form>
       <div className="result-stack clinical-result">
         {r?<div className="report" ref={report}><Outcomes {...{calc,r,p,main,hasExample}}/></div>:main&&

@@ -224,3 +224,23 @@
 .score-choice .selected{color:var(--dark);background:#e6faf5;border-color:var(--teal);font-weight:690;box-shadow:inset 0 0 0 .5px var(--teal)}
 .score-choice label:focus-within{outline:2px solid #50bfb3;outline-offset:2px}
 .reference h3,.reference p,.tool-intro h2,.icu-form legend{overflow-wrap:anywhere}
+.vanco-toggle,.vanco-hint{display:flex;gap:9px;align-items:center}
+.vanco-form,.vanco-path{margin-top:14px}
+.vanco-toggle{background:#f0f4f7;gap:4px;padding:4px;border-radius:12px;margin-bottom:16px}
+.vanco-toggle button{border-radius:9px;flex:1;min-height:44px;padding:4px 6px;font-size:13px;font-weight:610;color:#526980;line-height:1.35}
+.vanco-toggle button[aria-pressed=true]{color:var(--dark);background:white;box-shadow:0 2px 5px #12324e1c}
+.vanco-hint{align-items:flex-start;margin:12px 0 16px;color:#466577;font-size:13px;line-height:1.5}
+.vanco-hint svg{color:var(--teal);margin-top:2px}
+.vanco-options{margin-top:16px;background:#f8fbfd;border-radius:12px}
+.vanco-options summary{font-size:13px;padding:13px;color:var(--dark)}
+.vanco-options .grid-fields{padding:0 12px 14px}
+.vanco-options .label{font-size:12.5px}
+.vanco-options .crrt-block h3{font-size:13px}
+.icu-result .vanco-comparison{background:#f5f9fc}
+.icu-result .vanco-comparison summary{color:#385572}
+@media(max-width:370px){
+ .vanco-options .field{grid-column:1/-1}
+ .vanco-toggle button{font-size:12px}
+}
+.auc-band-label{display:inline-block;border-radius:7px;padding:4px 8px;margin-top:7px;background:#fff;color:#076761;font-size:12px;font-weight:600}
+.auc-band-label.review{background:#fff2dc;color:#804208}

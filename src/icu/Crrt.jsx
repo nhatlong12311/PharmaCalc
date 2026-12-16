@@ -1,5 +1,6 @@
 import {Fragment,useState} from 'react';
 import {BookOpen,ChevronDown,ChevronRight,ClipboardCheck,FlaskConical,NotebookPen,Pill,Search,SlidersHorizontal,Table2} from 'lucide-react';
+import {VancoFields,VancoNotes} from './Vanco.jsx';
 import {useForm} from '../parts.jsx';
 import {matchesText} from './catalog.js';
 import {options,detailed,referenceOnly,goalChoices,normalRequired,suggestedValues,betaLactam} from './crrt-form.js';
@@ -25,7 +26,7 @@ function DrugPicker(){
     </div>
     <div className="crrt-list">
       {ids.map(id=><button key={id} type="button" onClick={()=>update({drug:id})}>
-        <span>{options[id]}</span><small>{modes[crrtDrugs[id].kind]}</small><ChevronRight size={16}/>
+        <span>{options[id]}</span><small>{id==='vancomycin'?'Thanh thải và TDM':modes[crrtDrugs[id].kind]}</small><ChevronRight size={16}/>
       </button>)}
       {!ids.length&&<p className="clinical-note">Không thấy thuốc trong danh mục. Kiểm tra tên hoạt chất.</p>}
     </div>
@@ -108,19 +109,29 @@ export function CrrtFields({fields,renderField}){
   const {p,update}=useForm();
   if(!p.drug)return <DrugPicker/>;
   const d=crrtDrugs[p.drug];
+  const renderVancoField=f=>{
+    if(f.key==='css')return renderField({...f,label:'Css đo được'});
+    if(['blood','hct'].includes(f.key))return renderField({...f,optional:false});
+    return renderField(f);
+  };
   const sources=fields.filter(f=>['saSource','scSource'].includes(f.key));
   const inputs=fields.filter(f=>f.key!=='drug'&&!sources.includes(f));
   const start=inputs.find(f=>['daily','sa','sc','binding','outside','vancoCl'].includes(f.key));
   const assumed=sources.some(f=>p[f.key]!==f.initial);
   return <>
     <div className="crrt-selected"><Pill size={19}/><strong>{options[p.drug]}</strong><button className="quiet" type="button" onClick={()=>update({drug:''})}>Đổi thuốc</button></div>
+    {['vancomycin','vanco'].includes(p.drug)&&<div className="vanco-toggle vanco-path" role="group" aria-label="Cách tính vancomycin">
+      {Object.entries({vancomycin:'Theo phương thức lọc',vanco:'Liều và TDM vancomycin'}).map(([drug,label])=>
+        <button type="button" key={drug} aria-pressed={p.drug===drug} onClick={()=>{if(p.drug!==drug)update({drug})}}>{label}</button>)}
+    </div>}
     {notes[p.drug]&&<p className="method-note">{notes[p.drug]}</p>}
     {['piperacillin','acyclovir','ceftolozane'].includes(p.drug)&&<p className="method-note">{d.note}</p>}
     {d?.pk&&<Coefficients pk={d.pk}/>}
     {d?.regimen&&detailed(p)&&<Fold title="Liều công bố và đích theo dõi"><Published d={d}/></Fold>}
-    {!referenceOnly(p)&&<div className="grid-fields">
+    {p.drug==='vanco'?<VancoFields fields={fields} renderField={renderVancoField}/>:!referenceOnly(p)&&<div className="grid-fields">
       {inputs.map(f=>{
         let field=f;
+        if(f.key==='css')field={...f,label:'Nồng độ ổn định đích (Css)',wide:true};
         if(f.key==='goal')field={...f,choices:goalChoices(p)};
         if(['blood','hct'].includes(f.key)&&(p.drug==='model'||Number(p.preFlow)>0))field={...f,optional:false};
         if(f.key==='normal'&&normalRequired(p))field={...f,optional:false};
@@ -186,6 +197,7 @@ function NewFormulas(){
 const hold=references.find(r=>r.id==='crrt-hold');
 export function CrrtNotes({calc,p,Source}){
   const {r}=useForm();
+  if(p.drug==='vanco')return <VancoNotes p={p}/>;
   const model=p.drug==='model';
   const poly=p.drug==='polymyxin';
   const d=crrtDrugs[p.drug];

@@ -10,6 +10,7 @@ import {Drawer} from './icu/Drawer.jsx';
 import {IcuCalculator} from './icu/Calculator.jsx';
 import {toolsById} from './icu/catalog.js';
 import {evaluate} from './icu/core.js';
+import {version} from '../package.json';
 import logo from '../public/mark.svg';
 import './style.css';
 import './tdm.css';
@@ -37,7 +38,7 @@ function Header({page,open}){
 }
 function Help({onClose}){
   return <Dialog title="Hướng dẫn" icon={BookOpen} onClose={onClose}>
-    <p>PharmaDesk là bản thử nghiệm cho nhân viên y tế. Chỉ dùng dữ liệu mô phỏng trong giai đoạn kiểm tra. Các kết quả chưa được thẩm định lâm sàng.</p>
+    <p>PharmaDesk {version} là bản thử nghiệm cho nhân viên y tế. Chỉ dùng dữ liệu mô phỏng trong giai đoạn kiểm tra. Các kết quả chưa được thẩm định lâm sàng.</p>
     <h3>Tính CrCl</h3>
     <p>Chọn giới tính, nhập tuổi, cân nặng và creatinin huyết thanh. Kiểm tra đơn vị và loại cân nặng rồi nhấn Tính CrCl. Dùng dấu phẩy hoặc dấu chấm cho số thập phân.</p>
     <h3>TDM thuốc</h3>
@@ -51,11 +52,17 @@ function Help({onClose}){
     <p>Trong Sổ tay ICU, mở <b>Thang điểm lâm sàng</b> hoặc tìm trực tiếp tên thang. Chọn đủ từng tiêu chí trước khi tính. Mục có nhãn <b>Tra cứu</b> cung cấp bảng tóm tắt. Với các thang chỉ cộng điểm thành phần, cần chấm từng mục theo phiếu gốc. SOFA gốc và SOFA-2 dùng hai phiếu riêng.</p>
     <h3>Liều thuốc khi CRRT</h3>
     <p>Mở <b>Liều thuốc khi CRRT</b> và tìm hoạt chất. Tra hệ số, liều công bố và đích theo dõi của thuốc. Khi mô phỏng, chọn phương thức lọc, nhập dòng dịch khi máy chạy và CrCl niệu. Mở <b>Thông số chi tiết</b> để xem các thành phần thanh thải. Chọn <b>Dùng ví dụ</b> tại màn hình chọn thuốc để thử ca meropenem. Không suy ra lịch dùng từ tổng liều.</p>
+    <p>Trong <b>Vancomycin → Liều và TDM vancomycin</b>, chọn truyền liên tục hoặc ngắt quãng và tình huống lọc máu. Khi chỉnh theo nồng độ, dùng Css ổn định hoặc hai mẫu trong cùng khoảng liều. Riêng biểu mẫu CRRT tính giờ lấy mẫu từ <b>lúc bắt đầu truyền</b>. Mục TDM thuốc trên thanh chính tính giờ lấy mẫu vancomycin từ lúc kết thúc truyền.</p>
     <h3>Dữ liệu và lịch sử</h3>
-    <p>App tính ngay trên máy, không gửi thông tin nhập lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang để xóa mọi dữ liệu đã nhập.</p>
+    <p>App tính ngay trên máy, không gửi thông tin nhập lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang hoặc thoát hẳn ứng dụng để xóa dữ liệu trong bộ nhớ.</p>
     {location.protocol!=='file:'&&<><h3>Trên điện thoại</h3>
     <p>Trong Safari trên iPhone, mở Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, mở menu ⋮ → Thêm vào màn hình chính. Liên kết xem thử có thể yêu cầu đăng nhập lại.</p></>}
-    {window.PHARMA_DOWNLOADS&&<div className="downloads"><a href="./PharmaDesk.html" download><Download size={17}/> Bản HTML độc lập</a><a href="./PharmaDesk.zip" download><Download size={17}/> Mã nguồn ZIP</a></div>}
+    {window.PHARMA_DOWNLOADS&&<div className="downloads">
+      {window.PHARMA_DOWNLOADS.apk&&<a href="./PharmaDesk.apk" download><Download size={17}/> APK thử nghiệm</a>}
+      {window.PHARMA_DOWNLOADS.web&&<a href="./PharmaDesk-web.zip" download><Download size={17}/> Bản web ZIP</a>}
+      <a href="./PharmaDesk.html" download><Download size={17}/> Bản HTML độc lập</a>
+      <a href="./PharmaDesk.zip" download><Download size={17}/> Mã nguồn ZIP</a>
+    </div>}
   </Dialog>
 }
 function HistoryList({entries,onClose,clear,restore}){

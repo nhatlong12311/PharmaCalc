@@ -4,6 +4,7 @@ const sampleInk = '#e65350'
 const guides = ['#bf6471', '#bf8115', '#7166b2']
 const valid = n => Number.isFinite(n) && n >= 0
 const isPoint = p => Array.isArray(p) && valid(p[0]) && valid(p[1])
+const last = array => array[array.length - 1]
 const decimal = new Intl.NumberFormat('vi-VN', { maximumFractionDigits: 3 })
 const format = n => n > 0 && n < 0.001 ? '<0,001' :
   n >= 100000 ? n.toExponential(2).replace('.', ',') : decimal.format(n)
@@ -70,7 +71,7 @@ export function drawChart(container, { series, samples = [], lines = [], band, h
     add(figure, 'notice', 'Chưa có dữ liệu để vẽ biểu đồ.')
     return
   }
-  const end = valid(hours) && hours > 0 ? hours : Math.max(1, ...data.map(s => s.points.at(-1)[0]))
+  const end = valid(hours) && hours > 0 ? hours : Math.max(1, ...data.map(s => last(s.points)[0]))
   const measured = samples.filter(p => isPoint(p) && p[0] <= end)
   const limits = lines.filter(l => valid(l.y))
   const zone = isPoint(band) && band[1] > band[0]
@@ -80,7 +81,7 @@ export function drawChart(container, { series, samples = [], lines = [], band, h
   data.forEach((s, i) => {
     const atEnd = valuesAt(s.points, end)
     s.points = s.points.filter(p => p[0] <= end)
-    if (atEnd.length && s.points.at(-1)?.[0] < end) s.points.push([end, atEnd[0]])
+    if (atEnd.length && last(s.points)?.[0] < end) s.points.push([end, atEnd[0]])
     for (const [time, value] of s.points) {
       times.add(time)
       peak = Math.max(peak, value)
@@ -148,7 +149,7 @@ export function drawChart(container, { series, samples = [], lines = [], band, h
   plot.setAttribute('role', 'slider')
   plot.setAttribute('aria-label', heading + '. Dùng phím mũi tên để xem nồng độ theo giờ.')
   plot.setAttribute('aria-valuemin', ticks[0])
-  plot.setAttribute('aria-valuemax', ticks.at(-1))
+  plot.setAttribute('aria-valuemax', last(ticks))
   let current = -1
   function select(index) {
     if (current === index) return
@@ -214,7 +215,7 @@ export function drawChart(container, { series, samples = [], lines = [], band, h
       ArrowUp: current + 1, Home: 0, End: ticks.length - 1,
       PageUp: current + 10, PageDown: current - 10
     }
-    if (!Object.hasOwn(actions, event.key)) return
+    if (!Object.prototype.hasOwnProperty.call(actions, event.key)) return
     event.preventDefault()
     show(actions[event.key])
   })

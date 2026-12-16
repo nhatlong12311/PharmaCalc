@@ -122,6 +122,9 @@ footer svg{color:#6b8395}
 .coming .tile{width:65px;height:65px;border-radius:19px}
 .no-scroll{overflow:hidden}
 dialog{width:min(490px,calc(100% - 30px));max-height:85vh;max-height:85dvh;background:white;padding:0;border:none;color:var(--ink);border-radius:20px;box-shadow:0 16px 85px #001c3055;overscroll-behavior:contain}
+dialog.modal-fallback{pointer-events:auto;display:block;z-index:1000;position:fixed;box-shadow:0 0 0 200vmax #112a4166}
+dialog.modal-fallback:not(.icu-drawer){top:50%;left:50%;margin:0;transform:translate(-50%,-50%);overflow:auto}
+body.fallback-open>#app>:is(header,main){pointer-events:none}
 dialog::backdrop{background:#112a4166;backdrop-filter:blur(3px)}
 .dialog-in{padding:25px 26px}
 .modal-content{margin-top:19px;font-size:14.5px;line-height:1.65;color:#425970;font-weight:440}
@@ -130,7 +133,8 @@ dialog::backdrop{background:#112a4166;backdrop-filter:blur(3px)}
 .modal-content .source{font-size:13px;padding-top:12px;border-top:1px solid var(--line)}
 .modal-content a:hover{text-decoration:underline}
 .downloads,.downloads a{display:flex;align-items:center;gap:7px}
-.downloads{gap:22px;flex-wrap:wrap;margin-top:20px;font-weight:580}
+.downloads{display:grid;grid-template-columns:repeat(auto-fit,minmax(174px,1fr));gap:10px;margin-top:20px;font-weight:580}
+.downloads a{color:var(--dark);border:1px solid var(--line);border-radius:10px;min-height:46px;padding:9px 12px}
 .empty-list{display:grid;justify-items:center;gap:15px;background:var(--soft);color:var(--muted);margin-top:18px;padding:29px 12px;border-radius:15px}
 .log{margin:15px 0 10px}
 .log button{width:100%;display:flex;padding:13px 0;border-top:1px solid var(--line);color:var(--muted)}

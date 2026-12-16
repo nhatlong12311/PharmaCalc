@@ -32,7 +32,7 @@ export function addScore({fields,interpret,formulas=['Cộng điểm từng mụ
     const sum=total(p);
     const result=interpret?.(sum,p);
     const {rows=[],...info}=typeof result==='string'?{rows:[['Phân loại',result]]}:result??{};
-    const details=fields.filter(f=>Object.hasOwn(p,f.key)).map(f=>[f.label,Number(p[f.key]),'điểm']);
+    const details=fields.filter(f=>Object.prototype.hasOwnProperty.call(p,f.key)).map(f=>[f.label,Number(p[f.key]),'điểm']);
     return {rows:[['Tổng điểm',sum,'điểm'],...rows],details,...info};
   }};
 }
