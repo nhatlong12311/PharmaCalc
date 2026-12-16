@@ -9,6 +9,7 @@ const downloads={
   '/PharmaDesk-web.zip':process.env.PHARMA_WEB,
   '/PharmaDesk.apk':process.env.PHARMA_APK
 };
+const available=route=>Boolean(downloads[route] && existsSync(downloads[route]));
 for(const [route,file] of Object.entries(downloads)){
   if(file)types[route]=route.endsWith('.apk')?'application/vnd.android.package-archive':'application/zip';
 }
@@ -17,8 +18,8 @@ createServer(async(req,res)=>{
   if(!Object.hasOwn(types,path)||!['GET','HEAD'].includes(req.method))return res.writeHead(404).end();
   try{
     let body=await readFile(downloads[path]||'dist'+path);
-    if(path==='/index.html' && existsSync(downloads['/PharmaDesk.zip'])){
-      const files={apk:existsSync(downloads['/PharmaDesk.apk']),web:existsSync(downloads['/PharmaDesk-web.zip'])};
+    if(path==='/index.html' && available('/PharmaDesk.zip')){
+      const files={apk:available('/PharmaDesk.apk'),web:available('/PharmaDesk-web.zip')};
       body=Buffer.from(body.toString().replace('/*LOCAL_DOWNLOADS*/','window.PHARMA_DOWNLOADS='+JSON.stringify(files)+';'));
     }
     res.setHeader('Content-Type',types[path]+(types[path].startsWith('text')?';charset=utf-8':''));
