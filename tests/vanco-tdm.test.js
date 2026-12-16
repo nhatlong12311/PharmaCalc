@@ -18,7 +18,8 @@ test('Vancomycin CRRT §6.1 · hai mẫu, 600 mg mỗi lần, một giờ truy�
     daily:1200, nextDaily:939.4792757998949
   };
   for (const [key, value] of Object.entries(expected)) close(result[key], value);
-  assert.deepEqual(result.warnings, []);
+  assert.equal(result.warnings.length, 1);
+  assert.match(result.warnings[0], /trước liều kế 0,5 giờ.*ngoại suy/);
 });
 
 test('Vancomycin CRRT §3.2 · đổi khoảng liều, lấy mẫu từ đầu truyền, quy đổi 24 giờ một lần', () => {
@@ -40,6 +41,13 @@ test('Vancomycin CRRT §3 · cảnh báo mẫu lấy muộn, tốc độ hoặc 
   assert.ok(intermittent({dose:601}).warnings.some(w=>w.includes('10 mg/phút')));
   assert.ok(intermittent({dose:100, infusion:0.5, t1:2}).warnings.some(w=>w.includes('60 phút')));
   assert.ok(intermittent({dose:1200, infusion:2, t1:4}).warnings.every(w=>!w.includes('10 mg/phút')));
+});
+
+test('Vancomycin CRRT §3.2 · cảnh báo ghi đúng thời gian ngoại suy từ mẫu 2 đến liều kế', () => {
+  const r = intermittent({t2:3.1, c2:29.9});
+  assert.ok(r.warnings.some(w=>w.includes('trước liều kế 8,9 giờ')));
+  close(r.trough, 29.9 * Math.exp(-r.ke * 8.9));
+  assert.deepEqual(intermittent({t2:12}).warnings, []);
 });
 
 test('Vancomycin CRRT §3 · từ chối mẫu còn pha phân bố, đảo thời gian, qua liều hoặc nồng độ tăng', () => {

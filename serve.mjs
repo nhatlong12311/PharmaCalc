@@ -3,18 +3,29 @@ import {readFile} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 import {gzipSync} from 'node:zlib';
 const types={'/':'text/html','/index.html':'text/html','/sw.js':'application/javascript','/manifest.webmanifest':'application/manifest+json','/PharmaDesk.html':'text/html','/icon-180.png':'image/png','/icon-192.png':'image/png','/icon-512.png':'image/png'};
-const source=process.env.PHARMA_ZIP;
-if(source)types['/PharmaDesk.zip']='application/zip';
+// Preview-only, opt-in downloads. Never serve arbitrary files from the build directory.
+const downloads={
+  '/PharmaDesk.zip':process.env.PHARMA_ZIP,
+  '/PharmaDesk-web.zip':process.env.PHARMA_WEB,
+  '/PharmaDesk.apk':process.env.PHARMA_APK
+};
+for(const [route,file] of Object.entries(downloads)){
+  if(file)types[route]=route.endsWith('.apk')?'application/vnd.android.package-archive':'application/zip';
+}
 createServer(async(req,res)=>{
   const route=req.url.split('?')[0], path=route==='/'?'/index.html':route;
   if(!Object.hasOwn(types,path)||!['GET','HEAD'].includes(req.method))return res.writeHead(404).end();
   try{
-    let body=await readFile(path.endsWith('.zip')?source:'dist'+path);
-    if(path==='/index.html' && source && existsSync(source)) body=Buffer.from(body.toString().replace('/*LOCAL_DOWNLOADS*/','window.PHARMA_DOWNLOADS=true;'));
+    let body=await readFile(downloads[path]||'dist'+path);
+    if(path==='/index.html' && existsSync(downloads['/PharmaDesk.zip'])){
+      const files={apk:existsSync(downloads['/PharmaDesk.apk']),web:existsSync(downloads['/PharmaDesk-web.zip'])};
+      body=Buffer.from(body.toString().replace('/*LOCAL_DOWNLOADS*/','window.PHARMA_DOWNLOADS='+JSON.stringify(files)+';'));
+    }
     res.setHeader('Content-Type',types[path]+(types[path].startsWith('text')?';charset=utf-8':''));
     res.setHeader('Cache-Control','no-cache');
     res.setHeader('X-Content-Type-Options','nosniff');
-    if(path.startsWith('/PharmaDesk.'))res.setHeader('Content-Disposition','attachment; filename="'+path.slice(1)+'"');
+    if(downloads[path]||path==='/PharmaDesk.html')res.setHeader('Content-Disposition','attachment; filename="'+path.slice(1)+'"');
+    res.setHeader('Vary','Accept-Encoding');
     if(req.headers['accept-encoding']?.includes('gzip')&&types[path]==='text/html'){
       res.setHeader('Content-Encoding','gzip');body=gzipSync(body);
     }

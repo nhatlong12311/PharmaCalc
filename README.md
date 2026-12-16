@@ -6,8 +6,10 @@ Thanh chính có ba công cụ **Tính CrCl**, **TDM thuốc** và **Liều Coli
 
 ## Mở ứng dụng
 
+- **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Gói thử nghiệm chạy ngoại tuyến từ lần mở đầu. Ứng dụng không yêu cầu quyền Internet. Liên kết PubMed mở riêng trong trình duyệt nếu có.
+- **Web** · Giải nén `PharmaDesk-web.zip` và đặt các tệp cùng thư mục trên máy chủ HTTPS. `index.html` nằm ngay ở thư mục gốc của gói.
 - Có thể mở `dist/PharmaDesk.html` trong trình duyệt cho phép chạy JavaScript từ tệp cục bộ. Tất cả mã, phông chữ, hình minh họa đều được nhúng sẵn.
-- Để chạy bản web trên điện thoại, đưa nội dung thư mục `dist/` lên máy chủ HTTPS được phép sử dụng. Giữ nguyên các đường dẫn tương đối. Trong Safari trên iPhone, chọn Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn menu ⋮ → Thêm vào màn hình chính.
+- Trong Safari trên iPhone, chọn Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn menu ⋮ → Thêm vào màn hình chính.
 - Sau khi trình duyệt lưu xong tài nguyên của bản web, có thể mở lại ứng dụng khi mất mạng nếu trình duyệt hỗ trợ service worker và bộ nhớ đệm chưa bị xóa. Khi ngoại tuyến, ứng dụng dùng phiên bản được lưu gần nhất. Kết nối mạng và tải lại để nhận bản mới.
 - Chọn **Dùng ví dụ** rồi nhấn nút tính để kiểm tra. Chọn **Đặt lại** trước khi nhập một ca khác. Khi thay đổi phương thức lọc hoặc cách tính, hãy kiểm tra lại các trường đang hiển thị. Nút Đặt lại chỉ xóa biểu mẫu hiện hành.
 - Ứng dụng không yêu cầu thông tin định danh. Các giá trị nhập và lịch sử tối đa 15 phép tính được giữ trong bộ nhớ của trang. Tải lại trang sẽ xóa chúng. Nếu dùng Sao chép, nội dung đã sao chép thuộc bộ nhớ tạm của thiết bị, không bị xóa khi tải lại. Máy chủ chỉ cung cấp tệp tĩnh.
@@ -45,7 +47,7 @@ Tùy chọn mô phỏng liều mới không làm thay đổi các thông số đ
 
 Dựa trên mục 6.1 của *Sổ tay công thức dược lâm sàng ICU người lớn*. Chọn phương thức lọc máu trước. Đối chiếu đơn vị hoạt tính colistin base (mg CBA), triệu đơn vị quốc tế (MIU) và khối lượng colistimethat natri (mg CMS) trên nhãn chế phẩm.
 
-- **Đồng thuận 2019** dùng bảng CrCl theo Cockcroft–Gault với AdjBW, giữ riêng các số MIU mà sổ tay đã làm tròn. Có thể tự nhập CrCl hoặc dùng công cụ tính trong biểu mẫu. Bảng có dòng cho CrCl bằng 0 và các khoảng từ 5 mL/phút trở lên. Ứng dụng dừng tra liều khi 0 < CrCl < 5 mL/phút. Không dùng CrCl đã làm tròn để chọn khoảng liều.
+- **Đồng thuận 2019** dùng bảng CrCl theo Cockcroft–Gault với AdjBW, giữ riêng các số MIU mà sổ tay đã làm tròn. Có thể tự nhập CrCl hoặc dùng công cụ tính trong biểu mẫu. Bảng có dòng cho CrCl bằng 0 và các khoảng từ 5 mL/phút trở lên. Ứng dụng dừng tra liều khi 0 < CrCl < 5 mL/phút. Không dùng CrCl đã làm tròn để chọn khoảng liều. Khi ước tính CrCl từ creatinin, ứng dụng giữ hệ số của sổ tay theo đơn vị đã chọn và cảnh báo nếu hệ số SI làm tròn làm thay đổi bậc liều. Kiểm tra lại đơn vị và quy trình của cơ sở khi có cảnh báo.
 - **Garonzik 2011** có công thức riêng cho liều nạp và duy trì, cần nhập nồng độ đích. **Nhãn FDA** dùng nhóm chức năng thận và loại cân nặng do người dùng chọn. Không phối hợp các phương pháp. Phần nhãn FDA mô phỏng bảng trong sổ tay, chưa đối chiếu trực tiếp với nhãn hiện hành.
 - **IHD, SLED và CRRT** áp dụng các quy tắc riêng của đồng thuận 2019 trong sổ tay. Với SLED cần nhập liều nền đã xác nhận và thời gian lọc thực tế. Đánh giá lại khi chuyển phương thức lọc.
 
@@ -77,9 +79,9 @@ Chọn thuốc trong cùng một biểu mẫu. Công thức dựa trên *Sổ ta
 
 Mở **☰ → Liều thuốc khi CRRT → Vancomycin**. Chọn **Truyền liên tục** hoặc **Truyền ngắt quãng**, sau đó chọn tình huống. Nút **Dùng ví dụ** điền dữ liệu mô phỏng cho lựa chọn hiện tại. Khi đổi cách truyền hoặc tình huống, ứng dụng xóa dữ liệu của biểu mẫu này để tránh dùng lại thông số cũ.
 
-- **Khởi đầu khi đang CRRT** tính liều nạp tham khảo theo cân nặng thực, giới hạn 3000 mg. CL ngoài quả lọc theo Matzke đã bao gồm phần thận tồn dư. Chỉ CL qua màng được hiệu chỉnh theo tiền pha loãng và thời gian máy chạy. Nhập dịch thải bằng mL/giờ, CrCl niệu bằng mL/phút và hematocrit bằng phần trăm.
-- **Chỉnh liều theo nồng độ đo** yêu cầu ổn định và thanh thải không đổi. Khi truyền liên tục, dùng một mẫu Css từ vị trí khác nòng truyền. AUC₂₄ bằng Css nhân 24. Biểu đồ so sánh Css với đích 20–25 mg/L, tương ứng AUC₂₄ 480–600 mg·giờ/L. Trong khoảng này, ứng dụng hiển thị tốc độ hiện tại theo mục 4.3 của tài liệu. Nếu Css vượt 40 mg/L, ứng dụng yêu cầu kiểm tra lại mẫu. Khi truyền ngắt quãng, dùng hai mẫu trong cùng khoảng liều và đích AUC₂₄ 400–600 mg·giờ/L với giả định MIC 1 mg/L.
-- **Bắt đầu CRRT khi đang dùng thuốc** cộng CL qua màng vào CL từ TDM trước khi lọc. **Ngừng CRRT** dùng CrCl niệu có định giờ hoặc trừ CL qua màng khỏi CL thực đo trước ngừng. Không dùng Cockcroft–Gault hoặc CKD-EPI thay cho CrCl niệu.
+- **Khởi đầu khi đang CRRT** tính liều nạp tham khảo theo cân nặng thực, giới hạn 3000 mg. Thông số chi tiết hiển thị thời gian truyền tối thiểu cho từng đầu khoảng liều nạp, có xét giới hạn 10 mg/phút. CL ngoài quả lọc theo Matzke đã bao gồm phần thận tồn dư. Chỉ CL qua màng được hiệu chỉnh theo tiền pha loãng và thời gian máy chạy. Nhập dịch thải bằng mL/giờ, CrCl niệu bằng mL/phút và hematocrit bằng phần trăm.
+- **Chỉnh liều theo nồng độ đo** yêu cầu ổn định và thanh thải không đổi. Khi truyền liên tục, dùng một mẫu Css từ vị trí khác nòng truyền. AUC₂₄ bằng Css nhân 24. Biểu đồ so sánh Css với đích 20–25 mg/L, tương ứng AUC₂₄ 480–600 mg·giờ/L. Trong khoảng này, ứng dụng hiển thị tốc độ hiện tại theo mục 4.3 của tài liệu. Nếu Css vượt 40 mg/L, ứng dụng yêu cầu kiểm tra lại mẫu. Khi truyền ngắt quãng, dùng hai mẫu trong cùng khoảng liều và đích AUC₂₄ 400–600 mg·giờ/L với giả định MIC 1 mg/L. Khi lấy mẫu thứ hai sớm, ứng dụng cho biết khoảng thời gian ngoại suy đến liều kế.
+- **Bắt đầu CRRT khi đang dùng thuốc** cộng CL qua màng vào CL từ TDM trước khi lọc. **Ngừng CRRT** dùng CrCl niệu có định giờ (ưu tiên thu mẫu 2–6 giờ trước khi ngừng) hoặc trừ CL qua màng khỏi CL thực đo trước ngừng. Không dùng Cockcroft–Gault hoặc CKD-EPI thay cho CrCl niệu.
 - **Phương án đối chiếu** chỉ xuất hiện khi tự nhập liều dự kiến. Ứng dụng dự báo phơi nhiễm ở cùng CL, tách biệt với kết quả tính theo đích. Để tính tốc độ bơm khi truyền liên tục, nhập lượng thuốc và thể tích cuối cùng sau pha. Thông số thanh thải và các bước trung gian nằm trong **Thông số chi tiết**.
 
 **Hai mốc lấy mẫu khác nhau.** Trong mục Vancomycin khi CRRT, nhập giờ kể từ **bắt đầu truyền**. Trong mục TDM thuốc trên thanh chính, hai mẫu vancomycin vẫn tính từ **kết thúc truyền** theo mô hình PharmaDesk gốc.
@@ -118,6 +120,30 @@ npm start
 ```
 
 `npm start` tạo lại dist và chạy máy chủ tĩnh cổng 3000. Biến môi trường PORT cho phép đổi cổng. Chỉ cần `npm run build` để tạo tệp web tĩnh. Ứng dụng không cần cơ sở dữ liệu hoặc máy chủ tính liều.
+
+### Đóng gói web và Android
+
+Các lệnh đóng gói chạy từ thư mục gốc sau `npm ci`. Cần `zip` và `unzip` trên Linux hoặc macOS.
+
+| Lệnh | Tệp tạo ra |
+| --- | --- |
+| `npm run build:web` | `dist/` và `build/PharmaDesk-web.zip` |
+| `npm run build:apk` | `dist/` và `build/PharmaDesk.apk` |
+| `npm run build:all` | Cả hai gói từ cùng bản web |
+
+Để tạo APK, cài JDK 21 (có `java`, `keytool` và trình biên dịch), Android SDK Platform 36 và Build Tools 36.0.0. Đặt `ANDROID_HOME` trỏ tới thư mục SDK. Có thể cài các gói từ SDK Manager của Android Studio hoặc chạy khi đã có Android Command-line Tools.
+
+```sh
+sdkmanager "platforms;android-36" "build-tools;36.0.0"
+npm test
+npm run build:all
+```
+
+APK dùng WebView để mở đúng tệp `dist/PharmaDesk.html` đã nhúng. Quá trình build kiểm tra chữ ký, căn chỉnh và so sánh từng byte HTML bên trong APK với bản độc lập. Có thể cài trên máy thử nghiệm kết nối qua Android Platform Tools bằng `adb install -r build/PharmaDesk.apk`. Kiểm tra cả ba mục chính, biểu đồ TDM, Sổ tay ICU, phím Quay lại và thao tác xoay màn hình khi ngắt mạng.
+
+**Khóa ký** · Mặc định lần build đầu tạo chứng chỉ thử nghiệm và mật khẩu riêng trong `android/.signing/`. Thư mục này được Git bỏ qua. Không chia sẻ hoặc đưa vào tệp ZIP. Sao lưu ở nơi riêng tư nếu cần cập nhật đè lên bản đã cài. Hai APK ký bằng khóa khác nhau không cập nhật đè lên nhau. Có thể cung cấp khóa riêng bằng biến môi trường `PHARMA_KEYSTORE`, `PHARMA_KEY_ALIAS`, `PHARMA_STORE_PASSWORD` và `PHARMA_KEY_PASSWORD` nếu mật khẩu khóa khác mật khẩu kho. Tăng `android:versionCode` trong `android/AndroidManifest.xml` khi phát hành bản mới. Tên phiên bản lấy từ `package.json`.
+
+### Đối chiếu TDM
 
 Chạy đối chiếu với tệp Python lấy từ đúng phiên bản gốc khi có quyền truy cập kho. Dùng Python 3 và thay đường dẫn cho phù hợp.
 

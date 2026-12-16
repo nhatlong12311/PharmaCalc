@@ -55,6 +55,10 @@ export function intermittentTdm({dose, interval, infusion, c1, c2, t1, t2, aucTa
   const warnings = exposureWarnings(auc);
   if (t1 > infusion + 2)
     warnings.push('Mẫu 1 lấy muộn hơn 2 giờ sau truyền. Kiểm tra lại đỉnh ngoại suy.');
+  if (t2 < interval) {
+    const gap = (interval - t2).toLocaleString('vi-VN', {maximumSignificantDigits: 6, useGrouping: false});
+    warnings.push('Mẫu 2 lấy trước liều kế ' + gap + ' giờ. Nồng độ đáy được ngoại suy từ mẫu này. Ưu tiên lấy mẫu ngay trước liều kế.');
+  }
   if (infusion < 1 || dose > 600 * infusion)
     warnings.push('Kiểm tra lại liều đã truyền dưới 60 phút hoặc nhanh hơn 10 mg/phút.');
   return {ke, peak, trough, aucInfusion, aucElimination, auc, cl, vd, halfLife, daily, nextDaily, warnings};

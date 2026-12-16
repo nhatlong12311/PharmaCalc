@@ -1,0 +1,99 @@
+package io.github.nhatlong12311.pharmacalc;
+
+import android.app.Activity;
+import android.content.ActivityNotFoundException;
+import android.content.Intent;
+import android.graphics.Color;
+import android.graphics.Insets;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Bundle;
+import android.view.View;
+import android.view.WindowInsets;
+import android.webkit.WebChromeClient;
+import android.webkit.WebResourceRequest;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
+import android.widget.Toast;
+
+/** Offline wrapper around the same self-contained HTML shipped on the web. */
+@SuppressWarnings("deprecation")
+public final class MainActivity extends Activity {
+    private static final String APP = "file:///android_asset/PharmaDesk.html";
+    private static final String PAPER = "https://pubmed.ncbi.nlm.nih.gov/1244564/";
+    private WebView page;
+
+    @Override protected void onCreate(Bundle state) {
+        super.onCreate(state);
+        FrameLayout root = new FrameLayout(this);
+        root.setBackgroundColor(Color.WHITE);
+        root.setImportantForAutofill(View.IMPORTANT_FOR_AUTOFILL_NO_EXCLUDE_DESCENDANTS);
+        getWindow().getDecorView().setSystemUiVisibility(
+            View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR);
+        getWindow().setStatusBarColor(Color.WHITE);
+        getWindow().setNavigationBarColor(Color.WHITE);
+        if (Build.VERSION.SDK_INT >= 30) {
+            getWindow().setDecorFitsSystemWindows(false);
+            root.setOnApplyWindowInsetsListener((view, windowInsets) -> {
+                Insets insets = windowInsets.getInsets(WindowInsets.Type.systemBars()
+                    | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime());
+                view.setPadding(insets.left, insets.top, insets.right, insets.bottom);
+                return WindowInsets.CONSUMED;
+            });
+        }
+        page = new WebView(this);
+        page.setSaveEnabled(false);
+        WebSettings settings = page.getSettings();
+        settings.setJavaScriptEnabled(true);
+        // Bundled android_asset resources are accessible even with file access off.
+        settings.setAllowFileAccess(false);
+        settings.setAllowContentAccess(false);
+        settings.setAllowFileAccessFromFileURLs(false);
+        settings.setAllowUniversalAccessFromFileURLs(false);
+        settings.setBlockNetworkLoads(true);
+        settings.setCacheMode(WebSettings.LOAD_NO_CACHE);
+        settings.setUseWideViewPort(true);
+        settings.setBuiltInZoomControls(true);
+        settings.setDisplayZoomControls(false);
+        page.setWebChromeClient(new WebChromeClient());
+        page.setWebViewClient(new WebViewClient() {
+            @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+                Uri uri = request.getUrl();
+                if (APP.equals(uri.buildUpon().fragment(null).build().toString())) return false;
+                if (request.isForMainFrame() && request.hasGesture() && PAPER.equals(uri.toString())) {
+                    try {
+                        startActivity(new Intent(Intent.ACTION_VIEW, uri).addCategory(Intent.CATEGORY_BROWSABLE));
+                    } catch (ActivityNotFoundException ex) {
+                        Toast.makeText(MainActivity.this, "Không tìm thấy trình duyệt.", Toast.LENGTH_SHORT).show();
+                    }
+                }
+                return true;
+            }
+        });
+        root.addView(page);
+        setContentView(root);
+        page.loadUrl(APP);
+    }
+
+    @Override public void onBackPressed() {
+        // A dialog may have its own navigation (ICU tool → group → list).
+        page.evaluateJavascript("(function(){var d=document.querySelector('dialog[open]');"
+            + "if(!d)return false;d.dispatchEvent(new Event('cancel',{cancelable:true}));return true})()",
+            handled -> {
+                if (page == null || "true".equals(handled)) return;
+                if (page.canGoBack()) page.goBack();
+                else finish();
+            });
+    }
+
+    @Override protected void onDestroy() {
+        if (page != null) {
+            ((FrameLayout) page.getParent()).removeView(page);
+            page.destroy();
+            page = null;
+        }
+        super.onDestroy();
+    }
+}

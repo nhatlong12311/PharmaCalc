@@ -16,7 +16,7 @@ export function evaluate(calc, raw={}) {
       continue;
     }
     if(f.choices){
-      if(!Object.hasOwn(f.choices,input)) throw Error('Kiểm tra lựa chọn '+f.label+'.');
+      if(!Object.prototype.hasOwnProperty.call(f.choices,input)) throw Error('Kiểm tra lựa chọn '+f.label+'.');
       parsed[f.key]=input;
       continue;
     }

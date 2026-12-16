@@ -54,6 +54,46 @@ test('Colistin · hệ số nữ theo đơn vị, bỏ dữ liệu ẩn',()=>{
   assertDaily(run({...book,input:'direct',mg:0,weight:0,crcl:60}),275,8.35)
 })
 
+test('Colistin · nhắc kiểm tra nhầm đơn vị creatinin, không tự thay đơn vị',()=>{
+  const low=run({...book,unit:'si',si:'1,4'})
+  assert.match(low.warnings.join(' '),/nhầm đơn vị.*\(µmol\/L\)/)
+  close(value(low,'CrCl dùng để tính'),80*68.8796*1.23/1.4)
+  assertDaily(low,360,10.9)
+  assert.throws(()=>run({...book,mg:124}),/nhầm đơn vị.*\(mg\/dL\).*dưới 5/)
+  const high=run({...book,method:'garonzik',target:2,mg:124})
+  assert.match(high.warnings.join(' '),/nhầm đơn vị.*\(mg\/dL\)/)
+  for(const input of [book,{...book,si:1},{...book,unit:'si',si:124,mg:124},{crcl:55,mg:124}])
+    assert.doesNotMatch(run(input).warnings.join(' '),/nhầm đơn vị|sát mốc/)
+})
+
+test('Colistin · hệ số SI làm tròn đổi bậc liều, giữ công thức theo đơn vị đã chọn',()=>{
+  for(const [sex,mg,si,under,over] of [
+    ['M','3,83','338,572','mg','si'],
+    ['F','3,12','275,808','si','mg']
+  ]){
+    const input={...book,sex,mg,si}
+    const low=run({...input,unit:under}),high=run({...input,unit:over})
+    assertDaily(low,160,4.85)
+    assertDaily(high,175,5.3)
+    const units={mg:'mg/dL',si:'µmol/L'}
+    for(const [r,unit] of [[low,under],[high,over]]){
+      const warning=r.warnings.join(' ')
+      assert.match(warning,/mốc 20 mL\/phút.*hệ số SI.*hai bậc liều/)
+      assert.ok(warning.includes('<20 theo '+units[under]+' và ≥20 theo '+units[over]))
+      assert.ok(warning.includes('('+units[unit]+')'))
+    }
+    assert.doesNotMatch(run({...input,method:'garonzik',target:2}).warnings.join(' '),/sát mốc/)
+  }
+})
+
+test('Colistin · chênh lệch ở mốc 5 giữ nguyên khoảng không có liều',()=>{
+  const p={...book,mg:'15,32',si:'1354,288'}
+  assert.throws(()=>run(p),/mốc 5 mL\/phút.*dưới 5/)
+  const r=run({...p,unit:'si'})
+  assertDaily(r,145,4.4)
+  assert.match(r.warnings.join(' '),/mốc 5 mL\/phút.*dưới 5/)
+})
+
 test('Colistin · mốc CrCl đồng thuận, giữ riêng MIU trong sổ tay',()=>{
   const intervals=[
     [5,10,145,4.4],[10,20,160,4.85],[20,30,175,5.3],

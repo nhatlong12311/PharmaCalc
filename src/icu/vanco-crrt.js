@@ -7,6 +7,11 @@ import {continuous,usesFilter,usesUrine} from './vanco-fields.js';
 const day='mg/24 giờ',aucUnit='mg·giờ/L',clUnit='L/giờ',rateUnit='mg/giờ';
 const fmt=n=>n.toLocaleString('vi-VN',{maximumFractionDigits:2,useGrouping:false});
 const range=(a,b)=>a===b?fmt(a):fmt(a)+'–'+fmt(b);
+function minimumMinutes(mg,floor=60){
+  // 80.4 kg × 25 mg/kg can evaluate to 2010.0000000000002 mg.
+  const minutes=mg/10;
+  return Math.max(floor,Math.ceil(minutes-Number.EPSILON*minutes));
+}
 function positive(x){
   if(!(x>0&&Number.isFinite(x)))throw Error('Không tính được kết quả dương, hữu hạn. Kiểm tra lại đơn vị và dữ liệu.');
   return x;
@@ -31,7 +36,7 @@ function predictedClearance(p,details,warnings){
     if(f.downtime>0)warnings.push('CL quả lọc đã tính theo thời gian chạy trung bình. Khi máy ngừng, nồng độ có thể tăng nếu bơm vẫn chạy. Cần đánh giá lại ngay.');
   }
   if(usesUrine(p)){
-    const crcl=urinaryCrcl(p,warnings);
+    const crcl=urinaryCrcl(p,warnings,{beforeStop:p.vStage==='stop'});
     base=(3.66+0.689*crcl)*0.06;
     details.push(['CrCl niệu',crcl,'mL/phút',2],['CL ngoài quả lọc (Matzke)',base,clUnit,4]);
   }else{
@@ -87,7 +92,7 @@ function alternative(p,ci,cl,strength,warnings){
     if(strength)rows.push(['Bơm theo liều đối chiếu',daily/24/strength,'mL/giờ',2]);
     rows.push(['Css dự kiến',auc/24,'mg/L',2]);
   }else{
-    const minutes=Math.ceil(Math.max(60,p.planDose/10));
+    const minutes=minimumMinutes(p.planDose);
     if(minutes>=p.planInterval*60)throw Error('Thời gian truyền tối thiểu phải ngắn hơn khoảng liều dự kiến.');
     rows.push(['Phương án đã nhập',fmt(p.planDose)+' mg mỗi '+fmt(p.planInterval)+' giờ']);
     rows.push(['Truyền ít nhất mỗi lần',minutes,'phút',0]);
@@ -114,7 +119,7 @@ export function vancomycinResult(p){
     const lower=ci?480:400;
     const band=r.auc<lower?'Dưới':r.auc>600?'Trên':'Trong';
     aucStatus={tone:band==='Trong'?'ok':'review',label:band+' khoảng '+lower+'–600 mg·giờ/L'};
-    rows.push(['AUC₂₄ từ nồng độ đo',r.auc,aucUnit,1]);
+    rows.push(['AUC₂₄ từ nồng độ đo',r.auc,aucUnit,1,[lower,600]]);
     chart=ci?{kind:'continuous',css:p.css,cssTarget:p.cssTarget}:
       {kind:'intermittent',peak:r.peak,trough:r.trough,ke:r.ke,interval:p.interval,infusion:p.infusion,c1:p.c1,c2:p.c2,t1:p.t1,t2:p.t2};
     if(within)details.push(['Tốc độ lý thuyết theo Css đã chọn',theoretical/24,rateUnit,2]);
@@ -135,7 +140,13 @@ export function vancomycinResult(p){
   if(initial){
     const low=Math.min(3000,20*p.vWeight), high=Math.min(3000,25*p.vWeight);
     rows.push(['Liều nạp tham khảo',range(low,high),'mg']);
-    if(high>=25*p.vWeight)details.push(['Thời gian truyền ở mức 25 mg/kg','Ít nhất 2–3 giờ, tuân thủ giới hạn 10 mg/phút']);
+    details.push(['Truyền nạp '+fmt(low)+' mg tối thiểu',minimumMinutes(low),'phút',0]);
+    if(high!==low){
+      const fullLoad=high===25*p.vWeight;
+      const minutes=minimumMinutes(high,fullLoad?120:60);
+      details.push(['Truyền nạp '+fmt(high)+' mg tối thiểu',minutes,'phút',0]);
+      if(fullLoad)details.push(['Giới hạn khi nạp 25 mg/kg','Tài liệu nêu ít nhất 2–3 giờ. Kéo dài hơn nếu cần để không vượt 10 mg/phút.']);
+    }
     if(high===3000)warnings.push('Đã áp dụng mức tối đa 3000 mg cho liều nạp.');
     if(!ci&&r.intensity>=20&&r.intensity<=25)
       details.push(['Tham khảo theo cân nặng ở mức lọc 20–25 mL/kg/giờ',range(7.5*p.vWeight,10*p.vWeight),'mg mỗi 12 giờ']);

@@ -34,6 +34,37 @@ const fields=[
 const display=x=>Number(x.toFixed(2)).toLocaleString('vi-VN',{useGrouping:false,maximumFractionDigits:2});
 const daily=(dose,miu=dose/33)=>[['Duy trì trong 24 giờ',dose,'mg CBA/ngày',2],['Tương đương khoảng',miu,'MIU/ngày',3]];
 const loading=[['Liều nạp theo đồng thuận','300 mg CBA (≈ 9 MIU)'],['Thời gian truyền liều nạp','0,5–1 giờ'],['Duy trì lần đầu','12–24 giờ sau liều nạp']];
+const noDose='Sổ tay không có liều tra bảng cho CrCl lớn hơn 0 và dưới 5 mL/phút.';
+// Correct floating point cancellation only within a few ULPs of a positive
+// lookup threshold. Never round an entered CrCl before selecting the row.
+function atBoundary(crcl){
+  const boundary=cmsTable.find(([x])=>x>0 && Math.abs(crcl-x)<=8*Number.EPSILON*x);
+  return boundary ? boundary[0] : crcl;
+}
+function estimatedCrcl(p,adj,warnings){
+  const inMg=p.unit==='mg',scr=p[p.unit];
+  const unit=inMg?'mg/dL':'µmol/L';
+  // Use the same input range as the main CrCl calculator as a warning only.
+  if(inMg ? scr<0.1||scr>25 : scr<8.84||scr>2210)
+    warnings.push('Creatinin huyết thanh ngoài khoảng nhập của bộ tính CrCl. Có thể nhầm đơn vị mg/dL và µmol/L. Đối chiếu đơn vị đã chọn ('+unit+') với phiếu xét nghiệm.');
+  const factor=(140-p.age)*adj;
+  const mg=atBoundary(factor*((p.sex==='F'?0.85:1)/72)/(inMg?scr:scr/88.4));
+  const si=atBoundary(factor*(p.sex==='F'?1.04:1.23)/(inMg?scr*88.4:scr));
+  // Only the result for the selected unit enters the dose calculation.
+  const selected=inMg?mg:si;
+  if(p.method==='consensus'){
+    const split=cmsTable.find(([x])=>x>0 && (mg>=x)!==(si>=x));
+    if(split){
+      const threshold=split[0];
+      const below=mg<si?'mg/dL':'µmol/L',above=mg<si?'µmol/L':'mg/dL';
+      warnings.push('CrCl sát mốc '+threshold+' mL/phút. Do hệ số SI làm tròn, CrCl <'+threshold+' theo '+below+' và ≥'+threshold+' theo '+above+'. '+
+        (threshold===5?'':'Hai kết quả thuộc hai bậc liều khác nhau. ')+
+        'Kiểm tra lại đơn vị đã chọn ('+unit+') trước khi chọn liều.');
+      if(threshold===5 && selected>=5)warnings.push(noDose);
+    }
+  }
+  return selected;
+}
 function compute(p){
   const warnings=[],rows=[],info=[];
   if(p.rrt!=='none'){
@@ -76,12 +107,7 @@ function compute(p){
     info.push(['IBW theo sổ tay',ibw,'kg',2]);
     if(estimate(p)){
       const adj=ibw+0.4*(p.weight-ibw);
-      const coef=p.unit==='mg'?(p.sex==='F'?0.85:1)/72:(p.sex==='F'?1.04:1.23);
-      crcl=(140-p.age)*adj*coef/p[p.unit];
-      // Correct floating point cancellation only within a few ULPs of a positive
-      // lookup threshold. Never round an entered CrCl before selecting the row.
-      const boundary=cmsTable.find(([x])=>x>0 && Math.abs(crcl-x)<=8*Number.EPSILON*x);
-      if(boundary)crcl=boundary[0];
+      crcl=estimatedCrcl(p,adj,warnings);
       info.push(['AdjBW tính CrCl',adj,'kg',2]);
     }
   }
@@ -96,11 +122,11 @@ function compute(p){
     if(dose>360)warnings.push('Kết quả phương trình vượt 360 mg CBA/ngày, là mức cao nhất trong bảng đồng thuận cho người không lọc máu. Cần thẩm định lại.');
     warnings.push('Ước tính riêng theo Garonzik. Không phối hợp với bảng đồng thuận hoặc liều theo nhãn.');
   }else{
-    if(crcl>0&&crcl<5)throw Error('Sổ tay chỉ có hàng CrCl bằng 0 và từ 5 mL/phút trở lên. Không có liều tra bảng cho CrCl lớn hơn 0 và dưới 5 mL/phút.');
+    if(crcl>0&&crcl<5)throw Error([...warnings,noDose].join(' '));
     const index=cmsTable.findIndex(([lower])=>crcl>=lower);
     const [lower,dose,miu]=cmsTable[index];
     const range=lower===0?'0':index===0?'≥90':lower+' đến <'+cmsTable[index-1][0];
-    const crclRow=info.at(-1);
+    const crclRow=info[info.length-1];
     // Make sure a value immediately below a threshold never looks like the next band.
     if(index>0 && crcl>0 && Number(crcl.toFixed(3))>=cmsTable[index-1][0])
       crclRow[1]='<'+cmsTable[index-1][0];

@@ -1,7 +1,8 @@
-import {useEffect, useLayoutEffect, useRef, useState} from 'react';
+import {useLayoutEffect, useRef, useState} from 'react';
 import {Activity,ArrowLeft,BookOpen,Brain,ClipboardList,ListChecks,ShieldCheck,Stethoscope,ChevronDown,ChevronRight,ClipboardCheck,Droplets,FlaskConical,HeartPulse,Pill,Search,SquareFunction,Weight,X} from 'lucide-react';
 import {handbookGroups,matchesText,searchGroups} from './catalog.js';
 import {scoreGroups} from './scores/index.js';
+import {useModal} from '../parts.jsx';
 import {IcuCalculator,Source} from './Calculator.jsx';
 
 const icons={
@@ -52,12 +53,7 @@ export function Drawer({onClose,tool,choose,...props}){
     else if(scores)browseScores(false);
     else onClose();
   }
-  useEffect(()=>{
-    const el=ref.current;
-    el.showModal();
-    document.body.classList.add('no-scroll');
-    return ()=>{el.close();document.body.classList.remove('no-scroll')};
-  },[]);
+  useModal(ref);
   useLayoutEffect(()=>{
     if(body.current)body.current.scrollTop=tool?0:lastPosition.current;
     main.current?.focus({preventScroll:true});

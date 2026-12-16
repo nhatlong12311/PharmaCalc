@@ -9,7 +9,13 @@ import { crrtExample } from './crrt-form.js';
 import { cmsTable } from './colistin.js';
 
 const nvi=(n,digits=1)=>n.toLocaleString('vi-VN',{maximumFractionDigits:digits,useGrouping:false});
-function reading([,value,unit,d=1]){
+function reading([,value,unit,d=1,bounds]){
+  // Avoid displaying an out-of-range AUC as exactly on the boundary.
+  if(bounds){
+    const [low,high]=bounds;
+    if(value<low && Number(value.toFixed(d))===low)return '<'+low;
+    if(value>high && Number(value.toFixed(d))===high)return '>'+high;
+  }
   if(typeof value!=='number')return value;
   if(value!==0 && Math.abs(value)<0.5*10**(-d))return value.toPrecision(3).replace('.',',');
   return nvi(value,d);
@@ -162,6 +168,8 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
         subtitle:result[0]+' · '+reading(result)+' '+(result[2]||'')});
       requestAnimationFrame(()=>report.current?.scrollIntoView({block:'nearest'}));
     }catch(err){
+      const more=form.current?.querySelector('.vanco-options');
+      if(more && [...more.querySelectorAll('input')].some(input=>input.value.trim()))more.open=true;
       save({p,hasExample,error:err.message||'Không thể tính. Kiểm tra lại các giá trị.'});
       requestAnimationFrame(()=>form.current?.querySelector('[role="alert"]')?.scrollIntoView({block:'nearest'}));
     }

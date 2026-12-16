@@ -52,6 +52,22 @@ test('Vancomycin CRRT §2, §6 · đơn vị CL, liều nạp, Sc và khoảng d
   }
 });
 
+test('Vancomycin CRRT §3.1 · thời gian truyền tối thiểu cho từng đầu khoảng liều nạp',()=>{
+  for(const mode of ['ci','ii']){
+    const standard=run(mode,'initial');
+    assert.equal(details(standard,'Truyền nạp 1600 mg tối thiểu'),160);
+    assert.equal(details(standard,'Truyền nạp 2000 mg tối thiểu'),200);
+    const light=run(mode,'initial',{vWeight:30});
+    assert.equal(details(light,'Truyền nạp 600 mg tối thiểu'),60);
+    assert.equal(details(light,'Truyền nạp 750 mg tối thiểu'),120);
+    assert.equal(details(run(mode,'initial',{vWeight:71}),'Truyền nạp 1775 mg tối thiểu'),178);
+    assert.equal(details(run(mode,'initial',{vWeight:'80,4'}),'Truyền nạp 2010 mg tối thiểu'),201);
+    const capped=run(mode,'initial',{vWeight:160});
+    assert.equal(details(capped,'Truyền nạp 3000 mg tối thiểu'),300);
+    assert.equal(capped.details.filter(([name])=>name.startsWith('Truyền nạp')).length,1);
+  }
+});
+
 test('Vancomycin CRRT · hiệu chỉnh pha loãng và thời gian đúng một lần, dùng CrCl niệu',()=>{
   const r=run('ci','initial',{flowMode:'parts',dialysate:1000,replacement:1000,net:100,hours:20,
     dilution:'pre',blood:200,hct:30,preFlow:1000,renal:'collection',creatinineUnit:'si',
@@ -76,6 +92,18 @@ test('Vancomycin CRRT §5 · đổi trạng thái lọc không cộng hoặc tr�
   near(evaluate(crrt,prior).rows[0][1],205);
   near(evaluate(crrt,{...prior,clSource:'auc',priorDose:1200,priorAuc:500}).rows[0][1],465);
   for(const priorCl of [1,1.47])assert.throws(()=>evaluate(crrt,{...prior,priorCl}),/CL thực phải lớn hơn/);
+});
+
+test('Vancomycin CRRT §5 · thu CrCl niệu trong 2–6 giờ khi ngừng lọc',()=>{
+  const collection=duration=>({renal:'collection',volume:25*duration,duration,ucr:37.44,scr:1});
+  for(const duration of [2,4,6]){
+    const r=run('ii','stop',collection(duration));
+    near(details(r,'CrCl niệu'),15.6);
+    assert.ok(!r.warnings.some(w=>w.includes('nước tiểu')));
+  }
+  assert.throws(()=>run('ii','stop',collection(1.9)),/2 giờ/);
+  assert.ok(run('ci','stop',collection(8)).warnings.some(w=>w.includes('2–6 giờ')));
+  assert.ok(run('ci','initial',collection(4)).warnings.some(w=>w.includes('dưới 8 giờ')));
 });
 
 test('Vancomycin CRRT §6.2 · AUC và tốc độ đo, bơm ở liều lý thuyết và phương án riêng',()=>{

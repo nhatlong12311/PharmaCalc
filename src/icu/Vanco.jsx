@@ -9,7 +9,7 @@ function stageHint(p){
       'Chỉ dùng Css khi đã ổn định, máy chạy đều và dịch thải không đổi. Lấy mẫu ở vị trí khác nòng truyền vancomycin.':
       'Chỉ tính ở trạng thái ổn định, cùng khoảng liều và không có liều xen giữa. Thanh thải phải ổn định.';
     case 'start':return 'Dùng TDM trước khi bắt đầu lọc và thông số máy mới. Chỉ tính liều duy trì.';
-    case 'stop':return 'Ưu tiên CrCl niệu có định giờ trước ngừng. Nếu dùng CL từ TDM, cần thông số máy tại thời điểm đo trước ngừng.';
+    case 'stop':return 'Ưu tiên đo CrCl từ mẫu nước tiểu thu trong 2–6 giờ trước khi ngừng CRRT. Nếu dùng CL từ TDM, cần thông số máy tại thời điểm đo trước ngừng.';
     default:return 'Dành cho người lớn đang CRRT. Đo nồng độ trong 24 giờ đầu để đánh giá lại liều.';
   }
 }

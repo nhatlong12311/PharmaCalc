@@ -40,7 +40,7 @@ function dilutionFactor(p, flow, warnings) {
  * CrCl niệu (mL/phút). ucr và scr cùng đơn vị (mg/dL hoặc µmol/L).
  * Nếu mẫu dùng hai đơn vị khác nhau, nơi gọi phải quy đổi trước.
  */
-export function urinaryCrcl(p, warnings = []) {
+export function urinaryCrcl(p, warnings = [], {beforeStop = false} = {}) {
   if (p.renal === 'anuria') return 0;
   if (p.renal === 'known') return nonnegative(p.crcl, 'CrCl niệu đo được');
   if (p.renal !== 'collection') throw Error('Chọn cách xác định chức năng thận tồn dư.');
@@ -49,7 +49,12 @@ export function urinaryCrcl(p, warnings = []) {
   positive(p.ucr, 'Creatinin niệu');
   positive(p.scr, 'Creatinin máu');
   if (p.duration < 2) throw Error('Thời gian thu nước tiểu phải từ 2 giờ trở lên.');
-  if (p.duration < 8) warnings.push('Mẫu nước tiểu dưới 8 giờ. Kiểm tra độ đầy đủ của mẫu và cân nhắc đo lại.');
+  if (beforeStop) {
+    // Vancomycin §5 specifies a shorter timed collection when stopping CRRT.
+    if (p.duration > 6) warnings.push('Thời gian thu nước tiểu vượt 6 giờ. Khi ngừng CRRT, tài liệu khuyến nghị thu trong 2–6 giờ, tốt nhất trước khi ngừng.');
+  } else if (p.duration < 8) {
+    warnings.push('Mẫu nước tiểu dưới 8 giờ. Kiểm tra độ đầy đủ của mẫu và cân nhắc đo lại.');
+  }
   const concentrationRatio = p.ucr / p.scr;
   return positive(concentrationRatio * p.volume / (60 * p.duration), 'CrCl niệu');
 }
