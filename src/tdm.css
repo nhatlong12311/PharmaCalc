@@ -134,3 +134,19 @@ p.tiny{margin-top:13px}
  .auc-windows thead th{font-size:11px}
  .auc-title,.auc-title span{font-size:13px}
 }
+
+.tdm-settings{flex-wrap:wrap;row-gap:9px}
+.tdm-advanced,.tdm-regimen{flex:1 0 100%;min-width:0}
+.tdm-advanced{border-top:1px solid var(--line);padding-top:5px}
+.tdm-advanced summary,.tdm-regimen{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--dark)}
+.tdm-advanced summary{cursor:pointer;min-height:40px;list-style:none}
+.tdm-advanced summary::-webkit-details-marker{display:none}
+.tdm-advanced summary span{margin-left:auto;color:var(--muted);font-size:13px}
+.tdm-advanced[open] summary svg:last-child{transform:rotate(180deg)}
+.tdm-regimen{justify-content:space-between;flex-wrap:wrap}
+@media(max-width:800px){
+ .tdm-advanced,.tdm-regimen{flex:auto}
+ .tdm-regimen .drug-tabs,.tdm-settings>.select,.tdm-settings select{width:100%}
+ .tdm-advanced .drug-tabs,.tdm-regimen .drug-tabs{display:flex}
+ .tdm-advanced button,.tdm-regimen button{flex:1;padding:0 3px}
+}

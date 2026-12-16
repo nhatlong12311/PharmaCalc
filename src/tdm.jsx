@@ -7,21 +7,32 @@ import { tdmBook } from './tdm-handbook.js';
 export function TdmSettings({selectDrug,selectMode}){
   const {mode,drug}=useForm();
   const van=isVanco(mode);
-  const models=van?['v-emp','v-2']:['a-start','a-once','a-trad'];
+  const book=mode.includes('-book-'),start=isInitial(mode);
+  const original=van?['v-emp','v-2']:['a-start','a-once'];
   const handbook=van?['v-book-start','v-book-two']:['a-book-start','a-book-two'];
+  const modes=book?handbook:original;
   return <div className="tdm-settings panel">
     <div className="drug-tabs" role="group" aria-label="Thuốc theo dõi">{Object.entries(drugs).map(([key,name])=>
       <button key={key} onClick={()=>selectDrug(key)} aria-pressed={drug===key}>{name}</button>)}</div>
     <div className="select">
-      <select aria-label="Chế độ tính" value={mode} onChange={e=>selectMode(e.target.value)}>
-        <optgroup label="Sổ tay ICU">
-          {handbook.map(k=><option key={k} value={k}>{titles[k]}</option>)}
-        </optgroup>
-        <optgroup label="Mô hình gốc · Mô phỏng">
-          {models.map(k=><option key={k} value={k}>{titles[k]} · Mô hình gốc</option>)}
-        </optgroup>
+      <select aria-label="Chế độ tính" value={start?modes[0]:modes[1]} onChange={e=>selectMode(e.target.value)}>
+        <option value={modes[0]}>Liều khởi đầu</option>
+        <option value={modes[1]}>Hai nồng độ</option>
       </select><ChevronDown size={18}/>
     </div>
+    {!van&&!book&&!start&&<div className="tdm-regimen">
+      <span>Chế độ dùng thuốc</span>
+      <div className="drug-tabs" role="group" aria-label="Chế độ dùng thuốc">
+        {['a-once','a-trad'].map(k=><button key={k} aria-pressed={mode===k} onClick={()=>selectMode(k)}>{titles[k]}</button>)}
+      </div>
+    </div>}
+    <details className="tdm-advanced" key={drug}>
+      <summary><SlidersHorizontal size={16}/>Nâng cao <span>{book?'Sổ tay ICU':'PharmaDesk gốc'}</span><ChevronDown size={16}/></summary>
+      <div className="drug-tabs" role="group" aria-label="Mô hình TDM">
+        <button aria-pressed={!book} onClick={()=>book&&selectMode(original[start?0:1])}>PharmaDesk gốc</button>
+        <button aria-pressed={book} onClick={()=>!book&&selectMode(handbook[start?0:1])}>Sổ tay ICU</button>
+      </div>
+    </details>
   </div>
 }
 

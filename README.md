@@ -95,7 +95,7 @@ Tham khảo Cockcroft DW, Gault MH. Prediction of creatinine clearance from seru
 
 ### Sổ tay ICU
 
-Mặc định dùng các mục 3–5 trong sổ tay. Hai chế độ cho từng thuốc là khởi đầu và hai mẫu. Sau khi sửa dữ liệu, cần xác nhận lại điều kiện áp dụng ở các biểu mẫu có ô xác nhận. Kết quả được lưu kèm tên thuốc và mô hình trong lịch sử của phiên làm việc.
+Mở **Nâng cao → Sổ tay ICU** để dùng các mục 3–5 trong sổ tay. Hai chế độ cho từng thuốc là khởi đầu và hai mẫu. Sau khi sửa dữ liệu, cần xác nhận lại điều kiện áp dụng ở các biểu mẫu có ô xác nhận. Kết quả được lưu kèm tên thuốc và mô hình trong lịch sử của phiên làm việc.
 
 - **Vancomycin** dùng CrCl tuyệt đối và cân nặng thực khi khởi đầu. Với hai mẫu ổn định, tính thời điểm từ **cuối truyền**. AUC trong khi truyền dùng diện tích hình thang. AUC sau truyền dùng đường thải trừ bậc nhất. Biểu đồ đổi cả hai thời điểm sang giờ kể từ **đầu truyền**.
 - **Gentamicin** khởi đầu theo Hartford ngoài nhãn, cần kiểm tra tiêu chuẩn loại trừ. **Amikacin** tách phác đồ theo nhãn với liều đầu trong sốc nhiễm khuẩn. Sổ tay không ấn định cách chọn cân nặng cho mục amikacin nên biểu mẫu yêu cầu cân nặng tính liều đã xác nhận.
@@ -103,7 +103,7 @@ Mặc định dùng các mục 3–5 trong sổ tay. Hai chế độ cho từng 
 
 ### Mô hình PharmaDesk gốc
 
-Các mô hình mô phỏng cũ nằm ở nhóm riêng trong danh sách chế độ. Chúng có thể cho kết quả khác sổ tay do giả định dược động học khác nhau.
+PharmaDesk gốc là mô hình mặc định khi mở TDM hoặc đổi thuốc. Chọn **Liều khởi đầu** hoặc **Hai nồng độ**. Với gentamicin và amikacin ở chế độ hai nồng độ, chọn thêm **Một lần/ngày** hoặc **Truyền thống**. Chúng có thể cho kết quả khác sổ tay do giả định dược động học khác nhau.
 
 Khi nhấn **Tính TDM**, ứng dụng hiển thị AUC₂₄ ở trạng thái ổn định và biểu đồ nồng độ theo thời gian. Với vancomycin, ứng dụng hiển thị thêm AUC 0–24 giờ và 24–48 giờ khi mô hình có đủ dữ liệu. Khoảng thời gian này tính từ đầu từng phác đồ. Khi dùng cùng liều duy trì, AUC₂₄ ổn định có thể giống nhau dù AUC ngày đầu khác nhau do liều nạp.
 

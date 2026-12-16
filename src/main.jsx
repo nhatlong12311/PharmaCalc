@@ -46,7 +46,7 @@ function Help({onClose}){
     <p>Mặc định chọn cân nặng theo BMI như mục 1 của sổ tay. Dưới 18,5 dùng cân nặng thực, từ 18,5 đến dưới 25 dùng cân nặng lý tưởng, từ 25 dùng cân nặng hiệu chỉnh. Kiểm tra chiều cao, đơn vị creatinin và loại cân nặng trước khi tính. Nhập số không tách hàng nghìn.</p>
     <h3>TDM thuốc</h3>
     <p>Chọn thuốc và chế độ tính. Với hai nồng độ, nhập thời gian tính từ lúc <b>kết thúc</b> truyền vancomycin hoặc lúc <b>bắt đầu</b> truyền aminoglycosid. Hai mẫu phải thuộc cùng pha thải trừ.</p>
-    <p>Chế độ mặc định theo sổ tay ICU mục 4–5. Với hai mẫu vancomycin, AUC tính theo hình thang trong khi truyền và tích phân sau truyền. Mô hình PharmaDesk gốc có giả định và cách tính riêng. Kiểm tra điều kiện lấy mẫu và quy trình tại cơ sở trước khi diễn giải.</p>
+    <p>Mặc định dùng mô hình PharmaDesk gốc. Để đối chiếu, mở Nâng cao và chọn Sổ tay ICU. Với hai mẫu vancomycin theo sổ tay, AUC tính theo hình thang trong khi truyền và tích phân sau truyền. Mô hình PharmaDesk gốc có giả định và cách tính riêng. Kiểm tra điều kiện lấy mẫu và quy trình tại cơ sở trước khi diễn giải.</p>
     <h3>Liều Colistin</h3>
     <p>Chọn phương thức lọc máu trước khi tính. Với người không lọc máu, chọn riêng đồng thuận 2019, Garonzik hoặc nhãn FDA. Xác nhận đơn vị của lọ thuốc và liều nạp đã dùng. Kết quả chưa phải chỉ định kê đơn.</p>
     <h3>Tra thuốc</h3>
@@ -89,7 +89,7 @@ function scrollToReport(ref){
 
 function App(){
   const [page,setPage]=useState(getRoute);
-  const [mode,setMode]=useState('v-book-start'),[drug,setDrug]=useState('vanco');
+  const [mode,setMode]=useState('v-emp'),[drug,setDrug]=useState('vanco');
   const [forms,setForms]=useState({}),[modal,setModal]=useState('');
   const [history,setHistory]=useState([]);
   const [tool,choose]=useState(null);
@@ -115,7 +115,7 @@ function App(){
   },[]);
   const selectDrug=d=>{
     setDrug(d);
-    if(d!==drug || (d==='vanco')!==isVanco(mode))setMode(d==='vanco'?'v-book-start':'a-book-start');
+    if(d!==drug || (d==='vanco')!==isVanco(mode))setMode(d==='vanco'?'v-emp':'a-start');
   };
   function update(values) {
     const next={...p,...values};
