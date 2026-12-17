@@ -13,7 +13,7 @@ async function matches(bytes,file){
 
 // All metadata and bodies come from the same validated edition. Never trust
 // bytes from disk (or a stale response) without checking the content hash.
-export async function openCatalog(info,progress,signal,cache=globalThis.location?libraryCache():null){
+export async function openCatalog(info,progress,signal,cache=globalThis.location?libraryCache():null,embeddedReader){
   if(!globalThis.crypto?.subtle)throw new DownloadError('Mở trang bằng HTTPS để kiểm tra tệp.');
   async function read(file,abort){
     if(!validFile(file))throw invalid();
@@ -21,9 +21,13 @@ export async function openCatalog(info,progress,signal,cache=globalThis.location
     const saved=await cache?.read(hash).catch(()=>null);
     abort?.throwIfAborted();
     if(await matches(saved,file))return JSON.parse(new TextDecoder().decode(saved));
-    const res=await fetch('./'+hash+'.json',{signal:abort,cache:'no-store',redirect:'error'});
-    if(res.status!==200||res.headers.has('Content-Range'))throw new DownloadError('Không tải được dữ liệu thư viện.');
-    const bytes=await res.arrayBuffer();
+    let bytes;
+    if(embeddedReader)bytes=await embeddedReader(file,abort);
+    else{
+      const res=await fetch('./'+hash+'.json',{signal:abort,cache:'no-store',redirect:'error'});
+      if(res.status!==200||res.headers.has('Content-Range'))throw new DownloadError('Không tải được dữ liệu thư viện.');
+      bytes=await res.arrayBuffer();
+    }
     if(!await matches(bytes,file))throw new DownloadError('Dữ liệu không khớp. Hãy tải lại trang.');
     abort?.throwIfAborted();
     const value=JSON.parse(new TextDecoder().decode(bytes));

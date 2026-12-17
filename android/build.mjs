@@ -13,7 +13,8 @@ const {version}=JSON.parse(readFileSync('package.json','utf8'));
 const run=(file,args,env={})=>execFileSync(file,args,{stdio:'inherit',env:{...process.env,...env}});
 const android=(name,...args)=>run(join(tools,name),args);
 const manifest='android/AndroidManifest.xml';
-const standalone=process.env.PHARMA_PRIVATE_HTML==='1'?'private-library/PharmaDesk.html':'dist/PharmaDesk.html';
+const standalone=process.env.PHARMA_STANDALONE||
+  (process.env.PHARMA_PRIVATE_HTML==='1'?'private-library/PharmaDesk.html':'dist/PharmaDesk.html');
 const minSdk=readFileSync(manifest,'utf8').match(/android:minSdkVersion="(\d+)"/)[1];
 
 function signingKey(){

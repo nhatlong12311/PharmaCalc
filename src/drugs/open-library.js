@@ -1,6 +1,7 @@
-// Archives are ordinary ZIPs on a private static host. Splitting is only for
+// Archives are ordinary ZIPs on the static host. Splitting is only for
 // the host's per-file limit. The hash checks integrity, it is not a password.
-import {DownloadError,readOcr} from './bundle.js';
+import {Uint8ArrayReader,Uint8ArrayWriter,ZipReader} from '@zip.js/zip.js/lib/zip-core.js';
+import {DownloadError,fromBase64,readOcr} from './bundle.js';
 import {openCatalog} from './lazy-library.js';
 
 export async function readArchive(info,progress,signal){
@@ -26,11 +27,27 @@ export async function readArchive(info,progress,signal){
   return zip;
 }
 
+// The downloadable HTML and APK contain one small ZIP per JSON file.
+// Read only the requested group, even when reopening the app offline.
+async function readEmbedded(file,signal){
+  const data=document.getElementById('rx-'+file.sha256)?.textContent;
+  if(!data)throw new DownloadError('Không tải được dữ liệu thư viện.');
+  const reader=new ZipReader(new Uint8ArrayReader(fromBase64(data)),{useWebWorkers:false});
+  try{
+    const [entry,other]=await reader.getEntries();
+    if(!entry||other||entry.encrypted||entry.filename!==file.sha256+'.json'||entry.uncompressedSize!==file.size)
+      throw new DownloadError('Gói dữ liệu không đúng kích thước.');
+    const bytes=await entry.getData(new Uint8ArrayWriter(),{signal,checkCrc32:true});
+    return bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength);
+  }finally{await reader.close()}
+}
+
 export async function openLibrary(element,progress,signal){
-  const {archive,extra,catalog}=JSON.parse(element.textContent);
+  const {archive,extra,catalog,inline,standalone}=JSON.parse(element.textContent);
   if(catalog){
-    const book=await openCatalog(catalog,progress,signal);
-    return {...book,embedded:true,archive,extra};
+    const book=inline?await openCatalog(catalog,progress,signal,null,readEmbedded):
+      await openCatalog(catalog,progress,signal);
+    return {...book,embedded:true,archive,extra,inline,standalone};
   }
   // Compatibility with older, ZIP-only private builds.
   const sourceZip=await readArchive(archive,progress,signal);

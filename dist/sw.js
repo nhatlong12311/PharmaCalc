@@ -1,12 +1,14 @@
 // Cache Storage is shared by every service worker on this origin.
 const scope = self.registration.scope;
 const prefix = 'pharmadesk:' + encodeURIComponent(scope) + ':';
-const handbookHash = '1d6c3658c742b4097ec9a52b253c858f877ca620407c28e97f6642d824cdc71d';
-const cacheName = prefix + 'f66747974827:' + handbookHash;
+const sourceId = '1d6c3658c742b4097ec9a52b253c858f877ca620407c28e97f6642d824cdc71d';
+const openCatalog = sourceId.startsWith('catalog:');
+const handbookHash = openCatalog ? sourceId.slice(8) : sourceId;
+const cacheName = prefix + '8b3d7f8242c6:' + handbookHash;
 const absolute = path => new URL(path, scope).href;
 const shell = absolute('./');
 const index = absolute('./index.html');
-const handbook = absolute('./handbook.pack?v=' + handbookHash);
+const handbook = openCatalog ? null : absolute('./handbook.pack?v=' + handbookHash);
 const optional = [
   './icon-180.png', './icon-192.png', './icon-512.png',
   './manifest.webmanifest'
@@ -50,7 +52,9 @@ async function install() {
         !(await page.text()).includes('data-sha256="' + handbookHash + '"')) {
       throw Error('App shell does not match the handbook');
     }
-    await cache.put(handbook, await downloadHandbook());
+    // The open library verifies and stores the catalog and groups on demand
+    // in IndexedDB. Never prefetch a pack or a bulk export for this edition.
+    if (!openCatalog) await cache.put(handbook, await downloadHandbook());
   } catch (error) {
     await caches.delete(cacheName).catch(() => {});
     throw error;

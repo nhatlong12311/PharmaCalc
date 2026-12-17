@@ -144,3 +144,34 @@ test('Hủy tìm toàn văn dừng hàng đợi và giữ lượt tải dùng ch
   await lazy.ensure('records','all');
   assert.equal(requests.length,files.size);
 });
+
+test('Bản HTML ngoại tuyến dùng cùng danh mục và chỉ giải nén nhóm thuốc được mở',async t=>{
+  const {ZipWriter,Uint8ArrayWriter,Uint8ArrayReader}=await import('@zip.js/zip.js/lib/zip-core.js');
+  const {openDefault}=await import('../src/drugs/startup.js');
+  const {source,files,requests,info}=await fixture(t);
+  const slots=new Map();
+  for(const [path,data] of files){
+    const writer=new ZipWriter(new Uint8ArrayWriter(),{useWebWorkers:false});
+    await writer.add(path.slice(2),new Uint8ArrayReader(data));
+    slots.set('rx-'+path.slice(2,-5),Buffer.from(await writer.close()).toString('base64'));
+  }
+  const opened=[];
+  const old=globalThis.document;
+  t.after(()=>{if(old)globalThis.document=old;else delete globalThis.document});
+  globalThis.document={getElementById(id){
+    if(id==='pharma-database')return {dataset:{format:'open'},textContent:JSON.stringify({catalog:info,inline:true})};
+    if(slots.has(id)){opened.push(id);return {textContent:slots.get(id)}}
+    return null;
+  }};
+  const signal=new AbortController().signal;
+  const book=await openDefault(null,()=>{},signal);
+  assert.deepEqual(opened,['rx-'+info.sha256]);
+  await book.lazy.ensure('records',98,signal);
+  assert.equal(opened.length,2);
+  assert.deepEqual(book.records[98].sections,source.records[98].sections);
+  assert.ok(!book.lazy.has('records',0));
+  await book.lazy.ensure('records','all',signal);
+  assert.deepEqual(JSON.parse(exportBook(book)),JSON.parse(exportBook(source)));
+  assert.equal(opened.length,files.size);
+  assert.equal(requests.length,0);
+});

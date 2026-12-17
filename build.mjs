@@ -43,7 +43,7 @@ await writeFile('dist/handbook.pack',pack);
 const html=hosted=>`<!doctype html>
 <html lang="vi"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>PharmaDesk · Công cụ dược lâm sàng</title>
+<title>PharmaDesk · Tra thuốc và công cụ dược lâm sàng</title>
 <meta name="theme-color" content="#ffffff"><meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="data:image/svg+xml;base64,${svg.toString('base64')}">

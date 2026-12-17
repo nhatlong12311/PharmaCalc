@@ -1,5 +1,5 @@
 // PDK1 | 12-byte random nonce | AES-256-GCM ciphertext | 16-byte tag.
-// Only encrypted bytes are shipped in public builds. No key is compiled into the app.
+// Legacy PDK1 builds. No key is compiled into the app.
 import {importBook} from './import.js';
 export const magic=new TextEncoder().encode('PDK1');
 export function fromBase64(text){

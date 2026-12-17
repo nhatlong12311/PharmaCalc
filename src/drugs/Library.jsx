@@ -17,6 +17,7 @@ function Summary({book,coverage}){
     <span>{describe(book.records,locale())}{book.pages&&' · '+book.pages.length.toLocaleString(locale())+' trang'}{book.sessionTranslation?' · Bản dịch trong phiên này':book.persisted?' · Đã lưu trên thiết bị':book.sample?' · DailyMed':''}</span>
     {sourceLabel(book.sourceLanguage)&&<span>{sourceLabel(book.sourceLanguage)}</span>}
     {coverage&&<Coverage counts={coverage}/>}
+    {(coverage?.sections.done>0||coverage?.pages.done>0)&&<small>Bản dịch máy chưa được thẩm định. Hãy đối chiếu với bản gốc.</small>}
     {!!notes.length&&<details><summary>Thông tin nguồn và lưu ý ({notes.length})</summary>
       <ul>{notes.map((text,i)=><li key={i}><BookLabel text={text}/></li>)}</ul></details>}
   </div>
@@ -133,6 +134,9 @@ export function Library({book,onClose,onChange,onQuick}){
           <Download size={17}/>Tải thư viện Anh – Việt · ZIP</button>}
         {book.extra&&!book.sessionTranslation&&<button className="example" onClick={()=>downloadZip(book.extra,'PharmaCalc-CSV-SQLite-TXT.zip')}>
           <Download size={17}/>Tải CSV, SQLite và TXT · ZIP</button>}
+        {book.standalone&&<div className="rx-downloads">
+          <a href="./PharmaDesk.html" download><Download size={17}/>Tải ứng dụng ngoại tuyến</a>
+        </div>}
         {window.PHARMA_PRIVATE&&<div className="rx-downloads">
           <a href="./PharmaDesk.html" download><Download size={17}/>Tải ứng dụng ngoại tuyến</a>
           <a href="./PharmaCalc-ca-nhan.zip" download><Download size={17}/>Bản cá nhân và công cụ kích hoạt</a>
@@ -143,25 +147,25 @@ export function Library({book,onClose,onChange,onQuick}){
           <a href="./PharmaDesk.zip" download><Download size={17}/>Mã nguồn PharmaCalc</a>
         </div>}
         {book.remembered&&<button className="quiet clear-log" onClick={()=>setRemove('key')}><Trash2 size={16}/>Quên kích hoạt trên thiết bị này</button>}
-        {book.temporary&&<button className="example" onClick={()=>onChange(null)}>Mở lại thư viện đi kèm</button>}
-        <p>{book.sessionTranslation?'Bản dịch vừa tạo chỉ có trong phiên này. Chọn Xuất JSON trước khi tải lại để giữ bản dịch và tiếp tục vào lần sau.':book.temporaryKey?'Quyền đọc chỉ có hiệu lực trong phiên này.':bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các bản tóm tắt chỉ trình bày một phần nhãn thuốc Hoa Kỳ trên DailyMed. Chọn tệp ZIP hoặc book.json để mở thư viện Anh – Việt trên thiết bị. Không cần mã.':
+        {book.temporary&&<button className="example" onClick={()=>onChange(null)}>Mở lại thư viện có sẵn</button>}
+        <p>{book.sessionTranslation?'Bản dịch vừa tạo chỉ có trong phiên này. Chọn Xuất JSON trước khi tải lại để giữ bản dịch và tiếp tục vào lần sau.':book.temporaryKey?'Quyền đọc chỉ có hiệu lực trong phiên này.':bundled?'Bạn có thể mở tệp khác trong phiên này. Tải lại trang để trở về thư viện có sẵn.':book.sample?'Các bản tóm tắt chỉ trình bày một phần nhãn thuốc Hoa Kỳ trên DailyMed.':
           book.persisted?'Sách được lưu cục bộ trong trình duyệt này.':'Sách chỉ dùng trong phiên này. Khi tải lại trang, bạn cần nhập lại tệp.'}</p>
-        {book.scans&&<small>Bản ngoại tuyến có sẵn văn bản. Để xem ảnh trang sách, chọn PDF gốc khi được nhắc. Hãy giữ riêng dữ liệu sách và bản ngoại tuyến.</small>}
+        {book.scans&&<small>Bản ngoại tuyến có sẵn văn bản. Để xem ảnh trang sách, chọn PDF gốc khi được nhắc.</small>}
         <input type="file" ref={input} hidden aria-label="Tệp sách" accept=".zip,.epub,.pdf,.htm,.html,.xhtml,.xht,.txt,.md,.markdown,.json,.jpg,.jpeg,.png,.webp"
           onChange={e=>{load(e.target.files[0]);e.target.value=''}}/>
-        <button className="primary" onClick={()=>input.current.click()}><FolderOpen size={19}/>{book.sample?'Chọn tệp sách':'Chọn sách khác'}</button>
+        <button className="primary" onClick={()=>input.current.click()}><FolderOpen size={19}/>Chọn tệp sách</button>
         <small>{book.pages?'Chọn thư viện ZIP hoặc JSON của PharmaDesk. Để giữ các mục và bảng, nhập cả gói ZIP thay vì tệp TXT.':'ZIP, EPUB, PDF, HTML, TXT, Markdown, ảnh hoặc JSON của PharmaDesk. Với ZIP và PDF, giới hạn mỗi tệp là 512 MiB. Bản quét cần OCR để tìm trong nội dung.'}</small>
         {!book.sample&&<>
           <div className="flex-between"><button className="quiet" onClick={()=>withFullBook(()=>download(book))}><Download size={16}/>Xuất JSON</button>
           {!bundled&&<button className="quiet clear-log" onClick={()=>setRemove(true)}><Trash2 size={16}/>Xóa sách</button>}</div>
           <small>{book.edition==='monographs'?'Bản xuất giữ toàn bộ chuyên luận theo thuốc.':book.pages?'Bản xuất giữ toàn bộ văn bản và số trang.':'JSON chứa văn bản và chỉ mục, không kèm ảnh hay PDF gốc.'}</small>
         </>}
-        {book.lazy&&<>
+        {book.lazy&&!book.inline&&<>
           <small>Trình duyệt lưu danh mục và các phần đã tải trên thiết bị này để mở nhanh hơn lần sau.</small>
           {cleared?<small role="status">Đã xóa bộ nhớ đệm trên thiết bị này.</small>:
             <button className="quiet clear-log" onClick={clearCache}><Trash2 size={16}/>Xóa bộ nhớ đệm</button>}
         </>}
-        <div className="rx-privacy"><HardDrive size={18}/><span>Tệp được xử lý trên thiết bị. Chỉ nhập tài liệu bạn có quyền sử dụng và giữ bản xuất ở nơi riêng tư.</span></div>
+        <div className="rx-privacy"><HardDrive size={18}/><span>Tệp bạn nhập được xử lý trên thiết bị. Chỉ nhập và chia sẻ tài liệu trong phạm vi bản quyền cho phép.</span></div>
       </>}
     </div>
   </Dialog>

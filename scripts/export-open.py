@@ -291,7 +291,7 @@ def make_exports(source, directory, drugs_only=False, citation=None):
 
 {book['label']}
 {counts['records']} chuyên luận, {counts['sections']} mục{units}.
-Không cần mật khẩu. Bất kỳ ai có tệp đều có thể đọc nội dung. Hãy giữ riêng tư và tuân thủ quyền sử dụng sách.
+Không cần mật khẩu. Bất kỳ ai có tệp đều có thể đọc nội dung. Hãy tuân thủ quyền sử dụng sách khi sao chép hoặc phân phối lại.
 Không dùng bản OCR hoặc bản dịch máy để kê đơn, tính liều hoặc điều chỉnh điều trị dựa trên theo dõi nồng độ thuốc (TDM).
 {chr(10).join(book['warnings'])}
 

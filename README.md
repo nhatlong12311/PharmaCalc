@@ -8,6 +8,8 @@ Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Coli
 
 ## Mở ứng dụng
 
+[Mở PharmaDesk trên web](https://pharmacalc.bountifulhornbill2.chatgpt.site/) để tra cứu Anh – Việt và dùng tất cả công cụ trên cùng một trang công khai. Không cần tài khoản hay mã kích hoạt. Đường dẫn thư viện cũ tự chuyển về trang này.
+
 - **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Tra thuốc cục bộ và các công cụ tính vẫn dùng được ngoại tuyến từ lần mở đầu. APK không yêu cầu quyền Internet. OpenEvidence và PubMed mở bằng trình duyệt ngoài.
 - **Web** · Giải nén `PharmaDesk-web.zip` và đặt các tệp cùng thư mục trên máy chủ HTTPS. `index.html` nằm ngay ở thư mục gốc của gói.
 - Có thể mở `dist/PharmaDesk.html` trong trình duyệt cho phép chạy JavaScript từ tệp cục bộ. Tất cả mã, phông chữ, hình minh họa đều được nhúng sẵn.
@@ -21,13 +23,13 @@ Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Coli
 PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn trực tiếp `#crcl`, `#tdm`, `#colistin` và `#drugs` vẫn hoạt động.
 
 - **Dùng tệp trên thiết bị** · Vào **Tra thuốc → Thư viện → Chọn tệp sách**, chọn ZIP chứa `book.json` hoặc tệp JSON đã giải nén, kiểm tra số mục và chọn **Dùng thư viện này**. Không cần khóa hoặc mã kích hoạt. Nếu muốn, tích chọn lưu sách trong trình duyệt. Chỉ lưu trên thiết bị riêng. Việc nhập diễn ra cục bộ.
-- **Bản web cá nhân** · Thư viện Anh – Việt có thể mở trực tiếp sau khi đăng nhập trang riêng. Trong **Thư viện**, chọn **Tải thư viện Anh – Việt · ZIP**, **Xuất JSON** hoặc tải các định dạng bổ sung nếu chủ thư viện có cung cấp. Tệp ZIP dùng nén thông thường, không có mật khẩu. Hãy giữ tệp ở nơi riêng tư.
+- **Thư viện có sẵn** · Ở **Tra thuốc → Thư viện**, chọn **Tải thư viện Anh – Việt · ZIP**, **Xuất JSON**, **Tải CSV, SQLite và TXT · ZIP** hoặc **Tải ứng dụng ngoại tuyến**. Tệp dữ liệu không có mật khẩu. Bản HTML ngoại tuyến kèm đủ chuyên luận và các công cụ, chỉ giải nén nhóm thuốc đang đọc. Việc truy cập công khai không thay đổi bản quyền tài liệu.
 - **Tra nhanh** · Cuộn từ chỉ định, liều dùng, suy gan, suy thận đến các mục an toàn và cách dùng có trong nguồn. Chạm thanh Tra nhanh để chuyển đến một mục. Nhãn **Trích đoạn** cho biết nội dung chưa đầy đủ. Chạm tiêu đề để đọc nguyên mục trước khi sử dụng, nhất là với liều theo bệnh, chỉnh liều, tương tác và cảnh báo. Thiếu mục tương kỵ không có nghĩa là có thể pha chung.
 - **Chuyên sâu** · Chọn nhóm nội dung hoặc tìm từ khóa không dấu trong chuyên luận. Trong mục dài, chạm từ khóa có sẵn hoặc dùng các mũi tên để đi qua từng kết quả. Các mục trùng tên có số thứ tự riêng.
 - **Cách đọc** · Tên bệnh được nhận diện trong chỉ định và liều dùng sẽ in đậm. Hàm lượng, khoảng liều và đơn vị dùng chữ đậm màu xanh. Trong mục dài, **Tìm theo tên bệnh** đưa bạn đến những lần tên bệnh xuất hiện trong văn bản, kể cả khi chỉ được nhắc tới trong lưu ý hay trường hợp loại trừ.
 - **Tài liệu tham khảo** · Ở cả **Tra nhanh** và **Chuyên sâu**, chạm số trong ngoặc vuông để xem từng trích dẫn tác giả và năm trong cụm nguồn. Các số được dùng lại cho cùng một cụm trong một thuốc. Chạm bên ngoài, nhấn **Đóng** hoặc phím Esc để quay lại đúng vị trí. Tìm theo tác giả trong mục sẽ hiện đoạn trích dẫn khớp ngay trong câu. Ghi chú lâm sàng và các đoạn chưa nhận diện chắc chắn vẫn hiển thị. Nội dung lưu và xuất tệp giữ nguyên.
 - **Ngôn ngữ** · Chọn **VI** hoặc **EN** trên thanh trên cùng để đổi ngôn ngữ giao diện, công cụ tính và chuyên luận. Trình duyệt ghi nhớ lựa chọn nếu cho phép lưu dữ liệu. Các tệp đơn ngữ giữ nguyên nội dung nguồn. Tài liệu và bản dịch máy chưa được thẩm định lâm sàng. Dấu [?] thể hiện chỗ chưa rõ. Không dùng làm căn cứ kê đơn hay chỉnh liều.
-- **Bản cũ** · Ứng dụng giữ khả năng đọc gói PDK1 cũ trên thiết bị đã kích hoạt. Thư viện song ngữ riêng không nằm trong gói cũ. Có thể dùng **Thư viện → Quên kích hoạt trên thiết bị này** nếu muốn thay đổi thư viện mặc định.
+- **Bản cũ** · Bộ đọc vẫn hỗ trợ PDK1 trong các gói cũ. Bản web chung mở thẳng thư viện song ngữ. Khi nâng cấp, ứng dụng thay bộ nhớ đệm của phiên bản cũ và giữ nguyên tệp do người dùng nhập trên thiết bị.
 
 ### Tra cứu OpenEvidence bằng trình duyệt
 
@@ -46,10 +48,12 @@ Nếu OpenEvidence báo lỗi kiểm tra bảo mật, hãy thử mở trang ch�
 ```sh
 npm run build:web
 python3 scripts/export-open.py /duong/dan/book.json private-library/thuoc --monographs
-node scripts/build-open.mjs private-library/thuoc/Thu-vien-thuoc-Anh-Viet.zip private-library/thuoc/PharmaCalc-CSV-SQLite-TXT.zip
+node scripts/build-open.mjs --public private-library/thuoc/Thu-vien-thuoc-Anh-Viet.zip private-library/thuoc/PharmaCalc-CSV-SQLite-TXT.zip
 ```
 
-Chỉ triển khai thư mục mới `private-library/web-…/` sau lớp kiểm soát truy cập trên HTTPS. Trang riêng không đăng ký service worker. Bản công khai trong `dist/` không nhận nội dung riêng.
+Tùy chọn `--public` tạo thư mục `build/unified-…/` mới gồm ứng dụng, danh mục, các nhóm thuốc, các gói tải, tệp HTML độc lập và service worker. Chỉ triển khai nội dung của thư mục này trên HTTPS khi có quyền phân phối tài liệu. Mọi người đều có thể đọc và tải toàn văn. Không đưa tệp cá nhân, khóa hay dữ liệu người bệnh vào gói phát hành. Có thể tạo APK từ cùng thư mục bằng `PHARMA_STANDALONE=/duong/dan/PharmaDesk.html node android/build.mjs`.
+
+Bỏ `--public` để tạo bản dùng sau lớp kiểm soát truy cập trong `private-library/web-…/`. Bản này không đăng ký service worker. Các lệnh đóng gói mặc định của kho mã dùng `dist/` và gói PDK1 cũ. Tệp toàn văn song ngữ của trang chung được phát hành qua web, tách khỏi lịch sử GitHub.
 
 - **Tải nhanh** · Trình duyệt tải danh mục trước và đọc từng nhóm thuốc khi cần. Mỗi tệp được kiểm tra SHA-256 và lưu trong IndexedDB nếu thiết bị cho phép. Khi cập nhật, ứng dụng loại bỏ các phần cũ khỏi bộ nhớ đệm riêng của danh mục. Có thể xóa bằng **Thư viện → Xóa bộ nhớ đệm**. Tìm cả nội dung và xuất JSON cần tải đủ các nhóm thuốc. ZIP chỉ tải khi được yêu cầu.
 - **Dữ liệu theo thuốc** · Thư viện `pharmadesk.drugs.v1` với `edition: "monographs"` lưu `records` và các mục `sections`. Giữ nguyên tên, tiêu đề và văn bản nguồn. Các trường `nameVi`, `groupVi`, `titleVi`, `textVi` chứa bản tiếng Việt nếu có. Gói này không chứa `pages`, ảnh quét, phạm vi trang hoặc vị trí trên trang. Trình nhập vẫn tương thích với sách cũ do người dùng tự mở.
@@ -57,9 +61,9 @@ Chỉ triển khai thư mục mới `private-library/web-…/` sau lớp kiểm 
 
 ### Tra cứu song ngữ
 
-- Khi chưa có sách riêng, ứng dụng mở 8 tóm tắt nhãn DailyMed. Trong sách riêng, chọn **Thư viện → Tra nhanh · DailyMed** và dùng **Quay lại sách** để trở về.
+- Trang chung mở sẵn danh mục song ngữ. Chọn **Thư viện → Tra nhanh · DailyMed** để xem 8 bản tóm tắt nhãn. Chọn **Quay lại thư viện** để trở về. Các bản tóm tắt này cũng dùng được khi chưa tải được danh mục.
 - Tìm theo tên thuốc, biệt dược hoặc nhóm thuốc. Thử gõ `Vancocin` để mở vancomycin. Bật **Tìm cả nội dung** để tìm trong chuyên luận. Gõ `suy than` hoặc `renal` trong **Chuyên sâu**. Có thể tìm bằng cả hai ngôn ngữ. Nút **Mở TDM** chỉ chọn công cụ và thuốc.
-- Bản cá nhân có 1.825 chuyên luận và 30.326 mục song ngữ từ tài liệu năm 2021. Nguồn thiếu chuyên luận Tesamorelin và một phần Teriparatide, Testosterone. Kiểm tra năm xuất bản và lưu ý trong **Thư viện**. Ký tự, dấu thập phân, liều, đơn vị và bảng có thể sai hoặc thiếu. Hãy đối chiếu tài liệu chính thức hiện hành trước khi sử dụng thông tin lâm sàng.
+- Bản web chung có 1.825 chuyên luận và 30.326 mục song ngữ từ tài liệu năm 2021. Nguồn thiếu chuyên luận Tesamorelin và một phần Teriparatide, Testosterone. Kiểm tra năm xuất bản và lưu ý trong **Thư viện**. Ký tự, dấu thập phân, liều, đơn vị và bảng có thể sai hoặc thiếu. Hãy đối chiếu tài liệu chính thức hiện hành trước khi sử dụng thông tin lâm sàng.
 
 ### Dịch OCR từ tiếng Anh sang tiếng Việt
 
@@ -99,9 +103,9 @@ Kết quả nằm trong `private-library/ocr-<mã băm>/`. Mở `Thu-vien.vi.zip
 
 Thư viện giới hạn 30.000 mục và 80 triệu ký tự nội dung. Với sách có trang OCR, bản gốc và bản dịch được phép chứa tối đa 80 triệu ký tự mỗi bên, tính cả tiêu đề, chuyên luận và trang. Đây là giới hạn của bộ đọc. Bộ nhớ thiết bị hoặc dung lượng lưu của trình duyệt có thể thấp hơn. Nên thử sách lớn trên máy tính, kiểm tra một số thuốc ở đầu, giữa và cuối trước khi sử dụng trên điện thoại.
 
-Với sách nhập thủ công, mặc định dữ liệu chỉ nằm trong phiên đang mở. Tích **Lưu sách trên trình duyệt này** để lưu bằng IndexedDB trên thiết bị riêng. Dữ liệu lưu gắn với địa chỉ và hồ sơ trình duyệt, không được mã hóa riêng. Khi tắt lưu, tải lại trang sẽ xóa sách trong phiên. **Thư viện → Xóa sách** xóa bản lưu của app, không xóa tệp đã tải về. Trình duyệt có thể tự thu hồi bộ nhớ. Giữ lại tài liệu gốc.
+Trên web chung, tệp nhập thủ công chỉ dùng trong phiên đang mở. Trong bản không kèm thư viện, bạn có thể lưu tệp nhập thủ công. Tích **Lưu sách trên trình duyệt này** để lưu bằng IndexedDB trên thiết bị riêng. Dữ liệu lưu gắn với địa chỉ và hồ sơ trình duyệt, không được mã hóa riêng. Khi tắt lưu, tải lại trang sẽ xóa sách trong phiên. **Thư viện → Xóa sách** xóa bản lưu của app, không xóa tệp đã tải về. Trình duyệt có thể tự thu hồi bộ nhớ. Giữ lại tài liệu gốc.
 
-Chỉ nhập tài liệu bạn có quyền sử dụng. Tệp được xử lý tại máy. Không đưa sách, bản xuất JSON hay dữ liệu người bệnh vào Git, thư mục `dist` hoặc máy chủ công khai. Các liên kết DailyMed cần kết nối mạng khi mở. Việc kiểm thử bộ đọc tệp chưa bao gồm thẩm định nội dung lâm sàng.
+Chỉ nhập tài liệu bạn có quyền sử dụng. Tệp được xử lý tại máy. Không đưa sách riêng, dữ liệu người bệnh hay tệp không có quyền phân phối vào Git, thư mục `dist` hoặc máy chủ công khai. Các liên kết DailyMed cần kết nối mạng khi mở. Việc kiểm thử bộ đọc tệp chưa bao gồm thẩm định nội dung lâm sàng.
 
 ### Tương thích với bản riêng và liên kết kích hoạt cũ
 
@@ -300,7 +304,7 @@ npm test
 npm run build:all
 ```
 
-APK dùng WebView để mở đúng tệp `dist/PharmaDesk.html` đã nhúng. Quá trình build kiểm tra chữ ký, căn chỉnh và so sánh từng byte HTML bên trong APK với bản độc lập. Có thể cài trên máy thử nghiệm kết nối qua Android Platform Tools bằng `adb install -r build/PharmaDesk.apk`. Kiểm tra cả bốn mục chính, biểu đồ TDM, Sổ tay ICU, phím Quay lại và thao tác xoay màn hình khi ngắt mạng.
+APK dùng WebView để mở tệp HTML đã nhúng, mặc định là `dist/PharmaDesk.html`. Quá trình build kiểm tra chữ ký, căn chỉnh và so sánh từng byte HTML bên trong APK với bản độc lập. Có thể cài trên máy thử nghiệm kết nối qua Android Platform Tools bằng `adb install -r build/PharmaDesk.apk`. Kiểm tra cả bốn mục chính, biểu đồ TDM, Sổ tay ICU, phím Quay lại và thao tác xoay màn hình khi ngắt mạng.
 
 **Khóa ký** · Mặc định lần build đầu tạo chứng chỉ thử nghiệm và mật khẩu riêng trong `android/.signing/`. Thư mục này được Git bỏ qua. Không chia sẻ hoặc đưa vào tệp ZIP. Sao lưu ở nơi riêng tư nếu cần cập nhật đè lên bản đã cài. Hai APK ký bằng khóa khác nhau không cập nhật đè lên nhau. Có thể cung cấp khóa riêng bằng biến môi trường `PHARMA_KEYSTORE`, `PHARMA_KEY_ALIAS`, `PHARMA_STORE_PASSWORD` và `PHARMA_KEY_PASSWORD` nếu mật khẩu khóa khác mật khẩu kho. Tăng `android:versionCode` trong `android/AndroidManifest.xml` khi phát hành bản mới. Tên phiên bản lấy từ `package.json`.
 

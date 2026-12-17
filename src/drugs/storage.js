@@ -26,8 +26,8 @@ const credential=()=> 'ocr-key:'+new URL('.',location.href).pathname;
 export const readKey=()=>libraryStore('readonly',store=>store.get(credential()));
 export const storeKey=key=>libraryStore('readwrite',store=>key?store.put(key,credential()):store.delete(credential()));
 
-// The signed-in site supplies the manifest. Cache only its verified static
-// files, separately from user imports, access keys and the HTML login boundary.
+// Cache only verified static data from the library manifest, separately
+// from user imports, access keys and the HTML application shell.
 export function libraryCache(){
   const prefix='catalog:'+encodeURIComponent(new URL('.',location.href).pathname)+':';
   const key=hash=>prefix+hash;

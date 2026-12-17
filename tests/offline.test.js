@@ -10,7 +10,7 @@ const originalPack = new Uint8Array([0, 0xff, 0x1f, 0x8b, 0x7f]);
 
 // Run the actual classic worker against an in-memory HTTP server and Cache Storage.
 // Sharing storage between workers reproduces upgrades and parallel installations.
-function worker({revision='v1', root=scope, storage=new Map(), pack=originalPack}={}) {
+function worker({revision='v1', root=scope, storage=new Map(), pack=originalPack, open=false}={}) {
   const handlers = {};
   const digest = createHash('sha256').update(pack).digest('hex');
   const packURL = root + 'handbook.pack?v=' + digest;
@@ -47,7 +47,7 @@ function worker({revision='v1', root=scope, storage=new Map(), pack=originalPack
     async skipWaiting() {state.skipped = true},
     clients:{async claim() {state.claimed = true}}
   };
-  const built = source.replace('BUILD_ID', revision).replace('HANDBOOK_SHA256', digest);
+  const built = source.replace('BUILD_ID', revision).replace('HANDBOOK_SHA256', open ? 'catalog:'+digest : digest);
   runInNewContext(built, {self,caches,URL,Request,Response,fetch,crypto:webcrypto});
   function lifecycle(type) {
     let done;
@@ -231,4 +231,22 @@ test('An update evicts only older versions in its own scope, including with nest
   assert.equal(await (await next.receive('./')).text(),next.shell);
   assert.equal(await (await other.receive('./')).text(),other.shell);
   assert.equal((await first.receive('./')).type,'error');
+});
+
+test('Switching to the public catalog removes the old pack without downloading any library data', async () => {
+  const old=worker();
+  await old.install();
+  await old.activate();
+  const fresh=worker({revision:'v2', storage:old.storage, open:true});
+  await fresh.install();
+  await fresh.activate();
+  assert.equal(fresh.storage.size,1);
+  assert.ok(fresh.claimed);
+  assert.equal(fresh.receive(old.packURL),undefined);
+  assert.equal(fresh.receive('catalog.json'),undefined);
+  assert.equal(fresh.receive('archive.0.bin'),undefined);
+  assert.ok(!fresh.requests.some(r=>/\.(pack|bin|json)\b/.test(r.url)));
+  fresh.server=offline;
+  for(const tab of ['drugs','tdm','colistin','crcl'])
+    assert.equal(await (await fresh.receive('./#'+tab)).text(),fresh.shell);
 });

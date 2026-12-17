@@ -47,7 +47,7 @@ function Header({page,open,lang,onLanguage}){
     </div>
   </div></header>
 }
-function Help({onClose}){
+function Help({book,onClose}){
   return <Dialog title="Hướng dẫn" icon={BookOpen} onClose={onClose}>
     <p>PharmaDesk {version} là bản thử nghiệm cho nhân viên y tế. Chỉ dùng dữ liệu mô phỏng trong giai đoạn kiểm tra. Các kết quả chưa được thẩm định lâm sàng.</p>
     <h3>OpenEvidence</h3>
@@ -62,8 +62,9 @@ function Help({onClose}){
     <p>Chọn phương thức lọc máu trước khi tính. Với người không lọc máu, chọn riêng đồng thuận 2019, Garonzik hoặc nhãn FDA. Xác nhận đơn vị của lọ thuốc và liều nạp đã dùng. Kết quả chưa phải chỉ định kê đơn.</p>
     <h3>Tra thuốc</h3>
     <p>Tìm theo hoạt chất, biệt dược hoặc nhóm thuốc, có thể gõ không dấu. Mở một thuốc rồi cuộn xuống để xem <b>Tra nhanh</b>. Chạm tiêu đề để đọc nguyên mục. Chọn <b>Chuyên sâu</b> để tìm từ khóa trong thuốc hoặc xem tất cả các mục. Phần ghi <b>Trích đoạn</b> chỉ hiển thị một phần nội dung. Kiểm tra đầy đủ chỉ định, liều, đơn vị và giới hạn sử dụng trong tài liệu chuyên môn hiện hành.</p>
-    <p>Trang cá nhân lưu danh mục và phần đã đọc trong trình duyệt. Muốn xóa, chọn <b>Thư viện → Xóa bộ nhớ đệm</b>. Chọn <b>Tìm cả nội dung</b> để tìm trong các chuyên luận. Lần đầu có thể cần tải thêm dữ liệu.</p>
-    <p>Khi chưa có sách riêng, ứng dụng hiển thị 8 tóm tắt từ DailyMed. Để mở sách của bạn, chọn <b>Thư viện → Chọn tệp sách</b>. Chọn VI hoặc EN ở thanh trên để đổi ngôn ngữ cho toàn ứng dụng. Bản dịch máy chưa được thẩm định. Chọn <b>Thư viện → Xuất JSON</b> để lưu bản dịch trước khi đóng trang.</p>
+    <p>Chọn VI hoặc EN ở thanh trên để đổi ngôn ngữ của cả công cụ tính và thư viện thuốc Anh – Việt. Bản dịch máy chưa được thẩm định. Hãy đối chiếu với bản gốc.</p>
+    <p>Chọn <b>Tìm cả nội dung</b> để tìm trong các chuyên luận.{book?.lazy&&!book.inline&&<> Lần đầu có thể cần tải thêm dữ liệu. Trình duyệt lưu danh mục và các chuyên luận đã tải để mở nhanh hơn. Để xóa dữ liệu này, chọn <b>Thư viện → Xóa bộ nhớ đệm</b>.</>}</p>
+    <p>Để mở tài liệu trên thiết bị, chọn <b>Thư viện → Chọn tệp sách</b>. Để lưu bản dịch vừa tạo, chọn <b>Thư viện → Xuất JSON</b>.</p>
     <h3>Sổ tay ICU</h3>
     <p>Chọn ☰ bên trái tên ứng dụng để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Nhấn <b>Xem thêm</b> trong mỗi nhóm để mở các mục ít dùng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>
     <h3>Thang điểm lâm sàng</h3>
@@ -72,9 +73,9 @@ function Help({onClose}){
     <p>Mở <b>Liều thuốc khi CRRT</b> và tìm hoạt chất. Chọn <b>Hệ số</b> hoặc <b>Liều công bố</b> để tra từng bảng. Chọn <b>Thông số máy và FF</b> để tính phân suất lọc và so sánh vị trí bù dịch khi chưa chọn thuốc. Khi mô phỏng, chọn phương thức lọc, nhập dòng dịch khi máy chạy và CrCl niệu. Mở <b>Thông số chi tiết</b> để xem các thành phần thanh thải. Chọn <b>Dùng ví dụ</b> tại màn hình chọn thuốc để thử ca meropenem. Không suy ra lịch dùng từ tổng liều.</p>
     <p>Trong <b>Vancomycin → Liều và TDM vancomycin</b>, chọn truyền liên tục hoặc ngắt quãng và tình huống lọc máu. Khi chỉnh theo nồng độ, dùng Css ổn định hoặc hai mẫu trong cùng khoảng liều. Riêng biểu mẫu CRRT tính giờ lấy mẫu từ <b>lúc bắt đầu truyền</b>. Mục TDM thuốc trên thanh chính tính giờ lấy mẫu vancomycin từ lúc kết thúc truyền.</p>
     <h3>Dữ liệu và lịch sử</h3>
-    <p>Ứng dụng tính ngay trên thiết bị, không gửi dữ liệu biểu mẫu tính liều lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang hoặc thoát hẳn ứng dụng để xóa dữ liệu biểu mẫu và lịch sử. Vào Tra thuốc → Thư viện để quên kích hoạt hoặc xóa sách đã nhập và lưu trên thiết bị.</p>
+    <p>Ứng dụng tính ngay trên thiết bị, không gửi dữ liệu biểu mẫu tính liều lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang hoặc thoát hẳn ứng dụng để xóa dữ liệu biểu mẫu và lịch sử.</p>
     {location.protocol!=='file:'&&<><h3>Trên điện thoại</h3>
-    <p>Trong Safari trên iPhone, mở Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn ⋮ → Thêm vào màn hình chính. Liên kết xem thử có thể yêu cầu đăng nhập lại.</p></>}
+    <p>Trong Safari trên iPhone, mở Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn ⋮ → Thêm vào màn hình chính.</p></>}
     {window.PHARMA_DOWNLOADS&&<div className="downloads">
       {window.PHARMA_DOWNLOADS.apk&&<a href="./PharmaDesk.apk" download><Download size={17}/> APK thử nghiệm</a>}
       {window.PHARMA_DOWNLOADS.web&&<a href="./PharmaDesk-web.zip" download><Download size={17}/> Bản web ZIP</a>}
@@ -108,7 +109,7 @@ function App(){
   }
   useEffect(()=>{
     document.documentElement.lang=lang;
-    document.title=lang==='en'?'PharmaDesk · Clinical pharmacy tools':'PharmaDesk · Công cụ dược lâm sàng';
+    document.title=lang==='en'?'PharmaDesk · Drug library and clinical pharmacy tools':'PharmaDesk · Tra thuốc và công cụ dược lâm sàng';
   },[lang]);
   const [page,setPage]=useState(getRoute);
   const [mode,setMode]=useState('v-emp'),[drug,setDrug]=useState('vanco');
@@ -207,7 +208,7 @@ function App(){
     </main>
     {modal==='icu'&&<Drawer {...shared} tool={tool} choose={choose} onClose={()=>setModal('')}/>}
     {modal==='history'&&<HistoryList entries={history} clear={()=>setHistory([])} restore={restore} onClose={()=>setModal('')}/>}
-    {modal==='help'&&<Help onClose={()=>setModal('')}/>}
+    {modal==='help'&&<Help book={library?.book} onClose={()=>setModal('')}/>}
   </>;
 }
 createRoot(document.getElementById('app')).render(<App/>);

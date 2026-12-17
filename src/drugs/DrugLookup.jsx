@@ -12,7 +12,7 @@ import {Reader,Marked} from './Reader.jsx';
 import {Library} from './Library.jsx';
 import {ChunkStatus,useChunk,useMobile} from './useChunk.jsx';
 
-// The short public summaries follow the same bilingual schema as the private library.
+// The DailyMed summaries use the same bilingual schema as the main library.
 const sample={label:'Tra nhanh · DailyMed',sourceLanguage:'en',sample:true,assets:new Map(),warnings:[],
   records:demo.map(r=>({...r,groupVi:r.group,group:english(r.group),
     sections:r.sections.map(({title,text})=>({titleVi:title,textVi:text,title:english(title),text:english(text)}))}))};
@@ -58,7 +58,7 @@ export function DrugLookup({englishUI,library,setLibrary,goToTdm}){
   }
   return <>
     {library.loadError&&<div className="note" role="status">
-      <CircleAlert size={16}/><span>Chưa mở được sách riêng. Bạn vẫn có thể tra các tóm tắt DailyMed.</span>
+      <CircleAlert size={16}/><span>Chưa mở được thư viện thuốc. Bạn vẫn có thể tra các tóm tắt DailyMed.</span>
       <button className="quiet" onClick={()=>setLibrary(library.retryCode?{code:library.retryCode}:null)}>Thử lại</button>
     </div>}
     {book.temporaryKey&&<p className="note"><CircleAlert size={16}/>Trình duyệt không lưu được kích hoạt. Lần sau hãy mở lại liên kết riêng.</p>}
@@ -122,7 +122,7 @@ function Lookup({englishUI,state,goToTdm,open,patch,resume}){
     patch({reading:false});
     requestAnimationFrame(()=>window.scrollTo(0,scroll.current));
   };
-  const libraryButton=resume?<button className="example" onClick={resume}><BookOpen size={17}/>Quay lại sách</button>:
+  const libraryButton=resume?<button className="example" onClick={resume}><BookOpen size={17}/>Quay lại thư viện</button>:
     <button className="example" onClick={open}><FolderOpen size={18}/>Thư viện</button>;
   return <div className={'rx'+(reading?' rx-reading':'')}>
     <div className={"rx-intro"+(resume?" rx-quick-intro":"")}>
@@ -138,7 +138,7 @@ function Lookup({englishUI,state,goToTdm,open,patch,resume}){
         <div className="rx-controls">
           <div className="rx-search"><Search size={18}/>
             <input ref={input} type="text" role="searchbox" aria-label="Tìm thuốc" autoComplete="off" autoCapitalize="off" spellCheck="false"
-              placeholder={full?'Tìm trong sách…':'Tên thuốc, biệt dược, nhóm…'} value={query} maxLength={200}
+              placeholder={full?'Tìm trong thư viện…':'Tên thuốc, biệt dược, nhóm…'} value={query} maxLength={200}
               onChange={e=>filter({query:e.target.value})}
               onKeyDown={e=>{
                 if(e.key==='Enter'&&matches.length){input.current.blur();choose(matches[0].id)}
