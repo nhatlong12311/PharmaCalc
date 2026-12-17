@@ -44,7 +44,8 @@ function Help({onClose}){
   return <Dialog title="Hướng dẫn" icon={BookOpen} onClose={onClose}>
     <p>PharmaDesk {version} là bản thử nghiệm cho nhân viên y tế. Chỉ dùng dữ liệu mô phỏng trong giai đoạn kiểm tra. Các kết quả chưa được thẩm định lâm sàng.</p>
     <h3>OpenEvidence</h3>
-    <p>Khi đọc chuyên luận hoặc dùng công cụ CrCl, TDM và Colistin, chọn <b>OpenEvidence</b>. Kiểm tra câu hỏi, bỏ thông tin định danh và chọn <b>Sao chép câu hỏi</b>. Chọn <b>Mở OpenEvidence</b> rồi dán và gửi trên trang đó. Cần Internet và có thể cần tài khoản. PharmaDesk không tự gửi dữ liệu hay dùng câu trả lời để tính liều.</p>
+    <p>Trong chuyên luận thuốc, CrCl, TDM hoặc Colistin, chọn <b>OpenEvidence</b>. Đăng nhập nếu cần rồi hỏi và đọc câu trả lời ngay trong cửa sổ. Chọn <b>Đóng</b> để trở lại. Nút hình sổ bên cạnh mở các mẫu câu hỏi riêng.</p>
+    <p>Cần Internet. Nếu không vào được, chọn <b>Mở riêng</b> trên web hoặc <b>Trình duyệt</b> trên Android. Nội dung nhập trên OpenEvidence do dịch vụ này xử lý. Không nhập thông tin định danh người bệnh. Đóng cửa sổ không đăng xuất tài khoản.</p>
     <h3>Tính CrCl</h3>
     <p>Mặc định chọn cân nặng theo BMI như mục 1 của sổ tay. Dưới 18,5 dùng cân nặng thực, từ 18,5 đến dưới 25 dùng cân nặng lý tưởng, từ 25 dùng cân nặng hiệu chỉnh. Kiểm tra chiều cao, đơn vị creatinin và loại cân nặng trước khi tính. Nhập số không tách hàng nghìn.</p>
     <h3>TDM thuốc</h3>
@@ -64,7 +65,7 @@ function Help({onClose}){
     <p>Mở <b>Liều thuốc khi CRRT</b> và tìm hoạt chất. Chọn <b>Hệ số</b> hoặc <b>Liều công bố</b> để tra từng bảng. Chọn <b>Thông số máy và FF</b> để tính phân suất lọc và so sánh vị trí bù dịch khi chưa chọn thuốc. Khi mô phỏng, chọn phương thức lọc, nhập dòng dịch khi máy chạy và CrCl niệu. Mở <b>Thông số chi tiết</b> để xem các thành phần thanh thải. Chọn <b>Dùng ví dụ</b> tại màn hình chọn thuốc để thử ca meropenem. Không suy ra lịch dùng từ tổng liều.</p>
     <p>Trong <b>Vancomycin → Liều và TDM vancomycin</b>, chọn truyền liên tục hoặc ngắt quãng và tình huống lọc máu. Khi chỉnh theo nồng độ, dùng Css ổn định hoặc hai mẫu trong cùng khoảng liều. Riêng biểu mẫu CRRT tính giờ lấy mẫu từ <b>lúc bắt đầu truyền</b>. Mục TDM thuốc trên thanh chính tính giờ lấy mẫu vancomycin từ lúc kết thúc truyền.</p>
     <h3>Dữ liệu và lịch sử</h3>
-    <p>Ứng dụng tính ngay trên thiết bị, không gửi thông tin nhập lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang hoặc thoát hẳn ứng dụng để xóa dữ liệu biểu mẫu và lịch sử. Vào Tra thuốc → Thư viện để quên kích hoạt hoặc xóa sách đã nhập và lưu trên thiết bị.</p>
+    <p>Ứng dụng tính ngay trên thiết bị, không gửi dữ liệu biểu mẫu tính liều lên máy chủ. Lịch sử giữ tối đa 15 phép tính trong bộ nhớ của trang. Đặt lại chỉ xóa biểu mẫu hiện tại. Tải lại trang hoặc thoát hẳn ứng dụng để xóa dữ liệu biểu mẫu và lịch sử. Vào Tra thuốc → Thư viện để quên kích hoạt hoặc xóa sách đã nhập và lưu trên thiết bị.</p>
     {location.protocol!=='file:'&&<><h3>Trên điện thoại</h3>
     <p>Trong Safari trên iPhone, mở Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn ⋮ → Thêm vào màn hình chính. Liên kết xem thử có thể yêu cầu đăng nhập lại.</p></>}
     {window.PHARMA_DOWNLOADS&&<div className="downloads">

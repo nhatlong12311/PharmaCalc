@@ -1,6 +1,12 @@
 // The external destination never includes a search, a fragment or a patient record.
 export const evidenceUrl='https://www.openevidence.com/';
 
+// The APK serves its UI from this one local asset. A standalone HTML file
+// opened elsewhere uses the browser flow even on an Android device.
+export function isAndroidAsset({protocol,host,pathname}){
+  return protocol==='file:'&&!host&&pathname==='/android_asset/PharmaDesk.html';
+}
+
 // Only accept the drug label and a known topic. Never interpolate the selected
 // passage, calculator state, free-text search, or a document's file name.
 const prompts=[

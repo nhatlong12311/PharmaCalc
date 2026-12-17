@@ -1,4 +1,4 @@
-// Run from the project root after the web build. No remote web content is loaded.
+// Run from the project root after the web build. The optional OpenEvidence panel loads its own website at runtime.
 import {execFileSync} from 'node:child_process';
 import {copyFileSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync} from 'node:fs';
 import {randomBytes} from 'node:crypto';

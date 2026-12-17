@@ -8,7 +8,7 @@ Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Coli
 
 ## Mở ứng dụng
 
-- **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Gói thử nghiệm chạy ngoại tuyến từ lần mở đầu. Ứng dụng không yêu cầu quyền Internet. Liên kết PubMed và OpenEvidence mở bằng trình duyệt ngoài khi bạn chọn.
+- **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Tra thuốc cục bộ và các công cụ tính vẫn dùng được ngoại tuyến từ lần mở đầu. APK có quyền Internet để mở OpenEvidence trong cửa sổ riêng. Liên kết PubMed mở bằng trình duyệt ngoài.
 - **Web** · Giải nén `PharmaDesk-web.zip` và đặt các tệp cùng thư mục trên máy chủ HTTPS. `index.html` nằm ngay ở thư mục gốc của gói.
 - Có thể mở `dist/PharmaDesk.html` trong trình duyệt cho phép chạy JavaScript từ tệp cục bộ. Tất cả mã, phông chữ, hình minh họa đều được nhúng sẵn.
 - Trong Safari trên iPhone, chọn Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn ⋮ → Thêm vào màn hình chính.
@@ -28,13 +28,17 @@ PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn tr�
 - **Ngôn ngữ** · Chọn tiếng Việt hoặc bản gốc. Tài liệu và bản dịch máy chưa được thẩm định lâm sàng. Dấu [?] thể hiện chỗ chưa rõ. Không dùng làm căn cứ kê đơn hay chỉnh liều.
 - **Bản cũ** · Ứng dụng giữ khả năng đọc gói PDK1 cũ trên thiết bị đã kích hoạt. Thư viện song ngữ riêng không nằm trong gói cũ. Có thể dùng **Thư viện → Quên kích hoạt trên thiết bị này** nếu muốn thay đổi thư viện mặc định.
 
-### Tra cứu trên OpenEvidence
+### Hỏi đáp trực tiếp trên OpenEvidence
 
-1. Chọn **OpenEvidence** trong chuyên luận thuốc, **Tính CrCl**, **TDM thuốc** hoặc **Liều Colistin**. Khi đang đọc một mục như suy thận hay tương tác, ứng dụng chọn sẵn chủ đề tương ứng nếu có mẫu.
-2. Chọn mẫu tiếng Việt hoặc tiếng Anh, chỉnh câu hỏi hoặc chọn **Tự viết**. Kiểm tra đúng thuốc, dạng bào chế và chỉ định. Bỏ mọi thông tin có thể nhận diện người bệnh.
-3. Chọn **Sao chép câu hỏi** rồi **Mở OpenEvidence**. Dán, kiểm tra và gửi câu hỏi trên trang đó. Trang ngoài cần Internet và có thể yêu cầu đăng nhập. Kiểm tra tài liệu trích dẫn và hướng dẫn hiện hành trước khi sử dụng.
+1. Trong chuyên luận thuốc, **Tính CrCl**, **TDM thuốc** hoặc **Liều Colistin**, chọn **OpenEvidence**. Cần kết nối Internet. Đăng nhập vào OpenEvidence trong cửa sổ vừa mở nếu dịch vụ yêu cầu.
+2. Nhập và gửi câu hỏi trực tiếp trong giao diện OpenEvidence. Đọc câu trả lời và kiểm tra tài liệu trích dẫn ngay tại đó. Không nhập thông tin định danh người bệnh.
+3. Chọn **Đóng** để quay lại màn hình đang xem. Phiên đăng nhập của OpenEvidence có thể vẫn còn sau khi đóng. Trên thiết bị dùng chung, hãy đăng xuất trước khi đóng cửa sổ.
 
-PharmaDesk soạn câu hỏi trên thiết bị, chỉ dùng tên thuốc và chủ đề. Ứng dụng mở địa chỉ cố định `https://www.openevidence.com/`, không gắn câu hỏi, nội dung sách hoặc số liệu tính vào liên kết. Câu trả lời hiển thị trên OpenEvidence. Đóng hộp thoại sẽ xóa bản nháp trong ứng dụng. Nội dung đã sao chép có thể còn trong bộ nhớ tạm của thiết bị.
+Nút hình sổ cạnh **OpenEvidence** mở **Mẫu câu hỏi** bằng tiếng Việt hoặc tiếng Anh. Các mẫu theo tên thuốc và chủ đề chỉ để tham khảo. PharmaDesk giữ bản nháp trong bộ nhớ đến khi đóng hộp mẫu và không tự chuyển nội dung này vào OpenEvidence.
+
+- **Web và HTML độc lập** mở khung nhúng từ `https://www.openevidence.com/` khi bạn chọn. Trình duyệt hoặc OpenEvidence có thể hạn chế nhúng, cookie và đăng nhập trong khung. Nếu không hiển thị hoặc không đăng nhập được, chọn **Mở riêng**.
+- **APK Android** mở một WebView riêng. WebView chứa PharmaDesk vẫn chặn mạng. Chỉ cho phép điều hướng trang chính trong cửa sổ hỏi đáp tới tên miền OpenEvidence qua HTTPS. Nếu đăng nhập cần chuyển sang dịch vụ khác, chọn **Trình duyệt**. Phiên đăng nhập trình duyệt và WebView có thể khác nhau.
+- **Quyền riêng tư** được điều chỉnh theo chính sách của OpenEvidence khi bạn sử dụng dịch vụ này. PharmaDesk mở địa chỉ cố định, không gắn nội dung thư viện, dữ liệu phép tính hay mã kích hoạt vào liên kết. Ứng dụng không đọc mật khẩu, trích xuất câu trả lời hoặc tự điền kết quả vào công cụ tính liều.
 
 ### Tạo bản web đọc ZIP không mã hóa
 

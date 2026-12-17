@@ -1,11 +1,12 @@
 import {useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
-import {BookOpenCheck,Check,Copy,ExternalLink,ShieldCheck} from 'lucide-react';
-import {Dialog} from './parts.jsx';
-import {evidenceOptions,evidenceUrl} from './open-evidence.js';
+import {BookOpenCheck,Check,Copy,ExternalLink,NotebookPen,RefreshCw,ShieldCheck,WifiOff,X} from 'lucide-react';
+import {Dialog,useModal} from './parts.jsx';
+import {evidenceOptions,evidenceUrl,isAndroidAsset} from './open-evidence.js';
 import './open-evidence.css';
 
 function Composer({drug,section,onClose}){
+  const [asking,setAsking]=useState(false);
   const [{choices,topic}]=useState(()=>evidenceOptions(drug,section));
   const [current,setCurrent]=useState(topic);
   const [language,setLanguage]=useState('vi');
@@ -35,9 +36,11 @@ function Composer({drug,section,onClose}){
       setStatus(ok?'copied':'manual');
     }
   }
-  return <Dialog title="OpenEvidence" icon={BookOpenCheck} onClose={onClose}>
+  // Return to the same draft after the remote window closes.
+  if(asking)return <EvidenceWindow onClose={()=>setAsking(false)}/>;
+  return <Dialog title="Mẫu câu hỏi" icon={NotebookPen} onClose={onClose}>
     <div className="oe-composer">
-      <p>Soạn câu hỏi tại đây, sao chép rồi dán vào OpenEvidence để xem câu trả lời.</p>
+      <p>Chọn một mẫu để tham khảo. Bạn có thể sửa và sao chép nếu cần. PharmaDesk không tự gửi bản nháp này.</p>
       {choices.length>1&&<div className="oe-controls">
         <label>Chủ đề
           <select value={current} onChange={e=>{setCurrent(e.target.value);setStatus('')}}>
@@ -64,23 +67,75 @@ function Composer({drug,section,onClose}){
           {status==='copied'?<Check size={17}/>:<Copy size={17}/>}
           <span aria-live="polite">{status==='copied'?'Đã sao chép':'Sao chép câu hỏi'}</span>
         </button>
-        <a href={evidenceUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
-          Mở OpenEvidence <ExternalLink size={16}/>
-        </a>
+        <AskAction onAsk={()=>{setStatus('');setAsking(true)}}/>
       </div>
       {status==='manual'&&<small role="status">Đã chọn văn bản. Hãy dùng lệnh Sao chép trên thiết bị.</small>}
-      <small>Mở trang ngoài cần Internet và có thể cần đăng nhập. Kiểm tra nguồn trích dẫn trước khi áp dụng.</small>
+      <small>OpenEvidence cần Internet và có thể yêu cầu đăng nhập. Kiểm tra nguồn trích dẫn trước khi áp dụng.</small>
     </div>
   </Dialog>;
 }
 
+// A real same-window link preserves the gesture for Android's navigation gate.
+// The native shell opens a separate network-enabled view over the offline app.
+function AskAction({onAsk,compact=false}){
+  const label=<><BookOpenCheck size={16}/>{compact?'OpenEvidence':'Mở OpenEvidence'}</>;
+  return isAndroidAsset(location)?
+    <a className="oe-ask" href={evidenceUrl} referrerPolicy="no-referrer">{label}</a>:
+    <button className="oe-ask" type="button" aria-haspopup="dialog" onClick={onAsk}>{label}</button>;
+}
+
+function EvidenceWindow({onClose}){
+  const entry=useRef(null);
+  useModal(entry);
+  const [attempt,setAttempt]=useState(0);
+  const [offline,setOffline]=useState(()=>navigator.onLine===false);
+  const [waiting,setWaiting]=useState(true);
+  function reload(){
+    setOffline(navigator.onLine===false);
+    setWaiting(true);
+    setAttempt(n=>n+1);
+  }
+  // A cross-origin frame can fire load even when its server refuses embedding.
+  // Keep a usable fallback visible without reading or scripting its document.
+  return <dialog ref={entry} className="oe-window" aria-labelledby="oe-title" onCancel={onClose}>
+    <div className="oe-shell">
+      <div className="oe-bar">
+        <h2 id="oe-title"><BookOpenCheck size={20}/>OpenEvidence</h2>
+        <button type="button" title="Tải lại" aria-label="Tải lại OpenEvidence" onClick={reload}><RefreshCw size={17}/></button>
+        <a href={evidenceUrl} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
+          Mở riêng <ExternalLink size={15}/>
+        </a>
+        <button type="button" title="Đóng" aria-label="Đóng" onClick={onClose}><X size={21}/></button>
+      </div>
+      <div className="oe-info">
+        <span>Hỏi và xem câu trả lời tại <b>www.openevidence.com</b>. Không nhập thông tin định danh người bệnh.</span>
+        <span>Nếu không mở được trang hoặc không đăng nhập được, chọn <b>Mở riêng</b>.</span>
+      </div>
+      {offline?<div className="oe-offline" role="status"><WifiOff size={32}/>
+        <b>Chưa có kết nối Internet</b>
+        <span>Kết nối mạng rồi chọn Tải lại. Bạn vẫn có thể dùng các công cụ tính ngoại tuyến.</span>
+      </div>:<div className="oe-view">
+        {waiting&&<span role="status" className="oe-wait">Đang mở OpenEvidence…</span>}
+        <iframe key={attempt} title="Hỏi đáp trực tiếp trên OpenEvidence" src={evidenceUrl}
+          referrerPolicy="no-referrer"
+          sandbox="allow-scripts allow-forms allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-storage-access-by-user-activation"
+          allow="camera 'none'; microphone 'none'; geolocation 'none'; clipboard-read 'none'; payment 'none'"
+          onLoad={()=>setWaiting(false)}/>
+      </div>}
+    </div>
+  </dialog>;
+}
+
 export function OpenEvidence({drug,section}){
-  const [open,setOpen]=useState(false);
-  return <>
-    <button type="button" className="oe-trigger quiet" aria-haspopup="dialog" onClick={()=>setOpen(true)}>
-      <BookOpenCheck size={16}/>OpenEvidence
-    </button>
-    {open&&createPortal(<Composer key={JSON.stringify([drug,section])} drug={drug} section={section}
-      onClose={()=>setOpen(false)}/>,document.body)}
-  </>;
+  const [panel,setPanel]=useState('');
+  const close=()=>setPanel('');
+  const ask=()=>setPanel('ask');
+  return <div className="oe-trigger" role="group" aria-label="Tra cứu OpenEvidence">
+    <AskAction onAsk={ask} compact/>
+    <button type="button" aria-label="Mẫu câu hỏi OpenEvidence" title="Mẫu câu hỏi" aria-haspopup="dialog"
+      onClick={()=>setPanel('templates')}><NotebookPen size={16}/></button>
+    {panel==='ask'&&createPortal(<EvidenceWindow onClose={close}/>,document.body)}
+    {panel==='templates'&&createPortal(<Composer key={JSON.stringify([drug,section])} drug={drug} section={section}
+      onClose={close}/>,document.body)}
+  </div>;
 }
