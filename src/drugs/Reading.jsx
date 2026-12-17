@@ -1,26 +1,30 @@
+/** @jsxImportSource react */
+// Keep original and translated passages outside the UI dictionary.
+import {t} from '../i18n/translate.js';
+import metadata from '../i18n/book-labels.json' with {type:'json'};
+import {language as appLanguage} from '../i18n/locale.js';
 import {fold} from './catalog.js';
 import {paragraphs,typography} from './paragraphs.js';
 import './language.css';
 
-// Only a supplied textVi is a translation. A localized heading alone does not
-// mean that the clinical text beneath it has been translated.
-export function ReadingLanguage({available,original,language,onChange,localized,match,query,title,text}){
+// Only known library labels and editorial notes have English equivalents.
+export function BookLabel({text}){
+  return appLanguage==='en'&&Object.prototype.hasOwnProperty.call(metadata,text)?metadata[text]:text;
+}
+
+export function LanguageNote({available,original,language,localized,match,query,title,text}){
   if(!available){
-    if((!language&&!localized)||/^vi(-|$)/i.test(language))return null;
-    return <p className="rx-source-only">Nội dung gốc · Chưa có bản dịch tiếng Việt</p>;
+    if(appLanguage==='en'&&/^vi(-|$)/i.test(language))
+      return <p className="rx-source-only">{t('Tài liệu này chỉ có tiếng Việt.')}</p>;
+    if(!original&&(language||localized)&&!/^vi(-|$)/i.test(language))
+      return <p className="rx-source-only">{t('Sách này chưa có bản dịch tiếng Việt.')}</p>;
+    return null;
   }
-  // A hit in the other language should not change the user's reading preference.
-  const needle=title&&match&&match.original!==original&&fold(query.trim());
-  const hiddenHit=needle&&!fold(title).includes(needle)&&!fold(text).includes(needle);
-  return <div className="rx-language">
-    <div role="group" aria-label="Ngôn ngữ nội dung">
-      <button type="button" aria-pressed={!original} onClick={()=>onChange(false)}>Tiếng Việt</button>
-      <button type="button" aria-pressed={original} onClick={()=>onChange(true)}>Bản gốc</button>
-    </div>
-    {hiddenHit&&<div className="rx-language-notes">
-      <p role="status">Từ khóa chỉ khớp với {original?'bản tiếng Việt':'bản gốc'} của phần này.</p>
-    </div>}
-  </div>;
+  const key=title&&match&&match.original!==original&&fold(query.trim());
+  if(!key||fold(title).includes(key)||fold(text).includes(key))return null;
+  return <p role="status" className="rx-source-only">
+    {t(original?'Từ khóa chỉ khớp với bản tiếng Việt.':'Từ khóa chỉ khớp với bản tiếng Anh.')}
+  </p>;
 }
 
 export function Marked({text,query,label,styled=false,clinical=true}){

@@ -1,10 +1,11 @@
+import {locale} from '../i18n/locale.js';
 import {useEffect,useMemo,useState} from 'react';
 import {BookOpen,Languages,Pause} from 'lucide-react';
 import {translateOcr,translationCoverage} from './ocr-translation.js';
 import './translate-ocr.css';
 
 const pair={sourceLanguage:'en',targetLanguage:'vi'};
-const format=n=>n.toLocaleString('vi');
+const format=n=>n.toLocaleString(locale());
 const ratio=({done,total})=>format(done)+'/'+format(total);
 const completed=({sections,pages})=>sections.done+pages.done;
 const remaining=({sections,pages})=>sections.done<sections.total||pages.done<pages.total;

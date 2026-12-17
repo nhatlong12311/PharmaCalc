@@ -1,3 +1,4 @@
+import {locale} from '../i18n/locale.js';
 import {BookOpen,ChevronDown,Table2} from 'lucide-react';
 import {flowTerms,dilutionRows,flowLimits,doseLimits,crrtSources} from './crrt-guide.js';
 
@@ -46,7 +47,7 @@ export function Evidence(){
   </>;
 }
 
-const fmt=(x,digits=2)=>x.toLocaleString('vi-VN',{maximumFractionDigits:digits,useGrouping:false});
+const fmt=(x,digits=2)=>x.toLocaleString(locale(),{maximumFractionDigits:digits,useGrouping:false});
 export function DilutionComparison({data}){
   const {replacement,pre,post}=data;
   return <section className="panel crrt-ref">

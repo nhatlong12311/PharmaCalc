@@ -1,33 +1,36 @@
 import {heading} from './titles.js';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {ArrowLeft, Bookmark, BookOpen, ChevronRight, CircleAlert, FolderOpen, LoaderCircle, Search, SearchX, X} from 'lucide-react';
+import {english} from '../i18n/translate.js';
 import {demo} from './demo.js';
 import {describe,fold,indexBook,search} from './catalog.js';
 import {DownloadError} from './bundle.js';
 import {openDefault} from './startup.js';
 
+import {BookLabel} from './Reading.jsx';
 import {Reader,Marked} from './Reader.jsx';
-import {TextPages} from './TextPages.jsx';
 import {Library} from './Library.jsx';
 import {ChunkStatus,useChunk,useMobile} from './useChunk.jsx';
 
-const sample={label:'Tóm tắt tiếng Việt',sourceLanguage:'vi',sample:true,records:demo,assets:new Map(),warnings:[]};
+// The short public summaries follow the same bilingual schema as the private library.
+const sample={label:'Tra nhanh · DailyMed',sourceLanguage:'en',sample:true,assets:new Map(),warnings:[],
+  records:demo.map(r=>({...r,groupVi:r.group,group:english(r.group),
+    sections:r.sections.map(({title,text})=>({titleVi:title,textVi:text,title:english(title),text:english(text)}))}))};
 const batch=60;
 function initial(book=sample){
   return {book,index:indexBook(book.records),summary:describe(book.records),
     bilingual:book.coverage?!!(book.coverage.sections.done||book.coverage.pages.done):
       book.pages?.some(p=>p.textVi)||book.records.some(r=>r.sections.some(s=>s.textVi)),
-    original:false,saved:new Set(),selected:null,query:'',full:!book.sample&&!book.scans&&!book.pages,onlySaved:false,limit:batch,reading:false};
+    saved:new Set(),selected:null,query:'',full:!book.sample&&!book.scans&&!book.pages&&book.edition!=='monographs',onlySaved:false,limit:batch,reading:false};
 }
 
-export function DrugLookup({library,setLibrary,goToTdm}){
+export function DrugLookup({englishUI,library,setLibrary,goToTdm}){
   const [progress,setProgress]=useState('Đang mở thư viện thuốc…');
   const [modal,setModal]=useState(false);
-  const [openPage,setPage]=useState(null);
   const loading=!library||!!library.code;
   useEffect(()=>{
     if(!loading)return;
-    setModal(false);setPage(null);setProgress('Đang mở thư viện thuốc…');
+    setModal(false);setProgress('Đang mở thư viện thuốc…');
     const controller=new AbortController();
     const {signal}=controller;
     openDefault(library?.code,setProgress,signal).then(book=>{
@@ -55,31 +58,29 @@ export function DrugLookup({library,setLibrary,goToTdm}){
   }
   return <>
     {library.loadError&&<div className="note" role="status">
-      <CircleAlert size={16}/><span>Chưa mở được sách riêng. Bạn vẫn có thể tra các tóm tắt tiếng Việt.</span>
+      <CircleAlert size={16}/><span>Chưa mở được sách riêng. Bạn vẫn có thể tra các tóm tắt DailyMed.</span>
       <button className="quiet" onClick={()=>setLibrary(library.retryCode?{code:library.retryCode}:null)}>Thử lại</button>
     </div>}
     {book.temporaryKey&&<p className="note"><CircleAlert size={16}/>Trình duyệt không lưu được kích hoạt. Lần sau hãy mở lại liên kết riêng.</p>}
-    {openPage!==null&&book.pages&&<TextPages book={book} bilingual={library.bilingual} start={openPage}
-      preferOriginal={library.original} onLanguage={original=>patch({original})} onClose={()=>setPage(null)}/>}
-    {previous&&<Lookup state={library} goToTdm={goToTdm} resume={resume} patch={patch}/>}
+    {previous&&<Lookup englishUI={englishUI} state={library} goToTdm={goToTdm} resume={resume} patch={patch}/>}
     {/* Preserve the open sections, filters and language during a quick lookup. */}
     <div hidden={!!previous}>
-      <Lookup showPage={setPage} key={active.book.label} state={active} goToTdm={goToTdm}
+      <Lookup englishUI={englishUI} key={active.book.label} state={active} goToTdm={goToTdm}
         open={()=>setModal(true)} patch={patch}/>
     </div>
     {modal&&<Library book={book} onQuick={quick} onClose={()=>setModal(false)} onChange={value=>{
       setModal(false);
       if(value?.sessionTranslation){
         // Translation preserves record order, so keep bookmarks and the open entry.
-        const bilingual=value.pages.some(p=>p.textVi)||value.records.some(r=>r.sections.some(s=>s.textVi));
-        patch({book:value,index:indexBook(value.records),bilingual,original:false});
+        const bilingual=value.pages?.some(p=>p.textVi)||value.records.some(r=>r.sections.some(s=>s.textVi));
+        patch({book:value,index:indexBook(value.records),bilingual});
         return;
       }
       setLibrary(value?initial(value):null);window.scrollTo(0,0);
     }}/>}
   </>
 }
-function secondary(record,result,query) {
+function secondary(record,result,query,englishUI) {
   if(result.section>=0){
     const sec=record.sections[result.section];
     const pos=result.at;
@@ -89,9 +90,9 @@ function secondary(record,result,query) {
     return (start?'…':'')+text.slice(start,pos+80);
   }
   if(result.rank===1||result.rank===4)return record.aliases.find(a=>fold(a).includes(fold(query.trim())))||record.aliases.join(' · ');
-  return record.groupVi || record.group || record.aliases[0] || record.source.split('/').pop();
+  return (!englishUI&&record.groupVi) || record.group || record.aliases[0] || record.source.split('/').pop();
 }
-function Lookup({state,goToTdm,open,patch,showPage,resume}){
+function Lookup({englishUI,state,goToTdm,open,patch,resume}){
   const {book,index,summary,saved,selected,query,full,onlySaved,limit,reading}=state;
   const {records}=book;
   const mobile=useMobile('(max-width:820px)');
@@ -99,7 +100,7 @@ function Lookup({state,goToTdm,open,patch,showPage,resume}){
   // Keep title matches usable while the optional full-text search loads.
   const content=useChunk(book,'records',full&&query.trim()?'all':null,180);
   const searchBody=full&&content.ready&&!!query.trim();
-  const matches=useMemo(()=>search(index,query,searchBody,onlySaved?saved:null),[index,query,searchBody,onlySaved,saved]);
+  const matches=useMemo(()=>search(index,query,searchBody,onlySaved?saved:null,englishUI),[index,query,searchBody,onlySaved,saved,englishUI]);
   const id=selected??matches[0]?.id;
   const record=records[id];
   const detail=useChunk(book,'records',mobile&&!reading?null:id,selected==null&&query?150:0);
@@ -124,12 +125,11 @@ function Lookup({state,goToTdm,open,patch,showPage,resume}){
   const libraryButton=resume?<button className="example" onClick={resume}><BookOpen size={17}/>Quay lại sách</button>:
     <button className="example" onClick={open}><FolderOpen size={18}/>Thư viện</button>;
   return <div className={'rx'+(reading?' rx-reading':'')}>
-    <div className={"rx-intro"+(book.pages?" rx-text-edition":resume?" rx-quick-intro":"")}>
+    <div className={"rx-intro"+(resume?" rx-quick-intro":"")}>
       <div><h1>Tra cứu thuốc</h1>
-        <p><span>{book.label}</span><span>{summary}</span></p>
+        <p><span><BookLabel text={book.label}/></span><span>{englishUI?describe(book.records,'en'):summary}</span></p>
       </div>
       <div className="rx-tools">
-        {book.pages&&<button className="example" onClick={()=>showPage(0)}><BookOpen size={18}/>Tra theo trang</button>}
         {(!mobile||!reading)&&libraryButton}
       </div>
     </div>
@@ -153,19 +153,19 @@ function Lookup({state,goToTdm,open,patch,showPage,resume}){
           </div>
         </div>
         {!content.ready?<div className="rx-count"><ChunkStatus load={content}>Đang tìm trong chuyên luận…</ChunkStatus></div>:
-          (onlySaved||query)&&<div className="rx-count" role="status">{matches.length.toLocaleString('vi')} kết quả</div>}
+          (onlySaved||query)&&<div className="rx-count" role="status">{matches.length.toLocaleString(englishUI?'en':'vi')} kết quả</div>}
         <div className="rx-list" ref={list}>
           {matches.slice(0,limit).map(item=>{
             const r=records[item.id];
             return <button className="rx-row" key={item.id} aria-current={id===item.id?'true':undefined} onClick={()=>choose(item.id)}>
-              <span><strong><Marked text={r.nameVi||r.name} query={query}/></strong>
-                <small lang={item.section<0?undefined:item.original?book.sourceLanguage:'vi'}><Marked text={secondary(r,item,query)} query={query}/></small></span>
+              <span><strong><Marked text={englishUI?r.name:r.nameVi||r.name} query={query}/></strong>
+                <small lang={item.section<0?undefined:item.original?book.sourceLanguage:'vi'}><Marked text={secondary(r,item,query,englishUI)} query={query}/></small></span>
               {saved.has(item.id)?<Bookmark size={15} fill="currentColor"/>:<ChevronRight size={17}/>}
             </button>
           })}
           {matches.length>limit&&<button className="quiet rx-more" onClick={()=>patch({limit:limit+batch})}>Xem thêm {Math.min(batch,matches.length-limit)} mục</button>}
           {content.ready&&!matches.length&&<div className="rx-empty"><SearchX size={26}/>
-            {(book.scans||book.pages)&&query&&!onlySaved&&book.warnings.filter(w=>!/(OCR|dịch máy|Mô hình dịch)/i.test(w)&&fold(w).includes(fold(query.trim()))).map((w,i)=><div key={i} className="note">{w}</div>)}
+            {(book.scans||book.pages||book.edition==='monographs')&&query&&!onlySaved&&book.warnings.filter(w=>!/(OCR|dịch máy|Mô hình dịch)/i.test(w)&&fold(w).includes(fold(query.trim()))).map((w,i)=><div key={i} className="note"><BookLabel text={w}/></div>)}
             <p>{onlySaved&&!saved.size?'Chưa có mục nào được đánh dấu.':'Không tìm thấy kết quả phù hợp.'}</p>
             <button className="quiet" onClick={()=>filter({query:'',onlySaved:false})}>Xem tất cả</button></div>}
         </div>
@@ -174,11 +174,11 @@ function Lookup({state,goToTdm,open,patch,showPage,resume}){
         {mobile&&<div className="rx-reader-tools">
           <button className="quiet rx-back" onClick={back}><ArrowLeft size={17}/>Danh sách</button>{libraryButton}
         </div>}
-        <ChunkStatus load={detail}>Đang mở {record.nameVi||record.name}…</ChunkStatus>
+        <ChunkStatus load={detail}>Đang mở {englishUI?record.name:record.nameVi||record.name}…</ChunkStatus>
       </div>:record?<Reader key={id+'-'+query} match={matches.find(m=>m.id===id)} bilingual={state.bilingual}
-        preferOriginal={state.original} onLanguage={original=>patch({original})}
+        preferOriginal={englishUI}
         mobileTool={mobile&&libraryButton}
-        {...{record,id,book,query,choose,back,goToTdm,showPage}} saved={saved.has(id)} onSave={bookmark}/>:
+        {...{record,id,book,query,choose,back,goToTdm}} saved={saved.has(id)} onSave={bookmark}/>:
         <div className="panel rx-placeholder"><BookOpen size={33}/><p>Chọn một kết quả để đọc chi tiết.</p></div>}
     </div>
   </div>

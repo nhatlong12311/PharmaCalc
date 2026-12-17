@@ -15,7 +15,7 @@ async function decode(blob) {
 export async function importBook(file,progress,signal){
   const records=[],warnings=[],assets=new Map();
   const count=contentBudget();
-  let scans,pages,sourceLanguage,label=file.name,files=0,ignored=0,images=0;
+  let scans,pages,edition,sourceLanguage,label=file.name,files=0,ignored=0,images=0;
   function warn(w){
     if(warnings.length<25)warnings.push(w.slice(0,600));
     else ignored++;
@@ -41,7 +41,7 @@ export async function importBook(file,progress,signal){
       }else if(kind==='json'){
         const result=readBook(await decode(blob));
         checkBookSize(blob.size,result);
-        if(files===1)sourceLanguage=result.sourceLanguage;
+        if(files===1){sourceLanguage=result.sourceLanguage;edition=result.edition}
         if(result.pages){
           if(pages||scans)throw Error('Hãy nhập riêng mỗi bộ trang văn bản.');
           addedPages=result.pages;
@@ -51,7 +51,7 @@ export async function importBook(file,progress,signal){
           if(scans&&JSON.stringify(scans)!==JSON.stringify(result.scans))throw Error('Hãy nhập riêng từng bộ PDF.');
           scans=result.scans;
         }
-        if(file.name===source||result.scans||result.pages)label=result.label;
+        if(file.name===source||result.scans||result.pages||result.edition)label=result.label;
         result.warnings.forEach(warn);
         if(result.records.some(r=>r.page||r.image))warn('JSON chỉ có chỉ mục và văn bản. Nhập lại sách để xem trang gốc.');
         items=result.records.map(item=>item.page||item.image?{...item,indexOnly:true}:item);
@@ -78,5 +78,5 @@ export async function importBook(file,progress,signal){
   if(!records.length)throw Error(warnings[0]||'Không tìm thấy nội dung được hỗ trợ trong tệp.');
   if(images)warn('Ảnh chưa qua OCR. Chỉ tìm được theo tên tệp.');
   if(ignored)warnings.push('Còn '+ignored+' cảnh báo khác. Kiểm tra lại tệp gốc.');
-  return {label,records,warnings,assets,...(files===1&&sourceLanguage?{sourceLanguage}:{}),...(pages?{pages}:{}),...(scans?{scans}:{})};
+  return {label,records,warnings,assets,...(files===1&&edition?{edition}:{}),...(files===1&&sourceLanguage?{sourceLanguage}:{}),...(pages?{pages}:{}),...(scans?{scans}:{})};
 }

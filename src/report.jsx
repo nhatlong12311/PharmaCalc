@@ -1,3 +1,4 @@
+import {locale} from './i18n/locale.js';
 import { useRef, useEffect, useLayoutEffect } from 'react';
 import { Activity, ChartSpline, ChevronDown, CircleAlert, ListFilter } from 'lucide-react';
 import { useForm, Heading } from './parts.jsx';
@@ -42,7 +43,7 @@ function Compare({title,columns,rows,foot}){
     {foot&&<p className="tiny">{foot}</p>}
   </article>
 }
-const strip = n=>n==null?'—':(+n).toLocaleString('vi-VN',{maximumFractionDigits:3,useGrouping:false});
+const strip = n=>n==null?'—':(+n).toLocaleString(locale(),{maximumFractionDigits:3,useGrouping:false});
 const row=(objects,label,key,d)=>[label,...objects.map(o=>typeof key==='function'?key(o):d==null?strip(o[key]):fmt(o[key],d))];
 const vanLines=r=>[{name:'Ngưỡng đỉnh',y:r.thresholds.peak},{name:'Ngưỡng đáy',y:r.thresholds.trough}];
 function flagged(value,level,d=2){

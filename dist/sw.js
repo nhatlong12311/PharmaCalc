@@ -2,7 +2,7 @@
 const scope = self.registration.scope;
 const prefix = 'pharmadesk:' + encodeURIComponent(scope) + ':';
 const handbookHash = '1d6c3658c742b4097ec9a52b253c858f877ca620407c28e97f6642d824cdc71d';
-const cacheName = prefix + 'ea4af1c5decc:' + handbookHash;
+const cacheName = prefix + '21df3020771e:' + handbookHash;
 const absolute = path => new URL(path, scope).href;
 const shell = absolute('./');
 const index = absolute('./index.html');

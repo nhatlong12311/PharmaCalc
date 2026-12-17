@@ -5,17 +5,19 @@ export const fold = text => text.toLowerCase().normalize('NFKD')
 const terms = text => fold(text).replace(/[\s\-‐–/]+/g,' ').trim();
 
 // Keep languages and fields separate. A match must not straddle two versions
-// of a sentence, and the reader must open the version that actually matched.
+// of a sentence. Prefer excerpts in the current language for shared terms.
 export function indexPassage(item,section=false){
   const titleVi=item.titleVi||(section?heading(item.title):'');
   return {title:fold(item.title),titleVi:fold(titleVi),text:fold(item.text),textVi:fold(item.textVi||'')};
 }
-export function matchPassage(index,phrase){
+export function matchPassage(index,phrase,preferOriginal=false){
+  if(preferOriginal&&index.title.includes(phrase))return {original:true};
   if(index.titleVi.includes(phrase))return {original:false};
   if(index.title.includes(phrase))return {original:true};
+  const at=index.text.indexOf(phrase);
+  if(preferOriginal&&at>=0)return {original:true,at};
   const vi=index.textVi.indexOf(phrase);
   if(vi>=0)return {original:false,at:vi};
-  const at=index.text.indexOf(phrase);
   if(at>=0)return {original:true,at};
 }
 
@@ -30,7 +32,7 @@ export function indexBook(records) {
   });
 }
 
-export function search(index, query, full=false, saved=null) {
+export function search(index, query, full=false, saved=null, preferOriginal=false) {
   const needle=terms(query), phrase=fold(query.trim());
   const results=[];
   for(const entry of index){
@@ -46,7 +48,7 @@ export function search(index, query, full=false, saved=null) {
       else if(needle && (group.includes(needle)||groupVi.includes(needle))) rank=5;
       else if(full){
         section=entry.body.findIndex(s=>{
-          hit=matchPassage(s,phrase);
+          hit=matchPassage(s,phrase,preferOriginal);
           return !!hit;
         });
         if(section<0)continue;
@@ -60,7 +62,7 @@ export function search(index, query, full=false, saved=null) {
 
 const schema='pharmadesk.drugs.v1';
 export function exportBook(book) {
-  return JSON.stringify({schema,label:book.label,sourceLanguage:book.sourceLanguage,warnings:book.warnings,scans:book.scans,pages:book.pages,records:book.records});
+  return JSON.stringify({schema,edition:book.edition,label:book.label,sourceLanguage:book.sourceLanguage,warnings:book.warnings,scans:book.scans,pages:book.pages,records:book.records});
 }
 function requireString(value,limit,required=false) {
   if(typeof value!=='string'||value.length>limit||required&&!value.trim())
@@ -162,6 +164,9 @@ export function readBook(json) {
       [sourceLanguage]=Intl.getCanonicalLocales(requireString(doc.sourceLanguage,64,true));
     }catch{throw Error('Mã ngôn ngữ nguồn không hợp lệ.')}
   }
+  const monographs=doc.edition==='monographs';
+  if(monographs&&(doc.pages!==undefined||doc.scans!==undefined))
+    throw Error('Tệp chuyên luận chỉ chứa dữ liệu theo thuốc.');
   const scans=doc.scans===undefined?null:readScans(doc.scans);
   const pages=doc.pages===undefined?null:readPages(doc.pages);
   if(pages&&scans)throw Error('Vui lòng nhập riêng từng phiên bản sách.');
@@ -179,6 +184,7 @@ export function readBook(json) {
       if(item.nameVi!==undefined)record.nameVi=requireString(item.nameVi,512,true);
       if(item.groupVi!==undefined)record.groupVi=requireString(item.groupVi,2048,true);
       if(item.warning!==undefined)record.warning=requireString(item.warning,4096,true);
+      if(monographs&&(item.page!==undefined||item.image||item.range||item.scan||item.sections.some(s=>s.at!==undefined)))throw Error();
       if(item.range!==undefined){
         const valid=n=>Number.isSafeInteger(n)&&n>0&&n<=pages.length&&!pages[n-1].duplicateOf;
         if(!pages||!Array.isArray(item.range)||item.range.length!==2||item.range[0]>item.range[1]||
@@ -211,13 +217,13 @@ export function readBook(json) {
     }
   });
   for(const record of records)count(record.sections,!!pages);
-  return {records,...(sourceLanguage?{sourceLanguage}:{}),...(pages?{pages}:{}),...(scans?{scans:scans.data}:{}),label:requireString(doc.label,1024,true),
+  return {records,...(monographs?{edition:'monographs'}:{}),...(sourceLanguage?{sourceLanguage}:{}),...(pages?{pages}:{}),...(scans?{scans:scans.data}:{}),label:requireString(doc.label,1024,true),
     warnings:Array.isArray(doc.warnings)?doc.warnings.slice(0,100).map(w=>requireString(w,8192)):[]};
 }
 
-export function describe(records){
+export function describe(records,lang='vi'){
   const pages=records.filter(r=>r.page).length, images=records.filter(r=>r.image).length;
   const entries=records.length-pages-images;
-  return [entries && entries.toLocaleString('vi')+' mục',pages && pages.toLocaleString('vi')+' trang PDF',
-    images && images.toLocaleString('vi')+' ảnh'].filter(Boolean).join(' · ');
+  return [entries && entries.toLocaleString(lang)+' mục',pages && pages.toLocaleString(lang)+' trang PDF',
+    images && images.toLocaleString(lang)+' ảnh'].filter(Boolean).join(' · ');
 }

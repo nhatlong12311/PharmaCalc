@@ -1,3 +1,4 @@
+import {t} from '../i18n/translate.js';
 import {useLayoutEffect, useRef, useState} from 'react';
 import {Activity,ArrowLeft,BookOpen,Brain,ClipboardList,ListChecks,ShieldCheck,Stethoscope,ChevronDown,ChevronRight,ClipboardCheck,Droplets,FlaskConical,HeartPulse,Pill,Search,SquareFunction,Syringe,Weight,X} from 'lucide-react';
 import {handbookGroups,matchesText,searchGroups} from './catalog.js';
@@ -12,8 +13,8 @@ const icons={
 function Reference({item,query}){
   const [checked,setChecked]=useState([]);
   const rows=item.table?.slice(1)??[];
-  const [filter,setFilter]=useState(()=>(item.score||item.source)&&rows.some(row=>matchesText(row.join(' '),query))?query:'');
-  const visible=rows.filter(row=>matchesText(row.join(' '),filter));
+  const [filter,setFilter]=useState(()=>(item.score||item.source)&&rows.some(row=>matchesText(row.flatMap(s=>[s,t(s)]).join(' '),query))?query:'');
+  const visible=rows.filter(row=>matchesText(row.flatMap(s=>[s,t(s)]).join(' '),filter));
   return <article className="reference">
     <h2>{item.title}</h2><p>{item.lead}</p>
     {item.table&&<>
@@ -38,7 +39,7 @@ export function Drawer({onClose,tool,choose,...props}){
   const [more,setMore]=useState(false);
   const [scores,setScores]=useState(!!tool?.score);
   const searching=!!query.trim();
-  const filtered=searchGroups(query,scores?scoreGroups:searching?undefined:handbookGroups);
+  const filtered=searchGroups(query,scores?scoreGroups:searching?undefined:handbookGroups,t);
   const lastPosition=useRef(0);
   function browseScores(value){
     lastPosition.current=0;

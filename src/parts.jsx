@@ -1,3 +1,5 @@
+import {language} from './i18n/locale.js';
+import {t} from './i18n/translate.js';
 import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import { Activity, Calculator, Check, ChevronDown, CircleAlert, CircleHelp, Copy, FlaskConical, Info, Mars, RotateCcw, UserRound, Venus, X } from 'lucide-react';
 import { micro, mg, convertUnit } from './calculations.js';
@@ -100,10 +102,11 @@ export function Submit({text='Tính CrCl'}){
   return <div className="submit">
     {hasExample&&<div className="note sample"><FlaskConical size={17}/>Dữ liệu ví dụ. Đặt lại trước khi nhập ca khác.</div>}
     {error&&<div className="note error" role="alert"><CircleAlert size={18}/>{error}</div>}
-    <button className="primary" type="submit"><Calculator size={20}/>{text}</button>
+    <button className="primary" type="submit"><Calculator size={20}/>{text==='Tính CrCl'&&language==='en'?'Calculate CrCl':text}</button>
   </div>
 }
-export function CopyText({text}){
+export function CopyText({text:source}){
+  const text=t(source);
   const [status,setStatus]=useState('');
   const handle=async()=>{
     try{

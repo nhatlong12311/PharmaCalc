@@ -1,5 +1,7 @@
 import {useEffect, useMemo, useRef, useState} from 'react';
 import {BookOpen, CircleAlert, Download, FolderOpen, HardDrive, LoaderCircle, Search, Trash2} from 'lucide-react';
+import {BookLabel} from './Reading.jsx';
+import {locale,language} from '../i18n/locale.js';
 import {Dialog} from '../parts.jsx';
 import {sourceLabel} from './titles.js';
 import {checkBookSize,describe,exportBook} from './catalog.js';
@@ -11,12 +13,12 @@ import {importBook} from './import.js';
 function Summary({book,coverage}){
   const notes=book.warnings.filter(w=>!/^Bản dịch máy|^OCR tự động|^Mô hình dịch cục bộ|^Ảnh, màu, đường nối/.test(w));
   return <div className="rx-summary">
-    <strong>{book.label}</strong>
-    <span>{describe(book.records)}{book.pages&&' · '+book.pages.length.toLocaleString('vi')+' trang'}{book.sessionTranslation?' · Bản dịch trong phiên này':book.persisted?' · Đã lưu trên thiết bị':book.sample?' · DailyMed':''}</span>
+    <strong><BookLabel text={book.label}/></strong>
+    <span>{describe(book.records,locale())}{book.pages&&' · '+book.pages.length.toLocaleString(locale())+' trang'}{book.sessionTranslation?' · Bản dịch trong phiên này':book.persisted?' · Đã lưu trên thiết bị':book.sample?' · DailyMed':''}</span>
     {sourceLabel(book.sourceLanguage)&&<span>{sourceLabel(book.sourceLanguage)}</span>}
     {coverage&&<Coverage counts={coverage}/>}
     {!!notes.length&&<details><summary>Thông tin nguồn và lưu ý ({notes.length})</summary>
-      <ul>{notes.map((text,i)=><li key={i}>{text}</li>)}</ul></details>}
+      <ul>{notes.map((text,i)=><li key={i}><BookLabel text={text}/></li>)}</ul></details>}
   </div>
 }
 
@@ -40,7 +42,7 @@ export function Library({book,onClose,onChange,onQuick}){
   const [translating,setTranslating]=useState(false);
   const [cleared,setCleared]=useState(false);
   const shown=pending||book;
-  const coverage=useMemo(()=>shown.pages&&!/^vi(-|$)/i.test(shown.sourceLanguage)&&
+  const coverage=useMemo(()=>(shown.pages||shown.edition==='monographs')&&!/^vi(-|$)/i.test(shown.sourceLanguage)&&
     (shown.sessionTranslation?translationCoverage(shown):shown.coverage||translationCoverage(shown)),[shown]);
   useEffect(()=>()=>job.current?.abort(),[]);
   async function run(label,action){
@@ -71,11 +73,7 @@ export function Library({book,onClose,onChange,onQuick}){
   }
   function withFullBook(action){
     return run('Đang chuẩn bị toàn bộ thư viện…',async signal=>{
-      if(book.lazy){
-        await book.lazy.ensure('records','all',signal);
-        if(signal.aborted)return;
-        await book.lazy.ensure('pages','all',signal);
-      }
+      if(book.lazy)await book.lazy.ensure('records','all',signal);
       if(!signal.aborted)action();
     });
   }
@@ -121,17 +119,17 @@ export function Library({book,onClose,onChange,onQuick}){
         <div className="flex-between"><button className="quiet" onClick={()=>setRemove(false)}>Quay lại</button>
         <button className="quiet clear-log" onClick={()=>accept(null)}><Trash2 size={16}/>Xác nhận xóa</button></div></>:
       pending?<><div><b>Kiểm tra trước khi dùng</b>
-        <ol>{pending.records.slice(0,3).map((r,i)=><li key={i}>{r.nameVi||r.name}</li>)}</ol>
+        <ol>{pending.records.slice(0,3).map((r,i)=><li key={i} translate="no">{language==='en'?r.name:r.nameVi||r.name}</li>)}</ol>
         <p>Kiểm tra tên thư viện và số mục trước khi nhập.</p></div>
         {!book.sample&&!bundled&&<div className="note"><CircleAlert size={18}/>Thư viện mới sẽ thay thế sách hiện tại và xóa bản đã lưu của sách cũ.</div>}
         {!bundled&&<label><input type="checkbox" checked={keep} onChange={e=>setKeep(e.target.checked)}/>Lưu sách trên trình duyệt này để dùng lần sau</label>}
         <button className="primary" onClick={()=>accept(pending)}><BookOpen size={18}/>Dùng thư viện này</button>
         <button className="quiet" onClick={()=>{setPending(null);setError('')}}>Bỏ qua</button></>:
       <>
-        {!book.sample&&<button className="example rx-quick" onClick={onQuick}><Search size={17}/>Tra nhanh tiếng Việt</button>}
+        {!book.sample&&<button className="example rx-quick" onClick={onQuick}><Search size={17}/>Tra nhanh · DailyMed</button>}
         {coverage&&<TranslationButton {...{book,coverage}} onStart={()=>withFullBook(()=>setTranslating(true))}/>}
         {(book.sourceZip||book.archive)&&!book.sessionTranslation&&<button className="example" onClick={()=>book.sourceZip?
-          saveFile(book.sourceZip,'Thu-vien-hop-nhat-Anh-Viet.zip'):downloadZip(book.archive,'Thu-vien-hop-nhat-Anh-Viet.zip')}>
+          saveFile(book.sourceZip,'Thu-vien-hop-nhat-Anh-Viet.zip'):downloadZip(book.archive,'Thu-vien-thuoc-Anh-Viet.zip')}>
           <Download size={17}/>Tải thư viện Anh – Việt · ZIP</button>}
         {book.extra&&!book.sessionTranslation&&<button className="example" onClick={()=>downloadZip(book.extra,'PharmaCalc-CSV-SQLite-TXT.zip')}>
           <Download size={17}/>Tải CSV, SQLite và TXT · ZIP</button>}
@@ -140,15 +138,14 @@ export function Library({book,onClose,onChange,onQuick}){
           <a href="./PharmaCalc-ca-nhan.zip" download><Download size={17}/>Bản cá nhân và công cụ kích hoạt</a>
           <a href="./PharmaDesk-web.zip" download><Download size={17}/>Bản web đã mã hóa</a>
           {book.pages&&<><a href="./Thu-vien.zip" download><Download size={17}/>Sao lưu thư viện OCR · ZIP</a>
-          <a href="./Toan-van.txt" download><Download size={17}/>Toàn văn theo trang · TXT</a></>}
+          <a href="./Toan-van.txt" download><Download size={17}/>Toàn văn · TXT</a></>}
           <a href="./Data.zip" download><Download size={17}/>Dữ liệu JSON, SQLite, TXT và báo cáo</a>
           <a href="./PharmaDesk.zip" download><Download size={17}/>Mã nguồn PharmaCalc</a>
         </div>}
         {book.remembered&&<button className="quiet clear-log" onClick={()=>setRemove('key')}><Trash2 size={16}/>Quên kích hoạt trên thiết bị này</button>}
         {book.temporary&&<button className="example" onClick={()=>onChange(null)}>Mở lại thư viện đi kèm</button>}
-        <p>{book.sessionTranslation?'Bản dịch vừa tạo chỉ có trong phiên này. Chọn Xuất JSON trước khi tải lại để giữ bản dịch và tiếp tục vào lần sau.':book.temporaryKey?'Quyền đọc chỉ có hiệu lực trong phiên này.':bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các bản tóm tắt tiếng Việt chỉ trình bày một phần nhãn thuốc Hoa Kỳ trên DailyMed. Chọn tệp ZIP hoặc book.json để mở thư viện Anh – Việt trên thiết bị. Không cần mã.':
+        <p>{book.sessionTranslation?'Bản dịch vừa tạo chỉ có trong phiên này. Chọn Xuất JSON trước khi tải lại để giữ bản dịch và tiếp tục vào lần sau.':book.temporaryKey?'Quyền đọc chỉ có hiệu lực trong phiên này.':bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các bản tóm tắt chỉ trình bày một phần nhãn thuốc Hoa Kỳ trên DailyMed. Chọn tệp ZIP hoặc book.json để mở thư viện Anh – Việt trên thiết bị. Không cần mã.':
           book.persisted?'Sách được lưu cục bộ trong trình duyệt này.':'Sách chỉ dùng trong phiên này. Khi tải lại trang, bạn cần nhập lại tệp.'}</p>
-        {book.pages&&<small>Toàn văn nằm trong thư viện. Chọn Tra theo trang để tìm trong phần giới thiệu, chuyên luận, phụ lục và chỉ mục. Hãy lưu trữ riêng tư bản tải xuống.</small>}
         {book.scans&&<small>Bản ngoại tuyến có sẵn văn bản. Để xem ảnh trang sách, chọn PDF gốc khi được nhắc. Hãy giữ riêng dữ liệu sách và bản ngoại tuyến.</small>}
         <input type="file" ref={input} hidden aria-label="Tệp sách" accept=".zip,.epub,.pdf,.htm,.html,.xhtml,.xht,.txt,.md,.markdown,.json,.jpg,.jpeg,.png,.webp"
           onChange={e=>{load(e.target.files[0]);e.target.value=''}}/>
@@ -157,7 +154,7 @@ export function Library({book,onClose,onChange,onQuick}){
         {!book.sample&&<>
           <div className="flex-between"><button className="quiet" onClick={()=>withFullBook(()=>download(book))}><Download size={16}/>Xuất JSON</button>
           {!bundled&&<button className="quiet clear-log" onClick={()=>setRemove(true)}><Trash2 size={16}/>Xóa sách</button>}</div>
-          <small>{book.pages?'Bản xuất giữ toàn bộ văn bản và số trang.':'JSON chứa văn bản và chỉ mục, không kèm ảnh hay PDF gốc.'}</small>
+          <small>{book.edition==='monographs'?'Bản xuất giữ toàn bộ chuyên luận theo thuốc.':book.pages?'Bản xuất giữ toàn bộ văn bản và số trang.':'JSON chứa văn bản và chỉ mục, không kèm ảnh hay PDF gốc.'}</small>
         </>}
         {book.lazy&&<>
           <small>Trình duyệt lưu danh mục và các phần đã tải trên thiết bị này để mở nhanh hơn lần sau.</small>

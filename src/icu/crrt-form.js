@@ -1,3 +1,4 @@
+import {locale} from '../i18n/locale.js';
 import colistin from './colistin.js';
 import pk from './pk.js';
 import {evaluate,visibleFields} from './core.js';
@@ -151,7 +152,7 @@ export function crrtExample(drug,values){
   if(!drug||drug==='meropenem')return meropenemExample;
   return null;
 }
-const fmt=n=>n.toLocaleString('vi-VN',{maximumFractionDigits:3,useGrouping:false});
+const fmt=n=>n.toLocaleString(locale(),{maximumFractionDigits:3,useGrouping:false});
 const range=(low,high)=>fmt(low)+'–'+fmt(high);
 function compute(p){
   if(p.drug==='circuit')return circuitReadings(p);

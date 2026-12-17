@@ -7,9 +7,9 @@ import {ScanViewer} from './ScanViewer.jsx';
 import {fold} from './catalog.js';
 import './language.css';
 
-import {Marked,Content,ReadingLanguage} from './Reading.jsx';
+import {Marked,Content,LanguageNote} from './Reading.jsx';
 import {Monograph} from './Monograph.jsx';
-export {Marked,Content,ReadingLanguage} from './Reading.jsx';
+export {Marked,Content,LanguageNote} from './Reading.jsx';
 
 function sectionTitle(section,original){
   return original?section.title:section.titleVi||heading(section.title);
@@ -70,7 +70,7 @@ function Sections({record,query,reading}){
     {record.sections.length>4&&<label className="rx-jump"><List size={16}/>
       <select aria-label="Đến mục" value="" onChange={e=>refs.current[e.target.value]?.scrollIntoView({block:'start'})}>
         <option value="" disabled>Đến mục trong chuyên luận</option>
-        {record.sections.map((s,i)=><option key={i} value={i}>{sectionTitle(s,reading.original)}</option>)}
+        {record.sections.map((s,i)=><option translate="no" key={i} value={i}>{sectionTitle(s,reading.original)}</option>)}
       </select>
     </label>}
     {record.sections.map((s,i)=>{
@@ -123,18 +123,18 @@ function ScanIndex({record,book,query,show,hit,reading}){
   </div>
 }
 
-export function Reader({record,id,book,query,match,bilingual,preferOriginal,onLanguage,showPage,saved,onSave,choose,back,goToTdm,mobileTool}){
+export function Reader({record,id,book,query,match,bilingual,preferOriginal,saved,onSave,choose,back,goToTdm,mobileTool}){
   const [scan,setScan]=useState(null);
   const [more,setMore]=useState(false);
   const hit=match?.section??-1;
   const passage=record.sections[hit];
   const available=record.sections.some(s=>s.textVi);
-  const original=available&&preferOriginal;
+  const original=preferOriginal&&!/^vi(-|$)/i.test(book.sourceLanguage||'');
   const reading={available,original,language:book.sourceLanguage};
   const name=original?record.name:record.nameVi||record.name;
   const group=original?record.group:record.groupVi||record.group;
   const paged=record.page||record.image;
-  if(!paged&&!record.scan)return <Monograph {...{record,book,query,match,reading,bilingual,onLanguage,showPage,saved,onSave,back,goToTdm,mobileTool}}/>;
+  if(!paged&&!record.scan)return <Monograph {...{record,book,query,match,reading,bilingual,saved,onSave,back,goToTdm,mobileTool}}/>;
   const blob=record.indexOnly?null:book.assets.get(record.source);
   const neighbor=delta=>{
     const other=book.records[id+delta];
@@ -158,15 +158,15 @@ export function Reader({record,id,book,query,match,bilingual,preferOriginal,onLa
     {!!record.aliases.length&&<div className="rx-alias"><b>{paged?'Mục lục':'Tên khác'}</b> <Marked text={(more?names:names.slice(0,4)).join(' · ')} query={query}/>
       {names.length>4&&<button className="quiet" onClick={()=>setMore(!more)}>{more?'Thu gọn':'+'+(names.length-4)+' tên'}</button>}</div>}
     <div className="rx-meta">
-      {book.sample?<a href={record.url} target="_blank" rel="noreferrer"><BookMarked size={15}/>{record.source}<ExternalLink size={13}/></a>:
-        <span><BookMarked size={15}/>{record.source}{source&&' · '+source}</span>}
+      {book.sample?<a href={record.url} target="_blank" rel="noreferrer"><BookMarked size={15}/><Marked text={record.source}/><ExternalLink size={13}/></a>:
+        <span><BookMarked size={15}/><Marked text={record.source}/>{source&&' · '+source}</span>}
       {record.scan&&<button className="quiet" onClick={()=>setScan(record.scan[0])}><BookMarked size={15}/>Xem trang gốc</button>}
       {record.scan&&<OpenEvidence drug={record.name}/>}
       {tdm?<button className="quiet" onClick={()=>goToTdm(tdm)}><ChartNoAxesCombined size={16}/>Mở TDM<ChevronRight size={14}/></button>:
         ['Colistimethate sodium','Colistimethate'].includes(record.name)?<a href="#colistin"><Pill size={15}/>Liều Colistin<ChevronRight size={14}/></a>:null}
     </div>
     {scan&&<ScanViewer {...{book,record}} start={scan} onClose={()=>setScan(null)}/>}
-    {!record.image&&<ReadingLanguage {...reading} onChange={onLanguage} match={match} query={query}
+    {!record.image&&<LanguageNote {...reading} match={match} query={query}
       title={passage&&sectionTitle(passage,original)} text={passage&&(original?passage.text:passage.textVi||passage.text)}
       localized={bilingual||record.nameVi||record.groupVi||record.sections.some(s=>s.titleVi)}/>}
     {record.scan?<ScanIndex {...{book,record,query,hit,reading}} show={setScan}/>:paged?<><div className="rx-pages">

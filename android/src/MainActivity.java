@@ -30,6 +30,7 @@ import android.widget.Toast;
 
 import java.io.ByteArrayInputStream;
 import java.util.Collections;
+import java.util.function.Consumer;
 import java.util.regex.Pattern;
 
 import static android.view.ViewGroup.LayoutParams.MATCH_PARENT;
@@ -103,11 +104,21 @@ public final class MainActivity extends Activity {
         page.loadUrl(APP);
     }
 
+    // Read only the offline app's UI language. Never inspect the remote document.
+    private void withAppLanguage(Consumer<Boolean> action) {
+        String url = page == null ? null : page.getUrl();
+        if (url == null || !(APP.equals(url) || url.startsWith(APP + "#"))) return;
+        page.evaluateJavascript("document.documentElement.lang === 'en'", result -> {
+            if (page != null && !isFinishing() && !isDestroyed()) action.accept("true".equals(result));
+        });
+    }
+
     private void openBrowser(String destination) {
         try {
             startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(destination)).addCategory(Intent.CATEGORY_BROWSABLE));
         } catch (ActivityNotFoundException ex) {
-            Toast.makeText(this, "Không tìm thấy trình duyệt.", Toast.LENGTH_SHORT).show();
+            withAppLanguage(en -> Toast.makeText(this,
+                en ? "No browser found." : "Không tìm thấy trình duyệt.", Toast.LENGTH_SHORT).show());
         }
     }
 
@@ -130,6 +141,10 @@ public final class MainActivity extends Activity {
     }
 
     private void openEvidence() {
+        withAppLanguage(this::showEvidence);
+    }
+
+    private void showEvidence(boolean en) {
         if (evidence != null) return;
         WebView site = new WebView(this);
         evidence = site;
@@ -147,9 +162,9 @@ public final class MainActivity extends Activity {
         address.setText(Uri.parse(OPEN_EVIDENCE).getHost());
         bar.addView(address, new LinearLayout.LayoutParams(0, WRAP_CONTENT, 1));
         // Never pass the current browsing URL, which could contain a question or a login token.
-        bar.addView(action("Tải lại", v -> site.loadUrl(OPEN_EVIDENCE)));
-        bar.addView(action("Trình duyệt", v -> openBrowser(OPEN_EVIDENCE)));
-        bar.addView(action("Đóng", v -> closeEvidence()));
+        bar.addView(action(en ? "Reload" : "Tải lại", v -> site.loadUrl(OPEN_EVIDENCE)));
+        bar.addView(action(en ? "Browser" : "Trình duyệt", v -> openBrowser(OPEN_EVIDENCE)));
+        bar.addView(action(en ? "Close" : "Đóng", v -> closeEvidence()));
         panel.addView(bar);
         TextView status = new TextView(this);
         status.setTextColor(Color.rgb(41, 62, 84));
@@ -182,7 +197,7 @@ public final class MainActivity extends Activity {
 
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 if (!request.isForMainFrame() || trustedSite(request.getUrl())) return false;
-                notice("Trang ngoài OpenEvidence đã bị chặn. Nếu cần đăng nhập qua dịch vụ khác, chọn Trình duyệt.");
+                notice(en ? "External page blocked. To sign in through another service, select Browser." : "Trang ngoài OpenEvidence đã bị chặn. Nếu cần đăng nhập qua dịch vụ khác, chọn Trình duyệt.");
                 return true;
             }
 
@@ -197,11 +212,11 @@ public final class MainActivity extends Activity {
                 Uri uri = Uri.parse(url);
                 if (!trustedSite(uri)) {
                     view.stopLoading();
-                    notice("Không thể mở trang này trong ứng dụng. Hãy chọn Trình duyệt.");
+                    notice(en ? "Cannot open this page in the app. Select Browser." : "Không thể mở trang này trong ứng dụng. Hãy chọn Trình duyệt.");
                     return;
                 }
                 address.setText(uri.getHost());
-                notice("Đang mở OpenEvidence…");
+                notice(en ? "Opening OpenEvidence…" : "Đang mở OpenEvidence…");
                 loading = true;
             }
 
@@ -210,17 +225,17 @@ public final class MainActivity extends Activity {
             }
 
             @Override public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
-                if (request.isForMainFrame()) notice("Không tải được OpenEvidence. Kiểm tra mạng, chọn Tải lại hoặc Trình duyệt.");
+                if (request.isForMainFrame()) notice(en ? "Could not load OpenEvidence. Check your connection, then select Reload or Browser." : "Không tải được OpenEvidence. Kiểm tra mạng, chọn Tải lại hoặc Trình duyệt.");
             }
 
             @Override public void onReceivedHttpError(WebView view, WebResourceRequest request, WebResourceResponse response) {
-                if (request.isForMainFrame()) notice("Trang không khả dụng trong ứng dụng. Chọn Trình duyệt để thử đăng nhập.");
+                if (request.isForMainFrame()) notice(en ? "Page unavailable in the app. Select Browser to try signing in." : "Trang không khả dụng trong ứng dụng. Chọn Trình duyệt để thử đăng nhập.");
             }
 
             @Override public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
                 if (site == evidence) {
                     closeEvidence();
-                    Toast.makeText(MainActivity.this, "OpenEvidence đã dừng. Hãy mở lại.", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(MainActivity.this, en ? "OpenEvidence stopped. Open it again." : "OpenEvidence đã dừng. Hãy mở lại.", Toast.LENGTH_SHORT).show();
                 }
                 return true;
             }

@@ -34,34 +34,28 @@ export async function openCatalog(info,progress,signal,cache=globalThis.location
 
   progress('Đang mở danh mục thuốc…');
   const {chunks,...book}=await read(info,signal);
-  const keep=new Set([info.sha256]);
-  const groups={};
-  for(const name of ['records','pages']){
-    const {step,files}=chunks[name];
-    const items=book[name];
-    if(!Number.isSafeInteger(step)||step<1||!Array.isArray(items)||!items.length||
-       !Array.isArray(files)||files.length!==Math.ceil(items.length/step)||!files.every(validFile))throw invalid();
-    for(const file of files)keep.add(file.sha256);
-    if(name==='records')for(const r of items)r.sections=[];
-    else for(const p of items)p.text='';
-    groups[name]={items,step,files,loaded:new Set(),pending:new Map()};
-  }
+  const {step,files}=chunks?.records||{};
+  const {records}=book;
+  if(book.edition!=='monographs'||book.pages||chunks?.pages||!book.coverage?.sections||
+     !Number.isSafeInteger(step)||step<1||!Array.isArray(records)||!records.length||
+     !Array.isArray(files)||files.length!==Math.ceil(records.length/step)||!files.every(validFile))throw invalid();
+  // The general-purpose translation tools also accept legacy page editions.
+  book.coverage.pages={done:0,total:0};
+  for(const r of records)r.sections=[];
+  const loaded=new Set(),pending=new Map();
+  const keep=new Set([info.sha256,...files.map(file=>file.sha256)]);
   cache?.prune(keep).catch(()=>{});
 
   // Concurrent searches, navigation and exports may need the same file.
   // Cancel only a caller's queue, never another reader's in-flight request.
-  function load(name,i){
-    const {items,step,files,loaded,pending}=groups[name];
+  function load(i){
     if(loaded.has(i))return;
     if(!pending.has(i)){
       const start=i*step;
       const job=read(files[i]).then(rows=>{
-        if(!Array.isArray(rows)||rows.length!==Math.min(step,items.length-start))throw invalid();
-        rows.forEach((body,n)=>{
-          const item=items[start+n];
-          if(name==='records')item.sections=body;
-          else Object.assign(item,body);
-        });
+        if(!Array.isArray(rows)||rows.length!==Math.min(step,records.length-start)||
+           !rows.every(row=>Array.isArray(row)&&row.length))throw invalid();
+        rows.forEach((sections,n)=>{records[start+n].sections=sections});
         loaded.add(i);
       }).finally(()=>pending.delete(i));
       pending.set(i,job);
@@ -70,18 +64,18 @@ export async function openCatalog(info,progress,signal,cache=globalThis.location
   }
   const lazy={
     has(name,target){
-      const {loaded,step,files}=groups[name];
+      if(name!=='records')return false;
       return target==='all'?loaded.size===files.length:loaded.has(Math.floor(target/step));
     },
     async ensure(name,target,abort){
-      const {step,files}=groups[name];
+      if(name!=='records')throw invalid();
       abort?.throwIfAborted();
-      if(target!=='all')return load(name,Math.floor(target/step));
+      if(target!=='all')return load(Math.floor(target/step));
       let next=0;
       async function worker(){
         while(next<files.length){
           abort?.throwIfAborted();
-          await load(name,next++);
+          await load(next++);
         }
       }
       try{await Promise.all(Array.from({length:Math.min(4,files.length)},worker))}

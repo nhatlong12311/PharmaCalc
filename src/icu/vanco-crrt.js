@@ -1,3 +1,4 @@
+import {locale} from '../i18n/locale.js';
 // Vancomycin IV in adults on CRRT. Filter CL from the shared machine model is
 // in mL/min. All subsequent pharmacokinetic calculations here use L/h.
 import {filterKinetics,runningFilter,urinaryCrcl} from './crrt.js';
@@ -5,7 +6,7 @@ import {intermittentTdm,continuousTdm} from './vanco-tdm.js';
 import {continuous,usesFilter,usesUrine} from './vanco-fields.js';
 
 const day='mg/24 giờ',aucUnit='mg·giờ/L',clUnit='L/giờ',rateUnit='mg/giờ';
-const fmt=n=>n.toLocaleString('vi-VN',{maximumFractionDigits:2,useGrouping:false});
+const fmt=n=>n.toLocaleString(locale(),{maximumFractionDigits:2,useGrouping:false});
 const range=(a,b)=>a===b?fmt(a):fmt(a)+'–'+fmt(b);
 function minimumMinutes(mg,floor=60){
   // 80.4 kg × 25 mg/kg can evaluate to 2010.0000000000002 mg.

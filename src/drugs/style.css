@@ -165,12 +165,6 @@
 
 .rx-tools{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .rx-tools button{white-space:nowrap}
-@media(max-width:620px){
-  .rx:not(.rx-reading) .rx-text-edition.rx-intro{display:block}
-  .rx-text-edition .rx-tools{display:grid;grid-template-columns:1.25fr 1fr;gap:9px;margin-top:13px}
-  .rx-text-edition .rx-tools button{font-size:14px;padding:8px}
-  .rx-text-edition .rx-tools button:first-child{background:var(--tint)}
-}
 
 .rx-access.panel{max-width:470px;margin:4vh auto;display:grid;gap:17px;font-size:15px;line-height:1.55}
 .rx-access-title{display:flex;align-items:center;gap:10px;color:var(--teal)}

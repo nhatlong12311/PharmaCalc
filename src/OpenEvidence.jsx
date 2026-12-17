@@ -3,13 +3,14 @@ import {createPortal} from 'react-dom';
 import {BookOpenCheck,Check,Copy,ExternalLink,NotebookPen,RefreshCw,ShieldCheck,WifiOff,X} from 'lucide-react';
 import {Dialog,useModal} from './parts.jsx';
 import {evidenceOptions,evidenceUrl,isAndroidAsset} from './open-evidence.js';
+import {language as appLanguage} from './i18n/locale.js';
 import './open-evidence.css';
 
 function Composer({drug,section,onClose}){
   const [asking,setAsking]=useState(false);
   const [{choices,topic}]=useState(()=>evidenceOptions(drug,section));
   const [current,setCurrent]=useState(topic);
-  const [language,setLanguage]=useState('vi');
+  const [language,setLanguage]=useState(appLanguage);
   const [drafts,setDrafts]=useState({});
   const [status,setStatus]=useState('');
   const editor=useRef(null);

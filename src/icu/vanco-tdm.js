@@ -1,3 +1,4 @@
+import {locale} from '../i18n/locale.js';
 // Vancomycin khi CRRT, §1, §3.2, §4.1. Dữ liệu đã xác nhận trạng thái ổn định.
 // Giờ, mg, mg/L, L, L/giờ. Không làm tròn kết quả hoặc quy thành lịch dùng thuốc.
 function positive(value, label) {
@@ -56,7 +57,7 @@ export function intermittentTdm({dose, interval, infusion, c1, c2, t1, t2, aucTa
   if (t1 > infusion + 2)
     warnings.push('Mẫu 1 lấy muộn hơn 2 giờ sau truyền. Kiểm tra lại đỉnh ngoại suy.');
   if (t2 < interval) {
-    const gap = (interval - t2).toLocaleString('vi-VN', {maximumSignificantDigits: 6, useGrouping: false});
+    const gap = (interval - t2).toLocaleString(locale(), {maximumSignificantDigits: 6, useGrouping: false});
     warnings.push('Mẫu 2 lấy trước liều kế ' + gap + ' giờ. Nồng độ đáy được ngoại suy từ mẫu này. Ưu tiên lấy mẫu ngay trước liều kế.');
   }
   if (infusion < 1 || dose > 600 * infusion)

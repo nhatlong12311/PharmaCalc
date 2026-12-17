@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
+import {clinicalDecimals,clinicalInputText,presetValues,language,locale,selectLanguage} from './i18n/locale.js';
+import {t} from './i18n/translate.js';
 import { createRoot } from 'react-dom/client';
 import { BookOpen, Menu, Calculator, ChartNoAxesCombined, ChevronRight, CircleHelp, Clock3, FlaskConical, History, Pill, ShieldCheck, Trash2, Download } from 'lucide-react';
 import { calculate, defaults, example, fmt, titles, drugs, isVanco } from './calculations.js';
@@ -26,7 +28,7 @@ const routes = [
 ];
 const getRoute=()=>routes.find(([id])=>location.hash.slice(1)===id)?.[0] || 'drugs';
 
-function Header({page,open}){
+function Header({page,open,lang,onLanguage}){
   return <header><div className="shell bar">
     <div className="brand-block">
     <button className="drawer-trigger" onClick={()=>open('icu')} title="Sổ tay ICU" aria-label="Mở sổ tay ICU" aria-haspopup="dialog"><Menu size={21}/></button>
@@ -35,6 +37,11 @@ function Header({page,open}){
       <a key={id} href={'#'+id} aria-current={page===id?'page':undefined}><Icon size={19}/>{label}</a>)}
     </nav>
     <div className="tools">
+      <div className="language-switch" role="group" aria-label="Ngôn ngữ">
+        {['vi','en'].map(code=><button key={code} data-locale={code} lang={code} type="button"
+          aria-label={code==='vi'?'Tiếng Việt':'English'} translate="no"
+          aria-pressed={lang===code} onClick={()=>onLanguage(code)}>{code.toUpperCase()}</button>)}
+      </div>
       <button className="quiet history-btn" aria-label="Lịch sử" onClick={()=>open('history')}><History size={20}/><span>Lịch sử</span></button>
       <i/><button className="icon-btn" title="Hướng dẫn" aria-label="Hướng dẫn" onClick={()=>open('help')}><CircleHelp size={21}/></button>
     </div>
@@ -55,8 +62,8 @@ function Help({onClose}){
     <p>Chọn phương thức lọc máu trước khi tính. Với người không lọc máu, chọn riêng đồng thuận 2019, Garonzik hoặc nhãn FDA. Xác nhận đơn vị của lọ thuốc và liều nạp đã dùng. Kết quả chưa phải chỉ định kê đơn.</p>
     <h3>Tra thuốc</h3>
     <p>Tìm theo hoạt chất, biệt dược hoặc nhóm thuốc, có thể gõ không dấu. Mở một thuốc rồi cuộn xuống để xem <b>Tra nhanh</b>. Chạm tiêu đề để đọc nguyên mục. Chọn <b>Chuyên sâu</b> để tìm từ khóa trong thuốc hoặc xem tất cả các mục. Phần ghi <b>Trích đoạn</b> chỉ hiển thị một phần nội dung. Kiểm tra đầy đủ chỉ định, liều, đơn vị và giới hạn sử dụng trong tài liệu chuyên môn hiện hành.</p>
-    <p>Trang cá nhân lưu danh mục và phần đã đọc trong trình duyệt. Muốn xóa, chọn <b>Thư viện → Xóa bộ nhớ đệm</b>. Chọn <b>Tìm cả nội dung</b> để tìm trong các chuyên luận hoặc <b>Tra theo trang</b> để tìm trong toàn sách. Lần tìm đầu có thể cần tải nhiều dữ liệu.</p>
-    <p>Khi chưa có sách riêng, ứng dụng hiển thị 8 tóm tắt từ DailyMed. Để mở sách của bạn, chọn <b>Thư viện → Chọn tệp sách</b>. Với sách song ngữ, chọn <b>Bản gốc</b> để xem văn bản nguồn. Bản dịch máy chưa được thẩm định. Chọn <b>Thư viện → Xuất JSON</b> để lưu bản dịch trước khi đóng trang.</p>
+    <p>Trang cá nhân lưu danh mục và phần đã đọc trong trình duyệt. Muốn xóa, chọn <b>Thư viện → Xóa bộ nhớ đệm</b>. Chọn <b>Tìm cả nội dung</b> để tìm trong các chuyên luận. Lần đầu có thể cần tải thêm dữ liệu.</p>
+    <p>Khi chưa có sách riêng, ứng dụng hiển thị 8 tóm tắt từ DailyMed. Để mở sách của bạn, chọn <b>Thư viện → Chọn tệp sách</b>. Chọn VI hoặc EN ở thanh trên để đổi ngôn ngữ cho toàn ứng dụng. Bản dịch máy chưa được thẩm định. Chọn <b>Thư viện → Xuất JSON</b> để lưu bản dịch trước khi đóng trang.</p>
     <h3>Sổ tay ICU</h3>
     <p>Chọn ☰ bên trái tên ứng dụng để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Nhấn <b>Xem thêm</b> trong mỗi nhóm để mở các mục ít dùng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>
     <h3>Thang điểm lâm sàng</h3>
@@ -81,8 +88,9 @@ function HistoryList({entries,onClose,clear,restore}){
     <p>Chỉ lưu trong bộ nhớ của trang. Tải lại trang sẽ xóa lịch sử.</p>
     {!entries.length?<div className="empty-list"><Clock3/><div>Chưa có phép tính nào.</div></div>:
       <><div className="log">{entries.map((item,i)=><button key={item.at} onClick={()=>restore(item)}>
-        <span><strong>{item.title}</strong><small>{item.hasExample?'Ví dụ · ':''}{item.subtitle}</small></span>
-        <time>{new Date(item.at).toLocaleTimeString('vi-VN',{hour:'2-digit',minute:'2-digit'})}</time><ChevronRight size={17}/>
+        <span><strong translate="no">{clinicalDecimals(t(item.title))}</strong>
+          <small translate="no">{item.hasExample?t('Ví dụ · '):''}{clinicalDecimals(t(item.subtitle))}</small></span>
+        <time>{new Date(item.at).toLocaleTimeString(locale(),{hour:'2-digit',minute:'2-digit'})}</time><ChevronRight size={17}/>
       </button>)}</div><button className="quiet clear-log" onClick={clear}><Trash2 size={16}/>Xóa lịch sử</button></>}
   </Dialog>
 }
@@ -93,6 +101,15 @@ function scrollToReport(ref){
 }
 
 function App(){
+  const [lang,setLang]=useState(language);
+  function changeLanguage(next){
+    selectLanguage(next);
+    setLang(next);
+  }
+  useEffect(()=>{
+    document.documentElement.lang=lang;
+    document.title=lang==='en'?'PharmaDesk · Clinical pharmacy tools':'PharmaDesk · Công cụ dược lâm sàng';
+  },[lang]);
   const [page,setPage]=useState(getRoute);
   const [mode,setMode]=useState('v-emp'),[drug,setDrug]=useState('vanco');
   const [forms,setForms]=useState({}),[modal,setModal]=useState('');
@@ -107,7 +124,7 @@ function App(){
   const shared={forms,setForms,onRecord:record,openTool};
   const isCrcl=page==='crcl', key=isCrcl?'crcl':mode;
   const id=isCrcl?key:drug+key;
-  const {p=defaults(key,drug),r=null,error='',hasExample=false}=forms[id]||{};
+  const {p=presetValues(defaults(key,drug)),r=null,error='',hasExample=false}=forms[id]||{};
   const save=data=>setForms(all=>({...all,[id]:data}));
   useEffect(()=>{
     const jump=()=>{
@@ -131,16 +148,16 @@ function App(){
       next.intervening_dose='';
     save({p:next,hasExample});
   }
-  const sample=()=>save({p:example(key,drug),hasExample:true});
+  const sample=()=>save({p:presetValues(example(key,drug)),hasExample:true});
   function submit(e){
     e.preventDefault();
     if (document.activeElement?.tagName==='INPUT') document.activeElement.blur();
     try{
       const data=calculate(key,p);
       const title=isCrcl?'CrCl · '+crclLabel(data.value)+' mL/phút':drugs[drug]+' · '+titles[key];
-      const subtitle=isCrcl?p.age+' tuổi · '+data.kind+' '+fmt(data.wt,2)+' kg · '+p.scr+' '+p.unit:
+      const subtitle=isCrcl?clinicalInputText(p.age)+' tuổi · '+data.kind+' '+fmt(data.wt,2)+' kg · '+clinicalInputText(p.scr)+' '+p.unit:
         data.summary||
-        (data.patient?'CrCl '+fmt(data.patient.crcl)+' mL/phút': 'C₁ '+p.c1+' · C₂ '+p.c2+' mg/L');
+        (data.patient?'CrCl '+fmt(data.patient.crcl)+' mL/phút': 'C₁ '+clinicalInputText(p.c1)+' · C₂ '+clinicalInputText(p.c2)+' mg/L');
       save({p,r:data,hasExample});
       const entry={at:Date.now(),page,key,drug,id,p,title,subtitle,hasExample};
       record(entry);
@@ -168,11 +185,11 @@ function App(){
     setPage(next);location.hash=next;
     requestAnimationFrame(()=>requestAnimationFrame(()=>result.current?.scrollIntoView({block:'start'})));
   }
-  const context={p,r,error,hasExample,update,clear:()=>save({p:defaults(key,drug)}),submit,mode:key,drug};
+  const context={p,r,error,hasExample,update,clear:()=>save({p:presetValues(defaults(key,drug))}),submit,mode:key,drug};
   return <>
-    <Header page={page} open={name=>name==='icu'?openTool():setModal(name)}/>
+    <Header page={page} lang={lang} onLanguage={changeLanguage} open={name=>name==='icu'?openTool():setModal(name)}/>
     <main className={'shell page-'+page}>
-    {page==='drugs'?<DrugLookup library={library} setLibrary={setLibrary} goToTdm={d=>{selectDrug(d);location.hash='tdm'}}/>:page==='colistin'?<IcuCalculator calc={toolsById.get('colistin')} {...shared}/>: <Form.Provider value={context}>
+    {page==='drugs'?<DrugLookup englishUI={lang==='en'} library={library} setLibrary={setLibrary} goToTdm={d=>{selectDrug(d);location.hash='tdm'}}/>:page==='colistin'?<IcuCalculator calc={toolsById.get('colistin')} {...shared}/>: <Form.Provider value={context}>
       <div className="intro">
         <div><h1>{isCrcl?'Độ thanh thải creatinin (CrCl)':'Theo dõi nồng độ thuốc (TDM)'}</h1>
           <p>{isCrcl?'Ước tính theo công thức Cockcroft–Gault cho người trưởng thành.':'Mô phỏng liều và nồng độ thuốc ở người trưởng thành.'}</p>

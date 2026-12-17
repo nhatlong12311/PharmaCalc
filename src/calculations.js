@@ -1,3 +1,4 @@
+import {locale} from './i18n/locale.js';
 import { vanco_empiric, vanco_two, amg_start, amg_two } from './tdm-engine.js';
 import { bookExample, calculateBook, tdmBook } from './tdm-handbook.js';
 import { initialValues } from './icu/core.js';
@@ -19,19 +20,19 @@ export const num = raw => {
   return /^(?:\d+(?:\.\d*)?|\.\d+)$/.test(val) && Number.isFinite(+val) ? +val : NaN;
 };
 export const fmt = (n,d=1) => n == null || !Number.isFinite(n) ? '—' :
-  n.toLocaleString('vi-VN',{maximumFractionDigits:d, minimumFractionDigits:d, useGrouping:false});
+  n.toLocaleString(locale(),{maximumFractionDigits:d, minimumFractionDigits:d, useGrouping:false});
 export function convertUnit(raw,from,to){
   if (from === to || raw == null || raw==='') return raw;
   const n = num(raw);
   if (!Number.isFinite(n)) return '';
-  return String(+((to===mg ? n/88.4 : n*88.4).toPrecision(10))).replace('.',',');
+  return String(+((to===mg ? n/88.4 : n*88.4).toPrecision(10))).replace('.',locale()==='en-US'?'.':',');
 }
 
 function requireRange(p,key,label,min,max,units='') {
   const n = num(p[key]);
   if (!Number.isFinite(n)) throw new Error('Vui lòng nhập '+label.toLowerCase()+' hợp lệ.');
   if (n < min || n > max)
-    throw new Error(label+' phải trong khoảng '+String(min).replace('.',',')+'–'+max+' '+units+'.');
+    throw new Error(label+' phải trong khoảng '+String(min).replace('.',locale()==='en-US'?'.':',')+'–'+max+' '+units+'.');
   return n;
 }
 function demographics(p,needsWeight=true) {

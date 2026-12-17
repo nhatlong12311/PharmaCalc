@@ -1,3 +1,5 @@
+import {language} from './i18n/locale.js'
+import {t as localize} from './i18n/translate.js'
 // One SVG for the curves, HTML for text and markers so labels never stretch.
 const inks = ['#00877e', '#6366ce', '#9c4d9e']
 const sampleInk = '#e65350'
@@ -5,15 +7,15 @@ const guides = ['#bf6471', '#bf8115', '#7166b2']
 const valid = n => Number.isFinite(n) && n >= 0
 const isPoint = p => Array.isArray(p) && valid(p[0]) && valid(p[1])
 const last = array => array[array.length - 1]
-const decimal = new Intl.NumberFormat('vi-VN', { maximumFractionDigits: 3 })
-const format = n => n > 0 && n < 0.001 ? '<0,001' :
-  n >= 100000 ? n.toExponential(2).replace('.', ',') : decimal.format(n)
+const numbers={vi:new Intl.NumberFormat('vi-VN',{maximumFractionDigits:3}),en:new Intl.NumberFormat('en-US',{maximumFractionDigits:3})}
+const format = n => n > 0 && n < 0.001 ? (language==='en'?'<0.001':'<0,001') :
+  n >= 100000 ? n.toExponential(2).replace('.', language==='en'?'.':',') : numbers[language].format(n)
 let id = 0
 
 function add(parent, className, text = '', tag = 'div') {
   const el = document.createElement(tag)
   el.className = 'pdchart' + (className ? '-' + className : '')
-  el.textContent = text
+  el.textContent = localize(text)
   parent.append(el)
   return el
 }
@@ -147,7 +149,7 @@ export function drawChart(container, { series, samples = [], lines = [], band, h
   tooltip.setAttribute('aria-hidden', 'true')
   plot.tabIndex = 0
   plot.setAttribute('role', 'slider')
-  plot.setAttribute('aria-label', heading + '. Dùng phím mũi tên để xem nồng độ theo giờ.')
+  plot.setAttribute('aria-label', localize(heading) + localize('. Dùng phím mũi tên để xem nồng độ theo giờ.'))
   plot.setAttribute('aria-valuemin', ticks[0])
   plot.setAttribute('aria-valuemax', last(ticks))
   let current = -1
@@ -182,7 +184,7 @@ export function drawChart(container, { series, samples = [], lines = [], band, h
       if (time === t) readout('Mẫu ' + (i + 1), [value], sampleInk)
     })
     plot.setAttribute('aria-valuenow', t)
-    plot.setAttribute('aria-valuetext', text.join(', '))
+    plot.setAttribute('aria-valuetext', text.map(localize).join(', '))
   }
   function show(index) {
     select(Math.min(ticks.length - 1, Math.max(0, index)))

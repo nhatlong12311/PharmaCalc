@@ -55,18 +55,22 @@ export function matchesText(text,query){
   const words=simplify(query).replace(/([a-z]) (\d+)\b/g,'$1$2').split(' ');
   return words.every(word=>haystack.includes(word)||haystack.replace(/([a-z]) (\d+)\b/g,'$1$2').includes(word));
 }
-export function matches(item,query,category=''){
-  if(!item.score&&item.group!=='infusion')return matchesText([category,item.title,item.keywords,item.section,item.table?.flat().join(' ')].join(' '),query);
+export function matches(item,query,category='',translate=s=>s){
+  const include=parts=>parts.filter(Boolean).flatMap(value=>{
+    const label=translate(value);
+    return label===value?[value]:[value,label];
+  }).join(' ');
+  if(!item.score&&item.group!=='infusion')return matchesText(include([category,item.title,item.keywords,item.section,...(item.table?.flat()||[])]),query);
   const title=item.score?'Thang điểm lâm sàng '+category:category;
-  const label=[title,item.title,item.keywords,item.section].join(' ');
+  const label=include([title,category,item.title,item.keywords,item.section]);
   // Do not match unrelated words from two different rows in a long table.
-  return matchesText(label,query)||!!item.table?.slice(1).some(row=>matchesText(row.join(' '),query));
+  return matchesText(label,query)||!!item.table?.slice(1).some(row=>matchesText(include(row),query));
 }
-export function searchGroups(query,scope=groups){
+export function searchGroups(query,scope=groups,translate){
   if(!query.trim())return scope;
   // A search for the procedure itself opens a single workflow. More specific
   // queries can still find the separate guides for renal recovery or ECMO.
   if(['crrt','loc mau lien tuc'].includes(simplify(query)))return scope.filter(g=>g.key==='crrt');
-  return scope.map(g=>({...g,items:g.items.filter(c=>matches(c,query,g.title))})).filter(g=>g.items.length)
+  return scope.map(g=>({...g,items:g.items.filter(c=>matches(c,query,g.title,translate))})).filter(g=>g.items.length)
     .sort((a,b)=>Number(b.items.some(i=>i.fields))-Number(a.items.some(i=>i.fields)));
 }

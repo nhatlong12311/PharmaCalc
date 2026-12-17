@@ -1,3 +1,4 @@
+import {presetValues} from '../i18n/locale.js';
 import {useLayoutEffect, useRef} from 'react';
 import { Activity, Pencil, RotateCcw, ArrowLeftRight, BookOpen, Calculator, ChevronDown, CircleAlert, FlaskConical, Pill, Table2 } from 'lucide-react';
 import {OpenEvidence} from '../OpenEvidence.jsx';
@@ -123,17 +124,17 @@ function renderField(f){
 }
 export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   const id=calc.id,main=id==='colistin',crrt=id==='crrt', report=useRef(null),form=useRef(null);
-  const {p=initialValues(calc),r,hasExample=false,error='',editing=false}=forms[id]||{};
+  const {p=presetValues(initialValues(calc)),r,hasExample=false,error='',editing=false}=forms[id]||{};
   const save=data=>setForms(all=>({...all,[id]:data}));
-  const clear=()=>save({p:initialValues(calc)});
+  const clear=()=>save({p:presetValues(initialValues(calc))});
   const update=diff=>{
     if(crrt&&'drug' in diff){
-      save({p:{...initialValues(calc),drug:diff.drug}});
+      save({p:{...presetValues(initialValues(calc)),drug:diff.drug}});
       form.current?.closest('.drawer-content')?.scrollTo(0,0);
       return;
     }
     if(crrt&&p.drug==='vanco'&&(diff.vMode||diff.vStage)){
-      save({p:{...initialValues(calc),drug:'vanco',vMode:p.vMode,vStage:p.vStage,...diff}});
+      save({p:{...presetValues(initialValues(calc)),drug:'vanco',vMode:p.vMode,vStage:p.vStage,...diff}});
       return;
     }
     const next={...p,...diff};
@@ -153,7 +154,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
         'replacement','preFlow','dialysate','net','scMode','sc','ufLevel','serumLevel'].includes(k)))next.priorMatched='';
     save({p:activeValues(calc,next),hasExample});
   };
-  const sample=()=>save({p:{...initialValues(calc),...(main?colistinDemo(calc,p):crrt?crrtExample(p.drug,p):calc.exampleFor?.(p)??calc.example)},hasExample:true});
+  const sample=()=>save({p:presetValues({...initialValues(calc),...(main?colistinDemo(calc,p):crrt?crrtExample(p.drug,p):calc.exampleFor?.(p)??calc.example)}),hasExample:true});
   function submit(e){
     e.preventDefault();
     if(document.activeElement?.tagName==='INPUT')document.activeElement.blur();

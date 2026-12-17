@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export a bilingual PharmaDesk OCR JSON to local, unencrypted standard formats."""
+"""Export a bilingual PharmaDesk JSON to local, unencrypted standard formats."""
 import argparse
 import csv
 import hashlib
@@ -7,9 +7,11 @@ import itertools
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import sqlite3
 import tempfile
+import zipfile
 
 
 def check(ok, message):
@@ -19,6 +21,32 @@ def check(ok, message):
 
 def encode(value):
     return json.dumps(value, ensure_ascii=False, separators=(',', ':'))
+
+
+def monographs(book, citation):
+    # Preserve all clinical sections, including untranslated ones. Strip only
+    # the navigation metadata from the old book and replace page-only sources.
+    check(not book.get('scans'), 'Use a text-only source')
+    out = {k:book[k] for k in ('schema','label','records','sourceLanguage','warnings') if k in book}
+    out['edition'] = 'monographs'
+    # Keep the missing-drug and incomplete-entry warnings, without references
+    # to duplicated leaves or navigation in a separate page edition.
+    def warning(text):
+        text = re.sub(r'\s*Hai trang lặp [\d–\-]+ chỉ xuất hiện một lần trong phần chuyên luận\.', '', text)
+        text = re.sub(r'Thiếu trang in [\d–\-]+\.', 'Tài liệu gốc thiếu một phần.', text)
+        text = re.sub(r' (?:do mất|ở) trang in [\d–\-]+\.', '.', text)
+        return re.sub(r' Chỉ còn phần tiếp theo từ trang \d+\.', '', text)
+    out['warnings'] = [warning(text) for text in book.get('warnings', [])]
+    for r in out['records']:
+        check(r.get('sections') and not any(k in r for k in ('scan','page','image')), 'Invalid monograph')
+        r.pop('range', None)
+        if re.fullmatch(r'Tr\.\s*[\d–\-]+', r['source']):
+            r['source'] = citation or book['label']
+        if r.get('warning'):
+            r['warning'] = warning(r['warning'])
+        for section in r['sections']:
+            section.pop('at', None)
+    return out
 
 
 def pages(book):
@@ -31,7 +59,7 @@ def pages(book):
 def records(book):
     for rid, r in enumerate(book['records'], 1):
         yield (rid, r['name'], r.get('nameVi'), encode(r['aliases']), r['group'],
-               r.get('groupVi'), r['source'], *r['range'], r.get('warning'))
+               r.get('groupVi'), r['source'], *r.get('range', ()), r.get('warning'))
 
 
 def sections(book):
@@ -39,7 +67,8 @@ def sections(book):
     for rid, r in enumerate(book['records'], 1):
         for pos, s in enumerate(r['sections'], 1):
             sid += 1
-            yield (sid, rid, pos, s['at'], s['title'], s.get('titleVi'), s['text'], s.get('textVi'))
+            ref = (s['at'],) if 'pages' in book else ()
+            yield (sid, rid, pos, *ref, s['title'], s.get('titleVi'), s['text'], s.get('textVi'))
 
 
 TABLES = {
@@ -50,12 +79,18 @@ TABLES = {
     'sections': (sections, 'section_id record_id position page_no title_en title_vi text_en text_vi',
                  'title_en title_vi text_en text_vi')
 }
+DRUG_TABLES = {
+    'records': (records, 'record_id name_en name_vi aliases_json group_en group_vi source warning',
+                TABLES['records'][2]),
+    'sections': (sections, 'section_id record_id position title_en title_vi text_en text_vi',
+                 TABLES['sections'][2])
+}
 INTS = set('page_no printed has_table duplicate_of record_id first_page last_page section_id position'.split())
 REFS = {'first_page': 'pages(page_no)', 'last_page': 'pages(page_no)',
         'page_no': 'pages(page_no)', 'record_id': 'records(record_id)'}
 
 
-def make_db(book, file):
+def make_db(book, file, tables):
     db = sqlite3.connect(file)
     db.execute('PRAGMA foreign_keys=ON')
     try:
@@ -65,7 +100,7 @@ def make_db(book, file):
             db.executemany('INSERT INTO metadata VALUES(?,?)', meta)
             check(dict(db.execute('SELECT * FROM metadata')) == dict(meta), 'metadata')
             fts = bool(db.execute("SELECT sqlite_compileoption_used('ENABLE_FTS5')").fetchone()[0])
-            for table, (get_rows, fields, search) in TABLES.items():
+            for table, (get_rows, fields, search) in tables.items():
                 cols = fields.split()
                 pk = cols[0]
                 definitions = [pk + ' INTEGER PRIMARY KEY']
@@ -84,7 +119,8 @@ def make_db(book, file):
                     db.execute(f"INSERT INTO {table}_fts({table}_fts) VALUES ('rebuild')")
                     db.execute(f"INSERT INTO {table}_fts({table}_fts,rank) VALUES ('integrity-check',1)")
             db.execute('CREATE UNIQUE INDEX record_order ON sections(record_id,position)')
-            db.execute('CREATE INDEX section_page ON sections(page_no)')
+            if 'pages' in tables:
+                db.execute('CREATE INDEX section_page ON sections(page_no)')
             db.execute('CREATE INDEX drug_name ON records(name_en COLLATE NOCASE)')
     finally:
         db.close()
@@ -92,7 +128,7 @@ def make_db(book, file):
     try:
         check(db.execute('PRAGMA quick_check').fetchall()==[('ok',)], 'SQLite quick_check')
         check(not list(db.execute('PRAGMA foreign_key_check')), 'SQLite foreign_key_check')
-        for table, (get_rows, fields, _) in TABLES.items():
+        for table, (get_rows, fields, _) in tables.items():
             stored = db.execute(f'SELECT * FROM {table} ORDER BY {fields.split()[0]}')
             for n, pair in enumerate(itertools.zip_longest(get_rows(book), stored), 1):
                 check(pair[0] == pair[1], f'SQLite {table} row {n}')
@@ -179,6 +215,17 @@ def make_csv(path, columns, get_rows, book):
 def write_text(book, lang, path):
     with path.open('w',encoding='utf-8',newline='\n') as fp:
         fp.write(book['label']+'\n'+'\n'.join(book['warnings'])+'\n')
+        if book.get('edition')=='monographs':
+            def field(item, key):
+                return (item.get(key+'Vi') if lang=='vi' else None) or item[key]
+            for r in book['records']:
+                fp.write('\n\n==== '+field(r,'name')+' ====\n')
+                for line in (field(r,'group'), ', '.join(r['aliases']), r['source'], r.get('warning')):
+                    if line:
+                        fp.write(line+'\n')
+                for s in r['sections']:
+                    fp.write('\n'+field(s,'title')+'\n'+field(s,'text')+'\n')
+            return
         for p in book['pages']:
             title, body = p['title'], p['text']
             if lang=='vi':
@@ -193,46 +240,70 @@ def write_text(book, lang, path):
             fp.write(body or '[Không có văn bản OCR]')
 
 
-def make_exports(source, directory):
+def write_zip(directory, name, files):
+    path = directory/name
+    with zipfile.ZipFile(path,'x',compression=zipfile.ZIP_DEFLATED) as archive:
+        for filename in files:
+            archive.write(directory/filename, filename)
+    with zipfile.ZipFile(path) as archive:
+        check(archive.testzip() is None, name)
+
+
+def make_exports(source, directory, drugs_only=False, citation=None):
     with source.open(encoding='utf-8-sig') as fp:
         book = json.load(fp)
-    check(book['schema']=='pharmadesk.drugs.v1' and book['records'] and book['pages'], 'Invalid source')
-    shutil.copyfile(source, directory/'book.json')
+    check(book['schema']=='pharmadesk.drugs.v1' and book['records'], 'Invalid source')
+    drugs_only = drugs_only or book.get('edition')=='monographs'
+    tables = DRUG_TABLES if drugs_only else TABLES
+    if drugs_only:
+        book = monographs(book, citation)
+        (directory/'book.json').write_text(encode(book), encoding='utf-8')
+    else:
+        check(book.get('pages'), 'Missing pages, use --monographs for drug-only data')
+        shutil.copyfile(source, directory/'book.json')
     def digest(file):
         with file.open('rb') as fp:
             h=hashlib.sha256()
             for block in iter(lambda: fp.read(1<<20), b''):
                 h.update(block)
             return h.hexdigest()
-    check(digest(source)==digest(directory/'book.json'), 'JSON copy')
-    for name,(rows,fields,_) in TABLES.items():
+    if drugs_only:
+        check(book==json.loads((directory/'book.json').read_text(encoding='utf-8')), 'JSON export')
+    else:
+        check(digest(source)==digest(directory/'book.json'), 'JSON copy')
+    for name,(rows,fields,_) in tables.items():
         make_csv(directory/(name+'.csv'), fields, rows, book)
+    stem = 'records' if drugs_only else 'pages'
     for lang in ('vi','en'):
-        write_text(book, lang, directory/('pages-'+lang+'.txt'))
-    fts=make_db(book, directory/'PharmaDesk.sqlite')
+        write_text(book, lang, directory/(stem+'-'+lang+'.txt'))
+    fts=make_db(book, directory/'PharmaDesk.sqlite', tables)
     print('SQLite FTS5',fts,flush=True)
-    search = ("Các bảng records_fts, sections_fts và pages_fts hỗ trợ tìm toàn văn FTS5. "
+    search = ("Các bảng "+', '.join(name+'_fts' for name in tables)+" hỗ trợ tìm toàn văn FTS5. "
               "rowid là khóa chính của bảng tương ứng. Đây là bản tra cứu tĩnh. "
               "Nếu sửa dữ liệu, hãy tạo lại chỉ mục.\n"
               "SELECT rowid, name_en FROM records_fts WHERE records_fts MATCH 'vancomycin'") if fts else ''
-    counts = {name:sum(1 for _ in fetch(book)) for name,(fetch,_,_) in TABLES.items()}
+    counts = {name:sum(1 for _ in fetch(book)) for name,(fetch,_,_) in tables.items()}
+    units = '' if drugs_only else f" và {counts['pages']} trang OCR"
+    layout = 'chuyên luận' if drugs_only else 'trang'
+    refs = '' if drugs_only else ' pages lưu trang OCR, số trang in printed, cờ bảng has_table và cảnh báo. page_no là số thứ tự trang OCR tính từ 1, liên kết sections với pages.'
+    group_by = 'section_id' if drugs_only else 'section_id hoặc page_no'
     readme = f"""THƯ VIỆN THUỐC ANH – VIỆT | DỮ LIỆU KHÔNG MÃ HÓA
 
 {book['label']}
-{counts['records']} chuyên luận, {counts['sections']} mục và {counts['pages']} trang OCR.
+{counts['records']} chuyên luận, {counts['sections']} mục{units}.
 Không cần mật khẩu. Bất kỳ ai có tệp đều có thể đọc nội dung. Hãy giữ riêng tư và tuân thủ quyền sử dụng sách.
 Không dùng bản OCR hoặc bản dịch máy để kê đơn, tính liều hoặc điều chỉnh điều trị dựa trên theo dõi nồng độ thuốc (TDM).
 {chr(10).join(book['warnings'])}
 
 CÁCH MỞ
-• book.json giữ nguyên mọi trường của tệp song ngữ. Trong PharmaDesk, mở Tra thuốc → Thư viện → Chọn tệp sách rồi chọn book.json. Ứng dụng khác có thể đọc bằng trình phân tích JSON UTF-8.
-• pages-vi.txt và pages-en.txt chứa nội dung theo thứ tự trang. Mở bằng trình đọc văn bản UTF-8. Tiêu đề và cảnh báo có thể dùng tiếng Việt ở cả hai tệp. Các cột bảng được ngăn bằng dấu tab.
+• book.json chứa thư viện song ngữ. Trong PharmaDesk, mở Tra thuốc → Thư viện → Chọn tệp sách rồi chọn book.json. Ứng dụng khác có thể đọc bằng trình phân tích JSON UTF-8.
+• {stem}-vi.txt và {stem}-en.txt chứa nội dung theo thứ tự {layout}. Mở bằng trình đọc văn bản UTF-8. Tiêu đề và cảnh báo có thể dùng tiếng Việt ở cả hai tệp. Các cột bảng được ngăn bằng dấu tab.
 • PharmaDesk.sqlite dùng với DB Browser for SQLite hoặc công cụ hỗ trợ SQLite. Mở ở chế độ chỉ đọc. Bảng metadata lưu từng thuộc tính chung dưới dạng JSON trong cột value_json.
-• Ba tệp CSV dùng UTF-8 có BOM. Nhập qua chức năng nhập dữ liệu từ văn bản của Excel hoặc LibreOffice, chọn dấu phẩy, dấu nháy kép bao trường và định dạng cột văn bản để tránh tự đổi số, ngày tháng và công thức.
+• Các tệp CSV dùng UTF-8 có BOM. Nhập qua chức năng nhập dữ liệu từ văn bản của Excel hoặc LibreOffice, chọn dấu phẩy, dấu nháy kép bao trường và định dạng cột văn bản để tránh tự đổi số, ngày tháng và công thức.
 
 CẤU TRÚC
-records lưu tên, nhóm, danh sách tên khác ở dạng JSON và phạm vi trang OCR (first_page, last_page). sections nối với records qua record_id và sắp theo position. pages lưu trang OCR, số trang in printed, cờ bảng has_table và cảnh báo. page_no là số thứ tự trang OCR tính từ 1, liên kết sections với pages. Hậu tố _en chỉ bản tiếng Anh, _vi chỉ bản tiếng Việt. Khi tên riêng tiếng Việt để trống, dùng tên gốc.
-Trong CSV, một mục dài có thể chiếm nhiều dòng dữ liệu. Nhóm theo section_id hoặc page_no, sắp theo part từ 1 đến parts, nối riêng text_en và text_vi không thêm ký tự. Các cột khác lặp lại. escaped_fields liệt kê các cột có thêm dấu nháy đơn đầu ô để hạn chế thực thi công thức. Khi đọc CSV bằng mã, bỏ một dấu nháy đơn ở đầu những ô đó trước khi nối. Dùng JSON hoặc SQLite để giữ nguyên kiểu dữ liệu.
+records lưu tên, nhóm, nguồn và danh sách tên khác ở dạng JSON. sections nối với records qua record_id và sắp theo position.{refs} Hậu tố _en chỉ bản tiếng Anh, _vi chỉ bản tiếng Việt. Khi tên riêng tiếng Việt để trống, dùng tên gốc.
+Trong CSV, một mục dài có thể chiếm nhiều dòng dữ liệu. Nhóm theo {group_by}, sắp theo part từ 1 đến parts, nối riêng text_en và text_vi không thêm ký tự. Các cột khác lặp lại. escaped_fields liệt kê các cột có thêm dấu nháy đơn đầu ô để hạn chế thực thi công thức. Khi đọc CSV bằng mã, bỏ một dấu nháy đơn ở đầu những ô đó trước khi nối. Dùng JSON hoặc SQLite để giữ nguyên kiểu dữ liệu.
 
 VÍ DỤ TÌM KIẾM TRONG SQLITE
 SELECT r.name_en, s.title_vi, s.text_vi, s.text_en
@@ -242,12 +313,18 @@ WHERE r.name_en LIKE '%vancomycin%' ORDER BY r.record_id, s.position
 {search}
 """
     (directory/'README.txt').write_text(readme, encoding='utf-8')
+    if drugs_only:
+        write_zip(directory, 'Thu-vien-thuoc-Anh-Viet.zip', ['book.json'])
+        write_zip(directory, 'PharmaCalc-CSV-SQLite-TXT.zip', [
+            'PharmaDesk.sqlite','records.csv','sections.csv','records-vi.txt','records-en.txt','README.txt'])
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('source',type=Path)
     parser.add_argument('directory',type=Path)
+    parser.add_argument('--monographs',action='store_true',help='Export drug entries only, including both download ZIPs')
+    parser.add_argument('--citation',help='Bibliographic source to replace page-only references')
     args=parser.parse_args()
     os.umask(0o077)
     target=args.directory.resolve()
@@ -255,7 +332,7 @@ def main():
     target.parent.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=target.parent) as temp:
         dest=Path(temp)
-        make_exports(args.source,dest)
+        make_exports(args.source,dest,args.monographs,args.citation)
         target.mkdir(exist_ok=True)
         for file in dest.iterdir():
             file.rename(target/file.name)

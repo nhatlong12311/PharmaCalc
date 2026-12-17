@@ -221,3 +221,31 @@ dialog::backdrop{background:#112a4166;backdrop-filter:blur(3px)}
  .hero{min-height:237px}
  .formula{padding-bottom:28px}
 }
+
+/* Global language preference stays in the header on every route. */
+.language-switch{display:inline-flex;align-items:stretch;background:#edf4f5;border-radius:10px;padding:3px;flex:none}
+.language-switch button{min-height:32px;min-width:36px;font-size:13px;color:#456477;font-weight:650;border-radius:8px}
+.language-switch button[aria-pressed=true]{background:var(--dark);color:white}
+.language-switch button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+@media(min-width:821px) and (max-width:1180px){
+  .bar nav{gap:8px}
+  .bar .tools{gap:10px}
+  .bar .history-btn span{display:none}
+  .bar nav a{padding:0 4px}
+}
+@media(min-width:821px) and (max-width:960px){
+  .bar nav a svg{display:none}
+  .bar .brand-block{gap:6px}
+}
+@media(max-width:520px){
+  .bar .history-btn span,.bar .tools i{display:none}
+  .bar .tools{gap:10px}
+  .language-switch button{font-size:12px;min-width:34px}
+}
+@media(max-width:365px){
+  .bar .tools{gap:6px}
+  .bar .brand img{display:none}
+  .bar .brand{font-size:18px}
+  .bar .brand-block{gap:1px}
+  .bar nav a{font-size:11px}
+}

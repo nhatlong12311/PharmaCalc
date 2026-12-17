@@ -9,11 +9,9 @@ import {translationCoverage} from '../src/drugs/ocr-translation.js';
 async function fixture(t){
   const numbers=Array.from({length:99},(_,i)=>i+1);
   const source=readBook(JSON.stringify({
-    schema:'pharmadesk.drugs.v1',label:'Synthetic',sourceLanguage:'en',warnings:['Test'],
-    pages:numbers.map(n=>({number:n,printed:n+2,kind:'Test',title:'Page '+n,
-      text:'Page body '+n,...(n>1&&{textVi:'Nội dung trang '+n})})),
-    records:numbers.map(n=>({name:'Item '+n,aliases:['Alias '+n],source:'Test',group:'Group',range:[n,n],
-      sections:[{title:'Example',titleVi:'Ví dụ',text:'Body '+n,textVi:'Mẫu thử '+n,at:n}]}))
+    schema:'pharmadesk.drugs.v1',edition:'monographs',label:'Synthetic',sourceLanguage:'en',warnings:['Test'],
+    records:numbers.map(n=>({name:'Item '+n,aliases:['Alias '+n],source:'Test',group:'Group',
+      sections:[{title:'Example',titleVi:'Ví dụ',text:'Body '+n,textVi:'Mẫu thử '+n}]}))
   }));
   const files=new Map(),saved=new Map(),requests=[];
   const cache={
@@ -43,22 +41,33 @@ test('Chỉ tải danh mục để tìm tên, tải từng nhóm khi đọc và 
   assert.equal(search(index,'Alias 99')[0].id,98);
   assert.deepEqual(book.coverage,translationCoverage(source));
   assert.deepEqual(requests,['./'+info.sha256+'.json']);
-  assert.doesNotMatch(files.get(requests[0]).toString(),/Mẫu thử|Page body|Nội dung trang/);
+  assert.equal(book.edition,'monographs');
+  assert.ok(!('pages' in book));
+  assert.doesNotMatch(files.get(requests[0]).toString(),/Mẫu thử/);
+  for(const data of files.values())assert.doesNotMatch(data.toString(),/"(?:pages|page|range|at)":/);
   await Promise.all([book.lazy.ensure('records',0),book.lazy.ensure('records',1)]);
   assert.equal(requests.length,2);
   assert.ok(book.lazy.has('records',1));
   assert.ok(!book.lazy.has('records',98)&&!book.lazy.has('pages',0));
   assert.deepEqual(book.records[1],source.records[1]);
-  await book.lazy.ensure('pages',98);
-  assert.deepEqual(book.pages[98],source.pages[98]);
-  for(const group of ['records','pages']){
-    await book.lazy.ensure(group,'all');
-    assert.ok(book.lazy.has(group,'all'));
-  }
+  await book.lazy.ensure('records','all');
+  assert.ok(book.lazy.has('records','all'));
   assert.deepEqual(new Set(requests),new Set(files.keys()));
   assert.equal(requests.length,files.size);
   assert.equal(search(index,'mau thu 99',true)[0].id,98);
   assert.deepEqual(JSON.parse(exportBook(book)),JSON.parse(exportBook(source)));
+});
+
+test('Không đóng gói nhầm dữ liệu theo trang vào bản chỉ có chuyên luận',async t=>{
+  const {source,publish}=await fixture(t);
+  source.pages=[{number:1,text:'Page'}];
+  await assert.rejects(publish(),/--monographs/);
+  delete source.pages;
+  source.records[0].range=[1,1];
+  await assert.rejects(publish(),/--monographs/);
+  delete source.records[0].range;
+  source.records[0].sections[0].at=1;
+  await assert.rejects(publish(),/--monographs/);
 });
 
 test('Mở lại từ bộ nhớ đệm, chỉ tải phần thay đổi và xóa dữ liệu khi có yêu cầu',async t=>{
@@ -66,7 +75,7 @@ test('Mở lại từ bộ nhớ đệm, chỉ tải phần thay đổi và xóa
   async function read(edition){
     const book=await open(edition);
     await book.lazy.ensure('records',0);
-    await book.lazy.ensure('pages',0);
+    await book.lazy.ensure('records',50);
     return book;
   }
   await read();
@@ -81,7 +90,7 @@ test('Mở lại từ bộ nhớ đệm, chỉ tải phần thay đổi và xóa
   assert.ok(!saved.has(oldGroup.slice(2,-5)));
   assert.equal(saved.size,3);
   await updated.lazy.clearCache();
-  await updated.lazy.ensure('pages',98);
+  await updated.lazy.ensure('records',98);
   assert.equal(saved.size,0);
 });
 
@@ -133,6 +142,5 @@ test('Hủy tìm toàn văn dừng hàng đợi và giữ lượt tải dùng ch
   assert.ok(!lazy.has('records','all'));
   assert.equal(requests.length,5); // Catalog and at most four in-flight groups.
   await lazy.ensure('records','all');
-  await lazy.ensure('pages','all');
   assert.equal(requests.length,files.size);
 });

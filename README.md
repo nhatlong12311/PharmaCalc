@@ -1,6 +1,6 @@
 # PharmaCalc · PharmaDesk cho điện thoại
 
-Bản thử nghiệm tiếng Việt cho nhân viên y tế, dùng dữ liệu mô phỏng của người lớn. Chưa được thẩm định lâm sàng. Không dùng kết quả làm căn cứ duy nhất để kê đơn, chỉnh liều hay đánh giá chức năng thận.
+Bản thử nghiệm tiếng Việt và tiếng Anh cho nhân viên y tế, dùng dữ liệu mô phỏng của người lớn. Chưa được thẩm định lâm sàng. Không dùng kết quả làm căn cứ duy nhất để kê đơn, chỉnh liều hay đánh giá chức năng thận.
 
 Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Colistin** và **Tra thuốc**. Mở **☰** bên trái tên ứng dụng để vào **Sổ tay ICU**, tìm theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
 
@@ -23,9 +23,9 @@ PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn tr�
 - **Dùng tệp trên thiết bị** · Vào **Tra thuốc → Thư viện → Chọn tệp sách**, chọn ZIP chứa `book.json` hoặc tệp JSON đã giải nén, kiểm tra số mục và chọn **Dùng thư viện này**. Không cần khóa hoặc mã kích hoạt. Nếu muốn, tích chọn lưu sách trong trình duyệt. Chỉ lưu trên thiết bị riêng. Việc nhập diễn ra cục bộ.
 - **Bản web cá nhân** · Thư viện Anh – Việt có thể mở trực tiếp sau khi đăng nhập trang riêng. Trong **Thư viện**, chọn **Tải thư viện Anh – Việt · ZIP**, **Xuất JSON** hoặc tải các định dạng bổ sung nếu chủ thư viện có cung cấp. Tệp ZIP dùng nén thông thường, không có mật khẩu. Hãy giữ tệp ở nơi riêng tư.
 - **Tra nhanh** · Cuộn từ chỉ định, liều dùng, suy gan, suy thận đến các mục an toàn và cách dùng có trong nguồn. Chạm thanh Tra nhanh để chuyển đến một mục. Nhãn **Trích đoạn** cho biết nội dung chưa đầy đủ. Chạm tiêu đề để đọc nguyên mục trước khi sử dụng, nhất là với liều theo bệnh, chỉnh liều, tương tác và cảnh báo. Thiếu mục tương kỵ không có nghĩa là có thể pha chung.
-- **Chuyên sâu** · Chọn nhóm nội dung hoặc tìm từ khóa không dấu trong chuyên luận. Trong mục dài, chạm từ khóa có sẵn hoặc dùng các mũi tên để đi qua từng kết quả. Các mục trùng tên giữ số thứ tự và trang nguồn.
+- **Chuyên sâu** · Chọn nhóm nội dung hoặc tìm từ khóa không dấu trong chuyên luận. Trong mục dài, chạm từ khóa có sẵn hoặc dùng các mũi tên để đi qua từng kết quả. Các mục trùng tên có số thứ tự riêng.
 - **Cách đọc** · Tên bệnh được nhận diện trong chỉ định và liều dùng sẽ in đậm. Hàm lượng, khoảng liều và đơn vị dùng chữ đậm màu xanh. Trong mục dài, **Tìm theo tên bệnh** đưa bạn đến những lần tên bệnh xuất hiện trong văn bản, kể cả khi chỉ được nhắc tới trong lưu ý hay trường hợp loại trừ.
-- **Ngôn ngữ** · Chọn tiếng Việt hoặc bản gốc. Tài liệu và bản dịch máy chưa được thẩm định lâm sàng. Dấu [?] thể hiện chỗ chưa rõ. Không dùng làm căn cứ kê đơn hay chỉnh liều.
+- **Ngôn ngữ** · Chọn **VI** hoặc **EN** trên thanh trên cùng để đổi ngôn ngữ giao diện, công cụ tính và chuyên luận. Trình duyệt ghi nhớ lựa chọn nếu cho phép lưu dữ liệu. Các tệp đơn ngữ giữ nguyên nội dung nguồn. Tài liệu và bản dịch máy chưa được thẩm định lâm sàng. Dấu [?] thể hiện chỗ chưa rõ. Không dùng làm căn cứ kê đơn hay chỉnh liều.
 - **Bản cũ** · Ứng dụng giữ khả năng đọc gói PDK1 cũ trên thiết bị đã kích hoạt. Thư viện song ngữ riêng không nằm trong gói cũ. Có thể dùng **Thư viện → Quên kích hoạt trên thiết bị này** nếu muốn thay đổi thư viện mặc định.
 
 ### Hỏi đáp trực tiếp trên OpenEvidence
@@ -42,50 +42,33 @@ Nút hình sổ cạnh **OpenEvidence** mở **Mẫu câu hỏi** bằng tiếng
 
 ### Tạo bản web đọc ZIP không mã hóa
 
-Dữ liệu dùng riêng cần đặt ngoài kho mã hoặc trong `private-library/` đã được Git bỏ qua. Chạy các lệnh sau với tệp do bạn có quyền sử dụng.
+Đặt dữ liệu ở ngoài kho mã hoặc trong `private-library/` đã được Git bỏ qua. Dùng Python 3.10 trở lên với thư mục đích trống để tạo hai gói ZIP từ tệp bạn có quyền sử dụng. Tùy chọn `--citation` cho phép ghi tên tài liệu và năm xuất bản nếu cần thay thế dẫn chiếu chỉ có số trang.
 
 ```sh
 npm run build:web
-node scripts/build-open.mjs /duong/dan/Thu-vien.zip
+python3 scripts/export-open.py /duong/dan/book.json private-library/thuoc --monographs
+node scripts/build-open.mjs private-library/thuoc/Thu-vien-thuoc-Anh-Viet.zip private-library/thuoc/PharmaCalc-CSV-SQLite-TXT.zip
 ```
 
-Thư mục mới `private-library/web-…/` chứa bản web riêng và dữ liệu không mã hóa. Chỉ triển khai sau lớp kiểm soát truy cập trên HTTPS. Trang riêng không đăng ký service worker. Bản dựng công khai trong `dist/` không nhận nội dung từ thư mục riêng.
+Chỉ triển khai thư mục mới `private-library/web-…/` sau lớp kiểm soát truy cập trên HTTPS. Trang riêng không đăng ký service worker. Bản công khai trong `dist/` không nhận nội dung riêng.
 
-Bản dựng riêng tách danh mục và nội dung theo nhóm nhỏ. Trình duyệt kiểm tra SHA-256 và lưu các phần đã đọc bằng IndexedDB trên thiết bị, tách biệt với sách nhập thủ công. Khi có bản mới, các phần không đổi được dùng lại. Có thể xóa trong **Thư viện → Xóa bộ nhớ đệm**. Tìm toàn văn, xuất JSON và dịch cần tải đủ các phần liên quan. Các tệp ZIP chỉ tải khi được yêu cầu, theo từng phần tối đa 16 MiB.
+- **Tải nhanh** · Trình duyệt tải danh mục trước và đọc từng nhóm thuốc khi cần. Mỗi tệp được kiểm tra SHA-256 và lưu trong IndexedDB nếu thiết bị cho phép. Khi cập nhật, ứng dụng loại bỏ các phần cũ khỏi bộ nhớ đệm riêng của danh mục. Có thể xóa bằng **Thư viện → Xóa bộ nhớ đệm**. Tìm cả nội dung và xuất JSON cần tải đủ các nhóm thuốc. ZIP chỉ tải khi được yêu cầu.
+- **Dữ liệu theo thuốc** · Thư viện `pharmadesk.drugs.v1` với `edition: "monographs"` lưu `records` và các mục `sections`. Giữ nguyên tên, tiêu đề và văn bản nguồn. Các trường `nameVi`, `groupVi`, `titleVi`, `textVi` chứa bản tiếng Việt nếu có. Gói này không chứa `pages`, ảnh quét, phạm vi trang hoặc vị trí trên trang. Trình nhập vẫn tương thích với sách cũ do người dùng tự mở.
+- **Xuất dữ liệu** · ZIP chính chứa `book.json` để nhập lại vào PharmaDesk. ZIP bổ sung có SQLite, CSV UTF-8 BOM, TXT tiếng Việt và tiếng Anh. Xem `README.txt` trong gói để ghép các dòng CSV dài và kiểm tra nội dung.
 
-Có thể xuất thêm SQLite, CSV và TXT với Python 3.10 trở lên. Thư mục đích phải trống. Giữ tệp JSON chuẩn để nhập lại vào PharmaDesk. CSV dùng UTF-8 BOM, cột văn bản dài có thể chia nhiều dòng để phù hợp bảng tính. Xem `README.txt` trong gói xuất để ghép các dòng và kiểm tra dữ liệu.
+### Tra cứu song ngữ
 
-```sh
-python3 scripts/export-open.py /duong/dan/book.json private-library/formats
-(cd private-library/formats && zip -q ../formats.zip *.csv *.sqlite *.txt)
-node scripts/build-open.mjs /duong/dan/Thu-vien.zip private-library/formats.zip
-```
-
-### Tra nhanh tiếng Việt
-
-Nếu chưa có thư viện riêng, **Tra thuốc** mở thẳng 8 bản tóm tắt nhãn DailyMed bằng tiếng Việt. Ứng dụng không yêu cầu nhập mã. Khi đang đọc sách riêng, vào **Thư viện → Tra nhanh tiếng Việt** và dùng **Quay lại sách** để trở về. Các bản tóm tắt này độc lập với 1.825 chuyên luận của sổ tay tiếng Anh.
-
-### Đọc toàn văn OCR
-
-- Tên nhóm dược lý, đường dùng, mục lục và tiêu đề phụ lục hiển thị bằng tiếng Việt. Tìm theo cụm từ như `khang sinh`, `toan than` hoặc `chuc nang than` trong phần tương ứng. Tiêu đề và tên gốc vẫn tìm được. Chọn **Đối chiếu tên và nhóm thuốc gốc** để kiểm tra bản gốc.
-- Chọn **Tiếng Việt** hoặc **Bản gốc** khi đọc chuyên luận hoặc trang đã dịch. Ứng dụng ghi nhớ lựa chọn khi chuyển trang trong phiên. Có thể tìm bằng cả hai ngôn ngữ. Nhãn **Nguồn tiếng Anh** chỉ xuất hiện với nguồn có khai báo tiếng Anh.
-- JSON hỗ trợ các trường tùy chọn `sourceLanguage` (mã ngôn ngữ BCP 47), `nameVi` và `groupVi` ở từng chuyên luận, `titleVi` và `textVi` ở từng mục (`records[].sections[]`) hoặc từng trang (`pages[]`). Giữ nguyên `title` và `text` gốc. Có thể tìm tiếng Việt không dấu và chuyển về bản gốc. Mục chưa có bản dịch hiển thị văn bản nguồn.
-
-- Thử gõ `Vancocin` để mở Vancomycin. Bật **Tìm cả nội dung** để tìm trong chuyên luận. Đánh dấu các thuốc cần đọc lại trong phiên. Nút **Mở TDM** chỉ chuyển công cụ và chọn thuốc, không lấy dữ liệu OCR để tính liều.
-- Thiếu trang in 2438–2439 trong nguồn. Thiếu chuyên luận Tesamorelin và một phần Teriparatide, Testosterone. Hai trang in lặp 2452–2453 được bỏ qua khi chuyển trang. Đây là bản OCR chưa thẩm định, không phải thông tin thuốc cập nhật theo thời gian thực.
-- Tìm tên thuốc hoặc tên khác. Gõ `suy than` hoặc `renal` vào ô **Tìm trong thuốc này**. Chọn một kết quả để mở mục, chọn số trang để xem văn bản theo trang.
-- **Tra theo trang** hỗ trợ tìm toàn văn cả phần giới thiệu, phụ lục và chỉ mục. Có thể lọc theo phần, nhập số trang in hoặc đọc liên tiếp. Các trang lặp có nhãn và được bỏ qua khi chuyển trang. Các trang thiếu được báo riêng.
-- Kiểm tra năm xuất bản và cảnh báo ở **Thư viện**. Các ký tự OCR, liều, dấu so sánh, ký hiệu, số thập phân, bảng và ranh giới chuyên luận có thể sai hoặc thiếu. Không tự động điền dữ liệu OCR vào các công cụ tính. Hãy đối chiếu với tài liệu chính thức hiện hành trước khi sử dụng thông tin lâm sàng.
-- Trong JSON, `pages` lưu văn bản của từng trang theo thứ tự từ 1, kèm `printed` là số in hoặc `null` và `duplicateOf` khi có bản lặp. Mỗi chuyên luận có `range` là hai đầu khoảng trang. Trường `at` trong mỗi mục liên kết với vị trí trang văn bản. Dấu tab phân cách các ô của từng hàng trong bảng. Gói mới không chứa ảnh, tham chiếu tệp hay `scans`.
-- Trình nhập cũ vẫn mở được sách khác và các chỉ mục dạng `scans`. Tính năng này hoạt động độc lập với bộ toàn văn.
+- Khi chưa có sách riêng, ứng dụng mở 8 tóm tắt nhãn DailyMed. Trong sách riêng, chọn **Thư viện → Tra nhanh · DailyMed** và dùng **Quay lại sách** để trở về.
+- Tìm theo tên thuốc, biệt dược hoặc nhóm thuốc. Thử gõ `Vancocin` để mở vancomycin. Bật **Tìm cả nội dung** để tìm trong chuyên luận. Gõ `suy than` hoặc `renal` trong **Chuyên sâu**. Có thể tìm bằng cả hai ngôn ngữ. Nút **Mở TDM** chỉ chọn công cụ và thuốc.
+- Bản cá nhân có 1.825 chuyên luận và 30.326 mục song ngữ từ tài liệu năm 2021. Nguồn thiếu chuyên luận Tesamorelin và một phần Teriparatide, Testosterone. Kiểm tra năm xuất bản và lưu ý trong **Thư viện**. Ký tự, dấu thập phân, liều, đơn vị và bảng có thể sai hoặc thiếu. Hãy đối chiếu tài liệu chính thức hiện hành trước khi sử dụng thông tin lâm sàng.
 
 ### Dịch OCR từ tiếng Anh sang tiếng Việt
 
-Trong **Tra thuốc → Thư viện**, mở sách OCR có cả chuyên luận và văn bản từng trang. Nếu trình duyệt hỗ trợ dịch Anh – Việt trên thiết bị, chọn **Dịch toàn bộ OCR** hoặc **Dịch tiếp OCR** rồi **Bắt đầu dịch**. Lần đầu trình duyệt có thể cần tải gói ngôn ngữ. Nội dung sách được xử lý trên máy. Sách lớn có thể mất nhiều giờ.
+Trong **Tra thuốc → Thư viện**, mở thư viện chuyên luận tiếng Anh. Nếu trình duyệt hỗ trợ dịch Anh – Việt trên thiết bị, chọn **Dịch toàn bộ OCR** hoặc **Dịch tiếp OCR** rồi **Bắt đầu dịch**. Lần đầu trình duyệt có thể cần tải gói ngôn ngữ. Nội dung sách được xử lý trên máy. Sách lớn có thể mất nhiều giờ.
 
 Giữ trang mở trong khi dịch. Chọn **Tạm dừng** rồi **Tiếp tục dịch** hoặc **Đọc phần đã dịch**. Bản dịch chỉ nằm trong phiên hiện tại. Để giữ kết quả trước khi đóng trang, mở bản dịch rồi chọn **Thư viện → Xuất JSON**. Nhập lại JSON này để dịch tiếp. Giữ riêng tệp vì có toàn văn cả hai ngôn ngữ.
 
-Bộ dịch giữ các trường tiếng Việt đã có và giữ nguyên phần tên biệt dược, phiên âm, từ khóa trong chuyên luận. Thống kê tính các mục hoặc trang có trường `textVi`, kể cả khi chỉ dịch được một phần. Đoạn có nhãn `[Gốc]` hoặc chưa dịch cần kiểm tra. Bộ lọc phát hiện một số thay đổi về số, đơn vị và phủ định. Bản dịch máy có thể sai nghĩa hoặc giữ nguyên lỗi OCR. Luôn kiểm tra liều, dấu so sánh và cột bảng với nguồn chính thức hiện hành.
+Bộ dịch giữ các trường tiếng Việt đã có và giữ nguyên phần tên biệt dược, phiên âm, từ khóa trong chuyên luận. Thống kê tính các mục có trường `textVi`, kể cả khi chỉ dịch được một phần. Đoạn có nhãn `[Gốc]` hoặc chưa dịch cần kiểm tra. Bộ lọc phát hiện một số thay đổi về số, đơn vị và phủ định. Bản dịch máy có thể sai nghĩa hoặc giữ nguyên lỗi OCR. Luôn kiểm tra liều, dấu so sánh và cột bảng với nguồn chính thức hiện hành.
 
 #### Dịch trên máy riêng của chủ thư viện
 

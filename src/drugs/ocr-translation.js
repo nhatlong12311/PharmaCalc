@@ -122,7 +122,7 @@ function fields(book){
       if(!literalSection.test(s.title.trim()))add(s,'text',64*1024*1024,path);
     }
   }
-  for(const p of book.pages){
+  for(const p of book.pages||[]){
     const path='pages.'+(p.number-1);
     add(p,'title',2048,path);
     add(p,'text',2000000,path);
@@ -133,11 +133,13 @@ function fields(book){
 // Both the private packaging tool and the on-device reader use the same
 // translation checks. The source book stays usable even if processing stops.
 export async function translateOcr(source,{translateBatch,signal,onProgress=()=>{},onReview=()=>{}}){
-  if(!source.pages?.length||!source.records.length||source.sourceLanguage&&!english.test(source.sourceLanguage))
+  if(!source.records.length||source.sourceLanguage&&!english.test(source.sourceLanguage))
+    throw Error('Cần thư viện chuyên luận tiếng Anh.');
+  if(!source.pages?.length&&source.edition!=='monographs')
     throw Error('Cần thư viện OCR tiếng Anh có cả chuyên luận và trang.');
   const book={...source,sourceLanguage:source.sourceLanguage||'en',
     records:source.records.map(r=>({...r,sections:r.sections.map(s=>({...s}))})),
-    pages:source.pages.map(p=>({...p}))};
+    ...(source.pages?{pages:source.pages.map(p=>({...p}))}:{})};
   const names=medicineNames(book.records);
   const jobs=fields(book);
   const cache=new Map();
@@ -220,7 +222,7 @@ export async function translateOcr(source,{translateBatch,signal,onProgress=()=>
     book.warnings=[notice,...source.warnings];
   }
   const count=contentBudget();
-  count(book.pages,true);
+  if(book.pages)count(book.pages,true);
   for(const record of book.records)count(record.sections,true);
   return {book,changed,reviewCount,stopped:done<jobs.length};
 }

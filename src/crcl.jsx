@@ -2,6 +2,7 @@ import { BookOpen, ChevronRight, Info } from 'lucide-react';
 import {useState} from 'react';
 import {useForm,Creatinine,Field,FormHeader,Sex,Select,Submit,ResultHeader,Heading,CopyText,Dialog} from './parts.jsx';
 import {fmt,num,weightTypes,mg,micro} from './calculations.js';
+import {clinicalInputText} from './i18n/locale.js';
 import {bmiBounds,crclRow} from './icu/renal.js';
 import {reading} from './icu/reading.js';
 import kidneys from './kidneys.png';
@@ -83,7 +84,7 @@ export function CrclResult() {
       <div className="hero-inner">
         <ResultHeader>Kết quả CrCl</ResultHeader>
         <div className={'measurement '+(r&&r.value>=1000?'compact':'')}><strong>{r?crclLabel(r.value):'—'}</strong> mL/phút</div>
-        {r?<CopyText text={(hasExample?'VÍ DỤ · ':'')+'CrCl ước tính (Cockcroft–Gault) '+crclLabel(r.value)+' mL/phút · '+(p.sex==='M'?'Nam':'Nữ')+', '+p.age+' tuổi · '+basis+' '+fmt(r.wt,2)+' kg · SCr '+p.scr+' '+p.unit+'. Chỉ tham khảo.'}/>:<div className="waiting"><span/>Chờ nhập dữ liệu</div>}
+        {r?<CopyText text={(hasExample?'VÍ DỤ · ':'')+'CrCl ước tính (Cockcroft–Gault) '+crclLabel(r.value)+' mL/phút · '+(p.sex==='M'?'Nam':'Nữ')+', '+clinicalInputText(p.age)+' tuổi · '+basis+' '+fmt(r.wt,2)+' kg · SCr '+clinicalInputText(p.scr)+' '+p.unit+'. Chỉ tham khảo.'}/>:<div className="waiting"><span/>Chờ nhập dữ liệu</div>}
       </div>
     </section>
     {r&&<div className="patient-detail panel">
