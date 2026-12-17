@@ -10,6 +10,8 @@ Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Coli
 
 [Mở PharmaDesk trên web](https://pharmacalc.bountifulhornbill2.chatgpt.site/) để tra cứu Anh – Việt và dùng tất cả công cụ trên cùng một trang công khai. Không cần tài khoản hay mã kích hoạt. Đường dẫn thư viện cũ tự chuyển về trang này.
 
+Nếu chỉ thấy 8 thuốc DailyMed hoặc thông báo chưa mở được thư viện, hãy mở [PharmaCalc trên portfolio](https://long-pharmadesk.vercel.app/pharmacalc/) hoặc [bản đầy đủ kèm các chuyên luận](https://long-pharmadesk.vercel.app/pharmacalc/day-du.html). Bản đầy đủ tải khoảng 22 MB trong lần mở đầu. Không cần xóa dữ liệu trình duyệt.
+
 - **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Tra thuốc cục bộ và các công cụ tính vẫn dùng được ngoại tuyến từ lần mở đầu. APK không yêu cầu quyền Internet. OpenEvidence và PubMed mở bằng trình duyệt ngoài.
 - **Web** · Giải nén `PharmaDesk-web.zip` và đặt các tệp cùng thư mục trên máy chủ HTTPS. `index.html` nằm ngay ở thư mục gốc của gói.
 - Có thể mở `dist/PharmaDesk.html` trong trình duyệt cho phép chạy JavaScript từ tệp cục bộ. Tất cả mã, phông chữ, hình minh họa đều được nhúng sẵn.
@@ -55,7 +57,7 @@ Tùy chọn `--public` tạo thư mục `build/unified-…/` mới gồm ứng d
 
 Bỏ `--public` để tạo bản dùng sau lớp kiểm soát truy cập trong `private-library/web-…/`. Bản này không đăng ký service worker. Các lệnh đóng gói mặc định của kho mã dùng `dist/` và gói PDK1 cũ. Tệp toàn văn song ngữ của trang chung được phát hành qua web, tách khỏi lịch sử GitHub.
 
-- **Tải nhanh** · Trình duyệt tải danh mục trước và đọc từng nhóm thuốc khi cần. Mỗi tệp được kiểm tra SHA-256 và lưu trong IndexedDB nếu thiết bị cho phép. Khi cập nhật, ứng dụng loại bỏ các phần cũ khỏi bộ nhớ đệm riêng của danh mục. Có thể xóa bằng **Thư viện → Xóa bộ nhớ đệm**. Tìm cả nội dung và xuất JSON cần tải đủ các nhóm thuốc. ZIP chỉ tải khi được yêu cầu.
+- **Tải nhanh** · Khi dựng bản web với `--public`, danh mục nằm ngay trong trang. Trình duyệt kiểm tra SHA-256, đọc từng nhóm thuốc khi cần và lưu vào IndexedDB nếu thiết bị cho phép. Nếu bộ nhớ đệm không phản hồi, ứng dụng bỏ qua bộ nhớ đệm trong phiên đó. Khi cập nhật, ứng dụng loại bỏ các phần cũ khỏi bộ nhớ đệm riêng của danh mục. Có thể xóa bằng **Thư viện → Xóa bộ nhớ đệm**. Tìm cả nội dung và xuất JSON cần tải đủ các nhóm thuốc. ZIP chỉ tải khi được yêu cầu.
 - **Dữ liệu theo thuốc** · Thư viện `pharmadesk.drugs.v1` với `edition: "monographs"` lưu `records` và các mục `sections`. Giữ nguyên tên, tiêu đề và văn bản nguồn. Các trường `nameVi`, `groupVi`, `titleVi`, `textVi` chứa bản tiếng Việt nếu có. Gói này không chứa `pages`, ảnh quét, phạm vi trang hoặc vị trí trên trang. Trình nhập vẫn tương thích với sách cũ do người dùng tự mở.
 - **Xuất dữ liệu** · ZIP chính chứa `book.json` để nhập lại vào PharmaDesk. ZIP bổ sung có SQLite, CSV UTF-8 BOM, TXT tiếng Việt và tiếng Anh. Xem `README.txt` trong gói để ghép các dòng CSV dài và kiểm tra nội dung.
 

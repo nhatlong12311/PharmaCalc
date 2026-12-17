@@ -51,7 +51,7 @@ function mask(source,names){
     const [value]=hit;
     if(/^\p{L}+$/u.test(value)&&!names.has(value.toLowerCase())&&!units.has(value)&&
         (!/^[A-Z]{2,5}$/.test(value)||negative.test(value)))continue;
-    const last=ranges.at(-1);
+    const last=ranges[ranges.length-1];
     let end=hit.index+value.length;
     // Keep the quantity and its noun in one slot. This prevents renderings
     // such as “mỗi giờ 12” or “viên 4” after placeholder restoration.

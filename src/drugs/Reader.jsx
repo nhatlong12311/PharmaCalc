@@ -93,7 +93,7 @@ function ScanIndex({record,book,query,show,hit,reading}){
   const rows=record.sections.map((s,i)=>{
     const position=priority.indexOf(s.title);
     const page=s.at??record.scan[0];
-    const printed=page+(book.scans.offsets.filter(([start])=>page>=start).at(-1)?.[1]??0);
+    const printed=page+(book.scans.offsets.filter(([start])=>page>=start).pop()?.[1]??0);
     return {i,s,page,printed,label:sectionTitle(s,reading.original),order:i===hit?-1:position<0?priority.length:position};
   }).filter(r=>matchesTitle(r.s,filter)).sort((a,b)=>a.order-b.order);
   return <div className="rx-scan-list">

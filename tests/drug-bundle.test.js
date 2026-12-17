@@ -27,6 +27,24 @@ function encrypt(zip){
 }
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 
+test('Trang web mở danh mục kèm theo khi mạng bị chặn, vẫn kiểm tra SHA-256',async t=>{
+  const {openLibrary}=await import('../src/drugs/open-library.js');
+  const {splitLibrary}=await import('../scripts/split-library.mjs');
+  const files=new Map();
+  const catalog=await splitLibrary({edition:'monographs',label:'Test',records:[
+    {name:'Synthetic',group:'Test',aliases:[],source:'Test',sections:[{title:'Example',text:'Example'}]}
+  ]},(name,bytes)=>files.set(name,bytes));
+  const bytes=files.get(catalog.sha256+'.json');
+  const request=t.mock.method(globalThis,'fetch',async()=>{throw Error('offline')});
+  const read=()=>openLibrary({textContent:JSON.stringify({catalog,catalogBase64:bytes.toString('base64')})},progress,signal);
+  const loaded=await read();
+  assert.equal(loaded.records[0].name,'Synthetic');
+  assert.equal(loaded.lazy.has('records',0),false);
+  bytes[0]^=1;
+  await assert.rejects(read(),/không khớp/);
+  assert.equal(request.mock.callCount(),0);
+});
+
 test('Mở cùng bộ trang và chuyên luận từ bản cá nhân hoặc gói mã hóa',async()=>{
   const clear=await zip(book);
   const pack=encrypt(clear);

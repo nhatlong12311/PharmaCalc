@@ -57,7 +57,10 @@ const registration='if(location.protocol!=="file:" && "serviceWorker" in navigat
 if(!source.includes(registration))throw Error('Thiếu mã cài đặt bộ nhớ đệm.');
 const dataTag=info=>'<script id="pharma-database" type="application/json" data-format="open" data-sha256="'+catalog.sha256+'">'+JSON.stringify(info)+'</script>';
 if(isPublic){
-  const html=source.replace(tag,()=>dataTag({...manifest,standalone:true}));
+  // Embed the exact bytes checked by the reader. Base64 keeps arbitrary drug
+  // names out of the HTML parser and doesn't change the catalog digest.
+  const index=await readFile(out+'/'+catalog.sha256+'.json');
+  const html=source.replace(tag,()=>dataTag({...manifest,standalone:true,catalogBase64:index.toString('base64')}));
   await put('index.html',html);
   const sw=(await readFile(new URL('public/sw.js',root),'utf8')).replace('HANDBOOK_SHA256','catalog:'+catalog.sha256);
   const revision=createHash('sha256').update(html).update(sw).update(await readFile(new URL('dist/manifest.webmanifest',root))).digest('hex').slice(0,12);
@@ -66,7 +69,7 @@ if(isPublic){
   // Keep the portable edition self-contained without unpacking the whole book
   // on startup. Each group uses the exact same JSON and hash as the web app.
   const blocks=[dataTag({catalog,inline:true})];
-  const {chunks}=JSON.parse(await readFile(out+'/'+catalog.sha256+'.json','utf8'));
+  const {chunks}=JSON.parse(index);
   for(const {sha256} of [catalog,...chunks.records.files]){
     const name=sha256+'.json';
     const writer=new ZipWriter(new Uint8ArrayWriter(),{useWebWorkers:false});

@@ -218,7 +218,7 @@ export function parseText(text,source){
   const rows=[],records=[];
   function emit(text,level,anchor,lead,table=false){
     const label=table?{}:classify(text,lead);
-    const previous=rows.at(-1);
+    const previous=rows[rows.length-1];
     if(previous?.kind==='name'&&!previous.value&&!label.kind&&isName(text)){
       previous.value=text;
       return;

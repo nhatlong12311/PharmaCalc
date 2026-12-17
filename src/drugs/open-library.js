@@ -43,10 +43,13 @@ async function readEmbedded(file,signal){
 }
 
 export async function openLibrary(element,progress,signal){
-  const {archive,extra,catalog,inline,standalone}=JSON.parse(element.textContent);
+  const {archive,extra,catalog,catalogBase64,inline,standalone}=JSON.parse(element.textContent);
   if(catalog){
+    // The public web edition carries its small index with the app shell.
+    // Old editions still fetch it. Only the portable edition embeds all groups.
+    const index=catalogBase64==null?undefined:fromBase64(catalogBase64).buffer;
     const book=inline?await openCatalog(catalog,progress,signal,null,readEmbedded):
-      await openCatalog(catalog,progress,signal);
+      await openCatalog(catalog,progress,signal,undefined,undefined,index);
     return {...book,embedded:true,archive,extra,inline,standalone};
   }
   // Compatibility with older, ZIP-only private builds.

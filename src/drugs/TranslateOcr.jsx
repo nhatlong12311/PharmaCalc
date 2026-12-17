@@ -64,7 +64,7 @@ export function TranslateOcr({book,coverage,job,onChange,onBack}){
           if(!signal.aborted)setProgress({label:'Đang tải bộ dịch',done:Math.round(100*event.loaded),total:100});
         });
       }});
-      signal.throwIfAborted();
+      if(signal.aborted)throw signal.reason ?? new DOMException('Đã hủy','AbortError');
       const next=await translateOcr(draft||{...book,sourceLanguage:book.sourceLanguage||'en'},{
         signal,
         onProgress:({done,total})=>setProgress({label:'Đang dịch OCR',done,total}),
@@ -72,14 +72,14 @@ export function TranslateOcr({book,coverage,job,onChange,onBack}){
           const translations=[];
           try{
             for(const text of texts){
-              signal.throwIfAborted();
+              if(signal.aborted)throw signal.reason ?? new DOMException('Đã hủy','AbortError');
               translations.push(await translator.translate(text,{signal}));
             }
           }catch{
             // Return the same checkpoint as a manual pause on engine failure.
             if(!signal.aborted)setError('Bộ dịch đã dừng. Hãy kiểm tra dung lượng trống rồi thử lại.');
             controller.abort();
-            throw signal.reason;
+            throw signal.reason ?? new DOMException('Đã hủy','AbortError');
           }
           return translations;
         }

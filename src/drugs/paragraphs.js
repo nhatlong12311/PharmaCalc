@@ -48,7 +48,7 @@ function prose(text,out){
       // An unpunctuated line may just be a wrapped sentence. Only start
       // another block for an explicit heading after a complete-looking line.
       const before=text.slice(Math.max(start,match.index-64),match.index).trimEnd();
-      if(!headingOf(after)||!/[\p{Ll})\]]$/u.test(before)||unit.test(before.split(/\s+/).at(-1)))continue;
+      if(!headingOf(after)||!/[\p{Ll})\]]$/u.test(before)||unit.test(before.split(/\s+/).pop()))continue;
     }else if(token[0]==='.'){
       const before=text.slice(Math.max(start,match.index-40),match.index+1);
       if(abbreviation.test(before)||/\d\.$/.test(before))continue;

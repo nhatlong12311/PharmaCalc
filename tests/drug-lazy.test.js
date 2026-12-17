@@ -175,3 +175,47 @@ test('Bản HTML ngoại tuyến dùng cùng danh mục và chỉ giải nén nh
   assert.equal(opened.length,files.size);
   assert.equal(requests.length,0);
 });
+
+test('Trình duyệt cũ vẫn mở được danh mục và dừng đúng khi hủy',async t=>{
+  const {open,source}=await fixture(t);
+  const legacySignal={aborted:false};
+  const book=await open(undefined,null,legacySignal);
+  await book.lazy.ensure('records','all',legacySignal);
+  assert.deepEqual(book.records[98],source.records[98]);
+  legacySignal.aborted=true;
+  await assert.rejects(open(undefined,null,legacySignal),{name:'AbortError'});
+  await assert.rejects(book.lazy.ensure('records','all',legacySignal),{name:'AbortError'});
+  const reason=Error('Stop');
+  await assert.rejects(open(undefined,null,{aborted:true,reason}),err=>err===reason);
+});
+
+test('Danh mục nhúng mở không cần mạng hay lưu trữ, kiểm tra mã băm trước khi đọc',async t=>{
+  const {source,files,requests,info}=await fixture(t);
+  const ops=[];
+  const cache={async read(){ops.push('read')},async write(){ops.push('write')},async prune(){ops.push('prune')}};
+  const catalog=Uint8Array.from(files.get('./'+info.sha256+'.json'));
+  const open=()=>openCatalog(info,()=>{},undefined,cache,undefined,catalog.buffer);
+  const book=await open();
+  assert.equal(book.records.length,source.records.length);
+  catalog[0]^=1;
+  await assert.rejects(open(),/không khớp/);
+  assert.deepEqual(requests,[]);
+  assert.deepEqual(ops,[]);
+  await book.lazy.ensure('records',98);
+  assert.equal(requests.length,1);
+  assert.deepEqual(book.records[98],source.records[98]);
+  assert.deepEqual(ops,['prune','read','write']);
+});
+
+for(const key of ['read','write']){
+  test('Bỏ qua IndexedDB khi '+key+' không phản hồi và tiếp tục mở các nhóm thuốc',{timeout:5000},async t=>{
+    const {source,open}=await fixture(t);
+    let count=0;
+    const cache={async read(){},async write(){},async prune(){},
+      [key](){count++;return new Promise(()=>{})}};
+    const book=await open(undefined,cache);
+    await book.lazy.ensure('records','all');
+    assert.equal(count,1);
+    assert.deepEqual(book.records[98],source.records[98]);
+  });
+}

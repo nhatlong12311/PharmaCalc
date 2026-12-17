@@ -60,7 +60,7 @@ async function unpack(entry,kind,state) {
 // Read only local XML attributes. Never open URLs or resolve external entities.
 async function metadata(entry,state,visit) {
   const blob=await unpack(entry,'metadata',state);
-  new Parser({onopentag:(tag,attrs)=>visit(tag.split(':').at(-1),attrs)},
+  new Parser({onopentag:(tag,attrs)=>visit(tag.split(':').pop(),attrs)},
     {xmlMode:true}).end(await blob.text());
 }
 function resolveChapter(opf,href) {
