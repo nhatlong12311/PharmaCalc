@@ -51,8 +51,8 @@ function Help({onClose}){
   return <Dialog title="Hướng dẫn" icon={BookOpen} onClose={onClose}>
     <p>PharmaDesk {version} là bản thử nghiệm cho nhân viên y tế. Chỉ dùng dữ liệu mô phỏng trong giai đoạn kiểm tra. Các kết quả chưa được thẩm định lâm sàng.</p>
     <h3>OpenEvidence</h3>
-    <p>Trong chuyên luận thuốc, CrCl, TDM hoặc Colistin, chọn <b>OpenEvidence</b>. Đăng nhập nếu cần rồi hỏi và đọc câu trả lời ngay trong cửa sổ. Chọn <b>Đóng</b> để trở lại. Nút hình sổ bên cạnh mở các mẫu câu hỏi riêng.</p>
-    <p>Cần Internet. Nếu không vào được, chọn <b>Mở riêng</b> trên web hoặc <b>Trình duyệt</b> trên Android. Nội dung nhập trên OpenEvidence do dịch vụ này xử lý. Không nhập thông tin định danh người bệnh. Đóng cửa sổ không đăng xuất tài khoản.</p>
+    <p>Trong chuyên luận thuốc, CrCl, TDM hoặc Colistin, chọn <b>OpenEvidence</b> để mở trang trong trình duyệt. Bấm nút hình sổ bên cạnh để sửa và sao chép mẫu câu hỏi. Khi tra cứu xong, quay lại thẻ hoặc ứng dụng PharmaDesk.</p>
+    <p>OpenEvidence cần Internet và có thể yêu cầu đăng nhập. Nếu kiểm tra bảo mật thất bại, hãy thử mở trực tiếp www.openevidence.com trong trình duyệt đã cập nhật. Không nhập thông tin định danh người bệnh. Trên thiết bị dùng chung, hãy đăng xuất sau khi dùng.</p>
     <h3>Tính CrCl</h3>
     <p>Mặc định chọn cân nặng theo BMI như mục 1 của sổ tay. Dưới 18,5 dùng cân nặng thực, từ 18,5 đến dưới 25 dùng cân nặng lý tưởng, từ 25 dùng cân nặng hiệu chỉnh. Kiểm tra chiều cao, đơn vị creatinin và loại cân nặng trước khi tính. Nhập số không tách hàng nghìn.</p>
     <h3>TDM thuốc</h3>
