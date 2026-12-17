@@ -3,7 +3,7 @@ import {createPortal} from 'react-dom';
 import {ArrowLeft,ArrowRight,BookOpen,ChevronLeft,ChevronRight,Search,X} from 'lucide-react';
 import {sourceLabel} from './titles.js';
 import {fold,indexPassage,matchPassage} from './catalog.js';
-import {Content,Marked,ReadingLanguage} from './Reader.jsx';
+import {Content,Marked,ReadingLanguage} from './Reading.jsx';
 import './text-pages.css';
 
 const batch=60;
@@ -43,8 +43,8 @@ function useMatches(pages,kind,query){
 
 const refLabel=page=>page.printed?'Trang in '+page.printed:'Trang thứ '+page.number;
 
-function PageText({page,pages,machine,query,open,language,match,bilingual,preferOriginal,onLanguage}){
-  const {number,printed,title,warning,kind,duplicateOf}=page;
+function PageText({page,pages,query,open,language,match,bilingual,preferOriginal,onLanguage}){
+  const {number,printed,title,kind,duplicateOf}=page;
   const available=!!page.textVi;
   const original=available&&preferOriginal;
   const translated=available&&!original;
@@ -64,14 +64,12 @@ function PageText({page,pages,machine,query,open,language,match,bilingual,prefer
     <div className="tp-scroll" key={number} tabIndex={0} role="region" aria-label="Văn bản trang sách">
       <p className="tp-citation">{kind} · Trang thứ {number}/{pages.length}{sourceLabel(language)&&' · '+sourceLabel(language)}</p>
       <h3><Marked text={label} query={query}/></h3>
-      <ReadingLanguage {...{machine,available,original,language,match,query,text}} title={label} onChange={onLanguage} localized={bilingual||page.titleVi}/>
-      <div className="tp-caution">OCR có thể sai số, đơn vị và cột bảng. Đối chiếu sách gốc trước khi sử dụng.
-        {page.table&&<p>Kiểm tra từng hàng và cột của bảng trên trang này.</p>}
-        {warning&&<p>{warning}</p>}
+      <ReadingLanguage {...{available,original,language,match,query,text}} title={label} onChange={onLanguage} localized={bilingual||page.titleVi}/>
+      {(gap||duplicateOf||repeats)&&<div className="tp-caution">
         {gap&&<p>Thiếu trang in {gap[0]}{gap[1]!==gap[0]?'–'+gap[1]:''} trong tài liệu.</p>}
         {duplicateOf&&<p>Trang này lặp lại trang thứ {duplicateOf} trong bộ tài liệu.</p>}
         {repeats&&<p>Khi chuyển trang, ứng dụng sẽ bỏ qua {next.number-number-1} trang lặp.</p>}
-      </div>
+      </div>}
       {text.trim()?<div lang={translated?'vi':language} className="tp-body"><Content text={text} query={query}/></div>:
         <p>Không có văn bản đọc được ở trang này.</p>}
     </div>
@@ -166,7 +164,7 @@ export function TextPages({book,bilingual,preferOriginal,onLanguage,start=0,onCl
             {matches?.length===0&&<p>Không có trang phù hợp. Thử từ khóa ngắn hơn hoặc chọn phần khác.</p>}
           </div>
         </div>
-        {page?<PageText machine={book.warnings[0]?.startsWith('Bản dịch máy')} key={query} {...{page,pages,query,open,bilingual,preferOriginal,onLanguage}} language={book.sourceLanguage}
+        {page?<PageText key={query} {...{page,pages,query,open,bilingual,preferOriginal,onLanguage}} language={book.sourceLanguage}
           match={query&&matches?.find(m=>m.page===page)}/>:
           <div className="tp-empty"><BookOpen size={30}/><p>Chọn một trang để đọc.</p></div>}
       </div>

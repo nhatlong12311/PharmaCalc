@@ -22,7 +22,9 @@ PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn tr�
 
 - **Dùng tệp trên thiết bị** · Vào **Tra thuốc → Thư viện → Chọn tệp sách**, chọn ZIP chứa `book.json` hoặc tệp JSON đã giải nén, kiểm tra số mục và chọn **Dùng thư viện này**. Không cần khóa hoặc mã kích hoạt. Nếu muốn, tích chọn lưu sách trong trình duyệt. Chỉ lưu trên thiết bị riêng. Việc nhập diễn ra cục bộ.
 - **Bản web cá nhân** · Thư viện Anh – Việt có thể mở trực tiếp sau khi đăng nhập trang riêng. Trong **Thư viện**, chọn **Tải thư viện Anh – Việt · ZIP**, **Xuất JSON** hoặc tải các định dạng bổ sung nếu chủ thư viện có cung cấp. Tệp ZIP dùng nén thông thường, không có mật khẩu. Hãy giữ tệp ở nơi riêng tư.
-- **Đối chiếu** · Chọn **Bản gốc** để kiểm tra cả chuyên luận hoặc trang. Với sách dịch máy, có thể mở **Đối chiếu bản OCR tiếng Anh** ở từng mục. Bản gốc hiển thị ở đây là chữ OCR, có thể khác sách in. Không dùng bản dịch hoặc OCR để kê đơn hoặc chỉnh liều.
+- **Tra nhanh** · Xem tóm tắt khi mở một thuốc. Chọn nhãn để đọc nguyên mục. Một số chỉ định có trích đoạn được ghi rõ. Liều, chống chỉ định và cảnh báo không được rút gọn thành một phần câu.
+- **Mục lục và tìm kiếm** · Chọn nhóm nội dung hoặc tìm từ khóa không dấu trong chuyên luận. Trong mục dài, chạm từ khóa có sẵn hoặc dùng các mũi tên để đi qua từng kết quả. Các mục trùng tên giữ số thứ tự và trang nguồn.
+- **Ngôn ngữ** · Chọn tiếng Việt hoặc bản gốc. Tài liệu và bản dịch máy chưa được thẩm định lâm sàng. Dấu [?] thể hiện chỗ chưa rõ. Không dùng làm căn cứ kê đơn hay chỉnh liều.
 - **Bản cũ** · Ứng dụng giữ khả năng đọc gói PDK1 cũ trên thiết bị đã kích hoạt. Thư viện song ngữ riêng không nằm trong gói cũ. Có thể dùng **Thư viện → Quên kích hoạt trên thiết bị này** nếu muốn thay đổi thư viện mặc định.
 
 ### Tạo bản web đọc ZIP không mã hóa
@@ -56,7 +58,7 @@ Nếu chưa có thư viện riêng, **Tra thuốc** mở thẳng 8 bản tóm t�
 
 - Thử gõ `Vancocin` để mở Vancomycin. Bật **Tìm cả nội dung** để tìm trong chuyên luận. Đánh dấu các thuốc cần đọc lại trong phiên. Nút **Mở TDM** chỉ chuyển công cụ và chọn thuốc, không lấy dữ liệu OCR để tính liều.
 - Thiếu trang in 2438–2439 trong nguồn. Thiếu chuyên luận Tesamorelin và một phần Teriparatide, Testosterone. Hai trang in lặp 2452–2453 được bỏ qua khi chuyển trang. Đây là bản OCR chưa thẩm định, không phải thông tin thuốc cập nhật theo thời gian thực.
-- Tìm tên thuốc hoặc tên khác. Nhấn vào tiêu đề để mở văn bản, gõ `suy than` hoặc `renal` vào ô **Lọc mục**. Chọn **Mở tất cả** để đọc các mục đang lọc. Nút số trang sẽ mở nội dung OCR ở đầu mục tương ứng mà không yêu cầu tài liệu gốc.
+- Tìm tên thuốc hoặc tên khác. Gõ `suy than` hoặc `renal` vào ô **Tìm trong thuốc này**. Chọn một kết quả để mở mục, chọn số trang để xem văn bản theo trang.
 - **Tra theo trang** hỗ trợ tìm toàn văn cả phần giới thiệu, phụ lục và chỉ mục. Có thể lọc theo phần, nhập số trang in hoặc đọc liên tiếp. Các trang lặp có nhãn và được bỏ qua khi chuyển trang. Các trang thiếu được báo riêng.
 - Kiểm tra năm xuất bản và cảnh báo ở **Thư viện**. Các ký tự OCR, liều, dấu so sánh, ký hiệu, số thập phân, bảng và ranh giới chuyên luận có thể sai hoặc thiếu. Không tự động điền dữ liệu OCR vào các công cụ tính. Hãy đối chiếu với tài liệu chính thức hiện hành trước khi sử dụng thông tin lâm sàng.
 - Trong JSON, `pages` lưu văn bản của từng trang theo thứ tự từ 1, kèm `printed` là số in hoặc `null` và `duplicateOf` khi có bản lặp. Mỗi chuyên luận có `range` là hai đầu khoảng trang. Trường `at` trong mỗi mục liên kết với vị trí trang văn bản. Dấu tab phân cách các ô của từng hàng trong bảng. Gói mới không chứa ảnh, tham chiếu tệp hay `scans`.

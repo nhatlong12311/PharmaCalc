@@ -9,13 +9,14 @@ import {storeLibrary,storeKey} from './storage.js';
 import {importBook} from './import.js';
 
 function Summary({book,coverage}){
+  const notes=book.warnings.filter(w=>!/^Bản dịch máy|^OCR tự động|^Mô hình dịch cục bộ|^Ảnh, màu, đường nối/.test(w));
   return <div className="rx-summary">
     <strong>{book.label}</strong>
-    <span>{describe(book.records)}{book.pages&&' · '+book.pages.length.toLocaleString('vi')+' trang OCR'}{book.sessionTranslation?' · Bản dịch trong phiên này':book.persisted?' · Đã lưu trên thiết bị':book.sample?' · DailyMed':''}</span>
+    <span>{describe(book.records)}{book.pages&&' · '+book.pages.length.toLocaleString('vi')+' trang'}{book.sessionTranslation?' · Bản dịch trong phiên này':book.persisted?' · Đã lưu trên thiết bị':book.sample?' · DailyMed':''}</span>
     {sourceLabel(book.sourceLanguage)&&<span>{sourceLabel(book.sourceLanguage)}</span>}
     {coverage&&<Coverage counts={coverage}/>}
-    {!!book.warnings.length&&<details><summary>Thông tin nguồn và lưu ý ({book.warnings.length})</summary>
-      <ul>{book.warnings.map((text,i)=><li key={i}>{text}</li>)}</ul></details>}
+    {!!notes.length&&<details><summary>Thông tin nguồn và lưu ý ({notes.length})</summary>
+      <ul>{notes.map((text,i)=><li key={i}>{text}</li>)}</ul></details>}
   </div>
 }
 
@@ -98,7 +99,7 @@ export function Library({book,onClose,onChange,onQuick}){
         <button className="quiet clear-log" onClick={()=>accept(null)}><Trash2 size={16}/>Xác nhận xóa</button></div></>:
       pending?<><div><b>Kiểm tra trước khi dùng</b>
         <ol>{pending.records.slice(0,3).map((r,i)=><li key={i}>{r.nameVi||r.name}</li>)}</ol>
-        <p>Hãy đối chiếu tên thuốc, ranh giới chuyên luận, bảng và đơn vị với bản gốc. Nội dung được tách tự động, chưa thẩm định.</p></div>
+        <p>Kiểm tra tên thư viện và số mục trước khi nhập.</p></div>
         {!book.sample&&!bundled&&<div className="note"><CircleAlert size={18}/>Thư viện mới sẽ thay thế sách hiện tại và xóa bản đã lưu của sách cũ.</div>}
         {!bundled&&<label><input type="checkbox" checked={keep} onChange={e=>setKeep(e.target.checked)}/>Lưu sách trên trình duyệt này để dùng lần sau</label>}
         <button className="primary" onClick={()=>accept(pending)}><BookOpen size={18}/>Dùng thư viện này</button>
@@ -133,7 +134,7 @@ export function Library({book,onClose,onChange,onQuick}){
         {!book.sample&&<>
           <div className="flex-between"><button className="quiet" onClick={()=>{try{download(book)}catch(e){setError(e.message)}}}><Download size={16}/>Xuất JSON</button>
           {!bundled&&<button className="quiet clear-log" onClick={()=>setRemove(true)}><Trash2 size={16}/>Xóa sách</button>}</div>
-          <small>{book.pages?'Bản xuất giữ toàn bộ nội dung OCR và số trang.':'JSON chứa văn bản và chỉ mục, không kèm ảnh hay PDF gốc.'}</small>
+          <small>{book.pages?'Bản xuất giữ toàn bộ văn bản và số trang.':'JSON chứa văn bản và chỉ mục, không kèm ảnh hay PDF gốc.'}</small>
         </>}
         <div className="rx-privacy"><HardDrive size={18}/><span>Tệp được xử lý trên thiết bị. Chỉ nhập tài liệu bạn có quyền sử dụng và giữ bản xuất ở nơi riêng tư.</span></div>
       </>}

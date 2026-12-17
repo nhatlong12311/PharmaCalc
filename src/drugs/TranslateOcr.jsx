@@ -113,7 +113,6 @@ export function TranslateOcr({book,coverage,job,onChange,onBack}){
       <p>Trình duyệt dịch các mục và trang OCR chưa có tiếng Việt ngay trên thiết bị. Lần đầu có thể cần tải bộ dịch. Sách lớn có thể mất nhiều giờ.</p>
       {!book.sourceLanguage&&<label><input type="checkbox" checked={confirmed} onChange={e=>setConfirmed(e.target.checked)}/>Tôi xác nhận văn bản gốc là tiếng Anh.</label>}
     </>}
-    <small>Bản dịch máy chưa được thẩm định. Hãy đối chiếu liều, đơn vị, dấu so sánh và cột bảng với bản gốc.</small>
     {changed&&<>
       <button className="primary" onClick={()=>onChange({...book,...draft,sessionTranslation:true})}>
         <BookOpen size={18}/>{result.stopped||remaining(counts)?'Đọc phần đã dịch':'Đọc bản dịch'}

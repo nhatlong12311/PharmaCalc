@@ -164,7 +164,7 @@ function Lookup({state,goToTdm,open,patch,showPage,resume}){
           })}
           {matches.length>limit&&<button className="quiet rx-more" onClick={()=>patch({limit:limit+batch})}>Xem thêm {Math.min(batch,matches.length-limit)} mục</button>}
           {!matches.length&&<div className="rx-empty"><SearchX size={26}/>
-            {(book.scans||book.pages)&&query&&!onlySaved&&book.warnings.filter(w=>fold(w).includes(fold(query.trim()))).map((w,i)=><div key={i} className="note">{w}</div>)}
+            {(book.scans||book.pages)&&query&&!onlySaved&&book.warnings.filter(w=>!/(OCR|dịch máy|Mô hình dịch)/i.test(w)&&fold(w).includes(fold(query.trim()))).map((w,i)=><div key={i} className="note">{w}</div>)}
             <p>{onlySaved&&!saved.size?'Chưa có mục nào được đánh dấu.':'Không tìm thấy kết quả phù hợp.'}</p>
             <button className="quiet" onClick={()=>filter({query:'',onlySaved:false})}>Xem tất cả</button></div>}
         </div>
