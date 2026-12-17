@@ -11,7 +11,7 @@
 .mg-actions,.mg-tools,.mg-source,.mg-bottom,.mg-control,.mg-locator,.mg-terms{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .mg-actions{margin:10px 0 16px;flex-wrap:wrap}
 .mg-actions:empty{display:none}
-.mg-actions .rx-language{margin:0;flex:1;gap:5px;min-width:0}
+.mg-actions .rx-language{margin:0;flex:1 1 174px;gap:5px;min-width:0}
 .mg-actions .rx-language [role=group]{padding:2px;border-radius:10px}
 .mg-actions .rx-language [role=group] button{min-height:33px;font-size:13px;padding:5px 12px;border-radius:8px;white-space:nowrap}
 .mg-actions .rx-language-notes{flex-basis:100%}

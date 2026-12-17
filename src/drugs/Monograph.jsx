@@ -4,6 +4,7 @@ import {
   ClipboardList,Droplet,ExternalLink,FileText,FlaskConical,HeartPulse,List,Milk,Pill,Search,
   ShieldAlert,ShieldBan,Stethoscope,Syringe,TestTubeDiagonal,Waypoints,X
 } from 'lucide-react';
+import {OpenEvidence} from '../OpenEvidence.jsx';
 import {fold} from './catalog.js';
 import {Content,Marked,ReadingLanguage} from './Reading.jsx';
 import {organize,titleOf,textOf,findInDrug,quickTerms,needle} from './monograph.js';
@@ -257,6 +258,7 @@ export function Monograph({record,book,query,match,reading,bilingual,onLanguage,
       <ReadingLanguage {...options} onChange={value=>{setMatchLanguage(null);onLanguage(value)}} match={hidden} query={query}
         title={active&&titleOf(active,original)} text={active&&textOf(active,original)}
         localized={bilingual||record.nameVi||record.groupVi}/>
+      <OpenEvidence drug={record.name} section={active?.id}/>
       {tdm?<button onClick={()=>goToTdm(tdm)}><ChartNoAxesCombined size={16}/>Mở TDM<ChevronRight size={14}/></button>:
         ['colistimethate sodium','colistimethate'].includes(canonical)?<a href="#colistin"><Pill size={15}/>Liều Colistin<ChevronRight size={14}/></a>:null}
     </div>

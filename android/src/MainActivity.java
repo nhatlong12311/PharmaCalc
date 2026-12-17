@@ -23,6 +23,7 @@ import android.widget.Toast;
 public final class MainActivity extends Activity {
     private static final String APP = "file:///android_asset/PharmaDesk.html";
     private static final String PAPER = "https://pubmed.ncbi.nlm.nih.gov/1244564/";
+    private static final String OPEN_EVIDENCE = "https://www.openevidence.com/";
     private WebView page;
 
     @Override protected void onCreate(Bundle state) {
@@ -63,7 +64,8 @@ public final class MainActivity extends Activity {
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
                 if (APP.equals(uri.buildUpon().fragment(null).build().toString())) return false;
-                if (request.isForMainFrame() && request.hasGesture() && PAPER.equals(uri.toString())) {
+                if (request.isForMainFrame() && request.hasGesture()
+                        && (PAPER.equals(uri.toString()) || OPEN_EVIDENCE.equals(uri.toString()))) {
                     try {
                         startActivity(new Intent(Intent.ACTION_VIEW, uri).addCategory(Intent.CATEGORY_BROWSABLE));
                     } catch (ActivityNotFoundException ex) {

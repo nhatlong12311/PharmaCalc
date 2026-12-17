@@ -2,6 +2,7 @@ import {heading,sourceLabel} from './titles.js';
 import {useEffect,useRef,useState} from 'react';
 import {Activity, ArrowLeft, BookMarked, Bookmark, ChartNoAxesCombined, ChevronLeft, ChevronRight,
   CircleAlert, ExternalLink, FileText, List, Pill, ShieldAlert, Stethoscope, Waypoints, ZoomIn, ZoomOut} from 'lucide-react';
+import {OpenEvidence} from '../OpenEvidence.jsx';
 import {ScanViewer} from './ScanViewer.jsx';
 import {fold} from './catalog.js';
 import './language.css';
@@ -160,6 +161,7 @@ export function Reader({record,id,book,query,match,bilingual,preferOriginal,onLa
       {book.sample?<a href={record.url} target="_blank" rel="noreferrer"><BookMarked size={15}/>{record.source}<ExternalLink size={13}/></a>:
         <span><BookMarked size={15}/>{record.source}{source&&' · '+source}</span>}
       {record.scan&&<button className="quiet" onClick={()=>setScan(record.scan[0])}><BookMarked size={15}/>Xem trang gốc</button>}
+      {record.scan&&<OpenEvidence drug={record.name}/>}
       {tdm?<button className="quiet" onClick={()=>goToTdm(tdm)}><ChartNoAxesCombined size={16}/>Mở TDM<ChevronRight size={14}/></button>:
         ['Colistimethate sodium','Colistimethate'].includes(record.name)?<a href="#colistin"><Pill size={15}/>Liều Colistin<ChevronRight size={14}/></a>:null}
     </div>

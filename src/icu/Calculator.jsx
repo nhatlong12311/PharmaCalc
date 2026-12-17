@@ -1,5 +1,6 @@
 import {useLayoutEffect, useRef} from 'react';
 import { Activity, Pencil, RotateCcw, ArrowLeftRight, BookOpen, Calculator, ChevronDown, CircleAlert, FlaskConical, Pill, Table2 } from 'lucide-react';
+import {OpenEvidence} from '../OpenEvidence.jsx';
 import { Form, Field, FormHeader, Select, Submit, Heading, useForm } from '../parts.jsx';
 import { initialValues, activeValues, visibleFields, evaluate } from './core.js';
 import { sources } from './references.js';
@@ -194,6 +195,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   return <Form.Provider value={context}>
     <div className={main?'intro':'tool-intro'}>
       <div>{main?<h1>{calc.title}</h1>:<h2>{calc.title}</h2>}<p>{description}</p></div>
+      {main&&<OpenEvidence drug="colistimethate sodium (CMS)" section="dose"/>}
       {(!crrt||crrtExample(p.drug))&&
         <button type="button" className="example" onClick={sample}><FlaskConical size={17}/>Dùng ví dụ</button>}
     </div>

@@ -7,6 +7,7 @@ import { CrclForm, CrclResult, crclLabel } from './crcl.jsx';
 import { TdmSettings, TdmInput } from './tdm.jsx';
 import { TdmReport } from './report.jsx';
 import {activation} from './drugs/startup.js';
+import {OpenEvidence} from './OpenEvidence.jsx';
 import {DrugLookup} from './drugs/DrugLookup.jsx';
 import {Drawer} from './icu/Drawer.jsx';
 import {IcuCalculator} from './icu/Calculator.jsx';
@@ -42,6 +43,8 @@ function Header({page,open}){
 function Help({onClose}){
   return <Dialog title="Hướng dẫn" icon={BookOpen} onClose={onClose}>
     <p>PharmaDesk {version} là bản thử nghiệm cho nhân viên y tế. Chỉ dùng dữ liệu mô phỏng trong giai đoạn kiểm tra. Các kết quả chưa được thẩm định lâm sàng.</p>
+    <h3>OpenEvidence</h3>
+    <p>Khi đọc chuyên luận hoặc dùng công cụ CrCl, TDM và Colistin, chọn <b>OpenEvidence</b>. Kiểm tra câu hỏi, bỏ thông tin định danh và chọn <b>Sao chép câu hỏi</b>. Chọn <b>Mở OpenEvidence</b> rồi dán và gửi trên trang đó. Cần Internet và có thể cần tài khoản. PharmaDesk không tự gửi dữ liệu hay dùng câu trả lời để tính liều.</p>
     <h3>Tính CrCl</h3>
     <p>Mặc định chọn cân nặng theo BMI như mục 1 của sổ tay. Dưới 18,5 dùng cân nặng thực, từ 18,5 đến dưới 25 dùng cân nặng lý tưởng, từ 25 dùng cân nặng hiệu chỉnh. Kiểm tra chiều cao, đơn vị creatinin và loại cân nặng trước khi tính. Nhập số không tách hàng nghìn.</p>
     <h3>TDM thuốc</h3>
@@ -173,6 +176,7 @@ function App(){
         <div><h1>{isCrcl?'Độ thanh thải creatinin (CrCl)':'Theo dõi nồng độ thuốc (TDM)'}</h1>
           <p>{isCrcl?'Ước tính theo công thức Cockcroft–Gault cho người trưởng thành.':'Mô phỏng liều và nồng độ thuốc ở người trưởng thành.'}</p>
         </div>
+        <OpenEvidence drug={isCrcl?undefined:drugs[drug]} section={isCrcl?'crcl':'tdm'}/>
         <button className="example" onClick={sample}><FlaskConical size={17}/>{' '}<span>Dùng ví dụ</span></button>
       </div>
       {!isCrcl&&<TdmSettings selectDrug={selectDrug} selectMode={setMode}/>}

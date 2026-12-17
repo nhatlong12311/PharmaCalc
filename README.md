@@ -8,7 +8,7 @@ Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Coli
 
 ## Mở ứng dụng
 
-- **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Gói thử nghiệm chạy ngoại tuyến từ lần mở đầu. Ứng dụng không yêu cầu quyền Internet. Liên kết PubMed mở riêng trong trình duyệt nếu có.
+- **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Gói thử nghiệm chạy ngoại tuyến từ lần mở đầu. Ứng dụng không yêu cầu quyền Internet. Liên kết PubMed và OpenEvidence mở bằng trình duyệt ngoài khi bạn chọn.
 - **Web** · Giải nén `PharmaDesk-web.zip` và đặt các tệp cùng thư mục trên máy chủ HTTPS. `index.html` nằm ngay ở thư mục gốc của gói.
 - Có thể mở `dist/PharmaDesk.html` trong trình duyệt cho phép chạy JavaScript từ tệp cục bộ. Tất cả mã, phông chữ, hình minh họa đều được nhúng sẵn.
 - Trong Safari trên iPhone, chọn Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn ⋮ → Thêm vào màn hình chính.
@@ -27,6 +27,14 @@ PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn tr�
 - **Cách đọc** · Tên bệnh được nhận diện trong chỉ định và liều dùng sẽ in đậm. Hàm lượng, khoảng liều và đơn vị dùng chữ đậm màu xanh. Trong mục dài, **Tìm theo tên bệnh** đưa bạn đến những lần tên bệnh xuất hiện trong văn bản, kể cả khi chỉ được nhắc tới trong lưu ý hay trường hợp loại trừ.
 - **Ngôn ngữ** · Chọn tiếng Việt hoặc bản gốc. Tài liệu và bản dịch máy chưa được thẩm định lâm sàng. Dấu [?] thể hiện chỗ chưa rõ. Không dùng làm căn cứ kê đơn hay chỉnh liều.
 - **Bản cũ** · Ứng dụng giữ khả năng đọc gói PDK1 cũ trên thiết bị đã kích hoạt. Thư viện song ngữ riêng không nằm trong gói cũ. Có thể dùng **Thư viện → Quên kích hoạt trên thiết bị này** nếu muốn thay đổi thư viện mặc định.
+
+### Tra cứu trên OpenEvidence
+
+1. Chọn **OpenEvidence** trong chuyên luận thuốc, **Tính CrCl**, **TDM thuốc** hoặc **Liều Colistin**. Khi đang đọc một mục như suy thận hay tương tác, ứng dụng chọn sẵn chủ đề tương ứng nếu có mẫu.
+2. Chọn mẫu tiếng Việt hoặc tiếng Anh, chỉnh câu hỏi hoặc chọn **Tự viết**. Kiểm tra đúng thuốc, dạng bào chế và chỉ định. Bỏ mọi thông tin có thể nhận diện người bệnh.
+3. Chọn **Sao chép câu hỏi** rồi **Mở OpenEvidence**. Dán, kiểm tra và gửi câu hỏi trên trang đó. Trang ngoài cần Internet và có thể yêu cầu đăng nhập. Kiểm tra tài liệu trích dẫn và hướng dẫn hiện hành trước khi sử dụng.
+
+PharmaDesk soạn câu hỏi trên thiết bị, chỉ dùng tên thuốc và chủ đề. Ứng dụng mở địa chỉ cố định `https://www.openevidence.com/`, không gắn câu hỏi, nội dung sách hoặc số liệu tính vào liên kết. Câu trả lời hiển thị trên OpenEvidence. Đóng hộp thoại sẽ xóa bản nháp trong ứng dụng. Nội dung đã sao chép có thể còn trong bộ nhớ tạm của thiết bị.
 
 ### Tạo bản web đọc ZIP không mã hóa
 
