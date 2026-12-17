@@ -7,8 +7,10 @@ import {
 import {fold} from './catalog.js';
 import {Content,Marked,ReadingLanguage} from './Reading.jsx';
 import {organize,overview,titleOf,textOf,findInDrug,quickTerms,needle} from './monograph.js';
+import {mentionedConditions} from './clinical-text.js';
 import './monograph.css';
 
+const clinical=row=>row.group==='doses'||['admin','other'].includes(row.id);
 const icons={use:Stethoscope,dose:Pill,renal:Droplet,liver:Activity,admin:Syringe,
   contra:ShieldBan,warning:ShieldAlert,interaction:Waypoints,effects:HeartPulse,monitor:Activity,
   prepare:FlaskConical,range:TestTubeDiagonal,nursing:Milk};
@@ -36,7 +38,7 @@ function Overview({rows,reading,open,all}){
           {excerpt&&<small>Trích đoạn</small>}
           <ChevronRight size={16}/></button></h3>
         <div lang={reading.original||!row.section.textVi?reading.language:'vi'}>
-          <Content text={text}/>
+          <Content text={text} clinical={clinical(row)}/>
         </div>
         {excerpt&&<button onClick={()=>open(row)} className="mg-more">Đọc đầy đủ<ChevronRight size={14}/></button>}
       </section>;
@@ -79,6 +81,7 @@ function Detail({row,groups,reading,book,showPage,close,change,term,record}){
   const original=reading.original;
   const text=textOf(row,original);
   const tips=useMemo(()=>quickTerms(text),[text]);
+  const diseases=useMemo(()=>text.length>=550&&clinical(row)?mentionedConditions(text):[],[text,row]);
   const page=book.pages?.[row.section.at-1];
   const title=titleOf(row,original);
   function navigate(delta){
@@ -135,11 +138,19 @@ function Detail({row,groups,reading,book,showPage,close,change,term,record}){
     {siblings.map(s=><button key={s.index} className="mg-sibling" onClick={()=>change(s.index)}>
       {titleOf(s,original)}{book.pages?.[s.section.at-1]?.printed?' · Tr. '+book.pages[s.section.at-1].printed:''}<ChevronRight size={16}/>
     </button>)}
+    {diseases.length>1&&<label className="mg-find-condition">
+      <Stethoscope size={16}/>
+      <select aria-label="Tìm theo tên bệnh" value="" onChange={e=>lookFor(e.target.value)}>
+        <option value="" disabled>Tìm theo tên bệnh ({diseases.length})</option>
+        {diseases.map(d=><option key={d} value={d}>{d}</option>)}
+      </select>
+      <ChevronDown size={15}/>
+    </label>}
     {!!tips.length&&<div className="mg-terms">{tips.map(t=>
       <button key={t} aria-pressed={needle(t)===needle(search)} onClick={()=>lookFor(t)}>{t}</button>)}</div>}
     {reading.available&&!original&&!row.section.textVi&&<p className="rx-source-only">Mục này chỉ có bản gốc.</p>}
     <div className="mg-body" lang={original||!row.section.textVi?reading.language:'vi'}>
-      {text.trim()?<Content text={text} query={search}/>:<p>Không có văn bản trong mục này.</p>}
+      {text.trim()?<Content text={text} query={search} clinical={clinical(row)}/>:<p>Không có văn bản trong mục này.</p>}
     </div>
     <div className="mg-bottom"><button onClick={close}><ArrowLeft size={15}/>Quay lại</button>
       <button onClick={()=>frame.current.scrollIntoView({block:'start'})}>Đầu mục<ArrowUp size={15}/></button></div>

@@ -56,6 +56,26 @@ test('Dấu ngoặc thiếu trong trích dẫn không nối các trang thành m�
   assert.deepEqual(blocks.map(p=>p.text),[a,b]);
   const text='Người lớn\nLiều nạp: Thông tin minh họa 0.25 mg/kg (Author 2019).';
   const ranges=typography(text);
-  assert.deepEqual(ranges.map(r=>text.slice(r.start,r.end)),['Người lớn','Liều nạp:','(Author 2019)']);
-  assert.equal(ranges[2].tag,'cite');
+  assert.deepEqual(ranges.map(r=>text.slice(r.start,r.end)),['Người lớn','Liều nạp:','0.25 mg/kg','(Author 2019)']);
+  assert.equal(ranges[3].tag,'cite');
+});
+
+test('In đậm tên bệnh trong câu và danh sách, cả khi tên bị ngắt dòng',()=>{
+  const text='Chỉ định: viêm phổi, tăng huyết áp, đái đường và đái tháo đường type 2.';
+  const words=typography(text).filter(r=>r.kind==='condition').map(r=>text.slice(r.start,r.end));
+  assert.deepEqual(words,['viêm phổi','tăng huyết áp','đái đường','đái tháo đường type 2']);
+  const example='Điều trị viêm\nphổi ở người lớn.';
+  assert.equal(typography(example).filter(r=>r.kind==='condition').length,1);
+  const long='Tăng huyết áp động mạch phổi';
+  assert.equal(typography(long)[0].end,long.length);
+});
+
+test('Giữ nguyên khoảng liều, dấu thập phân, đơn vị và mẫu số khi in đậm',()=>{
+  const data=['50mg','100mg','500mg','50 mg','0,25 mg/kg/ngày','1.5 g','250–500 mg','5 đến 10 mg',
+    '100 mg đến 200 mg','10 mg/5 mL','0.5 µg/kg/phút','20 mg/m²','500\nmg','1,000 IU','≤ 3 mg/kg','2 triệu đơn vị','3%'];
+  const text=data.join(' · '), spans=typography(text);
+  assert.deepEqual(spans.filter(s=>s.kind==='amount').map(s=>text.slice(s.start,s.end)),data);
+  assert.deepEqual(typography('Năm 2021, trang 50. Mã 500mgs hoặc B100mg.'),[]);
+  const table='500mg,100mg,50mg';
+  assert.equal(typography(table).length,3);
 });

@@ -1,3 +1,5 @@
+import {clinicalRuns} from './clinical-text.js';
+
 // Presentation only. A break is a hint for the reader, never an indication,
 // a dose boundary, or a link to a passage in the other language.
 const heading=/^ *[\p{Lu}][\p{L}\p{M}\d ,’'()/-]{2,70}:(?=\s|$)/u;
@@ -76,13 +78,12 @@ export function paragraphs(text){
   return out;
 }
 
-// Only format existing words. Neither units nor isolated dose numbers are
-// emphasized. Bibliographic citations remain present and legible.
+// Preserve complete dose expressions. Citations stay legible and in place.
 const keyPhrase=/(?:^|[\s(.;])((?:lưu ý|chú ý|khuyến cáo|thận trọng|chống chỉ định|liều (?:nạp|tấn công|khởi đầu|duy trì|tối đa|ban đầu|thường dùng)|khoảng liều thường dùng|điều chỉnh liều|không khuyến cáo|theo dõi(?=:)|ngừng thuốc|đường uống|truyền tĩnh mạch|tiêm tĩnh mạch|tiêm dưới da|thẩm tách máu|lọc máu liên tục|suy thận|suy gan|loading dose|initial dose|maintenance dose|maximum dose|usual dosage range|note|monitoring|caution|contraindications|hemodialysis|IV|IM|SC|PO|CRRT|CVVHDF|CVVH|AUC|CrCl|eGFR)(?![\p{L}\d])[:]?)/giu;
 const citation=/[([][\p{L}][\p{L}\s.,&/;’'–-]{1,52}(?:19|20)\d\d[a-z]?[)\]]/gu;
 const population=/^(?:Người lớn và người cao tuổi|Người lớn|Người cao tuổi|Trẻ em|Adult & Geriatric|Adults?|Geriatric|Pediatric)(?=\s*\n)/iu;
-export function typography(text,label){
-  const runs=[];
+export function typography(text,label,clinical=true){
+  const runs=clinicalRuns(text,clinical);
   const intro=label||population.exec(text)?.[0];
   if(intro)runs.push({start:0,end:intro.length,tag:label?'strong':'b'});
   for(const [re,tag] of [[citation,'cite'],[keyPhrase,'strong']]){

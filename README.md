@@ -24,6 +24,7 @@ PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn tr�
 - **Bản web cá nhân** · Thư viện Anh – Việt có thể mở trực tiếp sau khi đăng nhập trang riêng. Trong **Thư viện**, chọn **Tải thư viện Anh – Việt · ZIP**, **Xuất JSON** hoặc tải các định dạng bổ sung nếu chủ thư viện có cung cấp. Tệp ZIP dùng nén thông thường, không có mật khẩu. Hãy giữ tệp ở nơi riêng tư.
 - **Tra nhanh** · Xem tóm tắt khi mở một thuốc. Chọn nhãn để đọc nguyên mục. Một số chỉ định có trích đoạn được ghi rõ. Liều, chống chỉ định và cảnh báo không được rút gọn thành một phần câu.
 - **Mục lục và tìm kiếm** · Chọn nhóm nội dung hoặc tìm từ khóa không dấu trong chuyên luận. Trong mục dài, chạm từ khóa có sẵn hoặc dùng các mũi tên để đi qua từng kết quả. Các mục trùng tên giữ số thứ tự và trang nguồn.
+- **Cách đọc** · Tên bệnh được nhận diện trong chỉ định và liều dùng sẽ in đậm. Hàm lượng, khoảng liều và đơn vị dùng chữ đậm màu xanh. Trong mục dài, **Tìm theo tên bệnh** đưa bạn đến những lần tên bệnh xuất hiện trong văn bản, kể cả khi chỉ được nhắc tới trong lưu ý hay trường hợp loại trừ.
 - **Ngôn ngữ** · Chọn tiếng Việt hoặc bản gốc. Tài liệu và bản dịch máy chưa được thẩm định lâm sàng. Dấu [?] thể hiện chỗ chưa rõ. Không dùng làm căn cứ kê đơn hay chỉnh liều.
 - **Bản cũ** · Ứng dụng giữ khả năng đọc gói PDK1 cũ trên thiết bị đã kích hoạt. Thư viện song ngữ riêng không nằm trong gói cũ. Có thể dùng **Thư viện → Quên kích hoạt trên thiết bị này** nếu muốn thay đổi thư viện mặc định.
 
