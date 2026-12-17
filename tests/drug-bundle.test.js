@@ -90,3 +90,64 @@ test('Bản dựng công khai chỉ đóng gói cùng bản mã hóa và kiểm 
     assert.ok(!html.includes('<script id="private-drugs"'));
   }
 });
+
+test('Kho riêng mở ZIP song ngữ không cần khóa và cho tải nguyên tệp',async t=>{
+  const {openDefault}=await import('../src/drugs/startup.js');
+  const data=structuredClone(book);
+  data.sourceLanguage='en';
+  data.pages[0].textVi=data.records[0].sections[0].textVi='Xin chào';
+  const zipBytes=await zip(data);
+  const archive={sha256:hash(zipBytes),parts:1,size:zipBytes.length};
+  const el={dataset:{format:'open'},textContent:JSON.stringify({archive})};
+  const oldDocument=globalThis.document;
+  globalThis.document={getElementById:id=>id==='pharma-database'?el:null};
+  t.after(()=>{if(oldDocument)globalThis.document=oldDocument;else delete globalThis.document});
+  let requests=0;
+  t.mock.method(globalThis,'fetch',async(url,options)=>{
+    requests++;
+    assert.equal(url,'./'+archive.sha256+'.0.bin');
+    assert.equal(options.cache,'no-store');
+    assert.equal(options.redirect,'error');
+    return new Response(zipBytes);
+  });
+  const result=await openDefault(undefined,progress,signal);
+  assert.equal(requests,1);
+  assert.equal(result.embedded,true);
+  assert.equal(result.records[0].sections[0].textVi,'Xin chào');
+  assert.equal(result.pages[0].text,'Hello');
+  assert.equal(result.pages[0].textVi,'Xin chào');
+  assert.ok(Buffer.from(await result.sourceZip.arrayBuffer()).equals(zipBytes));
+});
+
+test('Ngăn tải sai đường dẫn và từ chối phần thiếu, sai kích thước hoặc sai mã băm',async t=>{
+  const {readArchive}=await import('../src/drugs/open-library.js');
+  const bytes=Buffer.from('test');
+  const meta={sha256:hash(bytes),size:bytes.length,parts:1};
+  const request=t.mock.method(globalThis,'fetch',async()=>new Response('Test'));
+  for(const change of [{sha256:'../../test'},{size:-1},{size:0},{parts:2},{parts:0},{parts:33,size:33*16777216}]){
+    await assert.rejects(readArchive({...meta,...change},progress,signal),/Chỉ mục/);
+  }
+  assert.equal(request.mock.callCount(),0);
+  await assert.rejects(readArchive(meta,progress,signal),/không khớp/);
+  request.mock.mockImplementation(async()=>new Response('tes'));
+  await assert.rejects(readArchive(meta,progress,signal),/kích thước/);
+  request.mock.mockImplementation(async()=>new Response(bytes,{status:206}));
+  await assert.rejects(readArchive(meta,progress,signal),/Không tải/);
+});
+
+test('Ghép nhiều phần theo số thứ tự kể cả với lượt tải chậm',async t=>{
+  const {readArchive}=await import('../src/drugs/open-library.js');
+  const size=16*1024**2;
+  const all=Buffer.alloc(size+3,1);
+  all.write('END',size);
+  const sha256=hash(all);
+  const urls=[];
+  t.mock.method(globalThis,'fetch',async url=>{
+    urls.push(url);
+    return new Response(urls.length===1?all.subarray(0,size):all.subarray(size));
+  });
+  const file=await readArchive({size:all.length,parts:2,sha256},progress,signal);
+  assert.deepEqual(urls,['./'+sha256+'.0.bin','./'+sha256+'.1.bin']);
+  assert.equal(file.size,all.length);
+  assert.equal(await file.slice(size).text(),'END');
+});

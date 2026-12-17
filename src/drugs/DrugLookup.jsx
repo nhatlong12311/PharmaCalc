@@ -31,7 +31,7 @@ export function DrugLookup({library,setLibrary,goToTdm}){
     openDefault(library?.code,setProgress,signal).then(book=>{
       if(!signal.aborted)setLibrary(initial(book||sample));
     }).catch(error=>{
-      if(!signal.aborted)setLibrary({...initial(),loadError:error.message,
+      if(!signal.aborted)setLibrary({...initial(),loadError:error.message||'Không tải được sách.',
         retryCode:error instanceof DownloadError?library?.code:null});
     });
     return ()=>controller.abort();

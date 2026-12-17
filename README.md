@@ -18,12 +18,31 @@ Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Coli
 
 ## Tra thuốc
 
-PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn trực tiếp `#crcl`, `#tdm`, `#colistin` và `#drugs` vẫn hoạt động. Thư viện đi kèm là *Adult Drug Information Handbook*, ấn bản 30, © 2021. Có 1.825 chuyên luận và 2.772 trang OCR, gồm cả phụ lục và chỉ mục. Dữ liệu chỉ có văn bản, không cần chọn ZIP hay PDF để đọc.
+PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn trực tiếp `#crcl`, `#tdm`, `#colistin` và `#drugs` vẫn hoạt động.
 
-- **Bản cá nhân** · Mở `PharmaDesk.html` trong gói riêng. Tệp đã chứa thư viện và chạy ngoại tuyến từ lần đầu. Giữ riêng tệp này và mọi bản sao lưu.
-- **Bản web** · Đặt nguyên thư mục `dist/` trên một máy chủ HTTPS tin cậy. Trên mỗi trình duyệt, mở liên kết kích hoạt do chủ thư viện cung cấp một lần. Trình duyệt lưu khóa giải mã trong IndexedDB sau khi đọc thành công. Chờ tải xong bản web để dùng ngoại tuyến. Nếu xóa dữ liệu trang, chuyển trình duyệt hoặc thay đổi đường dẫn cài app, cần kích hoạt lại.
-- **HTML và APK công khai** · Không có ô nhập mã. Gói OCR vẫn được mã hóa. Khi cần toàn văn trên thiết bị mới, dùng bản riêng có sẵn sách hoặc bản web qua liên kết riêng.
-- **Quản lý thiết bị** · Chọn **Thư viện → Quên kích hoạt trên thiết bị này** để xóa khóa cục bộ. Không xóa hoặc thay thế sách đã nhập trước đây khi kích hoạt. Người dùng chưa kích hoạt vẫn dùng được các công cụ tính và có thể chọn xem tám ví dụ tóm tắt nhãn DailyMed hoặc nhập sách riêng bằng trình duyệt. WebView Android chưa hỗ trợ chọn tệp.
+- **Dùng tệp trên thiết bị** · Vào **Tra thuốc → Thư viện → Chọn tệp sách**, chọn ZIP chứa `book.json` hoặc tệp JSON đã giải nén, kiểm tra số mục và chọn **Dùng thư viện này**. Không cần khóa hoặc mã kích hoạt. Nếu muốn, tích chọn lưu sách trong trình duyệt. Chỉ lưu trên thiết bị riêng. Việc nhập diễn ra cục bộ.
+- **Bản web cá nhân** · Thư viện Anh – Việt có thể mở trực tiếp sau khi đăng nhập trang riêng. Trong **Thư viện**, chọn **Tải thư viện Anh – Việt · ZIP**, **Xuất JSON** hoặc tải các định dạng bổ sung nếu chủ thư viện có cung cấp. Tệp ZIP dùng nén thông thường, không có mật khẩu. Hãy giữ tệp ở nơi riêng tư.
+- **Đối chiếu** · Chọn **Bản gốc** để kiểm tra cả chuyên luận hoặc trang. Với sách dịch máy, có thể mở **Đối chiếu bản OCR tiếng Anh** ở từng mục. Bản gốc hiển thị ở đây là chữ OCR, có thể khác sách in. Không dùng bản dịch hoặc OCR để kê đơn hoặc chỉnh liều.
+- **Bản cũ** · Ứng dụng giữ khả năng đọc gói PDK1 cũ trên thiết bị đã kích hoạt. Thư viện song ngữ riêng không nằm trong gói cũ. Có thể dùng **Thư viện → Quên kích hoạt trên thiết bị này** nếu muốn thay đổi thư viện mặc định.
+
+### Tạo bản web đọc ZIP không mã hóa
+
+Dữ liệu dùng riêng cần đặt ngoài kho mã hoặc trong `private-library/` đã được Git bỏ qua. Chạy các lệnh sau với tệp do bạn có quyền sử dụng.
+
+```sh
+npm run build:web
+node scripts/build-open.mjs /duong/dan/Thu-vien.zip
+```
+
+Thư mục mới `private-library/web-…/` chứa bản web riêng và dữ liệu không mã hóa. Chỉ triển khai sau lớp kiểm soát truy cập trên HTTPS. Mỗi tệp được chia thành các phần tối đa 16 MiB để lưu trữ, ứng dụng ghép theo thứ tự và kiểm tra SHA-256 trước khi đọc. Trình duyệt không cần khóa giải mã. Trang riêng không đăng ký service worker. Bản dựng công khai trong `dist/` không nhận nội dung từ thư mục riêng.
+
+Có thể xuất thêm SQLite, CSV và TXT với Python 3.10 trở lên. Thư mục đích phải trống. Giữ tệp JSON chuẩn để nhập lại vào PharmaDesk. CSV dùng UTF-8 BOM, cột văn bản dài có thể chia nhiều dòng để phù hợp bảng tính. Xem `README.txt` trong gói xuất để ghép các dòng và kiểm tra dữ liệu.
+
+```sh
+python3 scripts/export-open.py /duong/dan/book.json private-library/formats
+(cd private-library/formats && zip -q ../formats.zip *.csv *.sqlite *.txt)
+node scripts/build-open.mjs /duong/dan/Thu-vien.zip private-library/formats.zip
+```
 
 ### Tra nhanh tiếng Việt
 
@@ -85,7 +104,7 @@ Với sách nhập thủ công, mặc định dữ liệu chỉ nằm trong phi�
 
 Chỉ nhập tài liệu bạn có quyền sử dụng. Tệp được xử lý tại máy. Không đưa sách, bản xuất JSON hay dữ liệu người bệnh vào Git, thư mục `dist` hoặc máy chủ công khai. Các liên kết DailyMed cần kết nối mạng khi mở. Việc kiểm thử bộ đọc tệp chưa bao gồm thẩm định nội dung lâm sàng.
 
-### Quản lý bản riêng và liên kết kích hoạt
+### Tương thích với bản riêng và liên kết kích hoạt cũ
 
 Chỉ chủ thư viện cần làm bước này. Gói `public/handbook.pack` chứa bản ZIP được mã hóa bằng AES-256-GCM với nonce ngẫu nhiên 12 byte. `npm run build` sao chép bản mã vào `dist/`, nhúng vào HTML độc lập và ghi SHA-256 vào bản web và service worker. Khóa là 32 byte ngẫu nhiên ở dạng base64url, lưu bên ngoài Git. Không thể phục hồi khóa từ mã nguồn.
 

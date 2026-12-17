@@ -8,7 +8,7 @@ import './language.css';
 
 // Only a supplied textVi is a translation. A localized heading alone does not
 // mean that the clinical text beneath it has been translated.
-export function ReadingLanguage({available,original,language,onChange,localized,match,query,title,text}){
+export function ReadingLanguage({available,original,language,onChange,localized,match,query,title,text,machine}){
   if(!available){
     if((!language&&!localized)||/^vi(-|$)/i.test(language))return null;
     return <p className="rx-source-only">Nội dung gốc · Chưa có bản dịch tiếng Việt</p>;
@@ -23,7 +23,7 @@ export function ReadingLanguage({available,original,language,onChange,localized,
     </div>
     {(!original||hiddenHit)&&<div className="rx-language-notes">
       {hiddenHit&&<p role="status">Từ khóa chỉ khớp với {original?'bản tiếng Việt':'bản gốc'} của phần này.</p>}
-      {!original&&<p>Bản dịch chưa thẩm định. Đối chiếu liều, đơn vị và cảnh báo với bản gốc.</p>}
+      {!original&&<p>{machine?'Bản dịch máy và bản OCR chưa thẩm định. Không dùng để kê đơn hoặc chỉnh liều.':'Bản dịch chưa thẩm định. Đối chiếu liều, đơn vị và cảnh báo với bản gốc.'}</p>}
     </div>}
   </div>;
 }
@@ -41,6 +41,12 @@ function SectionText({section,reading,query}){
   return <>
     {reading.available&&!reading.original&&!translated&&
       <p className="rx-source-only">Mục này chưa có bản dịch. Đang hiển thị bản gốc.</p>}
+    {translated&&reading.machine&&section.text!==translated&&<details className="rx-check-en">
+      <summary>Đối chiếu bản OCR tiếng Anh</summary>
+      <div lang="en"><Content text={section.text} query={query}/></div>
+    </details>}
+    {reading.machine&&/dosing|impairment|administration|contraindication|precautions|interaction|monitoring/i.test(section.title)&&
+      <p className="rx-table-warning">OCR có thể sai dấu so sánh, liều và đơn vị. Hãy kiểm tra tài liệu gốc và hướng dẫn hiện hành.</p>}
     <div lang={translated?'vi':reading.language}><Content text={text} query={query}/></div>
   </>;
 }
@@ -217,7 +223,7 @@ export function Reader({record,id,book,query,match,bilingual,preferOriginal,onLa
   const passage=record.sections[hit];
   const available=record.sections.some(s=>s.textVi);
   const original=available&&preferOriginal;
-  const reading={available,original,language:book.sourceLanguage};
+  const reading={available,original,language:book.sourceLanguage,machine:book.warnings[0]?.startsWith('Bản dịch máy')};
   const name=original?record.name:record.nameVi||record.name;
   const group=original?record.group:record.groupVi||record.group;
   const paged=record.page||record.image;

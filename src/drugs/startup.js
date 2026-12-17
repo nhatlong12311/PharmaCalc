@@ -16,6 +16,10 @@ export async function openDefault(code,progress,signal){
   if(direct)return {...readBook(direct.textContent),assets:new Map(),embedded:true};
   const element=document.getElementById('pharma-database');
   if(!element)throw Error('Thiếu gói dữ liệu. Hãy tải lại bản ứng dụng.');
+  if(element.dataset.format==='open'){
+    const {openLibrary}=await import('./open-library.js');
+    return openLibrary(element,progress,signal);
+  }
   const encrypted=element.dataset.format==='gcm';
   let key;
   if(encrypted){

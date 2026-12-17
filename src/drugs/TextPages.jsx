@@ -43,7 +43,7 @@ function useMatches(pages,kind,query){
 
 const refLabel=page=>page.printed?'Trang in '+page.printed:'Trang thứ '+page.number;
 
-function PageText({page,pages,query,open,language,match,bilingual,preferOriginal,onLanguage}){
+function PageText({page,pages,machine,query,open,language,match,bilingual,preferOriginal,onLanguage}){
   const {number,printed,title,warning,kind,duplicateOf}=page;
   const available=!!page.textVi;
   const original=available&&preferOriginal;
@@ -64,7 +64,7 @@ function PageText({page,pages,query,open,language,match,bilingual,preferOriginal
     <div className="tp-scroll" key={number} tabIndex={0} role="region" aria-label="Văn bản trang sách">
       <p className="tp-citation">{kind} · Trang thứ {number}/{pages.length}{sourceLabel(language)&&' · '+sourceLabel(language)}</p>
       <h3><Marked text={label} query={query}/></h3>
-      <ReadingLanguage {...{available,original,language,match,query,text}} title={label} onChange={onLanguage} localized={bilingual||page.titleVi}/>
+      <ReadingLanguage {...{machine,available,original,language,match,query,text}} title={label} onChange={onLanguage} localized={bilingual||page.titleVi}/>
       <div className="tp-caution">OCR có thể sai số, đơn vị và cột bảng. Đối chiếu sách gốc trước khi sử dụng.
         {page.table&&<p>Kiểm tra từng hàng và cột của bảng trên trang này.</p>}
         {warning&&<p>{warning}</p>}
@@ -166,7 +166,7 @@ export function TextPages({book,bilingual,preferOriginal,onLanguage,start=0,onCl
             {matches?.length===0&&<p>Không có trang phù hợp. Thử từ khóa ngắn hơn hoặc chọn phần khác.</p>}
           </div>
         </div>
-        {page?<PageText key={query} {...{page,pages,query,open,bilingual,preferOriginal,onLanguage}} language={book.sourceLanguage}
+        {page?<PageText machine={book.warnings[0]?.startsWith('Bản dịch máy')} key={query} {...{page,pages,query,open,bilingual,preferOriginal,onLanguage}} language={book.sourceLanguage}
           match={query&&matches?.find(m=>m.page===page)}/>:
           <div className="tp-empty"><BookOpen size={30}/><p>Chọn một trang để đọc.</p></div>}
       </div>
