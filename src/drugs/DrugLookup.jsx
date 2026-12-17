@@ -15,7 +15,7 @@ const batch=60;
 function initial(book=sample){
   return {book,index:indexBook(book.records),summary:describe(book.records),
     bilingual:book.pages?.some(p=>p.textVi)||book.records.some(r=>r.sections.some(s=>s.textVi)),
-    saved:new Set(),selected:null,query:'',full:!book.sample&&!book.scans&&!book.pages,onlySaved:false,limit:batch,reading:false};
+    original:false,saved:new Set(),selected:null,query:'',full:!book.sample&&!book.scans&&!book.pages,onlySaved:false,limit:batch,reading:false};
 }
 
 export function DrugLookup({library,setLibrary,goToTdm}){
@@ -57,7 +57,8 @@ export function DrugLookup({library,setLibrary,goToTdm}){
       <button className="quiet" onClick={()=>setLibrary(library.retryCode?{code:library.retryCode}:null)}>Thử lại</button>
     </div>}
     {book.temporaryKey&&<p className="note"><CircleAlert size={16}/>Trình duyệt không lưu được kích hoạt. Lần sau hãy mở lại liên kết riêng.</p>}
-    {openPage!==null&&book.pages&&<TextPages book={book} bilingual={library.bilingual} start={openPage} onClose={()=>setPage(null)}/>}
+    {openPage!==null&&book.pages&&<TextPages book={book} bilingual={library.bilingual} start={openPage}
+      preferOriginal={library.original} onLanguage={original=>patch({original})} onClose={()=>setPage(null)}/>}
     {previous&&<Lookup state={library} goToTdm={goToTdm} resume={resume} patch={patch}/>}
     {/* Preserve the open sections, filters and language during a quick lookup. */}
     <div hidden={!!previous}>
@@ -65,7 +66,14 @@ export function DrugLookup({library,setLibrary,goToTdm}){
         open={()=>setModal(true)} patch={patch}/>
     </div>
     {modal&&<Library book={book} onQuick={quick} onClose={()=>setModal(false)} onChange={value=>{
-      setLibrary(value?initial(value):null);setModal(false);window.scrollTo(0,0);
+      setModal(false);
+      if(value?.sessionTranslation){
+        // Translation preserves record order, so keep bookmarks and the open entry.
+        const bilingual=value.pages.some(p=>p.textVi)||value.records.some(r=>r.sections.some(s=>s.textVi));
+        patch({book:value,index:indexBook(value.records),bilingual,original:false});
+        return;
+      }
+      setLibrary(value?initial(value):null);window.scrollTo(0,0);
     }}/>}
   </>
 }
@@ -162,6 +170,7 @@ function Lookup({state,goToTdm,open,patch,showPage,resume}){
         </div>
       </div>
       {mobile&&!reading?null:record?<Reader key={id+'-'+query} match={matches.find(m=>m.id===id)} bilingual={state.bilingual}
+        preferOriginal={state.original} onLanguage={original=>patch({original})}
         mobileTool={mobile&&libraryButton}
         {...{record,id,book,query,choose,back,goToTdm,showPage}} saved={saved.has(id)} onSave={bookmark}/>:
         <div className="panel rx-placeholder"><BookOpen size={33}/><p>Chọn một kết quả để đọc chi tiết.</p></div>}

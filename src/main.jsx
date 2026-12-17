@@ -50,7 +50,7 @@ function Help({onClose}){
     <h3>Liều Colistin</h3>
     <p>Chọn phương thức lọc máu trước khi tính. Với người không lọc máu, chọn riêng đồng thuận 2019, Garonzik hoặc nhãn FDA. Xác nhận đơn vị của lọ thuốc và liều nạp đã dùng. Kết quả chưa phải chỉ định kê đơn.</p>
     <h3>Tra thuốc</h3>
-    <p>Tra thuốc mở thẳng 8 bản tóm tắt nhãn DailyMed bằng tiếng Việt nếu chưa có sách riêng. Khi đang đọc sách khác, chọn <b>Thư viện → Tra nhanh tiếng Việt</b>. Bản OCR đi kèm giữ nguyên nội dung tiếng Anh. Với sách song ngữ, bạn có thể chuyển giữa tiếng Việt và bản gốc ở các mục có bản dịch.</p>
+    <p>Tra thuốc mở thẳng 8 bản tóm tắt nhãn DailyMed bằng tiếng Việt nếu chưa có sách riêng. Khi đang đọc sách khác, chọn <b>Thư viện → Tra nhanh tiếng Việt</b>. Với sách OCR tiếng Anh, trình duyệt hỗ trợ dịch trên thiết bị sẽ có nút <b>Dịch toàn bộ OCR</b> hoặc <b>Dịch tiếp OCR</b> trong Thư viện. Khi đọc, chọn <b>Bản gốc</b> để đối chiếu. Bản dịch máy chưa được thẩm định. Chọn <b>Thư viện → Xuất JSON</b> để lưu bản dịch trước khi đóng trang.</p>
     <p>Tìm tên thuốc, biệt dược hoặc nhóm thuốc không dấu. Bật Tìm cả nội dung để tra cụm từ trong chuyên luận. Bản cá nhân mở sẵn thư viện OCR. Có thể tìm nhóm thuốc bằng tiếng Việt không dấu hoặc tên gốc. Chọn tên mục để đọc trực tiếp hoặc chọn Tra theo trang để tìm trong toàn sách. Hãy kiểm tra ký hiệu, số và đơn vị trong tài liệu chuyên môn hiện hành.</p>
     <h3>Sổ tay ICU</h3>
     <p>Chọn ☰ bên trái tên ứng dụng để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Nhấn <b>Xem thêm</b> trong mỗi nhóm để mở các mục ít dùng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>

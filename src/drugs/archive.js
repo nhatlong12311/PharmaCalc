@@ -1,10 +1,11 @@
 import {BlobReader, BlobWriter, configure, ZipReader} from '@zip.js/zip.js/lib/zip-core.js';
 import {Parser} from 'htmlparser2';
+import {maxJsonMiB} from './catalog.js';
 
 // zip-core bundles its WASM fallback. No worker URL or remote resource is needed.
 configure({useWebWorkers:false});
 const MiB = 1024 ** 2;
-const limits = {archive:512, pdf:512, text:64, json:128, image:32, metadata:4};
+const limits = {archive:512, pdf:512, text:64, json:maxJsonMiB, image:32, metadata:4};
 const formats = new Map([
   ['zip','archive'], ['epub','archive'], ['pdf','pdf'], ['json','json'],
   ...['html','htm','xhtml','xht','txt','md','markdown'].map(ext=>[ext,'text']),

@@ -1,7 +1,7 @@
 // Create an offline copy in a gitignored directory. Never write clear data or keys to dist.
-import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {readFile,writeFile,mkdir,stat} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
-import {readBook,exportBook} from '../src/drugs/catalog.js';
+import {readBook,exportBook,checkBookSize,maxJsonMiB} from '../src/drugs/catalog.js';
 import {deviceKey,decryptPack,readOcr} from '../src/drugs/bundle.js';
 
 const [input,keyFile]=process.argv.slice(2);
@@ -25,9 +25,11 @@ if(input==='--key-file'&&keyFile){
   const template=await readFile(new URL('activation.html',import.meta.url),'utf8');
   await save('Kich-hoat.html',template.replace('__PRIVATE_KEY__',code));
 }else if(input&&input!=='--key-file'){
+  if((await stat(input)).size>maxJsonMiB*1024**2)throw Error('Chỉ mục vượt '+maxJsonMiB+' MiB.');
   const source=await readFile(input,'utf8');
-  if(Buffer.byteLength(source)>128*1024*1024)throw Error('Chỉ mục vượt 128 MiB.');
-  const data=exportBook(readBook(source)).replaceAll('<','\\u003c');
+  const book=readBook(source);
+  checkBookSize(Buffer.byteLength(source),book);
+  const data=exportBook(book).replaceAll('<','\\u003c');
   insert='<script id="private-drugs" type="application/json">'+data+'</script>';
 }else throw Error('node scripts/build-private.mjs --key-file /path/handbook.key hoặc node scripts/build-private.mjs /path/book.json');
 await save('PharmaDesk.html',app.replace(slot,()=>insert));

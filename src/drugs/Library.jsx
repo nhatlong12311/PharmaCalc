@@ -1,16 +1,19 @@
-import {useEffect, useRef, useState} from 'react';
+import {useEffect, useMemo, useRef, useState} from 'react';
 import {BookOpen, CircleAlert, Download, FolderOpen, HardDrive, LoaderCircle, Search, Trash2} from 'lucide-react';
 import {Dialog} from '../parts.jsx';
 import {sourceLabel} from './titles.js';
-import {describe,exportBook} from './catalog.js';
+import {checkBookSize,describe,exportBook} from './catalog.js';
+import {translationCoverage} from './ocr-translation.js';
+import {Coverage,TranslateOcr,TranslationButton} from './TranslateOcr.jsx';
 import {storeLibrary,storeKey} from './storage.js';
 import {importBook} from './import.js';
 
-function Summary({book}){
+function Summary({book,coverage}){
   return <div className="rx-summary">
     <strong>{book.label}</strong>
-    <span>{describe(book.records)}{book.pages&&' · '+book.pages.length.toLocaleString('vi')+' trang OCR'}{book.persisted?' · Đã lưu trên thiết bị':book.sample?' · DailyMed':''}</span>
+    <span>{describe(book.records)}{book.pages&&' · '+book.pages.length.toLocaleString('vi')+' trang OCR'}{book.sessionTranslation?' · Bản dịch trong phiên này':book.persisted?' · Đã lưu trên thiết bị':book.sample?' · DailyMed':''}</span>
     {sourceLabel(book.sourceLanguage)&&<span>{sourceLabel(book.sourceLanguage)}</span>}
+    {coverage&&<Coverage counts={coverage}/>}
     {!!book.warnings.length&&<details><summary>Thông tin nguồn và lưu ý ({book.warnings.length})</summary>
       <ul>{book.warnings.map((text,i)=><li key={i}>{text}</li>)}</ul></details>}
   </div>
@@ -18,7 +21,7 @@ function Summary({book}){
 
 function download(book){
   const data=new Blob([exportBook(book)],{type:'application/json'});
-  if(data.size>128*1024*1024)throw Error('JSON vượt giới hạn nhập 128 MiB. Hãy chia nhỏ sách trước khi xuất.');
+  checkBookSize(data.size,book);
   const url=URL.createObjectURL(data);
   const link=document.createElement('a');
   link.href=url;
@@ -30,6 +33,9 @@ export function Library({book,onClose,onChange,onQuick}){
   const input=useRef(),job=useRef();
   const [busy,setBusy]=useState(''),[error,setError]=useState(''),[pending,setPending]=useState(null);
   const [keep,setKeep]=useState(false),[remove,setRemove]=useState(false),[saving,setSaving]=useState(false);
+  const [translating,setTranslating]=useState(false);
+  const shown=pending||book;
+  const coverage=useMemo(()=>shown.pages&&!/^vi(-|$)/i.test(shown.sourceLanguage)&&translationCoverage(shown),[shown]);
   useEffect(()=>()=>job.current?.abort(),[]);
   async function load(file){
     if(!file)return;
@@ -41,7 +47,7 @@ export function Library({book,onClose,onChange,onQuick}){
       if(!controller.signal.aborted)setPending(result);
     }catch(e){
       if(!controller.signal.aborted)setError(e.message||'Không đọc được tệp.');
-    }finally{setBusy('')}
+    }finally{job.current=null;setBusy('')}
   }
   async function accept(next){
     setSaving(true);setError('');
@@ -56,11 +62,20 @@ export function Library({book,onClose,onChange,onQuick}){
     }finally{setSaving(false)}
   }
   const bundled=book.embedded||book.temporary;
-  return <Dialog icon={BookOpen} title="Thư viện thuốc" onClose={()=>{if(!saving)onClose()}}>
+  function close(event){
+    if(saving||translating&&job.current){
+      event?.preventDefault();
+      if(translating)job.current.abort();
+      return;
+    }
+    onClose();
+  }
+  return <Dialog icon={BookOpen} title="Thư viện thuốc" onClose={close}>
     <div className="rx-library">
-      <Summary book={pending||book}/>
+      <Summary book={shown} coverage={!translating&&coverage}/>
       {error&&<div className="note error" role="alert"><CircleAlert size={17}/>{error}</div>}
-      {saving?<div role="status">Đang cập nhật thư viện…</div>:
+      {translating?<TranslateOcr {...{book,coverage,job,onChange}} onBack={()=>setTranslating(false)}/>:
+      saving?<div role="status">Đang cập nhật thư viện…</div>:
       busy?<><div className="rx-busy" role="status"><LoaderCircle size={19}/>{busy}</div>
         <button className="example" onClick={()=>job.current.abort()}>Hủy nhập</button></>:
       remove?<><p>{remove==='key'?'Quên kích hoạt trong trình duyệt này? Bạn sẽ cần liên kết riêng để mở lại thư viện OCR.':'Xóa sách và chỉ mục khỏi PharmaDesk trên thiết bị này? Tệp gốc của bạn vẫn được giữ nguyên.'}</p>
@@ -75,6 +90,7 @@ export function Library({book,onClose,onChange,onQuick}){
         <button className="quiet" onClick={()=>{setPending(null);setError('')}}>Bỏ qua</button></>:
       <>
         {!book.sample&&<button className="example rx-quick" onClick={onQuick}><Search size={17}/>Tra nhanh tiếng Việt</button>}
+        {coverage&&<TranslationButton {...{book,coverage}} onStart={()=>{setError('');setTranslating(true)}}/>}
         {window.PHARMA_PRIVATE&&<div className="rx-downloads">
           <a href="./PharmaDesk.html" download><Download size={17}/>Tải ứng dụng ngoại tuyến</a>
           <a href="./PharmaCalc-ca-nhan.zip" download><Download size={17}/>Bản cá nhân và công cụ kích hoạt</a>
@@ -86,7 +102,7 @@ export function Library({book,onClose,onChange,onQuick}){
         </div>}
         {book.remembered&&<button className="quiet clear-log" onClick={()=>setRemove('key')}><Trash2 size={16}/>Quên kích hoạt trên thiết bị này</button>}
         {book.temporary&&<button className="example" onClick={()=>onChange(null)}>Mở lại thư viện đi kèm</button>}
-        <p>{book.temporaryKey?'Quyền đọc chỉ có hiệu lực trong phiên này.':bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các bản tóm tắt tiếng Việt chỉ trình bày một phần nhãn thuốc Hoa Kỳ trên DailyMed. Bạn có thể mở sách riêng để tra cứu thêm.':
+        <p>{book.sessionTranslation?'Bản dịch vừa tạo chỉ có trong phiên này. Chọn Xuất JSON trước khi tải lại để giữ bản dịch và tiếp tục vào lần sau.':book.temporaryKey?'Quyền đọc chỉ có hiệu lực trong phiên này.':bundled?'Thư viện đi kèm sẽ mở lại khi tải lại trang. Bạn có thể đổi sách trong phiên này.':book.sample?'Các bản tóm tắt tiếng Việt chỉ trình bày một phần nhãn thuốc Hoa Kỳ trên DailyMed. Bạn có thể mở sách riêng để tra cứu thêm.':
           book.persisted?'Sách được lưu cục bộ trong trình duyệt này.':'Sách chỉ dùng trong phiên này. Khi tải lại trang, bạn cần nhập lại tệp.'}</p>
         {book.pages&&<small>Toàn văn nằm trong thư viện. Chọn Tra theo trang để tìm trong phần giới thiệu, chuyên luận, phụ lục và chỉ mục. Hãy lưu trữ riêng tư bản tải xuống.</small>}
         {book.scans&&<small>Bản ngoại tuyến có sẵn văn bản. Để xem ảnh trang sách, chọn PDF gốc khi được nhắc. Hãy giữ riêng dữ liệu sách và bản ngoại tuyến.</small>}

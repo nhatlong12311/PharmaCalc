@@ -67,9 +67,33 @@ function requireString(value,limit,required=false) {
     throw Error('Trường văn bản trống, quá dài hoặc sai kiểu.');
   return value;
 }
-// The same budget applies to a single JSON document and all files in a ZIP.
+// Only full OCR libraries with translated text need a second JSON allowance.
+// Apply the hard cap before decompression, then check the type after parsing.
+export const maxJsonMiB=256;
+export function checkBookSize(bytes,book){
+  const bilingual=book.pages&&(book.pages.some(p=>p.textVi)||book.records.some(r=>r.sections.some(s=>s.textVi)));
+  const limit=bilingual?maxJsonMiB:128;
+  if(bytes>limit*1024**2)throw Error('Tệp JSON vượt giới hạn '+limit+' MiB.');
+}
+
+const originalSize=item=>item.text.length+item.title.length;
+const translatedSize=item=>(item.textVi?.length||0)+(item.titleVi?.length||0);
 export function contentSize(item){
-  return item.text.length+(item.textVi?.length||0)+(item.titleVi?.length||0)+item.title.length;
+  return originalSize(item)+translatedSize(item);
+}
+
+// Count pages AND sections. Importing multiple files must not reset the budget.
+export function contentBudget(){
+  let original=0,translated=0;
+  return (items,ocr)=>{
+    for(const item of items){
+      original+=originalSize(item);
+      translated+=translatedSize(item);
+    }
+    if(original>80000000||translated>80000000||(!ocr&&original+translated>80000000))
+      throw Error(ocr?'Bản gốc và bản dịch OCR mỗi phần được phép chứa tối đa 80 triệu ký tự.':
+        'Tổng số ký tự của bản gốc và bản dịch vượt quá 80 triệu.');
+  };
 }
 function readContent(item,titleLimit,textLimit){
   const out={title:requireString(item.title,titleLimit,true),text:requireString(item.text,textLimit)};
@@ -141,7 +165,8 @@ export function readBook(json) {
   const scans=doc.scans===undefined?null:readScans(doc.scans);
   const pages=doc.pages===undefined?null:readPages(doc.pages);
   if(pages&&scans)throw Error('Vui lòng nhập riêng từng phiên bản sách.');
-  let size=pages?.reduce((n,page)=>n+contentSize(page),0)||0;
+  const count=contentBudget();
+  if(pages)count(pages,true);
   const records=doc.records.map((item,i)=>{
     try{
       if(!Array.isArray(item.sections)||!item.sections.length||item.sections.length>20000||
@@ -151,7 +176,6 @@ export function readBook(json) {
         aliases:item.aliases.map(a=>requireString(a,512)), group:requireString(item.group,1024),
         sections:item.sections.map(s=>readContent(s,512,64*1024*1024))
       };
-      size+=record.sections.reduce((n,section)=>n+contentSize(section),0);
       if(item.nameVi!==undefined)record.nameVi=requireString(item.nameVi,512,true);
       if(item.groupVi!==undefined)record.groupVi=requireString(item.groupVi,2048,true);
       if(item.warning!==undefined)record.warning=requireString(item.warning,4096,true);
@@ -186,7 +210,7 @@ export function readBook(json) {
       throw Error('Kiểm tra cấu trúc mục JSON thứ '+(i+1)+'.');
     }
   });
-  if(size>80000000)throw Error('Tổng số ký tự của bản gốc và bản dịch vượt quá 80 triệu.');
+  for(const record of records)count(record.sections,!!pages);
   return {records,...(sourceLanguage?{sourceLanguage}:{}),...(pages?{pages}:{}),...(scans?{scans:scans.data}:{}),label:requireString(doc.label,1024,true),
     warnings:Array.isArray(doc.warnings)?doc.warnings.slice(0,100).map(w=>requireString(w,8192)):[]};
 }

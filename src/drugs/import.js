@@ -1,6 +1,6 @@
 import {documents} from './archive.js';
 import {parseText} from './text.js';
-import {readBook,contentSize} from './catalog.js';
+import {readBook,contentBudget,checkBookSize} from './catalog.js';
 
 // Decode strictly: replacement characters can silently change a dose or a unit.
 async function decode(blob) {
@@ -14,7 +14,8 @@ async function decode(blob) {
 }
 export async function importBook(file,progress,signal){
   const records=[],warnings=[],assets=new Map();
-  let scans,pages,sourceLanguage,label=file.name,size=0,files=0,ignored=0,images=0;
+  const count=contentBudget();
+  let scans,pages,sourceLanguage,label=file.name,files=0,ignored=0,images=0;
   function warn(w){
     if(warnings.length<25)warnings.push(w.slice(0,600));
     else ignored++;
@@ -24,7 +25,7 @@ export async function importBook(file,progress,signal){
     check();
     if(warning){warn(warning);continue}
     if(++files%10===0)await new Promise(done=>setTimeout(done,0));
-    let items;
+    let items,addedPages;
     try{
       if(kind==='pdf'){
         const {parsePdf}=await import('./pdf.js');
@@ -39,11 +40,11 @@ export async function importBook(file,progress,signal){
           sections:[{title:'Ảnh gốc',text:''}]}];
       }else if(kind==='json'){
         const result=readBook(await decode(blob));
+        checkBookSize(blob.size,result);
         if(files===1)sourceLanguage=result.sourceLanguage;
         if(result.pages){
           if(pages||scans)throw Error('Hãy nhập riêng mỗi bộ trang văn bản.');
-          pages=result.pages;
-          size+=pages.reduce((n,p)=>n+contentSize(p),0);
+          addedPages=result.pages;
         }
         if(result.scans){
           if(pages)throw Error('Hãy nhập riêng từng phiên bản sách.');
@@ -63,9 +64,13 @@ export async function importBook(file,progress,signal){
       warn(source+' · '+e.message);
       continue;
     }
+    if(addedPages){
+      count(addedPages,true);
+      pages=addedPages;
+    }
     for(const item of items){
-      size+=item.sections.reduce((n,s)=>n+contentSize(s),0);
-      if(records.length>=30000||size>80000000)throw Error('Sách quá lớn. Hãy chia thành phần nhỏ hơn 30.000 mục và 80 triệu ký tự.');
+      count(item.sections,!!pages);
+      if(records.length>=30000)throw Error('Sách quá lớn. Hãy chia thành phần không quá 30.000 mục.');
       records.push(item);
     }
   }

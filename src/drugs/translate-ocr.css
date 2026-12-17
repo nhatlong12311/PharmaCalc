@@ -1,0 +1,4 @@
+.rx-library .rx-translate{min-height:44px}
+.rx-library .rx-translate:disabled{opacity:.55;cursor:default}
+.rx-translation-progress,.rx-translation-result{display:grid;gap:8px;color:var(--dark);font-size:14px}
+.rx-translation-progress progress{width:100%;accent-color:var(--teal)}

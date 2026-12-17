@@ -8,17 +8,23 @@ import './language.css';
 
 // Only a supplied textVi is a translation. A localized heading alone does not
 // mean that the clinical text beneath it has been translated.
-export function ReadingLanguage({available,original,language,onChange,localized}){
+export function ReadingLanguage({available,original,language,onChange,localized,match,query,title,text}){
   if(!available){
     if((!language&&!localized)||/^vi(-|$)/i.test(language))return null;
     return <p className="rx-source-only">Nội dung gốc · Chưa có bản dịch tiếng Việt</p>;
   }
+  // A hit in the other language should not change the user's reading preference.
+  const needle=title&&match&&match.original!==original&&fold(query.trim());
+  const hiddenHit=needle&&!fold(title).includes(needle)&&!fold(text).includes(needle);
   return <div className="rx-language">
     <div role="group" aria-label="Ngôn ngữ nội dung">
       <button type="button" aria-pressed={!original} onClick={()=>onChange(false)}>Tiếng Việt</button>
       <button type="button" aria-pressed={original} onClick={()=>onChange(true)}>Bản gốc</button>
     </div>
-    {!original&&<p>Bản dịch do thư viện cung cấp. Hãy đối chiếu với bản gốc.</p>}
+    {(!original||hiddenHit)&&<div className="rx-language-notes">
+      {hiddenHit&&<p role="status">Từ khóa chỉ khớp với {original?'bản tiếng Việt':'bản gốc'} của phần này.</p>}
+      {!original&&<p>Bản dịch chưa thẩm định. Đối chiếu liều, đơn vị và cảnh báo với bản gốc.</p>}
+    </div>}
   </div>;
 }
 function sectionTitle(section,original){
@@ -204,13 +210,16 @@ function ScanIndex({record,book,query,show,hit,reading}){
   </div>
 }
 
-export function Reader({record,id,book,query,match,bilingual,showPage,saved,onSave,choose,back,goToTdm,mobileTool}){
+export function Reader({record,id,book,query,match,bilingual,preferOriginal,onLanguage,showPage,saved,onSave,choose,back,goToTdm,mobileTool}){
   const [scan,setScan]=useState(null);
   const [more,setMore]=useState(false);
   const hit=match?.section??-1;
+  const passage=record.sections[hit];
   const available=record.sections.some(s=>s.textVi);
-  const [original,setOriginal]=useState(available&&!!match?.original);
+  const original=available&&preferOriginal;
   const reading={available,original,language:book.sourceLanguage};
+  const name=original?record.name:record.nameVi||record.name;
+  const group=original?record.group:record.groupVi||record.group;
   const paged=record.page||record.image;
   const blob=record.indexOnly?null:book.assets.get(record.source);
   const neighbor=delta=>{
@@ -227,12 +236,12 @@ export function Reader({record,id,book,query,match,bilingual,showPage,saved,onSa
       {mobileTool}
     </div>}
     <div className="rx-head">
-      <div className="rx-title"><h2><Marked text={record.nameVi||record.name} query={query}/></h2>
-        {!!(record.groupVi||record.group)&&<p><Marked text={record.groupVi||record.group} query={query}/></p>}</div>
+      <div className="rx-title" lang={original?book.sourceLanguage:undefined}><h2><Marked text={name} query={query}/></h2>
+        {!!group&&<p><Marked text={group} query={query}/></p>}</div>
       <button className="rx-save" title={saved?'Bỏ đánh dấu':'Đánh dấu'} aria-label={saved?'Bỏ đánh dấu':'Đánh dấu'} aria-pressed={saved} onClick={onSave}>
         <Bookmark size={21} fill={saved?'currentColor':'none'}/></button>
     </div>
-    {(record.nameVi||record.groupVi)&&<details className="rx-origin">
+    {!original&&(record.nameVi||record.groupVi)&&<details className="rx-origin">
       <summary>Đối chiếu tên và nhóm thuốc gốc</summary>
       <div lang={book.sourceLanguage}>
         <strong><Marked text={record.name} query={query}/></strong>
@@ -254,7 +263,8 @@ export function Reader({record,id,book,query,match,bilingual,showPage,saved,onSa
     record.scan?<div className="note"><CircleAlert size={16}/>Chọn tên mục để xem trang gốc. OCR chỉ dùng để tìm kiếm, có thể sai số và đơn vị. Kiểm tra nguồn hiện hành trước khi dùng lâm sàng.</div>:
     !book.sample&&<div className="note"><CircleAlert size={16}/>Dữ liệu trích tự động. Đối chiếu bản gốc để xác nhận tên thuốc, bảng liều và đơn vị.</div>}
     {scan&&<ScanViewer {...{book,record}} start={scan} onClose={()=>setScan(null)}/>}
-    {!record.image&&<ReadingLanguage {...reading} onChange={setOriginal}
+    {!record.image&&<ReadingLanguage {...reading} onChange={onLanguage} match={match} query={query}
+      title={passage&&sectionTitle(passage,original)} text={passage&&(original?passage.text:passage.textVi||passage.text)}
       localized={bilingual||record.nameVi||record.groupVi||record.sections.some(s=>s.titleVi)}/>}
     {record.range?<TextSections {...{book,record,query,hit,showPage,reading}}/>:
     record.scan?<ScanIndex {...{book,record,query,hit,reading}} show={setScan}/>:paged?<><div className="rx-pages">

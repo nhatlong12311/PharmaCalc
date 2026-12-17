@@ -32,8 +32,8 @@ Nếu chưa có thư viện riêng, **Tra thuốc** mở thẳng 8 bản tóm t�
 ### Đọc toàn văn OCR
 
 - Tên nhóm dược lý, đường dùng, mục lục và tiêu đề phụ lục hiển thị bằng tiếng Việt. Tìm theo cụm từ như `khang sinh`, `toan than` hoặc `chuc nang than` trong phần tương ứng. Tiêu đề và tên gốc vẫn tìm được. Chọn **Đối chiếu tên và nhóm thuốc gốc** để kiểm tra bản gốc.
-- Nội dung trích từ sách tiếng Anh giữ nguyên ngôn ngữ nguồn, bao gồm bảng, liều và đơn vị. Nhãn **Nguồn tiếng Anh** chỉ xuất hiện với nguồn có khai báo tiếng Anh. Các nhãn tra cứu tiếng Việt chưa được thẩm định lâm sàng.
-- JSON hỗ trợ các trường tùy chọn `sourceLanguage` (mã ngôn ngữ BCP 47), `nameVi` và `groupVi` ở từng chuyên luận, `titleVi` và `textVi` ở từng mục (`records[].sections[]`) hoặc từng trang (`pages[]`). Giữ nguyên `title` và `text` gốc. Có thể tìm tiếng Việt không dấu và chuyển về bản gốc. Mục chưa có bản dịch hiển thị văn bản nguồn. Giới hạn 80 triệu ký tự tính cả hai ngôn ngữ.
+- Chọn **Tiếng Việt** hoặc **Bản gốc** khi đọc chuyên luận hoặc trang đã dịch. Ứng dụng ghi nhớ lựa chọn khi chuyển trang trong phiên. Có thể tìm bằng cả hai ngôn ngữ. Nhãn **Nguồn tiếng Anh** chỉ xuất hiện với nguồn có khai báo tiếng Anh.
+- JSON hỗ trợ các trường tùy chọn `sourceLanguage` (mã ngôn ngữ BCP 47), `nameVi` và `groupVi` ở từng chuyên luận, `titleVi` và `textVi` ở từng mục (`records[].sections[]`) hoặc từng trang (`pages[]`). Giữ nguyên `title` và `text` gốc. Có thể tìm tiếng Việt không dấu và chuyển về bản gốc. Mục chưa có bản dịch hiển thị văn bản nguồn.
 
 - Thử gõ `Vancocin` để mở Vancomycin. Bật **Tìm cả nội dung** để tìm trong chuyên luận. Đánh dấu các thuốc cần đọc lại trong phiên. Nút **Mở TDM** chỉ chuyển công cụ và chọn thuốc, không lấy dữ liệu OCR để tính liều.
 - Thiếu trang in 2438–2439 trong nguồn. Thiếu chuyên luận Tesamorelin và một phần Teriparatide, Testosterone. Hai trang in lặp 2452–2453 được bỏ qua khi chuyển trang. Đây là bản OCR chưa thẩm định, không phải thông tin thuốc cập nhật theo thời gian thực.
@@ -43,6 +43,32 @@ Nếu chưa có thư viện riêng, **Tra thuốc** mở thẳng 8 bản tóm t�
 - Trong JSON, `pages` lưu văn bản của từng trang theo thứ tự từ 1, kèm `printed` là số in hoặc `null` và `duplicateOf` khi có bản lặp. Mỗi chuyên luận có `range` là hai đầu khoảng trang. Trường `at` trong mỗi mục liên kết với vị trí trang văn bản. Dấu tab phân cách các ô của từng hàng trong bảng. Gói mới không chứa ảnh, tham chiếu tệp hay `scans`.
 - Trình nhập cũ vẫn mở được sách khác và các chỉ mục dạng `scans`. Tính năng này hoạt động độc lập với bộ toàn văn.
 
+### Dịch OCR từ tiếng Anh sang tiếng Việt
+
+Trong **Tra thuốc → Thư viện**, mở sách OCR có cả chuyên luận và văn bản từng trang. Nếu trình duyệt hỗ trợ dịch Anh – Việt trên thiết bị, chọn **Dịch toàn bộ OCR** hoặc **Dịch tiếp OCR** rồi **Bắt đầu dịch**. Lần đầu trình duyệt có thể cần tải gói ngôn ngữ. Nội dung sách được xử lý trên máy. Sách lớn có thể mất nhiều giờ.
+
+Giữ trang mở trong khi dịch. Chọn **Tạm dừng** rồi **Tiếp tục dịch** hoặc **Đọc phần đã dịch**. Bản dịch chỉ nằm trong phiên hiện tại. Để giữ kết quả trước khi đóng trang, mở bản dịch rồi chọn **Thư viện → Xuất JSON**. Nhập lại JSON này để dịch tiếp. Giữ riêng tệp vì có toàn văn cả hai ngôn ngữ.
+
+Bộ dịch giữ các trường tiếng Việt đã có và giữ nguyên phần tên biệt dược, phiên âm, từ khóa trong chuyên luận. Thống kê tính các mục hoặc trang có trường `textVi`, kể cả khi chỉ dịch được một phần. Đoạn có nhãn `[Gốc]` hoặc chưa dịch cần kiểm tra. Bộ lọc phát hiện một số thay đổi về số, đơn vị và phủ định. Bản dịch máy có thể sai nghĩa hoặc giữ nguyên lỗi OCR. Luôn kiểm tra liều, dấu so sánh và cột bảng với nguồn chính thức hiện hành.
+
+#### Dịch trên máy riêng của chủ thư viện
+
+Sau khi cài các gói Node.js của dự án, dùng Python 3.11 trở lên. Có thể đặt biến `PYTHON` trỏ tới trình thông dịch trong môi trường ảo. Ví dụ trên Linux hoặc macOS
+
+```sh
+python3 -m venv private-library/.venv
+source private-library/.venv/bin/activate
+python3 -m pip install -r scripts/ocr-requirements.txt
+python3 scripts/ocr-worker.py --setup
+npm run translate:ocr -- /duong-dan-rieng/Thu-vien.zip
+```
+
+Lệnh `--setup` tải khoảng 384 MB và kiểm tra SHA-256. Có thể truyền đường dẫn tệp `.tar.gz` của cùng phiên bản sau `--setup` để cài từ máy. Công cụ dùng [VinAI Translate của Nguyễn và cộng sự (2022)](https://github.com/VinAIResearch/VinAI_Translate) (AGPL-3.0) qua [bản chuyển đổi CTranslate2 int8](https://huggingface.co/handez911/vinai-translate-en2vi-ct2-int8). Mô hình chỉ dùng cho công cụ dòng lệnh và được lưu riêng ngoài Git.
+
+Có thể thay đường dẫn ZIP bằng `book.json` hoặc `PharmaDesk.html` cá nhân. Để đọc trực tiếp `public/handbook.pack`, chạy `npm run translate:ocr -- --key-file /duong-dan-rieng/handbook.key`. Khóa vẫn nằm trên máy của chủ thư viện. Việc dịch chạy ngoại tuyến và độc lập với lệnh build.
+
+Kết quả nằm trong `private-library/ocr-<mã băm>/`. Mở `Thu-vien.vi.zip` trong ứng dụng và xem các vị trí cần rà soát trong `kiem-tra.json`. Chạy lại lệnh với cùng nguồn để dùng lại các đoạn đã dịch trong `cache.sqlite`. Toàn bộ thư mục này chứa dữ liệu riêng chưa mã hóa. Giữ ngoài Git và máy chủ web. Sau khi hiệu đính, chủ thư viện có thể đóng gói lại bằng khóa cũ theo hướng dẫn bên dưới.
+
 ### Nhập dữ liệu và sử dụng ngoại tuyến
 
 | Dạng tệp | Cách xử lý |
@@ -51,9 +77,9 @@ Nếu chưa có thư viện riêng, **Tra thuốc** mở thẳng 8 bản tóm t�
 | HTML, XHTML, TXT, Markdown | Tách theo tiêu đề và nhãn nhận diện. Khi thiếu cấu trúc, dùng đề mục hoặc tên tệp. Mỗi tệp tối đa 64 MiB. Hình trong XHTML có thể chỉ có tên hoặc văn bản thay thế. |
 | PDF | Tối đa 512 MiB và 12.000 trang mỗi PDF. Lập chỉ mục theo trang và dấu trang PDF. Một trang có thể chứa nhiều thuốc. |
 | JPEG, PNG, WebP | Xem ảnh riêng theo tên tệp, tối đa 32 MiB mỗi ảnh. Cần OCR riêng để có thể tìm nội dung trang quét. |
-| JSON | Đọc định dạng `pharmadesk.drugs.v1`, tối đa 128 MiB. Tệp xuất gồm tên sách, chỉ mục, cảnh báo, đường dẫn nguồn và văn bản. Bản xuất không chứa ảnh hoặc PDF gốc. |
+| JSON | Đọc định dạng `pharmadesk.drugs.v1`, tối đa 128 MiB hoặc 256 MiB với sách OCR có trang và bản dịch nội dung. Tệp xuất gồm tên sách, chỉ mục, cảnh báo, đường dẫn nguồn và văn bản. Bản xuất không chứa ảnh hoặc PDF gốc. |
 
-Thư viện giới hạn 30.000 mục và 80 triệu ký tự nội dung. Đây là giới hạn của bộ đọc. Bộ nhớ thiết bị hoặc dung lượng lưu của trình duyệt có thể thấp hơn. Nên thử sách lớn trên máy tính, kiểm tra một số thuốc ở đầu, giữa và cuối trước khi sử dụng trên điện thoại.
+Thư viện giới hạn 30.000 mục và 80 triệu ký tự nội dung. Với sách có trang OCR, bản gốc và bản dịch được phép chứa tối đa 80 triệu ký tự mỗi bên, tính cả tiêu đề, chuyên luận và trang. Đây là giới hạn của bộ đọc. Bộ nhớ thiết bị hoặc dung lượng lưu của trình duyệt có thể thấp hơn. Nên thử sách lớn trên máy tính, kiểm tra một số thuốc ở đầu, giữa và cuối trước khi sử dụng trên điện thoại.
 
 Với sách nhập thủ công, mặc định dữ liệu chỉ nằm trong phiên đang mở. Tích **Lưu sách trên trình duyệt này** để lưu bằng IndexedDB trên thiết bị riêng. Dữ liệu lưu gắn với địa chỉ và hồ sơ trình duyệt, không được mã hóa riêng. Khi tắt lưu, tải lại trang sẽ xóa sách trong phiên. **Thư viện → Xóa sách** xóa bản lưu của app, không xóa tệp đã tải về. Trình duyệt có thể tự thu hồi bộ nhớ. Giữ lại tài liệu gốc.
 

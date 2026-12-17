@@ -43,13 +43,13 @@ function useMatches(pages,kind,query){
 
 const refLabel=page=>page.printed?'Trang in '+page.printed:'Trang thứ '+page.number;
 
-function PageText({page,pages,query,open,language,sourceHit,bilingual}){
+function PageText({page,pages,query,open,language,match,bilingual,preferOriginal,onLanguage}){
   const {number,printed,title,warning,kind,duplicateOf}=page;
-  const [preference,setPreference]=useState(null);
   const available=!!page.textVi;
-  const original=available&&(preference??sourceHit);
+  const original=available&&preferOriginal;
   const translated=available&&!original;
   const text=translated?page.textVi:page.text;
+  const label=original?title:page.titleVi||title||refLabel(page);
   function adjacent(step){
     let i=number-1+step;
     while(pages[i]?.duplicateOf)i+=step;
@@ -63,8 +63,8 @@ function PageText({page,pages,query,open,language,sourceHit,bilingual}){
   return <div className="tp-reader">
     <div className="tp-scroll" key={number} tabIndex={0} role="region" aria-label="Văn bản trang sách">
       <p className="tp-citation">{kind} · Trang thứ {number}/{pages.length}{sourceLabel(language)&&' · '+sourceLabel(language)}</p>
-      <h3><Marked text={original?title:page.titleVi||title||refLabel(page)} query={query}/></h3>
-      <ReadingLanguage {...{available,original,language}} onChange={setPreference} localized={bilingual||page.titleVi}/>
+      <h3><Marked text={label} query={query}/></h3>
+      <ReadingLanguage {...{available,original,language,match,query,text}} title={label} onChange={onLanguage} localized={bilingual||page.titleVi}/>
       <div className="tp-caution">OCR có thể sai số, đơn vị và cột bảng. Đối chiếu sách gốc trước khi sử dụng.
         {page.table&&<p>Kiểm tra từng hàng và cột của bảng trên trang này.</p>}
         {warning&&<p>{warning}</p>}
@@ -83,7 +83,7 @@ function PageText({page,pages,query,open,language,sourceHit,bilingual}){
   </div>;
 }
 
-export function TextPages({book,bilingual,start=0,onClose}){
+export function TextPages({book,bilingual,preferOriginal,onLanguage,start=0,onClose}){
   const {pages}=book;
   const [number,setNumber]=useState(start);
   const [query,setQuery]=useState(''),[kind,setKind]=useState('');
@@ -166,8 +166,8 @@ export function TextPages({book,bilingual,start=0,onClose}){
             {matches?.length===0&&<p>Không có trang phù hợp. Thử từ khóa ngắn hơn hoặc chọn phần khác.</p>}
           </div>
         </div>
-        {page?<PageText key={query} {...{page,pages,query,open,bilingual}} language={book.sourceLanguage}
-          sourceHit={!!query&&!!matches?.find(m=>m.page===page)?.original}/>:
+        {page?<PageText key={query} {...{page,pages,query,open,bilingual,preferOriginal,onLanguage}} language={book.sourceLanguage}
+          match={query&&matches?.find(m=>m.page===page)}/>:
           <div className="tp-empty"><BookOpen size={30}/><p>Chọn một trang để đọc.</p></div>}
       </div>
     </div>

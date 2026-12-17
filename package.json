@@ -6,6 +6,7 @@
   "scripts": {
     "build": "node build.mjs",
     "start": "npm run build && node serve.mjs",
+    "translate:ocr": "node scripts/translate-ocr.mjs",
     "test": "node --test tests/*.test.js",
     "build:web": "npm run build && node package-web.mjs",
     "build:apk": "npm run build && node android/build.mjs",
