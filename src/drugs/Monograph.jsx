@@ -70,7 +70,7 @@ function Overview({rows,reading,open,all,name}){
           {boxed&&<button className="mg-boxed" onClick={()=>open(row)}><ShieldAlert size={15}/>Đọc đầy đủ cảnh báo đặc biệt</button>}
           {reading.available&&!reading.original&&!translated&&<p className="rx-source-only">Mục này chỉ có bản gốc.</p>}
           <div className="mg-copy" lang={translated?'vi':reading.language}>
-            <Content text={text} clinical={clinical(row)}/>
+            <Content text={text} clinical={clinical(row)} references={reading.citations.get(row.section)}/>
           </div>
         </section>;
       })}
@@ -173,7 +173,7 @@ function Detail({row,groups,reading,close,change,term,record}){
       <button translate="no" key={t} aria-pressed={needle(t)===needle(search)} onClick={()=>lookFor(t)}>{t}</button>)}</div>}
     {reading.available&&!original&&!row.section.textVi&&<p className="rx-source-only">Mục này chỉ có bản gốc.</p>}
     <div className="mg-body" lang={original||!row.section.textVi?reading.language:'vi'}>
-      {text.trim()?<Content text={text} query={search} clinical={clinical(row)}/>:<p>Không có văn bản trong mục này.</p>}
+      {text.trim()?<Content text={text} query={search} clinical={clinical(row)} references={reading.citations.get(row.section)}/>:<p>Không có văn bản trong mục này.</p>}
     </div>
     <div className="mg-bottom"><button onClick={close}><ArrowLeft size={15}/>Quay lại</button>
       <button onClick={()=>frame.current.scrollIntoView({block:'start'})}>Đầu mục<ArrowUp size={15}/></button></div>

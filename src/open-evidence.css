@@ -25,9 +25,10 @@
 .oe-composer small[role=status]{color:var(--dark);font-weight:600}
 @media(max-width:820px){
   .oe-trigger>button,.oe-trigger>a.oe-ask{font-size:12.5px}
+  .intro>.oe-trigger{margin-left:0;min-height:44px}
+  .intro>.oe-trigger>button:last-child{min-width:44px}
   .oe-composer textarea,.oe-composer select{font-size:16px}
 }
 @media(max-width:540px){
-  .intro>.oe-trigger{grid-row:2;grid-column:1/-1;justify-self:start;margin:6px 0 0}
   .oe-composer{gap:12px}
 }

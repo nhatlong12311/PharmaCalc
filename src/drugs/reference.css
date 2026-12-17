@@ -1,0 +1,24 @@
+/* Numbered references stay distinct from the bold dose and unit beside them. */
+button.rx-ref{
+  font-size:12px;font-weight:660;line-height:1;vertical-align:.08em;font-variant-numeric:tabular-nums;
+  color:#006863;background:#e1f4f1;border-radius:6px;padding:3px 5px;min-width:25px;
+  min-height:24px;margin-inline:1px;white-space:nowrap;scroll-margin-block:148px 72px
+}
+button.rx-ref:hover,button.rx-ref[aria-expanded=true]{background:var(--dark);color:white}
+dialog.rx-ref-pop,dialog.rx-ref-pop.modal-fallback{
+  position:fixed;inset:auto;margin:0;transform:none;width:fit-content;min-width:min(235px,90vw);
+  max-width:min(320px,calc(100vw - 20px));max-height:min(330px,80vh);padding:0;
+  border:1px solid #c9e0dc;border-radius:14px;overflow:auto;
+  box-shadow:0 5px 25px #0928312b,0 2px 4px #153b4712
+}
+dialog.rx-ref-pop::backdrop{background:#10293612;backdrop-filter:none}
+.rx-ref-box{max-width:318px}
+.rx-ref-head{display:flex;align-items:center;gap:7px;padding:5px 6px 5px 14px;color:var(--dark);
+  border-bottom:1px solid #e3efee;background:#f2faf9;position:sticky;top:0}
+.rx-ref-head h2{font-size:13px;line-height:1.4;letter-spacing:0;color:var(--dark);font-weight:680;margin:0}
+.rx-ref-close{width:34px;height:34px;flex:none;margin-left:auto;border-radius:9px}
+.rx-ref-close:focus-visible{outline-offset:-2px}
+.rx-ref-close:hover{background:#daefeb}
+.rx-ref-pop ul{padding:4px 15px;list-style:none;margin:0}
+.rx-ref-pop li{font-size:14px;line-height:1.5;font-weight:500;padding:8px 0;overflow-wrap:anywhere;color:var(--ink)}
+.rx-ref-pop li+li{border-top:1px solid var(--line)}

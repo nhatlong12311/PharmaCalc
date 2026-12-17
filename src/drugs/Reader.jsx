@@ -1,5 +1,6 @@
 import {heading,sourceLabel} from './titles.js';
-import {useEffect,useRef,useState} from 'react';
+import {citationIndex} from './citations.js';
+import {useEffect,useMemo,useRef,useState} from 'react';
 import {Activity, ArrowLeft, BookMarked, Bookmark, ChartNoAxesCombined, ChevronLeft, ChevronRight,
   CircleAlert, ExternalLink, FileText, List, Pill, ShieldAlert, Stethoscope, Waypoints, ZoomIn, ZoomOut} from 'lucide-react';
 import {OpenEvidence} from '../OpenEvidence.jsx';
@@ -25,7 +26,7 @@ function SectionText({section,reading,query}){
   return <>
     {reading.available&&!reading.original&&!translated&&
       <p className="rx-source-only">Mục này chưa có bản dịch. Đang hiển thị bản gốc.</p>}
-    <div lang={translated?'vi':reading.language}><Content text={text} query={query}/></div>
+    <div lang={translated?'vi':reading.language}><Content text={text} query={query} references={reading.citations.get(section)}/></div>
   </>;
 }
 
@@ -130,7 +131,8 @@ export function Reader({record,id,book,query,match,bilingual,preferOriginal,save
   const passage=record.sections[hit];
   const available=record.sections.some(s=>s.textVi);
   const original=preferOriginal&&!/^vi(-|$)/i.test(book.sourceLanguage||'');
-  const reading={available,original,language:book.sourceLanguage};
+  const citations=useMemo(()=>citationIndex(record.sections,original),[record,original]);
+  const reading={available,original,language:book.sourceLanguage,citations};
   const name=original?record.name:record.nameVi||record.name;
   const group=original?record.group:record.groupVi||record.group;
   const paged=record.page||record.image;

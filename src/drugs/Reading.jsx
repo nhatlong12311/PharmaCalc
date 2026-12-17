@@ -4,6 +4,8 @@ import {t} from '../i18n/translate.js';
 import metadata from '../i18n/book-labels.json' with {type:'json'};
 import {language as appLanguage} from '../i18n/locale.js';
 import {fold} from './catalog.js';
+import {referenceRuns} from './citations.js';
+import {Reference} from './Reference.jsx';
 import {paragraphs,typography} from './paragraphs.js';
 import './language.css';
 
@@ -27,7 +29,7 @@ export function LanguageNote({available,original,language,localized,match,query,
   </p>;
 }
 
-export function Marked({text,query,label,styled=false,clinical=true}){
+export function Marked({text,query,label,styled=false,clinical=true,references}){
   if(!query?.trim()&&!styled)return text;
   const value=text.normalize('NFC'),key=fold((query||'').normalize('NFC').trim());
   const matches=[];
@@ -41,7 +43,17 @@ export function Marked({text,query,label,styled=false,clinical=true}){
       }
     }
   }
-  const runs=styled?typography(value,label,clinical):[];
+  // A search inside a reference temporarily reveals its original text, so
+  // even a match crossing the edge of a parenthesis remains one search hit.
+  const refs=referenceRuns(value,references).filter(r=>!matches.some(m=>r.start<m.end&&r.end>m.start));
+  let runs=styled?typography(value,label,clinical):[];
+  if(refs.length){
+    let i=0;
+    runs=runs.filter(run=>{
+      while(i<refs.length&&refs[i].end<=run.start)i++;
+      return !refs[i]||run.end<=refs[i].start;
+    }).concat(refs).sort((a,b)=>a.start-b.start);
+  }
   if(!matches.length&&!runs.length)return text;
   // A highlighted phrase crossing a type boundary remains a single search hit.
   const out=[];
@@ -51,7 +63,7 @@ export function Marked({text,query,label,styled=false,clinical=true}){
     if(run&&hit&&run.start<hit.end&&run.end>hit.start){i++;continue}
     const item=!hit||run&&run.start<hit.start?runs[i++]:matches[j++];
     const Tag=item.tag;
-    out.push(value.slice(start,item.start),<Tag key={item.start} data-kind={item.kind}>{value.slice(item.start,item.end)}</Tag>);
+    out.push(value.slice(start,item.start),item.entry?<Reference key={item.start} entry={item.entry}/>:<Tag key={item.start} data-kind={item.kind}>{value.slice(item.start,item.end)}</Tag>);
     start=item.end;
   }
   out.push(value.slice(start));
@@ -64,13 +76,13 @@ export function displayText(text){
   return text.replace(/\[(?:cần đối chiếu[^\]\n]{0,90}|OCR “Speck”, cần đối chiếu|ký hiệu CBAV cần đối chiếu OCR)\]/gi,'[?]');
 }
 
-export function Content({text,query,clinical=true}){
+export function Content({text,query,clinical=true,references}){
   return paragraphs(displayText(text)).map(({text:part,table,label},i)=>{
     if(table)return <div className="rx-table" key={i} tabIndex={0}><table><tbody>
       {part.replace(/(\r\n|[\n\r])$/,'').split(/\r\n|[\r\n]/).map((row,j)=>
         <tr key={j}>{row.split('\t').map((cell,k)=>
-          <td key={k}><Marked text={cell} query={query} clinical={clinical} styled/></td>)}</tr>)}
+          <td key={k}><Marked text={cell} query={query} clinical={clinical} references={references} styled/></td>)}</tr>)}
     </tbody></table></div>;
-    return <p key={i}><Marked text={part} query={query} label={label} clinical={clinical} styled/></p>;
+    return <p key={i}><Marked text={part} query={query} label={label} clinical={clinical} references={references} styled/></p>;
   });
 }
