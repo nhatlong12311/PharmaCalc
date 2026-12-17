@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {organize,overview,findInDrug,quickTerms,titleOf,textOf} from '../src/drugs/monograph.js';
+import {organize,findInDrug,quickTerms,titleOf,textOf} from '../src/drugs/monograph.js';
 import {paragraphs,typography} from '../src/drugs/paragraphs.js';
+import {quickReference} from '../src/drugs/quick-reference.js';
 import {demo} from '../src/drugs/demo.js';
 const example=[
   {title:'Dosing',text:'Detailed instructions',textVi:'Phần đầu tiên',at:1},
@@ -20,18 +21,53 @@ test('Mỗi mục gốc xuất hiện đúng một lần, kể cả tên trùng 
   assert.equal(titleOf(rows[1],true),example[1].title);
   assert.equal(titleOf(rows[1],false),'Liều ở người lớn suy thận');
   assert.equal(textOf(rows[4],false),'Custom.');
-  assert.deepEqual(overview(rows,false).links.map(t=>t.index),[0,2,1]);
+  assert.deepEqual(quickReference(rows,false).map(t=>t.row.index),[0,2,1,3]);
 });
-test('Thẻ tra nhanh không cắt liều, bảng hoặc cảnh báo dài',()=>{
-  const text='Example sentence with several words for testing.\n'.repeat(14);
-  const {rows}=organize(['Dosing','Contraindications','Warnings/Precautions','Monitoring Parameters','Use'].map(title=>({title,text})));
-  const result=overview(rows,true);
-  assert.equal(result.cards.length,1);
-  assert.equal(result.cards[0].row.id,'use');
-  assert.equal(result.cards[0].excerpt,true);
-  for(const unsafe of ['Title\tValue','The dose is 10 mg by mouth in this example.\n'+text,'A long paragraph with no boundary '.repeat(12)]){
-    assert.equal(overview(organize([{title:'Use',text:unsafe}]).rows,true).cards.length,0);
+test('Tra nhanh trình bày các mục thực hành theo thứ tự, mục chuyên sâu giữ nguyên',()=>{
+  const names=['Adverse Reactions','Administration','Mechanism of Action','Tương kỵ','Use','Dosing',
+    'Warnings/Precautions','Chỉnh liều suy thận','Contraindications','Chỉnh liều suy gan','Tương tác thuốc',
+    'Storage','Hướng dẫn pha tiêm','Lưu ý'];
+  const {rows}=organize(names.map(title=>({title,text:'Ví dụ '+title,textVi:'Bản dịch '+title})));
+  const cards=quickReference(rows,false);
+  assert.deepEqual(cards.map(c=>c.row.id),['use','dose','liver','renal','contra','interaction','compat',
+    'storage','prepare','admin','note','effects','warning']);
+  assert.equal(rows[2].id,'mechanism');
+  assert.ok(cards.every(c=>c.text===c.row.section.textVi&&!c.excerpt));
+  assert.ok(quickReference(rows,true).every(c=>c.text===c.row.section.text));
+});
+test('Không cắt liều, bảng, chống chỉ định hoặc pha chế giữa chừng',()=>{
+  const text='Example sentence with several words for testing.\n'.repeat(25);
+  const {rows}=organize(['Dosing','Contraindications','Preparation for Administration','Use'].map(title=>({title,text})));
+  const result=quickReference(rows,true);
+  assert.equal(result[0].row.id,'use');
+  assert.ok(result[0].excerpt&&text.startsWith(result[0].text));
+  assert.ok(result.slice(1).every(c=>c.text===text&&!c.excerpt));
+  for(const unsafe of ['Title\tValue\n'+text,'A long paragraph with no boundary '.repeat(50)]){
+    assert.equal(quickReference(organize([{title:'Use',text:unsafe}]).rows,true)[0].text,unsafe);
   }
+});
+test('Phân biệt trích đoạn với toàn văn, giữ điều kiện, bảng và chú thích đi cùng liều',()=>{
+  const dosing='Bài kiểm thử 10 mg mỗi 8 giờ. '+('Điều kiện đi kèm. '.repeat(14)).trim();
+  const table='CrCl\tCột 2\nA\tB\n'+('Chú thích cần giữ nguyên. '.repeat(10)).trim();
+  const extra='Đoạn riêng. '.repeat(100);
+  const rows=organize([{title:'Dosing',text:dosing+'\nChỉ định liều dùng cụ thể:\n'+extra},
+    {title:'Renal Impairment: Adult',text:table+'\nCRRT: '+extra}]).rows;
+  const items=quickReference(rows,false);
+  assert.deepEqual(items.map(it=>it.text),[dosing,table]);
+  assert.ok(items.every(it=>it.excerpt&&it.row.section.text.endsWith(extra)));
+  const merged=table+'\nCRRT:\t'+extra;
+  assert.equal(quickReference(organize([{title:'Suy thận',text:merged}]).rows,true)[0].text,merged);
+});
+test('Giữ ngữ cảnh pha chung, không suy luận tương hợp từ việc thiếu mục',()=>{
+  const show=text=>quickReference(organize([{title:'Administration',text}]).rows,false);
+  const noNote=show('Truyền tĩnh mạch.');
+  assert.equal(noNote[0].notice,true);
+  assert.equal(noNote[0].text,'Nguồn không có mục tương kỵ riêng.');
+  const statement='Truyền tĩnh mạch. Không pha chung với dung dịch trong ví dụ.';
+  const notes=show(statement);
+  assert.equal(notes[1].mixing,true);
+  assert.equal(notes[1].text,statement);
+  assert.equal(show('Uống. Không trộn cùng đồ ăn.').length,1);
 });
 test('Tìm theo tiêu đề tiếng Việt không dấu và theo cả hai bản nội dung',()=>{
   const {rows}=organize(example);
@@ -45,8 +81,8 @@ test('Tìm theo tiêu đề tiếng Việt không dấu và theo cả hai bản 
 test('Tất cả bản tóm tắt DailyMed vẫn truy cập được từng mục',()=>{
   for(const item of demo){
     const {rows}=organize(item.sections);
-    const {cards,links}=overview(rows,false);
-    assert.deepEqual([...cards.map(c=>c.row.index),...links.map(l=>l.index)].sort(),[0,1,2,3]);
+    const cards=quickReference(rows,false);
+    assert.deepEqual(cards.map(c=>c.row.index).sort(),[0,1,2,3]);
     assert.ok(cards.every(c=>c.text===c.row.section.text));
   }
 });

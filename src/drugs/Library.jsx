@@ -38,32 +38,55 @@ export function Library({book,onClose,onChange,onQuick}){
   const [busy,setBusy]=useState(''),[error,setError]=useState(''),[pending,setPending]=useState(null);
   const [keep,setKeep]=useState(false),[remove,setRemove]=useState(false),[saving,setSaving]=useState(false);
   const [translating,setTranslating]=useState(false);
+  const [cleared,setCleared]=useState(false);
   const shown=pending||book;
-  const coverage=useMemo(()=>shown.pages&&!/^vi(-|$)/i.test(shown.sourceLanguage)&&translationCoverage(shown),[shown]);
+  const coverage=useMemo(()=>shown.pages&&!/^vi(-|$)/i.test(shown.sourceLanguage)&&
+    (shown.sessionTranslation?translationCoverage(shown):shown.coverage||translationCoverage(shown)),[shown]);
   useEffect(()=>()=>job.current?.abort(),[]);
-  async function load(file){
-    if(!file)return;
-    setPending(null);setError('');setBusy('Đang mở tệp…');
+  async function run(label,action){
+    if(job.current)return;
     const controller=new AbortController();
     job.current=controller;
+    setError('');setBusy(label);
     try{
-      const result=await importBook(file,setBusy,controller.signal);
-      if(!controller.signal.aborted)setPending(result);
+      await action(controller.signal);
     }catch(e){
-      if(!controller.signal.aborted)setError(e.message||'Không đọc được tệp.');
+      if(!controller.signal.aborted)setError(e.message||'Không thể xử lý dữ liệu. Vui lòng thử lại.');
     }finally{job.current=null;setBusy('')}
   }
-  async function downloadExtras(){
-    const controller=new AbortController();
-    job.current=controller;
-    setError('');setBusy('Đang tải các định dạng khác…');
-    try{
+  function load(file){
+    if(!file)return;
+    setPending(null);
+    return run('Đang mở tệp…',async signal=>{
+      const result=await importBook(file,setBusy,signal);
+      if(!signal.aborted)setPending(result);
+    });
+  }
+  function downloadZip(archive,name){
+    return run('Đang tải tệp ZIP…',async signal=>{
       const {readArchive}=await import('./open-library.js');
-      const zip=await readArchive(book.extra,setBusy,controller.signal);
-      saveFile(zip,'PharmaCalc-CSV-SQLite-TXT.zip');
-    }catch(e){
-      if(!controller.signal.aborted)setError(e.message||'Không tải được dữ liệu.');
-    }finally{job.current=null;setBusy('')}
+      const zip=await readArchive(archive,setBusy,signal);
+      if(!signal.aborted)saveFile(zip,name);
+    });
+  }
+  function withFullBook(action){
+    return run('Đang chuẩn bị toàn bộ thư viện…',async signal=>{
+      if(book.lazy){
+        await book.lazy.ensure('records','all',signal);
+        if(signal.aborted)return;
+        await book.lazy.ensure('pages','all',signal);
+      }
+      if(!signal.aborted)action();
+    });
+  }
+  async function clearCache(){
+    setSaving(true);setError('');
+    try{
+      await book.lazy.clearCache();
+      setCleared(true);
+    }catch{
+      setError('Không thể xóa bộ nhớ đệm. Hãy kiểm tra quyền lưu trữ của trình duyệt.');
+    }finally{setSaving(false)}
   }
   async function accept(next){
     setSaving(true);setError('');
@@ -106,11 +129,11 @@ export function Library({book,onClose,onChange,onQuick}){
         <button className="quiet" onClick={()=>{setPending(null);setError('')}}>Bỏ qua</button></>:
       <>
         {!book.sample&&<button className="example rx-quick" onClick={onQuick}><Search size={17}/>Tra nhanh tiếng Việt</button>}
-        {coverage&&<TranslationButton {...{book,coverage}} onStart={()=>{setError('');setTranslating(true)}}/>}
-        {book.sourceZip&&!book.sessionTranslation&&<button className="example" onClick={()=>
-          saveFile(book.sourceZip,'Thu-vien-hop-nhat-Anh-Viet.zip')}>
+        {coverage&&<TranslationButton {...{book,coverage}} onStart={()=>withFullBook(()=>setTranslating(true))}/>}
+        {(book.sourceZip||book.archive)&&!book.sessionTranslation&&<button className="example" onClick={()=>book.sourceZip?
+          saveFile(book.sourceZip,'Thu-vien-hop-nhat-Anh-Viet.zip'):downloadZip(book.archive,'Thu-vien-hop-nhat-Anh-Viet.zip')}>
           <Download size={17}/>Tải thư viện Anh – Việt · ZIP</button>}
-        {book.extra&&!book.sessionTranslation&&<button className="example" onClick={downloadExtras}>
+        {book.extra&&!book.sessionTranslation&&<button className="example" onClick={()=>downloadZip(book.extra,'PharmaCalc-CSV-SQLite-TXT.zip')}>
           <Download size={17}/>Tải CSV, SQLite và TXT · ZIP</button>}
         {window.PHARMA_PRIVATE&&<div className="rx-downloads">
           <a href="./PharmaDesk.html" download><Download size={17}/>Tải ứng dụng ngoại tuyến</a>
@@ -132,9 +155,14 @@ export function Library({book,onClose,onChange,onQuick}){
         <button className="primary" onClick={()=>input.current.click()}><FolderOpen size={19}/>{book.sample?'Chọn tệp sách':'Chọn sách khác'}</button>
         <small>{book.pages?'Chọn thư viện ZIP hoặc JSON của PharmaDesk. Để giữ các mục và bảng, nhập cả gói ZIP thay vì tệp TXT.':'ZIP, EPUB, PDF, HTML, TXT, Markdown, ảnh hoặc JSON của PharmaDesk. Với ZIP và PDF, giới hạn mỗi tệp là 512 MiB. Bản quét cần OCR để tìm trong nội dung.'}</small>
         {!book.sample&&<>
-          <div className="flex-between"><button className="quiet" onClick={()=>{try{download(book)}catch(e){setError(e.message)}}}><Download size={16}/>Xuất JSON</button>
+          <div className="flex-between"><button className="quiet" onClick={()=>withFullBook(()=>download(book))}><Download size={16}/>Xuất JSON</button>
           {!bundled&&<button className="quiet clear-log" onClick={()=>setRemove(true)}><Trash2 size={16}/>Xóa sách</button>}</div>
           <small>{book.pages?'Bản xuất giữ toàn bộ văn bản và số trang.':'JSON chứa văn bản và chỉ mục, không kèm ảnh hay PDF gốc.'}</small>
+        </>}
+        {book.lazy&&<>
+          <small>Trình duyệt lưu danh mục và các phần đã tải trên thiết bị này để mở nhanh hơn lần sau.</small>
+          {cleared?<small role="status">Đã xóa bộ nhớ đệm trên thiết bị này.</small>:
+            <button className="quiet clear-log" onClick={clearCache}><Trash2 size={16}/>Xóa bộ nhớ đệm</button>}
         </>}
         <div className="rx-privacy"><HardDrive size={18}/><span>Tệp được xử lý trên thiết bị. Chỉ nhập tài liệu bạn có quyền sử dụng và giữ bản xuất ở nơi riêng tư.</span></div>
       </>}

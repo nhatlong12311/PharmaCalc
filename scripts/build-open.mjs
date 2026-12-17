@@ -3,6 +3,7 @@
 import {readFile,writeFile,copyFile,mkdir,mkdtemp} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {readOcr} from '../src/drugs/bundle.js';
+import {splitLibrary} from './split-library.mjs';
 
 const [input,extraPath]=process.argv.slice(2);
 if(!input)throw Error('node scripts/build-open.mjs /path/to/Thu-vien.zip [exports.zip]');
@@ -20,7 +21,7 @@ async function writeArchive(data){
   for(let i=0;i<parts;i++)await put(sha256+'.'+i+'.bin',data.subarray(i*chunk,(i+1)*chunk));
   return {sha256,size,parts};
 }
-const manifest={archive:await writeArchive(bytes)};
+const manifest={catalog:await splitLibrary(book,put),archive:await writeArchive(bytes)};
 if(extraPath)manifest.extra=await writeArchive(await readFile(extraPath));
 const source=await readFile(new URL('dist/index.html',root),'utf8');
 const tag=/<script id="pharma-database" [^>]*><\/script>/;

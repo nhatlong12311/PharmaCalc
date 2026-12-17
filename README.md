@@ -22,8 +22,8 @@ PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn tr�
 
 - **Dùng tệp trên thiết bị** · Vào **Tra thuốc → Thư viện → Chọn tệp sách**, chọn ZIP chứa `book.json` hoặc tệp JSON đã giải nén, kiểm tra số mục và chọn **Dùng thư viện này**. Không cần khóa hoặc mã kích hoạt. Nếu muốn, tích chọn lưu sách trong trình duyệt. Chỉ lưu trên thiết bị riêng. Việc nhập diễn ra cục bộ.
 - **Bản web cá nhân** · Thư viện Anh – Việt có thể mở trực tiếp sau khi đăng nhập trang riêng. Trong **Thư viện**, chọn **Tải thư viện Anh – Việt · ZIP**, **Xuất JSON** hoặc tải các định dạng bổ sung nếu chủ thư viện có cung cấp. Tệp ZIP dùng nén thông thường, không có mật khẩu. Hãy giữ tệp ở nơi riêng tư.
-- **Tra nhanh** · Xem tóm tắt khi mở một thuốc. Chọn nhãn để đọc nguyên mục. Một số chỉ định có trích đoạn được ghi rõ. Liều, chống chỉ định và cảnh báo không được rút gọn thành một phần câu.
-- **Mục lục và tìm kiếm** · Chọn nhóm nội dung hoặc tìm từ khóa không dấu trong chuyên luận. Trong mục dài, chạm từ khóa có sẵn hoặc dùng các mũi tên để đi qua từng kết quả. Các mục trùng tên giữ số thứ tự và trang nguồn.
+- **Tra nhanh** · Cuộn từ chỉ định, liều dùng, suy gan, suy thận đến các mục an toàn và cách dùng có trong nguồn. Chạm thanh Tra nhanh để chuyển đến một mục. Nhãn **Trích đoạn** cho biết nội dung chưa đầy đủ. Chạm tiêu đề để đọc nguyên mục trước khi sử dụng, nhất là với liều theo bệnh, chỉnh liều, tương tác và cảnh báo. Thiếu mục tương kỵ không có nghĩa là có thể pha chung.
+- **Chuyên sâu** · Chọn nhóm nội dung hoặc tìm từ khóa không dấu trong chuyên luận. Trong mục dài, chạm từ khóa có sẵn hoặc dùng các mũi tên để đi qua từng kết quả. Các mục trùng tên giữ số thứ tự và trang nguồn.
 - **Cách đọc** · Tên bệnh được nhận diện trong chỉ định và liều dùng sẽ in đậm. Hàm lượng, khoảng liều và đơn vị dùng chữ đậm màu xanh. Trong mục dài, **Tìm theo tên bệnh** đưa bạn đến những lần tên bệnh xuất hiện trong văn bản, kể cả khi chỉ được nhắc tới trong lưu ý hay trường hợp loại trừ.
 - **Ngôn ngữ** · Chọn tiếng Việt hoặc bản gốc. Tài liệu và bản dịch máy chưa được thẩm định lâm sàng. Dấu [?] thể hiện chỗ chưa rõ. Không dùng làm căn cứ kê đơn hay chỉnh liều.
 - **Bản cũ** · Ứng dụng giữ khả năng đọc gói PDK1 cũ trên thiết bị đã kích hoạt. Thư viện song ngữ riêng không nằm trong gói cũ. Có thể dùng **Thư viện → Quên kích hoạt trên thiết bị này** nếu muốn thay đổi thư viện mặc định.
@@ -37,7 +37,9 @@ npm run build:web
 node scripts/build-open.mjs /duong/dan/Thu-vien.zip
 ```
 
-Thư mục mới `private-library/web-…/` chứa bản web riêng và dữ liệu không mã hóa. Chỉ triển khai sau lớp kiểm soát truy cập trên HTTPS. Mỗi tệp được chia thành các phần tối đa 16 MiB để lưu trữ, ứng dụng ghép theo thứ tự và kiểm tra SHA-256 trước khi đọc. Trình duyệt không cần khóa giải mã. Trang riêng không đăng ký service worker. Bản dựng công khai trong `dist/` không nhận nội dung từ thư mục riêng.
+Thư mục mới `private-library/web-…/` chứa bản web riêng và dữ liệu không mã hóa. Chỉ triển khai sau lớp kiểm soát truy cập trên HTTPS. Trang riêng không đăng ký service worker. Bản dựng công khai trong `dist/` không nhận nội dung từ thư mục riêng.
+
+Bản dựng riêng tách danh mục và nội dung theo nhóm nhỏ. Trình duyệt kiểm tra SHA-256 và lưu các phần đã đọc bằng IndexedDB trên thiết bị, tách biệt với sách nhập thủ công. Khi có bản mới, các phần không đổi được dùng lại. Có thể xóa trong **Thư viện → Xóa bộ nhớ đệm**. Tìm toàn văn, xuất JSON và dịch cần tải đủ các phần liên quan. Các tệp ZIP chỉ tải khi được yêu cầu, theo từng phần tối đa 16 MiB.
 
 Có thể xuất thêm SQLite, CSV và TXT với Python 3.10 trở lên. Thư mục đích phải trống. Giữ tệp JSON chuẩn để nhập lại vào PharmaDesk. CSV dùng UTF-8 BOM, cột văn bản dài có thể chia nhiều dòng để phù hợp bảng tính. Xem `README.txt` trong gói xuất để ghép các dòng và kiểm tra dữ liệu.
 

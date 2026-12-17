@@ -1,6 +1,7 @@
 // Archives are ordinary ZIPs on a private static host. Splitting is only for
 // the host's per-file limit. The hash checks integrity, it is not a password.
 import {DownloadError,readOcr} from './bundle.js';
+import {openCatalog} from './lazy-library.js';
 
 export async function readArchive(info,progress,signal){
   const {sha256,size,parts}=info||{};
@@ -26,7 +27,12 @@ export async function readArchive(info,progress,signal){
 }
 
 export async function openLibrary(element,progress,signal){
-  const {archive,extra}=JSON.parse(element.textContent);
+  const {archive,extra,catalog}=JSON.parse(element.textContent);
+  if(catalog){
+    const book=await openCatalog(catalog,progress,signal);
+    return {...book,embedded:true,archive,extra};
+  }
+  // Compatibility with older, ZIP-only private builds.
   const sourceZip=await readArchive(archive,progress,signal);
   const book=await readOcr(sourceZip,progress,signal);
   return {...book,embedded:true,sourceZip,extra};

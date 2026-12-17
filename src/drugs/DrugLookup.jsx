@@ -1,6 +1,6 @@
 import {heading} from './titles.js';
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {Bookmark, BookOpen, ChevronRight, CircleAlert, FolderOpen, LoaderCircle, Search, SearchX, X} from 'lucide-react';
+import {ArrowLeft, Bookmark, BookOpen, ChevronRight, CircleAlert, FolderOpen, LoaderCircle, Search, SearchX, X} from 'lucide-react';
 import {demo} from './demo.js';
 import {describe,fold,indexBook,search} from './catalog.js';
 import {DownloadError} from './bundle.js';
@@ -9,12 +9,14 @@ import {openDefault} from './startup.js';
 import {Reader,Marked} from './Reader.jsx';
 import {TextPages} from './TextPages.jsx';
 import {Library} from './Library.jsx';
+import {ChunkStatus,useChunk,useMobile} from './useChunk.jsx';
 
 const sample={label:'Tóm tắt tiếng Việt',sourceLanguage:'vi',sample:true,records:demo,assets:new Map(),warnings:[]};
 const batch=60;
 function initial(book=sample){
   return {book,index:indexBook(book.records),summary:describe(book.records),
-    bilingual:book.pages?.some(p=>p.textVi)||book.records.some(r=>r.sections.some(s=>s.textVi)),
+    bilingual:book.coverage?!!(book.coverage.sections.done||book.coverage.pages.done):
+      book.pages?.some(p=>p.textVi)||book.records.some(r=>r.sections.some(s=>s.textVi)),
     original:false,saved:new Set(),selected:null,query:'',full:!book.sample&&!book.scans&&!book.pages,onlySaved:false,limit:batch,reading:false};
 }
 
@@ -92,17 +94,15 @@ function secondary(record,result,query) {
 function Lookup({state,goToTdm,open,patch,showPage,resume}){
   const {book,index,summary,saved,selected,query,full,onlySaved,limit,reading}=state;
   const {records}=book;
-  const [mobile,setMobile]=useState(()=>matchMedia('(max-width:820px)').matches);
-  useEffect(()=>{
-    const mq=matchMedia('(max-width:820px)');
-    const resize=()=>setMobile(mq.matches);
-    mq.addEventListener('change',resize);
-    return ()=>mq.removeEventListener('change',resize);
-  },[]);
+  const mobile=useMobile('(max-width:820px)');
   const input=useRef(),list=useRef(),scroll=useRef(0);
-  const matches=useMemo(()=>search(index,query,full,onlySaved?saved:null),[index,query,full,onlySaved,saved]);
+  // Keep title matches usable while the optional full-text search loads.
+  const content=useChunk(book,'records',full&&query.trim()?'all':null,180);
+  const searchBody=full&&content.ready&&!!query.trim();
+  const matches=useMemo(()=>search(index,query,searchBody,onlySaved?saved:null),[index,query,searchBody,onlySaved,saved]);
   const id=selected??matches[0]?.id;
   const record=records[id];
+  const detail=useChunk(book,'records',mobile&&!reading?null:id,selected==null&&query?150:0);
   function filter(fields){
     patch({selected:null,reading:false,limit:batch,...fields});
     if(list.current)list.current.scrollTop=0;
@@ -152,7 +152,8 @@ function Lookup({state,goToTdm,open,patch,showPage,resume}){
               <Bookmark size={15} fill={onlySaved?'currentColor':'none'}/>Đã đánh dấu{saved.size?' ('+saved.size+')':''}</button>
           </div>
         </div>
-        {(onlySaved||query)&&<div className="rx-count" role="status">{matches.length.toLocaleString('vi')} kết quả</div>}
+        {!content.ready?<div className="rx-count"><ChunkStatus load={content}>Đang tìm trong chuyên luận…</ChunkStatus></div>:
+          (onlySaved||query)&&<div className="rx-count" role="status">{matches.length.toLocaleString('vi')} kết quả</div>}
         <div className="rx-list" ref={list}>
           {matches.slice(0,limit).map(item=>{
             const r=records[item.id];
@@ -163,13 +164,18 @@ function Lookup({state,goToTdm,open,patch,showPage,resume}){
             </button>
           })}
           {matches.length>limit&&<button className="quiet rx-more" onClick={()=>patch({limit:limit+batch})}>Xem thêm {Math.min(batch,matches.length-limit)} mục</button>}
-          {!matches.length&&<div className="rx-empty"><SearchX size={26}/>
+          {content.ready&&!matches.length&&<div className="rx-empty"><SearchX size={26}/>
             {(book.scans||book.pages)&&query&&!onlySaved&&book.warnings.filter(w=>!/(OCR|dịch máy|Mô hình dịch)/i.test(w)&&fold(w).includes(fold(query.trim()))).map((w,i)=><div key={i} className="note">{w}</div>)}
             <p>{onlySaved&&!saved.size?'Chưa có mục nào được đánh dấu.':'Không tìm thấy kết quả phù hợp.'}</p>
             <button className="quiet" onClick={()=>filter({query:'',onlySaved:false})}>Xem tất cả</button></div>}
         </div>
       </div>
-      {mobile&&!reading?null:record?<Reader key={id+'-'+query} match={matches.find(m=>m.id===id)} bilingual={state.bilingual}
+      {mobile&&!reading?null:!detail.ready?<div className="panel rx-reader">
+        {mobile&&<div className="rx-reader-tools">
+          <button className="quiet rx-back" onClick={back}><ArrowLeft size={17}/>Danh sách</button>{libraryButton}
+        </div>}
+        <ChunkStatus load={detail}>Đang mở {record.nameVi||record.name}…</ChunkStatus>
+      </div>:record?<Reader key={id+'-'+query} match={matches.find(m=>m.id===id)} bilingual={state.bilingual}
         preferOriginal={state.original} onLanguage={original=>patch({original})}
         mobileTool={mobile&&libraryButton}
         {...{record,id,book,query,choose,back,goToTdm,showPage}} saved={saved.has(id)} onSave={bookmark}/>:

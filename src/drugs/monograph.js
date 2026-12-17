@@ -1,27 +1,28 @@
 import {fold} from './catalog.js';
 import {heading} from './titles.js';
-import {paragraphs} from './paragraphs.js';
 
 // A topic routes to the original section index. A title can occur more than
 // once, and a page can contain several unrelated sections.
 const categories=[
   ['doses','Chỉ định và liều dùng',[
-    ['use','Chỉ định','Use','Indications','Use: Labeled Indications'],
+    ['use','Chỉ định','Use','Indications','Use: Labeled Indications','Chỉ định và công dụng','Chỉ định điều trị'],
     ['dose','Liều dùng','Dosing','Dose','Dosage','Dosing: Adult','Dosage and Administration'],
-    ['renal','Suy thận','Renal Impairment: Adult','Dosing: Renal Impairment: Adult','Liều ở người lớn suy thận'],
-    ['liver','Suy gan','Hepatic Impairment: Adult','Dosing: Hepatic Impairment: Adult','Liều ở người lớn suy gan'],
+    ['renal','Suy thận','Renal Impairment: Adult','Dosing: Renal Impairment: Adult','Liều ở người lớn suy thận','Chỉnh liều suy thận','Điều chỉnh liều ở bệnh nhân suy thận','Renal Impairment','Renal Dosing'],
+    ['liver','Suy gan','Hepatic Impairment: Adult','Dosing: Hepatic Impairment: Adult','Liều ở người lớn suy gan','Chỉnh liều suy gan','Điều chỉnh liều ở bệnh nhân suy gan','Hepatic Impairment'],
     ['weight','Béo phì','Obesity: Adult','Dosing: Obesity']]],
   ['admin','Cách dùng và bảo quản',[
-    ['admin','Cách dùng','Administration: Adult','Administration'],
-    ['prepare','Chuẩn bị thuốc','Preparation for Administration','Reconstitution'],
+    ['admin','Cách dùng','Administration: Adult','Administration','Cách dùng ở người lớn','Đường dùng'],
+    ['prepare','Chuẩn bị thuốc','Preparation for Administration','Reconstitution','Hướng dẫn pha tiêm','Pha tiêm','Hoàn nguyên','Chuẩn bị trước khi dùng'],
     ['mix','Pha chế','Extemporaneous Preparations'],
-    ['storage','Bảo quản','Storage/Stability','Storage'],
+    ['storage','Bảo quản','Storage/Stability','Storage','Bảo quản và độ ổn định'],
     ['diet','Chế độ ăn','Dietary Considerations']]],
   ['safety','An toàn và theo dõi',[
     ['contra','Chống chỉ định','Contraindications'],
-    ['warning','Cảnh báo','Warnings/Precautions','Boxed Warning','Warnings','Warnings and Precautions','Precautions'],
+    ['warning','Cảnh báo','Warnings/Precautions','Boxed Warning','Warnings','Warnings and Precautions','Precautions','Cảnh báo và thận trọng','Thận trọng','Cảnh báo đặc biệt'],
     ['interaction','Tương tác','Drug Interactions','Tương tác thuốc'],
-    ['effects','Tác dụng phụ','Adverse Reactions','Phản ứng bất lợi'],
+    ['compat','Tương kỵ','Tương kỵ thuốc','Tương hợp và tương kỵ','Tính tương hợp','Compatibility','IV Compatibility','Incompatibilities','Incompatibility','IV Incompatibility','Tương tác và tương kỵ'],
+    ['note','Lưu ý','Lưu ý khi sử dụng','Lưu ý khi dùng thuốc','Clinical Pearls'],
+    ['effects','Tác dụng phụ','Adverse Reactions','Phản ứng bất lợi','Adverse effects','Tác dụng không mong muốn','ADR','Phản ứng có hại','Tác dụng không mong muốn (ADR)'],
     ['monitor','Theo dõi','Monitoring Parameters','Chỉ số cần theo dõi'],
     ['range','Khoảng tham chiếu','Reference Range'],
     ['food','Tương tác thức ăn','Food Interactions'],
@@ -76,30 +77,6 @@ export function titleOf(row,original){
 }
 export function textOf(row,original){
   return !original&&row.section.textVi||row.section.text;
-}
-
-// Only the indication can have an explicitly marked excerpt. Never make a
-// dose, contraindication or safety sentence shorter or synthesize a conclusion.
-export function overview(rows,original){
-  const visible=[];
-  for(const id of ['use','contra','warning','monitor']){
-    const matches=rows.filter(r=>r.id===id);
-    if(matches.length!==1)continue;
-    const row=matches[0],text=textOf(row,original);
-    if(!text?.trim()||text.includes('\t')||text.includes('[?]'))continue;
-    const max=id==='use'?320:215;
-    if(text.length<=max){visible.push({row,text});continue}
-    if(id!=='use')continue;
-    const first=paragraphs(text)[0]?.text.trim();
-    if(!first||first.length>max||first.length<35||!/[.!?]$/.test(first))continue;
-    if(/\b(?:mg|mcg|mL|kg|IU|dose|dosing|dosage|unless|except|only|not|never)\b|liều|chống chỉ định|ngoại trừ|không dùng|\[|[<>≤≥]/i.test(first))continue;
-    visible.push({row,text:first,excerpt:true});
-  }
-  const cards=visible.slice(0,2);
-  const priority=['dose','renal','liver','admin','contra','warning','interaction','monitor','effects','prepare','storage','pregnancy'];
-  if(!cards.some(c=>c.row.id==='use'))priority.unshift('use');
-  const links=priority.flatMap(id=>rows.filter(r=>r.id===id&&!cards.some(c=>c.row.index===r.index))).slice(0,8);
-  return {cards,links};
 }
 
 export const needle=s=>fold(s.normalize('NFC')).replace(/\s+/g,' ').trim();

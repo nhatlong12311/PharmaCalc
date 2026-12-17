@@ -1,4 +1,4 @@
-import {useLayoutEffect,useMemo,useRef,useState} from 'react';
+import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
 import {
   Activity,ArrowLeft,ArrowUp,BookMarked,Bookmark,ChartNoAxesCombined,ChevronDown,ChevronLeft,ChevronRight,
   ClipboardList,Droplet,ExternalLink,FileText,FlaskConical,HeartPulse,List,Milk,Pill,Search,
@@ -6,51 +6,77 @@ import {
 } from 'lucide-react';
 import {fold} from './catalog.js';
 import {Content,Marked,ReadingLanguage} from './Reading.jsx';
-import {organize,overview,titleOf,textOf,findInDrug,quickTerms,needle} from './monograph.js';
+import {organize,titleOf,textOf,findInDrug,quickTerms,needle} from './monograph.js';
+import {quickReference} from './quick-reference.js';
 import {mentionedConditions} from './clinical-text.js';
 import './monograph.css';
 
 const clinical=row=>row.group==='doses'||['admin','other'].includes(row.id);
 const icons={use:Stethoscope,dose:Pill,renal:Droplet,liver:Activity,admin:Syringe,
   contra:ShieldBan,warning:ShieldAlert,interaction:Waypoints,effects:HeartPulse,monitor:Activity,
-  prepare:FlaskConical,range:TestTubeDiagonal,nursing:Milk};
+  storage:BookMarked,compat:FlaskConical,note:ClipboardList,prepare:FlaskConical,range:TestTubeDiagonal,nursing:Milk};
 const tdmByName=new Map(['Vancomycin','Gentamicin','Amikacin'].map((name,i)=>[fold(name),['vanco','gentamicin','amikacin'][i]]));
 
-function Topic({row,original,choose,short=false,query='',other=false}){
+function Topic({row,original,choose,query='',other=false}){
   const Icon=icons[row.id]||FileText;
-  const label=short&&!original&&row.short?row.short+row.suffix:titleOf(row,original);
+  const label=titleOf(row,original);
   return <button className={'mg-topic mg-'+row.id} onClick={choose}>
     <Icon size={17}/><span><Marked text={label} query={query}/></span>
     {other&&<small>{original?'EN':'VI'}</small>}<ChevronRight size={15}/>
   </button>;
 }
 
-function Overview({rows,reading,open,all}){
-  const {cards,links}=overview(rows,reading.original);
-  const available=cards.length+links.length;
-  const list=available?links:rows.slice(0,6);
+function Overview({rows,reading,open,all,name}){
+  const items=useMemo(()=>quickReference(rows,reading.original),[rows,reading.original]);
+  const list=useRef();
+  const [pinned,setPinned]=useState(false);
+  useEffect(()=>{
+    if(!window.IntersectionObserver)return;
+    const observer=new IntersectionObserver(([entry])=>setPinned(entry.boundingClientRect.bottom<=0));
+    observer.observe(list.current.closest('article').querySelector('.rx-head'));
+    return ()=>observer.disconnect();
+  },[]);
+  function jump(value){
+    const anchor=value==='top'?list.current.closest('article'):list.current.children[Number(value)];
+    anchor?.scrollIntoView({block:'start'});
+  }
   return <>
-    {cards.map(({row,text,excerpt})=>{
-      const Icon=icons[row.id]||FileText;
-      return <section className={'mg-summary mg-'+row.id} key={row.index}>
-        <h3><button onClick={()=>open(row)}><Icon size={18}/>
-          <span>{titleOf(row,reading.original)}</span>
-          {excerpt&&<small>Trích đoạn</small>}
-          <ChevronRight size={16}/></button></h3>
-        <div lang={reading.original||!row.section.textVi?reading.language:'vi'}>
-          <Content text={text} clinical={clinical(row)}/>
-        </div>
-        {excerpt&&<button onClick={()=>open(row)} className="mg-more">Đọc đầy đủ<ChevronRight size={14}/></button>}
-      </section>;
-    })}
-    {list.length>0&&<div className="mg-shortcuts">
-      <h3>Tra nhanh</h3>
-      <div className="mg-links">{list.map(row=>
-        <Topic key={row.index} row={row} original={reading.original} short={!!available} choose={()=>open(row)}/>)}</div>
-    </div>}
-    {rows.length>available&&rows.length>list.length&&<button className="mg-index-link" onClick={all}>
-      <List size={17}/>Xem tất cả {rows.length} mục<ChevronRight size={16}/>
-    </button>}
+    <div className="mg-quick-tools">
+      <label className="mg-picker">
+        <List size={16}/>
+        <select aria-label="Đến mục tra nhanh" value="" onChange={e=>jump(e.target.value)}>
+          <option disabled value="">{pinned?name:'Tra nhanh'}</option>
+          <option value="top">Đầu trang · {name}</option>
+          {items.map(({row,title},i)=><option key={row.index} value={i}>{title}</option>)}
+        </select>
+        <ChevronDown size={15}/>
+      </label>
+      <button className="mg-all" onClick={all}><BookMarked size={16}/>Chuyên sâu</button>
+    </div>
+    <div ref={list} className="mg-quick">
+      {items.map(({row,title,text,excerpt,boxed,notice})=>{
+        const Icon=icons[row.id]||FileText;
+        if(notice)return <section key={row.index} className="mg-summary mg-compat mg-notice">
+          <h3><Icon size={16}/>{title}</h3><p>{text}</p>
+        </section>;
+        const translated=!reading.original&&!!row.section.textVi;
+        return <section className={'mg-summary mg-'+row.id} key={row.index}>
+          <h3><button onClick={()=>open(row)} aria-label={'Đọc đầy đủ · '+title}>
+            <Icon size={17}/><span>{title}</span>
+            {excerpt&&<small>Trích đoạn</small>}<ChevronRight size={15}/>
+          </button></h3>
+          {boxed&&<button className="mg-boxed" onClick={()=>open(row)}><ShieldAlert size={15}/>Đọc đầy đủ cảnh báo đặc biệt</button>}
+          {reading.available&&!reading.original&&!translated&&<p className="rx-source-only">Mục này chỉ có bản gốc.</p>}
+          <div className="mg-copy" lang={translated?'vi':reading.language}>
+            <Content text={text} clinical={clinical(row)}/>
+          </div>
+        </section>;
+      })}
+    </div>
+    <div className="mg-bottom">
+      <button onClick={all}><BookMarked size={16}/>Chuyên sâu · {rows.length} mục</button>
+      <button onClick={()=>jump('top')}>Đầu trang<ArrowUp size={15}/></button>
+    </div>
   </>;
 }
 
@@ -175,8 +201,12 @@ export function Monograph({record,book,query,match,reading,bilingual,onLanguage,
   const tdm=tdmByName.get(canonical);
   const index=directory||!!filter.trim();
   const aliases=record.aliases;
-  const showSearch=rows.length>5||rows.some(r=>r.section.text.length>450);
+  const returnTo=useRef(null);
+  function remember(){
+    returnTo.current={scroll:window.scrollY,element:document.activeElement};
+  }
   function open(row,language){
+    if(!index)remember();
     focus.current=true;
     setSelected(row.index);
     setTerm(filter.trim());
@@ -187,12 +217,21 @@ export function Monograph({record,book,query,match,reading,bilingual,onLanguage,
     setSelected(-1);setTerm('');setMatchLanguage(null);
   }
   function switchIndex(value){
+    if(value)remember();
     focus.current=true;
     setFilter('');setDirectory(value);
   }
   useLayoutEffect(()=>{
     if(!focus.current)return;
     focus.current=false;
+    if(!active&&!index&&returnTo.current){
+      const {scroll,element}=returnTo.current;
+      returnTo.current=null;
+      if(element?.isConnected)element.focus({preventScroll:true});
+      else top.current.focus({preventScroll:true});
+      window.scrollTo(0,scroll);
+      return;
+    }
     const anchor=active||index?nav.current:top.current;
     anchor.focus({preventScroll:true});
     if(!active||!term||!anchor.querySelector('.mg-current'))anchor.scrollIntoView({block:'start'});
@@ -225,7 +264,7 @@ export function Monograph({record,book,query,match,reading,bilingual,onLanguage,
     <div className="mg-work" tabIndex={-1} ref={nav}>
       {active?<Detail key={selected} {...{groups,book,showPage,term,record,close}} row={active} reading={options}
         change={i=>{focus.current=true;setSelected(i);setTerm('')}}/>:<>
-        {showSearch&&<div className="mg-tools">
+        {index&&<div className="mg-tools">
           <div className="mg-search"><Search size={17}/>
             <input type="search" ref={search} value={filter} placeholder="Tìm trong thuốc này…" aria-label="Tìm trong chuyên luận" maxLength={160}
               onChange={e=>setFilter(e.target.value)}
@@ -238,13 +277,13 @@ export function Monograph({record,book,query,match,reading,bilingual,onLanguage,
               }}/>
             {filter&&<button aria-label="Xóa tìm trong chuyên luận" onClick={()=>{setFilter('');search.current.focus()}}><X size={16}/></button>}
           </div>
-          <button className="mg-all" onClick={()=>switchIndex(!index)} aria-pressed={index}>
-            {index?<><ArrowLeft size={16}/>Tóm tắt</>:<><ClipboardList size={16}/>Mục lục</>}
+          <button className="mg-all" onClick={()=>switchIndex(false)}>
+            <ArrowLeft size={16}/>Tra nhanh
           </button>
         </div>}
         {index?<Directory {...{groups,rows,filter,original,open}} reset={()=>switchIndex(false)}/>:
-          <Overview rows={rows} reading={options} open={open} all={()=>switchIndex(true)}/>}
-        {index&&<button className="mg-index-link" onClick={()=>switchIndex(false)}><ArrowLeft size={16}/>Về tóm tắt</button>}
+          <Overview name={name} rows={rows} reading={options} open={open} all={()=>switchIndex(true)}/>}
+        {index&&<button className="mg-index-link" onClick={()=>switchIndex(false)}><ArrowLeft size={16}/>Về tra nhanh</button>}
       </>}
     </div>
     <div className="mg-source">

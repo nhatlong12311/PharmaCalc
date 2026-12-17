@@ -4,6 +4,7 @@ import {ArrowLeft,ArrowRight,BookOpen,ChevronLeft,ChevronRight,Search,X} from 'l
 import {sourceLabel} from './titles.js';
 import {fold,indexPassage,matchPassage} from './catalog.js';
 import {Content,Marked,ReadingLanguage} from './Reading.jsx';
+import {ChunkStatus,useChunk,useMobile} from './useChunk.jsx';
 import './text-pages.css';
 
 const batch=60;
@@ -89,8 +90,12 @@ export function TextPages({book,bilingual,preferOriginal,onLanguage,start=0,onCl
   const [limit,setLimit]=useState(batch);
   const dialog=useRef(),list=useRef(),search=useRef();
   const kinds=useMemo(()=>[...new Set(pages.map(p=>p.kind))],[pages]);
-  const matches=useMatches(pages,kind,query);
-  const page=pages[number-1]||matches?.[0]?.page;
+  const mobile=useMobile('(max-width:760px)');
+  const content=useChunk(book,'pages',query.trim()?'all':null,180);
+  const results=useMatches(pages,kind,content.ready?query:'');
+  const matches=content.ready?results:null;
+  const page=pages[number-1]||(!mobile&&matches?.[0]?.page);
+  const detail=useChunk(book,'pages',page?page.number-1:null);
   useLayoutEffect(()=>{
     const el=dialog.current;
     el.showModal();
@@ -144,8 +149,9 @@ export function TextPages({book,bilingual,preferOriginal,onLanguage,start=0,onCl
                 autoComplete="off" maxLength={180} onChange={e=>filter(kind,e.target.value)}
                 onKeyDown={e=>{if(e.key==='Enter'&&matches?.length&&!e.nativeEvent.isComposing)open(matches[0].page)}}/>
             </label>
-            <div className="tp-count" role="status">
-              {matches?matches.length.toLocaleString('vi')+' trang':'Đang tìm trong sách…'}
+            <div className="tp-count">
+              {content.ready?<span role="status">{matches?matches.length.toLocaleString('vi')+' trang':'Đang tìm trong sách…'}</span>:
+                <ChunkStatus load={content}>Đang tìm trong sách…</ChunkStatus>}
               {(query||kind)&&<button onClick={()=>{filter('','');search.current.focus()}}>Xóa bộ lọc</button>}
             </div>
           </div>
@@ -164,7 +170,9 @@ export function TextPages({book,bilingual,preferOriginal,onLanguage,start=0,onCl
             {matches?.length===0&&<p>Không có trang phù hợp. Thử từ khóa ngắn hơn hoặc chọn phần khác.</p>}
           </div>
         </div>
-        {page?<PageText key={query} {...{page,pages,query,open,bilingual,preferOriginal,onLanguage}} language={book.sourceLanguage}
+        {!detail.ready?<div className="tp-reader"><div className="tp-scroll">
+          <ChunkStatus load={detail}>Đang mở trang…</ChunkStatus>
+        </div></div>:page?<PageText key={query} {...{page,pages,query,open,bilingual,preferOriginal,onLanguage}} language={book.sourceLanguage}
           match={query&&matches?.find(m=>m.page===page)}/>:
           <div className="tp-empty"><BookOpen size={30}/><p>Chọn một trang để đọc.</p></div>}
       </div>
