@@ -24,13 +24,12 @@ function initial(book=sample){
     saved:new Set(),selected:null,query:'',full:!book.sample&&!book.scans&&!book.pages&&book.edition!=='monographs',onlySaved:false,limit:batch,reading:false};
 }
 
-export function DrugLookup({englishUI,library,setLibrary,goToTdm}){
+export function useLibrary(library,setLibrary){
   const [progress,setProgress]=useState('Đang mở thư viện thuốc…');
-  const [modal,setModal]=useState(false);
   const loading=!library||!!library.code;
   useEffect(()=>{
     if(!loading)return;
-    setModal(false);setProgress('Đang mở thư viện thuốc…');
+    setProgress('Đang mở thư viện thuốc…');
     const controller=new AbortController();
     const {signal}=controller;
     openDefault(library?.code,setProgress,signal).then(book=>{
@@ -41,6 +40,12 @@ export function DrugLookup({englishUI,library,setLibrary,goToTdm}){
     });
     return ()=>controller.abort();
   },[loading,library?.code]);
+  return {loading,progress};
+}
+
+export function DrugLookup({englishUI,library,setLibrary,goToTdm}){
+  const [modal,setModal]=useState(false);
+  const {loading,progress}=useLibrary(library,setLibrary);
   if(loading)return <div className="panel rx-access" role="status">
     <div className="rx-busy"><LoaderCircle size={22}/>{progress}</div>
   </div>;

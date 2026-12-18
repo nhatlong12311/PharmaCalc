@@ -1,14 +1,16 @@
 {
   "name": "pharmadesk-mobile",
-  "version": "0.3.5",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
+    "build:sync": "node scripts/build-sync.mjs",
     "start": "npm run build && node serve.mjs",
     "translate:ocr": "node scripts/translate-ocr.mjs",
     "test": "node --test tests/*.test.js",
     "build:web": "npm run build && node package-web.mjs",
+    "build:aab": "npm run build && node android/build.mjs --bundle",
     "build:apk": "npm run build && node android/build.mjs",
     "build:all": "npm run build:web && node android/build.mjs"
   },

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 138">
+<defs>
+<linearGradient id="skin" x2=".8" y2="1"><stop stop-color="#ffb077"/><stop offset=".54" stop-color="#fb765d"/><stop offset="1" stop-color="#df4053"/></linearGradient>
+<g id="kidney">
+<path d="M70 55C65 28 95 24 78 8 53-11 10 5 5 47S24 105 51 99C75 94 52 75 70 55" transform="translate(0 6)" fill="#ad3952"/>
+<path d="M70 55C65 28 95 24 78 8 53-11 10 5 5 47S24 105 51 99C75 94 52 75 70 55" fill="url(#skin)"/>
+<path d="M19 43Q23 20 44 15" stroke="#ffdeb7" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M60 36Q72 46 66 68Q53 57 60 36" fill="#b44244"/>
+</g></defs>
+<ellipse cx="98" cy="123" rx="77" ry="7" fill="#306ea2" opacity=".19"/>
+<g transform="translate(3 -1) rotate(-8 95 61)" stroke-linecap="round">
+<use href="#kidney" transform="translate(10 29) rotate(-10) scale(.86)"/>
+<use href="#kidney" transform="translate(191 30) rotate(10) scale(-.85 .85)"/>
+<g fill="none" stroke-width="10">
+<path d="M89 19V107M74 66L89 53M90 70L125 61" stroke="#1762ac"/>
+<path d="M108 15V111M76 56L100 47H110L126 53" stroke="#c64b3e"/>
+<path d="M70 70Q81 74 79 94L79 116M129 69Q116 77 119 96L119 116" stroke="#fff0bd" stroke-width="6"/>
+<path d="M89 19V36M108 15V31" stroke="#fff" stroke-width="3" opacity=".55"/>
+</g></g></svg>

@@ -3,11 +3,14 @@
 // ‡ = CL toàn phần trừ CL quả lọc, có thể gồm một phần CL thận tồn dư.
 // inferredDose đánh dấu thuốc có hệ số ở mục 4 nhưng không được mục 5
 // xếp vào nhóm tính liều theo công thức và đích.
+// Only §4 point values for drugs with a modality-specific model are eligible.
+// Keep qualifications on the displayed value. Never parse intervals or case data.
+const pointSc=(scValue,detail='')=>({scValue,sc:scValue+detail});
 export const crrtDrugs={
   meropenem:{
     name:'Meropenem',kind:'model',
     pk:{
-      sc:'0,9 (0,80–0,93)',sa:'Bằng SC',outside:'50 (40–60)',vd:'0,35–0,45 L/kg',
+      ...pointSc('0,9',' (0,80–0,93)'),sa:'Bằng SC',outside:'50 (40–60)',vd:'0,35–0,45 L/kg',
       normal:'Khoảng 200, trong đó phần thận 130–140',
       source:'Jang và Awdishu 2021, Giles 2000, Veiga và Paiva 2018'
     },
@@ -28,7 +31,7 @@ export const crrtDrugs={
   piperacillin:{
     name:'Piperacillin',kind:'model',aliases:'piperacillin-tazobactam pip/tazo',
     pk:{
-      sc:'0,8 (0,23–0,94)',sa:'—',outside:'Khoảng 45‡',vd:'0,31–0,44 L/kg',
+      ...pointSc('0,8',' (0,23–0,94)'),sa:'—',outside:'Khoảng 45‡',vd:'0,31–0,44 L/kg',
       normal:'207–257, trong đó phần thận 140',source:'Veiga và Paiva 2018, Awissi 2015, nhãn FDA'
     },
     regimen:{
@@ -42,7 +45,7 @@ export const crrtDrugs={
   cefepime:{
     name:'Cefepim',kind:'model',aliases:'cefepime',
     pk:{
-      sc:'0,86',sa:'0,78 (CVVHDF) hoặc 0,69 (CVVHD)',outside:'Khoảng 20‡',vd:'0,48–0,55 L/kg',
+      ...pointSc('0,86'),sa:'0,78 (CVVHDF) hoặc 0,69 (CVVHD)',outside:'Khoảng 20‡',vd:'0,48–0,55 L/kg',
       normal:'—',source:'Jang và Awdishu 2021, Malone 2001, Philpott 2019'
     },
     regimen:{
@@ -78,7 +81,7 @@ export const crrtDrugs={
   ceftolozane:{
     name:'Ceftolozan',kind:'model',aliases:'ceftolozane',
     pk:{
-      sc:'0,94',sa:'0,88–0,99',outside:'Khoảng 10',vd:'73 L',normal:'68–112',
+      ...pointSc('0,94'),sa:'0,88–0,99',outside:'Khoảng 10',vd:'73 L',normal:'68–112',
       source:'Sime 2019, Gatti và Pea 2021, Scott 2016'
     },
     note:'Hệ số chỉ áp dụng cho thành phần ceftolozan.'
@@ -99,7 +102,7 @@ export const crrtDrugs={
   vancomycin:{
     name:'Vancomycin',kind:'model',
     pk:{
-      sc:'0,7 (khoảng được báo cáo 0,71–0,89)',sa:'0,66',
+      ...pointSc('0,7',' (khoảng được báo cáo 0,71–0,89)'),sa:'0,66',
       outside:'3,66 + 0,689 × CrCl niệu. Khoảng 14–17‡ là ước tính từ dữ liệu nhóm, không thay thế hoặc cộng vào kết quả hồi quy.',
       vd:'0,4–1,4 L/kg',normal:'Khoảng 68',
       source:'Matzke 1984, Assadoon 2026, Li 2020, Chaijamorn 2011, Joy 1998, Rodvold 1988'
@@ -183,7 +186,7 @@ export const crrtDrugs={
   ciprofloxacin:{
     name:'Ciprofloxacin',kind:'model',inferredDose:true,
     pk:{
-      sc:'0,76',sa:'—',outside:'Chưa có số riêng. Quả lọc chiếm 21–32% của CL toàn phần 10,7–12,2 L/giờ.',
+      ...pointSc('0,76'),sa:'—',outside:'Chưa có số riêng. Quả lọc chiếm 21–32% của CL toàn phần 10,7–12,2 L/giờ.',
       vd:'1,25 L/kg',normal:'—',source:'Roberts DM 2015, Wallis 2001, Roger 2016'
     }
   },
@@ -213,7 +216,7 @@ export const crrtDrugs={
   },
   levetiracetam:{
     name:'Levetiracetam',kind:'model',
-    pk:{sc:'0,90',sa:'0,90',outside:'24,6',vd:'0,56 L/kg',normal:'—',source:'Chaijamorn 2021'}
+    pk:{...pointSc('0,90'),sa:'0,90',outside:'24,6',vd:'0,56 L/kg',normal:'—',source:'Chaijamorn 2021'}
   },
   polymyxin:{
     name:'Polymyxin B',kind:'polymyxin',

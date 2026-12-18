@@ -1,6 +1,6 @@
 // Run from the project root after the web build. External links are handled by the device browser.
 import {execFileSync} from 'node:child_process';
-import {copyFileSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync} from 'node:fs';
+import {openSync, closeSync, copyFileSync, cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync} from 'node:fs';
 import {randomBytes} from 'node:crypto';
 import {join, resolve} from 'node:path';
 import sharp from 'sharp';
@@ -10,16 +10,29 @@ if(!sdk) throw Error('Set ANDROID_HOME to the Android SDK directory.');
 const tools=resolve(sdk,'build-tools/36.0.0');
 const platform=resolve(sdk,'platforms/android-36/android.jar');
 const {version}=JSON.parse(readFileSync('package.json','utf8'));
-const run=(file,args,env={})=>execFileSync(file,args,{stdio:'inherit',env:{...process.env,...env}});
+const bundle=process.argv.includes('--bundle');
+const testBundle=process.env.PHARMA_TEST_BUNDLE==='1';
+const bundletool=process.env.BUNDLETOOL_JAR;
+const {PHARMA_KEYSTORE,PHARMA_KEY_ALIAS,PHARMA_STORE_PASSWORD,PHARMA_KEY_PASSWORD,...buildEnv}=process.env;
+const customSigning=!!(PHARMA_KEYSTORE||PHARMA_KEY_ALIAS||PHARMA_STORE_PASSWORD||PHARMA_KEY_PASSWORD);
+if(bundle){
+  if(!testBundle&&!customSigning)
+    throw Error('Provide your upload key for a release AAB. For local QA only, set PHARMA_TEST_BUNDLE=1.');
+  if(testBundle&&customSigning)
+    throw Error('Unset PHARMA_KEYSTORE and related signing variables before building a test AAB.');
+  if(!bundletool||!existsSync(bundletool))throw Error('Set BUNDLETOOL_JAR to the official bundletool-all JAR.');
+}
+const run=(file,args,env={},cwd)=>execFileSync(file,args,{cwd,stdio:'inherit',env:{...buildEnv,...env}});
 const android=(name,...args)=>run(join(tools,name),args);
+const jarsigner=(args,env)=>run('java',['-m','jdk.jartool/sun.security.tools.jarsigner.Main',...args],env);
 const manifest='android/AndroidManifest.xml';
+const outputDir=process.env.PHARMA_PRIVATE_HTML==='1'?'private-library':'build';
 const standalone=process.env.PHARMA_STANDALONE||
   (process.env.PHARMA_PRIVATE_HTML==='1'?'private-library/PharmaDesk.html':'dist/PharmaDesk.html');
 const minSdk=readFileSync(manifest,'utf8').match(/android:minSdkVersion="(\d+)"/)[1];
 
 function signingKey(){
-  const {PHARMA_KEYSTORE,PHARMA_KEY_ALIAS,PHARMA_STORE_PASSWORD,PHARMA_KEY_PASSWORD}=process.env;
-  if(PHARMA_KEYSTORE || PHARMA_KEY_ALIAS || PHARMA_STORE_PASSWORD || PHARMA_KEY_PASSWORD){
+  if(customSigning){
     if(!PHARMA_KEYSTORE || !PHARMA_KEY_ALIAS || !PHARMA_STORE_PASSWORD)
       throw Error('Provide PHARMA_KEYSTORE, PHARMA_KEY_ALIAS and PHARMA_STORE_PASSWORD together.');
     return {path:PHARMA_KEYSTORE,alias:PHARMA_KEY_ALIAS,store:PHARMA_STORE_PASSWORD,key:PHARMA_KEY_PASSWORD||PHARMA_STORE_PASSWORD};
@@ -38,6 +51,38 @@ function signingKey(){
   return {path,alias,store:password,key:password};
 }
 
+function verifyAsset(file,entry,html){
+  // Avoid buffering a full bilingual handbook through a child process pipe.
+  const extracted=file+'.html';
+  const fd=openSync(extracted,'wx',0o600);
+  try{execFileSync('unzip',['-p',file,entry],{env:buildEnv,stdio:['ignore',fd,'inherit']})}
+  finally{closeSync(fd)}
+  const embedded=readFileSync(extracted);
+  if(!html.equals(embedded))throw Error(file+' does not contain the current standalone HTML.');
+}
+
+function buildBundle(temp,linkArgs,dex,html,{path,alias,store,key}){
+  const proto=join(temp,'proto.apk'), moduleDir=join(temp,'module');
+  const moduleZip=resolve(temp,'base.zip'), unsigned=join(temp,'unsigned.aab'), signed=join(temp,'signed.aab');
+  // An app bundle uses protobuf resources and separate manifest and dex directories.
+  android('aapt2','link','--proto-format','-o',proto,...linkArgs);
+  run('unzip',['-q',proto,'-d',moduleDir]);
+  mkdirSync(join(moduleDir,'manifest'));
+  renameSync(join(moduleDir,'AndroidManifest.xml'),join(moduleDir,'manifest','AndroidManifest.xml'));
+  cpSync(dex,join(moduleDir,'dex'),{recursive:true});
+  run('zip',['-q','-r','-X',moduleZip,'.'],{},moduleDir);
+  run('java',['-jar',bundletool,'build-bundle','--modules='+moduleZip,'--output='+unsigned]);
+  const keystore=['-keystore',path,'-storepass:env','STORE_PASS'];
+  jarsigner([...keystore,'-keypass:env','KEY_PASS','-signedjar',signed,unsigned,alias],
+    {STORE_PASS:store,KEY_PASS:key});
+  jarsigner(['-verify','-strict',...keystore,signed,alias],{STORE_PASS:store});
+  run('java',['-jar',bundletool,'validate','--bundle='+signed]);
+  verifyAsset(signed,'base/assets/PharmaDesk.html',html);
+  const output=join(outputDir,testBundle?'PharmaDesk-test.aab':'PharmaDesk.aab');
+  renameSync(signed,output);
+  console.log(testBundle?'QA only. Do not upload to Google Play.':'Android App Bundle',version,'→',output);
+}
+
 mkdirSync('build',{recursive:true});
 const temp=mkdtempSync('build/android-');
 try {
@@ -49,25 +94,27 @@ try {
   await sharp('public/mark.svg',{density:1200}).resize(256,256)
     .extend({top:88,bottom:88,left:88,right:88,background:'#00000000'}).png().toFile(join(resource,'drawable-xxxhdpi/mark.png'));
   android('aapt2','compile','--dir',resource,'-o',compiled);
-  android('aapt2','link','-I',platform,'--manifest',manifest,'--version-name',version,'-A',assets,'-o',base,compiled);
+  const linkArgs=['-I',platform,'--manifest',manifest,'--version-name',version,'-A',assets,compiled];
+  android('aapt2','link','-o',base,...linkArgs);
   run('java',['-m','jdk.compiler/com.sun.tools.javac.Main','-encoding','UTF-8','-source','8','-target','8','-Xlint:-options',
     '-bootclasspath',platform,'-classpath',join(tools,'core-lambda-stubs.jar'),'-d',classes,'android/src/MainActivity.java']);
   const bytecode=readdirSync(classes,{recursive:true}).filter(f=>f.endsWith('.class')).map(f=>join(classes,f));
   android('d8','--release','--min-api',minSdk,'--lib',platform,'--output',dex,...bytecode);
   run('zip',['-q','-j',base,join(dex,'classes.dex')]);
   android('zipalign','-f','4',base,aligned);
-  const {path,alias,store,key}=signingKey();
+  const signing=signingKey();
+  const {path,alias,store,key}=signing;
   run(join(tools,'apksigner'),['sign','--ks',path,'--ks-key-alias',alias,
     '--ks-pass','env:STORE_PASS','--key-pass','env:KEY_PASS','--v4-signing-enabled','false',
     '--out',apk,aligned],{STORE_PASS:store,KEY_PASS:key});
   android('apksigner','verify','--verbose','--print-certs',apk);
   android('zipalign','-c','4',apk);
   const html=readFileSync(standalone);
-  const embedded=execFileSync('unzip',['-p',apk,'assets/PharmaDesk.html'],{maxBuffer:html.length+1024});
-  if(!html.equals(embedded))throw Error('APK does not contain the current standalone HTML.');
-  const output=process.env.PHARMA_PRIVATE_HTML==='1'?'private-library/PharmaDesk.apk':'build/PharmaDesk.apk';
+  verifyAsset(apk,'assets/PharmaDesk.html',html);
+  const output=join(outputDir,'PharmaDesk.apk');
   renameSync(apk,output);
   console.log('Android',version,'→',output);
+  if(bundle)buildBundle(temp,linkArgs,dex,html,signing);
 } finally {
   rmSync(temp,{recursive:true,force:true});
 }

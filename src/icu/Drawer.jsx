@@ -1,3 +1,4 @@
+import {PinToggle} from '../Pins.jsx';
 import {t} from '../i18n/translate.js';
 import {useLayoutEffect, useRef, useState} from 'react';
 import {Activity,ArrowLeft,BookOpen,Brain,ClipboardList,ListChecks,ShieldCheck,Stethoscope,ChevronDown,ChevronRight,ClipboardCheck,Droplets,FlaskConical,HeartPulse,Pill,Search,SquareFunction,Syringe,Weight,X} from 'lucide-react';
@@ -33,11 +34,11 @@ function Reference({item,query}){
     <Source section={item.section} score={item.score} source={item.source}/>
   </article>
 }
-export function Drawer({onClose,tool,choose,...props}){
+export function Drawer({onClose,tool,choose,category,pins,...props}){
   const ref=useRef(null),body=useRef(null),main=useRef(null);
-  const [query,setQuery]=useState(''),[current,setCurrent]=useState(null);
+  const [query,setQuery]=useState(''),[current,setCurrent]=useState(category||null);
   const [more,setMore]=useState(false);
-  const [scores,setScores]=useState(!!tool?.score);
+  const [scores,setScores]=useState(!!tool?.score||category==='scores');
   const searching=!!query.trim();
   const filtered=searchGroups(query,scores?scoreGroups:searching?undefined:handbookGroups,t);
   const lastPosition=useRef(0);
@@ -55,8 +56,10 @@ export function Drawer({onClose,tool,choose,...props}){
     else onClose();
   }
   useModal(ref);
+
   useLayoutEffect(()=>{
     if(body.current)body.current.scrollTop=tool?0:lastPosition.current;
+    if(!tool&&category&&current===category)body.current?.querySelector('.cat-head[aria-expanded=true]')?.scrollIntoView({block:'start'});
     main.current?.focus({preventScroll:true});
   },[tool,scores]);
   return <dialog className="icu-drawer" aria-labelledby="drawer-title" ref={ref} onCancel={e=>{e.preventDefault();back()}}
@@ -65,6 +68,7 @@ export function Drawer({onClose,tool,choose,...props}){
       <div className="drawer-top">
         {tool||scores?<button className="icon-btn" aria-label={tool&&scores?'Trở lại danh sách thang điểm':'Trở lại sổ tay'} onClick={back}><ArrowLeft size={21}/></button>:<span className="tile"><BookOpen size={21}/></span>}
         <h2 id="drawer-title" ref={main} tabIndex="-1">{scores?'Thang điểm lâm sàng':'Sổ tay ICU'}</h2>
+        {tool&&<PinToggle id={tool.id} pins={pins}/>}
         <button className="icon-btn" aria-label="Đóng sổ tay" onClick={onClose}><X size={22}/></button>
       </div>
       <div className="drawer-content" ref={body}>

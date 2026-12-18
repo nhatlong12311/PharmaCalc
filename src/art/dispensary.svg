@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 212">
+<defs>
+ <linearGradient id="glass" x2="1" y2="0"><stop stop-color="#0e684f"/><stop offset=".37" stop-color="#28aa7d"/><stop offset=".82" stop-color="#0b785a"/><stop offset="1" stop-color="#08523f"/></linearGradient>
+ <linearGradient id="label"><stop stop-color="#fef9de"/><stop offset=".47" stop-color="#fffef1"/><stop offset="1" stop-color="#d1dfbc"/></linearGradient>
+ <linearGradient id="cap"><stop stop-color="#f9fff6"/><stop offset=".32" stop-color="#fff"/><stop offset="1" stop-color="#9ac7b5"/></linearGradient>
+ <linearGradient id="orange" x2="0" y2="1"><stop stop-color="#ffb33d"/><stop offset=".52" stop-color="#ff8725"/><stop offset="1" stop-color="#f35b17"/></linearGradient>
+ <linearGradient id="pill" x2="0" y2="1"><stop stop-color="#fffff4"/><stop offset=".55" stop-color="#fffae4"/><stop offset="1" stop-color="#e3ce9b"/></linearGradient>
+ <g id="tablet"><ellipse rx="21" ry="13" cy="8" fill="#dfac42"/><rect x="-21" width="42" height="8" fill="#ffc350"/><ellipse rx="21" ry="13" fill="#ffe997"/><path d="M-16-8 16 8" stroke="#ebad43" stroke-width="3"/><path d="M-9-10Q1-14 13-8" fill="none" stroke="#fff8cc" stroke-width="2.2" stroke-linecap="round"/></g>
+</defs>
+<ellipse cx="145" cy="187" rx="111" ry="12" fill="#235d37" opacity=".11"/>
+<ellipse cx="156" cy="185" rx="69" ry="8" fill="#235d37" opacity=".12"/>
+<g transform="translate(57,50) rotate(-23 36 54)">
+ <rect width="74" height="112" y="3" rx="11" fill="#3770a6"/>
+ <rect width="74" height="110" rx="11" fill="#94caff"/>
+ <path d="M5 55H68" stroke="#669ade" stroke-dasharray="4 3"/>
+ <g id="blister">
+  <rect x="10" y="9" width="23" height="38" rx="12" fill="#5a96d0"/>
+  <rect x="10" y="7" width="23" height="37" rx="12" fill="#ebf9ff"/>
+  <rect x="13" y="10" width="17" height="31" rx="9" fill="#304e8d"/>
+  <path d="M13 26v-7a8.5 8.5 0 0 1 17 0v7Z" fill="#fcf6cd"/>
+ </g><use href="#blister" x="31"/><use href="#blister" y="54"/><use href="#blister" x="31" y="54"/>
+</g>
+<g transform="rotate(13 155 108)">
+ <rect x="114" y="38" width="89" height="30" rx="8" fill="#074e39"/>
+ <rect x="101" y="54" width="115" height="136" rx="27" fill="url(#glass)"/>
+ <path fill="#063d34" opacity=".45" d="M102 161Q111 182 146 182H182Q207 182 216 163Q216 191 188 191H131Q101 191 102 161Z"/>
+ <path d="M116 84Q116 67 130 66" stroke="#abf3cf" opacity=".44" fill="none" stroke-width="8" stroke-linecap="round"/>
+ <path d="M101 85Q152 91 216 85V159Q164 167 101 159Z" fill="url(#label)"/>
+ <path d="M103 87Q119 90 130 89V162L103 159Z" fill="#fff" opacity=".26"/>
+ <circle cx="156" cy="124" r="28" fill="#188464"/><path d="M156 109V139M141 124H171" stroke="#ffffeb" stroke-width="12" stroke-linecap="round"/>
+ <path d="M133 45h51" stroke="#143e33" opacity=".4" stroke-width="15"/>
+ <rect x="104" y="18" width="109" height="33" rx="9" fill="#92bfa8"/>
+ <rect x="104" y="15" width="109" height="32" rx="9" fill="url(#cap)"/>
+ <path d="M112 25v13m7-13v13m7-13v13m8-13v13m8-13v13m8-13v13m8-13v13m8-13v13m8-13v13m8-13v13m8-13v13m8-13v13m7-13v13" stroke="#749888" stroke-width="2.5" opacity=".35" stroke-linecap="round"/>
+ <path d="M114 17h76" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g transform="translate(24,139) rotate(18 42 19)">
+ <rect width="92" height="39" rx="20" fill="url(#pill)"/><path d="M45 0H20A19.5 19.5 0 1 0 20 39H45Q50 18 45 0" fill="url(#orange)"/>
+ <path d="M12 11Q15 7 22 7H32M56 7H68" stroke="#fff" opacity=".68" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<use href="#tablet" transform="translate(215 167) rotate(-25)"/><use href="#tablet" transform="translate(233 133) rotate(24) scale(.71)"/>
+<circle cx="63" cy="38" r="7" fill="#edf7a9"/><circle cx="249" cy="104" r="4" fill="#fff"/>
+<path d="M25 78h17m-8-9v18M237 46h16m-8-8v16" stroke-width="5" stroke-linecap="round" stroke="#fffce2"/>
+</svg>

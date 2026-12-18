@@ -5,7 +5,7 @@ import {fmt,num,weightTypes,mg,micro} from './calculations.js';
 import {clinicalInputText} from './i18n/locale.js';
 import {bmiBounds,crclRow} from './icu/renal.js';
 import {reading} from './icu/reading.js';
-import kidneys from './kidneys.png';
+import kidneys from './art/nephron.svg';
 
 export function WeightHelp(){
   return <>

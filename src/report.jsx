@@ -1,6 +1,7 @@
+import assay from './art/assay.svg';
 import {locale} from './i18n/locale.js';
 import { useRef, useEffect, useLayoutEffect } from 'react';
-import { Activity, ChartSpline, ChevronDown, CircleAlert, ListFilter } from 'lucide-react';
+import { Activity, ChevronDown, CircleAlert, ListFilter } from 'lucide-react';
 import { useForm, Heading } from './parts.jsx';
 import { drugs, titles, fmt } from './calculations.js';
 import { drawChart } from './chart.js';
@@ -101,7 +102,11 @@ function AmgTwo(){
   const rows=[row(opts,'Liều (mg)','dose'),row(opts,'Khoảng cách liều (giờ)','tau'),row(opts,'Thời gian truyền (giờ)','tinf'),
     row(opts,'Cmax (mg/L)',o=>flagged(o.cmax,rangeFlag(o.cmax,...t.peak))),row(opts,'Cmin (mg/L)',o=>flagged(o.cmin,o.cmin>=t.low?'high':'ok')),row(opts,'AUC₂₄ (mg·h/L)','auc24',1),
     row(opts,'AUC₂₄/MIC',o=>fmt(o.auc24/m,1)),row(opts,'Cmax/MIC',o=>fmt(o.cmax/m,1))];
-  if(once)rows.push(row(opts,'Khoảng không thuốc (giờ)',o=>o.dfp[drug]>0?fmt(o.dfp[drug],1):'Không có'));
+  if(once){
+    // Original PharmaDesk UI 810388a, lines 1561–62. These summarize the regimen.
+    for(const metric of rows.slice(-3))metric[1]='—';
+    rows.push(row(opts,'Khoảng không thuốc (giờ)',o=>o.dfp[drug]>0?fmt(o.dfp[drug],1):'Không có'));
+  }
   const foot='Cmax đối chiếu '+t.peak.join('–')+' mg/L, Cmin < '+t.low+' mg/L.'+(once?' AUC₂₄/MIC '+t.auc+'. Cmax/MIC > 10. Cột đầu là liều đầu tiên, cột sau là trạng thái ổn định.':'');
   return <><Compare title={drugs[drug]+' · Hai nồng độ'} columns={[once?'Liều đầu':'Hiện tại',p.manual?'Liều mới':'Ổn định'].slice(0,opts.length)} rows={rows} foot={foot}/>
     {r.target&&<div className="panel estimates"><h3>Ước tính theo mục tiêu đã nhập</h3>
@@ -204,7 +209,7 @@ export function TdmReport(){
   const Report={'v-emp':VancoStart,'v-2':VancoTwo,'a-start':AmgStart,'a-once':AmgTwo,'a-trad':AmgTwo}[mode];
   if(!r)return <div className="result-stack">
     <div className="awaiting panel">
-      <span className="illustrated"><ChartSpline size={33}/></span><h2>{drugs[drug]} · {titles[mode]}</h2>
+      <span className="illustrated"><img src={assay} alt=""/></span><h2>{drugs[drug]} · {titles[mode]}</h2>
       <p>Nhập thông số và chọn <b>Tính TDM</b> để xem AUC và biểu đồ nồng độ theo thời gian.</p>
     </div>
     <Guidance/>

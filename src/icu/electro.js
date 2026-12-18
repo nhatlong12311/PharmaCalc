@@ -267,11 +267,10 @@ const tools = [
     fields:[field('kcl','Lượng KCl đã dùng','mEq')],
     example:{kcl:10},
     compute:p => ({rows:[
-      ['Mức tăng K⁺ ước tính',p.kcl / 10 * 0.1,'mEq/L',2],
-      ['Ngoại suy theo trung vị',p.kcl / 10 * 0.05,'mEq/L',2]
+      ['Mức tăng K⁺ ước tính',p.kcl / 10 * 0.1,'mEq/L',2]
     ],warnings:['Đáp ứng từng người có thể khác xa ước tính. Đối chiếu kali máu đo lại, không suy ngược liều bù.']}),
     formulas:['Mức tăng K⁺ ước tính (mEq/L) = lượng KCl (mEq) / 10 × 0,1'],
-    notes:['Mức tăng trung vị ghi nhận trong sổ tay là 0,05 mEq/L mỗi 10 mEq KCl. Ngoại suy tuyến tính chỉ để tham khảo.']
+    notes:['Với 10 mEq KCl, sổ tay ghi nhận mức tăng K⁺ trung vị là 0,05 mEq/L. Đây là số liệu quan sát ở mốc này.']
   },
   {
     id:'magnesium', title:'Quy đổi magnesi sulfat', keywords:'magnesi MgSO4 MgSO₄ mmol mEq magnesium',
@@ -279,11 +278,10 @@ const tools = [
     example:{mgso4:1},
     compute:p => ({rows:[
       ['Mg²⁺ quy đổi',p.mgso4 * 8.12,'mEq',2],
-      ['Lượng Mg²⁺',p.mgso4 * 8.12 / 2,'mmol',2],
-      ['Ngoại suy mức tăng Mg máu',p.mgso4 * 0.15,mg,2]
+      ['Lượng Mg²⁺',p.mgso4 * 8.12 / 2,'mmol',2]
     ],warnings:['Kiểm tra hàm lượng trên nhãn chế phẩm. Mức tăng magnesi máu thực tế cần xác nhận bằng xét nghiệm.']}),
     formulas:['1 g MgSO₄ theo sổ tay tương ứng 8,12 mEq Mg²⁺, xấp xỉ 4 mmol. Mg²⁺ có hóa trị 2 nên số mmol = số mEq / 2.'],
-    notes:['Sổ tay ghi nhận mức tăng trung vị 0,15 mg/dL với 1 g MgSO₄ ở ICU. Ngoại suy tuyến tính chỉ để tham khảo.']
+    notes:['Với 1 g MgSO₄ ở ICU, sổ tay ghi nhận mức tăng magnesi máu trung vị là 0,15 mg/dL. Đây là số liệu quan sát ở mốc này.']
   }
 ]
 

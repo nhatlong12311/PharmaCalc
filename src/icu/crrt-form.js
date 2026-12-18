@@ -1,7 +1,7 @@
-import {locale} from '../i18n/locale.js';
+import {locale,presetValues} from '../i18n/locale.js';
 import colistin from './colistin.js';
 import pk from './pk.js';
-import {evaluate,visibleFields} from './core.js';
+import {activeValues,evaluate,visibleFields} from './core.js';
 import {estimateCrrt} from './crrt.js';
 import {circuitReadings} from './crrt-flow.js';
 import {doseReadings} from './crrt-dose.js';
@@ -110,22 +110,60 @@ const fields=[
   ...vancomycinExtras
 ];
 
+// UI only. evaluate() still requires each visible coefficient explicitly.
+const referenceSc=p=>hasSC(p)&&p.scSource==='input'&&crrtDrugs[p.drug]?.pk?.scValue;
+const decimal=value=>Number(String(value).replace(',','.'));
+function validExampleSA(p){
+  // §7 gives meropenem SA = SC at the example flow. Do not carry that
+  // estimate over to a different SC or beyond the stated Qd limit.
+  return p.drug==='meropenem'&&p.scSource!=='binding'&&
+    (p.modality==='cvvhd'||decimal(p.sc)===decimal(crrtDrugs.meropenem.pk.scValue))&&
+    /^\d+$/.test(String(p.dialysate).trim())&&Number(p.dialysate)>0&&Number(p.dialysate)<=2000;
+}
+export function updateCrrtInputs(previous,diff){
+  if('drug' in diff)return activeValues({fields},{drug:diff.drug});
+  const next={...previous,...diff};
+  if('modality' in diff&&diff.modality!==previous.modality){
+    // SA may differ between CVVHD and CVVHDF even for the same drug.
+    delete next.sa;
+    next.saSource='input';
+  }
+  const p=activeValues({fields},next);
+  if('sc' in diff||p.sc==null)delete p.tableSc;
+  const point=referenceSc(p);
+  // Clearing a prefilled field intentionally leaves an empty string.
+  if(point&&p.sc==null){
+    p.sc=presetValues({sc:point}).sc;
+    p.tableSc=true;
+  }
+  if('sa' in diff&&!diff.exampleSa)delete p.exampleSa;
+  if(p.exampleSa&&(p.sa==null||!validExampleSA(p))){
+    delete p.sa;
+    delete p.exampleSa;
+  }
+  return p;
+}
+
 // Only offer explicitly stated point values, never infer means of ranges,
 // indexed CL or the extrarenal component of a clearance marked ‡.
 export function suggestedValues(p){
   const data={
-    meropenem:{sc:0.9,sa:0.9,outside:50,normal:200,renalNormal:140,fe:0.7},
-    imipenem:{normal:230},piperacillin:{sc:0.8,renalNormal:140},
-    cefepime:{sc:0.86,sa:p.modality==='cvvhd'?0.69:0.78},
-    ceftazidime:{normal:168},ceftolozane:{sc:0.94,outside:10},
-    vancomycin:{sc:0.7,sa:0.66,normal:68},levofloxacin:{sa:0.76},
-    ciprofloxacin:{sc:0.76},ganciclovir:{normal:246},
-    levetiracetam:{sc:0.9,sa:0.9,outside:24.6}
+    meropenem:{sa:0.9,outside:50,normal:200,renalNormal:140,fe:0.7},
+    imipenem:{normal:230},piperacillin:{renalNormal:140},
+    cefepime:{sa:p.modality==='cvvhd'?0.69:0.78},
+    ceftazidime:{normal:168},ceftolozane:{outside:10},
+    vancomycin:{sa:0.66,normal:68},levofloxacin:{sa:0.76},
+    ciprofloxacin:{},ganciclovir:{normal:246},
+    levetiracetam:{sa:0.9,outside:24.6}
   }[p.drug];
   if(!data)return {};
+  const point=referenceSc(p);
+  if(point)data.sc=point;
+  const sampleSc=p.sc==null||p.sc===''?point:p.sc;
+  if(p.drug==='meropenem'&&p.dialysate!=null&&!validExampleSA({...p,sc:sampleSc}))delete data.sa;
   // §7 uses SA = SC. An edited SC no longer supports that example's SA.
   if(p.drug==='meropenem'&&p.modality==='cvvhdf'){
-    const edited=value=>value!=null&&value!==''&&Number(String(value).replace(',','.'))!==0.9;
+    const edited=value=>value!=null&&value!==''&&decimal(value)!==decimal(crrtDrugs.meropenem.pk.scValue);
     if(p.scSource==='binding'||edited(p.sc))delete data.sa;
     if(edited(p.sa))delete data.sc;
   }
@@ -140,7 +178,7 @@ const example={drug:'model',flowMode:'direct',effluent:2100,hours:24,weight:80,d
 // Worked example, §7. No pre-filled prescriptions or targets on drug selection.
 export const meropenemExample={drug:'meropenem',modality:'cvvhdf',goal:'css',css:8,weight:80,
   blood:180,hct:30,preFlow:1000,postFlow:0,dialysate:1000,net:100,hours:24,
-  renal:'known',crcl:15.6,renalBasis:'fe',fe:0.7,normal:200,outside:50,sc:0.9,sa:0.9};
+  renal:'known',crcl:15.6,renalBasis:'fe',fe:0.7,normal:200,outside:50,sc:0.9,sa:0.9,exampleSa:true};
 export function crrtExample(drug,values){
   // §2.5 illustrates the convective component only.
   if(drug==='circuit')return {drug,modality:'cvvh',blood:180,hct:30,preFlow:1000,postFlow:0,net:100,circuitSc:0.9,hours:24};

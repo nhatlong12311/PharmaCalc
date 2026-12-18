@@ -2,7 +2,17 @@
 
 Bản thử nghiệm tiếng Việt và tiếng Anh cho nhân viên y tế, dùng dữ liệu mô phỏng của người lớn. Chưa được thẩm định lâm sàng. Không dùng kết quả làm căn cứ duy nhất để kê đơn, chỉnh liều hay đánh giá chức năng thận.
 
-Thanh chính có bốn công cụ **Tính CrCl**, **TDM thuốc**, **Liều Colistin** và **Tra thuốc**. Mở **☰** bên trái tên ứng dụng để vào **Sổ tay ICU**, tìm theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
+## PharmaCalc 0.4.0 · Đồng bộ công cụ nhanh
+
+Trang chủ có ô tra thuốc, hai thẻ CrCl và TDM, cùng danh sách công cụ nhanh. Nút **+** tìm công thức và mở thẳng công cụ. Chọn **Sổ tay ICU** trên thanh dưới để tra theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
+
+Trong **Công cụ nhanh**, chọn **Ghim & sắp xếp** rồi **Ghim thêm** để tìm và chọn nhiều công cụ. Có thể ghim ngay khi đang tra trong Sổ tay ICU. Kéo nút sáu chấm, chạm để chọn vị trí hoặc dùng phím ↑, ↓, Home, End. Để bỏ ghim, chọn dấu trừ trong chế độ sắp xếp. **Khôi phục mặc định** đưa danh sách về sáu mục ban đầu. Khi dùng ẩn danh, danh sách ghim lưu trên thiết bị.
+
+Trên [bản web hỗ trợ đồng bộ](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/), chọn **Đăng nhập ChatGPT để đồng bộ** trên thiết bị có ghim cũ trước. Sau khi hiện **Đã đồng bộ**, đăng nhập cùng tài khoản trên máy khác. Nếu có thay đổi đồng thời, chọn giữ bản trên máy hoặc bản trên tài khoản. Hệ thống chỉ đồng bộ thứ tự mã công cụ, không đồng bộ biểu mẫu, ca bệnh hay kết quả. [Chính sách quyền riêng tư](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/privacy).
+
+APK chạy ngoại tuyến. Chọn **Đồng bộ qua trình duyệt** rồi chọn lưu ghim của điện thoại vào tài khoản hoặc lấy ghim từ tài khoản. Mỗi lần chuyển cần xác nhận trong trình duyệt. Liên kết quay lại ứng dụng chỉ có hiệu lực một lần, trong 15 phút. Bản HTML độc lập lưu ghim cục bộ.
+
+[Hướng dẫn tạo APK và AAB cho Google Play](android/README-release.md). Phiên bản này giữ nguyên mã gói và tăng versionCode từ 8 lên 9.
 
 [Xem báo cáo đối chiếu công thức với 5 sổ tay](KIEM-TRA-CONG-THUC.md) để kiểm tra từng ví dụ, các điểm chưa rõ và danh sách biểu mẫu đã thử.
 
@@ -18,11 +28,11 @@ Nếu chỉ thấy 8 thuốc DailyMed hoặc thông báo chưa mở được th�
 - Trong Safari trên iPhone, chọn Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn ⋮ → Thêm vào màn hình chính.
 - Sau khi trình duyệt lưu xong tài nguyên của bản web, có thể mở lại ứng dụng khi mất mạng nếu trình duyệt hỗ trợ service worker và bộ nhớ đệm chưa bị xóa. Khi ngoại tuyến, ứng dụng dùng phiên bản được lưu gần nhất. Kết nối mạng và tải lại để nhận bản mới.
 - Chọn **Dùng ví dụ** rồi nhấn nút tính để kiểm tra. Chọn **Đặt lại** trước khi nhập một ca khác. Khi thay đổi phương thức lọc hoặc cách tính, hãy kiểm tra lại các trường đang hiển thị. Nút Đặt lại chỉ xóa biểu mẫu hiện hành.
-- Ứng dụng không yêu cầu thông tin định danh. Các giá trị nhập và lịch sử tối đa 15 phép tính được giữ trong bộ nhớ của trang. Tải lại trang sẽ xóa chúng. Nếu dùng Sao chép, nội dung đã sao chép thuộc bộ nhớ tạm của thiết bị, không bị xóa khi tải lại. Máy chủ chỉ cung cấp tệp tĩnh.
+- Ứng dụng không yêu cầu thông tin định danh. Các giá trị nhập và lịch sử tối đa 15 phép tính được giữ trong bộ nhớ của trang. Tải lại trang sẽ xóa chúng. Nếu dùng Sao chép, nội dung đã sao chép thuộc bộ nhớ tạm của thiết bị, không bị xóa khi tải lại. Bản web có đồng bộ sử dụng đăng nhập của Sites và D1 cho danh sách ghim.
 
 ## Tra thuốc
 
-PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn trực tiếp `#crcl`, `#tdm`, `#colistin` và `#drugs` vẫn hoạt động.
+Bản thử mở **Trang chủ** khi vào ứng dụng. Các đường dẫn trực tiếp `#crcl`, `#tdm`, `#colistin` và `#drugs` vẫn hoạt động.
 
 - **Dùng tệp trên thiết bị** · Vào **Tra thuốc → Thư viện → Chọn tệp sách**, chọn ZIP chứa `book.json` hoặc tệp JSON đã giải nén, kiểm tra số mục và chọn **Dùng thư viện này**. Không cần khóa hoặc mã kích hoạt. Nếu muốn, tích chọn lưu sách trong trình duyệt. Chỉ lưu trên thiết bị riêng. Việc nhập diễn ra cục bộ.
 - **Thư viện có sẵn** · Ở **Tra thuốc → Thư viện**, chọn **Tải thư viện Anh – Việt · ZIP**, **Xuất JSON**, **Tải CSV, SQLite và TXT · ZIP** hoặc **Tải ứng dụng ngoại tuyến**. Tệp dữ liệu không có mật khẩu. Bản HTML ngoại tuyến kèm đủ chuyên luận và các công cụ, chỉ giải nén nhóm thuốc đang đọc. Việc truy cập công khai không thay đổi bản quyền tài liệu.
@@ -42,6 +52,10 @@ PharmaDesk mở **Tra thuốc** khi vào ứng dụng. Các đường dẫn tr�
 PharmaDesk chỉ mở [trang chủ OpenEvidence](https://www.openevidence.com/) khi bạn bấm liên kết. Đường dẫn không kèm thông tin thuốc, dữ liệu người bệnh, nội dung biểu mẫu hay câu hỏi. Nội dung nhập trên OpenEvidence chịu sự điều chỉnh của chính sách dịch vụ đó.
 
 Nếu OpenEvidence báo lỗi kiểm tra bảo mật, hãy thử mở trang chủ trực tiếp bằng Chrome hoặc Safari đã cập nhật. Kiểm tra cài đặt chặn nội dung dành riêng cho tên miền này. Nếu lỗi vẫn xảy ra, chọn **Report issue** trên trang OpenEvidence hoặc liên hệ help@openevidence.com.
+
+### Đóng gói bản thử từ dữ liệu công khai phiên bản 0.3.5
+
+Chạy `npm ci`, `npm run build`, rồi `python3 scripts/build-trial.py <thư-mục-nguồn>`. Dùng `pharmapub.html` và `pharmalib.html` tương ứng trang portfolio và tệp `day-du.html` của phiên bản này. Thư mục con `pharmadl/` chứa tệp `<sha256>.<i>.bin` của hai bản xuất có trong trường archive và extra của chỉ mục công khai. Tập lệnh chỉ đọc dữ liệu, kiểm tra SHA-256 của danh mục, các nhóm và tệp xuất, rồi ghi vào `build/trial/`. Dùng nội dung thư mục này làm `dist/` trong gói triển khai. Giữ dữ liệu thô ngoài Git. Khi thay phiên bản thư viện, dùng quy trình tạo bản web bên dưới rồi đối chiếu lại bản ghi trước khi đổi mã băm.
 
 ### Tạo bản web đọc ZIP không mã hóa
 
@@ -184,7 +198,7 @@ Dựa trên mục 6.1 của *Sổ tay công thức dược lâm sàng ICU ngư�
 
 ## Sổ tay ICU
 
-Mở **☰** để vào sổ tay. **Liều thuốc khi CRRT** và **Thang điểm lâm sàng** nằm đầu danh sách, tiếp đến là sáu nhóm thực hành và bảng kiểm đi buồng. Ngoài phần thang điểm, có 22 công cụ tính trong danh sách thường dùng. Chọn **Xem thêm** trong từng nhóm hoặc tìm kiếm để truy cập 16 công cụ còn lại. Những phép tính dược động học cơ bản như hằng số thải trừ, liều nạp theo thể tích phân bố và ngoại suy nồng độ đã được ẩn khỏi giao diện. Liều nạp theo phác đồ cụ thể và các cảnh báo an toàn vẫn hiển thị.
+Mở **Sổ tay ICU** để vào sổ tay. **Liều thuốc khi CRRT** và **Thang điểm lâm sàng** nằm đầu danh sách, tiếp đến là sáu nhóm thực hành và bảng kiểm đi buồng. Ngoài phần thang điểm, có 22 công cụ tính trong danh sách thường dùng. Chọn **Xem thêm** trong từng nhóm hoặc tìm kiếm để truy cập 16 công cụ còn lại. Những phép tính dược động học cơ bản như hằng số thải trừ, liều nạp theo thể tích phân bố và ngoại suy nồng độ đã được ẩn khỏi giao diện. Liều nạp theo phác đồ cụ thể và các cảnh báo an toàn vẫn hiển thị.
 
 Sau khi tính, các biểu mẫu trong sổ tay có ít nhất năm trường sẽ thu gọn. Nhấn **Xem và sửa thông số** hoặc **Xem và sửa tiêu chí** để kiểm tra lại. Thay đổi đầu vào sẽ xóa kết quả cũ. Cảnh báo nằm ngoài phần thông số chi tiết.
 
@@ -196,7 +210,7 @@ Chọn riêng **NEE Goradia**, **NEE Kotani** hoặc **VIS**. Vasopressin nhập
 
 ### Thang điểm lâm sàng
 
-Mở **☰ → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang trong ô tìm kiếm của sổ tay. Có 40 biểu mẫu và 17 mục tra cứu, dựa trên *Sổ tay thang điểm lâm sàng cho dược sĩ hồi sức (ICU)*.
+Mở **Sổ tay ICU → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang trong ô tìm kiếm của sổ tay. Có 40 biểu mẫu và 17 mục tra cứu, dựa trên *Sổ tay thang điểm lâm sàng cho dược sĩ hồi sức (ICU)*.
 
 - **Chấm gì, khi nào?** gợi ý các đánh giá hằng ngày và theo tình huống. Các nhóm bên dưới gồm an thần, ý thức, đau và sảng, suy tạng, tim mạch, dự phòng và đánh giá theo tình huống.
 - Trả lời đủ các mục bắt buộc. Ô chưa chọn không được tính là 0. Ví dụ, khi đặt ống và không đánh giá được lời nói, chọn **VT** để ghi các thành phần Glasgow. Khi đó biểu mẫu không tính tổng GCS hoặc GCS-P.
@@ -205,7 +219,7 @@ Mở **☰ → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang tr
 
 ### Liều thuốc khi CRRT
 
-Trong **☰ → Liều thuốc khi CRRT**, tìm tên hoạt chất hoặc mở danh mục 24 thuốc và nhóm thuốc. Dữ liệu lấy từ *Tính liều thuốc trong CRRT – công thức, bảng hệ số và mẫu nhập thông số* (mục 1–9) và *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Chọn **Hệ số** để tra 20 mục thông số dược động học hoặc **Liều công bố** để đối chiếu 16 phác đồ. Có thể tìm theo tên thuốc trong từng mục. Các giá trị điển hình và phác đồ trích dẫn chưa được thẩm định độc lập với từng nghiên cứu gốc. Chỉ dùng dữ liệu mô phỏng.
+Trong **Sổ tay ICU → Liều thuốc khi CRRT**, tìm tên hoạt chất hoặc mở danh mục 24 thuốc và nhóm thuốc. Dữ liệu lấy từ *Tính liều thuốc trong CRRT – công thức, bảng hệ số và mẫu nhập thông số* (mục 1–9) và *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Chọn **Hệ số** để tra 20 mục thông số dược động học hoặc **Liều công bố** để đối chiếu 16 phác đồ. Có thể tìm theo tên thuốc trong từng mục. Các giá trị điển hình và phác đồ trích dẫn chưa được thẩm định độc lập với từng nghiên cứu gốc. Chỉ dùng dữ liệu mô phỏng.
 
 | Lựa chọn | Cách dùng |
 | --- | --- |
@@ -231,7 +245,7 @@ Trong **Chọn thuốc**, mở **Thông số máy và FF** để tính phân su�
 1. Chọn mục tiêu phù hợp. Css dành cho truyền liên tục. AUC là AUC toàn phần trong 24 giờ (mg·giờ/L), khác với AUC/MIC. Khi tính theo tỷ lệ CL, nhập tổng liều duy trì lúc chức năng thận bình thường theo đúng chỉ định.
 2. Chọn CVVH, CVVHD hoặc CVVHDF. Nhập Qb theo mL/phút, Hct theo phần trăm, các dòng dịch theo mL/giờ khi máy chạy. Cần Qb và Hct khi bù trước màng hoặc để tính FF. Nhập 1000 cho 1 L/giờ và 0 cho dòng dịch không sử dụng. Hệ số pha loãng chỉ tác động lên phần đối lưu. Thời gian chạy chỉ điều chỉnh CL qua quả lọc. Nếu có cân nặng, kết quả chi tiết có thêm liều lọc trung bình.
 3. Dùng CrCl niệu đo được hoặc tính từ mẫu nước tiểu có thời gian thu xác định. Chỉ chọn vô niệu khi đã xác nhận. CL thận tồn dư được ước tính theo CrCl tham chiếu 120 mL/phút. Nếu dùng phương trình Matzke cho vancomycin, không cộng thêm phần thận lần nữa.
-4. Xem **Bảng hệ số của thuốc**. Nút điền hệ số chỉ điền ô trống có giá trị cụ thể trong tài liệu hoặc ví dụ mục 7. Không tự chọn trung điểm của khoảng, CL chuẩn hóa theo diện tích da hay CL suy ra bằng phép trừ (‡). Khi thiếu SA, chỉ có thể chọn giả định SA = SC ở Qd ≤ 2000 mL/giờ. Khi thiếu SC, có thể ước tính từ tỷ lệ gắn protein. Các giả định này xuất hiện cùng kết quả.
+4. Xem **Bảng hệ số của thuốc**. Bản thử tự điền SC khi mô hình theo phương thức cần SC và bảng mục 4 cho giá trị điểm. Số tự điền có nhãn nguồn, cho phép sửa hoặc xóa. Không dùng mặc định này ở mô hình vancomycin riêng. Nút điền hệ số chỉ điền ô trống có giá trị cụ thể trong tài liệu hoặc ví dụ mục 7. Không tự chọn trung điểm của khoảng, CL chuẩn hóa theo diện tích da hay CL suy ra bằng phép trừ (‡). Khi thiếu SA, chỉ có thể chọn giả định SA = SC ở Qd ≤ 2000 mL/giờ. Khi thiếu SC, có thể ước tính từ tỷ lệ gắn protein. Các giả định này xuất hiện cùng kết quả.
 5. Liều nạp ước tính riêng bằng nồng độ đích nhân Vd (L). Nếu nhập Vd theo L/kg cần thêm cân nặng. Không nhân liều nạp hoặc phác đồ tra cứu với tỷ lệ CL. Ghi chú về chỉ định, MIC, phác đồ đang dùng, màng lọc và mẫu TDM chỉ để đối chiếu trong phiên làm việc.
 6. Mở **Thông số chi tiết** để xem Qp, Quf, FF, hệ số pha loãng, các thành phần thanh thải và đích đã dùng. Đối chiếu lại nồng độ thuốc, thời điểm lấy mẫu và quy trình tại cơ sở. Không suy ra liều mỗi lần, khoảng cách liều hay thời gian truyền từ tổng liều ngày. Bảng khi máy ngừng đúng 6 giờ là mức tối đa có thể giữ nguyên trong mô phỏng, không dùng để lập phác đồ.
 
@@ -239,7 +253,7 @@ Trong **Chọn thuốc**, mở **Thông số máy và FF** để tính phân su�
 
 #### Vancomycin khi CRRT
 
-Mở **☰ → Liều thuốc khi CRRT → Vancomycin** để ước tính thanh thải theo CVVH, CVVHD hoặc CVVHDF và mô phỏng liều duy trì theo AUC₂₄ hoặc tỷ lệ CL. Ô ghi chú mẫu TDM trong mô hình này chỉ lưu thông tin để đối chiếu.
+Mở **Sổ tay ICU → Liều thuốc khi CRRT → Vancomycin** để ước tính thanh thải theo CVVH, CVVHD hoặc CVVHDF và mô phỏng liều duy trì theo AUC₂₄ hoặc tỷ lệ CL. Ô ghi chú mẫu TDM trong mô hình này chỉ lưu thông tin để đối chiếu.
 
 Nhấn **Liều và TDM vancomycin** để mở biểu mẫu riêng cho vancomycin tĩnh mạch. Chọn **Truyền liên tục** hoặc **Truyền ngắt quãng**, sau đó chọn tình huống. Nút **Dùng ví dụ** điền dữ liệu mô phỏng cho lựa chọn hiện tại. Khi đổi cách truyền hoặc tình huống, ứng dụng xóa dữ liệu của biểu mẫu này để tránh dùng lại thông số cũ.
 
@@ -287,6 +301,10 @@ npm start
 ```
 
 `npm start` tạo lại dist và chạy máy chủ tĩnh cổng 3000. Biến môi trường PORT cho phép đổi cổng. Chỉ cần `npm run build` để tạo tệp web tĩnh. Ứng dụng không cần cơ sở dữ liệu hoặc máy chủ tính liều.
+
+### Bản có đồng bộ trên Sites
+
+Dùng Node.js 24 để chạy kiểm thử SQLite. Chạy `npm run build`, `npm run build:sync` và `python3 scripts/build-trial.py /duong/dan/du-lieu` với hai bản xuất công khai đã kiểm tra và thư mục `pharmadl`. Khi xuất bản, đưa nội dung `build/trial` vào `dist/client`, giữ `dist/server/index.js`, `drizzle` và cấu hình Sites có D1 với tên DB. Đăng nhập qua Sites là tùy chọn. Máy chủ chỉ dùng mã người dùng do nền tảng xác thực. Các bản tĩnh không kích hoạt API này.
 
 ### Đóng gói web và Android
 

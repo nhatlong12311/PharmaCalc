@@ -17,6 +17,7 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 import android.widget.Toast;
+import org.json.JSONObject;
 
 /** The local app always stays offline. Approved links open in the system browser. */
 @SuppressWarnings("deprecation")
@@ -24,7 +25,11 @@ public final class MainActivity extends Activity {
     private static final String APP = "file:///android_asset/PharmaDesk.html";
     private static final String PAPER = "https://pubmed.ncbi.nlm.nih.gov/1244564/";
     private static final String OPEN_EVIDENCE = "https://www.openevidence.com/";
+    private static final String SYNC = "https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#android-pins=";
     private WebView page;
+    private boolean ready;
+    private String reply;
+
 
     @Override protected void onCreate(Bundle state) {
         super.onCreate(state);
@@ -61,19 +66,59 @@ public final class MainActivity extends Activity {
         settings.setDisplayZoomControls(false);
         page.setWebChromeClient(new WebChromeClient());
         page.setWebViewClient(new WebViewClient() {
+            @Override public void onPageFinished(WebView view, String url) {
+                if (APP.equals(Uri.parse(url).buildUpon().fragment(null).build().toString())) {
+                    ready = true;
+                    deliverReply();
+                }
+            }
             @Override public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
                 if (APP.equals(uri.buildUpon().fragment(null).build().toString())) return false;
                 if (request.isForMainFrame() && request.hasGesture()) {
                     if (OPEN_EVIDENCE.equals(uri.toString())) openBrowser(OPEN_EVIDENCE);
                     else if (PAPER.equals(uri.toString())) openBrowser(PAPER);
+                    else if (uri.toString().startsWith(SYNC)) {
+                        String payload = uri.toString().substring(SYNC.length());
+                        if (validPayload(payload)) openBrowser(SYNC + payload);
+                    }
                 }
                 return true;
             }
         });
         root.addView(page);
         setContentView(root);
+        receive(getIntent());
         page.loadUrl(APP);
+    }
+
+    private static boolean validPayload(String value) {
+        return value.length() <= 1800 && value.matches("[0-9a-f]{32}\\.[a-z0-9,-]*");
+    }
+
+    // The return path contains only a one-time nonce and an allowlisted order.
+    // No login cookies, account IDs, or authentication tokens cross into the APK.
+    @Override protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        receive(intent);
+    }
+
+    private void receive(Intent intent) {
+        if (intent == null || !Intent.ACTION_VIEW.equals(intent.getAction())) return;
+        Uri uri = intent.getData();
+        if (uri == null || !"pharmacalcpins".equals(uri.getScheme())
+                || !"transfer".equals(uri.getAuthority()) || uri.getPathSegments().size() != 1) return;
+        String data = uri.getPathSegments().get(0);
+        if (!validPayload(data)) return;
+        reply = data;
+        deliverReply();
+    }
+
+    private void deliverReply() {
+        if (!ready || reply == null || page == null) return;
+        String value = JSONObject.quote(reply);
+        reply = null;
+        page.evaluateJavascript("window.__pharmaPinReply=" + value + ";window.dispatchEvent(new Event('pharmacalc-pins'))", null);
     }
 
     private void openBrowser(String destination) {

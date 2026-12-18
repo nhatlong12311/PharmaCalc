@@ -128,9 +128,13 @@ test('FENa, FEUrê · Creatinin cùng đơn vị và khác đơn vị, chia cho 
   assert.equal(reading(run('fena',{na:140,naUrine:55.99,...mixed}).rows[0]),'<1')
   assert.equal(reading(run('feurea',{ureaBloodSI:10,ureaUrineSI:140.01,...mixed}).rows[0]),'>35')
 })
-test('KCl và MgSO₄ · Chỉ ước tính xuôi theo lượng đã biết', () => {
-  assert.deepEqual(run('potassium').rows.map(r=>r[1]),[0.1,0.05])
-  assert.deepEqual(run('magnesium').rows.map(r=>r[1]),[8.12,4.06,0.15])
-  near(value('magnesium',{mgso4:'0,5'}),4.06)
+test('KCl và MgSO₄ · giữ các mốc quan sát trong ghi chú, không ngoại suy từ trung vị', () => {
+  assert.match(byId.get('potassium').notes.join(' '), /10 mEq KCl.*0,05 mEq\/L/)
+  assert.match(byId.get('magnesium').notes.join(' '), /1 g MgSO₄.*0,15 mg\/dL/)
+  assert.deepEqual(run('potassium').rows.map(r=>r[1]),[0.1])
+  assert.deepEqual(run('potassium',{kcl:20}).rows.map(r=>r[1]),[0.2])
+  assert.deepEqual(run('magnesium').rows.map(r=>r[1]),[8.12,4.06])
+  assert.deepEqual(run('magnesium',{mgso4:'0,5'}).rows.map(r=>r[1]),[4.06,2.03])
   assert.throws(()=>run('potassium',{kcl:-10}))
+  assert.throws(()=>run('magnesium',{mgso4:-1}))
 })

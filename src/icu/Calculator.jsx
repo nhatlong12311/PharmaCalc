@@ -6,7 +6,7 @@ import { Form, Field, FormHeader, Select, Submit, Heading, useForm } from '../pa
 import { initialValues, activeValues, visibleFields, evaluate } from './core.js';
 import { sources } from './references.js';
 import { CrrtFields, CrrtNotes } from './Crrt.jsx';
-import { crrtExample, detailed, referenceOnly } from './crrt-form.js';
+import { crrtExample, detailed, referenceOnly, updateCrrtInputs } from './crrt-form.js';
 import { VancoChart } from './VancoChart.jsx';
 import { cmsTable } from './colistin.js';
 import {nvi,reading} from './reading.js';
@@ -42,13 +42,17 @@ function MethodInfo({p}){
   };
   return <p className="method-note">{notes[p.rrt==='none'?p.method:p.rrt]}</p>
 }
-function Explanations({calc,main}){
+function Explanations({calc,main,p}){
+  const regular=main&&p.rrt==='none';
+  const byCrcl=regular&&p.method!=='fda';
+  const selected=regular?{consensus:0,garonzik:1,fda:2}[p.method]:null;
+  const lines=main?(regular?[calc.formulas[selected]]:[]):calc.formulas;
   return <div className="icu-notes">
-    {main&&<ColistinTable/>}
+    {regular&&p.method==='consensus'&&<ColistinTable/>}
     <details className="icu-info"><summary><BookOpen size={18}/>Công thức và lưu ý<ChevronDown size={17}/></summary>
-      <div className="explainer">{calc.formulas.map((line,i)=><p key={i}>{line}</p>)}
-        {main&&<><p>IBW = 50 (nam) hoặc 45,5 (nữ) + 0,91 × (chiều cao cm − 152,4). AdjBW = IBW + 0,4 × (cân nặng thực − IBW).</p>
-        <p>CG dùng AdjBW. Với SCr theo mg/dL, CrCl = (140 − tuổi) × AdjBW / (72 × SCr), nhân 0,85 ở nữ. Với µmol/L, CrCl = (140 − tuổi) × AdjBW × F / SCr. F là 1,23 ở nam và 1,04 ở nữ. Hai cách có thể hơi chênh nhau do làm tròn hệ số.</p></>}
+      <div className="explainer">{main&&!regular&&<MethodInfo p={p}/>}{lines.map((line,i)=><p key={i}>{line}</p>)}
+        {byCrcl&&(p.input==='calc'||p.method==='garonzik')&&<><p>IBW = 50 (nam) hoặc 45,5 (nữ) + 0,91 × (chiều cao cm − 152,4). AdjBW = IBW + 0,4 × (cân nặng thực − IBW).</p>
+        {p.input==='calc'&&<p>CG dùng AdjBW. Với SCr theo mg/dL, CrCl = (140 − tuổi) × AdjBW / (72 × SCr), nhân 0,85 ở nữ. Với µmol/L, CrCl = (140 − tuổi) × AdjBW × F / SCr. F là 1,23 ở nam và 1,04 ở nữ. Hai cách có thể hơi chênh nhau do làm tròn hệ số.</p>}</>}
         <hr/>{calc.notes.map((line,i)=><p key={i}>{line}</p>)}<Source section={calc.section} score={calc.score} source={calc.source}/>
       </div>
     </details>
@@ -129,7 +133,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   const clear=()=>save({p:presetValues(initialValues(calc))});
   const update=diff=>{
     if(crrt&&'drug' in diff){
-      save({p:{...presetValues(initialValues(calc)),drug:diff.drug}});
+      save({p:updateCrrtInputs(p,diff)});
       form.current?.closest('.drawer-content')?.scrollTo(0,0);
       return;
     }
@@ -137,12 +141,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
       save({p:{...presetValues(initialValues(calc)),drug:'vanco',vMode:p.vMode,vStage:p.vStage,...diff}});
       return;
     }
-    const next={...p,...diff};
-    // SA may differ between CVVHD and CVVHDF even for the same drug.
-    if(crrt&&'modality' in diff&&diff.modality!==p.modality){
-      delete next.sa;
-      next.saSource='input';
-    }
+    const next=crrt?updateCrrtInputs(p,diff):{...p,...diff};
     if((id==='sofa'||id==='sofa-2')&&!('sheet' in diff))delete next.sheet;
     if(crrt&&p.drug==='vanco'&&p.vStage==='tdm'&&
       Object.keys(diff).some(k=>['c1','c2','t1','t2','interval','infusion','dose','css','rate'].includes(k))){
@@ -152,9 +151,13 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
     if(crrt&&p.drug==='vanco'&&p.vStage==='stop'&&p.stopSource==='measured'&&
       Object.keys(diff).some(k=>['priorDose','priorAuc','priorCl','clSource','flowMode','effluent','dilution','blood','hct',
         'replacement','preFlow','dialysate','net','scMode','sc','ufLevel','serumLevel'].includes(k)))next.priorMatched='';
-    save({p:activeValues(calc,next),hasExample});
+    save({p:crrt?next:activeValues(calc,next),hasExample});
   };
-  const sample=()=>save({p:presetValues({...initialValues(calc),...(main?colistinDemo(calc,p):crrt?crrtExample(p.drug,p):calc.exampleFor?.(p)??calc.example)}),hasExample:true});
+  function sample(){
+    const values=presetValues({...initialValues(calc),...(main?colistinDemo(calc,p):crrt?crrtExample(p.drug,p):calc.exampleFor?.(p)??calc.example)});
+    if(id==='sofa'||id==='sofa-2')delete values.sheet;
+    save({p:values,hasExample:true});
+  }
   function submit(e){
     e.preventDefault();
     if(document.activeElement?.tagName==='INPUT')document.activeElement.blur();
@@ -225,7 +228,7 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
             <p>CBA là hoạt tính colistin dạng bazơ. CMS là khối lượng colistimethat natri. Kiểm tra thông tin trên lọ vì một số tài liệu dùng 30 mg CBA cho 1 MIU.</p>
             <button className="link" onClick={()=>openTool('cms-units')}>Quy đổi đơn vị <ArrowLeftRight size={16}/></button>
           </article>}
-        {crrt?<CrrtNotes calc={calc} p={p} Source={Source}/>:<Explanations calc={calc} main={main}/>}
+        {crrt?<CrrtNotes calc={calc} p={p} Source={Source}/>:<Explanations calc={calc} main={main} p={p}/>}
         {!main&&<p className="clinical-note">{crrt?'Chỉ dùng cho ca mô phỏng ở người lớn.':'Công cụ tham khảo theo sổ tay ICU.'} Chưa thẩm định để sử dụng lâm sàng.</p>}
       </div>
     </div>

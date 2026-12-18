@@ -1,4 +1,5 @@
 import {Fragment,useState} from 'react';
+import {language,presetValues} from '../i18n/locale.js';
 import {Activity,BookOpen,ChevronDown,ChevronRight,ClipboardCheck,FlaskConical,NotebookPen,Pill,Search,SlidersHorizontal,Table2} from 'lucide-react';
 import {CircuitGuide,DilutionComparison,Evidence,Fold} from './CrrtGuide.jsx';
 import {VancoFields,VancoNotes} from './Vanco.jsx';
@@ -112,14 +113,16 @@ const notes={
 };
 const shortNames={sc:'SC',sa:'SA',outside:'CL ngoài thận',normal:'CL bình thường',renalNormal:'CL thận bình thường',fe:'fe'};
 function DrugInputs(){
-  const {p,update}=useForm(),suggestions=suggestedValues(p);
+  const {p,update}=useForm(),suggestions=presetValues(suggestedValues(p));
+  // Never offer §7 SA until Qd has been entered.
+  if(p.drug==='meropenem'&&p.dialysate==null)delete suggestions.sa;
   const values=Object.entries(suggestions).map(([k,v])=>shortNames[k]+' '+v);
   const indirect=crrtDrugs[p.drug]?.pk?.outside.includes('‡');
   return <div className="crrt-block wide">
     <h3>Thông số của thuốc</h3>
     <p>SC, SA và fe từ 0 đến 1. Nhập CL tuyệt đối theo mL/phút.</p>
     {indirect&&p.goal!=='filter'&&<p className="crrt-caution">CL có dấu ‡ có thể đã gồm phần thận tồn dư. Kiểm tra trước khi nhập để tránh tính hai lần.</p>}
-    {!!values.length&&<button type="button" className="crrt-suggest" onClick={()=>update(suggestions)}>
+    {!!values.length&&<button type="button" className="crrt-suggest" onClick={()=>update(p.drug==='meropenem'&&suggestions.sa?{...suggestions,exampleSa:true}:suggestions)}>
       <FlaskConical size={17}/><span>Điền hệ số tham khảo vào ô trống<small>{values.join(' · ')}</small></span>
     </button>}
   </div>;
@@ -172,6 +175,14 @@ export function CrrtFields({fields,renderField}){
             <p>{hints[f.key]}{f.key==='modality'&&detailed(p)&&' Cần Qb và Hct khi bù trước màng hoặc để tính FF.'}{f.key==='flowMode'&&p.flowMode==='parts'&&' Nhập 0 cho dòng dịch không sử dụng.'}</p>
           </div>}
           {renderField(field)}
+          {f.key==='sa'&&p.exampleSa&&<p className="clinical-note wide">{language==='en'?
+            'SA = SC in the meropenem example (§7). Only for Qd ≤ 2000 mL/h.':
+            'SA = SC theo ví dụ meropenem mục 7. Chỉ áp dụng khi Qd ≤ 2000 mL/giờ.'}</p>}
+          {f.key==='sc'&&d?.pk&&<p className="clinical-note wide">
+            {p.tableSc?(language==='en'?'SC filled from the CRRT table (§4). Check the filter and edit as needed.':'SC tự điền từ bảng CRRT mục 4. Kiểm tra màng lọc và sửa nếu cần.'):
+              !d.pk.scValue?(language==='en'?'No single SC in the CRRT table (§4).':'Bảng CRRT mục 4 không có một giá trị SC cụ thể.'):(language==='en'?'SC reference (§4)':'SC tham khảo (mục 4)')}
+            {' · '}{d.pk.sc}
+          </p>}
           {f.key==='circuitSc'&&<p className="clinical-note wide">Nút “Dùng ví dụ” minh họa mục 2.5 với SC meropenem 0,9, giả định CVVH chạy đủ 24 giờ. CL đối lưu được tính khi máy chạy.</p>}
           {f.key==='auc'&&<p className="clinical-note wide">Nhập AUC toàn phần trong 24 giờ, không dùng AUC/MIC hoặc AUC tự do.</p>}
           {f.key==='renalBasis'&&<p className="clinical-note wide">Theo mục 3, CrCl tham chiếu là 120 mL/phút. CL thận bình thường là của thuốc.</p>}
