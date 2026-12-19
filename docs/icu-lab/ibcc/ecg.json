@@ -183,7 +183,17 @@
       ]
      ]
     }
-   ]
+   ],
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/10/EKGguidetop2-scaled.jpg?resize=2560%2C191&ssl=1",
+     "number": 1,
+     "width": 2560,
+     "height": 191
+    }
+   ],
+   "figure": true
   },
   {
    "title": "[I-1] Khoảng PR",
@@ -644,7 +654,13 @@
     },
     {
      "kind": "li",
-     "text": "Thuật toán máy tính không chính xác."
+     "text": "Thuật toán máy tính không chính xác.",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/qt-correction-formulas-compared-to-rule/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -669,6 +685,15 @@
        "ecg",
        "U_waves"
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/11/QTchart2.jpg?resize=650%2C319&ssl=1",
+       "number": 2,
+       "width": 650,
+       "height": 319
+      }
      ]
     },
     {
@@ -677,7 +702,10 @@
     },
     {
      "kind": "li",
-     "text": "Biểu đồ Chan-Isbister (hình trên): (17881416)"
+     "text": "Biểu đồ Chan-Isbister (hình trên): (17881416)",
+     "pmids": [
+      "17881416"
+     ]
     },
     {
      "kind": "li",
@@ -715,7 +743,8 @@
     },
     {
      "kind": "li",
-     "text": "Bazett sửa QTc = QT/(RR trong vài giây) 1/2"
+     "text": "Công thức hiệu chỉnh Bazett: QTc = QT / (RR)^(1/2), với RR tính bằng giây.",
+     "compare": "Bazett corrected QTc = QT/(RR in seconds) 1/2"
     },
     {
      "kind": "li",
@@ -754,7 +783,8 @@
     },
     {
      "kind": "li",
-     "text": "Fridericia sửa QTc = QT/(RR tính bằng giây) 1/3"
+     "text": "Công thức hiệu chỉnh Fridericia: QTc = QT / (RR)^(1/3), với RR tính bằng giây.",
+     "compare": "Fridericia corrected QTc = QT/(RR in seconds) 1/3"
     },
     {
      "kind": "li",
@@ -769,17 +799,26 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Phụ nữ: <450 ms. (29145955)"
+     "text": "Phụ nữ: <450 ms. (29145955)",
+     "pmids": [
+      "29145955"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "> 473 ms dự đoán TdP do thuốc (89% nhạy cảm và đặc hiệu). (30260244)"
+     "text": "> 473 ms dự đoán TdP do thuốc (89% nhạy cảm và đặc hiệu). (30260244)",
+     "pmids": [
+      "30260244"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Công thức Fridericia được khuyến cáo bởi nhiều nguồn (FDA, EMA, AHA). (34134525)"
+     "text": "Công thức Fridericia được khuyến cáo bởi nhiều nguồn (FDA, EMA, AHA). (34134525)",
+     "pmids": [
+      "34134525"
+     ]
     },
     {
      "kind": "li",
@@ -797,7 +836,13 @@
     },
     {
      "kind": "li",
-     "text": "(Máy tính MDCalc cho khoảng QT ở đây.)"
+     "text": "(Máy tính MDCalc cho khoảng QT ở đây.)",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/48/corrected-qt-interval-qtc"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1027,7 +1072,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Erythromycin & clarithromycin (azithromycin dường như không làm tăng QTc đáng kể)."
+     "text": "Erythromycin & clarithromycin (azithromycin dường như không làm tăng QTc đáng kể).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/brief-rant-still-no-evidence-that-azithromycin-increases-mortality/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1077,7 +1128,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nguy cơ tối thiểu: Aripiprazole, olanzapine."
+     "text": "Nguy cơ tối thiểu: Aripiprazole, olanzapine.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/intravenous-olanzapine-haloperidol/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1117,7 +1174,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chất ức chế Tyrosine kinase. (38393798, Erstad 2022, 35461619)"
+     "text": "Chất ức chế Tyrosine kinase. (38393798, Erstad 2022, 35461619)",
+     "pmids": [
+      "38393798",
+      "35461619"
+     ]
     },
     {
      "kind": "s",
@@ -1562,7 +1623,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Được xác định là một trong những điều sau đây: (19281932)"
+     "text": "Được xác định là một trong những điều sau đây: (19281932)",
+     "pmids": [
+      "19281932"
+     ]
     },
     {
      "kind": "li",
@@ -1600,7 +1664,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể do sự kiện cơ hoành vào ngực trái, hoặc xẹp phổi phải. (21240329)"
+     "text": "Có thể do sự kiện cơ hoành vào ngực trái, hoặc xẹp phổi phải. (21240329)",
+     "pmids": [
+      "21240329"
+     ]
     },
     {
      "kind": "li",
@@ -1689,7 +1756,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "~1% người bình thường có thể có R > S ở V1 (đặc biệt là người trẻ tuổi). (15495441)"
+     "text": "~1% người bình thường có thể có R > S ở V1 (đặc biệt là người trẻ tuổi). (15495441)",
+     "pmids": [
+      "15495441"
+     ]
     },
     {
      "kind": "li",
@@ -2095,7 +2165,11 @@
     },
     {
      "kind": "li",
-     "text": "Đặc điểm điện tâm đồ gợi ý LVH: (39348743, 38204852)"
+     "text": "Đặc điểm điện tâm đồ gợi ý LVH: (39348743, 38204852)",
+     "pmids": [
+      "39348743",
+      "38204852"
+     ]
     },
     {
      "kind": "li",
@@ -2124,7 +2198,10 @@
     },
     {
      "kind": "li",
-     "text": "[1] R trong aVL > 7,5-12 mm (đường cắt 7,5 có độ nhạy cao hơn; 12 có độ đặc hiệu cao hơn). (2523183)"
+     "text": "[1] R trong aVL > 7,5-12 mm (đường cắt 7,5 có độ nhạy cao hơn; 12 có độ đặc hiệu cao hơn). (2523183)",
+     "pmids": [
+      "2523183"
+     ]
     },
     {
      "kind": "li",
@@ -2140,7 +2217,10 @@
     },
     {
      "kind": "li",
-     "text": "(Điểm Romhilt-Estes vẫn có hiệu quả (trừ tiêu chí thời gian QRS). Điểm số đã giảm độ nhạy nhưng vẫn giữ được độ đặc hiệu của nó.) (2523183)"
+     "text": "(Điểm Romhilt-Estes vẫn có hiệu quả (trừ tiêu chí thời gian QRS). Điểm số đã giảm độ nhạy nhưng vẫn giữ được độ đặc hiệu của nó.) (2523183)",
+     "pmids": [
+      "2523183"
+     ]
     },
     {
      "kind": "s",
@@ -2173,7 +2253,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng S ở V5/V6 (S> 7 mm). (10465570)"
+     "text": "Sóng S ở V5/V6 (S> 7 mm). (10465570)",
+     "pmids": [
+      "10465570"
+     ]
     },
     {
      "kind": "li",
@@ -2450,7 +2533,10 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh mạch vành với nhồi máu cơ tim rộng. (28495230, O'Keefe 2021)"
+     "text": "Bệnh mạch vành với nhồi máu cơ tim rộng. (28495230, O'Keefe 2021)",
+     "pmids": [
+      "28495230"
+     ]
     },
     {
      "kind": "s",
@@ -2535,6 +2621,15 @@
        "ecg",
        "morph"
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/05/qpath2.jpg?resize=500%2C351&ssl=1",
+       "number": 3,
+       "width": 500,
+       "height": 351
+      }
      ]
     },
     {
@@ -3646,7 +3741,10 @@
      "kind": "li",
      "depth": 2,
      "text": "Sóng Q không phải là chống chỉ định với đặt ống thông tim. (7897120)",
-     "compare": "Q-waves are not a contraindication to cardiac catheterization. ( 7897120 )"
+     "compare": "Q-waves are not a contraindication to cardiac catheterization. ( 7897120 )",
+     "pmids": [
+      "7897120"
+     ]
     },
     {
      "kind": "li",
@@ -3984,7 +4082,10 @@
     },
     {
      "kind": "li",
-     "text": "Các thành phần của mô hình xoáy trước: (40319770)"
+     "text": "Các thành phần của mô hình xoáy trước: (40319770)",
+     "pmids": [
+      "40319770"
+     ]
     },
     {
      "kind": "li",
@@ -4160,7 +4261,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu tất cả các yếu tố của xoáy trước dây rốn có mặt, điều này đặc hiệu cao (98%) đối với OMI trước. (40319770)"
+     "text": "Nếu tất cả các yếu tố của xoáy trước dây rốn có mặt, điều này đặc hiệu cao (98%) đối với OMI trước. (40319770)",
+     "pmids": [
+      "40319770"
+     ]
     },
     {
      "kind": "s",
@@ -4246,7 +4350,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(STE trong V 1) > (STE trong V 3) ủng hộ RVMI. (17286656) Đặc biệt, STE V1> V2> V3> V4> V5 gợi ý sự tắc nghẽn của nhánh bên phải (ngoài RCA)."
+     "text": "(STE trong V 1) > (STE trong V 3) ủng hộ RVMI. (17286656) Đặc biệt, STE V1> V2> V3> V4> V5 gợi ý sự tắc nghẽn của nhánh bên phải (ngoài RCA).",
+     "pmids": [
+      "17286656"
+     ]
     },
     {
      "kind": "li",
@@ -4307,7 +4414,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "STE đột ngột bất thường ở V1 (đặc biệt là STE tối đa ở V 1) có thể ủng hộ RVMI."
+     "text": "STE đột ngột bất thường ở V1 (đặc biệt là STE tối đa ở V 1) có thể ủng hộ RVMI.",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/anteroseptal-omi-accurate-ecg/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -4349,7 +4462,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điện tâm đồ 12 chốt tiêu chuẩn có thể không cho phép phân biệt rõ ràng. Thật không may, điện tâm đồ bên phải cũng có thể không xác định được (vì NMCT trước vách cũng có thể gây STE trong V4R). (40319770)"
+     "text": "Điện tâm đồ 12 chốt tiêu chuẩn có thể không cho phép phân biệt rõ ràng. Thật không may, điện tâm đồ bên phải cũng có thể không xác định được (vì NMCT trước vách cũng có thể gây STE trong V4R). (40319770)",
+     "pmids": [
+      "40319770"
+     ]
     },
     {
      "kind": "li",
@@ -4370,7 +4486,10 @@
     },
     {
      "kind": "li",
-     "text": "[3] Một MI dưới trước đó đã xảy ra. (27367171)"
+     "text": "[3] Một MI dưới trước đó đã xảy ra. (27367171)",
+     "pmids": [
+      "27367171"
+     ]
     },
     {
      "kind": "s",
@@ -4596,7 +4715,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều này phản ánh sự tắc nghẽn của LAD và sự phân chia đường chéo đầu tiên trong bệnh đa thân. (39818676)"
+     "text": "Điều này phản ánh sự tắc nghẽn của LAD và sự phân chia đường chéo đầu tiên trong bệnh đa thân. (39818676)",
+     "pmids": [
+      "39818676"
+     ]
     },
     {
      "kind": "s",
@@ -4691,7 +4813,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng T thẳng > 36% kích thước của phức hợp QRS gợi ý thiếu máu cục bộ. (15915398)"
+     "text": "Sóng T thẳng > 36% kích thước của phức hợp QRS gợi ý thiếu máu cục bộ. (15915398)",
+     "pmids": [
+      "15915398"
+     ]
     },
     {
      "kind": "li",
@@ -5076,7 +5201,10 @@
     },
     {
      "kind": "li",
-     "text": "Nếu bệnh nhân ổn định, hãy xem xét lấy điện tâm đồ Lewis Lead. Tiết lộ hoạt động của sóng P có thể làm rõ chẩn đoán: (31504425)"
+     "text": "Nếu bệnh nhân ổn định, hãy xem xét lấy điện tâm đồ Lewis Lead. Tiết lộ hoạt động của sóng P có thể làm rõ chẩn đoán: (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "li",
@@ -5101,11 +5229,23 @@
     {
      "kind": "s",
      "anchor": "morphavr",
-     "text": "[#6/7] Hình thái học trong aVR (thuật toán Vereckei)"
+     "text": "[#6/7] Hình thái học trong aVR (thuật toán Vereckei)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/08/1-s2.0-S1547527107009435-gr7.jpg?resize=371%2C199&ssl=1",
+       "number": 4,
+       "width": 371,
+       "height": 199
+      }
+     ]
     },
     {
      "kind": "p",
-     "text": "Hình thái cụ thể có thể gợi ý VT hoặc SVT. (18180024)"
+     "text": "Hình thái cụ thể có thể gợi ý VT hoặc SVT. (18180024)",
+     "pmids": [
+      "18180024"
+     ]
     },
     {
      "kind": "s",
@@ -5152,7 +5292,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tai thỏ phải cao hơn (rSR ') - nhưng điều này không loại trừ VT. (31504425)"
+     "text": "Tai thỏ phải cao hơn (rSR ') - nhưng điều này không loại trừ VT. (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "s",
@@ -5211,7 +5354,10 @@
     },
     {
      "kind": "li",
-     "text": "QRS > 140 ms (3,5 hộp). (31504425)"
+     "text": "QRS > 140 ms (3,5 hộp). (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "s",
@@ -5333,7 +5479,10 @@
     },
     {
      "kind": "li",
-     "text": "QRS> 160 ms (4 hộp). (31504425)"
+     "text": "QRS> 160 ms (4 hộp). (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "s",
@@ -5363,7 +5512,8 @@
      "depth": 1,
      "text": "Không có bất kỳ kiểu RS trước dây rốn nào: gần như 100% đặc hiệu cho nhịp nhanh thất."
     }
-   ]
+   ],
+   "figure": true
   },
   {
    "title": "Hiện tượng Ashman",
@@ -5565,11 +5715,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tuổi 100: ~25%. (32684442)"
+     "text": "Tuổi 100: ~25%. (32684442)",
+     "pmids": [
+      "32684442"
+     ]
     },
     {
      "kind": "li",
-     "text": "Về mặt sinh lý bệnh, điều này có thể tương quan với sự phong tỏa hoàn toàn bó Bachmann giữa tâm nhĩ, dẫn đến khử cực ngược của tâm nhĩ trái từ các khu vực gần ngã ba nhĩ thất. (32684442)"
+     "text": "Về mặt sinh lý bệnh, điều này có thể tương quan với sự phong tỏa hoàn toàn bó Bachmann giữa tâm nhĩ, dẫn đến khử cực ngược của tâm nhĩ trái từ các khu vực gần ngã ba nhĩ thất. (32684442)",
+     "pmids": [
+      "32684442"
+     ]
     }
    ]
   },
@@ -5636,7 +5792,13 @@
     },
     {
      "kind": "li",
-     "text": "Tăng kali máu."
+     "text": "Tăng kali máu.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/k/#ECG_diagnosis_of_hyperkalemia"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -5813,7 +5975,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hội chứng Anderson-Tawil (một loại hội chứng QT dài bao gồm các đặc điểm rối loạn hình thái và liệt định kỳ). (35698640)"
+     "text": "Hội chứng Anderson-Tawil (một loại hội chứng QT dài bao gồm các đặc điểm rối loạn hình thái và liệt định kỳ). (35698640)",
+     "pmids": [
+      "35698640"
+     ]
     }
    ]
   },
@@ -5900,7 +6065,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể thấy QRS bị phân mảnh. (22920782)"
+     "text": "Có thể thấy QRS bị phân mảnh. (22920782)",
+     "pmids": [
+      "22920782"
+     ]
     },
     {
      "kind": "s",
@@ -6049,7 +6217,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Góc beta tương đối rộng (> 60 độ). Điều này làm cho thời gian của tam giác cơ sở của r 'ở 5 mm từ khi cất cánh cao là > 3,5 mm. Các nguyên nhân khác của góc beta rộng bao gồm ARVC và tăng kali máu. (22920782)"
+     "text": "Góc beta tương đối rộng (> 60 độ). Điều này làm cho thời gian của tam giác cơ sở của r 'ở 5 mm từ khi cất cánh cao là > 3,5 mm. Các nguyên nhân khác của góc beta rộng bao gồm ARVC và tăng kali máu. (22920782)",
+     "pmids": [
+      "22920782"
+     ]
     },
     {
      "kind": "li",
@@ -6277,7 +6448,10 @@
     },
     {
      "kind": "li",
-     "text": "Isoproterenol truyền có thể hữu ích cấp tính cho cơn bão điện (hoặc, nếu không có sẵn, có lẽ truyền thuốc co bóp khác có thể được thay thế, chẳng hạn như epinephrine). (17556186)"
+     "text": "Isoproterenol truyền có thể hữu ích cấp tính cho cơn bão điện (hoặc, nếu không có sẵn, có lẽ truyền thuốc co bóp khác có thể được thay thế, chẳng hạn như epinephrine). (17556186)",
+     "pmids": [
+      "17556186"
+     ]
     }
    ]
   },
@@ -6354,7 +6528,13 @@
      "kind": "li",
      "depth": 1,
      "text": "Propranolol đường tĩnh mạch có thể hữu ích trong điều trị cấp tính (liều propranolol được thảo luận ở trên:).",
-     "compare": "IV propranolol may be helpful in acute management (dosing of propranolol is discussed above: ⚡️ )."
+     "compare": "IV propranolol may be helpful in acute management (dosing of propranolol is discussed above: ⚡️ ).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ecg/#bbl"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -6427,7 +6607,10 @@
     },
     {
      "kind": "li",
-     "text": "Cơ sở của bộ ba là sự giãn nở LV gây ra sự dịch chuyển trong vectơ mặt phẳng ngang để nó trở thành trực giao với mặt phẳng trán. (34157938)"
+     "text": "Cơ sở của bộ ba là sự giãn nở LV gây ra sự dịch chuyển trong vectơ mặt phẳng ngang để nó trở thành trực giao với mặt phẳng trán. (34157938)",
+     "pmids": [
+      "34157938"
+     ]
     },
     {
      "kind": "s",
@@ -6556,6 +6739,10 @@
        "ecg",
        "posterior_OMI"
       ]
+     ],
+     "pmids": [
+      "34775811",
+      "10539826"
      ]
     },
     {
@@ -6571,7 +6758,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Ngoại lệ: sự khác biệt này có thể không hoạt động trong AF với RVR.)"
+     "text": "(Ngoại lệ: sự khác biệt này có thể không hoạt động trong AF với RVR.)",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/omi-or-sei-draft-ready/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -6768,7 +6961,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Viêm màng ngoài tim: không nên có STD trong aVL. (26542793)",
-     "compare": "Pericarditis : should not have STD in aVL. ( 26542793 )"
+     "compare": "Pericarditis : should not have STD in aVL. ( 26542793 )",
+     "pmids": [
+      "26542793"
+     ]
     },
     {
      "kind": "li",
@@ -6792,7 +6988,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Viêm màng ngoài tim: STD ở lead III xảy ra ở 14% bệnh nhân. (4726240)"
+     "text": "Viêm màng ngoài tim: STD ở lead III xảy ra ở 14% bệnh nhân. (4726240)",
+     "pmids": [
+      "4726240"
+     ]
     },
     {
      "kind": "li",
@@ -6900,7 +7099,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Không có ST chênh lên (STE) ở V1 gợi ý Takotsubo nhiều hơn nhồi máu cơ tim (MI). MI gây STE ở V1 thường xuyên hơn nhiều. Một nghiên cứu ghi nhận dấu hiệu không có STE ở V1 có độ nhạy và độ đặc hiệu đều khoảng 80% trong phân biệt Takotsubo với MI thành trước. (36074030)"
+     "text": "Không có ST chênh lên (STE) ở V1 gợi ý Takotsubo nhiều hơn nhồi máu cơ tim (MI). MI gây STE ở V1 thường xuyên hơn nhiều. Một nghiên cứu ghi nhận dấu hiệu không có STE ở V1 có độ nhạy và độ đặc hiệu đều khoảng 80% trong phân biệt Takotsubo với MI thành trước. (36074030)",
+     "pmids": [
+      "36074030"
+     ]
     },
     {
      "kind": "li",
@@ -6985,7 +7187,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Trong một loạt, QTc trung bình cho Takotsubo là 567 (+/- 80) so với 489 (+/- 60) đối với MI. (20510222) Vì vậy, có rất nhiều sự chồng chéo - nhưng sự kéo dài QT đáng kể cho thấy Takotsubo."
+     "text": "Trong một loạt, QTc trung bình cho Takotsubo là 567 (+/- 80) so với 489 (+/- 60) đối với MI. (20510222) Vì vậy, có rất nhiều sự chồng chéo - nhưng sự kéo dài QT đáng kể cho thấy Takotsubo.",
+     "pmids": [
+      "20510222"
+     ]
     },
     {
      "kind": "li",
@@ -7007,7 +7212,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trầm cảm PR thường gặp ở Takotsubo hơn ở MI. (25964511)"
+     "text": "Trầm cảm PR thường gặp ở Takotsubo hơn ở MI. (25964511)",
+     "pmids": [
+      "25964511"
+     ]
     },
     {
      "kind": "li",
@@ -7059,7 +7267,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Sóng J nổi bật có thể có xu hướng ủng hộ Takotsubo hơn MI. (25964511)"
+     "text": "Sóng J nổi bật có thể có xu hướng ủng hộ Takotsubo hơn MI. (25964511)",
+     "pmids": [
+      "25964511"
+     ]
     },
     {
      "kind": "li",
@@ -7169,7 +7380,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Đây là một trong những nguyên nhân gây ra mô hình STE lan tỏa lành tính.)"
+     "text": "(Đây là một trong những nguyên nhân gây ra mô hình STE lan tỏa lành tính.)",
+     "resources": [
+      [
+       "benign diffuse STE pattern",
+       "https://emcrit.org/ibcc/ecg/#benign_diffuse_STE_pattern"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -7241,7 +7458,13 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Một sóng U dương, nổi bật có thể xảy ra (có thể làm phức tạp việc đo QT)."
+     "text": "Một sóng U dương, nổi bật có thể xảy ra (có thể làm phức tạp việc đo QT).",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/how-would-you-interpret-these-t-wave-inversions-and-what-is-an-innocent-bystander-on-angiogram/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -7273,7 +7496,10 @@
     },
     {
      "kind": "li",
-     "text": "Định nghĩa đồng thuận hiện tại về tái cực sớm như sau. Điều này không yêu cầu phải nâng ST chênh lên. (26205599)"
+     "text": "Định nghĩa đồng thuận hiện tại về tái cực sớm như sau. Điều này không yêu cầu phải nâng ST chênh lên. (26205599)",
+     "pmids": [
+      "26205599"
+     ]
     },
     {
      "kind": "li",
@@ -7321,6 +7547,15 @@
        "ecg",
        "J_waves"
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/08/defer.jpg?resize=500%2C1012&ssl=1",
+       "number": 5,
+       "width": 500,
+       "height": 1012
+      }
      ]
     },
     {
@@ -7446,7 +7681,10 @@
     },
     {
      "kind": "li",
-     "text": "STD ở lead III xảy ra ở 14% bệnh nhân viêm màng ngoài tim. (4726240)"
+     "text": "STD ở lead III xảy ra ở 14% bệnh nhân viêm màng ngoài tim. (4726240)",
+     "pmids": [
+      "4726240"
+     ]
     },
     {
      "kind": "s",
@@ -8030,7 +8268,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Tràn dịch màng ngoài tim. (37600212)"
+     "text": "Tràn dịch màng ngoài tim. (37600212)",
+     "pmids": [
+      "37600212"
+     ]
     },
     {
      "kind": "li",
@@ -8105,7 +8346,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trục phẳng phía trước thường là bình thường hoặc trái."
+     "text": "Trục phẳng phía trước thường là bình thường hoặc trái.",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/a-man-in-his-80s-with-chest-pain-and/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -8791,7 +9038,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong số các bệnh nhân mắc bệnh mạch vành, phân mảnh có thể có hiệu suất vượt trội trong việc phát hiện sẹo cơ tim so với sóng Q (với độ nhạy và độ đặc hiệu trong khoảng ~ 85-90%). (30950722)"
+     "text": "Trong số các bệnh nhân mắc bệnh mạch vành, phân mảnh có thể có hiệu suất vượt trội trong việc phát hiện sẹo cơ tim so với sóng Q (với độ nhạy và độ đặc hiệu trong khoảng ~ 85-90%). (30950722)",
+     "pmids": [
+      "30950722"
+     ]
     },
     {
      "kind": "li",
@@ -8924,7 +9174,10 @@
     },
     {
      "kind": "li",
-     "text": "Sự phân mảnh có thể được gây ra bởi bất cứ điều gì can thiệp vào quá trình khử cực đồng nhất bình thường của cơ tim (ví dụ, thiếu máu cục bộ, sẹo, xơ hóa, viêm hoặc bất thường vi mạch). (30950722)"
+     "text": "Sự phân mảnh có thể được gây ra bởi bất cứ điều gì can thiệp vào quá trình khử cực đồng nhất bình thường của cơ tim (ví dụ, thiếu máu cục bộ, sẹo, xơ hóa, viêm hoặc bất thường vi mạch). (30950722)",
+     "pmids": [
+      "30950722"
+     ]
     }
    ]
   },
@@ -8988,7 +9241,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "STE, thường trong một cấu hình yên ngựa. (22938933)"
+     "text": "STE, thường trong một cấu hình yên ngựa. (22938933)",
+     "pmids": [
+      "22938933"
+     ]
     },
     {
      "kind": "li",
@@ -9128,7 +9384,10 @@
     },
     {
      "kind": "li",
-     "text": "Đối với những bệnh nhân có sóng T đỉnh cô lập, việc sử dụng canxi còn gây tranh cãi. (34890894)"
+     "text": "Đối với những bệnh nhân có sóng T đỉnh cô lập, việc sử dụng canxi còn gây tranh cãi. (34890894)",
+     "pmids": [
+      "34890894"
+     ]
     }
    ]
   },
@@ -9177,7 +9436,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Dẫn truyền tâm thất giữa: Nút SA kích hoạt và điều khiển hoạt động tâm thất, nhưng không có sóng P do ức chế cơ tim nhĩ tổng quát. Các đường nội mạc chuyên biệt có khả năng chống tăng kali máu truyền xung, bỏ qua tâm nhĩ. Sự vắng mặt của sóng P có thể dẫn đến chẩn đoán nhầm là nhịp nhanh thất hoặc nhịp liên hợp. Đôi khi, sóng P có thể nhìn thấy không liên tục, một phần với khoảng PR ngắn bất thường hoặc thay đổi (khử cực tâm nhĩ có thể chậm hơn truyền xung qua các đường nội hạch). (29798802)"
+     "text": "Dẫn truyền tâm thất giữa: Nút SA kích hoạt và điều khiển hoạt động tâm thất, nhưng không có sóng P do ức chế cơ tim nhĩ tổng quát. Các đường nội mạc chuyên biệt có khả năng chống tăng kali máu truyền xung, bỏ qua tâm nhĩ. Sự vắng mặt của sóng P có thể dẫn đến chẩn đoán nhầm là nhịp nhanh thất hoặc nhịp liên hợp. Đôi khi, sóng P có thể nhìn thấy không liên tục, một phần với khoảng PR ngắn bất thường hoặc thay đổi (khử cực tâm nhĩ có thể chậm hơn truyền xung qua các đường nội hạch). (29798802)",
+     "pmids": [
+      "29798802"
+     ]
     },
     {
      "kind": "li",
@@ -9466,7 +9728,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[2] Tiền sử lâm sàng: Thay đổi điện tâm đồ thường xảy ra trong loạn dưỡng cơ Duchenne nặng, lâu dài cần phải được chứng minh lâm sàng. (15495441)"
+     "text": "[2] Tiền sử lâm sàng: Thay đổi điện tâm đồ thường xảy ra trong loạn dưỡng cơ Duchenne nặng, lâu dài cần phải được chứng minh lâm sàng. (15495441)",
+     "pmids": [
+      "15495441"
+     ]
     },
     {
      "kind": "s",
@@ -9825,7 +10090,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Gặp ở 80% bệnh nhân có thân nhiệt <30°C (86°F). (15680518)"
+     "text": "Gặp ở 80% bệnh nhân có thân nhiệt <30°C (86°F). (15680518)",
+     "pmids": [
+      "15680518"
+     ]
     },
     {
      "kind": "li",
@@ -9839,7 +10107,13 @@
     },
     {
      "kind": "li",
-     "text": "(Chẩn đoán phân biệt sóng J:)"
+     "text": "(Chẩn đoán phân biệt sóng J:)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ecg/#J-waves"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -9867,7 +10141,13 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "(Hình từ Wang et al. ở đây)."
+     "text": "(Hình từ Wang et al. ở đây).",
+     "resources": [
+      [
+       "link.springer.com",
+       "https://link.springer.com/article/10.1007/s12245-010-0211-y/figures/1"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -10109,12 +10389,21 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "ST trầm cảm ở V2 với STD ít hơn rõ rệt hoặc đoạn ST đẳng điện ở V 1. (38551563)"
+     "text": "ST trầm cảm ở V2 với STD ít hơn rõ rệt hoặc đoạn ST đẳng điện ở V 1. (38551563)",
+     "pmids": [
+      "38551563"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "~ V3-V4 cho thấy STD phẳng, giống như kệ (gợi ý MI sau), trong khi ~ V1-V2 có hình thái coved hơn (gợi ý RVMI)."
+     "text": "~ V3-V4 cho thấy STD phẳng, giống như kệ (gợi ý MI sau), trong khi ~ V1-V2 có hình thái coved hơn (gợi ý RVMI).",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/if-you-were-this-patient-would-you/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -10369,7 +10658,10 @@
     },
     {
      "kind": "li",
-     "text": "Một phần của phổ nhịp tim nhanh liên quan đến chứng mất tự chủ. (31504425)"
+     "text": "Một phần của phổ nhịp tim nhanh liên quan đến chứng mất tự chủ. (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "s",
@@ -10381,7 +10673,10 @@
     },
     {
      "kind": "li",
-     "text": "Thường không có triệu chứng hoặc triệu chứng tối thiểu (ví dụ, đánh trống ngực, khó thở, không dung nạp tập thể dục, chóng mặt). (31504425)"
+     "text": "Thường không có triệu chứng hoặc triệu chứng tối thiểu (ví dụ, đánh trống ngực, khó thở, không dung nạp tập thể dục, chóng mặt). (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "li",
@@ -10425,7 +10720,10 @@
     },
     {
      "kind": "li",
-     "text": "Tránh các chất kích thích tim. (31504425)"
+     "text": "Tránh các chất kích thích tim. (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     }
    ]
   },
@@ -10612,7 +10910,13 @@
     },
     {
      "kind": "li",
-     "text": "[1] QRS > 110 ms. (2018 AHA/ACC)"
+     "text": "[1] QRS > 110 ms. (2018 AHA/ACC)",
+     "resources": [
+      [
+       "2018 AHA/ACC",
+       "https://www.jacc.org/doi/epdf/10.1016/j.jacc.2018.10.044"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -10792,7 +11096,8 @@
     },
     {
      "kind": "li",
-     "text": "Sóng J xuất hiện là kết quả của gradient điện thế xuyên thành giữa nội tâm mạc và biểu mô trong quá trình khử cực sớm (được điều khiển cơ học bởi dòng kali thoáng qua bên ngoài, I đến, trong các tế bào biểu mô). Đây là yếu tố nguy cơ của huyết khối tĩnh mạch sâu và động mạch chủ ngực đa hình."
+     "text": "Sóng J dường như xuất phát từ chênh lệch điện thế xuyên thành giữa nội tâm mạc và thượng tâm mạc trong giai đoạn khử cực sớm (do dòng kali đi ra thoáng qua, I_to, nổi bật ở các tế bào thượng tâm mạc). Đây là yếu tố nguy cơ của nhịp nhanh thất đa hình (VT) và rung thất (VF).",
+     "compare": "J-waves appear to result from transmural voltage gradients between the endocardium and epicardium during early depolarization (mechanistically driven by a prominent transient outward potassium current, I to , in epicardial cells). This is a risk factor for polymorphic VT and VF."
     },
     {
      "kind": "li",
@@ -10825,7 +11130,8 @@
     },
     {
      "kind": "li",
-     "text": "Bắt chước là do sự chậm trễ dẫn truyền hoặc preexcitation (không phải tôi với các kênh):"
+     "text": "Các hình ảnh tương tự là do chậm dẫn truyền hoặc tiền kích thích (không phải do các kênh tạo dòng I_to):",
+     "compare": "Mimics are due to conduction delay or preexcitation (not I to channels):"
     },
     {
      "kind": "li",
@@ -10926,7 +11232,17 @@
     },
     {
      "kind": "li",
-     "text": "(Hình ảnh của sóng J giảm dần, phẳng hoặc tăng dần từ blog ECG của Smith là đây)."
+     "text": "(Hình ảnh của sóng J giảm dần, phẳng hoặc tăng dần từ blog ECG của Smith là đây).",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/wp-content/uploads/2026/01/imagearticle3a-1024x499.jpg"
+      ],
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/a-male-in-his-30s-with-cardiac-arrest-what-is-the-etiology/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -11005,7 +11321,13 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Tăng sóng J và PVC thường xuyên có thể xảy ra trước khi ngừng tuần hoàn."
+     "text": "Tăng sóng J và PVC thường xuyên có thể xảy ra trước khi ngừng tuần hoàn.",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/a-male-in-his-30s-with-cardiac-arrest-what-is-the-etiology/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -11040,7 +11362,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Gặp ở 80% bệnh nhân có thân nhiệt <30°C (<86°F). (15680518)"
+     "text": "Gặp ở 80% bệnh nhân có thân nhiệt <30°C (<86°F). (15680518)",
+     "pmids": [
+      "15680518"
+     ]
     },
     {
      "kind": "li",
@@ -11099,7 +11424,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng J có thể được nhìn thấy ở ~ 35% bệnh nhân trong giai đoạn cấp tính của bệnh cơ tim Takotsubo (kèm theo STE). (24500071)"
+     "text": "Sóng J có thể được nhìn thấy ở ~ 35% bệnh nhân trong giai đoạn cấp tính của bệnh cơ tim Takotsubo (kèm theo STE). (24500071)",
+     "pmids": [
+      "24500071"
+     ]
     },
     {
      "kind": "li",
@@ -11109,7 +11437,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng J dự đoán nhịp nhanh thất, với tỷ lệ nguy cơ 3,5 và nguy cơ tiếp cận 50%. (Choi et al 2020)"
+     "text": "Sóng J dự đoán nhịp nhanh thất, với tỷ lệ nguy cơ 3,5 và nguy cơ tiếp cận 50%. (Choi et al 2020)",
+     "resources": [
+      [
+       "Choi et al 2020",
+       "https://arrhythmia.biomedcentral.com/articles/10.1186/s42444-020-00016-6"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -11210,7 +11544,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tạo nhịp nhĩ để ức chế quá mức PVC (nếu điều này khả thi)."
+     "text": "Tạo nhịp nhĩ để ức chế quá mức PVC (nếu điều này khả thi).",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/a-male-in-his-30s-with-cardiac-arrest-what-is-the-etiology/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -11243,7 +11583,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Quinidin ức chế I với dòng điện, chịu trách nhiệm cho sóng J."
+     "text": "Quinidine ức chế dòng I_to, dòng điện tạo nên sóng J.",
+     "compare": "Quinidine inhibits the I to current, which is responsible for J-waves."
     },
     {
      "kind": "li",
@@ -11313,7 +11654,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ở người lớn, hầu hết \"nhịp tim nhanh giao điểm\" không thực sự là nhịp tim nhanh tự động kịch phát - đó thường là nhịp giao điểm tăng tốc. (Tchou 2023)"
+     "text": "Ở người lớn, hầu hết \"nhịp tim nhanh giao điểm\" không thực sự là nhịp tim nhanh tự động kịch phát - đó thường là nhịp giao điểm tăng tốc. (Tchou 2023)",
+     "resources": [
+      [
+       "Tchou 2023",
+       "https://www.jacc.org/doi/10.1016/j.jacep.2022.10.040"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -11366,12 +11713,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp nhanh khớp nối được gợi ý bởi sự thay đổi tốc độ nhiều hơn theo thời gian. (34712508)"
+     "text": "Nhịp nhanh khớp nối được gợi ý bởi sự thay đổi tốc độ nhiều hơn theo thời gian. (34712508)",
+     "pmids": [
+      "34712508"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp nhanh khớp thường không đáp ứng với adenosine. (34712508)"
+     "text": "Nhịp nhanh khớp thường không đáp ứng với adenosine. (34712508)",
+     "pmids": [
+      "34712508"
+     ]
     },
     {
      "kind": "li",
@@ -11440,7 +11793,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp nhanh khớp nối thường xảy ra trong vòng 48-72 giờ sau phẫu thuật. (34712508)"
+     "text": "Nhịp nhanh khớp nối thường xảy ra trong vòng 48-72 giờ sau phẫu thuật. (34712508)",
+     "pmids": [
+      "34712508"
+     ]
     },
     {
      "kind": "li",
@@ -12046,7 +12402,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[4] STD có thể xảy ra ở V 4 - V 5. (7960274)"
+     "text": "[4] STD có thể xảy ra ở V 4 - V 5. (7960274)",
+     "pmids": [
+      "7960274"
+     ]
     },
     {
      "kind": "li",
@@ -12139,7 +12498,10 @@
     },
     {
      "kind": "li",
-     "text": "⚠ Khoảng một phần ba số người đáp ứng tiêu chuẩn chẩn đoán block nhánh trái (LBBB) thông thường thực ra có phì đại thất trái (LVH), có hoặc không kèm block phân nhánh trái trước (LAHB)! (21376930)"
+     "text": "⚠ Khoảng một phần ba số người đáp ứng tiêu chuẩn chẩn đoán block nhánh trái (LBBB) thông thường thực ra có phì đại thất trái (LVH), có hoặc không kèm block phân nhánh trái trước (LAHB)! (21376930)",
+     "pmids": [
+      "21376930"
+     ]
     },
     {
      "kind": "li",
@@ -12148,12 +12510,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] QRS > 130 cho ♀; hoặc > 140 cho ♂. (21376930)"
+     "text": "[1] QRS > 130 cho ♀; hoặc > 140 cho ♂. (21376930)",
+     "pmids": [
+      "21376930"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Vết khía/bùn giữa QRS ở ít nhất hai đầu mối tiếp giáp (đặc biệt là V5, V6, I và aVL). (21376930) Phát hiện cụ thể nhất cho LBBB là time-to-QRS-notch trong lead I > 75 ms (hình dưới đây). (38536171)"
+     "text": "[2] Vết khía/bùn giữa QRS ở ít nhất hai đầu mối tiếp giáp (đặc biệt là V5, V6, I và aVL). (21376930) Phát hiện cụ thể nhất cho LBBB là time-to-QRS-notch trong lead I > 75 ms (hình dưới đây). (38536171)",
+     "pmids": [
+      "21376930",
+      "38536171"
+     ]
     },
     {
      "kind": "li",
@@ -12199,11 +12568,23 @@
        "ecg",
        "IVCD"
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/08/lbbbcrit.jpg?resize=400%2C305&ssl=1",
+       "number": 6,
+       "width": 400,
+       "height": 305
+      }
      ]
     },
     {
      "kind": "p",
-     "text": "Thời gian để notch là thời gian từ QRS khởi phát đến vị trí gốc của notch hoặc điểm giữa của slur. Nếu thấy nhiều notches/slurs, cái mới nhất sẽ được sử dụng. Trong ví dụ này, thời gian để notch là ~ 90 ms. (38536171)"
+     "text": "Thời gian để notch là thời gian từ QRS khởi phát đến vị trí gốc của notch hoặc điểm giữa của slur. Nếu thấy nhiều notches/slurs, cái mới nhất sẽ được sử dụng. Trong ví dụ này, thời gian để notch là ~ 90 ms. (38536171)",
+     "pmids": [
+      "38536171"
+     ]
     },
     {
      "kind": "s",
@@ -12240,7 +12621,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "QRS có khía/bùn ở các dây bên dự đoán sự tiến triển để hoàn thành LBBB, có khả năng tạo thành dạng \"thực sự\" của iLBBB. (31823461)"
+     "text": "QRS có khía/bùn ở các dây bên dự đoán sự tiến triển để hoàn thành LBBB, có khả năng tạo thành dạng \"thực sự\" của iLBBB. (31823461)",
+     "pmids": [
+      "31823461"
+     ]
     },
     {
      "kind": "li",
@@ -12311,11 +12695,17 @@
     },
     {
      "kind": "li",
-     "text": "QRS > 170 ms là không phổ biến (~ 15%) và liên quan đến phân suất tống máu thấp hơn. (11685159)"
+     "text": "QRS > 170 ms là không phổ biến (~ 15%) và liên quan đến phân suất tống máu thấp hơn. (11685159)",
+     "pmids": [
+      "11685159"
+     ]
     },
     {
      "kind": "li",
-     "text": "QRS > 190 hiếm gặp (1%) và gợi ý chẩn đoán thay thế hoặc bổ sung: (11685159)"
+     "text": "QRS > 190 hiếm gặp (1%) và gợi ý chẩn đoán thay thế hoặc bổ sung: (11685159)",
+     "pmids": [
+      "11685159"
+     ]
     },
     {
      "kind": "li",
@@ -12407,7 +12797,11 @@
     },
     {
      "kind": "li",
-     "text": "Đặc điểm điện tâm đồ gợi ý LVH: (39348743, 38204852)"
+     "text": "Đặc điểm điện tâm đồ gợi ý LVH: (39348743, 38204852)",
+     "pmids": [
+      "39348743",
+      "38204852"
+     ]
     },
     {
      "kind": "li",
@@ -12477,7 +12871,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bất kỳ một lead đơn lẻ nào có STE không tương thích quá mức, được định nghĩa là STE > 25% của sóng S trước đó (mặc dù sử dụng ngưỡng > 20% nhạy hơn và gần như cụ thể). (39818676)"
+     "text": "Bất kỳ một lead đơn lẻ nào có STE không tương thích quá mức, được định nghĩa là STE > 25% của sóng S trước đó (mặc dù sử dụng ngưỡng > 20% nhạy hơn và gần như cụ thể). (39818676)",
+     "pmids": [
+      "39818676"
+     ]
     },
     {
      "kind": "li",
@@ -13750,7 +14147,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[4] Tràn khí màng phổi phải (có thể gây ra các dấu hiệu P-phổi và Lead-I, mà không ảnh hưởng đến các dẫn truyền trước màng phổi nhiều như tràn khí màng phổi trái). (33757495)"
+     "text": "[4] Tràn khí màng phổi phải (có thể gây ra các dấu hiệu P-phổi và Lead-I, mà không ảnh hưởng đến các dẫn truyền trước màng phổi nhiều như tràn khí màng phổi trái). (33757495)",
+     "pmids": [
+      "33757495"
+     ]
     }
    ]
   },
@@ -13858,7 +14258,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "TWI phải không đối xứng với sự trở lại nhanh chóng về đường cơ sở. Sự vượt quá mức độ dương tính của giai đoạn cuối có thể xảy ra, tạo ra sóng U ngược ở các dây dẫn trước tim trái (vượt quá gợi ý LVH chứ không phải thiếu máu cục bộ). (11992349)"
+     "text": "TWI phải không đối xứng với sự trở lại nhanh chóng về đường cơ sở. Sự vượt quá mức độ dương tính của giai đoạn cuối có thể xảy ra, tạo ra sóng U ngược ở các dây dẫn trước tim trái (vượt quá gợi ý LVH chứ không phải thiếu máu cục bộ). (11992349)",
+     "pmids": [
+      "11992349"
+     ]
     },
     {
      "kind": "li",
@@ -13931,7 +14334,13 @@
     {
      "kind": "li",
      "depth": 3,
-     "text": "Sóng T đi xuống rất thẳng và dốc."
+     "text": "Sóng T đi xuống rất thẳng và dốc.",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/what-is-wellens-syndrome-and-what/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -14233,7 +14642,10 @@
     {
      "kind": "li",
      "text": "[5] Nếu chống chỉ định thuốc chẹn beta, có thể sử dụng thuốc chẹn kênh canxi nondihydropyridine. Tuy nhiên, thuốc chẹn beta thường hiệu quả hơn. (31504425)",
-     "compare": "[5] If beta-blockers are contraindicated, nondihydropyridine calcium channel blockers may be utilized. However, beta-blockers are generally more effective. ( 31504425 )"
+     "compare": "[5] If beta-blockers are contraindicated, nondihydropyridine calcium channel blockers may be utilized. However, beta-blockers are generally more effective. ( 31504425 )",
+     "pmids": [
+      "31504425"
+     ]
     }
    ]
   },
@@ -14277,7 +14689,10 @@
     },
     {
      "kind": "li",
-     "text": "Thời gian của ký ức sóng T có thể liên quan đến thời gian dẫn truyền thất trái bất thường. Ví dụ, 10 phút tạo nhịp thất có thể tạo ra TWI trí nhớ trong 15 phút, trong khi hai năm tạo nhịp thất có thể khiến TWI trí nhớ tồn tại đến 18 tháng. (32426667)"
+     "text": "Thời gian của ký ức sóng T có thể liên quan đến thời gian dẫn truyền thất trái bất thường. Ví dụ, 10 phút tạo nhịp thất có thể tạo ra TWI trí nhớ trong 15 phút, trong khi hai năm tạo nhịp thất có thể khiến TWI trí nhớ tồn tại đến 18 tháng. (32426667)",
+     "pmids": [
+      "32426667"
+     ]
     },
     {
      "kind": "li",
@@ -14313,11 +14728,17 @@
     },
     {
      "kind": "li",
-     "text": "Hình thái TWI là biến đổi. Nó có thể sâu và tương đối hẹp, hoặc rộng và vung vẩy.Thời gian dẫn truyền bất thường kéo dài hơn, hoặc các đợt dẫn truyền bất thường lặp đi lặp lại, có thể dẫn đến TWI sâu hơn. (33897151)"
+     "text": "Hình thái TWI là biến đổi. Nó có thể sâu và tương đối hẹp, hoặc rộng và vung vẩy.Thời gian dẫn truyền bất thường kéo dài hơn, hoặc các đợt dẫn truyền bất thường lặp đi lặp lại, có thể dẫn đến TWI sâu hơn. (33897151)",
+     "pmids": [
+      "33897151"
+     ]
     },
     {
      "kind": "li",
-     "text": "Có thể thấy sóng T dương nổi bật ở các chuyển đạo từng có phức bộ QRS dương trong thời gian dẫn truyền trong thất bất thường (ECG “ghi nhớ” phức bộ QRS dương). (32426667)"
+     "text": "Có thể thấy sóng T dương nổi bật ở các chuyển đạo từng có phức bộ QRS dương trong thời gian dẫn truyền trong thất bất thường (ECG “ghi nhớ” phức bộ QRS dương). (32426667)",
+     "pmids": [
+      "32426667"
+     ]
     },
     {
      "kind": "s",
@@ -14334,7 +14755,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sự kết hợp của sóng T dương trong aVL, sóng T dương hoặc đẳng điện trong chuyển đạo I và điện áp tối đa của TWI trong các dẫn trước > chuyển đạo III gợi ý TWI trí nhớ do máy tạo nhịp thất phải thay vì thiếu máu cục bộ. (15710753)"
+     "text": "Sự kết hợp của sóng T dương trong aVL, sóng T dương hoặc đẳng điện trong chuyển đạo I và điện áp tối đa của TWI trong các dẫn trước > chuyển đạo III gợi ý TWI trí nhớ do máy tạo nhịp thất phải thay vì thiếu máu cục bộ. (15710753)",
+     "pmids": [
+      "15710753"
+     ]
     },
     {
      "kind": "li",
@@ -14528,7 +14952,10 @@
     },
     {
      "kind": "li",
-     "text": "Rối loạn nhịp chậm do block tim có thể xảy ra. Trong bối cảnh viêm cơ tim, block tim tiến triển nên gợi ý bệnh sarcoidosis tim, bệnh Lyme, hoặc viêm cơ tim liên quan đến liệu pháp miễn dịch. (38763214)"
+     "text": "Rối loạn nhịp chậm do block tim có thể xảy ra. Trong bối cảnh viêm cơ tim, block tim tiến triển nên gợi ý bệnh sarcoidosis tim, bệnh Lyme, hoặc viêm cơ tim liên quan đến liệu pháp miễn dịch. (38763214)",
+     "pmids": [
+      "38763214"
+     ]
     },
     {
      "kind": "li",
@@ -14540,7 +14967,10 @@
     },
     {
      "kind": "li",
-     "text": "PVC xảy ra trong khoảng 25%. PVC đa hình có thể gợi ý viêm cơ tim. (37589159)"
+     "text": "PVC xảy ra trong khoảng 25%. PVC đa hình có thể gợi ý viêm cơ tim. (37589159)",
+     "pmids": [
+      "37589159"
+     ]
     },
     {
      "kind": "s",
@@ -14553,7 +14983,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các bất thường dẫn truyền nổi bật có thể gợi ý bệnh Lyme, thuốc ức chế điểm kiểm soát miễn dịch, viêm cơ tim tế bào khổng lồ hoặc sarcoidosis. (37014337)"
+     "text": "Các bất thường dẫn truyền nổi bật có thể gợi ý bệnh Lyme, thuốc ức chế điểm kiểm soát miễn dịch, viêm cơ tim tế bào khổng lồ hoặc sarcoidosis. (37014337)",
+     "pmids": [
+      "37014337"
+     ]
     },
     {
      "kind": "li",
@@ -14596,12 +15029,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "STE thường thoáng qua và có thể biến mất trong vài ngày. (31778001)"
+     "text": "STE thường thoáng qua và có thể biến mất trong vài ngày. (31778001)",
+     "pmids": [
+      "31778001"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thay đổi ST thường lan rộng (đặc biệt là ở các đầu dưới và bên). (34507935)"
+     "text": "Thay đổi ST thường lan rộng (đặc biệt là ở các đầu dưới và bên). (34507935)",
+     "pmids": [
+      "34507935"
+     ]
     },
     {
      "kind": "li",
@@ -14615,7 +15054,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể thấy điểm J nhô lên và lõm lên trên. (31778001)"
+     "text": "Có thể thấy điểm J nhô lên và lõm lên trên. (31778001)",
+     "pmids": [
+      "31778001"
+     ]
     },
     {
      "kind": "li",
@@ -14634,12 +15076,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "STE thường lan rộng, không có sự phân bố lãnh thổ rõ ràng. Dẫn hướng dưới và bên thường liên quan nhất. (33176455)"
+     "text": "STE thường lan rộng, không có sự phân bố lãnh thổ rõ ràng. Dẫn hướng dưới và bên thường liên quan nhất. (33176455)",
+     "pmids": [
+      "33176455"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mức độ STE có thể tương quan gần với mức độ nghiêm trọng của viêm cơ tim. (31778001)"
+     "text": "Mức độ STE có thể tương quan gần với mức độ nghiêm trọng của viêm cơ tim. (31778001)",
+     "pmids": [
+      "31778001"
+     ]
     },
     {
      "kind": "s",
@@ -14647,11 +15095,17 @@
     },
     {
      "kind": "li",
-     "text": "Sóng Q có thể biến mất theo thời gian, vì vậy chúng không nhất thiết là dấu hiệu hoại tử. (31778001)"
+     "text": "Sóng Q có thể biến mất theo thời gian, vì vậy chúng không nhất thiết là dấu hiệu hoại tử. (31778001)",
+     "pmids": [
+      "31778001"
+     ]
     },
     {
      "kind": "li",
-     "text": "Tuy nhiên, sóng Q là một đặc điểm tiên lượng xấu, đặc biệt khi liên quan đến ST chênh lên. (31778001)"
+     "text": "Tuy nhiên, sóng Q là một đặc điểm tiên lượng xấu, đặc biệt khi liên quan đến ST chênh lên. (31778001)",
+     "pmids": [
+      "31778001"
+     ]
     },
     {
      "kind": "s",
@@ -14685,7 +15139,10 @@
     },
     {
      "kind": "li",
-     "text": "Trên CMR, sóng J có thể tương quan với viêm thượng tâm mạc (chứ không phải viêm xuyên thành). Trong bối cảnh viêm cơ tim, sóng J dường như không báo trước nguy cơ loạn nhịp tim cao, mặc dù các nghiên cứu có sẵn là nhỏ. (30879333)"
+     "text": "Trên CMR, sóng J có thể tương quan với viêm thượng tâm mạc (chứ không phải viêm xuyên thành). Trong bối cảnh viêm cơ tim, sóng J dường như không báo trước nguy cơ loạn nhịp tim cao, mặc dù các nghiên cứu có sẵn là nhỏ. (30879333)",
+     "pmids": [
+      "30879333"
+     ]
     },
     {
      "kind": "s",
@@ -14697,7 +15154,10 @@
     },
     {
      "kind": "li",
-     "text": "TWI dường như là một đặc điểm muộn của viêm cơ tim (phát triển trong vài ngày sau khi nhập viện). (31778001)"
+     "text": "TWI dường như là một đặc điểm muộn của viêm cơ tim (phát triển trong vài ngày sau khi nhập viện). (31778001)",
+     "pmids": [
+      "31778001"
+     ]
     },
     {
      "kind": "s",
@@ -14761,7 +15221,10 @@
     },
     {
      "kind": "li",
-     "text": "Nên kéo dài phức hợp QRS. (35198230)"
+     "text": "Nên kéo dài phức hợp QRS. (35198230)",
+     "pmids": [
+      "35198230"
+     ]
     },
     {
      "kind": "s",
@@ -15094,7 +15557,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu nhìn thấy, có thể ưu tiên PE cấp tính. (42034678)"
+     "text": "Nếu nhìn thấy, có thể ưu tiên PE cấp tính. (42034678)",
+     "pmids": [
+      "42034678"
+     ]
     },
     {
      "kind": "li",
@@ -15150,7 +15616,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hiệu suất: xuất hiện không nhạy cảm nhưng cụ thể. (12804925)"
+     "text": "Hiệu suất: xuất hiện không nhạy cảm nhưng cụ thể. (12804925)",
+     "pmids": [
+      "12804925"
+     ]
     },
     {
      "kind": "li",
@@ -15222,7 +15691,11 @@
     },
     {
      "kind": "li",
-     "text": "Bất thường trên điện tâm đồ có liên quan đến tử vong hoặc mất bù ngắn hạn: (28628222, 38330877)"
+     "text": "Bất thường trên điện tâm đồ có liên quan đến tử vong hoặc mất bù ngắn hạn: (28628222, 38330877)",
+     "pmids": [
+      "28628222",
+      "38330877"
+     ]
     },
     {
      "kind": "li",
@@ -15362,7 +15835,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Frank RAD (> 90 °) gợi ý PH. (42034678)"
+     "text": "Frank RAD (> 90 °) gợi ý PH. (42034678)",
+     "pmids": [
+      "42034678"
+     ]
     },
     {
      "kind": "s",
@@ -15370,7 +15846,10 @@
     },
     {
      "kind": "li",
-     "text": "Thêm những điều sau: (42034678)"
+     "text": "Thêm những điều sau: (42034678)",
+     "pmids": [
+      "42034678"
+     ]
     },
     {
      "kind": "li",
@@ -15462,7 +15941,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có TWI trong chuyển đạo III không? TWI trong chuyển đạo III được tìm thấy ở ~ 88% bệnh nhân PE so với ~ 15% bệnh nhân NMCT (trong một nhóm bệnh nhân được chọn có TWI bên phải). (17350373)"
+     "text": "Có TWI trong chuyển đạo III không? TWI trong chuyển đạo III được tìm thấy ở ~ 88% bệnh nhân PE so với ~ 15% bệnh nhân NMCT (trong một nhóm bệnh nhân được chọn có TWI bên phải). (17350373)",
+     "pmids": [
+      "17350373"
+     ]
     },
     {
      "kind": "li",
@@ -15472,7 +15954,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "TWI ở các đầu III & V1 (và các đầu tiền phòng bổ sung) gợi ý mạnh mẽ về PE (trong một nghiên cứu, điều này đã được tìm thấy ở 88% bệnh nhân bị PE, so với 1% bệnh nhân bị MI). (17350373)"
+     "text": "TWI ở các đầu III & V1 (và các đầu tiền phòng bổ sung) gợi ý mạnh mẽ về PE (trong một nghiên cứu, điều này đã được tìm thấy ở 88% bệnh nhân bị PE, so với 1% bệnh nhân bị MI). (17350373)",
+     "pmids": [
+      "17350373"
+     ]
     },
     {
      "kind": "li",
@@ -15726,7 +16211,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "STD tối đa do thiếu máu cục bộ ở V 1 - V 4 cho thấy OMI sau (trái ngược với thiếu máu cục bộ dưới nội tâm mạc, gây ra STD tối đa ở V 5 - V 6). (34775811)"
+     "text": "STD tối đa do thiếu máu cục bộ ở V 1 - V 4 cho thấy OMI sau (trái ngược với thiếu máu cục bộ dưới nội tâm mạc, gây ra STD tối đa ở V 5 - V 6). (34775811)",
+     "pmids": [
+      "34775811"
+     ]
     },
     {
      "kind": "li",
@@ -15800,7 +16288,10 @@
     },
     {
      "kind": "li",
-     "text": "Nếu điện tâm đồ cho thấy rõ ràng OMI sau, thì các dẫn xuất sau không có khả năng giúp đỡ (và chúng có thể âm tính giả). (41521388)"
+     "text": "Nếu điện tâm đồ cho thấy rõ ràng OMI sau, thì các dẫn xuất sau không có khả năng giúp đỡ (và chúng có thể âm tính giả). (41521388)",
+     "pmids": [
+      "41521388"
+     ]
     },
     {
      "kind": "li",
@@ -15959,7 +16450,10 @@
     },
     {
      "kind": "li",
-     "text": "PR trầm cảm nên rõ ràng (ví dụ, > 0,5-0,8 mm) được gọi là bệnh lý. (Charles MA et al. Arch Int Med 1973;131:657; 31778001."
+     "text": "PR trầm cảm nên rõ ràng (ví dụ, > 0,5-0,8 mm) được gọi là bệnh lý. (Charles MA et al. Arch Int Med 1973;131:657; 31778001.",
+     "pmids": [
+      "31778001"
+     ]
     },
     {
      "kind": "li",
@@ -16061,11 +16555,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trầm cảm PR có thể là một dấu hiệu nguy cơ cho các biến cố tim mạch. (30350860)"
+     "text": "Trầm cảm PR có thể là một dấu hiệu nguy cơ cho các biến cố tim mạch. (30350860)",
+     "pmids": [
+      "30350860"
+     ]
     },
     {
      "kind": "li",
-     "text": "[5/6] Thuyên tắc phổi: (12084600)"
+     "text": "[5/6] Thuyên tắc phổi: (12084600)",
+     "pmids": [
+      "12084600"
+     ]
     },
     {
      "kind": "li",
@@ -16094,7 +16594,10 @@
     },
     {
      "kind": "li",
-     "text": "Giới hạn trên của bình thường đối với sóng T trước dây thần kinh có thể thay đổi một chút: (19281932)"
+     "text": "Giới hạn trên của bình thường đối với sóng T trước dây thần kinh có thể thay đổi một chút: (19281932)",
+     "pmids": [
+      "19281932"
+     ]
     },
     {
      "kind": "li",
@@ -16172,7 +16675,13 @@
     },
     {
      "kind": "s",
-     "text": "[#2/5] Tái cực sớm (ER)"
+     "text": "[#2/5] Tái cực sớm (ER)",
+     "resources": [
+      [
+       "⏈",
+       "https://emcrit.org/ibcc/ecg/#erprominentt"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -16184,7 +16693,13 @@
     },
     {
      "kind": "s",
-     "text": "[#3/5] Phì đại thất trái (LVH)"
+     "text": "[#3/5] Phì đại thất trái (LVH)",
+     "resources": [
+      [
+       "⏈",
+       "https://emcrit.org/ibcc/ecg/#lvhprominentt"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -16200,7 +16715,10 @@
     },
     {
      "kind": "li",
-     "text": "Sóng T cao, đơn độc có thể xuất hiện ở các đầu trước tim phải ở bệnh nhân LVH và tăng huyết áp khởi phát gần đây. (11992348)"
+     "text": "Sóng T cao, đơn độc có thể xuất hiện ở các đầu trước tim phải ở bệnh nhân LVH và tăng huyết áp khởi phát gần đây. (11992348)",
+     "pmids": [
+      "11992348"
+     ]
     },
     {
      "kind": "s",
@@ -16216,11 +16734,20 @@
     },
     {
      "kind": "li",
-     "text": "Thường liên quan đến sóng S cuối trong Lead I hoặc V 6. (11992348)"
+     "text": "Thường liên quan đến sóng S cuối trong Lead I hoặc V 6. (11992348)",
+     "pmids": [
+      "11992348"
+     ]
     },
     {
      "kind": "s",
-     "text": "[#5/5] Bệnh cơ tim Takotsubo"
+     "text": "[#5/5] Bệnh cơ tim Takotsubo",
+     "resources": [
+      [
+       "⏈",
+       "https://emcrit.org/ibcc/ecg/#takotsubotwavep"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -16266,12 +16793,22 @@
     },
     {
      "kind": "li",
-     "text": "Hạ kali máu."
+     "text": "Hạ kali máu.",
+     "resources": [
+      [
+       "⏈",
+       "https://emcrit.org/ibcc/ecg/#hypokpeakedt"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Rất hiếm khi, hạ kali máu có thể biểu hiện với \"sóng T\" lớn (thực sự là sóng TU). Hạ magiê máu đồng thời có thể thúc đẩy điều này. (22745618, 3829755)"
+     "text": "Rất hiếm khi, hạ kali máu có thể biểu hiện với \"sóng T\" lớn (thực sự là sóng TU). Hạ magiê máu đồng thời có thể thúc đẩy điều này. (22745618, 3829755)",
+     "pmids": [
+      "22745618",
+      "3829755"
+     ]
     },
     {
      "kind": "li",
@@ -16347,7 +16884,10 @@
     },
     {
      "kind": "li",
-     "text": "Giống như hội chứng Wellens, sóng T tái tưới máu thường sẽ xảy ra sau khi hết đau ngực. (27473406)"
+     "text": "Giống như hội chứng Wellens, sóng T tái tưới máu thường sẽ xảy ra sau khi hết đau ngực. (27473406)",
+     "pmids": [
+      "27473406"
+     ]
     },
     {
      "kind": "s",
@@ -16409,7 +16949,13 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "TQRSD có thể nuốt chửng sóng S. Điều này có thể được thấy rõ từ các ECG nối tiếp hoặc suy ra từ quá trình chuyển đổi sóng R sớm (ví dụ: V2 nên có sóng S). Nếu sóng S đã bị xóa rõ ràng, điều này có thể được coi là TQRSD (ngay cả khi có sóng J). Một sự chuyển tiếp sóng S bất thường trên các dây dẫn trước cũng có thể gợi ý sự xóa bỏ sóng S."
+     "text": "TQRSD có thể nuốt chửng sóng S. Điều này có thể được thấy rõ từ các ECG nối tiếp hoặc suy ra từ quá trình chuyển đổi sóng R sớm (ví dụ: V2 nên có sóng S). Nếu sóng S đã bị xóa rõ ràng, điều này có thể được coi là TQRSD (ngay cả khi có sóng J). Một sự chuyển tiếp sóng S bất thường trên các dây dẫn trước cũng có thể gợi ý sự xóa bỏ sóng S.",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/acute-chest-pain-in-a-50-something-resolves-recurs-resolves-does-the-ed-ecg-show-early-repol/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -16458,7 +17004,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Theo cổ điển, điều này xảy ra ở các đầu trước. Tuy nhiên, nó có thể xảy ra trong bất kỳ phân bố mạch vành nào. (39818676)"
+     "text": "Theo cổ điển, điều này xảy ra ở các đầu trước. Tuy nhiên, nó có thể xảy ra trong bất kỳ phân bố mạch vành nào. (39818676)",
+     "pmids": [
+      "39818676"
+     ]
     },
     {
      "kind": "li",
@@ -16613,7 +17162,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thường < 1 mm. (39818676)"
+     "text": "Thường < 1 mm. (39818676)",
+     "pmids": [
+      "39818676"
+     ]
     },
     {
      "kind": "li",
@@ -16649,7 +17201,10 @@
     },
     {
      "kind": "li",
-     "text": "Thiếu máu cục bộ dưới nội tâm mạc lan tỏa gây ra ST chênh lên ở các dây dẫn II và aVF ngụy trang OMI dưới. (32526537)"
+     "text": "Thiếu máu cục bộ dưới nội tâm mạc lan tỏa gây ra ST chênh lên ở các dây dẫn II và aVF ngụy trang OMI dưới. (32526537)",
+     "pmids": [
+      "32526537"
+     ]
     },
     {
      "kind": "li",
@@ -16896,7 +17451,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giả TdP đề cập đến những bệnh nhân có khoảng QT kéo dài nhưng có nhịp nhanh thất đa hình được kích hoạt bởi các PVC ghép ngắn. Những bệnh nhân này có thể không đáp ứng với magiê hoặc tạo nhịp vượt tần số. (Rosso 2021, PMID 33693589, xem hình trích từ bài báo tại đây)"
+     "text": "Giả TdP đề cập đến những bệnh nhân có khoảng QT kéo dài nhưng có nhịp nhanh thất đa hình được kích hoạt bởi các PVC ghép ngắn. Những bệnh nhân này có thể không đáp ứng với magiê hoặc tạo nhịp vượt tần số. (Rosso 2021, PMID 33693589, xem hình trích từ bài báo tại đây)",
+     "pmids": [
+      "33693589"
+     ],
+     "resources": [
+      [
+       "academic.oup.com",
+       "https://academic.oup.com/view-large/figure/377837352/ehab138f7.tif?itm_medium=graphical+abstract+image&itm_content=open+image&itm_source=http://academic.oup.com/eurheartj/article-abstract/42/38/3965/6166275&itm_campaign=graphical+abstract"
+      ]
+     ]
     }
    ]
   },
@@ -16990,7 +17554,13 @@
     },
     {
      "kind": "li",
-     "text": "Hình thái: các quy tắc tương tự được áp dụng so với nhịp nhanh thất:"
+     "text": "Hình thái: các quy tắc tương tự được áp dụng so với nhịp nhanh thất:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/wct/#6a)_RBBB_pattern"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -17392,7 +17962,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một nghiên cứu cho thấy Qr là kết thúc nặng nhất của phổ tiến triển của chủng RV (bắt đầu bằng biên độ sóng S giảm, sau đó là sóng S có khía, sau đó là mô hình RBBB, sau đó là dấu QR). (31203174)"
+     "text": "Một nghiên cứu cho thấy Qr là kết thúc nặng nhất của phổ tiến triển của chủng RV (bắt đầu bằng biên độ sóng S giảm, sau đó là sóng S có khía, sau đó là mô hình RBBB, sau đó là dấu QR). (31203174)",
+     "pmids": [
+      "31203174"
+     ]
     },
     {
      "kind": "li",
@@ -17528,12 +18101,21 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng R đơn hình rộng, thường được đánh dấu (> 50 ms đến đỉnh, với thời gian cực đại R bình thường trong V 5 - V 6). Điều này có thể phản ánh một sóng Q tương đương nhẹ phía trước phủ nhận sóng R ban đầu."
+     "text": "Sóng R đơn hình rộng, thường được đánh dấu (> 50 ms đến đỉnh, với thời gian cực đại R bình thường trong V 5 - V 6). Điều này có thể phản ánh một sóng Q tương đương nhẹ phía trước phủ nhận sóng R ban đầu.",
+     "resources": [
+      [
+       "drsmithsecgblog.com",
+       "https://drsmithsecgblog.com/chest-pain-and-right-bundle-branch-block-2/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phức hợp qR (điều này gợi ý RBBB cộng với MI sóng Q trước, RVH hoặc PE). (19281930)"
+     "text": "Phức hợp qR (điều này gợi ý RBBB cộng với MI sóng Q trước, RVH hoặc PE). (19281930)",
+     "pmids": [
+      "19281930"
+     ]
     },
     {
      "kind": "li",
@@ -17565,7 +18147,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "QRS> ~ 160 ms (4 hộp). Điều này gợi ý tăng kali máu, thuốc chẹn kênh Na hoặc phức hợp thất. (3190044)"
+     "text": "QRS> ~ 160 ms (4 hộp). Điều này gợi ý tăng kali máu, thuốc chẹn kênh Na hoặc phức hợp thất. (3190044)",
+     "pmids": [
+      "3190044"
+     ]
     },
     {
      "kind": "li",
@@ -17770,7 +18355,10 @@
     },
     {
      "kind": "li",
-     "text": "[1] R trong aVL > 7,5-12 mm (đường cắt 7,5 có độ nhạy cao hơn; 12 có độ đặc hiệu cao hơn). (2523183)"
+     "text": "[1] R trong aVL > 7,5-12 mm (đường cắt 7,5 có độ nhạy cao hơn; 12 có độ đặc hiệu cao hơn). (2523183)",
+     "pmids": [
+      "2523183"
+     ]
     },
     {
      "kind": "li",
@@ -17786,7 +18374,10 @@
     },
     {
      "kind": "li",
-     "text": "[5] Điểm Romhilt-Estes vẫn còn hiệu quả, không có tiêu chí thời gian QRS. Điểm số đã giảm độ nhạy nhưng vẫn giữ được độ đặc hiệu của nó. (2523183) Điểm 4 có xác suất cao của LVH, trong khi 5 chỉ ra LVH \"xác định\"."
+     "text": "[5] Điểm Romhilt-Estes vẫn còn hiệu quả, không có tiêu chí thời gian QRS. Điểm số đã giảm độ nhạy nhưng vẫn giữ được độ đặc hiệu của nó. (2523183) Điểm 4 có xác suất cao của LVH, trong khi 5 chỉ ra LVH \"xác định\".",
+     "pmids": [
+      "2523183"
+     ]
     },
     {
      "kind": "li",
@@ -18220,7 +18811,10 @@
     },
     {
      "kind": "li",
-     "text": "[2] TWI gặp ở V 1 - V 3 (lên đến 80% bệnh nhân). (29272363)"
+     "text": "[2] TWI gặp ở V 1 - V 3 (lên đến 80% bệnh nhân). (29272363)",
+     "pmids": [
+      "29272363"
+     ]
     },
     {
      "kind": "li",
@@ -18230,7 +18824,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "TWI có thể tiến triển dần dần theo thời gian và tương quan với thể tích thất phải. (29272363)"
+     "text": "TWI có thể tiến triển dần dần theo thời gian và tương quan với thể tích thất phải. (29272363)",
+     "pmids": [
+      "29272363"
+     ]
     },
     {
      "kind": "li",
@@ -18254,7 +18851,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ddx có thể bao gồm bệnh sarcoid tim, nhồi máu cơ tim cấp tính và hội chứng Brugada. (29272363)"
+     "text": "Ddx có thể bao gồm bệnh sarcoid tim, nhồi máu cơ tim cấp tính và hội chứng Brugada. (29272363)",
+     "pmids": [
+      "29272363"
+     ]
     },
     {
      "kind": "li",
@@ -18305,7 +18905,10 @@
     },
     {
      "kind": "li",
-     "text": "[1] QRS của ~ 110-120 (với 100-110 là vùng màu xám). (21138928)"
+     "text": "[1] QRS của ~ 110-120 (với 100-110 là vùng màu xám). (21138928)",
+     "pmids": [
+      "21138928"
+     ]
     },
     {
      "kind": "li",
@@ -18314,12 +18917,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể giảm độ sâu sóng S trong các dẫn này (hỗ trợ chẩn đoán iRBBB thực sự). (34100724)"
+     "text": "Có thể giảm độ sâu sóng S trong các dẫn này (hỗ trợ chẩn đoán iRBBB thực sự). (34100724)",
+     "pmids": [
+      "34100724"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "SV2 < SV1 cũng hỗ trợ iRBBB thực sự (thường là độ sâu sóng S tăng từ V1 đến V2). (8508853)"
+     "text": "SV2 < SV1 cũng hỗ trợ iRBBB thực sự (thường là độ sâu sóng S tăng từ V1 đến V2). (8508853)",
+     "pmids": [
+      "8508853"
+     ]
     },
     {
      "kind": "li",
@@ -18403,7 +19012,10 @@
     },
     {
      "kind": "li",
-     "text": "iRBBB là yếu tố nguy cơ gây rung nhĩ đơn độc, khởi phát sớm. (21138928)"
+     "text": "iRBBB là yếu tố nguy cơ gây rung nhĩ đơn độc, khởi phát sớm. (21138928)",
+     "pmids": [
+      "21138928"
+     ]
     },
     {
      "kind": "li",
@@ -18503,7 +19115,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PE (mô hình S1Q3T3 có LR ~ 2-3,7 cho PE). (19766353)"
+     "text": "PE (mô hình S1Q3T3 có LR ~ 2-3,7 cho PE). (19766353)",
+     "pmids": [
+      "19766353"
+     ]
     },
     {
      "kind": "li",
@@ -18624,7 +19239,13 @@
     },
     {
      "kind": "li",
-     "text": "(Ví dụ:)"
+     "text": "(Ví dụ:)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/rbbb/#antfin"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -18647,7 +19268,13 @@
     },
     {
      "kind": "li",
-     "text": "(Ví dụ:)"
+     "text": "(Ví dụ:)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/rbbb/#inffin"
+      ]
+     ]
     }
    ]
   },
@@ -19069,7 +19696,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Bất thường chuyển hóa/điện giải (kiềm máu, hạ canxi máu, hạ thân nhiệt, thiếu oxy, nhiễm toan nặng)."
+     "text": "Rối loạn chuyển hóa hoặc điện giải (tăng hoặc hạ kali máu, hạ canxi máu, hạ thân nhiệt, thiếu oxy, nhiễm toan nặng).",
+     "compare": "Metabolic/electrolyte abnormalities (dyskalemia, hypocalcemia, hypothermia, hypoxia, severe acidosis)."
     },
     {
      "kind": "li",
@@ -19327,7 +19955,10 @@
     },
     {
      "kind": "li",
-     "text": "Các giai đoạn thường ngắn. Các triệu chứng có thể bao gồm đánh trống ngực và chóng mặt. (31504425)"
+     "text": "Các giai đoạn thường ngắn. Các triệu chứng có thể bao gồm đánh trống ngực và chóng mặt. (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "li",
@@ -19347,15 +19978,24 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc chẹn kênh canxi nondihydropyridine (verapamil hoặc diltiazem) có thể được xem xét ở những bệnh nhân có triệu chứng trong trường hợp không có HFrEF. (31504425)"
+     "text": "Thuốc chẹn kênh canxi nondihydropyridine (verapamil hoặc diltiazem) có thể được xem xét ở những bệnh nhân có triệu chứng trong trường hợp không có HFrEF. (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thuốc chẹn beta thường không hiệu quả. (31504425)"
+     "text": "Thuốc chẹn beta thường không hiệu quả. (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "li",
-     "text": "Amiodarone có thể có thành công thay đổi. (31504425)"
+     "text": "Amiodarone có thể có thành công thay đổi. (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "li",
@@ -19610,7 +20250,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng R cao đầu cuối trong aVR (R> 3 mm hoặc tỷ lệ R/S> 0,7). Điều này có liên quan đến co giật và rối loạn nhịp tim ác tính. (7618783)"
+     "text": "Sóng R cao đầu cuối trong aVR (R> 3 mm hoặc tỷ lệ R/S> 0,7). Điều này có liên quan đến co giật và rối loạn nhịp tim ác tính. (7618783)",
+     "pmids": [
+      "7618783"
+     ]
     },
     {
      "kind": "li",
@@ -19634,7 +20277,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "QRS > 100 ms nhạy cảm để phát hiện bệnh nhân có nguy cơ co giật. (4022081)"
+     "text": "QRS > 100 ms nhạy cảm để phát hiện bệnh nhân có nguy cơ co giật. (4022081)",
+     "pmids": [
+      "4022081"
+     ]
     },
     {
      "kind": "li",
@@ -19644,7 +20290,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "QRS > 160 ms gợi ý nguy cơ cao (~ 50%) nhịp nhanh thất. (4022081)"
+     "text": "QRS > 160 ms gợi ý nguy cơ cao (~ 50%) nhịp nhanh thất. (4022081)",
+     "pmids": [
+      "4022081"
+     ]
     },
     {
      "kind": "li",
@@ -20167,11 +20816,23 @@
     },
     {
      "kind": "li",
-     "text": "[1] AF."
+     "text": "[1] AF.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ecg/#AF_diagnosis"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "[2] MAT (nhịp nhanh nhĩ đa tiêu)."
+     "text": "[2] MAT (nhịp nhanh nhĩ đa tiêu).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ecg/#multifocal_atrial_tachycardia_(MAT)"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -20195,12 +20856,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "AFlutter với khối biến."
+     "text": "AFlutter với khối biến.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ecg/#AFlutter_diagnosis"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp nhanh nhĩ tiêu điểm + khối biến đổi."
+     "text": "Nhịp nhanh nhĩ tiêu điểm + khối biến đổi.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ecg/#Focal_Atrial_Tachycardia_with_block"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -20376,7 +21049,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Hình ảnh vị trí dẫn ở đây.)"
+     "text": "(Hình ảnh vị trí dẫn ở đây.)",
+     "resources": [
+      [
+       "litfl.com",
+       "https://litfl.com/wp-content/uploads/2021/06/Lewis-Lead-electrode-placement-S5-lead.png"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -20763,7 +21442,10 @@
     },
     {
      "kind": "li",
-     "text": "QT prolongation. (38111891)"
+     "text": "QT prolongation. (38111891)",
+     "pmids": [
+      "38111891"
+     ]
     },
     {
      "kind": "s",
@@ -20789,7 +21471,10 @@
     },
     {
      "kind": "li",
-     "text": "QT kéo dài tăng so với Giai đoạn I. (38111891)"
+     "text": "QT kéo dài tăng so với Giai đoạn I. (38111891)",
+     "pmids": [
+      "38111891"
+     ]
     },
     {
      "kind": "s",
@@ -20809,11 +21494,29 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh nhân thường trẻ hơn, EF cao hơn và có tiên lượng tốt hơn. Tắc nghẽn đường ra LV dường như không phải là một vấn đề. (38111891)"
+     "text": "Bệnh nhân thường trẻ hơn, EF cao hơn và có tiên lượng tốt hơn. Tắc nghẽn đường ra LV dường như không phải là một vấn đề. (38111891)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/05/tscm.jpg?resize=600%2C557&ssl=1",
+       "number": 7,
+       "width": 600,
+       "height": 557
+      }
+     ],
+     "pmids": [
+      "38111891"
+     ]
     },
     {
      "kind": "p",
-     "text": "ECG-1 là ECG được thực hiện trong vòng ~ 12 giờ sau khi khởi phát, trong khi ECG-2 là sau ~ 2 ngày MVTTS đề cập đến biến thể giữa thất của bệnh cơ tim Takotsubo (thảo luận thêm dưới đây). Padilla-Lopez et al. (liên kết ở đây)"
+     "text": "ECG-1 là ECG được thực hiện trong vòng ~ 12 giờ sau khi khởi phát, trong khi ECG-2 là sau ~ 2 ngày MVTTS đề cập đến biến thể giữa thất của bệnh cơ tim Takotsubo (thảo luận thêm dưới đây). Padilla-Lopez et al. (liên kết ở đây)",
+     "resources": [
+      [
+       "frontiersin.org",
+       "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2023.1286975/full"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -20840,7 +21543,10 @@
     },
     {
      "kind": "li",
-     "text": "[2] QTc kéo dài có thể làm cho tình trạng này \"lan rộng\" hơn so với thiếu máu cục bộ. (27755515)"
+     "text": "[2] QTc kéo dài có thể làm cho tình trạng này \"lan rộng\" hơn so với thiếu máu cục bộ. (27755515)",
+     "pmids": [
+      "27755515"
+     ]
     },
     {
      "kind": "li",
@@ -20911,7 +21617,16 @@
     {
      "kind": "s",
      "anchor": "is_TWI_pathological?",
-     "text": "1/3 · Sóng T đảo (TWI) có phải dấu hiệu bệnh lý?"
+     "text": "1/3 · Sóng T đảo (TWI) có phải dấu hiệu bệnh lý?",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/08/twitgable.jpg?resize=550%2C458&ssl=1",
+       "number": 8,
+       "width": 550,
+       "height": 458
+      }
+     ]
     },
     {
      "kind": "li",
@@ -21011,7 +21726,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Pectus excavatum. (29272363)"
+     "text": "Pectus excavatum. (29272363)",
+     "pmids": [
+      "29272363"
+     ]
     },
     {
      "kind": "s",
@@ -21029,7 +21747,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "TWI phải không đối xứng với sự trở lại nhanh chóng về đường cơ sở. Quá mức của dương tính giai đoạn cuối có thể xảy ra, có thể tạo ra sóng U ngược ở ngực trái (vượt quá gợi ý LVH chứ không phải thiếu máu cục bộ). (11992349)"
+     "text": "TWI phải không đối xứng với sự trở lại nhanh chóng về đường cơ sở. Quá mức của dương tính giai đoạn cuối có thể xảy ra, có thể tạo ra sóng U ngược ở ngực trái (vượt quá gợi ý LVH chứ không phải thiếu máu cục bộ). (11992349)",
+     "pmids": [
+      "11992349"
+     ]
     },
     {
      "kind": "li",
@@ -21038,19 +21759,43 @@
     },
     {
      "kind": "li",
-     "text": "HCM đỉnh (hội chứng Yamaguchi)."
+     "text": "HCM đỉnh (hội chứng Yamaguchi).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/lad/#Apical_HCM"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Thiếu máu cục bộ với tái tưới máu (Wellens)."
+     "text": "Thiếu máu cục bộ với tái tưới máu (Wellens).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/twi/#Wellens_A_&_B_patterns"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "ER với TWI lành tính."
+     "text": "ER với TWI lành tính.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ste/#benign_TWI"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Digoxin."
+     "text": "Digoxin.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hypok/#digoxin"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -21408,12 +22153,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hạ kali máu Hypo là nguyên nhân phổ biến nhất (được đề xuất bởi khoảng QT/U rất dài)."
+     "text": "Hạ kali máu Hypo là nguyên nhân phổ biến nhất (được đề xuất bởi khoảng QT/U rất dài).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hypok/#hypokalemia"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Digoxin Di có thể là một khả năng khác."
+     "text": "Digoxin Di có thể là một khả năng khác.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hypok/#digoxin"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -21469,7 +22226,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Định nghĩa phổ biến nhất:> 1,5 mm. (36907158; O'Keefe 2021)"
+     "text": "Định nghĩa phổ biến nhất:> 1,5 mm. (36907158; O'Keefe 2021)",
+     "pmids": [
+      "36907158"
+     ]
     },
     {
      "kind": "li",
@@ -21523,7 +22283,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Methadone. (18956527)"
+     "text": "Methadone. (18956527)",
+     "pmids": [
+      "18956527"
+     ]
     },
     {
      "kind": "li",
@@ -21578,7 +22341,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Hít vào bị ép buộc. (36907158)"
+     "text": "Hít vào bị ép buộc. (36907158)",
+     "pmids": [
+      "36907158"
+     ]
     },
     {
      "kind": "s",
@@ -21722,7 +22488,10 @@
     },
     {
      "kind": "li",
-     "text": "Thường có dẫn truyền 1: 1 đến tâm thất (không có sóng P bị chặn). (25594484)"
+     "text": "Thường có dẫn truyền 1: 1 đến tâm thất (không có sóng P bị chặn). (25594484)",
+     "pmids": [
+      "25594484"
+     ]
     },
     {
      "kind": "s",
@@ -22202,7 +22971,10 @@
     },
     {
      "kind": "li",
-     "text": "[3] Điều trị chống loạn nhịp tiền tuyến: (ESC IIa) (31504425)"
+     "text": "[3] Điều trị chống loạn nhịp tiền tuyến: (ESC IIa) (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "li",
@@ -22226,7 +22998,10 @@
     },
     {
      "kind": "li",
-     "text": "[4] DCCV hoặc amiodarone đường tĩnh mạch có thể được xem xét cho các trường hợp khó chữa. (ESC IIb) (31504425)"
+     "text": "[4] DCCV hoặc amiodarone đường tĩnh mạch có thể được xem xét cho các trường hợp khó chữa. (ESC IIb) (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "s",
@@ -22340,7 +23115,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Con đường phụ và nút nhĩ thất cạnh tranh để kiểm soát tâm thất. Ví dụ, một sự khử cực thất bắt đầu bởi nút nhĩ thất mà đạt đến con đường phụ sẽ khiến nó tạm thời chịu lửa, do đó vượt qua nó trong một thời điểm."
+     "text": "Đường dẫn truyền phụ và nút nhĩ thất (AV) cạnh tranh quyền chi phối hoạt động của tâm thất. Ví dụ, khi sóng khử cực thất do xung động từ nút nhĩ thất khởi phát lan đến đường dẫn truyền phụ, nó sẽ khiến đường này tạm thời ở trạng thái trơ, nhờ đó nút nhĩ thất chiếm ưu thế trong chốc lát.",
+     "compare": "The accessory pathway and the AV node compete for control of the ventricle. For example, a ventricular depolarization started by the AV node that reaches the accessory pathway will cause it to be temporarily refractory, thereby out-competing it for a moment."
     },
     {
      "kind": "li",
@@ -22369,8 +23145,953 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Flecainide hoặc propafenone đường tĩnh mạch (ESC IIb; ít được mong muốn hơn vì có thể ức chế một số nút nhĩ thất). (31504425)"
+     "text": "Flecainide hoặc propafenone đường tĩnh mạch (ESC IIb; ít được mong muốn hơn vì có thể ức chế một số nút nhĩ thất). (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "35198230 Alsagaff MY et al. NSTEMI with total left circumflex occlusion: how the N-wave might help (case report). Oxf Med Case Reports. 2022",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35198230/"
+    ]
+   ]
+  },
+  {
+   "text": "40319770 Goss L et al. Precordial swirl sign: A new ECG pattern of left anterior descending artery occlusion myocardial infarction. J Electrocardiol. 2025",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40319770/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 17881416",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17881416/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29145955",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29145955/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30260244",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30260244/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34134525",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34134525/"
+    ]
+   ]
+  },
+  {
+   "text": "38393798 Vega IL, Griswold MK, Laskey D. Acute Medication Poisoning. Am Fam Physician. 2024 Feb;109(2):143-153 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38393798/"
+    ]
+   ]
+  },
+  {
+   "text": "35461619 Parris MA, Calello DP. Found Down: Approach to the Patient with an Unknown Poisoning. Emerg Med Clin North Am. 2022 May;40(2):193-222. doi: 10.1016/j.emc.2022.01.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35461619/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2022.01.011"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 19281932",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19281932/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21240329",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21240329/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15495441",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15495441/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39348743",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39348743/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38204852",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38204852/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 2523183",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2523183/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 10465570",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10465570/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28495230",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28495230/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 7897120",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7897120/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 17286656",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17286656/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 27367171",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27367171/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39818676",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39818676/"
+    ]
+   ]
+  },
+  {
+   "text": "15915398 Smith SW. T/QRS ratio best distinguishes ventricular aneurysm from anterior myocardial infarction. Am J Emerg Med. 2005 May;23(3):279-87. doi: 10.1016/j.ajem.2005.01.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15915398/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2005.01.003"
+    ]
+   ]
+  },
+  {
+   "text": "31504425 Brugada J, Katritsis DG, Arbelo E, Arribas F, Bax JJ, Blomström-Lundqvist C, Calkins H, Corrado D, Deftereos SG, Diller GP, Gomez-Doblas JJ, Gorenek B, Grace A, Ho SY, Kaski JC, Kuck KH, Lambiase PD, Sacher F, Sarquella-Brugada G, Suwalski P, Zaza A; ESC Scientific Document Group. 2019 ESC Guidelines for the management of patients with supraventricular tachycardiaThe Task Force for the management of patients with supraventricular tachycardia of the European Society of Cardiology (ESC). Eur Heart J. 2020 Feb 1;41(5):655-720. doi: 10.1093/eurheartj/ehz467 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31504425/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehz467"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 18180024",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18180024/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32684442",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32684442/"
+    ]
+   ]
+  },
+  {
+   "text": "35698640 Almarzuqi A, Kimber S, Quadros K, Senaratne J. Bidirectional Ventricular Tachycardia: Challenges and Solutions. Vasc Health Risk Manag. 2022 Jun 7;18:397-406. doi: 10.2147/VHRM.S274857 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35698640/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2147/VHRM.S274857"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22920782",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22920782/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 17556186",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17556186/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34157938",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34157938/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34775811",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34775811/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 10539826",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10539826/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26542793",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26542793/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 4726240",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/4726240/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36074030",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36074030/"
+    ]
+   ]
+  },
+  {
+   "text": "20510222 Kosuge M, Ebina T, Hibi K, et al. Simple and accurate electrocardiographic criteria to differentiate takotsubo cardiomyopathy from anterior acute myocardial infarction. J Am Coll Cardiol. 2010;55(22):2514-2516. doi:10.1016/j.jacc.2009.12.059 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20510222/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2009.12.059"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25964511",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25964511/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26205599",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26205599/"
+    ]
+   ]
+  },
+  {
+   "text": "37600212 Gillham MJ, Barr TM. Temporary epicardial pacing after cardiac surgery. BJA Educ. 2023 Sep;23(9):337-349. doi: 10.1016/j.bjae.2023.05.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37600212/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.bjae.2023.05.003"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30950722",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30950722/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22938933",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22938933/"
+    ]
+   ]
+  },
+  {
+   "text": "34890894 Gupta AA, Self M, Mueller M, Wardi G, Tainter C. Dispelling myths and misconceptions about the treatment of acute hyperkalemia. Am J Emerg Med. 2022 Feb;52:85-91. doi: 10.1016/j.ajem.2021.11.030 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34890894/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2021.11.030"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29798802",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29798802/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15680518",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15680518/"
+    ]
+   ]
+  },
+  {
+   "text": "link.springer.com · 1",
+   "links": [
+    [
+     "link.springer.com",
+     "https://link.springer.com/article/10.1007/s12245-010-0211-y/figures/1"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38551563",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38551563/"
+    ]
+   ]
+  },
+  {
+   "text": "jacc.org · 2018 AHA/ACC",
+   "links": [
+    [
+     "jacc.org",
+     "https://www.jacc.org/doi/epdf/10.1016/j.jacc.2018.10.044"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 24500071",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24500071/"
+    ]
+   ]
+  },
+  {
+   "text": "arrhythmia.biomedcentral.com · Choi et al 2020",
+   "links": [
+    [
+     "arrhythmia.biomedcentral.com",
+     "https://arrhythmia.biomedcentral.com/articles/10.1186/s42444-020-00016-6"
+    ]
+   ]
+  },
+  {
+   "text": "jacc.org · Tchou 2023",
+   "links": [
+    [
+     "jacc.org",
+     "https://www.jacc.org/doi/10.1016/j.jacep.2022.10.040"
+    ]
+   ]
+  },
+  {
+   "text": "34712508 Peotter AM, Brown DR, Kalscheur MR, Von Bergen NH. Atrial Electrography for Postoperative Tachyarrhythmia Analysis in Patients. J Innov Card Rhythm Manag. 2021 Oct 15;12(10):4726-4743. doi: 10.19102/icrm.2021.121003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34712508/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.19102/icrm.2021.121003"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 7960274",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7960274/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21376930",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21376930/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38536171",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38536171/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31823461",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31823461/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11685159",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11685159/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33757495",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33757495/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11992349",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11992349/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32426667",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32426667/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33897151",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33897151/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15710753",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15710753/"
+    ]
+   ]
+  },
+  {
+   "text": "38763214 Domínguez F, Uribarri A, Larrañaga-Moreira JM, Ruiz-Guerrero L, Pastor-Pueyo P, Gayán-Ordás J, Fernández-González B, Esteban-Fernández A, Barreiro M, López-Fernández S, Gutiérrez-Larraya Aguado F, Pascual-Figal D; Working Group on Myocarditis of the Spanish Society of Cardiology. Diagnosis and treatment of myocarditis and inflammatory cardiomyopathy. Consensus document of the SEC-Working Group on Myocarditis. Rev Esp Cardiol (Engl Ed). 2024 Aug;77(8):667-679. English, Spanish. doi: 10.1016/j.rec.2024.02.022 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38763214/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.rec.2024.02.022"
+    ]
+   ]
+  },
+  {
+   "text": "37589159 Martens P, Cooper LT, Tang WHW. Diagnostic Approach for Suspected Acute Myocarditis: Considerations for Standardization and Broadening Clinical Spectrum. J Am Heart Assoc. 2023 Sep 5;12(17):e031454. doi: 10.1161/JAHA.123.031454 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37589159/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/JAHA.123.031454"
+    ]
+   ]
+  },
+  {
+   "text": "37014337 Ammirati E, Moslehi JJ. Diagnosis and Treatment of Acute Myocarditis: A Review. JAMA. 2023 Apr 4;329(13):1098-1113. doi: 10.1001/jama.2023.3371 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37014337/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2023.3371"
+    ]
+   ]
+  },
+  {
+   "text": "31778001 Buttà C, Zappia L, Laterra G, Roberto M. Diagnostic and prognostic role of electrocardiogram in acute myocarditis: A comprehensive review. Ann Noninvasive Electrocardiol. 2020 May;25(3):e12726. doi: 10.1111/anec.12726 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31778001/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/anec.12726"
+    ]
+   ]
+  },
+  {
+   "text": "34507935 Lampejo T, Durkin SM, Bhatt N, Guttmann O. Acute myocarditis: aetiology, diagnosis and management. Clin Med (Lond). 2021 Sep;21(5):e505-e510. doi: 10.7861/clinmed.2021-0121 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34507935/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.7861/clinmed.2021-0121"
+    ]
+   ]
+  },
+  {
+   "text": "33176455 Ammirati E, Frigerio M, Adler ED, Basso C, Birnie DH, Brambatti M, Friedrich MG, Klingel K, Lehtonen J, Moslehi JJ, Pedrotti P, Rimoldi OE, Schultheiss HP, Tschöpe C, Cooper LT Jr, Camici PG. Management of Acute Myocarditis and Chronic Inflammatory Cardiomyopathy: An Expert Consensus Document. Circ Heart Fail. 2020 Nov;13(11):e007405. doi: 10.1161/CIRCHEARTFAILURE.120.007405 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33176455/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIRCHEARTFAILURE.120.007405"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30879333",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30879333/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 42034678",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42034678/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 12804925",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12804925/"
+    ]
+   ]
+  },
+  {
+   "text": "28628222 Qaddoura A, Digby GC, Kabali C, Kukla P, Zhan ZQ, Baranchuk AM. The value of electrocardiography in prognosticating clinical deterioration and mortality in acute pulmonary embolism: A systematic review and meta-analysis. Clin Cardiol. 2017 Oct;40(10):814-824. doi: 10.1002/clc.22742 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28628222/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/clc.22742"
+    ]
+   ]
+  },
+  {
+   "text": "38330877 Rouleau SG, Casey SD, Kabrhel C, Vinson DR, Long B. Management of high-risk pulmonary embolism in the emergency department: A narrative review. Am J Emerg Med. 2024 May;79:1-11. doi: 10.1016/j.ajem.2024.01.039 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38330877/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2024.01.039"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 17350373",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17350373/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 41521388",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41521388/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30350860",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30350860/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 12084600",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12084600/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11992348",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11992348/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22745618",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22745618/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 3829755",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/3829755/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 27473406",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27473406/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32526537",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32526537/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33693589",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33693589/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31203174",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31203174/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 19281930",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19281930/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 3190044",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/3190044/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29272363",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29272363/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21138928",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21138928/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34100724",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34100724/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 8508853",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8508853/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 19766353",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19766353/"
+    ]
+   ]
+  },
+  {
+   "text": "07618783 Liebelt EL, Francis PD, Woolf AD. ECG lead aVR versus QRS interval in predicting seizures and arrhythmias in acute tricyclic antidepressant toxicity. Ann Emerg Med. 1995 Aug;26(2):195-201. doi: 10.1016/s0196-0644(95)70151-6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7618783/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0196-0644(95)70151-6"
+    ]
+   ]
+  },
+  {
+   "text": "04022081 Boehnert MT, Lovejoy FH Jr. Value of the QRS duration versus the serum drug level in predicting seizures and ventricular arrhythmias after an acute overdose of tricyclic antidepressants. N Engl J Med. 1985 Aug 22;313(8):474-9. doi: 10.1056/NEJM198508223130804 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/4022081/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJM198508223130804"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38111891",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38111891/"
+    ]
+   ]
+  },
+  {
+   "text": "frontiersin.org · full",
+   "links": [
+    [
+     "frontiersin.org",
+     "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2023.1286975/full"
+    ]
+   ]
+  },
+  {
+   "text": "27755515 Elikowski W, Małek-Elikowska M, Kudliński B, Skrzywanek P, Smól S, Rzymski S. ECG pattern in reverse takotsubo cardiomyopathy demonstrated in 5 cases with intracranial hemorrhage. Pol Merkur Lekarski. 2016;41(243):136-140 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27755515/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36907158",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36907158/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 18956527",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18956527/"
+    ]
+   ]
+  },
+  {
+   "text": "25594484 Hannibal GB. Wandering atrial pacemaker and multifocal ectopic atrial tachycardia. AACN Adv Crit Care. 2015 Jan-Mar;26(1):73-6. doi: 10.1097/NCI.0000000000000060 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25594484/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/NCI.0000000000000060"
+    ]
    ]
   }
  ]

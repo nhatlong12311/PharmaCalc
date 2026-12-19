@@ -28,6 +28,21 @@
        "medrec",
        ""
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/04/druginteractions.jpg?resize=400%2C460&ssl=1",
+       "number": 1,
+       "width": 400,
+       "height": 460
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/medrec/#top"
+      ]
      ]
     },
     {
@@ -239,7 +254,13 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Danh sách kiểm tra sau đây có thể mất ~ 5-10 phút để hoàn thành (tùy thuộc vào mức độ phức tạp của bệnh nhân). Nếu không có dược sĩ, sẽ không có thời gian để thực hiện CMM trong các buổi sáng. Trong tình huống đó, thuốc có thể được xem xét và tối ưu hóa trong các vòng buổi sáng, với CMM được thực hiện sau đó như một kiểm tra an toàn thứ cấp. Một cụm từ thông minh để giúp tạo điều kiện cho việc này bằng cách sử dụng hồ sơ y tế điện tử Epic là đây."
+     "text": "Danh sách kiểm tra sau đây có thể mất ~ 5-10 phút để hoàn thành (tùy thuộc vào mức độ phức tạp của bệnh nhân). Nếu không có dược sĩ, sẽ không có thời gian để thực hiện CMM trong các buổi sáng. Trong tình huống đó, thuốc có thể được xem xét và tối ưu hóa trong các vòng buổi sáng, với CMM được thực hiện sau đó như một kiểm tra an toàn thứ cấp. Một cụm từ thông minh để giúp tạo điều kiện cho việc này bằng cách sử dụng hồ sơ y tế điện tử Epic là đây.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/squirt/epic-smartphrase-to-help-with-cmm-comprehensive-medication-management/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -293,19 +314,19 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Mức lọc cầu thận > 87 ml/phút/1.73m2 (96% sens/58% spec)",
+     "text": "Mức lọc cầu thận > 87 ml/phút/1.73 m² (96% sens/58% spec)",
      "compare": "GFR >87 ml/min/1.73m2 (96% sens/58% spec)"
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Mức lọc cầu thận > 97 ml/phút/1.73m2 (86% sens/71% spec)",
+     "text": "Mức lọc cầu thận > 97 ml/phút/1.73 m² (86% sens/71% spec)",
      "compare": "GFR >97 ml/min/1.73m2 (86% sens/71% spec)"
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "GFR > 125 ml/phút/1,73m2 (31% sens/95% spec)",
+     "text": "GFR > 125 ml/phút/1,73 m² (31% sens/95% spec)",
      "compare": "GFR >125 ml/min/1.73m2 (31% sens/95% spec)"
     },
     {
@@ -675,7 +696,16 @@
      "kind": "li",
      "depth": 1,
      "text": "Cân nặng > 120 kg: Xem xét 0,25 mg/kg enoxaparin SQ mỗi 12 giờ. (Rodina 2010; Hướng dẫn của Canada)",
-     "compare": "Weight >120 kg: Consider 0.25 mg/kg enoxaparin SQ every 12 hours. ( Rondina 2010 ; Canadian guidelines )"
+     "compare": "Weight >120 kg: Consider 0.25 mg/kg enoxaparin SQ every 12 hours. ( Rondina 2010 ; Canadian guidelines )",
+     "pmids": [
+      "19272635"
+     ],
+     "resources": [
+      [
+       "Canadian guidelines",
+       "https://thrombosiscanada.ca/hcp/practice/clinical_guides?language=en-ca&guideID=THROMBOPROPHYLAXISINHOSPITALIZ"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -695,6 +725,10 @@
    "en": "p-glycoprotein",
    "anchor": "p-glycoprotein",
    "rows": [
+    {
+     "kind": "li",
+     "text": "(Lưu ý rằng những thuốc được in đậm trong bản gốc có liên quan nhiều hơn đến hồi sức tích cực.)"
+    },
     {
      "kind": "s",
      "text": "Cơ chất của P-glycoprotein"
@@ -826,7 +860,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "(Carvedilol gây ức chế P-glycoprotein tối thiểu với AURC 1,2). (40349292)"
+     "text": "(Carvedilol gây ức chế P-glycoprotein tối thiểu với AURC 1,2). (40349292)",
+     "pmids": [
+      "40349292"
+     ]
     },
     {
      "kind": "li",
@@ -836,7 +873,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Ticagrelor (P-gp-i tối thiểu, AURC 1.3) - cũng ức chế vận chuyển CYP3A4, BCRP. (40349292)"
+     "text": "Ticagrelor (P-gp-i tối thiểu, AURC 1.3) - cũng ức chế vận chuyển CYP3A4, BCRP. (40349292)",
+     "pmids": [
+      "40349292"
+     ]
     },
     {
      "kind": "li",
@@ -941,7 +981,10 @@
     },
     {
      "kind": "li",
-     "text": "Cảm ứng CYP3A4 là một yếu tố dự đoán cảm ứng P-glycoprotein (chúng được điều chỉnh bởi kích hoạt phiên mã thông qua cùng một thụ thể hạt nhân). (40349292)"
+     "text": "Cảm ứng CYP3A4 là một yếu tố dự đoán cảm ứng P-glycoprotein (chúng được điều chỉnh bởi kích hoạt phiên mã thông qua cùng một thụ thể hạt nhân). (40349292)",
+     "pmids": [
+      "40349292"
+     ]
     },
     {
      "kind": "s",
@@ -1008,7 +1051,10 @@
     },
     {
      "kind": "li",
-     "text": "Hướng dẫn của FDA chỉ ra rằng chất ức chế P-glycoprotein được định nghĩa là một loại thuốc gây ức chế P-glycoprotein trong ống nghiệm và gây ra > 1,5 lần tăng diện tích dưới đường cong đối với dabigatran, digoxin hoặc edoxaban. (40349292)"
+     "text": "Hướng dẫn của FDA chỉ ra rằng chất ức chế P-glycoprotein được định nghĩa là một loại thuốc gây ức chế P-glycoprotein trong ống nghiệm và gây ra > 1,5 lần tăng diện tích dưới đường cong đối với dabigatran, digoxin hoặc edoxaban. (40349292)",
+     "pmids": [
+      "40349292"
+     ]
     },
     {
      "kind": "li",
@@ -2008,7 +2054,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các chất chuyển hóa kém (không có alen chức năng) phổ biến nhất ở người da trắng (~ 10%), tiếp theo là người Mỹ gốc Phi (~ 5%), người Tây Ban Nha (~ 4%) và người châu Á (~ 1%). (32115202)"
+     "text": "Các chất chuyển hóa kém (không có alen chức năng) phổ biến nhất ở người da trắng (~ 10%), tiếp theo là người Mỹ gốc Phi (~ 5%), người Tây Ban Nha (~ 4%) và người châu Á (~ 1%). (32115202)",
+     "pmids": [
+      "32115202"
+     ]
     },
     {
      "kind": "li",
@@ -2117,12 +2166,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Rivaroxaban (50%; tăng nguy cơ chảy máu với verapamil/diltiazem; cũng lưu ý rằng verapamil/diltiazem ức chế P-glycoprotein, do đó có nhiều đường dẫn, theo đó chúng sẽ làm tăng nồng độ rivaroxaban). (37259844)"
+     "text": "Rivaroxaban (50%; tăng nguy cơ chảy máu với verapamil/diltiazem; cũng lưu ý rằng verapamil/diltiazem ức chế P-glycoprotein, do đó có nhiều đường dẫn, theo đó chúng sẽ làm tăng nồng độ rivaroxaban). (37259844)",
+     "pmids": [
+      "37259844"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Apixaban (20%). (37259844)"
+     "text": "Apixaban (20%). (37259844)",
+     "pmids": [
+      "37259844"
+     ]
     },
     {
      "kind": "li",
@@ -2438,7 +2493,10 @@
     },
     {
      "kind": "li",
-     "text": "(Axit valproic là chất ức chế yếu, không có ý nghĩa lâm sàng). (11736863)"
+     "text": "(Axit valproic là chất ức chế yếu, không có ý nghĩa lâm sàng). (11736863)",
+     "pmids": [
+      "11736863"
+     ]
     },
     {
      "kind": "s",
@@ -2749,15 +2807,20 @@
     },
     {
      "kind": "li",
-     "text": "CKD-EPI tính chỉ số lọc cầu thận (ml/phút/1,73 m2 BSA)."
+     "text": "CKD-EPI tính GFR đã chuẩn hóa theo diện tích bề mặt cơ thể (BSA), tính bằng ml/phút/1,73 m².",
+     "compare": "CKD-EPI calculates the indexed GFR (ml/min/1.73 m 2 BSA)."
     },
     {
      "kind": "li",
-     "text": "Nên tính liều thuốc dựa trên GFR tuyệt đối, chưa chuẩn hóa theo diện tích bề mặt cơ thể. (29431542)"
+     "text": "Nên tính liều thuốc dựa trên GFR tuyệt đối, chưa chuẩn hóa theo diện tích bề mặt cơ thể. (29431542)",
+     "pmids": [
+      "29431542"
+     ]
     },
     {
      "kind": "li",
-     "text": "GFR không chỉ mục = (GFR có chỉ mục) * (BSA của bệnh nhân/1,73 m 2)"
+     "text": "GFR chưa chuẩn hóa = GFR đã chuẩn hóa × (BSA của bệnh nhân / 1,73 m²).",
+     "compare": "Non-indexed GFR = (Indexed GFR)*(Patient’s BSA/1.73 m 2 )"
     },
     {
      "kind": "li",
@@ -2878,7 +2941,13 @@
     },
     {
      "kind": "li",
-     "text": "Máy tính trực tuyến tại đây"
+     "text": "Máy tính trực tuyến tại đây",
+     "resources": [
+      [
+       "clincalc.com",
+       "https://clincalc.com/kinetics/idealbw.aspx"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2912,7 +2981,10 @@
     },
     {
      "kind": "li",
-     "text": "Sinh khả dụng của midazolam có thể tăng lên do tăng tưới máu ruột hoặc giảm biểu hiện của enzyme CYP3A4 ruột. (29431542)"
+     "text": "Sinh khả dụng của midazolam có thể tăng lên do tăng tưới máu ruột hoặc giảm biểu hiện của enzyme CYP3A4 ruột. (29431542)",
+     "pmids": [
+      "29431542"
+     ]
     },
     {
      "kind": "s",
@@ -2934,7 +3006,10 @@
     },
     {
      "kind": "li",
-     "text": "Tuy nhiên, vancomycin Vd dường như thay đổi tuyến tính với tổng trọng lượng cơ thể (mặc dù LogP là -3). (29431542)"
+     "text": "Tuy nhiên, vancomycin Vd dường như thay đổi tuyến tính với tổng trọng lượng cơ thể (mặc dù LogP là -3). (29431542)",
+     "pmids": [
+      "29431542"
+     ]
     },
     {
      "kind": "s",
@@ -2959,7 +3034,8 @@
     },
     {
      "kind": "p",
-     "text": "t 1/2 = [0,693V D]/CL"
+     "text": "t₁/₂ = (0,693 × Vd) / CL",
+     "compare": "t 1/2 = [0.693V D ]/CL"
     },
     {
      "kind": "s",
@@ -2972,11 +3048,13 @@
     },
     {
      "kind": "li",
-     "text": "Lưu lượng máu gan có thể tăng lên, làm tăng sự trao đổi chất của thuốc chiết xuất cao (E H)."
+     "text": "Lưu lượng máu qua gan có thể tăng, làm tăng chuyển hóa các thuốc có hệ số chiết xuất qua gan (Eₕ) cao.",
+     "compare": "Hepatic blood flow may increase, increasing the metabolism of high-extraction (E H ) drugs."
     },
     {
      "kind": "li",
-     "text": "Hoạt động CYP có thể bị thay đổi (nhưng điều này chủ yếu ảnh hưởng đến thuốc -E H thấp):"
+     "text": "Hoạt tính CYP có thể thay đổi (nhưng chủ yếu ảnh hưởng đến thuốc có Eₕ thấp):",
+     "compare": "CYP activity may be altered (but this primarily affects low -E H drugs):"
     },
     {
      "kind": "li",
@@ -3006,11 +3084,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CYP1A2 có thể ổn định. (29431542)"
+     "text": "CYP1A2 có thể ổn định. (29431542)",
+     "pmids": [
+      "29431542"
+     ]
     },
     {
      "kind": "li",
-     "text": "Phản ứng giai đoạn II có thể tăng lên (đặc biệt là liên hợp glucurono). (29431542)"
+     "text": "Phản ứng giai đoạn II có thể tăng lên (đặc biệt là liên hợp glucurono). (29431542)",
+     "pmids": [
+      "29431542"
+     ]
     }
    ]
   },
@@ -3117,15 +3201,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng hấp thu các bazơ yếu (ví dụ, caffeine). (32115202)"
+     "text": "Tăng hấp thu các bazơ yếu (ví dụ, caffeine). (32115202)",
+     "pmids": [
+      "32115202"
+     ]
     },
     {
      "kind": "li",
-     "text": "Tuy nhiên, các nghiên cứu về sotalol và propranolol chưa cho thấy sinh khả dụng khác nhau. (30704579)"
+     "text": "Tuy nhiên, các nghiên cứu về sotalol và propranolol chưa cho thấy sinh khả dụng khác nhau. (30704579)",
+     "pmids": [
+      "30704579"
+     ]
     },
     {
      "kind": "li",
-     "text": "Buồn nôn và nôn có thể tăng lên, đặc biệt là trong ba tháng đầu. (40221297)"
+     "text": "Buồn nôn và nôn có thể tăng lên, đặc biệt là trong ba tháng đầu. (40221297)",
+     "pmids": [
+      "40221297"
+     ]
     },
     {
      "kind": "s",
@@ -3133,15 +3226,22 @@
     },
     {
      "kind": "li",
-     "text": "Thể tích máu tăng đáng kể (lên đến 50%). Điều này làm tăng V d đối với các loại thuốc ưa nước."
+     "text": "Thể tích máu tăng đáng kể (tới 50%), làm tăng thể tích phân bố (Vd) của các thuốc ưa nước.",
+     "compare": "Blood volume increases substantially (up to 50%). This increases V d for hydrophilic medications."
     },
     {
      "kind": "li",
-     "text": "Khối lượng chất béo tăng, tăng Vd cho các thuốc lipophilic. Tuy nhiên, sự gia tăng trung bình khối lượng chất béo không đáng kể (4 kg), vì vậy điều này có thể không gây ra sự khác biệt đáng kể của Vd. (36938691)"
+     "text": "Khối lượng chất béo tăng, tăng Vd cho các thuốc lipophilic. Tuy nhiên, sự gia tăng trung bình khối lượng chất béo không đáng kể (4 kg), vì vậy điều này có thể không gây ra sự khác biệt đáng kể của Vd. (36938691)",
+     "pmids": [
+      "36938691"
+     ]
     },
     {
      "kind": "li",
-     "text": "Nồng độ albumin giảm ~ 75%, và alpha 1 - axit-glycoprotein giảm ~ 50%. (32115202)"
+     "text": "Nồng độ albumin giảm ~ 75%, và alpha 1 - axit-glycoprotein giảm ~ 50%. (32115202)",
+     "pmids": [
+      "32115202"
+     ]
     },
     {
      "kind": "li",
@@ -3159,7 +3259,10 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc có tỷ lệ chiết xuất gan cao (ER) được loại bỏ dựa trên tưới máu gan, có thể tăng trong thai kỳ (ví dụ, propranolol, verapamil, nitroglycerine). (30704579)"
+     "text": "Thuốc có tỷ lệ chiết xuất gan cao (ER) được loại bỏ dựa trên tưới máu gan, có thể tăng trong thai kỳ (ví dụ, propranolol, verapamil, nitroglycerine). (30704579)",
+     "pmids": [
+      "30704579"
+     ]
     },
     {
      "kind": "li",
@@ -3182,7 +3285,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CYP2D6 có thể tăng trong số các chất chuyển hóa nhanh, nhưng giảm ở những chất chuyển hóa kém. (32115202)"
+     "text": "CYP2D6 có thể tăng trong số các chất chuyển hóa nhanh, nhưng giảm ở những chất chuyển hóa kém. (32115202)",
+     "pmids": [
+      "32115202"
+     ]
     },
     {
      "kind": "li",
@@ -3198,11 +3304,17 @@
     },
     {
      "kind": "li",
-     "text": "Vận chuyển thận được điều chỉnh tăng. Điều này bao gồm P-glycoprotein, một số chất vận chuyển cation hữu cơ (OCT) và chất vận chuyển anion hữu cơ (OAT). (32115202)"
+     "text": "Vận chuyển thận được điều chỉnh tăng. Điều này bao gồm P-glycoprotein, một số chất vận chuyển cation hữu cơ (OCT) và chất vận chuyển anion hữu cơ (OAT). (32115202)",
+     "pmids": [
+      "32115202"
+     ]
     },
     {
      "kind": "li",
-     "text": "PEPT1 (chất vận chuyển peptide 1), bơm chất nền ra khỏi nước tiểu và trở lại tế bào ống thận, được điều hòa. Điều này có thể góp phần làm giảm nồng độ ampicillin huyết thanh. (32115202)"
+     "text": "PEPT1 (chất vận chuyển peptide 1), bơm chất nền ra khỏi nước tiểu và trở lại tế bào ống thận, được điều hòa. Điều này có thể góp phần làm giảm nồng độ ampicillin huyết thanh. (32115202)",
+     "pmids": [
+      "32115202"
+     ]
     },
     {
      "kind": "s",
@@ -3259,11 +3371,32 @@
        "heparin",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/heparin/#enoxaparin_dosing_for_full_anticoagulation"
+      ]
      ]
     },
     {
      "kind": "li",
-     "text": "Nên tạm ngừng heparin trọng lượng phân tử thấp (LMWH) ít nhất 24 giờ trước khi sinh hoặc thực hiện thủ thuật. Đôi khi, truyền heparin không phân đoạn có thể được sử dụng như liệu pháp bắc cầu."
+     "text": "Nên tạm ngừng heparin trọng lượng phân tử thấp (LMWH) ít nhất 24 giờ trước khi sinh hoặc thực hiện thủ thuật. Đôi khi, truyền heparin không phân đoạn có thể được sử dụng như liệu pháp bắc cầu.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/12/lmwhdose.jpg?resize=650%2C198&ssl=1",
+       "number": 2,
+       "width": 650,
+       "height": 198
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pregnant-lung/attachment/lmwhdose/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -3289,7 +3422,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Tam cá nguyệt thứ ba: 10.000 đơn vị tiêm dưới da mỗi 12 giờ. (32360109, Erstad 2022)",
-     "compare": "Third trimester: 10,000 units subcutaneously every 12 hours. ( 32360109 , Erstad 2022)"
+     "compare": "Third trimester: 10,000 units subcutaneously every 12 hours. ( 32360109 , Erstad 2022)",
+     "pmids": [
+      "32360109"
+     ]
     },
     {
      "kind": "li",
@@ -3309,7 +3445,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều heparin có thể cần phải tăng lên gấp đôi liều thông thường do tăng protein liên kết heparin trong tuần hoàn, tăng thể tích huyết tương và tăng thoái hóa heparin ở nhau thai. (36938691)"
+     "text": "Liều heparin có thể cần phải tăng lên gấp đôi liều thông thường do tăng protein liên kết heparin trong tuần hoàn, tăng thể tích huyết tương và tăng thoái hóa heparin ở nhau thai. (36938691)",
+     "pmids": [
+      "36938691"
+     ]
     },
     {
      "kind": "li",
@@ -3322,7 +3461,10 @@
     },
     {
      "kind": "li",
-     "text": "Fondaparinux không đi qua nhau thai, vì vậy nó có thể là thuốc được ưu tiên cho những bệnh nhân không thể dùng heparin (ví dụ, do giảm tiểu cầu do heparin). Đây là loại B trong thai kỳ. (34405872)"
+     "text": "Fondaparinux không đi qua nhau thai, vì vậy nó có thể là thuốc được ưu tiên cho những bệnh nhân không thể dùng heparin (ví dụ, do giảm tiểu cầu do heparin). Đây là loại B trong thai kỳ. (34405872)",
+     "pmids": [
+      "34405872"
+     ]
     },
     {
      "kind": "li",
@@ -3340,22 +3482,46 @@
      "kind": "li",
      "depth": 1,
      "text": "Aspirin liều thấp thường an toàn (ví dụ 81 mg/ngày). Nó thường được sử dụng trong phòng ngừa tiền sản giật. (30704579)",
-     "compare": "Low-dose aspirin is generally safe (e.g., 81 mg/day). It is commonly used in the prevention of preeclampsia. ( 30704579 )"
+     "compare": "Low-dose aspirin is generally safe (e.g., 81 mg/day). It is commonly used in the prevention of preeclampsia. ( 30704579 )",
+     "pmids": [
+      "30704579"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Nên tránh dùng aspirin liều cao do nguy cơ đóng ống động mạch sớm. (30704579)",
-     "compare": "High-dose aspirin should be avoided due to the risk of premature closure of the ductus arteriosus. ( 30704579 )"
+     "compare": "High-dose aspirin should be avoided due to the risk of premature closure of the ductus arteriosus. ( 30704579 )",
+     "pmids": [
+      "30704579"
+     ]
     },
     {
      "kind": "li",
-     "text": "Clopidogrel là chất ức chế P2Y12 được ưa thích trong thai kỳ (Loại B). Tuy nhiên, bạn nên dùng trong thời gian ngắn nhất có thể. Clopidogrel nên được giữ trong một tuần trước khi gây tê ngoài màng cứng. (30704579)"
+     "text": "Clopidogrel là chất ức chế P2Y12 được ưa thích trong thai kỳ (Loại B). Tuy nhiên, bạn nên dùng trong thời gian ngắn nhất có thể. Clopidogrel nên được giữ trong một tuần trước khi gây tê ngoài màng cứng. (30704579)",
+     "pmids": [
+      "30704579"
+     ]
     },
     {
      "kind": "s",
      "anchor": "cardiacmeds",
-     "text": "Thuốc tim mạch trong thai kỳ"
+     "text": "Thuốc tim mạch trong thai kỳ",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/12/cvmedspreg.jpg?resize=500%2C699&ssl=1",
+       "number": 3,
+       "width": 500,
+       "height": 699
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/preg/attachment/cvmedspreg/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -3367,7 +3533,10 @@
     },
     {
      "kind": "li",
-     "text": "Thiazide có thể được sử dụng nếu cần. Hydrochlorothiazide thuộc nhóm B trong thai kỳ và có thể được hỗ trợ bởi hầu hết các kinh nghiệm. Có một số lo ngại về khả năng gây mất cân bằng điện giải trong thai nhi, vì vậy cần thận trọng. Các thử nghiệm ngẫu nhiên liên quan đến hydrochlorothiazide để điều trị tăng huyết áp trong thai kỳ đã phát hiện ra giảm nguy cơ tiền sản giật và không có bằng chứng về tác hại. (3917318)"
+     "text": "Thiazide có thể được sử dụng nếu cần. Hydrochlorothiazide thuộc nhóm B trong thai kỳ và có thể được hỗ trợ bởi hầu hết các kinh nghiệm. Có một số lo ngại về khả năng gây mất cân bằng điện giải trong thai nhi, vì vậy cần thận trọng. Các thử nghiệm ngẫu nhiên liên quan đến hydrochlorothiazide để điều trị tăng huyết áp trong thai kỳ đã phát hiện ra giảm nguy cơ tiền sản giật và không có bằng chứng về tác hại. (3917318)",
+     "pmids": [
+      "3917318"
+     ]
     },
     {
      "kind": "li",
@@ -3388,7 +3557,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Loại D; có thể gây bướu cổ bẩm sinh, nhịp tim chậm và kéo dài QT. (33832606) Bất thường tuyến giáp ở thai nhi có thể làm suy giảm sự phát triển nhận thức thần kinh. (30704579)"
+     "text": "Loại D; có thể gây bướu cổ bẩm sinh, nhịp tim chậm và kéo dài QT. (33832606) Bất thường tuyến giáp ở thai nhi có thể làm suy giảm sự phát triển nhận thức thần kinh. (30704579)",
+     "pmids": [
+      "33832606",
+      "30704579"
+     ]
     },
     {
      "kind": "li",
@@ -3407,12 +3580,18 @@
      "kind": "li",
      "depth": 1,
      "text": "Các tác nhân chọn lọc beta-1 thường được ưa thích (ví dụ, metoprolol - có hồ sơ theo dõi về hiệu quả và an toàn). (Hameed 2020) Chọn lọc thụ thể beta-1 có thể tránh hạ đường huyết thai nhi và cũng tránh thay đổi thư giãn tử cung qua trung gian beta-2 và giãn mạch ngoại vi. (30704579)",
-     "compare": "Beta-1 selective agents are often preferred (e.g., metoprolol – which has a track record for efficacy and safety). (Hameed 2020) Selectivity for the beta-1 receptor may avoid fetal hypoglycemia and also avoid alteration of beta-2 mediated uterine relaxation and peripheral vasodilation. ( 30704579 )"
+     "compare": "Beta-1 selective agents are often preferred (e.g., metoprolol – which has a track record for efficacy and safety). (Hameed 2020) Selectivity for the beta-1 receptor may avoid fetal hypoglycemia and also avoid alteration of beta-2 mediated uterine relaxation and peripheral vasodilation. ( 30704579 )",
+     "pmids": [
+      "30704579"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Labetalol an toàn. Thật không may, sự điều hòa tăng UGT1A1 có thể làm tăng chuyển hóa labetalol, giảm thời gian bán hủy từ 6-8 giờ xuống còn 2 giờ. (32115202)"
+     "text": "Labetalol an toàn. Thật không may, sự điều hòa tăng UGT1A1 có thể làm tăng chuyển hóa labetalol, giảm thời gian bán hủy từ 6-8 giờ xuống còn 2 giờ. (32115202)",
+     "pmids": [
+      "32115202"
+     ]
     },
     {
      "kind": "li",
@@ -3432,7 +3611,10 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc chẹn kênh canxi: Diltiazem thường được ưa thích hơn verapamil trong rung nhĩ (dựa trên sự ổn định huyết động lớn hơn). Tuy nhiên, verapamil có thể được ưu tiên điều trị SVT (nhịp nhanh trên thất). (30704579) Thuốc chẹn kênh canxi có thể có tác dụng giảm co. (Griffin 2022)"
+     "text": "Thuốc chẹn kênh canxi: Diltiazem thường được ưa thích hơn verapamil trong rung nhĩ (dựa trên sự ổn định huyết động lớn hơn). Tuy nhiên, verapamil có thể được ưu tiên điều trị SVT (nhịp nhanh trên thất). (30704579) Thuốc chẹn kênh canxi có thể có tác dụng giảm co. (Griffin 2022)",
+     "pmids": [
+      "30704579"
+     ]
     },
     {
      "kind": "li",
@@ -3460,7 +3642,8 @@
     },
     {
      "kind": "s",
-     "text": "thuốc giãn mạch & thuốc hạ huyết áp khác"
+     "text": "Thuốc giãn mạch và các thuốc hạ huyết áp khác",
+     "compare": "vasodilators & other antihypertensives"
     },
     {
      "kind": "li",
@@ -3478,11 +3661,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CYP3A4 chuyển hóa Nifedipine. Do cảm ứng CYP3A4, có thể cần liều thường xuyên hơn. (32115202)"
+     "text": "CYP3A4 chuyển hóa Nifedipine. Do cảm ứng CYP3A4, có thể cần liều thường xuyên hơn. (32115202)",
+     "pmids": [
+      "32115202"
+     ]
     },
     {
      "kind": "li",
-     "text": "Clonidine có vẻ an toàn, nhưng có thể cần khoảng thời gian dùng thuốc ngắn hơn. (30704579) Có một nguy cơ hiếm gặp của tăng huyết áp sơ sinh. (Griffin 2022)"
+     "text": "Clonidine có vẻ an toàn, nhưng có thể cần khoảng thời gian dùng thuốc ngắn hơn. (30704579) Có một nguy cơ hiếm gặp của tăng huyết áp sơ sinh. (Griffin 2022)",
+     "pmids": [
+      "30704579"
+     ]
     },
     {
      "kind": "li",
@@ -3495,11 +3684,18 @@
     },
     {
      "kind": "li",
-     "text": "Thảo luận thêm về thuốc hạ huyết áp trong chương về tiền sản giật:",
+     "text": "Xem thêm về thuốc hạ huyết áp trong chương tiền sản giật. 📖",
      "links": [
       [
        "preeclampsia",
        ""
+      ]
+     ],
+     "compare": "Further discussion of antihypertensives in the chapter on preeclampsia: 📖",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/preeclampsia/#HTN_&_volume_management"
       ]
      ]
     },
@@ -3522,11 +3718,17 @@
     },
     {
      "kind": "li",
-     "text": "Dexmedetomidine thường được coi là an toàn. Có thể có khả năng nhịp tim chậm của thai nhi, nhưng dữ liệu có sẵn đang trấn an. (36938691)"
+     "text": "Dexmedetomidine thường được coi là an toàn. Có thể có khả năng nhịp tim chậm của thai nhi, nhưng dữ liệu có sẵn đang trấn an. (36938691)",
+     "pmids": [
+      "36938691"
+     ]
     },
     {
      "kind": "li",
-     "text": "Benzodiazepine có vẻ an toàn, mặc dù lorazepam liều cao có thể liên quan đến tăng nguy cơ ngộ độc propylene glycol ở trẻ sơ sinh. Việc sử dụng của mẹ có thể mang nguy cơ suy hô hấp sơ sinh, hội chứng em bé mềm và hội chứng cai sữa sơ sinh. (36938691)"
+     "text": "Benzodiazepine có vẻ an toàn, mặc dù lorazepam liều cao có thể liên quan đến tăng nguy cơ ngộ độc propylene glycol ở trẻ sơ sinh. Việc sử dụng của mẹ có thể mang nguy cơ suy hô hấp sơ sinh, hội chứng em bé mềm và hội chứng cai sữa sơ sinh. (36938691)",
+     "pmids": [
+      "36938691"
+     ]
     },
     {
      "kind": "s",
@@ -3542,7 +3744,10 @@
     },
     {
      "kind": "li",
-     "text": "Ketamine nói chung là an toàn (loại B). Tuy nhiên, nó có thể làm tăng trương lực tử cung, đặc biệt là ở liều cao hơn. Có một số dữ liệu cho thấy nó có thể ảnh hưởng đến sự phát triển thần kinh của thai nhi, vì vậy hạn chế tiếp xúc có thể là thận trọng. (36938691)"
+     "text": "Ketamine nói chung là an toàn (loại B). Tuy nhiên, nó có thể làm tăng trương lực tử cung, đặc biệt là ở liều cao hơn. Có một số dữ liệu cho thấy nó có thể ảnh hưởng đến sự phát triển thần kinh của thai nhi, vì vậy hạn chế tiếp xúc có thể là thận trọng. (36938691)",
+     "pmids": [
+      "36938691"
+     ]
     },
     {
      "kind": "s",
@@ -3558,7 +3763,10 @@
     },
     {
      "kind": "li",
-     "text": "Cisatracurium đã được đề xuất là tác nhân ưa thích nếu cần truyền dịch tê liệt (như ở những bệnh nhân khác). (36938691)"
+     "text": "Cisatracurium đã được đề xuất là tác nhân ưa thích nếu cần truyền dịch tê liệt (như ở những bệnh nhân khác). (36938691)",
+     "pmids": [
+      "36938691"
+     ]
     },
     {
      "kind": "s",
@@ -3572,7 +3780,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sử dụng steroid toàn thân trong ba tháng đầu trước đây được cho là có liên quan đến nguy cơ rất nhỏ (~ 0,2%) hở hàm ếch ở thai nhi. Tuy nhiên, các nghiên cứu mới hơn đã phát hiện ra rằng thực sự không có nguy cơ. (24777675, 21482652, 23011170)"
+     "text": "Sử dụng steroid toàn thân trong ba tháng đầu trước đây được cho là có liên quan đến nguy cơ rất nhỏ (~ 0,2%) hở hàm ếch ở thai nhi. Tuy nhiên, các nghiên cứu mới hơn đã phát hiện ra rằng thực sự không có nguy cơ. (24777675, 21482652, 23011170)",
+     "pmids": [
+      "24777675",
+      "21482652",
+      "23011170"
+     ]
     },
     {
      "kind": "li",
@@ -3591,7 +3804,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Prednisone, prednisolone, và methylprednisolone có sự hấp thu của thai nhi bị hạn chế do vận chuyển ngược dòng hoạt động bởi P-glycoprotein và chuyển hóa thành các chất chuyển hóa không hoạt động bằng nhau thai 11-beta-hydroxysteroid dehydrogenase. (26590298) Bằng cách sử dụng các tác nhân này, lợi ích có thể đạt được trong khi giảm thiểu tác dụng đối với thai nhi."
+     "text": "Prednisone, prednisolone, và methylprednisolone có sự hấp thu của thai nhi bị hạn chế do vận chuyển ngược dòng hoạt động bởi P-glycoprotein và chuyển hóa thành các chất chuyển hóa không hoạt động bằng nhau thai 11-beta-hydroxysteroid dehydrogenase. (26590298) Bằng cách sử dụng các tác nhân này, lợi ích có thể đạt được trong khi giảm thiểu tác dụng đối với thai nhi.",
+     "pmids": [
+      "26590298"
+     ]
     },
     {
      "kind": "li",
@@ -3704,12 +3920,14 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc có tỷ lệ chiết xuất gan cao (E H):"
+     "text": "Thuốc có hệ số chiết xuất qua gan (Eₕ) cao:",
+     "compare": "Drugs with high hepatic extraction ratio (E H ) :"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Thuốc có độ thanh thải gan nội tại cao (CL int) được chuyển hóa rất hiệu quả bởi gan. Chuyển hóa nhanh tạo ra một gradient nồng độ dốc, cho phép gan chiết xuất các loại thuốc từ máu một cách hiệu quả."
+     "text": "[1] Gan chuyển hóa rất hiệu quả những thuốc có độ thanh thải nội tại ở gan (CLᵢₙₜ) cao. Chuyển hóa nhanh tạo ra chênh lệch nồng độ lớn, cho phép gan lấy thuốc ra khỏi máu một cách hiệu quả.",
+     "compare": "[1] Drugs with high intrinsic hepatic clearance (CL int ) are metabolized very efficiently by the liver. Rapid metabolism creates a steep concentration gradient, allowing the liver to extract the drugs from the blood efficiently."
     },
     {
      "kind": "li",
@@ -3735,12 +3953,14 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc có tỷ lệ chiết xuất gan thấp (E H):"
+     "text": "Thuốc có hệ số chiết xuất qua gan (Eₕ) thấp:",
+     "compare": "Drugs with low hepatic extraction ratio (E H ) :"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Thuốc có độ thanh thải gan nội tại thấp (CL int), có nghĩa là gan chuyển hóa chúng kém hiệu quả hơn."
+     "text": "[1] Độ thanh thải nội tại ở gan (CLᵢₙₜ) của các thuốc này thấp, nghĩa là gan chuyển hóa chúng kém hiệu quả hơn.",
+     "compare": "[1] Drugs have low intrinsic hepatic clearance (CL int ), meaning the liver metabolizes them less efficiently."
     },
     {
      "kind": "li",
@@ -3763,7 +3983,8 @@
     },
     {
      "kind": "li",
-     "text": "Cao EH (> 60%)"
+     "text": "Eₕ cao (>60%)",
+     "compare": "High E H (>60%)"
     },
     {
      "kind": "li",
@@ -3877,7 +4098,8 @@
     },
     {
      "kind": "li",
-     "text": "Trung cấp EH (30-60%)"
+     "text": "Eₕ trung bình (30–60%)",
+     "compare": "Intermediate E H (30-60%)"
     },
     {
      "kind": "li",
@@ -4001,7 +4223,8 @@
     },
     {
      "kind": "li",
-     "text": "Thấp ETH (<30%)"
+     "text": "Eₕ thấp (<30%)",
+     "compare": "Low E H (<30%)"
     },
     {
      "kind": "li",
@@ -4207,7 +4430,10 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc có thể liên kết với ống cho ăn: ví dụ, carbamazepine, clonazepam, diazepam, hydralazine và phenytoin. (36942898)"
+     "text": "Thuốc có thể liên kết với ống cho ăn: ví dụ, carbamazepine, clonazepam, diazepam, hydralazine và phenytoin. (36942898)",
+     "pmids": [
+      "36942898"
+     ]
     },
     {
      "kind": "li",
@@ -4220,17 +4446,26 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hầu hết các loại thuốc đều có ít dữ liệu để hỗ trợ quản lý sau khi hạ sốt. (36942898)"
+     "text": "Hầu hết các loại thuốc đều có ít dữ liệu để hỗ trợ quản lý sau khi hạ sốt. (36942898)",
+     "pmids": [
+      "36942898"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với một số loại thuốc, dùng sau khi hạ sốt hạn chế chuyển hóa lần đầu và có thể gây độc tính (ví dụ azathioprine, morphine) hoặc thất bại điều trị (các tiền chất cần kích hoạt gan). (36942898)"
+     "text": "Đối với một số loại thuốc, dùng sau khi hạ sốt hạn chế chuyển hóa lần đầu và có thể gây độc tính (ví dụ azathioprine, morphine) hoặc thất bại điều trị (các tiền chất cần kích hoạt gan). (36942898)",
+     "pmids": [
+      "36942898"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bỏ qua dạ dày làm giảm hiệu quả của aspirin, cyclosporine, sucralfate, rivaroxaban và axit valproic. (36942898)"
+     "text": "Bỏ qua dạ dày làm giảm hiệu quả của aspirin, cyclosporine, sucralfate, rivaroxaban và axit valproic. (36942898)",
+     "pmids": [
+      "36942898"
+     ]
     },
     {
      "kind": "li",
@@ -4242,7 +4477,10 @@
     },
     {
      "kind": "li",
-     "text": "Điều này có thể xảy ra ở khoảng một nửa số bệnh nhân bị bệnh nặng. (36942898)"
+     "text": "Điều này có thể xảy ra ở khoảng một nửa số bệnh nhân bị bệnh nặng. (36942898)",
+     "pmids": [
+      "36942898"
+     ]
     },
     {
      "kind": "li",
@@ -4264,7 +4502,10 @@
     },
     {
      "kind": "li",
-     "text": "Điều này có thể làm tăng sự hấp thu các axit yếu (ví dụ, một số thuốc chẹn beta) và các loại thuốc ít bị thoái hóa do tránh môi trường axit (ví dụ, digoxin, erythromycin, Penicillin G). (36942898)"
+     "text": "Điều này có thể làm tăng sự hấp thu các axit yếu (ví dụ, một số thuốc chẹn beta) và các loại thuốc ít bị thoái hóa do tránh môi trường axit (ví dụ, digoxin, erythromycin, Penicillin G). (36942898)",
+     "pmids": [
+      "36942898"
+     ]
     },
     {
      "kind": "s",
@@ -4341,7 +4582,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lưu lượng máu gan giảm, làm giảm độ thanh thải do thuốc YH cao."
+     "text": "Lưu lượng máu qua gan giảm làm giảm độ thanh thải của các thuốc có Eₕ cao.",
+     "compare": "Hepatic blood flow is reduced, which decreases clearance by high E H drugs."
     },
     {
      "kind": "li",
@@ -4376,7 +4618,29 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Dưới đây là một số phương trình dược động học cơ bản, trích từ trang web của Trường Dược thuộc Đại học Florida (tại đây). Các chữ viết tắt và thuật ngữ trong các phương trình này sẽ được sử dụng trong suốt chương sau."
+     "text": "Dưới đây là một số phương trình dược động học cơ bản, trích từ trang web của Trường Dược thuộc Đại học Florida (tại đây). Các chữ viết tắt và thuật ngữ trong các phương trình này sẽ được sử dụng trong suốt chương sau.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/04/pk1.jpg?resize=550%2C764&ssl=1",
+       "number": 4,
+       "width": 550,
+       "height": 764
+      },
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/04/pk2.jpg?resize=550%2C764&ssl=1",
+       "number": 5,
+       "width": 550,
+       "height": 764
+      }
+     ],
+     "resources": [
+      [
+       "pharmacy.ufl.edu",
+       "https://pharmacy.ufl.edu/files/2013/01/5127-28-equations.pdf"
+      ]
+     ]
     }
    ],
    "figure": true
@@ -4389,12 +4653,46 @@
     {
      "kind": "p",
      "text": "Đối với thuốc uống, liều nạp có thể được tính theo công thức sau:",
-     "compare": "For oral medications, a loading dose can be calculated with the following formula: 🌊"
+     "compare": "For oral medications, a loading dose can be calculated with the following formula: 🌊",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/07/formulaloaddose.jpg?resize=400%2C87&ssl=1",
+       "number": 6,
+       "width": 400,
+       "height": 87
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/ld/"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/ld/attachment/formulaloaddose/"
+      ]
+     ]
     },
     {
      "kind": "p",
      "text": "Cách tốt nhất để hiểu điều này là nhìn vào biểu đồ dưới đây, trong đó cho thấy làm thế nào liều nạp liên quan đến một tỷ lệ của khoảng thời gian dùng thuốc và chu kỳ bán rã:",
-     "compare": "The best way to understand this is to look at the graph below, which shows how the loading dose relates to a ratio of the dosing interval and the half-life:"
+     "compare": "The best way to understand this is to look at the graph below, which shows how the loading dose relates to a ratio of the dosing interval and the half-life:",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/12/loaddosegraph.jpg?resize=450%2C393&ssl=1",
+       "number": 7,
+       "width": 450,
+       "height": 393
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/loading-dose-abx/attachment/loaddosegraph/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -4409,7 +4707,30 @@
     {
      "kind": "p",
      "text": "Dược động học liều nạp cho các loại kháng sinh khác nhau được hiển thị dưới đây. Điều này giải thích tại sao nên bắt đầu dùng doxycycline với liều 200 mg đối với các trường hợp nhiễm trùng nghiêm trọng. (8225622, 28819873)",
-     "compare": "The loading dose pharmacokinetics for various antibiotics are shown below. This explains why doxycycline should be started with a 200 mg loading dose for serious infections. ( 8225622 , 28819873 ) 🌊"
+     "compare": "The loading dose pharmacokinetics for various antibiotics are shown below. This explains why doxycycline should be started with a 200 mg loading dose for serious infections. ( 8225622 , 28819873 ) 🌊",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/12/abxpharm.jpg?resize=450%2C182&ssl=1",
+       "number": 8,
+       "width": 450,
+       "height": 182
+      }
+     ],
+     "pmids": [
+      "8225622",
+      "28819873"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/loading-dose-abx/"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/loading-dose-abx/attachment/abxpharm/"
+      ]
+     ]
     }
    ],
    "figure": true
@@ -4427,7 +4748,22 @@
     {
      "kind": "p",
      "text": "Phương trình sau đây liên quan đến liều nạp với tốc độ truyền duy trì sẽ đạt được cùng mức thuốc trong huyết thanh:",
-     "compare": "The following equation relates a loading dose with a maintenance infusion rate that will achieve the same serum drug level: 🌊"
+     "compare": "The following equation relates a loading dose with a maintenance infusion rate that will achieve the same serum drug level: 🌊",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/06/formulamaint.jpg?resize=450%2C63&ssl=1",
+       "number": 9,
+       "width": 450,
+       "height": 63
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/infusion-rate/"
+      ]
+     ]
     }
    ],
    "figure": true
@@ -4459,7 +4795,16 @@
     {
      "kind": "s",
      "anchor": "initiation",
-     "text": "Khởi đầu truyền thuốc có đáp ứng chậm khi chỉnh tốc độ truyền"
+     "text": "Khởi đầu truyền thuốc có đáp ứng chậm khi chỉnh tốc độ truyền",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/03/milgtteq.jpg?resize=400%2C644&ssl=1",
+       "number": 10,
+       "width": 400,
+       "height": 644
+      }
+     ]
     },
     {
      "kind": "li",
@@ -4472,7 +4817,22 @@
     },
     {
      "kind": "li",
-     "text": "[3] Ngay khi thấy hiệu quả thỏa đáng, tốc độ truyền được giảm xuống truyền duy trì. Tốc độ truyền duy trì có thể được tính toán dựa trên thời gian để đạt được hiệu quả điều trị, như sau:"
+     "text": "[3] Ngay khi thấy hiệu quả thỏa đáng, tốc độ truyền được giảm xuống truyền duy trì. Tốc độ truyền duy trì có thể được tính toán dựa trên thời gian để đạt được hiệu quả điều trị, như sau:",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/03/midmilr.jpg?resize=600%2C50&ssl=1",
+       "number": 11,
+       "width": 600,
+       "height": 50
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/loading-infusion-auto-titration/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -4497,10 +4857,436 @@
     },
     {
      "kind": "li",
-     "text": "[4] Nếu tình trạng xấu đi xảy ra, thuốc có thể được tiếp tục với liều giảm tương ứng với thời điểm gần nhất khi huyết động đủ. Tốc độ truyền giảm này có thể được tính bằng phương trình sau:"
+     "text": "[4] Nếu tình trạng xấu đi xảy ra, thuốc có thể được tiếp tục với liều giảm tương ứng với thời điểm gần nhất khi huyết động đủ. Tốc độ truyền giảm này có thể được tính bằng phương trình sau:",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/03/milwean.jpg?resize=600%2C37&ssl=1",
+       "number": 12,
+       "width": 600,
+       "height": 37
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/loading-infusion-auto-titration/"
+      ]
+     ]
     }
    ],
    "figure": true
+  }
+ ],
+ "references": [
+  {
+   "text": "U. Florida College of Pharmacy collection of pharmacokinetic equations",
+   "links": [
+    [
+     "U. Florida College of Pharmacy collection of pharmacokinetic equations",
+     "https://pharmacy.ufl.edu/files/2013/01/5127-28-equations.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "Muller M, 2016. Clinical pharmacology: Current topics and case studies. Springer International Publishing Switzerland.",
+   "links": []
+  },
+  {
+   "text": "22479090 Mabasa VH, Malyuk DL, Weatherby EM, Chan A. A Standardized, Structured Approach to Identifying Drug-Related Problems in the Intensive Care Unit: FASTHUG-MAIDENS. Can J Hosp Pharm. 2011 Sep;64(5):366-9. doi: 10.4212/cjhp.v64i5.1073 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22479090/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4212/cjhp.v64i5.1073"
+    ]
+   ]
+  },
+  {
+   "text": "29109603 Barras M, Legg A. Drug dosing in obese adults. Aust Prescr. 2017 Oct;40(5):189-193. doi: 10.18773/austprescr.2017.053 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29109603/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.18773/austprescr.2017.053"
+    ]
+   ]
+  },
+  {
+   "text": "29431542 Smit C, De Hoogd S, Brüggemann RJM, Knibbe CAJ. Obesity and drug pharmacology: a review of the influence of obesity on pharmacokinetic and pharmacodynamic parameters. Expert Opin Drug Metab Toxicol. 2018 Mar;14(3):275-285. doi: 10.1080/17425255.2018.1440287 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29431542/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/17425255.2018.1440287"
+    ]
+   ]
+  },
+  {
+   "text": "32115202 Pinheiro EA, Stika CS. Drugs in pregnancy: Pharmacologic and physiologic changes that affect clinical care. Semin Perinatol. 2020 Apr;44(3):151221. doi: 10.1016/j.semperi.2020.151221 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32115202/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.semperi.2020.151221"
+    ]
+   ]
+  },
+  {
+   "text": "32445106 Mahmoud SH, Buhler J, Chu E, Chen SA, Human T. Drug Dosing in Patients Undergoing Therapeutic Plasma Exchange. Neurocrit Care. 2021 Feb;34(1):301-311. doi: 10.1007/s12028-020-00989-1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32445106/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12028-020-00989-1"
+    ]
+   ]
+  },
+  {
+   "text": "32513237 Erstad BL, Barletta JF. Drug dosing in the critically ill obese patient-a focus on sedation, analgesia, and delirium. Crit Care. 2020 Jun 8;24(1):315. doi: 10.1186/s13054-020-03040-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32513237/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-020-03040-z"
+    ]
+   ]
+  },
+  {
+   "text": "33373487 Boullata JI. Enteral Medication for the Tube-Fed Patient: Making This Route Safe and Effective. Nutr Clin Pract. 2021 Feb;36(1):111-132. doi: 10.1002/ncp.10615 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33373487/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ncp.10615"
+    ]
+   ]
+  },
+  {
+   "text": "Peck T and Harris B, 2021. Pharmacology for Anaesthesia and Intensive Care 5th Edition. Cambridge University Press.",
+   "links": []
+  },
+  {
+   "text": "Erstad BL, 2022. Critical Care Pharmacotherapy, second edition. American College of Clinical Pharmacy.",
+   "links": []
+  },
+  {
+   "text": "35521821 Forsberg J, Bedard E, Mahmoud SH. Bioavailability of Orally Administered Drugs in Critically Ill Patients. J Pharm Pract. 2023 Aug;36(4):967-979. doi: 10.1177/08971900221100205 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35521821/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/08971900221100205"
+    ]
+   ]
+  },
+  {
+   "text": "35777217 Barletta JF, Erstad BL. Pitfalls and pearls with drug dosing in the critically ill obese patient: 10 statements to guide ICU practitioners. J Crit Care. 2022 Oct;71:154105. doi: 10.1016/j.jcrc.2022.154105 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35777217/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2022.154105"
+    ]
+   ]
+  },
+  {
+   "text": "Levenson JL and Ferrando SJ, 2023. Clinical Manual of Psychopharmacology in the Medically Ill, Third Edition. American Psychiatric Publishing.",
+   "links": []
+  },
+  {
+   "text": "36942898 Forsberg J, Bedard E, Mahmoud SH. Bioavailability of Orally Administered Drugs in Critically Ill Patients. J Pharm Pract. 2023 Aug;36(4):967-979. doi: 10.1177/08971900221100205 [PubMed]",
+   "links": [
+    [
+     "PubMed 36942898",
+     "https://pubmed.ncbi.nlm.nih.gov/36942898/"
+    ],
+    [
+     "PubMed 35521821",
+     "https://pubmed.ncbi.nlm.nih.gov/35521821/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/08971900221100205"
+    ]
+   ]
+  },
+  {
+   "text": "36938691 Heavner MS, Erdman G, Barlow B, Aldhaeefi M, Cucci M, Eng CC, Hawkins WA, Rose C, Smith SE, Bell CM, Lankford A, Li M, Thompson Bastin ML. Caring for two in the ICU: Pharmacotherapy in the critically ill pregnant patient. Pharmacotherapy. 2023 May;43(5):403-418. doi: 10.1002/phar.2795 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36938691/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.2795"
+    ]
+   ]
+  },
+  {
+   "text": "36942898 MacLaren R. Considerations when administering medications enterally in the critically ill. Curr Opin Clin Nutr Metab Care. 2023 May 1;26(3):302-306. doi: 10.1097/MCO.0000000000000921 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36942898/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCO.0000000000000921"
+    ]
+   ]
+  },
+  {
+   "text": "37263383 Miners JO, Polasek TM, Hulin JA, Rowland A, Meech R. Drug-drug interactions that alter the exposure of glucuronidated drugs: Scope, UDP-glucuronosyltransferase (UGT) enzyme selectivity, mechanisms (inhibition and induction), and clinical significance. Pharmacol Ther. 2023 Aug;248:108459. doi: 10.1016/j.pharmthera.2023.108459 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37263383/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.pharmthera.2023.108459"
+    ]
+   ]
+  },
+  {
+   "text": "37573660 Gouju J, Legeay S. Pharmacokinetics of obese adults: Not only an increase in weight. Biomed Pharmacother. 2023 Oct;166:115281. doi: 10.1016/j.biopha.2023.115281 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37573660/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.biopha.2023.115281"
+    ]
+   ]
+  },
+  {
+   "text": "39568591 Wei C, He J, Zhang J, Shan H, Jiang A, Liu Y, Chen G, Xu C, Wang L, Shao X, Yin W. The roles and patterns of critical care pharmacists: a literature review and practical operation model in China. Front Pharmacol. 2024 Nov 6;15:1439145. doi: 10.3389/fphar.2024.1439145 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39568591/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3389/fphar.2024.1439145"
+    ]
+   ]
+  },
+  {
+   "text": "40221297 Pratt CL, Hahn NM. Review of pharmacology of medications during pregnancy. Semin Perinatol. 2025 Apr 11:152073. doi: 10.1016/j.semperi.2025.152073 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40221297/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.semperi.2025.152073"
+    ]
+   ]
+  },
+  {
+   "text": "40349292 Coumau C, Csajka C. A Systematic Review and Classification of the Effects of P-glycoprotein Inhibitors and Inducers in Humans, Using Digoxin, Fexofenadine, and Dabigatran as Probe Drugs. Clin Pharmacokinet. 2025 Jun;64(6):849-863. doi: 10.1007/s40262-025-01514-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40349292/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s40262-025-01514-3"
+    ]
+   ]
+  },
+  {
+   "text": "19272635 Rondina MT, Wheeler M, Rodgers GM, Draper L, Pendleton RC. Weight-based dosing of enoxaparin for VTE prophylaxis in morbidly obese, medically-Ill patients. Thromb Res. 2010 Mar;125(3):220-3. doi: 10.1016/j.thromres.2009.02.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://www.ncbi.nlm.nih.gov/pubmed/19272635"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.thromres.2009.02.003"
+    ]
+   ]
+  },
+  {
+   "text": "thrombosiscanada.ca · Canadian guidelines",
+   "links": [
+    [
+     "thrombosiscanada.ca",
+     "https://thrombosiscanada.ca/hcp/practice/clinical_guides?language=en-ca&guideID=THROMBOPROPHYLAXISINHOSPITALIZ"
+    ]
+   ]
+  },
+  {
+   "text": "37259844 Johannessen Landmark C, Eyal S, Burns ML, Franco V, Johannessen SI. Pharmacological aspects of antiseizure medications: From basic mechanisms to clinical considerations of drug interactions and use of therapeutic drug monitoring. Epileptic Disord. 2023 Aug;25(4):454-471. doi: 10.1002/epd2.20069 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37259844/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/epd2.20069"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11736863",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11736863/"
+    ]
+   ]
+  },
+  {
+   "text": "30704579 Halpern DG, Weinberg CR, Pinnelas R, Mehta-Lee S, Economy KE, Valente AM. Use of Medication for Cardiovascular Disease During Pregnancy: JACC State-of-the-Art Review. J Am Coll Cardiol. 2019 Feb 5;73(4):457-476. doi: 10.1016/j.jacc.2018.10.075 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30704579/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2018.10.075"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32360109",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32360109/"
+    ]
+   ]
+  },
+  {
+   "text": "34405872 Egidy Assenza G, Dimopoulos K, Budts W, Donti A, Economy KE, Gargiulo GD, Gatzoulis M, Landzberg MJ, Valente AM, Roos-Hesselink J. Management of acute cardiovascular complications in pregnancy. Eur Heart J. 2021 Nov 1;42(41):4224-4240. doi: 10.1093/eurheartj/ehab546 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34405872/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehab546"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 3917318",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/3917318/"
+    ]
+   ]
+  },
+  {
+   "text": "33832606 Park K, Bairey Merz CN, Bello NA, Davis M, Duvernoy C, Elgendy IY, Ferdinand KC, Hameed A, Itchhaporia D, Minissian MB, Reynolds H, Mehta P, Russo AM, Shah RU, Volgman AS, Wei J, Wenger NK, Pepine CJ, Lindley KJ; American College of Cardiology Cardiovascular Disease in Women Committee and the Cardio-Obstetrics Work Group. Management of Women With Acquired Cardiovascular Disease From Pre-Conception Through Pregnancy and Postpartum: JACC Focus Seminar 3/5. J Am Coll Cardiol. 2021 Apr 13;77(14):1799-1812. doi: 10.1016/j.jacc.2021.01.057 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33832606/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2021.01.057"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 24777675",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24777675/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21482652",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21482652/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23011170",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23011170/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26590298",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26590298/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 8225622",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8225622/"
+    ]
+   ]
+  },
+  {
+   "text": "28819873 Cunha BA, Baron J, Cunha CB. Similarities and differences between doxycycline and minocycline: clinical and antimicrobial stewardship considerations. Eur J Clin Microbiol Infect Dis. 2018 Jan;37(1):15-20. doi: 10.1007/s10096-017-3081-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28819873/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10096-017-3081-x"
+    ]
+   ]
   }
  ]
 }

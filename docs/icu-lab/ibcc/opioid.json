@@ -27,7 +27,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tốc độ hô hấp < 12/phút có giá trị tiên lượng cao đáp ứng với naloxone ở một loạt bệnh nhân có tình trạng tâm thần thay đổi. (1996818)"
+     "text": "Trong một loạt ca bệnh đến viện vì rối loạn ý thức, tần số thở <12 lần/phút có giá trị dự báo cao về khả năng đáp ứng với naloxone. (1996818)",
+     "pmids": [
+      "1996818"
+     ]
     },
     {
      "kind": "li",
@@ -37,11 +40,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đừng tin tưởng các số quan trọng được ghi lại, thường không chính xác. Đếm hơi thở của bệnh nhân bằng tay."
+     "text": "💡 Không nên chỉ dựa vào các dấu hiệu sinh tồn đã ghi vì các số liệu này thường không chính xác. Hãy trực tiếp đếm nhịp thở của bệnh nhân."
     },
     {
      "kind": "li",
-     "text": "[3] Miosis:"
+     "text": "[3] Co đồng tử"
     },
     {
      "kind": "li",
@@ -56,7 +59,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[#1] Ngộ độc opioid nặng gây tăng CO₂ máu, kích hoạt đáp ứng giao cảm có thể đưa kích thước đồng tử về bình thường. (25068603)"
+     "text": "[#1] Ngộ độc opioid nặng gây tăng CO₂ máu, kích hoạt đáp ứng giao cảm có thể đưa kích thước đồng tử về bình thường. (25068603)",
+     "pmids": [
+      "25068603"
+     ]
     },
     {
      "kind": "li",
@@ -66,16 +72,22 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[#3] Đồng hóa với giao cảm hoặc kháng cholinergic."
+     "text": "[#3] Dùng đồng thời chất cường giao cảm hoặc chất kháng cholinergic."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cụ thể: Các nguyên nhân khác của miosis được thảo luận ở đây.",
+     "text": "Độ đặc hiệu. Xem các nguyên nhân khác gây co đồng tử tại đây.",
      "links": [
       [
        "exam",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/exam/#bilateralsmall"
       ]
      ]
     },
@@ -85,7 +97,13 @@
     },
     {
      "kind": "li",
-     "text": "Hội chứng serotonin và co giật có thể do meperidine, tramadol hoặc dextromethorphan gây ra."
+     "text": "Hội chứng serotonin và co giật có thể do meperidine, tramadol hoặc dextromethorphan gây ra.",
+     "resources": [
+      [
+       "Serotonin syndrome",
+       "https://emcrit.org/pulmcrit/serotonin/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -93,7 +111,13 @@
     },
     {
      "kind": "li",
-     "text": "Loperamide với số lượng lớn có thể gây kéo dài QT và xoắn đỉnh, nhưng nó cũng có thể gây kéo dài QRS và nhịp nhanh thất đơn hình (thêm về điều này dưới đây)."
+     "text": "Loperamide với số lượng lớn có thể gây kéo dài QT và xoắn đỉnh, nhưng nó cũng có thể gây kéo dài QRS và nhịp nhanh thất đơn hình (thêm về điều này dưới đây).",
+     "resources": [
+      [
+       "below",
+       "https://emcrit.org/ibcc/opioid/#loperamide"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -101,7 +125,7 @@
     },
     {
      "kind": "li",
-     "text": "Ngoài việc kiểm tra độc tính thông thường, kiểm tra cẩn thận da để tìm bất kỳ miếng vá fentanyl nào."
+     "text": "Ngoài thăm khám độc chất học thường quy, cần kiểm tra kỹ da để tìm miếng dán fentanyl."
     }
    ]
   },
@@ -112,7 +136,7 @@
    "rows": [
     {
      "kind": "s",
-     "text": "an thần/ngộ độc thôi miên"
+     "text": "Ngộ độc thuốc an thần hoặc thuốc ngủ"
     },
     {
      "kind": "li",
@@ -120,7 +144,7 @@
     },
     {
      "kind": "li",
-     "text": "Benzodiazepine hoặc uống rượu có thể có biểu hiện tương tự, với sự ức chế hô hấp và tình trạng tinh thần."
+     "text": "Dùng benzodiazepine hoặc uống rượu có thể gây biểu hiện tương tự, với ức chế hô hấp và giảm ý thức."
     },
     {
      "kind": "li",
@@ -137,7 +161,7 @@
     },
     {
      "kind": "li",
-     "text": "Opioid có thể được kết hợp với một loại thuốc giao cảm như cocaine hoặc amphetamine (một sự kết hợp được gọi là \"speedball\"). Trong trường hợp này, việc sử dụng naloxone sẽ vạch trần tác dụng của nhiễm độc giao cảm, thường dẫn đến kích động rõ rệt."
+     "text": "Bệnh nhân có thể dùng opioid kết hợp với chất cường giao cảm như cocaine hoặc amphetamine (phối hợp gọi là “speedball”). Khi đó, dùng naloxone sẽ làm bộc lộ các biểu hiện ngộ độc chất cường giao cảm, thường gây kích động rõ rệt."
     },
     {
      "kind": "s",
@@ -145,7 +169,7 @@
     },
     {
      "kind": "li",
-     "text": "Nhiều bệnh nhân đang dùng opioid mạn tính (hoặc điều trị hoặc giải trí). Sự chồng chất của một bệnh cấp tính (ví dụ, đột quỵ) có thể tạo ra một bức tranh khó hiểu:"
+     "text": "Nhiều bệnh nhân dùng opioid kéo dài để điều trị hoặc vì mục đích giải trí. Một bệnh cấp tính xuất hiện đồng thời (ví dụ đột quỵ) có thể khiến bệnh cảnh khó phân định."
     },
     {
      "kind": "li",
@@ -155,7 +179,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân thường có phản ứng một phần với naloxone (ví dụ, giãn đồng tử và kích động), nhưng thường không bình thường hóa hoàn toàn tình trạng tâm thần. Tăng kích thích sau naloxone là do gợi ý rút opioid, thay vì đảo ngược ngộ độc opioid."
+     "text": "Bệnh nhân thường đáp ứng một phần với naloxone (ví dụ giãn đồng tử và kích động), nhưng tri giác thường không hoàn toàn trở về bình thường. Trong tình huống này, bệnh nhân tỉnh hơn sau dùng naloxone là do khởi phát hội chứng cai opioid, chứ không phải do đảo ngược tình trạng ngộ độc opioid."
     },
     {
      "kind": "li",
@@ -173,16 +197,134 @@
        "tox",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/tox/#top"
+      ]
      ]
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2019/06/emojitox3.jpg?resize=550%2C403&ssl=1",
+     "number": 1,
+     "width": 550,
+     "height": 403
+    }
+   ]
   },
   {
    "title": "Tổng quan điều trị",
    "en": "treatment overview",
    "anchor": "treatment_overview",
-   "rows": [],
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Xử trí ban đầu ngộ độc opioid",
+     "fromFigure": true,
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/05/opath3.jpg?resize=650%2C482&ssl=1",
+       "number": 2,
+       "width": 650,
+       "height": 482
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Bệnh nhân có dùng opioid kéo dài không?"
+    },
+    {
+     "kind": "li",
+     "text": "Không → theo nhánh bệnh nhân chưa quen dùng opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Có hoặc chưa rõ (ví dụ bệnh nhân đến viện vì dùng quá liều) → đánh giá đường thở và hô hấp, rồi chọn một trong bốn nhánh bên dưới."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh bệnh nhân chưa quen dùng opioid"
+    },
+    {
+     "kind": "li",
+     "text": "Ở nhóm này, dùng naloxone không có nguy cơ khởi phát hội chứng cai opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Naloxone có thể khiến cơn đau đang được opioid kiểm soát xuất hiện trở lại."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu hô hấp bị đe dọa, có thể khởi đầu bằng liều naloxone tương đối cao, ví dụ 2–4 mg đường tĩnh mạch.",
+     "compare": "If respiration is threatened, may start with a relatively high naloxone dose (e.g., 2-4 mg IV)"
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 1 · Tình trạng ổn"
+    },
+    {
+     "kind": "p",
+     "text": "Đường thở thông thoáng, hô hấp và oxy hóa máu đầy đủ. Xử trí bảo tồn, theo dõi tình trạng oxy hóa máu và đường thở. Nếu diễn biến xấu, chuyển sang nhánh 2."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 2 · Ngủ gà nhiều"
+    },
+    {
+     "kind": "p",
+     "text": "Oxy hóa máu vẫn bảo đảm nhưng bệnh nhân ngủ gà nhiều và tự bảo vệ đường thở kém."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉnh liều naloxone hết sức từ từ. Mục tiêu là giúp bệnh nhân tỉnh vừa đủ để tự bảo vệ đường thở. Không đặt mục tiêu đảo ngược hoàn toàn mọi tác dụng của opioid.",
+     "compare": "Goal is NOT to completely remove all opioid effect."
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp theo, truyền naloxone và theo dõi sát ở mức độ cao. Nếu cải thiện, trở lại xử trí bảo tồn và theo dõi như ở nhánh 1."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 3 · Nguy kịch, đe dọa tử vong"
+    },
+    {
+     "kind": "p",
+     "text": "Không bảo đảm oxy hóa máu, ví dụ bệnh nhân ngừng thở, đang bị tắc nghẽn đường thở hoặc cận ngừng tuần hoàn."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu tiên kiểm soát đường thở. Tiêm bolus naloxone liều cao trong lúc chuẩn bị đặt nội khí quản. Nếu bệnh nhân tỉnh lại thì thuận lợi, nếu không tỉnh thì đặt nội khí quản.",
+     "compare": "Bolus high-dose naloxone while preparing for intubation. / If patient wakes up that’s great, otherwise intubate."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu cải thiện, chuyển sang truyền naloxone và theo dõi sát ở mức độ cao như ở nhánh 2. Nếu tiếp tục cải thiện, chuyển về theo dõi bảo tồn như ở nhánh 1."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu diễn biến xấu và đã đặt nội khí quản, chuyển sang nhánh 4."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 4 · Đã đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Ổn định tình trạng bệnh nhân. Ban đầu, naloxone không có ích. Loại trừ các vấn đề khác."
+    },
+    {
+     "kind": "li",
+     "text": "Sau 8–12 giờ, nếu bệnh nhân vẫn còn đặt nội khí quản và chưa tỉnh, có thể cân nhắc truyền naloxone thận trọng để tạo thuận lợi cho việc rút ống nội khí quản.",
+     "compare": "May consider gentle naloxone infusion to facilitate extubation after 8-12 hr, if patient remains intubated and not waking up."
+    }
+   ],
    "figure": true
   },
   {
@@ -192,7 +334,109 @@
    "rows": [
     {
      "kind": "s",
-     "text": "mô tả của những bệnh nhân này"
+     "text": "Xử trí ban đầu ngộ độc opioid",
+     "fromFigure": true,
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/05/opath3.jpg?resize=650%2C482&ssl=1",
+       "number": 3,
+       "width": 650,
+       "height": 482
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Bệnh nhân có dùng opioid kéo dài không?"
+    },
+    {
+     "kind": "li",
+     "text": "Không → theo nhánh bệnh nhân chưa quen dùng opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Có hoặc chưa rõ (ví dụ bệnh nhân đến viện vì dùng quá liều) → đánh giá đường thở và hô hấp, rồi chọn một trong bốn nhánh bên dưới."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh bệnh nhân chưa quen dùng opioid"
+    },
+    {
+     "kind": "li",
+     "text": "Ở nhóm này, dùng naloxone không có nguy cơ khởi phát hội chứng cai opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Naloxone có thể khiến cơn đau đang được opioid kiểm soát xuất hiện trở lại."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu hô hấp bị đe dọa, có thể khởi đầu bằng liều naloxone tương đối cao, ví dụ 2–4 mg đường tĩnh mạch.",
+     "compare": "If respiration is threatened, may start with a relatively high naloxone dose (e.g., 2-4 mg IV)"
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 1 · Tình trạng ổn"
+    },
+    {
+     "kind": "p",
+     "text": "Đường thở thông thoáng, hô hấp và oxy hóa máu đầy đủ. Xử trí bảo tồn, theo dõi tình trạng oxy hóa máu và đường thở. Nếu diễn biến xấu, chuyển sang nhánh 2."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 2 · Ngủ gà nhiều"
+    },
+    {
+     "kind": "p",
+     "text": "Oxy hóa máu vẫn bảo đảm nhưng bệnh nhân ngủ gà nhiều và tự bảo vệ đường thở kém."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉnh liều naloxone hết sức từ từ. Mục tiêu là giúp bệnh nhân tỉnh vừa đủ để tự bảo vệ đường thở. Không đặt mục tiêu đảo ngược hoàn toàn mọi tác dụng của opioid.",
+     "compare": "Goal is NOT to completely remove all opioid effect."
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp theo, truyền naloxone và theo dõi sát ở mức độ cao. Nếu cải thiện, trở lại xử trí bảo tồn và theo dõi như ở nhánh 1."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 3 · Nguy kịch, đe dọa tử vong"
+    },
+    {
+     "kind": "p",
+     "text": "Không bảo đảm oxy hóa máu, ví dụ bệnh nhân ngừng thở, đang bị tắc nghẽn đường thở hoặc cận ngừng tuần hoàn."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu tiên kiểm soát đường thở. Tiêm bolus naloxone liều cao trong lúc chuẩn bị đặt nội khí quản. Nếu bệnh nhân tỉnh lại thì thuận lợi, nếu không tỉnh thì đặt nội khí quản.",
+     "compare": "Bolus high-dose naloxone while preparing for intubation. / If patient wakes up that’s great, otherwise intubate."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu cải thiện, chuyển sang truyền naloxone và theo dõi sát ở mức độ cao như ở nhánh 2. Nếu tiếp tục cải thiện, chuyển về theo dõi bảo tồn như ở nhánh 1."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu diễn biến xấu và đã đặt nội khí quản, chuyển sang nhánh 4."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 4 · Đã đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Ổn định tình trạng bệnh nhân. Ban đầu, naloxone không có ích. Loại trừ các vấn đề khác."
+    },
+    {
+     "kind": "li",
+     "text": "Sau 8–12 giờ, nếu bệnh nhân vẫn còn đặt nội khí quản và chưa tỉnh, có thể cân nhắc truyền naloxone thận trọng để tạo thuận lợi cho việc rút ống nội khí quản.",
+     "compare": "May consider gentle naloxone infusion to facilitate extubation after 8-12 hr, if patient remains intubated and not waking up."
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm bệnh nhân"
     },
     {
      "kind": "li",
@@ -200,15 +444,15 @@
     },
     {
      "kind": "li",
-     "text": "Kịch bản phổ biến nhất ở đây là một bệnh nhân được dùng opioid để an thần theo thủ thuật (ví dụ, nội soi phế quản)."
+     "text": "Tình huống thường gặp nhất là bệnh nhân được dùng opioid để an thần khi làm thủ thuật (ví dụ nội soi phế quản)."
     },
     {
      "kind": "li",
-     "text": "Vì bệnh nhân không sử dụng opioid mãn tính, không có nguy cơ gây ra hội chứng cai nghiện opioid."
+     "text": "Vì bệnh nhân không dùng opioid kéo dài nên không có nguy cơ khởi phát hội chứng cai opioid."
     },
     {
      "kind": "li",
-     "text": "Sử dụng Naloxone có thể làm giảm cơn đau đang được điều trị bằng opioid, nhưng trong nhiều trường hợp, đây không phải là một cân nhắc lớn (ví dụ, nội soi phế quản hoặc nội soi đại tràng, nơi khó chịu thoáng qua)."
+     "text": "Naloxone có thể làm cơn đau đang được opioid kiểm soát xuất hiện trở lại. Tuy nhiên, trong nhiều trường hợp, đây không phải là vấn đề lớn, chẳng hạn khi nội soi phế quản hoặc đại tràng, cảm giác khó chịu chỉ thoáng qua."
     },
     {
      "kind": "s",
@@ -220,7 +464,7 @@
     },
     {
      "kind": "li",
-     "text": "Nếu có nguy cơ sắp xảy ra mất đường thở hoặc giảm oxy máu, nên dùng ngay một liều lớn naloxone (ví dụ: ~ 4 mg IV).",
+     "text": "Nếu sắp mất khả năng duy trì đường thở thông thoáng hoặc sắp xảy ra giảm oxy máu, cần dùng ngay naloxone liều cao (ví dụ khoảng 4 mg đường tĩnh mạch).",
      "compare": "If there is an imminent threat of airway loss or hypoxemia, a large dose of naloxone should be immediately administered (e.g., ~4 mg IV)."
     }
    ],
@@ -233,19 +477,121 @@
    "rows": [
     {
      "kind": "s",
-     "text": "mô tả của những bệnh nhân này"
+     "text": "Xử trí ban đầu ngộ độc opioid",
+     "fromFigure": true,
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/05/opath3.jpg?resize=650%2C482&ssl=1",
+       "number": 4,
+       "width": 650,
+       "height": 482
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Bệnh nhân có dùng opioid kéo dài không?"
     },
     {
      "kind": "li",
-     "text": "Những bệnh nhân này đang làm tốt: họ đang bảo vệ đường thở, cung cấp oxy, và thông khí."
+     "text": "Không → theo nhánh bệnh nhân chưa quen dùng opioid."
     },
     {
      "kind": "li",
-     "text": "Bệnh nhân có thể buồn ngủ, nhưng dễ bị kích thích."
+     "text": "Có hoặc chưa rõ (ví dụ bệnh nhân đến viện vì dùng quá liều) → đánh giá đường thở và hô hấp, rồi chọn một trong bốn nhánh bên dưới."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh bệnh nhân chưa quen dùng opioid"
     },
     {
      "kind": "li",
-     "text": "Tốc độ hô hấp phải hợp lý (ví dụ, trên khoảng 12 nhịp thở/phút)."
+     "text": "Ở nhóm này, dùng naloxone không có nguy cơ khởi phát hội chứng cai opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Naloxone có thể khiến cơn đau đang được opioid kiểm soát xuất hiện trở lại."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu hô hấp bị đe dọa, có thể khởi đầu bằng liều naloxone tương đối cao, ví dụ 2–4 mg đường tĩnh mạch.",
+     "compare": "If respiration is threatened, may start with a relatively high naloxone dose (e.g., 2-4 mg IV)"
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 1 · Tình trạng ổn"
+    },
+    {
+     "kind": "p",
+     "text": "Đường thở thông thoáng, hô hấp và oxy hóa máu đầy đủ. Xử trí bảo tồn, theo dõi tình trạng oxy hóa máu và đường thở. Nếu diễn biến xấu, chuyển sang nhánh 2."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 2 · Ngủ gà nhiều"
+    },
+    {
+     "kind": "p",
+     "text": "Oxy hóa máu vẫn bảo đảm nhưng bệnh nhân ngủ gà nhiều và tự bảo vệ đường thở kém."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉnh liều naloxone hết sức từ từ. Mục tiêu là giúp bệnh nhân tỉnh vừa đủ để tự bảo vệ đường thở. Không đặt mục tiêu đảo ngược hoàn toàn mọi tác dụng của opioid.",
+     "compare": "Goal is NOT to completely remove all opioid effect."
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp theo, truyền naloxone và theo dõi sát ở mức độ cao. Nếu cải thiện, trở lại xử trí bảo tồn và theo dõi như ở nhánh 1."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 3 · Nguy kịch, đe dọa tử vong"
+    },
+    {
+     "kind": "p",
+     "text": "Không bảo đảm oxy hóa máu, ví dụ bệnh nhân ngừng thở, đang bị tắc nghẽn đường thở hoặc cận ngừng tuần hoàn."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu tiên kiểm soát đường thở. Tiêm bolus naloxone liều cao trong lúc chuẩn bị đặt nội khí quản. Nếu bệnh nhân tỉnh lại thì thuận lợi, nếu không tỉnh thì đặt nội khí quản.",
+     "compare": "Bolus high-dose naloxone while preparing for intubation. / If patient wakes up that’s great, otherwise intubate."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu cải thiện, chuyển sang truyền naloxone và theo dõi sát ở mức độ cao như ở nhánh 2. Nếu tiếp tục cải thiện, chuyển về theo dõi bảo tồn như ở nhánh 1."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu diễn biến xấu và đã đặt nội khí quản, chuyển sang nhánh 4."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 4 · Đã đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Ổn định tình trạng bệnh nhân. Ban đầu, naloxone không có ích. Loại trừ các vấn đề khác."
+    },
+    {
+     "kind": "li",
+     "text": "Sau 8–12 giờ, nếu bệnh nhân vẫn còn đặt nội khí quản và chưa tỉnh, có thể cân nhắc truyền naloxone thận trọng để tạo thuận lợi cho việc rút ống nội khí quản.",
+     "compare": "May consider gentle naloxone infusion to facilitate extubation after 8-12 hr, if patient remains intubated and not waking up."
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm bệnh nhân"
+    },
+    {
+     "kind": "li",
+     "text": "Tình trạng bệnh nhân còn ổn định, vẫn tự bảo vệ được đường thở, duy trì được oxy hóa máu và thông khí."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có thể ngủ gà nhưng dễ đánh thức."
+    },
+    {
+     "kind": "li",
+     "text": "Tần số thở phải ở mức chấp nhận được (ví dụ trên khoảng 12 lần/phút)."
     },
     {
      "kind": "li",
@@ -257,7 +603,7 @@
     },
     {
      "kind": "li",
-     "text": "Những bệnh nhân này thường ổn; họ chỉ cần ngủ để loại bỏ opioid."
+     "text": "Những bệnh nhân này thường diễn biến thuận lợi, chỉ cần ngủ cho đến khi opioid hết tác dụng."
     },
     {
      "kind": "li",
@@ -265,7 +611,7 @@
     },
     {
      "kind": "li",
-     "text": "Nếu tình trạng xấu đi, bạn hãy chuyển sang \"Con đường quá buồn ngủ\"."
+     "text": "Nếu tình trạng xấu đi, chuyển sang nhánh xử trí khi bệnh nhân ngủ gà quá mức."
     }
    ],
    "figure": true
@@ -277,23 +623,125 @@
    "rows": [
     {
      "kind": "s",
-     "text": "mô tả của những bệnh nhân này"
+     "text": "Xử trí ban đầu ngộ độc opioid",
+     "fromFigure": true,
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/05/opath3.jpg?resize=650%2C482&ssl=1",
+       "number": 5,
+       "width": 650,
+       "height": 482
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Bệnh nhân có dùng opioid kéo dài không?"
     },
     {
      "kind": "li",
-     "text": "Họ thở oxy tốt, mặc dù có lẽ với việc sử dụng oxy bổ sung (nhu cầu oxy là đáng quan tâm vì điều này cho thấy bệnh nhân có thể bị giảm thông khí)."
+     "text": "Không → theo nhánh bệnh nhân chưa quen dùng opioid."
     },
     {
      "kind": "li",
-     "text": "Những bệnh nhân này thường bị mất thị lực, với khả năng bảo vệ đường thở của họ có vấn đề."
+     "text": "Có hoặc chưa rõ (ví dụ bệnh nhân đến viện vì dùng quá liều) → đánh giá đường thở và hô hấp, rồi chọn một trong bốn nhánh bên dưới."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh bệnh nhân chưa quen dùng opioid"
     },
     {
      "kind": "li",
-     "text": "Tốc độ hô hấp của họ thấp (ví dụ, nhịp thở dưới ~ 8-10 nhịp thở/phút)."
+     "text": "Ở nhóm này, dùng naloxone không có nguy cơ khởi phát hội chứng cai opioid."
     },
     {
      "kind": "li",
-     "text": "Tuy nhiên, chúng tương đối ổn định (tại thời điểm này) và không chủ động xấu đi."
+     "text": "Naloxone có thể khiến cơn đau đang được opioid kiểm soát xuất hiện trở lại."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu hô hấp bị đe dọa, có thể khởi đầu bằng liều naloxone tương đối cao, ví dụ 2–4 mg đường tĩnh mạch.",
+     "compare": "If respiration is threatened, may start with a relatively high naloxone dose (e.g., 2-4 mg IV)"
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 1 · Tình trạng ổn"
+    },
+    {
+     "kind": "p",
+     "text": "Đường thở thông thoáng, hô hấp và oxy hóa máu đầy đủ. Xử trí bảo tồn, theo dõi tình trạng oxy hóa máu và đường thở. Nếu diễn biến xấu, chuyển sang nhánh 2."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 2 · Ngủ gà nhiều"
+    },
+    {
+     "kind": "p",
+     "text": "Oxy hóa máu vẫn bảo đảm nhưng bệnh nhân ngủ gà nhiều và tự bảo vệ đường thở kém."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉnh liều naloxone hết sức từ từ. Mục tiêu là giúp bệnh nhân tỉnh vừa đủ để tự bảo vệ đường thở. Không đặt mục tiêu đảo ngược hoàn toàn mọi tác dụng của opioid.",
+     "compare": "Goal is NOT to completely remove all opioid effect."
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp theo, truyền naloxone và theo dõi sát ở mức độ cao. Nếu cải thiện, trở lại xử trí bảo tồn và theo dõi như ở nhánh 1."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 3 · Nguy kịch, đe dọa tử vong"
+    },
+    {
+     "kind": "p",
+     "text": "Không bảo đảm oxy hóa máu, ví dụ bệnh nhân ngừng thở, đang bị tắc nghẽn đường thở hoặc cận ngừng tuần hoàn."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu tiên kiểm soát đường thở. Tiêm bolus naloxone liều cao trong lúc chuẩn bị đặt nội khí quản. Nếu bệnh nhân tỉnh lại thì thuận lợi, nếu không tỉnh thì đặt nội khí quản.",
+     "compare": "Bolus high-dose naloxone while preparing for intubation. / If patient wakes up that’s great, otherwise intubate."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu cải thiện, chuyển sang truyền naloxone và theo dõi sát ở mức độ cao như ở nhánh 2. Nếu tiếp tục cải thiện, chuyển về theo dõi bảo tồn như ở nhánh 1."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu diễn biến xấu và đã đặt nội khí quản, chuyển sang nhánh 4."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 4 · Đã đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Ổn định tình trạng bệnh nhân. Ban đầu, naloxone không có ích. Loại trừ các vấn đề khác."
+    },
+    {
+     "kind": "li",
+     "text": "Sau 8–12 giờ, nếu bệnh nhân vẫn còn đặt nội khí quản và chưa tỉnh, có thể cân nhắc truyền naloxone thận trọng để tạo thuận lợi cho việc rút ống nội khí quản.",
+     "compare": "May consider gentle naloxone infusion to facilitate extubation after 8-12 hr, if patient remains intubated and not waking up."
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm bệnh nhân"
+    },
+    {
+     "kind": "li",
+     "text": "Oxy hóa máu vẫn đủ, dù có thể cần bổ sung oxy. Nhu cầu bổ sung oxy là dấu hiệu đáng lo vì gợi ý bệnh nhân có thể đang giảm thông khí."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân thường giảm ý thức rõ và chưa chắc còn tự bảo vệ được đường thở."
+    },
+    {
+     "kind": "li",
+     "text": "Tần số thở thấp (ví dụ dưới khoảng 8–10 lần/phút)."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy vậy, tại thời điểm đánh giá, bệnh nhân còn tương đối ổn định và chưa có dấu hiệu tiếp tục xấu đi."
     },
     {
      "kind": "s",
@@ -306,7 +754,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "⚠ Thận trọng: bệnh nhân đang dùng opioid mạn tính sẽ phản ứng với naloxone với sự tỉnh táo/đau tăng lên, ngay cả khi họ không bị nhiễm độc opioid. Do đó, một phản ứng một phần với naloxone chứng minh phơi nhiễm opioid, nhưng không loại trừ một quá trình khác."
+     "text": "⚠️ Bệnh nhân dùng opioid kéo dài sẽ tỉnh táo hơn hoặc đau tăng lên khi dùng naloxone, ngay cả khi không ngộ độc opioid. Do đó, đáp ứng một phần với naloxone chứng tỏ đã có phơi nhiễm opioid nhưng không loại trừ bệnh lý khác."
     },
     {
      "kind": "li",
@@ -315,12 +763,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mục tiêu ở đây là cung cấp đủ naloxone để bệnh nhân bảo vệ đường thở của họ. Do đó, mục tiêu điều trị là một bệnh nhân thoải mái và buồn ngủ, nhưng dễ dàng thức dậy và bảo vệ đường thở của họ."
+     "text": "Chỉ dùng lượng naloxone vừa đủ để bệnh nhân tự bảo vệ được đường thở. Mục tiêu là bệnh nhân dễ chịu, còn ngủ gà nhưng dễ đánh thức và tự bảo vệ được đường thở."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mục đích không phải là đưa bệnh nhân trở lại trạng thái ý thức bình thường. Đối với bệnh nhân dùng opioid mạn tính, cố gắng \"bình thường hóa\" tình trạng tinh thần của họ có thể gây đau đớn và kích động nghiêm trọng."
+     "text": "Không cần đưa bệnh nhân trở lại trạng thái tỉnh táo hoàn toàn. Ở bệnh nhân dùng opioid kéo dài, cố đưa tri giác trở về bình thường có thể gây đau và kích động dữ dội."
     },
     {
      "kind": "s",
@@ -329,15 +777,15 @@
     },
     {
      "kind": "li",
-     "text": "[1] Bắt đầu với liều lượng thận trọng để thiết lập một liều naloxone mà bệnh nhân đáp ứng."
+     "text": "[1] Thận trọng tăng dần liều naloxone để tìm liều mà bệnh nhân đáp ứng."
     },
     {
      "kind": "li",
-     "text": "[2] Điều này có thể được theo sau bởi một truyền liên tục của naloxone."
+     "text": "[2] Sau đó có thể truyền naloxone liên tục."
     },
     {
      "kind": "li",
-     "text": "Các chi tiết về liều naloxone được thảo luận thêm trong phần về naloxone ở trên.",
+     "text": "Xem chi tiết về liều dùng trong phần naloxone.",
      "compare": "The details of naloxone dosing are discussed further in the section on naloxone above .",
      "links": [
       [
@@ -356,7 +804,109 @@
    "rows": [
     {
      "kind": "s",
-     "text": "mô tả của những bệnh nhân này"
+     "text": "Xử trí ban đầu ngộ độc opioid",
+     "fromFigure": true,
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/05/opath3.jpg?resize=650%2C482&ssl=1",
+       "number": 6,
+       "width": 650,
+       "height": 482
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Bệnh nhân có dùng opioid kéo dài không?"
+    },
+    {
+     "kind": "li",
+     "text": "Không → theo nhánh bệnh nhân chưa quen dùng opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Có hoặc chưa rõ (ví dụ bệnh nhân đến viện vì dùng quá liều) → đánh giá đường thở và hô hấp, rồi chọn một trong bốn nhánh bên dưới."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh bệnh nhân chưa quen dùng opioid"
+    },
+    {
+     "kind": "li",
+     "text": "Ở nhóm này, dùng naloxone không có nguy cơ khởi phát hội chứng cai opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Naloxone có thể khiến cơn đau đang được opioid kiểm soát xuất hiện trở lại."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu hô hấp bị đe dọa, có thể khởi đầu bằng liều naloxone tương đối cao, ví dụ 2–4 mg đường tĩnh mạch.",
+     "compare": "If respiration is threatened, may start with a relatively high naloxone dose (e.g., 2-4 mg IV)"
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 1 · Tình trạng ổn"
+    },
+    {
+     "kind": "p",
+     "text": "Đường thở thông thoáng, hô hấp và oxy hóa máu đầy đủ. Xử trí bảo tồn, theo dõi tình trạng oxy hóa máu và đường thở. Nếu diễn biến xấu, chuyển sang nhánh 2."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 2 · Ngủ gà nhiều"
+    },
+    {
+     "kind": "p",
+     "text": "Oxy hóa máu vẫn bảo đảm nhưng bệnh nhân ngủ gà nhiều và tự bảo vệ đường thở kém."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉnh liều naloxone hết sức từ từ. Mục tiêu là giúp bệnh nhân tỉnh vừa đủ để tự bảo vệ đường thở. Không đặt mục tiêu đảo ngược hoàn toàn mọi tác dụng của opioid.",
+     "compare": "Goal is NOT to completely remove all opioid effect."
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp theo, truyền naloxone và theo dõi sát ở mức độ cao. Nếu cải thiện, trở lại xử trí bảo tồn và theo dõi như ở nhánh 1."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 3 · Nguy kịch, đe dọa tử vong"
+    },
+    {
+     "kind": "p",
+     "text": "Không bảo đảm oxy hóa máu, ví dụ bệnh nhân ngừng thở, đang bị tắc nghẽn đường thở hoặc cận ngừng tuần hoàn."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu tiên kiểm soát đường thở. Tiêm bolus naloxone liều cao trong lúc chuẩn bị đặt nội khí quản. Nếu bệnh nhân tỉnh lại thì thuận lợi, nếu không tỉnh thì đặt nội khí quản.",
+     "compare": "Bolus high-dose naloxone while preparing for intubation. / If patient wakes up that’s great, otherwise intubate."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu cải thiện, chuyển sang truyền naloxone và theo dõi sát ở mức độ cao như ở nhánh 2. Nếu tiếp tục cải thiện, chuyển về theo dõi bảo tồn như ở nhánh 1."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu diễn biến xấu và đã đặt nội khí quản, chuyển sang nhánh 4."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 4 · Đã đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Ổn định tình trạng bệnh nhân. Ban đầu, naloxone không có ích. Loại trừ các vấn đề khác."
+    },
+    {
+     "kind": "li",
+     "text": "Sau 8–12 giờ, nếu bệnh nhân vẫn còn đặt nội khí quản và chưa tỉnh, có thể cân nhắc truyền naloxone thận trọng để tạo thuận lợi cho việc rút ống nội khí quản.",
+     "compare": "May consider gentle naloxone infusion to facilitate extubation after 8-12 hr, if patient remains intubated and not waking up."
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm bệnh nhân"
     },
     {
      "kind": "li",
@@ -364,15 +914,15 @@
     },
     {
      "kind": "li",
-     "text": "Thông khí mặt nạ túi thường được yêu cầu để duy trì oxy hóa và thông khí."
+     "text": "Thường cần bóp bóng qua mặt nạ để duy trì oxy hóa máu và thông khí."
     },
     {
      "kind": "li",
-     "text": "Có thể cần phải có thuốc hỗ trợ đường thở (ví dụ kèn mũi) để mở đường thở trên."
+     "text": "Có thể cần dụng cụ hỗ trợ đường thở (ví dụ canuyn mũi hầu) để khai thông đường thở trên."
     },
     {
      "kind": "s",
-     "text": "Bước # 1: thao tác đường thở & naloxone & chuẩn bị đặt nội khí quản"
+     "text": "Bước #1 – Khai thông đường thở, dùng naloxone và chuẩn bị đặt nội khí quản"
     },
     {
      "kind": "li",
@@ -381,12 +931,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Can thiệp đầu tiên là mở đường thở và thực hiện thông khí bằng mặt nạ túi. Đường thở mũi họng hoặc hầu họng có thể được sử dụng để mở đường thở."
+     "text": "Trước tiên, khai thông đường thở và bóp bóng qua mặt nạ. Có thể dùng canuyn mũi hầu hoặc canuyn miệng hầu để khai thông đường thở."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu thông khí bằng mặt nạ túi không thành công, hãy di chuyển ngay đến đặt đường thở mặt nạ thanh quản (LMA)."
+     "text": "Nếu bóp bóng qua mặt nạ không hiệu quả, lập tức đặt mặt nạ thanh quản (LMA)."
     },
     {
      "kind": "li",
@@ -395,18 +945,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều này nên được thực hiện đồng thời với các thao tác đường thở."
+     "text": "Dùng naloxone đồng thời với các thủ thuật khai thông đường thở."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bắt đầu với liều cao naloxone (ví dụ, có thể là 4 mg tiêm tĩnh mạch hoặc tiêm bắp).",
+     "text": "Khởi đầu bằng naloxone liều cao (ví dụ có thể tiêm một liều bolus 4 mg đường tĩnh mạch hoặc tiêm bắp).",
      "compare": "Start with a high dose of naloxone (e.g., perhaps 4 mg IV or IM bolus)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng liều naloxone nhanh chóng, lên đến tổng cộng ~ 10 mg (đặc biệt nếu các thao tác đường thở cơ bản không hiệu quả).",
+     "text": "Nhanh chóng tăng liều naloxone đến tổng liều khoảng 10 mg, đặc biệt khi các biện pháp xử trí đường thở cơ bản không hiệu quả.",
      "compare": "Escalate naloxone doses rapidly, up to a total of ~10 mg ( especially if basic airway maneuvers are not working)."
     },
     {
@@ -435,11 +985,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(b) Các thao tác đường thở cơ bản thành công trong việc đạt được thông khí đầy đủ, giúp bạn có thêm thời gian. Tuy nhiên, mặc dù liều naloxone tăng lên, bệnh nhân không tỉnh lại."
+     "text": "(b) Các biện pháp xử trí đường thở cơ bản giúp thông khí đầy đủ, nhờ đó có thêm thời gian, nhưng bệnh nhân vẫn không tỉnh dù đã tăng dần liều naloxone."
     },
     {
      "kind": "li",
-     "text": "Sau đó, tiến hành theo con đường đặt nội khí quản.",
+     "text": "Tiếp theo, chuyển sang nhánh xử trí bệnh nhân đã đặt nội khí quản.",
      "links": [
       [
        "opioid",
@@ -453,11 +1003,11 @@
     },
     {
      "kind": "li",
-     "text": "Nếu bệnh nhân tỉnh dậy sau khi dùng naloxone, thì cần phải đặt nội khí quản."
+     "text": "Nếu bệnh nhân tỉnh lại sau khi dùng naloxone thì tránh được việc đặt nội khí quản."
     },
     {
      "kind": "li",
-     "text": "Hãy tiếp tục con đường quá buồn ngủ.",
+     "text": "Chuyển sang nhánh xử trí khi bệnh nhân ngủ gà quá mức.",
      "links": [
       [
        "opioid",
@@ -468,7 +1018,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lưu ý rằng có nguy cơ tái sử dụng thuốc an thần cao trong vòng 1-2 giờ tới, vì vậy bệnh nhân này vẫn trong tình trạng nguy kịch."
+     "text": "🛑 Nguy cơ bệnh nhân giảm ý thức trở lại trong vòng 1–2 giờ tới rất cao, nên bệnh nhân vẫn trong tình trạng nguy kịch."
     }
    ],
    "figure": true
@@ -480,6 +1030,108 @@
    "rows": [
     {
      "kind": "s",
+     "text": "Xử trí ban đầu ngộ độc opioid",
+     "fromFigure": true,
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/05/opath3.jpg?resize=650%2C482&ssl=1",
+       "number": 7,
+       "width": 650,
+       "height": 482
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Bệnh nhân có dùng opioid kéo dài không?"
+    },
+    {
+     "kind": "li",
+     "text": "Không → theo nhánh bệnh nhân chưa quen dùng opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Có hoặc chưa rõ (ví dụ bệnh nhân đến viện vì dùng quá liều) → đánh giá đường thở và hô hấp, rồi chọn một trong bốn nhánh bên dưới."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh bệnh nhân chưa quen dùng opioid"
+    },
+    {
+     "kind": "li",
+     "text": "Ở nhóm này, dùng naloxone không có nguy cơ khởi phát hội chứng cai opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Naloxone có thể khiến cơn đau đang được opioid kiểm soát xuất hiện trở lại."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu hô hấp bị đe dọa, có thể khởi đầu bằng liều naloxone tương đối cao, ví dụ 2–4 mg đường tĩnh mạch.",
+     "compare": "If respiration is threatened, may start with a relatively high naloxone dose (e.g., 2-4 mg IV)"
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 1 · Tình trạng ổn"
+    },
+    {
+     "kind": "p",
+     "text": "Đường thở thông thoáng, hô hấp và oxy hóa máu đầy đủ. Xử trí bảo tồn, theo dõi tình trạng oxy hóa máu và đường thở. Nếu diễn biến xấu, chuyển sang nhánh 2."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 2 · Ngủ gà nhiều"
+    },
+    {
+     "kind": "p",
+     "text": "Oxy hóa máu vẫn bảo đảm nhưng bệnh nhân ngủ gà nhiều và tự bảo vệ đường thở kém."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉnh liều naloxone hết sức từ từ. Mục tiêu là giúp bệnh nhân tỉnh vừa đủ để tự bảo vệ đường thở. Không đặt mục tiêu đảo ngược hoàn toàn mọi tác dụng của opioid.",
+     "compare": "Goal is NOT to completely remove all opioid effect."
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp theo, truyền naloxone và theo dõi sát ở mức độ cao. Nếu cải thiện, trở lại xử trí bảo tồn và theo dõi như ở nhánh 1."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 3 · Nguy kịch, đe dọa tử vong"
+    },
+    {
+     "kind": "p",
+     "text": "Không bảo đảm oxy hóa máu, ví dụ bệnh nhân ngừng thở, đang bị tắc nghẽn đường thở hoặc cận ngừng tuần hoàn."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu tiên kiểm soát đường thở. Tiêm bolus naloxone liều cao trong lúc chuẩn bị đặt nội khí quản. Nếu bệnh nhân tỉnh lại thì thuận lợi, nếu không tỉnh thì đặt nội khí quản.",
+     "compare": "Bolus high-dose naloxone while preparing for intubation. / If patient wakes up that’s great, otherwise intubate."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu cải thiện, chuyển sang truyền naloxone và theo dõi sát ở mức độ cao như ở nhánh 2. Nếu tiếp tục cải thiện, chuyển về theo dõi bảo tồn như ở nhánh 1."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu diễn biến xấu và đã đặt nội khí quản, chuyển sang nhánh 4."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh 4 · Đã đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Ổn định tình trạng bệnh nhân. Ban đầu, naloxone không có ích. Loại trừ các vấn đề khác."
+    },
+    {
+     "kind": "li",
+     "text": "Sau 8–12 giờ, nếu bệnh nhân vẫn còn đặt nội khí quản và chưa tỉnh, có thể cân nhắc truyền naloxone thận trọng để tạo thuận lợi cho việc rút ống nội khí quản.",
+     "compare": "May consider gentle naloxone infusion to facilitate extubation after 8-12 hr, if patient remains intubated and not waking up."
+    },
+    {
+     "kind": "s",
      "text": "Xử trí ban đầu"
     },
     {
@@ -488,11 +1140,11 @@
     },
     {
      "kind": "li",
-     "text": "Xử trí ban đầu nên tập trung vào ổn định và loại trừ các vấn đề khác (ví dụ, chụp CT đầu, đánh giá độc tính)."
+     "text": "Ban đầu, cần tập trung ổn định tình trạng bệnh nhân và loại trừ các vấn đề khác (ví dụ chụp CT sọ não, đánh giá độc chất học)."
     },
     {
      "kind": "li",
-     "text": "Tránh sử dụng bất kỳ thuốc an thần tác dụng kéo dài nào (chiến lược an thần tốt nhất ở đây thường chỉ là propofol). Nếu bệnh nhân bắt đầu cần bất kỳ liều an thần đáng kể nào, hãy xem xét liệu họ có thể được rút nội khí quản hay không.",
+     "text": "Tránh mọi thuốc an thần tác dụng kéo dài. Trong tình huống này, thường chỉ cần dùng propofol để an thần. Nếu bệnh nhân bắt đầu cần liều thuốc an thần đáng kể, cân nhắc xem đã có thể rút ống nội khí quản hay chưa.",
      "compare": "Avoid use of any long-acting sedative (the best sedation strategy here is usually just propofol). If the patient starts requiring any significant dose of sedation, consider whether they may be extubated."
     },
     {
@@ -501,7 +1153,7 @@
     },
     {
      "kind": "li",
-     "text": "Đối với những bệnh nhân không chuyển hóa opioid sau 6-12 giờ, có thể hợp lý để thực hiện chuẩn độ naloxone rất nhẹ. Nếu bệnh nhân đáp ứng tốt với truyền naloxone, họ có thể được rút nội khí quản và tiếp tục truyền naloxone. Việc rút nội khí quản sớm có thể tránh được các biến chứng liên quan đến thở máy.",
+     "text": "Nếu sau 6–12 giờ bệnh nhân vẫn chưa chuyển hóa hết opioid, có thể cân nhắc chỉnh liều naloxone hết sức từ từ. Nếu đáp ứng tốt với truyền naloxone, có thể rút ống nội khí quản và tiếp tục truyền naloxone. Rút ống sớm có thể tránh được các biến chứng liên quan đến thở máy.",
      "compare": "For patients who fail to metabolize their opioid after 6-12 hours, it might be reasonable to perform a very gentle naloxone titration. If the patient responds well to a naloxone infusion, they may be extubated and continued on a naloxone infusion. Earlier extubation may avoid complications associated with mechanical ventilation."
     },
     {
@@ -516,12 +1168,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Không có bệnh phổi hoạt động (ví dụ, chụp X-quang ngực cho thấy không có hít)."
+     "text": "Không có bệnh phổi đang hoạt động (ví dụ X-quang ngực không cho thấy dấu hiệu hít sặc)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bất kỳ xét nghiệm nào có thể được mong muốn (ví dụ: LP, MRI) đã được thực hiện."
+     "text": "Đã hoàn tất các thăm dò có thể cần thiết, ví dụ chọc dò thắt lưng (LP) hoặc chụp cộng hưởng từ (MRI)."
     }
    ],
    "figure": true
@@ -541,7 +1193,7 @@
     },
     {
      "kind": "li",
-     "text": "Một số bệnh nhân có thể đang dùng methadone mạn tính. Những bệnh nhân này có thể có nguy cơ cai nghiện."
+     "text": "Một số bệnh nhân đang dùng methadone kéo dài và có nguy cơ xuất hiện hội chứng cai."
     },
     {
      "kind": "li",
@@ -553,22 +1205,28 @@
     },
     {
      "kind": "li",
-     "text": "Thực hiện theo khoảng QT với EKG nối tiếp."
+     "text": "Theo dõi khoảng QT bằng cách ghi điện tâm đồ (EKG) nhiều lần."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với kéo dài QT đơn độc, theo dõi bệnh nhân trên đo từ xa. Tăng cường bổ sung chất điện giải để nhắm mục tiêu mức magiê > 3 mg/dL và mức kali > 4 mEq/L.",
+     "text": "Nếu chỉ có kéo dài QT, theo dõi điện tim liên tục qua hệ thống giám sát từ xa. Tích cực bù điện giải để đạt nồng độ magiê >3 mg/dL và kali >4 mEq/L.",
      "compare": "For isolated QT prolongation, monitor the patient on telemetry. Aggressively replete electrolytes to target a magnesium level >3 mg/dL and a potassium level >4 mEq/L."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu xoắn đỉnh xảy ra, hãy xem xét bắt đầu truyền magiê (thêm về điều trị xoắn đỉnh ở đây)."
+     "text": "Nếu xoắn đỉnh xảy ra, hãy xem xét bắt đầu truyền magiê (thêm về điều trị xoắn đỉnh ở đây).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/tdp/"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Đối với bệnh nhân đang điều trị duy trì methadone mạn tính, hãy xem xét tham khảo ý kiến chuyên gia về rối loạn sử dụng opioid để xác định cách xử trí tốt nhất. Nói chung, bệnh nhân có thể cần điều trị methadone liên tục để ngăn ngừa cai nghiện. Một quá trình hành động thay thế có thể là chuyển sang buprenorphine."
+     "text": "Ở bệnh nhân đang điều trị duy trì lâu dài bằng methadone, cân nhắc hội chẩn với chuyên gia về rối loạn sử dụng opioid để chọn cách xử trí phù hợp nhất. Nhìn chung, bệnh nhân có thể cần tiếp tục methadone để ngăn ngừa hội chứng cai. Một lựa chọn khác là chuyển sang buprenorphine."
     }
    ]
   },
@@ -584,7 +1242,7 @@
     },
     {
      "kind": "s",
-     "text": "chống chỉ định với điều trị loperamide sử dụng",
+     "text": "Chống chỉ định dùng loperamide trong điều trị",
      "compare": "contraindications to therapeutic loperamide use"
     },
     {
@@ -611,7 +1269,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khí máu."
+     "text": "Đi ngoài ra máu đỏ tươi."
     },
     {
      "kind": "li",
@@ -621,11 +1279,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có dấu hiệu chướng bụng."
+     "text": "Chướng bụng rõ."
     },
     {
      "kind": "s",
-     "text": "tương tác thuốc-thuốc với loperamid"
+     "text": "Tương tác của loperamide với các thuốc khác"
     },
     {
      "kind": "li",
@@ -643,12 +1301,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Các chất ức chế CYP3A4 và CYP2C8 làm tăng mức độ."
+     "text": "[2] Các thuốc ức chế CYP3A4 và CYP2C8 làm tăng nồng độ loperamide."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các chất ức chế kết hợp của P-glycoprotein và CYP3A4 có thể đặc biệt có vấn đề (ví dụ, amiodarone, diltiazem, ranolazine, ticagrelor và thuốc chống nấm azole)."
+     "text": "Các thuốc đồng thời ức chế P-glycoprotein và CYP3A4 có thể đặc biệt đáng ngại (ví dụ amiodarone, diltiazem, ranolazine, ticagrelor và các thuốc kháng nấm nhóm azole)."
     },
     {
      "kind": "s",
@@ -656,7 +1314,7 @@
     },
     {
      "kind": "li",
-     "text": "Táo bón, buồn nôn, nôn, chướng bụng và chuột rút bụng."
+     "text": "Táo bón, buồn nôn, nôn, chướng bụng và đau quặn bụng."
     },
     {
      "kind": "li",
@@ -671,7 +1329,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "QT prolongation."
+     "text": "Kéo dài khoảng QT."
     },
     {
      "kind": "li",
@@ -689,7 +1347,7 @@
     },
     {
      "kind": "li",
-     "text": "Chất chống nhu động được ưu tiên cho tiêu chảy cấp, không có máu."
+     "text": "Thuốc giảm nhu động ruột được ưu tiên trong điều trị tiêu chảy cấp không có máu trong phân."
     },
     {
      "kind": "s",
@@ -704,18 +1362,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều khuyến cáo: 4 mg liều nạp tiếp theo là 2 mg sau mỗi phân không định dạng, không quá 16 mg/ngày.",
+     "text": "Liều khuyến cáo là liều nạp 4 mg, sau đó dùng 2 mg sau mỗi lần đi ngoài phân không thành khuôn, không vượt quá 16 mg/ngày.",
      "compare": "Recommended dosing: 4 mg loading dose followed by 2 mg after each unformed stool, not to exceed 16 mg/day."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đặt hàng: 4 mg liều ban đầu sau đó 2 mg PO q4h PRN cho tiêu chảy liên tục.",
+     "text": "Y lệnh dùng liều đầu 4 mg, sau đó nếu vẫn tiêu chảy thì uống 2 mg mỗi 4 giờ khi cần.",
      "compare": "Order: 4 mg initial dose then 2 mg PO q4h PRN for ongoing diarrhea ."
     },
     {
      "kind": "li",
-     "text": "Liều cao hơn đáng kể có thể được yêu cầu vì quá trình vận chuyển nhanh làm giảm sự hấp thu."
+     "text": "Lỗ mở thông ruột ra da có lưu lượng dịch cao hoặc hội chứng ruột ngắn. Có thể cần liều cao hơn đáng kể vì thời gian lưu thông qua ruột ngắn làm giảm hấp thu."
     },
     {
      "kind": "li",
@@ -726,14 +1384,20 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dần dần tăng nồng độ 2 mg mỗi liều nếu cần.",
+     "text": "Nếu cần, tăng dần từng bước 2 mg cho mỗi liều.",
      "compare": "Gradually up-titrate by 2 mg per dose if needed."
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Có thể cần dùng 12–24 mg mỗi lần, ngày bốn lần. (UK Speciality Pharmacy Service, Paw & Shulman 2025)",
-     "compare": "12-24 mg four times daily may be needed. ( UK Speciality Pharmacy Service , Paw & Shulman 2025)"
+     "compare": "12-24 mg four times daily may be needed. ( UK Speciality Pharmacy Service , Paw & Shulman 2025)",
+     "resources": [
+      [
+       "UK Speciality Pharmacy Service",
+       "https://www.sps.nhs.uk/articles/using-loperamide-in-high-output-stoma-or-short-bowel-syndrome/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -770,11 +1434,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hấp thu từ ruột là hiệu quả, nhưng sinh khả dụng nói chung là < 1% do dòng P-glycoprotein và chuyển hóa lần đầu."
+     "text": "Thuốc được hấp thu tốt ở ruột nhưng sinh khả dụng thường <1% do P-glycoprotein bơm thuốc ra ngoài tế bào và do chuyển hóa bước đầu."
     },
     {
      "kind": "li",
-     "text": "Phân phối:"
+     "text": "Phân bố"
     },
     {
      "kind": "li",
@@ -790,7 +1454,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "P-glycoprotein hạn chế sự xâm nhập của hệ thần kinh trung ương, gây ra thiếu tác dụng của hệ thần kinh trung ương ở liều điều trị. Tuy nhiên, khi dùng quá liều, loperamide bão hòa P-glycoprotein trong hàng rào máu não, dẫn đến tăng thâm nhập hệ thần kinh trung ương. (Murray 2024)"
+     "text": "P-glycoprotein hạn chế thuốc đi vào hệ thần kinh trung ương (CNS), nên ở liều điều trị thuốc không có tác dụng trên CNS. Tuy nhiên, khi dùng quá liều rất lớn, loperamide làm bão hòa P-glycoprotein tại hàng rào máu não, khiến thuốc vào CNS nhiều hơn. (Murray 2024)"
     },
     {
      "kind": "li",
@@ -813,12 +1477,12 @@
     },
     {
      "kind": "li",
-     "text": "Loại bỏ:"
+     "text": "Thải trừ"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Loại bỏ chủ yếu là phân (cả thuốc và chất chuyển hóa không thay đổi)."
+     "text": "Thuốc được thải trừ chủ yếu qua phân, dưới cả dạng nguyên vẹn và dạng chất chuyển hóa."
     },
     {
      "kind": "li",
@@ -840,7 +1504,7 @@
     },
     {
      "kind": "li",
-     "text": "Loperamide là một chất chống tiêu chảy có tác dụng opioid khi dùng với số lượng lớn. Nó có thể được sử dụng như một loại thuốc lạm dụng, hoặc cho mục đích cố gắng giải độc từ một opioid khác."
+     "text": "Loperamide là thuốc trị tiêu chảy có tác dụng kiểu opioid khi dùng lượng lớn. Thuốc có thể bị lạm dụng hoặc được dùng để tự cai một opioid khác."
     },
     {
      "kind": "li",
@@ -862,7 +1526,7 @@
     },
     {
      "kind": "li",
-     "text": "[3] Phản ứng Dystonic có thể xảy ra, do sự tương đồng về cấu trúc giữa loperamide và haloperidol. (Murray 2024)"
+     "text": "[3] Có thể xảy ra phản ứng loạn trương lực cơ do loperamide và haloperidol có cấu trúc tương tự nhau. (Murray 2024)"
     },
     {
      "kind": "s",
@@ -879,7 +1543,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều này về cơ bản cũng giống như điều trị methadone ở trên: bắt đầu bằng việc bổ sung tích cực kali và magiê. Nếu torsade de pointes xảy ra, quản lý như mô tả ở đây.",
+     "text": "Xử trí về cơ bản giống như trong ngộ độc methadone ở trên. Bắt đầu bằng bù tích cực kali và magiê. Nếu xuất hiện xoắn đỉnh, xử trí như mô tả tại đây.",
      "links": [
       [
        "storm",
@@ -905,16 +1569,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu khoảng QRS kéo dài đáng kể, thì việc điều trị ban đầu bắt đầu bằng việc sử dụng các bolus bicarbonate hypertonic. Nếu bicarbonate gây ra sự cải thiện trong ECG, điều này xác nhận sự hiện diện của phong tỏa kênh natri lâm sàng. Sau đó có thể bắt đầu truyền bicarbonate duy trì. Cẩn thận với hạ kali máu do truyền bicarbonate, vì điều này có thể dẫn đến xoắn đỉnh (xem #2 ở trên)."
+     "text": "Nếu phức bộ QRS giãn rộng đáng kể, khởi đầu bằng các liều bolus bicarbonate ưu trương. Điện tâm đồ cải thiện sau khi dùng bicarbonate xác nhận có tình trạng phong bế kênh natri trên lâm sàng. Sau đó có thể truyền bicarbonate duy trì. Cần lưu ý nguy cơ hạ kali máu do truyền bicarbonate vì tình trạng này có thể tạo thuận lợi cho xoắn đỉnh (xem mục #2 ở trên)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Trong suy tim không đáp ứng với các biện pháp khác, nhũ tương lipid có thể được xem xét.) (31684751)"
+     "text": "(Có thể cân nhắc nhũ tương lipid nếu trụy tuần hoàn không đáp ứng với các biện pháp khác.) (31684751)",
+     "pmids": [
+      "31684751"
+     ]
     },
     {
      "kind": "li",
-     "text": "[4] Phản ứng Dystonic có thể được điều trị như thảo luận ở đây.",
+     "text": "[4] Có thể xử trí phản ứng loạn trương lực cơ như mô tả tại đây.",
      "links": [
       [
        "move",
@@ -924,7 +1591,7 @@
     },
     {
      "kind": "li",
-     "text": "[5] Sau khi điều trị cấp tính, thường cần điều trị liên tục cho rối loạn sử dụng opioid."
+     "text": "[5] Khi đã qua giai đoạn cấp, thường cần tiếp tục điều trị rối loạn sử dụng opioid."
     }
    ]
   },
@@ -950,7 +1617,7 @@
     },
     {
      "kind": "li",
-     "text": "Trong sử dụng opioid mãn tính, sử dụng liều thấp nhất có thể để tránh kích thích cai nghiện.",
+     "text": "Ở bệnh nhân dùng opioid kéo dài, dùng liều naloxone thấp nhất có thể để tránh khởi phát hội chứng cai.",
      "compare": "In chronic opioid use, use the lowest possible dose to avoid provoking withdrawal."
     },
     {
@@ -967,7 +1634,7 @@
     },
     {
      "kind": "li",
-     "text": "[1] Có thể kết tủa việc rút opioid, ví dụ:"
+     "text": "[1] Có thể làm khởi phát hội chứng cai opioid, với các biểu hiện như"
     },
     {
      "kind": "li",
@@ -986,7 +1653,7 @@
     },
     {
      "kind": "li",
-     "text": "[2] Trong bối cảnh ngộ độc hỗn hợp với thuốc giao cảm (ví dụ, opioid cộng với amphetamine, hoặc opioid cộng với cocaine), loại bỏ tác dụng an thần của opioid có thể làm lộ ra ngộ độc giao cảm."
+     "text": "[2] Trong ngộ độc phối hợp với chất cường giao cảm (ví dụ opioid kèm amphetamine hoặc cocaine), đảo ngược tác dụng an thần của opioid có thể làm bộc lộ ngộ độc chất cường giao cảm."
     },
     {
      "kind": "li",
@@ -1000,7 +1667,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân sau nội soi phế quản: ho trở lại."
+     "text": "Sau nội soi phế quản, bệnh nhân có thể ho dữ dội trở lại."
     },
     {
      "kind": "s",
@@ -1022,7 +1689,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Naloxone đường ruột có thể được sử dụng cho táo bón."
+     "text": "Có thể dùng naloxone đường tiêu hóa để điều trị táo bón."
     },
     {
      "kind": "li",
@@ -1032,26 +1699,36 @@
     },
     {
      "kind": "s",
-     "text": "Naloxone nội soi"
+     "text": "Naloxone dùng qua đường tiêu hóa"
     },
     {
      "kind": "li",
-     "text": "Naloxone đường ruột (tức là naloxone được cung cấp qua ống cho ăn) hoạt động chủ yếu trên ruột. Chuyển hóa lần đầu thường nên giảm thiểu tác dụng toàn thân trong trường hợp không có bệnh gan. (22541841) Điều này thường không gây đau nặng hơn hoặc cai nghiện opioid, nhưng một số tăng đau có thể xảy ra ở liều cao hơn."
+     "text": "Naloxone dùng qua đường tiêu hóa (qua ống nuôi ăn) tác dụng chủ yếu tại ruột. Nếu không có bệnh gan, chuyển hóa bước đầu thường hạn chế tối đa tác dụng toàn thân. (22541841) Cách dùng này thường không làm tăng đau hay khởi phát hội chứng cai opioid, dù bệnh nhân có thể đau tăng đôi chút ở liều cao hơn.",
+     "pmids": [
+      "22541841"
+     ]
     },
     {
      "kind": "li",
-     "text": "Cơ sở bằng chứng: Naloxone 8 mg q6hr uống đã được chứng minh là cải thiện khả năng dung nạp thức ăn qua ống, cải thiện khả năng vận động và giảm nguy cơ viêm phổi hít trong môi trường ICU. (12626983) Đây chỉ là một nghiên cứu, nhưng nó có phần độc đáo ở chỗ thuốc đã được xác nhận có tác dụng ở những bệnh nhân bị bệnh nặng và cũng cải thiện điểm cuối tập trung vào bệnh nhân.",
-     "compare": "Evidentiary basis: Oral naloxone 8 mg q6hr has been demonstrated to improve tube feed tolerance, improve motility, and reduce the risk of aspiration pneumonia in an ICU setting. ( 12626983 ) This is only one study, but it’s somewhat unique in that the drug was validated to work in critically ill patients and also improved a patient-centered endpoint."
+     "text": "Một nghiên cứu tại ICU cho thấy naloxone đường uống 8 mg mỗi 6 giờ giúp cải thiện khả năng dung nạp nuôi ăn qua ống và nhu động ruột, đồng thời giảm nguy cơ viêm phổi hít. (12626983) Dù chỉ là một nghiên cứu, điểm đáng chú ý là thuốc đã được chứng minh có hiệu quả ở bệnh nhân nặng và cải thiện một kết cục có ý nghĩa trực tiếp với bệnh nhân.",
+     "compare": "Evidentiary basis: Oral naloxone 8 mg q6hr has been demonstrated to improve tube feed tolerance, improve motility, and reduce the risk of aspiration pneumonia in an ICU setting. ( 12626983 ) This is only one study, but it’s somewhat unique in that the drug was validated to work in critically ill patients and also improved a patient-centered endpoint.",
+     "pmids": [
+      "12626983"
+     ]
     },
     {
      "kind": "li",
-     "text": "Hạt và bu lông:"
+     "text": "Cách dùng trong thực hành"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cho 4-8 mg naloxone đường ruột mỗi ống cho ăn, cứ sau sáu giờ nếu cần (KHÔNG TIÊM NHIỄM). (12626983) Việc tiêm tĩnh mạch naloxone có thể được thực hiện đơn giản thông qua một ống cho ăn. Có thể bắt đầu với liều 4 mg và tăng lên 8 mg nếu cần. (8800821)",
-     "compare": "Give 4-8 mg enteral naloxone per feeding tube, every six hours if needed ( NOT INTRAVENOUSLY ) . ( 12626983 ) The intravenous formulation of naloxone can simply be administered via a feeding tube. It may be reasonable to start at 4 mg and increase to 8 mg if needed. ( 8800821 )"
+     "text": "Dùng naloxone 4–8 mg qua ống nuôi ăn mỗi sáu giờ khi cần (KHÔNG DÙNG ĐƯỜNG TĨNH MẠCH). (12626983) Có thể lấy chế phẩm naloxone dành cho tiêm tĩnh mạch để bơm qua ống nuôi ăn. Có thể bắt đầu với 4 mg rồi tăng lên 8 mg nếu cần. (8800821)",
+     "compare": "Give 4-8 mg enteral naloxone per feeding tube, every six hours if needed ( NOT INTRAVENOUSLY ) . ( 12626983 ) The intravenous formulation of naloxone can simply be administered via a feeding tube. It may be reasonable to start at 4 mg and increase to 8 mg if needed. ( 8800821 )",
+     "pmids": [
+      "12626983",
+      "8800821"
+     ]
     },
     {
      "kind": "li",
@@ -1065,7 +1742,7 @@
     },
     {
      "kind": "s",
-     "text": "[#1/2] liều naloxone ban đầu cho một bệnh nhân không có nguy cơ ngưng thở ngay lập tức"
+     "text": "[#1/2] Liều naloxone ban đầu khi bệnh nhân chưa bị đe dọa tính mạng tức thì do ngừng thở"
     },
     {
      "kind": "li",
@@ -1074,7 +1751,7 @@
     },
     {
      "kind": "li",
-     "text": "Liều lại mỗi 2 phút và tăng dần (ví dụ: 0,1 mg, 0,1 mg, 0,2 mg, 0,2 mg, 0,4 mg, v.v.).",
+     "text": "Dùng nhắc lại mỗi 2 phút và tăng dần liều (ví dụ 0,1 mg, 0,1 mg, 0,2 mg, 0,2 mg, 0,4 mg, v.v.).",
      "compare": "Re-dose every 2 minutes and gradually escalate (e.g., 0.1 mg, 0.1 mg, 0.2 mg, 0.2 mg, 0.4 mg, etc.)."
     },
     {
@@ -1084,7 +1761,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mục tiêu của việc sử dụng naloxone là đạt được sự thông thoáng và bảo vệ đường thở đầy đủ (không nhất thiết phải là trạng thái kích thích đầy đủ). Chụp để bảo vệ đường thở có thể tránh gây ra tình trạng cai nghiện opioid, đau và kích động.",
+     "text": "Mục tiêu của naloxone là bảo đảm thông khí đầy đủ và giúp bệnh nhân tự bảo vệ được đường thở, không nhất thiết phải tỉnh hẳn. Chỉ dùng đến khi bệnh nhân tự bảo vệ được đường thở có thể tránh khởi phát hội chứng cai opioid, đau và kích động.",
      "compare": "The goal of naloxone administration is to achieve adequate ventilation and airway protection (not necessarily a full state of arousal). Shooting for airway protection may avoid eliciting opioid withdrawal, pain, and agitation."
     },
     {
@@ -1100,27 +1777,27 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều naloxone tối đa không rõ ràng. Nhiều sách giáo khoa và bài báo đề cập đến liều tích lũy tối đa 10-15 mg tổng số. (Irwin & Rippe 9e) Bệnh nhân có nhiễm độc lớn và/hoặc dẫn xuất fentanyl tổng hợp (ví dụ, carfentanil) có thể cần liều naloxone cao hơn so với liều truyền thống được sử dụng cho nhiễm độc heroin.",
+     "text": "Chưa xác định rõ liều tối đa của naloxone. Nhiều giáo trình và bài báo nêu tổng liều tích lũy tối đa là 10–15 mg. (Irwin & Rippe 9e) Người bị ngộ độc với lượng lớn opioid và/hoặc ngộ độc các dẫn xuất fentanyl tổng hợp (ví dụ carfentanil) có thể cần liều naloxone cao hơn liều thường dùng trước đây cho ngộ độc heroin.",
      "compare": "The maximal naloxone dose is unclear. Many textbooks and articles refer to a maximal cumulative dose of 10-15 mg total. (Irwin & Rippe 9e) Patients who have large intoxications and/or synthetic fentanyl derivatives (e.g., carfentanil) might require higher doses of naloxone than have traditionally been used for heroin intoxication."
     },
     {
      "kind": "li",
-     "text": "Nếu bạn vượt quá và khởi phát hội chứng cai:"
+     "text": "Khi dùng naloxone quá mức làm khởi phát hội chứng cai"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu bạn cho quá nhiều naloxone quá nhanh, bệnh nhân dùng opioid mãn tính có thể bị cai opioid (ví dụ: đau và kích động)."
+     "text": "Dùng quá nhiều naloxone trong thời gian quá ngắn có thể khiến bệnh nhân dùng opioid kéo dài xuất hiện hội chứng cai opioid (ví dụ đau và kích động)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong trường hợp này, cách tiếp cận tốt nhất thường là chờ cho naloxone hết tác dụng, điều này sẽ xảy ra trong vòng một giờ. Nếu cần thiết, có thể sử dụng một liều nhỏ ketamine giảm đau (ví dụ: 0,2 mg/kg). Cố gắng tránh sử dụng opioid, vì điều này dẫn đến một con lăn opioid liên tục.",
+     "text": "Trong tình huống này, thường tốt nhất là chờ naloxone hết tác dụng, thường trong vòng một giờ. Nếu cần, có thể dùng ketamine liều thấp để giảm đau (ví dụ 0,2 mg/kg). Cố gắng tránh dùng opioid vì có thể khiến tình trạng ngộ độc và hội chứng cai opioid luân phiên tái diễn.",
      "compare": "In this situation, the best approach is often to wait for naloxone to wear off, which should occur within an hour. If necessary, a small pain dose of ketamine may be used (e.g., 0.2 mg/kg). Try to avoid the administration of opioids, as this leads to an ongoing opioid roller-coaster."
     },
     {
      "kind": "s",
-     "text": "[#2/2] khử trùng & truyền naloxone"
+     "text": "[#2/2] Dùng liều nhắc lại và truyền naloxone"
     },
     {
      "kind": "li",
@@ -1132,16 +1809,16 @@
     },
     {
      "kind": "li",
-     "text": "Liều lặp lại của naloxone hoặc truyền dịch là cần thiết để ngăn ngừa tái sử dụng thuốc an thần."
+     "text": "Cần dùng nhắc lại hoặc truyền naloxone để phòng ngừa tình trạng giảm ý thức tái diễn."
     },
     {
      "kind": "li",
-     "text": "Liều khởi đầu thông thường cho truyền naloxone là ~ 2/3 liều tích lũy ban đầu cần thiết để hồi sinh bệnh nhân (ví dụ: nếu bệnh nhân đáp ứng tốt với 1 mg, sau đó bắt đầu truyền ở mức 0,6 mg/giờ). Một hoặc hai liều PRN của naloxone thường sẽ cần thiết trong khi chờ nhận được truyền naloxone từ nhà thuốc.",
+     "text": "Tốc độ truyền naloxone khởi đầu thường tính theo giờ, bằng khoảng 2/3 tổng liều ban đầu đã giúp bệnh nhân tỉnh lại (ví dụ nếu đáp ứng tốt với 1 mg, bắt đầu truyền 0,6 mg/giờ). Trong khi chờ khoa dược cấp dung dịch truyền naloxone, thường cần dùng thêm một hoặc hai liều naloxone khi cần.",
      "compare": "The usual starting dose for a naloxone infusion is ~2/3rds of the initial cumulative dose required to revive the patient (e.g., if the patient responds well to 1 mg, then start the infusion at 0.6 mg/hour). One or two PRN doses of naloxone will usually be needed while waiting to receive the naloxone infusion from the pharmacy ."
     },
     {
      "kind": "li",
-     "text": "Đối với bệnh nhân dùng opioid mãn tính: Khi nhiễm độc cấp tính của họ hết, naloxone sẽ bắt đầu gây ra trạng thái cai. Bệnh nhân sẽ bắt đầu phàn nàn về cơn đau, tại thời điểm đó naloxone có thể được cai (trong khi quan sát để có thể bù đắp lại)."
+     "text": "Ở bệnh nhân dùng opioid kéo dài, khi ngộ độc cấp giảm dần, naloxone sẽ bắt đầu gây hội chứng cai. Bệnh nhân bắt đầu than đau. Lúc đó có thể giảm dần rồi ngừng naloxone, đồng thời theo dõi xem bệnh nhân có giảm ý thức trở lại hay không."
     },
     {
      "kind": "s",
@@ -1158,11 +1835,11 @@
     },
     {
      "kind": "li",
-     "text": "Đối với những bệnh nhân đang dùng opioid mãn tính, dùng naloxone liều cao có thể gây ra tình trạng cai opioid ngay lập tức (bao gồm đau dữ dội, kích động và nôn). Do đó, đối với ngộ độc opioid cấp tính, mục tiêu là chỉ sử dụng đủ naloxone để ngăn ngừa hít phải hoặc ngưng thở, nhưng không quá nhiều để gây ra hội chứng cai."
+     "text": "Ở bệnh nhân dùng opioid kéo dài, naloxone liều cao có thể lập tức gây hội chứng cai opioid (bao gồm đau dữ dội, kích động và nôn). Khi ngộ độc cấp xảy ra trên nền dùng opioid kéo dài, mục tiêu là dùng vừa đủ naloxone để phòng hít sặc hoặc ngừng thở, tránh dùng đến mức gây hội chứng cai."
     },
     {
      "kind": "s",
-     "text": "liều naloxone trung gian",
+     "text": "Liều naloxone qua đường tiêu hóa",
      "compare": "entral naloxone dosing"
     },
     {
@@ -1180,7 +1857,7 @@
     },
     {
      "kind": "li",
-     "text": "Suy gan: sự trao đổi chất có thể bị chậm lại trong suy gan nặng (nhưng thường glucuronidation được bảo tồn khá tốt mặc dù rối loạn chức năng gan)."
+     "text": "Suy gan nặng có thể làm chậm chuyển hóa thuốc, dù quá trình liên hợp glucuronide thường vẫn được bảo tồn khá tốt khi chức năng gan suy giảm."
     },
     {
      "kind": "s",
@@ -1193,12 +1870,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có lẽ tham số hữu ích nhất để xu hướng."
+     "text": "Đây có lẽ là thông số hữu ích nhất để theo dõi diễn biến theo thời gian."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp thở giảm xuống dưới 8-10 nhịp thở/phút có liên quan đến tình trạng giảm thông khí."
+     "text": "Tần số thở giảm xuống dưới khoảng 8–10 lần/phút gợi ý nguy cơ giảm thông khí."
     },
     {
      "kind": "li",
@@ -1212,16 +1889,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "X quang ngực có thể cần thiết để đánh giá tình trạng phù phổi do hít phải (phổ biến) hoặc phù phổi không do opioid gây ra (hiếm gặp)."
+     "text": "Có thể cần chụp X-quang ngực để đánh giá tình trạng hít sặc (thường gặp) hoặc phù phổi không do tim gây ra bởi opioid (hiếm gặp)."
     },
     {
      "kind": "li",
-     "text": "Tình trạng tinh thần và bảo vệ đường thở:"
+     "text": "Tri giác và khả năng bảo vệ đường thở"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lý tưởng nhất, bệnh nhân nên dễ dàng kích thích và có thể bảo vệ đường thở của họ."
+     "text": "Lý tưởng nhất là bệnh nhân dễ đánh thức và tự bảo vệ được đường thở."
     },
     {
      "kind": "li",
@@ -1230,7 +1907,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu có, gắn một ống thông mũi đo CO2 cuối triều và sử dụng nó để xu hướng CO2 và nhịp thở của bệnh nhân."
+     "text": "Nếu có, dùng gọng mũi đo CO2 cuối thì thở ra để theo dõi diễn biến CO2 và tần số thở của bệnh nhân."
     },
     {
      "kind": "li",
@@ -1239,7 +1916,16 @@
     },
     {
      "kind": "s",
-     "text": "Dược lý"
+     "text": "Dược lý",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/04/nalox.jpg?resize=240%2C122&ssl=1",
+       "number": 8,
+       "width": 240,
+       "height": 122
+      }
+     ]
     },
     {
      "kind": "li",
@@ -1263,12 +1949,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IV: Ưu tiên nếu có thể (khởi động trong vòng 1-2 phút)."
+     "text": "Ưu tiên đường tĩnh mạch (IV) khi có thể vì thuốc khởi phát tác dụng trong vòng 1–2 phút."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "IM: Mức đỉnh xảy ra sau ~ 10 phút."
+     "text": "Sau tiêm bắp (IM), nồng độ thuốc đạt đỉnh sau khoảng 10 phút."
     },
     {
      "kind": "li",
@@ -1278,7 +1964,7 @@
     },
     {
      "kind": "li",
-     "text": "Phân phối:"
+     "text": "Phân bố"
     },
     {
      "kind": "li",
@@ -1302,7 +1988,7 @@
     },
     {
      "kind": "li",
-     "text": "Loại bỏ:"
+     "text": "Thải trừ"
     },
     {
      "kind": "li",
@@ -1499,6 +2185,87 @@
      "depth": 1,
      "text": "Lợi tiểu. (Irwin & Rippe, 9e)"
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "01996818 Hoffman JR, Schriger DL, Luo JS. The empiric use of naloxone in patients with altered mental status: a reappraisal. Ann Emerg Med. 1991 Mar;20(3):246-52. doi: 10.1016/s0196-0644(05)80933-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/1996818/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0196-0644(05)80933-3"
+    ]
+   ]
+  },
+  {
+   "text": "25068603 Rollins MD, Feiner JR, Lee JM, Shah S, Larson M. Pupillary effects of high-dose opioid quantified with infrared pupillometry. Anesthesiology. 2014 Nov;121(5):1037-44. doi: 10.1097/ALN.0000000000000384 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25068603/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/ALN.0000000000000384"
+    ]
+   ]
+  },
+  {
+   "text": "31684751 Eggleston W, Palmer R, Dubé PA, Thornton S, Stolbach A, Calello DP, Marraffa JM. Loperamide toxicity: recommendations for patient monitoring and management. Clin Toxicol (Phila). 2020 May;58(5):355-359. doi: 10.1080/15563650.2019.1681443 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31684751/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/15563650.2019.1681443"
+    ]
+   ]
+  },
+  {
+   "text": "sps.nhs.uk · UK Speciality Pharmacy Service",
+   "links": [
+    [
+     "sps.nhs.uk",
+     "https://www.sps.nhs.uk/articles/using-loperamide-in-high-output-stoma-or-short-bowel-syndrome/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22541841",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22541841/"
+    ]
+   ]
+  },
+  {
+   "text": "12626983 Meissner W, Dohrn B, Reinhart K. Enteral naloxone reduces gastric tube reflux and frequency of pneumonia in critical care patients during opioid analgesia. Crit Care Med. 2003;31(3):776-780. doi:10.1097/01.CCM.0000053652.80849.9F [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12626983/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.CCM.0000053652.80849.9F"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 8800821",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8800821/"
+    ]
    ]
   }
  ]

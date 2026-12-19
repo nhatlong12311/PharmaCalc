@@ -139,7 +139,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu có máy theo dõi ICP, thử nghiệm APRV sẽ an toàn hơn. (33456934)"
+     "text": "Nếu có máy theo dõi ICP, thử nghiệm APRV sẽ an toàn hơn. (33456934)",
+     "pmids": [
+      "33456934"
+     ]
     },
     {
      "kind": "li",
@@ -161,11 +164,17 @@
     },
     {
      "kind": "li",
-     "text": "APRV và thở máy sấp không loại trừ lẫn nhau; trên thực tế, chúng có thể hoạt động rất tốt cùng nhau. (12699507) Đặc biệt đối với bệnh nhân ARDS lưng, tư thế nằm sấp có thể giúp thu nhận mô phổi lưng. APRV có thể giúp giữ cho mô phổi này mở sau khi bệnh nhân trở lại vị trí bình thường."
+     "text": "APRV và thở máy sấp không loại trừ lẫn nhau; trên thực tế, chúng có thể hoạt động rất tốt cùng nhau. (12699507) Đặc biệt đối với bệnh nhân ARDS lưng, tư thế nằm sấp có thể giúp thu nhận mô phổi lưng. APRV có thể giúp giữ cho mô phổi này mở sau khi bệnh nhân trở lại vị trí bình thường.",
+     "pmids": [
+      "12699507"
+     ]
     },
     {
      "kind": "li",
-     "text": "Về mặt logic, bệnh nhân thường sấp khi thở máy thông thường. Sau khi bệnh nhân đã được đặt thuốc, APRV có thể được bắt đầu. (33456934)"
+     "text": "Về mặt logic, bệnh nhân thường sấp khi thở máy thông thường. Sau khi bệnh nhân đã được đặt thuốc, APRV có thể được bắt đầu. (33456934)",
+     "pmids": [
+      "33456934"
+     ]
     }
    ]
   },
@@ -177,7 +186,8 @@
     {
      "kind": "s",
      "anchor": "phigh",
-     "text": "P Cao"
+     "text": "Mức áp lực cao (P_high)",
+     "compare": "P High"
     },
     {
      "kind": "li",
@@ -185,17 +195,26 @@
     },
     {
      "kind": "li",
-     "text": "P ban đầu cao:"
+     "text": "Áp lực cao ban đầu (P_high):",
+     "compare": "Initial P High :"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chuyển từ thông khí theo chu kỳ thể tích sang APRV: bắt đầu P Cao ở áp suất cao nguyên. (41709908)"
+     "text": "Chuyển từ thông khí theo thể tích sang APRV: Đặt P_high ban đầu bằng áp lực bình nguyên. (41709908)",
+     "compare": "Transition from volume-cycled ventilation to APRV : start P High at the plateau pressure. ( 41709908 )",
+     "pmids": [
+      "41709908"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chuyển từ thông khí theo chu trình áp suất sang APRV: bắt đầu P Cao ở áp suất đỉnh. (41709908)"
+     "text": "Chuyển từ thông khí theo áp lực sang APRV: Đặt P_high ban đầu bằng áp lực đỉnh. (41709908)",
+     "compare": "Transition from pressure-cycled ventilation to APRV : start P High at the peak pressure. ( 41709908 )",
+     "pmids": [
+      "41709908"
+     ]
     },
     {
      "kind": "li",
@@ -210,31 +229,40 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Cân nhắc bắt đầu điều trị ở mức thấp và sau đó tăng dần P High sau 5-10 phút, một khi đã rõ ràng bệnh nhân có thể dung nạp huyết động APRV."
+     "text": "Cân nhắc bắt đầu ở mức thấp rồi tăng dần P_high sau 5–10 phút, khi đã xác định bệnh nhân dung nạp được APRV về mặt huyết động.",
+     "compare": "Consider starting low and then up-titrating P High after 5-10 minutes, once it is clear the patient can hemodynamically tolerate APRV."
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "P cao có thể ước tính dựa trên BMI và mức độ nghiêm trọng của tình trạng thiếu oxy máu. Trong ARDS, chọn P High dựa trên mức độ nặng của ARDS (20-24 cm đối với ARDS nhẹ, 25-29 cm đối với ARDS vừa hoặc 26-30 cm đối với ARDS nặng). (41709908) Bệnh nhân có BMI cao hơn có thể yêu cầu P cao hơn."
+     "text": "Có thể ước tính sơ bộ P_high dựa vào BMI và mức độ giảm oxy máu. Trong ARDS, chọn P_high theo mức độ bệnh (20–24 cm nếu nhẹ, 25–29 cm nếu trung bình hoặc 26–30 cm nếu nặng). (41709908) Bệnh nhân có BMI cao hơn có thể cần P_high cao hơn.",
+     "compare": "P High can be roughly estimated based on BMI and the severity of hypoxemia. In ARDS, choose P High based on ARDS severity (20-24 cm for mild ARDS, 25-29 cm for moderate ARDS, or 26-30 cm for severe ARDS). ( 41709908 ) Patients with a higher BMI may require a higher P High .",
+     "pmids": [
+      "41709908"
+     ]
     },
     {
      "kind": "li",
-     "text": "Vấn đề với P cao quá mức (tức là, quá căng thẳng):"
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "Quá mức P High có thể làm tăng thể tích thủy triều của hơi thở máy (VT) quá mức."
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "P High quá mức có thể làm quá tải các phế nang chức năng, làm giảm lưu lượng máu qua chúng. Điều này thực sự có thể làm giảm oxy hóa."
+     "text": "Các vấn đề khi P_high quá cao (phổi bị căng giãn quá mức):",
+     "compare": "Problems with excessive P High (i.e., overdistension) :"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "P High quá mức có thể làm suy giảm huyết động do gây ra tổn thương tủy phổi."
+     "text": "P_high quá cao có thể làm tăng quá mức thể tích khí lưu thông (VT) của nhịp thở do máy tạo ra.",
+     "compare": "Excessive P High may increase the tidal volume of the machine breath (V T ) excessively."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "P_high quá cao có thể làm căng giãn quá mức các phế nang còn chức năng, làm giảm lưu lượng máu qua các phế nang này. Điều đó có thể làm giảm oxy hóa máu.",
+     "compare": "Excessive P High may overdistend functional alveoli, reducing blood flow through them. This can actually impair oxygenation."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "P_high quá cao có thể gây tâm phế và làm suy giảm huyết động.",
+     "compare": "Excessive P High may impair hemodynamics by causing cor pulmonale."
     },
     {
      "kind": "li",
@@ -243,12 +271,13 @@
     },
     {
      "kind": "li",
-     "text": "Vấn đề với P cao không đầy đủ:"
+     "text": "Các vấn đề khi P_high không đủ:",
+     "compare": "Problems with inadequate P High :"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "P thấp Cao có thể làm giảm thể tích thủy triều của hơi thở máy (VT) quá mức (ví dụ: < 5 cc/kg).",
+     "text": "P_high quá thấp có thể làm thể tích khí lưu thông (VT) của nhịp thở máy giảm quá mức (ví dụ <5 cc/kg).",
      "compare": "Low P High may decrease the tidal volume of the machine breath (V T ) excessively (e.g., <5 cc/kg)."
     },
     {
@@ -259,108 +288,139 @@
     {
      "kind": "s",
      "anchor": "plow",
-     "text": "P Thấp"
+     "text": "Mức áp lực thấp (P_low)",
+     "compare": "P Low"
     },
     {
      "kind": "li",
-     "text": "Luôn đặt P Low = không. (41709908)"
+     "text": "Luôn đặt P_low = 0. (41709908)",
+     "compare": "Always set P Low = zero. ( 41709908 )",
+     "pmids": [
+      "41709908"
+     ]
     },
     {
      "kind": "s",
      "anchor": "thigh",
-     "text": "T High (tốc độ thở của máy)"
+     "text": "Thời gian duy trì áp lực cao (T_high) và tần số thở máy",
+     "compare": "T High (rate of machine breaths)"
     },
     {
      "kind": "li",
-     "text": "T High chỉ đơn giản là cách bạn đặt tần số thở máy (AKA thở ra, AKA thở máy kích hoạt, AKA thở ra)."
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "Tần số hơi thở của máy = 60/[T Cao + T Thấp] 60/T Cao"
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "T Cao = [Tần số hơi thở của máy]/60 - T Thấp (Tần số máy)/60"
+     "text": "T_high là thông số dùng để cài đặt tần số nhịp thở do máy tạo ra (còn gọi là nhịp xả khí, nhịp do máy khởi phát hoặc nhịp xả áp).",
+     "compare": "T High is simply how you set the frequency of machine breaths (AKA dumping breaths, AKA machine-triggered breaths, AKA release breaths)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xấp xỉ T Thấp tới ~ 0,5 giây:"
-    },
-    {
-     "kind": "li",
-     "depth": 2,
-     "text": "T Cao 2 giây → 24 máy thở/phút."
-    },
-    {
-     "kind": "li",
-     "depth": 2,
-     "text": "T Cao 2,5 giây → 20 lần thở máy/phút."
-    },
-    {
-     "kind": "li",
-     "depth": 2,
-     "text": "T Cao 3 giây → 17 lần thở máy/phút."
-    },
-    {
-     "kind": "li",
-     "depth": 2,
-     "text": "T Cao 4 giây → 13 máy thở/phút."
-    },
-    {
-     "kind": "li",
-     "depth": 2,
-     "text": "T Cao 5 giây → 11 máy thở/phút."
-    },
-    {
-     "kind": "li",
-     "depth": 2,
-     "text": "T Cao 6 giây → 9 máy thở/phút."
-    },
-    {
-     "kind": "li",
-     "depth": 2,
-     "text": "T Cao 8 giây → 7 máy thở/phút."
-    },
-    {
-     "kind": "li",
-     "depth": 2,
-     "text": "T Cao 10 giây → 6 lần thở máy/phút."
-    },
-    {
-     "kind": "li",
-     "text": "T High ban đầu sẽ phụ thuộc vào nhu cầu phút của bệnh nhân:"
+     "text": "Tần số thở máy = 60 / (T_high + T_low) ≃ 60 / T_high",
+     "compare": "Machine breath frequency = 60/[T High + T Low ] ≃ 60/T High"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chuyển từ chế độ khác: Cân nhắc sử dụng T High để phù hợp với nhịp thở trước đó."
+     "text": "Theo nguyên bản: T_high = (tần số thở máy) / 60 − T_low ≃ (tần số thở máy) / 60. Lưu ý của người dịch: Tỷ số trong công thức này không nhất quán với công thức ngay trên và các ví dụ bên dưới. Cần kiểm tra lại trước khi áp dụng.",
+     "compare": "T High = [Machine Breath Frequency]/60 – T Low ≃ (Machine frequency)/60",
+     "caution": "Công thức trong nguồn không khớp với ví dụ tính ngay bên cạnh. Không dùng biểu thức này để cài đặt máy thở."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bắt đầu lại: Xem xét tần số thở của máy, sau đó chọn T High cho phù hợp. Thông thường, T High ban đầu là 2-4 giây là hợp lý để nhắm mục tiêu nhịp thở ~ 24-13 nhịp thở/phút. (35953213)"
+     "text": "Giả sử T_low xấp xỉ 0,5 giây:",
+     "compare": "Approximating T Low as ~0.5 seconds:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T_high 2 giây → 24 nhịp thở máy/phút.",
+     "compare": "T High 2 seconds → 24 machine breaths/minute."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T_high 2,5 giây → 20 nhịp thở máy/phút.",
+     "compare": "T High 2.5 seconds → 20 machine breaths/minute."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T_high 3 giây → 17 nhịp thở máy/phút.",
+     "compare": "T High 3 seconds → 17 machine breaths/minute."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T_high 4 giây → 13 nhịp thở máy/phút.",
+     "compare": "T High 4 seconds → 13 machine breaths/minute."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T_high 5 giây → 11 nhịp thở máy/phút.",
+     "compare": "T High 5 seconds → 11 machine breaths/minute."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T_high 6 giây → 9 nhịp thở máy/phút.",
+     "compare": "T High 6 seconds → 9 machine breaths/minute."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T_high 8 giây → 7 nhịp thở máy/phút.",
+     "compare": "T High 8 seconds → 7 machine breaths/minute."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T_high 10 giây → 6 nhịp thở máy/phút.",
+     "compare": "T High 10 seconds → 6 machine breaths/minute."
+    },
+    {
+     "kind": "li",
+     "text": "T_high ban đầu phụ thuộc vào nhu cầu thông khí phút của bệnh nhân:",
+     "compare": "Initial T High will depend on the patient’s minute demand needs :"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khi phổi được kích thích và hiệu quả thông khí được cải thiện, bạn thường có thể tăng T High (cần ít hơi thở hơn để đạt được độ thanh thải CO2 đầy đủ)."
-    },
-    {
-     "kind": "li",
-     "text": "Vấn đề nếu T High quá ngắn (tốc độ hô hấp của máy quá cao):"
+     "text": "Chuyển từ chế độ khác: Cân nhắc đặt T_high sao cho tần số thở bằng tần số trước đó.",
+     "compare": "Transitioning from another mode : Consider using T High to match the previous respiratory rate."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Quá nhiều hơi thở giải phóng có thể dẫn đến giảm hồi phục (bằng cách giảm áp lực đường thở trung bình). T cực thấp Giá trị cao (~ 1,5 giây) có thể khiến luồng khí hít vào không bao giờ đạt đến trạng thái ổn định trước khi thở lần sau, điều này rất không mong muốn. (41709908)",
-     "compare": "Too many release breaths may lead to de-recruitment (by lowering the mean airway pressure). Extremely low T High values (~1.5 seconds) may cause inspiratory airflow to never reach steady state before the next breath, which is very undesirable. ( 41709908 )"
+     "text": "Bắt đầu trực tiếp bằng APRV: Xác định tần số thở máy mong muốn rồi chọn T_high tương ứng. Thông thường, đặt T_high ban đầu từ 2–4 giây là hợp lý để đạt tần số thở tương ứng khoảng 24–13 nhịp/phút. (35953213)",
+     "compare": "Starting de novo : Consider what you want the machine’s respiratory rate to be, then choose T High accordingly. Typically, an initial T High of 2-4 seconds is reasonable to target a respiratory rate of ~24-13 breaths/minute. ( 35953213 )",
+     "pmids": [
+      "35953213"
+     ]
     },
     {
      "kind": "li",
-     "text": "Vấn đề nếu T High quá dài (tốc độ hô hấp của máy quá thấp):"
+     "depth": 1,
+     "text": "Khi huy động được thêm phế nang và hiệu quả thông khí cải thiện, thường có thể tăng T_high vì cần ít nhịp thở hơn để thải trừ đủ CO₂.",
+     "compare": "As the lungs recruit and ventilatory efficacy improves, you can usually increase T High (fewer breaths will be needed to achieve adequate CO2 clearance)."
+    },
+    {
+     "kind": "li",
+     "text": "Các vấn đề khi T_high quá ngắn (tần số thở máy quá cao):",
+     "compare": "Problems if T High is too short (machine respiratory rate is too high) :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá nhiều nhịp xả áp có thể làm các phế nang đã huy động bị xẹp trở lại do áp lực đường thở trung bình giảm. Khi T_high quá ngắn (khoảng 1,5 giây), lưu lượng hít vào có thể không bao giờ đạt trạng thái ổn định trước nhịp thở kế tiếp. Đây là điều rất không mong muốn. (41709908)",
+     "compare": "Too many release breaths may lead to de-recruitment (by lowering the mean airway pressure). Extremely low T High values (~1.5 seconds) may cause inspiratory airflow to never reach steady state before the next breath, which is very undesirable. ( 41709908 )",
+     "pmids": [
+      "41709908"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Các vấn đề khi T_high quá dài (tần số thở máy quá thấp):",
+     "compare": "Problems if T High is too long (machine respiratory rate is too low) :"
     },
     {
      "kind": "li",
@@ -370,49 +430,63 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Quá ít nhịp thở có thể gây mệt mỏi cho bệnh nhân bằng cách chuyển quá nhiều công việc lên bệnh nhân. (Hít thở sâu là những gì cung cấp hỗ trợ cơ học để hỗ trợ công thở của bệnh nhân. Vì vậy, nếu T High quá dài, máy thở sẽ không hỗ trợ được nhiều cho công thở của bệnh nhân)."
+     "text": "Quá ít nhịp xả áp có thể khiến bệnh nhân mệt vì phải tự đảm nhận quá nhiều công hô hấp. Các nhịp xả áp hỗ trợ cơ học để giảm công hô hấp, nên nếu T_high quá dài, máy thở sẽ hỗ trợ bệnh nhân rất ít.",
+     "compare": "Too few releases may cause patient fatigue by transitioning too much work onto the patient. (Release breaths are what provide mechanical support to assist the patient’s work of breathing. So if the T High is too long, the ventilator does little to support the patient’s work of breathing)."
     },
     {
      "kind": "s",
      "anchor": "tlow",
-     "text": "T Thấp"
+     "text": "Thời gian duy trì áp lực thấp (T_low)",
+     "compare": "T Low"
     },
     {
      "kind": "li",
-     "text": "Nói chung, bắt đầu từ ~ 0,3-0,5 giây (với giá trị thấp hơn cho ARDS nặng hơn). (41709908)"
+     "text": "Nói chung, bắt đầu từ ~ 0,3-0,5 giây (với giá trị thấp hơn cho ARDS nặng hơn). (41709908)",
+     "pmids": [
+      "41709908"
+     ]
     },
     {
      "kind": "li",
-     "text": "Cách tiếp cận chung để thiết lập T thấp: Điều chỉnh liên tục T thấp để nhắm mục tiêu tốc độ dòng chảy cuối thở ra bằng 75% tốc độ dòng chảy đỉnh thở ra. (27207149)"
+     "text": "Nguyên tắc cài đặt T_low: Điều chỉnh liên tục T_low để lưu lượng cuối thì thở ra bằng 75% lưu lượng đỉnh thì thở ra. (27207149)",
+     "compare": "General approach to setting T Low : Continuously adjust T Low to target an end-expiratory flow rate that is 75% of the peak expiratory flow rate . ( 27207149 )",
+     "pmids": [
+      "27207149"
+     ]
     },
     {
      "kind": "li",
-     "text": "Giảm T thấp (để tốc độ dòng chảy cuối cùng là > 75% tốc độ dòng chảy cao điểm):"
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "Giảm T Low là bảo vệ phổi (nó sẽ không gây ra xẹp phổi)."
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "Tuy nhiên, giảm quá mức T thấp sẽ làm cho hơi thở ra (V T) quá nhỏ, dẫn đến thông khí không hiệu quả. Máy thở không hỗ trợ nhiều cho việc thải CO2 và do đó làm giảm công thở của bệnh nhân. Trên lâm sàng, tình trạng này có thể biểu hiện bằng tăng CO₂ máu và/hoặc tăng công hô hấp quá mức."
-    },
-    {
-     "kind": "li",
-     "text": "Tăng T thấp (để tốc độ dòng chảy cuối cùng là <75% tốc độ dòng chảy cao điểm):"
+     "text": "Giảm T_low (để lưu lượng cuối thì thở ra >75% lưu lượng đỉnh):",
+     "compare": "Reducing T Low (so that end-expiratory flow rate is >75% of peak flow rate) :"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bất cứ khi nào có thể, tránh tăng T thấp, vì điều này có thể gây ra sự thoái hóa, xẹp phổi theo chu kỳ và mất bảo vệ phổi.",
+     "text": "Giảm T_low giúp bảo vệ phổi vì không gây tổn thương do xẹp phế nang.",
+     "compare": "Decreasing T Low is lung-protective (it won’t cause atelectotrauma)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuy nhiên, giảm T_low quá mức sẽ khiến thể tích khí lưu thông (VT) của nhịp xả áp quá nhỏ, dẫn đến thông khí không hiệu quả. Máy thở hỗ trợ thải CO₂ rất ít nên cũng ít giúp giảm công hô hấp của bệnh nhân. Trên lâm sàng, tình trạng này có thể biểu hiện bằng tăng CO₂ máu và/hoặc tăng công hô hấp quá mức.",
+     "compare": "However, excessive reduction in T Low will make the release breath (V T ) too small, leading to ineffective ventilation. The ventilator does little to support CO2 clearance and thereby offload the patient’s work of breathing. Clinically, this could manifest as causing hypercapnia and/or excessive work of breathing."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng T_low (để lưu lượng cuối thì thở ra <75% lưu lượng đỉnh):",
+     "compare": "Increasing T Low (so that end-expiratory flow rate is <75% of peak flow rate) :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠️ Nếu có thể, tránh tăng T_low vì có thể làm các phế nang đã huy động bị xẹp trở lại, gây xẹp phế nang theo chu kỳ và mất tác dụng bảo vệ phổi.",
      "compare": "⚠️ Whenever possible, avoid increasing T Low , as this may cause derecruitment, cyclic atelectasis, and loss of lung protection."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đặc biệt nếu tốc độ dòng chảy cuối thở ra là ≦ 50% tốc độ dòng chảy đỉnh, APRV có thể không còn bảo vệ phổi nữa. Nếu T Low quá dài, APRV có thể làm tổn thương phổi."
+     "text": "Đặc biệt, nếu lưu lượng cuối thì thở ra ≤50% lưu lượng đỉnh thì thở ra, APRV nhiều khả năng không còn tác dụng bảo vệ phổi. Nếu T_low quá dài, APRV có thể gây tổn thương phổi.",
+     "compare": "Especially if the end-expiratory flow rate is ≦50% of the peak expiratory flow rate, APRV is likely no longer lung-protective. If the T Low is too long, APRV can injure the lung ."
     },
     {
      "kind": "s",
@@ -457,7 +531,10 @@
     },
     {
      "kind": "li",
-     "text": "Với máy thở không có chức năng tự động bù sức cản của ống nội khí quản, bổ sung áp lực hỗ trợ 2-5 cm. (41709908)"
+     "text": "Với máy thở không có chức năng tự động bù sức cản của ống nội khí quản, bổ sung áp lực hỗ trợ 2-5 cm. (41709908)",
+     "pmids": [
+      "41709908"
+     ]
     }
    ]
   },
@@ -526,46 +603,50 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "P Cao",
+     "text": "Mức áp lực cao (P_high)",
      "links": [
       [
        "aprv",
        "phigh"
       ]
-     ]
+     ],
+     "compare": "P High"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "P Thấp",
+     "text": "Mức áp lực thấp (P_low)",
      "links": [
       [
        "aprv",
        "plow"
       ]
-     ]
+     ],
+     "compare": "P Low"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "T cao",
+     "text": "Thời gian duy trì áp lực cao (T_high)",
      "links": [
       [
        "aprv",
        "thigh"
       ]
-     ]
+     ],
+     "compare": "T High"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "T Thấp",
+     "text": "Thời gian duy trì áp lực thấp (T_low)",
      "links": [
       [
        "aprv",
        "tlow"
       ]
-     ]
+     ],
+     "compare": "T Low"
     },
     {
      "kind": "li",
@@ -608,7 +689,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đôi khi, áp lực đường thở tăng lên ban đầu làm quá mức chức năng phổi, gây ra tình trạng oxy hóa xấu đi. Trong trường hợp này, giảm P High thực sự có thể cải thiện oxy hóa. Theo thời gian, việc tuyển dụng phổi nên xảy ra lý tưởng, cho phép dung nạp P cao hơn."
+     "text": "Đôi khi, áp lực đường thở cao ban đầu làm phần phổi còn chức năng bị căng giãn quá mức, khiến oxy hóa máu xấu đi. Lúc này, giảm P_high lại có thể cải thiện oxy hóa máu. Lý tưởng nhất là theo thời gian, phổi được huy động thêm và có thể dung nạp mức P_high cao hơn.",
+     "compare": "Sometimes, elevated airway pressure initially over-distends the functional lung, causing worsening oxygenation. In this situation, reducing P High may actually improve oxygenation. Over time, lung recruitment should ideally occur, allowing for a higher P High to be tolerated."
     },
     {
      "kind": "li",
@@ -675,7 +757,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PaO2 55-80 mm. (10793162)"
+     "text": "PaO2 55-80 mm. (10793162)",
+     "pmids": [
+      "10793162"
+     ]
     },
     {
      "kind": "li",
@@ -696,6 +781,12 @@
        "vbg",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/vbg/#top"
+      ]
      ]
     },
     {
@@ -714,12 +805,14 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Hít thở không đủ P Cao và/hoặc quá nhiều hơi thở ra có thể gây ra sự thất bại."
+     "text": "Mất huy động phế nang: P_high không đủ và/hoặc quá nhiều nhịp xả áp có thể làm các phế nang đã huy động bị xẹp trở lại.",
+     "compare": "De-recruitment: Inadequate P High and/or too many release breaths may cause derecruitment."
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Quá tải: Quá mức P cao gây ra quá tải phế nang chức năng (làm xấu đi shunt bằng cách thúc đẩy lưu lượng máu qua phế nang bị sụp đổ). Điều này có thể xảy ra sớm sau khi bắt đầu APRV. Nếu phổi được hút thành công, nó sẽ tự hết theo thời gian."
+     "text": "Căng giãn quá mức: P_high quá cao làm các phế nang còn chức năng căng giãn quá mức, khiến shunt nặng thêm do máu chuyển sang các vùng phế nang xẹp. Tình trạng này có thể xảy ra ngay sau khi bắt đầu APRV và sẽ hết dần nếu huy động phổi thành công.",
+     "compare": "Overdistension: Excessive P High causing overdistension of functional alveoli (which worsens shunt by promoting blood flow through collapsed alveoli). This may occur early after APRV initiation. If lung recruitment is successful, it will resolve over time."
     },
     {
      "kind": "li",
@@ -767,18 +860,20 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giảm T thấp nếu tốc độ dòng thở ra cuối là <75% tốc độ dòng thở ra đỉnh hoặc nếu hơi thở ra > 8-10 cc/kg.",
+     "text": "Giảm T_low nếu lưu lượng cuối thì thở ra <75% lưu lượng đỉnh thì thở ra hoặc thể tích của nhịp xả áp >8–10 cc/kg.",
      "compare": "Reduce T Low if end-expiratory flow rate is <75% of peak expiratory flow rate or if release breath is >8-10 cc/kg."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng P cao 1-2 cm nếu < 30 cm (hoặc <35 cm ở bệnh béo phì). Đây là cách hiệu quả nhất để tăng áp lực đường thở trung bình và thúc đẩy tuyển dụng."
+     "text": "Tăng P_high thêm 1–2 cm nếu P_high <30 cm (hoặc <35 cm ở người béo phì bệnh lý). Đây là cách hiệu quả nhất để tăng áp lực đường thở trung bình và thúc đẩy huy động phế nang.",
+     "compare": "Increase P High by 1-2 cm if <30 cm (or <35 cm in morbid obesity). This is the most potent way to increase mean airway pressure and promote recruitment."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng T High 0,5-1 giây. Điều này làm tăng áp lực đường thở trung bình (nhưng có thể làm giảm số lần thở ra và do đó làm giảm hỗ trợ máy thở)."
+     "text": "Tăng T_high thêm 0,5–1 giây. Cách này làm tăng áp lực đường thở trung bình nhưng có thể làm giảm số nhịp xả áp và do đó giảm mức hỗ trợ của máy thở.",
+     "compare": "Increase T High by 0.5-1 second. This increases mean airway pressure (but may reduce the number of dumping breaths and thereby decrease mechanical ventilator support)."
     },
     {
      "kind": "s",
@@ -787,62 +882,80 @@
     },
     {
      "kind": "s",
-     "text": "thể tích thủy triều của hơi thở giải phóng (VT)"
+     "text": "Thể tích khí lưu thông của nhịp xả áp (VT)",
+     "compare": "tidal volume of release breaths (V T )"
     },
     {
      "kind": "li",
-     "text": "V T quá nhỏ (<5 cc/kg):",
+     "text": "VT quá nhỏ (<5 cc/kg):",
      "compare": "V T too small (<5 cc/kg) :"
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Điều này sẽ không cho phép giải phóng CO2 đầy đủ. Để dễ tính, bạn nên đo thể tích thủy triều ít nhất 5 cc/kg. (41709908)",
-     "compare": "This will not allow for adequate CO2 clearance. As a rough guide, aim for a tidal volume of at least 5 cc/kg. ( 41709908 )"
+     "compare": "This will not allow for adequate CO2 clearance. As a rough guide, aim for a tidal volume of at least 5 cc/kg. ( 41709908 )",
+     "pmids": [
+      "41709908"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[#1] Đảm bảo T Low được đặt chính xác."
+     "text": "[#1] Đảm bảo đã cài đặt T_low chính xác.",
+     "compare": "[#1] Ensure the T Low is set correctly."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[#2] Cân nhắc tăng P High."
+     "text": "[#2] Cân nhắc tăng P_high.",
+     "compare": "[#2] Consider increasing P High ."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[#3] Phương án cuối cùng: xem xét tăng T Low. (41709908)"
+     "text": "[#3] Biện pháp cuối cùng là cân nhắc tăng T_low. (41709908)",
+     "compare": "[#3] Last resort: consider increasing T Low . ( 41709908 )",
+     "pmids": [
+      "41709908"
+     ]
     },
     {
      "kind": "li",
-     "text": "V T quá cao (> 10 cc/kg): (38085878)",
-     "compare": "V T is too high (>10 cc/kg) : ( 38085878 )"
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "Tăng V T có thể phản ánh sự phục hồi và tăng sinh phổi, vì vậy đây thường là một dấu hiệu thuận lợi. Tuy nhiên, thể tích quá mức cũng có thể phản ánh tình trạng quá tải."
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "[#1] Đảm bảo cài đặt T Low đúng (lưu lượng cuối thì thở ra phải ≥75% lưu lượng ban đầu)."
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "[#2] Xem xét giảm P High."
+     "text": "VT quá lớn (>10 cc/kg): (38085878)",
+     "compare": "V T is too high (>10 cc/kg) : ( 38085878 )",
+     "pmids": [
+      "38085878"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[#3] Xem xét giảm T thấp."
+     "text": "VT tăng có thể phản ánh phổi đang hồi phục và huy động được thêm phế nang, nên thường là dấu hiệu thuận lợi. Tuy nhiên, thể tích quá lớn cũng có thể phản ánh tình trạng căng giãn quá mức.",
+     "compare": "Increasing V T may reflect lung recovery and recruitment, so this is often a favorable sign. However, excessive volume may also reflect overdistension."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#1] Đảm bảo cài đặt T_low đúng (lưu lượng cuối thì thở ra phải ≥75% lưu lượng ban đầu).",
+     "compare": "[#1] Ensure the T Low is set properly (end-expiratory flow should be ≧75% of the initial flow rate)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#2] Cân nhắc giảm P_high.",
+     "compare": "[#2] Consider lowering the P High ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#3] Cân nhắc giảm T_low.",
+     "compare": "[#3] Consider reducing T Low ."
     },
     {
      "kind": "s",
-     "text": "Thông khí phút (MV e)"
+     "text": "Thông khí phút thở ra (MVₑ)",
+     "compare": "minute ventilation (MV e )"
     },
     {
      "kind": "li",
@@ -934,12 +1047,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giảm T High sẽ làm tăng tần suất giải phóng, do đó làm tăng thông khí phút."
+     "text": "Giảm T_high làm tăng tần số xả áp, qua đó tăng thông khí phút.",
+     "compare": "Reducing the T High will increase the frequency of releases, thereby increasing the minute ventilation."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng P High có thể cải thiện việc tuyển dụng và tăng thể tích thủy triều. (33456934)"
+     "text": "Tăng P_high có thể cải thiện huy động phế nang và tăng thể tích khí lưu thông. (33456934)",
+     "compare": "Increasing P High may improve recruitment and increase tidal volumes. ( 33456934 )",
+     "pmids": [
+      "33456934"
+     ]
     },
     {
      "kind": "s",
@@ -968,6 +1086,12 @@
        "metabolic-alkalosis",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/metabolic-alkalosis/#top"
+      ]
      ]
     },
     {
@@ -981,12 +1105,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giảm T Low để giảm thể tích thở ra (thông số này có thể có tác dụng mạnh nhất đối với pCO2 ở những bệnh nhân không thở tự nhiên nhiều)."
+     "text": "Giảm T_low để giảm thể tích khí lưu thông của các nhịp xả áp (ở bệnh nhân ít tự thở, thông số này có thể ảnh hưởng nhiều nhất đến pCO₂).",
+     "compare": "Decrease T Low to reduce the tidal volume of release breaths (this parameter may have the strongest effect on pCO2 in patients who aren’t breathing much spontaneously)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng T High để giảm số lần thở ra."
+     "text": "Tăng T_high để giảm số nhịp xả áp.",
+     "compare": "Increase T High to reduce the number of release breaths."
     },
     {
      "kind": "s",
@@ -1000,12 +1126,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "~ 10-30% có thể là mục tiêu tốt cho bệnh nhân cực kỳ ốm yếu (ví dụ, bệnh nhân ARDS có P/F < 150 và P Cao > 24 cm). Khi P High > 24 cm, các nỗ lực tự phát quá mức (> 30%) có thể gây ra áp lực qua phổi quá mức. (34593706)"
+     "text": "Khoảng 10–30% có thể là mục tiêu phù hợp với bệnh nhân rất nặng (ví dụ bệnh nhân ARDS có P/F <150 và P_high >24 cm). Khi P_high >24 cm, nỗ lực tự thở quá mức (>30%) có thể khiến áp lực xuyên phổi tăng quá cao. (34593706)",
+     "compare": "~10-30% may be a good target for extremely ill patients (e.g., ARDS patients with P/F <150 and P High >24 cm). When P High is >24 cm, excessive spontaneous efforts (>30%) may cause excessive transpulmonary pressure. ( 34593706 )",
+     "pmids": [
+      "34593706"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "~ 30-60% có thể là mục tiêu tốt cho bệnh nhân ít bị bệnh hơn (ví dụ: bệnh nhân ARDS có P/F > 150 và P Cao ≦ 24 cm)."
+     "text": "Khoảng 30–60% có thể là mục tiêu phù hợp với bệnh nhân ít nặng hơn (ví dụ bệnh nhân ARDS có P/F >150 và P_high ≤24 cm).",
+     "compare": "~30-60% may be a good target for less ill patients (e.g., ARDS patients with P/F >150 and P High ≦24 cm)."
     },
     {
      "kind": "li",
@@ -1019,7 +1150,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bạn có thể đang làm cho bệnh nhân thở quá nhiều (giảm pCO2 quá nhiều). Trong trường hợp đó, cân nhắc cai máy thở (ví dụ, tăng T High)."
+     "text": "Có thể bệnh nhân đang được thông khí quá mức, làm pCO₂ giảm quá nhiều. Khi đó, cân nhắc giảm mức hỗ trợ của máy thở (ví dụ tăng T_high).",
+     "compare": "You might be over-ventilating the patient (reducing the pCO2 too much). In that case, consider weaning ventilator support (e.g., increasing T High )."
     },
     {
      "kind": "li",
@@ -1043,7 +1175,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cân nhắc tăng hỗ trợ thông khí (ví dụ, giảm T High để cung cấp hơi thở giải phóng nhiều hơn)."
+     "text": "Cân nhắc tăng mức hỗ trợ của máy thở (ví dụ giảm T_high để có thêm nhịp xả áp).",
+     "compare": "Consider increasing ventilator support (e.g., reducing T High to provide more release breaths)."
     },
     {
      "kind": "s",
@@ -1052,12 +1185,24 @@
     },
     {
      "kind": "li",
-     "text": "Đánh giá các dấu hiệu của siêu lạm phát. Thông thường, vòm của cơ hoành phải đạt tối đa ở đường giữa xương đòn. Chuyển động trong của đỉnh này có thể cho thấy sự tăng lạm phát. (41709908)"
+     "text": "Đánh giá các dấu hiệu của siêu lạm phát. Thông thường, vòm của cơ hoành phải đạt tối đa ở đường giữa xương đòn. Chuyển động trong của đỉnh này có thể cho thấy sự tăng lạm phát. (41709908)",
+     "pmids": [
+      "41709908"
+     ]
     },
     {
      "kind": "s",
      "anchor": "flowangle",
-     "text": "(góc giảm tốc dòng chảy ngoài trời)"
+     "text": "(góc giảm tốc dòng chảy ngoài trời)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/11/aprv.png?resize=600%2C493&ssl=1",
+       "number": 1,
+       "width": 600,
+       "height": 493
+      }
+     ]
     },
     {
      "kind": "li",
@@ -1139,7 +1284,10 @@
     },
     {
      "kind": "li",
-     "text": "Do đó, cách tiếp cận hiện đại để cai thở máy là cung cấp mức hỗ trợ máy thở thoải mái, không gây mê. Chúng tôi ngắt hỗ trợ này bằng các thử nghiệm thở tự phát riêng biệt, trong đó hỗ trợ máy thở đột ngột giảm xuống gần như bằng không. Chúng tôi theo dõi tỉ mỉ các thử nghiệm thở tự nhiên để ngăn ngừa mệt mỏi cơ hoành quá mức, suy giảm hoặc các tác dụng phụ khác do hỗ trợ máy thở không đầy đủ. Một RCT đã chỉ ra rằng các thử nghiệm thở tự phát, tích cực, riêng biệt là an toàn và hiệu quả cho bệnh nhân dùng APRV. (28936695)"
+     "text": "Do đó, cách tiếp cận hiện đại để cai thở máy là cung cấp mức hỗ trợ máy thở thoải mái, không gây mê. Chúng tôi ngắt hỗ trợ này bằng các thử nghiệm thở tự phát riêng biệt, trong đó hỗ trợ máy thở đột ngột giảm xuống gần như bằng không. Chúng tôi theo dõi tỉ mỉ các thử nghiệm thở tự nhiên để ngăn ngừa mệt mỏi cơ hoành quá mức, suy giảm hoặc các tác dụng phụ khác do hỗ trợ máy thở không đầy đủ. Một RCT đã chỉ ra rằng các thử nghiệm thở tự phát, tích cực, riêng biệt là an toàn và hiệu quả cho bệnh nhân dùng APRV. (28936695)",
+     "pmids": [
+      "28936695"
+     ]
     },
     {
      "kind": "li",
@@ -1147,7 +1295,16 @@
     },
     {
      "kind": "s",
-     "text": "chiến lược tổng thể để cai APRV"
+     "text": "chiến lược tổng thể để cai APRV",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/04/aprvwean2.jpg?resize=400%2C576&ssl=1",
+       "number": 2,
+       "width": 400,
+       "height": 576
+      }
+     ]
     },
     {
      "kind": "li",
@@ -1156,7 +1313,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bước đầu tiên trong cai thở máy APRV là giảm P cao và tăng T cao cho đến khi máy thở chỉ hỗ trợ vừa phải."
+     "text": "Bước đầu tiên khi cai APRV là giảm P_high và tăng T_high cho đến khi máy thở chỉ hỗ trợ ở mức vừa phải.",
+     "compare": "The first step in APRV weaning is to decrease P High and increase T High until the ventilator provides only moderate support."
     },
     {
      "kind": "li",
@@ -1176,7 +1334,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một cách để cai thuốc APRV là chuyển trực tiếp từ hỗ trợ APRV vừa phải sang thử nghiệm thở tự nhiên. Chiến lược này phù hợp với các nguyên tắc cai máy thở nói chung, như đã thảo luận ở trên. Điều này cũng đã được kiểm chứng trong thử nghiệm của Zhou và cộng sự. (28936695)"
+     "text": "Một cách để cai thuốc APRV là chuyển trực tiếp từ hỗ trợ APRV vừa phải sang thử nghiệm thở tự nhiên. Chiến lược này phù hợp với các nguyên tắc cai máy thở nói chung, như đã thảo luận ở trên. Điều này cũng đã được kiểm chứng trong thử nghiệm của Zhou và cộng sự. (28936695)",
+     "pmids": [
+      "28936695"
+     ]
     },
     {
      "kind": "li",
@@ -1201,7 +1362,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với các khoa hồi sức tích cực có ít kinh nghiệm về APRV, có thể dễ dàng chuyển từ APRV sang thông khí thông thường (với PEEP cao). Sau đó, máy thở có thể được cai bằng các quy trình cai sữa tiêu chuẩn của ICU. (33456934)"
+     "text": "Đối với các khoa hồi sức tích cực có ít kinh nghiệm về APRV, có thể dễ dàng chuyển từ APRV sang thông khí thông thường (với PEEP cao). Sau đó, máy thở có thể được cai bằng các quy trình cai sữa tiêu chuẩn của ICU. (33456934)",
+     "pmids": [
+      "33456934"
+     ]
     },
     {
      "kind": "li",
@@ -1221,50 +1385,62 @@
     },
     {
      "kind": "li",
-     "text": "Mặc dù P High và T High đôi khi được thao tác đồng thời (thả và kéo căng), điều này phụ thuộc vào sinh lý của từng bệnh nhân và nơi bạn bắt đầu."
+     "text": "Đôi khi có thể đồng thời giảm P_high và kéo dài T_high, tùy thuộc vào sinh lý từng bệnh nhân và các thông số cài đặt ban đầu.",
+     "compare": "Although P High and T High are sometimes manipulated simultaneously (drop-and-stretch), this depends on the individual patient’s physiology and where you’re starting."
     },
     {
      "kind": "li",
-     "text": "Giảm P cao:"
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "P High được chuẩn độ chủ yếu chống lại oxy hóa."
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "Ngừng P cao khi FiO2 là ~ 40-50%. Nếu giảm P High làm tăng yêu cầu FiO2 lên > 50%, điều này gợi ý sự suy giảm. Cân nhắc tăng P High và cố gắng cai sữa sau đó. (33456934)"
+     "text": "Giảm P_high:",
+     "compare": "Decrease P High :"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thử cai sữa P High xuống còn ~18 cm."
+     "text": "Điều chỉnh P_high chủ yếu dựa vào tình trạng oxy hóa máu.",
+     "compare": "P High is titrated predominantly against oxygenation ."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tỷ lệ cai P cao phụ thuộc vào mức độ bệnh và bối cảnh lâm sàng của bệnh nhân."
-    },
-    {
-     "kind": "li",
-     "text": "Kéo dài T cao (giảm số lượng hơi thở máy):"
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "Kéo dài T High làm giảm hơi thở của máy và hỗ trợ máy thở."
+     "text": "Bắt đầu giảm dần P_high khi FiO₂ còn khoảng 40–50%. Nếu giảm P_high làm nhu cầu FiO₂ tăng lên >50%, cần nghĩ đến mất huy động phế nang. Cân nhắc tăng lại P_high và thử giảm sau. (33456934)",
+     "compare": "Wean P High once FiO2 is ~40-50%. If reducing P High increases the FiO2 requirement to >50%, this suggests derecruitment. Consider increasing P High and attempting to wean later. ( 33456934 )",
+     "pmids": [
+      "33456934"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng T High càng tốt, dựa trên công thở của bệnh nhân (trong khi tránh thở nhanh, thể tích thủy triều nhỏ hoặc suy hô hấp)."
+     "text": "Thử giảm dần P_high xuống khoảng 18 cm.",
+     "compare": "Try weaning P High down to ~18 cm."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cố gắng tăng T High lên ~6 giây (~10 lần thở máy/phút). Để tránh hỗ trợ máy thở không đầy đủ gây mệt mỏi cơ hoành, tránh tăng T High cao hơn ~ 6 giây.",
+     "text": "Tốc độ giảm P_high phụ thuộc vào mức độ nặng của bệnh và bối cảnh lâm sàng.",
+     "compare": "The rate of weaning P High depends on the patient’s illness severity and clinical context."
+    },
+    {
+     "kind": "li",
+     "text": "Kéo dài T_high (giảm số nhịp thở do máy tạo ra):",
+     "compare": "Prolong T High (reduce the number of machine breaths) :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kéo dài T_high làm giảm số nhịp thở máy và mức hỗ trợ của máy thở.",
+     "compare": "Prolonging T High reduces machine breaths and ventilator support."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng T_high trong giới hạn bệnh nhân dung nạp được, dựa trên công hô hấp và tránh gây thở nhanh, thể tích khí lưu thông thấp hoặc suy hô hấp.",
+     "compare": "Increase T High as able, based on the patient’s work of breathing (while avoiding tachypnea, small tidal volumes, or respiratory distress)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cố gắng tăng T_high lên khoảng 6 giây (khoảng 10 nhịp thở máy/phút). Để tránh mỏi cơ hoành do máy thở hỗ trợ không đủ, không nên tăng T_high cao hơn nhiều so với khoảng 6 giây.",
      "compare": "Try to increase T High to ~6 seconds (~10 machine breaths/minute). To avoid inadequate ventilator support causing diaphragmatic fatigue, avoid increasing T High much higher than ~6 seconds."
     },
     {
@@ -1297,7 +1473,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "P Cao là ≤ ~ 18 cm."
+     "text": "P_high ≤ khoảng 18 cm.",
+     "compare": "P High is ≤ ~18 cm."
     },
     {
      "kind": "li",
@@ -1306,7 +1483,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "T High là ≧ 6 giây."
+     "text": "T_high ≥6 giây.",
+     "compare": "T High is ≧6 seconds."
     },
     {
      "kind": "li",
@@ -1321,12 +1499,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "pH ≧ 7,25 (38939038)"
+     "text": "pH ≧ 7,25 (38939038)",
+     "pmids": [
+      "38939038"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thông khí phút thấp một cách hợp lý (> 10-15 L/phút có thể không bền vững). (39234223)"
+     "text": "Thông khí phút thấp một cách hợp lý (> 10-15 L/phút có thể không bền vững). (39234223)",
+     "pmids": [
+      "39234223"
+     ]
     },
     {
      "kind": "li",
@@ -1417,6 +1601,12 @@
        "extubation",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/extubation/#top"
+      ]
      ]
     },
     {
@@ -1446,7 +1636,10 @@
     },
     {
      "kind": "li",
-     "text": "Một thiết lập ban đầu có thể là: (33456934)"
+     "text": "Một thiết lập ban đầu có thể là: (33456934)",
+     "pmids": [
+      "33456934"
+     ]
     },
     {
      "kind": "li",
@@ -1471,10 +1664,222 @@
        "extubation",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/extubation/#top"
+      ]
      ]
     }
    ],
    "figure": true
+  }
+ ],
+ "references": [
+  {
+   "text": "15753733 Habashi NM. Other approaches to open-lung ventilation: airway pressure release ventilation. Crit Care Med. 2005 Mar;33(3 Suppl):S228-40. doi: 10.1097/01.ccm.0000155920.11893.37 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15753733/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.ccm.0000155920.11893.37"
+    ]
+   ]
+  },
+  {
+   "text": "21762559 Daoud EG, Farag HL, Chatburn RL. Airway pressure release ventilation: what do we know? Respir Care. 2012 Feb;57(2):282-92. doi: 10.4187/respcare.01238 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21762559/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4187/respcare.01238"
+    ]
+   ]
+  },
+  {
+   "text": "27207149 Jain SV, Kollisch-Singule M, Sadowitz B, Dombert L, Satalin J, Andrews P, Gatto LA, Nieman GF, Habashi NM. The 30-year evolution of airway pressure release ventilation (APRV). Intensive Care Med Exp. 2016 Dec;4(1):11. doi: 10.1186/s40635-016-0085-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27207149/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s40635-016-0085-2"
+    ]
+   ]
+  },
+  {
+   "text": "28588118 Miller AG, Gentile MA, Davies JD, MacIntyre NR. Clinical Management Strategies for Airway Pressure Release Ventilation: A Survey of Clinical Practice. Respir Care. 2017 Oct;62(10):1264-1268. doi: 10.4187/respcare.05494 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28588118/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4187/respcare.05494"
+    ]
+   ]
+  },
+  {
+   "text": "28936695 Zhou Y, Jin X, Lv Y, Wang P, Yang Y, Liang G, Wang B, Kang Y. Early application of airway pressure release ventilation may reduce the duration of mechanical ventilation in acute respiratory distress syndrome. Intensive Care Med. 2017 Nov;43(11):1648-1659. doi: 10.1007/s00134-017-4912-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28936695/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-017-4912-z"
+    ]
+   ]
+  },
+  {
+   "text": "33456934 Swindin J, Sampson C, Howatson A. Airway pressure release ventilation. BJA Educ. 2020 Mar;20(3):80-88. doi: 10.1016/j.bjae.2019.12.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33456934/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.bjae.2019.12.001"
+    ]
+   ]
+  },
+  {
+   "text": "34593706 Ibarra-Estrada MÁ, García-Salas Y, Mireles-Cabodevila E, López-Pulgarín JA, Chávez-Peña Q, García-Salcido R, Mijangos-Méndez JC, Aguirre-Avalos G. Use of Airway Pressure Release Ventilation in Patients With Acute Respiratory Failure Due to COVID-19: Results of a Single-Center Randomized Controlled Trial. Crit Care Med. 2022 Apr 1;50(4):586-594. doi: 10.1097/CCM.0000000000005312 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34593706/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000005312"
+    ]
+   ]
+  },
+  {
+   "text": "35953213 Spiegel R, Hockstein M. Airway Pressure Release Ventilation: A Field Guide for the Emergency Physician. Emerg Med Clin North Am. 2022 Aug;40(3):489-501. doi: 10.1016/j.emc.2022.05.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35953213/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2022.05.004"
+    ]
+   ]
+  },
+  {
+   "text": "35957991 Andrews P, Shiber J, Madden M, Nieman GF, Camporota L, Habashi NM. Myths and Misconceptions of Airway Pressure Release Ventilation: Getting Past the Noise and on to the Signal. Front Physiol. 2022 Jul 25;13:928562. doi: 10.3389/fphys.2022.928562 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35957991/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3389/fphys.2022.928562"
+    ]
+   ]
+  },
+  {
+   "text": "36661571 Parhar KKS, Doig C. Caution-Do Not Attempt This at Home. Airway Pressure Release Ventilation Should Not Routinely Be Used in Patients With or at Risk of Acute Respiratory Distress Syndrome Outside of a Clinical Trial. Crit Care Med. 2024 Sep 1;52(9):1451-1457. doi: 10.1097/CCM.0000000000005776 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36661571/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000005776"
+    ]
+   ]
+  },
+  {
+   "text": "38085878 Camporota L, Rose L, Andrews PL, Nieman GF, Habashi NM. Airway pressure release ventilation for lung protection in acute respiratory distress syndrome: an alternative way to recruit the lungs. Curr Opin Crit Care. 2024 Feb 1;30(1):76-84. doi: 10.1097/MCC.0000000000001123 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38085878/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000001123"
+    ]
+   ]
+  },
+  {
+   "text": "41709908 Nieman GF, Bates JHT, Andrews PL, Rose L, Shiber J, Araos J, Aurelien L, Madden M, Manougian T, Satalin J, Varpula T, Al-Khalisy H, Markandaya M, Silva PL, da Fonseca Reis LF, Downs J, Camporota L, Habashi NM. Expert recommendations for setting and adjusting airway pressure release ventilation based on clinical experience and basic science evidence. Front Med (Lausanne). 2026 Feb 3;13:1741129. doi: 10.3389/fmed.2026.1741129 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41709908/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3389/fmed.2026.1741129"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 12699507",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12699507/"
+    ]
+   ]
+  },
+  {
+   "text": "10793162 Acute Respiratory Distress Syndrome Network, Brower RG, Matthay MA, Morris A, Schoenfeld D, Thompson BT, Wheeler A. Ventilation with lower tidal volumes as compared with traditional tidal volumes for acute lung injury and the acute respiratory distress syndrome. N Engl J Med. 2000 May 4;342(18):1301-8. doi: 10.1056/NEJM200005043421801 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10793162/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJM200005043421801"
+    ]
+   ]
+  },
+  {
+   "text": "38939038 Shahu A, Banna S, Applefeld W, Rampersad P, Alviar CL, Ali T, Luk A, Fajardo E, van Diepen S, Miller PE. Liberation From Mechanical Ventilation in the Cardiac Intensive Care Unit. JACC Adv. 2023 Jan 27;2(1):100173. doi: 10.1016/j.jacadv.2022.100173 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38939038/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacadv.2022.100173"
+    ]
+   ]
+  },
+  {
+   "text": "39234223 Clerk AM, Shah RJ, Kothari J, Sodhi K, Vadi S, Bhattacharya PK, Mishra RC. Position Statement of ISCCM Committee on Weaning from Mechanical Ventilator. Indian J Crit Care Med. 2024 Aug;28(Suppl 2):S233-S248. doi: 10.5005/jp-journals-10071-24716 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39234223/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.5005/jp-journals-10071-24716"
+    ]
+   ]
   }
  ]
 }

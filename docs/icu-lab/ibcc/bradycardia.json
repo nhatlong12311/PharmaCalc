@@ -6,7 +6,95 @@
    "title": "Tra cứu nhanh",
    "en": "rapid reference",
    "anchor": "rapid_reference",
-   "rows": [],
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Nhịp tim chậm đe dọa ngừng tuần hoàn",
+     "fromFigure": true,
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/bradyalgo6.jpg?resize=550%2C403&ssl=1",
+       "number": 1,
+       "width": 550,
+       "height": 403
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Khởi động đồng thời cả hai nhánh điều trị bằng điện và bằng thuốc.",
+     "compare": "Simultaneous initiation of medical & electrical tx",
+     "caution": "Theo phần giải thích trong chương, sơ đồ này dành cho nhịp tim chậm nặng kèm sốc rõ và nguy cơ ngừng tuần hoàn tức thì. Đây là chiến lược xử trí tích cực tối đa. Nếu chỉ có dấu hiệu giảm tưới máu cơ quan nhẹ, cách tiếp cận từng bước có thể phù hợp hơn."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh điều trị bằng điện (màu đỏ)"
+    },
+    {
+     "kind": "li",
+     "text": "Tạo nhịp qua da. Đây chỉ là giải pháp tạm thời. Nếu thành công, chuyển đến bước “Bệnh nhân đã ổn định”."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu tạo nhịp qua da thất bại, chuyển sang tạo nhịp qua đường tĩnh mạch. Nếu thành công, chuyển đến bước “Bệnh nhân đã ổn định”.",
+     "caution": "Hình không vẽ nhánh xử trí riêng khi tạo nhịp qua đường tĩnh mạch thất bại.",
+     "compare": "Transcutaneous Pacing (temporizing solution only) → FAIL → Transvenous Pacing"
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh điều trị bằng thuốc (màu xanh dương)"
+    },
+    {
+     "kind": "li",
+     "text": "Dùng epinephrine HOẶC atropine. Ưu tiên epinephrine tiêm bolus và truyền liên tục.",
+     "compare": "Epinephrine push-dose & gtt preferred"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có thể dùng atropine sớm hơn epinephrine, hãy dùng ngay atropine đủ liều 1 mg. KHÔNG dùng atropine cho bệnh nhân đã ghép tim.",
+     "compare": "If atropine is more readily available, give it without delay (full 1 mg). NO atropine s/p heart transplant.",
+     "caution": "Phần giải thích trong chương lưu ý rằng atropine có thể gây vô tâm thu sau ghép tim. Không trì hoãn các biện pháp khác trong lúc chờ atropine có tác dụng."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu thuốc đầu tiên có hiệu quả, chuyển đến bước “Bệnh nhân đã ổn định”. Nếu thất bại, dùng thuốc còn lại chưa dùng trong hai thuốc epinephrine và atropine, vẫn lưu ý không dùng atropine sau ghép tim."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu thuốc thứ hai có hiệu quả, chuyển đến bước “Bệnh nhân đã ổn định”. Nếu thất bại, dùng calci."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu calci có hiệu quả, chuyển đến bước “Bệnh nhân đã ổn định”. Nếu thất bại, chuyển sang các lựa chọn khác được ghi trong sơ đồ — isoproterenol, Intralipid (?), glucagon (?).",
+     "compare": "Other options: Isoproterenol Intralipid ? Glucagon ?",
+     "caution": "Dấu hỏi sau Intralipid và glucagon có trong hình gốc. Hình không ghi liều epinephrine, calci hay các thuốc ở nhánh lựa chọn khác."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu một trong các lựa chọn khác có hiệu quả, chuyển đến bước “Bệnh nhân đã ổn định”."
+    },
+    {
+     "kind": "s",
+     "text": "Bệnh nhân đã ổn định"
+    },
+    {
+     "kind": "p",
+     "text": "Các mũi tên xanh lá biểu thị thành công ở bất kỳ bước nào của hai nhánh đều dẫn đến đây. Các mũi tên đỏ biểu thị thất bại và dẫn đến bước kế tiếp của từng nhánh."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá nguyên nhân gây nhịp tim chậm."
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp tục điều trị tùy theo nguyên nhân."
+    },
+    {
+     "kind": "p",
+     "text": "Nguồn hình — The Internet Book of Critical Care, emcrit.org/IBCC/bradycardia."
+    }
+   ],
    "figure": true
   },
   {
@@ -16,7 +104,16 @@
    "rows": [
     {
      "kind": "s",
-     "text": "ảnh hưởng của nhịp tim nhanh đến cung lượng tim thường được đánh giá quá cao"
+     "text": "ảnh hưởng của nhịp tim nhanh đến cung lượng tim thường được đánh giá quá cao",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/bradycardiaphys.jpg?resize=450%2C339&ssl=1",
+       "number": 2,
+       "width": 450,
+       "height": 339
+      }
+     ]
     },
     {
      "kind": "li",
@@ -30,7 +127,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giảm thời gian đổ đầy có xu hướng làm giảm thể tích đột quỵ, làm giảm cung lượng tim."
+     "text": "Giảm thời gian đổ đầy có xu hướng làm giảm thể tích nhát bóp, làm giảm cung lượng tim."
     },
     {
      "kind": "li",
@@ -38,7 +135,7 @@
     },
     {
      "kind": "li",
-     "text": "Nhịp tim nhanh nặng (nhịp tim >> 150 b/m) có thể làm giảm cung lượng tim vì tim không có thời gian để đổ đầy máu trong thời gian tâm trương, gây giảm thể tích đột quỵ."
+     "text": "Nhịp tim nhanh nặng (nhịp tim >> 150 b/m) có thể làm giảm cung lượng tim vì tim không có thời gian để đổ đầy máu trong thời gian tâm trương, gây giảm thể tích nhát bóp."
     },
     {
      "kind": "li",
@@ -54,7 +151,7 @@
     },
     {
      "kind": "li",
-     "text": "Làm chậm nhịp tim có thể làm tăng tối thiểu lượng máu đổ vào tâm trương, do đó làm tăng thể tích đột quỵ. Tuy nhiên, hệ số bù này rất yếu và rất hạn chế. Ví dụ, nếu nhịp tim giảm hai lần, thể tích đột quỵ không thể tăng gấp đôi!"
+     "text": "Làm chậm nhịp tim có thể làm tăng tối thiểu lượng máu đổ vào tâm trương, do đó làm tăng thể tích nhát bóp. Tuy nhiên, hệ số bù này rất yếu và rất hạn chế. Ví dụ, nếu nhịp tim giảm hai lần, thể tích nhát bóp không thể tăng gấp đôi!"
     },
     {
      "kind": "li",
@@ -67,7 +164,16 @@
     },
     {
      "kind": "s",
-     "text": "Đừng để bị lừa bởi nhịp tim chậm áp suất bình thường"
+     "text": "Đừng để bị lừa bởi nhịp tim chậm áp suất bình thường",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/nlpressurebrady.jpg?resize=450%2C311&ssl=1",
+       "number": 3,
+       "width": 450,
+       "height": 311
+      }
+     ]
     },
     {
      "kind": "li",
@@ -104,7 +210,11 @@
     },
     {
      "kind": "li",
-     "text": "Rung nhọn là một rối loạn nhịp tim phụ thuộc vào tạm dừng, có nhiều khả năng xảy ra ở nhịp tim chậm hơn. Hơn nữa, bản thân nhịp tim chậm có thể kéo dài khoảng QT. (15974204, 21151381) Có thể khiến bệnh nhân ở trạng thái nhịp tim chậm nghiêm trọng có thể làm tăng nguy cơ xoắn."
+     "text": "Rung nhọn là một rối loạn nhịp tim phụ thuộc vào tạm dừng, có nhiều khả năng xảy ra ở nhịp tim chậm hơn. Hơn nữa, bản thân nhịp tim chậm có thể kéo dài khoảng QT. (15974204, 21151381) Có thể khiến bệnh nhân ở trạng thái nhịp tim chậm nghiêm trọng có thể làm tăng nguy cơ xoắn.",
+     "pmids": [
+      "15974204",
+      "21151381"
+     ]
     }
    ],
    "figure": true
@@ -250,6 +360,12 @@
        "brash",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hyperkalemia/#top"
+      ]
      ]
     },
     {
@@ -380,7 +496,7 @@
     {
      "kind": "s",
      "anchor": "avblocketiol",
-     "text": "Khối AV (rối loạn chức năng của nút AV và/hoặc hệ thống dẫn truyền)"
+     "text": "Blốc nhĩ thất (rối loạn chức năng nút nhĩ thất và/hoặc hệ thống dẫn truyền)"
     },
     {
      "kind": "s",
@@ -500,7 +616,7 @@
     },
     {
      "kind": "li",
-     "text": "Khối tim s/p MI:",
+     "text": "Blốc tim sau nhồi máu cơ tim (MI)",
      "links": [
       [
        "mi",
@@ -664,7 +780,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thảo luận thêm về các khối tim khác nhau:"
+     "text": "Xem thêm về các dạng blốc tim"
     },
     {
      "kind": "li",
@@ -680,7 +796,7 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Mobitz I (Khối Wenkebach)",
+     "text": "Blốc nhĩ thất Mobitz I (Wenckebach)",
      "links": [
       [
        "bradycardia",
@@ -702,12 +818,18 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Block nhĩ thất 2:1"
+     "text": "Block nhĩ thất 2:1",
+     "resources": [
+      [
+       "2:1 Block",
+       "https://emcrit.org/ibcc/bradycardia/1_block"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Khối AV cao cấp",
+     "text": "Blốc nhĩ thất cao độ",
      "links": [
       [
        "bradycardia",
@@ -718,7 +840,7 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Khối AV độ 3",
+     "text": "Blốc nhĩ thất độ 3",
      "links": [
       [
        "bradycardia",
@@ -755,7 +877,13 @@
     },
     {
      "kind": "li",
-     "text": "[2] Dấu hiệu tăng kali máu? (ví dụ, sóng T đạt đỉnh)."
+     "text": "[2] Dấu hiệu tăng kali máu? (ví dụ, sóng T đạt đỉnh).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/k/#ECG_diagnosis_of_hyperkalemia"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -763,7 +891,22 @@
     },
     {
      "kind": "li",
-     "text": "[4] Dấu hiệu ngộ độc digoxin?"
+     "text": "[4] Dấu hiệu ngộ độc digoxin?",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/slowhyperk.jpg?resize=450%2C240",
+       "number": 4,
+       "width": 450,
+       "height": 240
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hypok/#digoxin"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -869,7 +1012,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khối bên dưới nút nhĩ thất (trong hệ thống His-Purkinje) hầu như luôn đi kèm với một phức hợp QRS rộng."
+     "text": "Blốc bên dưới nút nhĩ thất (trong hệ thống His-Purkinje) hầu như luôn đi kèm với một phức hợp QRS rộng."
     },
     {
      "kind": "li",
@@ -885,7 +1028,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu PR > 300 ms, điều này gợi ý mạnh mẽ đến một khối trong nút nhĩ thất (dẫn truyền His-Purkinje bất thường hiếm khi kéo dài dẫn truyền > 200 ms)."
+     "text": "Nếu PR > 300 ms, điều này gợi ý mạnh mẽ đến một blốc trong nút nhĩ thất (dẫn truyền His-Purkinje bất thường hiếm khi kéo dài dẫn truyền > 200 ms)."
     },
     {
      "kind": "s",
@@ -1004,7 +1147,7 @@
     },
     {
      "kind": "li",
-     "text": "Khoảng PR cực dài (> 300 ms) có thể gây mất đá tâm nhĩ, có thể liên quan đến các triệu chứng như mệt mỏi và thậm chí ngất (\"hội chứng giả tạo nhịp tim\"). (Berberian 2021)"
+     "text": "Khoảng PR rất dài (>300 ms) có thể làm mất phần đóng góp của co bóp nhĩ vào đổ đầy thất, gây mệt mỏi, thậm chí ngất (“hội chứng giả máy tạo nhịp”). (Berberian 2021)"
     }
    ]
   },
@@ -1184,11 +1327,11 @@
     },
     {
      "kind": "li",
-     "text": "2: 1 khối là tình huống kinh điển."
+     "text": "2: 1 blốc là tình huống kinh điển."
     },
     {
      "kind": "li",
-     "text": "Đôi khi không rõ liệu khoảng PR có tăng dần hay không (đặc biệt là khối 3: 2)."
+     "text": "Đôi khi không rõ liệu khoảng PR có tăng dần hay không (đặc biệt là blốc 3: 2)."
     },
     {
      "kind": "s",
@@ -1204,7 +1347,7 @@
     },
     {
      "kind": "li",
-     "text": "QRS có phức hợp hẹp (mặc dù Mobitz II có thể xảy ra với phức hợp QRS hẹp nếu khối xảy ra trong phân thớ His)."
+     "text": "QRS có phức hợp hẹp (mặc dù Mobitz II có thể xảy ra với phức hợp QRS hẹp nếu blốc xảy ra trong phân thớ His)."
     },
     {
      "kind": "li",
@@ -1225,7 +1368,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đôi khi có thể xảy ra block dẫn truyền không liên tục. Ngay cả khi những điều này xảy ra với thời gian đều đặn trong các cụm (ví dụ, nhánh bó phải Wenckebach), bất kỳ khối hạ hạch nào cũng hỗ trợ chẩn đoán Mobitz II."
+     "text": "Đôi khi có thể xảy ra block dẫn truyền không liên tục. Ngay cả khi những điều này xảy ra với thời gian đều đặn trong các cụm (ví dụ, nhánh bó phải Wenckebach), bất kỳ blốc dưới nút nào cũng hỗ trợ chẩn đoán Mobitz II."
     },
     {
      "kind": "li",
@@ -1303,7 +1446,7 @@
     },
     {
      "kind": "li",
-     "text": "Mobitz II độ cao có thể trông rất giống khối độ 3 (về mặt lâm sàng sự khác biệt này có thể không quan trọng)."
+     "text": "Mobitz II độ cao có thể trông rất giống blốc độ 3 (về mặt lâm sàng sự khác biệt này có thể không quan trọng)."
     },
     {
      "kind": "s",
@@ -1311,7 +1454,7 @@
     },
     {
      "kind": "li",
-     "text": "Nhìn thấy trong ~ 30% khối độ 3, ít gặp hơn với khối độ 2 độ cao."
+     "text": "Nhìn thấy trong ~ 30% blốc độ 3, ít gặp hơn với blốc độ 2 độ cao."
     },
     {
      "kind": "li",
@@ -1323,7 +1466,7 @@
     },
     {
      "kind": "s",
-     "text": "nguyên nhân gây ra khối độ 3"
+     "text": "nguyên nhân gây ra blốc độ 3"
     },
     {
      "kind": "li",
@@ -1367,7 +1510,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phân biệt nhịp thoát thất so với thoát ngã ba với sai lệch có thể dựa trên các nguyên tắc tương tự được sử dụng để phân biệt nhịp nhanh thất so với nhịp nhanh trên thất với sai lệch."
+     "text": "Có thể phân biệt nhịp thoát thất với nhịp thoát bộ nối dẫn truyền lệch hướng dựa trên các nguyên tắc tương tự như khi phân biệt nhịp nhanh thất với nhịp nhanh trên thất dẫn truyền lệch hướng.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/wct/#top"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1451,17 +1600,17 @@
     },
     {
      "kind": "li",
-     "text": "[2] Nhịp thoát vị khớp với bệnh dẫn truyền từ trước."
+     "text": "[2] Nhịp thoát bộ nối ở bệnh nhân có bệnh lý dẫn truyền từ trước."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phân biệt nhịp thoát thất so với thoát ngã ba với sai lệch có thể dựa trên hai tính năng:"
+     "text": "Có thể dựa vào hai đặc điểm sau để phân biệt nhịp thoát thất với nhịp thoát bộ nối dẫn truyền lệch hướng."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[a] Nhịp tim: Vết thoát vị thường là ~ 40-55 b/m trong khi tâm thất thường là ~ 30-40 b/m."
+     "text": "[a] Tần số nhịp thoát bộ nối thường khoảng 40–55 lần/phút, trong khi nhịp thoát thất thường khoảng 30–40 lần/phút."
     },
     {
      "kind": "li",
@@ -1490,7 +1639,7 @@
     },
     {
      "kind": "li",
-     "text": "⚠ Tốc độ thoát thất không phải là một tỷ lệ đáng tin cậy. Bệnh nhân có nguy cơ tiến triển thành vô tâm thu."
+     "text": "⚠️ Không thể dựa vào nhịp thoát thất để duy trì tần số tim. Bệnh nhân có nguy cơ tiến triển thành vô tâm thu."
     },
     {
      "kind": "li",
@@ -1536,7 +1685,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu tỷ lệ <40, hãy xem xét khối thoát xoang 2: 1"
+     "text": "Nếu tỷ lệ <40, hãy xem xét blốc thoát xoang 2: 1"
     },
     {
      "kind": "li",
@@ -1559,7 +1708,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Không phải là bội số của khoảng thời gian PP cơ sở (đó là khối thoát xoang nhĩ, được thảo luận dưới đây)."
+     "text": "Không phải là bội số của khoảng thời gian PP cơ sở (đó là blốc thoát xoang nhĩ, được thảo luận dưới đây)."
     },
     {
      "kind": "li",
@@ -1573,7 +1722,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khối xoang nhĩ (chu kỳ dài = bội số của khoảng PP cơ sở)."
+     "text": "Blốc xoang nhĩ (chu kỳ dài = bội số của khoảng PP cơ sở)."
     },
     {
      "kind": "li",
@@ -1611,7 +1760,7 @@
     },
     {
      "kind": "s",
-     "text": "[3/3] Điện tâm đồ trong khối thoát xoang nhĩ"
+     "text": "[3/3] Điện tâm đồ trong blốc thoát xoang nhĩ"
     },
     {
      "kind": "li",
@@ -1721,12 +1870,12 @@
     },
     {
      "kind": "li",
-     "text": "(2) Máy phát điện thường xuyên với khối không đều"
+     "text": "(2) Ổ phát nhịp đều nhưng blốc dẫn truyền không đều"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "AFlutter với khối biến"
+     "text": "Cuồng nhĩ với mức độ blốc dẫn truyền thay đổi"
     },
     {
      "kind": "li",
@@ -1754,30 +1903,126 @@
    "rows": [
     {
      "kind": "s",
-     "text": "Tổng quan: thuật toán ngừng tuần hoàn quanh tim chậm"
+     "text": "Tổng quan về xử trí nhịp chậm ở bệnh nhân sắp ngừng tuần hoàn",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/bradyperiterm.jpg?resize=400%2C271&ssl=1",
+       "number": 5,
+       "width": 400,
+       "height": 271
+      }
+     ]
     },
     {
      "kind": "li",
-     "text": "Nhịp tim chậm quanh tim có thể được định nghĩa lỏng lẻo là nhịp tim chậm nghiêm trọng với sốc rõ rệt và lo lắng về ngừng tim ngay lập tức. Thuật toán dưới đây cho thấy một chiến lược tích cực tối đa được thiết kế để ngăn chặn sự suy giảm hơn nữa thành ngừng tim."
+     "text": "Có thể hiểu nhịp chậm đe dọa ngừng tuần hoàn là tình trạng nhịp tim chậm nặng kèm sốc rõ rệt và nguy cơ ngừng tim tức thì. Lưu đồ dưới đây trình bày chiến lược can thiệp tích cực tối đa nhằm ngăn bệnh nhân diễn tiến đến ngừng tim."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có hai \"cánh tay\" của liệu pháp: điện và y tế."
+     "text": "Điều trị gồm hai nhóm biện pháp là can thiệp bằng điện và dùng thuốc."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Rất khó để dự đoán bệnh nhân nào sẽ đáp ứng tốt nhất với liệu pháp y tế hoặc điện."
+     "text": "Khó dự đoán bệnh nhân nào sẽ đáp ứng tốt hơn với thuốc hoặc can thiệp bằng điện."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tiến hành đồng thời xuống cả hai cánh tay điều trị càng nhanh càng tốt cho đến khi bệnh nhân ổn định."
+     "text": "Thực hiện đồng thời cả hai nhóm biện pháp nhanh nhất có thể cho đến khi bệnh nhân ổn định."
     },
     {
      "kind": "li",
-     "text": "Đối với những bệnh nhân có dấu hiệu tưới máu cơ quan nhẹ (ví dụ huyết áp bình thường nhưng lượng nước tiểu kém), thì cách tiếp cận dần dần và từng bước có thể thích hợp nhất. Ví dụ, chỉ cần bắt đầu truyền epinephrine thường sẽ cải thiện nhịp tim và tưới máu."
+     "text": "Nếu dấu hiệu giảm tưới máu cơ quan còn nhẹ (ví dụ huyết áp bình thường nhưng thiểu niệu), cách tiếp cận từ từ, từng bước có thể phù hợp nhất. Chẳng hạn, chỉ cần bắt đầu truyền epinephrine thường đã cải thiện được nhịp tim và tưới máu."
+    },
+    {
+     "kind": "s",
+     "text": "Nhịp tim chậm đe dọa ngừng tuần hoàn",
+     "fromFigure": true,
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/bradyalgo6.jpg?resize=550%2C403&ssl=1",
+       "number": 6,
+       "width": 550,
+       "height": 403
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Khởi động đồng thời cả hai nhánh điều trị bằng điện và bằng thuốc.",
+     "compare": "Simultaneous initiation of medical & electrical tx",
+     "caution": "Theo phần giải thích trong chương, sơ đồ này dành cho nhịp tim chậm nặng kèm sốc rõ và nguy cơ ngừng tuần hoàn tức thì. Đây là chiến lược xử trí tích cực tối đa. Nếu chỉ có dấu hiệu giảm tưới máu cơ quan nhẹ, cách tiếp cận từng bước có thể phù hợp hơn."
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh điều trị bằng điện (màu đỏ)"
+    },
+    {
+     "kind": "li",
+     "text": "Tạo nhịp qua da. Đây chỉ là giải pháp tạm thời. Nếu thành công, chuyển đến bước “Bệnh nhân đã ổn định”."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu tạo nhịp qua da thất bại, chuyển sang tạo nhịp qua đường tĩnh mạch. Nếu thành công, chuyển đến bước “Bệnh nhân đã ổn định”.",
+     "caution": "Hình không vẽ nhánh xử trí riêng khi tạo nhịp qua đường tĩnh mạch thất bại.",
+     "compare": "Transcutaneous Pacing (temporizing solution only) → FAIL → Transvenous Pacing"
+    },
+    {
+     "kind": "s",
+     "text": "Nhánh điều trị bằng thuốc (màu xanh dương)"
+    },
+    {
+     "kind": "li",
+     "text": "Dùng epinephrine HOẶC atropine. Ưu tiên epinephrine tiêm bolus và truyền liên tục.",
+     "compare": "Epinephrine push-dose & gtt preferred"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có thể dùng atropine sớm hơn epinephrine, hãy dùng ngay atropine đủ liều 1 mg. KHÔNG dùng atropine cho bệnh nhân đã ghép tim.",
+     "compare": "If atropine is more readily available, give it without delay (full 1 mg). NO atropine s/p heart transplant.",
+     "caution": "Phần giải thích trong chương lưu ý rằng atropine có thể gây vô tâm thu sau ghép tim. Không trì hoãn các biện pháp khác trong lúc chờ atropine có tác dụng."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu thuốc đầu tiên có hiệu quả, chuyển đến bước “Bệnh nhân đã ổn định”. Nếu thất bại, dùng thuốc còn lại chưa dùng trong hai thuốc epinephrine và atropine, vẫn lưu ý không dùng atropine sau ghép tim."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu thuốc thứ hai có hiệu quả, chuyển đến bước “Bệnh nhân đã ổn định”. Nếu thất bại, dùng calci."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu calci có hiệu quả, chuyển đến bước “Bệnh nhân đã ổn định”. Nếu thất bại, chuyển sang các lựa chọn khác được ghi trong sơ đồ — isoproterenol, Intralipid (?), glucagon (?).",
+     "compare": "Other options: Isoproterenol Intralipid ? Glucagon ?",
+     "caution": "Dấu hỏi sau Intralipid và glucagon có trong hình gốc. Hình không ghi liều epinephrine, calci hay các thuốc ở nhánh lựa chọn khác."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu một trong các lựa chọn khác có hiệu quả, chuyển đến bước “Bệnh nhân đã ổn định”."
+    },
+    {
+     "kind": "s",
+     "text": "Bệnh nhân đã ổn định"
+    },
+    {
+     "kind": "p",
+     "text": "Các mũi tên xanh lá biểu thị thành công ở bất kỳ bước nào của hai nhánh đều dẫn đến đây. Các mũi tên đỏ biểu thị thất bại và dẫn đến bước kế tiếp của từng nhánh."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá nguyên nhân gây nhịp tim chậm."
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp tục điều trị tùy theo nguyên nhân."
+    },
+    {
+     "kind": "p",
+     "text": "Nguồn hình — The Internet Book of Critical Care, emcrit.org/IBCC/bradycardia."
     },
     {
      "kind": "s",
@@ -1801,7 +2046,13 @@
    "rows": [
     {
      "kind": "s",
-     "text": "⚠ Atropine không phải là một loại thuốc tốt cho bệnh nhân nhịp tim chậm (thảo luận thêm ở đây)"
+     "text": "⚠️ Atropine không phải lựa chọn tốt cho bệnh nhân nhịp chậm đang suy sụp tuần hoàn (xem thêm tại đây).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/epinephrine-atropine-bradycardia/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1814,21 +2065,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đó là thứ duy nhất anh có hoặc là người đại diện có sẵn nhất."
+     "text": "Đây là thuốc duy nhất có sẵn hoặc có thể lấy được nhanh nhất."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cơ chế của nhịp tim chậm có thể là trương lực phế vị quá mức (ví dụ, nhịp tim chậm do neostigmine, nhịp tim chậm do MI dưới)."
+     "text": "Nhịp chậm nhiều khả năng do tăng trương lực phế vị quá mức (ví dụ do neostigmine hoặc nhồi máu cơ tim thành dưới)."
     },
     {
      "kind": "li",
-     "text": "Nhìn chung, chỉ có ~ 25% bệnh nhân có đáp ứng hoàn toàn với atropine, vì vậy đừng trì hoãn các liệu pháp khác trong khi chờ atropine hoạt động. (10459592)"
+     "text": "Nhìn chung, chỉ có ~ 25% bệnh nhân có đáp ứng hoàn toàn với atropine, vì vậy đừng trì hoãn các liệu pháp khác trong khi chờ atropine hoạt động. (10459592)",
+     "pmids": [
+      "10459592"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đừng cho atropine, ngồi lại và hy vọng rằng nó sẽ sửa chữa mọi thứ. Cho atropine trong khi đồng thời chuẩn bị epinephrine và tạo nhịp qua da - với kỳ vọng đầy đủ rằng atropine thường sẽ thất bại."
+     "text": "Không nên dùng atropine rồi chờ thuốc giải quyết mọi vấn đề. Trong khi dùng atropine, hãy đồng thời chuẩn bị epinephrine và phương tiện tạo nhịp qua da vì atropine thường không hiệu quả."
     },
     {
      "kind": "s",
@@ -1842,12 +2096,15 @@
     },
     {
      "kind": "li",
-     "text": "Atropine chống chỉ định ở những bệnh nhân đã ghép tim, trong đó nó có thể kết tủa vô tâm thu. (15114081)",
-     "compare": "Atropine is contraindicated in patients who have had cardiac transplantation , in whom it may precipitate asystole. ( 15114081 )"
+     "text": "Chống chỉ định atropine ở bệnh nhân đã ghép tim vì thuốc có thể gây vô tâm thu. (15114081)",
+     "compare": "Atropine is contraindicated in patients who have had cardiac transplantation , in whom it may precipitate asystole. ( 15114081 )",
+     "pmids": [
+      "15114081"
+     ]
     },
     {
      "kind": "li",
-     "text": "Mobitz II hoặc block nhĩ thất độ ba với QRS rộng: atropine thường không hiệu quả và có thể gây suy giảm ở Mobitz II."
+     "text": "Trong blốc nhĩ thất Mobitz II hoặc blốc nhĩ thất độ ba có QRS rộng, atropine thường không hiệu quả và có thể làm nặng thêm tình trạng Mobitz II."
     },
     {
      "kind": "li",
@@ -1859,7 +2116,7 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh Ileus hoặc bệnh đường tiêu hóa tắc nghẽn (có thể làm giảm nhu động ruột)."
+     "text": "Liệt ruột hoặc bệnh lý gây tắc nghẽn đường tiêu hóa (thuốc có thể làm giảm nhu động ruột)."
     },
     {
      "kind": "li",
@@ -1916,17 +2173,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mydriasis (mờ mắt, sợ ánh sáng)."
+     "text": "Giãn đồng tử (nhìn mờ, sợ ánh sáng)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Kết tủa của bệnh tăng nhãn áp góc đóng cấp tính (gây đau mắt nghiêm trọng và mờ mắt)."
+     "text": "Khởi phát cơn glôcôm góc đóng cấp (gây đau mắt dữ dội và nhìn mờ)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng thân nhiệt do anhidrosis (cái chết do sử dụng atropine thường tương quan với tăng thân nhiệt). (Goldfrank 10e)"
+     "text": "Tăng thân nhiệt do mất khả năng tiết mồ hôi (tử vong liên quan đến atropine thường đi kèm tăng thân nhiệt). (Goldfrank 10e)"
     },
     {
      "kind": "li",
@@ -1964,17 +2221,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đặc biệt là các tập phim mơ hồ. Atropine hoạt động bằng cách đầu độc dây thần kinh phế vị, vì vậy nó chỉ có hiệu quả đối với bệnh tim chậm qua trung gian là trương lực phế vị dư thừa."
+     "text": "Đặc biệt là các cơn nhịp chậm do phản xạ phế vị. Atropine ức chế tác dụng của dây thần kinh phế vị nên chỉ hiệu quả khi nhịp chậm do tăng trương lực phế vị quá mức."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Atropine có thể dự đoán sẽ thất bại trong trường hợp block AV độ cao."
+     "text": "Có thể dự đoán atropine sẽ không hiệu quả trong blốc nhĩ thất cao độ."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Atropine thường kém hiệu quả hơn ở những bệnh nhân cao tuổi, những người có xu hướng có trương lực phế vị ít nghỉ ngơi hơn. (Paw & Shulman 2025)"
+     "text": "Atropine thường kém hiệu quả hơn ở người cao tuổi vì trương lực phế vị lúc nghỉ của họ thường thấp hơn. (Paw & Shulman 2025)"
     },
     {
      "kind": "li",
@@ -1983,7 +2240,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Organophosphate và độc thần kinh."
+     "text": "Ngộ độc phospho hữu cơ và tác nhân độc thần kinh."
     },
     {
      "kind": "li",
@@ -2006,7 +2263,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ở liều thấp, atropine có thể gây ra nhịp tim chậm nghịch lý. (15114081, 25634857, 16115264, 12734175) Cơ chế này không rõ ràng, nhưng nó có thể liên quan đến sự ức chế các thụ thể M1 trước synap, có liên quan đến một vòng phản hồi tiêu cực điều chỉnh trương lực phế vị. (Goldfrank 10e)"
+     "text": "Ở liều thấp, atropine có thể gây ra nhịp tim chậm nghịch lý. (15114081, 25634857, 16115264, 12734175) Cơ chế này không rõ ràng, nhưng nó có thể liên quan đến sự ức chế các thụ thể M1 trước synap, có liên quan đến một vòng phản hồi tiêu cực điều chỉnh trương lực phế vị. (Goldfrank 10e)",
+     "pmids": [
+      "15114081",
+      "25634857",
+      "16115264",
+      "12734175"
+     ]
     },
     {
      "kind": "li",
@@ -2017,18 +2280,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lặp lại 1 mg PRN q3-5 phút.",
+     "text": "Nếu cần, lặp lại liều 1 mg mỗi 3–5 phút.",
      "compare": "Repeat 1 mg PRN q3-5 minutes."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều tích lũy tối đa là 3 mg (tại thời điểm đó dây thần kinh lang thang bị nhiễm độc, vì vậy cho thêm atropine sẽ không giúp ích gì).",
+     "text": "Tổng liều tối đa là 3 mg (lúc này tác dụng của dây thần kinh phế vị đã bị phong bế nên thêm atropine cũng không có lợi).",
      "compare": "Max cumulative dose is 3 mg (at which point the vagal nerve is poisoned, so giving more atropine won’t help)."
     },
     {
      "kind": "li",
-     "text": "Gây mê trước khi dùng thuốc:"
+     "text": "Tiền mê"
     },
     {
      "kind": "li",
@@ -2054,23 +2317,23 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều ban đầu: 1-5 mg IV/IM tùy thuộc vào mức độ nghiêm trọng (ví dụ, 3-5 mg cho bất tỉnh).",
+     "text": "Liều ban đầu 1–5 mg tiêm tĩnh mạch hoặc tiêm bắp (IV/IM) tùy mức độ nặng (ví dụ 3–5 mg nếu bệnh nhân bất tỉnh).",
      "compare": "Initial dose: 1-5 mg IV/IM depending on severity (e.g., 3-5 mg for unconsciousness)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng gấp đôi liều và lặp lại mỗi 5 phút cho đến khi kiểm soát được các triệu chứng muscarinic (nghĩa là độ phân giải của ong giết người: Double Tiêu chảy phế quản, Co thắt phế quản và Double Nhịp tim chậm). Mục tiêu điều trị có thể bao gồm:"
+     "text": "Tăng gấp đôi liều và lặp lại mỗi 5 phút cho đến khi kiểm soát được các triệu chứng muscarinic, tức hết ba biểu hiện nguy hiểm gồm tăng tiết dịch phế quản, co thắt phế quản và nhịp tim chậm. Có thể đặt các mục tiêu điều trị sau."
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nhân sự > 80 b/m với SBP > 80 mm."
+     "text": "Nhịp tim (HR) >80 lần/phút và huyết áp tâm thu (SBP) >80 mm."
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Phổi sạch."
+     "text": "Nghe phổi không còn ran."
     },
     {
      "kind": "li",
@@ -2210,7 +2473,7 @@
     },
     {
      "kind": "li",
-     "text": "Ileus, megacolon độc hại, hoặc suy giảm nhu động đường tiêu hóa."
+     "text": "Liệt ruột, phình đại tràng nhiễm độc hoặc giảm nhu động đường tiêu hóa."
     },
     {
      "kind": "li",
@@ -2222,7 +2485,7 @@
     },
     {
      "kind": "li",
-     "text": "Kali clorua trong chất nền sáp: Quá trình chuyển hóa GI chậm có thể làm tăng nguy cơ loét đường tiêu hóa."
+     "text": "Với kali clorua dạng viên nền sáp, thời gian vận chuyển qua đường tiêu hóa kéo dài có thể làm tăng nguy cơ loét đường tiêu hóa."
     },
     {
      "kind": "li",
@@ -2250,11 +2513,11 @@
     },
     {
      "kind": "li",
-     "text": "Mydriasis (mờ mắt, sợ ánh sáng, kết tủa của bệnh tăng nhãn áp góc đóng cấp tính)."
+     "text": "Giãn đồng tử (nhìn mờ, sợ ánh sáng, có thể khởi phát cơn glôcôm góc đóng cấp)."
     },
     {
      "kind": "li",
-     "text": "Tăng thân nhiệt do ứ nước."
+     "text": "Tăng thân nhiệt do mất khả năng tiết mồ hôi."
     },
     {
      "kind": "li",
@@ -2279,11 +2542,14 @@
     },
     {
      "kind": "li",
-     "text": "Glycopyrrolate có khả năng chống bệnh sán lá gan lớn hơn atropine."
+     "text": "Glycopyrrolate ức chế tiết nước bọt mạnh hơn atropine."
     },
     {
      "kind": "li",
-     "text": "Glycopyrrolate gây ra sự gia tăng nhịp tim nhỏ hơn so với atropine. (7469088)"
+     "text": "Glycopyrrolate gây ra sự gia tăng nhịp tim nhỏ hơn so với atropine. (7469088)",
+     "pmids": [
+      "7469088"
+     ]
     },
     {
      "kind": "s",
@@ -2291,11 +2557,11 @@
     },
     {
      "kind": "li",
-     "text": "[1] Giảm tiết (salivary và tracheobronchial tiết)."
+     "text": "[1] Giảm tiết nước bọt và dịch tiết khí phế quản."
     },
     {
      "kind": "li",
-     "text": "[2] Nhịp tim chậm: Glycopyrrolate dường như ít hiệu quả hơn trong điều trị nhịp tim chậm nhưng có thể có tác dụng phụ vượt trội so với atropine."
+     "text": "[2] Glycopyrrolate có vẻ kém hiệu quả hơn atropine trong điều trị nhịp chậm, nhưng có thể có ưu thế về tác dụng không mong muốn."
     },
     {
      "kind": "li",
@@ -2304,7 +2570,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Glycopyrrolate toàn thân gây giãn phế quản thông qua phong tỏa các thụ thể acetylcholine muscarinic M3. Glycopyrrolate đường tĩnh mạch đã được chứng minh là có đặc tính giãn phế quản ở liều thường được sử dụng. (7469088)"
+     "text": "Glycopyrrolate toàn thân gây giãn phế quản thông qua phong tỏa các thụ thể acetylcholine muscarinic M3. Glycopyrrolate đường tĩnh mạch đã được chứng minh là có đặc tính giãn phế quản ở liều thường được sử dụng. (7469088)",
+     "pmids": [
+      "7469088"
+     ]
     },
     {
      "kind": "li",
@@ -2338,12 +2607,12 @@
     },
     {
      "kind": "li",
-     "text": "Chống bệnh sán lá gan lớn:"
+     "text": "Giảm tiết nước bọt"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Miệng:"
+     "text": "Đường uống"
     },
     {
      "kind": "li",
@@ -2376,7 +2645,7 @@
     },
     {
      "kind": "li",
-     "text": "Bổ sung cho ketamine liều cao trong hen suyễn (giãn phế quản & chống phế quản):"
+     "text": "Phối hợp với ketamine liều cao trong hen phế quản (để giãn phế quản và giảm tăng tiết dịch phế quản)"
     },
     {
      "kind": "li",
@@ -2387,7 +2656,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều lượng không được xác định rõ. (7469088)"
+     "text": "Liều lượng không được xác định rõ. (7469088)",
+     "pmids": [
+      "7469088"
+     ]
     },
     {
      "kind": "li",
@@ -2458,7 +2730,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sinh khả dụng đường uống kém (~ 3%) do sự hấp thu đường tiêu hóa hạn chế (phản ánh tính ưa ẩm giảm của nó so với atropine). Một bữa ăn nhiều chất béo có thể làm giảm sinh khả dụng đường uống ~ 75%. (30905688)"
+     "text": "Sinh khả dụng đường uống thấp (khoảng 3%) do hấp thu hạn chế qua đường tiêu hóa, phản ánh tính ưa lipid thấp hơn atropine. Bữa ăn nhiều chất béo có thể làm giảm sinh khả dụng đường uống khoảng 75%. (30905688)",
+     "pmids": [
+      "30905688"
+     ]
     },
     {
      "kind": "li",
@@ -2501,7 +2776,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Con đường chính: este trong máu thủy phân glycopyrrolate thành một chất chuyển hóa không hoạt động."
+     "text": "Con đường chính là các esterase trong máu thủy phân glycopyrrolate thành chất chuyển hóa không hoạt tính."
     },
     {
      "kind": "li",
@@ -2524,7 +2799,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhiều nguồn trích dẫn thời gian bán hủy ~ 0,8 giờ (50 phút) sau khi tiêm tĩnh mạch. Tuy nhiên, mức độ có thể giảm theo nhiều cách. Thời gian bán hủy cuối cùng có thể dài hơn (ví dụ: 2,8 giờ sau khi uống hoặc 6 giờ sau khi tiêm tĩnh mạch). (30905688)"
+     "text": "Nhiều nguồn trích dẫn thời gian bán hủy ~ 0,8 giờ (50 phút) sau khi tiêm tĩnh mạch. Tuy nhiên, mức độ có thể giảm theo nhiều cách. Thời gian bán hủy cuối cùng có thể dài hơn (ví dụ: 2,8 giờ sau khi uống hoặc 6 giờ sau khi tiêm tĩnh mạch). (30905688)",
+     "pmids": [
+      "30905688"
+     ]
     },
     {
      "kind": "li",
@@ -2537,11 +2815,17 @@
     },
     {
      "kind": "li",
-     "text": "Glycopyrrolate là một chất đối kháng có ái lực cao ở cả năm phân nhóm thụ thể acetylcholine muscarinic (M 1 - M 5). (30905688)"
+     "text": "Glycopyrrolate là một chất đối kháng có ái lực cao ở cả năm phân nhóm thụ thể acetylcholine muscarinic (M 1 - M 5). (30905688)",
+     "pmids": [
+      "30905688"
+     ]
     },
     {
      "kind": "li",
-     "text": "Glycopyrrolate được chọn lọc động học gấp 10 lần đối với các thụ thể M3 so với M2 (có thể làm nền tảng cho hoạt động của nó như một thuốc chống loạn thần và thuốc giãn phế quản). (30905688)"
+     "text": "Về động học, glycopyrrolate chọn lọc trên thụ thể M3 gấp 10 lần so với M2. Điều này có thể giải thích tác dụng giảm tiết nước bọt và giãn phế quản của thuốc. (30905688)",
+     "pmids": [
+      "30905688"
+     ]
     },
     {
      "kind": "li",
@@ -2584,11 +2868,20 @@
     },
     {
      "kind": "li",
-     "text": "Không giống như atropine, epinephrine kích thích toàn bộ cơ tim. Điều này cung cấp epinephrine với phổ hiệu quả rộng hơn cho các cơ chế khác nhau của nhịp tim chậm. (18701603)"
+     "text": "Không giống như atropine, epinephrine kích thích toàn bộ cơ tim. Điều này cung cấp epinephrine với phổ hiệu quả rộng hơn cho các cơ chế khác nhau của nhịp tim chậm. (18701603)",
+     "pmids": [
+      "18701603"
+     ]
     },
     {
      "kind": "li",
-     "text": "Có thể truyền epinephrine an toàn qua đường tĩnh mạch ngoại vi (không cần đặt ống thông tĩnh mạch trung tâm)."
+     "text": "Có thể truyền epinephrine an toàn qua đường tĩnh mạch ngoại vi (không cần đặt ống thông tĩnh mạch trung tâm).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/phenylephrine-epinephrine-central-access/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2596,18 +2889,18 @@
     },
     {
      "kind": "li",
-     "text": "Cầu chì cho bệnh nhân ngừng tuần hoàn:"
+     "text": "Dùng từng liều bolus cho bệnh nhân sắp ngừng tuần hoàn"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với bệnh nhân sắp ngừng tim, bolus với liều ~ 20-50 mcg epinephrine.",
+     "text": "Khi bệnh nhân sắp ngừng tim, tiêm bolus epinephrine với liều khoảng 20–50 mcg mỗi lần.",
      "compare": "For patient on verge of a cardiac arrest, bolus with doses of ~20-50 mcg epinephrine."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các chốt sẽ ổn định bệnh nhân trong vài phút, nhưng đây chỉ là cầu nối tạm thời để truyền epinephrine."
+     "text": "Các liều bolus giúp ổn định bệnh nhân trong vài phút, nhưng chỉ là biện pháp tạm thời trong lúc chuẩn bị truyền epinephrine liên tục."
     },
     {
      "kind": "li",
@@ -2616,7 +2909,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều thông thường là 2-10 mcg/phút (nhưng không có giới hạn trên cứng ở bệnh nhân bị rơi).",
+     "text": "Liều thường dùng là 2–10 mcg/phút (không có giới hạn trên cố định khi bệnh nhân đang suy sụp tuần hoàn).",
      "compare": "The usual dose is 2-10 mcg/min (but there is no hard upper limit in a crashing patient)."
     },
     {
@@ -2632,7 +2925,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "a) Nếu bạn có quyền truy cập ngay vào các túi epinephrine trộn sẵn, hãy biết cách sử dụng chúng (biết nồng độ của chúng và cần bao nhiêu ml để cung cấp epinephrine liều đẩy)."
+     "text": "a) Nếu có sẵn túi epinephrine pha sẵn, cần nắm rõ cách sử dụng, nồng độ và số ml cần rút cho một liều tiêm nhanh epinephrine."
     },
     {
      "kind": "li",
@@ -2641,11 +2934,20 @@
     },
     {
      "kind": "s",
-     "text": "\"nhỏ giọt epi bẩn\""
+     "text": "Phương pháp pha nhanh dung dịch truyền epinephrine (“dirty epi drip”)"
     },
     {
      "kind": "p",
-     "text": "Trộn một túi epinephrine rất dễ. Phương pháp này thường được gọi là 'tiêm epi bẩn', nhưng nếu được thực hiện đúng cách thì đây là cách an toàn và chính xác để truyền epinephrine."
+     "text": "Pha một túi epinephrine khá đơn giản. Kỹ thuật thường gọi là “dirty epi drip” này cho phép truyền epinephrine an toàn và chính xác nếu thực hiện đúng cách.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/epigttmixing.jpg?resize=500%2C383&ssl=1",
+       "number": 7,
+       "width": 500,
+       "height": 383
+      }
+     ]
     },
     {
      "kind": "s",
@@ -2653,12 +2955,12 @@
     },
     {
      "kind": "li",
-     "text": "Tiêm 1 mg epinephrine vào một túi nước muối sinh lý bình thường. Một miligam epinephrine có thể thu được từ toàn bộ ống tiêm epinephrine tim (1:10.000) hoặc toàn bộ lọ epinephrine tiêm bắp (1:1000).",
+     "text": "Bơm 1 mg epinephrine vào một túi nước muối sinh lý dung tích một lít. Có thể lấy một miligam epinephrine từ toàn bộ một bơm tiêm epinephrine dùng trong hồi sức tim (1:10.000) hoặc toàn bộ một lọ epinephrine dùng để tiêm bắp (1:1000).",
      "compare": "Inject 1 mg of epinephrine into a liter bag of normal saline. One milligram of epinephrine can be obtained either from an entire syringe of cardiac epinephrine (1:10,000) or an entire vial of IM epinephrine (1:1000)."
     },
     {
      "kind": "li",
-     "text": "Vắt xung quanh túi để trộn đều."
+     "text": "Bóp nhẹ túi ở nhiều vị trí để trộn đều dung dịch."
     },
     {
      "kind": "li",
@@ -2666,11 +2968,11 @@
     },
     {
      "kind": "s",
-     "text": "Bước #2: đẩy epinephrine liều"
+     "text": "Bước 2. Tiêm nhanh từng liều epinephrine"
     },
     {
      "kind": "li",
-     "text": "Đối với bệnh nhân bị mắc kẹt quanh khớp, bạn sẽ cần truyền epinephrine cho đến khi bệnh nhân ổn định."
+     "text": "Khi bệnh nhân sắp ngừng tuần hoàn, tiêm từng liều bolus nhỏ epinephrine cho đến khi bệnh nhân ổn định."
     },
     {
      "kind": "li",
@@ -2679,17 +2981,17 @@
     },
     {
      "kind": "li",
-     "text": "Bolus bệnh nhân với 20 ml dung dịch này, sẽ cung cấp một bolus 20 mcg epinephrine.",
+     "text": "Tiêm bolus 20 ml dung dịch này, tương ứng với 20 mcg epinephrine.",
      "compare": "Bolus the patient with 20 ml of this solution, which will deliver a bolus of 20 mcg epinephrine."
     },
     {
      "kind": "li",
-     "text": "Đổ đầy ống tiêm 20 ml và lặp lại nếu cần.",
+     "text": "Hút đầy lại bơm tiêm 20 ml và lặp lại nếu cần.",
      "compare": "Refill your 20 ml syringe and repeat as needed."
     },
     {
      "kind": "li",
-     "text": "Ép liều epinephrine là một giải pháp tạm thời. Ngay khi bệnh nhân ổn định, bắt đầu truyền epinephrine."
+     "text": "Tiêm nhanh từng liều epinephrine chỉ là biện pháp tạm thời. Ngay khi bệnh nhân ổn định, bắt đầu truyền epinephrine liên tục."
     },
     {
      "kind": "s",
@@ -2697,7 +2999,7 @@
     },
     {
      "kind": "li",
-     "text": "Gắn túi epinephrine vào bơm tiêm truyền và điều chỉnh tốc độ. Ví dụ:"
+     "text": "Nối túi epinephrine với máy truyền dịch và cài đặt tốc độ truyền. Ví dụ như sau."
     },
     {
      "kind": "li",
@@ -2719,29 +3021,31 @@
     },
     {
      "kind": "s",
-     "text": "lợi thế của chiến lược bolus & nhỏ giọt \"epi bẩn\":"
+     "text": "Ưu điểm của chiến lược dùng dung dịch epinephrine pha nhanh để tiêm bolus và truyền liên tục"
     },
     {
      "kind": "li",
-     "text": "Điều này là tương đối ngu-bằng chứng. Miễn là bạn trộn đều và dán nhãn túi, sẽ khá khó để mắc lỗi định lượng:",
+     "text": "Theo tác giả, phương pháp này ít nguy cơ sai sót về liều nếu trộn đều dung dịch và dán nhãn túi.",
      "compare": "This is relatively idiot-proof. As long as you mix well and label the bag, it should be pretty difficult to make dosing errors:"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bất kể bạn sử dụng loại epinephrine nào, bạn cũng sẽ ổn (1:1.000 hoặc 1-10.000 đều có tác dụng)."
+     "text": "Có thể dùng một trong hai dạng epinephrine để pha (1:1.000 hoặc 1:10.000)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Về mặt vật lý, không thể tiêm một liều epinephrine gây chết người sau khi nó được pha loãng thành 1 mcg/ml (bạn sẽ cần một ống tiêm > 100 ml, không tồn tại).",
-     "compare": "It’s physically impossible to bolus a lethal dose of epinephrine after it’s been diluted to 1 mcg/ml (you would need a >100 ml syringe, which doesn’t exist)."
+     "text": "Theo tác giả, khi đã pha loãng epinephrine đến 1 mcg/ml thì không thể tiêm bolus một liều gây tử vong vì sẽ cần một bơm tiêm >100 ml, loại mà tác giả cho là không có.",
+     "compare": "It’s physically impossible to bolus a lethal dose of epinephrine after it’s been diluted to 1 mcg/ml (you would need a >100 ml syringe, which doesn’t exist).",
+     "caution": "Nhận định của tác giả không bảo đảm an toàn khi dùng epinephrine. Tốc độ truyền thực tế có thể thay đổi. Không suy ra rằng tiêm nhanh hoặc mở tối đa đường truyền là an toàn."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ngay cả khi bạn chạy túi epinephrine mở rộng, bạn sẽ chỉ cung cấp khoảng ~ 30 mcg/phút epinephrine - vì vậy một lần nữa, về cơ bản không thể cung cấp một liều epinephrine cao.",
-     "compare": "Even if you run the epinephrine bag in wide open, you would only be delivering about ~30 mcg/min of epinephrine – so again, it’s basically impossible to deliver a lethally high epinephrine dose."
+     "text": "Tác giả ước tính rằng ngay cả khi mở hết khóa dây truyền, tốc độ đưa epinephrine vào cũng chỉ khoảng 30 mcg/phút nên hầu như không thể truyền liều cao đến mức gây tử vong.",
+     "compare": "Even if you run the epinephrine bag in wide open, you would only be delivering about ~30 mcg/min of epinephrine – so again, it’s basically impossible to deliver a lethally high epinephrine dose.",
+     "caution": "Nhận định của tác giả không bảo đảm an toàn khi dùng epinephrine. Tốc độ truyền thực tế có thể thay đổi. Không suy ra rằng tiêm nhanh hoặc mở tối đa đường truyền là an toàn."
     },
     {
      "kind": "li",
@@ -2759,7 +3063,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một lọ epinephrine có thể được sử dụng cho cả đẩy và nhỏ giọt, do đó bảo tồn thuốc."
+     "text": "Có thể dùng cùng một lọ epinephrine cho cả tiêm bolus lẫn truyền liên tục, nhờ đó tiết kiệm thuốc."
     }
    ],
    "figure": true
@@ -2791,11 +3095,11 @@
     },
     {
      "kind": "li",
-     "text": "Chặn kênh canxi."
+     "text": "Ngộ độc thuốc chẹn kênh calci."
     },
     {
      "kind": "li",
-     "text": "Beta-blocker (có thể)."
+     "text": "Có thể đáp ứng trong ngộ độc thuốc chẹn beta."
     },
     {
      "kind": "s",
@@ -2804,11 +3108,11 @@
     },
     {
      "kind": "li",
-     "text": "Nhịp tim chậm không rõ nguyên nhân: Thử một viên canxi (1 gram canxi clorua hoặc 3 gram canxi gluconat)."
+     "text": "Nếu chưa rõ nguyên nhân nhịp chậm, thử dùng một liều calci đường tĩnh mạch (1 g calci clorua hoặc 3 g calci gluconat)."
     },
     {
      "kind": "li",
-     "text": "Tăng kali máu đã biết hoặc nghi ngờ: Bắt đầu với 1 gram canxi clorua hoặc 3 gram canxi gluconat. Nếu không hiệu quả và bệnh nhân không ổn định nguy hiểm, hãy xem xét bổ sung canxi. Chưa rõ liều canxi tối đa trong tình huống này. Theo dõi hóa học tại giường bằng iSTAT có thể hữu ích ở đây, chụp tăng canxi máu vừa phải (ví dụ, mức canxi ion hóa 2-3 mM)."
+     "text": "Khi đã xác định hoặc nghi ngờ tăng kali máu, bắt đầu bằng 1 g calci clorua hoặc 3 g calci gluconat. Nếu không hiệu quả và bệnh nhân vẫn bất ổn nghiêm trọng, cân nhắc bổ sung calci. Chưa rõ liều calci tối đa trong tình huống này. Có thể theo dõi sinh hóa tại giường bằng iSTAT, hướng tới tăng calci máu mức vừa (ví dụ nồng độ calci ion hóa 2–3 mM)."
     }
    ]
   },
@@ -2854,7 +3158,13 @@
     },
     {
      "kind": "li",
-     "text": "Những hạn chế chính của isoproterenol là hậu cần. Isoproterenol là cực kỳ đắt tiền ở Hoa Kỳ (một truyền có thể có giá vài ngàn đô la). Nhiều bệnh viện không có nó. Ngay cả khi bệnh viện của bạn có nó, thường sẽ mất thời gian để lấy nó từ hiệu thuốc."
+     "text": "Những hạn chế chính của isoproterenol là hậu cần. Isoproterenol là cực kỳ đắt tiền ở Hoa Kỳ (một truyền có thể có giá vài ngàn đô la). Nhiều bệnh viện không có nó. Ngay cả khi bệnh viện của bạn có nó, thường sẽ mất thời gian để lấy nó từ hiệu thuốc.",
+     "resources": [
+      [
+       "empharmd.blogspot.com",
+       "https://empharmd.blogspot.com/2016/08/is-it-time-to-ditch-isoproterenol-for.html"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2892,15 +3202,21 @@
     },
     {
      "kind": "s",
-     "text": "liệu pháp độc tính tiên tiến"
+     "text": "Điều trị chuyên sâu trong ngộ độc"
     },
     {
      "kind": "li",
-     "text": "Gây tê cục bộ Độc tính toàn thân (LAST)",
+     "text": "Ngộ độc toàn thân do thuốc tê (LAST)",
      "links": [
       [
        "last",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/last/#top"
       ]
      ]
     },
@@ -2912,15 +3228,21 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều trị tiền tuyến là nội dịch."
+     "text": "Điều trị đầu tay là nhũ tương lipid Intralipid."
     },
     {
      "kind": "li",
-     "text": "Beta-blocker và/hoặc canxi-kênh chặn độc tính",
+     "text": "Ngộ độc thuốc chẹn beta và/hoặc thuốc chẹn kênh calci",
      "links": [
       [
        "ccb-2",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ccb/#top"
       ]
      ]
     },
@@ -2961,19 +3283,31 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Tạo nhịp qua da thường là chiến lược nhanh nhất để tăng nhịp tim. Ngay cả khi nó không bắt được, sự khó chịu có thể đủ để kích hoạt phản ứng cảm thông giúp bệnh nhân sống sót. Dù bằng cách nào, đây là một biện pháp tạm thời cho đến khi ổn định dứt khoát hơn là có thể (ví dụ, tạo nhịp qua tĩnh mạch)."
+     "text": "Tạo nhịp qua da thường là cách nhanh nhất để tăng nhịp tim. Ngay cả khi không bắt được nhịp, cảm giác khó chịu cũng có thể đủ để kích hoạt đáp ứng giao cảm giúp duy trì sự sống. Dù vậy, đây chỉ là biện pháp tạm thời cho đến khi có thể ổn định bệnh nhân bằng biện pháp lâu dài hơn (ví dụ tạo nhịp qua đường tĩnh mạch)."
     },
     {
      "kind": "s",
-     "text": "cấu hình pad"
+     "text": "Vị trí đặt điện cực",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/padplacement.jpg?resize=400%2C145&ssl=1",
+       "number": 8,
+       "width": 400,
+       "height": 145
+      }
+     ]
     },
     {
      "kind": "li",
-     "text": "Không khí là chất dẫn điện kém, vì vậy đặt miếng đệm nằm trên phổi là một chiến lược kém."
+     "text": "Không khí dẫn điện kém nên tránh đặt các bản điện cực ở vùng chiếu của phổi."
     },
     {
      "kind": "li",
-     "text": "Vị trí đệm trước sau có thể được ưu tiên (hình trên) (26849986)"
+     "text": "Có thể ưu tiên cách đặt điện cực trước–sau (hình trên). (26849986)",
+     "pmids": [
+      "26849986"
+     ]
     },
     {
      "kind": "li",
@@ -2982,32 +3316,44 @@
     },
     {
      "kind": "s",
-     "text": "hiện tại"
+     "text": "Cường độ dòng điện"
     },
     {
      "kind": "li",
-     "text": "Nếu bệnh nhân đang ngất xỉu, hãy bắt đầu ở dòng điện cực đại và giảm dần sau khi bệnh nhân đã ổn định."
+     "text": "Nếu bệnh nhân đang suy sụp tuần hoàn, bắt đầu ở cường độ dòng điện tối đa rồi giảm dần khi bệnh nhân đã ổn định."
     },
     {
      "kind": "li",
-     "text": "Nếu bệnh nhân ổn, hãy bắt đầu với liều thấp và tăng dần."
+     "text": "Nếu tình trạng bệnh nhân còn ổn, khởi đầu với cường độ dòng điện thấp rồi tăng dần."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu bệnh nhân ổn, thì bạn sẽ không thực sự muốn tạo nhịp qua da. Tuy nhiên, có thể hữu ích để xác định xem bệnh nhân có đáp ứng với tạo nhịp qua da hay không. Chứng minh rằng tạo nhịp qua da sẽ bắt tim có thể giúp bạn quyết định xem có cần đặt máy tạo nhịp qua tĩnh mạch ở bệnh nhân biên giới hay không."
+     "text": "Nếu bệnh nhân ổn định thì thường không cần tạo nhịp qua da. Tuy nhiên, có thể hữu ích khi xác định xem bệnh nhân có đáp ứng với tạo nhịp qua da hay không. Xác nhận tạo nhịp qua da bắt được nhịp có thể giúp quyết định có cần đặt điện cực tạo nhịp qua tĩnh mạch khi tình trạng bệnh nhân ở mức ranh giới hay không."
     },
     {
      "kind": "li",
-     "text": "Tiếp tục đi lại ở 10-20 mA trên năng lượng tối thiểu cần thiết để bắt."
+     "text": "Duy trì tạo nhịp với cường độ dòng điện cao hơn ngưỡng bắt nhịp tối thiểu 10–20 mA."
     },
     {
      "kind": "li",
-     "text": "Thông thường ~ 40-80 mA cần thiết để đạt được chụp (có thể nhiều hơn trong bệnh béo phì hoặc bệnh phổi tắc nghẽn). (24044868)"
+     "text": "Thường cần khoảng 40–80 mA để bắt được nhịp (có thể cần cao hơn nếu bệnh nhân béo phì hoặc mắc bệnh phổi tắc nghẽn). (24044868)",
+     "pmids": [
+      "24044868"
+     ]
     },
     {
      "kind": "s",
-     "text": "Cảnh giác với hiện tượng tạo nhịp giả"
+     "text": "Cảnh giác với hiện tượng tạo nhịp giả",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/failcapture.jpg?resize=750%2C241&ssl=1",
+       "number": 9,
+       "width": 750,
+       "height": 241
+      }
+     ]
     },
     {
      "kind": "li",
@@ -3015,27 +3361,27 @@
     },
     {
      "kind": "li",
-     "text": "Luôn xác nhận máy tạo nhịp đang được bắt thông qua một trong các phương pháp sau:"
+     "text": "Luôn xác nhận tạo nhịp bắt được cơ tim bằng một trong các phương pháp sau."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dạng sóng đo độ bão hòa oxy trong máu cho thấy một xung phù hợp với máy tạo nhịp tim (hình trên)."
+     "text": "Dạng sóng mạch trên máy đo độ bão hòa oxy cho thấy mạch trùng với nhịp máy tạo nhịp (hình trên)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Siêu âm tim tại giường xác nhận co cơ tim với nhịp tim."
+     "text": "Siêu âm tim tại giường xác nhận cơ tim co bóp theo nhịp kích thích."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mạch, tốt nhất là cách xa ngực (ví dụ, mạch đùi hoặc chân sau - để tránh bị đánh lừa bởi sự co giật của cơ ngực).",
+     "text": "Bắt mạch, ưu tiên vị trí xa ngực (ví dụ động mạch đùi hoặc động mạch mu chân để tránh nhầm với co giật cơ thành ngực).",
      "compare": "Pulse, preferably far away from the chest (e.g., femoral pulse or dorsalis pedis – to avoid being fooled by twitching of the chest musculature)."
     },
     {
      "kind": "s",
-     "text": "Giảm đau/giảm đau?"
+     "text": "Giảm đau và an thần?"
     },
     {
      "kind": "li",
@@ -3043,7 +3389,7 @@
     },
     {
      "kind": "li",
-     "text": "An thần sâu và đặt nội khí quản để cho phép dung nạp nhịp qua da là một cách tiếp cận phổ biến, nhưng có lẽ không phải là tốt nhất. Sự bất ổn định gây ra bởi thuốc an thần và đặt nội khí quản có thể lớn hơn lợi ích từ việc tạo nhịp qua da. Ngoài ra, nếu bệnh nhân bị tăng áp lực trên máy thở, về mặt lý thuyết có thể dẫn đến mất khả năng bắt giữ bởi vết loét qua da."
+     "text": "An thần sâu và đặt nội khí quản để bệnh nhân dung nạp tạo nhịp qua da là cách làm phổ biến nhưng có thể chưa tối ưu. Tình trạng bất ổn do an thần và đặt nội khí quản có thể lấn át lợi ích của tạo nhịp qua da. Ngoài ra, về lý thuyết, phổi căng phồng quá mức khi thở máy có thể khiến máy tạo nhịp qua da mất bắt nhịp."
     }
    ],
    "figure": true
@@ -3055,7 +3401,10 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Tạo nhịp qua tĩnh mạch là chiến lược xâm lấn nhiều nhất, nhưng cũng hiệu quả nhất (với tỷ lệ thành công > 95%). (17212976) Chỉ định là khoảng như sau:"
+     "text": "Tạo nhịp qua tĩnh mạch là chiến lược xâm lấn nhiều nhất, nhưng cũng hiệu quả nhất (với tỷ lệ thành công > 95%). (17212976) Chỉ định là khoảng như sau:",
+     "pmids": [
+      "17212976"
+     ]
     },
     {
      "kind": "li",
@@ -3063,28 +3412,28 @@
     },
     {
      "kind": "li",
-     "text": "Block nhĩ thất độ cao khiến bệnh nhân có nguy cơ suy giảm liên tục (ví dụ Mobitz II, block tim độ ba với nhịp thoát phức tạp rộng)."
+     "text": "Blốc nhĩ thất cao độ khiến bệnh nhân tiếp tục có nguy cơ diễn tiến xấu (ví dụ Mobitz II, blốc nhĩ thất độ ba với nhịp thoát QRS rộng)."
     },
     {
      "kind": "s",
-     "text": "có một bộ, biết bộ của bạn, yêu bộ của bạn"
+     "text": "Chuẩn bị sẵn và nắm vững cách dùng bộ dụng cụ tạo nhịp"
     },
     {
      "kind": "li",
-     "text": "Đơn vị này nên có mọi thứ cần thiết cho một vết loét truyền tĩnh mạch ở một vị trí cụ thể (ví dụ: một hộp lớn hoặc ngăn kéo trong xe hồi sức). Điều này sẽ bao gồm máy tạo nhịp qua tĩnh mạch, vỏ tĩnh mạch, máy tạo nhịp, dây và chân bộ chuyển đổi."
+     "text": "Đơn vị cần tập trung toàn bộ dụng cụ tạo nhịp qua tĩnh mạch tại một vị trí cố định (ví dụ trong hộp lớn hoặc ngăn kéo xe cấp cứu), gồm điện cực tạo nhịp qua tĩnh mạch, ống mở đường tĩnh mạch, máy phát xung, các dây nối và chân cắm chuyển đổi."
     },
     {
      "kind": "li",
-     "text": "Sử dụng vỏ tĩnh mạch kích thước thích hợp cho máy tạo nhịp tim:"
+     "text": "Chọn ống mở đường tĩnh mạch đúng cỡ cho điện cực tạo nhịp."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu bạn yêu cầu một vỏ tĩnh mạch ngẫu nhiên, bạn có thể được cung cấp một vỏ bọc tiếng Pháp 8,5 được thiết kế để chứa một ống thông Swan-Ganz. Vỏ bọc này không thể được sử dụng để đặt dây máy tạo nhịp tim - nó sẽ quá lớn (dẫn đến rò rỉ máu ra khỏi vỏ bọc hoặc thuyên tắc không khí vào vỏ bọc). Vỏ bọc sẽ nhỏ hơn."
+     "text": "Nếu chỉ yêu cầu một ống mở đường tĩnh mạch bất kỳ, bạn có thể nhận được ống 8,5 French dành cho catheter Swan-Ganz. Không thể dùng ống này để đặt dây điện cực tạo nhịp vì đường kính quá lớn, có thể gây rò máu ra ngoài hoặc hút khí vào gây thuyên tắc khí. Ống mở đường cho điện cực tạo nhịp có kích thước nhỏ hơn."
     },
     {
      "kind": "li",
-     "text": "Điểm mấu chốt của quy trình này là làm quen với bộ dụng cụ đánh bóng được dự trữ trong đơn vị của bạn. Lý tưởng nhất là bộ dụng cụ không vô trùng có sẵn cho mục đích huấn luyện. Trong trường hợp khẩn cấp, bộ nhớ cơ bắp cho cách tất cả các bộ phận được lắp ráp sẽ là vô giá."
+     "text": "Điểm mấu chốt là phải quen thuộc với bộ dụng cụ tạo nhịp có tại đơn vị. Lý tưởng nhất là có sẵn bộ không vô khuẩn để thực hành. Trong cấp cứu, việc đã thuần thục các thao tác lắp ráp sẽ vô cùng hữu ích."
     },
     {
      "kind": "li",
@@ -3092,37 +3441,46 @@
     },
     {
      "kind": "s",
-     "text": "trang web chèn"
+     "text": "Vị trí đặt đường vào",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/medtronicpacer.jpg?resize=600%2C404&ssl=1",
+       "number": 10,
+       "width": 600,
+       "height": 404
+      }
+     ]
     },
     {
      "kind": "li",
-     "text": "Nói chung, các vị trí cho phép máy tạo nhịp nổi dễ dàng nhất là:"
+     "text": "Các vị trí thường giúp đưa điện cực tạo nhịp theo dòng máu vào tim dễ nhất gồm"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lựa chọn 1: Cổ bên phải (chụp thẳng vào RV)."
+     "text": "Ưu tiên 1 là tĩnh mạch cảnh trong phải (đường đi thẳng vào thất phải)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lựa chọn thứ 2: Subclavian trái (vòng cung trơn thông qua các mạch lớn hơn vào tim)."
+     "text": "Ưu tiên 2 là tĩnh mạch dưới đòn trái (đường đi cong nhẹ qua các mạch lớn vào tim)."
     },
     {
      "kind": "s",
-     "text": "dòng điện thích hợp trong khi thả nổi dây"
+     "text": "Cường độ dòng điện khi đưa dây điện cực theo dòng máu"
     },
     {
      "kind": "li",
-     "text": "Tùy thuộc vào mức độ không ổn định của bệnh nhân, có khoảng hai chiến lược để thả nổi máy tạo nhịp tạm thời:"
+     "text": "Có hai cách chính để đưa điện cực tạo nhịp tạm thời theo dòng máu, tùy mức độ bất ổn của bệnh nhân."
     },
     {
      "kind": "li",
-     "text": "Chế độ Badger mật ong: Khi bạn đang thả nổi dây, tăng dòng điện lên 20 mA. Điều này sẽ chụp tim càng nhanh càng tốt, điều này tốt hơn nếu bệnh nhân đang hấp hối tích cực. Vấn đề là việc bắt giữ có thể xảy ra trong khi dây dẫn ở tâm nhĩ, vì vậy cách tiếp cận này không phải lúc nào cũng dẫn đến vị trí lý tưởng của máy tạo nhịp tạm thời. Mục đích ở đây là ổn định bệnh nhân càng sớm càng tốt, sau đó bạn có thể nghịch máy tạo nhịp tim."
+     "text": "Khi bệnh nhân cận tử, tăng cường độ dòng điện lên 20 mA trong lúc đưa dây điện cực theo dòng máu để bắt nhịp sớm nhất có thể. Tuy nhiên, máy có thể bắt nhịp khi điện cực còn ở tâm nhĩ nên vị trí điện cực tạm thời chưa chắc tối ưu. Mục tiêu là ổn định bệnh nhân càng sớm càng tốt rồi chỉnh lại vị trí điện cực sau."
     },
     {
      "kind": "li",
-     "text": "Kỹ thuật thông thường: Đối với bệnh nhân không chết, làm nổi máy tạo nhịp với biên độ thấp hơn (ví dụ: 5 mA). Phương pháp này thường không bắt được cơ tim cho đến khi bạn đến gần cơ tim thất phải. Chiến lược này tốt hơn để tối ưu hóa vị trí lý tưởng của máy tạo nhịp tim. Sau khi đạt được đáp ứng bắt nhịp, đẩy điện cực tạo nhịp thêm vài milimét rồi xả bóng. Thao tác này thường giúp đặt điện cực ở vị trí tối ưu, áp sát thành thất phải."
+     "text": "Với kỹ thuật thông thường ở bệnh nhân chưa cận tử, đưa điện cực theo dòng máu với cường độ thấp hơn (ví dụ 5 mA). Thường chỉ bắt được nhịp khi điện cực đến gần cơ thất phải, do đó dễ tối ưu hóa vị trí điện cực hơn. Khi bắt được nhịp, đẩy điện cực thêm vài milimét rồi xả bóng để điện cực áp sát thành thất phải."
     },
     {
      "kind": "s",
@@ -3143,17 +3501,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(1) Nếu bạn đẩy dây pacer qua ~ 30 cm và không thấy nó ở tâm nhĩ phải, thì dây có thể đã đi thẳng vào tĩnh mạch chủ dưới. Làm xẹp quả bóng, kéo lại đến ~ 15 cm và thử nổi trở lại."
+     "text": "(1) Nếu đã đưa dây điện cực vào hơn khoảng 30 cm mà không thấy ở nhĩ phải thì có lẽ dây đã đi thẳng vào tĩnh mạch chủ dưới. Xả bóng, rút dây về mốc khoảng 15 cm rồi thử đưa theo dòng máu lần nữa."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(2) Siêu âm cho phép tinh chỉnh quy trình đặt. Ví dụ, khi đã đi qua van ba lá, bạn có thể đi chậm lại – bạn chỉ còn vài cm nữa là đến van ba lá."
+     "text": "(2) Siêu âm giúp tinh chỉnh thao tác đặt điện cực. Chẳng hạn, sau khi qua van ba lá có thể đẩy chậm lại vì chỉ còn vài centimét nữa là đến vị trí đích."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(3) Nếu bạn hình dung dây ở tâm thất phải nhưng bạn không bị bắt thì có thể có vấn đề với hộp pacer. Đảm bảo tất cả các dây được kết nối chính xác và cài đặt là chính xác."
+     "text": "(3) Nếu thấy điện cực ở thất phải nhưng không bắt được nhịp, có thể máy phát xung có vấn đề. Kiểm tra xem mọi dây đã được kết nối đúng và các thông số đã được cài đặt chính xác chưa."
     },
     {
      "kind": "s",
@@ -3161,16 +3519,19 @@
     },
     {
      "kind": "li",
-     "text": "Hầu hết các biến chứng liên quan đến việc đặt vỏ máy tạo nhịp tim trong tĩnh mạch (ví dụ, tràn khí màng phổi hoặc chảy máu)."
+     "text": "Hầu hết biến chứng liên quan đến việc đặt ống mở đường tĩnh mạch cho điện cực tạo nhịp (ví dụ tràn khí màng phổi hoặc chảy máu)."
     },
     {
      "kind": "li",
-     "text": "Có nguy cơ xuất huyết màng tim rất nhỏ (< 0,6%), có thể dẫn đến chèn ép There. (30543806) Nếu bệnh nhân xấu đi sau khi đặt máy tạo nhịp tạm thời qua tĩnh mạch, siêu âm nên được thực hiện để loại trừ màng ngoài tim.",
+     "text": "Có một nguy cơ rất nhỏ nhưng có thực là tràn máu màng ngoài tim (<0,6%), có thể dẫn đến chèn ép tim. (30543806) Nếu bệnh nhân diễn tiến xấu sau đặt máy tạo nhịp tạm thời qua đường tĩnh mạch, cần siêu âm để loại trừ tràn máu màng ngoài tim.",
      "links": [
       [
        "tamponade",
        ""
       ]
+     ],
+     "pmids": [
+      "30543806"
      ]
     }
    ],
@@ -3187,7 +3548,7 @@
     },
     {
      "kind": "p",
-     "text": "Bất kỳ sự cố máy tạo nhịp tim nào cũng quan trọng về mặt lâm sàng vì điều này có thể thực hiện được (tham khảo EP để sửa đổi cài đặt máy tạo nhịp tim). Lưu ý rằng thường chỉ thấy gai tạo nhịp ở một số chuyển đạo. Tập trung vào chì với gai máy tạo nhịp rõ ràng để đánh giá sự cố máy tạo nhịp."
+     "text": "Mọi sự cố máy tạo nhịp đều quan trọng về lâm sàng vì có thể can thiệp (hội chẩn chuyên khoa điện sinh lý để chỉnh cài đặt máy). Gai tạo nhịp thường không thấy ở tất cả các chuyển đạo. Khi đánh giá trục trặc, hãy tập trung vào các chuyển đạo có gai tạo nhịp rõ."
     },
     {
      "kind": "s",
@@ -3237,7 +3598,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[ii] Nhịp nhanh do cảm biến (DDD máy tạo nhịp tim là quá cảm giác hoạt động \"thận\")."
+     "text": "[ii] Nhịp nhanh do cảm biến (máy tạo nhịp DDD nhận cảm quá mức hoạt động “nhĩ”)."
     },
     {
      "kind": "li",
@@ -3272,7 +3633,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chì cách điện phá vỡ."
+     "text": "Hư hỏng lớp cách điện của dây điện cực."
     },
     {
      "kind": "li",
@@ -3295,7 +3656,7 @@
     },
     {
      "kind": "s",
-     "text": "thất bại trong việc tăng tốc độ (nhịp đập bị mất)"
+     "text": "Mất phát xung tạo nhịp (bỏ nhịp)"
     },
     {
      "kind": "li",
@@ -3308,7 +3669,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Quá mức, ví dụ như phát hiện:"
+     "text": "Nhận cảm quá mức, chẳng hạn khi máy phát hiện các tín hiệu sau"
     },
     {
      "kind": "li",
@@ -3333,7 +3694,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Gãy xương chì."
+     "text": "Gãy dây điện cực."
     },
     {
      "kind": "li",
@@ -3366,11 +3727,11 @@
     },
     {
      "kind": "s",
-     "text": "không thể chụp (spikes w/o chụp)"
+     "text": "Mất bắt nhịp (có gai tạo nhịp nhưng không gây khử cực)"
     },
     {
      "kind": "li",
-     "text": "Kết quả điện tâm đồ: Không có gì theo sau máy tạo nhịp."
+     "text": "Trên điện tâm đồ, sau gai tạo nhịp không thấy đáp ứng khử cực."
     },
     {
      "kind": "li",
@@ -3399,7 +3760,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tràn dịch màng ngoài tim. (37600212)"
+     "text": "Tràn dịch màng ngoài tim. (37600212)",
+     "pmids": [
+      "37600212"
+     ]
     },
     {
      "kind": "li",
@@ -3427,15 +3791,15 @@
     },
     {
      "kind": "s",
-     "text": "[#2/4] nhịp tim thất trái như thế nào?"
+     "text": "[#2/4] Thất trái được tạo nhịp như thế nào?"
     },
     {
      "kind": "s",
-     "text": "Tốc độ RV"
+     "text": "Tạo nhịp thất phải (RV)"
     },
     {
      "kind": "li",
-     "text": "Hình thái LBBB ở các dây chằng chi và trước vách ngăn trước dây chằng."
+     "text": "Hình ảnh blốc nhánh trái (LBBB) ở các chuyển đạo chi và các chuyển đạo trước tim vùng trước vách."
     },
     {
      "kind": "li",
@@ -3443,21 +3807,21 @@
     },
     {
      "kind": "s",
-     "text": "Tốc độ BiV (CRTD) được đề xuất bởi"
+     "text": "Các dấu hiệu gợi ý tạo nhịp hai thất (BiV, CRTD)"
     },
     {
      "kind": "li",
-     "text": "[1] Sóng Q trong Lead I và aVL (q R hoặc Q S)."
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "Tiêu cực đơn pha trong chì I (QS) là tiêu chí tốt nhất (90% nhạy và 90% đặc hiệu)."
+     "text": "[1] Sóng Q ở chuyển đạo I và aVL (qR hoặc QS)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tốc độ RV thường tạo ra sóng R trong các lead này."
+     "text": "Sóng âm một pha ở chuyển đạo I (QS) là tiêu chí tốt nhất (độ nhạy 90% và độ đặc hiệu 90%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tạo nhịp thất phải thường tạo sóng R ở các chuyển đạo này."
     },
     {
      "kind": "li",
@@ -3466,7 +3830,7 @@
     },
     {
      "kind": "li",
-     "text": "[2] Sóng R trong V1 (sóng R hoặc sóng R). (O'Keefe 2021)"
+     "text": "[2] Sóng R ở V1 (rS hoặc sóng R). (O’Keefe 2021)"
     },
     {
      "kind": "li",
@@ -3479,15 +3843,33 @@
     },
     {
      "kind": "li",
-     "text": "LAA"
+     "text": "LAA",
+     "resources": [
+      [
+       "LAA",
+       "https://emcrit.org/ibcc/p/#left_atrial_abnormality"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "RAA"
+     "text": "RAA",
+     "resources": [
+      [
+       "RAA",
+       "https://emcrit.org/ibcc/p/#right_atrial_abnormality"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Bất thường nhĩ"
+     "text": "Bất thường nhĩ",
+     "resources": [
+      [
+       "Biatrial abnormality",
+       "https://emcrit.org/ibcc/p/#biatrial_abnormality"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -3500,22 +3882,278 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(1) Bất kỳ chì nào có 1 mm STE phù hợp"
+     "text": "(1) Bất kỳ chuyển đạo nào có ST chênh lên đồng hướng 1 mm."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(2) Bất kỳ đầu nối V1-V3 nào có STD phù hợp 1 mm."
+     "text": "(2) Bất kỳ chuyển đạo nào từ V1–V3 có ST chênh xuống đồng hướng 1 mm."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(3) Bất kỳ một đầu mối nào có STE không tương thích quá mức (STE> 25% sóng S trước đó)"
+     "text": "(3) Bất kỳ chuyển đạo nào có ST chênh lên nghịch hướng quá mức (mức chênh lên >25% biên độ sóng S đứng trước)."
     },
     {
      "kind": "li",
-     "text": "Những thay đổi so với ECG trước đây cũng có thể là bài học."
+     "text": "Những thay đổi so với ECG trước đây cũng có thể là bài học.",
+     "resources": [
+      [
+       "hqmeded-ecg.blogspot.com",
+       "https://hqmeded-ecg.blogspot.com/2019/01/a-70-something-with-ventricular-paced.html"
+      ]
+     ]
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "10459592 Brady WJ, Swart G, DeBehnke DJ, Ma OJ, Aufderheide TP. The efficacy of atropine in the treatment of hemodynamically unstable bradycardia and atrioventricular block: prehospital and emergency department considerations. Resuscitation. 1999 Jun;41(1):47-55. doi: 10.1016/s0300-9572(99)00032-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10459592/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0300-9572(99)00032-5"
+    ]
+   ]
+  },
+  {
+   "text": "12734175 Maruyama K, Mochizuki N, Hara K. High-degree atrioventricular block after the administration of atropine for sinus arrest during anesthesia. Can J Anaesth. 2003 May;50(5):528-9. doi: 10.1007/BF03021079 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12734175/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/BF03021079"
+    ]
+   ]
+  },
+  {
+   "text": "15114081 Bernheim A, Fatio R, Kiowski W, Weilenmann D, Rickli H, Brunner-La Rocca HP. Atropine often results in complete atrioventricular block or sinus arrest after cardiac transplantation: an unpredictable and dose-independent phenomenon. Transplantation. 2004 Apr 27;77(8):1181-5. doi: 10.1097/01.tp.0000122416.70287.d9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15114081/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.tp.0000122416.70287.d9"
+    ]
+   ]
+  },
+  {
+   "text": "15974204 Ashworth SW, Levsky ME, Marley CT, Kang CS. Bradycardia-associated torsade de pointes and the long-QT syndromes: a case report and review of the literature. Mil Med. 2005 May;170(5):381-6. doi: 10.7205/milmed.170.5.381 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15974204/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.7205/milmed.170.5.381"
+    ]
+   ]
+  },
+  {
+   "text": "16115264 Chin KJ, Seow SC. Atrioventricular conduction block induced by low-dose atropine. Anaesthesia. 2005 Sep;60(9):935-6. doi: 10.1111/j.1365-2044.2005.04346.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16115264/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/j.1365-2044.2005.04346.x"
+    ]
+   ]
+  },
+  {
+   "text": "17212976 Sodeck GH, Domanovits H, Meron G, Rauscha F, Losert H, Thalmann M, Vlcek M, Laggner AN. Compromising bradycardia: management in the emergency department. Resuscitation. 2007 Apr;73(1):96-102. doi: 10.1016/j.resuscitation.2006.08.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17212976/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.resuscitation.2006.08.006"
+    ]
+   ]
+  },
+  {
+   "text": "18154483 Whitman CB, Schroeder WS, Ploch PJ, Raghavendran K. Efficacy of aminophylline for treatment of recurrent symptomatic bradycardia after spinal cord injury. Pharmacotherapy. 2008 Jan;28(1):131-5. doi: 10.1592/phco.28.1.131 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18154483/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1592/phco.28.1.131"
+    ]
+   ]
+  },
+  {
+   "text": "18701603 Vavetsi S, Nikolaou N, Tsarouhas K, Lymperopoulos G, Kouzanidis I, Kafantaris I, Antonakopoulos A, Tsitsimpikou C, Kandylas J. Consecutive administration of atropine and isoproterenol for the evaluation of asymptomatic sinus bradycardia. Europace. 2008 Oct;10(10):1176-81. doi: 10.1093/europace/eun211 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18701603/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/europace/eun211"
+    ]
+   ]
+  },
+  {
+   "text": "21151381 Namboodiri N. Bradycardia-induced Torsade de Pointes – An arrhythmia Less Understood. Indian Pacing Electrophysiol J. 2010 Oct 31;10(10):435-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21151381/"
+    ]
+   ]
+  },
+  {
+   "text": "24044868 Deal N. Evaluation and management of bradydysrhythmias in the emergency department. Emerg Med Pract. 2013 Sep;15(9) [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24044868/"
+    ]
+   ]
+  },
+  {
+   "text": "25456780 Cortes J, Hall B, Redden D. Profound symptomatic bradycardia requiring transvenous pacing after a single dose of tizanidine. J Emerg Med. 2015 Apr;48(4):458-60. doi: 10.1016/j.jemermed.2014.10.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25456780/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2014.10.005"
+    ]
+   ]
+  },
+  {
+   "text": "25634857 Carron M, Veronese S. Atropine sulfate for treatment of bradycardia in a patient with morbid obesity: what may happen when you least expect it. BMJ Case Rep. 2015 Jan 29;2015:bcr2014207596. doi: 10.1136/bcr-2014-207596 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25634857/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bcr-2014-207596"
+    ]
+   ]
+  },
+  {
+   "text": "26849986 Seifert PC, Yang Z, Reines HD. Crisis Management of Unstable Bradycardia in the OR. AORN J. 2016 Feb;103(2):215-23. doi: 10.1016/j.aorn.2015.12.012 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26849986/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.aorn.2015.12.012"
+    ]
+   ]
+  },
+  {
+   "text": "27484658 Wung SF. Bradyarrhythmias: Clinical Presentation, Diagnosis, and Management. Crit Care Nurs Clin North Am. 2016 Sep;28(3):297-308. doi: 10.1016/j.cnc.2016.04.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27484658/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cnc.2016.04.003"
+    ]
+   ]
+  },
+  {
+   "text": "30543806 Metkus TS, Schulman SP, Marine JE, Eid SM. Complications and Outcomes of Temporary Transvenous Pacing: An Analysis of > 360,000 Patients From the National Inpatient Sample. Chest. 2019 Apr;155(4):749-757. doi: 10.1016/j.chest.2018.11.026 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30543806/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2018.11.026"
+    ]
+   ]
+  },
+  {
+   "text": "30905688 Chabicovsky M, Winkler S, Soeberdt M, Kilic A, Masur C, Abels C. Pharmacology, toxicology and clinical safety of glycopyrrolate. Toxicol Appl Pharmacol. 2019 May 1;370:154-169. doi: 10.1016/j.taap.2019.03.016 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30905688/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.taap.2019.03.016"
+    ]
+   ]
+  },
+  {
+   "text": "31311698 Sidhu S, Marine JE. Evaluating and managing bradycardia. Trends Cardiovasc Med. 2020 Jul;30(5):265-272. doi: 10.1016/j.tcm.2019.07.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31311698/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.tcm.2019.07.001"
+    ]
+   ]
+  },
+  {
+   "text": "37235971 Ray L, Geier C, DeWitt KM. Pathophysiology and treatment of adults with arrhythmias in the emergency department, part 2: Ventricular and bradyarrhythmias. Am J Health Syst Pharm. 2023 Aug 18;80(17):1123-1136. doi: 10.1093/ajhp/zxad115 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37235971/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ajhp/zxad115"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 7469088",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7469088/"
+    ]
+   ]
+  },
+  {
+   "text": "37600212 Gillham MJ, Barr TM. Temporary epicardial pacing after cardiac surgery. BJA Educ. 2023 Sep;23(9):337-349. doi: 10.1016/j.bjae.2023.05.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37600212/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.bjae.2023.05.003"
+    ]
    ]
   }
  ]

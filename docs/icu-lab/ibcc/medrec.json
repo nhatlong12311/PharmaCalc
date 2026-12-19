@@ -144,7 +144,13 @@
     },
     {
      "kind": "li",
-     "text": "(Thảo luận thêm đằng sau lý do giữ thuốc không liên quan là ở đây.)"
+     "text": "(Thảo luận thêm đằng sau lý do giữ thuốc không liên quan là ở đây.)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/polypharmacy/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -161,7 +167,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trình kiểm tra tương tác thuốc MedScape có ở đây."
+     "text": "Trình kiểm tra tương tác thuốc MedScape có ở đây.",
+     "resources": [
+      [
+       "reference.medscape.com",
+       "https://reference.medscape.com/drug-interactionchecker"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -269,7 +281,8 @@
     },
     {
      "kind": "s",
-     "text": "hầu hết các thuốc hạ huyết áp khác"
+     "text": "Hầu hết các thuốc hạ huyết áp khác",
+     "compare": "most other antihypertensives"
     },
     {
      "kind": "li",
@@ -277,7 +290,8 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc chẹn kênh canxi Dihydropyridine (ví dụ, amlodipine, nifedipine giải phóng kéo dài) thường có thể được tiếp tục. Đây là một trong những thuốc hạ huyết áp lành tính hơn."
+     "text": "Thường có thể tiếp tục dùng thuốc chẹn kênh calci nhóm dihydropyridine (ví dụ, amlodipine, nifedipine giải phóng kéo dài). Đây là những thuốc hạ huyết áp tương đối an toàn.",
+     "compare": "Dihydropyridine calcium channel blockers (e.g., amlodipine, nifedipine extended release) can often be continued. These are among the more benign antihypertensives."
     },
     {
      "kind": "li",
@@ -417,6 +431,12 @@
        "reverse",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/reverse/#warfarin:_urgent_reversal"
+      ]
      ]
     },
     {
@@ -426,6 +446,12 @@
       [
        "reverse",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/reverse/#warfarin:_non-urgent_supratherapeutic_INR"
       ]
      ]
     },
@@ -523,7 +549,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với hầu hết bệnh nhân, insulin tác dụng kéo dài thường nên được tiếp tục. Viêm toàn thân và sử dụng steroid làm tăng kháng insulin, vì vậy bệnh nhân có thể có xu hướng bị tăng đường huyết ở ICU. Nếu có lo ngại về hạ đường huyết, giảm 50% liều có thể là hợp lý. Theo dõi nồng độ glucose và chuẩn độ thích hợp."
+     "text": "Ở hầu hết bệnh nhân, nên tiếp tục dùng insulin tác dụng kéo dài. Tình trạng viêm toàn thân và việc dùng steroid làm tăng đề kháng insulin nên bệnh nhân có xu hướng tăng đường huyết trong thời gian điều trị tại ICU. Nếu lo ngại nguy cơ hạ đường huyết, có thể cân nhắc giảm liều 50%. Theo dõi đường huyết và điều chỉnh liều cho phù hợp.",
+     "compare": "For most patients, long-acting insulin should generally be continued. Systemic inflammation and steroid utilization increase insulin resistance, so patients may tend to experience hyperglycemia in the ICU. If there is concern regarding hypoglycemia, a 50% dose reduction may be reasonable. Follow glucose levels and titrate appropriately."
     },
     {
      "kind": "s",
@@ -663,6 +690,12 @@
        "buprenorphine",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/buprenorphine/#acute_pain_management_in_a_patient_on_chronic_buprenorphine"
+      ]
      ]
     },
     {
@@ -706,6 +739,12 @@
       [
        "move",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/move/#managing_Parkinson's_disease_medications_in_the_ICU"
       ]
      ]
     },
@@ -804,6 +843,12 @@
        "immunosuppression",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/immunosuppression/#disclaimer:_for_organ_recipients,_always_consult_with_transplant_medicine"
+      ]
      ]
     },
     {
@@ -830,6 +875,17 @@
      "kind": "li",
      "text": "Bất cứ khi nào bắt đầu BẤT KỲ loại thuốc nào ở những bệnh nhân này, hãy tìm tương tác thuốc-thuốc với chế độ ức chế miễn dịch của họ bằng cách sử dụng một công cụ dược điển (ví dụ: MedScape hoặc Epocrates)."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "reference.medscape.com · drug interactionchecker",
+   "links": [
+    [
+     "reference.medscape.com",
+     "https://reference.medscape.com/drug-interactionchecker"
+    ]
    ]
   }
  ]

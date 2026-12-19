@@ -21,7 +21,16 @@
     },
     {
      "kind": "p",
-     "text": "Các loại sốc khác nhau biểu hiện khác nhau. Ví dụ, bệnh nhân nhiễm trùng huyết sớm và sốc phân bố sẽ xuất hiện khá khác với bệnh nhân sốc tim (bảng dưới đây). Thật không may, thực tế không đơn giản như vậy. Sốc tim tiến triển thường gây ra sự di chuyển vi khuẩn từ ruột, dẫn đến viêm toàn thân và giãn mạch. Ngoài ra, sốc nhiễm khuẩn tiến triển thường gây ra bệnh cơ tim nhiễm khuẩn. Do đó, sốc tim và sốc nhiễm khuẩn tiến triển có thể rất khó phân loại."
+     "text": "Các loại sốc khác nhau biểu hiện khác nhau. Ví dụ, bệnh nhân nhiễm trùng huyết sớm và sốc phân bố sẽ xuất hiện khá khác với bệnh nhân sốc tim (bảng dưới đây). Thật không may, thực tế không đơn giản như vậy. Sốc tim tiến triển thường gây ra sự di chuyển vi khuẩn từ ruột, dẫn đến viêm toàn thân và giãn mạch. Ngoài ra, sốc nhiễm khuẩn tiến triển thường gây ra bệnh cơ tim nhiễm khuẩn. Do đó, sốc tim và sốc nhiễm khuẩn tiến triển có thể rất khó phân loại.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2019/01/cvvssepticshock.jpg?resize=450%2C166&ssl=1",
+       "number": 1,
+       "width": 450,
+       "height": 166
+      }
+     ]
     }
    ],
    "figure": true
@@ -73,7 +82,7 @@
     },
     {
      "kind": "li",
-     "text": "Lượng nước tiểu dưới ~ 0,5 cc/kg/giờ là đáng lo ngại đối với suy thận.",
+     "text": "Lượng nước tiểu dưới khoảng 0,5 cc/kg/giờ là dấu hiệu đáng lo ngại về giảm tưới máu thận.",
      "compare": "Urine output below ~0.5 cc/kg/hour is worrisome for renal malperfusion."
     },
     {
@@ -104,11 +113,29 @@
     },
     {
      "kind": "li",
-     "text": "Thời gian nạp mao mạch: Kỹ thuật lý tưởng có thể là nén đầu ngón tay bằng cách sử dụng một slide với áp lực đủ để gây chần trong mười giây. Bất kỳ bề mặt trong suốt cũng có thể được sử dụng, chẳng hạn như một hộp đựng mẫu nước tiểu bằng nhựa. (27908340) Thời gian nạp mao mạch bình thường là <3-4 giây, trong khi > 5 giây cho thấy tưới máu bị suy giảm."
+     "text": "Thời gian nạp mao mạch: Kỹ thuật lý tưởng có thể là nén đầu ngón tay bằng cách sử dụng một slide với áp lực đủ để gây chần trong mười giây. Bất kỳ bề mặt trong suốt cũng có thể được sử dụng, chẳng hạn như một hộp đựng mẫu nước tiểu bằng nhựa. (27908340) Thời gian nạp mao mạch bình thường là <3-4 giây, trong khi > 5 giây cho thấy tưới máu bị suy giảm.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/06/mottling.png?resize=400%2C289&ssl=1",
+       "number": 2,
+       "width": 400,
+       "height": 289
+      }
+     ],
+     "pmids": [
+      "27908340"
+     ]
     },
     {
      "kind": "p",
-     "text": "Mottling không đặc biệt nhạy cảm, nhưng khi có mặt nó là rất đáng quan tâm. (Hình ảnh từ Galbois A 2015)"
+     "text": "Mottling không đặc biệt nhạy cảm, nhưng khi có mặt nó là rất đáng quan tâm. (Hình ảnh từ Galbois A 2015)",
+     "resources": [
+      [
+       "Galbois A 2015",
+       "https://www.sciencedirect.com/science/article/pii/S0168827814007417"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -126,15 +153,21 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân sốc tim cấp tính trên mạn tính có thể duy trì sự ổn định bình thường mặc dù cung lượng tim thấp sâu sắc."
+     "text": "⚠️ Bệnh nhân sốc tim cấp trên nền bệnh tim mạn tính có thể vẫn tỉnh táo bình thường dù cung lượng tim rất thấp."
     },
     {
      "kind": "s",
-     "text": "tăng lactate máu (hoặc nhảy khoảng trống anion)"
+     "text": "Tăng lactate máu (hoặc khoảng trống anion tăng đột ngột)"
     },
     {
      "kind": "li",
-     "text": "Lactate > 4 mM gợi ý sốc, nhưng điều này có chẩn đoán phân biệt rộng. Lactate thường không phản ánh sự thiếu oxy, mà là epinephrine nội sinh để đáp ứng với căng thẳng sinh lý. Điều này giải thích tại sao lactate có thể bình thường ở những bệnh nhân bị sốc có chức năng thần kinh giao cảm không đầy đủ."
+     "text": "Lactate > 4 mM gợi ý sốc, nhưng điều này có chẩn đoán phân biệt rộng. Lactate thường không phản ánh sự thiếu oxy, mà là epinephrine nội sinh để đáp ứng với căng thẳng sinh lý. Điều này giải thích tại sao lactate có thể bình thường ở những bệnh nhân bị sốc có chức năng thần kinh giao cảm không đầy đủ.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/understanding-lactate-in-sepsis-using-it-to-our-advantage/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -155,6 +188,12 @@
        "agma",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/agma/#evaluation_&_treatment_of_lactate_elevation"
+      ]
      ]
     },
     {
@@ -169,6 +208,12 @@
       [
        "agma",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/agma/#evaluation_of_anion_gap_elevation"
       ]
      ]
     }
@@ -275,7 +320,7 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nấm."
+     "text": "Do nhiễm khuẩn huyết."
     },
     {
      "kind": "li",
@@ -352,7 +397,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nấm."
+     "text": "Do nhiễm khuẩn huyết."
     },
     {
      "kind": "li",
@@ -373,7 +418,7 @@
     },
     {
      "kind": "li",
-     "text": "Tamponade."
+     "text": "Chèn ép tim."
     },
     {
      "kind": "li",
@@ -391,11 +436,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tự động bóc."
+     "text": "PEEP nội sinh (auto-PEEP)."
     },
     {
      "kind": "s",
-     "text": "sốc giãn mạch (sốc \"phân tán\")"
+     "text": "Sốc giãn mạch (sốc phân bố)"
     },
     {
      "kind": "li",
@@ -478,7 +523,7 @@
     },
     {
      "kind": "li",
-     "text": "? Bệnh tuyến thượng thận (Lưu ý: Bệnh nhân mạn tính dùng steroid đường uống có thể được cho là không đủ)."
+     "text": "Có bệnh lý tuyến thượng thận không? Lưu ý có thể giả định bệnh nhân dùng steroid đường uống kéo dài bị suy thượng thận."
     },
     {
      "kind": "li",
@@ -498,7 +543,16 @@
     },
     {
      "kind": "s",
-     "text": "kiểm tra"
+     "text": "kiểm tra",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2019/01/bedsideshockeval.jpg?resize=450%2C336&ssl=1",
+       "number": 3,
+       "width": 450,
+       "height": 336
+      }
+     ]
     },
     {
      "kind": "s",
@@ -510,7 +564,7 @@
     },
     {
      "kind": "li",
-     "text": "Công thức máu toàn phần có sự khác biệt."
+     "text": "Công thức máu toàn bộ kèm phân loại bạch cầu."
     },
     {
      "kind": "li",
@@ -536,7 +590,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xét nghiệm nước tiểu với nuôi cấy phản xạ."
+     "text": "Tổng phân tích nước tiểu, thực hiện thêm cấy nước tiểu nếu kết quả đáp ứng tiêu chí chỉ định cấy."
     },
     {
      "kind": "li",
@@ -572,11 +626,11 @@
     },
     {
      "kind": "li",
-     "text": "ECG đôi khi hữu ích (ví dụ, có thể cho thấy tắc MI, hoặc căng thẳng RV)."
+     "text": "ECG đôi khi hữu ích (ví dụ có thể phát hiện nhồi máu cơ tim do tắc mạch hoặc dấu hiệu tăng gánh thất phải)."
     },
     {
      "kind": "li",
-     "text": "CXR (ví dụ, có thể cho thấy viêm phổi hoặc phù tim, ngụ ý suy thất trái)."
+     "text": "X-quang ngực (CXR) có thể cho thấy viêm phổi hoặc phù phổi do tim, gợi ý suy thất trái."
     },
     {
      "kind": "li",
@@ -590,7 +644,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CT bụng/xương chậu để đánh giá nồng độ nhiễm khuẩn."
+     "text": "CT bụng và vùng chậu để tìm ổ nhiễm trùng."
     },
     {
      "kind": "s",
@@ -598,7 +652,16 @@
     },
     {
      "kind": "p",
-     "text": "Các phát hiện trên siêu âm và khám thực thể có thể được tích hợp như hình dưới đây. Điều này có xu hướng hoạt động tốt nhất ở những bệnh nhân khỏe mạnh trước đây với một cơ chế sốc duy nhất. Bệnh nhân có nhiều vấn đề mạn tính hoặc sốc đa yếu tố có thể không phân loại."
+     "text": "Các phát hiện trên siêu âm và khám thực thể có thể được tích hợp như hình dưới đây. Điều này có xu hướng hoạt động tốt nhất ở những bệnh nhân khỏe mạnh trước đây với một cơ chế sốc duy nhất. Bệnh nhân có nhiều vấn đề mạn tính hoặc sốc đa yếu tố có thể không phân loại.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/11/shockapproachtable.jpg?resize=450%2C639&ssl=1",
+       "number": 4,
+       "width": 450,
+       "height": 639
+      }
+     ]
     }
    ],
    "figure": true
@@ -622,12 +685,12 @@
     },
     {
      "kind": "li",
-     "text": "Dịch thường được cung cấp trong bolus (ví dụ, 500 ml) với sự chú ý đến phản ứng của bệnh nhân. Tổng lượng dịch được dùng thường nên được giới hạn ở mức <1-2 lít trong trường hợp không có tiền sử cho thấy sự suy giảm thể tích cơ thể đáng kể (ví dụ, viêm dạ dày ruột nặng với mở thông đại tràng).",
+     "text": "Thường truyền dịch nhanh từng đợt (ví dụ 500 ml), theo dõi sát đáp ứng của bệnh nhân. Nếu bệnh sử không gợi ý mất dịch toàn cơ thể đáng kể (ví dụ viêm dạ dày ruột nặng ở người có hậu môn nhân tạo ở đại tràng), thường nên giới hạn tổng lượng dịch truyền ở mức <1–2 lít.",
      "compare": "Fluid is often provided in boluses (e.g., 500 ml) with attention to patient response. The total amount of fluid administered should generally be limited to <1-2 liters in the absence of a history suggesting substantial total-body volume depletion (e.g., severe gastroenteritis with a colostomy)."
     },
     {
      "kind": "li",
-     "text": "Quản lý dịch có thể được chẩn đoán và điều trị trong các tình huống khó hiểu khi nghi ngờ giảm thể tích máu:"
+     "text": "Khi bệnh cảnh chưa rõ và nghi ngờ giảm thể tích tuần hoàn, truyền dịch có thể vừa giúp chẩn đoán vừa có tác dụng điều trị."
     },
     {
      "kind": "li",
@@ -645,11 +708,11 @@
     },
     {
      "kind": "li",
-     "text": "Nên bắt đầu dùng thuốc ức chế mạch ngay lập tức nếu huyết áp không đủ (ví dụ, MAP <60 mm)."
+     "text": "Nên bắt đầu dùng thuốc vận mạch ngay nếu huyết áp không đủ (ví dụ MAP <60 mm)."
     },
     {
      "kind": "li",
-     "text": "Thuốc ức chế mạch có thể được dùng qua tĩnh mạch ngoại biên."
+     "text": "Có thể dùng thuốc vận mạch qua tĩnh mạch ngoại vi."
     },
     {
      "kind": "li",
@@ -659,7 +722,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phenylephrine hoặc epinephrine có nguy cơ thoát mạch thấp hơn và có thể an toàn hơn khi sử dụng trong các tình huống ít giám sát chặt chẽ hơn."
+     "text": "Phenylephrine hoặc epinephrine có nguy cơ thoát mạch thấp hơn và có thể an toàn hơn khi sử dụng trong các tình huống ít giám sát chặt chẽ hơn.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/phenylephrine-epinephrine-central-access/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -679,7 +748,7 @@
     },
     {
      "kind": "li",
-     "text": "Chỉ định cho những bệnh nhân mà bạn nghi ngờ có cuộc khủng hoảng tuyến thượng thận, ví dụ:"
+     "text": "Chỉ định cho bệnh nhân nghi có cơn suy thượng thận cấp, chẳng hạn như"
     },
     {
      "kind": "li",
@@ -699,6 +768,12 @@
       [
        "adrenal-crisis",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/adrenal-crisis/#top"
       ]
      ]
     }
@@ -729,7 +804,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dải nhịp với đánh giá tương ứng của máy đo oxy xung và/hoặc theo dõi dòng A."
+     "text": "Đối chiếu dải điện tâm đồ theo dõi nhịp tim với dạng sóng mạch trên máy đo độ bão hòa oxy và/hoặc dạng sóng huyết áp động mạch xâm lấn."
     },
     {
      "kind": "li",
@@ -753,7 +828,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mottling (thường bắt đầu trên đầu gối)."
+     "text": "Da nổi bông (thường bắt đầu ở vùng đầu gối)."
     },
     {
      "kind": "li",
@@ -824,7 +899,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sự rung động của tĩnh mạch đùi.",
+     "text": "Dòng máu tĩnh mạch đùi có tính đập theo nhịp tim.",
      "links": [
       [
        "rv",
@@ -871,7 +946,7 @@
     },
     {
      "kind": "s",
-     "text": "[2/6] Tiền tải thất trái quá cao"
+     "text": "[2/6] Tiền gánh thất trái quá cao"
     },
     {
      "kind": "li",
@@ -879,7 +954,7 @@
     },
     {
      "kind": "li",
-     "text": "POCUS: Đường B phổi hai bên và lan tỏa (nhạy cảm với chỉ số tăng cấp tính)."
+     "text": "Trên siêu âm tại giường (POCUS), có đường B lan tỏa ở cả hai phổi (tuy nhiên, dấu hiệu này chỉ nhạy khi tiền gánh tăng cấp tính)."
     },
     {
      "kind": "li",
@@ -897,7 +972,7 @@
     },
     {
      "kind": "li",
-     "text": "Theo dõi: Áp lực mạch < 25% HATT gợi ý giảm thể tích đột quỵ."
+     "text": "Theo dõi huyết động thấy hiệu áp <25% huyết áp tâm thu (SBP) gợi ý giảm thể tích nhát bóp."
     },
     {
      "kind": "li",
@@ -905,7 +980,7 @@
     },
     {
      "kind": "li",
-     "text": "Catheter tim phải: Chỉ số thể tích nhồi máu thất trái."
+     "text": "Thông tim phải để đánh giá chỉ số thể tích nhát bóp thất trái."
     },
     {
      "kind": "s",
@@ -913,7 +988,7 @@
     },
     {
      "kind": "li",
-     "text": "Theo dõi: HATT thấp gợi ý giãn mạch."
+     "text": "Khi theo dõi huyết áp, huyết áp tâm trương (DBP) thấp gợi ý giãn mạch."
     },
     {
      "kind": "li",
@@ -938,22 +1013,22 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "UOP là yên tâm (nếu đủ)."
+     "text": "Lượng nước tiểu (UOP) đủ là dấu hiệu khả quan."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cực nóng."
+     "text": "Tứ chi ấm."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nạp mao mạch <3 giây."
+     "text": "Thời gian làm đầy mao mạch <3 giây."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Không có đốm."
+     "text": "Da không nổi bông."
     },
     {
      "kind": "s",
@@ -1081,7 +1156,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các đường động mạch quay có thể đánh giá thấp huyết áp."
+     "text": "Các đường động mạch quay có thể đánh giá thấp huyết áp.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/a-line/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1099,7 +1180,7 @@
     },
     {
      "kind": "li",
-     "text": "Đảm bảo huyết động ổn định:"
+     "text": "Giảm đau và an thần sao cho duy trì được huyết động ổn định"
     },
     {
      "kind": "li",
@@ -1118,7 +1199,7 @@
     },
     {
      "kind": "s",
-     "text": "Tối ưu hóa tiền tải"
+     "text": "Tối ưu hóa tiền gánh"
     },
     {
      "kind": "li",
@@ -1126,7 +1207,7 @@
     },
     {
      "kind": "li",
-     "text": "autoPEEP: Đánh giá điều này và quản lý tích cực."
+     "text": "Đánh giá và xử trí tích cực PEEP nội sinh (auto-PEEP)."
     },
     {
      "kind": "li",
@@ -1162,11 +1243,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Thảo luận thêm về truyền canxi cho sốc chịu lửa:)",
+     "text": "(Xem thêm về truyền canxi trong sốc kháng trị tại đây 📖)",
      "links": [
       [
        "hypocalcemia",
        ""
+      ]
+     ],
+     "compare": "(Further discussion of calcium infusions for refractory shock: 📖 )",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hypocalcemia/#intravenous_calcium_for_refractory_shock"
       ]
      ]
     },
@@ -1177,12 +1265,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bicarbonate: xử trí nhiễm toan có thể cải thiện đáp ứng vận mạch."
+     "text": "Điều chỉnh nhiễm toan bằng bicarbonate có thể cải thiện đáp ứng với thuốc vận mạch."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xử trí thông khí: xem xét tăng thể tích thủy triều và nhịp thở (nhưng tránh tự động PEEP).",
+     "text": "Khi điều chỉnh máy thở, cân nhắc tăng thể tích khí lưu thông và tần số thở nhưng tránh gây PEEP nội sinh (auto-PEEP).",
      "compare": "Ventilator management : consider increasing tidal volume and respiratory rate (but avoid autoPEEP)."
     },
     {
@@ -1196,7 +1284,10 @@
     },
     {
      "kind": "li",
-     "text": "Steroid (có thể tăng cường đáp ứng mạch máu với thuốc vận mạch; đặc biệt là đối với bệnh nhân nhiễm trùng huyết/SIRS). (38202178)"
+     "text": "Steroid (có thể tăng cường đáp ứng mạch máu với thuốc vận mạch; đặc biệt là đối với bệnh nhân nhiễm trùng huyết/SIRS). (38202178)",
+     "pmids": [
+      "38202178"
+     ]
     },
     {
      "kind": "li",
@@ -1208,7 +1299,13 @@
     },
     {
      "kind": "li",
-     "text": "Norepinephrine liều cao (không có liều tối đa)."
+     "text": "Norepinephrine liều cao (không có liều tối đa).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/high-dose-vasopressor/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1223,7 +1320,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cân nhắc dùng bolus tải trong sốc chịu lửa."
+     "text": "Cân nhắc dùng liều nạp dạng bolus trong trường hợp sốc kháng trị.",
+     "compare": "Consider a loading bolus in refractory shock."
     },
     {
      "kind": "li",
@@ -1235,7 +1333,10 @@
      "kind": "li",
      "depth": 1,
      "text": "0,1 U/phút đã được sử dụng trong liệt mạch sau phẫu thuật tim. (18305265)",
-     "compare": "0.1 U/min has been used in post-cardiac surgery vasoplegia. ( 18305265 )"
+     "compare": "0.1 U/min has been used in post-cardiac surgery vasoplegia. ( 18305265 )",
+     "pmids": [
+      "18305265"
+     ]
     },
     {
      "kind": "li",
@@ -1255,12 +1356,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khi nghi ngờ, có thể thử thách epinephrine (đánh giá thực nghiệm đáp ứng với 4 mcg/phút epinephrine; nếu đáp ứng thuận lợi xảy ra, tiếp tục epinephrine và chuẩn độ để có hiệu lực).",
+     "text": "Nếu còn phân vân, có thể thử đáp ứng với epinephrine bằng cách truyền 4 mcg/phút. Nếu đáp ứng thuận lợi, tiếp tục truyền và điều chỉnh liều theo hiệu quả.",
      "compare": "When in doubt, an epinephrine challenge can be attempted (empirical evaluation of the response to 4 mcg/min of epinephrine; if a favorable response occurs, continue epinephrine and titrate to effect)."
     },
     {
      "kind": "li",
-     "text": "Methylene xanh: thảo luận dưới đây:",
+     "text": "Xanh methylen: thảo luận dưới đây:",
      "links": [
       [
        "shock",
@@ -1299,7 +1400,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các tác nhân chronotropic tích cực (ví dụ, isoproterenol)."
+     "text": "Thuốc làm tăng tần số tim (ví dụ isoproterenol)."
     },
     {
      "kind": "li",
@@ -1309,7 +1410,7 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Atropine A có thể hiệu quả hơn.",
+     "text": "Atropine có thể hiệu quả hơn.",
      "links": [
       [
        "bradycardia",
@@ -1331,22 +1432,22 @@
     },
     {
      "kind": "li",
-     "text": "Đối với bệnh nhân có nhịp tim:"
+     "text": "Đối với bệnh nhân đang được tạo nhịp tim"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Máy tạo nhịp tạm thời: chuẩn độ nhịp tim đến 100-120 b/m để xác định xem điều này có cải thiện tưới máu hay không."
+     "text": "Với máy tạo nhịp tạm thời, điều chỉnh tần số đến 100–120 lần/phút để đánh giá xem tưới máu có cải thiện hay không."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tốc độ vĩnh viễn: tham khảo điện sinh lý để tăng nhịp tim."
+     "text": "Với máy tạo nhịp vĩnh viễn, hội chẩn chuyên khoa điện sinh lý tim để tăng tần số tạo nhịp."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "⚠ Thận trọng: nếu tăng tốc độ của máy tạo nhịp điện làm giảm số nhịp tự nhiên được thực hiện thông qua hệ thống dẫn truyền tự nhiên của bệnh nhân, điều này có thể không có lợi."
+     "text": "⚠️ Lưu ý rằng tăng tần số máy tạo nhịp có thể không có lợi nếu làm giảm số nhịp tự phát được dẫn truyền qua hệ thống dẫn truyền tự nhiên của bệnh nhân."
     },
     {
      "kind": "s",
@@ -1358,7 +1459,7 @@
     },
     {
      "kind": "li",
-     "text": "(Xem thêm về cách quản lý lỗi RV:)",
+     "text": "(Xem thêm về xử trí suy thất phải.)",
      "links": [
       [
        "rv",
@@ -1380,7 +1481,136 @@
    "title": "Tra cứu nhanh",
    "en": "rapid reference",
    "anchor": "rapid_reference",
-   "rows": [],
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đặc tính gần đúng của các thuốc vận mạch",
+     "fromFigure": true,
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/02/pressortable.jpg?resize=550%2C482&ssl=1",
+       "number": 5,
+       "width": 550,
+       "height": 482
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Mỗi dòng nêu tên thuốc, khoảng liều thường dùng, đích tác dụng và các tác động huyết động. Cột “Tim” của hình gốc gộp ảnh hưởng lên tần số tim, sức co bóp cơ tim và hoạt động ngoại vị. Các cột tiếp theo là sức cản mạch hệ thống (SVR), cung lượng tim (CO), huyết áp (HA), sức cản mạch phổi (PVR), công dụng chính và mức độ an toàn khi dùng qua đường tĩnh mạch ngoại biên."
+    },
+    {
+     "kind": "p",
+     "text": "Ký hiệu ↑ biểu thị tăng, ↓ biểu thị giảm và ↔ biểu thị không đổi. Số mũi tên và số ký tự thụ thể được giữ theo hình, biểu thị mức độ tương đối. Dấu gạch chéo nối hai khả năng. “Không ghi” chỉ một ô trống trong bảng gốc."
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc tăng co bóp cơ tim và giãn mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Dobutamine 2–20 mcg/kg/phút. Đích αββββ. Tim ↑↑↑, SVR ↓, CO ↑↑↑, HA thay đổi, PVR ↓. Dùng chủ yếu trong sốc tim. Đường ngoại biên không ghi.",
+     "compare": "Dobutamine 2-20 mcg/kg/min"
+    },
+    {
+     "kind": "li",
+     "text": "Milrinone 0,375–0,75 mcg/kg/phút. Đích cAMP. Tim ↑↑↑, SVR ↓↓, CO ↑↑↑, HA thay đổi, PVR ↓↓. Dùng chủ yếu trong sốc tim. Đường ngoại biên không ghi.",
+     "compare": "Milrinone 0.375-0.75 mcg/kg/min"
+    },
+    {
+     "kind": "li",
+     "text": "Isoproterenol 2–10 mcg/phút. Đích ββββ. Tim ↑↑↑↑↑, SVR ↓, CO ↑↑↑, HA thay đổi, PVR không ghi. Dùng chủ yếu trong nhịp tim chậm. Có thể dùng đường ngoại biên.",
+     "compare": "Isoproterenol 2-10 mcg/min"
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc co mạch thuần túy"
+    },
+    {
+     "kind": "li",
+     "text": "Vasopressin 0,01–0,06 U/phút. Đích V1 và V2. Tim ↓, SVR ↑↑↑, CO ↔/↓, HA ↑↑↑, PVR ↓. Dùng chủ yếu trong sốc phân bố và tăng áp phổi. Theo bảng, không an toàn khi dùng đường ngoại biên.",
+     "compare": "Vasopressin 0.01-0.06 U/min"
+    },
+    {
+     "kind": "li",
+     "text": "Phenylephrine 40–180 mcg/phút. Đích αααα. Tim ↓, SVR ↑↑↑, CO thay đổi, HA ↑↑↑, PVR ↑↑. Dùng chủ yếu trong sốc phân bố. Có thể dùng đường ngoại biên.",
+     "compare": "Phenylephrine 40-180 mcg/min"
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc tăng co bóp cơ tim và co mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Norepinephrine 0–40 mcg/phút*. Đích αααβ. Tim ↑, SVR ↑↑↑, CO ↔/↑, HA ↑↑, PVR ↔. Dùng cho hầu hết các loại sốc. Có thể dùng đường ngoại biên trong thời gian ngắn và có theo dõi.",
+     "compare": "Norepinephrine 0-40 mcg/min*"
+    },
+    {
+     "kind": "li",
+     "text": "Epinephrine 0–20 mcg/phút*. Đích αβββ. Tim ↑↑↑, SVR ↑, CO ↑↑↑, HA ↑↑, PVR không ghi. Dùng chủ yếu trong nhịp tim chậm, sốc tim, nhiễm khuẩn huyết và phản vệ. Có thể dùng đường ngoại biên.",
+     "compare": "Epinephrine 0-20 mcg/min*"
+    },
+    {
+     "kind": "li",
+     "text": "Dopamine liều thấp 1–4 mcg/kg/phút. Đích là thụ thể dopamine (Dopa-R). Tim ↔, SVR ↓, CO ↑, HA ↓, PVR không ghi.",
+     "compare": "Dopamine, low 1-4 mcg/kg/min"
+    },
+    {
+     "kind": "li",
+     "text": "Dopamine liều trung bình 4–10 mcg/kg/phút. Đích αβββD. Tim ↑, SVR thay đổi, CO ↑↑, HA thay đổi, PVR không ghi.",
+     "compare": "Dopamine, medium 4-10 mcg/kg/min"
+    },
+    {
+     "kind": "li",
+     "text": "Dopamine liều cao 10–20 mcg/kg/phút. Đích αααβD. Tim ↑↑, SVR ↑↑, CO ↑, HA ↑↑↑, PVR ↑.",
+     "compare": "Dopamine, high 10-20 mcg/kg/min"
+    },
+    {
+     "kind": "p",
+     "text": "Ở cả ba mức liều dopamine, tác giả dùng cách nói đùa “ngày tận thế vì xác sống” để chỉ tình huống không còn thuốc tốt hơn. Theo bảng, dùng dopamine qua đường ngoại biên có lẽ không an toàn.",
+     "compare": "Zombie apocalypse (absence of better agents). / Probably not"
+    },
+    {
+     "kind": "p",
+     "text": "* Ghi chú của tác giả về khoảng liều thường dùng tại Hoa Kỳ. Không có liều “tối đa” thực sự. Một số nước có xu hướng dùng liều cao hơn các nước khác. Ở liều rất cao, thuốc vận mạch có thể mất một phần tính chọn lọc đối với thụ thể. Theo tác giả, liều tốt nhất là liều cần thiết để duy trì sự sống cho bệnh nhân. Trong một số trường hợp có thể cần norepinephrine hoặc epinephrine ở liều rất cao.",
+     "compare": "*Listed ranges are typically used doses in the United States, but there is no true “maximal” dose."
+    },
+    {
+     "kind": "s",
+     "text": "Tương quan giữa tác dụng lên mạch máu và tác dụng tăng co bóp cơ tim",
+     "fromFigure": true,
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i2.wp.com/emcrit.org/wp-content/uploads/2016/03/midodrinemap.png?resize=400%2C305",
+       "number": 6,
+       "alt": "midodrinemap"
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Trục dọc hướng lên biểu thị co mạch, hướng xuống biểu thị giãn mạch. Trục ngang hướng sang phải biểu thị tăng sức co bóp cơ tim. HD là liều cao, LD là liều thấp. Hình chỉ thể hiện vị trí tương đối, không có thang số hoặc liều cụ thể."
+    },
+    {
+     "kind": "li",
+     "text": "Vùng khoanh đỏ ở góc trên bên trái tập trung các thuốc chủ yếu gây co mạch. Trên trục dọc, từ cao xuống thấp là phenylephrine (vòng tròn rỗng), vasopressin (hình vuông rỗng) và midodrine (chấm tròn xanh). Norepinephrine (tam giác đen hướng lên) nằm hơi lệch sang phải, ở độ cao giữa phenylephrine và vasopressin."
+    },
+    {
+     "kind": "li",
+     "text": "Phía trên trục ngang và bên phải trục dọc, epinephrine liều cao (hình vuông đen) nằm cao hơn và xa hơn về bên phải so với dopamine liều cao (chấm tròn đen). Epinephrine hoặc dopamine liều thấp (tam giác rỗng hướng xuống) ở ngay phía trên trục ngang."
+    },
+    {
+     "kind": "li",
+     "text": "Phía dưới trục ngang, dobutamine (tam giác đen hướng xuống) nằm gần trục ngang hơn và xa trục dọc hơn milrinone (ngôi sao đen). Nitroprusside (tam giác rỗng hướng lên) nằm trên trục dọc, gần đầu mũi tên giãn mạch."
+    },
+    {
+     "kind": "p",
+     "text": "Nguồn ghi trên hình: Jentzer JC và cộng sự. J Cardiovasc Pharmacol 2015, 20:249.",
+     "compare": "Jentzer JC et al. J Cardiovasc Pharmacol 2015; 20: 249"
+    }
+   ],
    "figure": true
   },
   {
@@ -1398,7 +1628,7 @@
     },
     {
      "kind": "li",
-     "text": "Vasopressin có lẽ nên tránh khi tiếp cận ngoại vi."
+     "text": "Có lẽ nên tránh dùng vasopressin qua đường tĩnh mạch ngoại vi."
     },
     {
      "kind": "li",
@@ -1463,7 +1693,7 @@
     },
     {
      "kind": "li",
-     "text": "Epinephrine có thể là một thuốc ức chế hữu ích (tác dụng trung tính đối với sức cản mạch máu phổi; hỗ trợ co bóp cho tâm thất phải)."
+     "text": "Epinephrine có thể hữu ích nhờ vừa nâng huyết áp vừa tăng co bóp cơ tim (tác dụng trung tính lên sức cản mạch phổi, đồng thời hỗ trợ co bóp thất phải)."
     },
     {
      "kind": "s",
@@ -1486,11 +1716,12 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc giãn cơ nên được chuẩn độ theo cung lượng tim hoặc thay thế cung lượng tim (ví dụ: lượng nước tiểu). Không nên điều chỉnh liều các thuốc này theo huyết áp vì không thể dự đoán tác động của chúng lên huyết áp (đã thảo luận ở trên)."
+     "text": "⚠️ Cần điều chỉnh liều thuốc vừa tăng co bóp cơ tim vừa giãn mạch theo cung lượng tim hoặc chỉ số gián tiếp phản ánh cung lượng tim (ví dụ lượng nước tiểu). Không nên chỉnh liều theo huyết áp vì không thể dự đoán tác dụng của các thuốc này lên huyết áp (xem phần trên).",
+     "compare": "⚠️ Inodilators should be titrated against cardiac output or a surrogate of cardiac output (e.g., urine output). They shouldn’t be titrated against blood pressure because they have no predictable effect on blood pressure (discussed above)."
     },
     {
      "kind": "li",
-     "text": "Sốc tim đầu ra thấp."
+     "text": "Sốc tim với cung lượng tim thấp."
     },
     {
      "kind": "li",
@@ -1500,11 +1731,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cần phải chăm sóc cho bệnh nhân hạ huyết áp vì có nguy cơ làm trầm trọng thêm tình trạng hạ huyết áp."
+     "text": "Thận trọng ở bệnh nhân hạ huyết áp vì có nguy cơ làm huyết áp giảm thêm."
     },
     {
      "kind": "li",
-     "text": "Sốc nhiễm khuẩn với cung lượng tim không đủ (như một tác nhân bổ sung). Tuy nhiên, nếu huyết áp là mong manh, epinephrine có thể là một lựa chọn ưu việt."
+     "text": "Có thể dùng bổ trợ trong sốc nhiễm khuẩn có cung lượng tim không đủ. Tuy nhiên, nếu huyết áp không ổn định, epinephrine có thể là lựa chọn tốt hơn."
     },
     {
      "kind": "li",
@@ -1518,7 +1749,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Milrinone cũng có thể làm giảm PVR (kháng mạch phổi)."
+     "text": "Milrinone còn có thể làm giảm sức cản mạch phổi (PVR)."
     },
     {
      "kind": "s",
@@ -1530,7 +1761,11 @@
     },
     {
      "kind": "li",
-     "text": "[2] Truyền dobutamine kéo dài có thể gây giải mẫn cảm thụ thể beta và giảm hiệu quả (sốc phản vệ nhanh). Tình trạng này có thể xuất hiện trong hai hoặc ba ngày. (7405947) Sốc phản vệ có thể là một vấn đề, nhưng nó cũng có thể giúp cai dobutamine cho bệnh nhân khi truyền dịch trong một thời gian dài (có thể dễ dàng cai hơn dự kiến)."
+     "text": "[2] Truyền dobutamine kéo dài có thể làm giảm độ nhạy của thụ thể beta và giảm nhanh hiệu lực thuốc (tachyphylaxis). Hiện tượng này có thể xuất hiện trong hai hoặc ba ngày. (7405947) Tuy có thể gây khó khăn, hiện tượng giảm đáp ứng nhanh cũng có thể giúp giảm liều rồi ngừng dobutamine sau một thời gian truyền dài (việc ngừng thuốc có thể dễ hơn dự kiến).",
+     "compare": "[2] Prolonged dobutamine infusion may cause beta-receptor desensitization and reduced efficacy (tachyphylaxis). This may emerge over two or three days. ( 7405947 ) Tachyphylaxis may be a problem, but it can also help wean the patient off dobutamine once the infusion runs for a long time (it may be easier to wean off than expected).",
+     "pmids": [
+      "7405947"
+     ]
     },
     {
      "kind": "li",
@@ -1542,7 +1777,10 @@
     },
     {
      "kind": "li",
-     "text": "[1] Giãn mạch phổi đáng kể hơn (có lợi trong suy RV). (3687783)"
+     "text": "[1] Giãn mạch phổi đáng kể hơn (có lợi trong suy RV). (3687783)",
+     "pmids": [
+      "3687783"
+     ]
     },
     {
      "kind": "li",
@@ -1571,7 +1809,10 @@
     },
     {
      "kind": "li",
-     "text": "Milrinone và dobutamine có thể có tác dụng phụ trong việc tăng thể tích đột quỵ và giảm áp lực cuối tâm trương thất trái (LVEDP). (3731427)"
+     "text": "Milrinone và dobutamine có thể có tác dụng cộng hợp trong việc tăng thể tích nhát bóp và giảm áp lực cuối tâm trương thất trái (LVEDP). (3731427)",
+     "pmids": [
+      "3731427"
+     ]
     },
     {
      "kind": "li",
@@ -1680,23 +1921,29 @@
     {
      "kind": "li",
      "text": "Liều > 0,5 ug/kg/phút thường gây hạ huyết áp có vấn đề. (32281470)",
-     "compare": "Doses >0.5 ug/kg/min often cause problematic hypotension. ( 32281470 )"
+     "compare": "Doses >0.5 ug/kg/min often cause problematic hypotension. ( 32281470 )",
+     "pmids": [
+      "32281470"
+     ]
     },
     {
      "kind": "li",
-     "text": "Chuẩn độ nên xảy ra trong khoảng thời gian > 2-4 giờ để phù hợp với thời gian bán hủy dài. (Brown 2023)"
+     "text": "Do thời gian bán thải dài, nên chỉnh liều cách nhau >2–4 giờ. (Brown 2023)"
     },
     {
      "kind": "li",
-     "text": "⚠ Thận trọng trong suy thận, có thể gây tích tụ milrinone và hạ huyết áp sau đó. (38613381)"
+     "text": "⚠ Thận trọng trong suy thận, có thể gây tích tụ milrinone và hạ huyết áp sau đó. (38613381)",
+     "pmids": [
+      "38613381"
+     ]
     },
     {
      "kind": "li",
-     "text": "Milrinone thường sẽ làm giảm huyết áp, có thể cần tăng độ chuẩn hoặc bổ sung thuốc vận mạch (thường là norepinephrine). Đảm bảo bạn có chỗ để leo thang norepinephrine và/hoặc vasopressin nếu cần."
+     "text": "⚠️ Milrinone thường làm giảm huyết áp, có thể cần tăng liều hoặc bổ sung thuốc vận mạch (thường là norepinephrine). Cần bảo đảm có thể tăng liều norepinephrine và/hoặc vasopressin khi cần."
     },
     {
      "kind": "s",
-     "text": "bolus tải milrinone"
+     "text": "Liều nạp milrinone dạng bolus"
     },
     {
      "kind": "li",
@@ -1704,7 +1951,7 @@
     },
     {
      "kind": "li",
-     "text": "Xem xét một liều nạp 25-50 mcg/kg truyền trong 10 phút. Nếu liều nạp 25 ug/kg không dẫn đến phản ứng đầy đủ, có thể cho bolus thứ hai 25 ug/kg. (Nâu 2023)",
+     "text": "Cân nhắc truyền liều nạp 25–50 mcg/kg trong 10 phút. Nếu liều nạp 25 mcg/kg không đem lại đáp ứng thỏa đáng, có thể dùng thêm một liều bolus 25 mcg/kg. (Brown 2023)",
      "compare": "Consider a loading dose of 25-50 mcg/kg infused over 10 minutes. If a 25 ug/kg loading dose doesn’t result in an adequate response, a second bolus of 25 ug/kg may be given. (Brown 2023)"
     },
     {
@@ -1714,7 +1961,16 @@
     },
     {
      "kind": "s",
-     "text": "Chiến lược truyền liều nạp tự chuẩn độ (LIAT)"
+     "text": "Chiến lược truyền liều nạp tự chuẩn độ (LIAT)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/03/milgtteq.jpg?resize=400%2C644&ssl=1",
+       "number": 7,
+       "width": 400,
+       "height": 644
+      }
+     ]
     },
     {
      "kind": "li",
@@ -1722,7 +1978,7 @@
     },
     {
      "kind": "li",
-     "text": "[#1] Truyền tải được bắt đầu ở đầu trên của phạm vi liều (ví dụ: 0,75 ug/kg/phút). Điều này sẽ làm cho mức milrinone tăng lên một cách ổn định và có kiểm soát (như trong biểu đồ trên). Mặc dù truyền dịch được tiếp tục với tốc độ cố định, nồng độ milrinone sẽ tích lũy, khiến thuốc tự động điều chỉnh.",
+     "text": "[#1] Bắt đầu truyền liều nạp ở mức cao nhất trong khoảng liều (ví dụ 0,75 mcg/kg/phút). Nồng độ milrinone sẽ tăng dần có kiểm soát như trong biểu đồ trên. Dù tốc độ truyền được giữ cố định, milrinone vẫn tích lũy nên tác dụng tăng dần mà không cần tăng tốc độ truyền.",
      "compare": "[#1] A loading infusion is initiated at the upper end of the dosing range (e.g., 0.75 ug/kg/min). This will cause milrinone levels to rise in a steady and controlled fashion (as shown in the graph above). Although the infusion is continued at a fixed rate, milrinone levels will accumulate, causing the drug to auto-titrate itself."
     },
     {
@@ -1731,7 +1987,22 @@
     },
     {
      "kind": "li",
-     "text": "[#3] Khi đạt được hiệu quả thỏa đáng, truyền tải được dừng lại và bệnh nhân được chuyển sang truyền duy trì liều thấp hơn. Tốc độ truyền duy trì có thể được tính dựa trên thời gian để đạt được hiệu quả điều trị bằng cách sử dụng phương trình sau:"
+     "text": "[#3] Khi đạt hiệu quả mong muốn, ngừng truyền liều nạp và chuyển sang truyền duy trì với liều thấp hơn. Có thể tính tốc độ truyền duy trì từ thời gian cần để đạt hiệu quả điều trị theo công thức sau.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/03/midmilr.jpg?resize=600%2C50&ssl=1",
+       "number": 8,
+       "width": 600,
+       "height": 50
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/loading-infusion-auto-titration/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1739,7 +2010,7 @@
     },
     {
      "kind": "li",
-     "text": "Hấp thụ: IV quản lý."
+     "text": "Hấp thụ: Dùng đường tĩnh mạch (IV)."
     },
     {
      "kind": "li",
@@ -1825,7 +2096,7 @@
     },
     {
      "kind": "li",
-     "text": "Milrinone hoạt động chủ yếu như một thuốc giãn mạch (bao gồm giãn mạch, giãn mạch hệ thống và giãn mạch phổi). Tăng cung lượng tim chủ yếu được thúc đẩy bởi giảm sức cản mạch máu hệ thống (ít ảnh hưởng đến teo cơ)."
+     "text": "Milrinone chủ yếu gây giãn mạch (gồm tĩnh mạch, động mạch hệ thống và động mạch phổi). Cung lượng tim tăng chủ yếu nhờ giảm sức cản mạch hệ thống, còn tác dụng tăng co bóp cơ tim ít hơn."
     },
     {
      "kind": "li",
@@ -1907,13 +2178,14 @@
     },
     {
      "kind": "li",
-     "text": "Chỉ định & lựa chọn thuốc giãn cơ được thảo luận ở trên:",
+     "text": "Xem phần trên về chỉ định và lựa chọn thuốc vừa tăng co bóp cơ tim vừa giãn mạch. ⚡️",
      "links": [
       [
        "shock",
        "selecting_dobutamine_and_or_milrinone"
       ]
-     ]
+     ],
+     "compare": "Indication & selection of inodilators is discussed above: ⚡️"
     },
     {
      "kind": "s",
@@ -1927,14 +2199,17 @@
     },
     {
      "kind": "li",
-     "text": "0-10 ug/kg/phút có thể là một phạm vi liều co bóp thô.",
+     "text": "Khoảng liều có tác dụng tăng co bóp cơ tim ước chừng là 0–10 mcg/kg/phút.",
      "compare": "0-10 ug/kg/min might be a rough inotropic dose range."
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Liều > 10 ug/kg/phút có thể làm nặng thêm nhịp tim nhanh mà không làm tăng cung lượng tim. (32281470)",
-     "compare": "Doses >10 ug/kg/min may worsen tachycardia without increasing cardiac output. ( 32281470 )"
+     "compare": "Doses >10 ug/kg/min may worsen tachycardia without increasing cardiac output. ( 32281470 )",
+     "pmids": [
+      "32281470"
+     ]
     },
     {
      "kind": "li",
@@ -1949,7 +2224,11 @@
     },
     {
      "kind": "li",
-     "text": "Sốc phản vệ có thể xảy ra trong quá trình truyền kéo dài. (Scarth & Smith 2025) Tác dụng tim mạch ở 72 và 96 giờ là ~ 66% và ~ 57% sau hai giờ. (38792934)"
+     "text": "Có thể xảy ra hiện tượng dung nạp nhanh với thuốc khi truyền kéo dài. (Scarth & Smith 2025) Sau 72 và 96 giờ, tác dụng trên tim mạch lần lượt chỉ còn khoảng 66% và 57% so với tác dụng sau hai giờ. (38792934)",
+     "compare": "Tachyphylaxis may occur during prolonged infusion. (Scarth & Smith 2025) Cardiovascular effects at 72 and 96 hours are ~66% and ~57% of those after two hours. ( 38792934 )",
+     "pmids": [
+      "38792934"
+     ]
     },
     {
      "kind": "s",
@@ -1966,7 +2245,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IV quản lý."
+     "text": "Dùng đường tĩnh mạch (IV)."
     },
     {
      "kind": "li",
@@ -2021,7 +2300,7 @@
     },
     {
      "kind": "li",
-     "text": "Tachyphylaxis: Thảo luận ở trên trong phần về liều lượng.",
+     "text": "Hiện tượng giảm nhanh đáp ứng với thuốc đã được trình bày ở phần liều dùng phía trên.",
      "compare": "Tachyphylaxis : Discussed above in the section on dosing."
     },
     {
@@ -2044,8 +2323,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng liều dobutamine thấp (ví dụ: 2,5 mcg/kg/phút). Với sự tăng liều liên tục, thể tích đột quỵ có thể ổn định. (38792934)",
-     "compare": "Increases with low doses of dobutamine (e.g., 2.5 mcg/kg/min). With continued dose escalation, stroke volume may plateau. ( 38792934 )"
+     "text": "Thể tích nhát bóp tăng ở liều dobutamine thấp (ví dụ 2,5 mcg/kg/phút). Khi tiếp tục tăng liều, thể tích nhát bóp có thể đạt ngưỡng và không tăng thêm. (38792934)",
+     "compare": "Increases with low doses of dobutamine (e.g., 2.5 mcg/kg/min). With continued dose escalation, stroke volume may plateau. ( 38792934 )",
+     "pmids": [
+      "38792934"
+     ]
     },
     {
      "kind": "li",
@@ -2055,7 +2337,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong sốc nhiễm khuẩn, tác dụng co bóp có thể bị giảm (như ảnh hưởng đến cung lượng tim phần lớn là do tăng nhịp tim). (38792934)"
+     "text": "Trong sốc nhiễm khuẩn, tác dụng co bóp có thể bị giảm (như ảnh hưởng đến cung lượng tim phần lớn là do tăng nhịp tim). (38792934)",
+     "pmids": [
+      "38792934"
+     ]
     },
     {
      "kind": "li",
@@ -2097,12 +2382,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu kích thích co bóp làm tăng thể tích đột quỵ và nhịp tim, huyết áp có thể vẫn ổn định."
+     "text": "Nếu kích thích co bóp làm tăng thể tích nhát bóp và nhịp tim, huyết áp có thể vẫn ổn định."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu tim không thể tăng thể tích đột quỵ, tác dụng giãn mạch có thể chiếm ưu thế, dẫn đến giảm huyết áp."
+     "text": "Nếu tim không thể tăng thể tích nhát bóp, tác dụng giãn mạch có thể chiếm ưu thế, dẫn đến giảm huyết áp."
     },
     {
      "kind": "li",
@@ -2111,7 +2396,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dobutamine có thể cải thiện tưới máu vi tuần hoàn độc lập với đại huyết động hệ thống. (38792934)"
+     "text": "Dobutamine có thể cải thiện tưới máu vi tuần hoàn độc lập với đại huyết động hệ thống. (38792934)",
+     "pmids": [
+      "38792934"
+     ]
     }
    ]
   },
@@ -2219,7 +2507,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Torsade de Pointes: Isoproterenol thường được sử dụng để tăng nhịp tim và do đó tránh xoắn phụ thuộc vào tạm dừng ở những bệnh nhân bị xoắn do kéo dài QT do thuốc hoặc điện giải.",
+     "text": "Trong xoắn đỉnh do kéo dài QT liên quan đến thuốc hoặc rối loạn điện giải, isoproterenol thường được dùng để tăng tần số tim, qua đó ngăn các cơn xoắn đỉnh khởi phát sau khoảng nghỉ.",
      "compare": "Torsade de Pointes : Isoproterenol is often used to increase heart rate and thus avoid pause-dependent torsade in patients with torsade due to medication- or electrolyte-induced QT prolongation."
     },
     {
@@ -2229,7 +2517,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Suy thất phải với PVR tăng cao: Hoạt tính chủ vận beta-2 của Isoproterenol (không có bất kỳ hoạt động chủ vận alpha đối trọng nào) sẽ có xu hướng làm giảm sức cản mạch máu phổi. Điều này về mặt lý thuyết có thể cho phép isoproterenol hoạt động như một thuốc giãn cơ thân thiện với RV, có thể chuẩn độ nhanh chóng. Tuy nhiên, việc sử dụng isoproterenol thường bị hạn chế bởi nhịp tim nhanh. (Bojar 2021)"
+     "text": "Suy thất phải kèm tăng sức cản mạch phổi (PVR). Hoạt tính chủ vận beta-2 của isoproterenol có xu hướng làm giảm sức cản mạch phổi vì không có hoạt tính chủ vận alpha đối kháng lại. Về lý thuyết, nhờ vậy isoproterenol có thể vừa tăng sức co bóp cơ tim vừa giãn mạch, có lợi cho thất phải (RV) và có thể chỉnh liều nhanh. Tuy nhiên, nhịp tim nhanh thường hạn chế việc dùng isoproterenol. (Bojar 2021)",
+     "compare": "Right ventricular failure with elevated PVR : Isoproterenol’s beta-2 agonist activity (without any counterbalancing alpha-agonist activity) will tend to reduce pulmonary vascular resistance. This could theoretically allow isoproterenol to act as a rapidly titratable, RV-friendly inodilator. However, isoproterenol use is generally limited by tachycardia. (Bojar 2021)"
     },
     {
      "kind": "li",
@@ -2253,12 +2542,12 @@
     },
     {
      "kind": "li",
-     "text": "Phạm vi liều thông thường là 1-10 ug/phút. Tuy nhiên, một số nguồn chỉ ra rằng bạn có thể tăng độ phân giải lên tới 20 ug/phút. (Paw và Shulman 2025, Wellington 3e)",
+     "text": "Liều thường dùng là 1–10 mcg/phút. Tuy nhiên, một số tài liệu cho biết có thể tăng dần đến 20 mcg/phút. (Paw and Shulman 2025, Wellington 3e)",
      "compare": "The usual dosing range is 1-10 ug/min. However, some sources indicate that you may up-titrate as high as 20 ug/min. (Paw and Shulman 2025, Wellington 3e)"
     },
     {
      "kind": "li",
-     "text": "Chuẩn độ so với nhịp tim."
+     "text": "Điều chỉnh liều theo tần số tim."
     },
     {
      "kind": "s",
@@ -2266,7 +2555,7 @@
     },
     {
      "kind": "li",
-     "text": "Hấp thụ: IV quản lý."
+     "text": "Hấp thụ: Dùng đường tĩnh mạch (IV)."
     },
     {
      "kind": "li",
@@ -2338,7 +2627,7 @@
     },
     {
      "kind": "li",
-     "text": "Isoproterenol chức năng chủ yếu là một chronotrope mạnh. Isoproterenol cũng là một thuốc tăng co bóp cơ tim dương tính (nhưng so với dobutamine, isoproterenol hoạt động chủ yếu như một chronotrope, trong khi dobutamine có ảnh hưởng lớn hơn đến thể tích đột quỵ). (Gutierrez 2024)"
+     "text": "Isoproterenol chức năng chủ yếu là một chronotrope mạnh. Isoproterenol cũng là một thuốc tăng co bóp cơ tim dương tính (nhưng so với dobutamine, isoproterenol hoạt động chủ yếu như một chronotrope, trong khi dobutamine có ảnh hưởng lớn hơn đến thể tích nhát bóp). (Gutierrez 2024)"
     },
     {
      "kind": "li",
@@ -2437,7 +2726,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thiếu máu cục bộ ngón tay: Thiếu máu cục bộ ngón tay không có khả năng là kết quả của vasopressin liều thấp đơn độc nhưng có thể do sự kết hợp của vasopressin cộng với thuốc co mạch bổ sung (đặc biệt là norepinephrine). Đặc biệt đối với bệnh nhân dùng liều vasopressin cao hơn, theo dõi bơm đầy mao mạch và giảm độ bão hòa hoặc ngừng nếu tưới máu ngoại vi không được duy trì.",
+     "text": "Thiếu máu cục bộ đầu ngón ít khi do vasopressin liều thấp đơn độc, nhưng có thể xảy ra khi phối hợp với thuốc co mạch khác (đặc biệt là norepinephrine). Nhất là khi dùng vasopressin liều cao hơn, cần theo dõi thời gian làm đầy mao mạch và giảm liều hoặc ngừng thuốc nếu không duy trì được tưới máu ngoại vi.",
      "compare": "Digital ischemia : Digital ischemia is unlikely to result from low-dose vasopressin alone but may be caused by a combination of vasopressin plus an additional vasoconstrictor (especially norepinephrine). Especially for patients on higher doses of vasopressin, monitor capillary refill and down-titrate or discontinue if peripheral perfusion is not maintained."
     },
     {
@@ -2533,7 +2822,8 @@
     },
     {
      "kind": "li",
-     "text": "[1] Sốc liệt vận mạch chịu lửa:"
+     "text": "[1] Sốc liệt mạch kháng trị:",
+     "compare": "[1] Refractory vasoplegic shock:"
     },
     {
      "kind": "li",
@@ -2563,7 +2853,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "RCT cho thấy vasopressin làm giảm rối loạn nhịp tim 2,8%, đặc biệt là rung nhĩ. (31062052)"
+     "text": "RCT cho thấy vasopressin làm giảm rối loạn nhịp tim 2,8%, đặc biệt là rung nhĩ. (31062052)",
+     "pmids": [
+      "31062052"
+     ]
     },
     {
      "kind": "li",
@@ -2596,7 +2889,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu bệnh nhân có tưới máu ngoại vi kém, vasopressin không có khả năng cải thiện tình trạng này và có thể làm tình hình tồi tệ hơn. Tuy nhiên, tác dụng của vasopressin trên vi tuần hoàn rất phức tạp và chưa được hiểu đầy đủ. (40731360)"
+     "text": "Nếu bệnh nhân có tưới máu ngoại vi kém, vasopressin không có khả năng cải thiện tình trạng này và có thể làm tình hình tồi tệ hơn. Tuy nhiên, tác dụng của vasopressin trên vi tuần hoàn rất phức tạp và chưa được hiểu đầy đủ. (40731360)",
+     "pmids": [
+      "40731360"
+     ]
     },
     {
      "kind": "li",
@@ -2605,7 +2901,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Vasopressin làm tăng huyết áp và dự phòng norepinephrine, có thể làm trầm trọng thêm nhịp tim chậm."
+     "text": "Vasopressin làm tăng huyết áp và giảm nhu cầu norepinephrine, điều này có thể khiến nhịp tim chậm thêm."
     },
     {
      "kind": "li",
@@ -2623,21 +2919,24 @@
     },
     {
      "kind": "li",
-     "text": "[4] Không có sự thay đổi thể tích đột quỵ:"
+     "text": "[4] Không có biến thiên thể tích nhát bóp"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một nghiên cứu cho thấy sự thay đổi thể tích đột quỵ cao hơn có liên quan đến đáp ứng vasopressin. (37480126)"
+     "text": "Một nghiên cứu cho thấy mức biến thiên thể tích nhát bóp lớn hơn có liên quan đến đáp ứng với vasopressin. (37480126)",
+     "pmids": [
+      "37480126"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sự vắng mặt của biến thể thể tích đột quỵ là một phát hiện bệnh lý gợi ý rối loạn chức năng tim (tuyệt đối hoặc tương đối). Sự vắng mặt của biến thể thể tích đột quỵ cho thấy tim có thể không thể xử lý được tăng tiền gánh và hậu gánh do vasopressin gây ra (do co thắt tĩnh mạch và co mạch động mạch, tương ứng)."
+     "text": "Không có biến thiên thể tích nhát bóp là dấu hiệu bệnh lý gợi ý rối loạn chức năng tim tuyệt đối hoặc tương đối. Điều này cho thấy tim có thể không dung nạp được tình trạng tăng tiền gánh và hậu gánh do vasopressin (lần lượt do co tĩnh mạch và co động mạch)."
     },
     {
      "kind": "li",
-     "text": "[5] Truy cập IV kém:"
+     "text": "[5] Đường truyền tĩnh mạch không bảo đảm"
     },
     {
      "kind": "li",
@@ -2663,11 +2962,17 @@
     },
     {
      "kind": "li",
-     "text": "Khoảng một phần ba số bệnh nhân sốc nhiễm khuẩn có thể bị thiếu hụt vasopressin tương đối. (40731360)"
+     "text": "Khoảng một phần ba số bệnh nhân sốc nhiễm khuẩn có thể bị thiếu hụt vasopressin tương đối. (40731360)",
+     "pmids": [
+      "40731360"
+     ]
     },
     {
      "kind": "li",
-     "text": "Một phân tích tổng hợp dữ liệu bệnh nhân cá nhân của RCT trong sốc nhiễm khuẩn cho thấy các tác dụng sau đây của vasopressin: (31062052)"
+     "text": "Một phân tích tổng hợp dữ liệu bệnh nhân cá nhân của RCT trong sốc nhiễm khuẩn cho thấy các tác dụng sau đây của vasopressin: (31062052)",
+     "pmids": [
+      "31062052"
+     ]
     },
     {
      "kind": "li",
@@ -2701,7 +3006,10 @@
     },
     {
      "kind": "li",
-     "text": "Nhiều phân tích tổng hợp khác đã được công bố gần đây, mang lại kết luận mâu thuẫn. Phân tích tổng hợp dữ liệu cá nhân-bệnh nhân của RCT được thảo luận ở trên được cho là dữ liệu chất lượng cao nhất. (31062052)"
+     "text": "Nhiều phân tích tổng hợp khác đã được công bố gần đây, mang lại kết luận mâu thuẫn. Phân tích tổng hợp dữ liệu cá nhân-bệnh nhân của RCT được thảo luận ở trên được cho là dữ liệu chất lượng cao nhất. (31062052)",
+     "pmids": [
+      "31062052"
+     ]
     },
     {
      "kind": "li",
@@ -2715,22 +3023,44 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thử nghiệm OPTIPRESS cho thấy bắt đầu vasopressin sớm và nhắm mục tiêu MAP cao hơn làm tăng tỷ lệ tử vong. (40358717) Đây là một dấu hiệu nguy hiểm quan trọng cho thấy co mạch quá mức do sự kết hợp của vasopressin cộng với norepinephrine có thể gây hại. Các thử nghiệm trước đây sử dụng ít vasopressin không phát hiện tín hiệu tử vong khi nhắm mục tiêu MAP cao hơn."
+     "text": "Thử nghiệm OPTIPRESS cho thấy bắt đầu vasopressin sớm và nhắm mục tiêu MAP cao hơn làm tăng tỷ lệ tử vong. (40358717) Đây là một dấu hiệu nguy hiểm quan trọng cho thấy co mạch quá mức do sự kết hợp của vasopressin cộng với norepinephrine có thể gây hại. Các thử nghiệm trước đây sử dụng ít vasopressin không phát hiện tín hiệu tử vong khi nhắm mục tiêu MAP cao hơn.",
+     "pmids": [
+      "40358717"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong vài năm qua, một số nghiên cứu tương quan hồi cứu đã được công bố, cho thấy vasopressin làm giảm đáng kể tỷ lệ tử vong. (34582425) Những kết quả này gần như chắc chắn phản ánh sự nhiễu loạn (sử dụng vasopressin sớm có thể phản ánh chiến lược xử trí nhiễm trùng huyết tích cực hơn nói chung). Hiện tượng thử nghiệm theo thời gian can thiệp cho kết quả dương tính giả được thảo luận thêm ở đây. Nếu vasopressin sớm cải thiện tỷ lệ tử vong, các thử nghiệm VANISH hoặc VANCS II nên dương tính (những nghiên cứu này theo nghĩa đen đã điều tra vasopressin tiền tuyến)."
+     "text": "Trong vài năm qua, một số nghiên cứu tương quan hồi cứu đã được công bố, cho thấy vasopressin làm giảm đáng kể tỷ lệ tử vong. (34582425) Những kết quả này gần như chắc chắn phản ánh sự nhiễu loạn (sử dụng vasopressin sớm có thể phản ánh chiến lược xử trí nhiễm trùng huyết tích cực hơn nói chung). Hiện tượng thử nghiệm theo thời gian can thiệp cho kết quả dương tính giả được thảo luận thêm ở đây. Nếu vasopressin sớm cải thiện tỷ lệ tử vong, các thử nghiệm VANISH hoặc VANCS II nên dương tính (những nghiên cứu này theo nghĩa đen đã điều tra vasopressin tiền tuyến).",
+     "pmids": [
+      "34582425"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/the-fallacy-of-time-to-intervention-studies/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "RCT VASSPR năm 2026 so sánh việc bắt đầu dùng vasopressin sớm với bắt đầu muộn và không ghi nhận khác biệt về tỷ lệ tử vong. Điều này bác bỏ dữ liệu tương quan, hồi cứu cho thấy những lợi ích to lớn từ việc bắt đầu vasopressin sớm (được thảo luận thêm ở đây)."
+     "text": "RCT VASSPR năm 2026 so sánh việc bắt đầu dùng vasopressin sớm với bắt đầu muộn và không ghi nhận khác biệt về tỷ lệ tử vong. Điều này bác bỏ dữ liệu tương quan, hồi cứu cho thấy những lợi ích to lớn từ việc bắt đầu vasopressin sớm (được thảo luận thêm ở đây).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/vaso2026/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các bác sĩ lâm sàng dựa trên bằng chứng nên dựa trên liệu pháp vasopressin trên nhiều thử nghiệm ngẫu nhiên có đối chứng đa trung tâm có sẵn, thay vì các nghiên cứu tương quan hồi cứu. Các RCT có sẵn cho thấy không có lợi ích về tử vong hoặc tín hiệu về tác hại tiềm tàng từ co mạch quá mức. (31062052, 40358717)"
+     "text": "Các bác sĩ lâm sàng dựa trên bằng chứng nên dựa trên liệu pháp vasopressin trên nhiều thử nghiệm ngẫu nhiên có đối chứng đa trung tâm có sẵn, thay vì các nghiên cứu tương quan hồi cứu. Các RCT có sẵn cho thấy không có lợi ích về tử vong hoặc tín hiệu về tác hại tiềm tàng từ co mạch quá mức. (31062052, 40358717)",
+     "pmids": [
+      "31062052",
+      "40358717"
+     ]
     },
     {
      "kind": "s",
@@ -2739,7 +3069,11 @@
     {
      "kind": "li",
      "text": "Vasopressin từ lâu đã được biết đến để làm giảm tưới máu ngón tay và có khả năng gây thiếu máu cục bộ ngón tay thẳng thắn (ví dụ, phân tích tổng hợp các bằng chứng ở mức RCT được thảo luận ở trên). Vasopressin thường làm giảm tưới máu ngoại vi do co mạch. (18410861) Tuy nhiên, nếu dùng vasopressin cho phép giảm đáng kể liều norepinephrine, nó có thể cải thiện tưới máu. (29319721)",
-     "compare": "Vasopressin has long been known to reduce digital perfusion and potentially provoke frank digital ischemia (e.g., meta-analysis of RCT-level evidence discussed above). Vasopressin generally reduces peripheral perfusion due to vasoconstriction. ( 18410861 ) However, if vasopressin administration allows for a dramatic reduction in norepinephrine dosing, it can improve perfusion. ( 29319721 )"
+     "compare": "Vasopressin has long been known to reduce digital perfusion and potentially provoke frank digital ischemia (e.g., meta-analysis of RCT-level evidence discussed above). Vasopressin generally reduces peripheral perfusion due to vasoconstriction. ( 18410861 ) However, if vasopressin administration allows for a dramatic reduction in norepinephrine dosing, it can improve perfusion. ( 29319721 )",
+     "pmids": [
+      "18410861",
+      "29319721"
+     ]
     },
     {
      "kind": "li",
@@ -2747,7 +3081,10 @@
     },
     {
      "kind": "li",
-     "text": "Hernandez và cộng sự thấy rằng, với sự hiện diện của vasopressin, một thách thức norepinephrine ít có khả năng cải thiện việc nạp mao mạch. (38558268) Cần lưu ý tương tác này khi không đạt được các mục tiêu vi tuần hoàn (đặc biệt khi cân nhắc có nên làm nghiệm pháp thử với norepinephrine hay không)."
+     "text": "Hernandez và cộng sự thấy rằng, với sự hiện diện của vasopressin, một thách thức norepinephrine ít có khả năng cải thiện việc nạp mao mạch. (38558268) Cần lưu ý tương tác này khi không đạt được các mục tiêu vi tuần hoàn (đặc biệt khi cân nhắc có nên làm nghiệm pháp thử với norepinephrine hay không).",
+     "pmids": [
+      "38558268"
+     ]
     },
     {
      "kind": "li",
@@ -2777,12 +3114,15 @@
      "kind": "li",
      "depth": 1,
      "text": "⚠ Nhìn chung, không nên dùng vasopressin qua đường tĩnh mạch ngoại vi vì không có thuốc giải độc nếu xảy ra thoát mạch. (12163813)",
-     "compare": "⚠️ Vasopressin shouldn’t generally be given peripherally (if it extravasates, there is no antidote). ( 12163813 )"
+     "compare": "⚠️ Vasopressin shouldn’t generally be given peripherally (if it extravasates, there is no antidote). ( 12163813 )",
+     "pmids": [
+      "12163813"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Vasopressin có thể gây thiếu máu cục bộ ngón tay, đặc biệt là khi kết hợp với norepinephrine. Chú ý đến tưới máu bàn tay và bàn chân; ngừng vasopressin khi có dấu hiệu thiếu máu đầu tiên của ngón tay thiếu máu cục bộ."
+     "text": "Vasopressin có thể gây thiếu máu cục bộ đầu ngón, nhất là khi phối hợp với norepinephrine. Theo dõi tưới máu cả bàn tay và bàn chân, ngừng vasopressin ngay khi có dấu hiệu thiếu máu cục bộ đầu ngón."
     },
     {
      "kind": "li",
@@ -2797,12 +3137,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong sốc nhiễm khuẩn kháng trị, vasopressin có thể thận trọng tăng nồng độ lên 0,06 U/phút (3,6 U/giờ). (Thử nghiệm VANISH, thử nghiệm VANCS II, 37510705, 41222655)",
-     "compare": "In refractory septic shock, vasopressin may cautiously be up-titrated to 0.06 U/min (3.6 U/hr). (VANISH trial, VANCS II trial, 37510705 , 41222655 )"
+     "text": "Trong sốc nhiễm khuẩn kháng trị, có thể thận trọng tăng dần liều vasopressin đến 0,06 U/phút (3,6 U/giờ). (Thử nghiệm VANISH, thử nghiệm VANCS II, 37510705, 41222655)",
+     "compare": "In refractory septic shock, vasopressin may cautiously be up-titrated to 0.06 U/min (3.6 U/hr). (VANISH trial, VANCS II trial, 37510705 , 41222655 )",
+     "pmids": [
+      "37510705",
+      "41222655"
+     ]
     },
     {
      "kind": "li",
-     "text": "Sốc liệt sau mổ tim:"
+     "text": "Sốc liệt mạch sau phẫu thuật tim"
     },
     {
      "kind": "li",
@@ -2812,7 +3156,8 @@
     },
     {
      "kind": "li",
-     "text": "Xuất huyết tiêu hóa đe dọa tính mạng vật liệu chịu lửa:"
+     "text": "Xuất huyết tiêu hóa kháng trị đe dọa tính mạng",
+     "compare": "Refractory life-threatening GI hemorrhage :"
     },
     {
      "kind": "li",
@@ -2852,8 +3197,11 @@
     },
     {
      "kind": "li",
-     "text": "Cách thực hiện nghiệm pháp thử nghiệm vasopressin: Truyền 1U vasopressin đường tĩnh mạch, sau đó truyền 0,04 IU/phút. 1U bolus sẽ đạt được một mức độ thuốc tương đương với truyền ~ 0,04 U/phút. (39685830)",
-     "compare": "How to perform a vasopressin challenge test : Load with 1U IV vasopressin, followed by a 0.04 IU/min infusion. The 1U bolus will achieve a drug level equivalent to an infusion of ~0.04 U/min. ( 39685830 )"
+     "text": "Để thử đáp ứng với vasopressin, tiêm liều nạp 1 U vasopressin đường tĩnh mạch, sau đó truyền 0,04 IU/phút. Liều bolus 1 U giúp đạt nồng độ thuốc tương đương với truyền khoảng 0,04 U/phút. (39685830)",
+     "compare": "How to perform a vasopressin challenge test : Load with 1U IV vasopressin, followed by a 0.04 IU/min infusion. The 1U bolus will achieve a drug level equivalent to an infusion of ~0.04 U/min. ( 39685830 )",
+     "pmids": [
+      "39685830"
+     ]
     },
     {
      "kind": "li",
@@ -2862,8 +3210,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Nghiên cứu VALOR cho thấy bệnh nhân đáp ứng vasopressin thường có sự gia tăng MAP > 18-22 mm sau khi nạp 1 đơn vị liều e. Bệnh nhân không đáp ứng với liều nạp 1 U có nhiều khả năng bị thiếu máu cục bộ ngón tay sau khi truyền vasopressin. (37480126)",
-     "compare": "[1] The VALOR study found that vasopressin-responsive patients generally experienced an increase in MAP by >18-22 mm following a 1-unit loading dos e. Patients who failed to respond to the 1-U loading dose were more likely to develop digital ischemia following vasopressin infusion. ( 37480126 )"
+     "text": "[1] Nghiên cứu VALOR cho thấy bệnh nhân đáp ứng với vasopressin thường có MAP tăng >18–22 mm sau liều nạp 1 đơn vị. Những người không đáp ứng với liều nạp 1 U có nguy cơ thiếu máu cục bộ đầu ngón cao hơn sau khi truyền vasopressin. (37480126)",
+     "compare": "[1] The VALOR study found that vasopressin-responsive patients generally experienced an increase in MAP by >18-22 mm following a 1-unit loading dos e. Patients who failed to respond to the 1-U loading dose were more likely to develop digital ischemia following vasopressin infusion. ( 37480126 )",
+     "pmids": [
+      "37480126"
+     ]
     },
     {
      "kind": "li",
@@ -2878,12 +3229,18 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều nạp 2 U sẽ đạt được mức cân bằng tương đương với truyền 0,1 U/phút (dựa trên thời gian bán hủy 15 phút). Điều này có thể được thực hiện trong hai liều 1-U cách nhau ~ 5 phút. (32173168)",
-     "compare": "A 2 U loading dose will achieve an equilibrium level roughly equivalent to an infusion of 0.1 U/min (based on a half-life of 15 minutes). This may be administered in two 1-U doses separated by ~5 minutes. ( 32173168 )"
+     "compare": "A 2 U loading dose will achieve an equilibrium level roughly equivalent to an infusion of 0.1 U/min (based on a half-life of 15 minutes). This may be administered in two 1-U doses separated by ~5 minutes. ( 32173168 )",
+     "pmids": [
+      "32173168"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một số tác giả khuyến cáo nên dùng bolus 4 đơn vị để điều trị sốc xuất huyết kháng trị. (38613381) Điều này khá tích cực nhưng có thể hợp lý trong tình huống peri-code."
+     "text": "Một số tác giả khuyến cáo nên dùng bolus 4 đơn vị để điều trị sốc xuất huyết kháng trị. (38613381) Điều này khá tích cực nhưng có thể hợp lý trong tình huống peri-code.",
+     "pmids": [
+      "38613381"
+     ]
     },
     {
      "kind": "s",
@@ -2891,7 +3248,7 @@
     },
     {
      "kind": "li",
-     "text": "Hấp thụ: IV quản lý."
+     "text": "Hấp thụ: Dùng đường tĩnh mạch (IV)."
     },
     {
      "kind": "li",
@@ -2981,19 +3338,25 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc thực sự gây co tĩnh mạch, do đó có thể làm tăng tiền tải."
+     "text": "Thuốc thực sự gây co tĩnh mạch, do đó có thể làm tăng tiền gánh."
     },
     {
      "kind": "li",
-     "text": "Tác dụng chi phối của nó đối với cung lượng tim thường gây ra sự giảm (nhưng điều này có thể phụ thuộc vào khả năng chịu đựng của tim tăng sau tải)."
+     "text": "Tác dụng chủ yếu của thuốc thường là giảm cung lượng tim, nhưng điều này có thể phụ thuộc vào khả năng dung nạp tăng hậu gánh của tim."
     },
     {
      "kind": "li",
-     "text": "Sinh lý thận: Vasopressin có thể ưu tiên gây co mạch của tiểu động mạch sau cầu thận ở thận, gây tăng tốc độ lọc cầu thận và tăng chức năng thận thoáng qua. Tuy nhiên, điều này có thể buộc thận phải làm việc nhiều hơn (với tình trạng suy giảm oxy hóa thận). (19572935)"
+     "text": "Sinh lý thận: Vasopressin có thể ưu tiên gây co mạch của tiểu động mạch sau cầu thận ở thận, gây tăng tốc độ lọc cầu thận và tăng chức năng thận thoáng qua. Tuy nhiên, điều này có thể buộc thận phải làm việc nhiều hơn (với tình trạng suy giảm oxy hóa thận). (19572935)",
+     "pmids": [
+      "19572935"
+     ]
     },
     {
      "kind": "li",
-     "text": "Hiệu quả trong acidemia? Trước đây, người ta cho rằng khi có toan máu, vasopressin hiệu quả hơn các thuốc vận mạch nhóm catecholamine. Tuy nhiên, nghiên cứu gần đây đã thách thức điều này. (35156051) Hiện tại, không có bằng chứng mạnh mẽ, có thể hành động rằng vasopressin nên đặc biệt được mong muốn trong bệnh axit máu."
+     "text": "Hiệu quả trong acidemia? Trước đây, người ta cho rằng khi có toan máu, vasopressin hiệu quả hơn các thuốc vận mạch nhóm catecholamine. Tuy nhiên, nghiên cứu gần đây đã thách thức điều này. (35156051) Hiện tại, không có bằng chứng mạnh mẽ, có thể hành động rằng vasopressin nên đặc biệt được mong muốn trong bệnh axit máu.",
+     "pmids": [
+      "35156051"
+     ]
     }
    ]
   },
@@ -3018,7 +3381,10 @@
     },
     {
      "kind": "li",
-     "text": "Tăng áp phổi và/hoặc suy RV. Là một chất chủ vận alpha tinh khiết, phenylephrine có thể là tác nhân duy nhất gây ra sự gia tăng PVR lớn nhất (ví dụ, so với norepinephrine). (32281470) Điều này làm cho phenylephrine trở thành một lựa chọn tồi cho bệnh nhân suy thất phải."
+     "text": "Tăng áp phổi và/hoặc suy RV. Là một chất chủ vận alpha tinh khiết, phenylephrine có thể là tác nhân duy nhất gây ra sự gia tăng PVR lớn nhất (ví dụ, so với norepinephrine). (32281470) Điều này làm cho phenylephrine trở thành một lựa chọn tồi cho bệnh nhân suy thất phải.",
+     "pmids": [
+      "32281470"
+     ]
     },
     {
      "kind": "li",
@@ -3063,11 +3429,15 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp tim có thể được sử dụng để dự đoán ảnh hưởng đến cung lượng tim. Nếu phenylephrine gây ra nhịp tim chậm phản xạ, điều này thường tương quan với việc giảm cung lượng tim. Ngoài ra, phenylephrine có thể làm tăng cung lượng tim nếu nó không ảnh hưởng đến nhịp tim. (32820475) Giảm nhịp tim cho thấy phenylephrine đã kích thích phản xạ baroreceptor, dẫn đến rút lại phản ứng giao cảm nội sinh đối với hạ huyết áp. (32281470)"
+     "text": "Nhịp tim có thể được sử dụng để dự đoán ảnh hưởng đến cung lượng tim. Nếu phenylephrine gây ra nhịp tim chậm phản xạ, điều này thường tương quan với việc giảm cung lượng tim. Ngoài ra, phenylephrine có thể làm tăng cung lượng tim nếu nó không ảnh hưởng đến nhịp tim. (32820475) Giảm nhịp tim cho thấy phenylephrine đã kích thích phản xạ baroreceptor, dẫn đến rút lại phản ứng giao cảm nội sinh đối với hạ huyết áp. (32281470)",
+     "pmids": [
+      "32820475",
+      "32281470"
+     ]
     },
     {
      "kind": "li",
-     "text": "Hiệu lực thấp và khối lượng truyền dịch. Phenylephrine mạnh hơn khoảng mười lần so với norepinephrine. Phenylephrine thường được cung cấp dưới dạng dung dịch tương đối loãng, có thể gây ra vấn đề về hậu cần cho những bệnh nhân cần co mạch liều cao. Do đó, đơn trị liệu phenylephrine bị hạn chế chủ yếu ở những bệnh nhân bị sốc giãn mạch nhẹ đến trung bình do các hạn chế về hậu cần."
+     "text": "Hiệu lực thấp và thể tích dịch truyền lớn. Hiệu lực của phenylephrine chỉ bằng khoảng một phần mười norepinephrine. Dung dịch phenylephrine thường tương đối loãng, gây khó khăn khi bệnh nhân cần thuốc co mạch liều cao. Do hạn chế này, đơn trị liệu bằng phenylephrine chủ yếu dành cho sốc giãn mạch mức độ nhẹ đến vừa."
     },
     {
      "kind": "li",
@@ -3087,7 +3457,10 @@
     },
     {
      "kind": "li",
-     "text": "Rung nhĩ với phản ứng thất nhanh (tăng huyết áp trong khi gây giảm phản xạ nhịp tim). Tuy nhiên, một nghiên cứu hồi cứu về bệnh nhân AF nhận được norepinephrine hoặc epinephrine cho thấy sự khác biệt về nhịp tim có thể tương đối nhỏ. (35526604)"
+     "text": "Rung nhĩ với phản ứng thất nhanh (tăng huyết áp trong khi gây giảm phản xạ nhịp tim). Tuy nhiên, một nghiên cứu hồi cứu về bệnh nhân AF nhận được norepinephrine hoặc epinephrine cho thấy sự khác biệt về nhịp tim có thể tương đối nhỏ. (35526604)",
+     "pmids": [
+      "35526604"
+     ]
     },
     {
      "kind": "s",
@@ -3131,7 +3504,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IV quản lý."
+     "text": "Dùng đường tĩnh mạch (IV)."
     },
     {
      "kind": "li",
@@ -3182,7 +3555,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong thực tế, điều này cho thấy một chu kỳ bán rã bối cảnh nhạy cảm. Với việc sử dụng phenylephrine liên tục, sự tích tụ mô có thể dẫn đến thời gian bán hủy kéo dài và không thể đoán trước. Trong thực tế, chu kỳ bán rã có thể kéo dài ra (ví dụ, đến ~ 20 phút). (32820475)"
+     "text": "Trong thực tế, điều này cho thấy một chu kỳ bán rã bối cảnh nhạy cảm. Với việc sử dụng phenylephrine liên tục, sự tích tụ mô có thể dẫn đến thời gian bán hủy kéo dài và không thể đoán trước. Trong thực tế, chu kỳ bán rã có thể kéo dài ra (ví dụ, đến ~ 20 phút). (32820475)",
+     "pmids": [
+      "32820475"
+     ]
     },
     {
      "kind": "s",
@@ -3194,7 +3570,7 @@
     },
     {
      "kind": "li",
-     "text": "Phenylephrine gây co mạch động mạch và tĩnh mạch. Điều này làm tăng cả hậu tải và tiền tải."
+     "text": "Phenylephrine gây co mạch động mạch và tĩnh mạch. Điều này làm tăng cả hậu gánh và tiền gánh."
     },
     {
      "kind": "li",
@@ -3241,7 +3617,7 @@
     },
     {
      "kind": "li",
-     "text": "Các chất ức chế MAO, bao gồm isocarboxazid, phenelzine, tranylcypromine, linezolid và xanh methylene (tác dụng có thể được phóng đại và kéo dài; chuẩn độ cho phù hợp). (Peck 2021)"
+     "text": "Các chất ức chế MAO, bao gồm isocarboxazid, phenelzine, tranylcypromine, linezolid và xanh methylen (tác dụng có thể được phóng đại và kéo dài; chuẩn độ cho phù hợp). (Peck 2021)"
     },
     {
      "kind": "li",
@@ -3273,7 +3649,7 @@
     },
     {
      "kind": "li",
-     "text": "Extravasation (quản lý ngoại vi)."
+     "text": "Thoát mạch khi dùng qua tĩnh mạch ngoại vi."
     },
     {
      "kind": "s",
@@ -3319,7 +3695,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "OptimaCC là một RCT thử nghiệm so sánh norepinephrine so với epinephrine trong điều trị sốc tim sau nhồi máu cơ tim. Bệnh nhân được điều trị bằng epinephrine có tỷ lệ \"sốc kháng trị\" cao hơn, nhưng định nghĩa này bao gồm tăng lactate (một tác dụng phụ đã biết của truyền epinephrine). (29976291) Bệnh nhân được điều trị bằng epinephrine có chỉ số tim lớn hơn, chủ yếu do nhịp tim cao hơn (chứ không phải là thể tích đột quỵ cao hơn). Có xu hướng giảm tỷ lệ tử vong ở những bệnh nhân được điều trị bằng norepinephrine."
+     "text": "OptimaCC là một RCT thử nghiệm so sánh norepinephrine so với epinephrine trong điều trị sốc tim sau nhồi máu cơ tim. Bệnh nhân được điều trị bằng epinephrine có tỷ lệ \"sốc kháng trị\" cao hơn, nhưng định nghĩa này bao gồm tăng lactate (một tác dụng phụ đã biết của truyền epinephrine). (29976291) Bệnh nhân được điều trị bằng epinephrine có chỉ số tim lớn hơn, chủ yếu do nhịp tim cao hơn (chứ không phải là thể tích nhát bóp cao hơn). Có xu hướng giảm tỷ lệ tử vong ở những bệnh nhân được điều trị bằng norepinephrine.",
+     "pmids": [
+      "29976291"
+     ]
     },
     {
      "kind": "li",
@@ -3332,7 +3711,7 @@
     },
     {
      "kind": "li",
-     "text": "Norepinephrine được chuẩn độ chống huyết áp (thường là MAP)."
+     "text": "Điều chỉnh liều norepinephrine theo huyết áp (thường là MAP)."
     },
     {
      "kind": "li",
@@ -3341,7 +3720,13 @@
     },
     {
      "kind": "li",
-     "text": "Không có \"liều tối đa\" của norepinephrine."
+     "text": "Không có \"liều tối đa\" của norepinephrine.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/high-dose-vasopressor/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -3354,7 +3739,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IV quản lý."
+     "text": "Dùng đường tĩnh mạch (IV)."
     },
     {
      "kind": "li",
@@ -3423,7 +3808,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng SVR (sau tải)."
+     "text": "Tăng sức cản mạch hệ thống (SVR, tức hậu gánh)."
     },
     {
      "kind": "li",
@@ -3457,7 +3842,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Norepinephrine làm tăng tiền gánh (trở về tĩnh mạch) và hậu gánh. Nếu tim nhạy cảm với tiền gánh/dịch, norepinephrine có thể có tác dụng trung tính hoặc tích cực đối với cung lượng tim. Tuy nhiên, trong bối cảnh tim bị suy không phụ thuộc vào tiền tải, norepinephrine có thể làm giảm cung lượng tim bằng cách tăng hậu tải. (32281470)"
+     "text": "Norepinephrine làm tăng tiền gánh (trở về tĩnh mạch) và hậu gánh. Nếu tim nhạy cảm với tiền gánh/dịch, norepinephrine có thể có tác dụng trung tính hoặc tích cực đối với cung lượng tim. Tuy nhiên, trong bối cảnh tim bị suy không phụ thuộc vào tiền gánh, norepinephrine có thể làm giảm cung lượng tim bằng cách tăng hậu gánh. (32281470)",
+     "pmids": [
+      "32281470"
+     ]
     },
     {
      "kind": "li",
@@ -3535,7 +3923,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Rối loạn nhịp tim. (Tuy nhiên, điều thú vị là một nghiên cứu cho thấy epinephrine ở mức 2 mcg/phút gây ra nhịp tim nhanh ít hơn dobutamine liều 5 mcg/kg/phút.) (1421064)",
-     "compare": "Arrhythmias. (However, interestingly, one study found that epinephrine at 2 mcg/min caused less tachycardia than dobutamine dosed at 5 mcg/kg/min.) ( 1421064 )"
+     "compare": "Arrhythmias. (However, interestingly, one study found that epinephrine at 2 mcg/min caused less tachycardia than dobutamine dosed at 5 mcg/kg/min.) ( 1421064 )",
+     "pmids": [
+      "1421064"
+     ]
     },
     {
      "kind": "li",
@@ -3560,7 +3951,13 @@
      "kind": "li",
      "depth": 1,
      "text": "Epinephrine kích thích sản xuất lactate. Điều này thường không nguy hiểm (nhưng thực sự có thể có lợi về mặt sinh lý). Tuy nhiên, một số khía cạnh của điều này là đáng chú ý:",
-     "compare": "Epinephrine stimulates lactate production . This is generally not dangerous (but may indeed be physiologically beneficial). 🌊 However, some aspects of this are notable:"
+     "compare": "Epinephrine stimulates lactate production . This is generally not dangerous (but may indeed be physiologically beneficial). 🌊 However, some aspects of this are notable:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/understanding-lactate-in-sepsis-using-it-to-our-advantage/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3597,11 +3994,17 @@
     },
     {
      "kind": "li",
-     "text": "Nhịp tim chậm và sốc chậm. Epinephrine đặc biệt hữu ích ở những bệnh nhân có nhịp tim chậm cộng với tăng kali máu (ví dụ, hội chứng BRASH).",
+     "text": "Nhịp chậm và sốc do nhịp chậm. Epinephrine đặc biệt hữu ích khi nhịp chậm kèm tăng kali máu (ví dụ hội chứng BRASH).",
      "links": [
       [
        "brash",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/brash/#top"
       ]
      ]
     },
@@ -3612,12 +4015,22 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "RCT cho thấy epinephrine là một lựa chọn hợp lý thay thế cho norepinephrine hoặc norepinephrine cộng với dobutamine. (18654759, 17720019) Tuy nhiên, nhiễm trùng huyết bao gồm một loạt các kiểu nội tiết huyết động - chỉ một số trong đó có thể được điều trị tối ưu bằng epinephrine."
+     "text": "RCT cho thấy epinephrine là một lựa chọn hợp lý thay thế cho norepinephrine hoặc norepinephrine cộng với dobutamine. (18654759, 17720019) Tuy nhiên, nhiễm trùng huyết bao gồm một loạt các kiểu nội tiết huyết động - chỉ một số trong đó có thể được điều trị tối ưu bằng epinephrine.",
+     "pmids": [
+      "18654759",
+      "17720019"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Epinephrine có thể là một lựa chọn hợp lý cho những bệnh nhân có nhịp tim thấp không phù hợp và/hoặc cung lượng tim thấp (ví dụ, bệnh nhân cao tuổi không đáp ứng với phản ứng giao cảm nội sinh với nhiễm trùng huyết)."
+     "text": "Epinephrine có thể là một lựa chọn hợp lý cho những bệnh nhân có nhịp tim thấp không phù hợp và/hoặc cung lượng tim thấp (ví dụ, bệnh nhân cao tuổi không đáp ứng với phản ứng giao cảm nội sinh với nhiễm trùng huyết).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/epinephrine-challenge-septic-shock/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3626,7 +4039,7 @@
     },
     {
      "kind": "li",
-     "text": "Tình trạng sau tuần hoàn ngoài cơ thể: epinephrine liều thấp có thể được sử dụng như một thuốc tăng nhịp tim không làm giảm SVR."
+     "text": "Sau tuần hoàn ngoài cơ thể, có thể dùng epinephrine liều thấp để tăng co bóp cơ tim mà không làm giảm sức cản mạch hệ thống (SVR)."
     },
     {
      "kind": "li",
@@ -3634,7 +4047,13 @@
     },
     {
      "kind": "li",
-     "text": "Ép liều epinephrine rất hữu ích cho bệnh nhân bị tai nạn do nhiều nguyên nhân khác nhau (ví dụ, nhịp tim chậm quanh chỗ bị tắc). Epinephrine nói chung là một lựa chọn tốt cho bệnh nhân gần chết."
+     "text": "Tiêm nhanh từng liều epinephrine hữu ích khi bệnh nhân suy sụp tuần hoàn do nhiều nguyên nhân (ví dụ nhịp chậm đe dọa ngừng tuần hoàn). Nhìn chung, epinephrine là lựa chọn tốt cho bệnh nhân cận tử.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/epinephrine-atropine-bradycardia/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3675,11 +4094,17 @@
     },
     {
      "kind": "li",
-     "text": "Epinephrine + milrinone có thể được xem xét cho những bệnh nhân cần tăng co bóp cơ và không đáp ứng với epinephrine liều thấp. Milrinone liều thấp cộng với epinephrine có thể mang lại tác dụng co bóp hiệp đồng với tác động tương đối trung tính lên MAP. (32281470)"
+     "text": "Epinephrine + milrinone có thể được xem xét cho những bệnh nhân cần tăng co bóp cơ và không đáp ứng với epinephrine liều thấp. Milrinone liều thấp cộng với epinephrine có thể mang lại tác dụng co bóp hiệp đồng với tác động tương đối trung tính lên MAP. (32281470)",
+     "pmids": [
+      "32281470"
+     ]
     },
     {
      "kind": "li",
-     "text": "Epinephrine + dobutamine có thể không phải là một sự kết hợp tuyệt vời. Bằng chứng lâm sàng hạn chế cho thấy dobutamine không tăng thêm hiệu quả đáng kể so với epinephrine. (9667293) Sử dụng hai loại thuốc cạnh tranh với thụ thể beta-2 có lẽ không hữu ích; chọn một catecholamine thuốc tăng co bóp cơ tim (epinephrine hoặc dobutamine) là tốt hơn."
+     "text": "Epinephrine + dobutamine có thể không phải là một sự kết hợp tuyệt vời. Bằng chứng lâm sàng hạn chế cho thấy dobutamine không tăng thêm hiệu quả đáng kể so với epinephrine. (9667293) Sử dụng hai loại thuốc cạnh tranh với thụ thể beta-2 có lẽ không hữu ích; chọn một catecholamine thuốc tăng co bóp cơ tim (epinephrine hoặc dobutamine) là tốt hơn.",
+     "pmids": [
+      "9667293"
+     ]
     },
     {
      "kind": "s",
@@ -3718,7 +4143,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Với nồng độ tăng, epinephrine có tác dụng chủ vận alpha lớn hơn."
+     "text": "Khi tăng dần liều, tác dụng chủ vận alpha của epinephrine tăng lên."
     },
     {
      "kind": "s",
@@ -3730,7 +4155,7 @@
     },
     {
      "kind": "li",
-     "text": "Tiêm 10 mL epinephrine tim (1: 10.000) vào một túi 1 lít nước muối sinh lý bình thường hoặc Ringer cho con bú. (Hoặc một lọ 1 ml 1: 1.000 epinephrine - một trong hai hình thức sẽ hoạt động hoàn hảo ở đây, vì cả hai đều chứa tổng cộng 1 mg epinephrine). Lắc nó lên. Điều này tạo ra một dung dịch epinephrine 1 microgram/ml.",
+     "text": "Bơm 10 mL epinephrine dùng trong hồi sức tim (1:10.000) vào túi 1 lít nước muối sinh lý hoặc Ringer lactate. Cũng có thể dùng một lọ 1 ml epinephrine 1:1.000 vì cả hai dạng đều chứa tổng cộng 1 mg epinephrine. Lắc đều để thu được dung dịch epinephrine 1 microgam/ml.",
      "compare": "Inject 10 mL of cardiac epinephrine (1:10,000) into a 1-liter bag of normal saline or lactated Ringer’s. (Or a 1-ml vial of 1:1,000 epinephrine – either form will work perfectly here, since both contain a total of 1 mg of epinephrine). Shake it up. This creates a 1 microgram/ml solution of epinephrine."
     },
     {
@@ -3763,18 +4188,19 @@
     },
     {
      "kind": "li",
-     "text": "Đẩy liều epinephrine:"
+     "text": "Tiêm nhanh từng liều epinephrine"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "20 mcg = 20 mL bolus (sử dụng ống tiêm 20 cc).",
+     "text": "Liều 20 mcg tương ứng với tiêm bolus 20 mL (dùng bơm tiêm 20 cc).",
      "compare": "20 mcg = 20 mL bolus (using a 20 cc syringe)."
     },
     {
      "kind": "li",
-     "text": "Pha loãng epinephrine trong một lít nước muối làm cho nó khó khăn để cung cấp cho nó đủ nhanh để giết một ai đó. Ngay cả khi giải pháp này được chạy rộng mở, nó sẽ dẫn đến một truyền ~ 20-30 mcg/phút (mà không nên nguy hiểm trong một thiết lập theo dõi và có thể là một liều thích hợp trong vài phút đầu tiên).",
-     "compare": "💡 Diluting epinephrine in a liter of saline makes it difficult to give it fast enough to kill someone. Even if this solution is run wide open, it will result in an infusion of ~20-30 mcg/min (which shouldn’t be dangerous in a monitored setting and might be an appropriate dose during the first few minutes)."
+     "text": "Theo tác giả, khi pha loãng epinephrine trong một lít nước muối sinh lý, khó có thể truyền nhanh đến mức gây tử vong. Tác giả ước tính ngay cả khi mở hết khóa dây truyền, tốc độ truyền sẽ vào khoảng 20–30 mcg/phút, mức mà tác giả cho là ít nguy hiểm nếu có theo dõi và có thể phù hợp trong vài phút đầu.",
+     "compare": "💡 Diluting epinephrine in a liter of saline makes it difficult to give it fast enough to kill someone. Even if this solution is run wide open, it will result in an infusion of ~20-30 mcg/min (which shouldn’t be dangerous in a monitored setting and might be an appropriate dose during the first few minutes).",
+     "caution": "Nhận định của tác giả không bảo đảm an toàn khi dùng epinephrine. Tốc độ truyền thực tế có thể thay đổi. Không suy ra rằng tiêm nhanh hoặc mở tối đa đường truyền là an toàn."
     },
     {
      "kind": "s",
@@ -3891,7 +4317,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Co tĩnh mạch (làm tăng tiền tải)."
+     "text": "Co tĩnh mạch (làm tăng tiền gánh)."
     },
     {
      "kind": "li",
@@ -3911,6 +4337,12 @@
        "brash",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/brash/#top"
+      ]
      ]
     },
     {
@@ -3926,7 +4358,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[v] Điều này thường bị e ngại, nhưng lactate có thể được tim sử dụng làm nhiên liệu trao đổi chất. Do đó, cơ chế hoạt động này có lẽ có lợi (trong trường hợp không có toan chuyển hóa từ trước)."
+     "text": "[v] Điều này thường bị e ngại, nhưng lactate có thể được tim sử dụng làm nhiên liệu trao đổi chất. Do đó, cơ chế hoạt động này có lẽ có lợi (trong trường hợp không có toan chuyển hóa từ trước).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/understanding-lactate-in-sepsis-using-it-to-our-advantage/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3936,7 +4374,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[v] Giảm sức cản mạch phổi (PVR). (30582447)"
+     "text": "[v] Giảm sức cản mạch phổi (PVR). (30582447)",
+     "pmids": [
+      "30582447"
+     ]
     },
     {
      "kind": "li",
@@ -3966,21 +4407,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng áp phổi nặng (xanh methylene sẽ làm tăng sức cản mạch máu phổi)."
+     "text": "Tăng áp phổi nặng (xanh methylen sẽ làm tăng sức cản mạch máu phổi)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sốc tim (tăng gánh nặng sau khi thở có thể làm tăng phù phổi)."
+     "text": "Sốc tim (tăng hậu gánh có thể làm nặng thêm phù phổi)."
     },
     {
      "kind": "li",
-     "text": "[2] Nguy cơ hội chứng serotonin (ví dụ, sử dụng gần đây các chất ức chế tái hấp thu serotonin có chọn lọc). (28655448)"
+     "text": "[2] Nguy cơ hội chứng serotonin (ví dụ, sử dụng gần đây các chất ức chế tái hấp thu serotonin có chọn lọc). (28655448)",
+     "pmids": [
+      "28655448"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Methylene xanh ức chế monoamine oxidase A (MAO), làm tăng nồng độ serotonin trong não."
+     "text": "Xanh methylen ức chế monoamine oxidase A (MAO), làm tăng nồng độ serotonin trong não."
     },
     {
      "kind": "li",
@@ -4000,18 +4444,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Methylene xanh có thể hoạt động như một tác nhân oxy hóa ở liều cao (ví dụ: > 7 mg/kg). Điều này có thể gây ra methemoglobinemia. Ở những bệnh nhân thiếu G6PD, điều này cũng có thể dẫn đến thiếu máu tán huyết.",
+     "text": "Xanh methylen có thể hoạt động như một tác nhân oxy hóa ở liều cao (ví dụ: > 7 mg/kg). Điều này có thể gây ra methemoglobinemia. Ở những bệnh nhân thiếu G6PD, điều này cũng có thể dẫn đến thiếu máu tán huyết.",
      "compare": "Methylene blue can act as an oxidizing agent at high doses (e.g., >7 mg/kg). This may cause methemoglobinemia . In patients with G6PD deficiency, this could also lead to hemolytic anemia ."
     },
     {
      "kind": "li",
-     "text": "[4] Truy cập IV kém (chống chỉ định tương đối):",
+     "text": "[4] Đường truyền tĩnh mạch không bảo đảm (chống chỉ định tương đối)",
      "compare": "[4] Poor IV access (relative contraindication):"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Methylene xanh có thể gây hoại tử mô nếu nó thoát mạch."
+     "text": "Xanh methylen có thể gây hoại tử mô nếu nó thoát mạch."
     },
     {
      "kind": "li",
@@ -4039,11 +4483,11 @@
     },
     {
      "kind": "li",
-     "text": "Các tác nhân serotonin (màu xanh methylene ức chế MAO-A, có thể thúc đẩy hội chứng serotonin)."
+     "text": "Các tác nhân serotonin (xanh methylen ức chế MAO-A, có thể thúc đẩy hội chứng serotonin)."
     },
     {
      "kind": "li",
-     "text": "Methylene xanh ức chế một số enzyme cytochrom P450 (CYP1A2, 2B6, 2C8, 2C19, 2D6 và 3A4/5) và enzyme UGT (UGT1A4, UGT1A9), là chất nền và chất ức chế P-glycoprotein, và có thể ức chế các chất vận chuyển thận (OCT2, MATE1 và MATE2-K). Tuy nhiên, 2 mg/kg liều methylene xanh dường như không ảnh hưởng đáng kể đến các enzyme CYP thông thường.",
+     "text": "Xanh methylen ức chế một số enzyme cytochrom P450 (CYP1A2, 2B6, 2C8, 2C19, 2D6 và 3A4/5) và enzyme UGT (UGT1A4, UGT1A9), là chất nền và chất ức chế P-glycoprotein, và có thể ức chế các chất vận chuyển thận (OCT2, MATE1 và MATE2-K). Tuy nhiên, 2 mg/kg liều xanh methylen dường như không ảnh hưởng đáng kể đến các enzyme CYP thông thường.",
      "compare": "Methylene blue inhibits several cytochrome P450 enzymes (CYP1A2, 2B6, 2C8, 2C19, 2D6, and 3A4/5) and UGT enzymes (UGT1A4, UGT1A9), is a substrate and inhibitor of P-glycoprotein, and may inhibit renal transporters (OCT2, MATE1, and MATE2-K). However, 2 mg/kg doses of methylene blue don’t seem to affect common CYP enzymes substantially."
     },
     {
@@ -4057,7 +4501,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Co mạch mạc treo có thể xảy ra. (38365828)"
+     "text": "Co mạch mạc treo có thể xảy ra. (38365828)",
+     "pmids": [
+      "38365828"
+     ]
     },
     {
      "kind": "li",
@@ -4089,7 +4536,7 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "b] Sử dụng liều xanh methylene rất cao có thể gây ra methemoglobin máu."
+     "text": "b] Sử dụng liều xanh methylen rất cao có thể gây ra methemoglobin máu."
     },
     {
      "kind": "li",
@@ -4099,12 +4546,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Bản thân nồng độ methylene xanh cao có thể gây ra sự đổi màu xanh của da (có thể bị nhầm lẫn với methemoglobinemia)."
+     "text": "[2] Bản thân nồng độ xanh methylen cao có thể gây ra sự đổi màu xanh của da (có thể bị nhầm lẫn với methemoglobinemia)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Để phân loại methemoglobinemia so với thuốc nhuộm xanh methylene:"
+     "text": "Để phân loại methemoglobinemia so với thuốc nhuộm xanh methylen:"
     },
     {
      "kind": "li",
@@ -4114,7 +4561,7 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Đánh giá trực quan màu sắc của máu (methemoglobin có thể làm cho máu có màu nâu, trong khi xanh methylene sẽ làm cho nó có màu xanh)."
+     "text": "Đánh giá trực quan màu sắc của máu (methemoglobin có thể làm cho máu có màu nâu, trong khi xanh methylen sẽ làm cho nó có màu xanh)."
     },
     {
      "kind": "s",
@@ -4146,6 +4593,12 @@
        "metformin",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/metformin/#methylene_blue??"
+      ]
      ]
     },
     {
@@ -4165,7 +4618,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[3] Có thể: Nồng độ methemoglobin > 10-20% ở những bệnh nhân ít có khả năng dung nạp giảm cung cấp oxy. (32193811)"
+     "text": "[3] Có thể: Nồng độ methemoglobin > 10-20% ở những bệnh nhân ít có khả năng dung nạp giảm cung cấp oxy. (32193811)",
+     "pmids": [
+      "32193811"
+     ]
     },
     {
      "kind": "li",
@@ -4177,11 +4633,16 @@
     },
     {
      "kind": "li",
-     "text": "Methylene xanh trong lịch sử đã được sử dụng như một liệu pháp cứu cánh cho bệnh nhân chịu lửa với tất cả các phương pháp điều trị khác. Tuy nhiên, một phân tích tổng hợp gần đây về RCT cho thấy lợi ích tử vong từ màu xanh methylene (khi kết hợp bệnh nhân sốc nhiễm khuẩn và bệnh nhân liệt mạch sau phẫu thuật). (37880041) Một RCT đơn trung tâm cho thấy rằng việc sử dụng methylene blue sớm đã tăng tốc độ giải quyết sốc, sau đó làm giảm thời gian nằm ICU. (36915146) Những nghiên cứu này cho thấy rằng việc đưa màu xanh methylene vào liệu pháp sớm hơn có thể là hợp lý. Tuy nhiên, xanh methylene vẫn chưa chứng minh hiệu quả trong một thử nghiệm ngẫu nhiên có đối chứng lớn, đa trung tâm."
+     "text": "Trước đây, xanh methylene được dùng để cứu nguy khi bệnh nhân không đáp ứng với tất cả các biện pháp điều trị khác. Tuy nhiên, một phân tích gộp gần đây các thử nghiệm ngẫu nhiên có đối chứng (RCT) ghi nhận xanh methylene giúp giảm tỷ lệ tử vong khi phân tích chung bệnh nhân sốc nhiễm khuẩn và bệnh nhân liệt mạch sau phẫu thuật. (37880041) Một RCT đơn trung tâm cho thấy dùng xanh methylene sớm giúp bệnh nhân thoát sốc nhanh hơn, từ đó rút ngắn thời gian nằm ICU. (36915146) Những nghiên cứu này gợi ý có thể cân nhắc dùng xanh methylene sớm hơn trong quá trình điều trị. Tuy nhiên, hiệu quả của thuốc vẫn chưa được chứng minh trong một thử nghiệm ngẫu nhiên có đối chứng đa trung tâm quy mô lớn.",
+     "compare": "Methylene blue was historically utilized as a salvage therapy for patients refractory to all other treatments. However, a recent meta-analysis of RCTs found a mortality benefit from methylene blue (when combining patients with septic shock and patients with post-surgical vasoplegia). ( 37880041 ) A single-center RCT found that early methylene blue administration accelerated shock resolution, subsequently reducing ICU length of stay. ( 36915146 ) These studies suggest that an earlier introduction of methylene blue into therapy could be reasonable. However, methylene blue has yet to demonstrate efficacy in a large, multicenter, randomized controlled trial.",
+     "pmids": [
+      "37880041",
+      "36915146"
+     ]
     },
     {
      "kind": "li",
-     "text": "Methylene xanh dường như là một liệu pháp an toàn hợp lý nếu thận trọng thích hợp được thực hiện liên quan đến tương tác thuốc-thuốc, chống chỉ định (được liệt kê ở trên) và liều tích lũy (lý tưởng duy trì ở mức ~ 5 mg/kg hoặc thấp hơn và lan rộng theo thời gian). Thoát mạch với hoại tử da vẫn là một mối quan tâm, ngay cả ở liều thấp hơn. Do đó, có thể hợp lý khi xem xét xanh methylene cho những bệnh nhân không đáp ứng tốt với thuốc vận mạch và có đường vào mạch máu trung tâm.",
+     "text": "Xanh methylen dường như là một liệu pháp an toàn hợp lý nếu thận trọng thích hợp được thực hiện liên quan đến tương tác thuốc-thuốc, chống chỉ định (được liệt kê ở trên) và liều tích lũy (lý tưởng duy trì ở mức ~ 5 mg/kg hoặc thấp hơn và lan rộng theo thời gian). Thoát mạch với hoại tử da vẫn là một mối quan tâm, ngay cả ở liều thấp hơn. Do đó, có thể hợp lý khi xem xét xanh methylen cho những bệnh nhân không đáp ứng tốt với thuốc vận mạch và có đường vào mạch máu trung tâm.",
      "compare": "Methylene blue appears to be a reasonably safe therapy if appropriate caution is exercised regarding drug-drug interactions, contraindications (listed above), and cumulative dose (ideally maintained at ~5 mg/kg or below and spread out over time). Extravasation with skin necrosis does remain a concern, even at lower doses. Consequently, it might be reasonable to consider methylene blue for patients who fail to respond well to vasopressors and have central vascular access."
     },
     {
@@ -4195,7 +4656,7 @@
     },
     {
      "kind": "li",
-     "text": "Nếu dùng nhanh, xanh methylene sẽ tạm thời gây ra kết quả đo độ bão hòa oxy trong máu thấp."
+     "text": "⚠️ Dùng xanh methylen nhanh sẽ khiến chỉ số độ bão hòa oxy đo bằng máy đo oxy mạch nảy thấp giả tạo trong thời gian ngắn."
     },
     {
      "kind": "li",
@@ -4214,7 +4675,10 @@
     {
      "kind": "li",
      "text": "Liều thông thường là 1-2 mg/kg (ví dụ: 100 mg). Tùy thuộc vào mức độ nhạy cảm của bệnh nhân, thuốc có thể được truyền trong một khung thời gian thay đổi (từ 5 phút đến sáu giờ). RCT lớn nhất điều tra methylene blue trong sốc nhiễm khuẩn sử dụng liều 100 mg pha loãng trong 500 ml nước muối sinh lý được truyền trong 6 giờ mỗi ngày trong ba ngày. (36915146)",
-     "compare": "The usual dose is 1-2 mg/kg (e.g., 100 mg). Depending on patient acuity, this may be infused over a variable time frame (from 5 minutes to six hours). The largest RCT investigating methylene blue in septic shock utilized 100 mg doses diluted in 500 ml of saline that was infused over 6 hours every day for three days. ( 36915146 )"
+     "compare": "The usual dose is 1-2 mg/kg (e.g., 100 mg). Depending on patient acuity, this may be infused over a variable time frame (from 5 minutes to six hours). The largest RCT investigating methylene blue in septic shock utilized 100 mg doses diluted in 500 ml of saline that was infused over 6 hours every day for three days. ( 36915146 )",
+     "pmids": [
+      "36915146"
+     ]
     },
     {
      "kind": "li",
@@ -4231,7 +4695,7 @@
     },
     {
      "kind": "li",
-     "text": "Truyền dịch: 0,5 mg/kg truyền trong sáu giờ. (Bagchi 2025)",
+     "text": "Truyền xanh methylen với liều 0,5 mg/kg trong sáu giờ. (Bagchi 2025)",
      "compare": "Infusion: 0.5 mg/kg infusion for six hours. (Bagchi 2025)"
     },
     {
@@ -4241,7 +4705,10 @@
     {
      "kind": "li",
      "text": "Các nghiên cứu đã mô tả truyền dịch từ 0,25 đến 1 mg/kg/giờ. (29329694)",
-     "compare": "Studies have described infusions ranging from 0.25 to 1 mg/kg/hour. ( 29329694 )"
+     "compare": "Studies have described infusions ranging from 0.25 to 1 mg/kg/hour. ( 29329694 )",
+     "pmids": [
+      "29329694"
+     ]
     },
     {
      "kind": "li",
@@ -4250,7 +4717,10 @@
     {
      "kind": "li",
      "text": "Truyền làm tăng nguy cơ tích tụ thuốc, vì vậy điều này có thể chỉ giới hạn ở sốc kháng trị. Thời gian bán hủy của methylene blue có thể dao động từ ~ 5 đến 24 giờ, gây ra một số nghi ngờ về việc liệu truyền liên tục có cần thiết về mặt dược lý hay không. Một chiến lược thay thế là lặp lại 1-2 mg/kg q 4-6 giờ khi cần thiết. (29329694)",
-     "compare": "Infusion increases the risk of drug accumulation, so this should probably be limited to refractory shock. The half-life of methylene blue may range from ~5 to 24 hours, casting some doubt on whether an ongoing infusion is pharmacokinetically necessary. An alternative strategy is to repeat 1-2 mg/kg q4-6 hours as needed. ( 29329694 )"
+     "compare": "Infusion increases the risk of drug accumulation, so this should probably be limited to refractory shock. The half-life of methylene blue may range from ~5 to 24 hours, casting some doubt on whether an ongoing infusion is pharmacokinetically necessary. An alternative strategy is to repeat 1-2 mg/kg q4-6 hours as needed. ( 29329694 )",
+     "pmids": [
+      "29329694"
+     ]
     },
     {
      "kind": "s",
@@ -4259,7 +4729,10 @@
     {
      "kind": "li",
      "text": "Một liều hợp lý có thể là liều nạp 2 mg/kg trong 15-30 phút, sau đó truyền ~ 0,25 mg/kg/giờ. (26150642)",
-     "compare": "A reasonable dose might be a 2 mg/kg loading dose over 15-30 minutes, followed by an infusion of ~0.25 mg/kg/hour. ( 26150642 )"
+     "compare": "A reasonable dose might be a 2 mg/kg loading dose over 15-30 minutes, followed by an infusion of ~0.25 mg/kg/hour. ( 26150642 )",
+     "pmids": [
+      "26150642"
+     ]
     },
     {
      "kind": "li",
@@ -4283,7 +4756,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cải thiện lâm sàng sẽ xảy ra trong vòng vài phút. Tuy nhiên, xanh methylene có thể gây ra sự sụt giảm thoáng qua trong độ bão hòa oxy đo được (do sắc tố xanh của nó). Xanh tím sẽ hết trong vòng một giờ."
+     "text": "Cải thiện lâm sàng sẽ xảy ra trong vòng vài phút. Tuy nhiên, xanh methylen có thể gây ra sự sụt giảm thoáng qua trong độ bão hòa oxy đo được (do sắc tố xanh của nó). Xanh tím sẽ hết trong vòng một giờ."
     },
     {
      "kind": "li",
@@ -4293,20 +4766,29 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lặp lại liều có thể cần thiết sau 60 phút nếu liều ban đầu không hiệu quả (ví dụ, tím tái dai dẳng). Tuy nhiên, không đáp ứng với liều 2 mg/kg làm tăng nghi ngờ thiếu G6PD. Điều này có thể trở nên khó khăn vì màu xanh methylene có thể cản trở xét nghiệm methemoglobin (vì vậy tránh kiểm tra nồng độ methemoglobin ngay sau khi cho methylene blue).",
+     "text": "Lặp lại liều có thể cần thiết sau 60 phút nếu liều ban đầu không hiệu quả (ví dụ, tím tái dai dẳng). Tuy nhiên, không đáp ứng với liều 2 mg/kg làm tăng nghi ngờ thiếu G6PD. Điều này có thể trở nên khó khăn vì xanh methylen có thể cản trở xét nghiệm methemoglobin (vì vậy tránh kiểm tra nồng độ methemoglobin ngay sau khi cho methylene blue).",
      "compare": "Repeat dosing may be needed after 60 minutes if the initial dose is ineffective (e.g., persistent cyanosis). However, failure to respond to a dose of 2 mg/kg raises questions of G6PD deficiency. This can get tricky because methylene blue can interfere with the assay for methemoglobin (so avoid checking a methemoglobin level immediately after giving methylene blue)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Methemoglobin máu hồi phục có thể xảy ra trong 4-12 giờ. Sự hồi phục có thể phản ánh sự tồn tại của tác nhân gây bệnh (ví dụ, nuốt phải khối lượng lớn). Điều này có thể được điều trị bằng một liều xanh methylene khác (ví dụ: 1 mg/kg).",
+     "text": "Tăng methemoglobin máu có thể tái phát sau 4–12 giờ do tác nhân gây bệnh vẫn còn (ví dụ sau khi uống một lượng lớn). Có thể điều trị bằng một liều xanh methylen nữa (ví dụ 1 mg/kg).",
      "compare": "Rebound methemoglobinemia can occur in 4-12 hours. Rebound may reflect the persistence of the causative agent (e.g., large-volume ingestion). This may be treated with another dose of methylene blue (e.g., 1 mg/kg)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với methemoglobin máu tái phát lặp đi lặp lại, có thể cần truyền liên tục methylene blue với liều 0,1-0,25 mg/kg/giờ (0,1 mg/kg/giờ thường là đủ; điều này có thể được yêu cầu trong nhiều ngày với những nỗ lực không liên tục để cai sữa). (34467556)",
-     "compare": "For repeated rebounding methemoglobinemia , a continuous infusion of methylene blue may be required at a dose of 0.1-0.25 mg/kg/hr (0.1 mg/kg/hr is usually sufficient; this may be required for days with intermittent efforts to wean off). ( 34467556 ) 🌊"
+     "text": "Nếu tăng methemoglobin máu tái phát nhiều lần, có thể cần truyền xanh methylen liên tục với liều 0,1–0,25 mg/kg/giờ (thường chỉ cần 0,1 mg/kg/giờ, có thể phải truyền trong nhiều ngày và định kỳ thử giảm dần để ngừng thuốc). (34467556)",
+     "compare": "For repeated rebounding methemoglobinemia , a continuous infusion of methylene blue may be required at a dose of 0.1-0.25 mg/kg/hr (0.1 mg/kg/hr is usually sufficient; this may be required for days with intermittent efforts to wean off). ( 34467556 ) 🌊",
+     "pmids": [
+      "34467556"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/toxhound/refractory-methemoglobinemia/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -4319,7 +4801,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IV quản lý."
+     "text": "Dùng đường tĩnh mạch (IV)."
     },
     {
      "kind": "li",
@@ -4338,12 +4820,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phân chia phụ thuộc nồng độ thành hồng cầu (ban đầu, sau một liều, màu xanh methylene được đưa lên bởi hồng cầu)."
+     "text": "Phân chia phụ thuộc nồng độ thành hồng cầu (ban đầu, sau một liều, xanh methylen được đưa lên bởi hồng cầu)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Methylene xanh là một chất nền P-glycoprotein."
+     "text": "Xanh methylen là một chất nền P-glycoprotein."
     },
     {
      "kind": "li",
@@ -4352,7 +4834,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "~ 60% methylene xanh được chuyển hóa ở gan."
+     "text": "~ 60% xanh methylen được chuyển hóa ở gan."
     },
     {
      "kind": "li",
@@ -4376,7 +4858,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Rối loạn chức năng thận làm tăng phơi nhiễm xanh methylene; tuy nhiên, thời gian bán hủy vẫn tương tự trong rối loạn chức năng thận nhẹ đến trung bình."
+     "text": "Rối loạn chức năng thận làm tăng phơi nhiễm xanh methylen; tuy nhiên, thời gian bán hủy vẫn tương tự trong rối loạn chức năng thận nhẹ đến trung bình."
     },
     {
      "kind": "li",
@@ -4385,7 +4867,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian bán hủy có thể dao động từ ~ 5-24 giờ (với dữ liệu khác nhau trong các nguồn khác nhau). (38365828)"
+     "text": "Thời gian bán hủy có thể dao động từ ~ 5-24 giờ (với dữ liệu khác nhau trong các nguồn khác nhau). (38365828)",
+     "pmids": [
+      "38365828"
+     ]
     },
     {
      "kind": "s",
@@ -4393,7 +4878,7 @@
     },
     {
      "kind": "li",
-     "text": "[1] Methylene xanh gây co mạch bằng cách ức chế nitric oxide synthase:"
+     "text": "[1] Xanh methylen gây co mạch bằng cách ức chế nitric oxide synthase:"
     },
     {
      "kind": "li",
@@ -4403,15 +4888,21 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong lịch sử, một chất ức chế tổng hợp oxit nitric đã được chứng minh là làm tăng tỷ lệ tử vong trong sốc nhiễm khuẩn. (14707556)"
+     "text": "Trong lịch sử, một chất ức chế tổng hợp oxit nitric đã được chứng minh là làm tăng tỷ lệ tử vong trong sốc nhiễm khuẩn. (14707556)",
+     "pmids": [
+      "14707556"
+     ]
     },
     {
      "kind": "li",
-     "text": "[2] Methylene xanh ức chế guanylate cyclase, do đó ngăn chặn sự chuyển đổi guanosine triphosphate thành cGMP (một phân tử tín hiệu nội bào làm tăng giãn mạch)."
+     "text": "[2] Xanh methylen ức chế guanylate cyclase, do đó ngăn chặn sự chuyển đổi guanosine triphosphate thành cGMP (một phân tử tín hiệu nội bào làm tăng giãn mạch)."
     },
     {
      "kind": "li",
-     "text": "[3] Methylene xanh có thể chấp nhận các electron từ NADH và chuyển chúng đến cytochrom C trong ty thể, bỏ qua các phần của chuỗi vận chuyển electron. Điều này có thể khôi phục chức năng ty thể trong một số tình huống nhất định khi các bộ phận của chuỗi vận chuyển điện tử bị rối loạn chức năng, chẳng hạn như độc tính metformin. (28840449)"
+     "text": "[3] Xanh methylen có thể chấp nhận các electron từ NADH và chuyển chúng đến cytochrom C trong ty thể, bỏ qua các phần của chuỗi vận chuyển electron. Điều này có thể khôi phục chức năng ty thể trong một số tình huống nhất định khi các bộ phận của chuỗi vận chuyển điện tử bị rối loạn chức năng, chẳng hạn như độc tính metformin. (28840449)",
+     "pmids": [
+      "28840449"
+     ]
     }
    ]
   },
@@ -4445,7 +4936,11 @@
     },
     {
      "kind": "li",
-     "text": "Các hiện vật xét nghiệm có thể xảy ra: (37225547, 38030578)"
+     "text": "Có thể gây nhiễu các xét nghiệm sau (37225547, 38030578)",
+     "pmids": [
+      "37225547",
+      "38030578"
+     ]
     },
     {
      "kind": "li",
@@ -4519,12 +5014,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tổn thương thận cấp. (38030578)"
+     "text": "Tổn thương thận cấp. (38030578)",
+     "pmids": [
+      "38030578"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Canxi oxalat hình thành sỏi. (38030578)"
+     "text": "Canxi oxalat hình thành sỏi. (38030578)",
+     "pmids": [
+      "38030578"
+     ]
     },
     {
      "kind": "li",
@@ -4532,7 +5033,10 @@
     },
     {
      "kind": "li",
-     "text": "Giảm bạch cầu lympho. (38202178)"
+     "text": "Giảm bạch cầu lympho. (38202178)",
+     "pmids": [
+      "38202178"
+     ]
     },
     {
      "kind": "li",
@@ -4548,7 +5052,8 @@
     },
     {
      "kind": "li",
-     "text": "[1] Sốc giãn mạch chịu lửa, có khả năng bao gồm:"
+     "text": "[1] Sốc giãn mạch kháng trị, có thể bao gồm các trường hợp sau.",
+     "compare": "[1] Refractory vasodilatory shock, potentially including:"
     },
     {
      "kind": "li",
@@ -4563,7 +5068,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sốc nhiễm khuẩn kháng trị (được hỗ trợ bởi một thử nghiệm thí điểm cho thấy giảm nhu cầu vận mạch và nghiên cứu trên động vật cho thấy tỷ lệ sống sót được cải thiện). (36174744)"
+     "text": "Sốc nhiễm khuẩn kháng trị (được hỗ trợ bởi một thử nghiệm thí điểm cho thấy giảm nhu cầu vận mạch và nghiên cứu trên động vật cho thấy tỷ lệ sống sót được cải thiện). (36174744)",
+     "pmids": [
+      "36174744"
+     ]
     },
     {
      "kind": "li",
@@ -4572,7 +5080,10 @@
     {
      "kind": "li",
      "text": "Hydroxocobalamin có thể được ưa thích hơn methylene blue ở những bệnh nhân có chống chỉ định với methylene blue, bao gồm: (37225547)",
-     "compare": "Hydroxocobalamin may be preferred over methylene blue in patients with contraindications to methylene blue, including: ( 37225547 )"
+     "compare": "Hydroxocobalamin may be preferred over methylene blue in patients with contraindications to methylene blue, including: ( 37225547 )",
+     "pmids": [
+      "37225547"
+     ]
     },
     {
      "kind": "li",
@@ -4587,7 +5098,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Chống chỉ định bổ sung với màu xanh methylene được liệt kê trong phần trên.)",
+     "text": "(Chống chỉ định bổ sung với xanh methylen được liệt kê trong phần trên.)",
      "compare": "(Additional contraindications to methylene blue are listed in the section above.)"
     },
     {
@@ -4597,11 +5108,18 @@
     },
     {
      "kind": "li",
-     "text": "Liều thông thường là 5 gram IV trong 10-15 phút (đây là liều trong Cyanokit). (37225547) Tuy nhiên, một số báo cáo mô tả việc sử dụng 10 gram. (38202178)"
+     "text": "Liều thông thường là 5 gram IV trong 10-15 phút (đây là liều trong Cyanokit). (37225547) Tuy nhiên, một số báo cáo mô tả việc sử dụng 10 gram. (38202178)",
+     "pmids": [
+      "37225547",
+      "38202178"
+     ]
     },
     {
      "kind": "li",
-     "text": "Hầu hết các nghiên cứu mô tả việc sử dụng một liều hydroxocobalamin duy nhất. (38030578)"
+     "text": "Hầu hết các nghiên cứu mô tả việc sử dụng một liều hydroxocobalamin duy nhất. (38030578)",
+     "pmids": [
+      "38030578"
+     ]
     },
     {
      "kind": "li",
@@ -4618,7 +5136,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IV quản lý."
+     "text": "Dùng đường tĩnh mạch (IV)."
     },
     {
      "kind": "li",
@@ -4674,7 +5192,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nửa đời có thể là ~ 26-31 giờ. (37225547)"
+     "text": "Nửa đời có thể là ~ 26-31 giờ. (37225547)",
+     "pmids": [
+      "37225547"
+     ]
     },
     {
      "kind": "s",
@@ -4686,7 +5207,10 @@
     },
     {
      "kind": "li",
-     "text": "Hydroxocobalamin ức chế trực tiếp oxit nitric và cũng ức chế nitric oxide synthase. Nó cũng có thể hoạt động bằng cách loại bỏ hydro sulfua giãn mạch nội sinh (H 2 S). (37225547)"
+     "text": "Hydroxocobalamin ức chế trực tiếp oxit nitric và cũng ức chế nitric oxide synthase. Nó cũng có thể hoạt động bằng cách loại bỏ hydro sulfua giãn mạch nội sinh (H 2 S). (37225547)",
+     "pmids": [
+      "37225547"
+     ]
     }
    ]
   },
@@ -4735,7 +5259,7 @@
     },
     {
      "kind": "li",
-     "text": "Thiếu máu ngoại vi."
+     "text": "Thiếu máu cục bộ ngoại vi."
     },
     {
      "kind": "li",
@@ -4771,12 +5295,13 @@
     },
     {
      "kind": "li",
-     "text": "Angiotensin II có thể được sử dụng cho sốc giãn mạch chịu lửa, đặc biệt là:"
+     "text": "Có thể dùng angiotensin II để điều trị sốc giãn mạch kháng trị, đặc biệt trong các trường hợp sau",
+     "compare": "Angiotensin II may be used for refractory vasodilatory shock , especially:"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hội chứng liệt mạch sau phẫu thuật tim (sau khi bệnh nhân trên ≧ 15 mcg/phút NE, ≧ 0,04 U/phút vasopressin, xanh methylene và hydroxocobalamin).",
+     "text": "Hội chứng liệt mạch sau phẫu thuật tim (sau khi bệnh nhân trên ≧ 15 mcg/phút NE, ≧ 0,04 U/phút vasopressin, xanh methylen và hydroxocobalamin).",
      "compare": "Post-cardiotomy vasoplegic syndrome ( after the patient is on ≧15 mcg/min NE, ≧0.04 U/min vasopressin, methylene blue, and hydroxocobalamin)."
     },
     {
@@ -4812,7 +5337,7 @@
     },
     {
      "kind": "li",
-     "text": "Bảo trì:"
+     "text": "Liều duy trì"
     },
     {
      "kind": "li",
@@ -4842,7 +5367,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IV quản lý."
+     "text": "Dùng đường tĩnh mạch (IV)."
     },
     {
      "kind": "li",
@@ -4968,7 +5493,10 @@
     },
     {
      "kind": "li",
-     "text": "Biến chứng ruột do thiếu máu cục bộ đã được báo cáo. (39726934)"
+     "text": "Biến chứng ruột do thiếu máu cục bộ đã được báo cáo. (39726934)",
+     "pmids": [
+      "39726934"
+     ]
     },
     {
      "kind": "li",
@@ -5018,7 +5546,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thử nghiệm MIDAS cho thấy midodrine không hiệu quả trong việc đẩy nhanh quá trình cai thuốc vận mạch đường tĩnh mạch ở hầu hết các bệnh nhân ICU. (32885276)"
+     "text": "Thử nghiệm MIDAS cho thấy midodrine không hiệu quả trong việc đẩy nhanh quá trình cai thuốc vận mạch đường tĩnh mạch ở hầu hết các bệnh nhân ICU. (32885276)",
+     "resources": [
+      [
+       "thebottomline.org.uk",
+       "https://www.thebottomline.org.uk/summaries/midas/"
+      ]
+     ],
+     "pmids": [
+      "32885276"
+     ]
     },
     {
      "kind": "li",
@@ -5039,12 +5576,19 @@
     {
      "kind": "li",
      "text": "Phạm vi liều thông thường là 5-40 mg q8hr. (26953217) Tuy nhiên, liều nên được chuẩn độ để có hiệu lực, với liều lượng đầy đủ đôi khi vượt quá 120 mg mỗi ngày. (39110210)",
-     "compare": "The usual dose range is 5-40 mg q8hr. ( 26953217 ) However, the dose should be titrated to effect, with adequate doses sometimes exceeding 120 mg per day. ( 39110210 )"
+     "compare": "The usual dose range is 5-40 mg q8hr. ( 26953217 ) However, the dose should be titrated to effect, with adequate doses sometimes exceeding 120 mg per day. ( 39110210 )",
+     "pmids": [
+      "26953217",
+      "39110210"
+     ]
     },
     {
      "kind": "li",
      "text": "Với thời gian bán hủy ngắn chỉ 3-4 giờ, khoảng thời gian dùng thuốc ngắn hơn (q6hr) có thể là hợp lý để tránh hạ huyết áp đột phá (ví dụ: 30 mg q6hr thay vì 40 mg q8hr). (39726934)",
-     "compare": "Given a short half-life of only 3-4 hours, shorter dosing intervals (q6hr) could be rational to avoid breakthrough hypotension (e.g., 30 mg q6hr rather than 40 mg q8hr). ( 39726934 )"
+     "compare": "Given a short half-life of only 3-4 hours, shorter dosing intervals (q6hr) could be rational to avoid breakthrough hypotension (e.g., 30 mg q6hr rather than 40 mg q8hr). ( 39726934 )",
+     "pmids": [
+      "39726934"
+     ]
     },
     {
      "kind": "s",
@@ -5090,7 +5634,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mức độ desglymidodrine đạt đỉnh sau 1-2 giờ, với thời gian bán hủy 3-4 giờ. (39726934)"
+     "text": "Mức độ desglymidodrine đạt đỉnh sau 1-2 giờ, với thời gian bán hủy 3-4 giờ. (39726934)",
+     "pmids": [
+      "39726934"
+     ]
     },
     {
      "kind": "li",
@@ -5244,13 +5791,19 @@
      "kind": "li",
      "depth": 1,
      "text": "Điều này thường bắt đầu từ 100 mg PO TID và leo thang lên đến 800 mg TID (2400 mg/ngày). Liều cần thiết để có thể ngừng thuốc vận mạch thường là 200-400 mg mỗi lần, ngày ba lần. (37838507, 37838507)",
-     "compare": "This generally starts at 100 mg PO TID and escalates as high as 800 mg TID (2400 mg/d). The required dose to achieve vasopressor liberation is typically 200-400 mg three times daily. ( 37838507 , 37838507 )"
+     "compare": "This generally starts at 100 mg PO TID and escalates as high as 800 mg TID (2400 mg/d). The required dose to achieve vasopressor liberation is typically 200-400 mg three times daily. ( 37838507 , 37838507 )",
+     "pmids": [
+      "37838507"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Tác dụng nâng huyết áp kéo dài khoảng 6 giờ nên có thể hợp lý hơn nếu dùng thuốc mỗi 6 giờ (ví dụ, khoảng 100-400 mg mỗi 6 giờ). (26092297)",
-     "compare": "The pressor effect lasts for ~6 hours, so it might be more rational to dose this q6hr (e.g., ~ 100-400 mg q6hr ). ( 26092297 )"
+     "compare": "The pressor effect lasts for ~6 hours, so it might be more rational to dose this q6hr (e.g., ~ 100-400 mg q6hr ). ( 26092297 )",
+     "pmids": [
+      "26092297"
+     ]
     },
     {
      "kind": "li",
@@ -5273,7 +5826,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Viên nang có thể được mở và quản lý thông qua một ống cho ăn. (39726934)"
+     "text": "Viên nang có thể được mở và quản lý thông qua một ống cho ăn. (39726934)",
+     "pmids": [
+      "39726934"
+     ]
     },
     {
      "kind": "li",
@@ -5360,7 +5916,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tác dụng nâng huyết áp xuất hiện sau một giờ, đạt đỉnh sau 3-4 giờ và kéo dài khoảng 6 giờ. (26092297)"
+     "text": "Tác dụng nâng huyết áp xuất hiện sau một giờ, đạt đỉnh sau 3-4 giờ và kéo dài khoảng 6 giờ. (26092297)",
+     "pmids": [
+      "26092297"
+     ]
     },
     {
      "kind": "s",
@@ -5500,7 +6059,7 @@
     },
     {
      "kind": "li",
-     "text": "IV ephedrin: ~ 10 mg bolus IV, lặp lại q5-10 phút. Không vượt quá > 150 mg tổng liều trong 24 giờ.",
+     "text": "Ephedrine đường tĩnh mạch (IV) dùng liều bolus khoảng 10 mg, lặp lại mỗi 5–10 phút. Tổng liều trong 24 giờ không được vượt quá 150 mg.",
      "compare": "IV ephedrine: ~10 mg IV bolus, repeated q5-10 minutes. Don’t exceed >150 mg total dose in 24 hours."
     },
     {
@@ -5539,7 +6098,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IV quản lý."
+     "text": "Dùng đường tĩnh mạch (IV)."
     },
     {
      "kind": "li",
@@ -5632,26 +6191,41 @@
     },
     {
      "kind": "li",
-     "text": "Ổn định huyết động không bao giờ nên đợi cho đến khi đạt được truy cập trung tâm. Do đó, thuốc vận mạch ngoại biên nên được bắt đầu ngay lập tức nếu huyết áp hoặc tưới máu không đủ.",
+     "text": "Không bao giờ trì hoãn ổn định huyết động để chờ đặt đường truyền trung tâm. Nếu huyết áp hoặc tưới máu không đủ, hãy bắt đầu dùng thuốc vận mạch ngay qua tĩnh mạch ngoại vi.",
      "compare": "Hemodynamic stabilization should never wait until central access is obtained. Thus, peripheral vasopressors should be started immediately if the blood pressure or perfusion is inadequate."
     },
     {
      "kind": "li",
      "text": "Norepinephrine an toàn khi dùng ngắn hạn qua tĩnh mạch ngoại vi lớn. Truyền dịch ngoại vi đang diễn ra cũng có vẻ an toàn, nhưng lý tưởng nhất là nên được thực hiện trong một giao thức được thiết kế tốt bao gồm theo dõi thường xuyên tứ chi và chuẩn bị kiểm soát phản ứng thoát mạch. Nên tránh truyền dịch đang diễn ra trong các đường truyền ngoại vi dưới hướng dẫn siêu âm sâu, nơi có thể không thể theo dõi các mô xung quanh đầu ống thông tĩnh mạch.",
-     "compare": "Norepinephrine is safe for short-term administration via a large peripheral vein. Ongoing peripheral infusion also appears safe, but it should ideally be performed within a well-designed protocol that includes frequent monitoring of the extremity and preparation for management of an extravasation reaction. 🌊 Ongoing infusion should be avoided in deep ultrasound-guided peripheral IVs, where it may be impossible to monitor the tissue surrounding the end of the IV cannula."
+     "compare": "Norepinephrine is safe for short-term administration via a large peripheral vein. Ongoing peripheral infusion also appears safe, but it should ideally be performed within a well-designed protocol that includes frequent monitoring of the extremity and preparation for management of an extravasation reaction. 🌊 Ongoing infusion should be avoided in deep ultrasound-guided peripheral IVs, where it may be impossible to monitor the tissue surrounding the end of the IV cannula.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/emcrit/peripheral-vasopressors-extravasation/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Norepinephrine ngoại vi đã được xác nhận trong một ICU y tế bằng cách sử dụng một giao thức nghiêm ngặt để đặt đường truyền tĩnh mạch và theo dõi chặt chẽ chức năng của chúng. (26014852)"
+     "text": "Norepinephrine ngoại vi đã được xác nhận trong một ICU y tế bằng cách sử dụng một giao thức nghiêm ngặt để đặt đường truyền tĩnh mạch và theo dõi chặt chẽ chức năng của chúng. (26014852)",
+     "pmids": [
+      "26014852"
+     ]
     },
     {
      "kind": "li",
-     "text": "Phenylephrine và epinephrine chưa được báo cáo là gây hoại tử mô. Cả hai tác nhân đã được tiêm dưới da có chủ ý trong quá khứ. Truyền ngoại vi của các tác nhân này thường an toàn (có thể an toàn hơn norepinephrine ngoại vi)."
+     "text": "Phenylephrine và epinephrine chưa được báo cáo là gây hoại tử mô. Cả hai tác nhân đã được tiêm dưới da có chủ ý trong quá khứ. Truyền ngoại vi của các tác nhân này thường an toàn (có thể an toàn hơn norepinephrine ngoại vi).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/phenylephrine-epinephrine-central-access/"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Vasopressin nên tránh dùng cho quản lý ngoại vi vì, nếu nó thoát mạch, không có thuốc giãn mạch để chống lại tác dụng của nó."
+     "text": "Nên tránh truyền vasopressin qua tĩnh mạch ngoại vi vì nếu thoát mạch sẽ không có thuốc giãn mạch để đảo ngược tác dụng tại chỗ."
     },
     {
      "kind": "s",
@@ -5667,7 +6241,13 @@
     },
     {
      "kind": "li",
-     "text": "Đây là một chủ đề đang nổi lên nhanh chóng. Nhìn chung, sử dụng thuốc vận mạch thông qua ống thông giữa dường như an toàn."
+     "text": "Đây là lĩnh vực đang được nghiên cứu ngày càng nhiều. Nhìn chung, dùng thuốc vận mạch qua catheter midline có vẻ an toàn.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/emcrit/midlines-1/"
+      ]
+     ]
     }
    ]
   },
@@ -5697,7 +6277,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dopamine làm tăng tỷ lệ tử vong trong chụp XQCLVT: Dopamine làm tăng tỷ lệ tử vong so với norepinephrine ở phân nhóm bệnh nhân sốc tim. (20200382) Nó cũng làm tăng tỷ lệ tử vong so với epinephrine ở trẻ em nhiễm trùng. (26323041)"
+     "text": "Các thử nghiệm đối chứng ngẫu nhiên (RCT) cho thấy dopamine làm tăng tỷ lệ tử vong so với norepinephrine ở phân nhóm bệnh nhân sốc tim. (20200382) Dopamine cũng làm tăng tỷ lệ tử vong so với epinephrine ở trẻ em nhiễm khuẩn huyết. (26323041)",
+     "pmids": [
+      "20200382",
+      "26323041"
+     ]
     },
     {
      "kind": "li",
@@ -5822,8 +6406,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều > 0,3 mg/ngày bắt đầu mất tính chọn lọc và tác dụng corticosteroid (gây ức chế tuyến thượng thận). (28011746, 32979782)",
-     "compare": "Doses >0.3 mg/day start to lose selectivity and exert corticosteroid effects (causing adrenal suppression). ( 28011746 , 32979782 )"
+     "text": "Ở liều >0,3 mg/ngày, thuốc bắt đầu mất tính chọn lọc và gây tác dụng corticosteroid (ức chế tuyến thượng thận). (28011746, 32979782)",
+     "compare": "Doses >0.3 mg/day start to lose selectivity and exert corticosteroid effects (causing adrenal suppression). ( 28011746 , 32979782 )",
+     "pmids": [
+      "28011746",
+      "32979782"
+     ]
     },
     {
      "kind": "li",
@@ -5859,7 +6447,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều tối đa là 1 mg/ngày, mặc dù hiệu quả có thể ở mức trên 0,5 mg/ngày.",
+     "text": "Liều tối đa là 1 mg/ngày, mặc dù hiệu quả có thể không tăng thêm khi liều vượt quá 0,5 mg/ngày.",
      "compare": "Maximal dose is 1 mg/day, although efficacy may plateau above 0.5 mg/day."
     },
     {
@@ -5875,7 +6463,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều khuyến cáo thường là 0,05 mg mỗi ngày (dựa trên thử nghiệm APROCCHSS). Tuy nhiên, đây là một liều khá thấp, làm cho nó không rõ ràng liệu nó có bất kỳ tác dụng nào hay không. Một nghiên cứu nhỏ về RCT cho thấy xu hướng giảm tỷ lệ tử vong với liều cao hơn (0,1-0,2 mg mỗi ngày). (39235623)",
-     "compare": "Recommended dose is generally 0.05 mg daily (based on the APROCCHSS trial). However, this is a rather low dose, making it dubious whether it would have any effect. One small pilot RCT suggested a nonsignificant trend towards reduced mortality with higher doses (0.1-0.2 mg daily). ( 39235623 )"
+     "compare": "Recommended dose is generally 0.05 mg daily (based on the APROCCHSS trial). However, this is a rather low dose, making it dubious whether it would have any effect. One small pilot RCT suggested a nonsignificant trend towards reduced mortality with higher doses (0.1-0.2 mg daily). ( 39235623 )",
+     "pmids": [
+      "39235623"
+     ]
     },
     {
      "kind": "s",
@@ -5983,21 +6574,33 @@
     },
     {
      "kind": "li",
-     "text": "[1] Liên kết với các thụ thể mineralocorticoid. Các thụ thể mineralocorticoid liên kết với aldosterone có thể kháng phân giải protein hơn các thụ thể mineralocorticoid liên kết với cortisol. (38030548)"
+     "text": "[1] Liên kết với các thụ thể mineralocorticoid. Các thụ thể mineralocorticoid liên kết với aldosterone có thể kháng phân giải protein hơn các thụ thể mineralocorticoid liên kết với cortisol. (38030548)",
+     "pmids": [
+      "38030548"
+     ]
     },
     {
      "kind": "li",
-     "text": "[2] Fludrocortisone có thể làm tăng tác dụng nâng huyết áp của norepinephrine nội sinh và angiotensin II thông qua một cơ chế không điển hình. (32979782)"
+     "text": "[2] Fludrocortisone có thể làm tăng tác dụng nâng huyết áp của norepinephrine nội sinh và angiotensin II thông qua một cơ chế không điển hình. (32979782)",
+     "pmids": [
+      "32979782"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tiết lộ bằng quan sát rằng eplerenone làm giảm huyết áp một cách cấp tính ở một số bệnh nhân bị chứng mất tự chủ. (26644241)"
+     "text": "Tiết lộ bằng quan sát rằng eplerenone làm giảm huyết áp một cách cấp tính ở một số bệnh nhân bị chứng mất tự chủ. (26644241)",
+     "pmids": [
+      "26644241"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều này có thể liên quan đến kích thích GPR30 (thụ thể kết hợp protein G) hoặc GPER-1 (thụ thể estrogen kết hợp protein G-1). Những thụ thể này có ái lực cao với aldosterone nhưng không liên kết với cortisol. (38030548)"
+     "text": "Điều này có thể liên quan đến kích thích GPR30 (thụ thể kết hợp protein G) hoặc GPER-1 (thụ thể estrogen kết hợp protein G-1). Những thụ thể này có ái lực cao với aldosterone nhưng không liên kết với cortisol. (38030548)",
+     "pmids": [
+      "38030548"
+     ]
     },
     {
      "kind": "s",
@@ -6010,16 +6613,812 @@
     {
      "kind": "li",
      "text": "Hydrocortisone 200 mg/ngày sẽ cung cấp nhiều kích thích thụ thể mineralocorticoid. Tuy nhiên, vẫn còn một lý do sinh học cho lý do tại sao fludrocortisone có thể có hoạt động vượt ra ngoài hydrocortisone (đã đề cập ở trên và thảo luận sâu ở đây: 38030548).",
-     "compare": "Hydrocortisone 200 mg/day will provide plenty of stimulation of the mineralocorticoid receptor. However, there is still a biological rationale for why fludrocortisone could have activity beyond that of hydrocortisone (mentioned above and discussed in depth here: 38030548 )."
+     "compare": "Hydrocortisone 200 mg/day will provide plenty of stimulation of the mineralocorticoid receptor. However, there is still a biological rationale for why fludrocortisone could have activity beyond that of hydrocortisone (mentioned above and discussed in depth here: 38030548 ).",
+     "pmids": [
+      "38030548"
+     ]
     },
     {
      "kind": "li",
-     "text": "Một nghiên cứu tìm kiếm liều thí điểm gần đây cho thấy một số tín hiệu yếu về hiệu quả từ fludrocortisone, nhưng hiệu quả tổng thể là trung tính. (39235623)"
+     "text": "Một nghiên cứu tìm kiếm liều thí điểm gần đây cho thấy một số tín hiệu yếu về hiệu quả từ fludrocortisone, nhưng hiệu quả tổng thể là trung tính. (39235623)",
+     "pmids": [
+      "39235623"
+     ]
     },
     {
      "kind": "li",
      "text": "Tôi đoán tốt nhất là hydrocortisone là thành phần hoạt chất trong APROCHSS, và fludrocortisone không có tác dụng đáng kể. Tuy nhiên, điều này vẫn còn được tranh luận. Fludrocortisone là an toàn, vì vậy việc bổ sung fludrocortisone là hoàn toàn hợp lý."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "14707556 López A, Lorente JA, Steingrub J, Bakker J, McLuckie A, Willatts S, Brockway M, Anzueto A, Holzapfel L, Breen D, Silverman MS, Takala J, Donaldson J, Arneson C, Grove G, Grossman S, Grover R. Multiple-center, randomized, placebo-controlled, double-blind study of the nitric oxide synthase inhibitor 546C88: effect on survival in patients with septic shock. Crit Care Med. 2004 Jan;32(1):21-30. doi: 10.1097/01.CCM.0000105581.01815.C6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14707556/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.CCM.0000105581.01815.C6"
+    ]
+   ]
+  },
+  {
+   "text": "18654759 Myburgh JA, Higgins A, Jovanovska A, Lipman J, Ramakrishnan N, Santamaria J; CAT Study investigators. A comparison of epinephrine and norepinephrine in critically ill patients. Intensive Care Med. 2008 Dec;34(12):2226-34. doi: 10.1007/s00134-008-1219-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18654759/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-008-1219-0"
+    ]
+   ]
+  },
+  {
+   "text": "20200382 De Backer D, Biston P, Devriendt J, Madl C, Chochrad D, Aldecoa C, Brasseur A, Defrance P, Gottignies P, Vincent JL; SOAP II Investigators. Comparison of dopamine and norepinephrine in the treatment of shock. N Engl J Med. 2010 Mar 4;362(9):779-89. doi: 10.1056/NEJMoa0907118 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20200382/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa0907118"
+    ]
+   ]
+  },
+  {
+   "text": "26092297 Kaufmann H, Norcliffe-Kaufmann L, Palma JA. Droxidopa in neurogenic orthostatic hypotension. Expert Rev Cardiovasc Ther. 2015;13(8):875-91. doi: 10.1586/14779072.2015.1057504 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26092297/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1586/14779072.2015.1057504"
+    ]
+   ]
+  },
+  {
+   "text": "26323041 Ventura AM, Shieh HH, Bousso A, Góes PF, de Cássia F O Fernandes I, de Souza DC, Paulo RL, Chagas F, Gilio AE. Double-Blind Prospective Randomized Controlled Trial of Dopamine Versus Epinephrine as First-Line Vasoactive Drugs in Pediatric Septic Shock. Crit Care Med. 2015 Nov;43(11):2292-302. doi: 10.1097/CCM.0000000000001260 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26323041/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000001260"
+    ]
+   ]
+  },
+  {
+   "text": "26953217 Whitson MR, Mo E, Nabi T, Healy L, Koenig S, Narasimhan M, Mayo PH. Feasibility, Utility, and Safety of Midodrine During Recovery Phase From Septic Shock. Chest. 2016 Jun;149(6):1380-3. doi: 10.1016/j.chest.2016.02.657 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26953217/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2016.02.657"
+    ]
+   ]
+  },
+  {
+   "text": "27483065 Gordon AC, Mason AJ, Thirunavukkarasu N, Perkins GD, Cecconi M, Cepkova M, Pogson DG, Aya HD, Anjum A, Frazier GJ, Santhakumaran S, Ashby D, Brett SJ; VANISH Investigators. Effect of Early Vasopressin vs Norepinephrine on Kidney Failure in Patients With Septic Shock: The VANISH Randomized Clinical Trial. JAMA. 2016 Aug 2;316(5):509-18. doi: 10.1001/jama.2016.10485 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27483065/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2016.10485"
+    ]
+   ]
+  },
+  {
+   "text": "28840449 Tucker D, Lu Y, Zhang Q. From Mitochondrial Function to Neuroprotection-an Emerging Role for Methylene Blue. Mol Neurobiol. 2018 Jun;55(6):5137-5153. doi: 10.1007/s12035-017-0712-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28840449/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12035-017-0712-2"
+    ]
+   ]
+  },
+  {
+   "text": "28984705 Gidwani H, Gómez H. The crashing patient: hemodynamic collapse. Curr Opin Crit Care. 2017 Dec;23(6):533-540. doi: 10.1097/MCC.0000000000000451 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28984705/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000000451"
+    ]
+   ]
+  },
+  {
+   "text": "29329694 Jentzer JC, Vallabhajosyula S, Khanna AK, Chawla LS, Busse LW, Kashani KB. Management of Refractory Vasodilatory Shock. Chest. 2018 Aug;154(2):416-426. doi: 10.1016/j.chest.2017.12.021 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29329694/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2017.12.021"
+    ]
+   ]
+  },
+  {
+   "text": "31348056 Chow JH, Abuelkasem E, Sankova S, Henderson RA, Mazzeffi MA, Tanaka KA. Reversal of Vasodilatory Shock: Current Perspectives on Conventional, Rescue, and Emerging Vasoactive Agents for the Treatment of Shock. Anesth Analg. 2020 Jan;130(1):15-30. doi: 10.1213/ANE.0000000000004343 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31348056/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1213/ANE.0000000000004343"
+    ]
+   ]
+  },
+  {
+   "text": "32145658 Tchen S, Sullivan JB. Clinical utility of midodrine and methylene blue as catecholamine-sparing agents in intensive care unit patients with shock. J Crit Care. 2020 Jun;57:148-156. doi: 10.1016/j.jcrc.2020.02.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32145658/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2020.02.011"
+    ]
+   ]
+  },
+  {
+   "text": "32281470 Jentzer JC, Hollenberg SM. Vasopressor and Inotrope Therapy in Cardiac Critical Care. J Intensive Care Med. 2021 Aug;36(8):843-856. doi: 10.1177/0885066620917630 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32281470/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066620917630"
+    ]
+   ]
+  },
+  {
+   "text": "32705530 Puntillo F, Giglio M, Pasqualucci A, Brienza N, Paladini A, Varrassi G. Vasopressor-Sparing Action of Methylene Blue in Severe Sepsis and Shock: A Narrative Review. Adv Ther. 2020 Sep;37(9):3692-3706. doi: 10.1007/s12325-020-01422-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32705530/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12325-020-01422-x"
+    ]
+   ]
+  },
+  {
+   "text": "32820475 Russell JA, Gordon AC, Williams MD, Boyd JH, Walley KR, Kissoon N. Vasopressor Therapy in the Intensive Care Unit. Semin Respir Crit Care Med. 2021 Feb;42(1):59-77. doi: 10.1055/s-0040-1710320 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32820475/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0040-1710320"
+    ]
+   ]
+  },
+  {
+   "text": "32885276 Santer P, Anstey MH, Patrocínio MD, Wibrow B, Teja B, Shay D, Shaefi S, Parsons CS, Houle TT, Eikermann M; MIDAS Study Group. Effect of midodrine versus placebo on time to vasopressor discontinuation in patients with persistent hypotension in the intensive care unit (MIDAS): an international randomised clinical trial. Intensive Care Med. 2020 Oct;46(10):1884-1893. doi: 10.1007/s00134-020-06216-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32885276/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-020-06216-x"
+    ]
+   ]
+  },
+  {
+   "text": "35337346 Wieruszewski PM, Khanna AK. Vasopressor Choice and Timing in Vasodilatory Shock. Crit Care. 2022 Mar 22;26(1):76. doi: 10.1186/s13054-022-03911-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35337346/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-022-03911-7"
+    ]
+   ]
+  },
+  {
+   "text": "36174744 Patel JJ, Willoughby R, Peterson J, Carver T, Zelten J, Markiewicz A, Spiegelhoff K, Hipp LA, Canales B, Szabo A, Heyland DK, Stoppe C, Zielonka J, Freed JK. High-Dose IV Hydroxocobalamin (Vitamin B12) in Septic Shock: A Double-Blind, Allocation-Concealed, Placebo-Controlled Single-Center Pilot Randomized Controlled Trial (The Intravenous Hydroxocobalamin in Septic Shock Trial). Chest. 2023 Feb;163(2):303-312. doi: 10.1016/j.chest.2022.09.021 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36174744/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2022.09.021"
+    ]
+   ]
+  },
+  {
+   "text": "36915146 Ibarra-Estrada M, Kattan E, Aguilera-González P, Sandoval-Plascencia L, Rico-Jauregui U, Gómez-Partida CA, Ortiz-Macías IX, López-Pulgarín JA, Chávez-Peña Q, Mijangos-Méndez JC, Aguirre-Avalos G, Hernández G. Early adjunctive methylene blue in patients with septic shock: a randomized controlled trial. Crit Care. 2023 Mar 13;27(1):110. doi: 10.1186/s13054-023-04397-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36915146/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-023-04397-7"
+    ]
+   ]
+  },
+  {
+   "text": "Statler AK, Maani CV, Kohli A. Ephedrine. [Updated 2023 May 8]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2025 Jan-.",
+   "links": []
+  },
+  {
+   "text": "37225547 Kumar N, Rahman GR, Falkson S, Lu SY, Dalia A. Hydroxocobalamin in Refractory Vasodilatory Shock: More Questions than Answers. J Cardiothorac Vasc Anesth. 2023 Sep;37(9):1773-1775. doi: 10.1053/j.jvca.2023.05.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37225547/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.jvca.2023.05.001"
+    ]
+   ]
+  },
+  {
+   "text": "37480126 Nakamura K, Nakano H, Ikechi D, Mochizuki M, Takahashi Y, Koyama Y, Hashimoto H, Abe T, Hayakawa M, Yamakawa K. The Vasopressin Loading for Refractory septic shock (VALOR) study: a prospective observational study. Crit Care. 2023 Jul 21;27(1):294. doi: 10.1186/s13054-023-04583-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37480126/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-023-04583-7"
+    ]
+   ]
+  },
+  {
+   "text": "37510705 Hamzaoui O, Goury A, Teboul JL. The Eight Unanswered and Answered Questions about the Use of Vasopressors in Septic Shock. J Clin Med. 2023 Jul 10;12(14):4589. doi: 10.3390/jcm12144589 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37510705/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm12144589"
+    ]
+   ]
+  },
+  {
+   "text": "37838507 Lessing JK, Kram SJ, Levy JH, Grecu LM, Katz JN. Droxidopa or Atomoxetine for Refractory Hypotension in Critically Ill Cardiothoracic Surgery Patients. J Cardiothorac Vasc Anesth. 2024 Jan;38(1):155-161. doi: 10.1053/j.jvca.2023.09.023 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37838507/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.jvca.2023.09.023"
+    ]
+   ]
+  },
+  {
+   "text": "37880041 Pruna A, Bonaccorso A, Belletti A, Turi S, Di Prima AL, D’amico F, Zangrillo A, Kotani Y, Landoni G. Methylene Blue Reduces Mortality in Critically Ill and Perioperative Patients: A Meta-Analysis of Randomized Trials. J Cardiothorac Vasc Anesth. 2023 Oct 1:S1053-0770(23)00802-9. doi: 10.1053/j.jvca.2023.09.037 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37880041/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.jvca.2023.09.037"
+    ]
+   ]
+  },
+  {
+   "text": "Gutierrez, E. J. (2023). The Vasopressor & Inotrope Handbook: A Practical Guide for Healthcare Professionals. Eddy J. Gutierrez.",
+   "links": []
+  },
+  {
+   "text": "Brown, D. L., & Warriner, D. (2023). Manual of Cardiac Intensive Care – E-Book. Elsevier Health Sciences.",
+   "links": []
+  },
+  {
+   "text": "38030578 Wedemire C, Samavat H, Newkirk M, Parker A. Treatment of refractory shock with vitamin B12 : A narrative review. Nutr Clin Pract. 2024 Apr;39(2):356-365. doi: 10.1002/ncp.11095 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38030578/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ncp.11095"
+    ]
+   ]
+  },
+  {
+   "text": "38202178 Bacchi B, Cabrucci F, Chiarello B, Dokollari A, Bonacchi M. Severe Refractory Vasoplegic Shock Syndrome after OPCABG Successfully Treated with Hydroxycobalamin: A Case Report and Review of the Literature. J Clin Med. 2023 Dec 28;13(1):169. doi: 10.3390/jcm13010169 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38202178/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm13010169"
+    ]
+   ]
+  },
+  {
+   "text": "38365828 Arias-Ortiz J, Vincent JL. Administration of methylene blue in septic shock: pros and cons. Crit Care. 2024 Feb 16;28(1):46. doi: 10.1186/s13054-024-04839-w [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38365828/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-024-04839-w"
+    ]
+   ]
+  },
+  {
+   "text": "38613381 Mergoum AM, Rhone AR, Larson NJ, Dries DJ, Blondeau B, Rogers FB. A Guide to the Use of Vasopressors and Inotropes for Patients in Shock. J Intensive Care Med. 2024 Apr 13:8850666241246230. doi: 10.1177/08850666241246230 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38613381/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/08850666241246230"
+    ]
+   ]
+  },
+  {
+   "text": "39110210 Webb AJ, Casal GL, Newman KA, Culshaw JR, Northam KA, Solomon EJ, Beargie SM, Johnson RB, Lopez ND, Hayes BD, Roberts RJ. Droxidopa for Vasopressor Weaning in Critically Ill Patients with Persistent Hypotension: A Multicenter, Retrospective, Single-Arm Observational Study. J Intensive Care Med. 2024 Aug 7:8850666241270089. doi: 10.1177/08850666241270089 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39110210/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/08850666241270089"
+    ]
+   ]
+  },
+  {
+   "text": "39685830 Vincent JL, Annoni F. Vasopressor Therapy. J Clin Med. 2024 Dec 3;13(23):7372. doi: 10.3390/jcm13237372 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39685830/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm13237372"
+    ]
+   ]
+  },
+  {
+   "text": "39726934 Robinson JC, ElSaban M, Smischney NJ, Wieruszewski PM. Oral blood pressure augmenting agents for intravenous vasopressor weaning. World J Clin Cases. 2024 Dec 26;12(36):6892-6904. doi: 10.12998/wjcc.v12.i36.6892 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39726934/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.12998/wjcc.v12.i36.6892"
+    ]
+   ]
+  },
+  {
+   "text": "40423078 Rola P, Kattan E, Siuba MT, Haycock K, Crager S, Spiegel R, Hockstein M, Bhardwaj V, Miller A, Kenny JE, Ospina-Tascón GA, Hernandez G. Point of View: A Holistic Four-Interface Conceptual Model for Personalizing Shock Resuscitation. J Pers Med. 2025 May 20;15(5):207. doi: 10.3390/jpm15050207 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40423078/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jpm15050207"
+    ]
+   ]
+  },
+  {
+   "text": "40731360 Lajoye Q, Orieux A, Boyer A, Prevel R, Jozwiak M. Vasopressin and its analogues in patients with septic shock: holy Grail or unfulfilled promise? Crit Care. 2025 Jul 29;29(1):333. doi: 10.1186/s13054-025-05540-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40731360/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-025-05540-2"
+    ]
+   ]
+  },
+  {
+   "text": "41222655 Leone M, Khanna AK, Wieruszewski PM. Mastering the practical application of vasopressin at the bedside in septic shock. Intensive Care Med. 2025 Nov 12. doi: 10.1007/s00134-025-08204-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41222655/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-025-08204-5"
+    ]
+   ]
+  },
+  {
+   "text": "27908340 Greenwood JC, Orloski CJ. End Points of Sepsis Resuscitation. Emerg Med Clin North Am. 2017 Feb;35(1):93-107. doi: 10.1016/j.emc.2016.09.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://www.ncbi.nlm.nih.gov/pubmed/27908340"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2016.09.001"
+    ]
+   ]
+  },
+  {
+   "text": "sciencedirect.com · Galbois A 2015",
+   "links": [
+    [
+     "sciencedirect.com",
+     "https://www.sciencedirect.com/science/article/pii/S0168827814007417"
+    ]
+   ]
+  },
+  {
+   "text": "18305265 Russell JA, Walley KR, Singer J, Gordon AC, Hébert PC, Cooper DJ, Holmes CL, Mehta S, Granton JT, Storms MM, Cook DJ, Presneill JJ, Ayers D; VASST Investigators. Vasopressin versus norepinephrine infusion in patients with septic shock. N Engl J Med. 2008 Feb 28;358(9):877-87. doi: 10.1056/NEJMoa067373 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18305265/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa067373"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 7405947",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7405947/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 3687783",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/3687783/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 3731427",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/3731427/"
+    ]
+   ]
+  },
+  {
+   "text": "38792934 Dubin A, Mugno M. The Effects of Dobutamine in Septic Shock: An Updated Narrative Review of Clinical and Experimental Studies. Medicina (Kaunas). 2024 Apr 30;60(5):751. doi: 10.3390/medicina60050751 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38792934/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/medicina60050751"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31062052",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31062052/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 40358717",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40358717/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34582425",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34582425/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 18410861",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18410861/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29319721",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29319721/"
+    ]
+   ]
+  },
+  {
+   "text": "38558268 Hernández G, Valenzuela ED, Kattan E, Castro R, Guzmán C, Kraemer AE, Sarzosa N, Alegría L, Contreras R, Oviedo V, Bravo S, Soto D, Sáez C, Ait-Oufella H, Ospina-Tascón G, Bakker J. Capillary refill time response to a fluid challenge or a vasopressor test: an observational, proof-of-concept study. Ann Intensive Care. 2024 Apr 1;14(1):49. doi: 10.1186/s13613-024-01275-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38558268/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13613-024-01275-5"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 12163813",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12163813/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32173168",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32173168/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 19572935",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19572935/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35156051",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35156051/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35526604",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35526604/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29976291",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29976291/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 1421064",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/1421064/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 17720019",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17720019/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 9667293",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9667293/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30582447",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30582447/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28655448",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28655448/"
+    ]
+   ]
+  },
+  {
+   "text": "32193811 Cefalu JN, Joshi TV, Spalitta MJ, Kadi CJ, Diaz JH, Eskander JP, Cornett EM, Kaye AD. Methemoglobinemia in the Operating Room and Intensive Care Unit: Early Recognition, Pathophysiology, and Management. Adv Ther. 2020 May;37(5):1714-1723. doi: 10.1007/s12325-020-01282-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32193811/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12325-020-01282-5"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26150642",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26150642/"
+    ]
+   ]
+  },
+  {
+   "text": "34467556 Iolascon A, Bianchi P, Andolfo I, Russo R, Barcellini W, Fermo E, Toldi G, Ghirardello S, Rees D, Van Wijk R, Kattamis A, Gallagher PG, Roy N, Taher A, Mohty R, Kulozik A, De Franceschi L, Gambale A, De Montalembert M, Forni GL, Harteveld CL, Prchal J; SWG of red cell and iron of EHA and EuroBloodNet. Recommendations for diagnosis and treatment of methemoglobinemia. Am J Hematol. 2021 Dec 1;96(12):1666-1678. doi: 10.1002/ajh.26340 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34467556/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ajh.26340"
+    ]
+   ]
+  },
+  {
+   "text": "thebottomline.org.uk · midas",
+   "links": [
+    [
+     "thebottomline.org.uk",
+     "https://www.thebottomline.org.uk/summaries/midas/"
+    ]
+   ]
+  },
+  {
+   "text": "26014852 Cardenas-Garcia J, Schaub KF, Belchikov YG, Narasimhan M, Koenig SJ, Mayo PH. Safety of peripheral intravenous administration of vasoactive medication. J Hosp Med. 2015 Sep;10(9):581-5. doi: 10.1002/jhm.2394 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://www.ncbi.nlm.nih.gov/pubmed/26014852"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/jhm.2394"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28011746",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28011746/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32979782",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32979782/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39235623",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39235623/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38030548",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38030548/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26644241",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26644241/"
+    ]
    ]
   }
  ]

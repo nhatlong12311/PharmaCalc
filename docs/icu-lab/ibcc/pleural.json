@@ -442,12 +442,19 @@
        "cxr",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cxr/#top"
+      ]
      ]
     },
     {
      "kind": "s",
      "anchor": "appthora",
-     "text": "5) Có cần chọc dò màng phổi?"
+     "text": "5) Có cần chọc dò màng phổi không?",
+     "compare": "5) thoracentesis?"
     },
     {
      "kind": "p",
@@ -455,7 +462,8 @@
     },
     {
      "kind": "s",
-     "text": "Cân nhắc chỉ định chọc dò màng phổi"
+     "text": "Những điểm cần cân nhắc khi quyết định có chọc hút dịch màng phổi hay không",
+     "compare": "considerations regarding whether to pursue thoracentesis"
     },
     {
      "kind": "li",
@@ -464,13 +472,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xơ gan có thể gây ra mủ màng phổi do vi khuẩn tự phát, vì vậy sự hiện diện của xơ gan là một dấu hiệu cho chọc dò lồng ngực để loại trừ khả năng này.",
+     "text": "Xơ gan có thể gây nhiễm khuẩn dịch màng phổi tự phát 📖, vì vậy xơ gan là một chỉ định chọc dò màng phổi để loại trừ biến chứng này.",
      "links": [
       [
        "sbp",
        "spontaneous_bacterial_empyema_(SBE)"
       ]
-     ]
+     ],
+     "compare": "Cirrhosis may cause spontaneous bacterial empyema 📖 , so the presence of cirrhosis is an indication for thoracentesis to exclude this possibility."
     },
     {
      "kind": "li",
@@ -529,7 +538,8 @@
     },
     {
      "kind": "li",
-     "text": "Quan sát hàng loạt: Mủ màng phổi thường sẽ mở rộng theo thời gian. Siêu âm hoặc chụp X quang ngực có thể được sử dụng để theo dõi tràn dịch và đảm bảo rằng nó không phát triển. Nếu tràn dịch có kích thước lớn, thì có thể an toàn hơn khi dẫn lưu (vì nó thể hiện mục tiêu lớn hơn để chọc dò lồng ngực)."
+     "text": "Theo dõi định kỳ. Lượng mủ trong khoang màng phổi thường tăng dần theo thời gian. Có thể siêu âm hoặc chụp X-quang ngực nhiều lần để theo dõi và kiểm tra xem lượng dịch có tăng không. Nếu lượng dịch tăng, việc dẫn lưu có thể an toàn hơn vì khoang dịch lớn hơn giúp chọc hút dịch màng phổi dễ hơn.",
+     "compare": "Serial observation : Empyema will typically expand over time. Serial ultrasonography or chest radiography may be used to follow the effusion and ensure that it is not growing. If the effusion does grow in size, then it may become safer to drain (because it presents a larger target for thoracentesis)."
     },
     {
      "kind": "s",
@@ -660,6 +670,12 @@
       [
        "tuberculosis",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/tuberculosis/#tuberculous_pleural_effusion"
       ]
      ]
     },
@@ -989,7 +1005,13 @@
     },
     {
      "kind": "li",
-     "text": "Phổi bị tắc nghẽn hoặc tắc nghẽn phế quản gây xẹp phổi."
+     "text": "Phổi bị tắc nghẽn hoặc tắc nghẽn phế quản gây xẹp phổi.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pleural/#trapped_lung"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1024,11 +1046,17 @@
     },
     {
      "kind": "li",
-     "text": "Suy tim (~ 80% dịch tiết). (23374395)"
+     "text": "Suy tim (~ 80% dịch tiết). (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
-     "text": "Tràn dịch màng phổi gan (~ 13% dịch tiết). (23374395)"
+     "text": "Tràn dịch màng phổi gan (~ 13% dịch tiết). (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -1068,7 +1096,10 @@
     },
     {
      "kind": "li",
-     "text": "Hội chứng tĩnh mạch chủ trên. (23374395)"
+     "text": "Hội chứng tĩnh mạch chủ trên. (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -1240,11 +1271,29 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "\"Dấu hiệu rãnh không hoàn chỉnh\" có thể là kết quả của dịch trong rãnh chính (hình dưới đây). Điều này tạo ra một giao diện cong sắc nét dày đặc hơn theo chiều ngang. (Walker 2019)"
+     "text": "\"Dấu hiệu rãnh không hoàn chỉnh\" có thể là kết quả của dịch trong rãnh chính (hình dưới đây). Điều này tạo ra một giao diện cong sắc nét dày đặc hơn theo chiều ngang. (Walker 2019)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/10/incfissure.jpg?resize=400%2C539&ssl=1",
+       "number": 1,
+       "width": 400,
+       "height": 539
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pleural/attachment/incfissure/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Dấu hiệu rãnh không đầy đủ (18430885)"
+     "text": "Dấu hiệu rãnh không đầy đủ (18430885)",
+     "pmids": [
+      "18430885"
+     ]
     },
     {
      "kind": "s",
@@ -1269,11 +1318,32 @@
     },
     {
      "kind": "li",
-     "text": "Tràn dịch dưới phổi xảy ra nếu dịch tích tụ dưới đáy phổi, mà không tràn vào góc sườn sườn (để góc sườn sườn có vẻ bình thường)."
+     "text": "Tràn dịch dưới phổi xảy ra nếu dịch tích tụ dưới đáy phổi, mà không tràn vào góc sườn sườn (để góc sườn sườn có vẻ bình thường).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/01/subpulmonic-pleural-effusion-3.jpg?resize=400%2C330&ssl=1",
+       "number": 2,
+       "width": 400,
+       "height": 330
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pleural-radiology/attachment/subpulmonic-pleural-effusion-3/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Tràn dịch dưới động mạch phổi thể hiện đỉnh bên của \"cơ hoành\" với độ mờ đục dày đặc bên dưới. (Lịch sự của Ian Bickle, Radiopaedia)"
+     "text": "Tràn dịch dưới động mạch phổi thể hiện đỉnh bên của \"cơ hoành\" với độ mờ đục dày đặc bên dưới. (Lịch sự của Ian Bickle, Radiopaedia)",
+     "resources": [
+      [
+       "Radiopaedia",
+       "https://radiopaedia.org/cases/subpulmonic-pleural-effusion-3?lang=us"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1371,7 +1441,10 @@
     },
     {
      "kind": "li",
-     "text": "Tràn dịch mạn tính có thể được định nghĩa là kéo dài > 6 tháng. (23374395)"
+     "text": "Tràn dịch mạn tính có thể được định nghĩa là kéo dài > 6 tháng. (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -1473,7 +1546,10 @@
     },
     {
      "kind": "li",
-     "text": "Phổi bị kẹt. (23374395)"
+     "text": "Phổi bị kẹt. (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "s",
@@ -1610,7 +1686,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tràn dịch cạnh phổi hoặc mủ màng phổi phức tạp (~ 20%). (23374395)"
+     "text": "Tràn dịch cạnh phổi hoặc mủ màng phổi phức tạp (~ 20%). (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -1680,7 +1759,10 @@
     },
     {
      "kind": "li",
-     "text": "Thuyên tắc phổi hai bên. (37433578)"
+     "text": "Thuyên tắc phổi hai bên. (37433578)",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "s",
@@ -1735,7 +1817,10 @@
     },
     {
      "kind": "li",
-     "text": "Thuyên tắc phổi với chẩn đoán chậm > 10 ngày. (23374395)"
+     "text": "Thuyên tắc phổi với chẩn đoán chậm > 10 ngày. (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -1748,7 +1833,10 @@
     },
     {
      "kind": "p",
-     "text": "Độ tương phản pha màng phổi liên quan đến việc quét bệnh nhân 60-90 giây sau khi tiêm thuốc cản quang (giai đoạn tĩnh mạch muộn), để cho phép tăng cường mô mềm màng phổi tối đa. (Folch 2023; 23374395)"
+     "text": "Độ tương phản pha màng phổi liên quan đến việc quét bệnh nhân 60-90 giây sau khi tiêm thuốc cản quang (giai đoạn tĩnh mạch muộn), để cho phép tăng cường mô mềm màng phổi tối đa. (Folch 2023; 23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "s",
@@ -1764,7 +1852,10 @@
     },
     {
      "kind": "li",
-     "text": "Đau đớn. (23374395)"
+     "text": "Đau đớn. (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "s",
@@ -1929,7 +2020,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sau khi làm dày màng phổi trước đó: Làm dày màng phổi bằng Talc thường gây dày và nốt khu trú, thường có độ suy giảm cao. Dày lên thường thấy ở màng phổi đáy sau hoặc đỉnh, nhưng có thể kéo dài vào các vết nứt. Một số tràn dịch còn sót lại cũng có thể được nhìn thấy. (27509157)"
+     "text": "Sau khi làm dày màng phổi trước đó: Làm dày màng phổi bằng Talc thường gây dày và nốt khu trú, thường có độ suy giảm cao. Dày lên thường thấy ở màng phổi đáy sau hoặc đỉnh, nhưng có thể kéo dài vào các vết nứt. Một số tràn dịch còn sót lại cũng có thể được nhìn thấy. (27509157)",
+     "pmids": [
+      "27509157"
+     ]
     },
     {
      "kind": "li",
@@ -1960,7 +2054,8 @@
     },
     {
      "kind": "li",
-     "text": "Chọc dò tủy sống, với nỗ lực loại bỏ tất cả dịch."
+     "text": "Chọc hút dịch màng phổi, cố gắng hút hết dịch.",
+     "compare": "Thoracentesis, with attempt to remove all fluid."
     },
     {
      "kind": "li",
@@ -1994,7 +2089,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Độ dày suy giảm cao gợi ý sự khác biệt hẹp hơn (tràn máu màng phổi trước, mủ màng phổi trước, bệnh màng phổi liên quan đến amiăng, tình trạng sau viêm màng phổi). (27509157)"
+     "text": "Độ dày suy giảm cao gợi ý sự khác biệt hẹp hơn (tràn máu màng phổi trước, mủ màng phổi trước, bệnh màng phổi liên quan đến amiăng, tình trạng sau viêm màng phổi). (27509157)",
+     "pmids": [
+      "27509157"
+     ]
     },
     {
      "kind": "s",
@@ -2019,7 +2117,13 @@
     },
     {
      "kind": "li",
-     "text": "POCUS có thể được sử dụng để chứng minh sự hiện diện của tràn khí màng phổi, dựa trên việc phát hiện một giao diện không khí-dịch (được gọi là hydropoint ; thảo luận thêm ở đây)."
+     "text": "POCUS có thể được sử dụng để chứng minh sự hiện diện của tràn khí màng phổi, dựa trên việc phát hiện một giao diện không khí-dịch (được gọi là hydropoint ; thảo luận thêm ở đây).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/hydro-point-ultrasound-sign-of-air-fluid-level-in-the-pleura/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2043,7 +2147,10 @@
     },
     {
      "kind": "li",
-     "text": "Vỡ thực quản. (23374395)"
+     "text": "Vỡ thực quản. (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     }
    ]
   },
@@ -2058,7 +2165,8 @@
     },
     {
      "kind": "li",
-     "text": "Chọc dò tủy sống và ống ngực không có đuôi lợn được phân loại là thủ thuật nguy cơ chảy máu thấp."
+     "text": "Chọc dò màng phổi và đặt ống dẫn lưu màng phổi đuôi heo (pigtail) không tạo đường hầm dưới da được xếp vào nhóm thủ thuật có nguy cơ chảy máu thấp.",
+     "compare": "Thoracentesis and nontunneled pigtail chest tubes are classified as low bleeding risk procedures."
     },
     {
      "kind": "li",
@@ -2070,7 +2178,10 @@
     },
     {
      "kind": "li",
-     "text": "Truyền tiểu cầu được khuyến cáo nếu tiểu cầu < 20 b/L. (2019; 31229333)"
+     "text": "Truyền tiểu cầu được khuyến cáo nếu tiểu cầu < 20 b/L. (2019; 31229333)",
+     "pmids": [
+      "31229333"
+     ]
     },
     {
      "kind": "s",
@@ -2078,7 +2189,11 @@
     },
     {
      "kind": "li",
-     "text": "Các nghiên cứu thường chỉ ra rằng chọc dò lồng ngực và đặt ống dẫn lưu ngực đuôi lợn là an toàn ở những bệnh nhân bị rối loạn đông máu. (23952852, 31303429)"
+     "text": "Các nghiên cứu thường chỉ ra rằng chọc dò lồng ngực và đặt ống dẫn lưu ngực đuôi lợn là an toàn ở những bệnh nhân bị rối loạn đông máu. (23952852, 31303429)",
+     "pmids": [
+      "23952852",
+      "31303429"
+     ]
     },
     {
      "kind": "li",
@@ -2111,7 +2226,8 @@
     },
     {
      "kind": "li",
-     "text": "Tránh chọc dò ngực gần cột sống (vị trí động mạch liên sườn có thể thay đổi nhiều hơn ở đó)."
+     "text": "Tránh chọc dò màng phổi gần cột sống vì vị trí động mạch liên sườn ở vùng này có thể thay đổi nhiều hơn.",
+     "compare": "Avoiding thoracentesis near the spine (the intercostal artery position may be more variable there)."
     },
     {
      "kind": "li",
@@ -2165,7 +2281,13 @@
      "kind": "li",
      "depth": 1,
      "text": "✅ pH (điều này phải được lấy trong một ống tiêm không có bọt khí hoặc heparin, và được phân tích bởi STAT xét nghiệm).",
-     "compare": "✅ pH (this must be obtained in a syringe without any air bubbles or heparin, and analyzed by the laboratory STAT). 📄"
+     "compare": "✅ pH (this must be obtained in a syringe without any air bubbles or heparin, and analyzed by the laboratory STAT). 📄",
+     "resources": [
+      [
+       "📄",
+       "https://jlpm.amegroups.com/article/view/6322/pdf"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2485,7 +2607,10 @@
     },
     {
      "kind": "li",
-     "text": "Rò phế quản phổi; Boerhaave tràn khí màng phổi. (33664836)"
+     "text": "Rò phế quản phổi; Boerhaave tràn khí màng phổi. (33664836)",
+     "pmids": [
+      "33664836"
+     ]
     },
     {
      "kind": "s",
@@ -2541,7 +2666,11 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh liên quan đến IgG4. (34468286, 37038561)"
+     "text": "Bệnh liên quan đến IgG4. (34468286, 37038561)",
+     "pmids": [
+      "34468286",
+      "37038561"
+     ]
     },
     {
      "kind": "s",
@@ -2578,7 +2707,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lưu ý: trong thực tế, điều này phức tạp hơn một chút:"
+     "text": "Lưu ý: trong thực tế, điều này phức tạp hơn một chút:",
+     "resources": [
+      [
+       "📄",
+       "https://www.atsjournals.org/doi/pdf/10.1164/rccm.200301-048PP"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2604,6 +2739,9 @@
        "pleural",
        "pseudoexudate"
       ]
+     ],
+     "pmids": [
+      "22372660"
      ]
     },
     {
@@ -2613,11 +2751,17 @@
     {
      "kind": "li",
      "text": "[#3] Dịch màng phổi LDH > 200 IU/L (hoặc về mặt kỹ thuật > 0,66 lần giới hạn trên của bình thường đối với huyết thanh, nhưng trong thực tế, ngưỡng 200 IU/L được sử dụng). (Sổ tay ERS phiên bản thứ 3; 29466146)",
-     "compare": "[#3] Pleural fluid LDH >200 IU/L (or technically >0.66 times the upper limit of normal for serum, but in practice the 200 IU/L cutoff is used). (ERS handbook 3rd edition; 29466146 )"
+     "compare": "[#3] Pleural fluid LDH >200 IU/L (or technically >0.66 times the upper limit of normal for serum, but in practice the 200 IU/L cutoff is used). (ERS handbook 3rd edition; 29466146 )",
+     "pmids": [
+      "29466146"
+     ]
     },
     {
      "kind": "li",
-     "text": "* Có thể lấy giá trị huyết thanh vài ngày trước hoặc sau khi chọc dò lồng ngực. (23374395)"
+     "text": "* Có thể lấy giá trị huyết thanh vài ngày trước hoặc sau khi chọc dò lồng ngực. (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "s",
@@ -2636,6 +2780,10 @@
        "pleural",
        "pseudoexudate"
       ]
+     ],
+     "pmids": [
+      "36273933",
+      "23374395"
      ]
     },
     {
@@ -2702,17 +2850,26 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Suy tim (30% tràn dịch đạt tiêu chuẩn cho dịch tiết). (23374395)"
+     "text": "Suy tim (30% tràn dịch đạt tiêu chuẩn cho dịch tiết). (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tràn dịch màng phổi gan (18% tràn dịch đáp ứng tiêu chí cho dịch tiết). (23374395)"
+     "text": "Tràn dịch màng phổi gan (18% tràn dịch đáp ứng tiêu chí cho dịch tiết). (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dịch màng phổi có máu do chấn thương (> 10.000 hồng cầu/uL). (23374395)"
+     "text": "Dịch màng phổi có máu do chấn thương (> 10.000 hồng cầu/uL). (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "s",
@@ -2870,7 +3027,10 @@
     },
     {
      "kind": "li",
-     "text": "Nồng độ bình thường có thể là ~ 1,7 triệu/L. (10988124)"
+     "text": "Nồng độ bình thường có thể là ~ 1,7 triệu/L. (10988124)",
+     "pmids": [
+      "10988124"
+     ]
     },
     {
      "kind": "s",
@@ -2904,7 +3064,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chọc dò ngực nhiều lần."
+     "text": "Chọc hút dịch màng phổi nhiều lần.",
+     "compare": "Repeated thoracentesis."
     },
     {
      "kind": "li",
@@ -2942,7 +3103,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Viêm màng phổi do lao (~ 7% có thể có tăng bạch cầu ái toan). (34022019)"
+     "text": "Viêm màng phổi do lao (~ 7% có thể có tăng bạch cầu ái toan). (34022019)",
+     "pmids": [
+      "34022019"
+     ]
     },
     {
      "kind": "li",
@@ -3118,7 +3282,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đo tế bào dòng chảy. (27831797)"
+     "text": "Đo tế bào dòng chảy. (27831797)",
+     "pmids": [
+      "27831797"
+     ]
     },
     {
      "kind": "li",
@@ -3164,7 +3331,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chờ đợi thận trọng (đặc biệt là nếu bệnh nhân có biểu hiện lâm sàng tốt và LDH dịch màng phổi đang giảm khi chọc dò màng phổi hàng loạt - điều này ngụ ý sự giải quyết dần dần của viêm màng phổi). (Murray 2022)"
+     "text": "Theo dõi sát và chờ đợi, đặc biệt nếu tình trạng lâm sàng của bệnh nhân tốt và LDH trong dịch màng phổi giảm dần qua các lần chọc dò, gợi ý tình trạng viêm màng phổi đang dần thuyên giảm. (Murray 2022)",
+     "compare": "Watchful waiting (especially if the patient is clinically well and pleural fluid LDH is decreasing on serial thoracentesis – which implies a gradual resolution of pleural inflammation). (Murray 2022)"
     },
     {
      "kind": "li",
@@ -3250,7 +3418,10 @@
     },
     {
      "kind": "li",
-     "text": "Glucose thường giống nhau trong màng phổi và máu. (31315808)"
+     "text": "Glucose thường giống nhau trong màng phổi và máu. (31315808)",
+     "pmids": [
+      "31315808"
+     ]
     },
     {
      "kind": "li",
@@ -3270,7 +3441,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ở những bệnh nhân tăng đường huyết, hạ đường huyết màng phổi có thể bị bỏ qua vì mức glucose tuyệt đối nằm trong mức bình thường."
+     "text": "💡 Ở bệnh nhân tăng đường huyết, có thể bỏ sót tình trạng giảm glucose dịch màng phổi vì giá trị tuyệt đối của nồng độ glucose trong dịch vẫn nằm trong giới hạn bình thường.",
+     "compare": "💡 In patients with hyperglycemia , pleural hypoglycemia may be missed because the absolute glucose level falls within normal levels."
     },
     {
      "kind": "s",
@@ -3284,7 +3456,13 @@
      "kind": "li",
      "depth": 1,
      "text": "Dịch màng phổi phải được lấy trong bất kỳ ống tiêm nào không có bọt khí hoặc heparin, và được phân tích bởi xét nghiệm STAT.",
-     "compare": "Pleural fluid must be obtained in any syringe without any air bubbles or heparin, and analyzed by the laboratory STAT. 📄"
+     "compare": "Pleural fluid must be obtained in any syringe without any air bubbles or heparin, and analyzed by the laboratory STAT. 📄",
+     "resources": [
+      [
+       "📄",
+       "https://jlpm.amegroups.com/article/view/6322/pdf"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3383,7 +3561,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Tràn dịch lao hoặc mủ màng phổi (glucose < 30 mg/dL là phổ biến trong bệnh lao, nhưng hiếm gặp trong ung thư biểu mô). (28185620)",
-     "compare": "Tuberculous effusion or empyema (glucose <30 mg/dL is common in tuberculosis, but rare in carcinoma). ( 28185620 )"
+     "compare": "Tuberculous effusion or empyema (glucose <30 mg/dL is common in tuberculosis, but rare in carcinoma). ( 28185620 )",
+     "pmids": [
+      "28185620"
+     ]
     },
     {
      "kind": "li",
@@ -3418,7 +3599,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu không có số lượng hồng cầu trong máu: Số lượng hồng cầu dịch màng phổi trên mỗi uL chia cho 100.000 sẽ mang lại ước tính hematocrit (ví dụ: 2 triệu RBC/uL tương đương với khoảng 20% hematocrit). (Murray 2022; 23374395)"
+     "text": "Nếu không có số lượng hồng cầu trong máu: Số lượng hồng cầu dịch màng phổi trên mỗi uL chia cho 100.000 sẽ mang lại ước tính hematocrit (ví dụ: 2 triệu RBC/uL tương đương với khoảng 20% hematocrit). (Murray 2022; 23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -3606,7 +3790,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(2) Thấm thuốc tiêu sợi huyết qua ống thông ngực. (31777566)"
+     "text": "(2) Thấm thuốc tiêu sợi huyết qua ống thông ngực. (31777566)",
+     "pmids": [
+      "31777566"
+     ]
     },
     {
      "kind": "li",
@@ -3617,7 +3804,13 @@
      "kind": "li",
      "depth": 2,
      "text": "Một cách tiếp cận để đạt được điều này liên quan đến việc nhỏ 50 mg alteplase trong 100 ml nước muối vào ống ngực, sau đó ống được kẹp trong 1 giờ. Lăn bệnh nhân trong thời gian dừng này về mặt lý thuyết có thể hỗ trợ phân phối alteplase khắp màng phổi. Đầu ra ống ngực và hình ảnh ngực cần được theo dõi cẩn thận. Lý tưởng nhất, cải thiện nên được nhìn thấy trong vòng ba điều trị hàng ngày của liệu pháp tiêu sợi huyết trong màng phổi. (Surgicalcriticalcare.net)",
-     "compare": "One approach to achieve this involves instillation of 50 mg alteplase in 100 ml saline into the chest tube, after which the tube is clamped for 1 hour. Rolling the patient during this dwell time may theoretically assist in distribution of alteplase throughout the pleura. Chest tube output and thoracic imaging should be monitored carefully. Ideally, improvement should be seen within three daily treatments of intrapleural thrombolytic therapy. ( Surgicalcriticalcare.net )"
+     "compare": "One approach to achieve this involves instillation of 50 mg alteplase in 100 ml saline into the chest tube, after which the tube is clamped for 1 hour. Rolling the patient during this dwell time may theoretically assist in distribution of alteplase throughout the pleura. Chest tube output and thoracic imaging should be monitored carefully. Ideally, improvement should be seen within three daily treatments of intrapleural thrombolytic therapy. ( Surgicalcriticalcare.net )",
+     "resources": [
+      [
+       "Surgicalcriticalcare.net",
+       "https://www.surgicalcriticalcare.net/Guidelines/Tissue%20plasminogen%20activator%20in%20traumatic%20hemothorax%202018.pdf"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -3696,7 +3889,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhiễm ký sinh trùng (paragonimiasis, echinococcosis). (36338249)"
+     "text": "Nhiễm ký sinh trùng (paragonimiasis, echinococcosis). (36338249)",
+     "pmids": [
+      "36338249"
+     ]
     },
     {
      "kind": "s",
@@ -3759,7 +3955,8 @@
     },
     {
      "kind": "li",
-     "text": "Viêm mạn tính thường gây tắc nghẽn phổi, Vì vậy, chọc dò dịch màng phổi có thể không hiệu quả."
+     "text": "Viêm mạn tính thường khiến phổi bị bó chặt, không thể nở trở lại (trapped lung), nên chọc hút dịch màng phổi để điều trị có thể không hiệu quả.",
+     "compare": "Chronic inflammation will often cause a trapped lung , so therapeutic thoracentesis may not be effective."
     }
    ]
   },
@@ -3806,7 +4003,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Hình minh họa giải phẫu ống ngực:)"
+     "text": "(Hình minh họa giải phẫu ống ngực:)",
+     "resources": [
+      [
+       "en.wikipedia.org",
+       "https://en.wikipedia.org/wiki/Thoracic_duct#/media/File:Gray599.png"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3985,7 +4188,10 @@
     },
     {
      "kind": "li",
-     "text": "Không may là những xét nghiệm này có thể khó thực hiện. (26448352)"
+     "text": "Không may là những xét nghiệm này có thể khó thực hiện. (26448352)",
+     "pmids": [
+      "26448352"
+     ]
     },
     {
      "kind": "s",
@@ -4069,7 +4275,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xạ trị lồng ngực. (31777567)"
+     "text": "Xạ trị lồng ngực. (31777567)",
+     "pmids": [
+      "31777567"
+     ]
     },
     {
      "kind": "li",
@@ -4157,7 +4366,10 @@
     },
     {
      "kind": "li",
-     "text": "Viêm tụy hoại tử. (28620431)"
+     "text": "Viêm tụy hoại tử. (28620431)",
+     "pmids": [
+      "28620431"
+     ]
     },
     {
      "kind": "li",
@@ -4218,7 +4430,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khối lượng cạn kiệt. (28620431)"
+     "text": "Khối lượng cạn kiệt. (28620431)",
+     "pmids": [
+      "28620431"
+     ]
     },
     {
      "kind": "li",
@@ -4230,7 +4445,8 @@
     },
     {
      "kind": "li",
-     "text": "Có thể sử dụng chọc dò ngực hoặc đặt ống thông ngực. Với khả năng thoát nước liên tục, một ống dẫn lưu pigtail thường được ưu tiên cho tràn dịch dưỡng chấp đã biết. (Folch 2023)"
+     "text": "Có thể chọc hút dịch màng phổi hoặc đặt ống dẫn lưu màng phổi. Khi đã xác định tràn dưỡng chấp màng phổi, thường ưu tiên ống dẫn lưu đuôi heo (pigtail) vì nhiều khả năng cần dẫn lưu liên tục. (Folch 2023)",
+     "compare": "Either thoracentesis or chest tube may be utilized. Given the likelihood of ongoing drainage, a pigtail drain is generally preferred for a known chylothorax. (Folch 2023)"
     },
     {
      "kind": "li",
@@ -4276,13 +4492,20 @@
     },
     {
      "kind": "li",
-     "text": "Octreotide +/- midodrine có thể làm giảm lưu lượng chyle. (Midodrine: 30044748; Octreotide: 25784759)"
+     "text": "Octreotide +/- midodrine có thể làm giảm lưu lượng chyle. (Midodrine: 30044748; Octreotide: 25784759)",
+     "pmids": [
+      "30044748",
+      "25784759"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Liều Octreotide thường là ~ 150 mcg/sq ba lần mỗi ngày. (25784759, de Moraes 2024)",
-     "compare": "Octreotide dosing is often ~150 mcg sq three times daily. ( 25784759 , de Moraes 2024)"
+     "compare": "Octreotide dosing is often ~150 mcg sq three times daily. ( 25784759 , de Moraes 2024)",
+     "pmids": [
+      "25784759"
+     ]
     },
     {
      "kind": "s",
@@ -4294,7 +4517,10 @@
     },
     {
      "kind": "li",
-     "text": "Thuyên tắc ống lồng ngực có thể có tỷ lệ thành công lên tới 90% đối với tràn dưỡng chấp do chấn thương hoặc 50% đối với tràn dưỡng chấp không do chấn thương. (Fishman 2023) Các biến chứng có thể bao gồm sưng tứ chi dưới hoặc tiêu chảy mạn tính. (31777567)"
+     "text": "Thuyên tắc ống lồng ngực có thể có tỷ lệ thành công lên tới 90% đối với tràn dưỡng chấp do chấn thương hoặc 50% đối với tràn dưỡng chấp không do chấn thương. (Fishman 2023) Các biến chứng có thể bao gồm sưng tứ chi dưới hoặc tiêu chảy mạn tính. (31777567)",
+     "pmids": [
+      "31777567"
+     ]
     },
     {
      "kind": "li",
@@ -4345,7 +4571,10 @@
     },
     {
      "kind": "li",
-     "text": "Thường liên quan đến tràn dịch màng phổi dưỡng trấp (nhưng không phải luôn luôn). (33160542)"
+     "text": "Thường liên quan đến tràn dịch màng phổi dưỡng trấp (nhưng không phải luôn luôn). (33160542)",
+     "pmids": [
+      "33160542"
+     ]
     },
     {
      "kind": "s",
@@ -4353,7 +4582,10 @@
     },
     {
      "kind": "li",
-     "text": "Ho đờm có thể được chẩn đoán dựa trên sự hiện diện của triglyceride trong đờm. (33160542)"
+     "text": "Ho đờm có thể được chẩn đoán dựa trên sự hiện diện của triglyceride trong đờm. (33160542)",
+     "pmids": [
+      "33160542"
+     ]
     },
     {
      "kind": "s",
@@ -4392,7 +4624,10 @@
     },
     {
      "kind": "li",
-     "text": "Phạm vi khởi phát rất khác nhau, thường biểu hiện ở tuổi trung niên hoặc cao hơn. (27157230)"
+     "text": "Phạm vi khởi phát rất khác nhau, thường biểu hiện ở tuổi trung niên hoặc cao hơn. (27157230)",
+     "pmids": [
+      "27157230"
+     ]
     },
     {
      "kind": "li",
@@ -4406,7 +4641,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh mô liên kết, bao gồm viêm khớp dạng thấp. (34488967)"
+     "text": "Bệnh mô liên kết, bao gồm viêm khớp dạng thấp. (34488967)",
+     "pmids": [
+      "34488967"
+     ]
     },
     {
      "kind": "s",
@@ -4414,7 +4652,10 @@
     },
     {
      "kind": "li",
-     "text": "Hội chứng móng tay vàng thường được mô tả như một bộ ba (# 1-3 dưới đây), nhưng có thể hữu ích hơn khi xem xét một pentad của các tính năng phổ biến nhất: (31149856)"
+     "text": "Hội chứng móng tay vàng thường được mô tả như một bộ ba (# 1-3 dưới đây), nhưng có thể hữu ích hơn khi xem xét một pentad của các tính năng phổ biến nhất: (31149856)",
+     "pmids": [
+      "31149856"
+     ]
     },
     {
      "kind": "li",
@@ -4423,7 +4664,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Móng tay có thể dày lên, phát triển chậm, loạn dưỡng, dễ vỡ và/hoặc tách ra khỏi giường móng (nấm móng). (31149856; 27157230)"
+     "text": "Móng tay có thể dày lên, phát triển chậm, loạn dưỡng, dễ vỡ và/hoặc tách ra khỏi giường móng (nấm móng). (31149856; 27157230)",
+     "pmids": [
+      "31149856",
+      "27157230"
+     ]
     },
     {
      "kind": "li",
@@ -4437,7 +4682,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phù thường không có mủ. (34488967)"
+     "text": "Phù thường không có mủ. (34488967)",
+     "pmids": [
+      "34488967"
+     ]
     },
     {
      "kind": "li",
@@ -4456,7 +4704,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thường là hai bên. (27157230)"
+     "text": "Thường là hai bên. (27157230)",
+     "pmids": [
+      "27157230"
+     ]
     },
     {
      "kind": "li",
@@ -4479,7 +4730,10 @@
     },
     {
      "kind": "li",
-     "text": "#5: Viêm xoang mạn tính chiếm ~60% bệnh nhân. (31149856)"
+     "text": "#5: Viêm xoang mạn tính chiếm ~60% bệnh nhân. (31149856)",
+     "pmids": [
+      "31149856"
+     ]
     },
     {
      "kind": "li",
@@ -4488,12 +4742,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh lý ruột do lãng phí protein với hạ albumin máu. (34488967)"
+     "text": "Bệnh lý ruột do lãng phí protein với hạ albumin máu. (34488967)",
+     "pmids": [
+      "34488967"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các vị trí tích tụ dịch khác: Cổ trướng, tràn dịch màng ngoài tim. (27157230)"
+     "text": "Các vị trí tích tụ dịch khác: Cổ trướng, tràn dịch màng ngoài tim. (27157230)",
+     "pmids": [
+      "27157230"
+     ]
     },
     {
      "kind": "s",
@@ -4519,7 +4779,10 @@
     },
     {
      "kind": "li",
-     "text": "Kết quả chụp bạch huyết đồ không đồng nhất. Một số bệnh nhân được phát hiện có giảm sản, giãn và mạng lưới bạch huyết bên. Tuy nhiên, các bệnh nhân khác có hội chứng móng vàng dường như có giải phẫu bạch huyết bình thường. (34488967)"
+     "text": "Kết quả chụp bạch huyết đồ không đồng nhất. Một số bệnh nhân được phát hiện có giảm sản, giãn và mạng lưới bạch huyết bên. Tuy nhiên, các bệnh nhân khác có hội chứng móng vàng dường như có giải phẫu bạch huyết bình thường. (34488967)",
+     "pmids": [
+      "34488967"
+     ]
     },
     {
      "kind": "s",
@@ -4527,7 +4790,10 @@
     },
     {
      "kind": "li",
-     "text": "Dịch có thể có màu rơm hoặc màu sữa/màu xám. (34488967)"
+     "text": "Dịch có thể có màu rơm hoặc màu sữa/màu xám. (34488967)",
+     "pmids": [
+      "34488967"
+     ]
     },
     {
      "kind": "li",
@@ -4602,7 +4868,10 @@
     },
     {
      "kind": "li",
-     "text": "U mạch bạch huyết phổi lan tỏa (DPL) là một bất thường bạch huyết phát triển gây ra sự tăng sinh của các kênh bạch huyết nối phức tạp mở rộng các tuyến bạch huyết điển hình trong ngực. (33160542)"
+     "text": "U mạch bạch huyết phổi lan tỏa (DPL) là một bất thường bạch huyết phát triển gây ra sự tăng sinh của các kênh bạch huyết nối phức tạp mở rộng các tuyến bạch huyết điển hình trong ngực. (33160542)",
+     "pmids": [
+      "33160542"
+     ]
     },
     {
      "kind": "s",
@@ -4610,7 +4879,10 @@
     },
     {
      "kind": "li",
-     "text": "Thường xuất hiện ở cuối thời thơ ấu, nhưng được báo cáo ở những bệnh nhân lên đến 80 tuổi. (33160542)"
+     "text": "Thường xuất hiện ở cuối thời thơ ấu, nhưng được báo cáo ở những bệnh nhân lên đến 80 tuổi. (33160542)",
+     "pmids": [
+      "33160542"
+     ]
     },
     {
      "kind": "s",
@@ -4646,7 +4918,10 @@
     },
     {
      "kind": "li",
-     "text": "Chế độ ăn ít cholesterol và triglyceride chuỗi dài là một biện pháp điều trị ban đầu an toàn và bảo thủ. (33160542)"
+     "text": "Chế độ ăn ít cholesterol và triglyceride chuỗi dài là một biện pháp điều trị ban đầu an toàn và bảo thủ. (33160542)",
+     "pmids": [
+      "33160542"
+     ]
     }
    ]
   },
@@ -4708,7 +4983,10 @@
     },
     {
      "kind": "li",
-     "text": "Nguồn phế quản phổi: (20511475)"
+     "text": "Nguồn phế quản phổi: (20511475)",
+     "pmids": [
+      "20511475"
+     ]
     },
     {
      "kind": "li",
@@ -4849,7 +5127,10 @@
     },
     {
      "kind": "li",
-     "text": "Tăng sự suy giảm mỡ ngoài màng phổi (> 2 mm) tiếp giáp với dịch có thể được nhìn thấy. (Folch 2023; 37433578)"
+     "text": "Tăng sự suy giảm mỡ ngoài màng phổi (> 2 mm) tiếp giáp với dịch có thể được nhìn thấy. (Folch 2023; 37433578)",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "li",
@@ -4942,13 +5223,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "pH > 7,38 cho thấy nguy cơ tràn dịch màng phổi phức tạp rất thấp. (37433578)"
+     "text": "pH > 7,38 cho thấy nguy cơ tràn dịch màng phổi phức tạp rất thấp. (37433578)",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "pH từ 7,21-7,38: tràn dịch cạnh phổi phức tạp ít có khả năng xảy ra, nhưng vẫn có thể xảy ra. Hướng dẫn của Hiệp hội Lồng ngực Anh khuyến nghị đặt ống thông ngực trong tình huống này nếu các thông số khác đáng lo ngại (đặc biệt là LDH > 900 IU/L). (37433578)",
-     "compare": "pH between 7.21-7.38 : complicated parapneumonic effusion is less likely, but it remains possible. British Thoracic Society guidelines recommend chest tube placement in this situation if other parameters are worrisome (especially LDH >900 IU/L). ( 37433578 )"
+     "compare": "pH between 7.21-7.38 : complicated parapneumonic effusion is less likely, but it remains possible. British Thoracic Society guidelines recommend chest tube placement in this situation if other parameters are worrisome (especially LDH >900 IU/L). ( 37433578 )",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "li",
@@ -4968,13 +5255,19 @@
      "kind": "li",
      "depth": 1,
      "text": "Glucose <~ 60 mg/dL (<~ 3,3 mM) là một chỉ định cho việc đặt ống dẫn lưu ngực nếu không đo pH. (Hướng dẫn của BTS; 37433578)",
-     "compare": "Glucose <~60 mg/dL (<~3.3 mM) is an indication for chest tube insertion if pH wasn’t measured. (BTS guidelines; 37433578 )"
+     "compare": "Glucose <~60 mg/dL (<~3.3 mM) is an indication for chest tube insertion if pH wasn’t measured. (BTS guidelines; 37433578 )",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Glucose <72 mg/dL (<4 mM) có thể hỗ trợ đặt ống thông ngực nếu pH nằm trong khoảng từ 7,21-7,28 và LDH là > 900 mg/dL. (37433578)",
-     "compare": "Glucose <72 mg/dL (<4 mM) may support the insertion of a chest tube if the pH is between 7.21-7.28 and the LDH is >900 mg/dL. ( 37433578 )"
+     "compare": "Glucose <72 mg/dL (<4 mM) may support the insertion of a chest tube if the pH is between 7.21-7.28 and the LDH is >900 mg/dL. ( 37433578 )",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "li",
@@ -4997,7 +5290,10 @@
     {
      "kind": "li",
      "text": "LDH > 900 IU/L. (37433578)",
-     "compare": "LDH > 900 IU/L . ( 37433578 )"
+     "compare": "LDH > 900 IU/L . ( 37433578 )",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "li",
@@ -5009,7 +5305,10 @@
     },
     {
      "kind": "li",
-     "text": "Đặc điểm trên X-quang: (37433578)"
+     "text": "Đặc điểm trên X-quang: (37433578)",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "li",
@@ -5024,7 +5323,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Độ sâu < 2 cm trên CT scan có 97% tiên lượng không cần can thiệp trong một loạt. (20029043)"
+     "text": "Độ sâu < 2 cm trên CT scan có 97% tiên lượng không cần can thiệp trong một loạt. (20029043)",
+     "pmids": [
+      "20029043"
+     ]
     },
     {
      "kind": "li",
@@ -5086,7 +5388,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cấy chai nuôi cấy máu tại giường bệnh làm tăng năng suất chẩn đoán từ 40% đến 60%. (21459855 ; Folch 2023)"
+     "text": "Cấy chai nuôi cấy máu tại giường bệnh làm tăng năng suất chẩn đoán từ 40% đến 60%. (21459855 ; Folch 2023)",
+     "pmids": [
+      "21459855"
+     ]
     },
     {
      "kind": "li",
@@ -5116,7 +5421,11 @@
      "kind": "li",
      "depth": 2,
      "text": "(i) Chẩn đoán: CRP đã được chứng minh là vượt trội hơn procalcitonin trong chẩn đoán viêm mủ màng phổi. (26449328) Một nghiên cứu cho thấy trong số bệnh nhân viêm phổi mắc phải tại cộng đồng, 97,8% bệnh nhân có mủ màng phổi hoặc tràn dịch cạnh phổi phức tạp có CRP > 100 mg/L. (19131449)",
-     "compare": "(i) Diagnosis : CRP has been demonstrated to outperform procalcitonin for the diagnosis of empyema. ( 26449328 ) One study found that among patients with community-acquired pneumonia, 97.8% of patients who had empyema or complex parapneumonic effusion had a CRP >100 mg/L. ( 19131449 )"
+     "compare": "(i) Diagnosis : CRP has been demonstrated to outperform procalcitonin for the diagnosis of empyema. ( 26449328 ) One study found that among patients with community-acquired pneumonia, 97.8% of patients who had empyema or complex parapneumonic effusion had a CRP >100 mg/L. ( 19131449 )",
+     "pmids": [
+      "26449328",
+      "19131449"
+     ]
     },
     {
      "kind": "li",
@@ -5216,7 +5525,10 @@
     },
     {
      "kind": "li",
-     "text": "Thử nghiệm MIST2 đã chứng minh rằng sự kết hợp của chất kích hoạt plasminogen mô trong màng phổi (tPA) cộng với DNase làm giảm thời gian chuyển viện vầ thời gian nằm viện. (21830966) Các nghiên cứu sau đó đã hỗ trợ việc sử dụng tPA/DNase. Điều này đã khiến nhiều trung tâm áp dụng quản lý tPA/DNase nhanh chóng sau khi đặt ống ngực đuôi lợn."
+     "text": "Thử nghiệm MIST2 đã chứng minh rằng sự kết hợp của chất kích hoạt plasminogen mô trong màng phổi (tPA) cộng với DNase làm giảm thời gian chuyển viện vầ thời gian nằm viện. (21830966) Các nghiên cứu sau đó đã hỗ trợ việc sử dụng tPA/DNase. Điều này đã khiến nhiều trung tâm áp dụng quản lý tPA/DNase nhanh chóng sau khi đặt ống ngực đuôi lợn.",
+     "pmids": [
+      "21830966"
+     ]
     },
     {
      "kind": "li",
@@ -5250,12 +5562,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với bệnh nhân có nguy cơ chảy máu trên trung bình, xem xét giữ hoặc giảm liều thuốc chống đông toàn thân trong khi điều trị lytic trong màng phổi. (36229045)"
+     "text": "Đối với bệnh nhân có nguy cơ chảy máu trên trung bình, xem xét giữ hoặc giảm liều thuốc chống đông toàn thân trong khi điều trị lytic trong màng phổi. (36229045)",
+     "pmids": [
+      "36229045"
+     ]
     },
     {
      "kind": "li",
      "text": "Chống chỉ định với tiêu sợi huyết trong màng phổi có thể bao gồm: (36229045)",
-     "compare": "Contraindications to intrapleural fibrinolytics may include: ( 36229045 )"
+     "compare": "Contraindications to intrapleural fibrinolytics may include: ( 36229045 )",
+     "pmids": [
+      "36229045"
+     ]
     },
     {
      "kind": "li",
@@ -5294,12 +5612,18 @@
     {
      "kind": "li",
      "text": "Nếu không sử dụng thuốc tiêu huyết khối, nên nhỏ 30 ml nước muối sinh lý q6hr vào ống ngực để giúp duy trì sự thông thoáng của ống ngực nhỏ. (20696693) Nếu không có tưới, các ống nhỏ thường bị tắc nghẽn trong một khoảng thời gian.",
-     "compare": "If thrombolytics aren’t utilized, instillation of 30 ml saline q6hr into the chest tube is generally recommended to help maintain the patency of small-bore chest tubes. ( 20696693 ) Without irrigation, small-bore tubes often obstruct over a period of days."
+     "compare": "If thrombolytics aren’t utilized, instillation of 30 ml saline q6hr into the chest tube is generally recommended to help maintain the patency of small-bore chest tubes. ( 20696693 ) Without irrigation, small-bore tubes often obstruct over a period of days.",
+     "pmids": [
+      "20696693"
+     ]
     },
     {
      "kind": "li",
      "text": "Một thử nghiệm thí điểm ngẫu nhiên có đối chứng gần đây đã chứng minh rằng tưới ống ngực với 250 ml nước muối sinh lý thông thường ba lần mỗi ngày là vượt trội so với việc sử dụng các lần xả thể tích nhỏ hơn. (26022948) Thử nghiệm này đòi hỏi phải nhân rộng trong một nghiên cứu lớn hơn. Nó làm tăng khả năng hấp dẫn rằng tPA/DNase có thể hữu ích chủ yếu do thể tích dịch truyền, chứ không phải bất kỳ tính chất hóa học nào của tPA/DNase.",
-     "compare": "A recent randomized controlled pilot trial demonstrated that chest tube irrigation with 250 ml of normal saline three times daily was superior to the use of smaller volume flushes. ( 26022948 ) This trial requires replication in a larger study. It raises an intriguing possibility that tPA/DNase may be useful primarily due to the volume of fluid infused, rather than any chemical properties of tPA/DNase."
+     "compare": "A recent randomized controlled pilot trial demonstrated that chest tube irrigation with 250 ml of normal saline three times daily was superior to the use of smaller volume flushes. ( 26022948 ) This trial requires replication in a larger study. It raises an intriguing possibility that tPA/DNase may be useful primarily due to the volume of fluid infused, rather than any chemical properties of tPA/DNase.",
+     "pmids": [
+      "26022948"
+     ]
     },
     {
      "kind": "s",
@@ -5353,7 +5677,10 @@
     },
     {
      "kind": "li",
-     "text": "Các nguyên nhân phổ biến nhất của viêm mủ màng phổi mắc phải tại cộng đồng là vi khuẩn gram dương và vi khuẩn kỵ khí: (15745977)"
+     "text": "Các nguyên nhân phổ biến nhất của viêm mủ màng phổi mắc phải tại cộng đồng là vi khuẩn gram dương và vi khuẩn kỵ khí: (15745977)",
+     "pmids": [
+      "15745977"
+     ]
     },
     {
      "kind": "li",
@@ -5386,7 +5713,10 @@
     },
     {
      "kind": "li",
-     "text": "Phác đồ tiềm năng: (36229045)"
+     "text": "Phác đồ tiềm năng: (36229045)",
+     "pmids": [
+      "36229045"
+     ]
     },
     {
      "kind": "li",
@@ -5413,7 +5743,10 @@
     },
     {
      "kind": "li",
-     "text": "Phác đồ ban đầu tiềm năng có thể bao gồm: (36229045)"
+     "text": "Phác đồ ban đầu tiềm năng có thể bao gồm: (36229045)",
+     "pmids": [
+      "36229045"
+     ]
     },
     {
      "kind": "li",
@@ -5443,11 +5776,18 @@
     },
     {
      "kind": "li",
-     "text": "Sự đồng thuận chung là điều trị nên kéo dài từ 2-6 tuần. (37433578) Thời gian có thể được cá nhân hóa dựa trên đáp ứng lâm sàng, sinh hóa và X quang (ví dụ, sự thành công của dẫn lưu điều trị và liệu có vật liệu nhớt, có mủ hay không). (36229045)"
+     "text": "Sự đồng thuận chung là điều trị nên kéo dài từ 2-6 tuần. (37433578) Thời gian có thể được cá nhân hóa dựa trên đáp ứng lâm sàng, sinh hóa và X quang (ví dụ, sự thành công của dẫn lưu điều trị và liệu có vật liệu nhớt, có mủ hay không). (36229045)",
+     "pmids": [
+      "37433578",
+      "36229045"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thử nghiệm ODAPE của liệu pháp hai tuần so với ba tuần đã bị dừng sớm do tuyển dụng chưa đầy đủ. Tuy nhiên, nó đã gợi ý rằng hai tuần điều trị có thể là đủ. (36229045)"
+     "text": "Thử nghiệm ODAPE của liệu pháp hai tuần so với ba tuần đã bị dừng sớm do tuyển dụng chưa đầy đủ. Tuy nhiên, nó đã gợi ý rằng hai tuần điều trị có thể là đủ. (36229045)",
+     "pmids": [
+      "36229045"
+     ]
     },
     {
      "kind": "li",
@@ -5457,12 +5797,21 @@
        "antibiotics",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#procalcitonin_&_CRP_(C-reactive_protein)"
+      ]
      ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thất bại trong việc CRP giảm > 50% gợi ý thất bại điều trị. (ERS 2023; 36229045)"
+     "text": "Thất bại trong việc CRP giảm > 50% gợi ý thất bại điều trị. (ERS 2023; 36229045)",
+     "pmids": [
+      "36229045"
+     ]
     },
     {
      "kind": "li",
@@ -5472,7 +5821,10 @@
     },
     {
      "kind": "li",
-     "text": "Cải thiện X quang thường bị trì hoãn, vì vậy thời gian điều trị nên chủ yếu dựa trên cải thiện lâm sàng và nồng độ CRP. (36229045)"
+     "text": "Cải thiện X quang thường bị trì hoãn, vì vậy thời gian điều trị nên chủ yếu dựa trên cải thiện lâm sàng và nồng độ CRP. (36229045)",
+     "pmids": [
+      "36229045"
+     ]
     },
     {
      "kind": "s",
@@ -5481,7 +5833,13 @@
     },
     {
      "kind": "s",
-     "text": "Cách tính điểm RAPID"
+     "text": "Cách tính điểm RAPID",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/4014/rapid-score-pleural-infection"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -5642,7 +6000,10 @@
     },
     {
      "kind": "li",
-     "text": "Quá trình tự nhiên của tràn dịch là tái hấp thu và biến mất dần. (28185620)"
+     "text": "Quá trình tự nhiên của tràn dịch là tái hấp thu và biến mất dần. (28185620)",
+     "pmids": [
+      "28185620"
+     ]
     },
     {
      "kind": "s",
@@ -5659,7 +6020,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tràn dịch màng phổi hai bên chỉ gặp ở 3% viêm màng phổi do lao. (Folch 2023) Tràn dịch màng phổi hai bên trong bệnh lao thường ngụ ý sự lây lan của lao hoặc một số nguyên nhân thay thế. (28185620)"
+     "text": "Tràn dịch màng phổi hai bên chỉ gặp ở 3% viêm màng phổi do lao. (Folch 2023) Tràn dịch màng phổi hai bên trong bệnh lao thường ngụ ý sự lây lan của lao hoặc một số nguyên nhân thay thế. (28185620)",
+     "pmids": [
+      "28185620"
+     ]
     },
     {
      "kind": "li",
@@ -5667,11 +6031,17 @@
     },
     {
      "kind": "li",
-     "text": "Màng phổi nội tạng và màng phổi thành dày lên đồng đều trong quá trình nhiễm trùng hoạt động. (34774172)"
+     "text": "Màng phổi nội tạng và màng phổi thành dày lên đồng đều trong quá trình nhiễm trùng hoạt động. (34774172)",
+     "pmids": [
+      "34774172"
+     ]
     },
     {
      "kind": "li",
-     "text": "Trên siêu âm, tràn dịch thường rất phức tạp với vách ngăn bên trong. Trong bối cảnh tràn dịch bạch cầu lympho chiếm ưu thế, các vách ngăn phức tạp dự đoán sự hiện diện của bệnh lao. (37433578)"
+     "text": "Trên siêu âm, tràn dịch thường rất phức tạp với vách ngăn bên trong. Trong bối cảnh tràn dịch bạch cầu lympho chiếm ưu thế, các vách ngăn phức tạp dự đoán sự hiện diện của bệnh lao. (37433578)",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "s",
@@ -5687,7 +6057,10 @@
     },
     {
      "kind": "li",
-     "text": "Thâm nhiễm nhu mô có thể được đánh giá chỉ sau khi dẫn lưu dịch. (34774172)"
+     "text": "Thâm nhiễm nhu mô có thể được đánh giá chỉ sau khi dẫn lưu dịch. (34774172)",
+     "pmids": [
+      "34774172"
+     ]
     },
     {
      "kind": "s",
@@ -5734,7 +6107,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Số lượng bạch cầu thường dao động từ 1.000-6.000 tế bào/mm. (36273933)"
+     "text": "Số lượng bạch cầu thường dao động từ 1.000-6.000 tế bào/mm. (36273933)",
+     "pmids": [
+      "36273933"
+     ]
     },
     {
      "kind": "li",
@@ -5749,7 +6125,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Số lượng tế bào biệt hóa thường không bao gồm tế bào trung mô hoặc cho thấy < 5%. (28185620; 26449328) Tràn dịch màng phổi tăng bạch cầu ái toan hiếm khi xảy ra. (34022019)"
+     "text": "Số lượng tế bào biệt hóa thường không bao gồm tế bào trung mô hoặc cho thấy < 5%. (28185620; 26449328) Tràn dịch màng phổi tăng bạch cầu ái toan hiếm khi xảy ra. (34022019)",
+     "pmids": [
+      "28185620",
+      "26449328",
+      "34022019"
+     ]
     },
     {
      "kind": "s",
@@ -5762,7 +6143,10 @@
     {
      "kind": "li",
      "text": "Độ nhạy (~ 90% sử dụng 40 IU/L cutoff; ~ 95% sử dụng 30 IU/L cutoff): (34774172)",
-     "compare": "Sensitivity (~90% using 40 IU/L cutoff; ~95% using 30 IU/L cutoff): ( 34774172 )"
+     "compare": "Sensitivity (~90% using 40 IU/L cutoff; ~95% using 30 IU/L cutoff): ( 34774172 )",
+     "pmids": [
+      "34774172"
+     ]
     },
     {
      "kind": "li",
@@ -5778,7 +6162,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Lao màng phổi sớm. (26449328)"
+     "text": "Lao màng phổi sớm. (26449328)",
+     "pmids": [
+      "26449328"
+     ]
     },
     {
      "kind": "li",
@@ -5839,7 +6226,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Nếu ADA cực cao (> 250 U/L), u mủ màng phổi hoặc u lympho có nhiều khả năng hơn bệnh lao. (23374395)",
-     "compare": "If ADA is extremely high (>250 U/L), empyema or lymphoma is more likely than tuberculosis. ( 23374395 )"
+     "compare": "If ADA is extremely high (>250 U/L), empyema or lymphoma is more likely than tuberculosis. ( 23374395 )",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -5853,7 +6243,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tỷ lệ LDH /ADA thấp (< 10-16) ủng hộ bệnh lao, trong khi tỷ lệ LDH /ADA cao (> 10-16) ủng hộ chẩn đoán thay thế (ví dụ: bệnh ác tính). (34774172)"
+     "text": "Tỷ lệ LDH /ADA thấp (< 10-16) ủng hộ bệnh lao, trong khi tỷ lệ LDH /ADA cao (> 10-16) ủng hộ chẩn đoán thay thế (ví dụ: bệnh ác tính). (34774172)",
+     "pmids": [
+      "34774172"
+     ]
     },
     {
      "kind": "s",
@@ -5875,12 +6268,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PCR có độ nhạy ~ 40% và độ đặc hiệu ~ 98%. (34774172)"
+     "text": "PCR có độ nhạy ~ 40% và độ đặc hiệu ~ 98%. (34774172)",
+     "pmids": [
+      "34774172"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Năng suất nuôi cấy có thể là ~ 50%. (28185620)"
+     "text": "Năng suất nuôi cấy có thể là ~ 50%. (28185620)",
+     "pmids": [
+      "28185620"
+     ]
     },
     {
      "kind": "s",
@@ -5892,7 +6291,10 @@
     },
     {
      "kind": "li",
-     "text": "Xét nghiệm giải phóng interferon-gamma có độ nhạy ~ 85% và độ đặc hiệu ~ 85% đối với bệnh lao màng phổi. (34774172)"
+     "text": "Xét nghiệm giải phóng interferon-gamma có độ nhạy ~ 85% và độ đặc hiệu ~ 85% đối với bệnh lao màng phổi. (34774172)",
+     "pmids": [
+      "34774172"
+     ]
     },
     {
      "kind": "li",
@@ -5906,7 +6308,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu xét nghiệm da cho kết quả > 10 mm độ cứng, tràn dịch nên được coi là lao cho đến khi được chứng minh khác. (28185620)"
+     "text": "Nếu xét nghiệm da cho kết quả > 10 mm độ cứng, tràn dịch nên được coi là lao cho đến khi được chứng minh khác. (28185620)",
+     "pmids": [
+      "28185620"
+     ]
     },
     {
      "kind": "s",
@@ -5914,7 +6319,10 @@
     },
     {
      "kind": "li",
-     "text": "Sinh thiết màng phổi có hiệu suất ~ 85% (đặc biệt là nếu mô được gửi để PCR và nuôi cấy lao). (34774172)"
+     "text": "Sinh thiết màng phổi có hiệu suất ~ 85% (đặc biệt là nếu mô được gửi để PCR và nuôi cấy lao). (34774172)",
+     "pmids": [
+      "34774172"
+     ]
     },
     {
      "kind": "li",
@@ -5975,7 +6383,10 @@
     },
     {
      "kind": "li",
-     "text": "Mủ mủ màng phổi do lao mạn tính thường xảy ra trong bối cảnh nhiễm trùng nhu mô tiến triển, lan rộng với cavitation. (28185620)"
+     "text": "Mủ mủ màng phổi do lao mạn tính thường xảy ra trong bối cảnh nhiễm trùng nhu mô tiến triển, lan rộng với cavitation. (28185620)",
+     "pmids": [
+      "28185620"
+     ]
     },
     {
      "kind": "s",
@@ -6228,7 +6639,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ung thư di căn của nguyên phát không rõ (10%). (Murray 2022; 12728148, 27876589)"
+     "text": "Ung thư di căn của nguyên phát không rõ (10%). (Murray 2022; 12728148, 27876589)",
+     "pmids": [
+      "12728148",
+      "27876589"
+     ]
     },
     {
      "kind": "s",
@@ -6267,7 +6682,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(1) Một bên trong 85% (thường cùng bên với ung thư phổi hoặc ung thư vú nguyên phát). (Fishman 2023; 23374395)"
+     "text": "(1) Một bên trong 85% (thường cùng bên với ung thư phổi hoặc ung thư vú nguyên phát). (Fishman 2023; 23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -6346,7 +6764,10 @@
     },
     {
      "kind": "li",
-     "text": "🚩 dày màng phổi vòng tròn. (2106209)"
+     "text": "🚩 dày màng phổi vòng tròn. (2106209)",
+     "pmids": [
+      "2106209"
+     ]
     },
     {
      "kind": "s",
@@ -6518,21 +6939,33 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chọc dò ngực lần 1 có độ nhạy ~ 60%."
+     "text": "Lần chọc dò màng phổi thứ 1 có độ nhạy khoảng 60%.",
+     "compare": "1st thoracentesis has a sensitivity of ~60%."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chọc dò ngực lần 2 làm tăng tổng độ nhạy lên ~ 20%. (33714593)"
+     "text": "Chọc hút dịch màng phổi lần thứ 2 làm tăng độ nhạy chung thêm khoảng 20%. (33714593)",
+     "compare": "2nd thoracentesis increases the total sensitivity by ~20%. ( 33714593 )",
+     "pmids": [
+      "33714593"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chọc hút dịch màng phổi lần 3 không cải thiện độ nhạy nhiều (~ 5%). Tuy nhiên, nếu hai thủ thuật ban đầu không được thực hiện với thể tích đầy đủ và sự chú ý của xét nghiệm về khả năng ác tính, thì chọc dò lồng ngực thứ ba có thể có hiệu quả cao hơn. (26449328)"
+     "text": "Chọc dò màng phổi lần thứ 3 chỉ làm tăng độ nhạy thêm một ít (~5%). Tuy nhiên, nếu hai lần đầu không lấy đủ thể tích dịch và phòng xét nghiệm chưa chú ý đúng mức đến khả năng mắc bệnh ác tính, lần chọc dò thứ ba có thể cho hiệu suất chẩn đoán cao hơn. (26449328)",
+     "compare": "3rd thoracentesis doesn’t improve sensitivity much (~5%). However, if the initial two procedures weren’t performed with adequate volume and laboratory attention to the possibility of malignancy, then a third thoracentesis could have a higher yield. ( 26449328 )",
+     "pmids": [
+      "26449328"
+     ]
     },
     {
      "kind": "li",
-     "text": "Năng suất phụ thuộc vào loại ác tính: (Folch 2023; 30262573)"
+     "text": "Năng suất phụ thuộc vào loại ác tính: (Folch 2023; 30262573)",
+     "pmids": [
+      "30262573"
+     ]
     },
     {
      "kind": "li",
@@ -6630,7 +7063,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một nghiên cứu cho thấy năng suất chẩn đoán tăng 18% khi thêm bảng CEA, CA 125, CA 15-3 và CYFRA 21-1. (15596670)"
+     "text": "Một nghiên cứu cho thấy năng suất chẩn đoán tăng 18% khi thêm bảng CEA, CA 125, CA 15-3 và CYFRA 21-1. (15596670)",
+     "pmids": [
+      "15596670"
+     ]
     },
     {
      "kind": "li",
@@ -6681,7 +7117,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tổn thương màng ngoài tim. (23374395)"
+     "text": "Tổn thương màng ngoài tim. (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -6732,11 +7171,18 @@
     },
     {
      "kind": "s",
-     "text": "(1) Bắt đầu bằng chọc hút dịch màng phổi để chẩn đoán và điều trị"
+     "text": "(#1) Bắt đầu bằng chọc hút dịch màng phổi để chẩn đoán và/hoặc điều trị",
+     "compare": "(#1) start with a diagnostic/therapeutic thoracentesis"
     },
     {
      "kind": "li",
-     "text": "Nên thử chọc dò dịch ngực với khối lượng lớn, với mục tiêu dẫn lưu hoàn toàn dịch tràn (thảo luận thêm về sự an toàn của chọc dò dịch ngực với khối lượng lớn ở đây:). Điều này sẽ tiết lộ ba mẩu thông tin thiết yếu:"
+     "text": "Nên thử chọc dò dịch ngực với khối lượng lớn, với mục tiêu dẫn lưu hoàn toàn dịch tràn (thảo luận thêm về sự an toàn của chọc dò dịch ngực với khối lượng lớn ở đây:). Điều này sẽ tiết lộ ba mẩu thông tin thiết yếu:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/large-volume-thora/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -6750,7 +7196,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu phổi không tái xuất hiện, thì bệnh nhân có thể cảm thấy khó chịu ở ngực trung tâm trong quá trình thực hiện thủ thuật đòi hỏi phải ngừng chọc dò lồng ngực. Tràn khí màng phổi ex không bào cũng có thể xảy ra. (Thảo luận thêm về phổi bị mắc kẹt ở đây:)."
+     "text": "Nếu phổi không thể nở trở lại, bệnh nhân có thể thấy khó chịu ở giữa ngực trong lúc làm thủ thuật. Khi đó phải ngừng chọc hút dịch màng phổi. Cũng có thể xảy ra tràn khí màng phổi do áp lực âm (ex vacuo). (Xem thêm về tình trạng phổi bị bó chặt tại đây ⚡️).",
+     "compare": "If the lung not re-expandible, then the patient may experience central chest discomfort during the procedure which requires stopping the thoracentesis. A pneumothorax ex vacuo may also occur. (Further discussion of trapped lung is here: ⚡️ ).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pleural/#trapped_lung"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -6773,7 +7226,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu tái tích tụ dịch cực kỳ chậm, thì chọc dò màng phổi ngắt quãng có thể là một chiến lược điều trị ban đầu hợp lý. Chọc dò ngực liên tục có thể hợp lý đối với những bệnh nhân có tái tích tụ dịch cực kỳ từ từ và tuổi thọ rất ngắn (< 1 tháng). Điều này có thể có lợi thế là cho phép xuất viện nhanh chóng từ bệnh viện. (Murray 2022)"
+     "text": "Nếu dịch tích tụ trở lại rất chậm, chọc hút dịch màng phổi từng đợt có thể là chiến lược điều trị ban đầu hợp lý. Có thể cân nhắc chọc hút lặp lại ở bệnh nhân có dịch tái tích tụ rất chậm và thời gian sống dự kiến rất ngắn (<1 tháng). Ưu điểm của cách này là có thể giúp bệnh nhân sớm xuất viện về nhà. (Murray 2022)",
+     "compare": "If fluid reaccumulation is extremely gradual, then intermittent thoracentesis could be a reasonable initial therapeutic strategy. Serial thoracentesis may be sensible for patients with extremely gradual fluid reaccumulation and very short life expectancy (<1 month). This may have the advantage of allowing for prompt discharge home from the hospital. (Murray 2022)"
     },
     {
      "kind": "li",
@@ -6786,11 +7240,13 @@
     },
     {
      "kind": "li",
-     "text": "Các lựa chọn điều trị chính ở đây là chọc dò màng phổi nối tiếp hoặc đặt ống thông màng phổi."
+     "text": "Hai lựa chọn điều trị chính ở đây là chọc tháo dịch màng phổi nhiều lần hoặc đặt ống thông màng phổi lưu tại chỗ.",
+     "compare": "The primary therapeutic options here are either serial thoracentesis or an indwelling pleural catheter."
     },
     {
      "kind": "li",
-     "text": "Nếu thời gian sống thêm dự kiến là cực kỳ ngắn, có thể xem xét chọc dò ngực hàng loạt."
+     "text": "Nếu tiên lượng thời gian sống còn rất ngắn, có thể cân nhắc chọc hút dịch màng phổi nhiều lần.",
+     "compare": "If the expected survival is extremely short, serial thoracentesis may be considered."
     },
     {
      "kind": "li",
@@ -6845,7 +7301,8 @@
     },
     {
      "kind": "li",
-     "text": "Chọc dò hoặc dẫn lưu ống dẫn lưu dẫn đến viêm phổi đầy đủ với sự cải thiện các triệu chứng. (Không nên có phổi không thể mở rộng đáng kể). (Sổ tay ERS lần thứ 3 ed.)"
+     "text": "Sau khi chọc hút dịch màng phổi hoặc dẫn lưu màng phổi bằng ống, phổi nở lại đủ và triệu chứng cải thiện. (Không được có phần phổi đáng kể không thể nở lại.) (Sổ tay ERS, ấn bản thứ 3)",
+     "compare": "Thoracentesis or chest tube drainage that results in adequate lung inflation with improvement of symptoms. (There shouldn’t be substantial unexpandable lung). (ERS handbook 3rd ed.)"
     },
     {
      "kind": "s",
@@ -6857,7 +7314,10 @@
     },
     {
      "kind": "li",
-     "text": "Nếu thành công, thủ thuật làm dính màng phổi sẽ giải quyết vấn đề vĩnh viễn (mà không cần phải xử trí ống ngực liên tục). Điều này tránh được các tác động tâm lý của việc có một ống dẫn lưu bán vĩnh viễn tại chỗ. (37433578)"
+     "text": "Nếu thành công, thủ thuật làm dính màng phổi sẽ giải quyết vấn đề vĩnh viễn (mà không cần phải xử trí ống ngực liên tục). Điều này tránh được các tác động tâm lý của việc có một ống dẫn lưu bán vĩnh viễn tại chỗ. (37433578)",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "s",
@@ -6877,7 +7337,10 @@
     },
     {
      "kind": "li",
-     "text": "Phẫu thuật làm dính màng phổi không có hiệu quả ở ~ 30% bệnh nhân (đặc biệt nếu dịch màng phổi có tính axit và hạ đường huyết). (Fishman 2023) Do đó, làm dính màng phổi có liên quan đến việc tăng yêu cầu cho các thủ thuật màng phổi tiếp theo (so với ống thông màng phổi lưu). (37433578)"
+     "text": "Phẫu thuật làm dính màng phổi không có hiệu quả ở ~ 30% bệnh nhân (đặc biệt nếu dịch màng phổi có tính axit và hạ đường huyết). (Fishman 2023) Do đó, làm dính màng phổi có liên quan đến việc tăng yêu cầu cho các thủ thuật màng phổi tiếp theo (so với ống thông màng phổi lưu). (37433578)",
+     "pmids": [
+      "37433578"
+     ]
     },
     {
      "kind": "p",
@@ -6940,7 +7403,8 @@
     },
     {
      "kind": "li",
-     "text": "Tuổi thọ rất ngắn (ngày đến tuần) - trong trường hợp đó chọc dò ngực có thể tốt hơn."
+     "text": "Thời gian sống dự kiến rất ngắn (vài ngày đến vài tuần). Trong trường hợp này, chọc hút dịch màng phổi nhiều lần có thể là lựa chọn tốt hơn.",
+     "compare": "Very short life expectancy (days to weeks) – in which case serial thoracentesis may be better."
     },
     {
      "kind": "li",
@@ -7052,11 +7516,20 @@
     },
     {
      "kind": "li",
-     "text": "Thang điểm LENT là một công cụ tiên lượng có giá trị cho bệnh nhân tràn dịch màng phổi ác tính. Nó có thể được tính ở đây:"
+     "text": "Thang điểm LENT là một công cụ tiên lượng có giá trị cho bệnh nhân tràn dịch màng phổi ác tính. Nó có thể được tính ở đây:",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/4010/lent-prognostic-score-malignant-pleural-effusion"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Bệnh ác tính tiềm ẩn thúc đẩy tiên lượng, ví dụ: (25100651)"
+     "text": "Bệnh ác tính tiềm ẩn thúc đẩy tiên lượng, ví dụ: (25100651)",
+     "pmids": [
+      "25100651"
+     ]
     },
     {
      "kind": "li",
@@ -7066,7 +7539,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ung thư phổi, ung thư đường tiêu hóa: thời gian sống thêm trung bình ~ 2,5 tháng. (29466146)"
+     "text": "Ung thư phổi, ung thư đường tiêu hóa: thời gian sống thêm trung bình ~ 2,5 tháng. (29466146)",
+     "pmids": [
+      "29466146"
+     ]
     },
     {
      "kind": "li",
@@ -7257,7 +7733,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "🚩 dày màng phổi vòng tròn. (2106209)"
+     "text": "🚩 dày màng phổi vòng tròn. (2106209)",
+     "pmids": [
+      "2106209"
+     ]
     },
     {
      "kind": "li",
@@ -7290,7 +7769,10 @@
     },
     {
      "kind": "li",
-     "text": "Trong một nghiên cứu, nồng độ mesothelin màng phổi > 20 nM nhạy 67% và đặc hiệu 95% đối với u trung biểu mô. (25505814) Như vậy, nồng độ mesothelin tăng có thể gợi ý u trung biểu mô, nhưng kết quả âm tính không loại trừ u trung biểu mô."
+     "text": "Trong một nghiên cứu, nồng độ mesothelin màng phổi > 20 nM nhạy 67% và đặc hiệu 95% đối với u trung biểu mô. (25505814) Như vậy, nồng độ mesothelin tăng có thể gợi ý u trung biểu mô, nhưng kết quả âm tính không loại trừ u trung biểu mô.",
+     "pmids": [
+      "25505814"
+     ]
     },
     {
      "kind": "li",
@@ -7357,12 +7839,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sinh thiết X quang can thiệp qua da có thể là lý tưởng nếu có đủ dày màng phổi hoặc khối u. (28138725)"
+     "text": "Sinh thiết X quang can thiệp qua da có thể là lý tưởng nếu có đủ dày màng phổi hoặc khối u. (28138725)",
+     "pmids": [
+      "28138725"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sinh thiết dưới hướng dẫn siêu âm nội phế quản có thể được sử dụng nếu có hạch to. (31812210)"
+     "text": "Sinh thiết dưới hướng dẫn siêu âm nội phế quản có thể được sử dụng nếu có hạch to. (31812210)",
+     "pmids": [
+      "31812210"
+     ]
     },
     {
      "kind": "li",
@@ -7399,7 +7887,10 @@
     },
     {
      "kind": "li",
-     "text": "Nghiên cứu cho thấy tỷ lệ tử vong tăng cao ở những bệnh nhân được phẫu thuật cắt phổi ngoài màng phổi. (21723781)"
+     "text": "Nghiên cứu cho thấy tỷ lệ tử vong tăng cao ở những bệnh nhân được phẫu thuật cắt phổi ngoài màng phổi. (21723781)",
+     "pmids": [
+      "21723781"
+     ]
     },
     {
      "kind": "li",
@@ -7416,15 +7907,25 @@
     },
     {
      "kind": "li",
-     "text": "Hóa trị kết hợp có thể kéo dài thời gian sống thêm ~ 3 tháng (ví dụ, cisplatin-pemetrexed hoặc cisplatin-raltitrexed). (12860938, 16192580)"
+     "text": "Hóa trị kết hợp có thể kéo dài thời gian sống thêm ~ 3 tháng (ví dụ, cisplatin-pemetrexed hoặc cisplatin-raltitrexed). (12860938, 16192580)",
+     "pmids": [
+      "12860938",
+      "16192580"
+     ]
     },
     {
      "kind": "li",
-     "text": "Việc bổ sung bevacizumab (một chất ức chế VEGF) trên liệu pháp platinum/pemetrexed đã cải thiện thời gian sống thêm trung bình thêm ba tháng (mặc dù có tác dụng phụ tăng lên). (26719230)"
+     "text": "Việc bổ sung bevacizumab (một chất ức chế VEGF) trên liệu pháp platinum/pemetrexed đã cải thiện thời gian sống thêm trung bình thêm ba tháng (mặc dù có tác dụng phụ tăng lên). (26719230)",
+     "pmids": [
+      "26719230"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thuốc ức chế điểm kiểm tra: thử nghiệm CheckMate 743 năm 2021 đã đánh giá 713 bệnh nhân u trung biểu mô được chọn ngẫu nhiên theo sự kết hợp của nivolumab cộng với ipilimumab so với hóa trị liệu (cisplatin/carboplatin cộng với pemetrexed). Điều trị ức chế điểm kiểm soát kéo dài thời gian sống thêm 4 tháng và cải thiện thời gian sống thêm hai năm (41% so với 27%). Tỷ lệ biến cố bất lợi liên quan đến điều trị độ 3-4 là như nhau giữa hai nhánh điều trị. (33485464)"
+     "text": "Thuốc ức chế điểm kiểm tra: thử nghiệm CheckMate 743 năm 2021 đã đánh giá 713 bệnh nhân u trung biểu mô được chọn ngẫu nhiên theo sự kết hợp của nivolumab cộng với ipilimumab so với hóa trị liệu (cisplatin/carboplatin cộng với pemetrexed). Điều trị ức chế điểm kiểm soát kéo dài thời gian sống thêm 4 tháng và cải thiện thời gian sống thêm hai năm (41% so với 27%). Tỷ lệ biến cố bất lợi liên quan đến điều trị độ 3-4 là như nhau giữa hai nhánh điều trị. (33485464)",
+     "pmids": [
+      "33485464"
+     ]
     },
     {
      "kind": "s",
@@ -7432,7 +7933,10 @@
     },
     {
      "kind": "li",
-     "text": "Bằng chứng hiện có không hỗ trợ việc sử dụng xạ trị để điều trị đau trong u trung biểu mô. (24314815) Tuy nhiên, có thể các kỹ thuật xạ trị mới hơn có thể thực hiện tốt hơn."
+     "text": "Bằng chứng hiện có không hỗ trợ việc sử dụng xạ trị để điều trị đau trong u trung biểu mô. (24314815) Tuy nhiên, có thể các kỹ thuật xạ trị mới hơn có thể thực hiện tốt hơn.",
+     "pmids": [
+      "24314815"
+     ]
     },
     {
      "kind": "li",
@@ -7444,7 +7948,10 @@
     },
     {
      "kind": "li",
-     "text": "Điều trị tương tự như tràn dịch màng phổi ác tính do các nguyên nhân khác, như đã thảo luận trong phần trên. (23299964)"
+     "text": "Điều trị tương tự như tràn dịch màng phổi ác tính do các nguyên nhân khác, như đã thảo luận trong phần trên. (23299964)",
+     "pmids": [
+      "23299964"
+     ]
     },
     {
      "kind": "li",
@@ -7457,7 +7964,10 @@
     {
      "kind": "li",
      "text": "U trung biểu mô hầu như luôn gây tử vong, với thời gian sống thêm trung vị khoảng 8-14 tháng kể từ khi chẩn đoán. (31812210)",
-     "compare": "Mesothelioma is almost always fatal, with a median survival of ~8-14 months following diagnosis. ( 31812210 )"
+     "compare": "Mesothelioma is almost always fatal, with a median survival of ~8-14 months following diagnosis. ( 31812210 )",
+     "pmids": [
+      "31812210"
+     ]
     },
     {
      "kind": "li",
@@ -7535,7 +8045,10 @@
     },
     {
      "kind": "li",
-     "text": "Sinh thiết màng phổi nên cho thấy sự xâm nhập của các tế bào huyết tương IgG4 dương tính (ví dụ, xơ hóa dạng storiform, thâm nhiễm lymphoplasmacytic, viêm tĩnh mạch tắc nghẽn). (26510025)"
+     "text": "Sinh thiết màng phổi nên cho thấy sự xâm nhập của các tế bào huyết tương IgG4 dương tính (ví dụ, xơ hóa dạng storiform, thâm nhiễm lymphoplasmacytic, viêm tĩnh mạch tắc nghẽn). (26510025)",
+     "pmids": [
+      "26510025"
+     ]
     }
    ]
   },
@@ -7630,13 +8143,17 @@
     },
     {
      "kind": "li",
-     "text": "Ban đầu chọc dò màng phổi điều trị có thể là đủ, nhưng cuối cùng bệnh nhân có thể cần phải làm dính màng phổi hoặc đặt một ống thông màng phổi lưu."
+     "text": "Ban đầu có thể chỉ cần chọc hút dịch màng phổi để điều trị, nhưng về sau bệnh nhân có thể cần được gây dính màng phổi hoặc đặt ống thông màng phổi lưu.",
+     "compare": "Initially therapeutic thoracentesis may be adequate, but eventually patients may require pleurodesis or placement of an indwelling pleural catheter."
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Phẫu thuật tạo màng phổi đã được mô tả là thành công ở những bệnh nhân sản xuất < 100 ml/ngày, nhưng không thành công ở những bệnh nhân sản xuất > 200 ml/ngày. (15928500)",
-     "compare": "Pleurodesis has been described to be successful in patients producing <100 ml/day fluid, but unsuccessful in patients producing >200 ml/day fluid. ( 15928500 )"
+     "compare": "Pleurodesis has been described to be successful in patients producing <100 ml/day fluid, but unsuccessful in patients producing >200 ml/day fluid. ( 15928500 )",
+     "pmids": [
+      "15928500"
+     ]
     }
    ]
   },
@@ -7659,7 +8176,10 @@
     },
     {
      "kind": "li",
-     "text": "Tràn dịch màng phổi là kết quả của các tế bào ác tính xâm nhập màng phổi (vì vậy đây là một dạng tràn dịch màng phổi ác tính). Trong một số trường hợp, u tế bào plasma có thể liên quan đến màng phổi. (30704934)"
+     "text": "Tràn dịch màng phổi là kết quả của các tế bào ác tính xâm nhập màng phổi (vì vậy đây là một dạng tràn dịch màng phổi ác tính). Trong một số trường hợp, u tế bào plasma có thể liên quan đến màng phổi. (30704934)",
+     "pmids": [
+      "30704934"
+     ]
     },
     {
      "kind": "s",
@@ -7746,7 +8266,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "POEMS (Bệnh dây thần kinh, cơ quan to, bệnh nội tiết, protein đơn dòng, thay đổi da) có thể gây tràn dịch màng phổi do tăng tính thấm của mạch máu do nồng độ VEGF cao. (30704934)"
+     "text": "POEMS (Bệnh dây thần kinh, cơ quan to, bệnh nội tiết, protein đơn dòng, thay đổi da) có thể gây tràn dịch màng phổi do tăng tính thấm của mạch máu do nồng độ VEGF cao. (30704934)",
+     "pmids": [
+      "30704934"
+     ]
     },
     {
      "kind": "s",
@@ -7854,7 +8377,8 @@
     },
     {
      "kind": "li",
-     "text": "Trong viêm màng phổi dạng thấp hoạt động, tràn dịch có thể chứa tới ~ 15.000 tế bào (chủ yếu là bạch cầu trung tính). Tuy nhiên, số lượng tế bào thường thấp hơn so với nhiễm trùng cạnh phổi hoặc mủ màng phổi (< 5.000/mm3). (Folch 2023) Cuối cùng, tràn dịch màng phổi do phổi bị mắc kẹt có thể chỉ chứa vài trăm tế bào (chủ yếu là tế bào lympho)."
+     "text": "Trong viêm màng phổi dạng thấp hoạt động, tràn dịch có thể chứa tới ~ 15.000 tế bào (chủ yếu là bạch cầu trung tính). Tuy nhiên, số lượng tế bào thường thấp hơn so với nhiễm trùng cạnh phổi hoặc mủ màng phổi (< 5.000/mm³). (Folch 2023) Cuối cùng, tràn dịch màng phổi do phổi bị mắc kẹt có thể chỉ chứa vài trăm tế bào (chủ yếu là tế bào lympho).",
+     "compare": "During active rheumatoid pleurisy, effusions may contain up to ~15,000 cells (mostly neutrophils). However, cell counts are usually lower than in parapneumonic infection or empyema (<5,000/mm3). (Folch 2023) Eventually, quiescent effusions due to trapped lung may contain only a few hundred cells (mostly lymphocytes)."
     },
     {
      "kind": "li",
@@ -7969,7 +8493,13 @@
     },
     {
      "kind": "li",
-     "text": "Tràn dịch màng ngoài tim có thể xảy ra đồng thời ở 15% bệnh nhân (viêm đa màng ngoài tim). (Fishman 2023) Điều này thu hẹp đáng kể chẩn đoán phân biệt (như được liệt kê ở trên)."
+     "text": "Tràn dịch màng ngoài tim có thể xảy ra đồng thời ở 15% bệnh nhân (viêm đa màng ngoài tim). (Fishman 2023) Điều này thu hẹp đáng kể chẩn đoán phân biệt (như được liệt kê ở trên).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pleural/#initial_considerations"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -8104,7 +8634,10 @@
     },
     {
      "kind": "li",
-     "text": "Hầu hết bệnh nhân tràn dịch màng phổi gan sẽ có cổ trướng rõ ràng trên lâm sàng (đặc biệt rõ ràng khi sử dụng siêu âm hoặc chụp CT để đánh giá cổ trướng). Thật không may, ~ 10% bệnh nhân tràn dịch màng phổi do gan không có cổ trướng (vì áp lực âm trong lồng ngực kéo tất cả dịch cổ trướng vào ngực). (26449328)"
+     "text": "Hầu hết bệnh nhân tràn dịch màng phổi gan sẽ có cổ trướng rõ ràng trên lâm sàng (đặc biệt rõ ràng khi sử dụng siêu âm hoặc chụp CT để đánh giá cổ trướng). Thật không may, ~ 10% bệnh nhân tràn dịch màng phổi do gan không có cổ trướng (vì áp lực âm trong lồng ngực kéo tất cả dịch cổ trướng vào ngực). (26449328)",
+     "pmids": [
+      "26449328"
+     ]
     },
     {
      "kind": "s",
@@ -8112,7 +8645,10 @@
     },
     {
      "kind": "li",
-     "text": "Tràn dịch thường ở bên phải (80-85%), nhưng chúng có thể ở bên trái (13-18%) hoặc hai bên (2-3%). (15999054, Fishman 2023)"
+     "text": "Tràn dịch thường ở bên phải (80-85%), nhưng chúng có thể ở bên trái (13-18%) hoặc hai bên (2-3%). (15999054, Fishman 2023)",
+     "pmids": [
+      "15999054"
+     ]
     },
     {
      "kind": "li",
@@ -8149,7 +8685,8 @@
     },
     {
      "kind": "li",
-     "text": "Chọc dò dịch màng phổi thường được chỉ định để loại trừ viêm mủ màng phổi do vi khuẩn tự phát."
+     "text": "⚠️ Thường có chỉ định chọc dò dịch màng phổi để loại trừ tràn mủ màng phổi tự phát do vi khuẩn.",
+     "compare": "⚠️ Thoracentesis is generally indicated to exclude spontaneous bacterial empyema."
     },
     {
      "kind": "li",
@@ -8215,11 +8752,13 @@
     },
     {
      "kind": "li",
-     "text": "Chọc dò tủy sống: đối với tràn dịch lớn gây suy hô hấp, có thể cần dẫn lưu điều trị. Chọc hút cũng có thể được sử dụng cho bệnh nhân bị cổ trướng bụng căng. Tất nhiên, đây chỉ là giải pháp tạm thời. Loại bỏ dịch lý tưởng nên được kết hợp với lợi tiểu (để ngăn ngừa tích tụ lại ngay lập tức của dịch)."
+     "text": "Chọc tháo dịch màng phổi: Với tràn dịch màng phổi lượng nhiều gây suy hô hấp, có thể cần dẫn lưu để điều trị. Cũng có thể chọc tháo dịch ổ bụng ở bệnh nhân cổ trướng căng. Tất nhiên, đây chỉ là các giải pháp tạm thời. Tốt nhất nên kết hợp tháo dịch với điều trị lợi tiểu để tránh dịch tái tích tụ ngay.",
+     "compare": "Thoracentesis : for large effusions that are causing respiratory distress, therapeutic drainage may be necessary. Paracentesis may also be utilized for patients with tense abdominal ascites. Of course, these are only temporary solutions. Fluid removal should ideally be combined with diuresis (to prevent immediate reaccumulation of fluid)."
     },
     {
      "kind": "li",
-     "text": "Tránh đặt ống dẫn lưu ngực đuôi lợn ngắn hạn, vì điều này có thể dẫn đến dẫn lưu một lượng lớn dịch (gây ra sự suy giảm protein và tế bào lympho). Tuy nhiên, đôi khi đặt ống lồng ngực có thể cần thiết như là một biện pháp điều trị suy hô hấp để giúp bệnh nhân chuyển sang các phương pháp điều trị khác (ví dụ, đạt được thể tích tuần hoàn sau vài ngày lợi tiểu và/hoặc shunt nội tĩnh mạch qua gan). Sau khi xem xét cẩn thận, những rủi ro của ống ngực đuôi lợn có thể được cân nhắc nhiều hơn bởi các lợi ích, chẳng hạn như tránh đặt nội khí quản và tránh chọc dò ngực lặp đi lặp lại."
+     "text": "Tốt nhất nên tránh đặt ống dẫn lưu màng phổi đuôi heo (pigtail) ngắn hạn vì có thể làm thoát một lượng lớn dịch, gây mất protein và tế bào lympho. Tuy nhiên, đôi khi cần đặt ống này để xử trí suy hô hấp trong lúc chờ các biện pháp khác có hiệu quả (ví dụ đạt được thể tích tuần hoàn bình thường sau vài ngày dùng thuốc lợi tiểu và/hoặc tạo đường thông cửa–chủ trong gan). Sau khi cân nhắc kỹ, có thể thấy lợi ích của ống pigtail, như tránh đặt nội khí quản và tránh chọc hút dịch màng phổi nhiều lần, lớn hơn nguy cơ.",
+     "compare": "Short-term pigtail chest tube placement is ideally avoided, since this may lead to drainage of large quantities of fluid (causing protein and lymphocyte depletion). However, pigtail chest tube placement may occasionally be necessary as a management of respiratory failure to bridge the patient to other treatments (e.g., achievement of euvolemia after several days of diuresis and/or transhepatic intraportal shunting). After careful consideration, the risks of a pigtail chest tube may be outweighed by benefits, such as avoiding intubation and avoiding repeated thoracentesis."
     },
     {
      "kind": "s",
@@ -8227,7 +8766,10 @@
     },
     {
      "kind": "li",
-     "text": "IPC dài hạn (ống thông màng phổi giãn nở) có thể được xem xét ở những bệnh nhân được lựa chọn, những người không có liệu pháp khác hoặc đã thất bại. Sau khi đặt ống thông màng phổi, một phần ba bệnh nhân có thể bị viêm màng phổi tự phát. (31129701)"
+     "text": "IPC dài hạn (ống thông màng phổi giãn nở) có thể được xem xét ở những bệnh nhân được lựa chọn, những người không có liệu pháp khác hoặc đã thất bại. Sau khi đặt ống thông màng phổi, một phần ba bệnh nhân có thể bị viêm màng phổi tự phát. (31129701)",
+     "pmids": [
+      "31129701"
+     ]
     },
     {
      "kind": "li",
@@ -8241,7 +8783,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phẫu thuật tạo màng phổi (ví dụ, với talc) có thể có tỷ lệ thất bại cao do tích tụ dịch nhanh. Tuy nhiên, đây có thể là một lựa chọn nếu các phương pháp điều trị khác thất bại hoặc không có sẵn. (33304406)"
+     "text": "Phẫu thuật tạo màng phổi (ví dụ, với talc) có thể có tỷ lệ thất bại cao do tích tụ dịch nhanh. Tuy nhiên, đây có thể là một lựa chọn nếu các phương pháp điều trị khác thất bại hoặc không có sẵn. (33304406)",
+     "pmids": [
+      "33304406"
+     ]
     }
    ]
   },
@@ -8396,7 +8941,8 @@
     },
     {
      "kind": "li",
-     "text": "Chẩn đoán có thể được hỗ trợ bằng chọc hút chẩn đoán và chọc dò ngực, điều này sẽ chứng minh sự tăng amylase và lipase trong cả hai khoang dịch."
+     "text": "Chọc dò ổ bụng và chọc dò màng phổi để xét nghiệm dịch có thể hỗ trợ chẩn đoán. Dự kiến cả dịch ổ bụng và dịch màng phổi đều có nồng độ amylase và lipase tăng.",
+     "compare": "Diagnosis may be aided by diagnostic paracentesis and thoracentesis, which should demonstrate elevation of amylase and lipase in both fluid cavities."
     },
     {
      "kind": "li",
@@ -8511,7 +9057,10 @@
     },
     {
      "kind": "li",
-     "text": "Dẫn lưu ống dẫn lưu ngực là một liệu pháp hợp lý, vì mật có thể gây viêm màng phổi và hình thành dính. (30932703)"
+     "text": "Dẫn lưu ống dẫn lưu ngực là một liệu pháp hợp lý, vì mật có thể gây viêm màng phổi và hình thành dính. (30932703)",
+     "pmids": [
+      "30932703"
+     ]
     },
     {
      "kind": "li",
@@ -8519,7 +9068,10 @@
     },
     {
      "kind": "li",
-     "text": "Mật là môi trường thuận lợi cho sự phát triển của vi khuẩn, vì vậy có thể xảy ra phù mủ (yêu cầu điều trị bằng kháng sinh và dẫn lưu ống ngực). (30932703)"
+     "text": "Mật là môi trường thuận lợi cho sự phát triển của vi khuẩn, vì vậy có thể xảy ra phù mủ (yêu cầu điều trị bằng kháng sinh và dẫn lưu ống ngực). (30932703)",
+     "pmids": [
+      "30932703"
+     ]
     }
    ]
   },
@@ -8574,7 +9126,10 @@
     },
     {
      "kind": "li",
-     "text": "Nồng độ CA125 thường tăng cao, có thể gây nhầm lẫn trong việc phân biệt với ung thư buồng trứng. (27305196)"
+     "text": "Nồng độ CA125 thường tăng cao, có thể gây nhầm lẫn trong việc phân biệt với ung thư buồng trứng. (27305196)",
+     "pmids": [
+      "27305196"
+     ]
     },
     {
      "kind": "s",
@@ -8663,7 +9218,8 @@
     },
     {
      "kind": "li",
-     "text": "Dẫn lưu ống ngực có thể cần thiết trong 2-3 tuần trong một số trường hợp, vì ngay cả sau khi cắt bỏ tổn thương buồng trứng, tràn dịch có thể không giải quyết ngay lập tức. Tuy nhiên, chọc dò màng phổi liên tiếp thường là đủ. (Folch 2023)"
+     "text": "Một số trường hợp có thể cần đặt ống dẫn lưu màng phổi trong 2-3 tuần vì ngay cả sau khi đã cắt bỏ tổn thương buồng trứng, tràn dịch màng phổi có thể vẫn chưa hết ngay. Tuy nhiên, thường chỉ cần chọc hút dịch màng phổi nhiều lần. (Folch 2023)",
+     "compare": "Chest tube drainage may be needed for 2-3 weeks in some cases, since even after resection of the ovarian lesion the effusion may not resolve immediately. However, serial thoracentesis is usually adequate. (Folch 2023)"
     }
    ]
   },
@@ -8817,7 +9373,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lọc màng bụng có thể cần phải tạm thời bị gián đoạn trong 4-6 tuần (với sự thay đổi sang chạy thận nhân tạo). (23374395)"
+     "text": "Lọc màng bụng có thể cần phải tạm thời bị gián đoạn trong 4-6 tuần (với sự thay đổi sang chạy thận nhân tạo). (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -9050,7 +9609,10 @@
     },
     {
      "kind": "li",
-     "text": "Các triệu chứng cơ thể thường xảy ra (sốt, ớn lạnh và mệt mỏi). (32386649)"
+     "text": "Các triệu chứng cơ thể thường xảy ra (sốt, ớn lạnh và mệt mỏi). (32386649)",
+     "pmids": [
+      "32386649"
+     ]
     },
     {
      "kind": "s",
@@ -9066,7 +9628,10 @@
     },
     {
      "kind": "li",
-     "text": "Tràn khí màng phổi thường là tràn dịch tự do, nhưng hiếm khi có thể xảy ra nếu nước tiểu có chứa các mảnh vụn viêm. (32386649)"
+     "text": "Tràn khí màng phổi thường là tràn dịch tự do, nhưng hiếm khi có thể xảy ra nếu nước tiểu có chứa các mảnh vụn viêm. (32386649)",
+     "pmids": [
+      "32386649"
+     ]
     },
     {
      "kind": "s",
@@ -9074,7 +9639,10 @@
     },
     {
      "kind": "li",
-     "text": "Bề ngoài thường có màu rơm hoặc huyết thanh. (32386649) Dịch màng phổi có thể trông và có mùi như nước tiểu."
+     "text": "Bề ngoài thường có màu rơm hoặc huyết thanh. (32386649) Dịch màng phổi có thể trông và có mùi như nước tiểu.",
+     "pmids": [
+      "32386649"
+     ]
     },
     {
      "kind": "li",
@@ -9155,7 +9723,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xảy ra từ một tuần đến ba tháng sau NMCT (thường xuyên nhất sau 1-2 tuần). (ESC 2023, 37622654)"
+     "text": "Xảy ra từ một tuần đến ba tháng sau NMCT (thường xuyên nhất sau 1-2 tuần). (ESC 2023, 37622654)",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
@@ -9359,7 +9930,10 @@
     {
      "kind": "li",
      "text": "Tràn dịch màng ngoài tim không phải là chống chỉ định với việc sử dụng thuốc chống huyết khối và/hoặc thuốc chống đông máu nếu những chỉ định này được chỉ định khác. (37622654)",
-     "compare": "Pericardial effusion isn’t a contraindication to the use of antithrombotics and/or anticoagulants if these are otherwise indicated. ( 37622654 )"
+     "compare": "Pericardial effusion isn’t a contraindication to the use of antithrombotics and/or anticoagulants if these are otherwise indicated. ( 37622654 )",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
@@ -9369,7 +9943,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Aspirin liều cao rất hữu ích ở bệnh nhân sau nhồi máu cơ tim hoặc sau phẫu thuật tim (do lo ngại rằng NSAID có thể làm tăng kích thước nhồi máu). Liều thường là 750-1000 mg PO q8hr trong 2 tuần, tiếp theo là giảm dần 250-500 mg mỗi 2 tuần. (Folch 2023, 37622654)",
-     "compare": "High-dose aspirin is useful in post-MI or post-cardiac surgery patients (due to concern that NSAID may increase infarct size). The dose is generally 750-1000 mg PO q8hr for 2 weeks, followed by tapering by 250-500 mg every 2 weeks. (Folch 2023, 37622654 )"
+     "compare": "High-dose aspirin is useful in post-MI or post-cardiac surgery patients (due to concern that NSAID may increase infarct size). The dose is generally 750-1000 mg PO q8hr for 2 weeks, followed by tapering by 250-500 mg every 2 weeks. (Folch 2023, 37622654 )",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
@@ -9390,6 +9967,10 @@
        "pericarditis",
        "treatment_of_acute_pericarditis"
       ]
+     ],
+     "pmids": [
+      "30987913",
+      "37622654"
      ]
     },
     {
@@ -9466,7 +10047,10 @@
     },
     {
      "kind": "li",
-     "text": "Điều này có thể đại diện cho một biến thể của hội chứng sau chấn thương tim. (23374395)"
+     "text": "Điều này có thể đại diện cho một biến thể của hội chứng sau chấn thương tim. (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -9600,7 +10184,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tràn dịch thường tự do, nhưng tràn dịch khu trú có thể xảy ra nếu chẩn đoán bị trì hoãn hơn 10 ngày sau khi các triệu chứng phát triển. (Walker 2019, 23374395)"
+     "text": "Tràn dịch thường tự do, nhưng tràn dịch khu trú có thể xảy ra nếu chẩn đoán bị trì hoãn hơn 10 ngày sau khi các triệu chứng phát triển. (Walker 2019, 23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -9698,7 +10285,10 @@
     },
     {
      "kind": "li",
-     "text": "Tràn dịch thường có kích thước nhỏ đến trung bình. (23374395)"
+     "text": "Tràn dịch thường có kích thước nhỏ đến trung bình. (23374395)",
+     "pmids": [
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -9746,7 +10336,10 @@
     },
     {
      "kind": "li",
-     "text": "Các kết quả phù hợp nhất trên phân tích dịch màng phổi: (26449328)"
+     "text": "Các kết quả phù hợp nhất trên phân tích dịch màng phổi: (26449328)",
+     "pmids": [
+      "26449328"
+     ]
     },
     {
      "kind": "li",
@@ -9789,7 +10382,10 @@
     },
     {
      "kind": "li",
-     "text": "Dịch màng phổi đôi khi có thể xuất hiện máu (15%), đây là một dấu hiệu không đặc hiệu. (26449328)"
+     "text": "Dịch màng phổi đôi khi có thể xuất hiện máu (15%), đây là một dấu hiệu không đặc hiệu. (26449328)",
+     "pmids": [
+      "26449328"
+     ]
     },
     {
      "kind": "s",
@@ -9797,7 +10393,10 @@
     },
     {
      "kind": "li",
-     "text": "NT-pro-BNP với giá trị cắt 1500 pg/mL có độ nhạy và độ đặc hiệu ~ 95%. Giá trị > 1.500 pg/ml có xác suất dương là 15, trong khi giá trị dưới 1.500 pg/ml có tỷ lệ xác suất âm là 0,06. (21092122) Tuy nhiên, các giá trị rất gần với ngưỡng nhị phân (~ 1.500 pg/ml) ít thông tin hơn."
+     "text": "NT-pro-BNP với giá trị cắt 1500 pg/mL có độ nhạy và độ đặc hiệu ~ 95%. Giá trị > 1.500 pg/ml có xác suất dương là 15, trong khi giá trị dưới 1.500 pg/ml có tỷ lệ xác suất âm là 0,06. (21092122) Tuy nhiên, các giá trị rất gần với ngưỡng nhị phân (~ 1.500 pg/ml) ít thông tin hơn.",
+     "pmids": [
+      "21092122"
+     ]
     },
     {
      "kind": "li",
@@ -9853,7 +10452,10 @@
     },
     {
      "kind": "li",
-     "text": "Tràn dịch có thể là hai bên (60% bệnh nhân), bên phải (30% bệnh nhân) hoặc bên trái (10% bệnh nhân). (21540221)"
+     "text": "Tràn dịch có thể là hai bên (60% bệnh nhân), bên phải (30% bệnh nhân) hoặc bên trái (10% bệnh nhân). (21540221)",
+     "pmids": [
+      "21540221"
+     ]
     },
     {
      "kind": "s",
@@ -9873,7 +10475,10 @@
     },
     {
      "kind": "li",
-     "text": "Các trường hợp được báo cáo cho thấy tần suất tràn dịch tiết và tràn dịch tiết tương tự nhau. (21540221)"
+     "text": "Các trường hợp được báo cáo cho thấy tần suất tràn dịch tiết và tràn dịch tiết tương tự nhau. (21540221)",
+     "pmids": [
+      "21540221"
+     ]
     },
     {
      "kind": "s",
@@ -9900,7 +10505,13 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Bằng chứng xác định liên kết bất kỳ loại thuốc nào với tràn dịch thường khó có được. Dưới đây là danh sách các loại thuốc có liên quan đến việc gây tràn dịch màng phổi. (Shah 2019) Thông tin thêm tại pneumotox.com."
+     "text": "Bằng chứng xác định liên kết bất kỳ loại thuốc nào với tràn dịch thường khó có được. Dưới đây là danh sách các loại thuốc có liên quan đến việc gây tràn dịch màng phổi. (Shah 2019) Thông tin thêm tại pneumotox.com.",
+     "resources": [
+      [
+       "pneumotox.com",
+       "https://www.pneumotox.com/pattern/view/31/V.a/pleural-effusion-uni-or-bilateral-may-commpany-ilds"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -10009,7 +10620,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dasatinib có tỷ lệ tràn dịch ~ 25%, có thể mất một thời gian để giải quyết sau khi ngưng thuốc. (29406237) Điều này hiếm khi liên quan đến tràn dưỡng chấp."
+     "text": "Dasatinib có tỷ lệ tràn dịch ~ 25%, có thể mất một thời gian để giải quyết sau khi ngưng thuốc. (29406237) Điều này hiếm khi liên quan đến tràn dưỡng chấp.",
+     "pmids": [
+      "29406237"
+     ]
     },
     {
      "kind": "s",
@@ -10353,7 +10967,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tràn khí màng phổi ngoài không bào thường là kết quả của chọc dò lồng ngực. Điều này xảy ra khi dịch được loại bỏ nhưng phổi không thể mở rộng lại, dẫn đến việc tạo ra áp lực âm cao trong màng phổi. Phình phế nang sau đó vỡ, dẫn đến tràn khí màng phổi. Tràn khí màng phổi không bào nói chung không phải là một quá trình nguy hiểm (ví dụ, có rất ít nguy cơ tiến triển thành tràn khí màng phổi căng thẳng).",
+     "text": "Tràn khí màng phổi do áp lực âm (ex vacuo) thường xảy ra sau chọc hút dịch màng phổi. Khi dịch được hút ra nhưng phổi không thể nở trở lại, áp lực trong khoang màng phổi trở nên rất âm. Sau đó, một phế nang vỡ gây tràn khí màng phổi. Tràn khí màng phổi ex vacuo thường không nguy hiểm (ví dụ, nguy cơ tiến triển thành tràn khí màng phổi áp lực rất thấp).",
      "compare": "Pneumothorax ex vacuo often results from thoracentesis. This occurs when fluid is removed but the lung cannot re-expand, leading to the generation of highly negative pressures in the pleura. An alveolus subsequently ruptures, leading to pneumothorax. Pneumothorax ex vacuo is not generally a dangerous process (e.g., there is very little risk of progression to tension pneumothorax)."
     },
     {
@@ -10447,15 +11061,18 @@
     },
     {
      "kind": "s",
-     "text": "Đáp ứng lâm sàng sau chọc hút dịch màng phổi khi phổi không nở lại được"
+     "text": "Đáp ứng lâm sàng sau chọc hút dịch màng phổi khi phổi không nở lại được",
+     "compare": "clinical response of unexpandable lung to thoracentesis"
     },
     {
      "kind": "li",
-     "text": "Chọc dò để dẫn lưu tràn dịch gây khó chịu ở ngực trước trung tâm (điều này là do sự phát triển của áp lực âm trong lồng ngực). Đau có thể được mô tả là đau nhói và giống như áp lực, đôi khi lan đến cổ. (Folch 2023) Sự khó chịu này được giải quyết nếu không khí được cố ý đưa vào qua kim chọc dò lồng ngực (do đó tạo ra tràn khí màng phổi điều trị)."
+     "text": "Chọc tháo dịch màng phổi gây cảm giác khó chịu ở giữa mặt trước ngực do xuất hiện áp lực âm trong lồng ngực. Bệnh nhân có thể mô tả cơn đau nhói, có cảm giác đè ép và đôi khi lan lên cổ. (Folch 2023) Cảm giác khó chịu này sẽ hết nếu chủ động đưa không khí vào qua kim chọc dò màng phổi, tạo tràn khí màng phổi với mục đích điều trị.",
+     "compare": "Thoracentesis to drain an effusion provokes central anterior chest discomfort (this is due to the development of negative pressure in the thorax). Pain may be described as sharp and pressure-like, sometimes radiating to the neck. (Folch 2023) This discomfort resolves if air is intentionally introduced through the thoracentesis needle (thereby producing a therapeutic pneumothorax)."
     },
     {
      "kind": "li",
-     "text": "Chọc hút dịch màng phổi thường gây tràn khí màng phổi bất ngờ (\"tràn khí màng phổi ngoài không khí\" do tạo ra áp lực âm quá mức trong lồng ngực)."
+     "text": "Chọc hút dịch màng phổi thường gây tràn khí màng phổi ngoài dự kiến (tràn khí màng phổi “ex vacuo” do áp lực trong lồng ngực trở nên quá âm).",
+     "compare": "Thoracentesis often causes an unexpected pneumothorax (“pneumothorax ex vacuo” due to generation of excessive negative pressure in the thorax)."
     },
     {
      "kind": "li",
@@ -10491,7 +11108,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phổi bị trói: chọc dò lồng ngực sẽ không gây cải thiện lâm sàng."
+     "text": "Trong trường hợp phổi bị bó kẹt (trapped lung), chọc hút dịch màng phổi sẽ không giúp cải thiện lâm sàng.",
+     "compare": "Trapped lung : thoracentesis won’t cause clinical improvement."
     },
     {
      "kind": "s",
@@ -10503,11 +11121,13 @@
     },
     {
      "kind": "li",
-     "text": "Chọc dò tủy sống thường sẽ gây tràn khí màng phổi (\"tràn khí màng phổi ngoài không bào\")."
+     "text": "Chọc hút dịch màng phổi thường gây tràn khí màng phổi do áp lực âm trong khoang màng phổi (“pneumothorax ex vacuo”).",
+     "compare": "Thoracentesis will often provoke a pneumothorax (“pneumothorax ex vacuo”)."
     },
     {
      "kind": "li",
-     "text": "Chẩn đoán phân biệt tràn khí màng phổi sau thủ thuật cũng bao gồm tổn thương phổi do điều trị hoặc vô tình đưa không khí qua kim chọc dò lồng ngực. Đặc điểm X quang hỗ trợ sự hiện diện của tràn khí màng phổi ngoài không bào do bẫy phổi hoặc phổi bị mắc kẹt:"
+     "text": "Khi chẩn đoán phân biệt tràn khí màng phổi sau thủ thuật, cũng cần nghĩ đến tổn thương phổi do can thiệp y khoa hoặc không khí vô tình lọt vào qua kim chọc hút dịch màng phổi. Các dấu hiệu X-quang sau đây gợi ý tràn khí màng phổi do áp lực âm (ex vacuo) khi phổi bị hạn chế giãn nở (lung entrapment) hoặc bị bó chặt (trapped lung).",
+     "compare": "The differential diagnosis of a post-procedure pneumothorax also includes iatrogenic lung injury or accidental introduction of air through the thoracentesis needle. Radiographic features that support the presence of pneumothorax ex vacuo due to lung entrapment or trapped lung:"
     },
     {
      "kind": "li",
@@ -10549,7 +11169,10 @@
     },
     {
      "kind": "li",
-     "text": "Nếu tràn khí màng phổi ngoài không bào xảy ra, chụp CT sau đó có thể cho thấy sự dày lên của màng phổi nội tạng (không khí là cần thiết trong màng phổi để quan sát điều này). (29884273)"
+     "text": "Nếu tràn khí màng phổi ngoài không bào xảy ra, chụp CT sau đó có thể cho thấy sự dày lên của màng phổi nội tạng (không khí là cần thiết trong màng phổi để quan sát điều này). (29884273)",
+     "pmids": [
+      "29884273"
+     ]
     },
     {
      "kind": "s",
@@ -10609,7 +11232,8 @@
     },
     {
      "kind": "li",
-     "text": "Không có vai trò cho một ống thông màng phổi có đường hầm lưu trú hoặc chọc dò lồng ngực điều trị."
+     "text": "Không có chỉ định đặt ống thông màng phổi lưu dài ngày có đường hầm dưới da hay chọc hút dịch màng phổi để điều trị.",
+     "compare": "There is no role for an indwelling tunneled pleural catheter or for therapeutic thoracentesis."
     },
     {
      "kind": "li",
@@ -10638,15 +11262,29 @@
     },
     {
      "kind": "li",
-     "text": "Đo áp lực không thể dự đoán chính xác liệu phổi có giãn nở hoàn toàn khi dẫn lưu tràn dịch màng phổi hay không. (31472154, 32395275)"
+     "text": "Đo áp lực không thể dự đoán chính xác liệu phổi có giãn nở hoàn toàn khi dẫn lưu tràn dịch màng phổi hay không. (31472154, 32395275)",
+     "pmids": [
+      "31472154",
+      "32395275"
+     ]
     },
     {
      "kind": "li",
-     "text": "Một thử nghiệm ngẫu nhiên có đối chứng cho thấy việc theo dõi áp lực màng phổi bằng đo áp lực không ngăn ngừa ho hoặc khó thở trong khi chọc dò màng phổi. (30772283)"
+     "text": "Một thử nghiệm ngẫu nhiên có đối chứng cho thấy theo dõi áp lực khoang màng phổi bằng áp kế không ngăn được ho hoặc khó thở trong khi chọc dò màng phổi. (30772283)",
+     "compare": "A randomized controlled trial found that monitoring of pleural pressures with manometry didn’t prevent cough or dyspnea during thoracentesis. ( 30772283 )",
+     "pmids": [
+      "30772283"
+     ]
     },
     {
      "kind": "p",
-     "text": "Hiện tại không có lý do chính đáng để thực hiện đo áp lực màng phổi. Thay vì dự đoán liệu có thể mở rộng phổi hay không, tốt hơn là xác định theo kinh nghiệm xem có thể mở rộng phổi hay không (ví dụ: bằng cách cố gắng dẫn lưu hoàn toàn tràn dịch màng phổi hoặc thông qua đặt ống dẫn lưu ngực đuôi lợn). Cố gắng dẫn lưu hoàn toàn tràn dịch màng phổi lớn thường an toàn (như đã thảo luận thêm ở đây)."
+     "text": "Hiện tại không có lý do chính đáng để thực hiện đo áp lực màng phổi. Thay vì dự đoán liệu có thể mở rộng phổi hay không, tốt hơn là xác định theo kinh nghiệm xem có thể mở rộng phổi hay không (ví dụ: bằng cách cố gắng dẫn lưu hoàn toàn tràn dịch màng phổi hoặc thông qua đặt ống dẫn lưu ngực đuôi lợn). Cố gắng dẫn lưu hoàn toàn tràn dịch màng phổi lớn thường an toàn (như đã thảo luận thêm ở đây).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/large-volume-thoracentesis-how-much-can-safely-be-removed/"
+      ]
+     ]
     },
     {
      "kind": "p",
@@ -10654,7 +11292,8 @@
     },
     {
      "kind": "li",
-     "text": "Đo áp lực đòi hỏi nghi ngờ phổi bị mắc kẹt trước khi chọc dò lồng ngực (trong khi thực tế, phổi bị mắc kẹt thường được chẩn đoán hồi cứu sau khi chọc dò lồng ngực)."
+     "text": "Để thực hiện đo áp lực màng phổi, cần nghi ngờ tình trạng phổi bị kẹt trước khi chọc hút dịch màng phổi (trong thực tế, tình trạng này thường chỉ được chẩn đoán hồi cứu sau khi chọc hút).",
+     "compare": "Manometry requires that trapped lung is suspected prior to the thoracentesis procedure (whereas in reality, trapped lung is often diagnosed retrospectively following the thoracentesis)."
     },
     {
      "kind": "li",
@@ -10818,7 +11457,10 @@
     },
     {
      "kind": "p",
-     "text": "Bằng chứng chất lượng cao còn thiếu để so sánh các tác nhân khác nhau. (9432409, 8205870)"
+     "text": "Bằng chứng chất lượng cao còn thiếu để so sánh các tác nhân khác nhau. (9432409, 8205870)",
+     "pmids": [
+      "9432409"
+     ]
     },
     {
      "kind": "s",
@@ -10826,7 +11468,10 @@
     },
     {
      "kind": "li",
-     "text": "Talc thường được cho là có hiệu quả hơn. Đối với tràn dịch màng phổi ác tính, phân tích tổng hợp mạng cơ sở dữ liệu Cochrane cho thấy doxycycline có liên quan đến tỷ lệ thất bại cao hơn talc, nhưng điều này không có ý nghĩa thống kê (tỷ lệ chênh lệch thất bại 2,51, khoảng tin cậy 95% 0,81-8,40). (32315458)"
+     "text": "Talc thường được cho là có hiệu quả hơn. Đối với tràn dịch màng phổi ác tính, phân tích tổng hợp mạng cơ sở dữ liệu Cochrane cho thấy doxycycline có liên quan đến tỷ lệ thất bại cao hơn talc, nhưng điều này không có ý nghĩa thống kê (tỷ lệ chênh lệch thất bại 2,51, khoảng tin cậy 95% 0,81-8,40). (32315458)",
+     "pmids": [
+      "32315458"
+     ]
     },
     {
      "kind": "li",
@@ -10855,7 +11500,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều thường là 3-5 gram trong 50-200 ml nước muối sinh lý bình thường, thường là 4 gram. (32525474) Bốn gram có thể là hợp lý cho tràn dịch màng phổi (để cân bằng hiệu quả so với nguy cơ suy hô hấp do thiếu oxy). (23374395)",
-     "compare": "The dose is typically 3-5 grams in 50-200 ml of normal saline, usually 4 grams . ( 32525474 ) Four grams may be reasonable for a pleural effusion (to balance efficacy versus the risk of hypoxemic respiratory failure). ( 23374395 )"
+     "compare": "The dose is typically 3-5 grams in 50-200 ml of normal saline, usually 4 grams . ( 32525474 ) Four grams may be reasonable for a pleural effusion (to balance efficacy versus the risk of hypoxemic respiratory failure). ( 23374395 )",
+     "pmids": [
+      "32525474",
+      "23374395"
+     ]
     },
     {
      "kind": "li",
@@ -10873,7 +11522,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(1) Doxycycline có thể được ưa thích ở những bệnh nhân bị rò rỉ không khí đáng kể đang diễn ra, do nguy cơ lý thuyết là bột talc có thể xâm nhập vào nhu mô phổi và gây viêm phổi. Tuy nhiên, một nghiên cứu đã chứng minh việc sử dụng thành công bột talc trong bối cảnh này. (20172150)"
+     "text": "(1) Doxycycline có thể được ưa thích ở những bệnh nhân bị rò rỉ không khí đáng kể đang diễn ra, do nguy cơ lý thuyết là bột talc có thể xâm nhập vào nhu mô phổi và gây viêm phổi. Tuy nhiên, một nghiên cứu đã chứng minh việc sử dụng thành công bột talc trong bối cảnh này. (20172150)",
+     "pmids": [
+      "20172150"
+     ]
     },
     {
      "kind": "li",
@@ -10943,7 +11595,10 @@
     {
      "kind": "li",
      "text": "Sau đó, rửa 20 ml nước muối sinh lý bình thường vào ống thông màng phổi. (32525474)",
-     "compare": "Then flush 20 ml of normal saline into the pleural catheter. ( 32525474 )"
+     "compare": "Then flush 20 ml of normal saline into the pleural catheter. ( 32525474 )",
+     "pmids": [
+      "32525474"
+     ]
     },
     {
      "kind": "s",
@@ -10975,7 +11630,10 @@
     },
     {
      "kind": "li",
-     "text": "X quang ngực nên được thực hiện ~ 18-24 giờ sau khi nhỏ thuốc talc. (32525474)"
+     "text": "X quang ngực nên được thực hiện ~ 18-24 giờ sau khi nhỏ thuốc talc. (32525474)",
+     "pmids": [
+      "32525474"
+     ]
     },
     {
      "kind": "s",
@@ -10984,7 +11642,10 @@
     {
      "kind": "li",
      "text": "Có thể rút ống dẫn lưu ngực sau > 24 giờ, sau khi dịch đã giảm xuống <150-250 ml/ngày. (Folch 2023, 32525474)",
-     "compare": "The chest tube may be removed after >24 hours, after the fluid drainage has decreased to <150-250 ml/day. (Folch 2023, 32525474 )"
+     "compare": "The chest tube may be removed after >24 hours, after the fluid drainage has decreased to <150-250 ml/day. (Folch 2023, 32525474 )",
+     "pmids": [
+      "32525474"
+     ]
     },
     {
      "kind": "li",
@@ -11006,7 +11667,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể đạt được thành công bằng cách bơm talc qua ống ngực hoặc qua nội soi lồng ngực.Một RCT đa trung tâm của tràn dịch màng phổi ác tính cho thấy tỷ lệ thành công là giống hệt nhau bất kể talc được đưa vào qua ống ngực hay nội soi lồng ngực. (31804680) Nội soi lồng ngực đã được quảng cáo về khả năng phân phối bột talc rộng rãi hơn, nhưng điều này dường như không quan trọng. Pleurodesis là kết quả của một phản ứng viêm tổng quát trong màng phổi, thay vì sử dụng talc để phục vụ như là \"keo\" cục bộ giữ màng phổi nội tạng và thành với nhau. (Murray 2022)"
+     "text": "Có thể đạt được thành công bằng cách bơm talc qua ống ngực hoặc qua nội soi lồng ngực.Một RCT đa trung tâm của tràn dịch màng phổi ác tính cho thấy tỷ lệ thành công là giống hệt nhau bất kể talc được đưa vào qua ống ngực hay nội soi lồng ngực. (31804680) Nội soi lồng ngực đã được quảng cáo về khả năng phân phối bột talc rộng rãi hơn, nhưng điều này dường như không quan trọng. Pleurodesis là kết quả của một phản ứng viêm tổng quát trong màng phổi, thay vì sử dụng talc để phục vụ như là \"keo\" cục bộ giữ màng phổi nội tạng và thành với nhau. (Murray 2022)",
+     "pmids": [
+      "31804680"
+     ]
     },
     {
      "kind": "li",
@@ -11018,8 +11682,1015 @@
     },
     {
      "kind": "li",
-     "text": "Sử dụng ống thông lớn hơn (24 French vs. 12 French) không cho thấy ảnh hưởng đến tỷ lệ thành công của tràn dịch màng phổi ác tính. (26720026)"
+     "text": "Sử dụng ống thông lớn hơn (24 French vs. 12 French) không cho thấy ảnh hưởng đến tỷ lệ thành công của tràn dịch màng phổi ác tính. (26720026)",
+     "pmids": [
+      "26720026"
+     ]
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "20511475 Dulohery MM, McDonald FS. 68-year-old man with chronic cough and weight loss. Mayo Clin Proc. 2010 Jun;85(6):e36-9. doi: 10.4065/mcp.2009.0285 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20511475/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4065/mcp.2009.0285"
+    ]
+   ]
+  },
+  {
+   "text": "21540221 Farkas JD, Amery S, Napier MB, Alderisio WG, Almond JG, Hellwitz FJ. A 74-year-old man with an incidental right-sided pleural effusion. Chest. 2011 May;139(5):1232-1236. doi: 10.1378/chest.10-2428 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21540221/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1378/chest.10-2428"
+    ]
+   ]
+  },
+  {
+   "text": "23374395 Porcel JM, Light RW. Pleural effusions. Dis Mon. 2013 Feb;59(2):29-57. doi: 10.1016/j.disamonth.2012.11.002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23374395/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.disamonth.2012.11.002"
+    ]
+   ]
+  },
+  {
+   "text": "25423001 Kumar A, Harris K, Roche C, Dhillon SS. A 69-year-old woman with lymphoma and chylothorax. Looking beyond the usual suspect. Ann Am Thorac Soc. 2014 Nov;11(9):1490-3. doi: 10.1513/AnnalsATS.201406-251CC [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25423001/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1513/AnnalsATS.201406-251CC"
+    ]
+   ]
+  },
+  {
+   "text": "26350935 Bhatnagar R, Maskell N. The modern diagnosis and management of pleural effusions. BMJ. 2015 Sep 8;351:h4520. doi: 10.1136/bmj.h4520 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26350935/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bmj.h4520"
+    ]
+   ]
+  },
+  {
+   "text": "26448352 Panchabhai TS, Farver C, Murthy SC, Mehta AC. Recurrent Right Pleural Effusion after Double Lung Transplant. Ann Am Thorac Soc. 2015 Oct;12(10):1572-4. doi: 10.1513/AnnalsATS.201503-167LE [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26448352/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1513/AnnalsATS.201503-167LE"
+    ]
+   ]
+  },
+  {
+   "text": "26449328 Porcel JM, Azzopardi M, Koegelenberg CF, Maldonado F, Rahman NM, Lee YC. The diagnosis of pleural effusions. Expert Rev Respir Med. 2015;9(6):801-15. doi: 10.1586/17476348.2015.1098535 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26449328/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1586/17476348.2015.1098535"
+    ]
+   ]
+  },
+  {
+   "text": "27157230 Gupta A, Farokhi M, Shah S, McGarry T, Warshawsky M, Epelbaum O. An 80-Year-Old Man With Dyspnea and Bilateral Pleural Effusions After Partial Nephrectomy for Renal Cell Carcinoma. Chest. 2016 May;149(5):e147-50. doi: 10.1016/j.chest.2015.12.023 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27157230/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2015.12.023"
+    ]
+   ]
+  },
+  {
+   "text": "27305196 Ray A, Masch WR, Saukkonen K, Harrison BT. CASE RECORDS of the MASSACHUSETTS GENERAL HOSPITAL. Case 18-2016. A 52-Year-Old Woman with a Pleural Effusion. N Engl J Med. 2016 Jun 16;374(24):2378-87. doi: 10.1056/NEJMcpc1600612 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27305196/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMcpc1600612"
+    ]
+   ]
+  },
+  {
+   "text": "27509157 Hobbs SB, Martin JT, Walker CM, Carter BW, Chung JH. Nodular Pleural Thickening after Lobectomy for Lung Cancer. Insights on Imaging of the Pleura. Ann Am Thorac Soc. 2016 Aug;13(8):1424-5. doi: 10.1513/AnnalsATS.201604-238CC [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27509157/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1513/AnnalsATS.201604-238CC"
+    ]
+   ]
+  },
+  {
+   "text": "27831797 D’Annunzio S, Felner K, Smith RL. Go with the Flow: An Elderly Man with a Pleural Effusion. Ann Am Thorac Soc. 2016 Nov;13(11):2078-2081. doi: 10.1513/AnnalsATS.201602-120CC [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27831797/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1513/AnnalsATS.201602-120CC"
+    ]
+   ]
+  },
+  {
+   "text": "28620431 Rai S, Ionescu AA. A 44-year-old, Caucasian, male nonsmoker with worsening difficulty in breathing and decreased exercise tolerance. Breathe (Sheff). 2017 Jun;13(2):117-122. doi: 10.1183/20734735.001317 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28620431/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1183/20734735.001317"
+    ]
+   ]
+  },
+  {
+   "text": "28797399 Patil PD, Cua YM, Farver C, Perez RL, Mehta AC, Panchabhai TS. A 54-Year-Old Man With Anasarca, Dyspnea, and Recurrent Bilateral Pleural Effusions. Chest. 2017 Aug;152(2):e39-e44. doi: 10.1016/j.chest.2017.03.018 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28797399/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2017.03.018"
+    ]
+   ]
+  },
+  {
+   "text": "29406237 Alter A, Chaisson N, Mukherjee S, Gildea T. A 68-Year-Old Man With Chronic Myelogenous Leukemia and a Large Unilateral Pleural Effusion. Chest. 2018 Feb;153(2):e33-e36. doi: 10.1016/j.chest.2017.08.021 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29406237/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2017.08.021"
+    ]
+   ]
+  },
+  {
+   "text": "29466146 Feller-Kopman D, Light R. Pleural Disease. N Engl J Med. 2018 Feb 22;378(8):740-751. doi: 10.1056/NEJMra1403503 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29466146/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMra1403503"
+    ]
+   ]
+  },
+  {
+   "text": "29530870 Beaudoin S, Gonzalez AV. Evaluation of the patient with pleural effusion. CMAJ. 2018 Mar 12;190(10):E291-E295. doi: 10.1503/cmaj.170420 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29530870/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1503/cmaj.170420"
+    ]
+   ]
+  },
+  {
+   "text": "30704934 Yanamandra U, Deo P, Sahu KK, Nampoothiri RV, Gupta N, Prabhakaran A, Dhibhar DP, Khadwal A, Prakash G, Sachdeva MUS, Lad D, Varma N, Varma S, Malhotra P. Clinicopathological Profile of Myelomatous Pleural Effusion: Single-center Real-world Experience and Review of Literature. Clin Lymphoma Myeloma Leuk. 2019 Mar;19(3):183-189.e1. doi: 10.1016/j.clml.2018.12.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30704934/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.clml.2018.12.003"
+    ]
+   ]
+  },
+  {
+   "text": "30932703 Petri CR, Majid A, Anandaiah A. A Man with Biliary Sepsis and an Enlarging Pleural Effusion. Ann Am Thorac Soc. 2019 Apr;16(4):496-498. doi: 10.1513/AnnalsATS.201809-622CC [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30932703/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1513/AnnalsATS.201809-622CC"
+    ]
+   ]
+  },
+  {
+   "text": "31149856 McCarthy C, McCormack FX. Recurrent Sinusitis, Lower Limb Edema, and Nail Changes. Ann Am Thorac Soc. 2019 Jun;16(6):752-755. doi: 10.1513/AnnalsATS.201811-769CC [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31149856/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1513/AnnalsATS.201811-769CC"
+    ]
+   ]
+  },
+  {
+   "text": "31315808 Jany B, Welte T. Pleural Effusion in Adults-Etiology, Diagnosis, and Treatment. Dtsch Arztebl Int. 2019 May 24;116(21):377-386. doi: 10.3238/arztebl.2019.0377 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31315808/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3238/arztebl.2019.0377"
+    ]
+   ]
+  },
+  {
+   "text": "31777566 Kho SS, Chan SK, Phui VE, Tie ST. Acute chest pain and breathlessness in a haemodialysis patient. Breathe (Sheff). 2019 Jun;15(2):e62-e68. doi: 10.1183/20734735.0352-2018 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31777566/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1183/20734735.0352-2018"
+    ]
+   ]
+  },
+  {
+   "text": "31777567 Le Tuan L, Nguyen Ngoc C, Tran Viet H, Le H, Pons F, Natali D. An uncommon therapeutic option for a challenging cause of pleural effusion. Breathe (Sheff). 2019 Jun;15(2):e69-e76. doi: 10.1183/20734735.0014-2019 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31777567/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1183/20734735.0014-2019"
+    ]
+   ]
+  },
+  {
+   "text": "32386649 Farrah A, Ali FS, Shaikh MB, Mir MT, Khreis M. A 54-Year-Old Woman With Shortness of Breath After Nephrolithotomy. Chest. 2020 May;157(5):e157-e160. doi: 10.1016/j.chest.2019.10.060 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32386649/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2019.10.060"
+    ]
+   ]
+  },
+  {
+   "text": "32525474 Bhatnagar R, Luengo-Fernandez R, Kahan BC, Rahman NM, Miller RF, Maskell NA. Thoracoscopy and talc poudrage compared with intercostal drainage and talc slurry infusion to manage malignant pleural effusion: the TAPPS RCT. Health Technol Assess. 2020 Jun;24(26):1-90. doi: 10.3310/hta24260 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32525474/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3310/hta24260"
+    ]
+   ]
+  },
+  {
+   "text": "33160542 Keddache S, Claudé F, Saïzonou I, Dalphin JC, Soumagne T. A 35-Year-Old Man With Recurrent Pneumonia and Whitish Sputum. Chest. 2020 Nov;158(5):e229-e232. doi: 10.1016/j.chest.2020.06.016 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33160542/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2020.06.016"
+    ]
+   ]
+  },
+  {
+   "text": "33304406 Jackson K, Johnston R, Mackay L, Aujayeb A. A difficult pleural effusion in a cirrhotic patient. Breathe (Sheff). 2020 Jun;16(2):200049. doi: 10.1183/20734735.0049-2020 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33304406/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1183/20734735.0049-2020"
+    ]
+   ]
+  },
+  {
+   "text": "33664836 Yousaf Z, Jamshaid MB, Khan D, Murshed KA, Munir H. Fade to black! Breathe (Sheff). 2020 Dec;16(4):200221. doi: 10.1183/20734735.0221-2020 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33664836/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1183/20734735.0221-2020"
+    ]
+   ]
+  },
+  {
+   "text": "34022019 Tendolkar MS, Tyagi R, Mehta R, Handa A. Eosinophilic Pleural Effusion in a Young Woman With Pleural Nodularity and Lytic Skeletal Lesions. Chest. 2021 Apr;159(4):e203-e208. doi: 10.1016/j.chest.2020.10.033 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34022019/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2020.10.033"
+    ]
+   ]
+  },
+  {
+   "text": "34468286 Shiari A, Alshabani K. A Female with Recurrent Pleural Effusion. Ann Am Thorac Soc. 2021 Sep;18(9):1567-1570. doi: 10.1513/AnnalsATS.202012-1574CC [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34468286/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1513/AnnalsATS.202012-1574CC"
+    ]
+   ]
+  },
+  {
+   "text": "34488967 Karime C, Ijaz M, Kugasia IR, Khan A, Schwartz GS. A 49-Year-Old Woman With Persistent Bilateral Pleural Effusions. Chest. 2021 Sep;160(3):e273-e278. doi: 10.1016/j.chest.2021.04.022 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34488967/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2021.04.022"
+    ]
+   ]
+  },
+  {
+   "text": "34774172 Shaw JA, Koegelenberg CFN. Pleural Tuberculosis. Clin Chest Med. 2021 Dec;42(4):649-666. doi: 10.1016/j.ccm.2021.08.002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34774172/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccm.2021.08.002"
+    ]
+   ]
+  },
+  {
+   "text": "36229045 Bedawi EO, Ricciardi S, Hassan M, Gooseman MR, Asciak R, Castro-Añón O, Armbruster K, Bonifazi M, Poole S, Harris EK, Elia S, Krenke R, Mariani A, Maskell NA, Polverino E, Porcel JM, Yarmus L, Belcher EP, Opitz I, Rahman NM. ERS/ESTS statement on the management of pleural infection in adults. Eur Respir J. 2023 Feb 2;61(2):2201062. doi: 10.1183/13993003.01062-2022 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36229045/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1183/13993003.01062-2022"
+    ]
+   ]
+  },
+  {
+   "text": "36273933 Botana Rial M, Pérez Pallarés J, Cases Viedma E, López González FJ, Porcel JM, Rodríguez M, Romero Romero B, Valdés Cuadrado L, Villena Garrido V, Cordovilla Pérez R. Diagnosis and Treatment of Pleural Effusion. Recommendations of the Spanish Society of Pulmonology and Thoracic Surgery. Update 2022. Arch Bronconeumol. 2023 Jan;59(1):27-35. English, Spanish. doi: 10.1016/j.arbres.2022.09.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36273933/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.arbres.2022.09.017"
+    ]
+   ]
+  },
+  {
+   "text": "36338249 Anand S, Gothi D, Patro M, Deshmukh I. An interesting case of whitish pleural effusion: think beyond the obvious. Breathe (Sheff). 2022 Mar;18(1):210214. doi: 10.1183/20734735.0214-2021 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36338249/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1183/20734735.0214-2021"
+    ]
+   ]
+  },
+  {
+   "text": "37433578 Roberts ME, Rahman NM, Maskell NA, Bibby AC, Blyth KG, Corcoran JP, Edey A, Evison M, de Fonseka D, Hallifax R, Harden S, Lawrie I, Lim E, McCracken DJ, Mercer R, Mishra EK, Nicholson AG, Noorzad F, Opstad K, Parsonage M, Stanton AE, Walker S; BTS Pleural Guideline Development Group. British Thoracic Society Guideline for pleural disease. Thorax. 2023 Jul;78(Suppl 3):s1-s42. doi: 10.1136/thorax-2022-219784 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37433578/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/thorax-2022-219784"
+    ]
+   ]
+  },
+  {
+   "text": "Shah, P. L., Herth, F. J., Lee, G., & Criner, G. J. (2018). Essentials of Clinical pulmonology. In CRC Press eBooks. https://doi.org/10.1201/9781315113807",
+   "links": [
+    [
+     "DOI",
+     "https://doi.org/10.1201/9781315113807"
+    ]
+   ]
+  },
+  {
+   "text": "Shepard, JO. (2019). Thoracic Imaging The Requisites (Requisites in Radiology) (3rd ed.). Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Walker C & Chung JH (2019). Muller’s Imaging of the Chest: Expert Radiology Series. Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Palange, P., & Rohde, G. (2019). ERS Handbook of Respiratory Medicine. European Respiratory Society.",
+   "links": []
+  },
+  {
+   "text": "Rosado-De-Christenson, M. L., Facr, M. L. R. M., & Martínez-Jiménez, S. (2021). Diagnostic imaging: chest. Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Murray & Nadel: Broaddus, V. C., Ernst, J. D., MD, King, T. E., Jr, Lazarus, S. C., Sarmiento, K. F., Schnapp, L. M., Stapleton, R. D., & Gotway, M. B. (2021). Murray & Nadel’s Textbook of Respiratory Medicine, 2-Volume set. Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Fishman’s: Grippi, M., Antin-Ozerkis, D. E., Cruz, C. D. S., Kotloff, R., Kotton, C. N., & Pack, A. (2023). Fishman’s Pulmonary Diseases and Disorders, Sixth Edition (6th ed.). McGraw Hill / Medical.",
+   "links": []
+  },
+  {
+   "text": "Folch E, Tabba M, and slate J. Principles and Practice of Pleural Diseases. (2023)",
+   "links": []
+  },
+  {
+   "text": "PMID 18430885",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18430885/"
+    ]
+   ]
+  },
+  {
+   "text": "31229333 Patel IJ, Rahim S, Davidson JC, Hanks SE, Tam AL, Walker TG, Wilkins LR, Sarode R, Weinberg I. Society of Interventional Radiology Consensus Guidelines for the Periprocedural Management of Thrombotic and Bleeding Risk in Patients Undergoing Percutaneous Image-Guided Interventions-Part II: Recommendations: Endorsed by the Canadian Association for Interventional Radiology and the Cardiovascular and Interventional Radiological Society of Europe. J Vasc Interv Radiol. 2019 Aug;30(8):1168-1184.e1. doi: 10.1016/j.jvir.2019.04.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31229333/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jvir.2019.04.017"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23952852",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23952852/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31303429",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31303429/"
+    ]
+   ]
+  },
+  {
+   "text": "jlpm.amegroups.com · pdf",
+   "links": [
+    [
+     "jlpm.amegroups.com",
+     "https://jlpm.amegroups.com/article/view/6322/pdf"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37038561",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37038561/"
+    ]
+   ]
+  },
+  {
+   "text": "atsjournals.org · rccm.200301 048PP",
+   "links": [
+    [
+     "atsjournals.org",
+     "https://www.atsjournals.org/doi/pdf/10.1164/rccm.200301-048PP"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22372660",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22372660/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 10988124",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10988124/"
+    ]
+   ]
+  },
+  {
+   "text": "28185620 Lyon SM, Rossman MD. Pulmonary Tuberculosis. Microbiol Spectr. 2017 Jan;5(1). doi: 10.1128/microbiolspec.TNMI7-0032-2016 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28185620/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/microbiolspec.TNMI7-0032-2016"
+    ]
+   ]
+  },
+  {
+   "text": "surgicalcriticalcare.net · Surgicalcriticalcare.net",
+   "links": [
+    [
+     "surgicalcriticalcare.net",
+     "https://www.surgicalcriticalcare.net/Guidelines/Tissue%20plasminogen%20activator%20in%20traumatic%20hemothorax%202018.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30044748",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30044748/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25784759",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25784759/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 20029043",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20029043/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21459855",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21459855/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 19131449",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19131449/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21830966",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21830966/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 20696693",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20696693/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26022948",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26022948/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15745977",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15745977/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 12728148",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12728148/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 27876589",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27876589/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 2106209",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2106209/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33714593",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33714593/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30262573",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30262573/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15596670",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15596670/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25100651",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25100651/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25505814",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25505814/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28138725",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28138725/"
+    ]
+   ]
+  },
+  {
+   "text": "31812210 Sonnick MA, Weisman S, Borczuk AC, Turetz ML. A Man in His 20s With Cough, Unilateral Pleural Effusion, and Nodular Pleural Thickening. Chest. 2019 Dec;156(6):e121-e126. doi: 10.1016/j.chest.2019.05.040 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31812210/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2019.05.040"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21723781",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21723781/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 12860938",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12860938/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 16192580",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16192580/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26719230",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26719230/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33485464",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33485464/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 24314815",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24314815/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23299964",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23299964/"
+    ]
+   ]
+  },
+  {
+   "text": "26510025 Khosroshahi A, Digumarthy SR, Gibbons FK, Deshpande V. CASE RECORDS of the MASSACHUSETTS GENERAL HOSPITAL. Case 34-2015. A 36-Year-Old Woman with a Lung Mass, Pleural Effusion, and Hip Pain. N Engl J Med. 2015 Oct 29;373(18):1762-72. doi: 10.1056/NEJMcpc1502151 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26510025/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMcpc1502151"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15928500",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15928500/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15999054",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15999054/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31129701",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31129701/"
+    ]
+   ]
+  },
+  {
+   "text": "37622654 Byrne RA, Rossello X, Coughlan JJ, Barbato E, Berry C, Chieffo A, Claeys MJ, Dan GA, Dweck MR, Galbraith M, Gilard M, Hinterbuchner L, Jankowska EA, Jüni P, Kimura T, Kunadian V, Leosdottir M, Lorusso R, Pedretti RFE, Rigopoulos AG, Rubini Gimenez M, Thiele H, Vranckx P, Wassmann S, Wenger NK, Ibanez B; ESC Scientific Document Group. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J. 2023 Oct 12;44(38):3720-3826. doi: 10.1093/eurheartj/ehad191 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37622654/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehad191"
+    ]
+   ]
+  },
+  {
+   "text": "30987913 Montrief T, Davis WT, Koyfman A, Long B. Mechanical, inflammatory, and embolic complications of myocardial infarction: An emergency medicine review. Am J Emerg Med. 2019 Jun;37(6):1175-1183. doi: 10.1016/j.ajem.2019.04.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30987913/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2019.04.003"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21092122",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21092122/"
+    ]
+   ]
+  },
+  {
+   "text": "pneumotox.com · pneumotox.com",
+   "links": [
+    [
+     "pneumotox.com",
+     "https://www.pneumotox.com/pattern/view/31/V.a/pleural-effusion-uni-or-bilateral-may-commpany-ilds"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29884273",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29884273/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31472154",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31472154/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32395275",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32395275/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30772283",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30772283/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 9432409",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9432409/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32315458",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32315458/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 20172150",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20172150/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31804680",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31804680/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26720026",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26720026/"
+    ]
    ]
   }
  ]

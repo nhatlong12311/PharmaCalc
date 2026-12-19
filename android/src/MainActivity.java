@@ -18,6 +18,11 @@ import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 import android.widget.Toast;
 import org.json.JSONObject;
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.util.HashMap;
+import java.util.Map;
 
 /** The local app always stays offline. Approved links open in the system browser. */
 @SuppressWarnings("deprecation")
@@ -27,6 +32,7 @@ public final class MainActivity extends Activity {
     private static final String OPEN_EVIDENCE = "https://www.openevidence.com/";
     private static final String SYNC = "https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#android-pins=";
     private WebView page;
+    private Map<String, String> ibccLinks;
     private boolean ready;
     private String reply;
 
@@ -86,6 +92,9 @@ public final class MainActivity extends Activity {
                     else if (uri.toString().startsWith(SYNC)) {
                         String payload = uri.toString().substring(SYNC.length());
                         if (validPayload(payload)) openBrowser(SYNC + payload);
+                    } else if ("https".equals(uri.getScheme())) {
+                        String approved = findIbccResource(uri.toString());
+                        if (approved != null) openBrowser(approved);
                     }
                 }
                 return true;
@@ -101,6 +110,25 @@ public final class MainActivity extends Activity {
         return "https".equals(uri.getScheme()) && "emcrit.org".equals(uri.getEncodedAuthority())
             && uri.getEncodedQuery() == null && uri.getEncodedPath() != null
             && uri.getEncodedPath().matches("/(ibcc/[a-zA-Z0-9-]+|pulmcrit/app)/");
+    }
+
+    // Only an exact address embedded at build time can leave the offline WebView.
+    // Load on the first request, without forwarding any additional query or fragment.
+    private String findIbccResource(String address) {
+        if (ibccLinks == null) {
+            Map<String,String> catalog = new HashMap<>();
+            try (BufferedReader reader = new BufferedReader(
+                    new InputStreamReader(getAssets().open("ibcc-resources.txt"), "UTF-8"))) {
+                String line;
+                while ((line = reader.readLine()) != null) {
+                    if (line.startsWith("https://")) catalog.put(line, line);
+                }
+            } catch (IOException unavailable) {
+                return null;
+            }
+            ibccLinks = catalog;
+        }
+        return ibccLinks.get(address);
     }
 
     private static boolean validPayload(String value) {

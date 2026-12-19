@@ -3,6 +3,8 @@ import outlines from './outlines.json' with {type:'json'};
 import {Uint8ArrayReader,Uint8ArrayWriter,ZipReader} from '@zip.js/zip.js/lib/zip-core.js';
 import {fromBase64} from '../../drugs/bundle.js';
 
+export const topicById=id=>topics.find(topic=>topic.id===id);
+export const sectionCount=key=>outlines[key].length;
 export const groups=[...new Set(topics.map(t=>t.group))];
 export const chapterCount=Object.keys(outlines).length;
 export const topicCount=topics.length;

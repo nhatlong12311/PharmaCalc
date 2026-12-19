@@ -45,11 +45,26 @@
        "agma",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/agma/#evaluation_&_treatment_of_lactate_elevation"
+      ]
      ]
     },
     {
      "kind": "p",
-     "text": "Sepsis III đòi hỏi phải có cả hai tiêu chí, qua đó xác định nhóm bệnh nhân nặng nhất (hình bên dưới). Tuy nhiên, trên lâm sàng, bệnh nhân hạ huyết áp do nhiễm trùng đến mức phụ thuộc vào thuốc vận mạch được xem là sốc nhiễm khuẩn, bất kể nồng độ lactate."
+     "text": "Sepsis III đòi hỏi phải có cả hai tiêu chí, qua đó xác định nhóm bệnh nhân nặng nhất (hình bên dưới). Tuy nhiên, trên lâm sàng, bệnh nhân hạ huyết áp do nhiễm trùng đến mức phụ thuộc vào thuốc vận mạch được xem là sốc nhiễm khuẩn, bất kể nồng độ lactate.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/02/sepsisphenos.jpg?resize=600%2C400&ssl=1",
+       "number": 1,
+       "width": 600,
+       "height": 400
+      }
+     ]
     }
    ],
    "figure": true
@@ -74,7 +89,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng thân nhiệt/hạ thân nhiệt/giảm thân nhiệt."
+     "text": "Tăng thân nhiệt, hạ thân nhiệt hoặc rét run.",
+     "compare": "Hyperthermia/hypothermia/rigors."
     },
     {
      "kind": "li",
@@ -108,7 +124,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hạ đường huyết hoặc tăng đường huyết (bao gồm DKA/HHS)."
+     "text": "Hạ đường huyết hoặc tăng đường huyết (bao gồm DKA/HHS).",
+     "compare": "Hypoglycemia or hyperglycemia (including DKA/HHS)."
     },
     {
      "kind": "li",
@@ -329,7 +346,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhiễm trùng nặng ở bất cứ nơi nào trong cơ thể có thể gây sốc nhiễm khuẩn. (39774315)"
+     "text": "Nhiễm trùng nặng ở bất cứ nơi nào trong cơ thể có thể gây sốc nhiễm khuẩn. (39774315)",
+     "pmids": [
+      "39774315"
+     ]
     }
    ]
   },
@@ -340,7 +360,10 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Khi nhiễm khuẩn huyết và sốc nhiễm khuẩn ngày càng được chú trọng, các bệnh lý khác cũng dễ bị chẩn đoán nhầm là sốc nhiễm khuẩn hơn. (27692840) Nên nghĩ đến bệnh lý có biểu hiện giống sốc nhiễm khuẩn khi không thấy ổ nhiễm trùng rõ ràng, thiếu bằng chứng nhiễm trùng hoặc procalcitonin thấp hơn dự kiến. Sau đây là các bệnh lý thường gây nhầm lẫn."
+     "text": "Khi nhiễm khuẩn huyết và sốc nhiễm khuẩn ngày càng được chú trọng, các bệnh lý khác cũng dễ bị chẩn đoán nhầm là sốc nhiễm khuẩn hơn. (27692840) Nên nghĩ đến bệnh lý có biểu hiện giống sốc nhiễm khuẩn khi không thấy ổ nhiễm trùng rõ ràng, thiếu bằng chứng nhiễm trùng hoặc procalcitonin thấp hơn dự kiến. Sau đây là các bệnh lý thường gây nhầm lẫn.",
+     "pmids": [
+      "27692840"
+     ]
     },
     {
      "kind": "s",
@@ -353,6 +376,12 @@
       [
        "endo",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/endo/#top"
       ]
      ]
     },
@@ -368,6 +397,12 @@
       [
        "tick",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/tick/#top"
       ]
      ]
     },
@@ -389,6 +424,12 @@
        "candida",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/candida/#top"
+      ]
      ]
     },
     {
@@ -409,6 +450,12 @@
        "aspergillosis",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/aspergillosis/#top"
+      ]
      ]
     },
     {
@@ -428,6 +475,12 @@
       [
        "pjp",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pjp/#top"
       ]
      ]
     },
@@ -453,6 +506,12 @@
        "adrenal-crisis",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/adrenal-crisis/#top"
+      ]
      ]
     },
     {
@@ -473,6 +532,12 @@
        "tstorm",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/tstorm/#rapid_reference"
+      ]
      ]
     },
     {
@@ -492,6 +557,12 @@
       [
        "dka",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/dka/#top"
       ]
      ]
     },
@@ -540,6 +611,12 @@
        "pancreatitis",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pancreatitis/#top"
+      ]
      ]
     },
     {
@@ -560,6 +637,12 @@
        "alf",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/alf/#top"
+      ]
      ]
     },
     {
@@ -574,6 +657,12 @@
       [
        "aclf",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/aclf/#top"
       ]
      ]
     },
@@ -620,6 +709,12 @@
        "salicylates",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/salicylates/#top"
+      ]
      ]
     },
     {
@@ -640,6 +735,12 @@
        "ccb-2",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ccb/#top"
+      ]
      ]
     },
     {
@@ -654,6 +755,12 @@
       [
        "co",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/co/#top"
       ]
      ]
     },
@@ -675,6 +782,12 @@
        "metformin",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/metformin/#top"
+      ]
      ]
     },
     {
@@ -693,6 +806,12 @@
       [
        "anaphylaxis",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/anaphylaxis/#top"
       ]
      ]
     },
@@ -713,6 +832,12 @@
       [
        "hlh",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hlh/#top"
       ]
      ]
     },
@@ -767,7 +892,8 @@
     },
     {
      "kind": "li",
-     "text": "Chất điện giải, bao gồm Ca/Mg/Phos (& canxi ion hóa trong sốc chịu lửa)."
+     "text": "Xét nghiệm điện giải, bao gồm calci, magnesi và phosphat (Ca/Mg/Phos), đồng thời đo calci ion hóa nếu bệnh nhân bị sốc kháng trị.",
+     "compare": "Electrolytes, including Ca/Mg/Phos (& ionized calcium in refractory shock)."
     },
     {
      "kind": "li",
@@ -839,7 +965,10 @@
     },
     {
      "kind": "li",
-     "text": "Xem xét chụp CT bụng/xương chậu nếu không có nguồn xác định. (39892181)"
+     "text": "Xem xét chụp CT bụng/xương chậu nếu không có nguồn xác định. (39892181)",
+     "pmids": [
+      "39892181"
+     ]
     },
     {
      "kind": "s",
@@ -894,7 +1023,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xem xét nếu GFR > ~💯 ml/phút/1,73m2 sử dụng CKD-EPI."
+     "text": "Cân nhắc nếu GFR tính theo CKD-EPI > khoảng 100 ml/phút/1,73 m².",
+     "compare": "Consider if GFR >~💯 ml/min/1.73m2 using CKD-EPI."
     },
     {
      "kind": "li",
@@ -914,7 +1044,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CKD-EPI tính chỉ số GFR tính bằng ml/phút/1,73m2"
+     "text": "CKD-EPI tính chỉ số GFR tính bằng ml/phút/1,73 m²",
+     "compare": "CKD-EPI calculates the indexed GFR in ml/min/1.73m2"
     },
     {
      "kind": "li",
@@ -924,7 +1055,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu diện tích bề mặt cơ thể trên 1,73 m2, chuyển đổi từ GFR được lập chỉ mục sang GFR tuyệt đối bằng cách nhân với (diện tích bề mặt cơ thể/1,73)."
+     "text": "Nếu diện tích bề mặt cơ thể trên 1,73 m², chuyển đổi từ GFR được lập chỉ mục sang GFR tuyệt đối bằng cách nhân với (diện tích bề mặt cơ thể/1,73).",
+     "compare": "If the body surface area is well above 1.73 m2, convert from an indexed GFR to an absolute GFR by multiplying by (body surface area/1.73)."
     },
     {
      "kind": "li",
@@ -933,7 +1065,10 @@
     },
     {
      "kind": "li",
-     "text": "Truyền dịch kéo dài cho liều duy trì được khuyến cáo cho beta-lactam. (39996161)"
+     "text": "Truyền dịch kéo dài cho liều duy trì được khuyến cáo cho beta-lactam. (39996161)",
+     "pmids": [
+      "39996161"
+     ]
     },
     {
      "kind": "s",
@@ -1175,7 +1310,16 @@
     {
      "kind": "s",
      "anchor": "steroid",
-     "text": "[4] Corticosteroid liều đáp ứng stress"
+     "text": "[4] Corticosteroid liều đáp ứng stress",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/02/steroidsepsis.jpg?resize=600%2C575&ssl=1",
+       "number": 2,
+       "width": 600,
+       "height": 575
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1183,7 +1327,12 @@
     },
     {
      "kind": "li",
-     "text": "Steroid liều căng thẳng không làm tăng nguy cơ bội nhiễm. Khái niệm này được thúc đẩy bởi một cách giải thích không phù hợp về kết quả thứ cấp trong thử nghiệm CORTIUS. (18184957) Nỗi sợ hãi này đã được vạch trần trong các phân tích tổng hợp và trong thử nghiệm ADRENAL lớn hơn nhiều. (19489712, 29347874)"
+     "text": "Steroid liều căng thẳng không làm tăng nguy cơ bội nhiễm. Khái niệm này được thúc đẩy bởi một cách giải thích không phù hợp về kết quả thứ cấp trong thử nghiệm CORTIUS. (18184957) Nỗi sợ hãi này đã được vạch trần trong các phân tích tổng hợp và trong thử nghiệm ADRENAL lớn hơn nhiều. (19489712, 29347874)",
+     "pmids": [
+      "18184957",
+      "19489712",
+      "29347874"
+     ]
     },
     {
      "kind": "li",
@@ -1200,12 +1349,25 @@
     {
      "kind": "li",
      "text": "Cả phân tích tổng hợp và thử nghiệm ADRENAL cho thấy steroid làm giảm thời gian dùng thuốc vận mạch, thời gian đặt nội khí quản và thời gian nằm ICU. (29347874, 29761216) Đây là những kết quả quan trọng giúp đẩy nhanh quá trình phục hồi, tránh tác hại của điều trị và giảm chi phí.",
-     "compare": "Both the meta-analysis and the ADRENAL trial show that steroids reduce the time on vasopressors, the duration of intubation, and the length of ICU stay. ( 29347874 , 29761216 ) These are important outcomes that hasten recovery, avoid iatrogenic harms, and reduce costs."
+     "compare": "Both the meta-analysis and the ADRENAL trial show that steroids reduce the time on vasopressors, the duration of intubation, and the length of ICU stay. ( 29347874 , 29761216 ) These are important outcomes that hasten recovery, avoid iatrogenic harms, and reduce costs.",
+     "pmids": [
+      "29347874",
+      "29761216"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lợi ích của steroid trong việc giảm tử vong vẫn còn gây tranh luận. Lợi ích này có thể có ở những bệnh nhân nặng nhất nếu được dùng steroid sớm. (29490185) Tuy nhiên, gần như không thể chứng minh chắc chắn có hay không có lợi ích này, vì vậy không nên quá tập trung vào câu hỏi đó."
+     "text": "Lợi ích của steroid trong việc giảm tử vong vẫn còn gây tranh luận. Lợi ích này có thể có ở những bệnh nhân nặng nhất nếu được dùng steroid sớm. (29490185) Tuy nhiên, gần như không thể chứng minh chắc chắn có hay không có lợi ích này, vì vậy không nên quá tập trung vào câu hỏi đó.",
+     "pmids": [
+      "29490185"
+     ],
+     "resources": [
+      [
+       "nearly impossible",
+       "https://emcrit.org/pulmcrit/mortality/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1241,11 +1403,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thử nghiệm CAT đã chứng minh rằng epinephrine mang lại kết quả tương tự như những người có norepinephrine. (18654759)"
+     "text": "Thử nghiệm CAT đã chứng minh rằng epinephrine mang lại kết quả tương tự như những người có norepinephrine. (18654759)",
+     "pmids": [
+      "18654759"
+     ]
     },
     {
      "kind": "li",
-     "text": "Cả norepinephrine và epinephrine đều làm giảm tính thấm nội mô bằng cách kích hoạt thụ thể beta-1 và beta-2. (33481407, 40176108)"
+     "text": "Cả norepinephrine và epinephrine đều làm giảm tính thấm nội mô bằng cách kích hoạt thụ thể beta-1 và beta-2. (33481407, 40176108)",
+     "pmids": [
+      "33481407",
+      "40176108"
+     ]
     },
     {
      "kind": "li",
@@ -1255,6 +1424,10 @@
        "sepsis",
        "personalized_hemodynamic_resuscitation"
       ]
+     ],
+     "pmids": [
+      "19017409",
+      "17885646"
      ]
     },
     {
@@ -1273,6 +1446,9 @@
        "sepsis",
        "personalized_hemodynamic_resuscitation"
       ]
+     ],
+     "pmids": [
+      "32049269"
      ]
     },
     {
@@ -1322,6 +1498,12 @@
        "fluid",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/fluid/#top"
+      ]
      ]
     },
     {
@@ -1360,7 +1542,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sốc kháng trị với axit máu nặng (ví dụ, pH < 7,1-7.2). (37176628, 39996161)"
+     "text": "Sốc kháng trị với axit máu nặng (ví dụ, pH < 7,1-7.2). (37176628, 39996161)",
+     "pmids": [
+      "37176628",
+      "39996161"
+     ]
     },
     {
      "kind": "li",
@@ -1425,7 +1611,10 @@
     {
      "kind": "li",
      "text": "Bắt đầu dự phòng DVT ngay lập tức, trừ khi chống chỉ định. (33849098)",
-     "compare": "Start DVT prophylaxis immediately, unless contraindicated . ( 33849098 )"
+     "compare": "Start DVT prophylaxis immediately, unless contraindicated . ( 33849098 )",
+     "pmids": [
+      "33849098"
+     ]
     },
     {
      "kind": "li",
@@ -1444,7 +1633,14 @@
     },
     {
      "kind": "li",
-     "text": "Glycocalyx nội mô bao gồm các heparinoids, có cấu trúc phân tử tương tự như heparin ngoại sinh. Điều này làm tăng khả năng heparin ngoại sinh có thể ức chế hoạt động của heparinase nội sinh làm suy giảm glycocalyx nội mô (do đó bảo vệ nó). Một số xét nghiệm cho thấy heparin trọng lượng phân tử thấp có thể bảo vệ glycocalyx nội mô. (28347755, 30046671, 22507823, 22310127) Lợi ích từ heparin có thể vượt ra ngoài điều này, bao gồm cả điều hòa miễn dịch. (28832958)"
+     "text": "Glycocalyx nội mô bao gồm các heparinoids, có cấu trúc phân tử tương tự như heparin ngoại sinh. Điều này làm tăng khả năng heparin ngoại sinh có thể ức chế hoạt động của heparinase nội sinh làm suy giảm glycocalyx nội mô (do đó bảo vệ nó). Một số xét nghiệm cho thấy heparin trọng lượng phân tử thấp có thể bảo vệ glycocalyx nội mô. (28347755, 30046671, 22507823, 22310127) Lợi ích từ heparin có thể vượt ra ngoài điều này, bao gồm cả điều hòa miễn dịch. (28832958)",
+     "pmids": [
+      "28347755",
+      "30046671",
+      "22507823",
+      "22310127",
+      "28832958"
+     ]
     },
     {
      "kind": "s",
@@ -1453,7 +1649,11 @@
     },
     {
      "kind": "li",
-     "text": "Dự phòng loét do căng thẳng được khuyến cáo cho tất cả các bệnh nhân bị sốc nhiễm khuẩn, theo các hướng dẫn khác nhau (bao gồm hướng dẫn 2024 SCCM/ASHP). (39007570, 39996161)"
+     "text": "Dự phòng loét do căng thẳng được khuyến cáo cho tất cả các bệnh nhân bị sốc nhiễm khuẩn, theo các hướng dẫn khác nhau (bao gồm hướng dẫn 2024 SCCM/ASHP). (39007570, 39996161)",
+     "pmids": [
+      "39007570",
+      "39996161"
+     ]
     },
     {
      "kind": "li",
@@ -1652,13 +1852,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sốc chịu lửa ➡",
+     "text": "Sốc kháng trị ➡️",
      "links": [
       [
        "shock",
        "approach_to_refractory_shock"
       ]
-     ]
+     ],
+     "compare": "Refractory shock ➡️"
     },
     {
      "kind": "li",
@@ -1713,7 +1914,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sử dụng máy đo thời gian để đo thời gian chính xác được khuyến nghị rộng rãi để cải thiện tính khách quan. (41173409)"
+     "text": "Sử dụng máy đo thời gian để đo thời gian chính xác được khuyến nghị rộng rãi để cải thiện tính khách quan. (41173409)",
+     "pmids": [
+      "41173409"
+     ]
     },
     {
      "kind": "li",
@@ -1727,7 +1931,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Ấn vào mặt gan tay của đầu ngón trỏ trong mười giây. Dùng ống trượt thủy tinh để xác định áp suất thích hợp (đủ để làm trắng). (27908340)"
+     "text": "Ấn vào mặt gan tay của đầu ngón trỏ trong mười giây. Dùng ống trượt thủy tinh để xác định áp suất thích hợp (đủ để làm trắng). (27908340)",
+     "pmids": [
+      "27908340"
+     ]
     },
     {
      "kind": "li",
@@ -1737,7 +1944,13 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Các bác sĩ lâm sàng tham gia thử nghiệm ANDROMEDA-SHOCK đã được đào tạo bằng video này:."
+     "text": "Các bác sĩ lâm sàng tham gia thử nghiệm ANDROMEDA-SHOCK đã được đào tạo bằng video này:.",
+     "resources": [
+      [
+       "youtube.com",
+       "https://www.youtube.com/watch?v=Um164fhFjh8"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1802,7 +2015,11 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Đã được nghiên cứu với chi tiết chi tiết hơn so với kỹ thuật kính hiển vi trượt (được mô tả trong một số lượng lớn các ấn phẩm tổng thể). (35962860, 39905546)"
+     "text": "Đã được nghiên cứu với chi tiết chi tiết hơn so với kỹ thuật kính hiển vi trượt (được mô tả trong một số lượng lớn các ấn phẩm tổng thể). (35962860, 39905546)",
+     "pmids": [
+      "35962860",
+      "39905546"
+     ]
     },
     {
      "kind": "li",
@@ -1830,7 +2047,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân nhiễm trùng với CRT < 3 giây có thể bị tổn hại do hồi sức dịch liên tục. (33852500; 30772908)"
+     "text": "Bệnh nhân nhiễm trùng với CRT < 3 giây có thể bị tổn hại do hồi sức dịch liên tục. (33852500; 30772908)",
+     "pmids": [
+      "33852500",
+      "30772908"
+     ]
     },
     {
      "kind": "li",
@@ -1844,17 +2065,27 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ở những bệnh nhân cao tuổi và ở nhiệt độ môi trường lạnh hơn, một số bệnh nhân bình thường có thể rơi vào phạm vi này, vì vậy nó không phải là bệnh lý rõ ràng. (3415066, 18082783)"
+     "text": "Ở những bệnh nhân cao tuổi và ở nhiệt độ môi trường lạnh hơn, một số bệnh nhân bình thường có thể rơi vào phạm vi này, vì vậy nó không phải là bệnh lý rõ ràng. (3415066, 18082783)",
+     "pmids": [
+      "3415066",
+      "18082783"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong bối cảnh sốc tim, CRT > 3 có liên quan đến tỷ lệ tử vong cao hoặc hỗ trợ VA-ECMO (HR 12). (35849736)"
+     "text": "Trong bối cảnh sốc tim, CRT > 3 có liên quan đến tỷ lệ tử vong cao hoặc hỗ trợ VA-ECMO (HR 12). (35849736)",
+     "pmids": [
+      "35849736"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong bối cảnh kích hoạt đáp ứng nhanh, CRT > 3 làm tăng gấp đôi nguy cơ tử vong. (32504768)"
+     "text": "Trong bối cảnh kích hoạt đáp ứng nhanh, CRT > 3 làm tăng gấp đôi nguy cơ tử vong. (32504768)",
+     "pmids": [
+      "32504768"
+     ]
     },
     {
      "kind": "li",
@@ -1868,16 +2099,36 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều này cho thấy sự tưới máu mô bất thường. (24894892, 39905546)"
+     "text": "Điều này cho thấy sự tưới máu mô bất thường. (24894892, 39905546)",
+     "pmids": [
+      "24894892",
+      "39905546"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bằng chứng liên quan đến một cắt 5 giây là không mạnh mẽ. Ví dụ, một số nghiên cứu đã tìm thấy 4-4,5 giây là một điểm cắt. (30001815, 33769108) Trong thực tế, CRT và tưới máu có mối quan hệ liên tục (chứ không phải là mối quan hệ phân đôi). Tuy nhiên, bạn có thể dùng một số con số làm điểm chuẩn. Điểm cắt 3 giây nhạy nhưng không đặc hiệu đối với tưới máu kém, trong khi điểm cắt 5 giây đặc hiệu nhưng không nhạy."
+     "text": "Bằng chứng liên quan đến một cắt 5 giây là không mạnh mẽ. Ví dụ, một số nghiên cứu đã tìm thấy 4-4,5 giây là một điểm cắt. (30001815, 33769108) Trong thực tế, CRT và tưới máu có mối quan hệ liên tục (chứ không phải là mối quan hệ phân đôi). Tuy nhiên, bạn có thể dùng một số con số làm điểm chuẩn. Điểm cắt 3 giây nhạy nhưng không đặc hiệu đối với tưới máu kém, trong khi điểm cắt 5 giây đặc hiệu nhưng không nhạy.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/07/AS2captrend.jpg?resize=700%2C152&ssl=1",
+       "number": 4,
+       "width": 700,
+       "height": 152
+      }
+     ],
+     "pmids": [
+      "30001815",
+      "33769108"
+     ]
     },
     {
      "kind": "p",
-     "text": "Bảng này cho thấy CRT từ bệnh nhân ANDROMEDA-SHOCK-2. (41159835) Hai điểm đáng chú ý. Đầu tiên, với hồi sức liên tục, CRT lý tưởng nên xu hướng giảm (vì vậy CRT tăng là đáng lo ngại). Thứ hai, khoảng 15% bệnh nhân sẽ có CRT tăng liên tục mặc dù hồi sức tối ưu."
+     "text": "Bảng này cho thấy CRT từ bệnh nhân ANDROMEDA-SHOCK-2. (41159835) Hai điểm đáng chú ý. Đầu tiên, với hồi sức liên tục, CRT lý tưởng nên xu hướng giảm (vì vậy CRT tăng là đáng lo ngại). Thứ hai, khoảng 15% bệnh nhân sẽ có CRT tăng liên tục mặc dù hồi sức tối ưu.",
+     "pmids": [
+      "41159835"
+     ]
     },
     {
      "kind": "s",
@@ -1885,7 +2136,10 @@
     },
     {
      "kind": "li",
-     "text": "CRT được xác định chủ quan, dẫn đến sự biến đổi giữa các quan sát viên. Ngay cả trong một nghiên cứu với một giao thức CRT được xác định nghiêm ngặt, các phép đo thường khác nhau +/- 1-2 giây. (37032676) Do đó, nếu CRT gần với ngưỡng quyết định (ví dụ: CRT đo được 3,5 giây), thì các toán tử khác nhau có thể đưa ra kết luận khác nhau về việc CRT có > 3 giây hay không."
+     "text": "CRT được xác định chủ quan, dẫn đến sự biến đổi giữa các quan sát viên. Ngay cả trong một nghiên cứu với một giao thức CRT được xác định nghiêm ngặt, các phép đo thường khác nhau +/- 1-2 giây. (37032676) Do đó, nếu CRT gần với ngưỡng quyết định (ví dụ: CRT đo được 3,5 giây), thì các toán tử khác nhau có thể đưa ra kết luận khác nhau về việc CRT có > 3 giây hay không.",
+     "pmids": [
+      "37032676"
+     ]
     },
     {
      "kind": "li",
@@ -1909,7 +2163,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh mạch máu ngoại biên (ví dụ, bệnh động mạch ngoại biên). (40999130)"
+     "text": "Bệnh mạch máu ngoại biên (ví dụ, bệnh động mạch ngoại biên). (40999130)",
+     "pmids": [
+      "40999130"
+     ]
     },
     {
      "kind": "s",
@@ -1929,11 +2186,26 @@
     {
      "kind": "s",
      "anchor": "mottling",
-     "text": "Da nổi vân tím và đánh giá sơ bộ nhiệt độ da"
+     "text": "Da nổi vân tím và đánh giá sơ bộ nhiệt độ da",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/06/mottling.png?resize=400%2C289&ssl=1",
+       "number": 5,
+       "width": 400,
+       "height": 289
+      }
+     ]
     },
     {
      "kind": "p",
-     "text": "Gia B 2015"
+     "text": "Gia B 2015",
+     "resources": [
+      [
+       "Galbois A 2015",
+       "https://www.sciencedirect.com/science/article/abs/pii/S0168827814007417"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1949,7 +2221,10 @@
     },
     {
      "kind": "li",
-     "text": "Thử nghiệm CLASSIC đã sử dụng điểm số lốm đốm > 2 (lốm đốm vượt quá xương bánh chè) như một yếu tố kích hoạt can thiệp để cải thiện tưới máu. (35709019)"
+     "text": "Thử nghiệm CLASSIC đã sử dụng điểm số lốm đốm > 2 (lốm đốm vượt quá xương bánh chè) như một yếu tố kích hoạt can thiệp để cải thiện tưới máu. (35709019)",
+     "pmids": [
+      "35709019"
+     ]
     },
     {
      "kind": "li",
@@ -2124,7 +2399,10 @@
      "kind": "li",
      "depth": 1,
      "text": "(Truyền Esmolol được tìm thấy là có lợi trong một nghiên cứu. Tuy nhiên, không thể khái quát hóa kết quả nghiên cứu đó vì bệnh nhân được dùng thuốc vận mạch liều cao và thường dùng cả levosimendan. (24108526) Có khả năng lợi ích từ esmolol phản ánh việc sử dụng beta-adrenergic quá mức. Truyền Esmolol trong sốc nhiễm khuẩn thường không được khuyến cáo.)",
-     "compare": "(Esmolol infusion was found to be beneficial in one study. However, generalization from that study is impossible because patients were on high-dose pressors and often levosimendan. ( 24108526 ) It’s likely that the benefit from esmolol reflected excessive beta-adrenergic administration. Esmolol infusion in septic shock is generally not recommended.)"
+     "compare": "(Esmolol infusion was found to be beneficial in one study. However, generalization from that study is impossible because patients were on high-dose pressors and often levosimendan. ( 24108526 ) It’s likely that the benefit from esmolol reflected excessive beta-adrenergic administration. Esmolol infusion in septic shock is generally not recommended.)",
+     "pmids": [
+      "24108526"
+     ]
     },
     {
      "kind": "s",
@@ -2137,7 +2415,10 @@
     },
     {
      "kind": "li",
-     "text": "DBP vẫn ổn định đáng kể trong toàn bộ cây động mạch (thậm chí còn hơn cả MAP). (38787296) Tuy nhiên, còng áp lực dao động ước tính DBP, vì vậy họ có thể không đo chính xác."
+     "text": "DBP vẫn ổn định đáng kể trong toàn bộ cây động mạch (thậm chí còn hơn cả MAP). (38787296) Tuy nhiên, còng áp lực dao động ước tính DBP, vì vậy họ có thể không đo chính xác.",
+     "pmids": [
+      "38787296"
+     ]
     },
     {
      "kind": "li",
@@ -2186,12 +2467,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ở những bệnh nhân có nhịp tim nhanh, DBP < 40 mm gợi ý mạnh mẽ sự giảm trương lực động mạch rõ rệt và nên nhắc nhở bắt đầu dùng thuốc vận mạch. (30447892)"
+     "text": "Ở những bệnh nhân có nhịp tim nhanh, DBP < 40 mm gợi ý mạnh mẽ sự giảm trương lực động mạch rõ rệt và nên nhắc nhở bắt đầu dùng thuốc vận mạch. (30447892)",
+     "pmids": [
+      "30447892"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thông thường, áp lực đóng tới hạn > 40 mm, do đó DBP < 40 mm thường chỉ ra liệt mạch. (40668153)"
+     "text": "Thông thường, áp lực đóng tới hạn > 40 mm, do đó DBP < 40 mm thường chỉ ra liệt mạch. (40668153)",
+     "pmids": [
+      "40668153"
+     ]
     },
     {
      "kind": "li",
@@ -2205,12 +2492,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian có HATT < 50 mm có thể tương quan với nguy cơ tử vong và suy thận. (41120869, 30447892)"
+     "text": "Thời gian có HATT < 50 mm có thể tương quan với nguy cơ tử vong và suy thận. (41120869, 30447892)",
+     "pmids": [
+      "41120869",
+      "30447892"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân HTN mạn tính có thể cần DBP 54-62 mm để đạt được tưới máu đầy đủ. (40668153)"
+     "text": "Bệnh nhân HTN mạn tính có thể cần DBP 54-62 mm để đạt được tưới máu đầy đủ. (40668153)",
+     "pmids": [
+      "40668153"
+     ]
     },
     {
      "kind": "s",
@@ -2223,7 +2517,13 @@
     },
     {
      "kind": "li",
-     "text": "Lactate không phải là một chỉ số về tưới máu, oxy hóa toàn thân, suy tạng hoặc chuyển hóa kỵ khí. Trong hầu hết các trường hợp, lactate đóng vai trò là một chỉ số sản xuất epinephrine nội sinh."
+     "text": "Lactate không phải là một chỉ số về tưới máu, oxy hóa toàn thân, suy tạng hoặc chuyển hóa kỵ khí. Trong hầu hết các trường hợp, lactate đóng vai trò là một chỉ số sản xuất epinephrine nội sinh.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/understanding-lactate-in-sepsis-using-it-to-our-advantage/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2266,7 +2566,10 @@
     },
     {
      "kind": "li",
-     "text": "Epinephrine nên làm tăng nồng độ lactate. Trên thực tế, tăng lactate sau khi bắt đầu dùng epinephrine nói chung là một dấu hiệu tiên lượng tích cực! (20016405)"
+     "text": "Epinephrine nên làm tăng nồng độ lactate. Trên thực tế, tăng lactate sau khi bắt đầu dùng epinephrine nói chung là một dấu hiệu tiên lượng tích cực! (20016405)",
+     "pmids": [
+      "20016405"
+     ]
     },
     {
      "kind": "li",
@@ -2283,7 +2586,10 @@
     },
     {
      "kind": "li",
-     "text": "Tăng huyết áp mạn tính: Thử nghiệm SEPSISPAM cho thấy mục tiêu MAP 80-85 mm cải thiện chức năng thận ở nhóm bệnh nhân tăng huyết áp mạn tính, nhưng mục tiêu MAP cao hơn có liên quan đến tăng nguy cơ rung nhĩ. (24635770)"
+     "text": "Tăng huyết áp mạn tính: Thử nghiệm SEPSISPAM cho thấy mục tiêu MAP 80-85 mm cải thiện chức năng thận ở nhóm bệnh nhân tăng huyết áp mạn tính, nhưng mục tiêu MAP cao hơn có liên quan đến tăng nguy cơ rung nhĩ. (24635770)",
+     "pmids": [
+      "24635770"
+     ]
     },
     {
      "kind": "li",
@@ -2293,11 +2599,20 @@
        "aki",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hrs/#vasoconstrictors"
+      ]
      ]
     },
     {
      "kind": "li",
-     "text": "Tăng CVP (áp lực tĩnh mạch trung tâm) và/hoặc IAP (áp lực trong ổ bụng): Những áp lực tăng cao này sẽ làm giảm áp lực lái xe hiệu quả cung cấp máu cho các cơ quan nội tạng như thận (ví dụ: MAP-CVP hoặc MAP-IAP). (39904062)"
+     "text": "Tăng CVP (áp lực tĩnh mạch trung tâm) và/hoặc IAP (áp lực trong ổ bụng): Những áp lực tăng cao này sẽ làm giảm áp lực lái xe hiệu quả cung cấp máu cho các cơ quan nội tạng như thận (ví dụ: MAP-CVP hoặc MAP-IAP). (39904062)",
+     "pmids": [
+      "39904062"
+     ]
     },
     {
      "kind": "li",
@@ -2307,6 +2622,10 @@
        "sepsis",
        "dbp"
       ]
+     ],
+     "pmids": [
+      "41120869",
+      "30447892"
      ]
     },
     {
@@ -2316,7 +2635,11 @@
     },
     {
      "kind": "li",
-     "text": "Ở bệnh nhân đang dùng vasopressin, tăng liều norepinephrine có thể làm kéo dài thời gian làm đầy mao mạch. (38558268) Điều này có thể giải thích vì sao mục tiêu MAP cao hơn đi kèm tỷ lệ tử vong cao hơn trong thử nghiệm OPTIPRESS, trong đó đa số bệnh nhân dùng vasopressin liều thấp. (40358717)"
+     "text": "Ở bệnh nhân đang dùng vasopressin, tăng liều norepinephrine có thể làm kéo dài thời gian làm đầy mao mạch. (38558268) Điều này có thể giải thích vì sao mục tiêu MAP cao hơn đi kèm tỷ lệ tử vong cao hơn trong thử nghiệm OPTIPRESS, trong đó đa số bệnh nhân dùng vasopressin liều thấp. (40358717)",
+     "pmids": [
+      "38558268",
+      "40358717"
+     ]
     },
     {
      "kind": "li",
@@ -2342,7 +2665,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thách thức NE lớn: Thách thức MAP cao hơn tích cực hơn để nhắm mục tiêu MAP 80-85 mm. (24635770)"
+     "text": "Thách thức NE lớn: Thách thức MAP cao hơn tích cực hơn để nhắm mục tiêu MAP 80-85 mm. (24635770)",
+     "pmids": [
+      "24635770"
+     ]
     },
     {
      "kind": "li",
@@ -2369,7 +2695,10 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh nhân bị hạ huyết áp mạn tính (ví dụ, phụ nữ trẻ). (31990655)"
+     "text": "Bệnh nhân bị hạ huyết áp mạn tính (ví dụ, phụ nữ trẻ). (31990655)",
+     "pmids": [
+      "31990655"
+     ]
     },
     {
      "kind": "li",
@@ -2377,7 +2706,10 @@
     },
     {
      "kind": "li",
-     "text": "Áp lực mạch < 40 mm (điều này có thể dự đoán thể tích đột quỵ thấp; hữu ích nếu không có siêu âm tim). (40537864)"
+     "text": "Áp lực mạch < 40 mm (điều này có thể dự đoán thể tích đột quỵ thấp; hữu ích nếu không có siêu âm tim). (40537864)",
+     "pmids": [
+      "40537864"
+     ]
     },
     {
      "kind": "li",
@@ -2398,7 +2730,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mục tiêu MAP > 60 mm đã được chứng minh là an toàn ở 65-TRIAL, liên quan đến bệnh nhân nhiễm khuẩn cao tuổi. (32049269)"
+     "text": "Mục tiêu MAP > 60 mm đã được chứng minh là an toàn ở 65-TRIAL, liên quan đến bệnh nhân nhiễm khuẩn cao tuổi. (32049269)",
+     "pmids": [
+      "32049269"
+     ]
     },
     {
      "kind": "li",
@@ -2443,7 +2778,10 @@
     },
     {
      "kind": "li",
-     "text": "Áp lực mạch < 40 mm (điều này có thể dự đoán thể tích đột quỵ thấp; hữu ích nếu không có siêu âm tim). (40537864)"
+     "text": "Áp lực mạch < 40 mm (điều này có thể dự đoán thể tích đột quỵ thấp; hữu ích nếu không có siêu âm tim). (40537864)",
+     "pmids": [
+      "40537864"
+     ]
     },
     {
      "kind": "li",
@@ -2451,7 +2789,13 @@
     },
     {
      "kind": "li",
-     "text": "Lactate thấp không phù hợp so với mức độ nghiêm trọng của bệnh (normolactate không phù hợp, gợi ý giải phóng epinephrine nội sinh không đầy đủ; thảo luận ở đây)."
+     "text": "Lactate thấp không phù hợp so với mức độ nghiêm trọng của bệnh (normolactate không phù hợp, gợi ý giải phóng epinephrine nội sinh không đầy đủ; thảo luận ở đây).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/understanding-lactate-in-sepsis-using-it-to-our-advantage/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2506,7 +2850,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nồng độ lactate thấp (dưới ~ < 4 mM) ủng hộ epinephrine. Nồng độ lactate thấp gợi ý thiếu hụt epinephrine nội sinh (thảo luận thêm ở đây)."
+     "text": "Nồng độ lactate thấp (dưới ~ < 4 mM) ủng hộ epinephrine. Nồng độ lactate thấp gợi ý thiếu hụt epinephrine nội sinh (thảo luận thêm ở đây).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/understanding-lactate-in-sepsis-using-it-to-our-advantage/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2576,7 +2926,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Huyết áp ổn định cho thấy phản ứng tích cực (trong khi huyết áp có nhiều khả năng giảm ở những người không đáp ứng). (38792934)"
+     "text": "[2] Huyết áp ổn định cho thấy phản ứng tích cực (trong khi huyết áp có nhiều khả năng giảm ở những người không đáp ứng). (38792934)",
+     "pmids": [
+      "38792934"
+     ]
     },
     {
      "kind": "li",
@@ -2599,15 +2952,33 @@
     },
     {
      "kind": "li",
-     "text": "Áp lực tĩnh mạch trung tâm thấp và tĩnh mạch chủ dưới bị sụp đổ có thể là kết quả của sự giãn mạch và phân phối máu ra khỏi tĩnh mạch trung tâm (chứ không phải là giảm thể tích máu thực sự). Do đó, IVC bị sụp đổ không nên được hiểu là một dấu hiệu cho thấy cung cấp dịch. Hơn nữa, áp lực tĩnh mạch trung tâm thấp có thể tạo điều kiện tưới máu mô bằng cách tăng gradient áp lực trên các mô (bằng MAP-CVP)."
+     "text": "Áp lực tĩnh mạch trung tâm thấp và tĩnh mạch chủ dưới bị sụp đổ có thể là kết quả của sự giãn mạch và phân phối máu ra khỏi tĩnh mạch trung tâm (chứ không phải là giảm thể tích máu thực sự). Do đó, IVC bị sụp đổ không nên được hiểu là một dấu hiệu cho thấy cung cấp dịch. Hơn nữa, áp lực tĩnh mạch trung tâm thấp có thể tạo điều kiện tưới máu mô bằng cách tăng gradient áp lực trên các mô (bằng MAP-CVP).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/mythbusting-empty-ivc-hyperkinetic-heart-%E2%89%A0-volume-depletion/"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Quá tải thể tích do sử dụng tinh thể quá mức có thể làm hỏng glycocalyx nội mô và làm suy giảm trở lại tĩnh mạch (do đó làm suy giảm tưới máu cơ quan). (38658435)"
+     "text": "Quá tải thể tích do sử dụng tinh thể quá mức có thể làm hỏng glycocalyx nội mô và làm suy giảm trở lại tĩnh mạch (do đó làm suy giảm tưới máu cơ quan). (38658435)",
+     "pmids": [
+      "38658435"
+     ]
     },
     {
      "kind": "li",
-     "text": "Phần lớn các tinh thể quản lý trong boluses dịch sẽ rò rỉ ra khỏi mạch máu vào mô kẽ (95% trong một số nghiên cứu!). (22165353) Thảo luận thêm tại đây:"
+     "text": "Phần lớn các tinh thể quản lý trong boluses dịch sẽ rò rỉ ra khỏi mạch máu vào mô kẽ (95% trong một số nghiên cứu!). (22165353) Thảo luận thêm tại đây:",
+     "pmids": [
+      "22165353"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/bolus/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2617,7 +2988,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sau hồi sức ban đầu, hầu hết các RCT có xu hướng ủng hộ chiến lược hạn chế dịch. (39996161)"
+     "text": "Sau hồi sức ban đầu, hầu hết các RCT có xu hướng ủng hộ chiến lược hạn chế dịch. (39996161)",
+     "pmids": [
+      "39996161"
+     ]
     },
     {
      "kind": "li",
@@ -2628,7 +3002,16 @@
      "kind": "li",
      "depth": 1,
      "text": "Theo dõi cẩn thận cân bằng dịch ròng của bệnh nhân (đầu vào - đầu ra). Trong trường hợp không có giảm thể tích máu rõ rệt trước khi nhập viện, có lẽ khôn ngoan là tránh cho phép bệnh nhân chạy nhiều hơn ~ 4-5 lít net dương tính.",
-     "compare": "💡 Keep careful track of the patient’s net fluid balance (inputs – outputs). In the absence of marked hypovolemia prior to admission, it’s probably wise to avoid allowing the patient to run more than ~4-5 liters net positive."
+     "compare": "💡 Keep careful track of the patient’s net fluid balance (inputs – outputs). In the absence of marked hypovolemia prior to admission, it’s probably wise to avoid allowing the patient to run more than ~4-5 liters net positive.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/02/viciousfluid.jpg?resize=500%2C384&ssl=1",
+       "number": 6,
+       "width": 500,
+       "height": 384
+      }
+     ]
     },
     {
      "kind": "s",
@@ -2683,7 +3066,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng chỉ số tưới máu đo oxy máu (tăng > 10-20%). (33332814)"
+     "text": "Tăng chỉ số tưới máu đo oxy máu (tăng > 10-20%). (33332814)",
+     "pmids": [
+      "33332814"
+     ]
     },
     {
      "kind": "li",
@@ -2740,10 +3126,22 @@
     },
     {
      "kind": "li",
-     "text": "Hạn chế sử dụng tinh thể có thể gây khó chịu. Tuy nhiên, nếu bệnh nhân không đáp ứng được các tiêu chí trên, chiến lược này phù hợp với bằng chứng dựa trên RCT. (35709019)"
+     "text": "Hạn chế sử dụng tinh thể có thể gây khó chịu. Tuy nhiên, nếu bệnh nhân không đáp ứng được các tiêu chí trên, chiến lược này phù hợp với bằng chứng dựa trên RCT. (35709019)",
+     "pmids": [
+      "35709019"
+     ]
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/11/shockalgo5.jpg?resize=600%2C727&ssl=1",
+     "number": 3,
+     "width": 600,
+     "height": 727
+    }
+   ]
   },
   {
    "title": "Bệnh cơ tim do nhiễm khuẩn huyết",
@@ -2813,7 +3211,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thường giải quyết trong vòng 7-10 ngày. (32377972)"
+     "text": "Thường giải quyết trong vòng 7-10 ngày. (32377972)",
+     "pmids": [
+      "32377972"
+     ]
     },
     {
      "kind": "s",
@@ -2837,7 +3238,10 @@
     },
     {
      "kind": "li",
-     "text": "Tiền sử suy tim trước đó (bệnh cơ tim nhiễm trùng có thể làm trầm trọng thêm). (36893835)"
+     "text": "Tiền sử suy tim trước đó (bệnh cơ tim nhiễm trùng có thể làm trầm trọng thêm). (36893835)",
+     "pmids": [
+      "36893835"
+     ]
     },
     {
      "kind": "s",
@@ -2854,6 +3258,12 @@
       [
        "mi",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/mi/#top"
       ]
      ]
     },
@@ -2893,6 +3303,12 @@
        "takotsubo",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/takotsubo/#top"
+      ]
      ]
     },
     {
@@ -2912,6 +3328,12 @@
       [
        "lvoto",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/lvoto/#top"
       ]
      ]
     },
@@ -2949,12 +3371,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Troponin thường chỉ tăng tối thiểu trong bệnh cơ tim nhiễm khuẩn. (36893835)"
+     "text": "Troponin thường chỉ tăng tối thiểu trong bệnh cơ tim nhiễm khuẩn. (36893835)",
+     "pmids": [
+      "36893835"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Troponin có thể giúp loại trừ nhồi máu cơ tim (MI) típ 1 và có lẽ cả viêm cơ tim. (36789232)"
+     "text": "Troponin có thể giúp loại trừ nhồi máu cơ tim (MI) típ 1 và có lẽ cả viêm cơ tim. (36789232)",
+     "pmids": [
+      "36789232"
+     ]
     },
     {
      "kind": "li",
@@ -2963,6 +3391,12 @@
       [
        "hlh",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hlh/#top"
       ]
      ]
     },
@@ -3013,7 +3447,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "MAPSE có thể là một tiên lượng tương đối mạnh về tử vong. (33388489)"
+     "text": "MAPSE có thể là một tiên lượng tương đối mạnh về tử vong. (33388489)",
+     "pmids": [
+      "33388489"
+     ]
     },
     {
      "kind": "li",
@@ -3038,12 +3475,18 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Vôi hóa và van nhân tạo. (33388489)"
+     "text": "Vôi hóa và van nhân tạo. (33388489)",
+     "pmids": [
+      "33388489"
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Chỉ khả thi ở ~60% bệnh nhân nặng. (36789232)"
+     "text": "Chỉ khả thi ở ~60% bệnh nhân nặng. (36789232)",
+     "pmids": [
+      "36789232"
+     ]
     },
     {
      "kind": "li",
@@ -3052,17 +3495,26 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giảm sức căng dọc toàn bộ có thể là chỉ số nhạy cảm nhất của bệnh cơ tim nhiễm khuẩn (với trung bình -14%, so với giá trị bình thường dưới -17%). GLS giảm vào ngày thứ 1 có thể dự báo phân suất tống máu sẽ giảm trong vài ngày tiếp theo. (36789232)"
+     "text": "Giảm sức căng dọc toàn bộ có thể là chỉ số nhạy cảm nhất của bệnh cơ tim nhiễm khuẩn (với trung bình -14%, so với giá trị bình thường dưới -17%). GLS giảm vào ngày thứ 1 có thể dự báo phân suất tống máu sẽ giảm trong vài ngày tiếp theo. (36789232)",
+     "pmids": [
+      "36789232"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Căng thẳng theo chiều dọc toàn cầu ít bị ảnh hưởng bởi những thay đổi về hậu tải. (32377972)"
+     "text": "Căng thẳng theo chiều dọc toàn cầu ít bị ảnh hưởng bởi những thay đổi về hậu tải. (32377972)",
+     "pmids": [
+      "32377972"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "GLS < 20% có thể phù hợp với bệnh cơ tim nhiễm khuẩn. (36789232)"
+     "text": "GLS < 20% có thể phù hợp với bệnh cơ tim nhiễm khuẩn. (36789232)",
+     "pmids": [
+      "36789232"
+     ]
     },
     {
      "kind": "s",
@@ -3075,12 +3527,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "E 'bên < 8 cm/s có giá trị tiên lượng tử vong cao trong sốc nhiễm khuẩn. (32377972)"
+     "text": "E 'bên < 8 cm/s có giá trị tiên lượng tử vong cao trong sốc nhiễm khuẩn. (32377972)",
+     "pmids": [
+      "32377972"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đây là một trong những biện pháp độc lập nhất về chức năng tâm trương nội tại. (36893835)"
+     "text": "Đây là một trong những biện pháp độc lập nhất về chức năng tâm trương nội tại. (36893835)",
+     "pmids": [
+      "36893835"
+     ]
     },
     {
      "kind": "li",
@@ -3089,22 +3547,34 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "E/e bên > 13 cm/s hoặc E/e vách ngăn > 15 cm/s gợi ý bệnh cơ tim nhiễm khuẩn. (38669408)"
+     "text": "E/e bên > 13 cm/s hoặc E/e vách ngăn > 15 cm/s gợi ý bệnh cơ tim nhiễm khuẩn. (38669408)",
+     "pmids": [
+      "38669408"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "E/e 'thường tương quan với áp lực tâm trương cuối LV. Tuy nhiên, trong nhiễm trùng huyết, mối quan hệ này ít mạnh hơn so với suy tim sung huyết. (36893835)"
+     "text": "E/e 'thường tương quan với áp lực tâm trương cuối LV. Tuy nhiên, trong nhiễm trùng huyết, mối quan hệ này ít mạnh hơn so với suy tim sung huyết. (36893835)",
+     "pmids": [
+      "36893835"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng E/e' dự đoán tử vong. (32377972)"
+     "text": "Tăng E/e' dự đoán tử vong. (32377972)",
+     "pmids": [
+      "32377972"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tuy nhiên, E/e 'có thể bị hạn chế ở những bệnh nhân có bất thường chuyển động thành vùng, bệnh van hai lá, thở máy, tuổi và bệnh màng ngoài tim. (33388489)"
+     "text": "Tuy nhiên, E/e 'có thể bị hạn chế ở những bệnh nhân có bất thường chuyển động thành vùng, bệnh van hai lá, thở máy, tuổi và bệnh màng ngoài tim. (33388489)",
+     "pmids": [
+      "33388489"
+     ]
     },
     {
      "kind": "s",
@@ -3162,7 +3632,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Không có tăng gadolinium muộn. (36893835)"
+     "text": "Không có tăng gadolinium muộn. (36893835)",
+     "pmids": [
+      "36893835"
+     ]
     },
     {
      "kind": "s",
@@ -3195,7 +3668,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu có một công thở rất cao và sốc chịu lửa, hãy xem xét đặt nội khí quản."
+     "text": "Nếu công hô hấp rất cao và bệnh nhân bị sốc kháng trị, cân nhắc đặt nội khí quản.",
+     "compare": "If there is a very high work of breathing and refractory shock, consider intubation."
     },
     {
      "kind": "li",
@@ -3259,12 +3733,21 @@
        "hypocalcemia",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hypocalcemia/#intravenous_calcium_for_refractory_shock"
+      ]
      ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giảm độ nhạy canxi cơ tim có thể góp phần gây trầm cảm cơ tim. (36788939)"
+     "text": "Giảm độ nhạy canxi cơ tim có thể góp phần gây trầm cảm cơ tim. (36788939)",
+     "pmids": [
+      "36788939"
+     ]
     },
     {
      "kind": "li",
@@ -3283,7 +3766,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một số nghiên cứu tiến cứu đã phát hiện ra rằng xanh methylene cải thiện hiệu suất cơ tim trong sốc nhiễm khuẩn. (20109575, 7634806)"
+     "text": "Một số nghiên cứu tiến cứu đã phát hiện ra rằng xanh methylene cải thiện hiệu suất cơ tim trong sốc nhiễm khuẩn. (20109575, 7634806)",
+     "pmids": [
+      "20109575",
+      "7634806"
+     ]
     },
     {
      "kind": "li",
@@ -3312,6 +3799,12 @@
        "chf",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/chf/#top"
+      ]
      ]
     },
     {
@@ -3323,18 +3816,25 @@
        "rv",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/rv/#top"
+      ]
      ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sốc vật liệu chịu lửa:",
+     "text": "Sốc kháng trị:",
      "links": [
       [
        "shock",
        "approach_to_refractory_shock"
       ]
-     ]
+     ],
+     "compare": "Refractory shock: 📖"
     }
    ]
   },
@@ -3401,7 +3901,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xảy ra ở ~ 10% bệnh nhân nhiễm trùng huyết. (39547740)"
+     "text": "Xảy ra ở ~ 10% bệnh nhân nhiễm trùng huyết. (39547740)",
+     "pmids": [
+      "39547740"
+     ]
     },
     {
      "kind": "li",
@@ -3410,7 +3913,10 @@
     },
     {
      "kind": "li",
-     "text": "[#4] Ức chế là dấu hiệu nặng nhất. (39014421)"
+     "text": "[#4] Ức chế là dấu hiệu nặng nhất. (39014421)",
+     "pmids": [
+      "39014421"
+     ]
     },
     {
      "kind": "s",
@@ -3501,8 +4007,1444 @@
        "coma",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/coma/#top"
+      ]
      ]
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "11723675 Zahorec R. Ratio of neutrophil to lymphocyte counts–rapid and simple parameter of systemic inflammation and stress in critically ill. Bratisl Lek Listy. 2001;102(1):5-14 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11723675/"
+    ]
+   ]
+  },
+  {
+   "text": "11794169 Rivers E, Nguyen B, Havstad S, Ressler J, Muzzin A, Knoblich B, Peterson E, Tomlanovich M; Early Goal-Directed Therapy Collaborative Group. Early goal-directed therapy in the treatment of severe sepsis and septic shock. N Engl J Med. 2001 Nov 8;345(19):1368-77. doi: 10.1056/NEJMoa010307 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11794169/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa010307"
+    ]
+   ]
+  },
+  {
+   "text": "12186604 Annane D, Sébille V, Charpentier C, Bollaert PE, François B, Korach JM, Capellier G, Cohen Y, Azoulay E, Troché G, Chaumet-Riffaud P, Bellissant E. Effect of treatment with low doses of hydrocortisone and fludrocortisone on mortality in patients with septic shock. JAMA. 2002 Aug 21;288(7):862-71. doi: 10.1001/jama.288.7.862 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12186604/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.288.7.862"
+    ]
+   ]
+  },
+  {
+   "text": "14707556 López A, Lorente JA, Steingrub J, Bakker J, McLuckie A, Willatts S, Brockway M, Anzueto A, Holzapfel L, Breen D, Silverman MS, Takala J, Donaldson J, Arneson C, Grove G, Grossman S, Grover R. Multiple-center, randomized, placebo-controlled, double-blind study of the nitric oxide synthase inhibitor 546C88: effect on survival in patients with septic shock. Crit Care Med. 2004 Jan;32(1):21-30. doi: 10.1097/01.CCM.0000105581.01815.C6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14707556/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.CCM.0000105581.01815.C6"
+    ]
+   ]
+  },
+  {
+   "text": "18184957 Sprung CL, Annane D, Keh D, Moreno R, Singer M, Freivogel K, Weiss YG, Benbenishty J, Kalenka A, Forst H, Laterre PF, Reinhart K, Cuthbertson BH, Payen D, Briegel J; CORTICUS Study Group. Hydrocortisone therapy for patients with septic shock. N Engl J Med. 2008 Jan 10;358(2):111-24. doi: 10.1056/NEJMoa071366 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18184957/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa071366"
+    ]
+   ]
+  },
+  {
+   "text": "18305265 Russell JA, Walley KR, Singer J, Gordon AC, Hébert PC, Cooper DJ, Holmes CL, Mehta S, Granton JT, Storms MM, Cook DJ, Presneill JJ, Ayers D; VASST Investigators. Vasopressin versus norepinephrine infusion in patients with septic shock. N Engl J Med. 2008 Feb 28;358(9):877-87. doi: 10.1056/NEJMoa067373 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18305265/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa067373"
+    ]
+   ]
+  },
+  {
+   "text": "18628220 Marik PE, Baram M, Vahid B. Does central venous pressure predict fluid responsiveness? A systematic review of the literature and the tale of seven mares. Chest. 2008 Jul;134(1):172-8. doi: 10.1378/chest.07-2331 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18628220/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1378/chest.07-2331"
+    ]
+   ]
+  },
+  {
+   "text": "18654759 Myburgh JA, Higgins A, Jovanovska A, Lipman J, Ramakrishnan N, Santamaria J; CAT Study investigators. A comparison of epinephrine and norepinephrine in critically ill patients. Intensive Care Med. 2008 Dec;34(12):2226-34. doi: 10.1007/s00134-008-1219-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18654759/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-008-1219-0"
+    ]
+   ]
+  },
+  {
+   "text": "19017409 Morelli A, Ertmer C, Rehberg S, Lange M, Orecchioni A, Laderchi A, Bachetoni A, D’Alessandro M, Van Aken H, Pietropaoli P, Westphal M. Phenylephrine versus norepinephrine for initial hemodynamic support of patients with septic shock: a randomized, controlled trial. Crit Care. 2008;12(6):R143. doi: 10.1186/cc7121 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19017409/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/cc7121"
+    ]
+   ]
+  },
+  {
+   "text": "19400486 Ho KM, Lipman J. An update on C-reactive protein for intensivists. Anaesth Intensive Care. 2009 Mar;37(2):234-41. doi: 10.1177/0310057X0903700217 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19400486/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0310057X0903700217"
+    ]
+   ]
+  },
+  {
+   "text": "19489712 Sligl WI, Milner DA Jr, Sundar S, Mphatswe W, Majumdar SR. Safety and efficacy of corticosteroids for the treatment of septic shock: A systematic review and meta-analysis. Clin Infect Dis. 2009 Jul 1;49(1):93-101. doi: 10.1086/599343 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19489712/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1086/599343"
+    ]
+   ]
+  },
+  {
+   "text": "20016405 Wutrich Y, Barraud D, Conrad M, Cravoisy-Popovic A, Nace L, Bollaert PE, Levy B, Gibot S. Early increase in arterial lactate concentration under epinephrine infusion is associated with a better prognosis during shock. Shock. 2010 Jul;34(1):4-9. doi: 10.1097/SHK.0b013e3181ce2d23 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20016405/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/SHK.0b013e3181ce2d23"
+    ]
+   ]
+  },
+  {
+   "text": "20179283 Jones AE, Shapiro NI, Trzeciak S, Arnold RC, Claremont HA, Kline JA; Emergency Medicine Shock Research Network (EMShockNet) Investigators. Lactate clearance vs central venous oxygen saturation as goals of early sepsis therapy: a randomized clinical trial. JAMA. 2010 Feb 24;303(8):739-46. doi: 10.1001/jama.2010.158 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20179283/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2010.158"
+    ]
+   ]
+  },
+  {
+   "text": "20200382 De Backer D, Biston P, Devriendt J, Madl C, Chochrad D, Aldecoa C, Brasseur A, Defrance P, Gottignies P, Vincent JL; SOAP II Investigators. Comparison of dopamine and norepinephrine in the treatment of shock. N Engl J Med. 2010 Mar 4;362(9):779-89. doi: 10.1056/NEJMoa0907118 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20200382/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa0907118"
+    ]
+   ]
+  },
+  {
+   "text": "22165353 Sánchez M, Jiménez-Lendínez M, Cidoncha M, Asensio MJ, Herrerot E, Collado A, Santacruz M. Comparison of fluid compartments and fluid responsiveness in septic and non-septic patients. Anaesth Intensive Care. 2011 Nov;39(6):1022-9. doi: 10.1177/0310057X1103900607 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22165353/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0310057X1103900607"
+    ]
+   ]
+  },
+  {
+   "text": "22310127 Iba T, Okamoto K, Ohike T, Tajirika T, Aihara K, Watanabe S, Kayhanian H. Enoxaparin and fondaparinux attenuates endothelial damage in endotoxemic rats. J Trauma Acute Care Surg. 2012 Jan;72(1):177-82. doi: 10.1097/TA.0b013e31821a83f0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22310127/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/TA.0b013e31821a83f0"
+    ]
+   ]
+  },
+  {
+   "text": "22507823 Yeh YC, Wang MJ, Lin CP, Fan SZ, Tsai JC, Sun WZ, Ko WJ. Enoxaparin sodium prevents intestinal microcirculatory dysfunction in endotoxemic rats. Crit Care. 2012 Dec 12;16(2):R59. doi: 10.1186/cc11303 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22507823/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/cc11303"
+    ]
+   ]
+  },
+  {
+   "text": "24108526 Morelli A, Ertmer C, Westphal M, Rehberg S, Kampmeier T, Ligges S, Orecchioni A, D’Egidio A, D’Ippoliti F, Raffone C, Venditti M, Guarracino F, Girardis M, Tritapepe L, Pietropaoli P, Mebazaa A, Singer M. Effect of heart rate control with esmolol on hemodynamic and clinical outcomes in patients with septic shock: a randomized clinical trial. JAMA. 2013 Oct 23;310(16):1683-91. doi: 10.1001/jama.2013.278477 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24108526/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2013.278477"
+    ]
+   ]
+  },
+  {
+   "text": "24286072 Lelubre C, Anselin S, Zouaoui Boudjeltia K, Biston P, Piagnerelli M. Interpretation of C-reactive protein concentrations in critically ill patients. Biomed Res Int. 2013;2013:124021. doi: 10.1155/2013/124021 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24286072/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1155/2013/124021"
+    ]
+   ]
+  },
+  {
+   "text": "24635770 Asfar P, Meziani F, Hamel JF, et al.; SEPSISPAM Investigators. High versus low blood-pressure target in patients with septic shock. N Engl J Med. 2014 Apr 24;370(17):1583-93. doi: 10.1056/NEJMoa1312173 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24635770/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1312173"
+    ]
+   ]
+  },
+  {
+   "text": "24666826 Nalos M, Leverve X, Huang S, Weisbrodt L, Parkin R, Seppelt I, Ting I, Mclean A. Half-molar sodium lactate infusion improves cardiac performance in acute heart failure: a pilot randomised controlled clinical trial. Crit Care. 2014 Mar 25;18(2):R48. doi: 10.1186/cc13793 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24666826/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/cc13793"
+    ]
+   ]
+  },
+  {
+   "text": "25341467 Gürol G, Çiftci İH, Terizi HA, Atasoy AR, Ozbek A, Köroğlu M. Are there standardized cutoff values for neutrophil-lymphocyte ratios in bacteremia or sepsis? J Microbiol Biotechnol. 2015 Apr;25(4):521-5. doi: 10.4014/jmb.1408.08060 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25341467/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4014/jmb.1408.08060"
+    ]
+   ]
+  },
+  {
+   "text": "25457199 Galbois A, Bigé N, Pichereau C, Boëlle PY, Baudel JL, Bourcier S, Maury E, Guidet B, Ait-Oufella H. Exploration of skin perfusion in cirrhotic patients with septic shock. J Hepatol. 2015 Mar;62(3):549-55. doi: 10.1016/j.jhep.2014.10.012 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25457199/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jhep.2014.10.012"
+    ]
+   ]
+  },
+  {
+   "text": "25669592 Loubani OM, Green RS. A systematic review of extravasation and local tissue injury from administration of vasopressors through peripheral intravenous catheters and central venous catheters. J Crit Care. 2015 Jun;30(3):653.e9-17. doi: 10.1016/j.jcrc.2015.01.014 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25669592/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2015.01.014"
+    ]
+   ]
+  },
+  {
+   "text": "26014852 Cardenas-Garcia J, Schaub KF, Belchikov YG, Narasimhan M, Koenig SJ, Mayo PH. Safety of peripheral intravenous administration of vasoactive medication. J Hosp Med. 2015 Sep;10(9):581-5. doi: 10.1002/jhm.2394 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26014852/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/jhm.2394"
+    ]
+   ]
+  },
+  {
+   "text": "26323041 Ventura AM, Shieh HH, Bousso A, Góes PF, de Cássia F O Fernandes I, de Souza DC, Paulo RL, Chagas F, Gilio AE. Double-Blind Prospective Randomized Controlled Trial of Dopamine Versus Epinephrine as First-Line Vasoactive Drugs in Pediatric Septic Shock. Crit Care Med. 2015 Nov;43(11):2292-302. doi: 10.1097/CCM.0000000000001260 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26323041/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000001260"
+    ]
+   ]
+  },
+  {
+   "text": "27283067 Hohn A, Heising B, Schütte JK, Schroeder O, Schröder S. Procalcitonin-guided antibiotic treatment in critically ill patients. Langenbecks Arch Surg. 2017 Feb;402(1):1-13. doi: 10.1007/s00423-016-1458-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27283067/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00423-016-1458-4"
+    ]
+   ]
+  },
+  {
+   "text": "27416887 Polito A, Hamitouche N, Ribot M, Polito A, Laviolle B, Bellissant E, Annane D, Alvarez JC. Pharmacokinetics of oral fludrocortisone in septic shock. Br J Clin Pharmacol. 2016 Dec;82(6):1509-1516. doi: 10.1111/bcp.13065 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27416887/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/bcp.13065"
+    ]
+   ]
+  },
+  {
+   "text": "27483065 Gordon AC, Mason AJ, Thirunavukkarasu N, Perkins GD, Cecconi M, Cepkova M, Pogson DG, Aya HD, Anjum A, Frazier GJ, Santhakumaran S, Ashby D, Brett SJ; VANISH Investigators. Effect of Early Vasopressin vs Norepinephrine on Kidney Failure in Patients With Septic Shock: The VANISH Randomized Clinical Trial. JAMA. 2016 Aug 2;316(5):509-18. doi: 10.1001/jama.2016.10485 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27483065/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2016.10485"
+    ]
+   ]
+  },
+  {
+   "text": "27686349 Hjortrup PB, Haase N, Bundgaard H, Thomsen SL, Winding R, Pettilä V, Aaen A, Lodahl D, Berthelsen RE, Christensen H, Madsen MB, Winkel P, Wetterslev J, Perner A; CLASSIC Trial Group; Scandinavian Critical Care Trials Group. Restricting volumes of resuscitation fluid in adults with septic shock after initial management: the CLASSIC randomised, parallel-group, multicentre feasibility trial. Intensive Care Med. 2016 Nov;42(11):1695-1705. doi: 10.1007/s00134-016-4500-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27686349/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-016-4500-7"
+    ]
+   ]
+  },
+  {
+   "text": "27692840 Long B, Koyfman A. Clinical Mimics: An Emergency Medicine-Focused Review of Sepsis Mimics. J Emerg Med. 2017 Jan;52(1):34-42. doi: 10.1016/j.jemermed.2016.07.102 [PubMed]",
+   "links": [
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2016.07.102"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27692840/"
+    ]
+   ]
+  },
+  {
+   "text": "27908340 Greenwood JC, Orloski CJ. End Points of Sepsis Resuscitation. Emerg Med Clin North Am. 2017 Feb;35(1):93-107. doi: 10.1016/j.emc.2016.09.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27908340/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2016.09.001"
+    ]
+   ]
+  },
+  {
+   "text": "28130687 Marik PE, Linde-Zwirble WT, Bittner EA, Sahatjian J, Hansell D. Fluid administration in severe sepsis and septic shock, patterns and outcomes: an analysis of a large national database. Intensive Care Med. 2017 May;43(5):625-632. doi: 10.1007/s00134-016-4675-y [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28130687/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-016-4675-y"
+    ]
+   ]
+  },
+  {
+   "text": "28248722 Gotmaker R, Peake SL, Forbes A, Bellomo R; ARISE Investigators*. Mortality is Greater in Septic Patients With Hyperlactatemia Than With Refractory Hypotension. Shock. 2017 Sep;48(3):294-300. doi: 10.1097/SHK.0000000000000861 [PubMed]",
+   "links": [
+    [
+     "PubMed 28248722",
+     "https://pubmed.ncbi.nlm.nih.gov/28248722/"
+    ],
+    [
+     "PubMed 27692840",
+     "https://pubmed.ncbi.nlm.nih.gov/27692840/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/SHK.0000000000000861"
+    ]
+   ]
+  },
+  {
+   "text": "28347755 Lipowsky HH, Lescanic A. Inhibition of inflammation induced shedding of the endothelial glycocalyx with low molecular weight heparin. Microvasc Res. 2017 Jul;112:72-78. doi: 10.1016/j.mvr.2017.03.007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28347755/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.mvr.2017.03.007"
+    ]
+   ]
+  },
+  {
+   "text": "28727802 Ljungström L, Pernestig AK, Jacobsson G, Andersson R, Usener B, Tilevik D. Diagnostic accuracy of procalcitonin, neutrophil-lymphocyte count ratio, C-reactive protein, and lactate in patients with suspected bacterial sepsis. PLoS One. 2017 Jul 20;12(7):e0181704. doi: 10.1371/journal.pone.0181704 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28727802/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1371/journal.pone.0181704"
+    ]
+   ]
+  },
+  {
+   "text": "2876788 Bristow MR, Ginsburg R, Umans V, Fowler M, Minobe W, Rasmussen R, Zera P, Menlove R, Shah P, Jamieson S, et al. Beta 1- and beta 2-adrenergic-receptor subpopulations in nonfailing and failing human ventricular myocardium: coupling of both receptor subtypes to muscle contraction and selective beta 1-receptor down-regulation in heart failure. Circ Res. 1986 Sep;59(3):297-309. doi: 10.1161/01.res.59.3.297 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2876788/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/01.res.59.3.297"
+    ]
+   ]
+  },
+  {
+   "text": "28832958 Li X, Ma X. The role of heparin in sepsis: much more than just an anticoagulant. Br J Haematol. 2017 Nov;179(3):389-398. doi: 10.1111/bjh.14885 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28832958/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/bjh.14885"
+    ]
+   ]
+  },
+  {
+   "text": "28973227 Andrews B, Semler MW, Muchemwa L, Kelly P, Lakhi S, Heimburger DC, Mabula C, Bwalya M, Bernard GR. Effect of an Early Resuscitation Protocol on In-hospital Mortality Among Adults With Sepsis and Hypotension: A Randomized Clinical Trial. JAMA. 2017 Oct 3;318(13):1233-1240. doi: 10.1001/jama.2017.10913 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28973227/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2017.10913"
+    ]
+   ]
+  },
+  {
+   "text": "29149934 Perner A, Holst LB, Haase N, Hjortrup PB, Møller MH. Common Sense Approach to Managing Sepsis. Crit Care Clin. 2018 Jan;34(1):127-138. doi: 10.1016/j.ccc.2017.08.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29149934/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2017.08.009"
+    ]
+   ]
+  },
+  {
+   "text": "29347874 Venkatesh B, Finfer S, Cohen J, Rajbhandari D, Arabi Y, Bellomo R, Billot L, Correa M, Glass P, Harward M, Joyce C, Li Q, McArthur C, Perner A, Rhodes A, Thompson K, Webb S, Myburgh J; ADRENAL Trial Investigators and the Australian–New Zealand Intensive Care Society Clinical Trials Group. Adjunctive Glucocorticoid Therapy in Patients with Septic Shock. N Engl J Med. 2018 Mar 1;378(9):797-808. doi: 10.1056/NEJMoa1705835 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29347874/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1705835"
+    ]
+   ]
+  },
+  {
+   "text": "29490185 Annane D, Renault A, Brun-Buisson C, et al.; CRICS-TRIGGERSEP Network. Hydrocortisone plus Fludrocortisone for Adults with Septic Shock. N Engl J Med. 2018 Mar 1;378(9):809-818. doi: 10.1056/NEJMoa1705716 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29490185/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1705716"
+    ]
+   ]
+  },
+  {
+   "text": "29761216 Rygård SL, Butler E, Granholm A, Møller MH, Cohen J, Finfer S, Perner A, Myburgh J, Venkatesh B, Delaney A. Low-dose corticosteroids for adult patients with septic shock: a systematic review with meta-analysis and trial sequential analysis. Intensive Care Med. 2018 Jul;44(7):1003-1016. doi: 10.1007/s00134-018-5197-6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29761216/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-018-5197-6"
+    ]
+   ]
+  },
+  {
+   "text": "30447892 Hamzaoui O, Teboul JL. Importance of diastolic arterial pressure in septic shock: PRO. J Crit Care. 2019 Jun;51:238-240. doi: 10.1016/j.jcrc.2018.10.032 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30447892/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2018.10.032"
+    ]
+   ]
+  },
+  {
+   "text": "30046671 Kevane B, Egan K, Allen S, Maguire P, Neary E, Lennon Á, Ní Áinle F. Endothelial barrier protective properties of low molecular weight heparin: A novel potential tool in the prevention of cancer metastasis? Res Pract Thromb Haemost. 2017 Jun 20;1(1):23-32. doi: 10.1002/rth2.12011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30046671/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/rth2.12011"
+    ]
+   ]
+  },
+  {
+   "text": "30628950 Tilouche N, Jaoued O, Ali HBS, Gharbi R, Fekih Hassen M, Elatrous S. Comparison Between Continuous and Intermittent Administration of Hydrocortisone During Septic Shock: A Randomized Controlled Clinical Trial. Shock. 2019 Nov;52(5):481-486. doi: 10.1097/SHK.0000000000001316 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30628950/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/SHK.0000000000001316"
+    ]
+   ]
+  },
+  {
+   "text": "30772908 Hernández G, Ospina-Tascón GA, Damiani LP, et al. Effect of a Resuscitation Strategy Targeting Peripheral Perfusion Status vs Serum Lactate Levels on 28-Day Mortality Among Patients With Septic Shock: The ANDROMEDA-SHOCK Randomized Clinical Trial. JAMA. 2019 Feb 19;321(7):654-664. doi: 10.1001/jama.2019.0071 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30772908/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2019.0071"
+    ]
+   ]
+  },
+  {
+   "text": "31497788 Raveendran AV, Kumar A, Gangadharan S. Biomarkers and newer laboratory investigations in the diagnosis of sepsis. J R Coll Physicians Edinb. 2019 Sep;49(3):207-216. doi: 10.4997/JRCPE.2019.308 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31497788/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4997/JRCPE.2019.308"
+    ]
+   ]
+  },
+  {
+   "text": "31990655 Dugar S, Choudhary C, Duggal A. Sepsis and septic shock: Guideline-based management. Cleve Clin J Med. 2020 Jan;87(1):53-64. doi: 10.3949/ccjm.87a.18143 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31990655/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3949/ccjm.87a.18143"
+    ]
+   ]
+  },
+  {
+   "text": "32049269 Lamontagne F, Richards-Belle A, Thomas K, et al.; 65 trial investigators. Effect of Reduced Exposure to Vasopressors on 90-Day Mortality in Older Critically Ill Patients With Vasodilatory Hypotension: A Randomized Clinical Trial. JAMA. 2020 Mar 10;323(10):938-949. doi: 10.1001/jama.2020.0930 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32049269/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2020.0930"
+    ]
+   ]
+  },
+  {
+   "text": "32148922 Farkas JD. The complete blood count to diagnose septic shock. J Thorac Dis. 2020 Feb;12(Suppl 1):S16-S21. doi: 10.21037/jtd.2019.12.63 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32148922/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.21037/jtd.2019.12.63"
+    ]
+   ]
+  },
+  {
+   "text": "32377972 L’Heureux M, Sternberg M, Brath L, Turlington J, Kashiouris MG. Sepsis-Induced Cardiomyopathy: a Comprehensive Review. Curr Cardiol Rep. 2020 May 6;22(5):35. doi: 10.1007/s11886-020-01277-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32377972/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11886-020-01277-2"
+    ]
+   ]
+  },
+  {
+   "text": "32505253 Font MD, Thyagarajan B, Khanna AK. Sepsis and Septic Shock – Basics of diagnosis, pathophysiology and clinical decision making. Med Clin North Am. 2020 Jul;104(4):573-585. doi: 10.1016/j.mcna.2020.02.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32505253/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.mcna.2020.02.011"
+    ]
+   ]
+  },
+  {
+   "text": "32705530 Puntillo F, Giglio M, Pasqualucci A, Brienza N, Paladini A, Varrassi G. Vasopressor-Sparing Action of Methylene Blue in Severe Sepsis and Shock: A Narrative Review. Adv Ther. 2020 Sep;37(9):3692-3706. doi: 10.1007/s12325-020-01422-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32705530/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12325-020-01422-x"
+    ]
+   ]
+  },
+  {
+   "text": "32981619 Ellender T, Benzoni N. Updates in Sepsis Resuscitation. Emerg Med Clin North Am. 2020 Nov;38(4):807-818. doi: 10.1016/j.emc.2020.06.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32981619/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2020.06.006"
+    ]
+   ]
+  },
+  {
+   "text": "33852500 Bakker J. Clinical use of peripheral perfusion parameters in septic shock. Curr Opin Crit Care. 2021 Jun 1;27(3):269-273. doi: 10.1097/MCC.0000000000000826 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33852500/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000000826"
+    ]
+   ]
+  },
+  {
+   "text": "33388489 Ravikumar N, Sayed MA, Poonsuph CJ, Sehgal R, Shirke MM, Harky A. Septic Cardiomyopathy: From Basics to Management Choices. Curr Probl Cardiol. 2021 Apr;46(4):100767. doi: 10.1016/j.cpcardiol.2020.100767 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33388489/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cpcardiol.2020.100767"
+    ]
+   ]
+  },
+  {
+   "text": "34687923 Coutrot M, Dudoignon E, Joachim J, Gayat E, Vallée F, Dépret F. Perfusion index: Physical principles, physiological meanings and clinical implications in anaesthesia and critical care. Anaesth Crit Care Pain Med. 2021 Dec;40(6):100964. doi: 10.1016/j.accpm.2021.100964 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34687923/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.accpm.2021.100964"
+    ]
+   ]
+  },
+  {
+   "text": "34751185 Tabah A, Buetti N, Barbier F, Timsit JF. Current opinion in management of septic shock due to Gram-negative bacteria. Curr Opin Infect Dis. 2021 Dec 1;34(6):718-727. doi: 10.1097/QCO.0000000000000767 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34751185/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/QCO.0000000000000767"
+    ]
+   ]
+  },
+  {
+   "text": "34910228 Bakker J, Kattan E, Annane D, Castro R, Cecconi M, De Backer D, Dubin A, Evans L, Gong MN, Hamzaoui O, Ince C, Levy B, Monnet X, Ospina Tascón GA, Ostermann M, Pinsky MR, Russell JA, Saugel B, Scheeren TWL, Teboul JL, Vieillard Baron A, Vincent JL, Zampieri FG, Hernandez G. Current practice and evolving concepts in septic shock resuscitation. Intensive Care Med. 2022 Feb;48(2):148-163. doi: 10.1007/s00134-021-06595-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34910228/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-021-06595-9"
+    ]
+   ]
+  },
+  {
+   "text": "35709019 Meyhoff TS, Hjortrup PB, Wetterslev J, et al. ; CLASSIC Trial Group. Restriction of Intravenous Fluid in ICU Patients with Septic Shock. N Engl J Med. 2022 Jun 30;386(26):2459-2470. doi: 10.1056/NEJMoa2202707 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35709019/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa2202707"
+    ]
+   ]
+  },
+  {
+   "text": "36788939 Zhang H, Liu D. Sepsis-related cardiomyopathy: Not an easy task for ICU physicians. J Intensive Med. 2022 Jun 25;2(4):257-259. doi: 10.1016/j.jointm.2022.05.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36788939/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jointm.2022.05.005"
+    ]
+   ]
+  },
+  {
+   "text": "36789232 Boissier F, Aissaoui N. Septic cardiomyopathy: Diagnosis and management. J Intensive Med. 2021 Dec 27;2(1):8-16. doi: 10.1016/j.jointm.2021.11.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36789232/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jointm.2021.11.004"
+    ]
+   ]
+  },
+  {
+   "text": "36893835 Lima MR, Silva D. Septic cardiomyopathy: A narrative review. Rev Port Cardiol. 2023 May;42(5):471-481. English, Portuguese. doi: 10.1016/j.repc.2021.05.020 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36893835/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.repc.2021.05.020"
+    ]
+   ]
+  },
+  {
+   "text": "36915146 Ibarra-Estrada M, Kattan E, Aguilera-González P, Sandoval-Plascencia L, Rico-Jauregui U, Gómez-Partida CA, Ortiz-Macías IX, López-Pulgarín JA, Chávez-Peña Q, Mijangos-Méndez JC, Aguirre-Avalos G, Hernández G. Early adjunctive methylene blue in patients with septic shock: a randomized controlled trial. Crit Care. 2023 Mar 13;27(1):110. doi: 10.1186/s13054-023-04397-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36915146/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-023-04397-7"
+    ]
+   ]
+  },
+  {
+   "text": "Wijdicks, E. F. M. (2023). Neurologic complications of critical illness. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "37032676 Iizuka Y, Yoshinaga K, Nakatomi T, Takahashi K, Yoshida K, Sanui M. A low peripheral perfusion index can accurately detect prolonged capillary refill time during general anesthesia: A prospective observational study. Saudi J Anaesth. 2023 Jan-Mar;17(1):33-38. doi: 10.4103/sja.sja_634_22 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37032676/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4103/sja.sja_634_22"
+    ]
+   ]
+  },
+  {
+   "text": "37176628 Guarino M, Perna B, Cesaro AE, Maritati M, Spampinato MD, Contini C, De Giorgio R. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. J Clin Med. 2023 Apr 28;12(9):3188. doi: 10.3390/jcm12093188 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37176628/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm12093188"
+    ]
+   ]
+  },
+  {
+   "text": "37445952 Pluta MP, Putowski Z, Czempik PF, Krzych ŁJ. Successful Use of Methylene Blue in Catecholamine-Resistant Septic Shock: A Case Report and Short Literature Review. Int J Mol Sci. 2023 Jun 28;24(13):10772. doi: 10.3390/ijms241310772 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37445952/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/ijms241310772"
+    ]
+   ]
+  },
+  {
+   "text": "37880041 Pruna A, Bonaccorso A, Belletti A, Turi S, Di Prima AL, D’amico F, Zangrillo A, Kotani Y, Landoni G. Methylene Blue Reduces Mortality in Critically Ill and Perioperative Patients: A Meta-Analysis of Randomized Trials. J Cardiothorac Vasc Anesth. 2023 Oct 1:S1053-0770(23)00802-9. doi: 10.1053/j.jvca.2023.09.037 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37880041/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.jvca.2023.09.037"
+    ]
+   ]
+  },
+  {
+   "text": "38244774 Ramasco F, Aguilar G, Aldecoa C, Bakker J, Carmona P, Dominguez D, Galiana M, Hernández G, Kattan E, Olea C, Ospina-Tascón G, Pérez A, Ramos K, Ramos S, Tamayo G, Tuero G; ANDROMEDA-SHOCK-2, Spanish Investigators, Sociedad Española de Anestesiología, Reanimación y Terapéutica del Dolor (SEDAR). Towards the personalization of septic shock resuscitation: the fundamentals of ANDROMEDA-SHOCK-2 trial. Rev Esp Anestesiol Reanim (Engl Ed). 2024 Feb;71(2):112-124. doi: 10.1016/j.redare.2024.01.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38244774/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.redare.2024.01.003"
+    ]
+   ]
+  },
+  {
+   "text": "38498167 Hernandez G, Carmona P, Ait-Oufella H. Monitoring capillary refill time in septic shock. Intensive Care Med. 2024 Apr;50(4):580-582. doi: 10.1007/s00134-024-07361-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38498167/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-024-07361-3"
+    ]
+   ]
+  },
+  {
+   "text": "38558268 Hernández G, Valenzuela ED, Kattan E, Castro R, Guzmán C, Kraemer AE, Sarzosa N, Alegría L, Contreras R, Oviedo V, Bravo S, Soto D, Sáez C, Ait-Oufella H, Ospina-Tascón G, Bakker J. Capillary refill time response to a fluid challenge or a vasopressor test: an observational, proof-of-concept study. Ann Intensive Care. 2024 Apr 1;14(1):49. doi: 10.1186/s13613-024-01275-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38558268/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13613-024-01275-5"
+    ]
+   ]
+  },
+  {
+   "text": "38658435 Iba T, Maier CL, Helms J, Ferrer R, Thachil J, Levy JH. Managing sepsis and septic shock in an endothelial glycocalyx-friendly way: from the viewpoint of surviving sepsis campaign guidelines. Ann Intensive Care. 2024 Apr 24;14(1):64. doi: 10.1186/s13613-024-01301-6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38658435/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13613-024-01301-6"
+    ]
+   ]
+  },
+  {
+   "text": "38669408 Hiraiwa H, Kasugai D, Okumura T, Murohara T. Clinical implications of septic cardiomyopathy: A narrative review. Medicine (Baltimore). 2024 Apr 26;103(17):e37940. doi: 10.1097/MD.0000000000037940 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38669408/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MD.0000000000037940"
+    ]
+   ]
+  },
+  {
+   "text": "38792934 Dubin A, Mugno M. The Effects of Dobutamine in Septic Shock: An Updated Narrative Review of Clinical and Experimental Studies. Medicina (Kaunas). 2024 Apr 30;60(5):751. doi: 10.3390/medicina60050751 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38792934/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/medicina60050751"
+    ]
+   ]
+  },
+  {
+   "text": "38896965 Huang W, Huang Y, Ke L, Hu C, Chen P, Hu B. Perspectives for capillary refill time in clinical practice for sepsis. Intensive Crit Care Nurs. 2024 Oct;84:103743. doi: 10.1016/j.iccn.2024.103743 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38896965/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.iccn.2024.103743"
+    ]
+   ]
+  },
+  {
+   "text": "39077653 Lukić I, Mihić D, Varžić SC, Relatić KS, Zibar L, Loinjak D, Ćurić ŽB, Klobučar L, Maričić L. Septic Cardiomyopathy. Rev Cardiovasc Med. 2024 Jan 15;25(1):23. doi: 10.31083/j.rcm2501023 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39077653/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.31083/j.rcm2501023"
+    ]
+   ]
+  },
+  {
+   "text": "39261939 Sun X, He H, Xu M, Long Y. Peripheral perfusion index of pulse oximetry in adult patients: a narrative review. Eur J Med Res. 2024 Sep 11;29(1):457. doi: 10.1186/s40001-024-02048-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39261939/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s40001-024-02048-3"
+    ]
+   ]
+  },
+  {
+   "text": "39622601 Park C, Ku NS, Park DW, Park JH, Ha TS, Kim DW, Park SY, Chang Y, Jo KW, Baek MS, Seo Y, Shin TG, Yu G, Lee J, Choi YJ, Jang JY, Jung YT, Jeong I, Cho HJ, Woo A, Kim S, Bae DH, Kang SW, Park SH, Suh GY, Park S. Early management of adult sepsis and septic shock: Korean clinical practice guidelines. Acute Crit Care. 2024 Nov;39(4):445-472. doi: 10.4266/acc.2024.00920 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39622601/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4266/acc.2024.00920"
+    ]
+   ]
+  },
+  {
+   "text": "39774315 Meyer NJ, Prescott HC. Sepsis and Septic Shock. N Engl J Med. 2024 Dec 5;391(22):2133-2146. doi: 10.1056/NEJMra2403213 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39774315/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMra2403213"
+    ]
+   ]
+  },
+  {
+   "text": "39892181 Long B, Gottlieb M. Emergency medicine updates: Evaluation and diagnosis of sepsis and septic shock. Am J Emerg Med. 2025 Apr;90:169-178. doi: 10.1016/j.ajem.2025.01.055 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39892181/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2025.01.055"
+    ]
+   ]
+  },
+  {
+   "text": "39904062 Long B, Gottlieb M. Emergency medicine updates: Management of sepsis and septic shock. Am J Emerg Med. 2025 Apr;90:179-191. doi: 10.1016/j.ajem.2025.01.054 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39904062/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2025.01.054"
+    ]
+   ]
+  },
+  {
+   "text": "39996161 Shime N, Nakada TA, Yatabe T, et al. The Japanese Clinical Practice Guidelines for Management of Sepsis and Septic Shock 2024. Acute Med Surg. 2025 Feb 24;12(1):e70037. doi: 10.1002/ams2.70037 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39996161/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ams2.70037"
+    ]
+   ]
+  },
+  {
+   "text": "40668153 Sanchez E C, Taha A, Tolba Y, Hernandez G, Pinsky MR. Assessment of Tissue Perfusion Pressure in Patients With Septic Shock: Beyond Mean Arterial Pressure. Crit Care Med. 2025 Jul 23. doi: 10.1097/CCM.0000000000006805 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40668153/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000006805"
+    ]
+   ]
+  },
+  {
+   "text": "40731360 Lajoye Q, Orieux A, Boyer A, Prevel R, Jozwiak M. Vasopressin and its analogues in patients with septic shock: holy Grail or unfulfilled promise? Crit Care. 2025 Jul 29;29(1):333. doi: 10.1186/s13054-025-05540-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40731360/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-025-05540-2"
+    ]
+   ]
+  },
+  {
+   "text": "40972498 Plata-Menchaca EP, Pérez-Nieto OR, Kattan E, Iba T, Ferrer R. Septic shock: Past, present, and perspectives. J Crit Care. 2025 Sep 18;91:155269. doi: 10.1016/j.jcrc.2025.155269 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40972498/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2025.155269"
+    ]
+   ]
+  },
+  {
+   "text": "40999130 Hernandez G, Kattan E, Ospina-Tascón G, Morales S, Orozco N, García-Gallardo G, Amthauer M, Luo JC, Bakker J. The intricate relationship between capillary refill time and systemic hemodynamics in septic shock. Ann Intensive Care. 2025 Sep 25;15(1):135. doi: 10.1186/s13613-025-01563-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40999130/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13613-025-01563-8"
+    ]
+   ]
+  },
+  {
+   "text": "41033063 Ferhat Y, Serkan Y, Ulaş Öİ, Özgür DN, Elif Y, Gamze YK, Murat P. Peripheral Perfusion vs Standard Management in Sepsis/Septic Shock: A Prospective Randomized ED Study. Am J Emerg Med. 2025 Sep 20;99:167-175. doi: 10.1016/j.ajem.2025.09.024 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41033063/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2025.09.024"
+    ]
+   ]
+  },
+  {
+   "text": "41159835 ANDROMEDA-SHOCK-2 Investigators for the ANDROMEDA Research Network, Spanish Society of Anesthesiology, Reanimation and Pain Therapy (SEDAR), and Latin American Intensive Care Network (LIVEN); Hernandez G, Ospina-Tascón GA, Kattan E, et al. Personalized Hemodynamic Resuscitation Targeting Capillary Refill Time in Early Septic Shock: The ANDROMEDA-SHOCK-2 Randomized Clinical Trial. JAMA. 2025 Oct 29:e2520402. doi: 10.1001/jama.2025.20402 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41159835/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2025.20402"
+    ]
+   ]
+  },
+  {
+   "text": "41173409 Jacquet-Lagrèze M, Ruste M, Fellahi JL. Capillary refill time: Six rules. Anaesth Crit Care Pain Med. 2026 Jan;45(1):101648. doi: 10.1016/j.accpm.2025.101648 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41173409/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.accpm.2025.101648"
+    ]
+   ]
+  },
+  {
+   "text": "41222655 Leone M, Khanna AK, Wieruszewski PM. Mastering the practical application of vasopressin at the bedside in septic shock. Intensive Care Med. 2025 Nov 12. doi: 10.1007/s00134-025-08204-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41222655/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-025-08204-5"
+    ]
+   ]
+  },
+  {
+   "text": "42839239 Yin X, Guan H, Zhou M, Fan L, Liu Q, Zhou R, Wu G, Chen M, Fang W. Beyond macrocirculatory targets: a multimodal framework for microcirculatory and organ perfusion monitoring in sepsis. Crit Care. 2026 Sep 23;30(1):514. doi: 10.1186/s13054-026-06353-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42839239/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-026-06353-7"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33481407",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33481407/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 40176108",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40176108/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 17885646",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17885646/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33849098",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33849098/"
+    ]
+   ]
+  },
+  {
+   "text": "39007570 MacLaren R, Dionne JC, Granholm A, Alhazzani W, Szumita PM, Olsen K, Barletta JF, Møller MH, Karvellas CJ, Wischmeyer P, DePriest A, Carlos V, Argetsinger D, Carothers JJ, Lee R, Napolitano L, Perri D, Naylor DF. Executive Summary-Society of Critical Care Medicine Guideline and American Society of Health-System Pharmacists for the Prevention of Stress-Related Gastrointestinal Bleeding in Critically Ill Adults. Crit Care Med. 2024 Aug 1;52(8):1295-1299. doi: 10.1097/CCM.0000000000006329 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39007570/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000006329"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35962860",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35962860/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39905546",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39905546/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 3415066",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/3415066/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 18082783",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18082783/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35849736",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35849736/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32504768",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32504768/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 24894892",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24894892/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30001815",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30001815/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33769108",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33769108/"
+    ]
+   ]
+  },
+  {
+   "text": "sciencedirect.com · Galbois A 2015",
+   "links": [
+    [
+     "sciencedirect.com",
+     "https://www.sciencedirect.com/science/article/abs/pii/S0168827814007417"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38787296",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38787296/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 41120869",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41120869/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 40358717",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40358717/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 40537864",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40537864/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33332814",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33332814/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 20109575",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20109575/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 7634806",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7634806/"
+    ]
+   ]
+  },
+  {
+   "text": "39547740 Carneiro T, Goswami S, Smith CN, Giraldez MB, Maciel CB. Prolonged Monitoring of Brain Electrical Activity in the Intensive Care Unit. Neurol Clin. 2025 Feb;43(1):31-50. doi: 10.1016/j.ncl.2024.08.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39547740/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ncl.2024.08.001"
+    ]
+   ]
+  },
+  {
+   "text": "39014421 Bitar R, Khan UM, Rosenthal ES. Utility and rationale for continuous EEG monitoring: a primer for the general intensivist. Crit Care. 2024 Jul 16;28(1):244. doi: 10.1186/s13054-024-04986-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39014421/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-024-04986-0"
+    ]
    ]
   }
  ]

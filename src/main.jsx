@@ -31,6 +31,7 @@ import './lab.css';
 import './pins.css';
 
 const routes = ['home','crcl','tdm','colistin','drugs'];
+const ibccRoute=()=>/^#ibcc(?:\/\d{1,3})?$/.test(location.hash)?location.hash.slice(1):'';
 const getRoute=()=>location.hash.startsWith('#drugs/')?'drugs':routes.find(id=>id===location.hash.slice(1)) || 'home';
 
 function Help({book,onClose}){
@@ -108,12 +109,12 @@ function App(){
   const pins=useToolPins();
   const [page,setPage]=useState(getRoute);
   const [mode,setMode]=useState('v-emp'),[drug,setDrug]=useState('vanco');
-  const [forms,setForms]=useState({}),[modal,setModal]=useState(()=>location.hash==='#ibcc'?'icu':'');
+  const [forms,setForms]=useState({}),[modal,setModal]=useState(()=>ibccRoute()?'icu':'');
   const [history,setHistory]=useState([]);
   const [tool,choose]=useState(null);
   const [library,setLibrary]=useState(activation);
   const result=useRef();
-  const [category,setCategory]=useState(()=>location.hash==='#ibcc'?'ibcc':'');
+  const [category,setCategory]=useState(ibccRoute);
   function openTool(id){
     setCategory('');choose(catalogById.get(id)||toolsById.get(id)||null);setModal('icu');
   }
@@ -135,8 +136,8 @@ function App(){
   const save=data=>setForms(all=>({...all,[id]:data}));
   useEffect(()=>{
     const jump=()=>{
-      if(location.hash==='#ibcc'){
-        choose(null);setCategory('ibcc');setModal('icu');return;
+      if(ibccRoute()){
+        choose(null);setCategory(ibccRoute());setModal('icu');return;
       }
       const next=activation();
       const route=getRoute();
@@ -226,8 +227,8 @@ function App(){
     </main>
     <Dock {...{page,lang,modal}} open={launch}/>
     {(modal==='quick'||modal==='pins')&&<Launcher pins={pins} selecting={modal==='pins'} lang={lang} launch={launch} onClose={()=>setModal('')}/>}
-    {modal==='icu'&&<Drawer pins={pins} category={category} {...shared} tool={tool} choose={choose} onClose={()=>{
-      if(location.hash==='#ibcc')window.history.replaceState(null,'','#home');
+    {modal==='icu'&&<Drawer key={category} pins={pins} category={category} {...shared} tool={tool} choose={choose} onClose={()=>{
+      if(ibccRoute())window.history.replaceState(null,'','#home');
       setModal('');
     }}/>}
     {modal==='history'&&<HistoryList entries={history} clear={()=>setHistory([])} restore={restore} onClose={()=>setModal('')}/>}

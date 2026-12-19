@@ -13,11 +13,23 @@
     },
     {
      "kind": "li",
-     "text": "Chú ý xem có sẵn PCR multiplex Verigene hay không."
+     "text": "Chú ý xem có sẵn PCR multiplex Verigene hay không.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#verigene"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Thảo luận về dữ liệu văn hóa cũ:"
+     "text": "Thảo luận về dữ liệu văn hóa cũ:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#approach_to_archival_culture_data_showing_drug-resistant_organisms"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -48,17 +60,24 @@
     },
     {
      "kind": "li",
-     "text": "[4a] Nếu GFR > ~💯 ml/phút/1,73m2 sử dụng CKD-EPI, hãy xem xét ARC.",
+     "text": "[4a] Nếu GFR tính theo CKD-EPI > khoảng 100 ml/phút/1,73 m², cân nhắc khả năng tăng thanh thải qua thận (ARC).",
      "links": [
       [
        "antibiotics",
        "augmented_renal_clearance"
       ]
-     ]
+     ],
+     "compare": "[4a] If GFR >~💯 ml/min/1.73m2 using CKD-EPI, consider ARC. ⚡️"
     },
     {
      "kind": "li",
-     "text": "[4b] Nếu BMI > 30, CKD-EPI sẽ đánh giá thấp mức lọc cầu thận. Tính GFR tuyệt đối được hiệu chỉnh cho trọng lượng cơ thể đã điều chỉnh tại đây: (liên kết mở tab mới)."
+     "text": "[4b] Nếu BMI > 30, CKD-EPI sẽ đánh giá thấp mức lọc cầu thận. Tính GFR tuyệt đối được hiệu chỉnh cho trọng lượng cơ thể đã điều chỉnh tại đây: (liên kết mở tab mới).",
+     "resources": [
+      [
+       "clincalc.com",
+       "https://clincalc.com/kinetics/crcl.aspx"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -126,12 +145,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Gentamicin có thể gây độc thận nhiều hơn amikacin hoặc tobramycin. So với gentamicin, tobramycin có thể làm giảm nguy cơ độc tính trên thận. (27848094, 7294770)"
+     "text": "Gentamicin có thể gây độc thận nhiều hơn amikacin hoặc tobramycin. So với gentamicin, tobramycin có thể làm giảm nguy cơ độc tính trên thận. (27848094, 7294770)",
+     "pmids": [
+      "27848094",
+      "7294770"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian điều trị > 1 tuần (một số nghiên cứu gần đây cho thấy không làm tăng nguy cơ AKI khi tiếp xúc với aminoglycoside trong 1-4 ngày). (38415563)"
+     "text": "Thời gian điều trị > 1 tuần (một số nghiên cứu gần đây cho thấy không làm tăng nguy cơ AKI khi tiếp xúc với aminoglycoside trong 1-4 ngày). (38415563)",
+     "pmids": [
+      "38415563"
+     ]
     },
     {
      "kind": "li",
@@ -330,7 +356,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều này thường được chứng minh là không có lợi trong RCT."
+     "text": "Điều này thường được chứng minh là không có lợi trong RCT.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/double-coverage-vap/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -406,7 +438,10 @@
     },
     {
      "kind": "li",
-     "text": "Các enzyme biến đổi aminoglycoside thường được truyền trên các plasmid có chứa KPC hoặc ESBL, vì vậy nếu ghi nhận tình trạng kháng aminoglycoside, hãy cảnh giác với các kháng thuốc khác. (38391547)"
+     "text": "Các enzyme biến đổi aminoglycoside thường được truyền trên các plasmid có chứa KPC hoặc ESBL, vì vậy nếu ghi nhận tình trạng kháng aminoglycoside, hãy cảnh giác với các kháng thuốc khác. (38391547)",
+     "pmids": [
+      "38391547"
+     ]
     },
     {
      "kind": "s",
@@ -461,7 +496,10 @@
      "kind": "li",
      "depth": 2,
      "text": "Liều dùng thông thường là 5 mg/kg (gentamicin hoặc tobramycin) hoặc 15 mg/kg (amikacin). (30397061)",
-     "compare": "A commonly used dose would be 5 mg/kg (gentamicin or tobramycin) or 15 mg/kg (amikacin). ( 30397061 )"
+     "compare": "A commonly used dose would be 5 mg/kg (gentamicin or tobramycin) or 15 mg/kg (amikacin). ( 30397061 )",
+     "pmids": [
+      "30397061"
+     ]
     },
     {
      "kind": "li",
@@ -476,7 +514,16 @@
      "kind": "li",
      "depth": 1,
      "text": "Tuy nhiên, đây có thể là một chút của một vùng màu xám, vì một số nguồn không đồng ý về hệ số chuyển đổi tối ưu (với phạm vi 2-4!). Ba có vẻ hợp lý nhất. Hướng dẫn IDSA khuyến nghị 20 mg/kg q24 cho sốc nhiễm khuẩn. (38304898)",
-     "compare": "This might be a bit of a grey zone, however, as some sources disagree about the optimal conversion factor (with a range of 2-4!). Three seems most reasonable. 🌊 IDSA guidelines recommend 20 mg/kg q24 for septic shock. ( 38304898 )"
+     "compare": "This might be a bit of a grey zone, however, as some sources disagree about the optimal conversion factor (with a range of 2-4!). Three seems most reasonable. 🌊 IDSA guidelines recommend 20 mg/kg q24 for septic shock. ( 38304898 )",
+     "resources": [
+      [
+       "clincalc.com",
+       "https://clincalc.com/Aminoglycoside/?example"
+      ]
+     ],
+     "pmids": [
+      "38304898"
+     ]
     },
     {
      "kind": "s",
@@ -514,7 +561,10 @@
      "kind": "li",
      "depth": 2,
      "text": "Đỉnh (1 giờ sau khi dùng thuốc) nên là ~ 10-12 mg/L. (37622656)",
-     "compare": "Peak (1 hour after dose) should be ~10-12 mg/L. ( 37622656 )"
+     "compare": "Peak (1 hour after dose) should be ~10-12 mg/L. ( 37622656 )",
+     "pmids": [
+      "37622656"
+     ]
     },
     {
      "kind": "li",
@@ -573,7 +623,13 @@
     },
     {
      "kind": "li",
-     "text": "Béo phì (> 20% trên trọng lượng cơ thể lý tưởng): sử dụng trọng lượng cơ thể điều chỉnh"
+     "text": "Béo phì (> 20% trên trọng lượng cơ thể lý tưởng): sử dụng trọng lượng cơ thể điều chỉnh",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/68/ideal-body-weight-adjusted-body-weight"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -618,7 +674,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hình ở đây để giải thích các cấp trung bình."
+     "text": "Hình ở đây để giải thích các cấp trung bình.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/squirt/antibiograms/#once-daily_aminoglycoside_nomogram"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -657,7 +719,13 @@
     },
     {
      "kind": "li",
-     "text": "Béo phì (> 20% trên trọng lượng cơ thể lý tưởng): sử dụng trọng lượng cơ thể được điều chỉnh"
+     "text": "Béo phì (> 20% trên trọng lượng cơ thể lý tưởng): sử dụng trọng lượng cơ thể được điều chỉnh",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/68/ideal-body-weight-adjusted-body-weight"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -731,7 +799,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Viêm nội tâm mạc: 3-4 mg/L. (26373316, 26320109)",
-     "compare": "Endocarditis: 3-4 mg/L. ( 26373316 , 26320109 )"
+     "compare": "Endocarditis: 3-4 mg/L. ( 26373316 , 26320109 )",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
@@ -861,7 +933,10 @@
     },
     {
      "kind": "li",
-     "text": "Dị ứng Ceftazidime (có thể dị ứng chéo). (25124380) Tuy nhiên, nói chung, aztreonam dường như có xu hướng gây phản ứng dị ứng hoặc tác dụng phụ thấp."
+     "text": "Dị ứng Ceftazidime (có thể dị ứng chéo). (25124380) Tuy nhiên, nói chung, aztreonam dường như có xu hướng gây phản ứng dị ứng hoặc tác dụng phụ thấp.",
+     "pmids": [
+      "25124380"
+     ]
     },
     {
      "kind": "s",
@@ -916,7 +991,13 @@
     {
      "kind": "li",
      "text": "Do hiệu quả tiềm năng của nó đối với các chất gram âm kháng như CRE (Enterobacteriaceae kháng carbapenem), nên tránh sử dụng aztreonam khi có thể sử dụng các kháng sinh khác thay thế. WHO phân loại aztreonam trong nhóm kháng sinh \"dự trữ\".",
-     "compare": "⚠️ Due to its potential efficacy for resistant gram-negatives such as CRE (carbapenem resistant Enterobacteriaceae), aztreonam use should be avoided when other antibiotics could be used instead. The WHO classifies aztreonam in the “reserve” group of antibiotics. ⚡️"
+     "compare": "⚠️ Due to its potential efficacy for resistant gram-negatives such as CRE (carbapenem resistant Enterobacteriaceae), aztreonam use should be avoided when other antibiotics could be used instead. The WHO classifies aztreonam in the “reserve” group of antibiotics. ⚡️",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#2)_de-escalation_of_antibiotics"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -943,7 +1024,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể thất bại ở những loài có beta-lactamase AmpC cảm ứng."
+     "text": "Có thể thất bại ở những loài có beta-lactamase AmpC cảm ứng.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#AmpC_inducible_beta-lactamase"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -956,7 +1043,10 @@
     },
     {
      "kind": "li",
-     "text": "Độ bao phủ gram âm tuyệt vời, an toàn cho bệnh nhân sốc phản vệ với penicillin (nhưng có thể phản ứng chéo với ceftazidime). (25124380)"
+     "text": "Độ bao phủ gram âm tuyệt vời, an toàn cho bệnh nhân sốc phản vệ với penicillin (nhưng có thể phản ứng chéo với ceftazidime). (25124380)",
+     "pmids": [
+      "25124380"
+     ]
     },
     {
      "kind": "li",
@@ -1006,7 +1096,10 @@
     {
      "kind": "li",
      "text": "Béo phì: Xem xét phần trên của liều bình thường (ví dụ: 2 gram q6-8 giờ). (36703246)",
-     "compare": "Obesity : Consider the upper end of the normal dosing (e.g., 2 grams q6-8 hours). ( 36703246 )"
+     "compare": "Obesity : Consider the upper end of the normal dosing (e.g., 2 grams q6-8 hours). ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "s",
@@ -1142,7 +1235,11 @@
     {
      "kind": "li",
      "text": "Ertapenem: Hạ albumin máu (< 2,5 g/dL) có thể làm giảm thời gian bán hủy ertapenem, tương quan với tăng nguy cơ tử vong. Điều này có thể làm cho ertapenem trở thành một tác nhân không tối ưu cho những bệnh nhân ICU bị bệnh nhất. (31369411, 25636928)",
-     "compare": "Ertapenem: Hypoalbuminemia (<2.5 g/dL) may reduce ertapenem half-life, correlating with increased mortality risk. This may make ertapenem a suboptimal agent for the sickest ICU patients. ( 31369411 , 25636928 )"
+     "compare": "Ertapenem: Hypoalbuminemia (<2.5 g/dL) may reduce ertapenem half-life, correlating with increased mortality risk. This may make ertapenem a suboptimal agent for the sickest ICU patients. ( 31369411 , 25636928 )",
+     "pmids": [
+      "31369411",
+      "25636928"
+     ]
     },
     {
      "kind": "s",
@@ -1223,16 +1320,34 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Vi khuẩn ESBL."
+     "text": "Vi khuẩn ESBL.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#extended-spectrum_beta-lactamases_(ESBL)"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "AmpC beta-lactamase có thể điều chỉnh."
+     "text": "AmpC beta-lactamase có thể điều chỉnh.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#AmpC_inducible_beta-lactamase"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Carbapenem đôi khi có thể hữu ích cho những bệnh nhân bị dị ứng thuốc đòi hỏi phải che phủ phổ rộng. Carbapenem (đặc biệt là meropenem) có nguy cơ phản ứng dị ứng cực kỳ thấp. Sử dụng carbapenem có thể an toàn hơn phác đồ đa thuốc (ví dụ vancomycin, aztreonam và metronidazole) và nhanh hơn khi dùng trong sốc nhiễm khuẩn."
+     "text": "Carbapenem đôi khi có thể hữu ích cho những bệnh nhân bị dị ứng thuốc đòi hỏi phải che phủ phổ rộng. Carbapenem (đặc biệt là meropenem) có nguy cơ phản ứng dị ứng cực kỳ thấp. Sử dụng carbapenem có thể an toàn hơn phác đồ đa thuốc (ví dụ vancomycin, aztreonam và metronidazole) và nhanh hơn khi dùng trong sốc nhiễm khuẩn.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/pulmcrit-mythbusting-anaphylaxis-penicillins-isnt-contraindication-meropenem/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1259,7 +1374,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Hạ albumin máu (< 2,5 g/dL) có thể làm giảm thời gian bán hủy của ertapenem, tương quan với tăng nguy cơ tử vong. Điều này có thể làm cho ertapenem trở thành một tác nhân tối ưu cho những bệnh nhân ICU bị bệnh nhất. (31369411, 25636928)",
-     "compare": "⚠️ Hypoalbuminemia (<2.5 g/dL) may reduce the half-life of ertapenem, correlating with an increased risk of mortality. This may make ertapenem a suboptimal agent for the sickest ICU patients . ( 31369411 , 25636928 )"
+     "compare": "⚠️ Hypoalbuminemia (<2.5 g/dL) may reduce the half-life of ertapenem, correlating with an increased risk of mortality. This may make ertapenem a suboptimal agent for the sickest ICU patients . ( 31369411 , 25636928 )",
+     "pmids": [
+      "31369411",
+      "25636928"
+     ]
     },
     {
      "kind": "li",
@@ -1327,7 +1446,13 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Một số kháng carbapenem đang nổi lên trong Enterobacteriaceae (đặc biệt là Klebsiella pneumoniae); điều này rất khác nhau tùy theo địa lý. CRE (Enterobacteriaceae kháng carbapenem) được thảo luận thêm dưới đây:"
+     "text": "Một số kháng carbapenem đang nổi lên trong Enterobacteriaceae (đặc biệt là Klebsiella pneumoniae); điều này rất khác nhau tùy theo địa lý. CRE (Enterobacteriaceae kháng carbapenem) được thảo luận thêm dưới đây:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#CRE_(carbapenem-resistant_Enterobacterales)"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1418,7 +1543,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Béo phì. (23147743)"
+     "text": "Béo phì. (23147743)",
+     "pmids": [
+      "23147743"
+     ]
     },
     {
      "kind": "li",
@@ -1468,16 +1596,27 @@
      "kind": "li",
      "depth": 2,
      "text": "500 mg truyền kéo dài trong 3 giờ, q8hrs. (31342772) Ngoài ra, 500-1000 mg q8hrs truyền trong 30 phút. (LexiDrug)",
-     "compare": "500 mg extended infusion over 3 hours, q8hrs. ( 31342772 ) Alternatively, 500-1000 mg q8hrs infused over 30 minutes. (LexiDrug)"
+     "compare": "500 mg extended infusion over 3 hours, q8hrs. ( 31342772 ) Alternatively, 500-1000 mg q8hrs infused over 30 minutes. (LexiDrug)",
+     "pmids": [
+      "31342772"
+     ]
     },
     {
      "kind": "li",
-     "text": "Béo phì: Dường như không ảnh hưởng đáng kể đến động học, nhưng liều cao cấp có thể được xem xét (lên đến 2 gram IV q8h truyền mở rộng). (36703246)"
+     "text": "Béo phì: Dường như không ảnh hưởng đáng kể đến động học, nhưng liều cao cấp có thể được xem xét (lên đến 2 gram IV q8h truyền mở rộng). (36703246)",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
      "text": "ECMO: (2% liên kết protein; Vd 0,35 L/kg; LogP-0,7) Liều dùng tương tự như các bệnh nhân bị bệnh nặng khác, với một số nghiên cứu cho thấy không có thay đổi về dược động học do ECMO. (29732181, 35326801, 34460303)",
-     "compare": "ECMO : (2% protein binding; Vd 0.35 L/kg; LogP -0.7) Dosing similar to other critically ill patients, with several studies showing no change in pharmacokinetics due to ECMO. ( 29732181 , 35326801 , 34460303 )"
+     "compare": "ECMO : (2% protein binding; Vd 0.35 L/kg; LogP -0.7) Dosing similar to other critically ill patients, with several studies showing no change in pharmacokinetics due to ECMO. ( 29732181 , 35326801 , 34460303 )",
+     "pmids": [
+      "29732181",
+      "35326801",
+      "34460303"
+     ]
     },
     {
      "kind": "s",
@@ -1705,7 +1844,10 @@
     {
      "kind": "li",
      "text": "Dị ứng penicillin không phải là chống chỉ định. Cefazolin có một chuỗi bên độc đáo không gây dị ứng chéo với bất kỳ loại beta-lactam nào khác (trừ ceftezole, không có sẵn ở Hoa Kỳ). (24637693) Nó cũng có thể được sử dụng ở những bệnh nhân có phản ứng quá mẫn với nafcillin. (24637693)",
-     "compare": "Penicillin allergy is not a contraindication . Cefazolin has a unique side chain that isn’t cross-allergic with any other beta-lactam (except for ceftezole, which isn’t available in the United States). ( 24637693 ) It can also be used in patients with hypersensitivity reactions to nafcillin. ( 24637693 )"
+     "compare": "Penicillin allergy is not a contraindication . Cefazolin has a unique side chain that isn’t cross-allergic with any other beta-lactam (except for ceftezole, which isn’t available in the United States). ( 24637693 ) It can also be used in patients with hypersensitivity reactions to nafcillin. ( 24637693 )",
+     "pmids": [
+      "24637693"
+     ]
     },
     {
      "kind": "s",
@@ -1784,7 +1926,13 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nhiễm MSSA (bao gồm cả vãng khuẩn huyết)."
+     "text": "Nhiễm MSSA (bao gồm cả vãng khuẩn huyết).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#nafcillin_vs._cefazolin_for_MSSA"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1793,11 +1941,23 @@
     },
     {
      "kind": "li",
-     "text": "🏆 Cephalosporin thế hệ 1 có nguy cơ thấp gây ra các sinh vật kháng thuốc, vì vậy đây thường là một lựa chọn tốt từ quan điểm quản lý kháng sinh."
+     "text": "🏆 Cephalosporin thế hệ 1 có nguy cơ thấp gây ra các sinh vật kháng thuốc, vì vậy đây thường là một lựa chọn tốt từ quan điểm quản lý kháng sinh.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#2)_de-escalation_of_antibiotics"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Cefazolin so với nafcillin cho MSSA:"
+     "text": "Cefazolin so với nafcillin cho MSSA:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#nafcillin_vs._cefazolin_for_MSSA"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1875,12 +2035,18 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Béo phì. (37310038)"
+     "text": "Béo phì. (37310038)",
+     "pmids": [
+      "37310038"
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nhiễm trùng thần kinh trung ương. (37310038)"
+     "text": "Nhiễm trùng thần kinh trung ương. (37310038)",
+     "pmids": [
+      "37310038"
+     ]
     },
     {
      "kind": "li",
@@ -1895,7 +2061,11 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Viêm nội tâm mạc hoặc nhiễm khuẩn huyết. (26373316, 26320109)"
+     "text": "Viêm nội tâm mạc hoặc nhiễm khuẩn huyết. (26373316, 26320109)",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
@@ -1914,17 +2084,27 @@
     },
     {
      "kind": "li",
-     "text": "IHD: 2 gram sau khi lọc máu. (31342772)"
+     "text": "IHD: 2 gram sau khi lọc máu. (31342772)",
+     "pmids": [
+      "31342772"
+     ]
     },
     {
      "kind": "li",
      "text": "Béo phì bệnh lý: xem xét giới hạn trên của liều tiêu chuẩn trong nhiễm trùng nặng (ví dụ, 2 gram IV q6hr). (36703246)",
-     "compare": "Morbid obesity : consider the upper limit of standard dosing in severe infections (e.g., 2 grams IV q6hr). ( 36703246 )"
+     "compare": "Morbid obesity : consider the upper limit of standard dosing in severe infections (e.g., 2 grams IV q6hr). ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
      "text": "ECMO: (80% protein ràng buộc; Vd 0,2 L/kg; LogP-0,6) Liều chuẩn có thể là đủ, nhưng dữ liệu có sẵn còn ít. (31610538, 35326801)",
-     "compare": "ECMO : (80% protein binding; Vd 0.2 L/kg; LogP -0.6) Standard dosing is probably adequate, but available data is sparse. ( 31610538 , 35326801 )"
+     "compare": "ECMO : (80% protein binding; Vd 0.2 L/kg; LogP -0.6) Standard dosing is probably adequate, but available data is sparse. ( 31610538 , 35326801 )",
+     "pmids": [
+      "31610538",
+      "35326801"
+     ]
     },
     {
      "kind": "s",
@@ -1967,7 +2147,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Liên kết protein cao vừa phải ở mức ~ 80%. Tuy nhiên, điều chỉnh liều là không cần thiết cho bệnh nhân bị giảm albumin máu. (40051558)",
-     "compare": "Protein binding is moderately high at ~80%. However, dose adjustment is not needed for patients with hypoalbuminemia. ( 40051558 )"
+     "compare": "Protein binding is moderately high at ~80%. However, dose adjustment is not needed for patients with hypoalbuminemia. ( 40051558 )",
+     "pmids": [
+      "40051558"
+     ]
     },
     {
      "kind": "li",
@@ -1987,7 +2170,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Trong lịch sử, đã có những lo ngại liên quan đến thâm nhập CNS. Tuy nhiên, cefazolin có thể có đủ thâm nhập vào hệ thần kinh trung ương. (37310038)"
+     "text": "Trong lịch sử, đã có những lo ngại liên quan đến thâm nhập CNS. Tuy nhiên, cefazolin có thể có đủ thâm nhập vào hệ thần kinh trung ương. (37310038)",
+     "pmids": [
+      "37310038"
+     ]
     },
     {
      "kind": "li",
@@ -2110,7 +2296,10 @@
     },
     {
      "kind": "li",
-     "text": "Cephalexin là beta-lactam có sinh khả dụng đường uống cao nhất (90-100%). (30908107)"
+     "text": "Cephalexin là beta-lactam có sinh khả dụng đường uống cao nhất (90-100%). (30908107)",
+     "pmids": [
+      "30908107"
+     ]
     },
     {
      "kind": "li",
@@ -2239,7 +2428,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều tối đa 1 gram PO q6hr - xem xét trong liệu pháp bước xuống trong nhiễm khuẩn huyết gram âm."
+     "text": "Liều tối đa 1 gram PO q6hr - xem xét trong liệu pháp bước xuống trong nhiễm khuẩn huyết gram âm.",
+     "resources": [
+      [
+       "errxpodcast.com",
+       "https://errxpodcast.com/bacteremia-cephalexin/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2259,7 +2454,10 @@
     {
      "kind": "li",
      "text": "Béo phì: Xem xét kết thúc trên của liều tiêu chuẩn (ví dụ, 500-1000 mg PO q6hr). (36703246)",
-     "compare": "Obesity : Consider the upper end of standard dosing (e.g., 500-1000 mg PO q6hr). ( 36703246 )"
+     "compare": "Obesity : Consider the upper end of standard dosing (e.g., 500-1000 mg PO q6hr). ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "s",
@@ -2446,7 +2644,11 @@
     {
      "kind": "li",
      "text": "Hạ albumin máu: Ceftriaxone liên kết với protein ~ 90%, do đó, hạ albumin máu sẽ làm giảm thời gian bán hủy và tăng bài tiết qua thận, có khả năng gây mất khả năng thu nhận mục tiêu. Nếu nồng độ albumin < 2,5 mg/dL, có thể cần 2 gram q12-q24. (25808018, 38411988)",
-     "compare": "Hypoalbuminemia : Ceftriaxone is ~90% protein-bound, so hypoalbuminemia will decrease its half-life and increase renal excretion, potentially causing loss of target acquisition. If albumin levels are <2.5 mg/dL, 2 grams q12-q24 may be required. ( 25808018 , 38411988 )"
+     "compare": "Hypoalbuminemia : Ceftriaxone is ~90% protein-bound, so hypoalbuminemia will decrease its half-life and increase renal excretion, potentially causing loss of target acquisition. If albumin levels are <2.5 mg/dL, 2 grams q12-q24 may be required. ( 25808018 , 38411988 )",
+     "pmids": [
+      "25808018",
+      "38411988"
+     ]
     },
     {
      "kind": "s",
@@ -2465,12 +2667,21 @@
        "ams",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ams/#Staph:_MSSA"
+      ]
      ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Staph. saprophyticus (mặc dù giảm hoạt động). (31608743)"
+     "text": "Staph. saprophyticus (mặc dù giảm hoạt động). (31608743)",
+     "pmids": [
+      "31608743"
+     ]
     },
     {
      "kind": "li",
@@ -2508,7 +2719,13 @@
      "kind": "li",
      "depth": 1,
      "text": "Nên tránh ở những loài có thể có AmpC beta-lactamase cảm ứng.",
-     "compare": "Should be avoided in species that may have inducible AmpC beta-lactamases. 📖"
+     "compare": "Should be avoided in species that may have inducible AmpC beta-lactamases. 📖",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#AmpC_inducible_beta-lactamase"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2550,7 +2767,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Nhiễm trùng nặng (ví dụ, viêm nội tâm mạc hoặc nhiễm khuẩn huyết). (26373316, 26320109)"
+     "text": "[1] Nhiễm trùng nặng (ví dụ, viêm nội tâm mạc hoặc nhiễm khuẩn huyết). (26373316, 26320109)",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
@@ -2561,7 +2782,10 @@
      "kind": "li",
      "depth": 1,
      "text": "[3] Bệnh nhân có nguy cơ kháng thuốc (liều cao hơn có thể vượt qua kháng beta-lactam trung gian). (27960205)",
-     "compare": "[3] Patients at risk of drug-resistant organisms (higher dosing may overcome intermediate beta-lactam resistance). ( 27960205 )"
+     "compare": "[3] Patients at risk of drug-resistant organisms (higher dosing may overcome intermediate beta-lactam resistance). ( 27960205 )",
+     "pmids": [
+      "27960205"
+     ]
     },
     {
      "kind": "li",
@@ -2572,6 +2796,15 @@
        "ams",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ams/#Staph:_MSSA"
+      ]
+     ],
+     "pmids": [
+      "32521547"
      ]
     },
     {
@@ -2608,7 +2841,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sử dụng hiệp đồng cho viêm nội tâm mạc với phế cầu kháng cephalosporin hoặc enterococcus. (26373316, 26320109)"
+     "text": "Sử dụng hiệp đồng cho viêm nội tâm mạc với phế cầu kháng cephalosporin hoặc enterococcus. (26373316, 26320109)",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
@@ -2626,22 +2863,35 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thông thường, ceftriaxone được thận làm sạch ~ 50%. Do đó, ARC làm tăng độ thanh thải ceftriaxone và làm tăng nguy cơ nồng độ không đủ. (30602511)"
+     "text": "Thông thường, ceftriaxone được thận làm sạch ~ 50%. Do đó, ARC làm tăng độ thanh thải ceftriaxone và làm tăng nguy cơ nồng độ không đủ. (30602511)",
+     "pmids": [
+      "30602511"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Đối với mầm bệnh có MIC ≧ 0,5 mg/ml, có thể cần liều 2 gram q12 trong ARC. (35575578) Điểm mấu chốt là ceftriaxone thực hiện tốt trong việc tăng cường thanh thải thận. Với liều tăng cường, nó sẽ đạt được dược động học mục tiêu.",
-     "compare": "For pathogens with MIC ≧0.5 mg/ml, a dose of 2 grams q12 may be required in ARC. ( 35575578 ) The bottom line is that ceftriaxone performs OK in augmented renal clearance. With an augmented dose, it should achieve target pharmacokinetics."
+     "compare": "For pathogens with MIC ≧0.5 mg/ml, a dose of 2 grams q12 may be required in ARC. ( 35575578 ) The bottom line is that ceftriaxone performs OK in augmented renal clearance. With an augmented dose, it should achieve target pharmacokinetics.",
+     "pmids": [
+      "35575578"
+     ]
     },
     {
      "kind": "li",
-     "text": "Béo phì: Ít nhất 2 gram IV hàng ngày, nhưng liều cao hơn có thể được xem xét với béo phì nghiêm trọng (2 gram IV q12h). (36703246)"
+     "text": "Béo phì: Ít nhất 2 gram IV hàng ngày, nhưng liều cao hơn có thể được xem xét với béo phì nghiêm trọng (2 gram IV q12h). (36703246)",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
      "text": "ECMO: (90% protein liên kết; Vd 0,2 L/kg; LogP -1.7) Liều chuẩn dường như đạt được mục tiêu điều trị. (35253107; 29732181)",
-     "compare": "ECMO : (90% protein binding; Vd 0.2 L/kg; LogP -1.7) Standard dosing appears to achieve therapeutic targets. ( 35253107 ; 29732181 )"
+     "compare": "ECMO : (90% protein binding; Vd 0.2 L/kg; LogP -1.7) Standard dosing appears to achieve therapeutic targets. ( 35253107 ; 29732181 )",
+     "pmids": [
+      "35253107",
+      "29732181"
+     ]
     },
     {
      "kind": "s",
@@ -2792,7 +3042,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Co giật. (12627936)"
+     "text": "Co giật. (12627936)",
+     "pmids": [
+      "12627936"
+     ]
     },
     {
      "kind": "li",
@@ -2842,7 +3095,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thiếu hoạt động chống Staph. saprophyticus. (31608743)"
+     "text": "Thiếu hoạt động chống Staph. saprophyticus. (31608743)",
+     "pmids": [
+      "31608743"
+     ]
     },
     {
      "kind": "li",
@@ -2861,7 +3117,13 @@
      "kind": "li",
      "depth": 1,
      "text": "Nên tránh ở những loài có thể có AmpC beta-lactamase cảm ứng.",
-     "compare": "Should be avoided in species that may have inducible AmpC beta-lactamases. 📖"
+     "compare": "Should be avoided in species that may have inducible AmpC beta-lactamases. 📖",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#AmpC_inducible_beta-lactamase"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2869,7 +3131,13 @@
     },
     {
      "kind": "li",
-     "text": "Cefepime thể hiện hoạt động tốt hơn chống lại vi khuẩn Gram âm, bao gồm các loài có beta-lactamase AmpC cảm ứng."
+     "text": "Cefepime thể hiện hoạt động tốt hơn chống lại vi khuẩn Gram âm, bao gồm các loài có beta-lactamase AmpC cảm ứng.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#AmpC_inducible_beta-lactamase"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2877,11 +3145,20 @@
     },
     {
      "kind": "li",
-     "text": "Các hồ sơ an toàn của cefepime và ceftazidime là tương tự nhau. (17158033)"
+     "text": "Các hồ sơ an toàn của cefepime và ceftazidime là tương tự nhau. (17158033)",
+     "pmids": [
+      "17158033"
+     ]
     },
     {
      "kind": "li",
-     "text": "Ceftazidime dường như có xu hướng đặc biệt mạnh mẽ để lựa chọn các mầm bệnh kháng thuốc (ví dụ, MRSA, Pseudomonas đa kháng thuốc, ESBL klebsiella/enterobacter/E. coli). Vì lý do này, một số bệnh viện đã loại bỏ hoàn toàn ceftazidime khỏi công thức."
+     "text": "Ceftazidime dường như có xu hướng đặc biệt mạnh mẽ để lựa chọn các mầm bệnh kháng thuốc (ví dụ, MRSA, Pseudomonas đa kháng thuốc, ESBL klebsiella/enterobacter/E. coli). Vì lý do này, một số bệnh viện đã loại bỏ hoàn toàn ceftazidime khỏi công thức.",
+     "resources": [
+      [
+       "hosp.uky.edu",
+       "https://www.hosp.uky.edu/pharmacy/formulary/formtools/cephalosporins.htm"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2901,7 +3178,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "2 gram cho nhiễm trùng nặng, viêm màng não, hoặc béo phì. (22249886)"
+     "text": "2 gram cho nhiễm trùng nặng, viêm màng não, hoặc béo phì. (22249886)",
+     "pmids": [
+      "22249886"
+     ]
     },
     {
      "kind": "li",
@@ -2920,7 +3200,10 @@
     },
     {
      "kind": "li",
-     "text": "ECMO: (15% protein liên kết; Vd 0,3 L/kg; LogP -1,6). Dược động học không bị ảnh hưởng bởi ECMO. (35326801)"
+     "text": "ECMO: (15% protein liên kết; Vd 0,3 L/kg; LogP -1,6). Dược động học không bị ảnh hưởng bởi ECMO. (35326801)",
+     "pmids": [
+      "35326801"
+     ]
     },
     {
      "kind": "s",
@@ -3056,7 +3339,10 @@
     },
     {
      "kind": "li",
-     "text": "Độc tính trên hệ thần kinh trung ương: Co giật (bao gồm động kinh không co giật); mê sảng (thường kèm theo giật cơ). (12627936)"
+     "text": "Độc tính trên hệ thần kinh trung ương: Co giật (bao gồm động kinh không co giật); mê sảng (thường kèm theo giật cơ). (12627936)",
+     "pmids": [
+      "12627936"
+     ]
     },
     {
      "kind": "li",
@@ -3153,7 +3439,11 @@
     },
     {
      "kind": "li",
-     "text": "Gây ra nhiều C. difficile hơn piperacillin-tazobactam. (24140078, 14963072)"
+     "text": "Gây ra nhiều C. difficile hơn piperacillin-tazobactam. (24140078, 14963072)",
+     "pmids": [
+      "24140078",
+      "14963072"
+     ]
     },
     {
      "kind": "s",
@@ -3227,7 +3517,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Độ che phủ tuyệt vời của enterobacteriaceae (bao gồm các loài có beta-lactamase cảm ứng AmpC)."
+     "text": "Độ che phủ tuyệt vời của enterobacteriaceae (bao gồm các loài có beta-lactamase cảm ứng AmpC).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#AmpC_inducible_beta-lactamase"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3301,7 +3597,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[3] Béo phì. (22249886)"
+     "text": "[3] Béo phì. (22249886)",
+     "pmids": [
+      "22249886"
+     ]
     },
     {
      "kind": "li",
@@ -3311,12 +3610,21 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[5] Có thể: vi khuẩn có AmpC beta-lactamase cảm ứng."
+     "text": "[5] Có thể: vi khuẩn có AmpC beta-lactamase cảm ứng.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#AmpC_inducible_beta-lactamase"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "[6] Tăng thanh thải qua thận. Kéo dài truyền dịch trong 3 giờ có thể cải thiện hiệu quả trong việc tăng độ thanh thải thận. (36896122)"
+     "text": "[6] Tăng thanh thải qua thận. Kéo dài truyền dịch trong 3 giờ có thể cải thiện hiệu quả trong việc tăng độ thanh thải thận. (36896122)",
+     "pmids": [
+      "36896122"
+     ]
     },
     {
      "kind": "li",
@@ -3346,17 +3654,26 @@
      "kind": "li",
      "depth": 1,
      "text": "Tốc độ dòng chảy 0-1 L/giờ: 1 gram q8hr (3g/d). (31342772)",
-     "compare": "0-1 L/hr effluent flow rate: 1 gram q8hr (=3g/d). ( 31342772 )"
+     "compare": "0-1 L/hr effluent flow rate: 1 gram q8hr (=3g/d). ( 31342772 )",
+     "pmids": [
+      "31342772"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "> 1,5 L/giờ lưu lượng nước thải: 1 gram q6hr (=4g/d) hoặc 2 gram q8hr (= 6g/d). (31342772)",
-     "compare": ">1.5 L/hr effluent flow rate: 1 gram q6hr (=4g/d) or 2 grams q8hr (=6g/d). ( 31342772 )"
+     "compare": ">1.5 L/hr effluent flow rate: 1 gram q6hr (=4g/d) or 2 grams q8hr (=6g/d). ( 31342772 )",
+     "pmids": [
+      "31342772"
+     ]
     },
     {
      "kind": "li",
-     "text": "Béo phì: Lên đến 2 gram IV q8hr truyền mở rộng. (36703246)"
+     "text": "Béo phì: Lên đến 2 gram IV q8hr truyền mở rộng. (36703246)",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
@@ -3485,7 +3802,10 @@
     },
     {
      "kind": "li",
-     "text": "Giảm bạch cầu trung tính (có vấn đề hơn với các khóa học dài hơn). (28702467)"
+     "text": "Giảm bạch cầu trung tính (có vấn đề hơn với các khóa học dài hơn). (28702467)",
+     "pmids": [
+      "28702467"
+     ]
     },
     {
      "kind": "li",
@@ -3588,12 +3908,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ít bằng chứng, nhưng loạt ca cho thấy khả năng chữa khỏi bệnh nhân kháng vancomycin hoặc daptomycin. (28702467)"
+     "text": "Ít bằng chứng, nhưng loạt ca cho thấy khả năng chữa khỏi bệnh nhân kháng vancomycin hoặc daptomycin. (28702467)",
+     "pmids": [
+      "28702467"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một sự kết hợp của ceftaroline cộng với daptomycin có thể cứu vãn vãng khuẩn huyết MRSA kháng thuốc cao. (28702467)"
+     "text": "Một sự kết hợp của ceftaroline cộng với daptomycin có thể cứu vãn vãng khuẩn huyết MRSA kháng thuốc cao. (28702467)",
+     "pmids": [
+      "28702467"
+     ]
     },
     {
      "kind": "li",
@@ -3629,7 +3955,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Chỉ định cho 600 mg IV q8hr: (28702467, 27520326)",
-     "compare": "Indications for 600 mg IV q8hr: ( 28702467 , 27520326 )"
+     "compare": "Indications for 600 mg IV q8hr: ( 28702467 , 27520326 )",
+     "pmids": [
+      "28702467",
+      "27520326"
+     ]
     },
     {
      "kind": "li",
@@ -3665,7 +3995,10 @@
     {
      "kind": "li",
      "text": "Béo phì: Nói chung không điều chỉnh liều (600 q12h đạt mục tiêu cho MIC ≦ 1 mg/L). (36703246)",
-     "compare": "Obesity : Generally no dose adjustment (600 q12h achieves target for MIC ≦1 mg/L). ( 36703246 )"
+     "compare": "Obesity : Generally no dose adjustment (600 q12h achieves target for MIC ≦1 mg/L). ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
@@ -3921,7 +4254,10 @@
     {
      "kind": "li",
      "text": "Béo phì: sử dụng liều cao cấp của liều thông thường (ví dụ, 900 mg IV q8hr). (36703246)",
-     "compare": "Obesity: use the high end of usual dosing (e.g., 900 mg IV q8hr). ( 36703246 )"
+     "compare": "Obesity: use the high end of usual dosing (e.g., 900 mg IV q8hr). ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "s",
@@ -4251,7 +4587,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Bạch cầu ái toan BAL có sự thay đổi cao (hầu hết bệnh nhân đều giảm xuống dưới ngưỡng 25%). Một bộ tiêu chí gợi ý sử dụng > 5% bạch cầu ái toan BAL làm tiêu chuẩn chẩn đoán DIEP. (thuật toán Lyon, 36447615) Tuy nhiên, số lượng bạch cầu ái toan BAL thấp hơn ít đặc hiệu hơn đối với viêm phổi tăng bạch cầu ái toan. Điều này có thể chứng minh rằng BAL không phải là một xét nghiệm tốt cho DIEP. Mặc dù DIEP có thể giống với AEP ở một số bệnh nhân, nhưng những bệnh nhân khác có thể có kiểu hình COP nhiều hơn mà không có tăng bạch cầu ái toan độ cao."
+     "text": "Bạch cầu ái toan BAL có sự thay đổi cao (hầu hết bệnh nhân đều giảm xuống dưới ngưỡng 25%). Một bộ tiêu chí gợi ý sử dụng > 5% bạch cầu ái toan BAL làm tiêu chuẩn chẩn đoán DIEP. (thuật toán Lyon, 36447615) Tuy nhiên, số lượng bạch cầu ái toan BAL thấp hơn ít đặc hiệu hơn đối với viêm phổi tăng bạch cầu ái toan. Điều này có thể chứng minh rằng BAL không phải là một xét nghiệm tốt cho DIEP. Mặc dù DIEP có thể giống với AEP ở một số bệnh nhân, nhưng những bệnh nhân khác có thể có kiểu hình COP nhiều hơn mà không có tăng bạch cầu ái toan độ cao.",
+     "pmids": [
+      "36447615"
+     ]
     },
     {
      "kind": "li",
@@ -4271,7 +4610,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Việc rút Daptomycin đơn thuần thường dẫn đến sự cải thiện nhanh chóng hợp lý (~ 50% cải thiện trong vòng 2 ngày và ~ 85% trong bốn ngày). (39028390)"
+     "text": "Việc rút Daptomycin đơn thuần thường dẫn đến sự cải thiện nhanh chóng hợp lý (~ 50% cải thiện trong vòng 2 ngày và ~ 85% trong bốn ngày). (39028390)",
+     "pmids": [
+      "39028390"
+     ]
     },
     {
      "kind": "li",
@@ -4325,7 +4667,10 @@
     },
     {
      "kind": "li",
-     "text": "Khi nghi ngờ, liều cao. Daptomycin liều cao hơn có thể làm giảm khả năng kháng thuốc mới điều trị, thường được dung nạp tốt và không liên quan đến độc tính quá mức. (Hướng dẫn viêm nội tâm mạc IDSA 2015; 26373316)"
+     "text": "Khi nghi ngờ, liều cao. Daptomycin liều cao hơn có thể làm giảm khả năng kháng thuốc mới điều trị, thường được dung nạp tốt và không liên quan đến độc tính quá mức. (Hướng dẫn viêm nội tâm mạc IDSA 2015; 26373316)",
+     "pmids": [
+      "26373316"
+     ]
     },
     {
      "kind": "s",
@@ -4424,13 +4769,21 @@
      "kind": "li",
      "depth": 1,
      "text": "10 mg/kg IV hàng ngày: Viêm nội tâm mạc do tụ cầu. (26373316, 26320109)",
-     "compare": "10 mg/kg IV daily: Staphylococcal endocarditis . ( 26373316 , 26320109 )"
+     "compare": "10 mg/kg IV daily: Staphylococcal endocarditis . ( 26373316 , 26320109 )",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "10-12 mg/kg IV hàng ngày: Viêm nội tâm mạc do Enterococcal. (26373316, 26320109)",
-     "compare": "10-12 mg/kg IV daily: Enterococcal endocarditis. ( 26373316 , 26320109 )"
+     "compare": "10-12 mg/kg IV daily: Enterococcal endocarditis. ( 26373316 , 26320109 )",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
@@ -4464,17 +4817,32 @@
      "kind": "li",
      "depth": 1,
      "text": "1-2 L/giờ nước thải: 6-8 mg/kg q24. (31342772)",
-     "compare": "1-2 L/hr effluent: 6-8 mg/kg q24. ( 31342772 )"
+     "compare": "1-2 L/hr effluent: 6-8 mg/kg q24. ( 31342772 )",
+     "pmids": [
+      "31342772"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "3 + L/hr nước thải: 8 mg/kg q24 (31342772) hoặc chỉ là liều thông thường. (Paw & Shulman 2025)",
-     "compare": "3+ L/hr effluent: 8 mg/kg q24 ( 31342772 ) or just the usual dose . (Paw & Shulman 2025)"
+     "compare": "3+ L/hr effluent: 8 mg/kg q24 ( 31342772 ) or just the usual dose . (Paw & Shulman 2025)",
+     "pmids": [
+      "31342772"
+     ]
     },
     {
      "kind": "li",
-     "text": "Béo phì: Sử dụng trọng lượng cơ thể điều chỉnh. (36703246, Erstad 2022)"
+     "text": "Béo phì: Sử dụng trọng lượng cơ thể điều chỉnh. (36703246, Erstad 2022)",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/68/ideal-body-weight-adjusted-body-weight"
+      ]
+     ],
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "s",
@@ -4668,11 +5036,15 @@
     },
     {
      "kind": "li",
-     "text": "Tiêu chảy do C. difficile. Nguy cơ nhiễm C. difficile có thể cao nhất với ciprofloxacin (OR 7), trung gian với moxifloxacin (OR 5) và thấp nhất với levofloxacin (OR 2,5). (37622034) Điều này có thể liên quan đến lượng kháng sinh được giải phóng vào đại tràng (xem thảo luận dược động học dưới đây)."
+     "text": "Tiêu chảy do C. difficile. Nguy cơ nhiễm C. difficile có thể cao nhất với ciprofloxacin (OR 7), trung gian với moxifloxacin (OR 5) và thấp nhất với levofloxacin (OR 2,5). (37622034) Điều này có thể liên quan đến lượng kháng sinh được giải phóng vào đại tràng (xem thảo luận dược động học dưới đây).",
+     "pmids": [
+      "37622034"
+     ]
     },
     {
      "kind": "li",
-     "text": "Hạ đường huyết hoặc tăng đường huyết (moxifloxacin > ciprofloxacin > levofloxacin)."
+     "text": "Hạ đường huyết hoặc tăng đường huyết (moxifloxacin > ciprofloxacin > levofloxacin).",
+     "compare": "Hypoglycemia or hyperglycemia (moxifloxacin > ciprofloxacin > levofloxacin)."
     },
     {
      "kind": "li",
@@ -4777,7 +5149,13 @@
     {
      "kind": "s",
      "text": "Lý do nên tránh fluoroquinolone nếu có thể",
-     "compare": "🛑 Fluoroquinolones should be avoided if possible , for the following reasons: 🌊"
+     "compare": "🛑 Fluoroquinolones should be avoided if possible , for the following reasons: 🌊",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/fluoroquinolone-critical-illness/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -4797,7 +5175,13 @@
     },
     {
      "kind": "li",
-     "text": "[5] Fluoroquinolones gần đây đã được liên quan đến việc gây ra các bất thường thần kinh dai dẳng, có thể đặc biệt có vấn đề ở những bệnh nhân đặt nội khí quản (những người không thể báo cáo tác dụng phụ thần kinh). Fluoroquinolones cũng có thể gây ra các vấn đề về mô liên kết liên quan đến bệnh lý gân và phình động mạch chủ. Do đó, FDA đã khuyến cáo tránh sử dụng fluoroquinolones khi có thể trong một cảnh báo hộp đen."
+     "text": "[5] Fluoroquinolones gần đây đã được liên quan đến việc gây ra các bất thường thần kinh dai dẳng, có thể đặc biệt có vấn đề ở những bệnh nhân đặt nội khí quản (những người không thể báo cáo tác dụng phụ thần kinh). Fluoroquinolones cũng có thể gây ra các vấn đề về mô liên kết liên quan đến bệnh lý gân và phình động mạch chủ. Do đó, FDA đã khuyến cáo tránh sử dụng fluoroquinolones khi có thể trong một cảnh báo hộp đen.",
+     "resources": [
+      [
+       "black box warning",
+       "https://www.fda.gov/Drugs/DrugSafety/ucm511530.htm"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -4806,12 +5190,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khái niệm về sự bao phủ kép cho Pseudomonas thường không được hỗ trợ bởi bằng chứng."
+     "text": "Khái niệm về sự bao phủ kép cho Pseudomonas thường không được hỗ trợ bởi bằng chứng.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/double-coverage-vap/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu bạn định che đậy gấp đôi cho Pseudomonas, loại kháng sinh duy nhất bổ sung đáng kể vào beta-lactam là aminoglycoside."
+     "text": "Nếu bạn định che đậy gấp đôi cho Pseudomonas, loại kháng sinh duy nhất bổ sung đáng kể vào beta-lactam là aminoglycoside.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/double-coverage-of-gram-negatives-with-a-fluoroquinolone/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -4824,12 +5220,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Liệu pháp bước xuống cho các loài vi khuẩn với AmpC beta-lactamase cảm ứng, nếu không có các lựa chọn khác (ví dụ: kháng trimethoprim/sulfamethoxazole)."
+     "text": "[1] Liệu pháp bước xuống cho các loài vi khuẩn với AmpC beta-lactamase cảm ứng, nếu không có các lựa chọn khác (ví dụ: kháng trimethoprim/sulfamethoxazole).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#AmpC_inducible_beta-lactamase"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Liệu pháp bước xuống cho các loài ESBL, nếu không có lựa chọn nào khác (ví dụ: kháng trimethoprim/sulfamethoxazole)."
+     "text": "[2] Liệu pháp bước xuống cho các loài ESBL, nếu không có lựa chọn nào khác (ví dụ: kháng trimethoprim/sulfamethoxazole).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#extended-spectrum_beta-lactamases_(ESBL)"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -4928,7 +5336,11 @@
     {
      "kind": "li",
      "text": "ECMO (30% liên kết protein; Vd 2,5 L/kg; LogP 2.3). Nồng độ Fluoroquinolone thường vẫn điều trị với liều lượng tiêu chuẩn. (29732181, 35326801)",
-     "compare": "ECMO (30% protein binding; Vd 2.5 L/kg; LogP 2.3). Fluoroquinolone concentrations generally remain therapeutic with standard dosing. ( 29732181 , 35326801 )"
+     "compare": "ECMO (30% protein binding; Vd 2.5 L/kg; LogP 2.3). Fluoroquinolone concentrations generally remain therapeutic with standard dosing. ( 29732181 , 35326801 )",
+     "pmids": [
+      "29732181",
+      "35326801"
+     ]
     },
     {
      "kind": "s",
@@ -4972,7 +5384,11 @@
     {
      "kind": "li",
      "text": "ECMO (30% protein liên kết; Vd 1,1 L/kg; LogP 2.1). Nồng độ Fluoroquinolone thường vẫn điều trị với liều lượng tiêu chuẩn. (29732181, 35326801)",
-     "compare": "ECMO (30% protein binding; Vd 1.1 L/kg; LogP 2.1). Fluoroquinolone concentrations generally remain therapeutic with standard dosing. ( 29732181 , 35326801 )"
+     "compare": "ECMO (30% protein binding; Vd 1.1 L/kg; LogP 2.1). Fluoroquinolone concentrations generally remain therapeutic with standard dosing. ( 29732181 , 35326801 )",
+     "pmids": [
+      "29732181",
+      "35326801"
+     ]
     },
     {
      "kind": "s",
@@ -5023,7 +5439,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đặc tính chung của fluoroquinolones: Khả năng xâm nhập kháng sinh nội bào tốt. Tập trung ở mô tuyến tiền liệt, thận, mật, phổi và bạch cầu trung tính. Dịch tiết phế quản có nồng độ bằng hoặc lớn hơn huyết thanh. Thường xuyên thâm nhập thần kinh trung ương. Đạt được nồng độ huyết thanh duy trì. (37463564)"
+     "text": "Đặc tính chung của fluoroquinolones: Khả năng xâm nhập kháng sinh nội bào tốt. Tập trung ở mô tuyến tiền liệt, thận, mật, phổi và bạch cầu trung tính. Dịch tiết phế quản có nồng độ bằng hoặc lớn hơn huyết thanh. Thường xuyên thâm nhập thần kinh trung ương. Đạt được nồng độ huyết thanh duy trì. (37463564)",
+     "pmids": [
+      "37463564"
+     ]
     },
     {
      "kind": "li",
@@ -5132,7 +5551,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lưu ý: Những lo ngại rằng azithromycin có thể kéo dài khoảng QT và gây loạn nhịp tim về cơ bản là sai (thảo luận ở đây và ở đây)."
+     "text": "Lưu ý: Những lo ngại rằng azithromycin có thể kéo dài khoảng QT và gây loạn nhịp tim về cơ bản là sai (thảo luận ở đây và ở đây).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/myth-busting-azithromycin-does-not-cause-torsade-de-pointes-or-increase-mortality/"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/brief-rant-still-no-evidence-that-azithromycin-increases-mortality/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -5215,13 +5644,19 @@
      "kind": "li",
      "depth": 3,
      "text": "Một liều erythromycin 250 mg duy nhất ức chế hoạt động CYP3A4 ~ 60%. (25139487)",
-     "compare": "A single 250 mg dose of erythromycin inhibits CYP3A4 activity by ~60%. ( 25139487 )"
+     "compare": "A single 250 mg dose of erythromycin inhibits CYP3A4 activity by ~60%. ( 25139487 )",
+     "pmids": [
+      "25139487"
+     ]
     },
     {
      "kind": "li",
      "depth": 3,
      "text": "Erythromycin 800 mg uống hàng ngày trong 4 ngày ức chế CYP3A4 > 90%. (17585116)",
-     "compare": "Oral erythromycin 800 mg daily for 4 days suppresses CYP3A4 by >90%. ( 17585116 )"
+     "compare": "Oral erythromycin 800 mg daily for 4 days suppresses CYP3A4 by >90%. ( 17585116 )",
+     "pmids": [
+      "17585116"
+     ]
     },
     {
      "kind": "li",
@@ -5446,7 +5881,11 @@
     {
      "kind": "li",
      "text": "Liều trước khi nội soi đường tiêu hóa: 250 mg truyền trong 5-30 phút, sau đó là nội soi 20-90 phút sau đó. (33929377, 26083537)",
-     "compare": "Dose before gastrointestinal endoscopy : 250 mg infused over 5-30 minutes , followed by endoscopy 20-90 minutes later. ( 33929377 , 26083537 )"
+     "compare": "Dose before gastrointestinal endoscopy : 250 mg infused over 5-30 minutes , followed by endoscopy 20-90 minutes later. ( 33929377 , 26083537 )",
+     "pmids": [
+      "33929377",
+      "26083537"
+     ]
     },
     {
      "kind": "li",
@@ -5456,7 +5895,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều thông thường là 250 mg IV ba lần mỗi ngày. Truyền dần dần trong ~ 20 phút có thể làm giảm kết quả bất lợi. (30294835, 34816707)",
-     "compare": "The usual dose is 250 mg IV three times daily . Gradual infusion over ~20 minutes may reduce adverse outcomes. ( 30294835 , 34816707 )"
+     "compare": "The usual dose is 250 mg IV three times daily . Gradual infusion over ~20 minutes may reduce adverse outcomes. ( 30294835 , 34816707 )",
+     "pmids": [
+      "30294835",
+      "34816707"
+     ]
     },
     {
      "kind": "li",
@@ -5786,7 +6229,10 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh não do Metronidazole có thể bao gồm co giật, bệnh thần kinh ngoại biên hoặc viêm màng não vô trùng (đặc biệt là khi sử dụng kéo dài). (27504340) Thảo luận thêm tại đây:"
+     "text": "Bệnh não do Metronidazole có thể bao gồm co giật, bệnh thần kinh ngoại biên hoặc viêm màng não vô trùng (đặc biệt là khi sử dụng kéo dài). (27504340) Thảo luận thêm tại đây:",
+     "pmids": [
+      "27504340"
+     ]
     },
     {
      "kind": "li",
@@ -5894,7 +6340,17 @@
     {
      "kind": "li",
      "text": "Liều giảm: 500 mg IV/PO q12 được hỗ trợ bởi bằng chứng là tương đương trong hầu hết các trường hợp (không bao gồm nhiễm trùng CNS hoặc C. difficile). (29796265, Jizba 2023, 33965559)",
-     "compare": "Reduced dose : 500 mg IV/PO q12 is supported by evidence as being equivalent in most cases ( excluding CNS or C. difficile infections). ( 29796265 , Jizba 2023 , 33965559 )"
+     "compare": "Reduced dose : 500 mg IV/PO q12 is supported by evidence as being equivalent in most cases ( excluding CNS or C. difficile infections). ( 29796265 , Jizba 2023 , 33965559 )",
+     "pmids": [
+      "29796265",
+      "33965559"
+     ],
+     "resources": [
+      [
+       "Jizba 2023",
+       "https://www.tandfonline.com/doi/abs/10.1080/08998280.2023.2282144?src=exp-la"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -5907,7 +6363,10 @@
     {
      "kind": "li",
      "text": "Béo phì: 500 mg IV/PO q8hr (liều này có thể cao hơn mức cần thiết cho bệnh nhân không béo phì). (36703246)",
-     "compare": "Obesity : 500 mg IV/PO q8hr (this dose is probably higher than needed for non-obese patients). ( 36703246 )"
+     "compare": "Obesity : 500 mg IV/PO q8hr (this dose is probably higher than needed for non-obese patients). ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
@@ -6111,6 +6570,12 @@
        "ams",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "MSSA infections",
+       "https://emcrit.org/ibcc/ams/#Staph:_MSSA"
+      ]
      ]
     },
     {
@@ -6150,7 +6615,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tuy nhiên, cefazolin thường được ưa thích cho điều này:"
+     "text": "Tuy nhiên, cefazolin thường được ưa thích cho điều này:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#nafcillin_vs._cefazolin_for_MSSA"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -6171,7 +6642,11 @@
     },
     {
      "kind": "li",
-     "text": "Nhiễm trùng nghiêm trọng (ví dụ, viêm nội tâm mạc): 2 gram IV q4hr. (26373316, 26320109)"
+     "text": "Nhiễm trùng nghiêm trọng (ví dụ, viêm nội tâm mạc): 2 gram IV q4hr. (26373316, 26320109)",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
@@ -6188,7 +6663,10 @@
     {
      "kind": "li",
      "text": "Béo phì: Xem xét giới hạn trên của liều trong nhiễm trùng nặng (ví dụ, 2 gram IV q4hr). (36703246)",
-     "compare": "Obesity : Consider upper limit of dosing in severe infections (e.g., 2 grams IV q4hr). ( 36703246 )"
+     "compare": "Obesity : Consider upper limit of dosing in severe infections (e.g., 2 grams IV q4hr). ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "s",
@@ -6321,7 +6799,10 @@
     {
      "kind": "li",
      "text": "Nói chung được coi là chống chỉ định nếu GFR < 30 ml/phút. Tuy nhiên, một nghiên cứu hồi cứu lớn cho thấy tỷ lệ chữa khỏi không bị ảnh hưởng bởi GFR, ngay cả khi nó dưới 30 ml/phút. (27100576) GFR thấp hơn làm tăng nguy cơ viêm phổi và có thể tổn thương gan (do thuốc tồn tại lâu hơn trong cơ thể).",
-     "compare": "⚠️ Generally considered to be contraindicated if GFR < 30 ml/min. However, a large retrospective study suggested that cure rates were unaffected by GFR, even when it was below 30 ml/min. ( 27100576 ) Lower GFR does increase the risk of pneumonitis and possibly liver injury (due to longer persistence of the drug in the body)."
+     "compare": "⚠️ Generally considered to be contraindicated if GFR < 30 ml/min. However, a large retrospective study suggested that cure rates were unaffected by GFR, even when it was below 30 ml/min. ( 27100576 ) Lower GFR does increase the risk of pneumonitis and possibly liver injury (due to longer persistence of the drug in the body).",
+     "pmids": [
+      "27100576"
+     ]
     },
     {
      "kind": "li",
@@ -6392,7 +6873,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hầu hết Enterococcus faecalis và Enterococcus faecium, bao gồm cả enterococci kháng vancomycin (VRE). (31608743)"
+     "text": "Hầu hết Enterococcus faecalis và Enterococcus faecium, bao gồm cả enterococci kháng vancomycin (VRE). (31608743)",
+     "pmids": [
+      "31608743"
+     ]
     },
     {
      "kind": "li",
@@ -6416,12 +6900,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các loài bị bỏ sót: Morganella spp., Proteus mirabilis, Providencia spp., Pseudomonas aeruginosa, Serratia marcescens, Stenotrophomonas maltophilia, Acinetobacter spp., Enterobacteriaceae kháng carbapenem (CRE). (22546769, 31608743)"
+     "text": "Các loài bị bỏ sót: Morganella spp., Proteus mirabilis, Providencia spp., Pseudomonas aeruginosa, Serratia marcescens, Stenotrophomonas maltophilia, Acinetobacter spp., Enterobacteriaceae kháng carbapenem (CRE). (22546769, 31608743)",
+     "pmids": [
+      "22546769",
+      "31608743"
+     ]
     },
     {
      "kind": "li",
      "text": "Nồng độ thuốc trong nước tiểu thường là 50-300 mcg/ml, thường cao hơn điểm dừng nhạy cảm là 64 mcg/ml. Do đó, nitrofurantoin có thể có hiệu quả lâm sàng, mặc dù \"độ nhạy trung gian\" trong ống nghiệm. (22546769)",
-     "compare": "Drug levels in the urine are generally 50-300 mcg/ml, which is often well above the susceptibility breakpoint of 64 mcg/ml. Thus, nitrofurantoin may be clinically effective, despite in vitro “intermediate susceptibility.” ( 22546769 )"
+     "compare": "Drug levels in the urine are generally 50-300 mcg/ml, which is often well above the susceptibility breakpoint of 64 mcg/ml. Thus, nitrofurantoin may be clinically effective, despite in vitro “intermediate susceptibility.” ( 22546769 )",
+     "pmids": [
+      "22546769"
+     ]
     },
     {
      "kind": "s",
@@ -6433,7 +6924,11 @@
     },
     {
      "kind": "li",
-     "text": "Vi khuẩn niệu liên quan đến ống thông (trong trường hợp không có viêm thận bể thận, nhiễm trùng huyết hoặc vãng khuẩn huyết). (22546769, 25004793) Chủ yếu hữu ích như liệu pháp bước xuống nếu mầm bệnh được biết là nhạy cảm."
+     "text": "Vi khuẩn niệu liên quan đến ống thông (trong trường hợp không có viêm thận bể thận, nhiễm trùng huyết hoặc vãng khuẩn huyết). (22546769, 25004793) Chủ yếu hữu ích như liệu pháp bước xuống nếu mầm bệnh được biết là nhạy cảm.",
+     "pmids": [
+      "22546769",
+      "25004793"
+     ]
     },
     {
      "kind": "s",
@@ -6551,7 +7046,10 @@
     },
     {
      "kind": "li",
-     "text": "Cơ chế hoạt động: Nitrofurantoin được chuyển đổi bởi flavoprotein của vi khuẩn thành các chất chuyển hóa điện di phản ứng cao có nhiều hoạt động, cuối cùng có tác dụng diệt khuẩn. (30765904)"
+     "text": "Cơ chế hoạt động: Nitrofurantoin được chuyển đổi bởi flavoprotein của vi khuẩn thành các chất chuyển hóa điện di phản ứng cao có nhiều hoạt động, cuối cùng có tác dụng diệt khuẩn. (30765904)",
+     "pmids": [
+      "30765904"
+     ]
     }
    ]
   },
@@ -6657,7 +7155,14 @@
     },
     {
      "kind": "li",
-     "text": "Hội chứng serotonin có thể xảy ra nếu phối hợp với các thuốc serotonergic khác. Linezolid là một chất ức chế MAO đảo ngược, không chọn lọc. Tốt nhất, nên ngừng sử dụng thuốc serotonergic và rửa sạch trước khi bắt đầu dùng linezolid (đặc biệt là fluoxetine, có thời gian bán hủy vài ngày). (15883150) Tuy nhiên, đối với các bệnh nhiễm trùng nghiêm trọng, có thể chấp nhận ngừng thuốc serotonergic và bắt đầu linezolid cùng một lúc. (20098528, 23424229, 29950810) Đáng chú ý, khi dùng đồng thời linezolid và serotonergic, tỷ lệ hội chứng serotonin là cực kỳ thấp. Nguy cơ hội chứng serotonin với linezolid có thể bị thổi phồng đáng kể. (37310038)"
+     "text": "Hội chứng serotonin có thể xảy ra nếu phối hợp với các thuốc serotonergic khác. Linezolid là một chất ức chế MAO đảo ngược, không chọn lọc. Tốt nhất, nên ngừng sử dụng thuốc serotonergic và rửa sạch trước khi bắt đầu dùng linezolid (đặc biệt là fluoxetine, có thời gian bán hủy vài ngày). (15883150) Tuy nhiên, đối với các bệnh nhiễm trùng nghiêm trọng, có thể chấp nhận ngừng thuốc serotonergic và bắt đầu linezolid cùng một lúc. (20098528, 23424229, 29950810) Đáng chú ý, khi dùng đồng thời linezolid và serotonergic, tỷ lệ hội chứng serotonin là cực kỳ thấp. Nguy cơ hội chứng serotonin với linezolid có thể bị thổi phồng đáng kể. (37310038)",
+     "pmids": [
+      "15883150",
+      "20098528",
+      "23424229",
+      "29950810",
+      "37310038"
+     ]
     },
     {
      "kind": "li",
@@ -6666,7 +7171,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Ức chế tủy đảo ngược (giảm tiểu cầu thường gặp hơn giảm bạch cầu trung tính hoặc thiếu máu). Phân tích sau giờ làm việc của RCT liên quan đến viêm phổi bệnh viện cho thấy không có sự khác biệt về tỷ lệ giảm tiểu cầu với linezolid. (14689341)"
+     "text": "[1] Ức chế tủy đảo ngược (giảm tiểu cầu thường gặp hơn giảm bạch cầu trung tính hoặc thiếu máu). Phân tích sau giờ làm việc của RCT liên quan đến viêm phổi bệnh viện cho thấy không có sự khác biệt về tỷ lệ giảm tiểu cầu với linezolid. (14689341)",
+     "pmids": [
+      "14689341"
+     ]
     },
     {
      "kind": "li",
@@ -6680,7 +7188,11 @@
     },
     {
      "kind": "li",
-     "text": "(Lưu ý: Linezolid bảo vệ chống lại Clostridioides difficile). (22445203, 21504940)"
+     "text": "(Lưu ý: Linezolid bảo vệ chống lại Clostridioides difficile). (22445203, 21504940)",
+     "pmids": [
+      "22445203",
+      "21504940"
+     ]
     },
     {
      "kind": "li",
@@ -6728,11 +7240,43 @@
     },
     {
      "kind": "li",
-     "text": "Viêm phổi: Linezolid được cho là tác nhân tiên phong cho viêm phổi MRSA. (22247123, 25355172, 25066668, 27208687, 24238896, 26382940, 24916853, 24420846, 23568605, 21163725, 18719064) Linezolid cũng hoạt động cho viêm phổi gram dương khác (ví dụ, MSSA, Streptococcus pneumoniae), nhưng nó không phải là một tác nhân tiền tuyến cho các sinh vật này."
+     "text": "Viêm phổi: Linezolid được cho là tác nhân tiên phong cho viêm phổi MRSA. (22247123, 25355172, 25066668, 27208687, 24238896, 26382940, 24916853, 24420846, 23568605, 21163725, 18719064) Linezolid cũng hoạt động cho viêm phổi gram dương khác (ví dụ, MSSA, Streptococcus pneumoniae), nhưng nó không phải là một tác nhân tiền tuyến cho các sinh vật này.",
+     "pmids": [
+      "22247123",
+      "25355172",
+      "25066668",
+      "27208687",
+      "24238896",
+      "26382940",
+      "24916853",
+      "24420846",
+      "23568605",
+      "21163725",
+      "18719064"
+     ]
     },
     {
      "kind": "li",
-     "text": "Vi khuẩn huyết: Năm 2007, FDA đã đưa ra một cảnh báo liên quan đến việc sử dụng linezolid cho nhiễm trùng đường máu liên quan đến ống thông (minh họa ở đây: 📸). (17899228, 19072714) Điều này có vẻ giống như một con sán thống kê, đặc biệt là kể từ khi các nghiên cứu tiếp theo đã chỉ ra rằng linezolid có hiệu quả đối với bệnh vãng khuẩn huyết. (25495779, 19900794, 16195255, 17852941) Hiện tại, vancomycin vẫn được ưa thích cho vãng khuẩn huyết MRSA. Tuy nhiên, linezolid được FDA chấp thuận và có thể là liệu pháp tiền tuyến cho bệnh vãng khuẩn huyết do enterococcus kháng vancomycin. (27475738)"
+     "text": "Vi khuẩn huyết: Năm 2007, FDA đã đưa ra một cảnh báo liên quan đến việc sử dụng linezolid cho nhiễm trùng đường máu liên quan đến ống thông (minh họa ở đây: 📸). (17899228, 19072714) Điều này có vẻ giống như một con sán thống kê, đặc biệt là kể từ khi các nghiên cứu tiếp theo đã chỉ ra rằng linezolid có hiệu quả đối với bệnh vãng khuẩn huyết. (25495779, 19900794, 16195255, 17852941) Hiện tại, vancomycin vẫn được ưa thích cho vãng khuẩn huyết MRSA. Tuy nhiên, linezolid được FDA chấp thuận và có thể là liệu pháp tiền tuyến cho bệnh vãng khuẩn huyết do enterococcus kháng vancomycin. (27475738)",
+     "resources": [
+      [
+       "warning",
+       "https://emcrit.org/wp-content/uploads/2018/12/linezolidhcp_fdaletter.pdf"
+      ],
+      [
+       "📸",
+       "https://emcrit.org/wp-content/uploads/2019/01/linezz.jpg"
+      ]
+     ],
+     "pmids": [
+      "17899228",
+      "19072714",
+      "25495779",
+      "19900794",
+      "16195255",
+      "17852941",
+      "27475738"
+     ]
     },
     {
      "kind": "li",
@@ -6740,7 +7284,10 @@
     },
     {
      "kind": "li",
-     "text": "Nhiễm trùng da và mô mềm. Linezolid dường như hiệu quả hơn vancomycin. (26758498)"
+     "text": "Nhiễm trùng da và mô mềm. Linezolid dường như hiệu quả hơn vancomycin. (26758498)",
+     "pmids": [
+      "26758498"
+     ]
     },
     {
      "kind": "li",
@@ -6754,7 +7301,13 @@
     },
     {
      "kind": "li",
-     "text": "Nhiễm trùng thần kinh trung ương: Linezolid có thể đạt được sự thâm nhập CSF vượt trội (~ 80% nồng độ trong huyết thanh). Sử dụng trong nhiễm trùng thần kinh trung ương chưa được nghiên cứu kỹ, nhưng ngày càng có nhiều bằng chứng cho thấy linezolid có hiệu quả đối với nhiễm trùng CSF (ví dụ: viêm màng não). (23672240, 21671825, 14766894, 36838359) Khả năng bao phủ cả phế cầu kháng thuốc và Listeria có thể cho phép linezolid cộng với ceftriaxone được sử dụng như là liệu pháp theo kinh nghiệm cho viêm màng não (chứ không phải ceftriaxone, vancomycin và ampicillin)."
+     "text": "Nhiễm trùng thần kinh trung ương: Linezolid có thể đạt được sự thâm nhập CSF vượt trội (~ 80% nồng độ trong huyết thanh). Sử dụng trong nhiễm trùng thần kinh trung ương chưa được nghiên cứu kỹ, nhưng ngày càng có nhiều bằng chứng cho thấy linezolid có hiệu quả đối với nhiễm trùng CSF (ví dụ: viêm màng não). (23672240, 21671825, 14766894, 36838359) Khả năng bao phủ cả phế cầu kháng thuốc và Listeria có thể cho phép linezolid cộng với ceftriaxone được sử dụng như là liệu pháp theo kinh nghiệm cho viêm màng não (chứ không phải ceftriaxone, vancomycin và ampicillin).",
+     "pmids": [
+      "23672240",
+      "21671825",
+      "14766894",
+      "36838359"
+     ]
     },
     {
      "kind": "s",
@@ -6853,16 +7406,28 @@
     {
      "kind": "li",
      "text": "Béo phì bệnh lý: Nói chung, không cần điều chỉnh liều. (36703246) Tăng liều lên 600 mg IV/PO q8hr trong béo phì nghiêm trọng có thể được xem xét, nhưng điều này có thể làm tăng nguy cơ biến chứng như giảm tiểu cầu.",
-     "compare": "Morbid obesity : Generally, no dose adjustment is needed. ( 36703246 ) Increasing the dose to 600 mg IV/PO q8hr in severe obesity could be considered, but this may increase the risk of complications such as thrombocytopenia."
+     "compare": "Morbid obesity : Generally, no dose adjustment is needed. ( 36703246 ) Increasing the dose to 600 mg IV/PO q8hr in severe obesity could be considered, but this may increase the risk of complications such as thrombocytopenia.",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
      "text": "Tăng độ thanh thải thận: Liều linezolid tiêu chuẩn có thể không đủ (độ thanh thải thận thường là ~ 35% và độ thanh thải gan là ~ 65%). Cân nhắc tăng liều lên 600 mg q8hr hoặc sử dụng truyền liên tục. (32112965)",
-     "compare": "Augmented renal clearance : Standard linezolid doses may be inadequate (renal clearance is usually ~35%, and hepatic clearance is ~65%). Consider increasing the dose to 600 mg q8hr or using a continuous infusion. ( 32112965 )"
+     "compare": "Augmented renal clearance : Standard linezolid doses may be inadequate (renal clearance is usually ~35%, and hepatic clearance is ~65%). Consider increasing the dose to 600 mg q8hr or using a continuous infusion. ( 32112965 )",
+     "pmids": [
+      "32112965"
+     ]
     },
     {
      "kind": "li",
-     "text": "ECMO: (30% liên kết protein; Vd 0,6 L/kg; LogP 0,9) Mặc dù ưa nước, một số báo cáo trường hợp mô tả mức độ không đầy đủ khi sử dụng linezolid. (32426841, 35326801, 33239110, 23453617)"
+     "text": "ECMO: (30% liên kết protein; Vd 0,6 L/kg; LogP 0,9) Mặc dù ưa nước, một số báo cáo trường hợp mô tả mức độ không đầy đủ khi sử dụng linezolid. (32426841, 35326801, 33239110, 23453617)",
+     "pmids": [
+      "32426841",
+      "35326801",
+      "33239110",
+      "23453617"
+     ]
     },
     {
      "kind": "li",
@@ -6942,7 +7507,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thâm nhập: Sự thâm nhập mô nổi bật, bao gồm phổi và đặc biệt là dịch não tủy (có thể đạt > 70% nồng độ huyết thanh). (22787406)"
+     "text": "Thâm nhập: Sự thâm nhập mô nổi bật, bao gồm phổi và đặc biệt là dịch não tủy (có thể đạt > 70% nồng độ huyết thanh). (22787406)",
+     "pmids": [
+      "22787406"
+     ]
     },
     {
      "kind": "li",
@@ -7294,7 +7862,10 @@
     },
     {
      "kind": "li",
-     "text": "Khi so sánh hai tác nhân, nhiều sinh vật nhạy cảm với penicillin (với MIC rất thấp), vì vậy ngay cả khi nồng độ penicillin tương đối thấp, nó vẫn có thể hoạt động dược lực học. (17184285)"
+     "text": "Khi so sánh hai tác nhân, nhiều sinh vật nhạy cảm với penicillin (với MIC rất thấp), vì vậy ngay cả khi nồng độ penicillin tương đối thấp, nó vẫn có thể hoạt động dược lực học. (17184285)",
+     "pmids": [
+      "17184285"
+     ]
     },
     {
      "kind": "li",
@@ -7586,7 +8157,11 @@
      "kind": "li",
      "depth": 2,
      "text": "[1] Viêm nội tâm mạc (ví dụ, với liên cầu tan máu beta hoặc viêm nội tâm mạc). Đối với viêm nội tâm mạc do enterococcal, phạm vi liều là 18-30 MU/ngày chia thành sáu liều. (26373316, 26320109)",
-     "compare": "[1] Endocarditis (e.g., with beta-hemolytic streptococci or endocarditis). For enterococcal endocarditis, the dosing range is 18-30 MU/day divided into six doses. ( 26373316 , 26320109 )"
+     "compare": "[1] Endocarditis (e.g., with beta-hemolytic streptococci or endocarditis). For enterococcal endocarditis, the dosing range is 18-30 MU/day divided into six doses. ( 26373316 , 26320109 )",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
@@ -7641,7 +8216,11 @@
      "kind": "li",
      "depth": 1,
      "text": "2 gram IV q4hr cho viêm màng não, viêm nội tâm mạc hoặc viêm tủy xương (nhưng q6hr cho các chỉ định khác). (26373316, 26320109) Điều này cung cấp tổng cộng 12 gram ampicillin/ngày, vẫn thấp hơn so với phác đồ được sử dụng để điều trị CRAB (18 g/ngày; xem bên dưới).",
-     "compare": "2 grams IV q4hr for meningitis, endocarditis, or osteomyelitis (but q6hr for other indications). ( 26373316 , 26320109 ) This provides a total of 12 grams/day of ampicillin, which is still lower than regimens used to treat CRAB (18 g/day; see below)."
+     "compare": "2 grams IV q4hr for meningitis, endocarditis, or osteomyelitis (but q6hr for other indications). ( 26373316 , 26320109 ) This provides a total of 12 grams/day of ampicillin, which is still lower than regimens used to treat CRAB (18 g/day; see below).",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
@@ -7668,11 +8247,17 @@
     {
      "kind": "li",
      "text": "Béo phì: Xem xét giới hạn trên của liều trong nhiễm trùng nặng (ví dụ, 2 gram IV q4hr). (36703246)",
-     "compare": "Obesity : Consider upper limit of dosing in severe infections (e.g., 2 grams IV q4hr). ( 36703246 )"
+     "compare": "Obesity : Consider upper limit of dosing in severe infections (e.g., 2 grams IV q4hr). ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
-     "text": "ECMO: (25% protein liên kết; Vd 0,25 L/kg; LogP 1,4) Liều lượng tiêu chuẩn dường như đạt được mục tiêu điều trị, nhưng dữ liệu lâm sàng có sẵn rất ít. (37243488)"
+     "text": "ECMO: (25% protein liên kết; Vd 0,25 L/kg; LogP 1,4) Liều lượng tiêu chuẩn dường như đạt được mục tiêu điều trị, nhưng dữ liệu lâm sàng có sẵn rất ít. (37243488)",
+     "pmids": [
+      "37243488"
+     ]
     },
     {
      "kind": "s",
@@ -7681,7 +8266,11 @@
     },
     {
      "kind": "li",
-     "text": "1,5-3 gram q6hrs (thường là 3 gram q6hr, đặc biệt là viêm nội tâm mạc). (26373316, 26320109)"
+     "text": "1,5-3 gram q6hrs (thường là 3 gram q6hr, đặc biệt là viêm nội tâm mạc). (26373316, 26320109)",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
@@ -7736,7 +8325,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Sự hấp thụ có vẻ dễ chịu (có lẽ ở mức ~ 750 mg), vì vậy liều lượng thường xuyên hơn có thể cải thiện khả năng đạt được mục tiêu PK/PD. (31811919) Đặc biệt trong khi bệnh nhân nhập viện, 750 mg q6hr có thể là lý tưởng (điều này cung cấp cùng một lượng thuốc là 1000 mg q8hr nhưng có thể tối ưu hóa sự hấp thu và T> MIC).",
-     "compare": "💡 Absorption seems saturable (perhaps at ~750 mg), so more frequent dosing may improve the likelihood of PK/PD target attainment. ( 31811919 ) Especially while the patient is hospitalized, 750 mg q6hr might be ideal (this provides the same amount of drug as 1000 mg q8hr but may optimize absorption and T>MIC)."
+     "compare": "💡 Absorption seems saturable (perhaps at ~750 mg), so more frequent dosing may improve the likelihood of PK/PD target attainment. ( 31811919 ) Especially while the patient is hospitalized, 750 mg q6hr might be ideal (this provides the same amount of drug as 1000 mg q8hr but may optimize absorption and T>MIC).",
+     "pmids": [
+      "31811919"
+     ]
     },
     {
      "kind": "li",
@@ -7770,7 +8362,10 @@
     {
      "kind": "li",
      "text": "Béo phì: xem xét giới hạn trên của liều bình thường trong nhiễm trùng nặng, ví dụ, lên đến 1 gram PO q8hr. (36703246)",
-     "compare": "Obesity : consider the upper limit of normal dosing in severe infections, e.g., up to 1 gram PO q8hr. ( 36703246 )"
+     "compare": "Obesity : consider the upper limit of normal dosing in severe infections, e.g., up to 1 gram PO q8hr. ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "s",
@@ -7980,7 +8575,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Amoxicillin: Sinh khả dụng đường uống là ~ 80% (dao động 74-92%). Sự hấp thụ có vẻ dễ dàng (có lẽ ở mức ~ 750 mg), vì vậy liều lượng thường xuyên hơn có thể cải thiện khả năng đạt được mục tiêu PK/PD. (31811919) Nồng độ đỉnh trong huyết thanh thường xảy ra khoảng một giờ sau khi uống.",
-     "compare": "Amoxicillin : Oral bioavailability is ~80% (ranging 74-92%). Absorption seems saturable (perhaps at ~750 mg), so more frequent dosing may improve the likelihood of PK/PD target attainment. ( 31811919 ) Peak serum level typically occurs about an hour after oral administration."
+     "compare": "Amoxicillin : Oral bioavailability is ~80% (ranging 74-92%). Absorption seems saturable (perhaps at ~750 mg), so more frequent dosing may improve the likelihood of PK/PD target attainment. ( 31811919 ) Peak serum level typically occurs about an hour after oral administration.",
+     "pmids": [
+      "31811919"
+     ]
     },
     {
      "kind": "li",
@@ -8004,7 +8602,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Amoxicillin được phân bố rộng rãi (ví dụ: nước tiểu, dịch màng phổi, dịch phúc mạc, phổi, mật). Sự xâm nhập của dịch não tủy có thể không đủ với amoxicillin đường uống. (31811919)"
+     "text": "Amoxicillin được phân bố rộng rãi (ví dụ: nước tiểu, dịch màng phổi, dịch phúc mạc, phổi, mật). Sự xâm nhập của dịch não tủy có thể không đủ với amoxicillin đường uống. (31811919)",
+     "pmids": [
+      "31811919"
+     ]
     },
     {
      "kind": "li",
@@ -8098,7 +8699,19 @@
     },
     {
      "kind": "li",
-     "text": "Piperacillin-tazobactam không gây độc cho thận. Piperacillin ức chế tái hấp thu creatinine trong ống thận, do đó nó có thể làm tăng nồng độ creatinine (giả độc thận). Tuy nhiên, bằng chứng tốt nhất hiện có cho thấy sự gia tăng creatinine này không phản ánh tổn thương thận thực tế (ví dụ: tăng chỉ số sinh học thận hoặc suy giảm chức năng thận). (35833959, 33526494, 35007142, 32011685) Thảo luận thêm:"
+     "text": "Piperacillin-tazobactam không gây độc cho thận. Piperacillin ức chế tái hấp thu creatinine trong ống thận, do đó nó có thể làm tăng nồng độ creatinine (giả độc thận). Tuy nhiên, bằng chứng tốt nhất hiện có cho thấy sự gia tăng creatinine này không phản ánh tổn thương thận thực tế (ví dụ: tăng chỉ số sinh học thận hoặc suy giảm chức năng thận). (35833959, 33526494, 35007142, 32011685) Thảo luận thêm:",
+     "pmids": [
+      "35833959",
+      "33526494",
+      "35007142",
+      "32011685"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/myth-piperacillin-tazobactam/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -8122,7 +8735,10 @@
     },
     {
      "kind": "li",
-     "text": "Thời gian prothrombin kéo dài (đặc biệt trong suy thận). (31608743)"
+     "text": "Thời gian prothrombin kéo dài (đặc biệt trong suy thận). (31608743)",
+     "pmids": [
+      "31608743"
+     ]
     },
     {
      "kind": "s",
@@ -8167,7 +8783,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cẩn thận với các vi khuẩn kháng ceftriaxone và nhạy cảm với piperacillin-tazobactam (đặc biệt là E. coli & Klebsiella pneumoniae); mô hình nhạy cảm này cho thấy vi khuẩn kháng beta-lactamase phổ rộng, có thể được điều trị tốt hơn bằng carbapenem (xem ESBL bên dưới). (30208454)"
+     "text": "Cẩn thận với các vi khuẩn kháng ceftriaxone và nhạy cảm với piperacillin-tazobactam (đặc biệt là E. coli & Klebsiella pneumoniae); mô hình nhạy cảm này cho thấy vi khuẩn kháng beta-lactamase phổ rộng, có thể được điều trị tốt hơn bằng carbapenem (xem ESBL bên dưới). (30208454)",
+     "resources": [
+      [
+       "ESBL",
+       "https://emcrit.org/ibcc/antibiotics/#extended-spectrum_beta-lactamases_(ESBL)"
+      ]
+     ],
+     "pmids": [
+      "30208454"
+     ]
     },
     {
      "kind": "li",
@@ -8235,18 +8860,29 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "4,5 gram q8hr (truyền kéo dài hơn 4 giờ) hoặc 4,5 gram q6hr (30 phút truyền). (36703246)"
+     "text": "4,5 gram q8hr (truyền kéo dài hơn 4 giờ) hoặc 4,5 gram q6hr (30 phút truyền). (36703246)",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Độ thanh thải creatinin 100-150 ml/phút: 4,5 gram IV q6hr (truyền kéo dài trong 4 giờ). (36703246)",
-     "compare": "Creatinine clearance 100-150 ml/min: 4.5 grams IV q6hr (extended infusion over 4 hours). ( 36703246 )"
+     "compare": "Creatinine clearance 100-150 ml/min: 4.5 grams IV q6hr (extended infusion over 4 hours). ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
      "text": "ECMO: (30% protein liên kết; Vd 0,3 L/kg; LogP 0,5) Liều dùng có thể tương tự như các bệnh nhân bị bệnh nặng khác. (29732181, 34460303, 33569597)",
-     "compare": "ECMO : (30% protein binding; Vd 0.3 L/kg; LogP 0.5) Dosing may be similar to other critically ill patients. ( 29732181 , 34460303 , 33569597 )"
+     "compare": "ECMO : (30% protein binding; Vd 0.3 L/kg; LogP 0.5) Dosing may be similar to other critically ill patients. ( 29732181 , 34460303 , 33569597 )",
+     "pmids": [
+      "29732181",
+      "34460303",
+      "33569597"
+     ]
     },
     {
      "kind": "s",
@@ -8511,12 +9147,19 @@
     {
      "kind": "li",
      "text": "Viêm màng não: 600 mg q 12. (26320109)",
-     "compare": "Meningitis: 600 mg q12. ( 26320109 )"
+     "compare": "Meningitis: 600 mg q12. ( 26320109 )",
+     "pmids": [
+      "26320109"
+     ]
     },
     {
      "kind": "li",
      "text": "Viêm nội tâm mạc van nhân tạo: 300 mg q8. (26373316, 26320109)",
-     "compare": "Prosthetic valve endocarditis: 300 mg q8. ( 26373316 , 26320109 )"
+     "compare": "Prosthetic valve endocarditis: 300 mg q8. ( 26373316 , 26320109 )",
+     "pmids": [
+      "26373316",
+      "26320109"
+     ]
     },
     {
      "kind": "li",
@@ -8578,7 +9221,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sự xâm nhập tốt của hầu hết các mô, bao gồm xương, khớp và màng não (~ 10-20% sự xâm nhập của màng não; so với vancomycin 1-5% sự xâm nhập). (28870736)"
+     "text": "Sự xâm nhập tốt của hầu hết các mô, bao gồm xương, khớp và màng não (~ 10-20% sự xâm nhập của màng não; so với vancomycin 1-5% sự xâm nhập). (28870736)",
+     "pmids": [
+      "28870736"
+     ]
     },
     {
      "kind": "li",
@@ -8812,7 +9458,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Viêm tụy đã được báo cáo. (28912911)"
+     "text": "Viêm tụy đã được báo cáo. (28912911)",
+     "pmids": [
+      "28912911"
+     ]
     },
     {
      "kind": "li",
@@ -8934,7 +9583,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Doxycycline làm giảm nguy cơ nhiễm C. difficile và có xu hướng không chọn các sinh vật kháng thuốc. (22563022, 18171186, 27025622, 28819873, 37921728)"
+     "text": "Doxycycline làm giảm nguy cơ nhiễm C. difficile và có xu hướng không chọn các sinh vật kháng thuốc. (22563022, 18171186, 27025622, 28819873, 37921728)",
+     "pmids": [
+      "22563022",
+      "18171186",
+      "27025622",
+      "28819873",
+      "37921728"
+     ]
     },
     {
      "kind": "li",
@@ -8970,7 +9626,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(2) Nguy cơ cao nhiễm C. difficile (doxycycline dường như làm giảm nguy cơ). (37921728, 22563022)"
+     "text": "(2) Nguy cơ cao nhiễm C. difficile (doxycycline dường như làm giảm nguy cơ). (37921728, 22563022)",
+     "pmids": [
+      "37921728",
+      "22563022"
+     ]
     },
     {
      "kind": "li",
@@ -9190,7 +9850,13 @@
     },
     {
      "kind": "li",
-     "text": "Hai vấn đề lớn hạn chế việc sử dụng tigecycline trong ICU. Những điều này có thể giải thích các quan sát rằng bệnh nhân được điều trị bằng tigecycline đã làm tăng tỷ lệ tử vong (xem truyền thông của FDA tại đây):"
+     "text": "Hai vấn đề lớn hạn chế việc sử dụng tigecycline trong ICU. Những điều này có thể giải thích các quan sát rằng bệnh nhân được điều trị bằng tigecycline đã làm tăng tỷ lệ tử vong (xem truyền thông của FDA tại đây):",
+     "resources": [
+      [
+       "fda.gov",
+       "https://www.fda.gov/drugs/drugsafety/ucm224370.htm"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -9204,7 +9870,10 @@
     },
     {
      "kind": "li",
-     "text": "Tác nhân bổ sung cho Clostridioides difficile tối thượng? Tigecycline có thể ức chế sản xuất độc tố của Clostridioides trong khi đồng thời làm việc chống lại hệ thực vật đại tràng đã di chuyển ra khỏi ruột. (29363242)"
+     "text": "Tác nhân bổ sung cho Clostridioides difficile tối thượng? Tigecycline có thể ức chế sản xuất độc tố của Clostridioides trong khi đồng thời làm việc chống lại hệ thực vật đại tràng đã di chuyển ra khỏi ruột. (29363242)",
+     "pmids": [
+      "29363242"
+     ]
     },
     {
      "kind": "li",
@@ -9282,7 +9951,16 @@
     {
      "kind": "li",
      "text": "Bắt đầu với liều nạp 200 mg trong nhiễm trùng nặng (nếu không, mức độ thuốc ở trạng thái ổn định sẽ không đạt được trong vài ngày). (28819873) Đây là liều nạp bảo thủ (dựa trên chu kỳ bán rã 20 giờ, liều nạp được tính toán toán học sẽ là 300 mg). Một nguồn khuyến cáo một chế độ tải 200 mg mỗi 12 giờ cho ba liều. (Cunha & Cunha 2024)",
-     "compare": "Start with a 200 mg loading dose in severe infection (otherwise, steady-state drug levels won’t be reached for a few days). ( 28819873 ) This is a conservative loading dose (based on a half-life of 20 hours, the mathematically calculated loading dose 🌊 would be 300 mg). One source recommends a loading regimen of 200 mg every 12 hours for three doses. (Cunha & Cunha 2024)"
+     "compare": "Start with a 200 mg loading dose in severe infection (otherwise, steady-state drug levels won’t be reached for a few days). ( 28819873 ) This is a conservative loading dose (based on a half-life of 20 hours, the mathematically calculated loading dose 🌊 would be 300 mg). One source recommends a loading regimen of 200 mg every 12 hours for three doses. (Cunha & Cunha 2024)",
+     "pmids": [
+      "28819873"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/ld/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -9297,11 +9975,20 @@
     {
      "kind": "li",
      "text": "Đối với Legionella vừa đến nặng: 200 mg q12 giờ trong 72 giờ, tiếp theo là 100 mg q12. (16669925)",
-     "compare": "For moderate to severe legionella : 200 mg q12 hours for 72 hours, followed by 100 mg q12. ( 16669925 )"
+     "compare": "For moderate to severe legionella : 200 mg q12 hours for 72 hours, followed by 100 mg q12. ( 16669925 )",
+     "pmids": [
+      "16669925"
+     ]
     },
     {
      "kind": "li",
-     "text": "ECMO: (80% protein ràng buộc; Vd 0,75 L/kg; LogP 0,6) Dữ liệu rất hạn chế, nhưng một báo cáo trường hợp cho thấy dược động học đầy đủ. (Mehta et al.)"
+     "text": "ECMO: (80% protein ràng buộc; Vd 0,75 L/kg; LogP 0,6) Dữ liệu rất hạn chế, nhưng một báo cáo trường hợp cho thấy dược động học đầy đủ. (Mehta et al.)",
+     "resources": [
+      [
+       "Mehta et al.",
+       "https://academic.oup.com/ofid/article/2/suppl_1/804/2635020"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -9335,7 +10022,10 @@
     {
      "kind": "li",
      "text": "[2] Liều trung gian: Đối với nhiễm trùng nghiêm trọng: 200 mg IV tải theo sau là 100 mg IV Q12 có thể tốt hơn (đặc biệt là đối với các sinh vật có MIC ≧ 2 ug/mL). Đây là liều khuyến cáo của IDSA cho sốc nhiễm khuẩn và cũng cho các sinh vật kháng thuốc. (38304898, 12/23 kháng GNR) Tigecycline ở 50 q12hr kém hơn imipenem trong điều trị VAP, nhưng tigecycline liều 100 q12hr đạt tỷ lệ đáp ứng cao hơn imipenem. (Schmidt 2024)",
-     "compare": "[2] Intermediate dose : For serious infection: 200 mg IV load followed by 100 mg IV Q12 may be better (especially for organisms with MIC ≧2 ug/mL). This is the dose recommended by IDSA for septic shock and also for drug-resistant organisms. ( 38304898 , 12/23 resistant GNR) Tigecycline at 50 q12hr was inferior to imipenem for treatment VAP, but tigecycline dosed at 100 q12hr achieved higher response rates than imipenem. (Schmidt 2024)"
+     "compare": "[2] Intermediate dose : For serious infection: 200 mg IV load followed by 100 mg IV Q12 may be better (especially for organisms with MIC ≧2 ug/mL). This is the dose recommended by IDSA for septic shock and also for drug-resistant organisms. ( 38304898 , 12/23 resistant GNR) Tigecycline at 50 q12hr was inferior to imipenem for treatment VAP, but tigecycline dosed at 100 q12hr achieved higher response rates than imipenem. (Schmidt 2024)",
+     "pmids": [
+      "38304898"
+     ]
     },
     {
      "kind": "li",
@@ -9354,11 +10044,17 @@
     {
      "kind": "li",
      "text": "Béo phì: Xem xét liều cao (100 mg q12hr) cho các sinh vật gram âm kháng thuốc. (36703246)",
-     "compare": "Obesity : Consider high dose (100 mg q12hr) fo resistant gram-negative organisms. ( 36703246 )"
+     "compare": "Obesity : Consider high dose (100 mg q12hr) fo resistant gram-negative organisms. ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
-     "text": "Xem xét theo dõi CBC, INR, lipase và LFT q48hr. (29363242)"
+     "text": "Xem xét theo dõi CBC, INR, lipase và LFT q48hr. (29363242)",
+     "pmids": [
+      "29363242"
+     ]
     },
     {
      "kind": "s",
@@ -9424,7 +10120,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nồng độ trong huyết thanh có thể không đáng tin cậy. (37463564)"
+     "text": "Nồng độ trong huyết thanh có thể không đáng tin cậy. (37463564)",
+     "pmids": [
+      "37463564"
+     ]
     },
     {
      "kind": "li",
@@ -9621,7 +10320,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Vd là lớn (~ 8-20 L/kg, hoặc 500-700 L). (16080071) Điều này phản ánh sự xâm nhập của mô và nội bào, với nồng độ thuốc trong huyết thanh tối thiểu."
+     "text": "Vd là lớn (~ 8-20 L/kg, hoặc 500-700 L). (16080071) Điều này phản ánh sự xâm nhập của mô và nội bào, với nồng độ thuốc trong huyết thanh tối thiểu.",
+     "pmids": [
+      "16080071"
+     ]
     },
     {
      "kind": "li",
@@ -9847,7 +10549,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "ARDS (Biến chứng hiếm gặp nhưng cực kỳ nghiêm trọng; tăng nguy cơ khi điều trị > 7 ngày). (39015482)"
+     "text": "ARDS (Biến chứng hiếm gặp nhưng cực kỳ nghiêm trọng; tăng nguy cơ khi điều trị > 7 ngày). (39015482)",
+     "pmids": [
+      "39015482"
+     ]
     },
     {
      "kind": "li",
@@ -9928,7 +10633,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liên cầu nhóm A và B (một huyền thoại phổ biến là TMP-SMX thiếu sự bao phủ của các loài liên cầu nhóm A. Trên thực tế, TMP-SMX không bao gồm liên cầu nhóm A.) (37310038)"
+     "text": "Liên cầu nhóm A và B (một huyền thoại phổ biến là TMP-SMX thiếu sự bao phủ của các loài liên cầu nhóm A. Trên thực tế, TMP-SMX không bao gồm liên cầu nhóm A.) (37310038)",
+     "pmids": [
+      "37310038"
+     ]
     },
     {
      "kind": "li",
@@ -10017,7 +10725,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhiễm trùng MRSA (đặc biệt là viêm mô tế bào ; xuất hiện kém hơn vancomycin đối với nhiễm khuẩn huyết MRSA). (20507860, 25977146)"
+     "text": "Nhiễm trùng MRSA (đặc biệt là viêm mô tế bào ; xuất hiện kém hơn vancomycin đối với nhiễm khuẩn huyết MRSA). (20507860, 25977146)",
+     "pmids": [
+      "20507860",
+      "25977146"
+     ]
     },
     {
      "kind": "li",
@@ -10076,7 +10788,10 @@
      "kind": "li",
      "depth": 1,
      "text": "10 mg/kg/ngày có thể cung cấp hiệu quả với độc tính ít hơn, dựa trên bằng chứng mới nổi. (32391402) Uống liều để đạt được điều này có thể như sau:",
-     "compare": "10 mg/kg/day may provide efficacy with less toxicity , based on emerging evidence. ( 32391402 ) Oral dosing to achieve this could be as follows:"
+     "compare": "10 mg/kg/day may provide efficacy with less toxicity , based on emerging evidence. ( 32391402 ) Oral dosing to achieve this could be as follows:",
+     "pmids": [
+      "32391402"
+     ]
     },
     {
      "kind": "li",
@@ -10105,17 +10820,30 @@
     {
      "kind": "li",
      "text": "Nhiễm khuẩn nghiêm trọng ở ICU: liều hàng ngày là 10 mg/kg tổng liều hàng ngày trong 2-3 lần chia liều. (37463564, 38304898)",
-     "compare": "Serious bacterial infection in ICU : daily dose of 10 mg/kg total daily dose in 2-3 divided doses. ( 37463564 , 38304898 )"
+     "compare": "Serious bacterial infection in ICU : daily dose of 10 mg/kg total daily dose in 2-3 divided doses. ( 37463564 , 38304898 )",
+     "pmids": [
+      "37463564",
+      "38304898"
+     ]
     },
     {
      "kind": "li",
      "text": "Nhiễm trùng da/mô mềm: Hướng dẫn khuyến cáo liều 1-2 tab cường độ gấp đôi q12 giờ. Một nghiên cứu cho thấy giảm nguy cơ thất bại điều trị với liều hàng ngày ≧ 5 mg/kg. (Melgarejo 2022) Liều cao hơn có thể thích hợp cho bệnh nhân có trọng lượng cao hơn, nhiễm trùng da và mô mềm do chấn thương, hoặc ức chế miễn dịch.",
-     "compare": "Skin/soft tissue infection : Guidelines recommend a dose of 1-2 double-strength tabs q12 hours. One study suggested a reduced risk of treatment failure with daily doses ≧ 5 mg/kg. ( Melgarejo 2022 ) Higher doses may be appropriate for patients with higher weight, trauma-induced skin and soft tissue infection, or immunosuppression."
+     "compare": "Skin/soft tissue infection : Guidelines recommend a dose of 1-2 double-strength tabs q12 hours. One study suggested a reduced risk of treatment failure with daily doses ≧ 5 mg/kg. ( Melgarejo 2022 ) Higher doses may be appropriate for patients with higher weight, trauma-induced skin and soft tissue infection, or immunosuppression.",
+     "resources": [
+      [
+       "Melgarejo 2022",
+       "https://academic.oup.com/ofid/article/9/Supplement_2/ofac492.1205/6903507?login=false"
+      ]
+     ]
     },
     {
      "kind": "li",
      "text": "Nhiễm trùng đường tiết niệu: liều hàng ngày ~ 5 mg/kg (~ một viên thuốc cường độ gấp đôi q12hr). (21930870)",
-     "compare": "Urinary tract infection : daily dose of ~5 mg/kg (~one double-strength tablet q12hr). ( 21930870 )"
+     "compare": "Urinary tract infection : daily dose of ~5 mg/kg (~one double-strength tablet q12hr). ( 21930870 )",
+     "pmids": [
+      "21930870"
+     ]
     },
     {
      "kind": "li",
@@ -10140,7 +10868,16 @@
     },
     {
      "kind": "li",
-     "text": "Béo phì: Sử dụng trọng lượng cơ thể điều chỉnh. (36703246)"
+     "text": "Béo phì: Sử dụng trọng lượng cơ thể điều chỉnh. (36703246)",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/68/ideal-body-weight-adjusted-body-weight"
+      ]
+     ],
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "s",
@@ -10192,7 +10929,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nó có thể đạt được nồng độ trong huyết thanh bền vững. (37463564)"
+     "text": "Nó có thể đạt được nồng độ trong huyết thanh bền vững. (37463564)",
+     "pmids": [
+      "37463564"
+     ]
     },
     {
      "kind": "li",
@@ -10276,7 +11016,10 @@
     {
      "kind": "li",
      "text": "\"Dị ứng\" với vancomycin về mặt kỹ thuật là chống chỉ định. Tuy nhiên, trong thực tế, đây gần như là hội chứng người đỏ (không phải là dị ứng qua trung gian IgE thực sự với vancomycin). Như đã thảo luận thêm dưới đây, hội chứng người đỏ thực sự không phải là chống chỉ định với vancomycin (vì vancomycin có thể được truyền an toàn với tốc độ chậm hơn). Người ta cho rằng, phản vệ qua trung gian IgE với vancomycin không tồn tại - nhưng nếu vậy, nó dường như hiếm khi biến mất. (33011300)",
-     "compare": "“Allergy” to vancomycin is technically a contraindication. However, in practice, this is almost invariably red person syndrome (not a true IgE-mediated allergy to vancomycin). As discussed further below, red person syndrome isn’t actually a contraindication to vancomycin (since vancomycin can be safely infused at a slower rate). Supposedly, IgE-mediated anaphylaxis to vancomycin does exist – but if so, it seems to be vanishingly rare. ( 33011300 )"
+     "compare": "“Allergy” to vancomycin is technically a contraindication. However, in practice, this is almost invariably red person syndrome (not a true IgE-mediated allergy to vancomycin). As discussed further below, red person syndrome isn’t actually a contraindication to vancomycin (since vancomycin can be safely infused at a slower rate). Supposedly, IgE-mediated anaphylaxis to vancomycin does exist – but if so, it seems to be vanishingly rare. ( 33011300 )",
+     "pmids": [
+      "33011300"
+     ]
     },
     {
      "kind": "li",
@@ -10338,7 +11081,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phản ứng dị ứng qua trung gian IgE thực sự với vancomycin là cực kỳ hiếm. Một tổng quan tài liệu chỉ có thể tìm thấy bảy trường hợp được báo cáo về phản ứng dị ứng có thể xảy ra với vancomycin trong khoảng thời gian 1982-2015. (35092578) Đại đa số bệnh nhân báo cáo \"dị ứng\" với vancomycin có hội chứng người đỏ vầ có thể được điều trị an toàn bằng vancomycin (có lẽ với phương pháp thử thách được phân loại, trong môi trường được theo dõi)."
+     "text": "Phản ứng dị ứng qua trung gian IgE thực sự với vancomycin là cực kỳ hiếm. Một tổng quan tài liệu chỉ có thể tìm thấy bảy trường hợp được báo cáo về phản ứng dị ứng có thể xảy ra với vancomycin trong khoảng thời gian 1982-2015. (35092578) Đại đa số bệnh nhân báo cáo \"dị ứng\" với vancomycin có hội chứng người đỏ vầ có thể được điều trị an toàn bằng vancomycin (có lẽ với phương pháp thử thách được phân loại, trong môi trường được theo dõi).",
+     "pmids": [
+      "35092578"
+     ]
     },
     {
      "kind": "li",
@@ -10413,7 +11159,10 @@
      "kind": "li",
      "depth": 1,
      "text": "MIC 1,5 ug/mL là trung gian. Tránh dùng vancomycin nếu có thể. Nếu phải sử dụng vancomycin, cần đảm bảo AUC24 ít nhất 600 để đạt được hiệu quả (không may, liều vancomycin này sẽ làm tăng nguy cơ độc tính trên thận). (26105168)",
-     "compare": "MIC 1.5 ug/mL is intermediate. Avoid vancomycin if possible . If vancomycin must be used, an AUC24 of at least 600 should be ensured to achieve efficacy (unfortunately, this dose of vancomycin will increase the risk of nephrotoxicity). ( 26105168 )"
+     "compare": "MIC 1.5 ug/mL is intermediate. Avoid vancomycin if possible . If vancomycin must be used, an AUC24 of at least 600 should be ensured to achieve efficacy (unfortunately, this dose of vancomycin will increase the risk of nephrotoxicity). ( 26105168 )",
+     "pmids": [
+      "26105168"
+     ]
     },
     {
      "kind": "li",
@@ -10501,7 +11250,10 @@
     {
      "kind": "li",
      "text": "Cần cân nhắc liều nạp 25 mg/kg trọng lượng cơ thể thực tế (bệnh nghiêm trọng, viêm nội tâm mạc, viêm phổi, nhiễm trùng thần kinh trung ương). Cân nhắc liều tối đa 3000 mg. (36703246)",
-     "compare": "A loading dose of 25 mg/kg actual body weight should be considered (critical illness, endocarditis, pneumonia, CNS infections). Consider a maximum dose of 3000 mg. ( 36703246 )"
+     "compare": "A loading dose of 25 mg/kg actual body weight should be considered (critical illness, endocarditis, pneumonia, CNS infections). Consider a maximum dose of 3000 mg. ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
@@ -10512,7 +11264,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Mức lọc cầu thận > 70: q8-q12. (38304898) Liều q12 có thể đủ cho hầu hết bệnh nhân, nhưng xem xét liều q8 ở những bệnh nhân có tăng độ thanh thải thận.",
-     "compare": "GFR >70: q8-q12. ( 38304898 ) Dosing q12 is likely adequate for most patients, but consider q8 dosing in patients with augmented renal clearance."
+     "compare": "GFR >70: q8-q12. ( 38304898 ) Dosing q12 is likely adequate for most patients, but consider q8 dosing in patients with augmented renal clearance.",
+     "pmids": [
+      "38304898"
+     ]
     },
     {
      "kind": "li",
@@ -10605,22 +11360,41 @@
        "antibiotics",
        "therapy_for_resistant_gram_positives:_vancomycin_vs._linezolid_vs._daptomycin_vs._ceftaroline"
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#linezolid"
+      ]
      ]
     },
     {
      "kind": "li",
      "text": "Béo phì: Xem xét liều nạp tối đa 3.000 mg và liều duy trì tối đa 4.500 mg mỗi ngày. (36703246)",
-     "compare": "Obesity : Consider a maximum loading dose of 3,000 mg and a maximal maintenance dose of 4,500 mg per day. ( 36703246 )"
+     "compare": "Obesity : Consider a maximum loading dose of 3,000 mg and a maximal maintenance dose of 4,500 mg per day. ( 36703246 )",
+     "pmids": [
+      "36703246"
+     ]
     },
     {
      "kind": "li",
      "text": "ECMO: (50% protein liên kết; Vd 0,7 L/kg; LogP-3,1). Liều dùng tương tự như các bệnh nhân bị bệnh nặng khác (ví dụ, liều nạp 25-30 mg/kg sau đó là 30-40 mg/kg/ngày). (35326801) Cần theo dõi cẩn thận các mức độ. (29732181) Nên tránh sử dụng vancomycin nếu có thể để giảm nguy cơ suy thận.",
-     "compare": "ECMO : (50% protein binding; Vd 0.7 L/kg; LogP -3.1). Dosing similar to other critically ill patients (e.g., loading dose of 25-30 mg/kg followed by 30-40 mg/kg/day). ( 35326801 ) Careful monitoring of levels is required. ( 29732181 ) Vancomycin use should be avoided if possible to reduce the risk of renal failure."
+     "compare": "ECMO : (50% protein binding; Vd 0.7 L/kg; LogP -3.1). Dosing similar to other critically ill patients (e.g., loading dose of 25-30 mg/kg followed by 30-40 mg/kg/day). ( 35326801 ) Careful monitoring of levels is required. ( 29732181 ) Vancomycin use should be avoided if possible to reduce the risk of renal failure.",
+     "pmids": [
+      "35326801",
+      "29732181"
+     ]
     },
     {
      "kind": "li",
      "text": "Có lẽ tốt hơn là dùng liều vancomycin dựa trên dược động học của từng bệnh nhân. Cách tiếp cận thể chế đối với liều vancomycin rất khác nhau.",
-     "compare": "It’s probably preferable to dose vancomycin based on individual patient pharmacokinetics. 🌊 Institutional approaches to vancomycin dosing vary widely."
+     "compare": "It’s probably preferable to dose vancomycin based on individual patient pharmacokinetics. 🌊 Institutional approaches to vancomycin dosing vary widely.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/squirt/vanco/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -10743,7 +11517,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Aztreonam có thể an toàn, nên được sử dụng thận trọng do thiếu bằng chứng. (26598097)"
+     "text": "Aztreonam có thể an toàn, nên được sử dụng thận trọng do thiếu bằng chứng. (26598097)",
+     "pmids": [
+      "26598097"
+     ]
     },
     {
      "kind": "li",
@@ -10780,7 +11557,10 @@
     },
     {
      "kind": "li",
-     "text": "Nitrofurantoin (lớp B. Có thể được sử dụng trong tam cá nguyệt thứ 1-2. Không nên sử dụng trong tam cá nguyệt thứ ba do nguy cơ thiếu máu tan máu ở trẻ sơ sinh khi sử dụng gần sinh). (Hướng dẫn kháng sinh của Hopkins, 37906240)"
+     "text": "Nitrofurantoin (lớp B. Có thể được sử dụng trong tam cá nguyệt thứ 1-2. Không nên sử dụng trong tam cá nguyệt thứ ba do nguy cơ thiếu máu tan máu ở trẻ sơ sinh khi sử dụng gần sinh). (Hướng dẫn kháng sinh của Hopkins, 37906240)",
+     "pmids": [
+      "37906240"
+     ]
     },
     {
      "kind": "s",
@@ -10793,12 +11573,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Theo truyền thống, doxycycline đã tránh được sau ba tháng đầu do lo ngại về sự đổi màu răng và dị tật bẩm sinh. Tuy nhiên, một bài báo đánh giá gần đây đặt câu hỏi này. (26680308)"
+     "text": "Theo truyền thống, doxycycline đã tránh được sau ba tháng đầu do lo ngại về sự đổi màu răng và dị tật bẩm sinh. Tuy nhiên, một bài báo đánh giá gần đây đặt câu hỏi này. (26680308)",
+     "pmids": [
+      "26680308"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Doxycycline hiện được coi là phương pháp điều trị lựa chọn cho bệnh anaplasmosis trong thai kỳ. Bệnh anaplasmosis được điều trị tối ưu trong thai kỳ có thể gây hậu quả nghiêm trọng. (36116840)"
+     "text": "Doxycycline hiện được coi là phương pháp điều trị lựa chọn cho bệnh anaplasmosis trong thai kỳ. Bệnh anaplasmosis được điều trị tối ưu trong thai kỳ có thể gây hậu quả nghiêm trọng. (36116840)",
+     "pmids": [
+      "36116840"
+     ]
     },
     {
      "kind": "li",
@@ -10832,7 +11618,10 @@
     },
     {
      "kind": "li",
-     "text": "Fluoroquinolones đã được đề xuất là gây quái thai trong một số nghiên cứu trên động vật cũ. Tuy nhiên, bằng chứng gần đây không cho thấy tình trạng gây quái thai tăng lên. (34352843) Ciprofloxacin, levofloxacin và moxifloxacin thuộc nhóm C."
+     "text": "Fluoroquinolones đã được đề xuất là gây quái thai trong một số nghiên cứu trên động vật cũ. Tuy nhiên, bằng chứng gần đây không cho thấy tình trạng gây quái thai tăng lên. (34352843) Ciprofloxacin, levofloxacin và moxifloxacin thuộc nhóm C.",
+     "pmids": [
+      "34352843"
+     ]
     },
     {
      "kind": "s",
@@ -10840,7 +11629,10 @@
     },
     {
      "kind": "li",
-     "text": "Aminoglycosides: Có thể có một nguy cơ nhỏ về mất thính lực của thai nhi, đặc biệt là nếu dùng trong ba tháng đầu và đặc biệt là với streptomycin. (26598097) Nguy cơ nhiễm độc thận của thai nhi cũng có thể tồn tại. Do đó, t Obramycin, gentamicin và amikacin đều thuộc nhóm D. Các khóa học ngắn của aminoglycosides có thể được sử dụng trong thai kỳ với sự theo dõi cẩn thận. (26598097) Tuy nhiên, trong bối cảnh của một vũ khí kháng sinh hiện đại, hầu như luôn có sẵn các lựa chọn an toàn hơn."
+     "text": "Aminoglycosides: Có thể có một nguy cơ nhỏ về mất thính lực của thai nhi, đặc biệt là nếu dùng trong ba tháng đầu và đặc biệt là với streptomycin. (26598097) Nguy cơ nhiễm độc thận của thai nhi cũng có thể tồn tại. Do đó, t Obramycin, gentamicin và amikacin đều thuộc nhóm D. Các khóa học ngắn của aminoglycosides có thể được sử dụng trong thai kỳ với sự theo dõi cẩn thận. (26598097) Tuy nhiên, trong bối cảnh của một vũ khí kháng sinh hiện đại, hầu như luôn có sẵn các lựa chọn an toàn hơn.",
+     "pmids": [
+      "26598097"
+     ]
     },
     {
      "kind": "li",
@@ -10860,7 +11652,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sử dụng trong tam cá nguyệt thứ hai có thể ổn (13-27 tuần tuổi thai). Tuy nhiên, tốt nhất là bạn nên tránh dùng thuốc này nếu có các lựa chọn khác. (37906240)"
+     "text": "Sử dụng trong tam cá nguyệt thứ hai có thể ổn (13-27 tuần tuổi thai). Tuy nhiên, tốt nhất là bạn nên tránh dùng thuốc này nếu có các lựa chọn khác. (37906240)",
+     "pmids": [
+      "37906240"
+     ]
     },
     {
      "kind": "s",
@@ -10923,7 +11718,10 @@
     },
     {
      "kind": "li",
-     "text": "Piperacillin: 11 (34361942)"
+     "text": "Piperacillin: 11 (34361942)",
+     "pmids": [
+      "34361942"
+     ]
     }
    ]
   },
@@ -10938,7 +11736,13 @@
     },
     {
      "kind": "li",
-     "text": "Ưu điểm của doxycycline:"
+     "text": "Ưu điểm của doxycycline:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#doxycycline"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -11004,11 +11808,18 @@
     },
     {
      "kind": "li",
-     "text": "Trong viêm phổi nhẹ vừa phải, doxycycline có hiệu quả tương tự hoặc cao hơn so với các chất so sánh trong phân tích tổng hợp RCT. (35903011)"
+     "text": "Trong viêm phổi nhẹ vừa phải, doxycycline có hiệu quả tương tự hoặc cao hơn so với các chất so sánh trong phân tích tổng hợp RCT. (35903011)",
+     "pmids": [
+      "35903011"
+     ]
     },
     {
      "kind": "li",
-     "text": "Trong CAP nặng, chỉ có dữ liệu quan sát đã xem xét sự kết hợp của doxycycline so với azithromycin với beta-lactam. Dữ liệu có sẵn cho thấy kết quả tương đương với một trong hai tác nhân, nhưng điều này là không đủ sức mạnh và không có triển vọng. (37814829, 36482485)"
+     "text": "Trong CAP nặng, chỉ có dữ liệu quan sát đã xem xét sự kết hợp của doxycycline so với azithromycin với beta-lactam. Dữ liệu có sẵn cho thấy kết quả tương đương với một trong hai tác nhân, nhưng điều này là không đủ sức mạnh và không có triển vọng. (37814829, 36482485)",
+     "pmids": [
+      "37814829",
+      "36482485"
+     ]
     },
     {
      "kind": "s",
@@ -11021,16 +11832,29 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Doxycycline dường như làm giảm nguy cơ nhiễm C. difficile. (37921728, 22563022, 18171186, 27025622, 28819873)"
+     "text": "[1] Doxycycline dường như làm giảm nguy cơ nhiễm C. difficile. (37921728, 22563022, 18171186, 27025622, 28819873)",
+     "pmids": [
+      "37921728",
+      "22563022",
+      "18171186",
+      "27025622",
+      "28819873"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Doxycycline thường được coi là kháng sinh \"kháng thuốc thấp\". Mặc dù được sử dụng rộng rãi, nhưng sự đề kháng tương đối ít với doxycycline đã phát triển (ngoại trừ Streptococcus pneumoniae). (28819873)"
+     "text": "[2] Doxycycline thường được coi là kháng sinh \"kháng thuốc thấp\". Mặc dù được sử dụng rộng rãi, nhưng sự đề kháng tương đối ít với doxycycline đã phát triển (ngoại trừ Streptococcus pneumoniae). (28819873)",
+     "pmids": [
+      "28819873"
+     ]
     },
     {
      "kind": "li",
-     "text": "Azithromycin: Trong thử nghiệm MORDOR, việc sử dụng rộng rãi azithromycin ở trẻ em châu Phi làm tăng khả năng kháng azithromycin và beta-lactam. (33176084) Điều này cho thấy azithromycin có thể thúc đẩy sự đề kháng với nhiều loại kháng sinh."
+     "text": "Azithromycin: Trong thử nghiệm MORDOR, việc sử dụng rộng rãi azithromycin ở trẻ em châu Phi làm tăng khả năng kháng azithromycin và beta-lactam. (33176084) Điều này cho thấy azithromycin có thể thúc đẩy sự đề kháng với nhiều loại kháng sinh.",
+     "pmids": [
+      "33176084"
+     ]
     },
     {
      "kind": "li",
@@ -11063,7 +11887,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có một huyền thoại rằng azithromycin kéo dài khoảng QT, do đó dẫn đến rối loạn nhịp tim ác tính. Dữ liệu tốt nhất hiện có (ví dụ: RCT) chỉ ra rằng azithromycin an toàn về vấn đề này. (24893087)"
+     "text": "Có một huyền thoại rằng azithromycin kéo dài khoảng QT, do đó dẫn đến rối loạn nhịp tim ác tính. Dữ liệu tốt nhất hiện có (ví dụ: RCT) chỉ ra rằng azithromycin an toàn về vấn đề này. (24893087)",
+     "pmids": [
+      "24893087"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/myth-busting-azithromycin-does-not-cause-torsade-de-pointes-or-increase-mortality/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -11119,7 +11952,17 @@
     },
     {
      "kind": "li",
-     "text": "Piperacillin-tazobactam có thể gây ra tỷ lệ C. difficile thấp hơn. (28444166, 33382398, Liu 2024)"
+     "text": "Piperacillin-tazobactam có thể gây ra tỷ lệ C. difficile thấp hơn. (28444166, 33382398, Liu 2024)",
+     "pmids": [
+      "28444166",
+      "33382398"
+     ],
+     "resources": [
+      [
+       "Liu 2024",
+       "https://www.sciencedirect.com/science/article/abs/pii/S0924857924002061"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -11131,7 +11974,13 @@
     },
     {
      "kind": "li",
-     "text": "Cefepime cung cấp vùng phủ sóng cho các loài có gen AmpC cảm ứng."
+     "text": "Cefepime cung cấp vùng phủ sóng cho các loài có gen AmpC cảm ứng.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#AmpC_inducible_beta-lactamase"
+      ]
+     ]
     }
    ]
   },
@@ -11161,12 +12010,21 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Daptomycin cộng với ceftaroline có thể tối ưu hóa kết quả. (36838359)"
+     "text": "Daptomycin cộng với ceftaroline có thể tối ưu hóa kết quả. (36838359)",
+     "pmids": [
+      "36838359"
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Linezolid có thể có hiệu quả, nhưng thường không được ưa thích (thảo luận ở trên)."
+     "text": "Linezolid có thể có hiệu quả, nhưng thường không được ưa thích (thảo luận ở trên).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#linezolid"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -11181,7 +12039,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Vancomycin có thể được sử dụng, nhưng phân tích tổng hợp cho thấy kết quả kém hơn so với linezolid. (36838359)"
+     "text": "Vancomycin có thể được sử dụng, nhưng phân tích tổng hợp cho thấy kết quả kém hơn so với linezolid. (36838359)",
+     "pmids": [
+      "36838359"
+     ]
     },
     {
      "kind": "li",
@@ -11201,7 +12062,11 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Linezolid có sự thâm nhập thần kinh trung ương xuất sắc (~ 60-80%). Nó không được điều tra mạnh mẽ, nhưng một số tác giả khuyên dùng linezolid như một liệu pháp tiền tuyến cho cáck bệnh nhiễm trùng thần kinh trung ương do MRSA. (36838359) Đặc biệt, linezolid đã được chứng minh là có hiệu quả như là liệu pháp cứu cánh cho những bệnh nhân không đáp ứng với vancomycin. (32859532)"
+     "text": "Linezolid có sự thâm nhập thần kinh trung ương xuất sắc (~ 60-80%). Nó không được điều tra mạnh mẽ, nhưng một số tác giả khuyên dùng linezolid như một liệu pháp tiền tuyến cho cáck bệnh nhiễm trùng thần kinh trung ương do MRSA. (36838359) Đặc biệt, linezolid đã được chứng minh là có hiệu quả như là liệu pháp cứu cánh cho những bệnh nhân không đáp ứng với vancomycin. (32859532)",
+     "pmids": [
+      "36838359",
+      "32859532"
+     ]
     },
     {
      "kind": "li",
@@ -11315,7 +12180,13 @@
     },
     {
      "kind": "s",
-     "text": "Linezolid"
+     "text": "Linezolid",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#linezolid"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -11358,7 +12229,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hiệu quả trong nhiễm trùng máu còn gây tranh cãi (thảo luận ở trên)."
+     "text": "Hiệu quả trong nhiễm trùng máu còn gây tranh cãi (thảo luận ở trên).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#linezolid"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -11553,7 +12430,10 @@
     },
     {
      "kind": "li",
-     "text": "(Thật không may, việc quản lý albumin không hoạt động vì albumin ngoại sinh dường như không có các đặc tính liên kết tương tự như albumin tổng hợp tự nhiên). (15046641)"
+     "text": "(Thật không may, việc quản lý albumin không hoạt động vì albumin ngoại sinh dường như không có các đặc tính liên kết tương tự như albumin tổng hợp tự nhiên). (15046641)",
+     "pmids": [
+      "15046641"
+     ]
     }
    ]
   },
@@ -11689,7 +12569,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhiều loại có liên kết cao với albumin (ví dụ, ceftriaxone, cefazolin, ertapenem và daptomycin). (26348420)"
+     "text": "Nhiều loại có liên kết cao với albumin (ví dụ, ceftriaxone, cefazolin, ertapenem và daptomycin). (26348420)",
+     "pmids": [
+      "26348420"
+     ]
     },
     {
      "kind": "li",
@@ -11830,7 +12713,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Fluoroquinolones (levofloxacin có thể vượt trội so với ciprofloxacin). (35665718)"
+     "text": "Fluoroquinolones (levofloxacin có thể vượt trội so với ciprofloxacin). (35665718)",
+     "pmids": [
+      "35665718"
+     ]
     },
     {
      "kind": "li",
@@ -11938,7 +12824,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Clindamycin. (35665718)"
+     "text": "Clindamycin. (35665718)",
+     "pmids": [
+      "35665718"
+     ]
     }
    ]
   },
@@ -11953,12 +12842,15 @@
     },
     {
      "kind": "li",
-     "text": "Tăng thanh thải thận (ARC) đề cập đến chức năng thận trên bình thường (GFR > 130 ml/phút/1,73 m2). Điều này có thể là kết quả của tuần hoàn tăng động trong bối cảnh căng thẳng sinh lý.ARC cũng có thể được gọi là \"tăng lọc thận\".",
+     "text": "Tăng thanh thải thận (ARC) đề cập đến chức năng thận trên bình thường (GFR > 130 ml/phút/1,73 m²). Điều này có thể là kết quả của tuần hoàn tăng động trong bối cảnh căng thẳng sinh lý.ARC cũng có thể được gọi là \"tăng lọc thận\".",
      "compare": "Augmented Renal Clearance (ARC) refers to supranormal kidney function (GFR >130 ml/min/1.73 m2) . This may result from hyperdynamic circulation in the context of physiological stress. ARC may also be known as “renal hyperfiltration.”"
     },
     {
      "kind": "li",
-     "text": "ARC dẫn đến thiếu liều ẩn của thuốc đã được làm sạch thận (đặc biệt là kháng sinh). Tầm quan trọng của việc dùng kháng sinh dưới liều có thể là thách thức để chứng minh vì ARC cũng tương quan với những bệnh nhân có dự trữ chức năng cơ quan mạnh mẽ có xu hướng hoạt động tốt bất kể. (32055559)"
+     "text": "ARC dẫn đến thiếu liều ẩn của thuốc đã được làm sạch thận (đặc biệt là kháng sinh). Tầm quan trọng của việc dùng kháng sinh dưới liều có thể là thách thức để chứng minh vì ARC cũng tương quan với những bệnh nhân có dự trữ chức năng cơ quan mạnh mẽ có xu hướng hoạt động tốt bất kể. (32055559)",
+     "pmids": [
+      "32055559"
+     ]
     },
     {
      "kind": "s",
@@ -11966,7 +12858,10 @@
     },
     {
      "kind": "p",
-     "text": "ARC là tương đối phổ biến nếu điều này được tìm kiếm nghiêm ngặt. Một nghiên cứu tiền cứu cho thấy ARC có thể xảy ra ở hầu hết bệnh nhân trong tuần đầu tiên của bệnh nặng. (24201175)"
+     "text": "ARC là tương đối phổ biến nếu điều này được tìm kiếm nghiêm ngặt. Một nghiên cứu tiền cứu cho thấy ARC có thể xảy ra ở hầu hết bệnh nhân trong tuần đầu tiên của bệnh nặng. (24201175)",
+     "pmids": [
+      "24201175"
+     ]
     },
     {
      "kind": "s",
@@ -12046,7 +12941,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nhiễm trùng hệ thần kinh trung ương (CNS). (30723936)"
+     "text": "Nhiễm trùng hệ thần kinh trung ương (CNS). (30723936)",
+     "pmids": [
+      "30723936"
+     ]
     },
     {
      "kind": "s",
@@ -12074,7 +12972,13 @@
     },
     {
      "kind": "li",
-     "text": "Ví dụ: nếu biết hai mức vancomycin, chúng có thể được sử dụng để xác định tốc độ lọc cầu thận hiệu quả bằng các công thức dược động học."
+     "text": "Ví dụ: nếu biết hai mức vancomycin, chúng có thể được sử dụng để xác định tốc độ lọc cầu thận hiệu quả bằng các công thức dược động học.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/squirt/vanco/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -12090,7 +12994,16 @@
     },
     {
      "kind": "li",
-     "text": "Sử dụng công thức CKD-EPI cho creatinine : (32552817)"
+     "text": "Sử dụng công thức CKD-EPI cho creatinine : (32552817)",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/3939/ckd-epi-equations-glomerular-filtration-rate-gfr"
+      ]
+     ],
+     "pmids": [
+      "32552817"
+     ]
     },
     {
      "kind": "li",
@@ -12164,7 +13077,10 @@
     },
     {
      "kind": "li",
-     "text": "[1] Sử dụng liều tối đa được phê duyệt. (32659898)"
+     "text": "[1] Sử dụng liều tối đa được phê duyệt. (32659898)",
+     "pmids": [
+      "32659898"
+     ]
     },
     {
      "kind": "li",
@@ -12217,7 +13133,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Doxycycline."
+     "text": "Doxycycline.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#doxycycline"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -12258,7 +13180,13 @@
     },
     {
      "kind": "li",
-     "text": "Linezolid: hiệu suất không rõ ràng; sử dụng liều cao hơn có lẽ là đủ trong ARC nhẹ (thảo luận ở đây:)"
+     "text": "Linezolid: hiệu suất không rõ ràng; sử dụng liều cao hơn có lẽ là đủ trong ARC nhẹ (thảo luận ở đây:)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#linezolid"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -12303,7 +13231,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liên kết protein cao (> 80%): ít bị ảnh hưởng bởi RRT vì nồng độ thuốc tự do tương đối thấp hơn. (31342772)"
+     "text": "Liên kết protein cao (> 80%): ít bị ảnh hưởng bởi RRT vì nồng độ thuốc tự do tương đối thấp hơn. (31342772)",
+     "pmids": [
+      "31342772"
+     ]
     },
     {
      "kind": "li",
@@ -12317,7 +13248,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thể tích phân bố lớn hơn (> 1 L/kg): ít bị ảnh hưởng bởi RRT vì các tác nhân này phân phối vào các mô. (31342772)"
+     "text": "Thể tích phân bố lớn hơn (> 1 L/kg): ít bị ảnh hưởng bởi RRT vì các tác nhân này phân phối vào các mô. (31342772)",
+     "pmids": [
+      "31342772"
+     ]
     },
     {
      "kind": "li",
@@ -12349,7 +13283,10 @@
     },
     {
      "kind": "li",
-     "text": "Sau IHD: Nồng độ thuốc có thể thấp, nhưng sau đó có thể hồi phục vài giờ sau đó khi thuốc phân phối lại ra khỏi mô. (31342772)"
+     "text": "Sau IHD: Nồng độ thuốc có thể thấp, nhưng sau đó có thể hồi phục vài giờ sau đó khi thuốc phân phối lại ra khỏi mô. (31342772)",
+     "pmids": [
+      "31342772"
+     ]
     },
     {
      "kind": "s",
@@ -12411,7 +13348,13 @@
     {
      "kind": "li",
      "text": "U. Hướng dẫn định lượng CRRT Nebraska tại đây:",
-     "compare": "U. Nebraska CRRT dosing guide here: 📄"
+     "compare": "U. Nebraska CRRT dosing guide here: 📄",
+     "resources": [
+      [
+       "📄",
+       "https://www.unmc.edu/intmed/_documents/id/asp/dose-renal-dose-adjustment-guidelines-for-antimicrobial.pdf"
+      ]
+     ]
     }
    ]
   },
@@ -12502,7 +13445,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể đánh giá chính xác nhất về thể tích phân phối cho aminoglycosid. (21670189)"
+     "text": "Có thể đánh giá chính xác nhất về thể tích phân phối cho aminoglycosid. (21670189)",
+     "pmids": [
+      "21670189"
+     ]
     },
     {
      "kind": "s",
@@ -12519,7 +13465,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn khuyến cáo: \"Bởi vì độ thanh thải có liên quan mạnh mẽ hơn với eGFR không có chỉ số (ml/phút) so với eGFR có chỉ số (ml/phút trên 1,73 m2), ở những người rất nhỏ hoặc lớn, điều này có thể dẫn đến quá liều hoặc quá liều, cũng như không bắt đầu một số loại thuốc nhất định.\" (Hướng dẫn KDIGO 2024 38490803) GFR tuyệt đối cũng được FDA và Cơ quan Dược phẩm Châu Âu khuyến nghị."
+     "text": "Hướng dẫn khuyến cáo: \"Bởi vì độ thanh thải có liên quan mạnh mẽ hơn với eGFR không có chỉ số (ml/phút) so với eGFR có chỉ số (ml/phút trên 1,73 m²), ở những người rất nhỏ hoặc lớn, điều này có thể dẫn đến quá liều hoặc quá liều, cũng như không bắt đầu một số loại thuốc nhất định.\" (Hướng dẫn KDIGO 2024 38490803) GFR tuyệt đối cũng được FDA và Cơ quan Dược phẩm Châu Âu khuyến nghị.",
+     "compare": "Guidelines recommend it: “Because clearance is more strongly associated with nonindexed eGFR (ml/min) than indexed eGFR (ml/min per 1.73 m2), in very small or large individuals, this can result in over- or underdosing, respectively, as well as noninitiation of certain medications.” (KDIGO 2024 guidelines 38490803 ) Absolute GFR is also recommended by the FDA and the European Medicines Agency.",
+     "pmids": [
+      "38490803"
+     ]
     },
     {
      "kind": "li",
@@ -12533,7 +13483,8 @@
     },
     {
      "kind": "li",
-     "text": "Hồ sơ bệnh án điện tử thường ước tính GFR được hiệu chỉnh cho diện tích bề mặt cơ thể (ml/phút/1,73 m2), ví dụ, sử dụng phương trình CKD-EPI. Điều này sẽ quá thấp ở những bệnh nhân béo phì."
+     "text": "Hồ sơ bệnh án điện tử thường ước tính GFR được hiệu chỉnh cho diện tích bề mặt cơ thể (ml/phút/1,73 m²), ví dụ, sử dụng phương trình CKD-EPI. Điều này sẽ quá thấp ở những bệnh nhân béo phì.",
+     "compare": "Electronic medical records often estimate the GFR corrected for body surface area (ml/min/1.73m2), for example, using the CKD-EPI equation. This will be too low in patients with morbid obesity."
     },
     {
      "kind": "li",
@@ -12546,11 +13497,20 @@
     },
     {
      "kind": "li",
-     "text": "Đối với béo phì, ước tính tốt nhất về GFR tuyệt đối dường như là sử dụng phương trình Crockoft-Gault với trọng lượng cơ thể được điều chỉnh. (22576791)"
+     "text": "Đối với béo phì, ước tính tốt nhất về GFR tuyệt đối dường như là sử dụng phương trình Crockoft-Gault với trọng lượng cơ thể được điều chỉnh. (22576791)",
+     "pmids": [
+      "22576791"
+     ]
     },
     {
      "kind": "li",
-     "text": "ClinCalc có một máy tính trực tuyến cho việc này ở đây:"
+     "text": "ClinCalc có một máy tính trực tuyến cho việc này ở đây:",
+     "resources": [
+      [
+       "clincalc.com",
+       "https://clincalc.com/kinetics/crcl.aspx"
+      ]
+     ]
     }
    ]
   },
@@ -12587,7 +13547,13 @@
     },
     {
      "kind": "li",
-     "text": "Doxycycline."
+     "text": "Doxycycline.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#doxycycline"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -12601,7 +13567,13 @@
     },
     {
      "kind": "li",
-     "text": "Linezolid."
+     "text": "Linezolid.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#linezolid"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -12680,7 +13652,10 @@
     },
     {
      "kind": "li",
-     "text": "Các đại lý trong nhóm này: (26348420)"
+     "text": "Các đại lý trong nhóm này: (26348420)",
+     "pmids": [
+      "26348420"
+     ]
     },
     {
      "kind": "li",
@@ -12711,7 +13686,10 @@
     },
     {
      "kind": "li",
-     "text": "Các đại lý trong nhóm này: (26348420)"
+     "text": "Các đại lý trong nhóm này: (26348420)",
+     "pmids": [
+      "26348420"
+     ]
     },
     {
      "kind": "li",
@@ -12772,7 +13750,10 @@
     },
     {
      "kind": "li",
-     "text": "Các đại lý trong nhóm này: (26348420)"
+     "text": "Các đại lý trong nhóm này: (26348420)",
+     "pmids": [
+      "26348420"
+     ]
     },
     {
      "kind": "li",
@@ -12818,8 +13799,2286 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một phân tích gần đây trên năm mươi RCT cho thấy không có lợi ích của kháng sinh cidal so với kháng sinh tĩnh, vì vậy ưu thế lâm sàng của kháng sinh cidal có thể chủ yếu là thần thoại. (29293890)"
+     "text": "Một phân tích gần đây trên năm mươi RCT cho thấy không có lợi ích của kháng sinh cidal so với kháng sinh tĩnh, vì vậy ưu thế lâm sàng của kháng sinh cidal có thể chủ yếu là thần thoại. (29293890)",
+     "pmids": [
+      "29293890"
+     ]
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "Moved to keep this chapter fast: find them here.",
+   "links": [
+    [
+     "emcrit.org",
+     "https://emcrit.org/squirt/antibiograms/#references"
+    ]
+   ]
+  },
+  {
+   "text": "Special Acknowledgement: Pharmacokinetics and doses listed above were largely drawn from the Hopkins Antibiotic Guide and Antibiotic Essentials 15th Ed. by Cunha & Cunha.",
+   "links": [
+    [
+     "Hopkins Antibiotic Guide",
+     "https://www.hopkinsguides.com/hopkins"
+    ],
+    [
+     "Antibiotic Essentials 15th Ed.",
+     "https://www.amazon.com/Antibiotic-Essentials-2017-Burke-Cunha/dp/9385999079"
+    ]
+   ]
+  },
+  {
+   "text": "12627936 Chow KM, Szeto CC, Hui AC, Wong TY, Li PK. Retrospective review of neurotoxicity induced by cefepime and ceftazidime. Pharmacotherapy. 2003 Mar;23(3):369-73. doi: 10.1592/phco.23.3.369.32100 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12627936/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1592/phco.23.3.369.32100"
+    ]
+   ]
+  },
+  {
+   "text": "14763949 Orhan F, Odemis E, Yaris N, Okten A, Erduran E, Durmaz M, Yayla S. A case of IgE-mediated hypersensitivity to cefepime. Allergy. 2004 Feb;59(2):239-41. doi: 10.1046/j.1398-9995.2003.00376.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14763949/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1046/j.1398-9995.2003.00376.x"
+    ]
+   ]
+  },
+  {
+   "text": "14766894 Krueger WA, Kottler B, Will BE, Heininger A, Guggenberger H, Unertl KE. Treatment of meningitis due to methicillin-resistant Staphylococcus epidermidis with linezolid. J Clin Microbiol. 2004 Feb;42(2):929-32. doi: 10.1128/JCM.42.2.929-932.2004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14766894/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/JCM.42.2.929-932.2004"
+    ]
+   ]
+  },
+  {
+   "text": "14963072 Alston WK, Ahern JW. Increase in the rate of nosocomial Clostridium difficile-associated diarrhoea during shortages of piperacillin-tazobactam and piperacillin. J Antimicrob Chemother. 2004 Mar;53(3):549-50. doi: 10.1093/jac/dkh127 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14963072/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/jac/dkh127"
+    ]
+   ]
+  },
+  {
+   "text": "15883150 Morales N, Vermette H. Serotonin syndrome associated with linezolid treatment after discontinuation of fluoxetine. Psychosomatics. 2005 May-Jun;46(3):274-5. doi: 10.1176/appi.psy.46.3.274 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15883150/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1176/appi.psy.46.3.274"
+    ]
+   ]
+  },
+  {
+   "text": "16080071 Meagher AK, Ambrose PG, Grasela TH, Ellis-Grosse EJ. The pharmacokinetic and pharmacodynamic profile of tigecycline. Clin Infect Dis. 2005 Sep 1;41 Suppl 5:S333-40. doi: 10.1086/431674 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16080071/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1086/431674"
+    ]
+   ]
+  },
+  {
+   "text": "16195255 Shorr AF, Kunkel MJ, Kollef M. Linezolid versus vancomycin for Staphylococcus aureus bacteraemia: pooled analysis of randomized studies. J Antimicrob Chemother. 2005 Nov;56(5):923-9. doi: 10.1093/jac/dki355 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16195255/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/jac/dki355"
+    ]
+   ]
+  },
+  {
+   "text": "16723596 Gavin PJ, Suseno MT, Thomson RB Jr, Gaydos JM, Pierson CL, Halstead DC, Aslanzadeh J, Brecher S, Rotstein C, Brossette SE, Peterson LR. Clinical correlation of the CLSI susceptibility breakpoint for piperacillin- tazobactam against extended-spectrum-beta-lactamase-producing Escherichia coli and Klebsiella species. Antimicrob Agents Chemother. 2006 Jun;50(6):2244-7. doi: 10.1128/AAC.00381-05 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16723596/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/AAC.00381-05"
+    ]
+   ]
+  },
+  {
+   "text": "17158033 Roberts JA, Webb SA, Lipman J. Cefepime versus ceftazidime: considerations for empirical use in critically ill patients. Int J Antimicrob Agents. 2007 Feb;29(2):117-28. doi: 10.1016/j.ijantimicag.2006.08.031 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17158033/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijantimicag.2006.08.031"
+    ]
+   ]
+  },
+  {
+   "text": "17548489 Pai MP, Norenberg JP, Anderson T, Goade DW, Rodvold KA, Telepak RA, Mercier RC. Influence of morbid obesity on the single-dose pharmacokinetics of daptomycin. Antimicrob Agents Chemother. 2007 Aug;51(8):2741-7. doi: 10.1128/AAC.00059-07 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17548489/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/AAC.00059-07"
+    ]
+   ]
+  },
+  {
+   "text": "17852941 Mancino P, Ucciferri C, Falasca K, Pizzigallo E, Vecchiet J. Methicillin-resistant Staphylococcus epidermidis (MRSE) endocarditis treated with linezolid. Scand J Infect Dis. 2008;40(1):67-73. doi: 10.1080/00365540701509915 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17852941/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/00365540701509915"
+    ]
+   ]
+  },
+  {
+   "text": "17899228 Lentino JR, Narita M, Yu VL. New antimicrobial agents as therapy for resistant gram-positive cocci. Eur J Clin Microbiol Infect Dis. 2008 Jan;27(1):3-15. doi: 10.1007/s10096-007-0389-y [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17899228/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10096-007-0389-y"
+    ]
+   ]
+  },
+  {
+   "text": "18171186 Baxter R, Ray GT, Fireman BH. Case-control study of antibiotic use and subsequent Clostridium difficile-associated diarrhea in hospitalized patients. Infect Control Hosp Epidemiol. 2008 Jan;29(1):44-50. doi: 10.1086/524320 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18171186/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1086/524320"
+    ]
+   ]
+  },
+  {
+   "text": "18719064 Wunderink RG, Mendelson MH, Somero MS, Fabian TC, May AK, Bhattacharyya H, Leeper KV Jr, Solomkin JS. Early microbiological response to linezolid vs vancomycin in ventilator-associated pneumonia due to methicillin-resistant Staphylococcus aureus. Chest. 2008 Dec;134(6):1200-1207. doi: 10.1378/chest.08-0011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18719064/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1378/chest.08-0011"
+    ]
+   ]
+  },
+  {
+   "text": "19072714 Wilcox MH, Tack KJ, Bouza E, Herr DL, Ruf BR, Ijzerman MM, Croos-Dabrera RV, Kunkel MJ, Knirsch C. Complicated skin and skin-structure infections and catheter-related bloodstream infections: noninferiority of linezolid in a phase 3 study. Clin Infect Dis. 2009 Jan 15;48(2):203-12. doi: 10.1086/595686 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19072714/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1086/595686"
+    ]
+   ]
+  },
+  {
+   "text": "19900794 Beibei L, Yun C, Mengli C, Nan B, Xuhong Y, Rui W. Linezolid versus vancomycin for the treatment of gram-positive bacterial infections: meta-analysis of randomised controlled trials. Int J Antimicrob Agents. 2010 Jan;35(1):3-12. doi: 10.1016/j.ijantimicag.2009.09.013 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19900794/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijantimicag.2009.09.013"
+    ]
+   ]
+  },
+  {
+   "text": "20098528 Quinn DK, Stern TA. Linezolid and serotonin syndrome. Prim Care Companion J Clin Psychiatry. 2009;11(6):353-6. doi: 10.4088/PCC.09r00853 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20098528/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4088/PCC.09r00853"
+    ]
+   ]
+  },
+  {
+   "text": "20507860 Goldberg E, Paul M, Talker O, Samra Z, Raskin M, Hazzan R, Leibovici L, Bishara J. Co-trimoxazole versus vancomycin for the treatment of methicillin-resistant Staphylococcus aureus bacteraemia: a retrospective cohort study. J Antimicrob Chemother. 2010 Aug;65(8):1779-83. doi: 10.1093/jac/dkq179 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20507860/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/jac/dkq179"
+    ]
+   ]
+  },
+  {
+   "text": "21163725 Pletz MW, Burkhardt O, Welte T. Nosocomial methicillin-resistant Staphylococcus aureus (MRSA) pneumonia: linezolid or vancomycin? – Comparison of pharmacology and clinical efficacy. Eur J Med Res. 2010 Nov 30;15(12):507-13. doi: 10.1186/2047-783x-15-12-507 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21163725/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/2047-783x-15-12-507"
+    ]
+   ]
+  },
+  {
+   "text": "21504940 Baines SD, Noel AR, Huscroft GS, Todhunter SL, O’Connor R, Hobbs JK, Freeman J, Lovering AM, Wilcox MH. Evaluation of linezolid for the treatment of Clostridium difficile infection caused by epidemic strains using an in vitro human gut model. J Antimicrob Chemother. 2011 Jul;66(7):1537-46. doi: 10.1093/jac/dkr155 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21504940/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/jac/dkr155"
+    ]
+   ]
+  },
+  {
+   "text": "21671825 Sipahi OR, Bardak S, Turhan T, Arda B, Pullukcu H, Ruksen M, Aydemir S, Dalbasti T, Yurtseven T, Zileli M, Ulusoy S. Linezolid in the treatment of methicillin-resistant staphylococcal post-neurosurgical meningitis: a series of 17 cases. Scand J Infect Dis. 2011 Oct;43(10):757-64. doi: 10.3109/00365548.2011.585177 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21671825/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3109/00365548.2011.585177"
+    ]
+   ]
+  },
+  {
+   "text": "21930870 Cadena J, Nair S, Henao-Martinez AF, Jorgensen JH, Patterson JE, Sreeramoju PV. Dose of trimethoprim-sulfamethoxazole to treat skin and skin structure infections caused by methicillin-resistant Staphylococcus aureus. Antimicrob Agents Chemother. 2011 Dec;55(12):5430-2. doi: 10.1128/AAC.00706-11 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21930870/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/AAC.00706-11"
+    ]
+   ]
+  },
+  {
+   "text": "22057699 Perez F, Bonomo RA. Can we really use ß-lactam/ß-lactam inhibitor combinations for the treatment of infections caused by extended-spectrum ß-lactamase-producing bacteria? Clin Infect Dis. 2012 Jan 15;54(2):175-7. doi: 10.1093/cid/cir793 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22057699/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/cir793"
+    ]
+   ]
+  },
+  {
+   "text": "22057701 Rodríguez-Baño J, Navarro MD, Retamar P, Picón E, Pascual Á; Extended-Spectrum Beta-Lactamases–Red Española de Investigación en Patología Infecciosa/Grupo de Estudio de Infección Hospitalaria Group. β-Lactam/β-lactam inhibitor combinations for the treatment of bacteremia due to extended-spectrum β-lactamase-producing Escherichia coli: a post hoc analysis of prospective cohorts. Clin Infect Dis. 2012 Jan 15;54(2):167-74. doi: 10.1093/cid/cir790 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22057701/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/cir790"
+    ]
+   ]
+  },
+  {
+   "text": "22247123 Wunderink RG, Niederman MS, Kollef MH, Shorr AF, Kunkel MJ, Baruch A, McGee WT, Reisman A, Chastre J. Linezolid in methicillin-resistant Staphylococcus aureus nosocomial pneumonia: a randomized, controlled study. Clin Infect Dis. 2012 Mar 1;54(5):621-9. doi: 10.1093/cid/cir895 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22247123/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/cir895"
+    ]
+   ]
+  },
+  {
+   "text": "22249886 Rich BS, Keel R, Ho VP, Turbendian H, Afaneh CI, Dakin GF, Pomp A, Nicolau DP, Barie PS. Cefepime dosing in the morbidly obese patient population. Obes Surg. 2012 Mar;22(3):465-71. doi: 10.1007/s11695-011-0586-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22249886/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11695-011-0586-8"
+    ]
+   ]
+  },
+  {
+   "text": "22445203 Valerio M, Pedromingo M, Muñoz P, Alcalá L, Marin M, Peláez T, Giannella M, Bouza E. Potential protective role of linezolid against Clostridium difficile infection. Int J Antimicrob Agents. 2012 May;39(5):414-9. doi: 10.1016/j.ijantimicag.2012.01.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22445203/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijantimicag.2012.01.005"
+    ]
+   ]
+  },
+  {
+   "text": "22546769 Cunha BA, Schoch P, Hage JE. Oral therapy of catheter-associated bacteriuria (CAB) in the era of antibiotic resistance: nitrofurantoin revisited. J Chemother. 2012 Apr;24(2):122-4. doi: 10.1179/1120009X12Z.00000000013 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22546769/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1179/1120009X12Z.00000000013"
+    ]
+   ]
+  },
+  {
+   "text": "22563022 Doernberg SB, Winston LG, Deck DH, Chambers HF. Does doxycycline protect against development of Clostridium difficile infection? Clin Infect Dis. 2012 Sep;55(5):615-20. doi: 10.1093/cid/cis457 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22563022/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/cis457"
+    ]
+   ]
+  },
+  {
+   "text": "22787406* Ager S, Gould K. Clinical update on linezolid in the treatment of Gram-positive bacterial infections. Infect Drug Resist. 2012;5:87-102. doi: 10.2147/IDR.S25890 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22787406/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2147/IDR.S25890"
+    ]
+   ]
+  },
+  {
+   "text": "22848719 Leonard SN. Synergy between vancomycin and nafcillin against Staphylococcus aureus in an in vitro pharmacokinetic/pharmacodynamic model. PLoS One. 2012;7(7):e42103. doi: 10.1371/journal.pone.0042103 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22848719/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1371/journal.pone.0042103"
+    ]
+   ]
+  },
+  {
+   "text": "22915465 Vardakas KZ, Tansarli GS, Rafailidis PI, Falagas ME. Carbapenems versus alternative antibiotics for the treatment of bacteraemia due to Enterobacteriaceae producing extended-spectrum β-lactamases: a systematic review and meta-analysis. J Antimicrob Chemother. 2012 Dec;67(12):2793-803. doi: 10.1093/jac/dks301 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22915465/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/jac/dks301"
+    ]
+   ]
+  },
+  {
+   "text": "23147743 Hites M, Taccone FS, Wolff F, Cotton F, Beumier M, De Backer D, Roisin S, Lorent S, Surin R, Seyler L, Vincent JL, Jacobs F. Case-control study of drug monitoring of β-lactams in obese critically ill patients. Antimicrob Agents Chemother. 2013 Feb;57(2):708-15. doi: 10.1128/AAC.01083-12 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23147743/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/AAC.01083-12"
+    ]
+   ]
+  },
+  {
+   "text": "23228881 Cheatham SC, Fleming MR, Healy DP, Chung CE, Shea KM, Humphrey ML, Kays MB. Steady-state pharmacokinetics and pharmacodynamics of piperacillin and tazobactam administered by prolonged infusion in obese patients. Int J Antimicrob Agents. 2013 Jan;41(1):52-6. doi: 10.1016/j.ijantimicag.2012.09.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23228881/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijantimicag.2012.09.004"
+    ]
+   ]
+  },
+  {
+   "text": "23424229 Woytowish MR, Maynor LM. Clinical relevance of linezolid-associated serotonin toxicity. Ann Pharmacother. 2013 Mar;47(3):388-97. doi: 10.1345/aph.1R386 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23424229/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1345/aph.1R386"
+    ]
+   ]
+  },
+  {
+   "text": "23568605 Jiang H, Tang RN, Wang J. Linezolid versus vancomycin or teicoplanin for nosocomial pneumonia: meta-analysis of randomised controlled trials. Eur J Clin Microbiol Infect Dis. 2013 Sep;32(9):1121-8. doi: 10.1007/s10096-013-1867-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23568605/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10096-013-1867-z"
+    ]
+   ]
+  },
+  {
+   "text": "23672240 Sipahi OR, Bardak-Ozcem S, Turhan T, Arda B, Ruksen M, Pullukcu H, Aydemir S, Dalbasti T, Yurtseven T, Sipahi H, Zileli M, Ulusoy S. Vancomycin versus linezolid in the treatment of methicillin-resistant Staphylococcus aureus meningitis. Surg Infect (Larchmt). 2013 Aug;14(4):357-62. doi: 10.1089/sur.2012.091 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23672240/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1089/sur.2012.091"
+    ]
+   ]
+  },
+  {
+   "text": "24140078 Muldoon EG, Epstein L, Logvinenko T, Murray S, Doron SI, Snydman DR. The impact of cefepime as first line therapy for neutropenic fever on Clostridium difficile rates among hematology and oncology patients. Anaerobe. 2013 Dec;24:79-81. doi: 10.1016/j.anaerobe.2013.10.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24140078/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.anaerobe.2013.10.001"
+    ]
+   ]
+  },
+  {
+   "text": "24238896 Chavanet P. The ZEPHyR study: a randomized comparison of linezolid and vancomycin for MRSA pneumonia. Med Mal Infect. 2013 Dec;43(11-12):451-5. doi: 10.1016/j.medmal.2013.09.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24238896/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.medmal.2013.09.011"
+    ]
+   ]
+  },
+  {
+   "text": "24420846 Caffrey AR, Morrill HJ, Puzniak LA, Laplante KL. Comparative effectiveness of linezolid and vancomycin among a national veterans affairs cohort with methicillin-resistant Staphylococcus aureus pneumonia. Pharmacotherapy. 2014 May;34(5):473-80. doi: 10.1002/phar.1390 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24420846/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.1390"
+    ]
+   ]
+  },
+  {
+   "text": "24637693 Blumenthal KG, Youngster I, Shenoy ES, Banerji A, Nelson SB. Tolerability of cefazolin after immune-mediated hypersensitivity reactions to nafcillin in the outpatient setting. Antimicrob Agents Chemother. 2014 Jun;58(6):3137-43. doi: 10.1128/AAC.02504-13 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24637693/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/AAC.02504-13"
+    ]
+   ]
+  },
+  {
+   "text": "24916853 Peyrani P, Wiemken TL, Kelley R, Zervos MJ, Kett DH, File TM Jr, Stein GE, Ford KD, Scerpella EG, Welch V, Ramirez JA; IMPACT-HAP Study Group. Higher clinical success in patients with ventilator-associated pneumonia due to methicillin-resistant Staphylococcus aureus treated with linezolid compared with vancomycin: results from the IMPACT-HAP study. Crit Care. 2014 Jun 10;18(3):R118. doi: 10.1186/cc13914 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24916853/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/cc13914"
+    ]
+   ]
+  },
+  {
+   "text": "25004793 Cunha BA, Lee P, Kaouris N, Raza M. The safety of nitrofurantoin for the treatment of nosocomial catheter-associated bacteriuria (CAB) and cystitis. J Chemother. 2015 Feb;27(2):122-3. doi: 10.1179/1973947814Y.0000000202 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25004793/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1179/1973947814Y.0000000202"
+    ]
+   ]
+  },
+  {
+   "text": "25066668 Niederman MS, Chastre J, Solem CT, Wan Y, Gao X, Myers DE, Haider S, Li JZ, Stephens JM. Health economic evaluation of patients treated for nosocomial pneumonia caused by methicillin-resistant Staphylococcus aureus: secondary analysis of a multicenter randomized clinical trial of vancomycin and linezolid. Clin Ther. 2014 Sep 1;36(9):1233-1243.e1. doi: 10.1016/j.clinthera.2014.06.029 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25066668/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.clinthera.2014.06.029"
+    ]
+   ]
+  },
+  {
+   "text": "25124380 Terico AT, Gallagher JC. Beta-lactam hypersensitivity and cross-reactivity. J Pharm Pract. 2014 Dec;27(6):530-44. doi: 10.1177/0897190014546109 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25124380/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0897190014546109"
+    ]
+   ]
+  },
+  {
+   "text": "25355172 Wang Y, Zou Y, Xie J, Wang T, Zheng X, He H, Dong W, Xing J, Dong Y. Linezolid versus vancomycin for the treatment of suspected methicillin-resistant Staphylococcus aureus nosocomial pneumonia: a systematic review employing meta-analysis. Eur J Clin Pharmacol. 2015 Jan;71(1):107-15. doi: 10.1007/s00228-014-1775-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25355172/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00228-014-1775-x"
+    ]
+   ]
+  },
+  {
+   "text": "25495779 Chuang YC, Wang JT, Lin HY, Chang SC. Daptomycin versus linezolid for treatment of vancomycin-resistant enterococcal bacteremia: systematic review and meta-analysis. BMC Infect Dis. 2014 Dec 13;14:687. doi: 10.1186/s12879-014-0687-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25495779/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s12879-014-0687-9"
+    ]
+   ]
+  },
+  {
+   "text": "25977146 Paul M, Bishara J, Yahav D, Goldberg E, Neuberger A, Ghanem-Zoubi N, Dickstein Y, Nseir W, Dan M, Leibovici L. Trimethoprim-sulfamethoxazole versus vancomycin for severe infections caused by methicillin resistant Staphylococcus aureus: randomised controlled trial. BMJ. 2015 May 14;350:h2219. doi: 10.1136/bmj.h2219 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25977146/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bmj.h2219"
+    ]
+   ]
+  },
+  {
+   "text": "26105168 Labreche MJ, Graber CJ, Nguyen HM. Recent Updates on the Role of Pharmacokinetics-pharmacodynamics in Antimicrobial Susceptibility Testing as Applied to Clinical Practice. Clin Infect Dis. 2015 Nov 1;61(9):1446-52. doi: 10.1093/cid/civ498 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26105168/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/civ498"
+    ]
+   ]
+  },
+  {
+   "text": "26320109 Habib G, Lancellotti P, Antunes MJ, et al. ESC Scientific Document Group. 2015 ESC Guidelines for the management of infective endocarditis: The Task Force for the Management of Infective Endocarditis of the European Society of Cardiology (ESC). Endorsed by: European Association for Cardio-Thoracic Surgery (EACTS), the European Association of Nuclear Medicine (EANM). Eur Heart J. 2015 Nov 21;36(44):3075-3128. doi: 10.1093/eurheartj/ehv319 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26320109/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehv319"
+    ]
+   ]
+  },
+  {
+   "text": "26348420 Tsai D, Lipman J, Roberts JA. Pharmacokinetic/pharmacodynamic considerations for the optimization of antimicrobial delivery in the critically ill. Curr Opin Crit Care. 2015 Oct;21(5):412-20. doi: 10.1097/MCC.0000000000000229 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26348420/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000000229"
+    ]
+   ]
+  },
+  {
+   "text": "26373316 Baddour LM, Wilson WR, Bayer AS, et al.; American Heart Association Committee on Rheumatic Fever, Endocarditis, and Kawasaki Disease of the Council on Cardiovascular Disease in the Young, Council on Clinical Cardiology, Council on Cardiovascular Surgery and Anesthesia, and Stroke Council. Infective Endocarditis in Adults: Diagnosis, Antimicrobial Therapy, and Management of Complications: A Scientific Statement for Healthcare Professionals From the American Heart Association. Circulation. 2015 Oct 13;132(15):1435-86. doi: 10.1161/CIR.0000000000000296 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26373316/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIR.0000000000000296"
+    ]
+   ]
+  },
+  {
+   "text": "26382940 Reveles KR, Mortensen EM, Attridge RT, Frei CR. Comparative-effectiveness of vancomycin and linezolid as part of guideline-recommended empiric therapy for healthcare-associated pneumonia. BMC Res Notes. 2015 Sep 17;8:450. doi: 10.1186/s13104-015-1396-1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26382940/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13104-015-1396-1"
+    ]
+   ]
+  },
+  {
+   "text": "26542304 Harris PN, Wei JY, Shen AW, Abdile AA, Paynter S, Huxley RR, Pandeya N, Doi Y, Huh K, O’Neal CS, Talbot TR, Paterson DL. Carbapenems versus alternative antibiotics for the treatment of bloodstream infections caused by Enterobacter, Citrobacter or Serratia species: a systematic review with meta-analysis. J Antimicrob Chemother. 2016 Feb;71(2):296-306. doi: 10.1093/jac/dkv346 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26542304/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/jac/dkv346"
+    ]
+   ]
+  },
+  {
+   "text": "26598097 Bookstaver PB, Bland CM, Griffin B, Stover KR, Eiland LS, McLaughlin M. A Review of Antibiotic Use in Pregnancy. Pharmacotherapy. 2015 Nov;35(11):1052-62. doi: 10.1002/phar.1649 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26598097/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.1649"
+    ]
+   ]
+  },
+  {
+   "text": "26758498 Yue J, Dong BR, Yang M, Chen X, Wu T, Liu GJ. Linezolid versus vancomycin for skin and soft tissue infections. Cochrane Database Syst Rev. 2016 Jan 7;(1):CD008056. doi: 10.1002/14651858.CD008056.pub3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26758498/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/14651858.CD008056.pub3"
+    ]
+   ]
+  },
+  {
+   "text": "27025622 Hung YP, Lee JC, Lin HJ, Liu HC, Wu YH, Tsai PJ, Ko WC. Doxycycline and Tigecycline: Two Friendly Drugs with a Low Association with Clostridium Difficile Infection. Antibiotics (Basel). 2015 Jun 19;4(2):216-29. doi: 10.3390/antibiotics4020216 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27025622/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/antibiotics4020216"
+    ]
+   ]
+  },
+  {
+   "text": "27100576 Santos JM, Batech M, Pelter MA, Deamer RL. Evaluation of the Risk of Nitrofurantoin Lung Injury and Its Efficacy in Diminished Kidney Function in Older Adults in a Large Integrated Healthcare System: A Matched Cohort Study. J Am Geriatr Soc. 2016 Apr;64(4):798-805. doi: 10.1111/jgs.14072 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27100576/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/jgs.14072"
+    ]
+   ]
+  },
+  {
+   "text": "27208687 Tong MC, Wisniewski CS, Wolf B, Bosso JA. Comparison of Linezolid and Vancomycin for Methicillin-Resistant Staphylococcus aureus Pneumonia: Institutional Implications. Pharmacotherapy. 2016 Jul;36(7):731-9. doi: 10.1002/phar.1771 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27208687/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.1771"
+    ]
+   ]
+  },
+  {
+   "text": "37300522 August BA, Kale-Pradhan PB, Giuliano C, Johnson LB. Biomarkers in the intensive care setting: A focus on using procalcitonin and C-reactive protein to optimize antimicrobial duration of therapy. Pharmacotherapy. 2023 Sep;43(9):935-949. doi: 10.1002/phar.2834 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37300522/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.2834"
+    ]
+   ]
+  },
+  {
+   "text": "27475738 Chuang YC, Lin HY, Chen PY, Lin CY, Wang JT, Chang SC. Daptomycin versus linezolid for the treatment of vancomycin-resistant enterococcal bacteraemia: implications of daptomycin dose. Clin Microbiol Infect. 2016 Oct;22(10):890.e1-890.e7. doi: 10.1016/j.cmi.2016.07.018 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27475738/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cmi.2016.07.018"
+    ]
+   ]
+  },
+  {
+   "text": "27504340 Roy U, Panwar A, Pandit A, Das SK, Joshi B. Clinical and Neuroradiological Spectrum of Metronidazole Induced Encephalopathy: Our Experience and the Review of Literature. J Clin Diagn Res. 2016 Jun;10(6):OE01-9. doi: 10.7860/JCDR/2016/19032.8054 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27504340/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.7860/JCDR/2016/19032.8054"
+    ]
+   ]
+  },
+  {
+   "text": "27520326 Burnett YJ, Echevarria K, Traugott KA. Ceftaroline as Salvage Monotherapy for Persistent MRSA Bacteremia. Ann Pharmacother. 2016 Dec;50(12):1051-1059. doi: 10.1177/1060028016664361 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27520326/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/1060028016664361"
+    ]
+   ]
+  },
+  {
+   "text": "27960205 Feldman C, Anderson R. The Role of Streptococcus pneumoniae in Community-Acquired Pneumonia. Semin Respir Crit Care Med. 2016 Dec;37(6):806-818. doi: 10.1055/s-0036-1592074 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27960205/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0036-1592074"
+    ]
+   ]
+  },
+  {
+   "text": "28034519 Moy S, Sharma R. Treatment Outcomes in Infections Caused by “SPICE” (Serratia, Pseudomonas, Indole-positive Proteus, Citrobacter, and Enterobacter) Organisms: Carbapenem versus Noncarbapenem Regimens. Clin Ther. 2017 Jan;39(1):170-176. doi: 10.1016/j.clinthera.2016.11.025 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28034519/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.clinthera.2016.11.025"
+    ]
+   ]
+  },
+  {
+   "text": "28320724 Cheng L, Nelson BC, Mehta M, Seval N, Park S, Giddins MJ, Shi Q, Whittier S, Gomez-Simmonds A, Uhlemann AC. Piperacillin-Tazobactam versus Other Antibacterial Agents for Treatment of Bloodstream Infections Due to AmpC β-Lactamase-Producing Enterobacteriaceae. Antimicrob Agents Chemother. 2017 May 24;61(6):e00276-17. doi: 10.1128/AAC.00276-17 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28320724/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/AAC.00276-17"
+    ]
+   ]
+  },
+  {
+   "text": "28702467* Cosimi RA, Beik N, Kubiak DW, Johnson JA. Ceftaroline for Severe Methicillin-Resistant Staphylococcus aureus Infections: A Systematic Review. Open Forum Infect Dis. 2017 May 2;4(2):ofx084. doi: 10.1093/ofid/ofx084 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28702467/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ofid/ofx084"
+    ]
+   ]
+  },
+  {
+   "text": "28819873 Cunha BA, Baron J, Cunha CB. Similarities and differences between doxycycline and minocycline: clinical and antimicrobial stewardship considerations. Eur J Clin Microbiol Infect Dis. 2018 Jan;37(1):15-20. doi: 10.1007/s10096-017-3081-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28819873/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10096-017-3081-x"
+    ]
+   ]
+  },
+  {
+   "text": "28870736 Lee CY, Huang CH, Lu PL, Ko WC, Chen YH, Hsueh PR. Role of rifampin for the treatment of bacterial infections other than mycobacteriosis. J Infect. 2017 Nov;75(5):395-408. doi: 10.1016/j.jinf.2017.08.013 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28870736/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jinf.2017.08.013"
+    ]
+   ]
+  },
+  {
+   "text": "28942574 Lother SA, Press N. Once-Daily Treatments for Methicillin-Susceptible Staphylococcus aureus Bacteremia: Are They Good Enough? Curr Infect Dis Rep. 2017 Sep 23;19(11):43. doi: 10.1007/s11908-017-0599-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28942574/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11908-017-0599-0"
+    ]
+   ]
+  },
+  {
+   "text": "28961942 Avdic E, Wang R, Li DX, Tamma PD, Shulder SE, Carroll KC, Cosgrove SE. Sustained impact of a rapid microarray-based assay with antimicrobial stewardship interventions on optimizing therapy in patients with Gram-positive bacteraemia. J Antimicrob Chemother. 2017 Nov 1;72(11):3191-3198. doi: 10.1093/jac/dkx267 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28961942/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/jac/dkx267"
+    ]
+   ]
+  },
+  {
+   "text": "29293890 Wald-Dickler N, Holtom P, Spellberg B. Busting the Myth of “Static vs Cidal”: A Systemic Literature Review. Clin Infect Dis. 2018 Apr 17;66(9):1470-1474. doi: 10.1093/cid/cix1127 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29293890/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/cix1127"
+    ]
+   ]
+  },
+  {
+   "text": "29363242 Bishop EJ, Tiruvoipati R, Metcalfe J, Marshall C, Botha J, Kelley PG. The outcome of patients with severe and severe-complicated Clostridium difficile infection treated with tigecycline combination therapy: a retrospective observational study. Intern Med J. 2018 Jun;48(6):651-660. doi: 10.1111/imj.13742 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29363242/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/imj.13742"
+    ]
+   ]
+  },
+  {
+   "text": "29950810* Hashemian SMR, Farhadi T, Ganjparvar M. Linezolid: a review of its properties, function, and use in critical care. Drug Des Devel Ther. 2018 Jun 18;12:1759-1767. doi: 10.2147/DDDT.S164515 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29950810/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2147/DDDT.S164515"
+    ]
+   ]
+  },
+  {
+   "text": "30125680 McKamey L, Venugopalan V, Cherabuddi K, Borgert S, Voils S, Shah K, Klinker KP. Assessing antimicrobial stewardship initiatives: Clinical evaluation of cefepime or piperacillin/tazobactam in patients with bloodstream infections secondary to AmpC-producing organisms. Int J Antimicrob Agents. 2018 Nov;52(5):719-723. doi: 10.1016/j.ijantimicag.2018.08.007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30125680/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijantimicag.2018.08.007"
+    ]
+   ]
+  },
+  {
+   "text": "30208454 Harris PNA, Tambyah PA, Lye DC, et al.; MERINO Trial Investigators and the Australasian Society for Infectious Disease Clinical Research Network (ASID-CRN). Effect of Piperacillin-Tazobactam vs Meropenem on 30-Day Mortality for Patients With E coli or Klebsiella pneumoniae Bloodstream Infection and Ceftriaxone Resistance: A Randomized Clinical Trial. JAMA. 2018 Sep 11;320(10):984-994. doi: 10.1001/jama.2018.12163 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30208454/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2018.12163"
+    ]
+   ]
+  },
+  {
+   "text": "30476572 Lee BJ, Wang SK, Constantino-Corpuz JK, Apolinario K, Nadler B, McDanel JS, Scheetz MH, Rhodes NJ. Cefazolin vs. anti-staphylococcal penicillins for treatment of methicillin-susceptible Staphylococcus aureus bloodstream infections in acutely ill adult patients: Results of a systematic review and meta-analysis. Int J Antimicrob Agents. 2019 Mar;53(3):225-233. doi: 10.1016/j.ijantimicag.2018.11.013 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30476572/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijantimicag.2018.11.013"
+    ]
+   ]
+  },
+  {
+   "text": "30721141 Schuetz P, Beishuizen A, Broyles M, Ferrer R, Gavazzi G, Gluck EH, González Del Castillo J, Jensen JU, Kanizsai PL, Kwa ALH, Krueger S, Luyt CE, Oppert M, Plebani M, Shlyapnikov SA, Toccafondi G, Townsend J, Welte T, Saeed K. Procalcitonin (PCT)-guided antibiotic stewardship: an international experts consensus on optimized clinical use. Clin Chem Lab Med. 2019 Aug 27;57(9):1308-1318. doi: 10.1515/cclm-2018-1181 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30721141/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1515/cclm-2018-1181"
+    ]
+   ]
+  },
+  {
+   "text": "30723936 Cook AM, Hatton-Kolpek J. Augmented Renal Clearance. Pharmacotherapy. 2019 Mar;39(3):346-354. doi: 10.1002/phar.2231 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30723936/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.2231"
+    ]
+   ]
+  },
+  {
+   "text": "30765904 Gardiner BJ, Stewardson AJ, Abbott IJ, Peleg AY. Nitrofurantoin and fosfomycin for resistant urinary tract infections: old drugs for emerging problems. Aust Prescr. 2019 Feb;42(1):14-19. doi: 10.18773/austprescr.2019.002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30765904/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.18773/austprescr.2019.002"
+    ]
+   ]
+  },
+  {
+   "text": "31092506 Russo TA, Marr CM. Hypervirulent Klebsiella pneumoniae. Clin Microbiol Rev. 2019 May 15;32(3):e00001-19. doi: 10.1128/CMR.00001-19 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31092506/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/CMR.00001-19"
+    ]
+   ]
+  },
+  {
+   "text": "31342772 Hoff BM, Maker JH, Dager WE, Heintz BH. Antibiotic Dosing for Critically Ill Adult Patients Receiving Intermittent Hemodialysis, Prolonged Intermittent Renal Replacement Therapy, and Continuous Renal Replacement Therapy: An Update. Ann Pharmacother. 2020 Jan;54(1):43-55. doi: 10.1177/1060028019865873 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31342772/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/1060028019865873"
+    ]
+   ]
+  },
+  {
+   "text": "31369411 Gudiol C, Cuervo G, Carratalà J. Optimizing therapy of bloodstream infection due to extended-spectrum β-lactamase-producing Enterobacteriaceae. Curr Opin Crit Care. 2019 Oct;25(5):438-448. doi: 10.1097/MCC.0000000000000646 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31369411/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000000646"
+    ]
+   ]
+  },
+  {
+   "text": "31608743 Bader MS, Loeb M, Leto D, Brooks AA. Treatment of urinary tract infections in the era of antimicrobial resistance and new antimicrobial agents. Postgrad Med. 2020 Apr;132(3):234-250. doi: 10.1080/00325481.2019.1680052 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31608743/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/00325481.2019.1680052"
+    ]
+   ]
+  },
+  {
+   "text": "31677303 Choby JE, Howard-Anderson J, Weiss DS. Hypervirulent Klebsiella pneumoniae – clinical and molecular perspectives. J Intern Med. 2020 Mar;287(3):283-300. doi: 10.1111/joim.13007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31677303/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/joim.13007"
+    ]
+   ]
+  },
+  {
+   "text": "31782385 Sharland M, Gandra S, Huttner B, Moja L, Pulcini C, Zeng M, Mendelson M, Cappello B, Cooke G, Magrini N; EML Expert Committee and Antibiotic Working Group. Encouraging AWaRe-ness and discouraging inappropriate antibiotic use-the new 2019 Essential Medicines List becomes a global antibiotic stewardship tool. Lancet Infect Dis. 2019 Dec;19(12):1278-1280. doi: 10.1016/S1473-3099(19)30532-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31782385/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S1473-3099(19)30532-8"
+    ]
+   ]
+  },
+  {
+   "text": "31811919 Huttner A, Bielicki J, Clements MN, Frimodt-Møller N, Muller AE, Paccaud JP, Mouton JW. Oral amoxicillin and amoxicillin-clavulanic acid: properties, indications and usage. Clin Microbiol Infect. 2020 Jul;26(7):871-879. doi: 10.1016/j.cmi.2019.11.028 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31811919/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cmi.2019.11.028"
+    ]
+   ]
+  },
+  {
+   "text": "32011685 Pais GM, Liu J, Avedissian SN, Hiner D, Xanthos T, Chalkias A, d’Aloja E, Locci E, Gilchrist A, Prozialeck WC, Rhodes NJ, Lodise TP, Fitzgerald JC, Downes KJ, Zuppa AF, Scheetz MH. Lack of synergistic nephrotoxicity between vancomycin and piperacillin/tazobactam in a rat model and a confirmatory cellular model. J Antimicrob Chemother. 2020 May 1;75(5):1228-1236. doi: 10.1093/jac/dkz563 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32011685/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/jac/dkz563"
+    ]
+   ]
+  },
+  {
+   "text": "32055559 Atkinson AJ Jr. Augmented renal clearance. Transl Clin Pharmacol. 2018 Sep;26(3):111-114. doi: 10.12793/tcp.2018.26.3.111 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32055559/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.12793/tcp.2018.26.3.111"
+    ]
+   ]
+  },
+  {
+   "text": "32391402 Butler-Laporte G, Smyth E, Amar-Zifkin A, Cheng MP, McDonald EG, Lee TC. Low-Dose TMP-SMX in the Treatment of Pneumocystis jirovecii Pneumonia: A Systematic Review and Meta-analysis. Open Forum Infect Dis. 2020 Apr 2;7(5):ofaa112. doi: 10.1093/ofid/ofaa112 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32391402/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ofid/ofaa112"
+    ]
+   ]
+  },
+  {
+   "text": "32552817 Gijsen M, Wilmer A, Meyfroidt G, Wauters J, Spriet I. Can augmented renal clearance be detected using estimators of glomerular filtration rate? Crit Care. 2020 Jun 18;24(1):359. doi: 10.1186/s13054-020-03057-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32552817/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-020-03057-4"
+    ]
+   ]
+  },
+  {
+   "text": "32659898 Chen IH, Nicolau DP. Augmented Renal Clearance and How to Augment Antibiotic Dosing. Antibiotics (Basel). 2020 Jul 9;9(7):393. doi: 10.3390/antibiotics9070393 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32659898/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/antibiotics9070393"
+    ]
+   ]
+  },
+  {
+   "text": "33526494 He M, Souza E, Matvekas A, Crass RL, Pai MP. Alteration in Acute Kidney Injury Potential with the Combination of Vancomycin and Imipenem-Cilastatin/Relebactam or Piperacillin/Tazobactam in a Preclinical Model. Antimicrob Agents Chemother. 2021 Mar 18;65(4):e02141-20. doi: 10.1128/AAC.02141-20 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33526494/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/AAC.02141-20"
+    ]
+   ]
+  },
+  {
+   "text": "33819054 Lee RA, Centor RM, Humphrey LL, Jokela JA, Andrews R, Qaseem A; Scientific Medical Policy Committee of the American College of Physicians; Akl EA, Bledsoe TA, Forciea MA, Haeme R, Kansagara DL, Marcucci M, Miller MC, Obley AJ. Appropriate Use of Short-Course Antibiotics in Common Infections: Best Practice Advice From the American College of Physicians. Ann Intern Med. 2021 Jun;174(6):822-827. doi: 10.7326/M20-7355 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33819054/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.7326/M20-7355"
+    ]
+   ]
+  },
+  {
+   "text": "34352843 Pacheco LD, Saad AF, Saade GR. A Practical Approach to Antibiotic Use in Critically Ill Obstetric Patients. Obstet Gynecol. 2021 Sep 1;138(3):459-465. doi: 10.1097/AOG.0000000000004473 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34352843/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/AOG.0000000000004473"
+    ]
+   ]
+  },
+  {
+   "text": "34544183 Póvoa P, Coelho L. Which Biomarkers Can Be Used as Diagnostic Tools for Infection in Suspected Sepsis? Semin Respir Crit Care Med. 2021 Oct;42(5):662-671. doi: 10.1055/s-0041-1735148 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34544183/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0041-1735148"
+    ]
+   ]
+  },
+  {
+   "text": "34751185 Tabah A, Buetti N, Barbier F, Timsit JF. Current opinion in management of septic shock due to Gram-negative bacteria. Curr Opin Infect Dis. 2021 Dec 1;34(6):718-727. doi: 10.1097/QCO.0000000000000767 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34751185/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/QCO.0000000000000767"
+    ]
+   ]
+  },
+  {
+   "text": "34864936 Tamma PD, Aitken SL, Bonomo RA, Mathers AJ, van Duin D, Clancy CJ. Infectious Diseases Society of America Guidance on the Treatment of AmpC β-Lactamase-Producing Enterobacterales, Carbapenem-Resistant Acinetobacter baumannii, and Stenotrophomonas maltophilia Infections. Clin Infect Dis. 2022 Jul 6;74(12):2089-2114. doi: 10.1093/cid/ciab1013 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34864936/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/ciab1013"
+    ]
+   ]
+  },
+  {
+   "text": "35007142 Chang J, Pais GM, Valdez K, Marianski S, Barreto EF, Scheetz MH. Glomerular Function and Urinary Biomarker Changes between Vancomycin and Vancomycin plus Piperacillin-Tazobactam in a Translational Rat Model. Antimicrob Agents Chemother. 2022 Mar 15;66(3):e0213221. doi: 10.1128/aac.02132-21 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35007142/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/aac.02132-21"
+    ]
+   ]
+  },
+  {
+   "text": "35777217 Barletta JF, Erstad BL. Pitfalls and pearls with drug dosing in the critically ill obese patient: 10 statements to guide ICU practitioners. J Crit Care. 2022 Oct;71:154105. doi: 10.1016/j.jcrc.2022.154105 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35777217/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2022.154105"
+    ]
+   ]
+  },
+  {
+   "text": "35833959 Miano TA, Hennessy S, Yang W, Dunn TG, Weisman AR, Oniyide O, Agyekum RS, Turner AP, Ittner CAG, Anderson BJ, Wilson FP, Townsend R, Reilly JP, Giannini HM, Cosgriff CV, Jones TK, Meyer NJ, Shashaty MGS. Association of vancomycin plus piperacillin-tazobactam with early changes in creatinine versus cystatin C in critically ill adults: a prospective cohort study. Intensive Care Med. 2022 Sep;48(9):1144-1155. doi: 10.1007/s00134-022-06811-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35833959/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-022-06811-0"
+    ]
+   ]
+  },
+  {
+   "text": "35852791 San-Juan R, Ruiz-Ruigómez M, Aguado JM. How to manage central venous catheter-related bloodstream infections due to Gram-negative bacilli? Curr Opin Infect Dis. 2022 Dec 1;35(6):583-588. doi: 10.1097/QCO.0000000000000855 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35852791/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/QCO.0000000000000855"
+    ]
+   ]
+  },
+  {
+   "text": "35904343 Van Hooste W, Vanrentergem M, Nulens E, Snauwaert C, De Geyter D, Mertens R, Van Praet JT. Infections caused by hypervirulent Klebsiella pneumoniae in non-endemic countries: three case reports and review of the literature. Acta Clin Belg. 2023 Jun;78(3):229-233. doi: 10.1080/17843286.2022.2106705 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35904343/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/17843286.2022.2106705"
+    ]
+   ]
+  },
+  {
+   "text": "35942862 Burillo A, Bouza E. Controversies over the management of infections caused by Amp-C- and ESBL-producing Enterobacterales : what questions remain for future studies? Curr Opin Infect Dis. 2022 Dec 1;35(6):575-582. doi: 10.1097/QCO.0000000000000863 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35942862/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/QCO.0000000000000863"
+    ]
+   ]
+  },
+  {
+   "text": "36116840 MacQueen D, Centellas F. Human Granulocytic Anaplasmosis. Infect Dis Clin North Am. 2022 Sep;36(3):639-654. doi: 10.1016/j.idc.2022.02.008 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36116840/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.idc.2022.02.008"
+    ]
+   ]
+  },
+  {
+   "text": "36592205 Póvoa P, Coelho L, Dal-Pizzol F, Ferrer R, Huttner A, Conway Morris A, Nobre V, Ramirez P, Rouze A, Salluh J, Singer M, Sweeney DA, Torres A, Waterer G, Kalil AC. How to use biomarkers of infection or sepsis at the bedside: guide to clinicians. Intensive Care Med. 2023 Feb;49(2):142-153. doi: 10.1007/s00134-022-06956-y [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36592205/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-022-06956-y"
+    ]
+   ]
+  },
+  {
+   "text": "36703246 Meng L, Mui E, Ha DR, Stave C, Deresinski SC, Holubar M. Comprehensive guidance for antibiotic dosing in obese adults: 2022 update. Pharmacotherapy. 2023 Mar;43(3):226-246. doi: 10.1002/phar.2769 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36703246/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.2769"
+    ]
+   ]
+  },
+  {
+   "text": "36718940 Dinh A, Crémieux AC, Guillemot D. Short treatment duration for community-acquired pneumonia. Curr Opin Infect Dis. 2023 Apr 1;36(2):140-145. doi: 10.1097/QCO.0000000000000908 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36718940/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/QCO.0000000000000908"
+    ]
+   ]
+  },
+  {
+   "text": "36800065 Yetmar ZA, Khodadadi RB, Go JR, Chesdachai S, Abu Saleh OM. Post-treatment outcomes of ceftriaxone versus antistaphylococcal penicillins or cefazolin for definitive therapy of methicillin-susceptible Staphylococcus aureus bacteremia. Eur J Clin Microbiol Infect Dis. 2023 Apr;42(4):423-430. doi: 10.1007/s10096-023-04575-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36800065/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10096-023-04575-z"
+    ]
+   ]
+  },
+  {
+   "text": "36838359 Gatti M, Viaggi B, Rossolini GM, Pea F, Viale P. Targeted Therapy of Severe Infections Caused by Staphylococcus aureus in Critically Ill Adult Patients: A Multidisciplinary Proposal of Therapeutic Algorithms Based on Real-World Evidence. Microorganisms. 2023 Feb 3;11(2):394. doi: 10.3390/microorganisms11020394 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36838359/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/microorganisms11020394"
+    ]
+   ]
+  },
+  {
+   "text": "36896122 Rico-Fontalvo J, Correa-Guerrero J, Martínez-Ávila MC, Daza-Arnedo R, Rodriguez-Yanez T, Almanza-Hurtado A, Cabrales J, Mendoza-Paternina CJ, Frías-Salazar A, Morales-Fernández J. Critically Ill Patients with Renal Hyperfiltration: Optimizing Antibiotic Dose. Int J Nephrol. 2023 Feb 28;2023:6059079. doi: 10.1155/2023/6059079 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36896122/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1155/2023/6059079"
+    ]
+   ]
+  },
+  {
+   "text": "37014953 Baang JH, Inagaki K, Nagel J, Ramani K, Stillwell TL, Mack M, Wesorick D, Mack M, Wesorick D, Proudlock A. Inpatient Diagnosis and Treatment of Catheter-Related Bloodstream Infection [Internet]. Ann Arbor (MI): Michigan Medicine University of Michigan; 2023 Jan. [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37014953/"
+    ]
+   ]
+  },
+  {
+   "text": "37148398 Mokrani D, Chommeloux J, Pineton de Chambrun M, Hékimian G, Luyt CE. Antibiotic stewardship in the ICU: time to shift into overdrive. Ann Intensive Care. 2023 May 6;13(1):39. doi: 10.1186/s13613-023-01134-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37148398/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13613-023-01134-9"
+    ]
+   ]
+  },
+  {
+   "text": "37176628 Guarino M, Perna B, Cesaro AE, Maritati M, Spampinato MD, Contini C, De Giorgio R. 2023 Update on Sepsis and Septic Shock in Adult Patients: Management in the Emergency Department. J Clin Med. 2023 Apr 28;12(9):3188. doi: 10.3390/jcm12093188 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37176628/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm12093188"
+    ]
+   ]
+  },
+  {
+   "text": "37310038 McCreary EK, Johnson MD, Jones TM, Spires SS, Davis AE, Dyer AP, Ashley ED, Gallagher JC. Antibiotic Myths for the Infectious Diseases Clinician. Clin Infect Dis. 2023 Jun 13:ciad357. doi: 10.1093/cid/ciad357 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37310038/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/ciad357"
+    ]
+   ]
+  },
+  {
+   "text": "37463564 Tamma PD, Aitken SL, Bonomo RA, Mathers AJ, van Duin D, Clancy CJ. Infectious Diseases Society of America 2023 Guidance on the Treatment of Antimicrobial Resistant Gram-Negative Infections. Clin Infect Dis. 2023 Jul 18:ciad428. doi: 10.1093/cid/ciad428 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37463564/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/ciad428"
+    ]
+   ]
+  },
+  {
+   "text": "37533805 Ture Z, Güner R, Alp E. Antimicrobial stewardship in the intensive care unit. J Intensive Med. 2022 Nov 15;3(3):244-253. doi: 10.1016/j.jointm.2022.10.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37533805/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jointm.2022.10.001"
+    ]
+   ]
+  },
+  {
+   "text": "Baptista, L., Moura, I., Silva, C.M. et al. What is New in Augmented Renal Clearance in Septic Patients?. Curr Infect Dis Rep (2023). https://doi.org/10.1007/s11908-023-00816-6",
+   "links": [
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11908-023-00816-6"
+    ]
+   ]
+  },
+  {
+   "text": "38009140 Ippolito M, Cortegiani A. Empirical decision-making for antimicrobial therapy in critically ill patients. BJA Educ. 2023 Dec;23(12):480-487. doi: 10.1016/j.bjae.2023.09.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38009140/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.bjae.2023.09.001"
+    ]
+   ]
+  },
+  {
+   "text": "38047929 Kocsis B. Hypervirulent Klebsiella pneumoniae: An update on epidemiology, detection and antibiotic resistance. Acta Microbiol Immunol Hung. 2023 Dec 4;70(4):278-287. doi: 10.1556/030.2023.02186 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38047929/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1556/030.2023.02186"
+    ]
+   ]
+  },
+  {
+   "text": "38304898 Premachandra A, Moine P. Antibiotics in anesthesia and critical care. Ann Transl Med. 2024 Feb 1;12(1):6. doi: 10.21037/atm-22-5585 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38304898/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.21037/atm-22-5585"
+    ]
+   ]
+  },
+  {
+   "text": "38391547 Cusack R, Little E, Martin-Loeches I. Practical Lessons on Antimicrobial Therapy for Critically Ill Patients. Antibiotics (Basel). 2024 Feb 6;13(2):162. doi: 10.3390/antibiotics13020162 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38391547/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/antibiotics13020162"
+    ]
+   ]
+  },
+  {
+   "text": "38415563 Grønmo MM, Møller-Stray J, Akselsen PE, Lindemann PC, Fostervold A, Knudsen CV, Knudsen PK, Lindbæk M, Tonby K, Sundsfjord A. Gentamicin should remain part of the empirical sepsis regimen for adults. Tidsskr Nor Laegeforen. 2024 Feb 26;144(3). English, Norwegian. doi: 10.4045/tidsskr.23.0659 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38415563/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4045/tidsskr.23.0659"
+    ]
+   ]
+  },
+  {
+   "text": "39565030 BALANCE Investigators, for the Canadian Critical Care Trials Group, the Association of Medical Microbiology and Infectious Disease Canada Clinical Research Network, the Australian and New Zealand Intensive Care Society Clinical Trials Group, and the Australasian Society for Infectious Diseases Clinical Research Network; Antibiotic Treatment for 7 versus 14 Days in Patients with Bloodstream Infections. N Engl J Med. 2025 Mar 13;392(11):1065-1078. doi: 10.1056/NEJMoa2404991 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39565030/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa2404991"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 27848094",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27848094/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 7294770",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7294770/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30397061",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30397061/"
+    ]
+   ]
+  },
+  {
+   "text": "37622656 Delgado V, Ajmone Marsan N, de Waha S, Bonaros N, Brida M, Burri H, Caselli S, Doenst T, Ederhy S, Erba PA, Foldager D, Fosbøl EL, Kovac J, Mestres CA, Miller OI, Miro JM, Pazdernik M, Pizzi MN, Quintana E, Rasmussen TB, Ristić AD, Rodés-Cabau J, Sionis A, Zühlke LJ, Borger MA; ESC Scientific Document Group. 2023 ESC Guidelines for the management of endocarditis. Eur Heart J. 2023 Oct 14;44(39):3948-4042. doi: 10.1093/eurheartj/ehad193 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37622656/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehad193"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25636928",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25636928/"
+    ]
+   ]
+  },
+  {
+   "text": "29732181 Cheng V, Abdul-Aziz MH, Roberts JA, Shekar K. Optimising drug dosing in patients receiving extracorporeal membrane oxygenation. J Thorac Dis. 2018 Mar;10(Suppl 5):S629-S641. doi: 10.21037/jtd.2017.09.154 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29732181/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.21037/jtd.2017.09.154"
+    ]
+   ]
+  },
+  {
+   "text": "35326801 Gomez F, Veita J, Laudanski K. Antibiotics and ECMO in the Adult Population-Persistent Challenges and Practical Guides. Antibiotics (Basel). 2022 Mar 4;11(3):338. doi: 10.3390/antibiotics11030338 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35326801/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/antibiotics11030338"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34460303",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34460303/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31610538",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31610538/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 40051558",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40051558/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30908107",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30908107/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25808018",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25808018/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38411988",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38411988/"
+    ]
+   ]
+  },
+  {
+   "text": "32521547 He H, Wunderink RG. Staphylococcus aureus Pneumonia in the Community. Semin Respir Crit Care Med. 2020 Aug;41(4):470-479. doi: 10.1055/s-0040-1709992 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32521547/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0040-1709992"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30602511",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30602511/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35575578",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35575578/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35253107",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35253107/"
+    ]
+   ]
+  },
+  {
+   "text": "hosp.uky.edu · cephalosporins.htm",
+   "links": [
+    [
+     "hosp.uky.edu",
+     "https://www.hosp.uky.edu/pharmacy/formulary/formtools/cephalosporins.htm"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36447615",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36447615/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39028390",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39028390/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37622034",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37622034/"
+    ]
+   ]
+  },
+  {
+   "text": "fda.gov · black box warning",
+   "links": [
+    [
+     "fda.gov",
+     "https://www.fda.gov/Drugs/DrugSafety/ucm511530.htm"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25139487",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25139487/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 17585116",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17585116/"
+    ]
+   ]
+  },
+  {
+   "text": "33929377 Laine L, Barkun AN, Saltzman JR, Martel M, Leontiadis GI. ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding. Am J Gastroenterol. 2021 May 1;116(5):899-917. doi: 10.14309/ajg.0000000000001245 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.14309/ajg.0000000000001245"
+    ]
+   ]
+  },
+  {
+   "text": "26083537 Czarnetzki C, Elia N, Frossard JL, Giostra E, Spahr L, Waeber JL, Pavlovic G, Lysakowski C, Tramèr MR. Erythromycin for Gastric Emptying in Patients Undergoing General Anesthesia for Emergency Surgery: A Randomized Clinical Trial. JAMA Surg. 2015 Aug;150(8):730-7. doi: 10.1001/jamasurg.2015.0306 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26083537/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jamasurg.2015.0306"
+    ]
+   ]
+  },
+  {
+   "text": "30294835 Deane AM, Chapman MJ, Reintam Blaser A, McClave SA, Emmanuel A. Pathophysiology and Treatment of Gastrointestinal Motility Disorders in the Acutely Ill. Nutr Clin Pract. 2019;34(1):23-36. doi:10.1002/ncp.10199 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30294835/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ncp.10199"
+    ]
+   ]
+  },
+  {
+   "text": "34816707 Stojek M, Jasiński T. Gastroparesis in the intensive care unit. Anaesthesiol Intensive Ther. 2021;53(5):450-455. doi: 10.5114/ait.2021.110959 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34816707/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.5114/ait.2021.110959"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29796265",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29796265/"
+    ]
+   ]
+  },
+  {
+   "text": "tandfonline.com · Jizba 2023",
+   "links": [
+    [
+     "tandfonline.com",
+     "https://www.tandfonline.com/doi/abs/10.1080/08998280.2023.2282144?src=exp-la"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33965559",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33965559/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 14689341",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14689341/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32112965",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32112965/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32426841",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32426841/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33239110",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33239110/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23453617",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23453617/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 17184285",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17184285/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37243488",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37243488/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33569597",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33569597/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28912911",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28912911/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37921728",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37921728/"
+    ]
+   ]
+  },
+  {
+   "text": "fda.gov · ucm224370.htm",
+   "links": [
+    [
+     "fda.gov",
+     "https://www.fda.gov/drugs/drugsafety/ucm224370.htm"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 16669925",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16669925/"
+    ]
+   ]
+  },
+  {
+   "text": "academic.oup.com · Mehta et al.",
+   "links": [
+    [
+     "academic.oup.com",
+     "https://academic.oup.com/ofid/article/2/suppl_1/804/2635020"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39015482",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39015482/"
+    ]
+   ]
+  },
+  {
+   "text": "academic.oup.com · Melgarejo 2022",
+   "links": [
+    [
+     "academic.oup.com",
+     "https://academic.oup.com/ofid/article/9/Supplement_2/ofac492.1205/6903507?login=false"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33011300",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33011300/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35092578",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35092578/"
+    ]
+   ]
+  },
+  {
+   "text": "37906240 Al Lawati H, Blair BM, Larnard J. Urinary Tract Infections: Core Curriculum 2024. Am J Kidney Dis. 2024 Jan;83(1):90-100. doi: 10.1053/j.ajkd.2023.08.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37906240/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.ajkd.2023.08.009"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26680308",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26680308/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34361942",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34361942/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35903011",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35903011/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37814829",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37814829/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36482485",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36482485/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33176084",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33176084/"
+    ]
+   ]
+  },
+  {
+   "text": "24893087 Mortensen EM, Halm EA, Pugh MJ, Copeland LA, Metersky M, Fine MJ, Johnson CS, Alvarez CA, Frei CR, Good C, Restrepo MI, Downs JR, Anzueto A. Association of azithromycin with mortality and cardiovascular events among older patients hospitalized with pneumonia. JAMA. 2014 Jun 4;311(21):2199-208. doi: 10.1001/jama.2014.4304 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24893087/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2014.4304"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28444166",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28444166/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33382398",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33382398/"
+    ]
+   ]
+  },
+  {
+   "text": "sciencedirect.com · Liu 2024",
+   "links": [
+    [
+     "sciencedirect.com",
+     "https://www.sciencedirect.com/science/article/abs/pii/S0924857924002061"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32859532",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32859532/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15046641",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15046641/"
+    ]
+   ]
+  },
+  {
+   "text": "35665718 Thy M, Gaudemer A, d’Humières C, Sonneville R. Brain abscess in immunocompetent patients: recent findings. Curr Opin Infect Dis. 2022 Jun 1;35(3):238-245. doi: 10.1097/QCO.0000000000000833 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35665718/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/QCO.0000000000000833"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 24201175",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24201175/"
+    ]
+   ]
+  },
+  {
+   "text": "unmc.edu · dose renal dose adjustment guidelines for antimicrobial.pdf",
+   "links": [
+    [
+     "unmc.edu",
+     "https://www.unmc.edu/intmed/_documents/id/asp/dose-renal-dose-adjustment-guidelines-for-antimicrobial.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21670189",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21670189/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38490803",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38490803/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22576791",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22576791/"
+    ]
    ]
   }
  ]

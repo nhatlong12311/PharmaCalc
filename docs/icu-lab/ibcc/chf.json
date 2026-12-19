@@ -65,7 +65,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "CI > 2,5 L/phút/m2"
+     "text": "CI > 2,5 L/phút/m²",
+     "compare": "CI > 2.5 L/min/m2"
     },
     {
      "kind": "li",
@@ -150,7 +151,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân có thể có huyết động xâm lấn bất thường (như giảm cung lượng tim) nhưng không có sự tưới máu cơ quan cuối. (35115207)"
+     "text": "Bệnh nhân có thể có huyết động xâm lấn bất thường (như giảm cung lượng tim) nhưng không có sự tưới máu cơ quan cuối. (35115207)",
+     "pmids": [
+      "35115207"
+     ]
     },
     {
      "kind": "s",
@@ -173,7 +177,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu bệnh nhân cần điều trị vận mạch, họ nên được phân loại là SCAI-C (chứ không phải SCAI-B). (35115207)"
+     "text": "Nếu bệnh nhân cần điều trị vận mạch, họ nên được phân loại là SCAI-C (chứ không phải SCAI-B). (35115207)",
+     "pmids": [
+      "35115207"
+     ]
     },
     {
      "kind": "li",
@@ -227,7 +234,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CI <2,2 L/phút/m2."
+     "text": "CI <2,2 L/phút/m².",
+     "compare": "CI < 2.2 L/min/m2."
     },
     {
      "kind": "li",
@@ -255,12 +263,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhu cầu vận mạch/thiết bị ≧ 2 do thất bại của một can thiệp cho thấy giai đoạn D. Giai đoạn D cũng có thể được chỉ định bằng cách tăng liều thuốc hoặc nhu cầu cài đặt hỗ trợ cơ học cao hơn theo thời gian. (35115207)"
+     "text": "Nhu cầu vận mạch/thiết bị ≧ 2 do thất bại của một can thiệp cho thấy giai đoạn D. Giai đoạn D cũng có thể được chỉ định bằng cách tăng liều thuốc hoặc nhu cầu cài đặt hỗ trợ cơ học cao hơn theo thời gian. (35115207)",
+     "pmids": [
+      "35115207"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sự suy giảm theo thời gian mặc dù điều trị là cần thiết để xác định giai đoạn D. Ví dụ, một bệnh nhân có biểu hiện và ngay lập tức cần hai tác nhân vận mạch ban đầu sẽ được phân loại là giai đoạn C (mặc dù có nhiều tác nhân vận mạch). (35115207)"
+     "text": "Sự suy giảm theo thời gian mặc dù điều trị là cần thiết để xác định giai đoạn D. Ví dụ, một bệnh nhân có biểu hiện và ngay lập tức cần hai tác nhân vận mạch ban đầu sẽ được phân loại là giai đoạn C (mặc dù có nhiều tác nhân vận mạch). (35115207)",
+     "pmids": [
+      "35115207"
+     ]
     },
     {
      "kind": "li",
@@ -326,7 +340,10 @@
     },
     {
      "kind": "li",
-     "text": "NMCT cấp (nguyên nhân gây ra ~ 75% sốc tim). (31262417)"
+     "text": "NMCT cấp (nguyên nhân gây ra ~ 75% sốc tim). (31262417)",
+     "pmids": [
+      "31262417"
+     ]
     },
     {
      "kind": "li",
@@ -335,6 +352,12 @@
       [
        "takotsubo",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/takotsubo/#top"
       ]
      ]
     },
@@ -397,6 +420,12 @@
       [
        "lvoto",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/lvoto/#top"
       ]
      ]
     },
@@ -584,7 +613,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nó không chỉ đơn thuần là đủ để đặt bệnh nhân trên BiPAP - cho lợi ích tối đa, áp lực nên được tăng cường như dung nạp (hình dưới đây). Thông số quan trọng nhất là áp lực thở ra, cần được tăng lên nhanh chóng nếu có thể. Một chiến lược thay thế và hiệu quả không kém chỉ đơn giản là sử dụng CPAP."
+     "text": "Nó không chỉ đơn thuần là đủ để đặt bệnh nhân trên BiPAP - cho lợi ích tối đa, áp lực nên được tăng cường như dung nạp (hình dưới đây). Thông số quan trọng nhất là áp lực thở ra, cần được tăng lên nhanh chóng nếu có thể. Một chiến lược thay thế và hiệu quả không kém chỉ đơn giản là sử dụng CPAP.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/bipap-hfnc/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -680,6 +715,15 @@
        "scape",
        ""
       ]
+     ],
+     "pmids": [
+      "22281246"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/scape/#top"
+      ]
      ]
     },
     {
@@ -730,7 +774,10 @@
     },
     {
      "kind": "li",
-     "text": "So sánh nicardipin và nitroprusside: (32176355)"
+     "text": "So sánh nicardipin và nitroprusside: (32176355)",
+     "pmids": [
+      "32176355"
+     ]
     },
     {
      "kind": "li",
@@ -770,7 +817,10 @@
     },
     {
      "kind": "li",
-     "text": "Nicardipine hoặc clevidipine không có chất chuyển hóa độc hại (ví dụ, cyanide, thiocyanate), có thể cải thiện độ an toàn so với nitroprusside. (2808990)"
+     "text": "Nicardipine hoặc clevidipine không có chất chuyển hóa độc hại (ví dụ, cyanide, thiocyanate), có thể cải thiện độ an toàn so với nitroprusside. (2808990)",
+     "pmids": [
+      "2808990"
+     ]
     },
     {
      "kind": "s",
@@ -820,11 +870,20 @@
        "htn",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/htn/#oral_hydralazine_plus_isosorbide_dinitrate"
+      ]
      ]
     },
     {
      "kind": "li",
-     "text": "Sự kết hợp các tác nhân này tương tự như ACEi/ARB, không có độc tính trên thận. (3520315)"
+     "text": "Sự kết hợp các tác nhân này tương tự như ACEi/ARB, không có độc tính trên thận. (3520315)",
+     "pmids": [
+      "3520315"
+     ]
     },
     {
      "kind": "li",
@@ -850,7 +909,11 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc chẹn alpha gây giãn mạch các tiểu động mạch và giường điện dung tĩnh mạch, do đó làm giảm hậu tải và tiền tải. Prazosin cũng có thể hoạt động tập trung để ngăn chặn dòng chảy giao cảm. (34327714) Đánh giá huyết động cho thấy prazosin có tác dụng sinh lý ngắn hạn tương tự như natri nitroprusside. (534583)"
+     "text": "Thuốc chẹn alpha gây giãn mạch các tiểu động mạch và giường điện dung tĩnh mạch, do đó làm giảm hậu tải và tiền tải. Prazosin cũng có thể hoạt động tập trung để ngăn chặn dòng chảy giao cảm. (34327714) Đánh giá huyết động cho thấy prazosin có tác dụng sinh lý ngắn hạn tương tự như natri nitroprusside. (534583)",
+     "pmids": [
+      "34327714",
+      "534583"
+     ]
     },
     {
      "kind": "li",
@@ -922,7 +985,10 @@
     {
      "kind": "li",
      "text": "Hãy cẩn thận - các thông số huyết động tĩnh (ví dụ, CVP, áp lực mao mạch phổi) không dự đoán đáp ứng với dịch và không nên được sử dụng làm yếu tố quyết định chính của việc truyền dịch. (24286266)",
-     "compare": "Be careful – static hemodynamic parameters (e.g., CVP, pulmonary capillary wedge pressure) do not predict fluid responsiveness and should not be used as the primary determinant of fluid administration. ( 24286266 )"
+     "compare": "Be careful – static hemodynamic parameters (e.g., CVP, pulmonary capillary wedge pressure) do not predict fluid responsiveness and should not be used as the primary determinant of fluid administration. ( 24286266 )",
+     "pmids": [
+      "24286266"
+     ]
     },
     {
      "kind": "s",
@@ -951,6 +1017,17 @@
        "diurese",
        ""
       ]
+     ],
+     "pmids": [
+      "23131078",
+      "26948252",
+      "31838029"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/diurese/#top"
+      ]
      ]
     },
     {
@@ -971,11 +1048,18 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc tăng co bóp cơ tim sẽ gây ra một sự cải thiện ngắn hạn trong huyết động. Thật không may, bằng chứng có sẵn chỉ ra rằng sử dụng thuốc tăng co bóp cơ tim có liên quan đến kết quả tồi tệ hơn. (28602370) Dữ liệu RCT tương lai có sẵn là rất ít, nhưng nó cũng cho thấy rằng thuốc tăng co bóp cơ tim có thể có hại. (11911756)"
+     "text": "Thuốc tăng co bóp cơ tim sẽ gây ra một sự cải thiện ngắn hạn trong huyết động. Thật không may, bằng chứng có sẵn chỉ ra rằng sử dụng thuốc tăng co bóp cơ tim có liên quan đến kết quả tồi tệ hơn. (28602370) Dữ liệu RCT tương lai có sẵn là rất ít, nhưng nó cũng cho thấy rằng thuốc tăng co bóp cơ tim có thể có hại. (11911756)",
+     "pmids": [
+      "28602370",
+      "11911756"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thuốc tăng co bóp cơ tim chỉ nên được sử dụng nếu cần thiết, cho các chỉ định sau đây: (29806100)"
+     "text": "Thuốc tăng co bóp cơ tim chỉ nên được sử dụng nếu cần thiết, cho các chỉ định sau đây: (29806100)",
+     "pmids": [
+      "29806100"
+     ]
     },
     {
      "kind": "li",
@@ -994,7 +1078,10 @@
     },
     {
      "kind": "li",
-     "text": "Nghiên cứu RCT so sánh dobutamine và milrinone ở bệnh nhân sốc tim không tìm thấy sự khác biệt giữa hai tác nhân. (34347952) Dobutamine có thời gian bán hủy ngắn hơn làm cho nó dễ dàng chuẩn độ hơn, điều này được cho là làm cho nó trở thành tác nhân được ưa thích. Ngoài ra, milrinone được làm sạch thận nên nó có thể biểu hiện dược động học thất thường ở bệnh nhân bị sốc (ví dụ, tích lũy bất ngờ nếu có giảm chức năng thận). Ngay cả với chức năng thận bình thường, thời gian bán hủy của milrinone dài (2,3 giờ) - làm cho việc chuẩn độ nhanh không thể."
+     "text": "Nghiên cứu RCT so sánh dobutamine và milrinone ở bệnh nhân sốc tim không tìm thấy sự khác biệt giữa hai tác nhân. (34347952) Dobutamine có thời gian bán hủy ngắn hơn làm cho nó dễ dàng chuẩn độ hơn, điều này được cho là làm cho nó trở thành tác nhân được ưa thích. Ngoài ra, milrinone được làm sạch thận nên nó có thể biểu hiện dược động học thất thường ở bệnh nhân bị sốc (ví dụ, tích lũy bất ngờ nếu có giảm chức năng thận). Ngay cả với chức năng thận bình thường, thời gian bán hủy của milrinone dài (2,3 giờ) - làm cho việc chuẩn độ nhanh không thể.",
+     "pmids": [
+      "34347952"
+     ]
     },
     {
      "kind": "li",
@@ -1065,7 +1152,10 @@
     },
     {
      "kind": "li",
-     "text": "Tái tưới máu là điều cần thiết. Điều này có lợi ngay cả ở những thời điểm trễ. (10460813) Xạ trị tiêu sợi huyết hoạt động kém trong sốc tim, vì vậy PCI hoặc CABG nói chung là cần thiết."
+     "text": "Tái tưới máu là điều cần thiết. Điều này có lợi ngay cả ở những thời điểm trễ. (10460813) Xạ trị tiêu sợi huyết hoạt động kém trong sốc tim, vì vậy PCI hoặc CABG nói chung là cần thiết.",
+     "pmids": [
+      "10460813"
+     ]
     },
     {
      "kind": "s",
@@ -1089,7 +1179,7 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Hỗ trợ cơ học được chỉ định cho những bệnh nhân chịu lửa đến mức 1-5 ở trên. Có lẽ cơ quan cuối cùng quan trọng nhất để hỗ trợ là thận. Nếu bệnh nhân bị suy thận nặng, điều này làm trầm trọng thêm vấn đề rất nhiều. Các tùy chọn thường được sử dụng bao gồm:",
+     "text": "Chỉ định hỗ trợ cơ học cho bệnh nhân không đáp ứng với các biện pháp #1-5 nêu trên. Thận có lẽ là cơ quan đích quan trọng nhất cần được hỗ trợ. Nếu bệnh nhân bị suy thận nặng, tình trạng sẽ trầm trọng hơn rất nhiều. Các lựa chọn thường dùng gồm",
      "compare": "Mechanical support is indicated for patients refractory to #1-5 above. Perhaps the most important end-organ to support is the kidneys. If the patient develops severe renal failure, this aggravates matters greatly. Commonly utilized options include:"
     },
     {
@@ -1098,7 +1188,12 @@
     },
     {
      "kind": "li",
-     "text": "Bơm bóng nội động mạch chủ có thể làm tăng cung lượng tim 0,3-0,5 lít/phút. (31374209) Tuy nhiên, RCT không cho thấy sự cải thiện trong kết quả tập trung vào bệnh nhân với liệu pháp IABP. (22920912, 21878431)"
+     "text": "Bơm bóng nội động mạch chủ có thể làm tăng cung lượng tim 0,3-0,5 lít/phút. (31374209) Tuy nhiên, RCT không cho thấy sự cải thiện trong kết quả tập trung vào bệnh nhân với liệu pháp IABP. (22920912, 21878431)",
+     "pmids": [
+      "31374209",
+      "22920912",
+      "21878431"
+     ]
     },
     {
      "kind": "li",
@@ -1107,7 +1202,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ít hiệu quả trong bối cảnh nhịp tim nhanh hoặc nhịp điệu không đều. (32469155)"
+     "text": "Ít hiệu quả trong bối cảnh nhịp tim nhanh hoặc nhịp điệu không đều. (32469155)",
+     "pmids": [
+      "32469155"
+     ]
     },
     {
      "kind": "li",
@@ -1135,12 +1233,21 @@
     },
     {
      "kind": "li",
-     "text": "Cơ sở bằng chứng: Thử nghiệm DanGer Shock đã chứng minh kết quả cải thiện ở những bệnh nhân bị sốc tim liên quan đến nhồi máu."
+     "text": "Cơ sở bằng chứng: Thử nghiệm DanGer Shock đã chứng minh kết quả cải thiện ở những bệnh nhân bị sốc tim liên quan đến nhồi máu.",
+     "resources": [
+      [
+       "thebottomline.org.uk",
+       "https://www.thebottomline.org.uk/summaries/danger-shock-microaxial-flow-pump-in-infarct-related-cardiogenic-shock/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "text": "Chống chỉ định: (31374209)",
-     "compare": "Contraindications: ( 31374209 )"
+     "compare": "Contraindications: ( 31374209 )",
+     "pmids": [
+      "31374209"
+     ]
     },
     {
      "kind": "li",
@@ -1173,7 +1280,10 @@
     },
     {
      "kind": "li",
-     "text": "VA-ECMO phản ánh mức hỗ trợ lớn nhất cho những bệnh nhân ốm yếu nhất (ví dụ: bệnh nhân suy hô hấp và/hoặc suy tim hai thất). (29655828)"
+     "text": "VA-ECMO phản ánh mức hỗ trợ lớn nhất cho những bệnh nhân ốm yếu nhất (ví dụ: bệnh nhân suy hô hấp và/hoặc suy tim hai thất). (29655828)",
+     "pmids": [
+      "29655828"
+     ]
     },
     {
      "kind": "li",
@@ -1223,7 +1333,11 @@
     },
     {
      "kind": "li",
-     "text": "Hạn chế dịch và natri không cho thấy lợi ích trong RCT. (23689381, 17395053) Thức ăn bệnh viện thường không tốt, vì vậy điều nhân đạo có lẽ là cung cấp một chế độ ăn uống thường xuyên. Tuân thủ cân bằng nước và dùng thuốc lợi tiểu nếu cần."
+     "text": "Hạn chế dịch và natri không cho thấy lợi ích trong RCT. (23689381, 17395053) Thức ăn bệnh viện thường không tốt, vì vậy điều nhân đạo có lẽ là cung cấp một chế độ ăn uống thường xuyên. Tuân thủ cân bằng nước và dùng thuốc lợi tiểu nếu cần.",
+     "pmids": [
+      "23689381",
+      "17395053"
+     ]
     },
     {
      "kind": "s",
@@ -1303,7 +1417,10 @@
      "kind": "li",
      "depth": 1,
      "text": "⚠ Đái tháo đường típ 2 đang điều trị bằng sulfonylurea, insulin và/hoặc meglitinide (ví dụ, repaglinide). Đây chỉ là một chống chỉ định tương đối. Việc bổ sung chất ức chế SGLT2 có thể làm tăng nguy cơ hạ đường huyết. Hạ nồng độ của các thuốc khác nên được xem xét, tùy thuộc vào mức độ kiểm soát đường huyết. (37125324)",
-     "compare": "⚠️ Type-2 diabetes being treated with sulfonylurea, insulin, and/or meglitinide (e.g., repaglinide). This is only a relative contraindication. The addition of an SGLT2 inhibitor may increase the risk of hypoglycemia. Down-titration of other agents should be considered, depending on the level of glycemic control. ( 37125324 )"
+     "compare": "⚠️ Type-2 diabetes being treated with sulfonylurea, insulin, and/or meglitinide (e.g., repaglinide). This is only a relative contraindication. The addition of an SGLT2 inhibitor may increase the risk of hypoglycemia. Down-titration of other agents should be considered, depending on the level of glycemic control. ( 37125324 )",
+     "pmids": [
+      "37125324"
+     ]
     },
     {
      "kind": "li",
@@ -1405,7 +1522,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sacubitril làm giảm nguy cơ tăng kali máu, có thể làm giảm tỷ lệ ngừng thuốc đối kháng thụ thể mineralocorticoid. (37532426)"
+     "text": "Sacubitril làm giảm nguy cơ tăng kali máu, có thể làm giảm tỷ lệ ngừng thuốc đối kháng thụ thể mineralocorticoid. (37532426)",
+     "pmids": [
+      "37532426"
+     ]
     },
     {
      "kind": "li",
@@ -1419,7 +1539,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bắt đầu ARNI ở bệnh nhân nhập viện vì suy tim mất bù cấp tính ngay sau khi ổn định huyết động là khả thi và an toàn. (36229988)"
+     "text": "Bắt đầu ARNI ở bệnh nhân nhập viện vì suy tim mất bù cấp tính ngay sau khi ổn định huyết động là khả thi và an toàn. (36229988)",
+     "pmids": [
+      "36229988"
+     ]
     },
     {
      "kind": "li",
@@ -1442,7 +1565,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Chống chỉ định nếu eGFR <30 ml/phút. (PIONEER-HF 30415601)",
-     "compare": "⚠️ Contraindicated if eGFR <30 ml/min. (PIONEER-HF 30415601 )"
+     "compare": "⚠️ Contraindicated if eGFR <30 ml/min. (PIONEER-HF 30415601 )",
+     "pmids": [
+      "30415601"
+     ]
     },
     {
      "kind": "li",
@@ -1469,12 +1595,18 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nghiên cứu ban đầu loại trừ bệnh nhân có HATT < 100 mm. (39142870)"
+     "text": "Nghiên cứu ban đầu loại trừ bệnh nhân có HATT < 100 mm. (39142870)",
+     "pmids": [
+      "39142870"
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "HATT < 100 mm sau khi bắt đầu ARNI không phải là lý do để ngừng thuốc. HATT thường tăng lên một vài tháng sau đó do cung lượng tim được cải thiện. (36229988)"
+     "text": "HATT < 100 mm sau khi bắt đầu ARNI không phải là lý do để ngừng thuốc. HATT thường tăng lên một vài tháng sau đó do cung lượng tim được cải thiện. (36229988)",
+     "pmids": [
+      "36229988"
+     ]
     },
     {
      "kind": "li",
@@ -1548,7 +1680,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thử nghiệm V-HEFT II cho thấy sự vượt trội của enalapril so với hydralazine/nitrat. (2057035)"
+     "text": "Thử nghiệm V-HEFT II cho thấy sự vượt trội của enalapril so với hydralazine/nitrat. (2057035)",
+     "pmids": [
+      "2057035"
+     ]
     },
     {
      "kind": "li",
@@ -1607,7 +1742,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tuy nhiên, mối quan hệ liều-phản ứng rõ ràng không được thể hiện trực tiếp. (36229988)"
+     "text": "Tuy nhiên, mối quan hệ liều-phản ứng rõ ràng không được thể hiện trực tiếp. (36229988)",
+     "pmids": [
+      "36229988"
+     ]
     },
     {
      "kind": "li",
@@ -1743,7 +1881,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Bệnh nhân không thể dung nạp thuốc chẹn beta với nhịp tim lúc nghỉ cao liên tục. (36229988)"
+     "text": "[2] Bệnh nhân không thể dung nạp thuốc chẹn beta với nhịp tim lúc nghỉ cao liên tục. (36229988)",
+     "pmids": [
+      "36229988"
+     ]
     },
     {
      "kind": "li",
@@ -1772,7 +1913,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Ferritin 100-299 ug/L với độ bão hòa transferrin <20%. (33446410, 37532426)",
-     "compare": "Ferritin 100-299 ug/L with transferrin saturation <20%. ( 33446410 , 37532426 )"
+     "compare": "Ferritin 100-299 ug/L with transferrin saturation <20%. ( 33446410 , 37532426 )",
+     "pmids": [
+      "33446410",
+      "37532426"
+     ]
     },
     {
      "kind": "li",
@@ -1791,7 +1936,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phân tích gộp năm thử nghiệm ngẫu nhiên có đối chứng (RCTs) cho thấy bổ sung sắt đường tĩnh mạch (IV) cải thiện khả năng gắng sức và phân suất tống máu (EF). (23030476)"
+     "text": "Phân tích gộp năm thử nghiệm ngẫu nhiên có đối chứng (RCTs) cho thấy bổ sung sắt đường tĩnh mạch (IV) cải thiện khả năng gắng sức và phân suất tống máu (EF). (23030476)",
+     "pmids": [
+      "23030476"
+     ]
     },
     {
      "kind": "li",
@@ -1988,6 +2136,12 @@
        "diurese",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/diurese/#top"
+      ]
      ]
     },
     {
@@ -2084,7 +2238,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng huyết áp (hiện diện ở phần lớn bệnh nhân). (39225910)"
+     "text": "Tăng huyết áp (hiện diện ở phần lớn bệnh nhân). (39225910)",
+     "pmids": [
+      "39225910"
+     ]
     },
     {
      "kind": "li",
@@ -2099,7 +2256,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Hầu hết (55%) bệnh nhân suy tim có CKD 3a (GFR < 60 ml/phút). (39225910)",
-     "compare": "Most (55%) HFpEF patients have at least CKD 3a (GFR<60 ml/min). ( 39225910 )"
+     "compare": "Most (55%) HFpEF patients have at least CKD 3a (GFR<60 ml/min). ( 39225910 )",
+     "pmids": [
+      "39225910"
+     ]
     },
     {
      "kind": "li",
@@ -2118,7 +2278,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "AF trực tiếp làm suy giảm độ đầy tâm trương (do thiếu đá tâm nhĩ) và nhịp tim nhanh có thể góp phần gây bệnh cơ tim. Do đó, rung nhĩ có liên quan đến tăng nhập viện và tử vong trong suy tim nhanh theo cách không được quan sát với suy tim nhanh. (39225910)"
+     "text": "AF trực tiếp làm suy giảm độ đầy tâm trương (do thiếu đá tâm nhĩ) và nhịp tim nhanh có thể góp phần gây bệnh cơ tim. Do đó, rung nhĩ có liên quan đến tăng nhập viện và tử vong trong suy tim nhanh theo cách không được quan sát với suy tim nhanh. (39225910)",
+     "pmids": [
+      "39225910"
+     ]
     },
     {
      "kind": "s",
@@ -2126,7 +2289,13 @@
     },
     {
      "kind": "li",
-     "text": "Bất thường nhĩ trái"
+     "text": "Bất thường nhĩ trái",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/p/#left_atrial_abnormality"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2140,7 +2309,13 @@
     },
     {
      "kind": "li",
-     "text": "Phì đại thất trái"
+     "text": "Phì đại thất trái",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/lad/#left_ventricular_hypertrophy_(LVH)"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2163,7 +2338,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chỉ số thể tích LA > 34 ml/m2 (theo nhịp xoang) hoặc > 40 ml/m2 (theo AF).",
+     "text": "Chỉ số thể tích LA > 34 ml/m² (theo nhịp xoang) hoặc > 40 ml/m² (theo AF).",
      "compare": "LA volume index >34 ml/m2 (in sinus rhythm) or >40 ml/m2 (in AF)."
     },
     {
@@ -2173,7 +2348,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chỉ số khối cơ thất trái > 95 g/m2 (♀) hoặc > 115 g/m2 (♂).",
+     "text": "Chỉ số khối cơ thất trái > 95 g/m² (♀) hoặc > 115 g/m² (♂).",
      "compare": "LV mass index >95 g/m2 (♀) or >115 g/m2 (♂)."
     },
     {
@@ -2220,7 +2395,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "H tăng huyết áp (≥ 2 thuốc hạ huyết áp) = 1 điểm."
+     "text": "H – Tăng huyết áp (dùng ≥2 thuốc hạ huyết áp) = 1 điểm.",
+     "compare": "H ypertensive (≥2 antihypertensive medications) = 1 point."
     },
     {
      "kind": "li",
@@ -2259,12 +2435,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "≧ 6: HFpEF có khả năng (> 95% xác suất HFpEF). (36917048)"
+     "text": "≧ 6: HFpEF có khả năng (> 95% xác suất HFpEF). (36917048)",
+     "pmids": [
+      "36917048"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "⚠ Thang điểm được rút ra và xác nhận ở những bệnh nhân khó thở không rõ nguyên nhân. (37137592)"
+     "text": "⚠ Thang điểm được rút ra và xác nhận ở những bệnh nhân khó thở không rõ nguyên nhân. (37137592)",
+     "pmids": [
+      "37137592"
+     ]
     },
     {
      "kind": "li",
@@ -2278,7 +2460,16 @@
     },
     {
      "kind": "li",
-     "text": "🏆 Có thể tính điểm H2FPEF theo thang điểm đầy đủ, không phân đôi, trên MDCalc tại đây. Nó chính xác hơn phiên bản được phân đôi. Phiên bản không dichotomized chỉ liên quan đến năm biến số (tuổi, BMI, E/e ', PASP và rung nhĩ). (29792299)"
+     "text": "🏆 Có thể tính điểm H2FPEF theo thang điểm đầy đủ, không phân đôi, trên MDCalc tại đây. Nó chính xác hơn phiên bản được phân đôi. Phiên bản không dichotomized chỉ liên quan đến năm biến số (tuổi, BMI, E/e ', PASP và rung nhĩ). (29792299)",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/10105/h2fpef-score-for-heart-failure-with-preserved-ejection-fraction"
+      ]
+     ],
+     "pmids": [
+      "29792299"
+     ]
     },
     {
      "kind": "s",
@@ -2296,7 +2487,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "🚩 Không có các yếu tố nguy cơ điển hình (ví dụ, HTN, tiểu đường, béo phì). (38367642)"
+     "text": "🚩 Không có các yếu tố nguy cơ điển hình (ví dụ, HTN, tiểu đường, béo phì). (38367642)",
+     "pmids": [
+      "38367642"
+     ]
     },
     {
      "kind": "li",
@@ -2334,7 +2528,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điểm số bệnh cơ tim amyloid transthyretin (ATTR-CM) ≧ 6 gợi ý lấy xạ hình ATTR-CM để đánh giá thêm: (36917048)"
+     "text": "Điểm số bệnh cơ tim amyloid transthyretin (ATTR-CM) ≧ 6 gợi ý lấy xạ hình ATTR-CM để đánh giá thêm: (36917048)",
+     "pmids": [
+      "36917048"
+     ]
     },
     {
      "kind": "li",
@@ -2464,7 +2661,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Béo phì (BMI > 35 kg/m2)."
+     "text": "Béo phì (BMI > 35 kg/m²).",
+     "compare": "Obesity (BMI >35 kg/m2)."
     },
     {
      "kind": "li",
@@ -2548,7 +2746,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giảm các biến cố rung nhĩ. (39225910)"
+     "text": "Giảm các biến cố rung nhĩ. (39225910)",
+     "pmids": [
+      "39225910"
+     ]
     },
     {
      "kind": "li",
@@ -2559,7 +2760,10 @@
      "kind": "li",
      "depth": 1,
      "text": "⚠ GFR <20 ml/phút. Empagliflozin chống chỉ định cho GFR < 20 ml/phút (EMPEROR-Reduced và EMPEROR-Preserved sử dụng ngưỡng GFR > 20 ml/phút được tính theo công thức CKD-EPI). (37125324)",
-     "compare": "⚠️ GFR <20 ml/min. Empagliflozin is contraindicated for GFR <20 ml/min (EMPEROR-Reduced and EMPEROR-Preserved used a cutoff of GFR>20 ml/min as calculated using CKD-EPI formula). ( 37125324 )"
+     "compare": "⚠️ GFR <20 ml/min. Empagliflozin is contraindicated for GFR <20 ml/min (EMPEROR-Reduced and EMPEROR-Preserved used a cutoff of GFR>20 ml/min as calculated using CKD-EPI formula). ( 37125324 )",
+     "pmids": [
+      "37125324"
+     ]
     },
     {
      "kind": "li",
@@ -2580,7 +2784,10 @@
      "kind": "li",
      "depth": 1,
      "text": "⚠ Đái tháo đường típ 2 đang điều trị bằng sulfonylurea, insulin và/hoặc meglitinide (ví dụ, repaglinide). Đây chỉ là một chống chỉ định tương đối. Việc bổ sung chất ức chế SGLT2 có thể làm tăng nguy cơ hạ đường huyết. Hạ nồng độ của các thuốc này nên được xem xét, tùy thuộc vào mức độ kiểm soát đường huyết. (37125324)",
-     "compare": "⚠️ Type-2 diabetes being treated with sulfonylurea, insulin, and/or meglitinide (e.g., repaglinide). This is only a relative contraindication. The addition of an SGLT2 inhibitor may increase the risk of hypoglycemia. Down-titration of these agents should be considered, depending on the level of glycemic control. ( 37125324 )"
+     "compare": "⚠️ Type-2 diabetes being treated with sulfonylurea, insulin, and/or meglitinide (e.g., repaglinide). This is only a relative contraindication. The addition of an SGLT2 inhibitor may increase the risk of hypoglycemia. Down-titration of these agents should be considered, depending on the level of glycemic control. ( 37125324 )",
+     "pmids": [
+      "37125324"
+     ]
     },
     {
      "kind": "li",
@@ -2637,12 +2844,15 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Tuổi trẻ hơn. (36917048)"
+     "text": "Tuổi trẻ hơn. (36917048)",
+     "pmids": [
+      "36917048"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chống chỉ định nếu K > 5 hoặc GFR <30 ml/phút/1,73m2.",
+     "text": "Chống chỉ định nếu K > 5 hoặc GFR <30 ml/phút/1,73 m².",
      "compare": "Contraindicated if K>5 or GFR<30 ml/min/1.73m2."
     },
     {
@@ -2664,7 +2874,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "FIDELIO-DKD và DIGARDO-DKD: Đối với bệnh nhân DM2, CKD và albumin niệu, finerenone làm giảm tỷ lệ tiến triển CKD và các biến cố tim mạch (bao gồm suy tim). (37140514)"
+     "text": "FIDELIO-DKD và DIGARDO-DKD: Đối với bệnh nhân DM2, CKD và albumin niệu, finerenone làm giảm tỷ lệ tiến triển CKD và các biến cố tim mạch (bao gồm suy tim). (37140514)",
+     "pmids": [
+      "37140514"
+     ]
     },
     {
      "kind": "li",
@@ -2695,7 +2908,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Kiểm soát tốc độ tích cực có thể có hại ở những bệnh nhân giảm thể tích đột quỵ. (37137592)"
+     "text": "Kiểm soát tốc độ tích cực có thể có hại ở những bệnh nhân giảm thể tích đột quỵ. (37137592)",
+     "pmids": [
+      "37137592"
+     ]
     },
     {
      "kind": "s",
@@ -2703,7 +2919,10 @@
     },
     {
      "kind": "li",
-     "text": "Các hướng dẫn đồng thuận khuyến cáo nhắm mục tiêu HA < 130/80 mm ở hầu hết bệnh nhân. (37140514)"
+     "text": "Các hướng dẫn đồng thuận khuyến cáo nhắm mục tiêu HA < 130/80 mm ở hầu hết bệnh nhân. (37140514)",
+     "pmids": [
+      "37140514"
+     ]
     },
     {
      "kind": "li",
@@ -2735,7 +2954,10 @@
     },
     {
      "kind": "li",
-     "text": "[c] Thuốc chẹn kênh canxi Dihydropyridine nói chung là an toàn và dung nạp tốt. (38367642)"
+     "text": "[c] Thuốc chẹn kênh canxi Dihydropyridine nói chung là an toàn và dung nạp tốt. (38367642)",
+     "pmids": [
+      "38367642"
+     ]
     },
     {
      "kind": "li",
@@ -2746,12 +2968,18 @@
      "kind": "li",
      "depth": 1,
      "text": "Beta-blockade có thể liên quan đến tình trạng chức năng bị suy giảm. Nên tránh dùng thuốc chẹn beta trừ khi có chỉ định mạnh (ví dụ, rung nhĩ). Việc ngừng sử dụng thuốc chẹn beta có thể hữu ích, đặc biệt là ở những bệnh nhân không có khả năng điều trị bằng chronotropic. (37140514)",
-     "compare": "🛑 Beta-blockade may be associated with impaired functional status. Beta-blockers should be avoided unless there is a robust indication (e.g., atrial fibrillation). Beta-blocker withdrawal may be helpful, especially among patients with chronotropic incompetence. ( 37140514 )"
+     "compare": "🛑 Beta-blockade may be associated with impaired functional status. Beta-blockers should be avoided unless there is a robust indication (e.g., atrial fibrillation). Beta-blocker withdrawal may be helpful, especially among patients with chronotropic incompetence. ( 37140514 )",
+     "pmids": [
+      "37140514"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nitrat, sildenafil, hoặc chất kích thích cyclase guanylate hòa tan (có thể làm nặng thêm tình trạng tắc nghẽn phổi). (36917048)"
+     "text": "Nitrat, sildenafil, hoặc chất kích thích cyclase guanylate hòa tan (có thể làm nặng thêm tình trạng tắc nghẽn phổi). (36917048)",
+     "pmids": [
+      "36917048"
+     ]
     },
     {
      "kind": "s",
@@ -2807,11 +3035,23 @@
    "rows": [
     {
      "kind": "s",
-     "text": "Phân loại Forrester"
+     "text": "Phân loại Forrester",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/chfclassification.jpg?resize=550%2C433&ssl=1",
+       "number": 1,
+       "width": 550,
+       "height": 433
+      }
+     ]
     },
     {
      "kind": "li",
-     "text": "Dựa trên áp lực mao mạch phổi và chỉ số tim, bệnh nhân có thể được phân loại như hình trên. Những phân loại này có ý nghĩa trực tiếp đối với tiên lượng và điều trị. (790191)"
+     "text": "Dựa trên áp lực mao mạch phổi và chỉ số tim, bệnh nhân có thể được phân loại như hình trên. Những phân loại này có ý nghĩa trực tiếp đối với tiên lượng và điều trị. (790191)",
+     "pmids": [
+      "790191"
+     ]
     },
     {
      "kind": "li",
@@ -2838,7 +3078,16 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh nhân lạnh/khô thường có thể được quản lý bằng cách quản lý dịch:"
+     "text": "Bệnh nhân lạnh/khô thường có thể được quản lý bằng cách quản lý dịch:",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/chfgoodness.jpg?resize=500%2C357&ssl=1",
+       "number": 2,
+       "width": 500,
+       "height": 357
+      }
+     ]
     },
     {
      "kind": "s",
@@ -2888,7 +3137,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân bị sốc tim không được nhận biết thường sẽ không đáp ứng với liệu pháp không chuyên sâu, chạy theo vòng tròn (thường bệnh nhân được lợi tiểu ban đầu, sau đó suy thận nặng hơn, sau đó được truyền lại dịch, sau đó phát triển phù phổi, sau đó chuyển đến ICU)."
+     "text": "Bệnh nhân bị sốc tim không được nhận biết thường sẽ không đáp ứng với liệu pháp không chuyên sâu, chạy theo vòng tròn (thường bệnh nhân được lợi tiểu ban đầu, sau đó suy thận nặng hơn, sau đó được truyền lại dịch, sau đó phát triển phù phổi, sau đó chuyển đến ICU).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/chfvadtx.jpg?resize=500%2C357&ssl=1",
+       "number": 3,
+       "width": 500,
+       "height": 357
+      }
+     ]
     },
     {
      "kind": "s",
@@ -2896,7 +3154,10 @@
     },
     {
      "kind": "li",
-     "text": "Để làm cho mọi thứ trở nên khó hiểu, sốc tim có thể kích hoạt phản ứng viêm toàn thân với nồng độ cytokine tăng cao và giảm sức cản mạch máu hệ thống. Điều này có thể xảy ra sau đó trong quá trình sốc tim, có thể do tổn thương mô thiếu máu cục bộ. Tình trạng này sẽ giống như sốc nhiễm khuẩn. (28923988)"
+     "text": "Để làm cho mọi thứ trở nên khó hiểu, sốc tim có thể kích hoạt phản ứng viêm toàn thân với nồng độ cytokine tăng cao và giảm sức cản mạch máu hệ thống. Điều này có thể xảy ra sau đó trong quá trình sốc tim, có thể do tổn thương mô thiếu máu cục bộ. Tình trạng này sẽ giống như sốc nhiễm khuẩn. (28923988)",
+     "pmids": [
+      "28923988"
+     ]
     },
     {
      "kind": "li",
@@ -3031,11 +3292,29 @@
     },
     {
      "kind": "li",
-     "text": "Tĩnh mạch chủ dưới bị tắc."
+     "text": "Tĩnh mạch chủ dưới bị tắc.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/11/chsctscan.jpg?resize=400%2C266&ssl=1",
+       "number": 4,
+       "width": 400,
+       "height": 266
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/chf/attachment/chsctscan/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Khó thở cấp tính ở bệnh nhân hẹp van hai lá. Có sự dày lên vách ngăn tinh tế tạo ra một vẻ ngoài điên rồ rất tinh tế (giúp hỗ trợ chẩn đoán suy tim). Tuy nhiên, quét này có thể dễ dàng bị nhầm lẫn với các nguyên nhân khác của kính mờ. Phù phổi cấp có thể gây ra sự lấp đầy phế nang chiếm ưu thế, với sự dày lên ít nổi bật hơn của vách ngăn. (15671387)"
+     "text": "Khó thở cấp tính ở bệnh nhân hẹp van hai lá. Có sự dày lên vách ngăn tinh tế tạo ra một vẻ ngoài điên rồ rất tinh tế (giúp hỗ trợ chẩn đoán suy tim). Tuy nhiên, quét này có thể dễ dàng bị nhầm lẫn với các nguyên nhân khác của kính mờ. Phù phổi cấp có thể gây ra sự lấp đầy phế nang chiếm ưu thế, với sự dày lên ít nổi bật hơn của vách ngăn. (15671387)",
+     "pmids": [
+      "15671387"
+     ]
     },
     {
      "kind": "s",
@@ -3053,11 +3332,29 @@
     {
      "kind": "s",
      "anchor": "asymmedema",
-     "text": "#3/3 – Phù phổi không đối xứng"
+     "text": "#3/3 – Phù phổi không đối xứng",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/11/asympulmede.jpg?resize=400%2C371&ssl=1",
+       "number": 5,
+       "width": 400,
+       "height": 371
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/chf/attachment/asympulmede/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Phù phổi không đối xứng do hở van hai lá. Thông thường phù nề không được phân định rõ, nhưng điều này có thể xảy ra (về cơ bản là một mô hình \"cánh dơi\" một bên). (31340098)"
+     "text": "Phù phổi không đối xứng do hở van hai lá. Thông thường phù nề không được phân định rõ, nhưng điều này có thể xảy ra (về cơ bản là một mô hình \"cánh dơi\" một bên). (31340098)",
+     "pmids": [
+      "31340098"
+     ]
     },
     {
      "kind": "s",
@@ -3083,7 +3380,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hiếm khi, phù phổi bên trái có thể xảy ra. (36566029)"
+     "text": "Hiếm khi, phù phổi bên trái có thể xảy ra. (36566029)",
+     "pmids": [
+      "36566029"
+     ]
     },
     {
      "kind": "li",
@@ -3097,7 +3397,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ép bằng phẫu tích động mạch chủ, khối u hoặc nhiễm trùng u hạt. (36566029)"
+     "text": "Ép bằng phẫu tích động mạch chủ, khối u hoặc nhiễm trùng u hạt. (36566029)",
+     "pmids": [
+      "36566029"
+     ]
     },
     {
      "kind": "s",
@@ -3168,6 +3471,12 @@
        "npe",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/npe/#top"
+      ]
      ]
     },
     {
@@ -3196,6 +3505,12 @@
       [
        "cxr",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cxr/#heartct"
       ]
      ]
     },
@@ -3271,7 +3586,38 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các nguyên nhân khác của phù phổi thủy tĩnh được liệt kê ở trên ☝."
+     "text": "Các nguyên nhân khác của phù phổi thủy tĩnh được liệt kê ở trên ☝.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/apps.40518.14127333176902609.7be7b901-15fe-4c27-863c-7c0dbfc26c5c.5c278f58-912b-4af9-88f8-a65fff2da477.jpg?resize=80%2C80",
+       "number": 6,
+       "width": 80,
+       "height": 80
+      },
+      {
+       "kind": "audio",
+       "url": "https://traffic.libsyn.com/ibccpodcast/IBCC_EP6_Cardiogenic_Shock_final.mp3?_=1",
+       "number": 1
+      },
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/pitfalls2.gif?resize=750%2C182&ssl=1",
+       "number": 7,
+       "width": 750,
+       "height": 182
+      }
+     ],
+     "resources": [
+      [
+       "iTunes",
+       "https://itunes.apple.com/ca/podcast/the-internet-book-of-critical-care-podcast/id1435679111"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/heart-failure/"
+      ]
+     ]
     }
    ],
    "figure": true
@@ -3297,6 +3643,835 @@
      "kind": "li",
      "text": "Áp dụng phương pháp điều trị ngoại trú (ví dụ thuốc chẹn beta và khởi đầu ACEi/ARB) ở bệnh nhân bị bệnh nặng bị sốc tim."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "00790191 Forrester JS, Diamond G, Chatterjee K, Swan HJ. Medical therapy of acute myocardial infarction by application of hemodynamic subsets (first of two parts). N Engl J Med. 1976 Dec 9;295(24):1356-62. doi: 10.1056/NEJM197612092952406 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/790191/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJM197612092952406"
+    ]
+   ]
+  },
+  {
+   "text": "03520315 Cohn JN, Archibald DG, Ziesche S, Franciosa JA, Harston WE, Tristani FE, Dunkman WB, Jacobs W, Francis GS, Flohr KH, et al. Effect of vasodilator therapy on mortality in chronic congestive heart failure. Results of a Veterans Administration Cooperative Study. N Engl J Med. 1986 Jun 12;314(24):1547-52. doi: 10.1056/NEJM198606123142404 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/3520315/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJM198606123142404"
+    ]
+   ]
+  },
+  {
+   "text": "07555127 Bartlett RH. Alice in intensiveland. Being an essay on nonsense and common sense in the ICU, after the manner of Lewis Carroll. Chest. 1995 Oct;108(4):1129-39. doi: 10.1378/chest.108.4.1129 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7555127/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1378/chest.108.4.1129"
+    ]
+   ]
+  },
+  {
+   "text": "10460813 Hochman JS, Sleeper LA, Webb JG, Sanborn TA, White HD, Talley JD, Buller CE, Jacobs AK, Slater JN, Col J, McKinlay SM, LeJemtel TH. Early revascularization in acute myocardial infarction complicated by cardiogenic shock. SHOCK Investigators. Should We Emergently Revascularize Occluded Coronaries for Cardiogenic Shock. N Engl J Med. 1999 Aug 26;341(9):625-34. doi: 10.1056/NEJM199908263410901 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10460813/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJM199908263410901"
+    ]
+   ]
+  },
+  {
+   "text": "11911756 Cuffe MS, Califf RM, Adams KF Jr, Benza R, Bourge R, Colucci WS, Massie BM, O’Connor CM, Pina I, Quigg R, Silver MA, Gheorghiade M; Outcomes of a Prospective Trial of Intravenous Milrinone for Exacerbations of Chronic Heart Failure (OPTIME-CHF) Investigators. Short-term intravenous milrinone for acute exacerbation of chronic heart failure: a randomized controlled trial. JAMA. 2002 Mar 27;287(12):1541-7. doi: 10.1001/jama.287.12.1541 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11911756/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.287.12.1541"
+    ]
+   ]
+  },
+  {
+   "text": "12510037 Sandham JD, Hull RD, Brant RF, Knox L, Pineo GF, Doig CJ, Laporta DP, Viner S, Passerini L, Devitt H, Kirby A, Jacka M; Canadian Critical Care Clinical Trials Group. A randomized, controlled trial of the use of pulmonary-artery catheters in high-risk surgical patients. N Engl J Med. 2003 Jan 2;348(1):5-14. doi: 10.1056/NEJMoa021108 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12510037/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa021108"
+    ]
+   ]
+  },
+  {
+   "text": "14645314 Richard C, Warszawski J, Anguel N, Deye N, Combes A, Barnoud D, Boulain T, Lefort Y, Fartoukh M, Baud F, Boyer A, Brochard L, Teboul JL; French Pulmonary Artery Catheter Study Group. Early use of the pulmonary artery catheter and outcomes in patients with shock and acute respiratory distress syndrome: a randomized controlled trial. JAMA. 2003 Nov 26;290(20):2713-20. doi: 10.1001/jama.290.20.2713 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14645314/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.290.20.2713"
+    ]
+   ]
+  },
+  {
+   "text": "16084255 Harvey S, Harrison DA, Singer M, Ashcroft J, Jones CM, Elbourne D, Brampton W, Williams D, Young D, Rowan K; PAC-Man study collaboration. Assessment of the clinical effectiveness of pulmonary artery catheters in management of patients in intensive care (PAC-Man): a randomised controlled trial. Lancet. 2005 Aug 6-12;366(9484):472-7. doi: 10.1016/S0140-6736(05)67061-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16084255/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(05)67061-4"
+    ]
+   ]
+  },
+  {
+   "text": "16204662 Binanay C, Califf RM, Hasselblad V, O’Connor CM, Shah MR, Sopko G, Stevenson LW, Francis GS, Leier CV, Miller LW; ESCAPE Investigators and ESCAPE Study Coordinators. Evaluation study of congestive heart failure and pulmonary artery catheterization effectiveness: the ESCAPE trial. JAMA. 2005 Oct 5;294(13):1625-33. doi: 10.1001/jama.294.13.1625 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16204662/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.294.13.1625"
+    ]
+   ]
+  },
+  {
+   "text": "16714768 National Heart, Lung, and Blood Institute Acute Respiratory Distress Syndrome (ARDS) Clinical Trials Network, Wheeler AP, Bernard GR, Thompson BT, Schoenfeld D, Wiedemann HP, deBoisblanc B, Connors AF Jr, Hite RD, Harabin AL. Pulmonary-artery versus central venous catheter to guide treatment of acute lung injury. N Engl J Med. 2006 May 25;354(21):2213-24. doi: 10.1056/NEJMoa061895 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16714768/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa061895"
+    ]
+   ]
+  },
+  {
+   "text": "17395053 Travers B, O’Loughlin C, Murphy NF, Ryder M, Conlon C, Ledwidge M, McDonald K. Fluid restriction in the management of decompensated heart failure: no impact on time to clinical stability. J Card Fail. 2007 Mar;13(2):128-32. doi: 10.1016/j.cardfail.2006.10.012 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17395053/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cardfail.2006.10.012"
+    ]
+   ]
+  },
+  {
+   "text": "17447137 Hollenberg SM. Vasodilators in acute heart failure. Heart Fail Rev. 2007 Jun;12(2):143-7. doi: 10.1007/s10741-007-9017-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17447137/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10741-007-9017-2"
+    ]
+   ]
+  },
+  {
+   "text": "18158484 Elkayam U, Janmohamed M, Habib M, Hatamizadeh P. Vasodilators in the management of acute heart failure. Crit Care Med. 2008 Jan;36(1 Suppl):S95-105. doi: 10.1097/01.CCM.0000297161.41559.93 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18158484/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.CCM.0000297161.41559.93"
+    ]
+   ]
+  },
+  {
+   "text": "19723460 Opasich C, Cioffi G, Gualco A. Nitroprusside in decompensated heart failure: what should a clinician really know? Curr Heart Fail Rep. 2009 Sep;6(3):182-90. doi: 10.1007/s11897-009-0026-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19723460/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11897-009-0026-4"
+    ]
+   ]
+  },
+  {
+   "text": "20200382 De Backer D, Biston P, Devriendt J, Madl C, Chochrad D, Aldecoa C, Brasseur A, Defrance P, Gottignies P, Vincent JL; SOAP II Investigators. Comparison of dopamine and norepinephrine in the treatment of shock. N Engl J Med. 2010 Mar 4;362(9):779-89. doi: 10.1056/NEJMoa0907118 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20200382/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa0907118"
+    ]
+   ]
+  },
+  {
+   "text": "21878431 Patel MR, Smalling RW, Thiele H, Barnhart HX, Zhou Y, Chandra P, Chew D, Cohen M, French J, Perera D, Ohman EM. Intra-aortic balloon counterpulsation and infarct size in patients with acute anterior myocardial infarction without shock: the CRISP AMI randomized trial. JAMA. 2011 Sep 28;306(12):1329-37. doi: 10.1001/jama.2011.1280 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21878431/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2011.1280"
+    ]
+   ]
+  },
+  {
+   "text": "22920912 Thiele H, Zeymer U, Neumann FJ, Ferenc M, Olbrich HG, Hausleiter J, Richardt G, Hennersdorf M, Empen K, Fuernau G, Desch S, Eitel I, Hambrecht R, Fuhrmann J, Böhm M, Ebelt H, Schneider S, Schuler G, Werdan K; IABP-SHOCK II Trial Investigators. Intraaortic balloon support for myocardial infarction with cardiogenic shock. N Engl J Med. 2012 Oct 4;367(14):1287-96. doi: 10.1056/NEJMoa1208410 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22920912/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1208410"
+    ]
+   ]
+  },
+  {
+   "text": "23131078 Bart BA, Goldsmith SR, Lee KL, Givertz MM, O’Connor CM, Bull DA, Redfield MM, Deswal A, Rouleau JL, LeWinter MM, Ofili EO, Stevenson LW, Semigran MJ, Felker GM, Chen HH, Hernandez AF, Anstrom KJ, McNulty SE, Velazquez EJ, Ibarra JC, Mascette AM, Braunwald E; Heart Failure Clinical Research Network. Ultrafiltration in decompensated heart failure with cardiorenal syndrome. N Engl J Med. 2012 Dec 13;367(24):2296-304. doi: 10.1056/NEJMoa1210357 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23131078/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1210357"
+    ]
+   ]
+  },
+  {
+   "text": "23689381 Aliti GB, Rabelo ER, Clausell N, Rohde LE, Biolo A, Beck-da-Silva L. Aggressive fluid and sodium restriction in acute decompensated heart failure: a randomized clinical trial. JAMA Intern Med. 2013 Jun 24;173(12):1058-64. doi: 10.1001/jamainternmed.2013.552 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23689381/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jamainternmed.2013.552"
+    ]
+   ]
+  },
+  {
+   "text": "24286266 Marik PE. Obituary: pulmonary artery catheter 1970 to 2013. Ann Intensive Care. 2013 Nov 28;3(1):38. doi: 10.1186/2110-5820-3-38 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24286266/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/2110-5820-3-38"
+    ]
+   ]
+  },
+  {
+   "text": "26948252 Bihari S, Holt AW, Prakash S, Bersten AD. Addition of indapamide to frusemide increases natriuresis and creatinine clearance, but not diuresis, in fluid overloaded ICU patients. J Crit Care. 2016 Jun;33:200-6. doi: 10.1016/j.jcrc.2016.01.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26948252/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2016.01.017"
+    ]
+   ]
+  },
+  {
+   "text": "27810347 Ouweneel DM, Eriksen E, Sjauw KD, van Dongen IM, Hirsch A, Packer EJ, Vis MM, Wykrzykowska JJ, Koch KT, Baan J, de Winter RJ, Piek JJ, Lagrand WK, de Mol BA, Tijssen JG, Henriques JP. Percutaneous Mechanical Circulatory Support Versus Intra-Aortic Balloon Pump in Cardiogenic Shock After Acute Myocardial Infarction. J Am Coll Cardiol. 2017 Jan 24;69(3):278-287. doi: 10.1016/j.jacc.2016.10.022 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27810347/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2016.10.022"
+    ]
+   ]
+  },
+  {
+   "text": "28595621 Mercado P, Maizel J, Beyls C, Titeca-Beauport D, Joris M, Kontar L, Riviere A, Bonef O, Soupison T, Tribouilloy C, de Cagny B, Slama M. Transthoracic echocardiography: an accurate and precise method for estimating cardiac output in the critically ill patient. Crit Care. 2017 Jun 9;21(1):136. doi: 10.1186/s13054-017-1737-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28595621/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-017-1737-7"
+    ]
+   ]
+  },
+  {
+   "text": "28602370 Dooley DJ, Lam PH, Ahmed A, Aronow WS. The Role of Positive Inotropic Drugs in the Treatment of Older Adults with Heart Failure and Reduced Ejection Fraction. Heart Fail Clin. 2017 Jul;13(3):527-534. doi: 10.1016/j.hfc.2017.02.008 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28602370/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.hfc.2017.02.008"
+    ]
+   ]
+  },
+  {
+   "text": "28923988 van Diepen S, Katz JN, Albert NM, Henry TD, Jacobs AK, Kapur NK, Kilic A, Menon V, Ohman EM, Sweitzer NK, Thiele H, Washam JB, Cohen MG; American Heart Association Council on Clinical Cardiology; Council on Cardiovascular and Stroke Nursing; Council on Quality of Care and Outcomes Research; and Mission: Lifeline. Contemporary Management of Cardiogenic Shock: A Scientific Statement From the American Heart Association. Circulation. 2017 Oct 17;136(16):e232-e268. doi: 10.1161/CIR.0000000000000525 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28923988/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIR.0000000000000525"
+    ]
+   ]
+  },
+  {
+   "text": "29478105 Patel H, Nazeer H, Yager N, Schulman-Marcus J. Cardiogenic Shock: Recent Developments and Significant Knowledge Gaps. Curr Treat Options Cardiovasc Med. 2018 Feb 24;20(2):15. doi: 10.1007/s11936-018-0606-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29478105/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11936-018-0606-2"
+    ]
+   ]
+  },
+  {
+   "text": "29655828 Keebler ME, Haddad EV, Choi CW, McGrane S, Zalawadiya S, Schlendorf KH, Brinkley DM, Danter MR, Wigger M, Menachem JN, Shah A, Lindenfeld J. Venoarterial Extracorporeal Membrane Oxygenation in Cardiogenic Shock. JACC Heart Fail. 2018 Jun;6(6):503-516. doi: 10.1016/j.jchf.2017.11.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29655828/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jchf.2017.11.017"
+    ]
+   ]
+  },
+  {
+   "text": "29796916 Teboul JL, Cecconi M, Scheeren TWL. Is there still a place for the Swan-Ganz catheter? No. Intensive Care Med. 2018 Jun;44(6):957-959. doi: 10.1007/s00134-018-5110-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29796916/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-018-5110-3"
+    ]
+   ]
+  },
+  {
+   "text": "29806100 Crespo-Leiro MG, Metra M, Lund LH, Milicic D, Costanzo MR, Filippatos G, Gustafsson F, Tsui S, Barge-Caballero E, De Jonge N, Frigerio M, Hamdan R, Hasin T, Hülsmann M, Nalbantgil S, Potena L, Bauersachs J, Gkouziouta A, Ruhparwar A, Ristic AD, Straburzynska-Migaj E, McDonagh T, Seferovic P, Ruschitzka F. Advanced heart failure: a position statement of the Heart Failure Association of the European Society of Cardiology. Eur J Heart Fail. 2018 Nov;20(11):1505-1535. doi: 10.1002/ejhf.1236 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29806100/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ejhf.1236"
+    ]
+   ]
+  },
+  {
+   "text": "29907274 Chakravarthy M, Tsukashita M, Murali S. A Targeted Management Approach to Cardiogenic Shock. Crit Care Clin. 2018 Jul;34(3):423-437. doi: 10.1016/j.ccc.2018.03.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29907274/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2018.03.009"
+    ]
+   ]
+  },
+  {
+   "text": "30072134 Bellumkonda L, Gul B, Masri SC. Evolving Concepts in Diagnosis and Management of Cardiogenic Shock. Am J Cardiol. 2018 Sep 15;122(6):1104-1110. doi: 10.1016/j.amjcard.2018.05.040 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30072134/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.amjcard.2018.05.040"
+    ]
+   ]
+  },
+  {
+   "text": "30586755 Schrage B, Ibrahim K, Loehn T, Werner N, Sinning JM, Pappalardo F, Pieri M, Skurk C, Lauten A, Landmesser U, Westenfeld R, Horn P, Pauschinger M, Eckner D, Twerenbold R, Nordbeck P, Salinger T, Abel P, Empen K, Busch MC, Felix SB, Sieweke JT, Møller JE, Pareek N, Hill J, MacCarthy P, Bergmann MW, Henriques JPS, Möbius-Winkler S, Schulze PC, Ouarrak T, Zeymer U, Schneider S, Blankenberg S, Thiele H, Schäfer A, Westermann D. Impella Support for Acute Myocardial Infarction Complicated by Cardiogenic Shock. Circulation. 2019 Mar 5;139(10):1249-1258. doi: 10.1161/CIRCULATIONAHA.118.036614 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30586755/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIRCULATIONAHA.118.036614"
+    ]
+   ]
+  },
+  {
+   "text": "30947630 Vahdatpour C, Collins D, Goldberg S. Cardiogenic Shock. J Am Heart Assoc. 2019 Apr 16;8(8):e011991. doi: 10.1161/JAHA.119.011991 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30947630/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/JAHA.119.011991"
+    ]
+   ]
+  },
+  {
+   "text": "31262417 Wilcox SR. Nonischemic Causes of Cardiogenic Shock. Emerg Med Clin North Am. 2019 Aug;37(3):493-509. doi: 10.1016/j.emc.2019.03.007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31262417/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2019.03.007"
+    ]
+   ]
+  },
+  {
+   "text": "31374209 Fryer ML, Balsam LB. Mechanical Circulatory Support for Cardiogenic Shock in the Critically Ill. Chest. 2019 Nov;156(5):1008-1021. doi: 10.1016/j.chest.2019.07.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31374209/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2019.07.009"
+    ]
+   ]
+  },
+  {
+   "text": "31838029 Cox ZL, Hung R, Lenihan DJ, Testani JM. Diuretic Strategies for Loop Diuretic Resistance in Acute Heart Failure: The 3T Trial. JACC Heart Fail. 2020 Mar;8(3):157-168. doi: 10.1016/j.jchf.2019.09.012 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31838029/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jchf.2019.09.012"
+    ]
+   ]
+  },
+  {
+   "text": "32280416 Kim JH, Sunkara A, Varnado S. Management of Cardiogenic Shock in a Cardiac Intensive Care Unit. Methodist Debakey Cardiovasc J. 2020 Jan-Mar;16(1):36-42. doi: 10.14797/mdcj-16-1-36 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32280416/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.14797/mdcj-16-1-36"
+    ]
+   ]
+  },
+  {
+   "text": "32469155 Chioncel O, Parissis J, Mebazaa A, Thiele H, Desch S, Bauersachs J, Harjola VP, Antohi EL, Arrigo M, Gal TB, Celutkiene J, Collins SP, DeBacker D, Iliescu VA, Jankowska E, Jaarsma T, Keramida K, Lainscak M, Lund LH, Lyon AR, Masip J, Metra M, Miro O, Mortara A, Mueller C, Mullens W, Nikolaou M, Piepoli M, Price S, Rosano G, Vieillard-Baron A, Weinstein JM, Anker SD, Filippatos G, Ruschitzka F, Coats AJS, Seferovic P. Epidemiology, pathophysiology and contemporary management of cardiogenic shock – a position statement from the Heart Failure Association of the European Society of Cardiology. Eur J Heart Fail. 2020 Aug;22(8):1315-1341. doi: 10.1002/ejhf.1922 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32469155/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ejhf.1922"
+    ]
+   ]
+  },
+  {
+   "text": "33967208 Jentzer JC, Tabi M, Burstein B. Managing the first 120 min of cardiogenic shock: from resuscitation to diagnosis. Curr Opin Crit Care. 2021 Aug 1;27(4):416-425. doi: 10.1097/MCC.0000000000000839 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33967208/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000000839"
+    ]
+   ]
+  },
+  {
+   "text": "34347952 Mathew R, Di Santo P, Jung RG, Marbach JA, Hutson J, Simard T, Ramirez FD, Harnett DT, Merdad A, Almufleh A, Weng W, Abdel-Razek O, Fernando SM, Kyeremanteng K, Bernick J, Wells GA, Chan V, Froeschl M, Labinaz M, Le May MR, Russo JJ, Hibbert B. Milrinone as Compared with Dobutamine in the Treatment of Cardiogenic Shock. N Engl J Med. 2021 Aug 5;385(6):516-525. doi: 10.1056/NEJMoa2026845 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34347952/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa2026845"
+    ]
+   ]
+  },
+  {
+   "text": "34977187 Van Ommen AM, Kessler EL, Valstar G, Onland-Moret NC, Cramer MJ, Rutten F, Coronel R, Den Ruijter H. Electrocardiographic Features of Left Ventricular Diastolic Dysfunction and Heart Failure With Preserved Ejection Fraction: A Systematic Review. Front Cardiovasc Med. 2021 Dec 17;8:772803. doi: 10.3389/fcvm.2021.772803 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34977187/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3389/fcvm.2021.772803"
+    ]
+   ]
+  },
+  {
+   "text": "35115207 Naidu SS, Baran DA, Jentzer JC, Hollenberg SM, van Diepen S, Basir MB, Grines CL, Diercks DB, Hall S, Kapur NK, Kent W, Rao SV, Samsky MD, Thiele H, Truesdell AG, Henry TD. SCAI SHOCK Stage Classification Expert Consensus Update: A Review and Incorporation of Validation Studies: This statement was endorsed by the American College of Cardiology (ACC), American College of Emergency Physicians (ACEP), American Heart Association (AHA), European Society of Cardiology (ESC) Association for Acute Cardiovascular Care (ACVC), International Society for Heart and Lung Transplantation (ISHLT), Society of Critical Care Medicine (SCCM), and Society of Thoracic Surgeons (STS) in December 2021. J Am Coll Cardiol. 2022 Mar 8;79(9):933-946. doi: 10.1016/j.jacc.2022.01.018 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35115207/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2022.01.018"
+    ]
+   ]
+  },
+  {
+   "text": "36229988 Abdin A, Bauersachs J, Soltani S, Eden M, Frey N, Böhm M. A practical approach to the guideline-directed pharmacological treatment of heart failure with reduced ejection fraction. ESC Heart Fail. 2023 Feb;10(1):24-31. doi: 10.1002/ehf2.14197 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36229988/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ehf2.14197"
+    ]
+   ]
+  },
+  {
+   "text": "36917048 Redfield MM, Borlaug BA. Heart Failure With Preserved Ejection Fraction: A Review. JAMA. 2023 Mar 14;329(10):827-838. doi: 10.1001/jama.2023.2020 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36917048/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2023.2020"
+    ]
+   ]
+  },
+  {
+   "text": "37137592 Borlaug BA, Sharma K, Shah SJ, Ho JE. Heart Failure With Preserved Ejection Fraction: JACC Scientific Statement. J Am Coll Cardiol. 2023 May 9;81(18):1810-1834. doi: 10.1016/j.jacc.2023.01.049 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37137592/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2023.01.049"
+    ]
+   ]
+  },
+  {
+   "text": "37140514 Desai AS, Lam CSP, McMurray JJV, Redfield MM. How to Manage Heart Failure With Preserved Ejection Fraction: Practical Guidance for Clinicians. JACC Heart Fail. 2023 Jun;11(6):619-636. doi: 10.1016/j.jchf.2023.03.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37140514/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jchf.2023.03.011"
+    ]
+   ]
+  },
+  {
+   "text": "37532426 Greene SJ, Bauersachs J, Brugts JJ, Ezekowitz JA, Filippatos G, Gustafsson F, Lam CSP, Lund LH, Mentz RJ, Pieske B, Ponikowski P, Senni M, Skopicki N, Voors AA, Zannad F, Zieroth S, Butler J. Management of Worsening Heart Failure With Reduced Ejection Fraction: JACC Focus Seminar 3/3. J Am Coll Cardiol. 2023 Aug 8;82(6):559-571. doi: 10.1016/j.jacc.2023.04.057 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37532426/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2023.04.057"
+    ]
+   ]
+  },
+  {
+   "text": "37711406 Nguyen L, Baker DE. Vericiguat. Hosp Pharm. 2023 Oct;58(5):431-436. doi: 10.1177/00185787211016338 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37711406/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/00185787211016338"
+    ]
+   ]
+  },
+  {
+   "text": "38152311 Vericiguat for chronic heart failure. Aust Prescr. 2023 Dec;46(4):98-99. doi: 10.18773/austprescr.2023.031 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38152311/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.18773/austprescr.2023.031"
+    ]
+   ]
+  },
+  {
+   "text": "38367642 Campbell P, Rutten FH, Lee MM, Hawkins NM, Petrie MC. Heart failure with preserved ejection fraction: everything the clinician needs to know. Lancet. 2024 Mar 16;403(10431):1083-1092. doi: 10.1016/S0140-6736(23)02756-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38367642/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(23)02756-3"
+    ]
+   ]
+  },
+  {
+   "text": "39142870 Williamson B, Tong C. Management of Chronic Heart Failure with Reduced Ejection Fraction. J Am Board Fam Med. 2024 May-Jun;37(3):364-371. doi: 10.3122/jabfm.2023.230436R1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39142870/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3122/jabfm.2023.230436R1"
+    ]
+   ]
+  },
+  {
+   "text": "39225910 Krittanawong C, Britt WM, Rizwan A, Siddiqui R, Khawaja M, Khan R, Joolharzadeh P, Newman N, Rivera MR, Tang WHW. Clinical Update in Heart Failure with Preserved Ejection Fraction. Curr Heart Fail Rep. 2024 Oct;21(5):461-484. doi: 10.1007/s11897-024-00679-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39225910/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11897-024-00679-5"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22281246",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22281246/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32176355",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32176355/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 2808990",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2808990/"
+    ]
+   ]
+  },
+  {
+   "text": "34327714 Poon LC, Magee LA, Verlohren S, Shennan A, von Dadelszen P, Sheiner E, Hadar E, Visser G, Da Silva Costa F, Kapur A, McAuliffe F, Nazareth A, Tahlak M, Kihara AB, Divakar H, McIntyre HD, Berghella V, Yang H, Romero R, Nicolaides KH, Melamed N, Hod M. A literature review and best practice advice for second and third trimester risk stratification, monitoring, and management of pre-eclampsia: Compiled by the Pregnancy and Non-Communicable Diseases Committee of FIGO (the International Federation of Gynecology and Obstetrics). Int J Gynaecol Obstet. 2021 Jul;154 Suppl 1(Suppl 1):3-31. doi: 10.1002/ijgo.13763 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34327714/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ijgo.13763"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 534583",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/534583/"
+    ]
+   ]
+  },
+  {
+   "text": "thebottomline.org.uk · danger shock microaxial flow pump in infarct related cardiogenic shock",
+   "links": [
+    [
+     "thebottomline.org.uk",
+     "https://www.thebottomline.org.uk/summaries/danger-shock-microaxial-flow-pump-in-infarct-related-cardiogenic-shock/"
+    ]
+   ]
+  },
+  {
+   "text": "37125324 Monzo L, Ferrari I, Cicogna F, Tota C, Cice G, Girerd N, Calò L. Sodium-glucose co-transporter 2 inhibitors in heart failure: an updated evidence-based practical guidance for clinicians. Eur Heart J Suppl. 2023 Apr 26;25(Suppl C):C309-C315. doi: 10.1093/eurheartjsupp/suad055 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37125324/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartjsupp/suad055"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30415601",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30415601/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 2057035",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2057035/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33446410",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33446410/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23030476",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23030476/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29792299",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29792299/"
+    ]
+   ]
+  },
+  {
+   "text": "15671387 Miller WT Jr, Shah RM. Isolated diffuse ground-glass opacity in thoracic CT: causes and clinical presentations. AJR Am J Roentgenol. 2005 Feb;184(2):613-22. doi: 10.2214/ajr.184.2.01840613 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15671387/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2214/ajr.184.2.01840613"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31340098",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31340098/"
+    ]
+   ]
+  },
+  {
+   "text": "36566029 Bhardwaj A, Ghosh S, Stoller JK. Radiographic Distribution as a Diagnostic Clue in Pulmonary Disease. Respir Care. 2023 Jan;68(1):151-166. doi: 10.4187/respcare.10210 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36566029/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4187/respcare.10210"
+    ]
    ]
   }
  ]

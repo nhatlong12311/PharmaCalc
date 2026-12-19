@@ -30,11 +30,13 @@ Các ca và mô hình sinh lý được giản lược để tự học, chưa �
 
 ### Tra cứu IBCC bằng tiếng Việt
 
+[Đọc 427 mục IBCC trên GitHub](docs/icu-lab/ibcc-doc/README.md) · [Nhiễm toan ceton](docs/icu-lab/ibcc-doc/dka.md) · [Sốc và thuốc vận mạch](docs/icu-lab/ibcc-doc/shock.md) · [Đánh giá nhịp tim chậm](docs/icu-lab/ibcc-doc/bradycardia.md)
+
 Vào **Sổ tay ICU → Bộ công cụ học ICU → IBCC**. Trong lúc đọc, đồng hồ mô phỏng tạm dừng. Để tra nhanh từ ngoài phòng mô phỏng, chọn **Sổ tay ICU → Tra cứu IBCC**, hoặc mở bản PharmaCalc đã cập nhật với đuôi `#ibcc`.
 
 - Chọn chuyên khoa hoặc gõ tên bệnh, thuốc hay chữ viết tắt. Ví dụ, thử `soc nhiem khuan`, `DKA` hay `vancomycin`.
-- Chọn **Tìm toàn văn** để rà các đoạn trong sách. Mở kết quả để đến đoạn khớp đầu tiên. **Tìm trong chương** liệt kê các đoạn còn lại. Chọn tiêu đề phần để chuyển nhanh trong chương.
-- Bản web và [tệp PharmaDesk.html](dist/PharmaDesk.html) nhúng nội dung đọc ngoại tuyến. Tải tệp HTML về máy rồi mở bằng trình duyệt. Hình, video, tài liệu tham khảo và bản gốc trên EMCrit cần mạng.
+- Chọn **Tìm toàn văn** để rà các đoạn trong sách. Mở kết quả để đến đoạn khớp đầu tiên. **Tìm trong chương** liệt kê các đoạn còn lại. Mỗi chương hiển thị liên tục. Chọn tiêu đề phần để chuyển nhanh hoặc chọn **Đầu chương** để đọc từ đầu. Ghi nhớ nhanh nằm cuối chương.
+- Bản web và [tệp PharmaDesk.html](dist/PharmaDesk.html) nhúng nội dung đọc ngoại tuyến. Tải tệp HTML về máy rồi mở bằng trình duyệt. Nội dung tiếng Việt và danh mục tài liệu tham khảo có sẵn ngoại tuyến. Hình gốc, video, âm thanh, bảng tính và liên kết đến các bài báo cần mạng.
 
 Nguồn [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/), Josh Farkas, EMCrit, © Farkas Medical LLC. Thư viện gồm 427 mục tra cứu, tương ứng 280 trang nguồn. Một chương có thể xuất hiện ở nhiều chuyên khoa. Ghi nhớ nhanh do PharmaCalc biên soạn. Phần dịch máy chưa được thẩm định lâm sàng và có thể sai thuật ngữ hoặc đảo nghĩa. Luôn đối chiếu bản gốc và quy trình tại cơ sở, đặc biệt trước khi dùng thông tin về thuốc.
 

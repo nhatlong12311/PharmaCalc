@@ -53,7 +53,8 @@
     },
     {
      "kind": "li",
-     "text": "Đối với nhiều thủ thuật (ví dụ đặt ống thông tĩnh mạch trung tâm dưới hướng dẫn siêu âm hoặc chọc dò màng phổi), có rất ít bằng chứng cho thấy INR tăng vừa phải tương quan với nguy cơ chảy máu sau thủ thuật. Đảo ngược chống đông cho các thủ thuật nhỏ nói chung là không cần thiết."
+     "text": "Có rất ít bằng chứng cho thấy INR tăng vừa phải có liên quan đến chảy máu sau nhiều loại thủ thuật (ví dụ đặt catheter tĩnh mạch trung tâm hoặc chọc hút dịch màng phổi dưới hướng dẫn siêu âm). Thường không cần đảo ngược tác dụng chống đông khi thực hiện thủ thuật nhỏ.",
+     "compare": "There is little evidence that moderately elevated INR correlates with post-procedural bleeding after many procedures (e.g., ultrasound-guided central line placement or thoracentesis). Anticoagulation reversal for minor procedures is generally unnecessary."
     }
    ]
   },
@@ -95,7 +96,16 @@
     },
     {
      "kind": "li",
-     "text": "(#1) Nhận ra rằng hầu hết các thủ thuật của chúng tôi có nguy cơ xuất huyết thấp. Lưu ý, ví dụ, các hướng dẫn dưới đây của Hiệp hội X quang can thiệp. (31229333) Về cơ bản, mọi thủ thuật tại giường trong ICU đều được liệt kê là thủ thuật \"nguy cơ thấp\"."
+     "text": "(#1) Nhận ra rằng hầu hết các thủ thuật của chúng tôi có nguy cơ xuất huyết thấp. Lưu ý, ví dụ, các hướng dẫn dưới đây của Hiệp hội X quang can thiệp. (31229333) Về cơ bản, mọi thủ thuật tại giường trong ICU đều được liệt kê là thủ thuật \"nguy cơ thấp\".",
+     "pmids": [
+      "31229333"
+     ],
+     "resources": [
+      [
+       "🗞",
+       "https://www.jvir.org/action/showPdf?pii=S1051-0443%2819%2930407-5"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -109,11 +119,27 @@
        "coag",
        "strengths_and_weaknesses_of_TEG"
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/02/irguidelines.jpg?resize=500%2C776&ssl=1",
+       "number": 1,
+       "width": 500,
+       "height": 776
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/teg-cirrhosis/"
+      ]
      ]
     },
     {
      "kind": "s",
-     "text": "Các thủ thuật nguy cơ thấp tại ICU gồm đặt ống thông tĩnh mạch trung tâm, chọc dò màng phổi và chọc dò ổ bụng"
+     "text": "Các thủ thuật nguy cơ thấp tại ICU gồm đặt ống thông tĩnh mạch trung tâm, chọc dò màng phổi và chọc dò ổ bụng",
+     "compare": "low-risk ICU procedures: central line placement, thoracentesis, paracentesis"
     },
     {
      "kind": "li",
@@ -122,12 +148,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các hướng dẫn đưa ra những ngưỡng số lượng tiểu cầu mục tiêu khác nhau trước khi đặt ống thông tĩnh mạch trung tâm (bao gồm >50, >30, >20 và >10). (31229333) Thực tế có lẽ là không có ngưỡng nào tồn tại."
+     "text": "Các hướng dẫn đưa ra những ngưỡng số lượng tiểu cầu mục tiêu khác nhau trước khi đặt ống thông tĩnh mạch trung tâm (bao gồm >50, >30, >20 và >10). (31229333) Thực tế có lẽ là không có ngưỡng nào tồn tại.",
+     "pmids": [
+      "31229333"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn đồng thuận X quang can thiệp năm 2019 của Hiệp hội X quang can thiệp kết luận rằng nguy cơ chảy máu sau khi chọc dò hoặc chọc hút quá thấp đến mức \"nhu cầu về các chế phẩm máu dự phòng trước khi các thủ thuật này được đưa ra\". (31229333)"
+     "text": "Hướng dẫn đồng thuận X quang can thiệp năm 2019 của Hiệp hội X quang can thiệp kết luận rằng nguy cơ chảy máu sau khi chọc dò hoặc chọc hút quá thấp đến mức \"nhu cầu về các chế phẩm máu dự phòng trước khi các thủ thuật này được đưa ra\". (31229333)",
+     "pmids": [
+      "31229333"
+     ]
     },
     {
      "kind": "li",
@@ -166,7 +198,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tránh chọc dò ngực gần cột sống (vị trí động mạch liên sườn có thể thay đổi nhiều hơn ở đó)."
+     "text": "Tránh chọc hút dịch màng phổi ở vị trí gần cột sống vì đường đi của động mạch liên sườn tại đây có thể biến thiên nhiều hơn.",
+     "compare": "Avoiding thoracentesis near the spine (the intercostal artery position may be more variable there)."
     },
     {
      "kind": "li",
@@ -226,7 +259,10 @@
     },
     {
      "kind": "li",
-     "text": "Đối với xuất huyết nội sọ ở bệnh nhân dùng warfarin, PCC nên được dùng ngay lập tức mà không cần chờ kết quả INR. (35579034)"
+     "text": "Đối với xuất huyết nội sọ ở bệnh nhân dùng warfarin, PCC nên được dùng ngay lập tức mà không cần chờ kết quả INR. (35579034)",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "s",
@@ -277,7 +313,10 @@
     },
     {
      "kind": "li",
-     "text": "Đối với bệnh nhân xuất huyết nội sọ, theo dõi INR mỗi 3-6 giờ để đảm bảo đảo ngược đầy đủ. (33288539)"
+     "text": "Đối với bệnh nhân xuất huyết nội sọ, theo dõi INR mỗi 3-6 giờ để đảm bảo đảo ngược đầy đủ. (33288539)",
+     "pmids": [
+      "33288539"
+     ]
     }
    ]
   },
@@ -315,7 +354,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PTT bình thường lập luận chống lại tác dụng dabigatran đáng kể về mặt lâm sàng, nhưng không loại trừ khả năng này. (39089758)"
+     "text": "PTT bình thường lập luận chống lại tác dụng dabigatran đáng kể về mặt lâm sàng, nhưng không loại trừ khả năng này. (39089758)",
+     "pmids": [
+      "39089758"
+     ]
     },
     {
      "kind": "li",
@@ -329,7 +371,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian thrombin bình thường loại trừ hiệu quả dabigatran đáng kể về mặt lâm sàng. (31339254, 39029742)"
+     "text": "Thời gian thrombin bình thường loại trừ hiệu quả dabigatran đáng kể về mặt lâm sàng. (31339254, 39029742)",
+     "pmids": [
+      "31339254",
+      "39029742"
+     ]
     },
     {
      "kind": "li",
@@ -405,7 +451,10 @@
     },
     {
      "kind": "li",
-     "text": "Nếu không có idarucizumab, PCC bốn yếu tố có thể được sử dụng thay thế. (33403486)"
+     "text": "Nếu không có idarucizumab, PCC bốn yếu tố có thể được sử dụng thay thế. (33403486)",
+     "pmids": [
+      "33403486"
+     ]
     },
     {
      "kind": "s",
@@ -466,7 +515,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "INR bình thường lập luận chống lại một mức độ thuốc đáng kể nhưng không loại trừ hoàn toàn điều này. (31317796, 39089758)"
+     "text": "INR bình thường lập luận chống lại một mức độ thuốc đáng kể nhưng không loại trừ hoàn toàn điều này. (31317796, 39089758)",
+     "pmids": [
+      "31317796",
+      "39089758"
+     ]
     },
     {
      "kind": "li",
@@ -485,7 +538,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xét nghiệm Anti-Xa được tối ưu hóa để phát hiện LMWH có thể nhạy hơn. (39089758) Tuy nhiên, bất kỳ xét nghiệm kháng Xa nào cũng có thể ổn. (30916798)"
+     "text": "Xét nghiệm Anti-Xa được tối ưu hóa để phát hiện LMWH có thể nhạy hơn. (39089758) Tuy nhiên, bất kỳ xét nghiệm kháng Xa nào cũng có thể ổn. (30916798)",
+     "pmids": [
+      "39089758",
+      "30916798"
+     ]
     },
     {
      "kind": "li",
@@ -621,7 +678,10 @@
     },
     {
      "kind": "li",
-     "text": "Đặt INR, PTT và nồng độ fibrinogen. (32224752)"
+     "text": "Đặt INR, PTT và nồng độ fibrinogen. (32224752)",
+     "pmids": [
+      "32224752"
+     ]
     },
     {
      "kind": "li",
@@ -677,6 +737,9 @@
        "reverse",
        "cryoprecipitate"
       ]
+     ],
+     "pmids": [
+      "36333037"
      ]
     },
     {
@@ -695,7 +758,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong đột quỵ xuất huyết sau TPA, truyền tiểu cầu thực sự có thể làm tăng kích thước khối máu tụ. Truyền tiểu cầu nên được dành riêng cho bệnh nhân giảm tiểu cầu hoặc cho bệnh nhân đang phẫu thuật. (41260857)"
+     "text": "Trong đột quỵ xuất huyết sau TPA, truyền tiểu cầu thực sự có thể làm tăng kích thước khối máu tụ. Truyền tiểu cầu nên được dành riêng cho bệnh nhân giảm tiểu cầu hoặc cho bệnh nhân đang phẫu thuật. (41260857)",
+     "pmids": [
+      "41260857"
+     ]
     },
     {
      "kind": "s",
@@ -709,7 +775,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Nhắm mục tiêu mức fibrinogen > 150-200 mg/dL là điều cần thiết (đối với xuất huyết nội sọ, > 200 mg/dL có thể là mong muốn). (33952393) Cứ 10 đơn vị tủa lạnh sẽ làm tăng nồng độ fibrinogen thêm khoảng 50 mg/dL. (36333037)",
-     "compare": "Targeting a fibrinogen level >150-200 mg/dL is essential (for intracranial hemorrhage, >200 mg/dL may be desirable). ( 33952393 ) Each 10 units of cryoprecipitate will increase fibrinogen by ~50 mg/dL. ( 36333037 )"
+     "compare": "Targeting a fibrinogen level >150-200 mg/dL is essential (for intracranial hemorrhage, >200 mg/dL may be desirable). ( 33952393 ) Each 10 units of cryoprecipitate will increase fibrinogen by ~50 mg/dL. ( 36333037 )",
+     "pmids": [
+      "33952393",
+      "36333037"
+     ]
     },
     {
      "kind": "li",
@@ -719,7 +789,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu INR > 1,6, cần xem xét huyết tương tươi đông lạnh. (36333037)"
+     "text": "Nếu INR > 1,6, cần xem xét huyết tương tươi đông lạnh. (36333037)",
+     "pmids": [
+      "36333037"
+     ]
     },
     {
      "kind": "li",
@@ -744,7 +817,13 @@
     },
     {
      "kind": "li",
-     "text": "TPA có tác động sâu sắc đến nhiều thành phần của đông máu. (thảo luận thêm ở đây) Tái tạo đông máu mất nhiều công sức hơn dự kiến ban đầu."
+     "text": "TPA có tác động sâu sắc đến nhiều thành phần của đông máu. (thảo luận thêm ở đây) Tái tạo đông máu mất nhiều công sức hơn dự kiến ban đầu.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/fibrinogen_pe/"
+      ]
+     ]
     }
    ]
   },
@@ -795,7 +874,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ức chế không thể đảo ngược: chức năng tiểu cầu được phục hồi sau khi tiểu cầu mới được tạo ra (khoảng một tuần). (35918220)"
+     "text": "Ức chế không thể đảo ngược: chức năng tiểu cầu được phục hồi sau khi tiểu cầu mới được tạo ra (khoảng một tuần). (35918220)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/02/antiplateletpharm.jpg?resize=575%2C525&ssl=1",
+       "number": 2,
+       "width": 575,
+       "height": 525
+      }
+     ],
+     "pmids": [
+      "35918220"
+     ]
     },
     {
      "kind": "s",
@@ -830,7 +921,10 @@
     },
     {
      "kind": "li",
-     "text": "Bằng chứng về việc sử dụng fibrinogen để chống lại tác dụng của thuốc chống tiểu cầu gần như không tồn tại. Tuy nhiên, một nghiên cứu điều tra điều này đã xác nhận rằng việc tăng nồng độ fibrinogen có thể làm tăng độ cứng cục máu đông trong máu được điều trị bằng thuốc chống tiểu cầu, như được đo bằng huyết khối. (28159767)"
+     "text": "Bằng chứng về việc sử dụng fibrinogen để chống lại tác dụng của thuốc chống tiểu cầu gần như không tồn tại. Tuy nhiên, một nghiên cứu điều tra điều này đã xác nhận rằng việc tăng nồng độ fibrinogen có thể làm tăng độ cứng cục máu đông trong máu được điều trị bằng thuốc chống tiểu cầu, như được đo bằng huyết khối. (28159767)",
+     "pmids": [
+      "28159767"
+     ]
     },
     {
      "kind": "li",
@@ -869,7 +963,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Về mặt lý thuyết, truyền máu không nên làm việc cho ticagrelor. Ticagrelor là một chất ức chế tiểu cầu có thể đảo ngược, do đó ức chế tiểu cầu phản ánh nồng độ thuốc trong huyết thanh thời gian thực của ticagrelor. Tiểu cầu truyền qua sẽ bị ức chế bởi ticagrelor cùng với tiểu cầu tự nhiên, thêm ít lợi ích. (30395148)"
+     "text": "Về mặt lý thuyết, truyền máu không nên làm việc cho ticagrelor. Ticagrelor là một chất ức chế tiểu cầu có thể đảo ngược, do đó ức chế tiểu cầu phản ánh nồng độ thuốc trong huyết thanh thời gian thực của ticagrelor. Tiểu cầu truyền qua sẽ bị ức chế bởi ticagrelor cùng với tiểu cầu tự nhiên, thêm ít lợi ích. (30395148)",
+     "pmids": [
+      "30395148"
+     ]
     },
     {
      "kind": "li",
@@ -893,15 +990,27 @@
     },
     {
      "kind": "li",
-     "text": "Bình thường hóa chức năng tiểu cầu có thể cần một lượng đáng kể tiểu cầu (ví dụ: ~ 2-3 đơn vị tiểu cầu apheresis). (36872002)"
+     "text": "Bình thường hóa chức năng tiểu cầu có thể cần một lượng đáng kể tiểu cầu (ví dụ: ~ 2-3 đơn vị tiểu cầu apheresis). (36872002)",
+     "pmids": [
+      "36872002"
+     ]
     },
     {
      "kind": "s",
-     "text": "Rx #4/4: Nếu tuyệt vọng: Axit tranexamic (TXA)"
+     "text": "Rx #4/4: Nếu tuyệt vọng: Axit tranexamic (TXA)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/reverse/#tranexamic_acid"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Axit tranexamic ức chế sự chuyển đổi plasminogen thành plasmin. Axit tranexamic thường được khái niệm hóa như một chất ức chế tiêu sợi huyết, nhưng nó còn hơn thế nữa. Ví dụ, plasmin cũng làm suy giảm các thụ thể glycoprotein Ib trên bề mặt tiểu cầu, làm suy giảm khả năng tương tác với yếu tố von Willebrand. (30474416) Bằng cách ngăn chặn sự tương tác này, axit tranexamic có khả năng cải thiện chức năng tiểu cầu."
+     "text": "Axit tranexamic ức chế sự chuyển đổi plasminogen thành plasmin. Axit tranexamic thường được khái niệm hóa như một chất ức chế tiêu sợi huyết, nhưng nó còn hơn thế nữa. Ví dụ, plasmin cũng làm suy giảm các thụ thể glycoprotein Ib trên bề mặt tiểu cầu, làm suy giảm khả năng tương tác với yếu tố von Willebrand. (30474416) Bằng cách ngăn chặn sự tương tác này, axit tranexamic có khả năng cải thiện chức năng tiểu cầu.",
+     "pmids": [
+      "30474416"
+     ]
     },
     {
      "kind": "li",
@@ -910,12 +1019,21 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hai nghiên cứu liên quan đến bệnh nhân trải qua CABG cho thấy axit tranexamic cải thiện chức năng tiểu cầu in vitro ở những người đã được điều trị bằng thuốc chống tiểu cầu. (20962655, 27388281)"
+     "text": "Hai nghiên cứu liên quan đến bệnh nhân trải qua CABG cho thấy axit tranexamic cải thiện chức năng tiểu cầu in vitro ở những người đã được điều trị bằng thuốc chống tiểu cầu. (20962655, 27388281)",
+     "pmids": [
+      "20962655",
+      "27388281"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ba RCT tiến cứu liên quan đến bệnh nhân CABG đã chứng minh rằng axit tranexamic có thể làm giảm mất máu trong phẫu thuật ở những bệnh nhân dùng thuốc chống tiểu cầu. (31363394, 22033349, 23426385)"
+     "text": "Ba RCT tiến cứu liên quan đến bệnh nhân CABG đã chứng minh rằng axit tranexamic có thể làm giảm mất máu trong phẫu thuật ở những bệnh nhân dùng thuốc chống tiểu cầu. (31363394, 22033349, 23426385)",
+     "pmids": [
+      "31363394",
+      "22033349",
+      "23426385"
+     ]
     },
     {
      "kind": "s",
@@ -965,7 +1083,13 @@
     },
     {
      "kind": "li",
-     "text": "[2] Trong số những bệnh nhân có tiểu cầu thực sự bị ức chế, truyền tiểu cầu thường không gây ra sự cải thiện đáng kể chức năng tiểu cầu. Một số nghiên cứu đã tìm thấy kết quả này. (30814031, 27653814, 26553698, 24256671) Điều này có thể được giải thích như sau:"
+     "text": "[2] Trong số những bệnh nhân có tiểu cầu thực sự bị ức chế, truyền tiểu cầu thường không gây ra sự cải thiện đáng kể chức năng tiểu cầu. Một số nghiên cứu đã tìm thấy kết quả này. (30814031, 27653814, 26553698, 24256671) Điều này có thể được giải thích như sau:",
+     "pmids": [
+      "30814031",
+      "27653814",
+      "26553698",
+      "24256671"
+     ]
     },
     {
      "kind": "li",
@@ -1032,12 +1156,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "⚠ Không có lợi khi cung cấp FFP cho bệnh nhân có INR từ 1,7 trở xuống. (16753596)"
+     "text": "⚠ Không có lợi khi cung cấp FFP cho bệnh nhân có INR từ 1,7 trở xuống. (16753596)",
+     "pmids": [
+      "16753596"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Lưu ý rằng một bệnh nhân có INR 1,7 có thể được điều trị tiêu sợi huyết cho đột quỵ). (32455460)"
+     "text": "(Lưu ý rằng một bệnh nhân có INR 1,7 có thể được điều trị tiêu sợi huyết cho đột quỵ). (32455460)",
+     "pmids": [
+      "32455460"
+     ]
     },
     {
      "kind": "li",
@@ -1076,7 +1206,10 @@
     {
      "kind": "li",
      "text": "Xuất huyết nội sọ với INR không xác định: 10-15 ml/kg có thể được sử dụng. (27858808, Erstad 2022) Điều này tương đương với khoảng một lít FFP, hoặc bốn đơn vị (12,5 ml/kg x 80 kg).",
-     "compare": "Intracranial hemorrhage with unknown INR: 10-15 ml/kg may be utilized. ( 27858808 , Erstad 2022) This equates to roughly a liter of FFP, or four units (12.5 ml/kg x 80 kg)."
+     "compare": "Intracranial hemorrhage with unknown INR: 10-15 ml/kg may be utilized. ( 27858808 , Erstad 2022) This equates to roughly a liter of FFP, or four units (12.5 ml/kg x 80 kg).",
+     "pmids": [
+      "27858808"
+     ]
     },
     {
      "kind": "s",
@@ -1111,7 +1244,13 @@
     },
     {
      "kind": "li",
-     "text": "FFP chứa các yếu tố đông máu ở nồng độ bình thường trong huyết tương (nó không chứa các yếu tố đông máu tập trung). Điều này khiến cho INR của bệnh nhân không thể phục hồi về mức 1.0 (điều này sẽ đòi hỏi một lượng FFP vô hạn). Trong thực tế, không thể đạt được INR dưới ~ 1.7."
+     "text": "FFP chứa các yếu tố đông máu ở nồng độ bình thường trong huyết tương (nó không chứa các yếu tố đông máu tập trung). Điều này khiến cho INR của bệnh nhân không thể phục hồi về mức 1.0 (điều này sẽ đòi hỏi một lượng FFP vô hạn). Trong thực tế, không thể đạt được INR dưới ~ 1.7.",
+     "resources": [
+      [
+       "regionstraumapro.com",
+       "https://regionstraumapro.com/post/13111875674"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1194,13 +1333,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "INR 1,3-1,5: Hướng dẫn 2022 AHA/ASA và 2025 ESO/EAS gợi ý đảo ngược nếu INR là ≧ 1,3 trong xuất huyết não cấp tính. (40401775)"
+     "text": "INR 1,3-1,5: Hướng dẫn 2022 AHA/ASA và 2025 ESO/EAS gợi ý đảo ngược nếu INR là ≧ 1,3 trong xuất huyết não cấp tính. (40401775)",
+     "pmids": [
+      "40401775"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "INR 1,5-2: 15 đơn vị/kg (tối đa 1500 đơn vị). (35579034)",
-     "compare": "INR 1.5-2 : 15 units/kg (max 1500 units) . ( 35579034 )"
+     "compare": "INR 1.5-2 : 15 units/kg (max 1500 units) . ( 35579034 )",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
@@ -1228,7 +1373,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Không được khuyến cáo cho xuất huyết não (ví dụ: hướng dẫn 2025 ESO/EAS). (40401775)",
-     "compare": "⚠️ Not recommended for intracerebral hemorrhage (e.g., 2025 ESO/EANS guidelines). ( 40401775 )"
+     "compare": "⚠️ Not recommended for intracerebral hemorrhage (e.g., 2025 ESO/EANS guidelines). ( 40401775 )",
+     "pmids": [
+      "40401775"
+     ]
     },
     {
      "kind": "li",
@@ -1276,7 +1424,16 @@
     {
      "kind": "li",
      "text": "Nhiều thuật toán đề xuất 50 đơn vị/kg (tối đa 5.000 đơn vị). (27894493, 33403486) Đây có thể là phương pháp lý tưởng để cầm máu hệ thần kinh trung ương.",
-     "compare": "Many algorithms recommend 50 units/kg (max 5,000 units) . ( 27894493 , 33403486 ) This may be ideal for CNS bleeding."
+     "compare": "Many algorithms recommend 50 units/kg (max 5,000 units) . ( 27894493 , 33403486 ) This may be ideal for CNS bleeding.",
+     "resources": [
+      [
+       "27894493",
+       "https://www.ncbi.nlm.nih.gov/m/pubmed/27894493/"
+      ]
+     ],
+     "pmids": [
+      "33403486"
+     ]
     },
     {
      "kind": "li",
@@ -1286,7 +1443,10 @@
     {
      "kind": "li",
      "text": "Liều cố định với 2.000 đơn vị có thể được sử dụng. Chiến lược này đơn giản và có bằng chứng mạnh nhất. (30916798) Ngoài ra, có thể yêu cầu dùng liều cố định ngay lập tức thay vì chờ xét nghiệm.",
-     "compare": "Fixed dosing with 2,000 units may be used. This strategy is simple and has the strongest evidence. ( 30916798 ) Additionally, fixed-dose dosing may be ordered immediately rather than awaiting laboratory tests."
+     "compare": "Fixed dosing with 2,000 units may be used. This strategy is simple and has the strongest evidence. ( 30916798 ) Additionally, fixed-dose dosing may be ordered immediately rather than awaiting laboratory tests.",
+     "pmids": [
+      "30916798"
+     ]
     },
     {
      "kind": "s",
@@ -1301,7 +1461,10 @@
     {
      "kind": "li",
      "text": "Phẫu thuật tim: 20 IU/kg IBW có thể được sử dụng. (33251719)",
-     "compare": "Cardiac surgery: 20 IU/kg IBW may be used. ( 33251719 )"
+     "compare": "Cardiac surgery: 20 IU/kg IBW may be used. ( 33251719 )",
+     "pmids": [
+      "33251719"
+     ]
     },
     {
      "kind": "s",
@@ -1364,11 +1527,17 @@
     },
     {
      "kind": "li",
-     "text": "Bao gồm thuốc chống đông máu nội sinh làm giảm nguy cơ huyết khối. Điều này có thể giải thích các nghiên cứu cho thấy không có nguy cơ huyết khối tăng với PCC so với huyết tương tươi đông lạnh. (33403486)"
+     "text": "Bao gồm thuốc chống đông máu nội sinh làm giảm nguy cơ huyết khối. Điều này có thể giải thích các nghiên cứu cho thấy không có nguy cơ huyết khối tăng với PCC so với huyết tương tươi đông lạnh. (33403486)",
+     "pmids": [
+      "33403486"
+     ]
     },
     {
      "kind": "li",
-     "text": "PCC chứa tất cả các yếu tố đông máu phụ thuộc vitamin K, làm cho nó lý tưởng để đảo ngược warfarin. PCC là tác nhân được ưa thích để đảo ngược warfarin trong chảy máu lớn. (22315259) Ưu điểm bao gồm:"
+     "text": "PCC chứa tất cả các yếu tố đông máu phụ thuộc vitamin K, làm cho nó lý tưởng để đảo ngược warfarin. PCC là tác nhân được ưa thích để đảo ngược warfarin trong chảy máu lớn. (22315259) Ưu điểm bao gồm:",
+     "pmids": [
+      "22315259"
+     ]
     },
     {
      "kind": "li",
@@ -1594,11 +1763,17 @@
     {
      "kind": "li",
      "text": "Hạ huyết áp dường như xảy ra - điều này đã được chứng minh trong một phân tích tổng hợp. (27893176) Trong môi trường chăm sóc quan trọng, điều này có thể kiểm soát được; vấn đề chính có thể là do hạ huyết áp không chính xác với xuất huyết (ví dụ, sử dụng nó như một kích hoạt để bắt đầu truyền máu lớn). Hạ huyết áp có thể được ngăn ngừa hoặc giảm thiểu bằng cách dùng chậm hơn.",
-     "compare": "Hypotension does seem to occur – this has been demonstrated in a meta-analysis. ( 27893176 ) In a critical care setting, this is manageable; the main problem may be incorrectly attributing the hypotension to hemorrhage (e.g., using it as a trigger to initiate a massive transfusion). Hypotension might be prevented or mitigated by slower administration."
+     "compare": "Hypotension does seem to occur – this has been demonstrated in a meta-analysis. ( 27893176 ) In a critical care setting, this is manageable; the main problem may be incorrectly attributing the hypotension to hemorrhage (e.g., using it as a trigger to initiate a massive transfusion). Hypotension might be prevented or mitigated by slower administration.",
+     "pmids": [
+      "27893176"
+     ]
     },
     {
      "kind": "li",
-     "text": "Huyết khối là một nguy cơ lý thuyết. Tuy nhiên, phân tích tổng hợp gần đây nhất phát hiện không có sự gia tăng các biến cố huyết khối. (27893176)"
+     "text": "Huyết khối là một nguy cơ lý thuyết. Tuy nhiên, phân tích tổng hợp gần đây nhất phát hiện không có sự gia tăng các biến cố huyết khối. (27893176)",
+     "pmids": [
+      "27893176"
+     ]
     },
     {
      "kind": "s",
@@ -1606,7 +1781,10 @@
     },
     {
      "kind": "li",
-     "text": "Rối loạn chức năng tiểu cầu do urê. (25933676)"
+     "text": "Rối loạn chức năng tiểu cầu do urê. (25933676)",
+     "pmids": [
+      "25933676"
+     ]
     },
     {
      "kind": "li",
@@ -1615,12 +1793,22 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "DDAVP được cho là tác nhân tiên phong để cải thiện chức năng tiểu cầu. Bằng chứng cho thấy sự cải thiện chức năng tiểu cầu ở những bệnh nhân dùng thuốc chống tiểu cầu, bao gồm cả thuốc ức chế P2Y12. (18068065, 1434725, 8330156)"
+     "text": "DDAVP được cho là tác nhân tiên phong để cải thiện chức năng tiểu cầu. Bằng chứng cho thấy sự cải thiện chức năng tiểu cầu ở những bệnh nhân dùng thuốc chống tiểu cầu, bao gồm cả thuốc ức chế P2Y12. (18068065, 1434725, 8330156)",
+     "pmids": [
+      "18068065",
+      "1434725",
+      "8330156"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong số những bệnh nhân xuất huyết nội sọ khi điều trị kháng tiểu cầu, một nghiên cứu hồi cứu cho thấy việc sử dụng DDAVP có tương quan với tỷ lệ giãn nở xuất huyết thấp hơn. (31567345) Hướng dẫn chăm sóc thần kinh cho thấy nên xem xét một liều DDAVP duy nhất cho bệnh nhân xuất huyết nội sọ trên các thuốc chống tiểu cầu. (26714677) 2022 Hướng dẫn của AHA-ASA cho thấy DDAVP có thể được sử dụng (với khuyến nghị mức 2B). (35579034)"
+     "text": "Trong số những bệnh nhân xuất huyết nội sọ khi điều trị kháng tiểu cầu, một nghiên cứu hồi cứu cho thấy việc sử dụng DDAVP có tương quan với tỷ lệ giãn nở xuất huyết thấp hơn. (31567345) Hướng dẫn chăm sóc thần kinh cho thấy nên xem xét một liều DDAVP duy nhất cho bệnh nhân xuất huyết nội sọ trên các thuốc chống tiểu cầu. (26714677) 2022 Hướng dẫn của AHA-ASA cho thấy DDAVP có thể được sử dụng (với khuyến nghị mức 2B). (35579034)",
+     "pmids": [
+      "31567345",
+      "26714677",
+      "35579034"
+     ]
     },
     {
      "kind": "li",
@@ -1682,7 +1870,10 @@
      "kind": "li",
      "depth": 1,
      "text": "0,3 mcg/kg có thể được sử dụng cho bệnh Hemophilia, bệnh Von Willebrand hoặc đảo ngược tiểu cầu. (35579034)",
-     "compare": "0.3 mcg/kg may be used for Hemophilia, Von Willebrand Disease, or antiplatelet reversal. ( 35579034 )"
+     "compare": "0.3 mcg/kg may be used for Hemophilia, Von Willebrand Disease, or antiplatelet reversal. ( 35579034 )",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
@@ -1735,7 +1926,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Hiếm khi, thậm chí liều cao hơn có thể được yêu cầu (ví dụ, 4 mcg IV q8hr). (37822230, 35852524)",
-     "compare": "Rarely, even higher doses might be required (e.g., 4 mcg IV q8hr). ( 37822230 , 35852524 )"
+     "compare": "Rarely, even higher doses might be required (e.g., 4 mcg IV q8hr). ( 37822230 , 35852524 )",
+     "pmids": [
+      "37822230",
+      "35852524"
+     ]
     },
     {
      "kind": "li",
@@ -1884,7 +2079,10 @@
     },
     {
      "kind": "li",
-     "text": "Tiền sử co giật (có thể làm giảm ngưỡng co giật). Động kinh dường như ít phổ biến hơn với axit aminocaproic so với axit tranexamic. (35747005)"
+     "text": "Tiền sử co giật (có thể làm giảm ngưỡng co giật). Động kinh dường như ít phổ biến hơn với axit aminocaproic so với axit tranexamic. (35747005)",
+     "pmids": [
+      "35747005"
+     ]
     },
     {
      "kind": "li",
@@ -1908,6 +2106,12 @@
       [
        "cirrhosis",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cirrhosis/#fibrinolytic_system_&_accelerated_intravascular_coagulation_and_fibrinolysis_(AICF)"
       ]
      ]
     },
@@ -1999,6 +2203,12 @@
       [
        "cirrhosis",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cirrhosis/#fibrinolytic_system_&_accelerated_intravascular_coagulation_and_fibrinolysis_(AICF)"
       ]
      ]
     },
@@ -2101,7 +2311,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một liều duy nhất axit tranexamic đường tĩnh mạch chỉ cung cấp liệu pháp thoáng qua và thường không điều trị hoàn toàn giai đoạn phù mạch. Do đó, cân nhắc lặp lại PRN q4 giờ nếu cần thiết. (21905496) Ngoài ra, cân nhắc chuyển sang truyền axit aminocaproic hoặc axit aminocaproic theo lịch trình uống. Phù mạch qua trung gian Bradykinin là một rối loạn di chuyển chậm thường phát triển trong 24-36 giờ và sau đó giải quyết trong 3-5 ngày; do đó, điều trị tình trạng này trong một vài giờ là không đủ. (39654054)"
+     "text": "Một liều duy nhất axit tranexamic đường tĩnh mạch chỉ cung cấp liệu pháp thoáng qua và thường không điều trị hoàn toàn giai đoạn phù mạch. Do đó, cân nhắc lặp lại PRN q4 giờ nếu cần thiết. (21905496) Ngoài ra, cân nhắc chuyển sang truyền axit aminocaproic hoặc axit aminocaproic theo lịch trình uống. Phù mạch qua trung gian Bradykinin là một rối loạn di chuyển chậm thường phát triển trong 24-36 giờ và sau đó giải quyết trong 3-5 ngày; do đó, điều trị tình trạng này trong một vài giờ là không đủ. (39654054)",
+     "pmids": [
+      "21905496",
+      "39654054"
+     ]
     },
     {
      "kind": "li",
@@ -2111,7 +2325,10 @@
      "kind": "li",
      "depth": 1,
      "text": "1 gram PO BID (phạm vi liều: 0,25 gram BID đến 1,5 gram TID). (35988876)",
-     "compare": "1 gram PO BID (dosing range: 0.25 grams BID to 1.5 grams TID). ( 35988876 )"
+     "compare": "1 gram PO BID (dosing range: 0.25 grams BID to 1.5 grams TID). ( 35988876 )",
+     "pmids": [
+      "35988876"
+     ]
     },
     {
      "kind": "s",
@@ -2141,7 +2358,12 @@
     },
     {
      "kind": "li",
-     "text": "Nếu tình trạng tăng tiêu sợi huyết vẫn tiếp diễn, có thể chuyển acid aminocaproic từ đường tĩnh mạch (IV) sang đường uống (PO) (ví dụ, uống 3 g mỗi 6 giờ). (30986390) Với nguy cơ tiêu cơ vân khi sử dụng kéo dài, sử dụng liều thấp nhất ức chế tiêu sợi huyết. Một liều 1 gram PO bốn lần mỗi ngày có thể có hiệu quả cho bệnh nhân ngoại trú. (16393288, 16819496)"
+     "text": "Nếu tình trạng tăng tiêu sợi huyết vẫn tiếp diễn, có thể chuyển acid aminocaproic từ đường tĩnh mạch (IV) sang đường uống (PO) (ví dụ, uống 3 g mỗi 6 giờ). (30986390) Với nguy cơ tiêu cơ vân khi sử dụng kéo dài, sử dụng liều thấp nhất ức chế tiêu sợi huyết. Một liều 1 gram PO bốn lần mỗi ngày có thể có hiệu quả cho bệnh nhân ngoại trú. (16393288, 16819496)",
+     "pmids": [
+      "30986390",
+      "16393288",
+      "16819496"
+     ]
     },
     {
      "kind": "s",
@@ -2170,7 +2392,10 @@
     },
     {
      "kind": "li",
-     "text": "Hướng dẫn của Hội đồng tư vấn y tế HAEA Hoa Kỳ 2020 về phù mạch di truyền khuyến nghị liều duy trì tương tự như Tài liệu tham khảo tại bàn của bác sĩ, được liệt kê ở trên. (32898710)"
+     "text": "Hướng dẫn của Hội đồng tư vấn y tế HAEA Hoa Kỳ 2020 về phù mạch di truyền khuyến nghị liều duy trì tương tự như Tài liệu tham khảo tại bàn của bác sĩ, được liệt kê ở trên. (32898710)",
+     "pmids": [
+      "32898710"
+     ]
     },
     {
      "kind": "s",
@@ -2178,7 +2403,10 @@
     },
     {
      "kind": "li",
-     "text": "Các nghiên cứu đông máu nối tiếp nên được theo dõi. Hiệu quả của axit aminocaproic trong việc ức chế quá trình tiêu sợi huyết có thể được hỗ trợ nếu fibrinogen tăng hoặc ổn định (ngừng giảm) trong khi điều trị. (26907195)"
+     "text": "Các nghiên cứu đông máu nối tiếp nên được theo dõi. Hiệu quả của axit aminocaproic trong việc ức chế quá trình tiêu sợi huyết có thể được hỗ trợ nếu fibrinogen tăng hoặc ổn định (ngừng giảm) trong khi điều trị. (26907195)",
+     "pmids": [
+      "26907195"
+     ]
     },
     {
      "kind": "li",
@@ -2492,7 +2720,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Methylene xanh cho liệt mạch vật liệu chịu lửa."
+     "text": "Dùng xanh methylen để điều trị liệt mạch kháng trị.",
+     "compare": "Methylene blue for refractory vasoplegia."
     },
     {
      "kind": "li",
@@ -2502,6 +2731,12 @@
       [
        "anaphylaxis",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/anaphylaxis/#top"
       ]
      ]
     },
@@ -2574,6 +2809,10 @@
        "pah",
        "systemic_prostacyclin_analogs"
       ]
+     ],
+     "pmids": [
+      "29995750",
+      "16082155"
      ]
     },
     {
@@ -2595,6 +2834,12 @@
       [
        "rv",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/rv/#top"
       ]
      ]
     },
@@ -2634,7 +2879,10 @@
     {
      "kind": "li",
      "text": "Thông thường, tránh cho hơn 50 mg cùng một lúc. Liều cao hơn có thể nghịch lý làm tăng thuốc chống đông máu. (38926082)",
-     "compare": "🔑 Usually, avoid giving more than 50 mg at once . Higher doses may paradoxically increase anticoagulation. ( 38926082 )"
+     "compare": "🔑 Usually, avoid giving more than 50 mg at once . Higher doses may paradoxically increase anticoagulation. ( 38926082 )",
+     "pmids": [
+      "38926082"
+     ]
     },
     {
      "kind": "li",
@@ -2826,7 +3074,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nồng độ huyết tương thường giảm xuống dưới giới hạn phát hiện trong vòng 20 phút. (11867368)"
+     "text": "Nồng độ huyết tương thường giảm xuống dưới giới hạn phát hiện trong vòng 20 phút. (11867368)",
+     "pmids": [
+      "11867368"
+     ]
     }
    ]
   },
@@ -2837,7 +3088,13 @@
    "rows": [
     {
      "kind": "s",
-     "text": "cơ bản của phức hợp Yếu tố IX - cụ thể là Profilnine SD"
+     "text": "cơ bản của phức hợp Yếu tố IX - cụ thể là Profilnine SD",
+     "resources": [
+      [
+       "💊",
+       "https://reference.medscape.com/drug/bebulin-vh-profilnine-sd-factor-ix-complex-999858"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2903,7 +3160,10 @@
     {
      "kind": "li",
      "text": "Liều thấp hơn (40 ug/kg) có thể có hiệu quả mà không làm tăng nguy cơ tác dụng phụ. (33251719)",
-     "compare": "A lower dose (40 ug/kg) may be effective without exposing patients to an increased risk of adverse events. ( 33251719 )"
+     "compare": "A lower dose (40 ug/kg) may be effective without exposing patients to an increased risk of adverse events. ( 33251719 )",
+     "pmids": [
+      "33251719"
+     ]
     },
     {
      "kind": "li",
@@ -2970,7 +3230,11 @@
     },
     {
      "kind": "li",
-     "text": "Điều này là cực kỳ hiếm (~ 1/30.000 bệnh nhân), đặc biệt là với các công thức vitamin K tiêm tĩnh mạch mới hơn. (22315259, 38926082)"
+     "text": "Điều này là cực kỳ hiếm (~ 1/30.000 bệnh nhân), đặc biệt là với các công thức vitamin K tiêm tĩnh mạch mới hơn. (22315259, 38926082)",
+     "pmids": [
+      "22315259",
+      "38926082"
+     ]
     },
     {
      "kind": "li",
@@ -3169,7 +3433,10 @@
     {
      "kind": "li",
      "text": "Sau khi cho một liều duy nhất 10 mg vitamin K đường tĩnh mạch, không có lý do gì để cho nhiều hơn. Các nghiên cứu đã cho thấy không có sự khác biệt về đáp ứng liều khi so sánh một liều duy nhất với nhiều liều. (37093741)",
-     "compare": "After giving a single dose of 10 mg IV vitamin K, there is no reason to give more. Studies have shown no difference in dose response when comparing a single dose to multiple doses. ( 37093741 )"
+     "compare": "After giving a single dose of 10 mg IV vitamin K, there is no reason to give more. Studies have shown no difference in dose response when comparing a single dose to multiple doses. ( 37093741 )",
+     "pmids": [
+      "37093741"
+     ]
     },
     {
      "kind": "li",
@@ -3248,9 +3515,25 @@
     },
     {
      "kind": "li",
-     "text": "Nửa đời & thời gian tác dụng:"
+     "text": "Nửa đời & thời gian tác dụng:",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/pitfalls2.gif?resize=750%2C182&ssl=1",
+       "number": 3,
+       "width": 750,
+       "height": 182
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/anticoagulation-reversal/"
+      ]
+     ]
     }
-   ]
+   ],
+   "figure": true
   },
   {
    "title": "Sai sót cần tránh",
@@ -3283,6 +3566,822 @@
      "text": "Đừng cố gắng sửa INR trước khi làm thủ thuật thành <1.7 bằng FFP - điều này là không thể và nguy hiểm.",
      "compare": "Don’t try to correct the pre-procedure INR to <1.7 using FFP – this is impossible and dangerous."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "01434725 Gratz I, Koehler J, Olsen D, Afshar M, DeCastro N, Spagna PM, Ablaza SG, Larijani GE. The effect of desmopressin acetate on postoperative hemorrhage in patients receiving aspirin therapy before coronary artery bypass operations. J Thorac Cardiovasc Surg. 1992 Nov;104(5):1417-22 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/1434725/"
+    ]
+   ]
+  },
+  {
+   "text": "08330156 Flordal PA, Sahlin S. Use of desmopressin to prevent bleeding complications in patients treated with aspirin. Br J Surg. 1993 Jun;80(6):723-4. doi: 10.1002/bjs.1800800616 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8330156/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/bjs.1800800616"
+    ]
+   ]
+  },
+  {
+   "text": "16393288 Gunawan B, Runyon B. The efficacy and safety of epsilon-aminocaproic acid treatment in patients with cirrhosis and hyperfibrinolysis. Aliment Pharmacol Ther. 2006 Jan 1;23(1):115-20. doi: 10.1111/j.1365-2036.2006.02730.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16393288/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/j.1365-2036.2006.02730.x"
+    ]
+   ]
+  },
+  {
+   "text": "16753596 Holland LL, Brooks JP. Toward rational fresh frozen plasma transfusion: The effect of plasma transfusion on coagulation test results. Am J Clin Pathol. 2006 Jul;126(1):133-9. doi: 10.1309/NQXH-UG7H-ND78-LFFK [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16753596/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1309/NQXH-UG7H-ND78-LFFK"
+    ]
+   ]
+  },
+  {
+   "text": "18068065 Ranucci M, Nano G, Pazzaglia A, Bianchi P, Casana R, Tealdi DG. Platelet mapping and desmopressin reversal of platelet inhibition during emergency carotid endarterectomy. J Cardiothorac Vasc Anesth. 2007 Dec;21(6):851-4. doi: 10.1053/j.jvca.2007.05.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18068065/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.jvca.2007.05.009"
+    ]
+   ]
+  },
+  {
+   "text": "20962655 Weber CF, Görlinger K, Byhahn C, Moritz A, Hanke AA, Zacharowski K, Meininger D. Tranexamic acid partially improves platelet function in patients treated with dual antiplatelet therapy. Eur J Anaesthesiol. 2011 Jan;28(1):57-62. doi: 10.1097/EJA.0b013e32834050ab [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20962655/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/EJA.0b013e32834050ab"
+    ]
+   ]
+  },
+  {
+   "text": "22033349 Ahn SW, Shim JK, Youn YN, Song JW, Yang SY, Chung SC, Kwak YL. Effect of tranexamic acid on transfusion requirement in dual antiplatelet-treated anemic patients undergoing off-pump coronary artery bypass graft surgery. Circ J. 2012;76(1):96-101. doi: 10.1253/circj.cj-11-0811 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22033349/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1253/circj.cj-11-0811"
+    ]
+   ]
+  },
+  {
+   "text": "23426385 Shi J, Ji H, Ren F, Wang G, Xu M, Xue Y, Chen M, Qi J, Li L. Protective effects of tranexamic acid on clopidogrel before coronary artery bypass grafting: a multicenter randomized trial. JAMA Surg. 2013 Jun;148(6):538-47. doi: 10.1001/jamasurg.2013.1560 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23426385/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jamasurg.2013.1560"
+    ]
+   ]
+  },
+  {
+   "text": "23493971 Hibbert RM, Atwell TD, Lekah A, Patel MD, Carter RE, McDonald JS, Rabatin JT. Safety of ultrasound-guided thoracentesis in patients with abnormal preprocedural coagulation parameters. Chest. 2013 Aug;144(2):456-463. doi: 10.1378/chest.12-2374 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23493971/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1378/chest.12-2374"
+    ]
+   ]
+  },
+  {
+   "text": "22315259 Holbrook A, Schulman S, Witt DM, Vandvik PO, Fish J, Kovacs MJ, Svensson PJ, Veenstra DL, Crowther M, Guyatt GH. Evidence-based management of anticoagulant therapy: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines. Chest. 2012 Feb;141(2 Suppl):e152S-e184S. doi: 10.1378/chest.11-2295 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22315259/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1378/chest.11-2295"
+    ]
+   ]
+  },
+  {
+   "text": "24256671 Joseph B, Pandit V, Sadoun M, Larkins CG, Kulvatunyou N, Tang A, Mino M, Friese RS, Rhee P. A prospective evaluation of platelet function in patients on antiplatelet therapy with traumatic intracranial hemorrhage. J Trauma Acute Care Surg. 2013 Dec;75(6):990-4. doi: 10.1097/TA.0b013e3182a96591 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24256671/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/TA.0b013e3182a96591"
+    ]
+   ]
+  },
+  {
+   "text": "25933676 Kim JH, Baek CH, Min JY, Kim JS, Kim SB, Kim H. Desmopressin improves platelet function in uremic patients taking antiplatelet agents who require emergent invasive procedures. Ann Hematol. 2015 Sep;94(9):1457-61. doi: 10.1007/s00277-015-2384-1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25933676/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00277-015-2384-1"
+    ]
+   ]
+  },
+  {
+   "text": "26553698 O’Connor SA, Amour J, Mercadier A, Martin R, Kerneis M, Abtan J, Brugier D, Silvain J, Barthélémy O, Leprince P, Montalescot G, Collet JP; ACTION Study Group. Efficacy of ex vivo autologous and in vivo platelet transfusion in the reversal of P2Y12 inhibition by clopidogrel, prasugrel, and ticagrelor: the APTITUDE study. Circ Cardiovasc Interv. 2015 Nov;8(11):e002786. doi: 10.1161/CIRCINTERVENTIONS.115.002786 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26553698/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIRCINTERVENTIONS.115.002786"
+    ]
+   ]
+  },
+  {
+   "text": "26714677 Frontera JA, Lewin JJ 3rd, Rabinstein AA, Aisiku IP, Alexandrov AW, Cook AM, del Zoppo GJ, Kumar MA, Peerschke EI, Stiefel MF, Teitelbaum JS, Wartenberg KE, Zerfoss CL. Guideline for Reversal of Antithrombotics in Intracranial Hemorrhage: A Statement for Healthcare Professionals from the Neurocritical Care Society and Society of Critical Care Medicine. Neurocrit Care. 2016 Feb;24(1):6-46. doi: 10.1007/s12028-015-0222-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26714677/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12028-015-0222-x"
+    ]
+   ]
+  },
+  {
+   "text": "26907195 Buckley LF, Reardon DP, Camp PC, Weinhouse GL, Silver DA, Couper GS, Connors JM. Aminocaproic acid for the management of bleeding in patients on extracorporeal membrane oxygenation: Four adult case reports and a review of the literature. Heart Lung. 2016 May-Jun;45(3):232-6. doi: 10.1016/j.hrtlng.2016.01.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26907195/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.hrtlng.2016.01.011"
+    ]
+   ]
+  },
+  {
+   "text": "27388281 Van Aelbrouck C, Jorquera-Vasquez S, Beukinga I, Pradier O, Ickx B, Barvais L, Van Obbergh L, Faraoni D. Tranexamic acid decreases the magnitude of platelet dysfunction in aspirin-free patients undergoing cardiac surgery with cardiopulmonary bypass: a pilot study. Blood Coagul Fibrinolysis. 2016 Dec;27(8):855-861. doi: 10.1097/MBC.0000000000000485 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27388281/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MBC.0000000000000485"
+    ]
+   ]
+  },
+  {
+   "text": "27653814 Teng R, Carlson GF, Nylander S, Andersson TL. Effects of autologous platelet transfusion on platelet inhibition in ticagrelor-treated and clopidogrel-treated subjects. J Thromb Haemost. 2016 Dec;14(12):2342-2352. doi: 10.1111/jth.13511 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27653814/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/jth.13511"
+    ]
+   ]
+  },
+  {
+   "text": "27893176 Desborough MJ, Oakland KA, Landoni G, Crivellari M, Doree C, Estcourt LJ, Stanworth SJ. Desmopressin for treatment of platelet dysfunction and reversal of antiplatelet agents: a systematic review and meta-analysis of randomized controlled trials. J Thromb Haemost. 2017 Feb;15(2):263-272. doi: 10.1111/jth.13576 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27893176/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/jth.13576"
+    ]
+   ]
+  },
+  {
+   "text": "27894493 Weinberger J, Cipolle M. Optimal Reversal of Novel Anticoagulants in Trauma. Crit Care Clin. 2017 Jan;33(1):135-152. doi: 10.1016/j.ccc.2016.08.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27894493/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2016.08.005"
+    ]
+   ]
+  },
+  {
+   "text": "28159767 Calmette L, Martin AC, Le Bonniec B, Zlotnik D, Gouin-Thibault I, Bachelot-Loza C, Gaussem P, Godier A. Ticagrelor reversal: in vitro assessment of four haemostatic agents. J Clin Pathol. 2017 Sep;70(9):733-739. doi: 10.1136/jclinpath-2016-204117 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28159767/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/jclinpath-2016-204117"
+    ]
+   ]
+  },
+  {
+   "text": "28432428 Pabinger I, Fries D, Schöchl H, Streif W, Toller W. Tranexamic acid for treatment and prophylaxis of bleeding and hyperfibrinolysis. Wien Klin Wochenschr. 2017 May;129(9-10):303-316. doi: 10.1007/s00508-017-1194-y [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28432428/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00508-017-1194-y"
+    ]
+   ]
+  },
+  {
+   "text": "29778325 Sprigg N, Flaherty K, Appleton JP, et al.; TICH-2 Investigators. Tranexamic acid for hyperacute primary IntraCerebral Haemorrhage (TICH-2): an international randomised, placebo-controlled, phase 3 superiority trial. Lancet. 2018 May 26;391(10135):2107-2115. doi: 10.1016/S0140-6736(18)31033-X [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29778325/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(18)31033-X"
+    ]
+   ]
+  },
+  {
+   "text": "30395148 Senzel L, Ahmed T, Spitzer ED. Laboratory Monitoring of Platelet P2Y12 Receptor Inhibitors and Reversal of Antiplatelet Agents. Am J Clin Pathol. 2019 Jun 5;152(1):1-6. doi: 10.1093/ajcp/aqy151 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30395148/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ajcp/aqy151"
+    ]
+   ]
+  },
+  {
+   "text": "30474416 Mahla E, Tantry US, Prüller F, Gurbel PA. Is There a Role for Preoperative Platelet Function Testing in Patients Undergoing Cardiac Surgery During Antiplatelet Therapy? Circulation. 2018 Nov 6;138(19):2145-2159. doi: 10.1161/CIRCULATIONAHA.118.035160 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30474416/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIRCULATIONAHA.118.035160"
+    ]
+   ]
+  },
+  {
+   "text": "30741383 Hu W, Xin Y, Chen X, Song Z, He Z, Zhao Y. Tranexamic Acid in Cerebral Hemorrhage: A Meta-Analysis and Systematic Review. CNS Drugs. 2019 Apr;33(4):327-336. doi: 10.1007/s40263-019-00608-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30741383/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s40263-019-00608-4"
+    ]
+   ]
+  },
+  {
+   "text": "30814031 Nagalla S, Sarode R. Role of Platelet Transfusion in the Reversal of Anti-Platelet Therapy. Transfus Med Rev. 2019 Apr;33(2):92-97. doi: 10.1016/j.tmrv.2019.01.002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30814031/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.tmrv.2019.01.002"
+    ]
+   ]
+  },
+  {
+   "text": "30916798 Cuker A, Burnett A, Triller D, Crowther M, Ansell J, Van Cott EM, Wirth D, Kaatz S. Reversal of direct oral anticoagulants: Guidance from the Anticoagulation Forum. Am J Hematol. 2019 Jun;94(6):697-709. doi: 10.1002/ajh.25475 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30916798/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ajh.25475"
+    ]
+   ]
+  },
+  {
+   "text": "31069969 Gosselin RC, Adcock DM, Douxfils J. An update on laboratory assessment for direct oral anticoagulants (DOACs). Int J Lab Hematol. 2019 May;41 Suppl 1:33-39. doi: 10.1111/ijlh.12992 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31069969/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/ijlh.12992"
+    ]
+   ]
+  },
+  {
+   "text": "31229333 Patel IJ, Rahim S, Davidson JC, Hanks SE, Tam AL, Walker TG, Wilkins LR, Sarode R, Weinberg I. Society of Interventional Radiology Consensus Guidelines for the Periprocedural Management of Thrombotic and Bleeding Risk in Patients Undergoing Percutaneous Image-Guided Interventions-Part II: Recommendations: Endorsed by the Canadian Association for Interventional Radiology and the Cardiovascular and Interventional Radiological Society of Europe. J Vasc Interv Radiol. 2019 Aug;30(8):1168-1184.e1. doi: 10.1016/j.jvir.2019.04.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31229333/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jvir.2019.04.017"
+    ]
+   ]
+  },
+  {
+   "text": "31339254 Maher P, Taub E. Emergency department management of patients taking direct oral anticoagulant agents. Emerg Med Pract. 2019 Aug;21(8):1-28 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31339254/"
+    ]
+   ]
+  },
+  {
+   "text": "31317796 Desai NR, Cornutt D. Reversal agents for direct oral anticoagulants: considerations for hospital physicians and intensivists. Hosp Pract (1995). 2019 Aug;47(3):113-122. doi: 10.1080/21548331.2019.1643728 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31317796/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/21548331.2019.1643728"
+    ]
+   ]
+  },
+  {
+   "text": "31363394 Banihashem N, Khorasani M, Vaffai H, Naziri F, Khafri S, Seyfi S. The effect of low- dose tranexamic acid on postoperative blood loss in patients treated with clopidogrel and aspirin. Caspian J Intern Med. 2019 Spring;10(2):156-161. doi: 10.22088/cjim.10.2.156 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31363394/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.22088/cjim.10.2.156"
+    ]
+   ]
+  },
+  {
+   "text": "31396920 Rota E, Agosti S, Risso R, Morelli N. Lumbar puncture after direct oral anticoagulant (DOAC) reversal: a proposed algorithm for the emergency department. Intern Emerg Med. 2019 Oct;14(7):1175-1179. doi: 10.1007/s11739-019-02162-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31396920/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11739-019-02162-9"
+    ]
+   ]
+  },
+  {
+   "text": "31567345 Feldman EA, Meola G, Zyck S, Miller CD, Krishnamurthy S, Cwikla GM, Darko W, Jennings S, Sullivan R, Seabury R. Retrospective Assessment of Desmopressin Effectiveness and Safety in Patients With Antiplatelet-Associated Intracranial Hemorrhage. Crit Care Med. 2019 Dec;47(12):1759-1765. doi: 10.1097/CCM.0000000000004021 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31567345/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000004021"
+    ]
+   ]
+  },
+  {
+   "text": "32224752 Rabinstein AA. Update on Treatment of Acute Ischemic Stroke. Continuum (Minneap Minn). 2020 Apr;26(2):268-286. doi: 10.1212/CON.0000000000000840 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32224752/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000000840"
+    ]
+   ]
+  },
+  {
+   "text": "32455460 Koscielny J, Rutkauskaite E, Sucker C, von Heymann C. How Do I Reverse Oral and Parenteral Anticoagulants? Hamostaseologie. 2020 Jun;40(2):201-213. English. doi: 10.1055/a-1113-0557 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32455460/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/a-1113-0557"
+    ]
+   ]
+  },
+  {
+   "text": "33403486 Milling TJ, Refaai MA, Sengupta N. Anticoagulant Reversal in Gastrointestinal Bleeding: Review of Treatment Guidelines. Dig Dis Sci. 2021 Jan 6. doi: 10.1007/s10620-020-06728-y [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33403486/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10620-020-06728-y"
+    ]
+   ]
+  },
+  {
+   "text": "33952393 O’Carroll CB, Brown BL, Freeman WD. Intracerebral Hemorrhage: A Common yet Disproportionately Deadly Stroke Subtype. Mayo Clin Proc. 2021 Jun;96(6):1639-1654. doi: 10.1016/j.mayocp.2020.10.034 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33952393/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.mayocp.2020.10.034"
+    ]
+   ]
+  },
+  {
+   "text": "35579034 Greenberg SM, Ziai WC, Cordonnier C, Dowlatshahi D, Francis B, Goldstein JN, Hemphill JC 3rd, Johnson R, Keigher KM, Mack WJ, Mocco J, Newton EJ, Ruff IM, Sansing LH, Schulman S, Selim MH, Sheth KN, Sprigg N, Sunnerhagen KS; American Heart Association/American Stroke Association. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. Stroke. 2022 May 17:101161STR0000000000000407. doi: 10.1161/STR.0000000000000407 [PubMed] 📄",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35579034/"
+    ],
+    [
+     "ahajournals.org",
+     "https://www.ahajournals.org/doi/epdf/10.1161/STR.0000000000000407"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/STR.0000000000000407"
+    ]
+   ]
+  },
+  {
+   "text": "Albin, C. S. W., & Zafar, S. F. (2022). The Acute Neurology Survival Guide: A Practical Resource for Inpatient and ICU Neurology (1st ed. 2022 ed.). Springer.",
+   "links": []
+  },
+  {
+   "text": "35918220 Sperry JD, Rose AE, Williams E, Dierks MR, Medow JE. Emergent Reversal of Antithrombotics and Treatment of Life-Threatening Bleeding from Coagulopathies: A Clinical Review. J Emerg Med. 2022 Jul;63(1):17-48. doi: 10.1016/j.jemermed.2022.05.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35918220/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2022.05.011"
+    ]
+   ]
+  },
+  {
+   "text": "36872002 Wallisch WJ, Kidd B, Shen L, Hammer R, Siscel J. Coagulopathy and Emergent Reversal of Anticoagulation. Anesthesiol Clin. 2023 Mar;41(1):249-261. doi: 10.1016/j.anclin.2022.10.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36872002/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.anclin.2022.10.006"
+    ]
+   ]
+  },
+  {
+   "text": "38926082 Bekka E, Liakoni E. Anticoagulation reversal (vitamin K, prothrombin complex concentrates, idarucizumab, andexanet-α, protamine). Br J Clin Pharmacol. 2025 Mar;91(3):604-614. doi: 10.1111/bcp.16142 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38926082/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/bcp.16142"
+    ]
+   ]
+  },
+  {
+   "text": "39029742 Levy JH, Shaw JR, Castellucci LA, Connors JM, Douketis J, Lindhoff-Last E, Rocca B, Samama CM, Siegal D, Weitz JI. Reversal of direct oral anticoagulants: guidance from the SSC of the ISTH. J Thromb Haemost. 2024 Oct;22(10):2889-2899. doi: 10.1016/j.jtha.2024.07.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39029742/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jtha.2024.07.009"
+    ]
+   ]
+  },
+  {
+   "text": "39089758 Gosselin RC, Cuker A. Assessing Direct Oral Anticoagulants in the Clinical Laboratory. Clin Lab Med. 2024 Sep;44(3):551-562. doi: 10.1016/j.cll.2024.04.014 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39089758/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cll.2024.04.014"
+    ]
+   ]
+  },
+  {
+   "text": "Wijdicks, E. F. M., & Rabinstein, A. A. (2025a) Neurocritical Care, 3rd edition. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "jvir.org · showPdf",
+   "links": [
+    [
+     "jvir.org",
+     "https://www.jvir.org/action/showPdf?pii=S1051-0443%2819%2930407-5"
+    ]
+   ]
+  },
+  {
+   "text": "33288539 McGurgan IJ, Ziai WC, Werring DJ, Al-Shahi Salman R, Parry-Jones AR. Acute intracerebral haemorrhage: diagnosis and management. Pract Neurol. 2020 Dec 7;21(2):128–36. doi: 10.1136/practneurol-2020-002763 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33288539/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/practneurol-2020-002763"
+    ]
+   ]
+  },
+  {
+   "text": "36333037 Qaryouti D, Greene-Chandos D. Neurocritical Care Aspects of Ischemic Stroke Management. Crit Care Clin. 2023 Jan;39(1):55-70. doi: 10.1016/j.ccc.2022.07.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36333037/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2022.07.005"
+    ]
+   ]
+  },
+  {
+   "text": "41260857 Kletsel M, Ham J. Stroke of Insight: Recognition, Work-Up, and Treatment of Acute Ischemic Stroke. Emerg Med Clin North Am. 2026 Feb;44(1):45-69. doi: 10.1016/j.emc.2025.08.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41260857/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2025.08.004"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 27858808",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27858808/"
+    ]
+   ]
+  },
+  {
+   "text": "40401775 (ESO/EANS 2025) Steiner T, Purrucker JC, Aguiar de Sousa D, Apostolaki-Hansson T, Beck J, Christensen H, Cordonnier C, Downer MB, Eilertsen H, Gartly R, Gerner ST, Ho L, Holt Jahr S, Klijn CJ, Martinez-Majander N, Orav K, Petersson J, Raabe A, Sandset EC, Schreuder FH, Seiffge D, Al-Shahi Salman R. European Stroke Organisation (ESO) and European Association of Neurosurgical Societies (EANS) guideline on stroke due to spontaneous intracerebral haemorrhage. Eur Stroke J. 2025 Dec;10(4):1007-1086. doi: 10.1177/23969873251340815 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40401775/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/23969873251340815"
+    ]
+   ]
+  },
+  {
+   "text": "ncbi.nlm.nih.gov · 27894493",
+   "links": [
+    [
+     "ncbi.nlm.nih.gov",
+     "https://www.ncbi.nlm.nih.gov/m/pubmed/27894493/"
+    ]
+   ]
+  },
+  {
+   "text": "33251719 Bartoszko J, Karkouti K. Managing the coagulopathy associated with cardiopulmonary bypass. J Thromb Haemost. 2021 Mar;19(3):617-632. doi: 10.1111/jth.15195 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33251719/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/jth.15195"
+    ]
+   ]
+  },
+  {
+   "text": "37822230 Rondon-Berrios H. Diagnostic and Therapeutic Strategies to Severe Hyponatremia in the Intensive Care Unit. J Intensive Care Med. 2023 Oct 11:8850666231207334. doi: 10.1177/08850666231207334 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37822230/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/08850666231207334"
+    ]
+   ]
+  },
+  {
+   "text": "35852524 Adrogué HJ, Tucker BM, Madias NE. Diagnosis and Management of Hyponatremia: A Review. JAMA. 2022 Jul 19;328(3):280-291. doi: 10.1001/jama.2022.11176 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35852524/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2022.11176"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35747005",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35747005/"
+    ]
+   ]
+  },
+  {
+   "text": "21905496 Caballero T, Baeza ML, Cabañas R, et al; Spanish Study Group on Bradykinin-Induced Angioedema; Grupo Español de Estudio del Angioedema mediado por Bradicinina. Consensus statement on the diagnosis, management, and treatment of angioedema mediated by bradykinin. Part I. Classification, epidemiology, pathophysiology, genetics, clinical symptoms, and diagnosis. J Investig Allergol Clin Immunol. 2011;21(5):333-47. [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://www.ncbi.nlm.nih.gov/pubmed/21905496"
+    ]
+   ]
+  },
+  {
+   "text": "39654054 Lacuesta G, Betschel SD, Tsai E, Kim H. Angioedema. Allergy Asthma Clin Immunol. 2024 Dec 9;20(Suppl 3):65. doi: 10.1186/s13223-024-00934-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39654054/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13223-024-00934-3"
+    ]
+   ]
+  },
+  {
+   "text": "35988876 Kesh S, Bernstein JA. Isolated angioedema: A review of classification and update on management. Ann Allergy Asthma Immunol. 2022 Dec;129(6):692-702. doi: 10.1016/j.anai.2022.08.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35988876/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.anai.2022.08.003"
+    ]
+   ]
+  },
+  {
+   "text": "30986390 O’Leary JG, Greenberg CS, Patton HM, Caldwell SH. AGA Clinical Practice Update: Coagulation in Cirrhosis. Gastroenterology. 2019 Jul;157(1):34-43.e1. doi: 10.1053/j.gastro.2019.03.070 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30986390/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.gastro.2019.03.070"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 16819496",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16819496/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32898710",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32898710/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29995750",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29995750/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 16082155",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16082155/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11867368",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11867368/"
+    ]
+   ]
+  },
+  {
+   "text": "reference.medscape.com · bebulin vh profilnine sd factor ix complex 999858",
+   "links": [
+    [
+     "reference.medscape.com",
+     "https://reference.medscape.com/drug/bebulin-vh-profilnine-sd-factor-ix-complex-999858"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37093741",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37093741/"
+    ]
    ]
   }
  ]

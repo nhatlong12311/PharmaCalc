@@ -35,7 +35,7 @@ test('IBCC · chỉ mục khớp nội dung, gồm liên kết giữa các chư�
     for(const section of sections){
       count++;
       assert.ok(section.title.trim()&&section.en.trim(),key);
-      assert.ok(section.rows.length||section.figure,key+' '+section.title);
+      assert.ok(section.rows.length,key+' '+section.title);
       for(const row of section.rows){
         assert.ok(['s','p','li'].includes(row.kind));
         assert.ok(row.text.trim()&&!row.text.includes('\uFFFD'),key);
@@ -47,7 +47,7 @@ test('IBCC · chỉ mục khớp nội dung, gồm liên kết giữa các chư�
       }
     }
   }
-  assert.equal(count,3362);
+  assert.equal(count,3375);
   assert.ok(links>5000);
   assert.ok(locateSection(chapters.get('ecg').sections,'rhythm')>=0);
   assert.ok(locateSection(chapters.get('mi').sections,'pitfalls')>=0);
@@ -142,4 +142,91 @@ test('IBCC · tìm toàn văn theo chuyên khoa, báo tệp lỗi và hủy tìm
     return chapters.get(key);
   },controller.signal,()=>{called=true});
   assert.equal(called,false);
+});
+
+test('IBCC · giữ nguyên các phần văn bản, sơ đồ và tài liệu tham khảo',()=>{
+  const totals={rows:0,image:0,sheet:0,audio:0,video:0,references:0};
+  const https=href=>{
+    const url=new URL(href);
+    assert.equal(url.protocol,'https:');
+    assert.ok(!url.username&&!url.password);
+  };
+  for(const [key,{sections,references=[]}] of chapters){
+    totals.references+=references.length;
+    if(key!=='app')assert.ok(references.length,key);
+    for(const ref of references){
+      assert.ok(ref.text.trim());
+      for(const [,href] of ref.links)https(href);
+    }
+    for(const section of sections){
+      totals.rows+=section.rows.length;
+      for(const item of [section,...section.rows]){
+        for(const media of item.media??[]){
+          assert.ok(['image','audio','video','sheet'].includes(media.kind));
+          totals[media.kind]++;
+          https(media.url);
+          if(media.kind==='image'){
+            const {hostname,pathname}=new URL(media.url);
+            if(hostname==='emcrit.org')assert.ok(pathname.startsWith('/wp-content/uploads/'));
+            else{
+              assert.match(hostname,/^i[012]\.wp\.com$/);
+              assert.ok(pathname.startsWith('/emcrit.org/wp-content/uploads/')||
+                (pathname.startsWith('/1.bp.blogspot.com/')&&pathname.endsWith('/flowmeter.gif')));
+            }
+          }
+        }
+        for(const [,href] of item.resources??[])https(href);
+        for(const [target,anchor] of item.links??[])
+          assert.ok(locateSection(chapters.get(target).sections,anchor)>=0,key+' → '+target);
+      }
+    }
+  }
+  assert.deepEqual(totals,{rows:122174,image:1680,sheet:3,audio:24,video:23,references:9024});
+  for(const [key,anchor] of [
+    ['bradycardia','rapid_reference'],['pulmonary-embolism','rapid_reference'],['line','rapid_reference'],
+    ['shock','rapid_reference'],['opioid','treatment_overview'],['contrast','algorithm'],
+    ['rads','CT_anatomy_overview'],['rads','vascular_distributions']
+  ]){
+    const section=chapters.get(key).sections.find(s=>s.anchor===anchor);
+    assert.ok(section.rows.some(r=>r.fromFigure&&r.media?.length),key+' '+anchor);
+  }
+  const steps=chapters.get('tube').sections[0].rows.filter(r=>/^\[#\d\/8\]/.test(r.text));
+  assert.equal(steps.length,8);
+  assert.equal(new Set(steps.map(r=>r.anchor)).size,8);
+  const dex=chapters.get('pain').sections.flatMap(s=>s.rows).filter(r=>r.caution?.includes('dexmedetomidine'));
+  assert.equal(dex.length,2);
+});
+
+test('IBCC · mỗi chương có bản đọc GitHub, kiểm tra liên kết và vị trí trong bài',()=>{
+  const root=new URL('../docs/icu-lab/ibcc-doc/',import.meta.url);
+  const pages=new Map();
+  for(const key of ['README',...chapters.keys()]){
+    const body=readFileSync(new URL(key+'.md',root),'utf8');
+    const anchors=new Set([...body.matchAll(/<a name="([^"]+)"><\/a>/g)].map(m=>m[1]));
+    pages.set(key,{body,anchors});
+    if(key!=='README'){
+      const book=chapters.get(key);
+      for(let i=0;i<book.sections.length;i++)assert.ok(anchors.has('phan-'+(i+1)),key);
+      assert.equal(anchors.has('tai-lieu'),!!book.references?.length,key);
+    }
+  }
+  for(const [key,{body}] of pages){
+    for(const [,file,anchor] of body.matchAll(/\]\((?:([\w-]+)\.md)?(?:#([\w-]+))?\)/g)){
+      const page=pages.get(file||key);
+      assert.ok(page&&(!anchor||page.anchors.has(anchor)),key+' → '+file+'#'+anchor);
+    }
+  }
+});
+
+test('IBCC · danh sách ngoài ứng dụng Android chỉ chứa địa chỉ nguồn cố định',async()=>{
+  const {ibccResources}=await import('../scripts/ibcc.mjs');
+  const links=(await ibccResources()).trim().split('\n');
+  const allowed=new Set(links);
+  assert.equal(allowed.size,links.length);
+  assert.ok(allowed.has('https://pubmed.ncbi.nlm.nih.gov/23833313/'));
+  assert.ok(!allowed.has('https://pubmed.ncbi.nlm.nih.gov/23833313/?query=private'));
+  for(const link of links)assert.equal(new URL(link).protocol,'https:');
+  for(const {sections} of chapters.values())for(const section of sections)
+    for(const row of [section,...section.rows])for(const media of row.media??[])
+      assert.ok(allowed.has(new URL(media.url).href));
 });

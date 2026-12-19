@@ -36,7 +36,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ngộ độc CCB thường gây tăng đường huyết, trong khi ngộ độc BBl có thể gây hạ đường huyết. Trong một nhiễm độc không xác định với nhịp tim chậm và hạ huyết áp, glucose có thể cung cấp một đầu mối chỉ ra nhiễm độc CCB hoặc BBl."
+     "text": "Ngộ độc thuốc chẹn kênh calci (CCB) thường gây tăng đường huyết, trong khi ngộ độc thuốc chẹn beta (BBl) có thể gây hạ đường huyết. Khi chưa rõ tác nhân gây ngộ độc ở bệnh nhân có nhịp tim chậm và tụt huyết áp, mức đường huyết có thể gợi ý ngộ độc CCB hay BBl.",
+     "compare": "CCB poisoning usually causes hyperglycemia, whereas BBl poisoning may cause hypoglycemia . In an undefined intoxication with bradycardia and hypotension, the glucose may provide a clue pointing to either CCB or BBl intoxication."
     },
     {
      "kind": "li",
@@ -216,6 +217,12 @@
        "tox",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/tox/#top"
+      ]
      ]
     },
     {
@@ -310,7 +317,13 @@
     },
     {
      "kind": "li",
-     "text": "Đối với bệnh nhân bị đâm, hãy xem xét vị trí STAT của truy cập động mạch và tĩnh mạch (ví dụ, đôi bẩn)."
+     "text": "Đối với bệnh nhân bị đâm, hãy xem xét vị trí STAT của truy cập động mạch và tĩnh mạch (ví dụ, đôi bẩn).",
+     "resources": [
+      [
+       "dirty double",
+       "https://emcrit.org/pulmcrit/hemodynamic-access-for-the-crashing-patient-the-dirty-double/"
+      ]
+     ]
     }
    ]
   },
@@ -356,7 +369,10 @@
     },
     {
      "kind": "li",
-     "text": "Dobutamine có thể được sử dụng cho các hiệu ứng co bóp hoặc chronotropic. (37976176)"
+     "text": "Dobutamine có thể được sử dụng cho các hiệu ứng co bóp hoặc chronotropic. (37976176)",
+     "pmids": [
+      "37976176"
+     ]
     },
     {
      "kind": "li",
@@ -364,7 +380,8 @@
     },
     {
      "kind": "li",
-     "text": "(Isoproterenol về mặt lý thuyết là một tác nhân hợp lý cho nhiễm độc beta-blocker với nhịp tim chậm chịu lửa, vì isoproterenol đóng vai trò là chất chủ vận beta tinh khiết. Do đó, tăng nồng độ isoproterenol có thể cho phép kích thích trực tiếp các thụ thể chủ vận beta, mà không có hoạt động ngoài ý muốn trên các thụ thể alpha (có thể gây co mạch quá mức). Lưu ý rằng isoproterenol cũng kích thích các chất chủ vận beta-2, dẫn đến hạ kali máu và nhiễm toan lactic. Không có dữ liệu để hỗ trợ việc sử dụng isoproterenol, và nó thường không được sử dụng vì lý do hậu cần.)"
+     "text": "(Về lý thuyết, isoproterenol là lựa chọn hợp lý khi ngộ độc thuốc chẹn beta gây nhịp tim chậm kháng trị vì đây là thuốc chủ vận beta thuần túy. Do đó, tăng dần liều isoproterenol có thể giúp kích thích chọn lọc các thụ thể beta mà không tác động ngoài ý muốn lên thụ thể alpha, vốn có thể gây co mạch quá mức. Lưu ý rằng isoproterenol cũng kích thích thụ thể beta-2, dẫn đến hạ kali máu và nhiễm toan lactic. Chưa có dữ liệu ủng hộ việc dùng isoproterenol và thuốc này thường ít được sử dụng do khó khăn trong triển khai thực tế.)",
+     "compare": "(Isoproterenol is theoretically a rational agent for beta-blocker intoxication with refractory bradycardia, since isoproterenol serves as a pure beta-agonist . Consequently, up-titration of isoproterenol could allow for directed stimulation of beta-agonist receptors, without unintended activity on alpha-receptors (which could cause excessive vasoconstriction). Note that isoproterenol also stimulates beta-2 agonists, leading to hypokalemia and lactic acidosis. There is no data to support the use of isoproterenol, and it is generally not utilized for logistic reasons.)"
     }
    ]
   },
@@ -397,7 +414,10 @@
     },
     {
      "kind": "li",
-     "text": "Hướng dẫn khuyến cáo không nên sử dụng glucagon cho nhiễm độc chẹn kênh canxi. (27749343)"
+     "text": "Hướng dẫn khuyến cáo không nên sử dụng glucagon cho nhiễm độc chẹn kênh canxi. (27749343)",
+     "pmids": [
+      "27749343"
+     ]
     },
     {
      "kind": "li",
@@ -542,7 +562,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giãn mạch qua trung gian insulin có thể phản tác dụng ở những bệnh nhân bị liệt mạch sâu là nguyên nhân chính gây ra trạng thái sốc của họ. (37976176)"
+     "text": "Giãn mạch qua trung gian insulin có thể phản tác dụng ở những bệnh nhân bị liệt mạch sâu là nguyên nhân chính gây ra trạng thái sốc của họ. (37976176)",
+     "pmids": [
+      "37976176"
+     ]
     },
     {
      "kind": "li",
@@ -575,7 +598,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chính xác những gì để nhắm mục tiêu với truyền insulin là không rõ ràng. Tốt nhất, truyền insulin sẽ làm giảm đáng kể nhu cầu vận mạch và cải thiện huyết áp tâm thu. Tuy nhiên, vì insulin gây ra cả tác dụng giãn mạch và co bóp cơ, nên chuẩn độ insulin chống lại huyết áp có thể không hợp lý hoặc an toàn. Lý tưởng nhất là chuẩn độ insulin chống lại mục tiêu tưới máu hoặc phân suất tống máu. (37976176)"
+     "text": "Chính xác những gì để nhắm mục tiêu với truyền insulin là không rõ ràng. Tốt nhất, truyền insulin sẽ làm giảm đáng kể nhu cầu vận mạch và cải thiện huyết áp tâm thu. Tuy nhiên, vì insulin gây ra cả tác dụng giãn mạch và co bóp cơ, nên chuẩn độ insulin chống lại huyết áp có thể không hợp lý hoặc an toàn. Lý tưởng nhất là chuẩn độ insulin chống lại mục tiêu tưới máu hoặc phân suất tống máu. (37976176)",
+     "pmids": [
+      "37976176"
+     ]
     },
     {
      "kind": "li",
@@ -606,7 +632,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thực hiện theo mức kali và bổ sung khi cần thiết để đạt được mức kali mục tiêu > 3 mM. (30141827)"
+     "text": "Thực hiện theo mức kali và bổ sung khi cần thiết để đạt được mức kali mục tiêu > 3 mM. (30141827)",
+     "pmids": [
+      "30141827"
+     ]
     },
     {
      "kind": "li",
@@ -625,7 +654,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tất cả các chất điện giải nên được theo dõi cẩn thận, bao gồm magiê và phốt phát. Ban đầu, bạn nên đạp xe điện giải mỗi giờ. Khi bệnh nhân ổn định theo phác đồ, khoảng thời gian này có thể được cách nhau. (30141827)"
+     "text": "Tất cả các chất điện giải nên được theo dõi cẩn thận, bao gồm magiê và phốt phát. Ban đầu, bạn nên đạp xe điện giải mỗi giờ. Khi bệnh nhân ổn định theo phác đồ, khoảng thời gian này có thể được cách nhau. (30141827)",
+     "pmids": [
+      "30141827"
+     ]
     },
     {
      "kind": "s",
@@ -652,7 +684,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Insulin tích lũy và tiếp tục hoạt động trong nhiều giờ đến nhiều ngày sau khi ngừng truyền. Do đó, truyền insulin có thể được cai sữa nhanh chóng, bởi vì nó vẫn sẽ tồn tại trong vài giờ và tự động giảm dần (đặc biệt là trong bối cảnh rối loạn chức năng thận). (32656624) Tất nhiên, nếu huyết động xấu đi, insulin có thể được bắt đầu, và truyền có thể được tăng lên hoặc tiếp tục."
+     "text": "Insulin tích lũy và tiếp tục hoạt động trong nhiều giờ đến nhiều ngày sau khi ngừng truyền. Do đó, truyền insulin có thể được cai sữa nhanh chóng, bởi vì nó vẫn sẽ tồn tại trong vài giờ và tự động giảm dần (đặc biệt là trong bối cảnh rối loạn chức năng thận). (32656624) Tất nhiên, nếu huyết động xấu đi, insulin có thể được bắt đầu, và truyền có thể được tăng lên hoặc tiếp tục.",
+     "pmids": [
+      "32656624"
+     ]
     },
     {
      "kind": "li",
@@ -690,7 +725,11 @@
     },
     {
      "kind": "li",
-     "text": "Methylene xanh đã được báo cáo để ổn định một số bệnh nhân bị sốc giãn mạch kháng trị do CCB. (30598720, 33299766)"
+     "text": "Methylene xanh đã được báo cáo để ổn định một số bệnh nhân bị sốc giãn mạch kháng trị do CCB. (30598720, 33299766)",
+     "pmids": [
+      "30598720",
+      "33299766"
+     ]
     },
     {
      "kind": "li",
@@ -731,7 +770,8 @@
     },
     {
      "kind": "li",
-     "text": "Điều này có thể được xem xét ở những bệnh nhân có nhịp tim chậm chịu lửa, đặc biệt nếu họ có khả năng co bóp được bảo tồn. Tuy nhiên, kết quả có xu hướng đáng thất vọng."
+     "text": "Có thể cân nhắc biện pháp này ở bệnh nhân nhịp tim chậm kháng trị, đặc biệt khi sức co bóp cơ tim còn được bảo tồn. Tuy nhiên, kết quả thường không như mong đợi.",
+     "compare": "This may be considered in patients with refractory bradycardia, particularly if they have preserved contractility. However, results tend to be disappointing ."
     },
     {
      "kind": "li",
@@ -824,7 +864,13 @@
     },
     {
      "kind": "li",
-     "text": "Kéo dài QTc có thể được điều trị bằng bolus magiê đường tĩnh mạch, trong khi xoắn có thể đảm bảo điều trị tích cực hơn với truyền magiê (thêm về điều này trong chương về xoắn)."
+     "text": "Kéo dài QTc có thể được điều trị bằng bolus magiê đường tĩnh mạch, trong khi xoắn có thể đảm bảo điều trị tích cực hơn với truyền magiê (thêm về điều này trong chương về xoắn).",
+     "resources": [
+      [
+       "torsade",
+       "https://emcrit.org/ibcc/tdp/#Tx_#2:_Basic_tx_to_prevent_recurrent_torsades"
+      ]
+     ]
     }
    ]
   },
@@ -873,7 +919,8 @@
     },
     {
      "kind": "li",
-     "text": "Tăng đường huyết, hoặc hạ đường huyết hồi phục (đặc biệt ở những bệnh nhân hiếm gặp bị insulinoma hoặc glucagonoma)."
+     "text": "Tăng đường huyết hoặc hạ đường huyết dội ngược (đặc biệt trong những trường hợp hiếm gặp có u tiết insulin hoặc u tiết glucagon).",
+     "compare": "Hyperglycemia, or rebound hypoglycemia (especially in rare patients with insulinoma or glucagonoma)."
     },
     {
      "kind": "li",
@@ -895,7 +942,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Vai trò chính xác của glucacon là không rõ ràng. Mặc dù glucagon thường được trích dẫn là \"thuốc giải độc\" cho nhiễm độc thuốc chẹn beta, trong hầu hết các trường hợp, thuốc chủ vận beta dễ sử dụng và an toàn hơn (ví dụ, epinephrine hoặc isoproterenol truyền). Glucagon chỉ nên được sử dụng cho những bệnh nhân chịu lửa với truyền catecholamine thuốc tăng co bóp cơ tim. (Wellington 3e)",
+     "text": "Vai trò chính xác của glucagon vẫn chưa rõ. Mặc dù glucagon thường được gọi là “thuốc giải độc” trong ngộ độc thuốc chẹn beta, trong hầu hết các trường hợp, thuốc chủ vận beta dễ dùng và an toàn hơn (ví dụ truyền epinephrine hoặc isoproterenol). Chỉ nên dùng glucagon cho bệnh nhân không đáp ứng với truyền thuốc tăng co bóp cơ tim nhóm catecholamine. (Wellington, ấn bản thứ 3)",
      "compare": "The exact role of glucacon is unclear. Although glucagon is often quoted as the “antidote” to beta-blocker intoxication, in most cases beta-agonists are easier and safer to use (e.g., epinephrine or isoproterenol infusion). Glucagon should only be utilized for patients who are refractory to catecholamine inotrope infusion. (Wellington 3e)"
     },
     {
@@ -1035,6 +1082,125 @@
      "depth": 1,
      "text": "Glucagon làm tăng nồng độ cAMP của cơ tim, dẫn đến tác dụng co bóp và chronotropic tích cực (tương tự như milrinone). Cả glucagon và milrinone đều bỏ qua thụ thể beta, khiến chúng đặc biệt hấp dẫn đối với bệnh nhân ngộ độc BBl."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "26344579 Graudins A, Lee HM, Druda D. Calcium channel antagonist and beta-blocker overdose: antidotes and adjunct therapies. Br J Clin Pharmacol. 2016 Mar;81(3):453-61. doi: 10.1111/bcp.12763 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26344579/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/bcp.12763"
+    ]
+   ]
+  },
+  {
+   "text": "27749343 St-Onge M, Anseeuw K, Cantrell FL, Gilchrist IC, Hantson P, Bailey B, Lavergne V, Gosselin S, Kerns W 2nd, Laliberté M, Lavonas EJ, Juurlink DN, Muscedere J, Yang CC, Sinuff T, Rieder M, Mégarbane B. Experts Consensus Recommendations for the Management of Calcium Channel Blocker Poisoning in Adults. Crit Care Med. 2017 Mar;45(3):e306-e315. doi: 10.1097/CCM.0000000000002087 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27749343/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000002087"
+    ]
+   ]
+  },
+  {
+   "text": "30141827 Krenz JR, Kaakeh Y. An Overview of Hyperinsulinemic-Euglycemic Therapy in Calcium Channel Blocker and β-blocker Overdose. Pharmacotherapy. 2018 Nov;38(11):1130-1142. doi: 10.1002/phar.2177 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30141827/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.2177"
+    ]
+   ]
+  },
+  {
+   "text": "30598720 Ahmed S, Barnes S. Hemodynamic improvement using methylene blue after calcium channel blocker overdose. World J Emerg Med. 2019;10(1):55-58. doi: 10.5847/wjem.j.1920-8642.2019.01.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30598720/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.5847/wjem.j.1920-8642.2019.01.009"
+    ]
+   ]
+  },
+  {
+   "text": "32310006 Rotella JA, Greene SL, Koutsogiannis Z, Graudins A, Hung Leang Y, Kuan K, Baxter H, Bourke E, Wong A. Treatment for beta-blocker poisoning: a systematic review. Clin Toxicol (Phila). 2020 Oct;58(10):943-983. doi: 10.1080/15563650.2020.1752918 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32310006/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/15563650.2020.1752918"
+    ]
+   ]
+  },
+  {
+   "text": "32656624 Corcoran JN, Jacoby KJ, Olives TD, Bangh SA, Cole JB. Persistent Hyperinsulinemia Following High-Dose Insulin Therapy: A Case Report. J Med Toxicol. 2020 Oct;16(4):465-469. doi: 10.1007/s13181-020-00796-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32656624/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s13181-020-00796-2"
+    ]
+   ]
+  },
+  {
+   "text": "33299766 Saha BK, Bonnier A, Chong W. Rapid reversal of vasoplegia with methylene blue in calcium channel blocker poisoning. Afr J Emerg Med. 2020 Dec;10(4):284-287. doi: 10.1016/j.afjem.2020.06.014 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33299766/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.afjem.2020.06.014"
+    ]
+   ]
+  },
+  {
+   "text": "36065348 Alshaya OA, Alhamed A, Althewaibi S, Fetyani L, Alshehri S, Alnashmi F, Alharbi S, Alrashed M, Alqifari SF, Alshaya AI. Calcium Channel Blocker Toxicity: A Practical Approach. J Multidiscip Healthc. 2022 Aug 30;15:1851-1862. doi: 10.2147/JMDH.S374887 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36065348/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2147/JMDH.S374887"
+    ]
+   ]
+  },
+  {
+   "text": "37976176 Goldfine CE, Troger A, Erickson TB, Chai PR. Beta-blocker and calcium-channel blocker toxicity: current evidence on evaluation and management. Eur Heart J Acute Cardiovasc Care. 2024 Feb 16;13(2):247-253. doi: 10.1093/ehjacc/zuad138 [PubMed]",
+   "links": [
+    [
+     "DOI",
+     "https://doi.org/10.1093/ehjacc/zuad138"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37976176/"
+    ]
    ]
   }
  ]

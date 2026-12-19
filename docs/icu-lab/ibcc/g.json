@@ -85,7 +85,13 @@
     },
     {
      "kind": "li",
-     "text": "Fluoroquinolones."
+     "text": "Fluoroquinolones.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/fluoroquinolone-critical-illness/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -187,7 +193,13 @@
     },
     {
      "kind": "li",
-     "text": "Tính số lượng thâm hụt tự do (nếu không chúng ta có xu hướng đánh giá thấp nhu cầu nước)."
+     "text": "Tính số lượng thâm hụt tự do (nếu không chúng ta có xu hướng đánh giá thấp nhu cầu nước).",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/free-water-deficit-hypernatremia"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -330,14 +342,32 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Chăm sóc hỗ trợ chất lượng cao bao gồm xử trí cơ bản, hàng ngày cần thiết cho bất kỳ bệnh nhân bị bệnh nặng nào để ngăn ngừa hoặc khắc phục các vấn đề phổ biến. Điều này không hào nhoáng hay thú vị. Tuy nhiên, điều này là cần thiết cho mọi bệnh nhân đi qua đơn vị chăm sóc đặc biệt. Các can thiệp nhỏ, khi được sử dụng trên hàng ngàn bệnh nhân, có thể có tác động đáng kể."
+     "text": "Chăm sóc hỗ trợ chất lượng cao bao gồm xử trí cơ bản, hàng ngày cần thiết cho bất kỳ bệnh nhân bị bệnh nặng nào để ngăn ngừa hoặc khắc phục các vấn đề phổ biến. Điều này không hào nhoáng hay thú vị. Tuy nhiên, điều này là cần thiết cho mọi bệnh nhân đi qua đơn vị chăm sóc đặc biệt. Các can thiệp nhỏ, khi được sử dụng trên hàng ngàn bệnh nhân, có thể có tác động đáng kể.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/11/highqualcare9.jpg?resize=500%2C566&ssl=1",
+       "number": 2,
+       "width": 500,
+       "height": 566
+      }
+     ]
     },
     {
      "kind": "p",
      "text": "Chương này cung cấp một cái nhìn tổng quan về các vấn đề thường phát sinh trong thực hành chăm sóc quan trọng hàng ngày. Mục tiêu là nhanh chóng cung cấp một nền tảng kiến thức cơ bản, đặc biệt là cho những người không làm việc toàn thời gian trong ICU (ví dụ: cư dân luân phiên qua đơn vị). Các liên kết được cung cấp cho các chương đầy đủ về các chủ đề này, để cung cấp thêm chi tiết khi cần thiết."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2018/11/supportive.jpg?resize=400%2C116&ssl=1",
+     "number": 1,
+     "width": 400,
+     "height": 116
+    }
+   ]
   },
   {
    "title": "Các thuốc nên tránh tại ICU",
@@ -435,6 +465,9 @@
        "g",
        "Analgesia_&_pain_management"
       ]
+     ],
+     "pmids": [
+      "11979336"
      ]
     },
     {
@@ -453,6 +486,16 @@
       [
        "mi",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/scape/#top"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/mi/#ACE-inhibitor"
       ]
      ]
     },
@@ -475,7 +518,10 @@
     },
     {
      "kind": "li",
-     "text": "Hiệu quả của tramadol là thất thường, tùy thuộc vào biến thể di truyền và các loại thuốc tương tác. (23509136)"
+     "text": "Hiệu quả của tramadol là thất thường, tùy thuộc vào biến thể di truyền và các loại thuốc tương tác. (23509136)",
+     "pmids": [
+      "23509136"
+     ]
     },
     {
      "kind": "li",
@@ -483,7 +529,17 @@
     },
     {
      "kind": "li",
-     "text": "Lý do duy nhất để xem xét sử dụng tramadol là nếu bệnh nhân đang sử dụng tramadol như một loại thuốc tại nhà."
+     "text": "Lý do duy nhất để xem xét sử dụng tramadol là nếu bệnh nhân đang sử dụng tramadol như một loại thuốc tại nhà.",
+     "resources": [
+      [
+       "first10em.com",
+       "https://first10em.com/tramadol/"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/toxhound/tramadont/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -491,7 +547,29 @@
     },
     {
      "kind": "li",
-     "text": "Sử dụng quá mức fluoroquinolone đã làm tăng đáng kể tình trạng kháng kháng sinh. (21996380, 21144988) Trong khi đó, các vấn đề với C. difficile, MRSA, bệnh thần kinh, sảng và bệnh gân đã trở nên rõ ràng hơn. (17884829, 16477553, 16206099, 22921930, 25700059, 26330729, 25423877, 11793615) Do đó, FDA đã ban hành một loạt các cảnh báo hộp đen về fluoroquinolones."
+     "text": "Sử dụng quá mức fluoroquinolone đã làm tăng đáng kể tình trạng kháng kháng sinh. (21996380, 21144988) Trong khi đó, các vấn đề với C. difficile, MRSA, bệnh thần kinh, sảng và bệnh gân đã trở nên rõ ràng hơn. (17884829, 16477553, 16206099, 22921930, 25700059, 26330729, 25423877, 11793615) Do đó, FDA đã ban hành một loạt các cảnh báo hộp đen về fluoroquinolones.",
+     "pmids": [
+      "21996380",
+      "21144988",
+      "17884829",
+      "16477553",
+      "16206099",
+      "22921930",
+      "25700059",
+      "26330729",
+      "25423877",
+      "11793615"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/fluoroquinolone-critical-illness/"
+      ],
+      [
+       "fda.gov",
+       "https://www.fda.gov/Drugs/DrugSafety/ucm511530.htm"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -502,6 +580,9 @@
        "penicillin",
        ""
       ]
+     ],
+     "pmids": [
+      "21742459"
      ]
     },
     {
@@ -510,7 +591,21 @@
     },
     {
      "kind": "li",
-     "text": "Không có bằng chứng thuyết phục nào cho thấy việc che phủ kép các mầm bệnh gram âm là có lợi (ngay cả đối với viêm phổi liên quan đến máy thở hoặc nhiễm trùng giả phổi - những tình huống mà việc che phủ kép dường như có lợi nhất). (18091545, 9377880, 24395715, 22763634, 24139926, 23410791)"
+     "text": "Không có bằng chứng thuyết phục nào cho thấy việc che phủ kép các mầm bệnh gram âm là có lợi (ngay cả đối với viêm phổi liên quan đến máy thở hoặc nhiễm trùng giả phổi - những tình huống mà việc che phủ kép dường như có lợi nhất). (18091545, 9377880, 24395715, 22763634, 24139926, 23410791)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/double-coverage-vap/"
+      ]
+     ],
+     "pmids": [
+      "18091545",
+      "9377880",
+      "24395715",
+      "22763634",
+      "24139926",
+      "23410791"
+     ]
     },
     {
      "kind": "li",
@@ -534,7 +629,10 @@
     },
     {
      "kind": "li",
-     "text": "(2) Giảm tiểu cầu (số lượng tiểu cầu <~ 30.000 hoặc <~ 50.000 và giảm) (22929300)"
+     "text": "(2) Giảm tiểu cầu (số lượng tiểu cầu <~ 30.000 hoặc <~ 50.000 và giảm) (22929300)",
+     "pmids": [
+      "22929300"
+     ]
     },
     {
      "kind": "li",
@@ -552,7 +650,10 @@
     },
     {
      "kind": "li",
-     "text": "(Lưu ý: Bệnh nhân xơ gan và INR tăng thường không rối loạn đông máu và thường cần điều trị dự phòng huyết khối tĩnh mạch sâu.) (23506859)"
+     "text": "(Lưu ý: Bệnh nhân xơ gan và INR tăng thường không rối loạn đông máu và thường cần điều trị dự phòng huyết khối tĩnh mạch sâu.) (23506859)",
+     "pmids": [
+      "23506859"
+     ]
     },
     {
      "kind": "s",
@@ -576,7 +677,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Enoxaparin có thể hiệu quả hơn. (23782973)"
+     "text": "Enoxaparin có thể hiệu quả hơn. (23782973)",
+     "pmids": [
+      "23782973"
+     ]
     },
     {
      "kind": "li",
@@ -597,7 +701,12 @@
      "kind": "li",
      "depth": 1,
      "text": "Trọng lượng > 120 kg: tăng liều lên 0,25 mg/kg enoxaparin q12hr. (19272635, 24136071, 27714833)",
-     "compare": "Weight >120 kg: increase dose to 0.25 mg/kg enoxaparin q12hr. ( 19272635 , 24136071 , 27714833 )"
+     "compare": "Weight >120 kg: increase dose to 0.25 mg/kg enoxaparin q12hr. ( 19272635 , 24136071 , 27714833 )",
+     "pmids": [
+      "19272635",
+      "24136071",
+      "27714833"
+     ]
     },
     {
      "kind": "li",
@@ -617,6 +726,12 @@
       [
        "heparin",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/heparin/#enoxaparin_dosing_for_DVT_prophylaxis"
       ]
      ]
     },
@@ -662,11 +777,20 @@
     {
      "kind": "li",
      "text": "Luôn tránh dùng NSAIDs ở người bệnh ICU. (11979336)",
-     "compare": "Always avoid NSAIDs in ICU patients. ( 11979336 )"
+     "compare": "Always avoid NSAIDs in ICU patients. ( 11979336 )",
+     "pmids": [
+      "11979336"
+     ]
     },
     {
      "kind": "li",
-     "text": "Dinh dưỡng đường ruột nên được cung cấp bất cứ khi nào có thể."
+     "text": "Dinh dưỡng đường ruột nên được cung cấp bất cứ khi nào có thể.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/g/#Critical_care_nutrition"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -716,17 +840,38 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(1) Hiệu quả cao hơn so với thuốc chẹn thụ thể H2. (23318494, 15996033)"
+     "text": "(1) Hiệu quả cao hơn so với thuốc chẹn thụ thể H2. (23318494, 15996033)",
+     "pmids": [
+      "23318494",
+      "15996033"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(2) Có thể làm giảm nguy cơ sảng so với thuốc chẹn thụ thể H2. (22949902, 11573854)"
+     "text": "(2) Có thể làm giảm nguy cơ sảng so với thuốc chẹn thụ thể H2. (22949902, 11573854)",
+     "pmids": [
+      "22949902",
+      "11573854"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(3) Những lo ngại trước đây về nguy cơ gia tăng C. difficile hoặc viêm phổi đã được vạch trần bằng bằng chứng từ thử nghiệm SUP-ICU và thử nghiệm REVISE. (30354950)"
+     "text": "(3) Những lo ngại trước đây về nguy cơ gia tăng C. difficile hoặc viêm phổi đã được vạch trần bằng bằng chứng từ thử nghiệm SUP-ICU và thử nghiệm REVISE. (30354950)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/sup-icu/"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/revise/"
+      ]
+     ],
+     "pmids": [
+      "30354950"
+     ]
     },
     {
      "kind": "p",
@@ -747,11 +892,23 @@
    "rows": [
     {
      "kind": "s",
-     "text": "Xu hướng giảm dần hemoglobin tại ICU"
+     "text": "Xu hướng giảm dần hemoglobin tại ICU",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/hgbdrift.jpg?resize=450%2C331&ssl=1",
+       "number": 3,
+       "width": 450,
+       "height": 331
+      }
+     ]
     },
     {
      "kind": "li",
-     "text": "Hầu hết bệnh nhân trong ICU sẽ bị giảm dần huyết sắc tố, nguyên nhân do một số yếu tố: (12576944)"
+     "text": "Hầu hết bệnh nhân trong ICU sẽ bị giảm dần huyết sắc tố, nguyên nhân do một số yếu tố: (12576944)",
+     "pmids": [
+      "12576944"
+     ]
     },
     {
      "kind": "li",
@@ -824,11 +981,17 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh nhân thiếu máu ổn định huyết động nên được điều trị bằng chiến lược truyền máu bảo tồn. Truyền máu gây ra nhiều biến chứng (ví dụ, quá tải thể tích, tổn thương phổi cấp tính liên quan đến truyền máu, phản ứng truyền máu). Thực hành truyền máu bảo tồn cải thiện kết quả - trong một số trường hợp thậm chí tử vong. (23281973)"
+     "text": "Bệnh nhân thiếu máu ổn định huyết động nên được điều trị bằng chiến lược truyền máu bảo tồn. Truyền máu gây ra nhiều biến chứng (ví dụ, quá tải thể tích, tổn thương phổi cấp tính liên quan đến truyền máu, phản ứng truyền máu). Thực hành truyền máu bảo tồn cải thiện kết quả - trong một số trường hợp thậm chí tử vong. (23281973)",
+     "pmids": [
+      "23281973"
+     ]
     },
     {
      "kind": "li",
-     "text": "Truyền máu nên được thực hiện nếu huyết sắc tố giảm xuống dưới mục tiêu truyền máu: (28284299)"
+     "text": "Truyền máu nên được thực hiện nếu huyết sắc tố giảm xuống dưới mục tiêu truyền máu: (28284299)",
+     "pmids": [
+      "28284299"
+     ]
     },
     {
      "kind": "li",
@@ -844,7 +1007,10 @@
     },
     {
      "kind": "li",
-     "text": "Thông thường, máu nên được truyền một đơn vị một lần (trừ khi bệnh nhân đang chảy máu tích cực hoặc huyết sắc tố chắc chắn rất thấp). (19773646) Tại sao? Hai lý do:"
+     "text": "Thông thường, máu nên được truyền một đơn vị một lần (trừ khi bệnh nhân đang chảy máu tích cực hoặc huyết sắc tố chắc chắn rất thấp). (19773646) Tại sao? Hai lý do:",
+     "pmids": [
+      "19773646"
+     ]
     },
     {
      "kind": "li",
@@ -894,17 +1060,38 @@
     },
     {
      "kind": "li",
-     "text": "Chưa biết khi nào nên điều trị tăng đường huyết. Năng lượng khổng lồ được dành để đạt được các mục tiêu đường huyết khác nhau, nhưng các mục tiêu này là tùy ý. Không có RCT nào cho thấy điều trị tăng đường huyết ở những bệnh nhân nặng cải thiện kết quả (ngoại trừ nghiên cứu Leuven 2001, sau đó đã bị VICEP và NICE-SUGAR vạch trần). (11794168, 18184958, 19318384)"
+     "text": "Chưa biết khi nào nên điều trị tăng đường huyết. Năng lượng khổng lồ được dành để đạt được các mục tiêu đường huyết khác nhau, nhưng các mục tiêu này là tùy ý. Không có RCT nào cho thấy điều trị tăng đường huyết ở những bệnh nhân nặng cải thiện kết quả (ngoại trừ nghiên cứu Leuven 2001, sau đó đã bị VICEP và NICE-SUGAR vạch trần). (11794168, 18184958, 19318384)",
+     "pmids": [
+      "11794168",
+      "18184958",
+      "19318384"
+     ]
     },
     {
      "kind": "li",
      "text": "Hướng dẫn gần đây nhất của Đại học Bác sĩ Hoa Kỳ khuyến nghị mục tiêu glucose là 140-200 mg/dL (7,8-11,1 mM). (23709472) Các tác giả khác đã đề xuất 140-220 mg/dL (7,8-12,2 mM). (23470218)",
-     "compare": "The most recent American College of Physicians guideline recommends a glucose target of 140-200 mg/dL (7.8-11.1 mM). ( 23709472 ) Other authors have suggested 140-220 mg/dL (7.8-12.2 mM). ( 23470218 )"
+     "compare": "The most recent American College of Physicians guideline recommends a glucose target of 140-200 mg/dL (7.8-11.1 mM). ( 23709472 ) Other authors have suggested 140-220 mg/dL (7.8-12.2 mM). ( 23470218 )",
+     "pmids": [
+      "23709472",
+      "23470218"
+     ]
     },
     {
      "kind": "li",
      "text": "Bệnh nhân tiểu đường bị tăng đường huyết mãn tính có thể được hưởng lợi từ mức độ tăng đường huyết cho phép lớn hơn, bởi vì đó là những gì họ đã quen. Trong số những bệnh nhân có hemoglobin A1C > 7%, tăng đường huyết nhẹ có thể thực sự tương quan với kết quả tốt hơn. Một nghiên cứu thử nghiệm đã chứng minh sự an toàn của việc nhắm mục tiêu mức glucose 180-250 mg/dL (10-14 mM) ở những bệnh nhân như vậy. (27315191)",
-     "compare": "Diabetic patients with chronic hyperglycemia may benefit from a greater degree of permissive hyperglycemia, because that’s what they are used to. Among patients with hemoglobin A1C >7%, mild hyperglycemia may actually correlate with better outcomes. One pilot study demonstrated the safety of targeting a glucose level of 180-250 mg/dL (10-14 mM) among such patients. ( 27315191 )"
+     "compare": "Diabetic patients with chronic hyperglycemia may benefit from a greater degree of permissive hyperglycemia, because that’s what they are used to. Among patients with hemoglobin A1C >7%, mild hyperglycemia may actually correlate with better outcomes. One pilot study demonstrated the safety of targeting a glucose level of 180-250 mg/dL (10-14 mM) among such patients. ( 27315191 )",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2018/11/glytarget2.jpg?resize=450%2C194&ssl=1",
+       "number": 4,
+       "width": 450,
+       "height": 194
+      }
+     ],
+     "pmids": [
+      "27315191"
+     ]
     }
    ],
    "figure": true
@@ -978,6 +1165,16 @@
        "pancreatitis",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pancreatitis/#nutrition"
+      ]
+     ],
+     "pmids": [
+      "26773077",
+      "29409760"
      ]
     },
     {
@@ -987,7 +1184,10 @@
     {
      "kind": "li",
      "text": "Không có tiếng ruột không phải là chống chỉ định cho ăn. Có rất ít bằng chứng cho thấy có thể nghe được tiếng ruột, vì vậy nói chung việc này chỉ lãng phí thời gian. (19966732)",
-     "compare": "Absence of bowel sounds isn’t a contraindication to feeding. There is little evidentiary support for listening to bowel sounds at all, so this is generally a waste of time. ( 19966732 )"
+     "compare": "Absence of bowel sounds isn’t a contraindication to feeding. There is little evidentiary support for listening to bowel sounds at all, so this is generally a waste of time. ( 19966732 )",
+     "pmids": [
+      "19966732"
+     ]
     },
     {
      "kind": "s",
@@ -1029,6 +1229,12 @@
        "food",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/food/#calculating_&_evaluating_nutritional_prescriptions"
+      ]
      ]
     },
     {
@@ -1043,7 +1249,10 @@
     },
     {
      "kind": "li",
-     "text": "Đội ngũ dinh dưỡng sẽ điều chỉnh đơn đặt hàng của bạn, nhưng khía cạnh quan trọng nhất là cung cấp một số dinh dưỡng đường ruột. Số lượng calo chính xác dường như không có tác động lớn - điều quan trọng là cung cấp một lượng dinh dưỡng hợp lý. (30346225)"
+     "text": "Đội ngũ dinh dưỡng sẽ điều chỉnh đơn đặt hàng của bạn, nhưng khía cạnh quan trọng nhất là cung cấp một số dinh dưỡng đường ruột. Số lượng calo chính xác dường như không có tác động lớn - điều quan trọng là cung cấp một lượng dinh dưỡng hợp lý. (30346225)",
+     "pmids": [
+      "30346225"
+     ]
     },
     {
      "kind": "s",
@@ -1057,7 +1266,12 @@
     },
     {
      "kind": "li",
-     "text": "Các hướng dẫn dinh dưỡng gần đây khuyến cáo không nên kiểm tra thể tích dạ dày còn lại. (26773077, 19861528, 23321763)"
+     "text": "Các hướng dẫn dinh dưỡng gần đây khuyến cáo không nên kiểm tra thể tích dạ dày còn lại. (26773077, 19861528, 23321763)",
+     "pmids": [
+      "26773077",
+      "19861528",
+      "23321763"
+     ]
     },
     {
      "kind": "li",
@@ -1078,6 +1292,12 @@
        "pain",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pain/#concept_of_multi-modal_analgesia"
+      ]
      ]
     },
     {
@@ -1092,7 +1312,10 @@
     },
     {
      "kind": "li",
-     "text": "Tác nhân hữu ích, hoặc là một liệu pháp bổ trợ hoặc duy nhất cho đau nhẹ. (20189753)"
+     "text": "Tác nhân hữu ích, hoặc là một liệu pháp bổ trợ hoặc duy nhất cho đau nhẹ. (20189753)",
+     "pmids": [
+      "20189753"
+     ]
     },
     {
      "kind": "li",
@@ -1100,7 +1323,10 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh nhân nghiện rượu hoặc bệnh gan mãn tính có thể nhận được tối đa 2 gram/ngày. (25477978)"
+     "text": "Bệnh nhân nghiện rượu hoặc bệnh gan mãn tính có thể nhận được tối đa 2 gram/ngày. (25477978)",
+     "pmids": [
+      "25477978"
+     ]
     },
     {
      "kind": "li",
@@ -1132,7 +1358,22 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc opioid đường uống có thể thích hợp hơn cho những bệnh nhân ổn định hơn với cơn đau vừa phải có thể dùng thuốc uống."
+     "text": "Thuốc opioid đường uống có thể thích hợp hơn cho những bệnh nhân ổn định hơn với cơn đau vừa phải có thể dùng thuốc uống.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/08/opioidtabl2.jpg?resize=500%2C583&ssl=1",
+       "number": 6,
+       "width": 500,
+       "height": 583
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pain/attachment/opioidtabl2/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1146,11 +1387,30 @@
        "pain",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pain/#ketamine"
+      ]
+     ],
+     "pmids": [
+      "12933413",
+      "26025196",
+      "28468568",
+      "23269131",
+      "14581110",
+      "15983467",
+      "16854557"
      ]
     },
     {
      "kind": "li",
-     "text": "Ketamine cực kỳ an toàn. Mặc dù đôi khi người ta lo ngại vì được phân loại là chất \"gây mê\", nhưng ketamine thực sự là loại thuốc an toàn nhất được liệt kê ở đây (đặc biệt là ở liều cực thấp được sử dụng để điều trị đau). (25530168, 10499950)"
+     "text": "Ketamine cực kỳ an toàn. Mặc dù đôi khi người ta lo ngại vì được phân loại là chất \"gây mê\", nhưng ketamine thực sự là loại thuốc an toàn nhất được liệt kê ở đây (đặc biệt là ở liều cực thấp được sử dụng để điều trị đau). (25530168, 10499950)",
+     "pmids": [
+      "25530168",
+      "10499950"
+     ]
     },
     {
      "kind": "li",
@@ -1165,6 +1425,23 @@
        "pain",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pain/#alpha-2_agonists_as_analgesics_%E2%80%93_overview"
+      ]
+     ],
+     "pmids": [
+      "23711600",
+      "20648205",
+      "19095506",
+      "29870458",
+      "19783371",
+      "9507131",
+      "27656531",
+      "10773503",
+      "26919405"
      ]
     },
     {
@@ -1174,12 +1451,25 @@
     {
      "kind": "li",
      "text": "Nên tránh truyền Fentanyl bất cứ khi nào có thể, vì nhiều lý do. Trong vài ngày, bệnh nhân sẽ nhanh chóng trở nên dung nạp với opioid, sau đó có thể gây ra hội chứng cai khi ngừng fentanyl. (22420584) Fentanyl tích tụ trong mô mỡ, khiến thuốc tồn tại sau khi ngừng truyền, dẫn đến thức dậy muộn. (26346209)",
-     "compare": "Fentanyl infusions should be avoided whenever possible , for many reasons. Over several days patients will rapidly become tolerant to opioid, which may subsequently cause withdrawal when fentanyl is discontinued. ( 22420584 ) Fentanyl accumulates in adipose tissue, causing the drug to linger after the infusion is stopped, leading to delayed awakening. 🌊 ( 26346209 )"
+     "compare": "Fentanyl infusions should be avoided whenever possible , for many reasons. Over several days patients will rapidly become tolerant to opioid, which may subsequently cause withdrawal when fentanyl is discontinued. ( 22420584 ) Fentanyl accumulates in adipose tissue, causing the drug to linger after the infusion is stopped, leading to delayed awakening. 🌊 ( 26346209 )",
+     "pmids": [
+      "22420584",
+      "26346209"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/pulmcrit-fentanyl-infusions-sedation-opioid-pendulum-swings-astray/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "text": "Truyền fentanyl 25 mcg/giờ tương đương với 120 mg oxycodone mỗi ngày. Trừ khi bệnh nhân có một số nguồn đau bất thường, 25-50 mcg/giờ fentanyl là đủ. Truyền fentanyl liều cao thực sự có thể làm trầm trọng thêm cơn đau, một hiện tượng được gọi là tăng đau do opioid gây ra. (26095487)",
-     "compare": "A 25 mcg/hr fentanyl infusion is equivalent to 120 mg oxycodone per day. Unless the patient has some extraordinary source of pain, 25-50 mcg/hr of fentanyl should be sufficient. High-dose fentanyl infusions can actually exacerbate pain, a phenomenon known as opioid-induced hyperalgesia. ( 26095487 )"
+     "compare": "A 25 mcg/hr fentanyl infusion is equivalent to 120 mg oxycodone per day. Unless the patient has some extraordinary source of pain, 25-50 mcg/hr of fentanyl should be sufficient. High-dose fentanyl infusions can actually exacerbate pain, a phenomenon known as opioid-induced hyperalgesia. ( 26095487 )",
+     "pmids": [
+      "26095487"
+     ]
     },
     {
      "kind": "li",
@@ -1198,7 +1488,16 @@
      "text": "Đối với bệnh nhân không thể giao tiếp, thang đo đau hành vi có thể giúp xác định xem bệnh nhân có bị đau hay không."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/08/coreagents.jpg?resize=400%2C507&ssl=1",
+     "number": 5,
+     "width": 400,
+     "height": 507
+    }
+   ]
   },
   {
    "title": "An thần cho người bệnh đặt nội khí quản",
@@ -1211,7 +1510,13 @@
     },
     {
      "kind": "s",
-     "text": "Propofol"
+     "text": "Propofol",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sedate/#propofol"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1234,7 +1539,10 @@
     {
      "kind": "li",
      "text": "Ưu điểm chính của dexmedetomidine là nó không ức chế hô hấp, làm cho nó an toàn khi sử dụng ở bệnh nhân không đặt nội khí quản. Do đó, dexmedetomidine có thể được tiếp tục trong suốt quá trình cai sữa (không giống như propofol, phải được tắt trước khi rút ống nội khí quản). Đây là một lựa chọn tuyệt vời cho những bệnh nhân lo lắng và thở nhanh bất cứ khi nào thuốc an thần được nâng lên, khiến họ khó rút ống thở. (26975647)",
-     "compare": "The major advantage of dexmedetomidine is that it doesn’t suppress respiration, making it safe to use in a non-intubated patient. Therefore, dexmedetomidine may be continued throughout the weaning process (unlike propofol, which must be shut off prior to extubation). This is an excellent option for patients who develop anxiety and tachypnea whenever sedation is lifted, making it difficult to extubate them. ( 26975647 )"
+     "compare": "The major advantage of dexmedetomidine is that it doesn’t suppress respiration, making it safe to use in a non-intubated patient. Therefore, dexmedetomidine may be continued throughout the weaning process (unlike propofol, which must be shut off prior to extubation). This is an excellent option for patients who develop anxiety and tachypnea whenever sedation is lifted, making it difficult to extubate them. ( 26975647 )",
+     "pmids": [
+      "26975647"
+     ]
     },
     {
      "kind": "li",
@@ -1249,7 +1557,17 @@
     {
      "kind": "li",
      "text": "Dexmedetomidine có thể gây dung nạp trong ~ 4-5 ngày, với việc hội chứng cai tiếp theo khi ngưng thuốc. (22477787) Tránh tiếp tục truyền dexmedetomidine trong thời gian dài hơn, đặc biệt là ở liều cao. Nếu dung nạp xảy ra, dexmedetomidine có thể được chuyển sang clonidine uống hoặc guanfacine. (25809176)",
-     "compare": "Dexmedetomidine can cause tolerance over ~4-5 days, with subsequent withdrawal when it is discontinued. ( 22477787 ) Avoid continuing dexmedetomidine infusions for longer periods of time, especially at high doses. If tolerance occurs, dexmedetomidine may be transitioned to oral clonidine or guanfacine. 📖 ( 25809176 )"
+     "compare": "Dexmedetomidine can cause tolerance over ~4-5 days, with subsequent withdrawal when it is discontinued. ( 22477787 ) Avoid continuing dexmedetomidine infusions for longer periods of time, especially at high doses. If tolerance occurs, dexmedetomidine may be transitioned to oral clonidine or guanfacine. 📖 ( 25809176 )",
+     "pmids": [
+      "22477787",
+      "25809176"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sedate/#oral_alpha-2_agonists"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1263,6 +1581,10 @@
        "delirium",
        "quetiapine"
       ]
+     ],
+     "pmids": [
+      "29110139",
+      "19915454"
      ]
     },
     {
@@ -1272,7 +1594,13 @@
     {
      "kind": "li",
      "text": "Benzodiazepine là thuốc an thần cuối cùng. Bạn nên tránh dùng chúng bất cứ khi nào có thể.",
-     "compare": "Benzodiazepines are the sedative of last resort. They should be avoided whenever possible. 📖"
+     "compare": "Benzodiazepines are the sedative of last resort. They should be avoided whenever possible. 📖",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sedate/#oral_benzodiazepines"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1298,11 +1626,20 @@
        "delirium",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/delirium/#delirium_prevention"
+      ]
      ]
     },
     {
      "kind": "li",
-     "text": "Buộc tai và che mắt vào ban đêm, nếu dung nạp. (26741578)"
+     "text": "Buộc tai và che mắt vào ban đêm, nếu dung nạp. (26741578)",
+     "pmids": [
+      "26741578"
+     ]
     },
     {
      "kind": "li",
@@ -1334,7 +1671,10 @@
     },
     {
      "kind": "li",
-     "text": "Truyền Dexmedetomidine là một lựa chọn tuyệt vời cho chứng mất ngủ và kích động về đêm. (29498534) Hạn chế chính là hậu cần (đây là một can thiệp tốn kém không thể sử dụng trên phường chung)."
+     "text": "Truyền Dexmedetomidine là một lựa chọn tuyệt vời cho chứng mất ngủ và kích động về đêm. (29498534) Hạn chế chính là hậu cần (đây là một can thiệp tốn kém không thể sử dụng trên phường chung).",
+     "pmids": [
+      "29498534"
+     ]
     },
     {
      "kind": "li",
@@ -1361,7 +1701,11 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh nhân nặng thường có xu hướng giữ lại dịch và trở nên quá tải thể tích. Nếu không chú ý đến trạng thái thể tích, điều này có thể dẫn đến quá tải thể tích sâu. Nhiều nghiên cứu cho thấy cân bằng dịch dương tính có liên quan đến tử vong. (26073560, 28130687)"
+     "text": "Bệnh nhân nặng thường có xu hướng giữ lại dịch và trở nên quá tải thể tích. Nếu không chú ý đến trạng thái thể tích, điều này có thể dẫn đến quá tải thể tích sâu. Nhiều nghiên cứu cho thấy cân bằng dịch dương tính có liên quan đến tử vong. (26073560, 28130687)",
+     "pmids": [
+      "26073560",
+      "28130687"
+     ]
     },
     {
      "kind": "li",
@@ -1375,7 +1719,10 @@
     {
      "kind": "li",
      "text": "Tránh dùng dịch bảo dưỡng. Hầu hết bệnh nhân sẽ nhận được nhiều dịch thông qua thuốc, truyền dịch và dinh dưỡng đường ruột. (26768425) Nên hạn chế truyền dịch duy trì trừ khi có chỉ định cụ thể (ví dụ, tiêu cơ vân hoặc nhiễm toan ceton do tiểu đường).",
-     "compare": "Avoid maintenance fluids. Most patients will receive plenty of fluid via medications, infusions, and enteral nutrition. ( 26768425 ) Maintenance fluid should be restricted unless there is a specific indication (e.g., rhabdomyolysis or diabetic ketoacidosis)."
+     "compare": "Avoid maintenance fluids. Most patients will receive plenty of fluid via medications, infusions, and enteral nutrition. ( 26768425 ) Maintenance fluid should be restricted unless there is a specific indication (e.g., rhabdomyolysis or diabetic ketoacidosis).",
+     "pmids": [
+      "26768425"
+     ]
     },
     {
      "kind": "li",
@@ -1406,11 +1753,25 @@
     },
     {
      "kind": "li",
-     "text": "Tăng lactate có thể xảy ra vì nhiều lý do, hầu hết trong số đó ít liên quan đến tình trạng thể tích (ví dụ, albuterol hoặc epinephrine, nhiễm trùng không xác định, sốc tim). Mức lactate tăng đòi hỏi phải đánh giá lại toàn cầu bệnh nhân, không phải quản lý dịch đầu gối. Dù sao thì cũng không chắc chắn rằng chu trình lactate có lợi, bởi vì nó thường không phản ánh sự tưới máu mô."
+     "text": "Tăng lactate có thể xảy ra vì nhiều lý do, hầu hết trong số đó ít liên quan đến tình trạng thể tích (ví dụ, albuterol hoặc epinephrine, nhiễm trùng không xác định, sốc tim). Mức lactate tăng đòi hỏi phải đánh giá lại toàn cầu bệnh nhân, không phải quản lý dịch đầu gối. Dù sao thì cũng không chắc chắn rằng chu trình lactate có lợi, bởi vì nó thường không phản ánh sự tưới máu mô.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/sepsis-myths/"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/understanding-lactate-in-sepsis-using-it-to-our-advantage/"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Không kiểm tra áp lực tĩnh mạch trung tâm hoặc sử dụng điều này để hướng dẫn hồi sức thể tích (ngoại trừ bệnh nhân bị rối loạn chức năng thất phải). Áp lực tĩnh mạch trung tâm thường không tương quan với tình trạng thể tích hoặc đáp ứng với dịch. (23774337, 18628220)"
+     "text": "Không kiểm tra áp lực tĩnh mạch trung tâm hoặc sử dụng điều này để hướng dẫn hồi sức thể tích (ngoại trừ bệnh nhân bị rối loạn chức năng thất phải). Áp lực tĩnh mạch trung tâm thường không tương quan với tình trạng thể tích hoặc đáp ứng với dịch. (23774337, 18628220)",
+     "pmids": [
+      "23774337",
+      "18628220"
+     ]
     },
     {
      "kind": "s",
@@ -1434,21 +1795,51 @@
        "metformin",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/metformin/#volume_resuscitation"
+      ]
      ]
     },
     {
      "kind": "li",
      "text": "Đừng ngại sử dụng LR trong tăng kali máu, đây không phải là chống chỉ định với việc sử dụng LR. (15845718, 18569935, 22237237, 29121282)",
-     "compare": "Don’t be afraid to use LR in hyperkalemia, this is not a contraindication to the use of LR. 🌊 ( 15845718 , 18569935 , 22237237 , 29121282 )"
+     "compare": "Don’t be afraid to use LR in hyperkalemia, this is not a contraindication to the use of LR. 🌊 ( 15845718 , 18569935 , 22237237 , 29121282 )",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/myth-busting-lactated-ringers-is-safe-in-hyperkalemia-and-is-superior-to-ns/"
+      ]
+     ],
+     "pmids": [
+      "15845718",
+      "18569935",
+      "22237237",
+      "29121282"
+     ]
     },
     {
      "kind": "li",
-     "text": "Nước muối sinh lý bình thường gây ra nhiễm toan loãng và cũng có thể làm giảm tưới máu thận. (23073953, 22580944) RCT đã chứng minh rằng NS có thể làm tăng nguy cơ suy thận. (29485926, 29485925)"
+     "text": "Nước muối sinh lý bình thường gây ra nhiễm toan loãng và cũng có thể làm giảm tưới máu thận. (23073953, 22580944) RCT đã chứng minh rằng NS có thể làm tăng nguy cơ suy thận. (29485926, 29485925)",
+     "pmids": [
+      "23073953",
+      "22580944",
+      "29485926",
+      "29485925"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Việc sử dụng nước muối sinh lý bình thường thường nên được hạn chế ở những bệnh nhân bị kiềm chuyển hóa hoặc tăng áp lực nội sọ."
+     "text": "Việc sử dụng nước muối sinh lý bình thường thường nên được hạn chế ở những bệnh nhân bị kiềm chuyển hóa hoặc tăng áp lực nội sọ.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/smart/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1471,12 +1862,24 @@
     {
      "kind": "li",
      "text": "Bổ sung thuốc lợi tiểu thiazide (ví dụ indapamide 5 mg PO mỗi ngày) sẽ tăng cường bài tiết natri qua thận, tạo điều kiện lợi tiểu hiệu quả mà không phát triển tăng natri máu. (26948252)",
-     "compare": "Addition of a thiazide diuretic (e.g. indapamide 5 mg PO daily) will enhance renal excretion of sodium, facilitating effective diuresis without the development of hypernatremia. ( 26948252 ) 📖"
+     "compare": "Addition of a thiazide diuretic (e.g. indapamide 5 mg PO daily) will enhance renal excretion of sodium, facilitating effective diuresis without the development of hypernatremia. ( 26948252 ) 📖",
+     "pmids": [
+      "26948252"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/occult-diuretic-resistance/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "text": "Nếu nhiễm kiềm co thắt đang phát triển và bệnh nhân vẫn tăng thể tích, có thể cần acetazolamide đường tĩnh mạch để ngăn ngừa nhiễm kiềm nặng hơn. Đối với những bệnh nhân đang trải qua lợi tiểu hoạt động, liều hợp lý là 500-1000 mg IV q12 giờ. (26836730)",
-     "compare": "If contraction alkalosis is developing and the patient remains hypervolemic, IV acetazolamide may be needed to prevent worsening alkalosis. For patients who are undergoing active diuresis, a reasonable dose is 500-1000 mg IV q12 hr. ( 26836730 )"
+     "compare": "If contraction alkalosis is developing and the patient remains hypervolemic, IV acetazolamide may be needed to prevent worsening alkalosis. For patients who are undergoing active diuresis, a reasonable dose is 500-1000 mg IV q12 hr. ( 26836730 )",
+     "pmids": [
+      "26836730"
+     ]
     },
     {
      "kind": "li",
@@ -1519,7 +1922,13 @@
     },
     {
      "kind": "li",
-     "text": "Thiếu hụt nước tự do thường bị đánh giá thấp. Tính toán chúng rất hữu ích."
+     "text": "Thiếu hụt nước tự do thường bị đánh giá thấp. Tính toán chúng rất hữu ích.",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/free-water-deficit-hypernatremia"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1581,6 +1990,21 @@
        "hyperkalemia",
        ""
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/hyperkstrat3.jpg?resize=575%2C244&ssl=1",
+       "number": 7,
+       "width": 575,
+       "height": 244
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hyperkalemia/#top"
+      ]
      ]
     },
     {
@@ -1632,7 +2056,13 @@
      "kind": "li",
      "depth": 1,
      "text": "Nước muối sinh lý bình thường chống chỉ định trong tăng kali máu, vì nó sẽ làm trầm trọng thêm. (15845718, 18569935, 22237237, 29121282)",
-     "compare": "Normal saline is contraindicated in hyperkalemia, because it will worsen it. ( 15845718 , 18569935 , 22237237 , 29121282 )"
+     "compare": "Normal saline is contraindicated in hyperkalemia, because it will worsen it. ( 15845718 , 18569935 , 22237237 , 29121282 )",
+     "pmids": [
+      "15845718",
+      "18569935",
+      "22237237",
+      "29121282"
+     ]
     },
     {
      "kind": "li",
@@ -1722,7 +2152,10 @@
     },
     {
      "kind": "li",
-     "text": "Điều trị hạ canxi máu nhẹ nói chung là không hiệu quả và thực sự có thể gây hại. (26836894)"
+     "text": "Điều trị hạ canxi máu nhẹ nói chung là không hiệu quả và thực sự có thể gây hại. (26836894)",
+     "pmids": [
+      "26836894"
+     ]
     },
     {
      "kind": "li",
@@ -1747,11 +2180,23 @@
     {
      "kind": "s",
      "text": "không kiểm tra troponin thường quy ở tất cả bệnh nhân ICU",
-     "compare": "do not check troponin routinely in all ICU patients"
+     "compare": "do not check troponin routinely in all ICU patients",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/MIalgo.jpg?resize=450%2C284&ssl=1",
+       "number": 8,
+       "width": 450,
+       "height": 284
+      }
+     ]
     },
     {
      "kind": "li",
-     "text": "Khoảng ~40% bệnh nhân ICU sẽ có tăng troponin, nhưng phần lớn những bệnh nhân này không bị MI vỡ mảng (loại I). (28979516)"
+     "text": "Khoảng ~40% bệnh nhân ICU sẽ có tăng troponin, nhưng phần lớn những bệnh nhân này không bị MI vỡ mảng (loại I). (28979516)",
+     "pmids": [
+      "28979516"
+     ]
     },
     {
      "kind": "li",
@@ -1759,7 +2204,16 @@
     },
     {
      "kind": "li",
-     "text": "Troponin chỉ nên được kiểm tra nếu có nghi ngờ lâm sàng chính xác về nhồi máu cơ tim dựa trên EKG và biểu hiện lâm sàng."
+     "text": "Troponin chỉ nên được kiểm tra nếu có nghi ngờ lâm sàng chính xác về nhồi máu cơ tim dựa trên EKG và biểu hiện lâm sàng.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/type1type2.jpg?resize=500%2C163&ssl=1",
+       "number": 9,
+       "width": 500,
+       "height": 163
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1777,7 +2231,10 @@
     },
     {
      "kind": "li",
-     "text": "Một khái niệm quan trọng ở đây là định nghĩa phổ quát về nhồi máu cơ tim, đòi hỏi cả hai tính năng sau: (30571511)"
+     "text": "Một khái niệm quan trọng ở đây là định nghĩa phổ quát về nhồi máu cơ tim, đòi hỏi cả hai tính năng sau: (30571511)",
+     "pmids": [
+      "30571511"
+     ]
     },
     {
      "kind": "li",
@@ -1863,7 +2320,22 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Việc điều trị NMCT type II tập trung vào điều trị các bệnh lý nền (ví dụ thiếu máu, nhiễm trùng huyết, thiếu oxy máu). Aspirin là hợp lý, nhưng nếu không những bệnh nhân này không cần điều trị đặc hiệu hướng tới ổn định mảng bám."
+     "text": "Việc điều trị NMCT type II tập trung vào điều trị các bệnh lý nền (ví dụ thiếu máu, nhiễm trùng huyết, thiếu oxy máu). Aspirin là hợp lý, nhưng nếu không những bệnh nhân này không cần điều trị đặc hiệu hướng tới ổn định mảng bám.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/mi12.jpg?resize=450%2C455&ssl=1",
+       "number": 10,
+       "width": 450,
+       "height": 455
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/mi/attachment/mi12/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1872,7 +2344,13 @@
     {
      "kind": "li",
      "text": "Tăng Troponin là một tình trạng đáng sợ và chúng ta có thể cảm thấy bị thôi thúc phải làm một điều gì đó. Tuy nhiên, bắt đầu truyền heparin hiếm khi là khôn ngoan ở đây. Heparin chỉ được chỉ định nếu đáp ứng cả hai điều kiện sau:",
-     "compare": "Troponin elevations are scary and we may feel compelled to do something. However, initiating a heparin infusion is rarely wise here. Heparin is indicated only if both of the following two conditions are met: 🌊"
+     "compare": "Troponin elevations are scary and we may feel compelled to do something. However, initiating a heparin infusion is rarely wise here. Heparin is indicated only if both of the following two conditions are met: 🌊",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/mythbusting-heparin-isnt-beneficial-for-noninvasive-management-of-nstemi/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1885,7 +2363,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thực hành truyền thống sử dụng truyền heparin 48 giờ để \"xử trí y tế\" NMCT mà không cần PCI không dựa trên bằng chứng. (8006281, 1976875, 8596317) Vai trò rõ ràng duy nhất của truyền heparin là ổn định mảng bám như một cầu nối để thông tim."
+     "text": "Thực hành truyền thống sử dụng truyền heparin 48 giờ để \"xử trí y tế\" NMCT mà không cần PCI không dựa trên bằng chứng. (8006281, 1976875, 8596317) Vai trò rõ ràng duy nhất của truyền heparin là ổn định mảng bám như một cầu nối để thông tim.",
+     "pmids": [
+      "8006281",
+      "1976875",
+      "8596317"
+     ]
     },
     {
      "kind": "li",
@@ -1894,6 +2377,12 @@
       [
        "mi",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/mi/#top"
       ]
      ]
     }
@@ -1913,6 +2402,15 @@
        "support",
        ""
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2018/11/nnrs.jpg?resize=500%2C359&ssl=1",
+       "number": 11,
+       "width": 500,
+       "height": 359
+      }
      ]
     },
     {
@@ -2021,7 +2519,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chỉ định phổ biến nhất là viêm phổi. (25981908)"
+     "text": "Chỉ định phổ biến nhất là viêm phổi. (25981908)",
+     "pmids": [
+      "25981908"
+     ]
     },
     {
      "kind": "li",
@@ -2059,7 +2560,11 @@
     },
     {
      "kind": "li",
-     "text": "Việc rút nội khí quản trực tiếp vào HFNC đã được chứng minh là làm giảm nguy cơ tái đặt nội khí quản, ngay cả ở những bệnh nhân có nguy cơ tái đặt nội khí quản thấp. (25003980, 26975498)"
+     "text": "Việc rút nội khí quản trực tiếp vào HFNC đã được chứng minh là làm giảm nguy cơ tái đặt nội khí quản, ngay cả ở những bệnh nhân có nguy cơ tái đặt nội khí quản thấp. (25003980, 26975498)",
+     "pmids": [
+      "25003980",
+      "26975498"
+     ]
     },
     {
      "kind": "li",
@@ -2083,11 +2588,26 @@
    "rows": [
     {
      "kind": "s",
-     "text": "Oxy hóa máu"
+     "text": "Oxy hóa máu",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2018/11/monitvent.jpg?resize=500%2C244&ssl=1",
+       "number": 12,
+       "width": 500,
+       "height": 244
+      }
+     ]
     },
     {
      "kind": "li",
-     "text": "Cách tốt nhất để theo dõi mức ô-xy hóa là đo ô-xy máu theo mạch đập. Đo độ bão hòa oxy trong máu được ưu tiên hơn theo dõi ABG vì đo độ bão hòa oxy trong máu trực tiếp đo độ bão hòa oxy (trong khi máy đo ABG cầm tay tính toán độ bão hòa oxy)."
+     "text": "Cách tốt nhất để theo dõi mức ô-xy hóa là đo ô-xy máu theo mạch đập. Đo độ bão hòa oxy trong máu được ưu tiên hơn theo dõi ABG vì đo độ bão hòa oxy trong máu trực tiếp đo độ bão hòa oxy (trong khi máy đo ABG cầm tay tính toán độ bão hòa oxy).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/pulse-oximetry/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2096,7 +2616,10 @@
     },
     {
      "kind": "li",
-     "text": "Chụp cho độ bão hòa oxy mục tiêu ~ 90-96% thường là tối ưu, vì một vài lý do: (30355567)"
+     "text": "Chụp cho độ bão hòa oxy mục tiêu ~ 90-96% thường là tối ưu, vì một vài lý do: (30355567)",
+     "pmids": [
+      "30355567"
+     ]
     },
     {
      "kind": "li",
@@ -2111,7 +2634,10 @@
     },
     {
      "kind": "li",
-     "text": "Đối với bệnh nhân suy hô hấp mạn tính (ví dụ COPD), nhắm mục tiêu độ bão hòa 88-92%. (30355567) PO2 thấp hơn trong phổi có thể cải thiện sự phù hợp thông khí/tưới máu, do đó cải thiện việc loại bỏ CO2."
+     "text": "Đối với bệnh nhân suy hô hấp mạn tính (ví dụ COPD), nhắm mục tiêu độ bão hòa 88-92%. (30355567) PO2 thấp hơn trong phổi có thể cải thiện sự phù hợp thông khí/tưới máu, do đó cải thiện việc loại bỏ CO2.",
+     "pmids": [
+      "30355567"
+     ]
     },
     {
      "kind": "s",
@@ -2156,7 +2682,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phạm vi mục tiêu của pCO2 sẽ phụ thuộc vào bicarbonate (sử dụng phương trình Henderson-Hasselbalch)."
+     "text": "Phạm vi mục tiêu của pCO2 sẽ phụ thuộc vào bicarbonate (sử dụng phương trình Henderson-Hasselbalch).",
+     "resources": [
+      [
+       "ebmcalc.com",
+       "https://ebmcalc.com/HendersonHasselbach.htm"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2173,11 +2705,20 @@
     },
     {
      "kind": "li",
-     "text": "Nhìn chung, những điều này được kiểm tra quá thường xuyên, với phần lớn các kết quả có ảnh hưởng tối thiểu/không ảnh hưởng đến xử trí lâm sàng."
+     "text": "Nhìn chung, những điều này được kiểm tra quá thường xuyên, với phần lớn các kết quả có ảnh hưởng tối thiểu/không ảnh hưởng đến xử trí lâm sàng.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/approaching-undifferentiated-cardiopulmonary-failure-which-tests-are-most-useful/"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Giá trị ABG/VBG thường không cung cấp thông tin chẩn đoán về lý do tại sao bệnh nhân bị suy hô hấp (ngoại trừ tăng thông khí do lo lắng). (21663600) Kiểm tra khí máu cho bệnh nhân suy hô hấp không rõ nguyên nhân có khả năng đưa ra chẩn đoán (trong khi các xét nghiệm như X quang ngực và siêu âm phổi có nhiều khả năng giúp ích hơn)."
+     "text": "Giá trị ABG/VBG thường không cung cấp thông tin chẩn đoán về lý do tại sao bệnh nhân bị suy hô hấp (ngoại trừ tăng thông khí do lo lắng). (21663600) Kiểm tra khí máu cho bệnh nhân suy hô hấp không rõ nguyên nhân có khả năng đưa ra chẩn đoán (trong khi các xét nghiệm như X quang ngực và siêu âm phổi có nhiều khả năng giúp ích hơn).",
+     "pmids": [
+      "21663600"
+     ]
     },
     {
      "kind": "li",
@@ -2197,7 +2738,13 @@
     },
     {
      "kind": "li",
-     "text": "Giá trị VBG cực kỳ gần với giá trị ABG miễn là độ bão hòa oxy từ khí máu tĩnh mạch không quá thấp (độ bão hòa oxy VBG > 75%)."
+     "text": "Giá trị VBG cực kỳ gần với giá trị ABG miễn là độ bão hòa oxy từ khí máu tĩnh mạch không quá thấp (độ bão hòa oxy VBG > 75%).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/vbg-abg/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2231,6 +2778,15 @@
        "co2",
        ""
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/etco2gap.jpg?resize=450%2C523&ssl=1",
+       "number": 13,
+       "width": 450,
+       "height": 523
+      }
      ]
     },
     {
@@ -2619,12 +3175,1380 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tháo đường truyền trung tâm hoặc ống thông HD nếu có thể. Nếu buộc phải lưu ống thông, hãy bảo đảm một khoa khác biết bệnh nhân còn ống thông và nhận trách nhiệm rút ống kịp thời. (40423960)"
+     "text": "Tháo đường truyền trung tâm hoặc ống thông HD nếu có thể. Nếu buộc phải lưu ống thông, hãy bảo đảm một khoa khác biết bệnh nhân còn ống thông và nhận trách nhiệm rút ống kịp thời. (40423960)",
+     "pmids": [
+      "40423960"
+     ]
     },
     {
      "kind": "p",
      "text": "Tiếng nhớ: V ery L azy R abbits R arely M ake L emonade."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "01976875 Risk of myocardial infarction and death during treatment with low dose aspirin and intravenous heparin in men with unstable coronary artery disease. The RISC Group. Lancet. 1990 Oct 6;336(8719):827-30 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/1976875/"
+    ]
+   ]
+  },
+  {
+   "text": "08006281 Holdright D, Patel D, Cunningham D, Thomas R, Hubbard W, Hendry G, Sutton G, Fox K. Comparison of the effect of heparin and aspirin versus aspirin alone on transient myocardial ischemia and in-hospital prognosis in patients with unstable angina. J Am Coll Cardiol. 1994 Jul;24(1):39-45. doi: 10.1016/0735-1097(94)90539-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8006281/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/0735-1097(94)90539-8"
+    ]
+   ]
+  },
+  {
+   "text": "08284001 Cook DJ, Fuller HD, Guyatt GH, Marshall JC, Leasa D, Hall R, Winton TL, Rutledge F, Todd TJ, Roy P, et al. Risk factors for gastrointestinal bleeding in critically ill patients. Canadian Critical Care Trials Group. N Engl J Med. 1994 Feb 10;330(6):377-81. doi: 10.1056/NEJM199402103300601 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8284001/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJM199402103300601"
+    ]
+   ]
+  },
+  {
+   "text": "08596317 Low-molecular-weight heparin during instability in coronary artery disease, Fragmin during Instability in Coronary Artery Disease (FRISC) study group. Lancet. 1996 Mar 2;347(9001):561-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8596317/"
+    ]
+   ]
+  },
+  {
+   "text": "09377880 Sieger B, Berman SJ, Geckler RW, Farkas SA. Empiric treatment of hospital-acquired lower respiratory tract infections with meropenem or ceftazidime with tobramycin: a randomized study. Meropenem Lower Respiratory Infection Group. Crit Care Med. 1997 Oct;25(10):1663-70. doi: 10.1097/00003246-199710000-00015 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9377880/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/00003246-199710000-00015"
+    ]
+   ]
+  },
+  {
+   "text": "09507131 Jevtovic-Todorovic V, Wozniak DF, Powell S, Nardi A, Olney JW. Clonidine potentiates the neuropathic pain-relieving action of MK-801 while preventing its neurotoxic and hyperactivity side effects. Brain Res. 1998 Jan 19;781(1-2):202-11. doi: 10.1016/s0006-8993(97)01247-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9507131/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0006-8993(97)01247-x"
+    ]
+   ]
+  },
+  {
+   "text": "10499950 Green SM, Clark R, Hostetler MA, Cohen M, Carlson D, Rothrock SG. Inadvertent ketamine overdose in children: clinical manifestations and outcome. Ann Emerg Med. 1999 Oct;34(4 Pt 1):492-7. doi: 10.1016/s0196-0644(99)80051-1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10499950/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0196-0644(99)80051-1"
+    ]
+   ]
+  },
+  {
+   "text": "10773503 Handa F, Tanaka M, Nishikawa T, Toyooka H. Effects of oral clonidine premedication on side effects of intravenous ketamine anesthesia: a randomized, double-blind, placebo-controlled study. J Clin Anesth. 2000 Feb;12(1):19-24. doi: 10.1016/s0952-8180(99)00131-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10773503/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0952-8180(99)00131-2"
+    ]
+   ]
+  },
+  {
+   "text": "11573854 Yuan RY, Kao CR, Sheu JJ, Chen CH, Ho CS. Delirium following a switch from cimetidine to famotidine. Ann Pharmacother. 2001 Sep;35(9):1045-8. doi: 10.1345/aph.10182 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11573854/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1345/aph.10182"
+    ]
+   ]
+  },
+  {
+   "text": "11793615 Cohen JS. Peripheral neuropathy associated with fluoroquinolones. Ann Pharmacother. 2001 Dec;35(12):1540-7. doi: 10.1345/aph.1Z429 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11793615/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1345/aph.1Z429"
+    ]
+   ]
+  },
+  {
+   "text": "11979336 Nash K, Hafeez A, Hou S. Hospital-acquired renal insufficiency. Am J Kidney Dis. 2002 May;39(5):930-6. doi: 10.1053/ajkd.2002.32766 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11979336/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/ajkd.2002.32766"
+    ]
+   ]
+  },
+  {
+   "text": "12576944 Nguyen BV, Bota DP, Mélot C, Vincent JL. Time course of hemoglobin concentrations in nonbleeding intensive care unit patients. Crit Care Med. 2003 Feb;31(2):406-10. doi: 10.1097/01.CCM.0000048623.00778.3F [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12576944/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.CCM.0000048623.00778.3F"
+    ]
+   ]
+  },
+  {
+   "text": "12933413 Guillou N, Tanguy M, Seguin P, Branger B, Campion JP, Mallédant Y. The effects of small-dose ketamine on morphine consumption in surgical intensive care unit patients after major abdominal surgery. Anesth Analg. 2003 Sep;97(3):843-847. doi: 10.1213/01.ANE.0000075837.67275.36 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12933413/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1213/01.ANE.0000075837.67275.36"
+    ]
+   ]
+  },
+  {
+   "text": "14581110 Angst MS, Koppert W, Pahl I, Clark DJ, Schmelz M. Short-term infusion of the mu-opioid agonist remifentanil in humans causes hyperalgesia during withdrawal. Pain. 2003 Nov;106(1-2):49-57. doi: 10.1016/s0304-3959(03)00276-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14581110/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0304-3959(03)00276-8"
+    ]
+   ]
+  },
+  {
+   "text": "15845718 O’Malley CMN, Frumento RJ, Hardy MA, Benvenisty AI, Brentjens TE, Mercer JS, Bennett-Guerrero E. A randomized, double-blind comparison of lactated Ringer’s solution and 0.9% NaCl during renal transplantation. Anesth Analg. 2005 May;100(5):1518-1524. doi: 10.1213/01.ANE.0000150939.28904.81 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15845718/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1213/01.ANE.0000150939.28904.81"
+    ]
+   ]
+  },
+  {
+   "text": "15983467 Joly V, Richebe P, Guignard B, Fletcher D, Maurette P, Sessler DI, Chauvin M. Remifentanil-induced postoperative hyperalgesia and its prevention with small-dose ketamine. Anesthesiology. 2005 Jul;103(1):147-55. doi: 10.1097/00000542-200507000-00022 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15983467/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/00000542-200507000-00022"
+    ]
+   ]
+  },
+  {
+   "text": "15996033 Wang WH, Huang JQ, Zheng GF, Xia HH, Wong WM, Lam SK, Wong BC. Head-to-head comparison of H2-receptor antagonists and proton pump inhibitors in the treatment of erosive esophagitis: a meta-analysis. World J Gastroenterol. 2005 Jul 14;11(26):4067-77. doi: 10.3748/wjg.v11.i26.4067 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15996033/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3748/wjg.v11.i26.4067"
+    ]
+   ]
+  },
+  {
+   "text": "16206099 Pépin J, Saheb N, Coulombe MA, Alary ME, Corriveau MP, Authier S, Leblanc M, Rivard G, Bettez M, Primeau V, Nguyen M, Jacob CE, Lanthier L. Emergence of fluoroquinolones as the predominant risk factor for Clostridium difficile-associated diarrhea: a cohort study during an epidemic in Quebec. Clin Infect Dis. 2005 Nov 1;41(9):1254-60. doi: 10.1086/496986 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16206099/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1086/496986"
+    ]
+   ]
+  },
+  {
+   "text": "16477553 Charbonneau P, Parienti JJ, Thibon P, Ramakers M, Daubin C, du Cheyron D, Lebouvier G, Le Coutour X, Leclercq R; French Fluoroquinolone Free (3F) Study Group. Fluoroquinolone use and methicillin-resistant Staphylococcus aureus isolation rates in hospitalized patients: a quasi experimental study. Clin Infect Dis. 2006 Mar 15;42(6):778-84. doi: 10.1086/500319 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16477553/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1086/500319"
+    ]
+   ]
+  },
+  {
+   "text": "16854557 Visser E, Schug SA. The role of ketamine in pain management. Biomed Pharmacother. 2006 Aug;60(7):341-8. doi: 10.1016/j.biopha.2006.06.021 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16854557/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.biopha.2006.06.021"
+    ]
+   ]
+  },
+  {
+   "text": "17884829 Falagas ME, Rafailidis PI, Kofteridis D, Virtzili S, Chelvatzoglou FC, Papaioannou V, Maraki S, Samonis G, Michalopoulos A. Risk factors of carbapenem-resistant Klebsiella pneumoniae infections: a matched case control study. J Antimicrob Chemother. 2007 Nov;60(5):1124-30. doi: 10.1093/jac/dkm356 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17884829/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/jac/dkm356"
+    ]
+   ]
+  },
+  {
+   "text": "11794168 van den Berghe G, Wouters P, Weekers F, Verwaest C, Bruyninckx F, Schetz M, Vlasselaers D, Ferdinande P, Lauwers P, Bouillon R. Intensive insulin therapy in critically ill patients. N Engl J Med. 2001 Nov 8;345(19):1359-67. doi: 10.1056/NEJMoa011300 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11794168/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa011300"
+    ]
+   ]
+  },
+  {
+   "text": "18091545 Heyland DK, Dodek P, Muscedere J, Day A, Cook D; Canadian Critical Care Trials Group. Randomized trial of combination versus monotherapy for the empiric treatment of suspected ventilator-associated pneumonia. Crit Care Med. 2008 Mar;36(3):737-44. doi: 10.1097/01.CCM.0B013E31816203D6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18091545/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.CCM.0B013E31816203D6"
+    ]
+   ]
+  },
+  {
+   "text": "18184958 Brunkhorst FM, Engel C, Bloos F, Meier-Hellmann A, Ragaller M, Weiler N, Moerer O, Gruendling M, Oppert M, Grond S, Olthoff D, Jaschinski U, John S, Rossaint R, Welte T, Schaefer M, Kern P, Kuhnt E, Kiehntopf M, Hartog C, Natanson C, Loeffler M, Reinhart K; German Competence Network Sepsis (SepNet). Intensive insulin therapy and pentastarch resuscitation in severe sepsis. N Engl J Med. 2008 Jan 10;358(2):125-39. doi: 10.1056/NEJMoa070716 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18184958/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa070716"
+    ]
+   ]
+  },
+  {
+   "text": "18569935 Khajavi MR, Etezadi F, Moharari RS, Imani F, Meysamie AP, Khashayar P, Najafi A. Effects of normal saline vs. lactated ringer’s during renal transplantation. Ren Fail. 2008;30(5):535-9. doi: 10.1080/08860220802064770 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18569935/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/08860220802064770"
+    ]
+   ]
+  },
+  {
+   "text": "18628220 Marik PE, Baram M, Vahid B. Does central venous pressure predict fluid responsiveness? A systematic review of the literature and the tale of seven mares. Chest. 2008 Jul;134(1):172-8. doi: 10.1378/chest.07-2331 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18628220/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1378/chest.07-2331"
+    ]
+   ]
+  },
+  {
+   "text": "19095506 Sollazzi L, Modesti C, Vitale F, Sacco T, Ciocchetti P, Idra AS, Tacchino RM, Perilli V. Preinductive use of clonidine and ketamine improves recovery and reduces postoperative pain after bariatric surgery. Surg Obes Relat Dis. 2009 Jan-Feb;5(1):67-71. doi: 10.1016/j.soard.2008.09.018 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19095506/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.soard.2008.09.018"
+    ]
+   ]
+  },
+  {
+   "text": "19272635 Rondina MT, Wheeler M, Rodgers GM, Draper L, Pendleton RC. Weight-based dosing of enoxaparin for VTE prophylaxis in morbidly obese, medically-Ill patients. Thromb Res. 2010 Mar;125(3):220-3. doi: 10.1016/j.thromres.2009.02.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19272635/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.thromres.2009.02.003"
+    ]
+   ]
+  },
+  {
+   "text": "19318384 NICE-SUGAR Study Investigators, Finfer S, Chittock DR, Su SY, Blair D, Foster D, Dhingra V, Bellomo R, Cook D, Dodek P, Henderson WR, Hébert PC, Heritier S, Heyland DK, McArthur C, McDonald E, Mitchell I, Myburgh JA, Norton R, Potter J, Robinson BG, Ronco JJ. Intensive versus conventional glucose control in critically ill patients. N Engl J Med. 2009 Mar 26;360(13):1283-97. doi: 10.1056/NEJMoa0810625 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19318384/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa0810625"
+    ]
+   ]
+  },
+  {
+   "text": "19773646 Napolitano LM, Kurek S, Luchette FA, et al.; American College of Critical Care Medicine of the Society of Critical Care Medicine; Eastern Association for the Surgery of Trauma Practice Management Workgroup. Clinical practice guideline: red blood cell transfusion in adult trauma and critical care. Crit Care Med. 2009 Dec;37(12):3124-57. doi: 10.1097/CCM.0b013e3181b39f1b [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19773646/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0b013e3181b39f1b"
+    ]
+   ]
+  },
+  {
+   "text": "19783371 Schwartzman RJ, Alexander GM, Grothusen JR, Paylor T, Reichenberger E, Perreault M. Outpatient intravenous ketamine for the treatment of complex regional pain syndrome: a double-blind placebo controlled study. Pain. 2009 Dec 15;147(1-3):107-15. doi: 10.1016/j.pain.2009.08.015 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19783371/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.pain.2009.08.015"
+    ]
+   ]
+  },
+  {
+   "text": "19861528 Poulard F, Dimet J, Martin-Lefevre L, Bontemps F, Fiancette M, Clementi E, Lebert C, Renard B, Reignier J. Impact of not measuring residual gastric volume in mechanically ventilated patients receiving early enteral feeding: a prospective before-after study. JPEN J Parenter Enteral Nutr. 2010 Mar-Apr;34(2):125-30. doi: 10.1177/0148607109344745 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19861528/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0148607109344745"
+    ]
+   ]
+  },
+  {
+   "text": "19915454 Devlin JW, Roberts RJ, Fong JJ, Skrobik Y, Riker RR, Hill NS, Robbins T, Garpestad E. Efficacy and safety of quetiapine in critically ill patients with delirium: a prospective, multicenter, randomized, double-blind, placebo-controlled pilot study. Crit Care Med. 2010 Feb;38(2):419-27. doi: 10.1097/CCM.0b013e3181b9e302 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19915454/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0b013e3181b9e302"
+    ]
+   ]
+  },
+  {
+   "text": "19966732 Baid H. A critical review of auscultating bowel sounds. Br J Nurs. 2009 Oct 8-21;18(18):1125-9. doi: 10.12968/bjon.2009.18.18.44555 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19966732/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.12968/bjon.2009.18.18.44555"
+    ]
+   ]
+  },
+  {
+   "text": "20189753 Memis D, Inal MT, Kavalci G, Sezer A, Sut N. Intravenous paracetamol reduced the use of opioids, extubation time, and opioid-related adverse effects after major surgery in intensive care unit. J Crit Care. 2010 Sep;25(3):458-62. doi: 10.1016/j.jcrc.2009.12.012 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20189753/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2009.12.012"
+    ]
+   ]
+  },
+  {
+   "text": "20648205 Nama S, Meenan DR, Fritz WT. The use of sub-anesthetic intravenous ketamine and adjuvant dexmedetomidine when treating acute pain from CRPS. Pain Physician. 2010 Jul-Aug;13(4):365-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20648205/"
+    ]
+   ]
+  },
+  {
+   "text": "21144988 Rotschafer JC, Ullman MA, Sullivan CJ. Optimal use of fluoroquinolones in the intensive care unit setting. Crit Care Clin. 2011 Jan;27(1):95-106. doi: 10.1016/j.ccc.2010.11.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21144988/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2010.11.005"
+    ]
+   ]
+  },
+  {
+   "text": "21663600 Burri E, Potocki M, Drexler B, Schuetz P, Mebazaa A, Ahlfeld U, Balmelli C, Heinisch C, Noveanu M, Breidthardt T, Schaub N, Reichlin T, Mueller C. Value of arterial blood gas analysis in patients with acute dyspnea: an observational study. Crit Care. 2011;15(3):R145. doi: 10.1186/cc10268 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21663600/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/cc10268"
+    ]
+   ]
+  },
+  {
+   "text": "21742459 Campagna JD, Bond MC, Schabelman E, Hayes BD. The use of cephalosporins in penicillin-allergic patients: a literature review. J Emerg Med. 2012 May;42(5):612-20. doi: 10.1016/j.jemermed.2011.05.035 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21742459/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2011.05.035"
+    ]
+   ]
+  },
+  {
+   "text": "21996380 Asensio A, Alvarez-Espejo T, Fernandez-Crehuet J, Ramos A, Vaque-Rafart J, Bishopberger C, Hernandez Navarrete M, Calbo-Torrecillas F, Campayo J, Canton R; Estudio de Prevalencia de las Infecciones Nosocomiales en Espana (EPINE) Working Group. Trends in yearly prevalence of third-generation cephalosporin and fluoroquinolone resistant Enterobacteriaceae infections and antimicrobial use in Spanish hospitals, Spain, 1999 to 2010. Euro Surveill. 2011 Oct 6;16(40):19983. doi: 10.2807/ese.16.40.19983-en [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21996380/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2807/ese.16.40.19983-en"
+    ]
+   ]
+  },
+  {
+   "text": "22237237 Modi MP, Vora KS, Parikh GP, Shah VR. A comparative study of impact of infusion of Ringer’s Lactate solution versus normal saline on acid-base balance and serum electrolytes during live related renal transplantation. Saudi J Kidney Dis Transpl. 2012 Jan;23(1):135-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22237237/"
+    ]
+   ]
+  },
+  {
+   "text": "22420584 Wanzuita R, Poli-de-Figueiredo LF, Pfuetzenreiter F, Cavalcanti AB, Westphal GA. Replacement of fentanyl infusion by enteral methadone decreases the weaning time from mechanical ventilation: a randomized controlled trial. Crit Care. 2012 Dec 12;16(2):R49. doi: 10.1186/cc11250 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22420584/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/cc11250"
+    ]
+   ]
+  },
+  {
+   "text": "22477787 Tobias JD. Dexmedetomidine: Are There Going to be Issues with Prolonged Administration? J Pediatr Pharmacol Ther. 2010 Jan;15(1):4-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22477787/"
+    ]
+   ]
+  },
+  {
+   "text": "22580944 Chowdhury AH, Cox EF, Francis ST, Lobo DN. A randomized, controlled, double-blind crossover study on the effects of 2-L infusions of 0.9% saline and plasma-lyte® 148 on renal blood flow velocity and renal cortical tissue perfusion in healthy volunteers. Ann Surg. 2012 Jul;256(1):18-24. doi: 10.1097/SLA.0b013e318256be72 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22580944/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/SLA.0b013e318256be72"
+    ]
+   ]
+  },
+  {
+   "text": "22763634 Tamma PD, Cosgrove SE, Maragakis LL. Combination therapy for treatment of infections with gram-negative bacteria. Clin Microbiol Rev. 2012 Jul;25(3):450-70. doi: 10.1128/CMR.05041-11 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22763634/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1128/CMR.05041-11"
+    ]
+   ]
+  },
+  {
+   "text": "22921930 Vardakas KZ, Konstantelias AA, Loizidis G, Rafailidis PI, Falagas ME. Risk factors for development of Clostridium difficile infection due to BI/NAP1/027 strain: a meta-analysis. Int J Infect Dis. 2012 Nov;16(11):e768-73. doi: 10.1016/j.ijid.2012.07.010 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22921930/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijid.2012.07.010"
+    ]
+   ]
+  },
+  {
+   "text": "22929300 Van der Linden T, Souweine B, Dupic L, Soufir L, Meyer P. Management of thrombocytopenia in the ICU (pregnancy excluded). Ann Intensive Care. 2012 Aug 28;2(1):42. doi: 10.1186/2110-5820-2-42 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22929300/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/2110-5820-2-42"
+    ]
+   ]
+  },
+  {
+   "text": "22949902 Fujii S, Tanimukai H, Kashiwagi Y. Comparison and analysis of delirium induced by histamine h(2) receptor antagonists and proton pump inhibitors in cancer patients. Case Rep Oncol. 2012 May;5(2):409-12. doi: 10.1159/000341873 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22949902/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1159/000341873"
+    ]
+   ]
+  },
+  {
+   "text": "23073953 Yunos NM, Bellomo R, Hegarty C, Story D, Ho L, Bailey M. Association between a chloride-liberal vs chloride-restrictive intravenous fluid administration strategy and kidney injury in critically ill adults. JAMA. 2012 Oct 17;308(15):1566-72. doi: 10.1001/jama.2012.13356 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23073953/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2012.13356"
+    ]
+   ]
+  },
+  {
+   "text": "23269131 Barr J, Fraser GL, Puntillo K, Ely EW, Gélinas C, Dasta JF, Davidson JE, Devlin JW, Kress JP, Joffe AM, Coursin DB, Herr DL, Tung A, Robinson BR, Fontaine DK, Ramsay MA, Riker RR, Sessler CN, Pun B, Skrobik Y, Jaeschke R; American College of Critical Care Medicine. Clinical practice guidelines for the management of pain, agitation, and delirium in adult patients in the intensive care unit. Crit Care Med. 2013 Jan;41(1):263-306. doi: 10.1097/CCM.0b013e3182783b72 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23269131/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0b013e3182783b72"
+    ]
+   ]
+  },
+  {
+   "text": "23281973 Villanueva C, Colomo A, Bosch A, Concepción M, Hernandez-Gea V, Aracil C, Graupera I, Poca M, Alvarez-Urturi C, Gordillo J, Guarner-Argente C, Santaló M, Muñiz E, Guarner C. Transfusion strategies for acute upper gastrointestinal bleeding. N Engl J Med. 2013 Jan 3;368(1):11-21. doi: 10.1056/NEJMoa1211801 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23281973/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1211801"
+    ]
+   ]
+  },
+  {
+   "text": "23318494 Alhazzani W, Alenezi F, Jaeschke RZ, Moayyedi P, Cook DJ. Proton pump inhibitors versus histamine 2 receptor antagonists for stress ulcer prophylaxis in critically ill patients: a systematic review and meta-analysis. Crit Care Med. 2013 Mar;41(3):693-705. doi: 10.1097/CCM.0b013e3182758734 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23318494/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0b013e3182758734"
+    ]
+   ]
+  },
+  {
+   "text": "23321763 Reignier J, Mercier E, Le Gouge A, Boulain T, Desachy A, Bellec F, Clavel M, Frat JP, Plantefeve G, Quenot JP, Lascarrou JB; Clinical Research in Intensive Care and Sepsis (CRICS) Group. Effect of not monitoring residual gastric volume on risk of ventilator-associated pneumonia in adults receiving mechanical ventilation and early enteral feeding: a randomized controlled trial. JAMA. 2013 Jan 16;309(3):249-56. doi: 10.1001/jama.2012.196377 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23321763/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2012.196377"
+    ]
+   ]
+  },
+  {
+   "text": "23410791 Vardakas KZ, Tansarli GS, Bliziotis IA, Falagas ME. β-Lactam plus aminoglycoside or fluoroquinolone combination versus β-lactam monotherapy for Pseudomonas aeruginosa infections: a meta-analysis. Int J Antimicrob Agents. 2013 Apr;41(4):301-10. doi: 10.1016/j.ijantimicag.2012.12.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23410791/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijantimicag.2012.12.006"
+    ]
+   ]
+  },
+  {
+   "text": "23470218 Marik PE, Bellomo R. Stress hyperglycemia: an essential survival response! Crit Care. 2013 Mar 6;17(2):305. doi: 10.1186/cc12514 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23470218/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/cc12514"
+    ]
+   ]
+  },
+  {
+   "text": "23506859 Northup PG, Caldwell SH. Coagulation in liver disease: a guide for the clinician. Clin Gastroenterol Hepatol. 2013 Sep;11(9):1064-74. doi: 10.1016/j.cgh.2013.02.026 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23506859/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cgh.2013.02.026"
+    ]
+   ]
+  },
+  {
+   "text": "23509136 Young JW, Juurlink DN. Tramadol. CMAJ. 2013 May 14;185(8):E352. doi: 10.1503/cmaj.121592 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23509136/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1503/cmaj.121592"
+    ]
+   ]
+  },
+  {
+   "text": "23709472 Qaseem A, Chou R, Humphrey LL, Shekelle P; Clinical Guidelines Committee of the American College of Physicians. Inpatient glycemic control: best practice advice from the Clinical Guidelines Committee of the American College of Physicians. Am J Med Qual. 2014 Mar-Apr;29(2):95-8. doi: 10.1177/1062860613489339 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23709472/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/1062860613489339"
+    ]
+   ]
+  },
+  {
+   "text": "23711600 Nitta R, Goyagi T, Nishikawa T. Combination of oral clonidine and intravenous low-dose ketamine reduces the consumption of postoperative patient-controlled analgesia morphine after spine surgery. Acta Anaesthesiol Taiwan. 2013 Mar;51(1):14-7. doi: 10.1016/j.aat.2013.03.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23711600/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.aat.2013.03.003"
+    ]
+   ]
+  },
+  {
+   "text": "23774337 Marik PE, Cavallazzi R. Does the central venous pressure predict fluid responsiveness? An updated meta-analysis and a plea for some common sense. Crit Care Med. 2013 Jul;41(7):1774-81. doi: 10.1097/CCM.0b013e31828a25fd [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23774337/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0b013e31828a25fd"
+    ]
+   ]
+  },
+  {
+   "text": "23782973 Alhazzani W, Lim W, Jaeschke RZ, Murad MH, Cade J, Cook DJ. Heparin thromboprophylaxis in medical-surgical critically ill patients: a systematic review and meta-analysis of randomized trials. Crit Care Med. 2013 Sep;41(9):2088-98. doi: 10.1097/CCM.0b013e31828cf104 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23782973/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0b013e31828cf104"
+    ]
+   ]
+  },
+  {
+   "text": "24136071 Wang TF, Milligan PE, Wong CA, Deal EN, Thoelke MS, Gage BF. Efficacy and safety of high-dose thromboprophylaxis in morbidly obese inpatients. Thromb Haemost. 2014 Jan;111(1):88-93. doi: 10.1160/TH13-01-0042 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24136071/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1160/TH13-01-0042"
+    ]
+   ]
+  },
+  {
+   "text": "24139926 Hu Y, Li L, Li W, Xu H, He P, Yan X, Dai H. Combination antibiotic therapy versus monotherapy for Pseudomonas aeruginosa bacteraemia: a meta-analysis of retrospective and prospective studies. Int J Antimicrob Agents. 2013 Dec;42(6):492-6. doi: 10.1016/j.ijantimicag.2013.09.002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24139926/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijantimicag.2013.09.002"
+    ]
+   ]
+  },
+  {
+   "text": "24395715 Paul M, Lador A, Grozinsky-Glasberg S, Leibovici L. Beta lactam antibiotic monotherapy versus beta lactam-aminoglycoside antibiotic combination therapy for sepsis. Cochrane Database Syst Rev. 2014 Jan 7;2014(1):CD003344. doi: 10.1002/14651858.CD003344.pub3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24395715/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/14651858.CD003344.pub3"
+    ]
+   ]
+  },
+  {
+   "text": "24554232 Hatta K, Kishi Y, Wada K, Takeuchi T, Odawara T, Usui C, Nakamura H; DELIRIA-J Group. Preventive effects of ramelteon on delirium: a randomized placebo-controlled trial. JAMA Psychiatry. 2014 Apr;71(4):397-403. doi: 10.1001/jamapsychiatry.2013.3320 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24554232/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jamapsychiatry.2013.3320"
+    ]
+   ]
+  },
+  {
+   "text": "25003980 Maggiore SM, Idone FA, Vaschetto R, Festa R, Cataldo A, Antonicelli F, Montini L, De Gaetano A, Navalesi P, Antonelli M. Nasal high-flow versus Venturi mask oxygen therapy after extubation. Effects on oxygenation, comfort, and clinical outcome. Am J Respir Crit Care Med. 2014 Aug 1;190(3):282-8. doi: 10.1164/rccm.201402-0364OC [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25003980/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1164/rccm.201402-0364OC"
+    ]
+   ]
+  },
+  {
+   "text": "25029573 Plummer MP, Blaser AR, Deane AM. Stress ulceration: prevalence, pathology and association with adverse outcomes. Crit Care. 2014 Mar 18;18(2):213. doi: 10.1186/cc13780 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25029573/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/cc13780"
+    ]
+   ]
+  },
+  {
+   "text": "25423877 Douros A, Grabowski K, Stahlmann R. Safety issues and drug-drug interactions with commonly used quinolones. Expert Opin Drug Metab Toxicol. 2015 Jan;11(1):25-39. doi: 10.1517/17425255.2014.970166 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25423877/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1517/17425255.2014.970166"
+    ]
+   ]
+  },
+  {
+   "text": "25477978 Imani F, Motavaf M, Safari S, Alavian SM. The therapeutic use of analgesics in patients with liver cirrhosis: a literature review and evidence-based recommendations. Hepat Mon. 2014 Oct 11;14(10):e23539. doi: 10.5812/hepatmon.23539 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25477978/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.5812/hepatmon.23539"
+    ]
+   ]
+  },
+  {
+   "text": "25530168 Jouguelet-Lacoste J, La Colla L, Schilling D, Chelly JE. The use of intravenous infusion or single dose of low-dose ketamine for postoperative analgesia: a review of the current literature. Pain Med. 2015 Feb;16(2):383-403. doi: 10.1111/pme.12619 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25530168/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/pme.12619"
+    ]
+   ]
+  },
+  {
+   "text": "25700059 Paiva JA, Pereira JM. Fluoroquinolones: another line in the long list of their collateral damage record. Crit Care Med. 2015 Mar;43(3):708-10. doi: 10.1097/CCM.0000000000000802 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25700059/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000000802"
+    ]
+   ]
+  },
+  {
+   "text": "25809176 Gagnon DJ, Riker RR, Glisic EK, Kelner A, Perrey HM, Fraser GL. Transition from dexmedetomidine to enteral clonidine for ICU sedation: an observational pilot study. Pharmacotherapy. 2015 Mar;35(3):251-9. doi: 10.1002/phar.1559 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25809176/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.1559"
+    ]
+   ]
+  },
+  {
+   "text": "25981908 Frat JP, Thille AW, Mercat A, Girault C, Ragot S, Perbet S, Prat G, Boulain T, Morawiec E, Cottereau A, Devaquet J, Nseir S, Razazi K, Mira JP, Argaud L, Chakarian JC, Ricard JD, Wittebole X, Chevalier S, Herbland A, Fartoukh M, Constantin JM, Tonnelier JM, Pierrot M, Mathonnet A, Béduneau G, Delétage-Métreau C, Richard JC, Brochard L, Robert R; FLORALI Study Group; REVA Network. High-flow oxygen through nasal cannula in acute hypoxemic respiratory failure. N Engl J Med. 2015 Jun 4;372(23):2185-96. doi: 10.1056/NEJMoa1503326 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25981908/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1503326"
+    ]
+   ]
+  },
+  {
+   "text": "26025196 Moitra VK, Patel MK, Darrah D, Moitra A, Wunsch H. Low-Dose Ketamine in Chronic Critical Illness. J Intensive Care Med. 2016 Mar;31(3):216-20. doi: 10.1177/0885066615587868 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26025196/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066615587868"
+    ]
+   ]
+  },
+  {
+   "text": "26073560 Acheampong A, Vincent JL. A positive fluid balance is an independent prognostic factor in patients with sepsis. Crit Care. 2015 Jun 15;19(1):251. doi: 10.1186/s13054-015-0970-1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26073560/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-015-0970-1"
+    ]
+   ]
+  },
+  {
+   "text": "26095487 Lyons PJ, Rivosecchi RM, Nery JP, Kane-Gill SL. Fentanyl-induced hyperalgesia in acute pain management. J Pain Palliat Care Pharmacother. 2015 Jun;29(2):153-60. doi: 10.3109/15360288.2015.1035835 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26095487/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3109/15360288.2015.1035835"
+    ]
+   ]
+  },
+  {
+   "text": "26330729 Chowdhry V, Padhi M, Mohanty BB, Mohapatra S. Fluoroquinolones: An under-recognized cause for delirium. J Anaesthesiol Clin Pharmacol. 2015 Jul-Sep;31(3):410-1. doi: 10.4103/0970-9185.161686 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26330729/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4103/0970-9185.161686"
+    ]
+   ]
+  },
+  {
+   "text": "26346209 Reardon DP, Anger KE, Szumita PM. Pathophysiology, assessment, and management of pain in critically ill adults. Am J Health Syst Pharm. 2015 Sep 15;72(18):1531-43. doi: 10.2146/ajhp140541 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26346209/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2146/ajhp140541"
+    ]
+   ]
+  },
+  {
+   "text": "26741578 Litton E, Carnegie V, Elliott R, Webb SA. The Efficacy of Earplugs as a Sleep Hygiene Strategy for Reducing Delirium in the ICU: A Systematic Review and Meta-Analysis. Crit Care Med. 2016 May;44(5):992-9. doi: 10.1097/CCM.0000000000001557 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26741578/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000001557"
+    ]
+   ]
+  },
+  {
+   "text": "26768425 Bashir MU, Tawil A, Mani VR, Farooq U, A DeVita M. Hidden Obligatory Fluid Intake in Critical Care Patients. J Intensive Care Med. 2017 Mar;32(3):223-227. doi: 10.1177/0885066615625181 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26768425/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066615625181"
+    ]
+   ]
+  },
+  {
+   "text": "26773077 McClave SA, Taylor BE, Martindale RG, Warren MM, Johnson DR, Braunschweig C, McCarthy MS, Davanos E, Rice TW, Cresci GA, Gervasio JM, Sacks GS, Roberts PR, Compher C; Society of Critical Care Medicine; American Society for Parenteral and Enteral Nutrition. Guidelines for the Provision and Assessment of Nutrition Support Therapy in the Adult Critically Ill Patient: Society of Critical Care Medicine (SCCM) and American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.). JPEN J Parenter Enteral Nutr. 2016 Feb;40(2):159-211. doi: 10.1177/0148607115621863 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26773077/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0148607115621863"
+    ]
+   ]
+  },
+  {
+   "text": "26836730 Faisy C, Meziani F, Planquette B, Clavel M, Gacouin A, Bornstain C, Schneider F, Duguet A, Gibot S, Lerolle N, Ricard JD, Sanchez O, Djibre M, Ricome JL, Rabbat A, Heming N, Urien S, Esvan M, Katsahian S; DIABOLO Investigators. Effect of Acetazolamide vs Placebo on Duration of Invasive Mechanical Ventilation Among Patients With Chronic Obstructive Pulmonary Disease: A Randomized Clinical Trial. JAMA. 2016 Feb 2;315(5):480-8. doi: 10.1001/jama.2016.0019 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26836730/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2016.0019"
+    ]
+   ]
+  },
+  {
+   "text": "26836894 Aberegg SK. Ionized Calcium in the ICU: Should It Be Measured and Corrected? Chest. 2016 Mar;149(3):846-55. doi: 10.1016/j.chest.2015.12.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26836894/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2015.12.001"
+    ]
+   ]
+  },
+  {
+   "text": "26919405 Lenze EJ, Farber NB, Kharasch E, Schweiger J, Yingling M, Olney J, Newcomer JW. Ninety-six hour ketamine infusion with co-administered clonidine for treatment-resistant depression: A pilot randomised controlled trial. World J Biol Psychiatry. 2016 Apr;17(3):230-8. doi: 10.3109/15622975.2016.1142607 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26919405/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3109/15622975.2016.1142607"
+    ]
+   ]
+  },
+  {
+   "text": "26948252 Bihari S, Holt AW, Prakash S, Bersten AD. Addition of indapamide to frusemide increases natriuresis and creatinine clearance, but not diuresis, in fluid overloaded ICU patients. J Crit Care. 2016 Jun;33:200-6. doi: 10.1016/j.jcrc.2016.01.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26948252/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2016.01.017"
+    ]
+   ]
+  },
+  {
+   "text": "26975498 Hernández G, Vaquero C, González P, Subira C, Frutos-Vivar F, Rialp G, Laborda C, Colinas L, Cuena R, Fernández R. Effect of Postextubation High-Flow Nasal Cannula vs Conventional Oxygen Therapy on Reintubation in Low-Risk Patients: A Randomized Clinical Trial. JAMA. 2016 Apr 5;315(13):1354-61. doi: 10.1001/jama.2016.2711 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26975498/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2016.2711"
+    ]
+   ]
+  },
+  {
+   "text": "26975647 Reade MC, Eastwood GM, Bellomo R, Bailey M, Bersten A, Cheung B, Davies A, Delaney A, Ghosh A, van Haren F, Harley N, Knight D, McGuiness S, Mulder J, O’Donoghue S, Simpson N, Young P; DahLIA Investigators; Australian and New Zealand Intensive Care Society Clinical Trials Group. Effect of Dexmedetomidine Added to Standard Care on Ventilator-Free Time in Patients With Agitated Delirium: A Randomized Clinical Trial. JAMA. 2016 Apr 12;315(14):1460-8. doi: 10.1001/jama.2016.2707 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26975647/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2016.2707"
+    ]
+   ]
+  },
+  {
+   "text": "27315191 Kar P, Plummer MP, Bellomo R, Jenkins AJ, Januszewski AS, Chapman MJ, Jones KL, Horowitz M, Deane AM. Liberal Glycemic Control in Critically Ill Patients With Type 2 Diabetes: An Exploratory Study. Crit Care Med. 2016 Sep;44(9):1695-703. doi: 10.1097/CCM.0000000000001815 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27315191/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000001815"
+    ]
+   ]
+  },
+  {
+   "text": "27656531 Trivedi S, Kumar R, Tripathi AK, Mehta RK. A Comparative Study of Dexmedetomidine and Midazolam in Reducing Delirium Caused by Ketamine. J Clin Diagn Res. 2016 Aug;10(8):UC01-4. doi: 10.7860/JCDR/2016/18397.8225 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27656531/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.7860/JCDR/2016/18397.8225"
+    ]
+   ]
+  },
+  {
+   "text": "27714833 Turco NJ, Samuel S, Choi HA. High-Dose Venous Thromboembolism Prophylaxis for Obese Patients. Pharmacotherapy. 2016 Nov;36(11):e198-e199. doi: 10.1002/phar.1842 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27714833/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.1842"
+    ]
+   ]
+  },
+  {
+   "text": "28130687 Marik PE, Linde-Zwirble WT, Bittner EA, Sahatjian J, Hansell D. Fluid administration in severe sepsis and septic shock, patterns and outcomes: an analysis of a large national database. Intensive Care Med. 2017 May;43(5):625-632. doi: 10.1007/s00134-016-4675-y [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28130687/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-016-4675-y"
+    ]
+   ]
+  },
+  {
+   "text": "28284299 Napolitano LM. Anemia and Red Blood Cell Transfusion: Advances in Critical Care. Crit Care Clin. 2017 Apr;33(2):345-364. doi: 10.1016/j.ccc.2016.12.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28284299/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2016.12.011"
+    ]
+   ]
+  },
+  {
+   "text": "28468568 Buchheit JL, Yeh DD, Eikermann M, Lin H. Impact of Low-Dose Ketamine on the Usage of Continuous Opioid Infusion for the Treatment of Pain in Adult Mechanically Ventilated Patients in Surgical Intensive Care Units. J Intensive Care Med. 2019 Aug;34(8):646-651. doi: 10.1177/0885066617706907 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28468568/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066617706907"
+    ]
+   ]
+  },
+  {
+   "text": "28979516 Carroll I, Mount T, Atkinson D. Myocardial infarction in intensive care units: A systematic review of diagnosis and treatment. J Intensive Care Soc. 2016 Nov;17(4):314-325. doi: 10.1177/1751143716656642 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28979516/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/1751143716656642"
+    ]
+   ]
+  },
+  {
+   "text": "29110139 Pignon B, Tezenas du Montcel C, Carton L, Pelissolo A. The Place of Antipsychotics in the Therapy of Anxiety Disorders and Obsessive-Compulsive Disorders. Curr Psychiatry Rep. 2017 Nov 7;19(12):103. doi: 10.1007/s11920-017-0847-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29110139/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11920-017-0847-x"
+    ]
+   ]
+  },
+  {
+   "text": "29121282 Weinberg L, Harris L, Bellomo R, Ierino FL, Story D, Eastwood G, Collins M, Churilov L, Mount PF. Effects of intraoperative and early postoperative normal saline or Plasma-Lyte 148® on hyperkalaemia in deceased donor renal transplantation: a double-blind randomized trial. Br J Anaesth. 2017 Oct 1;119(4):606-615. doi: 10.1093/bja/aex163 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29121282/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/bja/aex163"
+    ]
+   ]
+  },
+  {
+   "text": "29409760 Crockett SD, Wani S, Gardner TB, Falck-Ytter Y, Barkun AN; American Gastroenterological Association Institute Clinical Guidelines Committee. American Gastroenterological Association Institute Guideline on Initial Management of Acute Pancreatitis. Gastroenterology. 2018 Mar;154(4):1096-1101. doi: 10.1053/j.gastro.2018.01.032 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29409760/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.gastro.2018.01.032"
+    ]
+   ]
+  },
+  {
+   "text": "29485925 Semler MW, Self WH, Wanderer JP, Ehrenfeld JM, Wang L, Byrne DW, Stollings JL, Kumar AB, Hughes CG, Hernandez A, Guillamondegui OD, May AK, Weavind L, Casey JD, Siew ED, Shaw AD, Bernard GR, Rice TW; SMART Investigators and the Pragmatic Critical Care Research Group. Balanced Crystalloids versus Saline in Critically Ill Adults. N Engl J Med. 2018 Mar 1;378(9):829-839. doi: 10.1056/NEJMoa1711584 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29485925/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1711584"
+    ]
+   ]
+  },
+  {
+   "text": "29485926 Self WH, Semler MW, Wanderer JP, Wang L, Byrne DW, Collins SP, Slovis CM, Lindsell CJ, Ehrenfeld JM, Siew ED, Shaw AD, Bernard GR, Rice TW; SALT-ED Investigators. Balanced Crystalloids versus Saline in Noncritically Ill Adults. N Engl J Med. 2018 Mar 1;378(9):819-828. doi: 10.1056/NEJMoa1711586 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29485926/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1711586"
+    ]
+   ]
+  },
+  {
+   "text": "29498534 Skrobik Y, Duprey MS, Hill NS, Devlin JW. Low-Dose Nocturnal Dexmedetomidine Prevents ICU Delirium. A Randomized, Placebo-controlled Trial. Am J Respir Crit Care Med. 2018 May 1;197(9):1147-1156. doi: 10.1164/rccm.201710-1995OC [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29498534/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1164/rccm.201710-1995OC"
+    ]
+   ]
+  },
+  {
+   "text": "29870458 Cohen SP, Bhatia A, Buvanendran A, Schwenk ES, Wasan AD, Hurley RW, Viscusi ER, Narouze S, Davis FN, Ritchie EC, Lubenow TR, Hooten WM. Consensus Guidelines on the Use of Intravenous Ketamine Infusions for Chronic Pain From the American Society of Regional Anesthesia and Pain Medicine, the American Academy of Pain Medicine, and the American Society of Anesthesiologists. Reg Anesth Pain Med. 2018 Jul;43(5):521-546. doi: 10.1097/AAP.0000000000000808 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29870458/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/AAP.0000000000000808"
+    ]
+   ]
+  },
+  {
+   "text": "30346225 TARGET Investigators, for the ANZICS Clinical Trials Group, Chapman M, Peake SL, Bellomo R, Davies A, Deane A, Horowitz M, Hurford S, Lange K, Little L, Mackle D, O’Connor S, Presneill J, Ridley E, Williams P, Young P. Energy-Dense versus Routine Enteral Nutrition in the Critically Ill. N Engl J Med. 2018 Nov 8;379(19):1823-1834. doi: 10.1056/NEJMoa1811687 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30346225/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1811687"
+    ]
+   ]
+  },
+  {
+   "text": "30354950 Krag M, Marker S, Perner A, et al.; SUP-ICU trial group. Pantoprazole in Patients at Risk for Gastrointestinal Bleeding in the ICU. N Engl J Med. 2018 Dec 6;379(23):2199-2208. doi: 10.1056/NEJMoa1714919 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30354950/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1714919"
+    ]
+   ]
+  },
+  {
+   "text": "30355567 Siemieniuk RAC, Chu DK, Kim LH, Güell-Rous MR, Alhazzani W, Soccal PM, Karanicolas PJ, Farhoumand PD, Siemieniuk JLK, Satia I, Irusen EM, Refaat MM, Mikita JS, Smith M, Cohen DN, Vandvik PO, Agoritsas T, Lytvyn L, Guyatt GH. Oxygen therapy for acutely ill medical patients: a clinical practice guideline. BMJ. 2018 Oct 24;363:k4169. doi: 10.1136/bmj.k4169 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30355567/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bmj.k4169"
+    ]
+   ]
+  },
+  {
+   "text": "30571511 Thygesen K, Alpert JS, Jaffe AS, Chaitman BR, Bax JJ, Morrow DA, White HD; Executive Group on behalf of the Joint European Society of Cardiology (ESC)/American College of Cardiology (ACC)/American Heart Association (AHA)/World Heart Federation (WHF) Task Force for the Universal Definition of Myocardial Infarction. Fourth Universal Definition of Myocardial Infarction (2018). Circulation. 2018 Nov 13;138(20):e618-e651. doi: 10.1161/CIR.0000000000000617 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30571511/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIR.0000000000000617"
+    ]
+   ]
+  },
+  {
+   "text": "fda.gov · ucm511530.htm",
+   "links": [
+    [
+     "fda.gov",
+     "https://www.fda.gov/Drugs/DrugSafety/ucm511530.htm"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 40423960",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40423960/"
+    ]
    ]
   }
  ]

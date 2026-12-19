@@ -256,7 +256,8 @@
     },
     {
      "kind": "li",
-     "text": "AS nặng: Diện tích van động mạch chủ <1 cm2 (hoặc chỉ số AVA <0,6 cm2/m2)."
+     "text": "AS nặng: Diện tích van động mạch chủ <1 cm² (hoặc chỉ số AVA <0,6 cm²/m²).",
+     "compare": "Severe AS : Aortic valve area <1 cm2 (or AVA index <0.6 cm2/m2)."
     },
     {
      "kind": "li",
@@ -276,7 +277,8 @@
     },
     {
      "kind": "li",
-     "text": "AS nặng: Diện tích van động mạch chủ <1 cm2 (hoặc chỉ số AVA <0,6 cm2/m2)."
+     "text": "AS nặng: Diện tích van động mạch chủ <1 cm² (hoặc chỉ số AVA <0,6 cm²/m²).",
+     "compare": "Severe AS : Aortic valve area <1 cm2 (or AVA index <0.6 cm2/m2)."
     },
     {
      "kind": "li",
@@ -292,7 +294,8 @@
     },
     {
      "kind": "li",
-     "text": "AS nặng: Diện tích van động mạch chủ <1 cm2 (hoặc chỉ số AVA <0,6 cm2/m2) nhưng có thể lớn hơn với hỗn hợp AS và AR."
+     "text": "AS nặng: Diện tích van động mạch chủ <1 cm² (hoặc chỉ số AVA <0,6 cm²/m²) nhưng có thể lớn hơn với hỗn hợp AS và AR.",
+     "compare": "Severe AS : Aortic valve area <1 cm2 (or AVA index <0.6 cm2/m2) but may be larger with mixed AS and AR."
     },
     {
      "kind": "li",
@@ -313,12 +316,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Diện tích van động mạch chủ <1 cm2."
+     "text": "Diện tích van động mạch chủ <1 cm².",
+     "compare": "Aortic valve area <1 cm2."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chỉ số AVA <0,6 cm2/m2."
+     "text": "Chỉ số AVA <0,6 cm²/m².",
+     "compare": "AVA index <0.6 cm2/m2."
     },
     {
      "kind": "li",
@@ -332,7 +337,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "SVi (chỉ số thể tích đột quỵ) <35 ml/m2.",
+     "text": "Chỉ số thể tích nhát bóp (SVi) <35 ml/m².",
      "compare": "SVi (stroke volume index) <35 ml/m2."
     },
     {
@@ -351,12 +356,14 @@
     },
     {
      "kind": "li",
-     "text": "Dobutamine stress echo: diện tích van động mạch chủ vẫn thấp (< 1 cm2) ngay cả sau khi Vmax tăng lên > 4 m/s. Điều này loại trừ hai khả năng:"
+     "text": "Dobutamine stress echo: diện tích van động mạch chủ vẫn thấp (< 1 cm²) ngay cả sau khi Vmax tăng lên > 4 m/s. Điều này loại trừ hai khả năng:",
+     "compare": "Dobutamine stress echo : aortic valve area remains low (<1 cm2) even after the Vmax increases to >4 m/s. This excludes two possibilities:"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[i] AS giả nặng (mở van động mạch chủ kém thứ phát do cung lượng tim thấp; trong trường hợp này, diện tích van sẽ tăng lên > 1 cm2)."
+     "text": "[i] AS giả nặng (mở van động mạch chủ kém thứ phát do cung lượng tim thấp; trong trường hợp này, diện tích van sẽ tăng lên > 1 cm²).",
+     "compare": "[i] Pseudo-severe AS (poor aortic valve opening secondary to low cardiac output; in this scenario, the valve area will increase to >1 cm2)."
     },
     {
      "kind": "li",
@@ -382,11 +389,12 @@
     },
     {
      "kind": "li",
-     "text": "AS nặng: Diện tích van động mạch chủ <1 cm2 (hoặc chỉ số AVA <0,6 cm2/m2)."
+     "text": "AS nặng: Diện tích van động mạch chủ <1 cm² (hoặc chỉ số AVA <0,6 cm²/m²).",
+     "compare": "Severe AS : Aortic valve area <1 cm2 (or AVA index <0.6 cm2/m2)."
     },
     {
      "kind": "li",
-     "text": "Lưu lượng thấp: SVi (chỉ số thể tích đột quỵ) <35 ml/m2.",
+     "text": "Lưu lượng thấp: Chỉ số thể tích nhát bóp (SVi) <35 ml/m².",
      "compare": "Low flow : SVi (stroke volume index) <35 ml/m2."
     },
     {
@@ -466,7 +474,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Suy thận. (35912478, 39663714)"
+     "text": "Suy thận. (35912478, 39663714)",
+     "pmids": [
+      "35912478",
+      "39663714"
+     ]
     },
     {
      "kind": "s",
@@ -494,13 +506,25 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thử nghiệm UNLOAD đánh giá 25 bệnh nhân có EF <35%, hẹp van động mạch chủ (AS) nặng, CI <2,2 và không dùng thuốc tăng co bóp cơ tim hay thuốc vận mạch. Điều trị bằng nitroprusside nhắm mục tiêu MAP 65-70 có hiệu quả trong việc cải thiện chức năng tim. (12724481 Treatment)"
+     "text": "Thử nghiệm UNLOAD đánh giá 25 bệnh nhân có EF <35%, hẹp van động mạch chủ (AS) nặng, CI <2,2 và không dùng thuốc tăng co bóp cơ tim hay thuốc vận mạch. Điều trị bằng nitroprusside nhắm mục tiêu MAP 65-70 có hiệu quả trong việc cải thiện chức năng tim. (12724481 Treatment)",
+     "pmids": [
+      "12724481"
+     ],
+     "resources": [
+      [
+       "📄",
+       "https://www.nejm.org/doi/full/10.1056/NEJMoa022021"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Tránh hạ huyết áp, vì điều này có thể làm suy giảm tưới máu mạch vành (thường là mong manh ở bệnh nhân hẹp động mạch chủ). (38631792)",
-     "compare": "Avoid hypotension, as this may impair coronary perfusion (often tenuous in patients with aortic stenosis). ( 38631792 )"
+     "compare": "Avoid hypotension, as this may impair coronary perfusion (often tenuous in patients with aortic stenosis). ( 38631792 )",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "li",
@@ -548,7 +572,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân phù phổi do tim nên được lợi tiểu. (15345490)"
+     "text": "Bệnh nhân phù phổi do tim nên được lợi tiểu. (15345490)",
+     "pmids": [
+      "15345490"
+     ]
     },
     {
      "kind": "li",
@@ -567,7 +594,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tuy nhiên, liệu pháp co bóp cơ thường không được mong muốn trong hẹp động mạch chủ. Nó mang lại rủi ro, bao gồm làm nặng thêm tình trạng thiếu máu cơ tim và gây rối loạn nhịp nhĩ hoặc thất. (39735779)"
+     "text": "Tuy nhiên, liệu pháp co bóp cơ thường không được mong muốn trong hẹp động mạch chủ. Nó mang lại rủi ro, bao gồm làm nặng thêm tình trạng thiếu máu cơ tim và gây rối loạn nhịp nhĩ hoặc thất. (39735779)",
+     "pmids": [
+      "39735779"
+     ]
     },
     {
      "kind": "li",
@@ -576,12 +606,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[i] Bơm bóng qua da có thể giảm hậu gánh và cải thiện tưới máu mạch vành. (38631792) Một nghiên cứu nhỏ đã chứng minh khả năng của IABP để tăng cung lượng tim trung bình từ 1,77 L/phút/m2 đến 2,18 L/phút/m2. (20962337)"
+     "text": "[i] Bơm bóng qua da có thể giảm hậu gánh và cải thiện tưới máu mạch vành. (38631792) Một nghiên cứu nhỏ đã chứng minh khả năng của IABP để tăng cung lượng tim trung bình từ 1,77 L/phút/m² đến 2,18 L/phút/m². (20962337)",
+     "compare": "[i] IABP can reduce afterload and improve coronary perfusion. ( 38631792 ) One small study demonstrated the ability of IABP to increase mean cardiac output from 1.77 L/min/m2 to 2.18 L/min/m2. ( 20962337 )",
+     "pmids": [
+      "38631792",
+      "20962337"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[ii] Impella tương đối chống chỉ định với diện tích van động mạch chủ < 0,6 cm2 (có thể không vừa hoặc có thể làm tắc van). Đối với bệnh nhân có LVH nặng và khoang tâm thất nhỏ, có thể khó duy trì vị trí Impella an toàn trong tâm thất.",
+     "text": "[ii] Impella tương đối chống chỉ định với diện tích van động mạch chủ < 0,6 cm² (có thể không vừa hoặc có thể làm tắc van). Đối với bệnh nhân có LVH nặng và khoang tâm thất nhỏ, có thể khó duy trì vị trí Impella an toàn trong tâm thất.",
      "compare": "[ii] Impella is relatively contraindicated for aortic valve area <0.6 cm2 (it may not fit, or it may occlude the valve). For patients with severe LVH and a small ventricle cavity , it may be challenging to maintain a safe Impella position within the ventricle."
     },
     {
@@ -891,7 +926,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong AR nặng, dòng chảy Impella có thể trào ngược vào thất trái, gây ra sự hỗ trợ không hiệu quả. (37973348)"
+     "text": "Trong AR nặng, dòng chảy Impella có thể trào ngược vào thất trái, gây ra sự hỗ trợ không hiệu quả. (37973348)",
+     "pmids": [
+      "37973348"
+     ]
     },
     {
      "kind": "li",
@@ -948,7 +986,10 @@
     },
     {
      "kind": "li",
-     "text": "⚠ Trong AR cấp tính, áp lực xung có thể tăng, bình thường hoặc giảm (giảm do thể tích nhát bóp về phía trước giảm). (38631792) Giảm áp lực mạch ở bệnh nhân AR nặng có thể là một dấu hiệu đáng lo ngại."
+     "text": "⚠ Trong AR cấp tính, áp lực xung có thể tăng, bình thường hoặc giảm (giảm do thể tích nhát bóp về phía trước giảm). (38631792) Giảm áp lực mạch ở bệnh nhân AR nặng có thể là một dấu hiệu đáng lo ngại.",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "s",
@@ -1037,7 +1078,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tuy nhiên, thời gian bán hủy áp lực chủ yếu phản ánh thời gian AR đã xuất hiện thay vì mức độ nghiêm trọng của nó. (38631792)"
+     "text": "Tuy nhiên, thời gian bán hủy áp lực chủ yếu phản ánh thời gian AR đã xuất hiện thay vì mức độ nghiêm trọng của nó. (38631792)",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "li",
@@ -1087,17 +1131,20 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "<0,1 cm2 phù hợp với AR nhẹ."
+     "text": "<0,1 cm² phù hợp với AR nhẹ.",
+     "compare": "<0.1 cm2 is consistent with mild AR."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "0,1-0,3 cm2 phù hợp với AR vừa phải."
+     "text": "0,1-0,3 cm² phù hợp với AR vừa phải.",
+     "compare": "0.1-0.3 cm2 is consistent with moderate AR."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "> 0,3 cm2 phù hợp với AR nặng."
+     "text": "> 0,3 cm² phù hợp với AR nặng.",
+     "compare": ">0.3 cm2 is consistent with severe AR."
     },
     {
      "kind": "li",
@@ -1111,12 +1158,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đảo ngược dòng chảy miệng nối phù hợp với AR nặng. Nếu đảo ngược dòng chảy là toàn tâm trương và > 25 cm/s, có khả năng là AR nặng. (Griffin 2022) Tuy nhiên, do sự cân bằng nhanh chóng áp lực giữa LV và động mạch chủ trong AR nặng cấp tính, đảo ngược dòng chảy có thể không phải là holodiastolic. (38631792)"
+     "text": "Đảo ngược dòng chảy miệng nối phù hợp với AR nặng. Nếu đảo ngược dòng chảy là toàn tâm trương và > 25 cm/s, có khả năng là AR nặng. (Griffin 2022) Tuy nhiên, do sự cân bằng nhanh chóng áp lực giữa LV và động mạch chủ trong AR nặng cấp tính, đảo ngược dòng chảy có thể không phải là holodiastolic. (38631792)",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bất kỳ mức độ đảo ngược dòng chảy tâm trương nào trong động mạch chủ bụng đều phù hợp với AR nặng. (38631792)"
+     "text": "Bất kỳ mức độ đảo ngược dòng chảy tâm trương nào trong động mạch chủ bụng đều phù hợp với AR nặng. (38631792)",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "s",
@@ -1134,7 +1187,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp tim nên tăng lên như một cơ chế bù ở những bệnh nhân có năng lực về thời gian. (38631792)"
+     "text": "Nhịp tim nên tăng lên như một cơ chế bù ở những bệnh nhân có năng lực về thời gian. (38631792)",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "li",
@@ -1149,7 +1205,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều trị tăng co bóp có thể hữu ích (ví dụ, dobutamine, isoproterenol). (35912478)"
+     "text": "Điều trị tăng co bóp có thể hữu ích (ví dụ, dobutamine, isoproterenol). (35912478)",
+     "pmids": [
+      "35912478"
+     ]
     },
     {
      "kind": "li",
@@ -1164,7 +1223,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chênh lệch áp suất tâm trương trên van động mạch chủ dẫn đến hở van. Do đó, giảm huyết áp tâm trương sẽ làm giảm hở. Tuy nhiên, giảm quá mức huyết áp tâm trương có thể gây thiếu máu cơ tim do lưu lượng máu động mạch vành không đủ. (20962337)"
+     "text": "Chênh lệch áp suất tâm trương trên van động mạch chủ dẫn đến hở van. Do đó, giảm huyết áp tâm trương sẽ làm giảm hở. Tuy nhiên, giảm quá mức huyết áp tâm trương có thể gây thiếu máu cơ tim do lưu lượng máu động mạch vành không đủ. (20962337)",
+     "pmids": [
+      "20962337"
+     ]
     },
     {
      "kind": "li",
@@ -1189,11 +1251,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Huyết áp tâm thu mục tiêu 100-120 mm có thể thích hợp. (39663714)"
+     "text": "Huyết áp tâm thu mục tiêu 100-120 mm có thể thích hợp. (39663714)",
+     "pmids": [
+      "39663714"
+     ]
     },
     {
      "kind": "li",
-     "text": "[#3] Giảm tiền tải để điều trị phù phổi. (38631792)"
+     "text": "[#3] Giảm tiền tải để điều trị phù phổi. (38631792)",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "li",
@@ -1264,7 +1332,10 @@
     },
     {
      "kind": "li",
-     "text": "TAVR là một lựa chọn ngày càng tăng, đặc biệt là đối với những bệnh nhân không phải là ứng cử viên cho SAVR. TAVR đã được mô tả như là một phương pháp điều trị cứu cánh cho AR nặng, ngay cả trong bối cảnh viêm nội tâm mạc. (37973348)"
+     "text": "TAVR là một lựa chọn ngày càng tăng, đặc biệt là đối với những bệnh nhân không phải là ứng cử viên cho SAVR. TAVR đã được mô tả như là một phương pháp điều trị cứu cánh cho AR nặng, ngay cả trong bối cảnh viêm nội tâm mạc. (37973348)",
+     "pmids": [
+      "37973348"
+     ]
     },
     {
      "kind": "s",
@@ -1359,7 +1430,10 @@
     },
     {
      "kind": "li",
-     "text": "Tải thể tích đột ngột được áp đặt lên tâm thất trái không chuẩn bị (hoặc, thậm chí tệ hơn, một bệnh nhân bị suy tim tâm trương từ trước với đường cong thể tích áp lực cuối tâm trương dốc hơn). (37973348)"
+     "text": "Tải thể tích đột ngột được áp đặt lên tâm thất trái không chuẩn bị (hoặc, thậm chí tệ hơn, một bệnh nhân bị suy tim tâm trương từ trước với đường cong thể tích áp lực cuối tâm trương dốc hơn). (37973348)",
+     "pmids": [
+      "37973348"
+     ]
     },
     {
      "kind": "li",
@@ -1371,11 +1445,17 @@
     },
     {
      "kind": "li",
-     "text": "LVEDP tăng rõ rệt có thể gây đóng van hai lá sớm. Điều này đôi khi có thể được theo sau bởi hở van hai lá tâm trương tiếp theo (tức là đảo ngược lưu lượng máu hoàn toàn qua van hai lá ở tâm trương). (35912478)"
+     "text": "LVEDP tăng rõ rệt có thể gây đóng van hai lá sớm. Điều này đôi khi có thể được theo sau bởi hở van hai lá tâm trương tiếp theo (tức là đảo ngược lưu lượng máu hoàn toàn qua van hai lá ở tâm trương). (35912478)",
+     "pmids": [
+      "35912478"
+     ]
     },
     {
      "kind": "li",
-     "text": "Giảm áp lực tâm trương có thể làm giảm tưới máu mạch vành. (38631792)"
+     "text": "Giảm áp lực tâm trương có thể làm giảm tưới máu mạch vành. (38631792)",
+     "pmids": [
+      "38631792"
+     ]
     }
    ]
   },
@@ -1545,7 +1625,16 @@
     },
     {
      "kind": "li",
-     "text": "Sóng chữ A khổng lồ trên đường kẻ hình nêm."
+     "text": "Sóng chữ A khổng lồ trên đường kẻ hình nêm.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/03/valvetracing.jpg?resize=550%2C307&ssl=1",
+       "number": 1,
+       "width": 550,
+       "height": 307
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1571,15 +1660,54 @@
        "cxr",
        "mvcalc"
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/01/mvcalc.jpg?resize=400%2C425&ssl=1",
+       "number": 2,
+       "width": 400,
+       "height": 425
+      }
+     ],
+     "pmids": [
+      "30737548"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cxr/attachment/mvcalc/"
+      ]
      ]
     },
     {
      "kind": "p",
-     "text": "Vôi hóa van hai lá (mũi tên rắn). Lưu ý sự tương đối của vòng van hai lá (mũi tên đục). (30737548)"
+     "text": "Vôi hóa van hai lá (mũi tên rắn). Lưu ý sự tương đối của vòng van hai lá (mũi tên đục). (30737548)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/01/mvsev.jpg?resize=400%2C194&ssl=1",
+       "number": 3,
+       "width": 400,
+       "height": 194
+      }
+     ],
+     "pmids": [
+      "30737548"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cxr/attachment/mvsev/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Mức độ vôi hóa van hai lá (hàng trên = CT không thuốc cản quang; hàng dưới = CT có thuốc cản quang). (33053316)"
+     "text": "Mức độ vôi hóa van hai lá (hàng trên = CT không thuốc cản quang; hàng dưới = CT có thuốc cản quang). (33053316)",
+     "pmids": [
+      "33053316"
+     ]
     },
     {
      "kind": "s",
@@ -1593,22 +1721,26 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "4-5 cm2 là bình thường."
+     "text": "4-5 cm² là bình thường.",
+     "compare": "4-5 cm2 is normal."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "< 2,5 cm2 thường tương quan với các triệu chứng gắng sức."
+     "text": "< 2,5 cm² thường tương quan với các triệu chứng gắng sức.",
+     "compare": "<2.5 cm2 often correlates with exertional symptoms."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "< 1,5 cm2 thường tương quan với các triệu chứng khi nghỉ ngơi và được coi là nghiêm trọng."
+     "text": "< 1,5 cm² thường tương quan với các triệu chứng khi nghỉ ngơi và được coi là nghiêm trọng.",
+     "compare": "<1.5 cm2 often correlates with symptoms at rest and is considered severe ."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "<1 cm2 được coi là quan trọng. (Sadhu 2023)"
+     "text": "<1 cm² được coi là quan trọng. (Sadhu 2023)",
+     "compare": "<1 cm2 is considered critical . (Sadhu 2023)"
     },
     {
      "kind": "li",
@@ -1654,7 +1786,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Gradient phụ thuộc vào nhịp tim và lưu lượng máu, vì vậy điều này có thể không chính xác đối với bệnh nhân nặng. (38631792)"
+     "text": "Gradient phụ thuộc vào nhịp tim và lưu lượng máu, vì vậy điều này có thể không chính xác đối với bệnh nhân nặng. (38631792)",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "s",
@@ -1695,7 +1830,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đặt nội khí quản có thể gây mất ổn định huyết động và lý tưởng nhất là tránh nếu có thể. (39663714)"
+     "text": "Đặt nội khí quản có thể gây mất ổn định huyết động và lý tưởng nhất là tránh nếu có thể. (39663714)",
+     "pmids": [
+      "39663714"
+     ]
     },
     {
      "kind": "li",
@@ -1747,7 +1885,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tình huống này tương tự hẹp van động mạch chủ. Thường cần gây lợi tiểu ở mức độ nhất định, nhưng lợi tiểu quá mức có thể làm tiền tải giảm quá nhiều. (39663714)"
+     "text": "Tình huống này tương tự hẹp van động mạch chủ. Thường cần gây lợi tiểu ở mức độ nhất định, nhưng lợi tiểu quá mức có thể làm tiền tải giảm quá nhiều. (39663714)",
+     "pmids": [
+      "39663714"
+     ]
     },
     {
      "kind": "li",
@@ -1797,6 +1938,12 @@
       [
        "rv",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/rv/#top"
       ]
      ]
     },
@@ -1858,7 +2005,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "MS không triệu chứng rất nặng (diện tích van trung gian < 1 cm2)."
+     "text": "MS không triệu chứng rất nặng (diện tích van trung gian < 1 cm²).",
+     "compare": "Asymptomatic MS that is very severe (mitral valve area <1 cm2)."
     },
     {
      "kind": "li",
@@ -1896,7 +2044,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hở van hai lá nặng cần phẫu thuật tim lồng ngực (7%). (20962337)"
+     "text": "Hở van hai lá nặng cần phẫu thuật tim lồng ngực (7%). (20962337)",
+     "pmids": [
+      "20962337"
+     ]
     },
     {
      "kind": "li",
@@ -2067,7 +2218,16 @@
     },
     {
      "kind": "li",
-     "text": "* Chỉ định: có thể gây hở van hai lá cấp tính."
+     "text": "* Chỉ định: có thể gây hở van hai lá cấp tính.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/papanatomy2.jpg?resize=400%2C317&ssl=1",
+       "number": 4,
+       "width": 400,
+       "height": 317
+      }
+     ]
     },
     {
      "kind": "s",
@@ -2162,7 +2322,10 @@
     },
     {
      "kind": "li",
-     "text": "Không cai thở máy. Thử nghiệm thở tự phát làm tăng tiền gánh và hậu gánh, có thể làm nặng thêm mức độ nặng của MR (đặc biệt ở những bệnh nhân bị rối loạn chức năng tâm thu LV có thể bị giãn LV). (37530859)"
+     "text": "Không cai thở máy. Thử nghiệm thở tự phát làm tăng tiền gánh và hậu gánh, có thể làm nặng thêm mức độ nặng của MR (đặc biệt ở những bệnh nhân bị rối loạn chức năng tâm thu LV có thể bị giãn LV). (37530859)",
+     "pmids": [
+      "37530859"
+     ]
     },
     {
      "kind": "s",
@@ -2207,11 +2370,29 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tâm thất trái giãn ra sau đó."
+     "text": "Tâm thất trái giãn ra sau đó.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/11/asympulmede.jpg?resize=400%2C371&ssl=1",
+       "number": 5,
+       "width": 400,
+       "height": 371
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/chf/attachment/asympulmede/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Phù phổi không đối xứng do hở van hai lá. Thông thường, phù nề không được phân định rõ ràng, nhưng điều này có thể xảy ra (về cơ bản là một mô hình \"cánh dơi\" một bên). (31340098)"
+     "text": "Phù phổi không đối xứng do hở van hai lá. Thông thường, phù nề không được phân định rõ ràng, nhưng điều này có thể xảy ra (về cơ bản là một mô hình \"cánh dơi\" một bên). (31340098)",
+     "pmids": [
+      "31340098"
+     ]
     },
     {
      "kind": "s",
@@ -2251,7 +2432,16 @@
     },
     {
      "kind": "li",
-     "text": "Áp lực nêm thường tăng lên."
+     "text": "Áp lực nêm thường tăng lên.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/03/valvetracing.jpg?resize=550%2C307&ssl=1",
+       "number": 6,
+       "width": 550,
+       "height": 307
+      }
+     ]
     },
     {
      "kind": "s",
@@ -2264,7 +2454,10 @@
     },
     {
      "kind": "li",
-     "text": "⚠ Tờ rơi lá hai lá có thể bị bỏ qua nếu có một tia hở hẹp và lệch tâm. Siêu âm tim qua thành ngực có độ nhạy ~ 80% đối với van hai lá bị tổn thương nên có thể cần siêu âm tim qua thực quản. (30987913)"
+     "text": "⚠ Tờ rơi lá hai lá có thể bị bỏ qua nếu có một tia hở hẹp và lệch tâm. Siêu âm tim qua thành ngực có độ nhạy ~ 80% đối với van hai lá bị tổn thương nên có thể cần siêu âm tim qua thực quản. (30987913)",
+     "pmids": [
+      "30987913"
+     ]
     },
     {
      "kind": "s",
@@ -2277,22 +2470,30 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "< 0,4 cm2 phù hợp với MR không nặng."
+     "text": "< 0,4 cm² phù hợp với MR không nặng.",
+     "compare": "<0.4 cm2 is consistent with non-severe MR."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "> 0,4 cm2 phù hợp với MR nặng."
+     "text": "> 0,4 cm² phù hợp với MR nặng.",
+     "compare": ">0.4 cm2 is consistent with severe MR."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều này không đáng tin cậy nếu có nhiều tia hoặc tia MR lập dị. (38631792)"
+     "text": "Điều này không đáng tin cậy nếu có nhiều tia hoặc tia MR lập dị. (38631792)",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tính toán PISA đơn giản giả định chênh áp LV-LA là 100 mm Hg, có thể không chính xác trong MR cấp tính. (38631792)"
+     "text": "Tính toán PISA đơn giản giả định chênh áp LV-LA là 100 mm Hg, có thể không chính xác trong MR cấp tính. (38631792)",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "li",
@@ -2313,7 +2514,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thể tích hở van hai lá được tính bằng diện tích lỗ hở van hiệu quả (EROA) nhân với khoảng thời gian vận tốc hở van hai lá (VTI). Do đó, nó có thể có những hạn chế tương tự như EROA được thảo luận ngay ở trên. (37530859)"
+     "text": "Thể tích hở van hai lá được tính bằng diện tích lỗ hở van hiệu quả (EROA) nhân với khoảng thời gian vận tốc hở van hai lá (VTI). Do đó, nó có thể có những hạn chế tương tự như EROA được thảo luận ngay ở trên. (37530859)",
+     "pmids": [
+      "37530859"
+     ]
     },
     {
      "kind": "li",
@@ -2350,7 +2554,10 @@
     },
     {
      "kind": "li",
-     "text": "Vận tốc đỉnh < 5 m/s phù hợp với MR nặng. (35912478)"
+     "text": "Vận tốc đỉnh < 5 m/s phù hợp với MR nặng. (35912478)",
+     "pmids": [
+      "35912478"
+     ]
     },
     {
      "kind": "s",
@@ -2363,12 +2570,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều này thường thấy trên TTE trong MR cấp tính nặng. Nó có thể hữu ích ở những bệnh nhân có phản lực lệch tâm/phức tạp. (39663714)"
+     "text": "Điều này thường thấy trên TTE trong MR cấp tính nặng. Nó có thể hữu ích ở những bệnh nhân có phản lực lệch tâm/phức tạp. (39663714)",
+     "pmids": [
+      "39663714"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều này được thực hiện bằng cách đặt Doppler sóng xung trong một trong các tĩnh mạch phổi phải trong trường linh sam trên chế độ xem 4 buồng đỉnh. Thông thường, có thể có một thời gian ngắn đảo ngược dòng chảy tối thiểu trong tâm thu nhĩ. (37530859)"
+     "text": "Điều này được thực hiện bằng cách đặt Doppler sóng xung trong một trong các tĩnh mạch phổi phải trong trường linh sam trên chế độ xem 4 buồng đỉnh. Thông thường, có thể có một thời gian ngắn đảo ngược dòng chảy tối thiểu trong tâm thu nhĩ. (37530859)",
+     "pmids": [
+      "37530859"
+     ]
     },
     {
      "kind": "li",
@@ -2382,7 +2595,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu EF < 60%, điều này có thể là bất thường và gợi ý mất bù tâm thu. (37530859; Sadhu 2023)"
+     "text": "Nếu EF < 60%, điều này có thể là bất thường và gợi ý mất bù tâm thu. (37530859; Sadhu 2023)",
+     "pmids": [
+      "37530859"
+     ]
     },
     {
      "kind": "li",
@@ -2396,7 +2612,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Không có giãn LA loại trừ MR mạn tính, nặng. (37530859)"
+     "text": "Không có giãn LA loại trừ MR mạn tính, nặng. (37530859)",
+     "pmids": [
+      "37530859"
+     ]
     },
     {
      "kind": "li",
@@ -2495,7 +2714,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IABP: Điều này có thể làm giảm phân số hở và cải thiện đáng kể cung lượng tim. (20962337)"
+     "text": "IABP: Điều này có thể làm giảm phân số hở và cải thiện đáng kể cung lượng tim. (20962337)",
+     "pmids": [
+      "20962337"
+     ]
     },
     {
      "kind": "li",
@@ -2511,7 +2733,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Có thể khó khăn để định vị một bệnh nhân có kích thước LV bình thường. (35912478)"
+     "text": "Có thể khó khăn để định vị một bệnh nhân có kích thước LV bình thường. (35912478)",
+     "pmids": [
+      "35912478"
+     ]
     },
     {
      "kind": "li",
@@ -2603,7 +2828,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cuối cùng, sự giãn nở trở nên không thích nghi (gây ra sự giãn nở vòng và làm nặng thêm tình trạng hở van hai lá). Điều này khiến bệnh nhân rơi ra khỏi đường cong Starling. (37530859)"
+     "text": "Cuối cùng, sự giãn nở trở nên không thích nghi (gây ra sự giãn nở vòng và làm nặng thêm tình trạng hở van hai lá). Điều này khiến bệnh nhân rơi ra khỏi đường cong Starling. (37530859)",
+     "pmids": [
+      "37530859"
+     ]
     }
    ],
    "figure": true
@@ -2801,7 +3029,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong trường hợp cực đoan, tâm thất của áp lực nhĩ phải. (38631792)"
+     "text": "Trong trường hợp cực đoan, tâm thất của áp lực nhĩ phải. (38631792)",
+     "pmids": [
+      "38631792"
+     ]
     },
     {
      "kind": "li",
@@ -2823,7 +3054,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sự giãn nở hình khuyên nghiêm trọng (> 40 mm hoặc 21 mm/m2) thường thấy trong hở van ba lá nặng (trừ khi TR là cấp tính). (Sadhu 2023)"
+     "text": "Sự giãn nở hình khuyên nghiêm trọng (> 40 mm hoặc 21 mm/m²) thường thấy trong hở van ba lá nặng (trừ khi TR là cấp tính). (Sadhu 2023)",
+     "compare": "Severe annular dilation (>40 mm or 21 mm/m2) is generally seen in severe tricuspid regurgitation (unless the TR is acute). (Sadhu 2023)"
     },
     {
      "kind": "li",
@@ -2852,7 +3084,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "EROA (vùng lỗ hở hiệu quả) > 0,4 cm2"
+     "text": "EROA (vùng lỗ hở hiệu quả) > 0,4 cm²",
+     "compare": "EROA (effective regurgitant orifice area) >0.4 cm2"
     },
     {
      "kind": "li",
@@ -2882,7 +3115,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Làm phẳng vách tâm trương (phản xạ quá tải thể tích thất phải). Ngoài ra, vách ngăn phẳng trong suốt tâm thu và tâm trương có thể phù hợp với tăng áp phổi mạn tính gây ra TR (với cả quá tải thể tích và áp suất)."
+     "text": "Vách liên thất dẹt trong thì tâm trương phản ánh tình trạng quá tải thể tích thất phải (RV). Nếu vách liên thất dẹt suốt cả thì tâm thu và tâm trương, hình ảnh này có thể phù hợp với tăng áp phổi mạn tính gây hở van ba lá (TR), kèm cả quá tải thể tích và áp lực.",
+     "compare": "Diastolic septal flattening (reflective of RV volume overload). Alternatively, a flattened septum throughout systole and diastole may be consistent with chronic pulmonary hypertension causing TR (with both volume and pressure overload)."
     },
     {
      "kind": "li",
@@ -2895,7 +3129,10 @@
     },
     {
      "kind": "li",
-     "text": "TR nặng cấp tính trong cô lập thường được dung nạp tốt. (37973348) Do đó, suy giảm huyết động có thể phản ánh sự kết hợp của TR và một quá trình bệnh khác (ví dụ, suy RV)."
+     "text": "TR nặng cấp tính trong cô lập thường được dung nạp tốt. (37973348) Do đó, suy giảm huyết động có thể phản ánh sự kết hợp của TR và một quá trình bệnh khác (ví dụ, suy RV).",
+     "pmids": [
+      "37973348"
+     ]
     },
     {
      "kind": "li",
@@ -3073,7 +3310,10 @@
     },
     {
      "kind": "li",
-     "text": "Huyết khối van cấp tính đặc biệt phổ biến trong vòng 3-12 tháng đầu sau khi đặt. (20962337)"
+     "text": "Huyết khối van cấp tính đặc biệt phổ biến trong vòng 3-12 tháng đầu sau khi đặt. (20962337)",
+     "pmids": [
+      "20962337"
+     ]
     },
     {
      "kind": "s",
@@ -3112,7 +3352,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Huyết khối bên trái lớn hoặc di động (> 0,8 cm2)."
+     "text": "Huyết khối bên trái lớn hoặc di động (> 0,8 cm²).",
+     "compare": "Left-sided thrombosis that is large or mobile (>0.8 cm2)."
     },
     {
      "kind": "li",
@@ -3167,12 +3408,19 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "~12% nguy cơ huyết khối van nhân tạo bên trái. bong cục máu đông có thể gây đột quỵ hoặc tắc mạch hệ thống khác). (20962337)"
+     "text": "~12% nguy cơ huyết khối van nhân tạo bên trái. bong cục máu đông có thể gây đột quỵ hoặc tắc mạch hệ thống khác). (20962337)",
+     "pmids": [
+      "20962337"
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Kích thước huyết khối lớn hơn có liên quan đến nguy cơ biến chứng tăng (< 0,8 cm2 có liên quan đến 6% nguy cơ; 0,8-1,6 cm2 có liên quan đến ~ 29%, > 1,6 cm2 có liên quan đến 47% nguy cơ). (37225366)"
+     "text": "Kích thước huyết khối lớn hơn có liên quan đến nguy cơ biến chứng tăng (< 0,8 cm² có liên quan đến 6% nguy cơ; 0,8-1,6 cm² có liên quan đến ~ 29%, > 1,6 cm² có liên quan đến 47% nguy cơ). (37225366)",
+     "compare": "Larger thrombus size is associated with increased complication risk (<0.8 cm2 is associated with 6% risk; 0.8-1.6 cm2 is associated with ~29% risk; >1.6 cm2 is associated with 47% risk). ( 37225366 )",
+     "pmids": [
+      "37225366"
+     ]
     },
     {
      "kind": "li",
@@ -3196,7 +3444,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Huyết khối nhỏ hơn ít nguy cơ tắc mạch (< 0,8 cm2)."
+     "text": "Huyết khối nhỏ hơn ít nguy cơ tắc mạch (< 0,8 cm²).",
+     "compare": "Smaller thrombus with less risk of embolization (<0.8 cm2)."
     },
     {
      "kind": "li",
@@ -3233,13 +3482,25 @@
      "kind": "li",
      "depth": 1,
      "text": "Giao thức TROIA cho tiêu sợi huyết có vẻ hợp lý. Điều này liên quan đến việc truyền 25 mg alteplase trong sáu giờ. Truyền heparin nên được giữ trong khi truyền alteplase. (23489534) Có thể cần lặp lại liều nếu không có đáp ứng đầy đủ với liều đầu tiên. Nồng độ fibrinogen nên được theo dõi để tránh hạ huyết áp đáng kể.",
-     "compare": "The TROIA protocol for thrombolysis seems to be reasonable. This involves an infusion of 25 mg alteplase over six hours. Heparin infusion should be held during alteplase infusion. ( 23489534 ) A repeat dose may be required if there isn’t an adequate response to the first dose. Fibrinogen levels should be followed with avoidance of substantial hypofibrinogenemia. 🌊"
+     "compare": "The TROIA protocol for thrombolysis seems to be reasonable. This involves an infusion of 25 mg alteplase over six hours. Heparin infusion should be held during alteplase infusion. ( 23489534 ) A repeat dose may be required if there isn’t an adequate response to the first dose. Fibrinogen levels should be followed with avoidance of substantial hypofibrinogenemia. 🌊",
+     "pmids": [
+      "23489534"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/fibrinogen_pe/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Phác đồ PROMETEE tiếp theo sử dụng 25 mg alteplase truyền chậm trong 25 giờ. Điều này có liên quan đến tỷ lệ thành công 90% với tỷ lệ biến chứng rất thấp. (26299240)",
-     "compare": "The subsequent PROMETEE protocol used 25 mg of alteplase infused slowly over 25 hours. This was associated with a 90% success rate with a very low rate of complications. ( 26299240 )"
+     "compare": "The subsequent PROMETEE protocol used 25 mg of alteplase infused slowly over 25 hours. This was associated with a 90% success rate with a very low rate of complications. ( 26299240 )",
+     "pmids": [
+      "26299240"
+     ]
     }
    ]
   },
@@ -3327,8 +3588,218 @@
     },
     {
      "kind": "li",
-     "text": "Sau khi thay van ba lá, suy thất phải có thể là do tăng hậu gánh thất phải. (37973348)"
+     "text": "Sau khi thay van ba lá, suy thất phải có thể là do tăng hậu gánh thất phải. (37973348)",
+     "pmids": [
+      "37973348"
+     ]
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "Gaggin, H. K., & Januzzi, J. L., Jr. (2021). MGH Cardiology Board Review. Springer Science & Business Media.",
+   "links": []
+  },
+  {
+   "text": "Griffin, B.P., Kapadia, S.R., Menon V. (2022). The Cleveland Clinic Cardiology Board Review. Wolters Kluwer.",
+   "links": []
+  },
+  {
+   "text": "Brown, D. L., & Warriner, D. (2023). Manual of Cardiac Intensive Care. Elsevier Health Sciences.",
+   "links": []
+  },
+  {
+   "text": "Sadhu, J., Husaini, M., & Williams, D. (2023). The Washington Manual Cardiology Subspecialty Consult. Lippincott Williams & Wilkins.",
+   "links": []
+  },
+  {
+   "text": "35912478 Bernard S, Deferm S, Bertrand PB. Acute valvular emergencies. Eur Heart J Acute Cardiovasc Care. 2022 Aug 9;11(8):653-665. doi: 10.1093/ehjacc/zuac086 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35912478/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ehjacc/zuac086"
+    ]
+   ]
+  },
+  {
+   "text": "37530859 Duncan CF, Bowcock E, Pathan F, Orde SR. Mitral regurgitation in the critically ill: the devil is in the detail. Ann Intensive Care. 2023 Aug 2;13(1):67. doi: 10.1186/s13613-023-01163-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37530859/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13613-023-01163-4"
+    ]
+   ]
+  },
+  {
+   "text": "37973348 Zern EK, Frank RC, Yucel E. Valvular Heart Disease in the Cardiac Intensive Care Unit. Crit Care Clin. 2024 Jan;40(1):105-120. doi: 10.1016/j.ccc.2023.05.002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37973348/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2023.05.002"
+    ]
+   ]
+  },
+  {
+   "text": "38631792 Keane RR, Menon V, Cremer PC. Acute Heart Valve Emergencies. Cardiol Clin. 2024 May;42(2):237-252. doi: 10.1016/j.ccl.2024.02.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38631792/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccl.2024.02.009"
+    ]
+   ]
+  },
+  {
+   "text": "39663714 Lüsebrink E, Lanz H, Kellnar A, Karam N, Kapadia S, Makkar R, Abraham WT, Latib A, Leon M, Sannino A, Shuvy M, Guerrero M, Fam N, Butler J, Adamo M, Rudolph V, Tang GHL, Stocker TJ, Rommel KP, Lurz P, Thiele H, Massberg S, Praz F, Prendergast B, Hausleiter J. Management of acute decompensated valvular heart disease. Eur J Heart Fail. 2024 Dec 11. doi: 10.1002/ejhf.3549 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39663714/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ejhf.3549"
+    ]
+   ]
+  },
+  {
+   "text": "39735779 Miller PE, Senman BC, Gage A, Carnicelli AP, Jacobs M, Rali AS, Senussi MH, Bhatt AS, Hollenberg SM, Kini A, Menon V, Grubb KJ, Morrow DA; American College of Cardiology Critical Care Cardiology Section. Acute Decompensated Valvular Disease in the Intensive Care Unit. JACC Adv. 2024 Dec 26;3(12):101402. doi: 10.1016/j.jacadv.2024.101402 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39735779/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacadv.2024.101402"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 12724481",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12724481/"
+    ]
+   ]
+  },
+  {
+   "text": "nejm.org · NEJMoa022021",
+   "links": [
+    [
+     "nejm.org",
+     "https://www.nejm.org/doi/full/10.1056/NEJMoa022021"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15345490",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15345490/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 20962337",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20962337/"
+    ]
+   ]
+  },
+  {
+   "text": "30737548 Kalisz K, Enzerra M, Ansari-Gilani K. Cardiovascular findings on cross-sectional imaging: spectrum of incidental and critical findings and clinical relevance for the abdominal radiologist. Abdom Radiol (NY). 2019 Mar;44(3):1161-1180. doi: 10.1007/s00261-019-01922-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30737548/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00261-019-01922-7"
+    ]
+   ]
+  },
+  {
+   "text": "33053316 Williams MC, Abbas A, Tirr E, Alam S, Nicol E, Shambrook J, Schmitt M, Hughes GM, Stirrup J, Holloway B, Gopalan D, Deshpande A, Weir-McCall J, Agrawal B, Rodrigues JCL, Brady AJB, Roditi G, Robinson G, Bull R. Reporting incidental coronary, aortic valve and cardiac calcification on non-gated thoracic computed tomography, a consensus statement from the BSCI/BSCCT and BSTI. Br J Radiol. 2021 Jan 1;94(1117):20200894. doi: 10.1259/bjr.20200894 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33053316/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1259/bjr.20200894"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31340098",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31340098/"
+    ]
+   ]
+  },
+  {
+   "text": "30987913 Montrief T, Davis WT, Koyfman A, Long B. Mechanical, inflammatory, and embolic complications of myocardial infarction: An emergency medicine review. Am J Emerg Med. 2019 Jun;37(6):1175-1183. doi: 10.1016/j.ajem.2019.04.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30987913/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2019.04.003"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37225366",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37225366/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23489534",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23489534/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26299240",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26299240/"
+    ]
    ]
   }
  ]

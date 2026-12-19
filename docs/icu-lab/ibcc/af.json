@@ -13,7 +13,10 @@
     },
     {
      "kind": "li",
-     "text": "AF là rối loạn nhịp tim thường gặp nhất ở ICU. (29627355) Hai kịch bản phổ biến nhất là:"
+     "text": "AF là rối loạn nhịp tim thường gặp nhất ở ICU. (29627355) Hai kịch bản phổ biến nhất là:",
+     "pmids": [
+      "29627355"
+     ]
     },
     {
      "kind": "li",
@@ -137,7 +140,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu không rõ liệu có sóng P hay sóng rung, hãy xem xét lấy điện tâm đồ Lewis Lead. Cũng nên xem xét so sánh với hình thái sóng P trong các ECG trước đó (nếu trước đây bệnh nhân có sóng P lớn, được xác định rõ và bây giờ chúng đã biến mất, thì điều này hỗ trợ chẩn đoán AF)."
+     "text": "Nếu không rõ liệu có sóng P hay sóng rung, hãy xem xét lấy điện tâm đồ Lewis Lead. Cũng nên xem xét so sánh với hình thái sóng P trong các ECG trước đó (nếu trước đây bệnh nhân có sóng P lớn, được xác định rõ và bây giờ chúng đã biến mất, thì điều này hỗ trợ chẩn đoán AF).",
+     "resources": [
+      [
+       "Lewis Lead ECG",
+       "https://emcrit.org/emcrit/lewis-lead/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -382,7 +391,16 @@
      "text": "Trong số này, chăm sóc hỗ trợ chung thường là quan trọng nhất. Rung nhĩ (AF) không kiểm soát được ở ICU thường do một nguyên nhân tiềm ẩn (như nhiễm khuẩn huyết hoặc xuất huyết). Xử trí nguyên nhân đó thường là can thiệp quan trọng nhất."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/afalgor2.jpg?resize=500%2C378&ssl=1",
+     "number": 1,
+     "width": 500,
+     "height": 378
+    }
+   ]
   },
   {
    "title": "Có chỉ định chuyển nhịp không?",
@@ -391,7 +409,16 @@
    "rows": [
     {
      "kind": "s",
-     "text": "AF thực sự đóng góp bao nhiêu vào sự bất ổn của bệnh nhân?"
+     "text": "AF thực sự đóng góp bao nhiêu vào sự bất ổn của bệnh nhân?",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/afguilty.jpg?resize=550%2C295&ssl=1",
+       "number": 2,
+       "width": 550,
+       "height": 295
+      }
+     ]
     },
     {
      "kind": "li",
@@ -441,7 +468,10 @@
     },
     {
      "kind": "li",
-     "text": "⚠ Đoản mạch độc lập thường sẽ thất bại như một chiến lược để xử trí AF trong bệnh hiểm nghèo. (12576943) Ngay cả khi chuyển nhịp thành công, bệnh nhân thường sẽ trở lại AF sau đó."
+     "text": "⚠ Đoản mạch độc lập thường sẽ thất bại như một chiến lược để xử trí AF trong bệnh hiểm nghèo. (12576943) Ngay cả khi chuyển nhịp thành công, bệnh nhân thường sẽ trở lại AF sau đó.",
+     "pmids": [
+      "12576943"
+     ]
     },
     {
      "kind": "li",
@@ -458,11 +488,12 @@
     },
     {
      "kind": "li",
-     "text": "Thông thường, khi trong AF, nhịp tim bị giới hạn bởi thời gian chịu lửa của nút nhĩ thất. Mặc dù nút nhĩ thất có thể cho phép nhịp tim nhanh (ví dụ ~ 120-180), nhưng nhịp tim này thường được dung nạp tốt."
+     "text": "Bình thường, trong rung nhĩ (AF), tần số tim bị giới hạn bởi thời kỳ trơ của nút nhĩ thất (AV). Mặc dù nút nhĩ thất có thể cho phép tần số tim tăng cao (ví dụ khoảng 120–180), bệnh nhân thường dung nạp khá tốt các mức tần số này.",
+     "compare": "Normally, when in AF the heart rate is limited by the refractory period of the AV node. Although the AV node may allow for a fast heart rate (e.g. ~120-180), these heart rates are usually tolerated reasonably well."
     },
     {
      "kind": "li",
-     "text": "Khi rung nhĩ xảy ra trong bối cảnh đường dẫn truyền phụ, cả nút nhĩ thất và đường dẫn truyền phụ đều có thể truyền nhịp đến tâm thất. Vì con đường phụ thường có thời gian chịu lửa ngắn hơn nút nhĩ thất, nó có thể điều khiển tâm thất rất nhanh (ví dụ > 200). Điều này nguy hiểm vì các cơn co thắt tâm thất cực kỳ nhanh và không phối hợp có thể thúc đẩy nhịp nhanh thất hoặc suy tim.",
+     "text": "Khi rung nhĩ (AF) xảy ra ở người có đường dẫn truyền phụ, cả nút nhĩ thất (AV) và đường phụ đều có thể dẫn truyền xung động xuống thất. Vì đường phụ thường có thời kỳ trơ ngắn hơn nút nhĩ thất nên có thể làm thất đập rất nhanh (ví dụ >200 lần/phút). Tình trạng này nguy hiểm vì các nhát co bóp thất cực nhanh và thiếu phối hợp có thể gây nhịp nhanh thất hoặc trụy tuần hoàn.",
      "compare": "When AF occurs in the context of an accessory pathway, both the AV node and the accessory pathway can transmit beats to the ventricles. Since the accessory pathway often has a shorter refractory period than the AV node, it may drive the ventricle very rapidly (e.g. >200). This is dangerous because the extremely fast and uncoordinated contractions of the ventricle can promote ventricular tachycardia or cardiovascular collapse."
     },
     {
@@ -531,7 +562,15 @@
     },
     {
      "kind": "li",
-     "text": "Lưu ý: Có rất nhiều chiến lược an thần tiềm năng cho chuyển nhịp tim. Việc sử dụng midazolam đơn trị liệu đã được xác nhận là an toàn và hiệu quả, ngay cả khi được thực hiện bởi các bác sĩ tim mạch. (32842955, 26734338, 25176628, 24157233, 17461869, 17312434)"
+     "text": "Lưu ý: Có rất nhiều chiến lược an thần tiềm năng cho chuyển nhịp tim. Việc sử dụng midazolam đơn trị liệu đã được xác nhận là an toàn và hiệu quả, ngay cả khi được thực hiện bởi các bác sĩ tim mạch. (32842955, 26734338, 25176628, 24157233, 17461869, 17312434)",
+     "pmids": [
+      "32842955",
+      "26734338",
+      "25176628",
+      "24157233",
+      "17461869",
+      "17312434"
+     ]
     },
     {
      "kind": "li",
@@ -583,7 +622,16 @@
     },
     {
      "kind": "s",
-     "text": "MidaKet an thần"
+     "text": "MidaKet an thần",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/05/midaketsum.jpg?resize=350%2C587&ssl=1",
+       "number": 3,
+       "width": 350,
+       "height": 587
+      }
+     ]
     },
     {
      "kind": "li",
@@ -591,7 +639,13 @@
     },
     {
      "kind": "li",
-     "text": "Thảo luận thêm về MidaKet là ở đây:"
+     "text": "Thảo luận thêm về MidaKet là ở đây:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/midaket/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -603,7 +657,10 @@
     },
     {
      "kind": "li",
-     "text": "Thử nghiệm EPIC gần đây cho thấy đặt miếng đệm trước/bên hiệu quả hơn đặt miếng đệm trước/sau. (34814700)"
+     "text": "Thử nghiệm EPIC gần đây cho thấy đặt miếng đệm trước/bên hiệu quả hơn đặt miếng đệm trước/sau. (34814700)",
+     "pmids": [
+      "34814700"
+     ]
     },
     {
      "kind": "li",
@@ -665,7 +722,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phenylephrine là một lựa chọn tốt nếu cần thiết để hỗ trợ huyết áp, mà không làm tăng nhịp tim nhanh. Truyền phenylephrine thường tránh được do sợ rằng chúng sẽ làm giảm cung lượng tim, nhưng chúng thường không làm giảm cung lượng tim. Phenylephrine thường làm tăng tiền gánh bằng cách gây ra sự co thắt tĩnh mạch, do đó cân bằng các tác động của việc tăng hậu gánh. (được thảo luận ở đây)"
+     "text": "Phenylephrine là một lựa chọn tốt nếu cần thiết để hỗ trợ huyết áp, mà không làm tăng nhịp tim nhanh. Truyền phenylephrine thường tránh được do sợ rằng chúng sẽ làm giảm cung lượng tim, nhưng chúng thường không làm giảm cung lượng tim. Phenylephrine thường làm tăng tiền gánh bằng cách gây ra sự co thắt tĩnh mạch, do đó cân bằng các tác động của việc tăng hậu gánh. (được thảo luận ở đây)",
+     "resources": [
+      [
+       "discussed here",
+       "https://emcrit.org/pulmcrit/phenylephrine-infusion/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -718,12 +781,21 @@
     },
     {
      "kind": "li",
-     "text": "Nếu magiê chưa được kiểm tra gần đây, sẽ hợp lý khi cho 2-4 gram magiê sulfat theo kinh nghiệm với điều kiện chức năng thận của bệnh nhân là bình thường. (30025177) Nồng độ magiê nên được kiểm tra, nhưng việc sử dụng magiê không cần phải đợi cho đến khi mức độ trở lại."
+     "text": "Nếu magiê chưa được kiểm tra gần đây, sẽ hợp lý khi cho 2-4 gram magiê sulfat theo kinh nghiệm với điều kiện chức năng thận của bệnh nhân là bình thường. (30025177) Nồng độ magiê nên được kiểm tra, nhưng việc sử dụng magiê không cần phải đợi cho đến khi mức độ trở lại.",
+     "pmids": [
+      "30025177"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với bệnh nhân hạ magiê máu đáng kể, truyền magiê có thể giúp nhanh chóng bổ sung tổng lượng magiê dự trữ trong cơ thể và làm giảm AF (xem quy trình truyền magiê ở đây)."
+     "text": "Đối với bệnh nhân hạ magiê máu đáng kể, truyền magiê có thể giúp nhanh chóng bổ sung tổng lượng magiê dự trữ trong cơ thể và làm giảm AF (xem quy trình truyền magiê ở đây).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/tdp/#Tx_#2:_Basic_tx_to_prevent_recurrent_torsades"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -841,7 +913,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Suy tim với phân suất tống máu giảm. (AF là một trong những nguyên nhân của phân suất tống máu giảm. Duy trì nhịp xoang đôi khi sẽ cải thiện phân suất tống máu.) (38033089)"
+     "text": "Suy tim với phân suất tống máu giảm. (AF là một trong những nguyên nhân của phân suất tống máu giảm. Duy trì nhịp xoang đôi khi sẽ cải thiện phân suất tống máu.) (38033089)",
+     "pmids": [
+      "38033089"
+     ]
     },
     {
      "kind": "li",
@@ -859,7 +934,10 @@
     },
     {
      "kind": "li",
-     "text": "Thất bại trong chiến lược kiểm soát tốc độ (ví dụ: không có khả năng đạt được kiểm soát tốc độ). (36912134)"
+     "text": "Thất bại trong chiến lược kiểm soát tốc độ (ví dụ: không có khả năng đạt được kiểm soát tốc độ). (36912134)",
+     "pmids": [
+      "36912134"
+     ]
     },
     {
      "kind": "s",
@@ -872,7 +950,10 @@
     },
     {
      "kind": "li",
-     "text": "AF mới khởi phát (NOAF) đề cập đến đây là AF bắt đầu trong thời gian nhập viện vì bệnh nguy kịch, ở một bệnh nhân trước đây không bị AF mạn tính hoặc kịch phát. Một ví dụ phổ biến là ở những bệnh nhân bị sốc nhiễm khuẩn, trong đó tỷ lệ NOAF là ~ 10%. (32983720)"
+     "text": "AF mới khởi phát (NOAF) đề cập đến đây là AF bắt đầu trong thời gian nhập viện vì bệnh nguy kịch, ở một bệnh nhân trước đây không bị AF mạn tính hoặc kịch phát. Một ví dụ phổ biến là ở những bệnh nhân bị sốc nhiễm khuẩn, trong đó tỷ lệ NOAF là ~ 10%. (32983720)",
+     "pmids": [
+      "32983720"
+     ]
     },
     {
      "kind": "li",
@@ -880,7 +961,10 @@
     },
     {
      "kind": "li",
-     "text": "NOAF có tương quan với kết cục xấu hơn, bao gồm tử vong. Tuy nhiên, vẫn còn mơ hồ liệu NOAF có gây ra kết quả tồi tệ hơn hay không, liệu NOAF chỉ đơn thuần là dấu hiệu của bệnh nhân nặng hơn, hay cả hai. (31089761)"
+     "text": "NOAF có tương quan với kết cục xấu hơn, bao gồm tử vong. Tuy nhiên, vẫn còn mơ hồ liệu NOAF có gây ra kết quả tồi tệ hơn hay không, liệu NOAF chỉ đơn thuần là dấu hiệu của bệnh nhân nặng hơn, hay cả hai. (31089761)",
+     "pmids": [
+      "31089761"
+     ]
     },
     {
      "kind": "s",
@@ -892,7 +976,10 @@
     },
     {
      "kind": "li",
-     "text": "(#2) Không phải tất cả bệnh nhân NOAF sẽ tự trở lại nhịp xoang (ví dụ, một loạt nghiên cứu cho thấy 44% bệnh nhân được xuất viện trong AF). (32983720) AF càng được phép tiếp tục lâu, thì càng ít có khả năng trở lại nhịp xoang. Rung nhĩ đang diễn ra gây ra sự tái cấu trúc điện của tâm nhĩ, kéo dài rung nhĩ (do đó có câu ngạn ngữ lâm sàng, \"AF sinh ra AF\"). Về mặt lý thuyết, chuyển nhịp nhanh ra khỏi NOAF có thể làm tăng khả năng bệnh nhân có thể trở lại nhịp xoang thành công và duy trì nhịp xoang lâu dài."
+     "text": "(#2) Không phải tất cả bệnh nhân NOAF sẽ tự trở lại nhịp xoang (ví dụ, một loạt nghiên cứu cho thấy 44% bệnh nhân được xuất viện trong AF). (32983720) AF càng được phép tiếp tục lâu, thì càng ít có khả năng trở lại nhịp xoang. Rung nhĩ đang diễn ra gây ra sự tái cấu trúc điện của tâm nhĩ, kéo dài rung nhĩ (do đó có câu ngạn ngữ lâm sàng, \"AF sinh ra AF\"). Về mặt lý thuyết, chuyển nhịp nhanh ra khỏi NOAF có thể làm tăng khả năng bệnh nhân có thể trở lại nhịp xoang thành công và duy trì nhịp xoang lâu dài.",
+     "pmids": [
+      "32983720"
+     ]
     },
     {
      "kind": "li",
@@ -908,11 +995,18 @@
     },
     {
      "kind": "li",
-     "text": "Bằng chứng từ AF sau phẫu thuật cung cấp một số hỗ trợ cho việc theo đuổi chiến lược kiểm soát nhịp tim ở những bệnh nhân bị bệnh nặng khác. Ví dụ, một RCT đa trung tâm cho thấy đối với AF sau phẫu thuật tim, chiến lược kiểm soát nhịp tim làm tăng khả năng không bị rung nhĩ hai tháng sau đó (94% so với 98%; p = 0,02). (27043047)"
+     "text": "Bằng chứng từ AF sau phẫu thuật cung cấp một số hỗ trợ cho việc theo đuổi chiến lược kiểm soát nhịp tim ở những bệnh nhân bị bệnh nặng khác. Ví dụ, một RCT đa trung tâm cho thấy đối với AF sau phẫu thuật tim, chiến lược kiểm soát nhịp tim làm tăng khả năng không bị rung nhĩ hai tháng sau đó (94% so với 98%; p = 0,02). (27043047)",
+     "pmids": [
+      "27043047"
+     ]
     },
     {
      "kind": "li",
-     "text": "Một nghiên cứu RCT đa trung tâm gần đây trên bệnh nhân ngoại trú cho thấy chiến lược kiểm soát nhịp tim ở những bệnh nhân khởi phát AF trong vòng < 1 năm dẫn đến nguy cơ kết cục tim mạch bất lợi thấp hơn. (32865375) Tương tự như vậy, thử nghiệm J-RHYTHM, một nghiên cứu đa trung tâm liên quan đến bệnh nhân khởi phát AF trong vòng < 48 giờ, cho thấy kiểm soát nhịp điệu có liên quan đến sự cải thiện kết quả tổng hợp. (19060419)"
+     "text": "Một nghiên cứu RCT đa trung tâm gần đây trên bệnh nhân ngoại trú cho thấy chiến lược kiểm soát nhịp tim ở những bệnh nhân khởi phát AF trong vòng < 1 năm dẫn đến nguy cơ kết cục tim mạch bất lợi thấp hơn. (32865375) Tương tự như vậy, thử nghiệm J-RHYTHM, một nghiên cứu đa trung tâm liên quan đến bệnh nhân khởi phát AF trong vòng < 48 giờ, cho thấy kiểm soát nhịp điệu có liên quan đến sự cải thiện kết quả tổng hợp. (19060419)",
+     "pmids": [
+      "32865375",
+      "19060419"
+     ]
     }
    ]
   },
@@ -935,20 +1029,36 @@
     },
     {
      "kind": "li",
-     "text": "Trong số những bệnh nhân bị bệnh nặng, magiê dường như có hiệu quả tương tự khi so sánh với các thuốc chống loạn nhịp khác. Trong một RCT, truyền magiê liên tục thực sự vượt trội so với amiodarone. (7587256)"
+     "text": "Trong số những bệnh nhân bị bệnh nặng, magiê dường như có hiệu quả tương tự khi so sánh với các thuốc chống loạn nhịp khác. Trong một RCT, truyền magiê liên tục thực sự vượt trội so với amiodarone. (7587256)",
+     "pmids": [
+      "7587256"
+     ]
     },
     {
      "kind": "li",
-     "text": "Magiê có hồ sơ an toàn tuyệt vời, với một phân tích tổng hợp phát hiện không có tác dụng phụ được báo cáo do magiê trong bất kỳ nghiên cứu nào. (32209631) Sự kết hợp hiệu quả hợp lý cộng với hồ sơ an toàn phần lớn chưa từng có làm cho magiê trở thành tác nhân tiền tuyến dựa trên bằng chứng cho bệnh nhân bị bệnh nặng. (29627355)"
+     "text": "Magiê có hồ sơ an toàn tuyệt vời, với một phân tích tổng hợp phát hiện không có tác dụng phụ được báo cáo do magiê trong bất kỳ nghiên cứu nào. (32209631) Sự kết hợp hiệu quả hợp lý cộng với hồ sơ an toàn phần lớn chưa từng có làm cho magiê trở thành tác nhân tiền tuyến dựa trên bằng chứng cho bệnh nhân bị bệnh nặng. (29627355)",
+     "pmids": [
+      "32209631",
+      "29627355"
+     ]
     },
     {
      "kind": "li",
-     "text": "Ngay cả khi magiê đơn thuần không gây ra chuyển nhịp tim, nó vẫn mang lại lợi ích tiềm năng cho bệnh nhân. Magiê làm tăng hiệu quả của các thuốc chống loạn nhịp khác hoặc chuyển nhịp DC. (23731344, 21815963, 32861384) Nếu kiểm soát nhịp tim không thành công, magiê cũng có một số hiệu quả trong việc giảm nhịp tim. (15795711)"
+     "text": "Ngay cả khi magiê đơn thuần không gây ra chuyển nhịp tim, nó vẫn mang lại lợi ích tiềm năng cho bệnh nhân. Magiê làm tăng hiệu quả của các thuốc chống loạn nhịp khác hoặc chuyển nhịp DC. (23731344, 21815963, 32861384) Nếu kiểm soát nhịp tim không thành công, magiê cũng có một số hiệu quả trong việc giảm nhịp tim. (15795711)",
+     "pmids": [
+      "23731344",
+      "21815963",
+      "32861384",
+      "15795711"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ngay cả khi magiê đã không hoạt động một mình, việc tiếp tục truyền magiê vẫn có thể có lợi (kết hợp với amiodarone hoặc ibutilide). Ví dụ, sự kết hợp của tải magiê tích cực cộng với liều amiodarone thích hợp đã đạt được tỷ lệ chuyển nhịp tim là 90% trong một loạt bệnh nhân bị bệnh nặng. (18320707)"
+     "text": "Ngay cả khi magiê đã không hoạt động một mình, việc tiếp tục truyền magiê vẫn có thể có lợi (kết hợp với amiodarone hoặc ibutilide). Ví dụ, sự kết hợp của tải magiê tích cực cộng với liều amiodarone thích hợp đã đạt được tỷ lệ chuyển nhịp tim là 90% trong một loạt bệnh nhân bị bệnh nặng. (18320707)",
+     "pmids": [
+      "18320707"
+     ]
     },
     {
      "kind": "li",
@@ -1024,7 +1134,13 @@
     {
      "kind": "li",
      "text": "Chống chỉ định với ibutilide và liều lượng được thảo luận thêm trong phần dưới đây về ibutilide.",
-     "compare": "Contraindications to ibutilide and dosing are discussed further in the section below on ibutilide. 📖"
+     "compare": "Contraindications to ibutilide and dosing are discussed further in the section below on ibutilide. 📖",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/af/#ibutilide"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1049,7 +1165,10 @@
     },
     {
      "kind": "li",
-     "text": "Nếu bệnh nhân được điều trị tim mạch thành công, hãy xem xét liệu pháp amiodarone liên tục cho đến khi bệnh nghiêm trọng của họ được cải thiện đáng kể. Nếu ngừng amiodarone trong khi bệnh nhân vẫn còn bệnh nặng, bệnh nhân có khả năng trở lại AF. Một nghiên cứu đa trung tâm cho thấy amiodarone có tỷ lệ thành công 87% khi đạt được chuyển nhịp tim, nhưng 42% bệnh nhân quay trở lại AF trong thời gian nằm ICU. (22226423)"
+     "text": "Nếu bệnh nhân được điều trị tim mạch thành công, hãy xem xét liệu pháp amiodarone liên tục cho đến khi bệnh nghiêm trọng của họ được cải thiện đáng kể. Nếu ngừng amiodarone trong khi bệnh nhân vẫn còn bệnh nặng, bệnh nhân có khả năng trở lại AF. Một nghiên cứu đa trung tâm cho thấy amiodarone có tỷ lệ thành công 87% khi đạt được chuyển nhịp tim, nhưng 42% bệnh nhân quay trở lại AF trong thời gian nằm ICU. (22226423)",
+     "pmids": [
+      "22226423"
+     ]
     },
     {
      "kind": "li",
@@ -1083,7 +1202,10 @@
     },
     {
      "kind": "li",
-     "text": "Nhịp tim mục tiêu cho bệnh nhân ngoại trú thường được coi là < 110 (dựa trên thử nghiệm RACE II). (20231232) Tuy nhiên, không ai biết nhịp tim lý tưởng là gì đối với bệnh nhân nặng. Một số bệnh nhân có thể được hưởng lợi từ nhịp tim nhanh bù nhẹ."
+     "text": "Nhịp tim mục tiêu cho bệnh nhân ngoại trú thường được coi là < 110 (dựa trên thử nghiệm RACE II). (20231232) Tuy nhiên, không ai biết nhịp tim lý tưởng là gì đối với bệnh nhân nặng. Một số bệnh nhân có thể được hưởng lợi từ nhịp tim nhanh bù nhẹ.",
+     "pmids": [
+      "20231232"
+     ]
     },
     {
      "kind": "li",
@@ -1104,7 +1226,16 @@
     },
     {
      "kind": "s",
-     "text": "cách tiếp cận chung để lựa chọn một đại lý"
+     "text": "cách tiếp cận chung để lựa chọn một đại lý",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/selectionavn.jpg?resize=600%2C276&ssl=1",
+       "number": 4,
+       "width": 600,
+       "height": 276
+      }
+     ]
     },
     {
      "kind": "li",
@@ -1152,6 +1283,12 @@
        "htn",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/htn/#nondihydropyridine_CCBs_(diltiazem,_verapamil)"
+      ]
      ]
     },
     {
@@ -1171,7 +1308,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với những bệnh nhân có huyết động mạnh hơn và nguy cơ hạ huyết áp thấp hơn, có thể chọn thuốc chẹn beta hoặc diltiazem (nhiều hơn về điều này dưới đây)."
+     "text": "Đối với những bệnh nhân có huyết động mạnh hơn và nguy cơ hạ huyết áp thấp hơn, có thể chọn thuốc chẹn beta hoặc diltiazem (nhiều hơn về điều này dưới đây).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/afdrugsstab.jpg?resize=350%2C258&ssl=1",
+       "number": 5,
+       "width": 350,
+       "height": 258
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1197,17 +1343,32 @@
     },
     {
      "kind": "li",
-     "text": "Nhiều bệnh nhân nặng phát triển AF do tăng trương lực giao cảm. (24685669) Điều này ngụ ý một tiện ích lớn hơn của thuốc chẹn beta ở bệnh nhân ICU, vì họ giải quyết vấn đề sinh lý cơ bản. Một số dữ liệu bổ sung hỗ trợ công dụng của thuốc chẹn beta trong AF ở bệnh nhân ICU:"
+     "text": "Nhiều bệnh nhân nặng phát triển AF do tăng trương lực giao cảm. (24685669) Điều này ngụ ý một tiện ích lớn hơn của thuốc chẹn beta ở bệnh nhân ICU, vì họ giải quyết vấn đề sinh lý cơ bản. Một số dữ liệu bổ sung hỗ trợ công dụng của thuốc chẹn beta trong AF ở bệnh nhân ICU:",
+     "pmids": [
+      "24685669"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một nghiên cứu trước/sau khi thiếu diltiazem cho thấy chuyển từ diltiazem sang metoprolol dẫn đến cải thiện thành công và giảm tỷ lệ hạ huyết áp ở bệnh nhân ICU. Một nghiên cứu hồi cứu ở những bệnh nhân bị bệnh nặng cũng cho thấy tỷ lệ thất bại thấp hơn khi sử dụng metoprolol, khi so sánh với diltiazem. (28328711)"
+     "text": "Một nghiên cứu trước/sau khi thiếu diltiazem cho thấy chuyển từ diltiazem sang metoprolol dẫn đến cải thiện thành công và giảm tỷ lệ hạ huyết áp ở bệnh nhân ICU. Một nghiên cứu hồi cứu ở những bệnh nhân bị bệnh nặng cũng cho thấy tỷ lệ thất bại thấp hơn khi sử dụng metoprolol, khi so sánh với diltiazem. (28328711)",
+     "resources": [
+      [
+       "before/after study",
+       "https://journals.lww.com/ccmjournal/Citation/2020/01001/278__EVALUATION_OF_METOPROLOL_VERSUS_DILTIAZEM_FOR.245.aspx"
+      ]
+     ],
+     "pmids": [
+      "28328711"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thuốc chẹn beta được khuyến cáo là thuốc đầu tay để kiểm soát nhịp tim sau phẫu thuật tim (một tình huống có một số điểm tương đồng với AF trong số các bệnh nhân bị bệnh nặng khác). (31700500)"
+     "text": "Thuốc chẹn beta được khuyến cáo là thuốc đầu tay để kiểm soát nhịp tim sau phẫu thuật tim (một tình huống có một số điểm tương đồng với AF trong số các bệnh nhân bị bệnh nặng khác). (31700500)",
+     "pmids": [
+      "31700500"
+     ]
     },
     {
      "kind": "li",
@@ -1288,11 +1449,18 @@
     },
     {
      "kind": "li",
-     "text": "Các nghiên cứu hồi cứu cho thấy thuốc chống đông cho rung nhĩ thứ phát do bệnh nguy kịch làm tăng nguy cơ chảy máu, mà không làm giảm tỷ lệ đột quỵ. (30089566) Phát hiện này có vẻ mạnh mẽ, ngay cả khi kết hợp xu hướng được sử dụng trong nỗ lực loại bỏ các biến gây nhiễu. (27487456)"
+     "text": "Các nghiên cứu hồi cứu cho thấy thuốc chống đông cho rung nhĩ thứ phát do bệnh nguy kịch làm tăng nguy cơ chảy máu, mà không làm giảm tỷ lệ đột quỵ. (30089566) Phát hiện này có vẻ mạnh mẽ, ngay cả khi kết hợp xu hướng được sử dụng trong nỗ lực loại bỏ các biến gây nhiễu. (27487456)",
+     "pmids": [
+      "30089566",
+      "27487456"
+     ]
     },
     {
      "kind": "li",
-     "text": "Một cuộc khảo sát của các chuyên gia hồi sức ở Anh cho thấy hầu hết (64%) không thường xuyên chống đông máu cho bệnh nhân rung nhĩ mới khởi phát. (28929012)"
+     "text": "Một cuộc khảo sát của các chuyên gia hồi sức ở Anh cho thấy hầu hết (64%) không thường xuyên chống đông máu cho bệnh nhân rung nhĩ mới khởi phát. (28929012)",
+     "pmids": [
+      "28929012"
+     ]
     },
     {
      "kind": "s",
@@ -1305,12 +1473,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với hầu hết các bệnh nhân AF mới khởi phát do bệnh lý nguy kịch, nguy cơ của thuốc chống đông dường như lớn hơn lợi ích tiềm năng. (32968991, 29627355) Tuy nhiên, điều này vẫn còn chưa được biết đến. Đối với một số bệnh nhân có nguy cơ đột quỵ cao và nguy cơ chảy máu thấp, thuốc chống đông máu có thể có lợi."
+     "text": "Đối với hầu hết các bệnh nhân AF mới khởi phát do bệnh lý nguy kịch, nguy cơ của thuốc chống đông dường như lớn hơn lợi ích tiềm năng. (32968991, 29627355) Tuy nhiên, điều này vẫn còn chưa được biết đến. Đối với một số bệnh nhân có nguy cơ đột quỵ cao và nguy cơ chảy máu thấp, thuốc chống đông máu có thể có lợi.",
+     "pmids": [
+      "32968991",
+      "29627355"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn năm 2020 của Canada nêu rõ rằng \"Trong một số trường hợp, chẳng hạn như nhiễm trùng huyết, việc sử dụng thuốc chống đông máu tiêm tĩnh mạch cấp tính làm tăng nguy cơ chảy máu, nhưng dường như không làm giảm nguy cơ biến cố thiếu máu cục bộ.\" (33191198)"
+     "text": "Hướng dẫn năm 2020 của Canada nêu rõ rằng \"Trong một số trường hợp, chẳng hạn như nhiễm trùng huyết, việc sử dụng thuốc chống đông máu tiêm tĩnh mạch cấp tính làm tăng nguy cơ chảy máu, nhưng dường như không làm giảm nguy cơ biến cố thiếu máu cục bộ.\" (33191198)",
+     "pmids": [
+      "33191198"
+     ]
     },
     {
      "kind": "li",
@@ -1366,7 +1541,10 @@
     },
     {
      "kind": "li",
-     "text": "Kiểm soát nhịp điệu có thể được xem xét, nhưng điều này đặc biệt khó khăn và thường thất bại. (31504425)"
+     "text": "Kiểm soát nhịp điệu có thể được xem xét, nhưng điều này đặc biệt khó khăn và thường thất bại. (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "li",
@@ -1374,7 +1552,16 @@
     },
     {
      "kind": "li",
-     "text": "Ibutilide nói chung là hiệu quả. (31504425)"
+     "text": "Ibutilide nói chung là hiệu quả. (31504425)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/af/#ibutilide"
+      ]
+     ],
+     "pmids": [
+      "31504425"
+     ]
     },
     {
      "kind": "li",
@@ -1384,11 +1571,32 @@
        "af",
        "amiodarone"
       ]
+     ],
+     "pmids": [
+      "31504425"
      ]
     },
     {
      "kind": "li",
-     "text": "Xử trí chống đông máu được mô hình hóa trong điều trị rung nhĩ (mặc dù nguy cơ huyết khối tắc mạch có thể thấp hơn so với rung nhĩ). (31504425)"
+     "text": "Xử trí chống đông máu được mô hình hóa trong điều trị rung nhĩ (mặc dù nguy cơ huyết khối tắc mạch có thể thấp hơn so với rung nhĩ). (31504425)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/03/aflutteresc.jpg?resize=400%2C455&ssl=1",
+       "number": 6,
+       "width": 400,
+       "height": 455
+      }
+     ],
+     "pmids": [
+      "31504425"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/af/attachment/aflutteresc/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1410,7 +1618,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dòng 2: Kiểm soát nhịp tim bằng amiodarone. (31504425)"
+     "text": "Dòng 2: Kiểm soát nhịp tim bằng amiodarone. (31504425)",
+     "pmids": [
+      "31504425"
+     ]
     }
    ],
    "figure": true
@@ -1470,7 +1681,10 @@
     {
      "kind": "li",
      "text": "Liều nạp là 300 mg hoặc 5-7 mg/kg. (38033089) Trong thực tế 300 mg thường được sử dụng, với boluses bổ sung khi cần thiết lên đến tổng cộng ~ 450-600 mg quản lý trong boluses.",
-     "compare": "The loading dose is either 300 mg or 5-7 mg/kg. ( 38033089 ) In practice 300 mg is often utilized, with additional boluses as needed up to a total of ~450-600 mg administered in boluses."
+     "compare": "The loading dose is either 300 mg or 5-7 mg/kg. ( 38033089 ) In practice 300 mg is often utilized, with additional boluses as needed up to a total of ~450-600 mg administered in boluses.",
+     "pmids": [
+      "38033089"
+     ]
     },
     {
      "kind": "li",
@@ -1613,7 +1827,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giao thức dưới đây có thể được sử dụng. Hầu hết magiê được quản lý sẽ được bài tiết, do đó, truyền liên tục có thể được yêu cầu để bổ sung hiệu quả nồng độ magiê nội bào. (18320707)"
+     "text": "Giao thức dưới đây có thể được sử dụng. Hầu hết magiê được quản lý sẽ được bài tiết, do đó, truyền liên tục có thể được yêu cầu để bổ sung hiệu quả nồng độ magiê nội bào. (18320707)",
+     "pmids": [
+      "18320707"
+     ]
     },
     {
      "kind": "li",
@@ -1628,7 +1845,45 @@
      "kind": "li",
      "depth": 1,
      "text": "Có thể sử dụng bolus không liên tục, nhắm mục tiêu mức ~ 3-4 mg/dL.",
-     "compare": "Intermittent boluses may be utilized, targeting a level of ~3-4 mg/dL."
+     "compare": "Intermittent boluses may be utilized, targeting a level of ~3-4 mg/dL.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/amfixed3.jpg?resize=400%2C234&ssl=1",
+       "number": 7,
+       "width": 400,
+       "height": 234
+      },
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/apps.40518.14127333176902609.7be7b901-15fe-4c27-863c-7c0dbfc26c5c.5c278f58-912b-4af9-88f8-a65fff2da477.jpg?resize=80%2C80",
+       "number": 8,
+       "width": 80,
+       "height": 80
+      },
+      {
+       "kind": "audio",
+       "url": "https://traffic.libsyn.com/secure/ibccpodcast/IBCC_EP_114_-_Atrial_Fibrillation.mp3?_=1",
+       "number": 1
+      },
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/pitfalls2.gif?resize=750%2C182&ssl=1",
+       "number": 9,
+       "width": 750,
+       "height": 182
+      }
+     ],
+     "resources": [
+      [
+       "iTunes",
+       "https://itunes.apple.com/ca/podcast/the-internet-book-of-critical-care-podcast/id1435679111"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/af/"
+      ]
+     ]
     }
    ],
    "figure": true
@@ -1647,6 +1902,678 @@
      "kind": "li",
      "text": "Hướng dẫn ACLS thường khuyến cáo chuyển nhịp tim ngay lập tức cho bệnh nhân không ổn định với AF. Tuy nhiên, trong số những bệnh nhân nặng, tỷ lệ thành công thấp."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "07587256 Moran JL, Gallagher J, Peake SL, et al. Parenteral magnesium sulfate versus amiodarone in the therapy of atrial tachyarrhythmias: a prospective, randomized study. Crit Care Med. 1995 Nov;23(11):1816-24. doi: 10.1097/00003246-199511000-00005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7587256/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/00003246-199511000-00005"
+    ]
+   ]
+  },
+  {
+   "text": "09416896 Stambler BS, Wood MA, Ellenbogen KA. Antiarrhythmic actions of intravenous ibutilide compared with procainamide during human atrial flutter and fibrillation: electrophysiological determinants of enhanced conversion efficacy. Circulation. 1997 Dec 16;96(12):4298-306. doi: 10.1161/01.cir.96.12.4298 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9416896/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/01.cir.96.12.4298"
+    ]
+   ]
+  },
+  {
+   "text": "09581743 Volgman AS, Carberry PA, Stambler B, et al. Conversion efficacy and safety of intravenous ibutilide compared with intravenous procainamide in patients with atrial flutter or fibrillation. J Am Coll Cardiol. 1998 May;31(6):1414-9. doi: 10.1016/s0735-1097(98)00078-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9581743/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0735-1097(98)00078-3"
+    ]
+   ]
+  },
+  {
+   "text": "10763074 Varriale P, Sedighi A. Acute management of atrial fibrillation and atrial flutter in the critical care unit: should it be ibutilide? Clin Cardiol. 2000 Apr;23(4):265-8. doi: 10.1002/clc.4960230408 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10763074/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/clc.4960230408"
+    ]
+   ]
+  },
+  {
+   "text": "11395591 Delle Karth G, Geppert A, Neunteufl T, et al. Amiodarone versus diltiazem for rate control in critically ill patients with atrial tachyarrhythmias. Crit Care Med. 2001 Jun;29(6):1149-53. doi: 10.1097/00003246-200106000-00011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11395591/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/00003246-200106000-00011"
+    ]
+   ]
+  },
+  {
+   "text": "11568824 Slavik RS, Tisdale JE, Borzak S. Pharmacologic conversion of atrial fibrillation: a systematic review of available evidence. Prog Cardiovasc Dis. 2001 Sep-Oct;44(2):121-52. doi: 10.1053/pcad.2001.26966 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11568824/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/pcad.2001.26966"
+    ]
+   ]
+  },
+  {
+   "text": "12576943 Mayr A, Ritsch N, Knotzer H, et al. Effectiveness of direct-current cardioversion for treatment of supraventricular tachyarrhythmias, in particular atrial fibrillation, in surgical intensive care patients. Crit Care Med. 2003 Feb;31(2):401-5. doi: 10.1097/01.CCM.0000048627.39686.79 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12576943/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.CCM.0000048627.39686.79"
+    ]
+   ]
+  },
+  {
+   "text": "12682468 Bernard EO, Schmid ER, Schmidlin D, et al Ibutilide versus amiodarone in atrial fibrillation: a double-blinded, randomized study. Crit Care Med. 2003 Apr;31(4):1031-4. doi: 10.1097/01.CCM.0000053555.78624.0F [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12682468/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.CCM.0000053555.78624.0F"
+    ]
+   ]
+  },
+  {
+   "text": "14652979 Kalus JS, Spencer AP, Tsikouris JP, et al. Impact of prophylactic i.v. magnesium on the efficacy of ibutilide for conversion of atrial fibrillation or flutter. Am J Health Syst Pharm. 2003 Nov 15;60(22):2308-12. doi: 10.1093/ajhp/60.22.2308 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14652979/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ajhp/60.22.2308"
+    ]
+   ]
+  },
+  {
+   "text": "15773423 Delle Karth G, Schillinger M, Geppert A, et al. Ibutilide for rapid conversion of atrial fibrillation or flutter in a mixed critically ill patient population. Wien Klin Wochenschr. 2005 Feb;117(3):92-7. doi: 10.1007/s00508-004-0297-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15773423/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00508-004-0297-4"
+    ]
+   ]
+  },
+  {
+   "text": "15795711 Davey MJ, Teubner D. A randomized controlled trial of magnesium sulfate, in addition to usual care, for rate control in atrial fibrillation. Ann Emerg Med. 2005 Apr;45(4):347-53. doi: 10.1016/j.annemergmed.2004.09.013 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15795711/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.annemergmed.2004.09.013"
+    ]
+   ]
+  },
+  {
+   "text": "18320707 Sleeswijk ME, Tulleken JE, Van Noord T, et al. Efficacy of magnesium-amiodarone step-up scheme in critically ill patients with new-onset atrial fibrillation: a prospective observational study. J Intensive Care Med. 2008 Jan-Feb;23(1):61-6. doi: 10.1177/0885066607310181 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18320707/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066607310181"
+    ]
+   ]
+  },
+  {
+   "text": "19060419 Ogawa S, Yamashita T, Yamazaki T, et al. ; J-RHYTHM Investigators. Optimal treatment strategy for patients with paroxysmal atrial fibrillation: J-RHYTHM Study. Circ J. 2009 Feb;73(2):242-8. doi: 10.1253/circj.cj-08-0608 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19060419/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1253/circj.cj-08-0608"
+    ]
+   ]
+  },
+  {
+   "text": "20231232 Van Gelder IC, Groenveld HF, Crijns HJ, et al.; RACE II Investigators. Lenient versus strict rate control in patients with atrial fibrillation. N Engl J Med. 2010 Apr 15;362(15):1363-73. doi: 10.1056/NEJMoa1001337 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20231232/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1001337"
+    ]
+   ]
+  },
+  {
+   "text": "20723644 Patsilinakos S, Christou A, Kafkas N, et al. Effect of high doses of magnesium on converting ibutilide to a safe and more effective agent. Am J Cardiol. 2010 Sep 1;106(5):673-6. doi: 10.1016/j.amjcard.2010.04.020 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20723644/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.amjcard.2010.04.020"
+    ]
+   ]
+  },
+  {
+   "text": "21209348 Nair M, George LK, Koshy SK. Safety and efficacy of ibutilide in cardioversion of atrial flutter and fibrillation. J Am Board Fam Med. 2011 Jan-Feb;24(1):86-92. doi: 10.3122/jabfm.2011.01.080096 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21209348/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3122/jabfm.2011.01.080096"
+    ]
+   ]
+  },
+  {
+   "text": "21815963 Sultan A, Steven D, Rostock T, et al. Intravenous administration of magnesium and potassium solution lowers energy levels and increases success rates electrically cardioverting atrial fibrillation. J Cardiovasc Electrophysiol. 2012 Jan;23(1):54-9. doi: 10.1111/j.1540-8167.2011.02146.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21815963/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/j.1540-8167.2011.02146.x"
+    ]
+   ]
+  },
+  {
+   "text": "22226423 Kanji S, Williamson DR, Yaghchi BM, et al. ; Canadian Critical Care Trials Group. Epidemiology and management of atrial fibrillation in medical and noncardiac surgical adult intensive care unit patients. J Crit Care. 2012 Jun;27(3):326.e1-8. doi: 10.1016/j.jcrc.2011.10.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22226423/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2011.10.011"
+    ]
+   ]
+  },
+  {
+   "text": "22520937 Gu WJ, Wu ZJ, Wang PF, Aung LH, Yin RX. Intravenous magnesium prevents atrial fibrillation after coronary artery bypass grafting: a meta-analysis of 7 double-blind, placebo-controlled, randomized clinical trials. Trials. 2012 Apr 20;13:41. doi: 10.1186/1745-6215-13-41 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22520937/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/1745-6215-13-41"
+    ]
+   ]
+  },
+  {
+   "text": "23440790 Arsenault KA, Yusuf AM, Crystal E, et al. Interventions for preventing post-operative atrial fibrillation in patients undergoing heart surgery. Cochrane Database Syst Rev. 2013 Jan 31;2013(1):CD003611. doi: 10.1002/14651858.CD003611.pub3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23440790/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/14651858.CD003611.pub3"
+    ]
+   ]
+  },
+  {
+   "text": "23616674 Pawlosky N, Macdonald E, Patel R, Kanji S. Evaluation of digoxin concentration after loading dose in patients with renal dysfunction. Can J Hosp Pharm. 2013 Mar;66(2):104-9. doi: 10.4212/cjhp.v66i2.1232 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23616674/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4212/cjhp.v66i2.1232"
+    ]
+   ]
+  },
+  {
+   "text": "23731344 Ganga HV, Noyes A, White CM, et al. Pacing Clin Electrophysiol. 2013 Oct;36(10):1308-18. doi: 10.1111/pace.12189 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23731344/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/pace.12189"
+    ]
+   ]
+  },
+  {
+   "text": "24685669 January CT, Wann LS, Alpert JS, et al.; American College of Cardiology/American Heart Association Task Force on Practice Guidelines. 2014 AHA/ACC/HRS guideline for the management of patients with atrial fibrillation: a report of the American College of Cardiology/American Heart Association Task Force on Practice Guidelines and the Heart Rhythm Society. J Am Coll Cardiol. 2014 Dec 2;64(21):e1-76. doi: 10.1016/j.jacc.2014.03.022 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24685669/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2014.03.022"
+    ]
+   ]
+  },
+  {
+   "text": "25913166 Fromm C, Suau SJ, Cohen V, et al. Diltiazem vs. Metoprolol in the Management of Atrial Fibrillation or Flutter with Rapid Ventricular Rate in the Emergency Department. J Emerg Med. 2015 Aug;49(2):175-82. doi: 10.1016/j.jemermed.2015.01.014 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25913166/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2015.01.014"
+    ]
+   ]
+  },
+  {
+   "text": "27043047 Gillinov AM, Bagiella E, Moskowitz AJ, et al. Rate Control versus Rhythm Control for Atrial Fibrillation after Cardiac Surgery. N Engl J Med. 2016 May 19;374(20):1911-21. doi: 10.1056/NEJMoa1602002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27043047/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1602002"
+    ]
+   ]
+  },
+  {
+   "text": "27487456 Walkey AJ, Quinn EK, Winter MR, McManus DD, Benjamin EJ. Practice Patterns and Outcomes Associated With Use of Anticoagulation Among Patients With Atrial Fibrillation During Sepsis. JAMA Cardiol. 2016 Sep 1;1(6):682-90. doi: 10.1001/jamacardio.2016.2181 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27487456/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jamacardio.2016.2181"
+    ]
+   ]
+  },
+  {
+   "text": "28328711 Moskowitz A, Chen KP, Cooper AZ, et al. Management of Atrial Fibrillation with Rapid Ventricular Response in the Intensive Care Unit: A Secondary Analysis of Electronic Health Record Data. Shock. 2017 Oct;48(4):436-440. doi: 10.1097/SHK.0000000000000869 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28328711/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/SHK.0000000000000869"
+    ]
+   ]
+  },
+  {
+   "text": "28929012 Chean CS, McAuley D, Gordon A, Welters ID. Current practice in the management of new-onset atrial fibrillation in critically ill patients: a UK-wide survey. PeerJ. 2017 Sep 8;5:e3716. doi: 10.7717/peerj.3716 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28929012/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.7717/peerj.3716"
+    ]
+   ]
+  },
+  {
+   "text": "28969929 Vinson DR, Lugovskaya N, Warton EM, et al.; Pharm CAFÉ Investigators of the CREST Network. Ibutilide Effectiveness and Safety in the Cardioversion of Atrial Fibrillation and Flutter in the Community Emergency Department. Ann Emerg Med. 2018 Jan;71(1):96-108.e2. doi: 10.1016/j.annemergmed.2017.07.481 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28969929/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.annemergmed.2017.07.481"
+    ]
+   ]
+  },
+  {
+   "text": "29627355 Bosch NA, Cimini J, Walkey AJ. Atrial Fibrillation in the ICU. Chest. 2018 Dec;154(6):1424-1434. doi: 10.1016/j.chest.2018.03.040 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29627355/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2018.03.040"
+    ]
+   ]
+  },
+  {
+   "text": "30025177 Bouida W, Beltaief K, Msolli MA, et al. Low-dose Magnesium Sulfate Versus High Dose in the Early Management of Rapid Atrial Fibrillation: Randomized Controlled Double-blind Study (LOMAGHI Study). Acad Emerg Med. 2019 Feb;26(2):183-191. doi: 10.1111/acem.13522 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30025177/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/acem.13522"
+    ]
+   ]
+  },
+  {
+   "text": "30089566 Quon MJ, Behlouli H, Pilote L. Anticoagulant Use and Risk of Ischemic Stroke and Bleeding in Patients With Secondary Atrial Fibrillation Associated With Acute Coronary Syndromes, Acute Pulmonary Disease, or Sepsis. JACC Clin Electrophysiol. 2018 Mar;4(3):386-393. doi: 10.1016/j.jacep.2017.08.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30089566/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacep.2017.08.003"
+    ]
+   ]
+  },
+  {
+   "text": "31089761 Wetterslev M, Haase N, Hassager C, et al. New-onset atrial fibrillation in adult critically ill patients: a scoping review. Intensive Care Med. 2019 Jul;45(7):928-938. doi: 10.1007/s00134-019-05633-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31089761/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-019-05633-x"
+    ]
+   ]
+  },
+  {
+   "text": "31700500 Burrage PS, Low YH, Campbell NG, O’Brien B. New-Onset Atrial Fibrillation in Adult Patients After Cardiac Surgery. Curr Anesthesiol Rep. 2019 Jun;9(2):174-193. doi: 10.1007/s40140-019-00321-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31700500/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s40140-019-00321-4"
+    ]
+   ]
+  },
+  {
+   "text": "32209631 O’Bryan LJ, Redfern OC, Bedford J, et al. Managing new-onset atrial fibrillation in critically ill patients: a systematic narrative review. BMJ Open. 2020 Mar 24;10(3):e034774. doi: 10.1136/bmjopen-2019-034774 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32209631/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bmjopen-2019-034774"
+    ]
+   ]
+  },
+  {
+   "text": "32860505 Hindricks G, Potpara T, Dagres N, et al.; ESC Scientific Document Group. 2020 ESC Guidelines for the diagnosis and management of atrial fibrillation developed in collaboration with the European Association of Cardio-Thoracic Surgery (EACTS). Eur Heart J. 2020 Aug 29:ehaa612. doi: 10.1093/eurheartj/ehaa612 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32860505/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehaa612"
+    ]
+   ]
+  },
+  {
+   "text": "32861384 Malviya A, Kapoor M, Sivam RKN, et al. Ibutilide with magnesium for conversion of atrial fibrillation or flutter in rheumatic heart disease patients: Ibutilide with magnesium for chemical cardioversion of atrial fibrillation or flutter. Indian Heart J. 2020 Jul-Aug;72(4):283-288. doi: 10.1016/j.ihj.2020.07.008 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32861384/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ihj.2020.07.008"
+    ]
+   ]
+  },
+  {
+   "text": "32865375 Kirchhof P, Camm AJ, Goette A, et al. EAST-AFNET 4 Trial Investigators. Early Rhythm-Control Therapy in Patients with Atrial Fibrillation. N Engl J Med. 2020 Oct 1;383(14):1305-1316. doi: 10.1056/NEJMoa2019422 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32865375/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa2019422"
+    ]
+   ]
+  },
+  {
+   "text": "32968991 Aibar J, Schulman S. New-Onset Atrial Fibrillation in Sepsis: A Narrative Review. Semin Thromb Hemost. 2020 Sep 23. doi: 10.1055/s-0040-1714400 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32968991/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0040-1714400"
+    ]
+   ]
+  },
+  {
+   "text": "32983720 Arunachalam K, Kalyan Sundaram A, Jha K, et al. Evaluation of Anticoagulation Practice With New-Onset Atrial Fibrillation in Patients with Sepsis and Septic Shock in Medical Intensive Care Unit: A Retrospective Observational Cohort Study. Cureus. 2020 Aug 25;12(8):e10026. doi: 10.7759/cureus.10026 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32983720/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.7759/cureus.10026"
+    ]
+   ]
+  },
+  {
+   "text": "33191198 Andrade JG, Aguilar M, Atzema C, et al.; Members of the Secondary Panel. The 2020 Canadian Cardiovascular Society/Canadian Heart Rhythm Society Comprehensive Guidelines for the Management of Atrial Fibrillation. Can J Cardiol. 2020 Dec;36(12):1847-1948. doi: 10.1016/j.cjca.2020.09.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33191198/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cjca.2020.09.001"
+    ]
+   ]
+  },
+  {
+   "text": "34289899 Drikite L, Bedford JP, O’Bryan L, Petrinic T, Rajappan K, Doidge J, Harrison DA, Rowan KM, Mouncey PR, Young D, Watkinson PJ, Corbett M. Treatment strategies for new onset atrial fibrillation in patients treated on an intensive care unit: a systematic scoping review. Crit Care. 2021 Jul 21;25(1):257. doi: 10.1186/s13054-021-03684-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34289899/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-021-03684-5"
+    ]
+   ]
+  },
+  {
+   "text": "34916053 Johnston BW, Chean CS, Duarte R, Hill R, Blackwood B, McAuley DF, Welters ID. Management of new onset atrial fibrillation in critically unwell adult patients: a systematic review and narrative synthesis. Br J Anaesth. 2022 May;128(5):759-771. doi: 10.1016/j.bja.2021.11.016 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34916053/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.bja.2021.11.016"
+    ]
+   ]
+  },
+  {
+   "text": "36912134 Chyou JY, Barkoudah E, Dukes JW, Goldstein LB, Joglar JA, Lee AM, Lubitz SA, Marill KA, Sneed KB, Streur MM, Wong GC, Gopinathannair R; American Heart Association Acute Cardiac Care and General Cardiology Committee, Electrocardiography and Arrhythmias Committee, and Clinical Pharmacology Committee of the Council on Clinical Cardiology; Council on Cardiovascular Surgery and Anesthesia; Council on Cardiopulmonary, Critical Care, Perioperative and Resuscitation; Council on Cardiovascular and Stroke Nursing; and Stroke Council. Atrial Fibrillation Occurring During Acute Hospitalization: A Scientific Statement From the American Heart Association. Circulation. 2023 Mar 13. doi: 10.1161/CIR.0000000000001133 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36912134/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIR.0000000000001133"
+    ]
+   ]
+  },
+  {
+   "text": "38033089 Joglar JA, Chung MK, Armbruster AL, Benjamin EJ, Chyou JY, Cronin EM, Deswal A, Eckhardt LL, Goldberger ZD, Gopinathannair R, Gorenek B, Hess PL, Hlatky M, Hogan G, Ibeh C, Indik JH, Kido K, Kusumoto F, Link MS, Linta KT, Marcus GM, McCarthy PM, Patel N, Patton KK, Perez MV, Piccini JP, Russo AM, Sanders P, Streur MM, Thomas KL, Times S, Tisdale JE, Valente AM, Van Wagoner DR; Peer Review Committee Members. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2024 Jan 2;149(1):e1-e156. doi: 10.1161/CIR.0000000000001193 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38033089/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIR.0000000000001193"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32842955",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32842955/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26734338",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26734338/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25176628",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25176628/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 24157233",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24157233/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 17461869",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17461869/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 17312434",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17312434/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34814700",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34814700/"
+    ]
+   ]
+  },
+  {
+   "text": "journals.lww.com · before/after study",
+   "links": [
+    [
+     "journals.lww.com",
+     "https://journals.lww.com/ccmjournal/Citation/2020/01001/278__EVALUATION_OF_METOPROLOL_VERSUS_DILTIAZEM_FOR.245.aspx"
+    ]
+   ]
+  },
+  {
+   "text": "31504425 Brugada J, Katritsis DG, Arbelo E, Arribas F, Bax JJ, Blomström-Lundqvist C, Calkins H, Corrado D, Deftereos SG, Diller GP, Gomez-Doblas JJ, Gorenek B, Grace A, Ho SY, Kaski JC, Kuck KH, Lambiase PD, Sacher F, Sarquella-Brugada G, Suwalski P, Zaza A; ESC Scientific Document Group. 2019 ESC Guidelines for the management of patients with supraventricular tachycardiaThe Task Force for the management of patients with supraventricular tachycardia of the European Society of Cardiology (ESC). Eur Heart J. 2020 Feb 1;41(5):655-720. doi: 10.1093/eurheartj/ehz467 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31504425/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehz467"
+    ]
    ]
   }
  ]

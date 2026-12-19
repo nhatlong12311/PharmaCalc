@@ -257,7 +257,8 @@
     },
     {
      "kind": "s",
-     "text": "[#1] đầu mối chẩn đoán: \"hạ oxy máu chịu lửa\""
+     "text": "[#1] Dấu hiệu gợi ý chẩn đoán là “giảm oxy máu kháng trị”",
+     "compare": "[#1] diagnostic clue: “refractory hypoxemia”"
     },
     {
      "kind": "li",
@@ -265,7 +266,8 @@
     },
     {
      "kind": "li",
-     "text": "Điều này sẽ được hiểu là \"hạ oxy máu chịu lửa\" (bão hòa trong những năm 80 mặc dù 100% FiO 2). Bệnh nhân sẽ được điều trị bằng oxy bổ sung liều cao, và có thể được tư vấn ICU."
+     "text": "Tình trạng này sẽ được diễn giải là “giảm oxy máu kháng trị” (độ bão hòa oxy chỉ trong khoảng 80–89% dù FiO₂ là 100%). Bệnh nhân sẽ được bổ sung oxy liều cao và bác sĩ điều trị có thể yêu cầu hội chẩn với khoa hồi sức tích cực (ICU).",
+     "compare": "This will be interpreted as “refractory hypoxemia” (saturation in the 80s despite 100% FiO2). Patients will be treated with high-dose supplemental oxygen, and the ICU may be consulted."
     },
     {
      "kind": "s",
@@ -274,16 +276,37 @@
     {
      "kind": "li",
      "text": "Mức methemoglobin > 1,5 g/dL gây xanh tím hoặc đổi màu nâu/xám da. (34467556) Điều này có thể khó chẩn đoán hơn một chút ở những bệnh nhân có da sẫm màu hơn (chú ý đến môi và lưỡi; xem hình dưới đây).",
-     "compare": "A methemoglobin level >1.5 g/dL causes cyanosis or brown/grey discoloration of the skin. ( 34467556 ) This may be a bit harder to diagnose in patients with darker skin (pay attention to the lips and tongue ; see figure below)."
+     "compare": "A methemoglobin level >1.5 g/dL causes cyanosis or brown/grey discoloration of the skin. ( 34467556 ) This may be a bit harder to diagnose in patients with darker skin (pay attention to the lips and tongue ; see figure below).",
+     "pmids": [
+      "34467556"
+     ]
     },
     {
      "kind": "li",
      "text": "Như đã đề cập ở trên, những bệnh nhân này thường có độ bão hòa oxy đo được ~ 82-85%. Độ bão hòa oxy trong phạm vi này thường không gây xanh tím (thường độ bão hòa oxy phải thấp hơn đáng kể trước khi xảy ra xanh tím). Do đó, bất cứ khi nào một bệnh nhân bị tím với độ bão hòa oxy trong những năm 80, điều này gợi ý methemoglobinemia.",
-     "compare": "As mentioned above, these patients will typically have a measured oxygen saturation of ~82-85%. An oxygen saturation in this range should not generally cause cyanosis (usually the oxygen saturation must be substantially lower before cyanosis occurs). Thus, any time a patient has cyanosis with an oxygen saturation in the 80s, this suggests methemoglobinemia ."
+     "compare": "As mentioned above, these patients will typically have a measured oxygen saturation of ~82-85%. An oxygen saturation in this range should not generally cause cyanosis (usually the oxygen saturation must be substantially lower before cyanosis occurs). Thus, any time a patient has cyanosis with an oxygen saturation in the 80s, this suggests methemoglobinemia .",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/03/methwoman.png?resize=500%2C383&ssl=1",
+       "number": 1,
+       "width": 500,
+       "height": 383
+      }
+     ]
     },
     {
      "kind": "s",
-     "text": "[#3] đầu mối chẩn đoán: máu nâu"
+     "text": "[#3] đầu mối chẩn đoán: máu nâu",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/03/meth.png?resize=500%2C206&ssl=1",
+       "number": 2,
+       "width": 500,
+       "height": 206
+      }
+     ]
     },
     {
      "kind": "li",
@@ -295,7 +318,23 @@
     },
     {
      "kind": "li",
-     "text": "Máu có thể được đặt trên giấy trắng thấm. Màu sắc của máu có thể được sử dụng để đánh giá cả sự hiện diện và mức độ nghiêm trọng của methemoglobinemia (hình dưới đây với các sắc thái đỏ khác nhau). Điều này không hoàn hảo, nhưng nó có thể cung cấp một số thông tin ngay lập tức về khả năng methemoglobinemia nghiêm trọng. Máu động mạch hoặc tĩnh mạch có thể được sử dụng (oxy sẽ được đưa lên từ khí quyển, do đó oxy hóa máu tĩnh mạch)."
+     "text": "Máu có thể được đặt trên giấy trắng thấm. Màu sắc của máu có thể được sử dụng để đánh giá cả sự hiện diện và mức độ nghiêm trọng của methemoglobinemia (hình dưới đây với các sắc thái đỏ khác nhau). Điều này không hoàn hảo, nhưng nó có thể cung cấp một số thông tin ngay lập tức về khả năng methemoglobinemia nghiêm trọng. Máu động mạch hoặc tĩnh mạch có thể được sử dụng (oxy sẽ được đưa lên từ khí quyển, do đó oxy hóa máu tĩnh mạch).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2019/10/methyleneblue.jpg?resize=450%2C549&ssl=1",
+       "number": 3,
+       "width": 450,
+       "height": 549
+      },
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2019/10/meth2.jpg?resize=500%2C222&ssl=1",
+       "number": 4,
+       "width": 500,
+       "height": 222
+      }
+     ]
     }
    ],
    "figure": true
@@ -421,7 +460,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[3] Có thể: Nồng độ methemoglobin > 10-20% ở những bệnh nhân ít có khả năng dung nạp giảm cung cấp oxy. (32193811)"
+     "text": "[3] Có thể: Nồng độ methemoglobin > 10-20% ở những bệnh nhân ít có khả năng dung nạp giảm cung cấp oxy. (32193811)",
+     "pmids": [
+      "32193811"
+     ]
     },
     {
      "kind": "li",
@@ -476,7 +518,13 @@
     {
      "kind": "li",
      "text": "Cách dùng thuốc chưa được chuẩn hóa nên không có một “liều đúng” duy nhất. Khoảng liều có vẻ hợp lý là 1,5-3 gam đường tĩnh mạch (IV) mỗi 6 giờ. (29592989, 27099330, 30944032, 34467556)",
-     "compare": "The doing isn’t standardized, so there is no specific “correct dose.” A reasonable dosing range appears to be ~1.5-3 grams IV q6. ( 29592989 , 27099330 , 30944032 , 34467556 )"
+     "compare": "The doing isn’t standardized, so there is no specific “correct dose.” A reasonable dosing range appears to be ~1.5-3 grams IV q6. ( 29592989 , 27099330 , 30944032 , 34467556 )",
+     "pmids": [
+      "29592989",
+      "27099330",
+      "30944032",
+      "34467556"
+     ]
     },
     {
      "kind": "s",
@@ -504,7 +552,10 @@
     },
     {
      "kind": "li",
-     "text": "Methemoglobin máu do dapsone gây ra: Cimetidin liều cao hoặc ketoconazole có thể làm giảm sự trao đổi chất thành hydroxylamine dapsone (độc hơn). (32193811)"
+     "text": "Methemoglobin máu do dapsone gây ra: Cimetidin liều cao hoặc ketoconazole có thể làm giảm sự trao đổi chất thành hydroxylamine dapsone (độc hơn). (32193811)",
+     "pmids": [
+      "32193811"
+     ]
     }
    ]
   },
@@ -551,7 +602,16 @@
     },
     {
      "kind": "s",
-     "text": "các loại thiếu hụt G6PD khác nhau"
+     "text": "các loại thiếu hụt G6PD khác nhau",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2019/10/mebluephys.jpg?resize=650%2C323&ssl=1",
+       "number": 5,
+       "width": 650,
+       "height": 323
+      }
+     ]
     },
     {
      "kind": "li",
@@ -576,7 +636,10 @@
     },
     {
      "kind": "li",
-     "text": "Một số báo cáo trường hợp mô tả những bệnh nhân được dùng methylene blue và tan máu. Vấn đề ở đây là bệnh nhân thiếu G6PD bị căng thẳng oxy hóa có thể bị tan máu mà không có bất kỳ màu xanh methylene nào! (22573495) Rất khó (hoặc không thể) để biết liệu xanh methylene có gây tan máu hay không."
+     "text": "Một số báo cáo trường hợp mô tả những bệnh nhân được dùng methylene blue và tan máu. Vấn đề ở đây là bệnh nhân thiếu G6PD bị căng thẳng oxy hóa có thể bị tan máu mà không có bất kỳ màu xanh methylene nào! (22573495) Rất khó (hoặc không thể) để biết liệu xanh methylene có gây tan máu hay không.",
+     "pmids": [
+      "22573495"
+     ]
     },
     {
      "kind": "li",
@@ -602,7 +665,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(a) Vitamin C đường tĩnh mạch là một chất khử không cần NADPH. Liều lượng rất khác nhau trong y văn, nhưng ~ 1,5-3 gram IV q6hr có vẻ hợp lý. (29592989, 27099330, 30944032)"
+     "text": "(a) Vitamin C đường tĩnh mạch là một chất khử không cần NADPH. Liều lượng rất khác nhau trong y văn, nhưng ~ 1,5-3 gram IV q6hr có vẻ hợp lý. (29592989, 27099330, 30944032)",
+     "pmids": [
+      "29592989",
+      "27099330",
+      "30944032"
+     ]
     },
     {
      "kind": "li",
@@ -621,7 +689,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tuy nhiên, điều này vẫn còn gây tranh cãi. Một số hướng dẫn khuyến cáo tránh dùng xanh methylene. (34467556)"
+     "text": "Tuy nhiên, điều này vẫn còn gây tranh cãi. Một số hướng dẫn khuyến cáo tránh dùng xanh methylene. (34467556)",
+     "pmids": [
+      "34467556"
+     ]
     },
     {
      "kind": "li",
@@ -661,7 +732,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tiêm trong ối có thể gây teo ruột sơ sinh và tử vong thai nhi. Điều này đã kiếm được methylene xanh một nhãn an toàn loại X trong thai kỳ, điều này sẽ làm mọi người sợ hãi - nhưng xin lưu ý rằng cảnh báo loại X thực sự áp dụng cho việc tiêm methylene xanh trong ối. (29519718)"
+     "text": "Tiêm trong ối có thể gây teo ruột sơ sinh và tử vong thai nhi. Điều này đã kiếm được methylene xanh một nhãn an toàn loại X trong thai kỳ, điều này sẽ làm mọi người sợ hãi - nhưng xin lưu ý rằng cảnh báo loại X thực sự áp dụng cho việc tiêm methylene xanh trong ối. (29519718)",
+     "pmids": [
+      "29519718"
+     ]
     },
     {
      "kind": "li",
@@ -771,15 +845,18 @@
     },
     {
      "kind": "li",
-     "text": "Oxy liên kết với trạng thái HbFe 2 + (màu)."
+     "text": "Oxy gắn vào hemoglobin khi sắt ở dạng hóa trị II (HbFe²⁺).",
+     "compare": "Oxygen binds to HbFe 2+ (ferrous) state."
     },
     {
      "kind": "li",
-     "text": "Trong quá trình vận chuyển oxy, điều này tạm thời tạo thành trạng thái HbFe 3 + (sắt)."
+     "text": "Trong quá trình vận chuyển oxy, phức hợp này tạm thời chuyển sang trạng thái sắt hóa trị III (HbFe³⁺).",
+     "compare": "During oxygen transport, this transiently forms the HbFe 3+ (ferric) state."
     },
     {
      "kind": "li",
-     "text": "Dạng sắt (HbFe 2 +) là cần thiết để liên kết oxy."
+     "text": "Để gắn được oxy, sắt phải ở dạng hóa trị II (HbFe²⁺).",
+     "compare": "The ferrous (HbFe 2+ ) form of iron is needed to bind oxygen."
     },
     {
      "kind": "s",
@@ -787,14 +864,178 @@
     },
     {
      "kind": "li",
-     "text": "Các chất oxy hóa khác nhau chuyển đổi nguyên tử sắt của hemoglobin thành trạng thái Ferric (Fe 3 +) (tạo thành methemoglobin). Điều này sau đó không có khả năng liên kết với oxy (hoặc vận chuyển oxy)."
+     "text": "Nhiều chất oxy hóa có thể chuyển nguyên tử sắt trong hemoglobin sang trạng thái hóa trị III (Fe³⁺), tạo thành methemoglobin. Dạng này không thể gắn hoặc vận chuyển oxy.",
+     "compare": "Various oxidizing substances convert the iron atom of hemoglobin into the Ferric(Fe 3+ ) state (forming methemoglobin). This is subsequently incapable of binding to oxygen (or transporting oxygen)."
     },
     {
      "kind": "li",
      "text": "Các triệu chứng của methemoglobinemia là do vận chuyển oxy không đầy đủ."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/03/mehgb.png?resize=450%2C286&ssl=1",
+     "number": 6,
+     "width": 450,
+     "height": 286
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "15728951 Wolak E, Byerly FL, Mason T, Cairns BA. Methemoglobinemia in critically ill burned patients. Am J Crit Care. 2005 Mar;14(2):104-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15728951/"
+    ]
+   ]
+  },
+  {
+   "text": "19818531 Shihana F, Dissanayake DM, Buckley NA, Dawson AH. A simple quantitative bedside test to determine methemoglobin. Ann Emerg Med. 2010 Feb;55(2):184-9. doi: 10.1016/j.annemergmed.2009.07.022 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19818531/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.annemergmed.2009.07.022"
+    ]
+   ]
+  },
+  {
+   "text": "22573495 Sonbol MB, Yadav H, Vaidya R, Rana V, Witzig TE. Methemoglobinemia and hemolysis in a patient with G6PD deficiency treated with rasburicase. Am J Hematol. 2013 Feb;88(2):152-4. doi: 10.1002/ajh.23182 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22573495/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ajh.23182"
+    ]
+   ]
+  },
+  {
+   "text": "23953868 Cortazzo JA, Lichtman AD. Methemoglobinemia: a review and recommendations for management. J Cardiothorac Vasc Anesth. 2014 Aug;28(4):1043-7. doi: 10.1053/j.jvca.2013.02.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23953868/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.jvca.2013.02.005"
+    ]
+   ]
+  },
+  {
+   "text": "27099330 Reeves DJ, Saum LM, Birhiray R. I.V. ascorbic acid for treatment of apparent rasburicase-induced methemoglobinemia in a patient with acute kidney injury and assumed glucose-6-phosphate dehydrogenase deficiency. Am J Health Syst Pharm. 2016 May 1;73(9):e238-42. doi: 10.2146/ajhp150591 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27099330/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2146/ajhp150591"
+    ]
+   ]
+  },
+  {
+   "text": "27516640 Shihana F, Dawson AH, Buckley NA. A bedside test for methemoglobinemia, Sri Lanka. Bull World Health Organ. 2016 Aug 1;94(8):622-5. doi: 10.2471/BLT.15.158147 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27516640/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2471/BLT.15.158147"
+    ]
+   ]
+  },
+  {
+   "text": "29519718 Faust AC, Guy E, Baby N, Ortegon A. Local Anesthetic-Induced Methemoglobinemia During Pregnancy: A Case Report and Evaluation of Treatment Options. J Emerg Med. 2018 May;54(5):681-684. doi: 10.1016/j.jemermed.2018.01.039 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29519718/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2018.01.039"
+    ]
+   ]
+  },
+  {
+   "text": "29592989 Rehman A, Shehadeh M, Khirfan D, Jones A. Severe acute haemolytic anaemia associated with severe methaemoglobinaemia in a G6PD-deficient man. BMJ Case Rep. 2018 Mar 28;2018:bcr2017223369. doi: 10.1136/bcr-2017-223369 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29592989/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bcr-2017-223369"
+    ]
+   ]
+  },
+  {
+   "text": "29627348 Grauman Neander N, Loner CA, Rotoli JM. The Acute Treatment of Methemoglobinemia in Pregnancy. J Emerg Med. 2018 May;54(5):685-689. doi: 10.1016/j.jemermed.2018.01.038 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29627348/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2018.01.038"
+    ]
+   ]
+  },
+  {
+   "text": "30944032 Marik PE. Is intravenous vitamin C contraindicated in patients with G6PD deficiency? Crit Care. 2019 Apr 3;23(1):109. doi: 10.1186/s13054-019-2397-6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30944032/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-019-2397-6"
+    ]
+   ]
+  },
+  {
+   "text": "32193811 Cefalu JN, Joshi TV, Spalitta MJ, Kadi CJ, Diaz JH, Eskander JP, Cornett EM, Kaye AD. Methemoglobinemia in the Operating Room and Intensive Care Unit: Early Recognition, Pathophysiology, and Management. Adv Ther. 2020 May;37(5):1714-1723. doi: 10.1007/s12325-020-01282-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32193811/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12325-020-01282-5"
+    ]
+   ]
+  },
+  {
+   "text": "34467556 Iolascon A, Bianchi P, Andolfo I, Russo R, Barcellini W, Fermo E, Toldi G, Ghirardello S, Rees D, Van Wijk R, Kattamis A, Gallagher PG, Roy N, Taher A, Mohty R, Kulozik A, De Franceschi L, Gambale A, De Montalembert M, Forni GL, Harteveld CL, Prchal J; SWG of red cell and iron of EHA and EuroBloodNet. Recommendations for diagnosis and treatment of methemoglobinemia. Am J Hematol. 2021 Dec 1;96(12):1666-1678. doi: 10.1002/ajh.26340 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34467556/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ajh.26340"
+    ]
+   ]
   }
  ]
 }

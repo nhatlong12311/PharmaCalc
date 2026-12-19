@@ -9,7 +9,13 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Nhóm chuyên trách về dịch vụ y tế dự phòng Hoa Kỳ (USPSTF) khuyến cáo sàng lọc ung thư phổi bằng chụp CT liều thấp hằng năm cho những người đáp ứng tất cả các tiêu chí sau:"
+     "text": "Nhóm chuyên trách về dịch vụ y tế dự phòng Hoa Kỳ (USPSTF) khuyến cáo sàng lọc ung thư phổi bằng chụp CT liều thấp hằng năm cho những người đáp ứng tất cả các tiêu chí sau:",
+     "resources": [
+      [
+       "uspreventiveservicestaskforce.org",
+       "https://uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening#:~:text=The%20USPSTF%20recommends%20annual%20screening,within%20the%20past%2015%20years."
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -42,11 +48,23 @@
     },
     {
      "kind": "li",
-     "text": "Tìm thấy khi sàng lọc CT scan: Hệ thống LUNG-RAD của Đại học X quang Hoa Kỳ."
+     "text": "Tìm thấy khi sàng lọc CT scan: Hệ thống LUNG-RAD của Đại học X quang Hoa Kỳ.",
+     "resources": [
+      [
+       "LUNG-RAD system",
+       "https://www.acr.org/-/media/ACR/Files/RADS/Lung-RADS/Lung-RADS-2022.pdf"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Tìm thấy tình cờ: Fleischner Society Guidelines 2017 (bên dưới). Nguy cơ thấp so với nguy cơ cao được xác định về mặt dịch tễ học của bệnh nhân (ví dụ: tuổi, tiền sử hút thuốc)."
+     "text": "Tìm thấy tình cờ: Fleischner Society Guidelines 2017 (bên dưới). Nguy cơ thấp so với nguy cơ cao được xác định về mặt dịch tễ học của bệnh nhân (ví dụ: tuổi, tiền sử hút thuốc).",
+     "resources": [
+      [
+       "📄",
+       "https://pubs.rsna.org/doi/epdf/10.1148/radiol.2017161659"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -75,7 +93,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trên PET, SUVmax ≥2,5 và SUV cao hơn SUV của các hạch trung thất. (de Moraes 2024)"
+     "text": "Trên PET, SUVmax ≥2,5 và SUV cao hơn SUV của các hạch trung thất. (de Moraes 2024)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/03/fleisch.jpg?resize=550%2C534&ssl=1",
+       "number": 1,
+       "width": 550,
+       "height": 534
+      }
+     ]
     }
    ],
    "figure": true
@@ -312,7 +339,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Bronchorrhea (~ 20% bệnh nhân) – Đờm chảy nước > 100 ml/ngày (có thể có vị mặn). Điều này có thể đe dọa tính mạng, do rối loạn chức năng hô hấp và mất cân bằng điện giải. Các nguyên nhân khác của bệnh phế quản bao gồm lao, viêm phế quản mãn tính và giãn phế quản. (29223274)",
-     "compare": "Bronchorrhea (~20% of patients) – Expectoration of >100 ml/day watery sputum (which may have a salty taste). This may be life-threatening, due to respiratory dysfunction and electrolyte imbalances. Other causes of bronchorrhea include tuberculosis, chronic bronchitis, and bronchiectasis. ( 29223274 )"
+     "compare": "Bronchorrhea (~20% of patients) – Expectoration of >100 ml/day watery sputum (which may have a salty taste). This may be life-threatening, due to respiratory dysfunction and electrolyte imbalances. Other causes of bronchorrhea include tuberculosis, chronic bronchitis, and bronchiectasis. ( 29223274 )",
+     "pmids": [
+      "29223274"
+     ]
     },
     {
      "kind": "li",
@@ -379,7 +409,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chụp phế quản khí được kéo giãn, ép hoặc cho thấy góc phân nhánh mở rộng. (36894266)"
+     "text": "Chụp phế quản khí được kéo giãn, ép hoặc cho thấy góc phân nhánh mở rộng. (36894266)",
+     "pmids": [
+      "36894266"
+     ]
     },
     {
      "kind": "s",
@@ -400,7 +433,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Octreotide đã được báo cáo là có hiệu quả nhanh chóng. (29223274)"
+     "text": "Octreotide đã được báo cáo là có hiệu quả nhanh chóng. (29223274)",
+     "pmids": [
+      "29223274"
+     ]
     },
     {
      "kind": "li",
@@ -575,6 +611,12 @@
        "exam",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/exam/#horner's_syndrome"
+      ]
      ]
     },
     {
@@ -645,13 +687,14 @@
     },
     {
      "kind": "li",
-     "text": "Xương khớp phì đại bằng ngón tay +- gậy ngón tay.",
+     "text": "Ngón tay dùi trống, có hoặc không kèm bệnh xương khớp phì đại.",
      "links": [
       [
        "bedside",
        "clubbing"
       ]
-     ]
+     ],
+     "compare": "Digital clubbing +/- hypertrophic osteoarthropathy. 📖"
     },
     {
      "kind": "li",
@@ -746,7 +789,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ung thư phổi giai đoạn II hoặc cao hơn, bất kể triệu chứng thần kinh (dựa trên hướng dẫn của Mạng lưới Ung thư Toàn diện Quốc gia). (35540711)"
+     "text": "Ung thư phổi giai đoạn II hoặc cao hơn, bất kể triệu chứng thần kinh (dựa trên hướng dẫn của Mạng lưới Ung thư Toàn diện Quốc gia). (35540711)",
+     "pmids": [
+      "35540711"
+     ]
     },
     {
      "kind": "li",
@@ -1003,7 +1049,22 @@
     },
     {
      "kind": "li",
-     "text": "Nx = N trạng thái không thể được đánh giá."
+     "text": "Nx = N trạng thái không thể được đánh giá.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/10/thoracicLNs.jpg?resize=400%2C566&ssl=1",
+       "number": 2,
+       "width": 400,
+       "height": 566
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/lung-cancer/attachment/thoraciclns/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1237,7 +1298,10 @@
     },
     {
      "kind": "li",
-     "text": "SABR đã được chứng minh là kéo dài thời gian sống sót, so với xạ trị thông thường. (34273294)"
+     "text": "SABR đã được chứng minh là kéo dài thời gian sống sót, so với xạ trị thông thường. (34273294)",
+     "pmids": [
+      "34273294"
+     ]
     },
     {
      "kind": "s",
@@ -1462,7 +1526,10 @@
     },
     {
      "kind": "li",
-     "text": "Đột biến EGFR là dạng điều trị nhắm mục tiêu phổ biến nhất, xảy ra với tần suất ~ 15%. (34273294) Các yếu tố liên quan đến đột biến EGFR bao gồm:"
+     "text": "Đột biến EGFR là dạng điều trị nhắm mục tiêu phổ biến nhất, xảy ra với tần suất ~ 15%. (34273294) Các yếu tố liên quan đến đột biến EGFR bao gồm:",
+     "pmids": [
+      "34273294"
+     ]
     },
     {
      "kind": "li",
@@ -1498,11 +1565,17 @@
     },
     {
      "kind": "li",
-     "text": "EGFR exon 19 mất đoạn, và đột biến exon 21 Leu858Arg dự đoán độ nhạy cảm với các thuốc ức chế tyrosine kinase EGFR. (34273294)"
+     "text": "EGFR exon 19 mất đoạn, và đột biến exon 21 Leu858Arg dự đoán độ nhạy cảm với các thuốc ức chế tyrosine kinase EGFR. (34273294)",
+     "pmids": [
+      "34273294"
+     ]
     },
     {
      "kind": "li",
-     "text": "EGFR exon 20 chèn vào dẫn đến kháng với hầu hết các chất ức chế tyrosine kinase EGFR. (34273294)"
+     "text": "EGFR exon 20 chèn vào dẫn đến kháng với hầu hết các chất ức chế tyrosine kinase EGFR. (34273294)",
+     "pmids": [
+      "34273294"
+     ]
     },
     {
      "kind": "li",
@@ -1527,12 +1600,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân tiến triển mặc dù điều trị bằng erlotinib đã phát triển đột biến T790M khoảng một nửa thời gian. (34273294) Những khối u này vẫn nhạy cảm với osimertinib."
+     "text": "Bệnh nhân tiến triển mặc dù điều trị bằng erlotinib đã phát triển đột biến T790M khoảng một nửa thời gian. (34273294) Những khối u này vẫn nhạy cảm với osimertinib.",
+     "pmids": [
+      "34273294"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Osimertinib cũng đã chứng minh tính ưu việt so với các thuốc ức chế tyrosine kinase EGFR khác trong điều trị ung thư phổi không tế bào nhỏ có EGFR dương tính ngây thơ. (34273294)"
+     "text": "Osimertinib cũng đã chứng minh tính ưu việt so với các thuốc ức chế tyrosine kinase EGFR khác trong điều trị ung thư phổi không tế bào nhỏ có EGFR dương tính ngây thơ. (34273294)",
+     "pmids": [
+      "34273294"
+     ]
     },
     {
      "kind": "li",
@@ -1552,7 +1631,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Viêm phổi do Osimertinib xảy ra ở ~ 3% bệnh nhân. Hầu hết các trường hợp không nặng và có thể cải thiện sau khi ngưng osimertinib và điều trị bằng steroid. (35680315)"
+     "text": "Viêm phổi do Osimertinib xảy ra ở ~ 3% bệnh nhân. Hầu hết các trường hợp không nặng và có thể cải thiện sau khi ngưng osimertinib và điều trị bằng steroid. (35680315)",
+     "pmids": [
+      "35680315"
+     ]
     },
     {
      "kind": "s",
@@ -1576,19 +1658,31 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ung thư phổi ALK dương tính có thể có khả năng lây lan di căn cao (bao gồm tỷ lệ di căn não cao). (34295416)"
+     "text": "Ung thư phổi ALK dương tính có thể có khả năng lây lan di căn cao (bao gồm tỷ lệ di căn não cao). (34295416)",
+     "pmids": [
+      "34295416"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thế hệ 1: Crizotinib là chất ức chế tyrosine kinase ALK thế hệ đầu tiên. Nó đã được chứng minh là vượt trội so với hóa trị liệu trong các thiết lập bước một và bước hai. (34273294) Tuy nhiên, crizotinib đã được thay thế bởi các thế hệ thuốc ức chế ALK tiếp theo, do đó không còn là tác nhân được ưa thích nữa."
+     "text": "Thế hệ 1: Crizotinib là chất ức chế tyrosine kinase ALK thế hệ đầu tiên. Nó đã được chứng minh là vượt trội so với hóa trị liệu trong các thiết lập bước một và bước hai. (34273294) Tuy nhiên, crizotinib đã được thay thế bởi các thế hệ thuốc ức chế ALK tiếp theo, do đó không còn là tác nhân được ưa thích nữa.",
+     "pmids": [
+      "34273294"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thế hệ 2: Alectinib, brigatinib, ceritinib, và ensartinib là các thuốc ức chế tyrosine ALK thế hệ thứ hai đã cải thiện sự thâm nhập của hệ thần kinh trung ương. Alectinib, brigatinib và ensartinib đã được chứng minh là vượt trội so với crizotinib như liệu pháp bước đầu. (34273294)"
+     "text": "Thế hệ 2: Alectinib, brigatinib, ceritinib, và ensartinib là các thuốc ức chế tyrosine ALK thế hệ thứ hai đã cải thiện sự thâm nhập của hệ thần kinh trung ương. Alectinib, brigatinib và ensartinib đã được chứng minh là vượt trội so với crizotinib như liệu pháp bước đầu. (34273294)",
+     "pmids": [
+      "34273294"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thế hệ thứ 3: lorlatinib là chất ức chế tyrosine kinase ALK thế hệ thứ ba có thể xâm nhập vào hệ thần kinh trung ương và hoạt động rộng rãi chống lại các đột biến kháng ALK (bao gồm ALK Gly1202Arg, gây đề kháng với các chất ức chế thế hệ thứ nhất và thứ hai). (34273294)"
+     "text": "Thế hệ thứ 3: lorlatinib là chất ức chế tyrosine kinase ALK thế hệ thứ ba có thể xâm nhập vào hệ thần kinh trung ương và hoạt động rộng rãi chống lại các đột biến kháng ALK (bao gồm ALK Gly1202Arg, gây đề kháng với các chất ức chế thế hệ thứ nhất và thứ hai). (34273294)",
+     "pmids": [
+      "34273294"
+     ]
     },
     {
      "kind": "s",
@@ -1862,7 +1956,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Abain và cộng sự 2009 (19632716) : 202 bệnh nhân được điều trị hóa xạ trị ban đầu và sau đó được chọn ngẫu nhiên để phẫu thuật so với xạ trị bổ sung. Không có sự khác biệt về thời gian sống thêm toàn bộ. Tuy nhiên, không phải tất cả các bệnh nhân này đều có thể so sánh được. Di căn vi thể trong một nút N2 duy nhất có thể mang lại kết quả thuận lợi hơn với phẫu thuật. (ERS handbook 3rd ed.) Ngoài ra, các đặc điểm sau đây chống lại phẫu thuật: hạch to (> 2 cm), hạch nhiều trạm hoặc bệnh nhân cần cắt phổi."
+     "text": "Abain và cộng sự 2009 (19632716) : 202 bệnh nhân được điều trị hóa xạ trị ban đầu và sau đó được chọn ngẫu nhiên để phẫu thuật so với xạ trị bổ sung. Không có sự khác biệt về thời gian sống thêm toàn bộ. Tuy nhiên, không phải tất cả các bệnh nhân này đều có thể so sánh được. Di căn vi thể trong một nút N2 duy nhất có thể mang lại kết quả thuận lợi hơn với phẫu thuật. (ERS handbook 3rd ed.) Ngoài ra, các đặc điểm sau đây chống lại phẫu thuật: hạch to (> 2 cm), hạch nhiều trạm hoặc bệnh nhân cần cắt phổi.",
+     "pmids": [
+      "19632716"
+     ]
     },
     {
      "kind": "li",
@@ -1922,7 +2019,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giá trị dự đoán sau phẫu thuật = (Giá trị trước phẫu thuật) (100% tưới máu cho vùng cần cắt bỏ)/100"
+     "text": "Giá trị dự đoán sau phẫu thuật = (Giá trị trước phẫu thuật) (100% tưới máu cho vùng cần cắt bỏ)/100",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/10/surgclearancelungca.jpg?resize=450%2C408&ssl=1",
+       "number": 3,
+       "width": 450,
+       "height": 408
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1986,7 +2092,10 @@
     },
     {
      "kind": "li",
-     "text": "Đối với bệnh nhân có đột biến EGFR, việc bổ sung osimertinib giúp cải thiện kết quả. (32955177)"
+     "text": "Đối với bệnh nhân có đột biến EGFR, việc bổ sung osimertinib giúp cải thiện kết quả. (32955177)",
+     "pmids": [
+      "32955177"
+     ]
     },
     {
      "kind": "li",
@@ -1998,7 +2107,10 @@
     },
     {
      "kind": "s",
-     "text": "Thử nghiệm quốc tế về điều trị bổ trợ ung thư phổi (2004) (14736927)"
+     "text": "Thử nghiệm quốc tế về điều trị bổ trợ ung thư phổi (2004) (14736927)",
+     "pmids": [
+      "14736927"
+     ]
     },
     {
      "kind": "li",
@@ -2010,7 +2122,10 @@
     },
     {
      "kind": "s",
-     "text": "Thử nghiệm NCIC JBR 10 (2005) (15972865)"
+     "text": "Thử nghiệm NCIC JBR 10 (2005) (15972865)",
+     "pmids": [
+      "15972865"
+     ]
     },
     {
      "kind": "li",
@@ -2022,7 +2137,10 @@
     },
     {
      "kind": "s",
-     "text": "ANITA (2006) (16945766)"
+     "text": "ANITA (2006) (16945766)",
+     "pmids": [
+      "16945766"
+     ]
     },
     {
      "kind": "li",
@@ -2038,7 +2156,16 @@
     },
     {
      "kind": "s",
-     "text": "Phân tích gộp LACE (2008) (18506026)"
+     "text": "Phân tích gộp LACE (2008) (18506026)",
+     "pmids": [
+      "18506026"
+     ],
+     "resources": [
+      [
+       "📄",
+       "https://ascopubs.org/doi/pdf/10.1200/JCO.2007.13.9030?role=tab"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2058,11 +2185,35 @@
     },
     {
      "kind": "li",
-     "text": "Hóa trị có lợi nhất ở giai đoạn II hoặc III, trong khi lợi ích không rõ ràng ở những bệnh nhân ung thư giai đoạn IB."
+     "text": "Hóa trị có lợi nhất ở giai đoạn II hoặc III, trong khi lợi ích không rõ ràng ở những bệnh nhân ung thư giai đoạn IB.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/10/LACEmeta.jpg?resize=400%2C340&ssl=1",
+       "number": 4,
+       "width": 400,
+       "height": 340
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/lung-cancer/attachment/lacemeta/"
+      ]
+     ]
     },
     {
      "kind": "s",
-     "text": "Thử nghiệm CALGB 9633 (2008) (18809614)"
+     "text": "Thử nghiệm CALGB 9633 (2008) (18809614)",
+     "pmids": [
+      "18809614"
+     ],
+     "resources": [
+      [
+       "📄",
+       "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2652093/pdf/7795.pdf"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2074,7 +2225,16 @@
     },
     {
      "kind": "s",
-     "text": "Thử nghiệm TREAT (2013) (23161898)"
+     "text": "Thử nghiệm TREAT (2013) (23161898)",
+     "pmids": [
+      "23161898"
+     ],
+     "resources": [
+      [
+       "📄",
+       "https://www.annalsofoncology.org/action/showPdf?pii=S0923-7534%2819%2937192-3"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2090,7 +2250,10 @@
     },
     {
      "kind": "s",
-     "text": "Thử nghiệm ADAURA (2020) (32955177)"
+     "text": "Thử nghiệm ADAURA (2020) (32955177)",
+     "pmids": [
+      "32955177"
+     ]
     },
     {
      "kind": "li",
@@ -2136,7 +2299,10 @@
     },
     {
      "kind": "li",
-     "text": "Một RCT cho thấy liều bức xạ cao hơn (74 Gray trong 37 phân số) thực sự làm xấu đi sự sống còn. (25601342)"
+     "text": "Một RCT cho thấy liều bức xạ cao hơn (74 Gray trong 37 phân số) thực sự làm xấu đi sự sống còn. (25601342)",
+     "pmids": [
+      "25601342"
+     ]
     },
     {
      "kind": "s",
@@ -2180,7 +2346,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cải thiện tỷ lệ sống thêm toàn bộ (tỷ lệ tử vong 0,69, CI 0,55-0,86). (28885881, 31622733)"
+     "text": "Cải thiện tỷ lệ sống thêm toàn bộ (tỷ lệ tử vong 0,69, CI 0,55-0,86). (28885881, 31622733)",
+     "pmids": [
+      "28885881",
+      "31622733"
+     ]
     }
    ]
   },
@@ -2270,7 +2440,10 @@
     },
     {
      "kind": "li",
-     "text": "Keynote 042 và keynote 024 (pembrolizumab so với hóa trị, ở những bệnh nhân có biểu hiện PD-L 1 trên > 50% tế bào khối u). (30955977)"
+     "text": "Keynote 042 và keynote 024 (pembrolizumab so với hóa trị, ở những bệnh nhân có biểu hiện PD-L 1 trên > 50% tế bào khối u). (30955977)",
+     "pmids": [
+      "30955977"
+     ]
     },
     {
      "kind": "li",
@@ -2352,17 +2525,26 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Schiller et al. 2002: 1,207 bệnh nhân ngẫu nhiên với cisplatin/paclitaxel, cisplatin/gemcitabine, cisplatin/docatexel, hoặc carboplatin/paclitaxel. Không có ảnh hưởng đến tử vong, bất kể phác đồ. (11784875)"
+     "text": "Schiller et al. 2002: 1,207 bệnh nhân ngẫu nhiên với cisplatin/paclitaxel, cisplatin/gemcitabine, cisplatin/docatexel, hoặc carboplatin/paclitaxel. Không có ảnh hưởng đến tử vong, bất kể phác đồ. (11784875)",
+     "pmids": [
+      "11784875"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Scagliotti GV và cộng sự 2008: 1.725 bệnh nhân ngẫu nhiên với cisplatin/pemetrexed hoặc cisplatin/gemcitabine. Không có sự khác biệt về thời gian sống thêm toàn bộ. Tuy nhiên, pemetrexed vượt trội hơn gemcitabine ở những bệnh nhân có mô học không vảy (và kém hơn gemcitabine ở những bệnh nhân có mô học vảy). Pemetrexed gây ra ít tế bào hơn. (18506025)"
+     "text": "Scagliotti GV và cộng sự 2008: 1.725 bệnh nhân ngẫu nhiên với cisplatin/pemetrexed hoặc cisplatin/gemcitabine. Không có sự khác biệt về thời gian sống thêm toàn bộ. Tuy nhiên, pemetrexed vượt trội hơn gemcitabine ở những bệnh nhân có mô học không vảy (và kém hơn gemcitabine ở những bệnh nhân có mô học vảy). Pemetrexed gây ra ít tế bào hơn. (18506025)",
+     "pmids": [
+      "18506025"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều trị JA và cộng sự 2010: 1.135 bệnh nhân được chọn ngẫu nhiên thành carboplatin-gemcitabine, carboplatin/paclitaxel hoặc gemcitabine/paclitaxel. Không có sự khác biệt về kết quả. Cánh tay gemcitabine/paclitaxel gây độc tính huyết học nhiều hơn, nhưng tỷ lệ độc tính thần kinh hoặc rụng tóc thấp hơn. (19833819)"
+     "text": "Điều trị JA và cộng sự 2010: 1.135 bệnh nhân được chọn ngẫu nhiên thành carboplatin-gemcitabine, carboplatin/paclitaxel hoặc gemcitabine/paclitaxel. Không có sự khác biệt về kết quả. Cánh tay gemcitabine/paclitaxel gây độc tính huyết học nhiều hơn, nhưng tỷ lệ độc tính thần kinh hoặc rụng tóc thấp hơn. (19833819)",
+     "pmids": [
+      "19833819"
+     ]
     },
     {
      "kind": "s",
@@ -2821,7 +3003,10 @@
     },
     {
      "kind": "li",
-     "text": "Rất ít trường hợp SCLC dương tính với PD-L 1. Tuy nhiên, PD-L 1 dương tính của tế bào khối u dường như không dự đoán được đáp ứng với các chất ức chế điểm kiểm soát trong bối cảnh SCLC. (34273294)"
+     "text": "Rất ít trường hợp SCLC dương tính với PD-L 1. Tuy nhiên, PD-L 1 dương tính của tế bào khối u dường như không dự đoán được đáp ứng với các chất ức chế điểm kiểm soát trong bối cảnh SCLC. (34273294)",
+     "pmids": [
+      "34273294"
+     ]
     },
     {
      "kind": "li",
@@ -2861,7 +3046,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chiếu xạ toàn bộ não có thể làm giảm tỷ lệ di căn não khoảng 50%. Nó cũng đã được chứng minh là cải thiện sự sống sót tuyệt đối. Tuy nhiên, một nghiên cứu gần đây cho thấy MRI giám sát nối tiếp mà không cần chiếu xạ sọ dự phòng có thể dẫn đến kết quả tương tự. (28343976)"
+     "text": "Chiếu xạ toàn bộ não có thể làm giảm tỷ lệ di căn não khoảng 50%. Nó cũng đã được chứng minh là cải thiện sự sống sót tuyệt đối. Tuy nhiên, một nghiên cứu gần đây cho thấy MRI giám sát nối tiếp mà không cần chiếu xạ sọ dự phòng có thể dẫn đến kết quả tương tự. (28343976)",
+     "pmids": [
+      "28343976"
+     ]
     },
     {
      "kind": "s",
@@ -2919,6 +3107,317 @@
      "kind": "li",
      "text": "(Liệu pháp miễn dịch: Cho đến nay, các chất ức chế điểm kiểm tra chưa được chứng minh là có hiệu quả khi kết hợp với hóa trị liệu bước hai.)"
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "29223274 Roeder NL, Marshall JD, Britto CJ. A Woman in Her 60s With Lung Adenocarcinoma Presents With Copious Watery Sputum and Respiratory Failure. Chest. 2017 Dec;152(6):e143-e146. doi: 10.1016/j.chest.2017.07.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29223274/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2017.07.011"
+    ]
+   ]
+  },
+  {
+   "text": "34273294 Thai AA, Solomon BJ, Sequist LV, Gainor JF, Heist RS. Lung cancer. Lancet. 2021 Aug 7;398(10299):535-554. doi: 10.1016/S0140-6736(21)00312-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34273294/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(21)00312-3"
+    ]
+   ]
+  },
+  {
+   "text": "34295416 Drosslerova M, Cernovska M, Vasakova M, Havel L. An ocular lesion of unknown aetiology. Breathe (Sheff). 2021 Jun;17(2):200164. doi: 10.1183/20734735.0164-2020 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34295416/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1183/20734735.0164-2020"
+    ]
+   ]
+  },
+  {
+   "text": "35680315 Jager EC, de Boer WS, van Schaik ML, Tomlow B. A 79-Year-Old Woman With Advanced Lung Carcinoma and Bilateral Infiltrates. Chest. 2022 Jun;161(6):e355-e358. doi: 10.1016/j.chest.2022.01.043 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35680315/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2022.01.043"
+    ]
+   ]
+  },
+  {
+   "text": "36894266 Ghalib S, Itty R, Parimi SA, Abdelwahab H, Saha BK, Beegle S. A 52-Year-Old Man Who Smokes With Rapidly Progressive Respiratory Failure. Chest. 2023 Mar;163(3):e119-e123. doi: 10.1016/j.chest.2022.10.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36894266/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2022.10.006"
+    ]
+   ]
+  },
+  {
+   "text": "Shah, P. L., Herth, F. J., Lee, G., & Criner, G. J. (2018). Essentials of Clinical pulmonology. In CRC Press eBooks. https://doi.org/10.1201/9781315113807",
+   "links": [
+    [
+     "DOI",
+     "https://doi.org/10.1201/9781315113807"
+    ]
+   ]
+  },
+  {
+   "text": "Shepard, JO. (2019). Thoracic Imaging The Requisites (Requisites in Radiology) (3rd ed.). Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Walker C & Chung JH (2019). Muller’s Imaging of the Chest: Expert Radiology Series. Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Palange, P., & Rohde, G. (2019). ERS Handbook of Respiratory Medicine. European Respiratory Society.",
+   "links": []
+  },
+  {
+   "text": "Rosado-De-Christenson, M. L., Facr, M. L. R. M., & Martínez-Jiménez, S. (2021). Diagnostic imaging: chest. Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Murray & Nadel: Broaddus, V. C., Ernst, J. D., MD, King, T. E., Jr, Lazarus, S. C., Sarmiento, K. F., Schnapp, L. M., Stapleton, R. D., & Gotway, M. B. (2021). Murray & Nadel’s Textbook of Respiratory Medicine, 2-Volume set. Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Fishman’s: Grippi, M., Antin-Ozerkis, D. E., Cruz, C. D. S., Kotloff, R., Kotton, C. N., & Pack, A. (2023). Fishman’s Pulmonary Diseases and Disorders, Sixth Edition (6th ed.). McGraw Hill / Medical.",
+   "links": []
+  },
+  {
+   "text": "de Moraes AG, Kelm DJ, Ramar K (2024). Mayo Clinic case review for pulmonary and Critical care boards. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "uspreventiveservicestaskforce.org · lung cancer screening",
+   "links": [
+    [
+     "uspreventiveservicestaskforce.org",
+     "https://uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening#:~:text=The%20USPSTF%20recommends%20annual%20screening,within%20the%20past%2015%20years."
+    ]
+   ]
+  },
+  {
+   "text": "acr.org · LUNG-RAD system",
+   "links": [
+    [
+     "acr.org",
+     "https://www.acr.org/-/media/ACR/Files/RADS/Lung-RADS/Lung-RADS-2022.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "pubs.rsna.org · radiol.2017161659",
+   "links": [
+    [
+     "pubs.rsna.org",
+     "https://pubs.rsna.org/doi/epdf/10.1148/radiol.2017161659"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35540711",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35540711/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 19632716",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19632716/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32955177",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32955177/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 14736927",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14736927/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15972865",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15972865/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 16945766",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16945766/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 18506026",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18506026/"
+    ]
+   ]
+  },
+  {
+   "text": "ascopubs.org · JCO.2007.13.9030",
+   "links": [
+    [
+     "ascopubs.org",
+     "https://ascopubs.org/doi/pdf/10.1200/JCO.2007.13.9030?role=tab"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 18809614",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18809614/"
+    ]
+   ]
+  },
+  {
+   "text": "ncbi.nlm.nih.gov · PMC2652093",
+   "links": [
+    [
+     "PMC",
+     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2652093/pdf/7795.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23161898",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23161898/"
+    ]
+   ]
+  },
+  {
+   "text": "annalsofoncology.org · showPdf",
+   "links": [
+    [
+     "annalsofoncology.org",
+     "https://www.annalsofoncology.org/action/showPdf?pii=S0923-7534%2819%2937192-3"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25601342",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25601342/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28885881",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28885881/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31622733",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31622733/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30955977",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30955977/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11784875",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11784875/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 18506025",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18506025/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 19833819",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19833819/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28343976",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28343976/"
+    ]
    ]
   }
  ]

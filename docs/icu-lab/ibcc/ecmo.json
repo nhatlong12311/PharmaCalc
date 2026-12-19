@@ -41,13 +41,14 @@
     },
     {
      "kind": "p",
-     "text": "P ven",
+     "text": "P_ven",
      "links": [
       [
        "ecmo",
        "pven"
       ]
-     ]
+     ],
+     "compare": "P ven"
     },
     {
      "kind": "p",
@@ -55,17 +56,19 @@
     },
     {
      "kind": "p",
-     "text": "<-100: thoát nước"
+     "text": "<−100: Dẫn lưu máu không đủ",
+     "compare": "⁍ <-100: drainage insuff"
     },
     {
      "kind": "p",
-     "text": "P nghệ thuật",
+     "text": "P_art",
      "links": [
       [
        "ecmo",
        "part"
       ]
-     ]
+     ],
+     "compare": "P art"
     },
     {
      "kind": "p",
@@ -73,17 +76,19 @@
     },
     {
      "kind": "p",
-     "text": "Nghệ thuật cao P: Trở lại tắc nghẽn"
+     "text": "P_art cao: Tắc nghẽn đường trả máu",
+     "compare": "⁍ High P art : Return obstruction"
     },
     {
      "kind": "p",
-     "text": "P int",
+     "text": "P_int",
      "links": [
       [
        "ecmo",
        "pint"
       ]
-     ]
+     ],
+     "compare": "P int"
     },
     {
      "kind": "p",
@@ -91,11 +96,13 @@
     },
     {
      "kind": "p",
-     "text": "P int = (P art + △ P)"
+     "text": "P_int = P_art + ΔP",
+     "compare": "⁍ P int = (P art + △P)"
     },
     {
      "kind": "p",
-     "text": "T nghệ thuật"
+     "text": "T_art",
+     "compare": "T art"
     },
     {
      "kind": "p",
@@ -113,21 +120,24 @@
     },
     {
      "kind": "p",
-     "text": "> 60 gợi ý membr dysfunx"
+     "text": ">60 gợi ý rối loạn chức năng màng trao đổi khí",
+     "compare": "⁍ >60 suggests membr dysfunx"
     },
     {
      "kind": "p",
-     "text": ">100 gợi ý điều này"
+     "text": ">100 rất gợi ý tình trạng này",
+     "compare": "⁍ >100 strongly suggests this"
     },
     {
      "kind": "p",
-     "text": "S v O 2",
+     "text": "SvO₂",
      "links": [
       [
        "ecmo",
        "svdo"
       ]
-     ]
+     ],
+     "compare": "S v O 2"
     },
     {
      "kind": "p",
@@ -139,7 +149,8 @@
     },
     {
      "kind": "p",
-     "text": "S v O 2 > (S a O 2 -10): Recirc"
+     "text": "SvO₂ > (SaO₂ − 10): Tái tuần hoàn",
+     "compare": "⁍ S v O 2 >(S a O 2 -10): Recirc"
     },
     {
      "kind": "p",
@@ -151,15 +162,18 @@
     },
     {
      "kind": "p",
-     "text": "S v O 2 > 80%:? Bắc-Nam"
+     "text": "SvO₂ >80%: Nghĩ đến hội chứng Bắc–Nam",
+     "compare": "⁍ S v O 2 >80%: ?North-South"
     },
     {
      "kind": "p",
-     "text": "Thấp S v O 2 (VV hoặc VA)"
+     "text": "SvO₂ thấp (VV hoặc VA)",
+     "compare": "Low S v O 2 (VV or VA)"
     },
     {
      "kind": "p",
-     "text": "Thấp S a O 2"
+     "text": "SaO₂ thấp",
+     "compare": "⁍ Low S a O 2"
     },
     {
      "kind": "p",
@@ -195,7 +209,14 @@
     },
     {
      "kind": "li",
-     "text": "Khởi động ECMO: Chuẩn độ lên trên 1-5 phút cho đến khi đạt được lưu lượng máu dự đoán (BSA * 1,8 l/phút/m2) (máy tính cho diện tích bề mặt cơ thể:)."
+     "text": "Khởi động ECMO: Chuẩn độ lên trên 1-5 phút cho đến khi đạt được lưu lượng máu dự đoán (BSA * 1,8 l/phút/m²) (máy tính cho diện tích bề mặt cơ thể:).",
+     "compare": "ECMO initiation : Titrate up over 1-5 minutes until the predicted blood flow (BSA*1.8 l/min/m2) is reached (calculator for body surface area: 🧮 ).",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/29/body-mass-index-bmi-body-surface-area-bsa"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -217,7 +238,8 @@
     },
     {
      "kind": "li",
-     "text": "Bắt đầu ECMO: Sau đó chuẩn độ trong 1-5 phút cho đến khi đạt được lưu lượng máu dự đoán (BSA * 2,4 L/phút/m2, ~ 4 L/phút)."
+     "text": "Bắt đầu ECMO: Sau đó chuẩn độ trong 1-5 phút cho đến khi đạt được lưu lượng máu dự đoán (BSA * 2,4 L/phút/m², ~ 4 L/phút).",
+     "compare": "ECMO initiation: Then titrate up over 1-5 minutes until the predicted blood flow is reached (BSA* 2.4 L/min/m2, ~4 L/min)."
     },
     {
      "kind": "li",
@@ -256,12 +278,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu thuốc chống đông máu không an toàn, thì dòng chảy cao (ví dụ: 4-5 L/phút) nên giảm thiểu sự hình thành cục máu đông trong mạch. (31632747)"
+     "text": "Nếu thuốc chống đông máu không an toàn, thì dòng chảy cao (ví dụ: 4-5 L/phút) nên giảm thiểu sự hình thành cục máu đông trong mạch. (31632747)",
+     "pmids": [
+      "31632747"
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Một tuyên bố đồng thuận của chuyên gia khuyến cáo nên giữ dòng chảy > 3,5 L/phút nếu không dùng thuốc chống đông trong VA hoặc VV ECMO. (34559091)"
+     "text": "Một tuyên bố đồng thuận của chuyên gia khuyến cáo nên giữ dòng chảy > 3,5 L/phút nếu không dùng thuốc chống đông trong VA hoặc VV ECMO. (34559091)",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "li",
@@ -285,7 +313,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mất đa nhân von Willebrand. (34559091)"
+     "text": "Mất đa nhân von Willebrand. (34559091)",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "s",
@@ -293,7 +324,11 @@
     },
     {
      "kind": "li",
-     "text": "Trong suy phổi tự nhiên, lưu lượng ECMO > ~ 60% cung lượng tim ước tính nói chung là đủ. (38999360, 40047223) Điều này phụ thuộc vào một số yếu tố, bao gồm:"
+     "text": "Trong suy phổi tự nhiên, lưu lượng ECMO > ~ 60% cung lượng tim ước tính nói chung là đủ. (38999360, 40047223) Điều này phụ thuộc vào một số yếu tố, bao gồm:",
+     "pmids": [
+      "38999360",
+      "40047223"
+     ]
     },
     {
      "kind": "li",
@@ -303,7 +338,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[ii] Nếu S v O 2 cao hơn thì cần ít dòng chảy hơn."
+     "text": "[ii] Nếu SvO₂ cao hơn thì cần lưu lượng thấp hơn.",
+     "compare": "[ii] If S v O 2 is higher, then less flow is required."
     },
     {
      "kind": "li",
@@ -371,7 +407,10 @@
     },
     {
      "kind": "li",
-     "text": "Không thể sử dụng vận tốc hở van ba lá để ước tính áp lực động mạch phổi. (30865613)"
+     "text": "Không thể sử dụng vận tốc hở van ba lá để ước tính áp lực động mạch phổi. (30865613)",
+     "pmids": [
+      "30865613"
+     ]
     },
     {
      "kind": "s",
@@ -380,11 +419,16 @@
     },
     {
      "kind": "s",
-     "text": "đánh giá cung lượng tim tự nhiên (CO tự nhiên)"
+     "text": "Đánh giá cung lượng tim tự thân (CO_native)",
+     "compare": "evaluation of native cardiac output (CO native )"
     },
     {
      "kind": "li",
-     "text": "Áp lực mạch <15 mm gợi ý CO gốc <1 L/phút. (40167014)"
+     "text": "Hiệu áp <15 mm gợi ý CO_native <1 L/phút. (40167014)",
+     "compare": "Pulse pressure <15 mm suggests CO native <1 L/min. ( 40167014 )",
+     "pmids": [
+      "40167014"
+     ]
     },
     {
      "kind": "li",
@@ -393,7 +437,11 @@
     },
     {
      "kind": "li",
-     "text": "etCO2 <15 mm gợi ý CO gốc <1 L/phút. (40167014)"
+     "text": "etCO₂ <15 mm gợi ý CO_native <1 L/phút. (40167014)",
+     "compare": "etCO2 <15 mm suggests CO native <1 L/min. ( 40167014 )",
+     "pmids": [
+      "40167014"
+     ]
     },
     {
      "kind": "li",
@@ -408,7 +456,10 @@
     },
     {
      "kind": "li",
-     "text": "Siêu âm tim VTI có thể là chỉ số tốt nhất. (40167014)"
+     "text": "Siêu âm tim VTI có thể là chỉ số tốt nhất. (40167014)",
+     "pmids": [
+      "40167014"
+     ]
     },
     {
      "kind": "li",
@@ -443,13 +494,14 @@
     },
     {
      "kind": "li",
-     "text": "S v O 2 (nếu không bị nhiễu bởi oxy hóa vi sai).",
+     "text": "SvO₂ (nếu không bị nhiễu do khác biệt về oxy hóa máu giữa các vùng cơ thể).",
      "links": [
       [
        "ecmo",
        "svdo"
       ]
-     ]
+     ],
+     "compare": "S v O 2 ⚡️ (if not confounded by differential oxygenation)."
     },
     {
      "kind": "li",
@@ -495,13 +547,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khi tốc độ quay của bơm (RPM) cố định, P ven có thể biến thiên cùng chiều với tiền gánh. Tuy nhiên, ngoài giảm tiền gánh còn có nhiều nguyên nhân khác gây giảm P ven (xem bên dưới).",
+     "text": "Khi tốc độ quay của bơm (RPM) không đổi, P_ven có thể thay đổi cùng chiều với tiền tải. Tuy nhiên, ngoài giảm tiền tải còn có nhiều nguyên nhân khác gây P_ven thấp (xem bên dưới).",
      "links": [
       [
        "ecmo",
        "pven"
       ]
-     ]
+     ],
+     "compare": "P ven may trend with preload at a fixed pump RPM. However, there are numerous other causes of low P ven aside from decreased preload (discussed below ⚡️ )."
     },
     {
      "kind": "s",
@@ -514,7 +567,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nghiệm pháp nâng chân thụ động hoặc thủ thuật Trendelenburg (etCO₂ tăng >12% là dấu hiệu có giá trị khá tốt trong dự đoán đáp ứng với bù dịch). (41261273)"
+     "text": "Nghiệm pháp nâng chân thụ động hoặc thủ thuật Trendelenburg (etCO₂ tăng >12% là dấu hiệu có giá trị khá tốt trong dự đoán đáp ứng với bù dịch). (41261273)",
+     "pmids": [
+      "41261273"
+     ]
     },
     {
      "kind": "li",
@@ -538,7 +594,8 @@
     {
      "kind": "s",
      "anchor": "pven",
-     "text": "P ven (áp lực tĩnh mạch) & suy giảm thoát nước"
+     "text": "P_ven (áp lực tĩnh mạch) và tình trạng dẫn lưu máu không đủ",
+     "compare": "P ven (venous pressure) & drainage insufficiency"
     },
     {
      "kind": "li",
@@ -550,7 +607,8 @@
     },
     {
      "kind": "s",
-     "text": "nguyên nhân của P ven quá âm tính (còn gọi là suy giảm thoát nước)"
+     "text": "Nguyên nhân khiến P_ven quá âm (còn gọi là dẫn lưu máu không đủ)",
+     "compare": "causes of excessively negative P ven (aka drainage insufficiency)"
     },
     {
      "kind": "li",
@@ -634,7 +692,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ống thông bị sai vị trí (đặc biệt là trong tĩnh mạch gan). (30865613)"
+     "text": "Ống thông bị sai vị trí (đặc biệt là trong tĩnh mạch gan). (30865613)",
+     "pmids": [
+      "30865613"
+     ]
     },
     {
      "kind": "li",
@@ -671,7 +732,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phân biệt với tiếng chugging sau bơm (có thể là kết quả của MAP cao, xoắn ống thông động mạch hoặc huyết khối oxy hóa). (40106084)"
+     "text": "Phân biệt với tiếng chugging sau bơm (có thể là kết quả của MAP cao, xoắn ống thông động mạch hoặc huyết khối oxy hóa). (40106084)",
+     "pmids": [
+      "40106084"
+     ]
     },
     {
      "kind": "li",
@@ -755,7 +819,11 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "? Tăng áp lực ổ bụng. (32295631, 40106084)"
+     "text": "? Tăng áp lực ổ bụng. (32295631, 40106084)",
+     "pmids": [
+      "32295631",
+      "40106084"
+     ]
     },
     {
      "kind": "li",
@@ -790,7 +858,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Nếu bệnh nhân có phản ứng với dịch, chỉ định hồi sức thể tích. (32295631)",
-     "compare": "If the patient appears fluid responsive, volume resuscitation is indicated. ( 32295631 )"
+     "compare": "If the patient appears fluid responsive, volume resuscitation is indicated. ( 32295631 )",
+     "pmids": [
+      "32295631"
+     ]
     },
     {
      "kind": "li",
@@ -804,7 +875,8 @@
     {
      "kind": "s",
      "anchor": "pint",
-     "text": "P Int (áp suất bên trong)"
+     "text": "P_int (áp lực bên trong)",
+     "compare": "P Int (internal pressure)"
     },
     {
      "kind": "li",
@@ -837,7 +909,8 @@
     {
      "kind": "s",
      "anchor": "part",
-     "text": "P Art (áp lực động mạch)"
+     "text": "P_art (áp lực động mạch)",
+     "compare": "P Art (arterial pressure)"
     },
     {
      "kind": "li",
@@ -845,11 +918,13 @@
     },
     {
      "kind": "li",
-     "text": "P Art rất cao (ví dụ, > 300 mm) có thể gây tan máu."
+     "text": "P_art rất cao (ví dụ >300 mm) có thể gây tan máu.",
+     "compare": "Very high P Art (e.g., >300 mm) can cause hemolysis."
     },
     {
      "kind": "s",
-     "text": "trở lại tắc nghẽn (cao P Art, cao P Int, ổn định △ P)"
+     "text": "Tắc nghẽn đường trả máu (P_art cao, P_int cao, ΔP ổn định)",
+     "compare": "return obstruction (high P Art , high P Int , stable △P)"
     },
     {
      "kind": "li",
@@ -922,7 +997,12 @@
     },
     {
      "kind": "li",
-     "text": "Hầu hết các tác giả đề nghị nhắm mục tiêu MAP 65-80 mm. (31219839, 32197690, 34559091)"
+     "text": "Hầu hết các tác giả đề nghị nhắm mục tiêu MAP 65-80 mm. (31219839, 32197690, 34559091)",
+     "pmids": [
+      "31219839",
+      "32197690",
+      "34559091"
+     ]
     },
     {
      "kind": "li",
@@ -961,7 +1041,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "🤷♂ Có thể dung nạp được cho bệnh nhân bị rối loạn chức năng thất phải đơn độc. MAP cao hơn cũng có thể được yêu cầu trong một số tình huống nhất định, chẳng hạn như tăng huyết áp trong ổ bụng hoặc hẹp động mạch phụ thuộc áp lực. (34559091)"
+     "text": "🤷♂ Có thể dung nạp được cho bệnh nhân bị rối loạn chức năng thất phải đơn độc. MAP cao hơn cũng có thể được yêu cầu trong một số tình huống nhất định, chẳng hạn như tăng huyết áp trong ổ bụng hoặc hẹp động mạch phụ thuộc áp lực. (34559091)",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "s",
@@ -1027,15 +1110,20 @@
     {
      "kind": "s",
      "anchor": "svdo",
-     "text": "S v O 2 (độ bão hòa oxy thoát tĩnh mạch)"
+     "text": "SvO₂ (độ bão hòa oxy của máu tĩnh mạch dẫn lưu)",
+     "compare": "S v O 2 (venous drainage oxygen saturation)"
     },
     {
      "kind": "s",
-     "text": "tổng quát S v O 2 giải thích"
+     "text": "Cách diễn giải SvO₂ nói chung",
+     "compare": "general S v O 2 interpretation"
     },
     {
      "kind": "li",
-     "text": "Tổng thể: Giá trị OK: ~ 60-80%. (40167014)"
+     "text": "Tổng thể: Giá trị OK: ~ 60-80%. (40167014)",
+     "pmids": [
+      "40167014"
+     ]
     },
     {
      "kind": "li",
@@ -1044,12 +1132,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhắm mục tiêu S v O 2 > 60% là một chỉ số thuận tiện của oxy hóa đầy đủ. (Sách đỏ 6e)"
+     "text": "Mục tiêu SvO₂ >60% là một chỉ số thuận tiện để đánh giá mức oxy hóa máu có đủ hay không. (Red Book, ấn bản thứ 6)",
+     "compare": "Targeting a S v O 2 >60% is a convenient index of adequate oxygenation. (Red Book 6e)"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "> 80% là đáng lo ngại. (40167014)"
+     "text": "> 80% là đáng lo ngại. (40167014)",
+     "pmids": [
+      "40167014"
+     ]
     },
     {
      "kind": "li",
@@ -1058,16 +1150,21 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "S v O 2 lý tưởng nên là > 65-70%. (Sách đỏ 6e; 65% Choi 2019 31364329)"
+     "text": "Lý tưởng nhất, SvO₂ nên >65–70%. (Red Book, ấn bản thứ 6. Mốc 65% theo Choi 2019, 31364329)",
+     "compare": "S v O 2 should ideally be >65-70%. (Red book 6e; 65% Choi 2019 31364329)"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "> 80% là đáng lo ngại. (40167014)"
+     "text": "> 80% là đáng lo ngại. (40167014)",
+     "pmids": [
+      "40167014"
+     ]
     },
     {
      "kind": "s",
-     "text": "S v O 2 cao: nguyên nhân"
+     "text": "Nguyên nhân SvO₂ cao",
+     "compare": "high S v O 2 : causes"
     },
     {
      "kind": "li",
@@ -1080,23 +1177,29 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tuần hoàn có thể gây tăng S v O 2 với độ bão hòa oxy hệ thống giảm (SaO 2).",
+     "text": "Tái tuần hoàn có thể khiến SvO₂ tăng trong khi độ bão hòa oxy máu động mạch hệ thống (SaO₂) giảm.",
      "links": [
       [
        "ecmo",
        "recirculation"
       ]
+     ],
+     "compare": "Recirculation ⚡️ may cause rising S v O 2 with falling systemic oxygen saturation (SaO2)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "SvO₂ >75% gợi ý tái tuần hoàn. (Maybauer 2022)",
+     "compare": "S v O 2 >75% suggests recirculation. (Maybauer 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "SvO₂ >80% rất gợi ý tái tuần hoàn. (34559091)",
+     "compare": "S v O 2 >80% strongly suggests recirculation. ( 34559091 )",
+     "pmids": [
+      "34559091"
      ]
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "S v O 2 > 75% gợi ý tuần hoàn. (Maybauer 2022)"
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "S v O 2 > 80% gợi ý mạnh mẽ đến tuần hoàn. (34559091)"
     },
     {
      "kind": "li",
@@ -1110,7 +1213,8 @@
     },
     {
      "kind": "s",
-     "text": "S v O 2 thấp: nguyên nhân"
+     "text": "Nguyên nhân SvO₂ thấp",
+     "compare": "low S v O 2 : causes"
     },
     {
      "kind": "li",
@@ -1130,7 +1234,8 @@
     },
     {
      "kind": "s",
-     "text": "thấp S v O 2: xử trí"
+     "text": "Xử trí SvO₂ thấp",
+     "compare": "low S v O 2 : management"
     },
     {
      "kind": "li",
@@ -1184,7 +1289,10 @@
     },
     {
      "kind": "li",
-     "text": "Giảm tiêu thụ oxy: (34339398)"
+     "text": "Giảm tiêu thụ oxy: (34339398)",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "li",
@@ -1225,7 +1333,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cưỡng bức nhiệt độ bình thường hoặc thậm chí hạ thân nhiệt nhẹ có thể được xem xét (ví dụ, 36 °C đối với nhiệt độ bình thường). Điều này có thể đạt được bằng cách thay đổi bộ làm ấm máu ECMO. (33965970)"
+     "text": "Cưỡng bức nhiệt độ bình thường hoặc thậm chí hạ thân nhiệt nhẹ có thể được xem xét (ví dụ, 36 °C đối với nhiệt độ bình thường). Điều này có thể đạt được bằng cách thay đổi bộ làm ấm máu ECMO. (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "li",
@@ -1240,7 +1351,8 @@
     {
      "kind": "s",
      "anchor": "fdo",
-     "text": "F d O 2 (phần của d phân tán O 2), hay còn gọi là FsO 2 (phần của s khí khóc O 2)"
+     "text": "FdO₂ (phân suất oxy được cung cấp), còn gọi là FsO₂ (phân suất oxy trong khí quét)",
+     "compare": "F d O 2 (fraction of d elivered O2), aka FsO2 (fraction of s weep gas O2)"
     },
     {
      "kind": "s",
@@ -1248,7 +1360,8 @@
     },
     {
      "kind": "li",
-     "text": "F d O 2 thường được đặt thành 100%."
+     "text": "Thông thường cài đặt FdO₂ ở mức 100%.",
+     "compare": "F d O 2 is generally set to 100%."
     },
     {
      "kind": "li",
@@ -1257,7 +1370,8 @@
     },
     {
      "kind": "li",
-     "text": "F d O 2 giảm trong thời gian cai VV ECMO."
+     "text": "Giảm FdO₂ trong quá trình cai VV ECMO.",
+     "compare": "F d O 2 is decreased during weaning from VV ECMO."
     },
     {
      "kind": "s",
@@ -1269,12 +1383,17 @@
     },
     {
      "kind": "li",
-     "text": "Điều chỉnh F d O 2 để nhắm mục tiêu tăng oxy máu nhẹ (PaO 2 ~ 150 mm) sau khi oxy hóa. (34339398)"
+     "text": "Điều chỉnh FdO₂ để đạt mức tăng oxy máu nhẹ (PaO₂ khoảng 150 mm) ở phía sau bộ trao đổi oxy. (34339398)",
+     "compare": "Adjust F d O 2 to target slight hyperoxemia (PaO2 ~150 mm) after the oxygenator. ( 34339398 )",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "s",
      "anchor": "saro",
-     "text": "S ar O 2 (độ bão hòa hồi lưu động mạch) & P ar O 2 (pO 2 trong hồi lưu động mạch)"
+     "text": "SarO₂ (độ bão hòa oxy của máu ở đường trả) và ParO₂ (pO₂ của máu ở đường trả)",
+     "compare": "S ar O 2 (arterial return saturation) & P ar O 2 (pO2 in arterial return)"
     },
     {
      "kind": "s",
@@ -1282,11 +1401,13 @@
     },
     {
      "kind": "li",
-     "text": "S ar O 2 phải là ~ 100%."
+     "text": "SarO₂ nên vào khoảng 100%.",
+     "compare": "S ar O 2 should be ~100%."
     },
     {
      "kind": "li",
-     "text": "P ar O 2 nên > 600 mm với thiết bị trao đổi khí mới. P ar O 2 sẽ giảm theo thời gian, nhưng nên duy trì trên ~ 250 mm (<150-200 mm thấp bất thường; xem các nguyên nhân có thể được liệt kê dưới đây). (Schmidt 2022)"
+     "text": "Với bộ trao đổi khí mới, ParO₂ nên >600 mm. ParO₂ sẽ giảm theo thời gian nhưng vẫn nên trên khoảng 250 mm (<150–200 mm là thấp bất thường, xem các nguyên nhân có thể gặp bên dưới). (Schmidt 2022)",
+     "compare": "P ar O 2 should be >600 mm with a new gas-exchange device. P ar O2 will decrease over time, but should remain above ~250 mm (<150-200 mm is abnormally low; see possible causes listed below). (Schmidt 2022)"
     },
     {
      "kind": "s",
@@ -1294,15 +1415,18 @@
     },
     {
      "kind": "li",
-     "text": "S ar O2 phải gần 100%."
+     "text": "SarO₂ nên gần 100%.",
+     "compare": "S ar O2 should be close to 100%."
     },
     {
      "kind": "li",
-     "text": "Mục tiêu P ar O 2 là đủ để cung cấp oxy, nhưng không tăng oxy rõ rệt (xem phần trên về F d O 2)."
+     "text": "Mục tiêu ParO₂ là bảo đảm cung cấp đủ oxy nhưng không gây tăng oxy máu rõ rệt (xem phần FdO₂ ở trên).",
+     "compare": "The target P ar O2 is adequate for oxygen delivery, but not markedly hyperoxic (see the section above regarding F d O 2 )."
     },
     {
      "kind": "li",
-     "text": "P ar O2 phải > 2-5 lần F d O 2 (ví dụ: nếu F d O 2 là 30%, thì P ar O 2 phải > 60-150 mm). (Sách đỏ 6e)"
+     "text": "ParO₂ nên >2–5 lần trị số phần trăm FdO₂ (ví dụ nếu FdO₂ là 30% thì ParO₂ nên >60–150 mm). (Red Book, ấn bản thứ 6)",
+     "compare": "P ar O2 should be >2-5 times the F d O 2 (e.g., if the F d O 2 is 30%, then the P ar O 2 should be >60-150 mm). (Red Book 6e)"
     },
     {
      "kind": "s",
@@ -1310,11 +1434,13 @@
     },
     {
      "kind": "li",
-     "text": "[1] F d O 2 được đặt quá thấp (xem phần trên trên F d O 2)."
+     "text": "[1] FdO₂ được cài đặt quá thấp (xem phần FdO₂ ở trên).",
+     "compare": "[1] F d O 2 is set too low (see the section above on F d O 2 )."
     },
     {
      "kind": "li",
-     "text": "[2] Nếu tốc độ dòng máu đặc biệt cao (gần lưu lượng màng phổi) và S v O 2 < 60%, thì S ar O 2 và P ar O 2 thấp là không thể tránh khỏi. (Sách đỏ 6 e)"
+     "text": "[2] Nếu lưu lượng máu quá cao (gần bằng lưu lượng định mức của màng trao đổi khí) và SvO₂ <60%, SarO₂ và ParO₂ thấp là điều không thể tránh khỏi. (Red Book, ấn bản thứ 6)",
+     "compare": "[2] If the blood flow rate is exceptionally high (near the membrane lung’s rated flow) and the S v O 2 is <60%, then low S ar O2 and P ar O2 are inevitable. (Red Book 6e)"
     },
     {
      "kind": "li",
@@ -1329,7 +1455,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nói chung, P ar O 2 < 200 mm (với FdO 2 là 100%) nên xem xét thay thế màng. (34559091)"
+     "text": "Nhìn chung, nếu ParO₂ <200 mm khi FdO₂ là 100%, nên cân nhắc thay màng trao đổi khí. (34559091)",
+     "compare": "In general, a P ar O 2 <200 mm (with FdO2 of 100%) should prompt consideration of replacing the membrane. ( 34559091 )",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "s",
@@ -1346,12 +1476,18 @@
     },
     {
      "kind": "li",
-     "text": "Khuyến cáo đặt PEEP ≥10 cm (khoảng chấp nhận được là 10–24 cm). (33965970)"
+     "text": "Khuyến cáo đặt PEEP ≥10 cm (khoảng chấp nhận được là 10–24 cm). (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "PEEP không đủ có thể dẫn đến xẹp phổi. (33965970)"
+     "text": "PEEP không đủ có thể dẫn đến xẹp phổi. (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "li",
@@ -1361,7 +1497,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Suy tĩnh mạch trở lại (vào ống dẫn lưu, dẫn đến P ven thấp)."
+     "text": "Làm giảm hồi lưu tĩnh mạch vào các ống dẫn lưu máu, dẫn đến P_ven thấp.",
+     "compare": "Impair venous return (into the drainage cannulae, leading to low P ven )."
     },
     {
      "kind": "li",
@@ -1371,11 +1508,17 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Tạo ra áp suất cao nguyên quá mức. (33965970)"
+     "text": "Tạo ra áp suất cao nguyên quá mức. (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "li",
-     "text": "Áp suất cao nguyên: mục tiêu được đề nghị là <25 cm (≦ 30 cm là chấp nhận được). (33965970)"
+     "text": "Áp suất cao nguyên: mục tiêu được đề nghị là <25 cm (≦ 30 cm là chấp nhận được). (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "li",
@@ -1388,7 +1531,10 @@
     },
     {
      "kind": "li",
-     "text": "Tốc độ hô hấp 5-10 lần thở/phút. (4-15 mỗi ELSO 33965970)"
+     "text": "Tốc độ hô hấp 5-10 lần thở/phút. (4-15 mỗi ELSO 33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "li",
@@ -1398,7 +1544,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giảm nhịp thở sẽ làm giảm tuyến tính năng lượng cơ học được cung cấp cho phổi. (34597688)"
+     "text": "Giảm nhịp thở sẽ làm giảm tuyến tính năng lượng cơ học được cung cấp cho phổi. (34597688)",
+     "pmids": [
+      "34597688"
+     ]
     },
     {
      "kind": "li",
@@ -1407,13 +1556,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phạm vi FiO2 tối ưu có thể là 30-50%. (33965970)"
+     "text": "Phạm vi FiO2 tối ưu có thể là 30-50%. (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "FiO2 nên đủ thấp để tránh độc tính oxy. Mức FiO2 mà tại đó độc tính oxy xảy ra là không rõ ràng nhưng có thể thấp tới ~ 60-70%. (23271823)",
-     "compare": "FiO2 should be low enough to avoid oxygen toxicity . The FiO2 level at which oxygen toxicity occurs is unclear but may be as low as ~60-70%. ( 23271823 )"
+     "compare": "FiO2 should be low enough to avoid oxygen toxicity . The FiO2 level at which oxygen toxicity occurs is unclear but may be as low as ~60-70%. ( 23271823 )",
+     "pmids": [
+      "23271823"
+     ]
     },
     {
      "kind": "li",
@@ -1525,7 +1680,8 @@
     },
     {
      "kind": "li",
-     "text": "Điều chỉnh PEEP và FiO2 để đạt được PaO 2 & bão hòa oxy đầy đủ ở cánh tay phải."
+     "text": "Điều chỉnh PEEP và FiO₂ để đạt PaO₂ và độ bão hòa oxy thích hợp ở tay phải.",
+     "compare": "Adjust PEEP and FiO2 to achieve an adequate PaO 2 & oxygen saturation in the right arm ."
     },
     {
      "kind": "li",
@@ -1564,11 +1720,13 @@
     {
      "kind": "s",
      "anchor": "spo2",
-     "text": "S p O 2 (oxy hóa của bệnh nhân)"
+     "text": "SpO₂ (mức oxy hóa máu của bệnh nhân)",
+     "compare": "S p O 2 (patient’s oxygenation)"
     },
     {
      "kind": "s",
-     "text": "S p O 2 bàn thắng trên VV ECMO"
+     "text": "Mục tiêu SpO₂ trong VV ECMO",
+     "compare": "S p O 2 goal on VV ECMO"
     },
     {
      "kind": "li",
@@ -1582,23 +1740,36 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Độ bão hòa oxy trong động mạch thường ~ 80-90%. (33965970, 32197690, 34559091)"
+     "text": "Độ bão hòa oxy trong động mạch thường ~ 80-90%. (33965970, 32197690, 34559091)",
+     "pmids": [
+      "33965970",
+      "32197690",
+      "34559091"
+     ]
     },
     {
      "kind": "li",
-     "text": "PaO2 mục tiêu thường là > 45-50 mm. (30865613)"
+     "text": "PaO2 mục tiêu thường là > 45-50 mm. (30865613)",
+     "pmids": [
+      "30865613"
+     ]
     },
     {
      "kind": "s",
-     "text": "Bàn thắng S p O 2 của VA ECMO"
+     "text": "Mục tiêu SpO₂ trong VA ECMO",
+     "compare": "S p O 2 goal on VA ECMO"
     },
     {
      "kind": "li",
-     "text": "Mục tiêu > ~ 90%. (34559091)"
+     "text": "Mục tiêu > ~ 90%. (34559091)",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "s",
-     "text": "Mục tiêu S p O 2 trong thai kỳ"
+     "text": "Mục tiêu SpO₂ trong thai kỳ",
+     "compare": "S p O 2 goal in pregnancy"
     },
     {
      "kind": "li",
@@ -1610,23 +1781,25 @@
     },
     {
      "kind": "li",
-     "text": "Thấp S p O 2 trong VV ECMO:",
+     "text": "SpO₂ thấp trong VV ECMO:",
      "links": [
       [
        "ecmo",
        "systemic_desaturation_in_VV_ECMO"
       ]
-     ]
+     ],
+     "compare": "Low S p O 2 in VV ECMO: ⚡️"
     },
     {
      "kind": "li",
-     "text": "Thấp S p O 2 trong VA ECMO:",
+     "text": "SpO₂ thấp trong VA ECMO:",
      "links": [
       [
        "ecmo",
        "systemic_desaturation_in_VA_ECMO"
       ]
-     ]
+     ],
+     "compare": "Low S p O 2 in VA ECMO: ⚡️"
     },
     {
      "kind": "s",
@@ -1643,7 +1816,10 @@
     },
     {
      "kind": "li",
-     "text": "rSO2 > 50% có thể là một mục tiêu điều trị. (40167014)"
+     "text": "rSO2 > 50% có thể là một mục tiêu điều trị. (40167014)",
+     "pmids": [
+      "40167014"
+     ]
     },
     {
      "kind": "li",
@@ -1671,11 +1847,17 @@
        "ecmo",
        "differential_hypoxemia_(aka_north-south_syndrome)"
       ]
+     ],
+     "pmids": [
+      "34559091"
      ]
     },
     {
      "kind": "li",
-     "text": "Nghịch lý thay, trong VA-ECMO, tăng rSO2 đôi khi có thể cho thấy suy tim tự nhiên gây ra điểm trộn di chuyển đến đầu gần động mạch bracheocephalic. (30865613)"
+     "text": "Nghịch lý thay, trong VA-ECMO, tăng rSO2 đôi khi có thể cho thấy suy tim tự nhiên gây ra điểm trộn di chuyển đến đầu gần động mạch bracheocephalic. (30865613)",
+     "pmids": [
+      "30865613"
+     ]
     },
     {
      "kind": "s",
@@ -1687,7 +1869,10 @@
     },
     {
      "kind": "li",
-     "text": "Sự khác biệt rSO2 > 15% giữa các chân cũng hỗ trợ giảm tưới máu vùng. (29848162)"
+     "text": "Sự khác biệt rSO2 > 15% giữa các chân cũng hỗ trợ giảm tưới máu vùng. (29848162)",
+     "pmids": [
+      "29848162"
+     ]
     }
    ]
   },
@@ -1707,7 +1892,10 @@
     },
     {
      "kind": "li",
-     "text": "Phạm vi điển hình là 1-9 L/phút. (33965970)"
+     "text": "Phạm vi điển hình là 1-9 L/phút. (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "li",
@@ -1723,7 +1911,10 @@
     },
     {
      "kind": "li",
-     "text": "Thường bắt đầu với tốc độ quét bảo thủ (~2 lít/phút). (41319119)"
+     "text": "Thường bắt đầu với tốc độ quét bảo thủ (~2 lít/phút). (41319119)",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "li",
@@ -1746,7 +1937,10 @@
     },
     {
      "kind": "li",
-     "text": "⚠ Khi lưu lượng quét được điều chỉnh, có thể mất 50 phút để pCO2 động mạch cân bằng. (34559091)"
+     "text": "⚠ Khi lưu lượng quét được điều chỉnh, có thể mất 50 phút để pCO2 động mạch cân bằng. (34559091)",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "s",
@@ -1768,7 +1962,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Lưu lượng khí quét mới) = (Lưu lượng khí quét hiện tại) × (CO2 hiện tại / CO2 mục tiêu)"
+     "text": "Lưu lượng khí quét mới = lưu lượng khí quét hiện tại × (CO₂ hiện tại / CO₂ mục tiêu).",
+     "compare": "(New sweep) = (Current sweep)(Current CO 2 /Desired CO 2 )"
     },
     {
      "kind": "li",
@@ -1817,20 +2012,29 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu bạn đang nhắm đến mức pCO2 bình thường, việc điều chỉnh lưu lượng khí đến lưu lượng máu theo tỷ lệ 1:1 thường là điểm khởi đầu hữu ích để chuẩn độ liên tục. (39869669)"
+     "text": "Nếu bạn đang nhắm đến mức pCO2 bình thường, việc điều chỉnh lưu lượng khí đến lưu lượng máu theo tỷ lệ 1:1 thường là điểm khởi đầu hữu ích để chuẩn độ liên tục. (39869669)",
+     "pmids": [
+      "39869669"
+     ]
     },
     {
      "kind": "li",
-     "text": "Đối với hầu hết bệnh nhân, dòng chảy quét nên được chuẩn độ theo P ar CO 2 (mức CO2 trong máu rời khỏi mạch ECMO)."
+     "text": "Ở hầu hết bệnh nhân, nên điều chỉnh lưu lượng khí quét dựa trên ParCO₂ (phân áp CO₂ trong máu đi ra khỏi hệ thống ECMO).",
+     "compare": "For most patients, sweep flow should be titrated against the P ar CO 2 (CO2 level in blood leaving the ECMO circuit)."
     },
     {
      "kind": "li",
-     "text": "⚠ Cẩn thận với việc chuẩn độ dòng chảy quét chống lại động mạch quay phải pCO2 ở những bệnh nhân có phổi hoạt động tốt. Nếu phổi đang làm sạch CO2 hiệu quả và bệnh nhân đang tăng thông khí, pCO2 xuyên tâm có thể thấp hơn đáng kể so với P ar CO 2. (39869669) Tuy nhiên, trong một số tình huống được lựa chọn (ví dụ, đối với bệnh nhân bị tổn thương phổi nặng), có thể hợp lý để chuẩn độ dòng quét dựa trên động mạch quay phải pCO2 (được thảo luận thêm trong phần dưới đây về Độ thanh thải CO2 màng chủ yếu)."
+     "text": "⚠️ Thận trọng khi điều chỉnh lưu lượng khí quét theo pCO₂ động mạch quay phải ở bệnh nhân có phổi hoạt động tốt. Nếu phổi thải CO₂ hiệu quả và bệnh nhân đang tăng thông khí, pCO₂ động mạch quay có thể thấp hơn đáng kể so với ParCO₂. (39869669) Tuy nhiên, trong một số trường hợp chọn lọc (ví dụ tổn thương phổi nặng), có thể hợp lý khi điều chỉnh lưu lượng khí quét dựa trên pCO₂ động mạch quay phải (xem thêm phần thải trừ CO₂ chủ yếu qua màng bên dưới).",
+     "compare": "⚠️ Beware of titrating sweep flow against the right radial artery pCO2 in patients whose lungs are functioning well. If the lungs are efficiently clearing CO2 and the patient is hyperventilating, the radial pCO2 may be substantially below the P ar CO 2 . ( 39869669 ) However, in selected situations (e.g., for patients with severe lung injury), it may be reasonable to titrate the sweep flow based on the right radial artery pCO2 (discussed further in the section below on Membrane-Predominant CO2 Clearance ).",
+     "pmids": [
+      "39869669"
+     ]
     },
     {
      "kind": "s",
      "anchor": "ventco2",
-     "text": "thiết lập máy thở cơ học liên quan đến độ thanh thải CO 2"
+     "text": "Cài đặt máy thở để thải trừ CO₂",
+     "compare": "mechanical ventilator settings regarding CO 2 clearance"
     },
     {
      "kind": "s",
@@ -1850,7 +2054,8 @@
     },
     {
      "kind": "li",
-     "text": "Chuẩn độ thở phút chống lại P a CO 2 ở cổ tay phải."
+     "text": "Điều chỉnh thông khí phút dựa trên PaCO₂ đo ở cổ tay phải.",
+     "compare": "Titrate minute ventilation against the P a CO 2 in the right wrist ."
     },
     {
      "kind": "li",
@@ -1860,7 +2065,11 @@
     },
     {
      "kind": "li",
-     "text": "Tốc độ quét chuẩn độ chống lại P ar CO 2 (ECMO máu trở lại). (39557688)"
+     "text": "Điều chỉnh lưu lượng khí quét theo ParCO₂ (máu từ hệ thống ECMO trở về bệnh nhân). (39557688)",
+     "compare": "Titrate sweep speed against the P ar CO 2 (ECMO return blood) . ( 39557688 )",
+     "pmids": [
+      "39557688"
+     ]
     },
     {
      "kind": "s",
@@ -1887,7 +2096,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giảm thông khí phút bằng cách giảm nhịp thở và/hoặc thể tích thủy triều. Hãy nhớ rằng việc giảm tần số hô hấp sẽ làm giảm cơ lực đưa đến phổi. (34597688)"
+     "text": "Giảm thông khí phút bằng cách giảm nhịp thở và/hoặc thể tích thủy triều. Hãy nhớ rằng việc giảm tần số hô hấp sẽ làm giảm cơ lực đưa đến phổi. (34597688)",
+     "pmids": [
+      "34597688"
+     ]
     },
     {
      "kind": "li",
@@ -1918,12 +2130,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PCO2 ở phần trên cơ thể thường cao hơn ~ 5-15 mm so với phần dưới cơ thể (vì phải mất nhiều thời gian hơn để CO2 được tạo ra ở phần trên cơ thể đến màng phổi). (38395004) Sự khác biệt lớn về pCO2 giữa phần trên và phần dưới cơ thể xảy ra ở những bệnh nhân có chức năng phổi tự nhiên được bảo tồn và tăng thông khí, không có ở đây."
+     "text": "PCO2 ở phần trên cơ thể thường cao hơn ~ 5-15 mm so với phần dưới cơ thể (vì phải mất nhiều thời gian hơn để CO2 được tạo ra ở phần trên cơ thể đến màng phổi). (38395004) Sự khác biệt lớn về pCO2 giữa phần trên và phần dưới cơ thể xảy ra ở những bệnh nhân có chức năng phổi tự nhiên được bảo tồn và tăng thông khí, không có ở đây.",
+     "pmids": [
+      "38395004"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hầu hết các tác giả khuyến cáo nên chuẩn độ khí quét để nhắm mục tiêu pCO2 bình thường cao ở động mạch quay phải. Điều này ưu tiên bình thường hóa pCO2 đến phổi, tim và não (trong khi chấp nhận kiềm máu nhẹ ở phần dưới cơ thể). (34559091) Bình thường hóa pCO2 ở phần trên cơ thể cũng có lợi thế là ức chế ổ hô hấp (có thể cải thiện đồng bộ máy thở và giảm yêu cầu an thần)."
+     "text": "Hầu hết các tác giả khuyến cáo nên chuẩn độ khí quét để nhắm mục tiêu pCO2 bình thường cao ở động mạch quay phải. Điều này ưu tiên bình thường hóa pCO2 đến phổi, tim và não (trong khi chấp nhận kiềm máu nhẹ ở phần dưới cơ thể). (34559091) Bình thường hóa pCO2 ở phần trên cơ thể cũng có lợi thế là ức chế ổ hô hấp (có thể cải thiện đồng bộ máy thở và giảm yêu cầu an thần).",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "li",
@@ -1946,11 +2164,16 @@
     },
     {
      "kind": "li",
-     "text": "etCO 2 phản ánh không gian chết của phổi."
+     "text": "etCO₂ phản ánh khoảng chết của phổi.",
+     "compare": "etCO 2 reflects pulmonary dead space."
     },
     {
      "kind": "li",
-     "text": "Tỷ số etCO₂/PaCO₂ >0,83 là một trong những thông số gợi ý bệnh nhân đã sẵn sàng cai ECMO. (35608503)"
+     "text": "Tỷ số etCO₂/PaCO₂ >0,83 là một trong các thông số gợi ý bệnh nhân đã sẵn sàng cai ECMO. (35608503)",
+     "compare": "etCO 2 /paCO2 ratio >.83 is one parameter suggesting readiness to wean ECMO support. ( 35608503 )",
+     "pmids": [
+      "35608503"
+     ]
     },
     {
      "kind": "s",
@@ -1958,19 +2181,30 @@
     },
     {
      "kind": "li",
-     "text": "etCO 2 phản ánh cả tưới máu phổi và khoang chết phổi."
+     "text": "etCO₂ phản ánh cả tưới máu phổi và khoảng chết của phổi.",
+     "compare": "etCO 2 reflects both pulmonary perfusion and pulmonary dead space."
     },
     {
      "kind": "li",
-     "text": "etCO 2 < 15 mm nhạy cảm để xác định cung lượng tim tự nhiên < 1 L/phút, gợi ý sự giãn LV. (32962727)"
+     "text": "etCO₂ <15 mm là dấu hiệu có độ nhạy cao để phát hiện cung lượng tim tự thân <1 L/phút, gợi ý giãn thất trái. (32962727)",
+     "compare": "etCO 2 <15 mm is sensitive for identifying native cardiac output <1 L/min, which suggestsLV dilation. ( 32962727 )",
+     "pmids": [
+      "32962727"
+     ]
     },
     {
      "kind": "li",
-     "text": "etCO2 > 34 mm dự đoán khả năng cai ECMO. (41085892)"
+     "text": "etCO2 > 34 mm dự đoán khả năng cai ECMO. (41085892)",
+     "pmids": [
+      "41085892"
+     ]
     },
     {
      "kind": "li",
-     "text": "Nếu nghiệm pháp nâng chân thụ động làm etCO₂ tăng >12% thì đây là dấu hiệu có giá trị khá tốt trong dự đoán đáp ứng với bù dịch. (41261273)"
+     "text": "Nếu nghiệm pháp nâng chân thụ động làm etCO₂ tăng >12% thì đây là dấu hiệu có giá trị khá tốt trong dự đoán đáp ứng với bù dịch. (41261273)",
+     "pmids": [
+      "41261273"
+     ]
     },
     {
      "kind": "s",
@@ -2000,7 +2234,10 @@
     },
     {
      "kind": "li",
-     "text": "Đối với bệnh nhân bị nhiễm toan chuyển hóa hoặc kiềm, thường nên nhắm mục tiêu pH sinh lý (chứ không phải pCO 2). (40047223)"
+     "text": "Đối với bệnh nhân bị nhiễm toan chuyển hóa hoặc kiềm, thường nên nhắm mục tiêu pH sinh lý (chứ không phải pCO 2). (40047223)",
+     "pmids": [
+      "40047223"
+     ]
     },
     {
      "kind": "li",
@@ -2016,7 +2253,10 @@
     },
     {
      "kind": "li",
-     "text": "ELSO đề nghị nhắm mục tiêu PaCO2 30-40 mm và pH > 7,30 (40990339)"
+     "text": "ELSO đề nghị nhắm mục tiêu PaCO2 30-40 mm và pH > 7,30 (40990339)",
+     "pmids": [
+      "40990339"
+     ]
     },
     {
      "kind": "li",
@@ -2041,13 +2281,14 @@
     },
     {
      "kind": "li",
-     "text": "Tiền tải không đủ (P ven thấp)",
+     "text": "Tiền tải không đủ (P_ven thấp):",
      "links": [
       [
        "ecmo",
        "pven"
       ]
-     ]
+     ],
+     "compare": "Preload inadequate (low P ven ): ⚡️"
     },
     {
      "kind": "li",
@@ -2061,13 +2302,14 @@
     },
     {
      "kind": "li",
-     "text": "Afterload là quá mức (P Art cao, P Int cao, ổn định △ P):",
+     "text": "Hậu tải quá cao (P_art cao, P_int cao, ΔP ổn định):",
      "links": [
       [
        "ecmo",
        "part"
       ]
-     ]
+     ],
+     "compare": "Afterload is excessive (high P Art , high P Int , stable △ P): ⚡️"
     },
     {
      "kind": "li",
@@ -2095,7 +2337,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "P thường dưới ~ 40-50 mm. (31632747, 24977195, Schmidt 2022)"
+     "text": "P thường dưới ~ 40-50 mm. (31632747, 24977195, Schmidt 2022)",
+     "pmids": [
+      "31632747",
+      "24977195"
+     ]
     },
     {
      "kind": "li",
@@ -2105,7 +2351,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "P > 100 mm gợi ý mạnh mẽ rối loạn chức năng màng phổi. (31632747)"
+     "text": "P > 100 mm gợi ý mạnh mẽ rối loạn chức năng màng phổi. (31632747)",
+     "pmids": [
+      "31632747"
+     ]
     },
     {
      "kind": "li",
@@ -2133,7 +2382,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng P Int với ổn định P Art."
+     "text": "P_int tăng trong khi P_art ổn định.",
+     "compare": "Rising P Int with stable P Art ."
     },
     {
      "kind": "li",
@@ -2174,7 +2424,7 @@
     },
     {
      "kind": "li",
-     "text": "Tốc độ truyền oxy giảm (<100-150 ml/phút) sử dụng công thức dưới đây hỗ trợ sự hiện diện của rối loạn chức năng màng. (Red Book 6e; Schmidt 2022) Các biến oxy hóa khác nên được tối đa hóa trước khi tính toán (ví dụ: F d O 2 đặt thành 100%). Tuy nhiên, không rõ tính toán này có thêm bao nhiêu thông tin chi tiết ngoài việc xem xét SarO2 và ParO2. Nhiều yếu tố khác ngoài rối loạn chức năng phổi màng cũng có thể gây giảm tốc độ truyền oxy (ví dụ, tuần hoàn, thiếu máu, lưu lượng ECMO thấp).",
+     "text": "Tốc độ trao đổi oxy giảm (<100–150 ml/phút) tính theo công thức bên dưới là dấu hiệu ủng hộ rối loạn chức năng màng. (Red Book, ấn bản thứ 6, Schmidt 2022) Trước khi tính, cần tăng tối đa các thông số oxy hóa máu khác (ví dụ đặt FdO₂ ở mức 100%). Tuy nhiên, chưa rõ phép tính này cung cấp thêm bao nhiêu thông tin so với chỉ xem xét SarO₂ và ParO₂. Ngoài rối loạn chức năng màng, nhiều yếu tố khác cũng có thể làm giảm tốc độ trao đổi oxy (ví dụ tái tuần hoàn, thiếu máu, lưu lượng ECMO thấp).",
      "compare": "Reduced oxygen transfer rate (<100-150 ml/min) using the formula below supports the presence of membrane dysfunction. (Red Book 6e; Schmidt 2022) Other oxygenation variables should be maximized before calculation (e.g., F d O 2 set to 100%). However, it’s dubious how much additional insight this calculation adds beyond considering the SarO2 and ParO2. Numerous factors other than membrane lung dysfunction may also cause a reduced oxygen transfer rate (e.g., recirculation, anemia, low ECMO flow)."
     },
     {
@@ -2372,7 +2622,8 @@
     },
     {
      "kind": "li",
-     "text": "S v O 2 thấp bất thường."
+     "text": "SvO₂ thấp bất thường.",
+     "compare": "Unusually low S v O 2 ."
     },
     {
      "kind": "p",
@@ -2384,7 +2635,8 @@
     },
     {
      "kind": "li",
-     "text": "F d O 2 được đặt thành 100%."
+     "text": "FdO₂ được đặt ở mức 100%.",
+     "compare": "F d O 2 is set to 100%."
     },
     {
      "kind": "li",
@@ -2418,7 +2670,11 @@
     },
     {
      "kind": "li",
-     "text": "Kiểm tra chất sau oxy hóa P ar O 2 nếu nghi ngờ. (34559091)"
+     "text": "Nếu còn nghi ngờ, kiểm tra ParO₂ sau bộ trao đổi oxy. (34559091)",
+     "compare": "Check the post-oxygenator P ar O 2 if in doubt. ( 34559091 )",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "li",
@@ -2441,22 +2697,26 @@
     },
     {
      "kind": "li",
-     "text": "Độ bão hòa cho thấy S p O 2 giảm với S v O 2 tăng (Taha 2024)"
+     "text": "SpO₂ giảm trong khi SvO₂ tăng. (Taha 2024)",
+     "compare": "Saturation shows a falling S p O 2 with a rising S v O 2 (Taha 2024)"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "S v O 2 > 75% (đặc biệt nếu điều này tăng lên mà không có bất kỳ trạng thái sốc phân phối nào)."
+     "text": "SvO₂ >75% (đặc biệt nếu đang tăng mà không có sốc phân bố).",
+     "compare": "S v O 2 >75% ( especially if this is rising without any distributive shock state)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(S p O 2 – S v O 2) <10%."
+     "text": "(SpO₂ − SvO₂) <10%.",
+     "compare": "(S p O 2 – S v O 2 ) <10% ."
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nếu sự khác biệt này trở nên âm tính (tức là S v O 2 > SpO 2), thì sự tuần hoàn chắc chắn xảy ra."
+     "text": "Nếu hiệu số này âm (tức là SvO₂ > SpO₂), chắc chắn có tái tuần hoàn.",
+     "compare": "If this difference becomes negative (i.e., S v O 2 > SpO2), then recirculation is definitely occurring."
     },
     {
      "kind": "li",
@@ -2484,7 +2744,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu giảm V̇ 5-10% gây ra sự cải thiện nghịch lý về độ bão hòa oxy ngoại vi, điều này có thể cho thấy sự tuần hoàn. (33965970, 32197690)"
+     "text": "Nếu giảm V̇ 5-10% gây ra sự cải thiện nghịch lý về độ bão hòa oxy ngoại vi, điều này có thể cho thấy sự tuần hoàn. (33965970, 32197690)",
+     "pmids": [
+      "33965970",
+      "32197690"
+     ]
     },
     {
      "kind": "li",
@@ -2493,7 +2757,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu sử dụng hai ống thông, vị trí trong vòng <8 cm gợi ý tuần hoàn (khoảng cách lý tưởng có thể là ~ 8-13 cm). (Bagchi 2025) Ngoài ra, nếu hai ống thông cách nhau > 8 cm, tuần hoàn hiếm khi là vấn đề. (41139354) Tuy nhiên, một số tác giả khuyến cáo nên giữ các ống thông cách nhau > 10 cm, vì vậy khoảng cách 8 cm này không nhất thiết phải chắc chắn. (33272724)"
+     "text": "Nếu sử dụng hai ống thông, vị trí trong vòng <8 cm gợi ý tuần hoàn (khoảng cách lý tưởng có thể là ~ 8-13 cm). (Bagchi 2025) Ngoài ra, nếu hai ống thông cách nhau > 8 cm, tuần hoàn hiếm khi là vấn đề. (41139354) Tuy nhiên, một số tác giả khuyến cáo nên giữ các ống thông cách nhau > 10 cm, vì vậy khoảng cách 8 cm này không nhất thiết phải chắc chắn. (33272724)",
+     "pmids": [
+      "41139354",
+      "33272724"
+     ]
     },
     {
      "kind": "li",
@@ -2516,7 +2784,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với bệnh nhân hở van ba lá, epoprostenol dạng hít có thể làm giảm áp lực phổi và do đó cải thiện lưu lượng máu về phía trước qua RV (thay vì tuần hoàn lại). (34559091)"
+     "text": "Đối với bệnh nhân hở van ba lá, epoprostenol dạng hít có thể làm giảm áp lực phổi và do đó cải thiện lưu lượng máu về phía trước qua RV (thay vì tuần hoàn lại). (34559091)",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "li",
@@ -2530,7 +2801,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Với hai ống thông đơn lumen, nhắm mục tiêu khoảng cách tách ~ 15 cm. (31632747)"
+     "text": "Với hai ống thông đơn lumen, nhắm mục tiêu khoảng cách tách ~ 15 cm. (31632747)",
+     "pmids": [
+      "31632747"
+     ]
     },
     {
      "kind": "li",
@@ -2588,15 +2862,20 @@
     },
     {
      "kind": "li",
-     "text": "Đối với tình trạng thiếu oxy máu dai dẳng, hãy xem xét tăng lưu lượng ECMO lên ~ 6-7 lít/phút nếu có thể. (31632747) Tuy nhiên, tăng lưu lượng ECMO có thể làm tăng nguy cơ tan máu, vì vậy điều này sẽ cần được theo dõi cẩn thận hơn ở tốc độ dòng chảy cao hơn."
+     "text": "Đối với tình trạng thiếu oxy máu dai dẳng, hãy xem xét tăng lưu lượng ECMO lên ~ 6-7 lít/phút nếu có thể. (31632747) Tuy nhiên, tăng lưu lượng ECMO có thể làm tăng nguy cơ tan máu, vì vậy điều này sẽ cần được theo dõi cẩn thận hơn ở tốc độ dòng chảy cao hơn.",
+     "pmids": [
+      "31632747"
+     ]
     },
     {
      "kind": "s",
-     "text": "(#5) xem xét các biện pháp để tăng S v O 2 (đặc biệt nếu S v O 2 <60%)"
+     "text": "(#5) Cân nhắc các biện pháp tăng SvO₂ (đặc biệt khi SvO₂ <60%)",
+     "compare": "(#5) consider measures to increase S v O 2 (especially if S v O 2 is <60%)"
     },
     {
      "kind": "li",
-     "text": "Một số máu tĩnh mạch sẽ luôn đi qua mạch ECMO. Do đó, tăng độ bão hòa máu tĩnh mạch (S v O 2) làm tăng độ bão hòa máu động mạch hệ thống."
+     "text": "Luôn có một phần máu tĩnh mạch không đi qua hệ thống ECMO. Vì vậy, tăng độ bão hòa oxy máu tĩnh mạch (SvO₂) giúp tăng độ bão hòa oxy máu động mạch hệ thống.",
+     "compare": "Some venous blood will always bypass the ECMO circuit. Consequently, increasing the venous blood saturation (S v O 2 ) increases the systemic arterial blood saturation."
     },
     {
      "kind": "li",
@@ -2719,7 +2998,7 @@
     },
     {
      "kind": "li",
-     "text": "[3] Chỉ số không gian chết: V E/VCO 2 có lẽ cao hơn vì nó chính xác hơn và có thể được định hướng liên tục bằng các biến đo bằng máy thở (không giống như etCO 2/paCO 2, chỉ có thể được đo liên tục khi lấy khí máu động mạch). Lưu ý rằng thể tích thủy triều rất thấp sẽ làm tăng phần không gian chết giải phẫu. Do đó, các chỉ số không gian chết là chính xác nhất khi máy thở được đặt với thể tích thủy triều ~ 6-8 cc/kg. Các chỉ số không gian chết chính xác nhất khi đo trong thử nghiệm khí không thổi khi bệnh nhân được hỗ trợ đầy đủ bởi máy thở.",
+     "text": "[3] Chỉ số khoảng chết: VE/VCO₂ có lẽ ưu việt hơn vì chính xác hơn và có thể theo dõi diễn biến liên tục bằng các thông số máy thở đo được. Trong khi đó, chỉ có thể đo etCO₂/PaCO₂ từng lần khi làm khí máu động mạch (ABG). Lưu ý, thể tích khí lưu thông rất thấp sẽ làm tăng tỷ phần khoảng chết giải phẫu. Do đó, các chỉ số khoảng chết chính xác nhất khi cài thể tích khí lưu thông khoảng 6–8 cc/kg và đo trong nghiệm pháp ngừng khí quét khi bệnh nhân được máy thở hỗ trợ hoàn toàn.",
      "compare": "[3] Dead space indices : V E /VCO 2 is probably superior because it’s more accurate and can be trended continuously using ventilator-measured variables (unlike etCO2/paCO2, which can only be measured intermittently when an ABG is obtained). Note that very low tidal volumes will increase the fraction of anatomic dead space. Consequently, dead space indices are most accurate when the ventilator is set with a tidal volume of ~6-8 cc/kg. Dead space indices are most accurate when measured during a zero-sweep gas trial when the patient is fully supported by the ventilator."
     },
     {
@@ -2735,7 +3014,11 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "etCO2/paCO2 trong khi hỗ trợ ECMO chỉ dự đoán yếu sự thành công của thử nghiệm khí không quét tiếp theo (AUC 0,6). (35608503) Tuy nhiên, trong một thử nghiệm khí không quét, etCO 2/paCO 2 > 0,83 có tỷ lệ khả năng dương tính là +4,6 để dự đoán quá trình khử canxi thành công. (41319119)"
+     "text": "etCO2/paCO2 trong khi hỗ trợ ECMO chỉ dự đoán yếu sự thành công của thử nghiệm khí không quét tiếp theo (AUC 0,6). (35608503) Tuy nhiên, trong một thử nghiệm khí không quét, etCO 2/paCO 2 > 0,83 có tỷ lệ khả năng dương tính là +4,6 để dự đoán quá trình khử canxi thành công. (41319119)",
+     "pmids": [
+      "35608503",
+      "41319119"
+     ]
     },
     {
      "kind": "li",
@@ -2745,57 +3028,74 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "V E/VCO 2 <48"
+     "text": "VE/VCO₂ <48",
+     "compare": "V E /VCO 2 <48"
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "V E = thở máy phút thở ra (ví dụ: 8 L/phút)."
+     "text": "VE = thông khí phút thở ra (ví dụ 8 L/phút).",
+     "compare": "V E = expired minute ventilation (e.g., 8 L/min)."
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "VCO 2 = CO 2 loại bỏ mỗi phút (ví dụ, 0,3 L/phút) được đo bằng cách sử dụng capnography thể tích. (Giosa et al. AJRCCM 2026; 212: 1826; liên kết)"
+     "text": "VCO₂ = lượng CO₂ thải trừ mỗi phút (ví dụ 0,3 L/phút), đo bằng thán đồ thể tích. (Giosa và cộng sự, AJRCCM 2026, 212:1826)",
+     "compare": "VCO 2 = CO 2 elimination per minute (e.g., 0.3 L/min) as measured using volumetric capnography. (Giosa et al. AJRCCM 2026; 212:1826; link )",
+     "resources": [
+      [
+       "academic.oup.com",
+       "https://academic.oup.com/ajrccm/article-abstract/212/8/1829/8671584?redirectedFrom=fulltext"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "V D/V T = 1-863/[(PaCO2) (V E/VCO 2)]"
+     "text": "VD/VT = 1 − 863 / [PaCO₂ × (VE/VCO₂)]",
+     "compare": "V D /V T = 1 – 863/[(PaCO2)(V E /VCO 2 )]"
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "V D/V T là phần thông khí không gian chết. Đó là sự phản ánh toán học chính xác nhất về hiệu quả thanh thải CO2 của phổi."
+     "text": "VD/VT là tỷ phần thông khí khoảng chết. Đây là chỉ số toán học phản ánh chính xác nhất hiệu quả thải trừ CO₂ của phổi.",
+     "compare": "V D /V T is the fraction of dead space ventilation. It’s the most accurate mathematical reflection of the lungs’ CO2 clearance efficacy."
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Trong thực tế, V D/V T thường không có lợi thế lớn so với V E/VCO 2 vì CO2 sẽ không xa 40 mm. Tuy nhiên, nó có thể chính xác hơn cho những bệnh nhân bị giảm thông khí đáng kể hoặc tăng thông khí."
+     "text": "Trên thực tế, VD/VT thường không có ưu thế đáng kể so với VE/VCO2 vì CO2 thường không chênh lệch nhiều so với 40 mm. Tuy nhiên, VD/VT có thể chính xác hơn ở bệnh nhân giảm thông khí hoặc tăng thông khí rõ rệt.",
+     "compare": "In practice, V D /V T generally offers no major advantage over V E /VCO 2 because CO2 will not be far from 40 mm. However, it could be more accurate for patients with significant hypoventilation or hyperventilation."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điểm chuẩn thô V E/VCO 2 và V D/V T:"
+     "text": "Một số mốc tham khảo gần đúng cho VE/VCO₂ và VD/VT:",
+     "compare": "Rough benchmarks of V E /VCO 2 and V D /V T :"
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "V E/VCO 2 ~ 30 hoặc V D/V T ~ 0,3: Người lớn khỏe mạnh khi nghỉ ngơi."
+     "text": "VE/VCO₂ khoảng 30 hoặc VD/VT khoảng 0,3: Người trưởng thành khỏe mạnh lúc nghỉ.",
+     "compare": "V E /VCO 2 ~30 or V D /V T ~0.3: Healthy adult at rest."
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "V E/VCO 2 < 43 hoặc V D/V T < 0,5: Có thể dự đoán thành công rút nội khí quản."
+     "text": "VE/VCO₂ <43 hoặc VD/VT <0,5: Có thể dự báo rút ống nội khí quản thành công.",
+     "compare": "V E /VCO 2 <43 or V D /V T <0.5: May predict extubation success."
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "V E/VCO 2 < 48 hoặc V D/V T < 0,55: Có thể dự đoán vượt qua thử nghiệm quét VV ECMO."
+     "text": "VE/VCO₂ <48 hoặc VD/VT <0,55: Có thể dự báo bệnh nhân vượt qua nghiệm pháp ngừng khí quét khi chạy VV ECMO.",
+     "compare": "V E /VCO 2 <48 or V D /V T <0.55: May predict passing VV ECMO sweep-off trial."
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "V E/VCO 2 ~ 70 hoặc V D/V T ~ 0,7: Có thể dự đoán thất bại thử nghiệm quét VV ECMO."
+     "text": "VE/VCO₂ khoảng 70 hoặc VD/VT khoảng 0,7: Có thể dự báo thất bại trong nghiệm pháp ngừng khí quét khi chạy VV ECMO.",
+     "compare": "V E /VCO 2 ~70 or V D /V T ~0.7: May predict failing VV ECMO sweep-off trial."
     },
     {
      "kind": "li",
@@ -2827,7 +3127,10 @@
      "kind": "li",
      "depth": 2,
      "text": "> 25 ml/cm nước có thể phù hợp với một thử nghiệm off-sweep. (41319119)",
-     "compare": ">25 ml/cm water may be consistent with an off-sweep trial. ( 41319119 )"
+     "compare": ">25 ml/cm water may be consistent with an off-sweep trial. ( 41319119 )",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "li",
@@ -2865,7 +3168,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Tuân thủ kém (ví dụ: <20 ml/cm). (41319119)",
-     "compare": "Poor compliance (e.g., <20 ml/cm). ( 41319119 )"
+     "compare": "Poor compliance (e.g., <20 ml/cm). ( 41319119 )",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "li",
@@ -2908,7 +3214,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dòng ECMO thường tương đối cao trong giai đoạn này (> 5 L/phút). (41319119)"
+     "text": "Dòng ECMO thường tương đối cao trong giai đoạn này (> 5 L/phút). (41319119)",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "s",
@@ -2927,12 +3236,18 @@
      "kind": "li",
      "depth": 1,
      "text": "Một số cải thiện trong việc tuân thủ (ví dụ: ~ 20-25 ml/cm). (41319119)",
-     "compare": "Some improvement in compliance (e.g., ~20-25 ml/cm). ( 41319119 )"
+     "compare": "Some improvement in compliance (e.g., ~20-25 ml/cm). ( 41319119 )",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giai đoạn này thường thay đổi nhất và có thể kéo dài trong nhiều tuần. (41319119)"
+     "text": "Giai đoạn này thường thay đổi nhất và có thể kéo dài trong nhiều tuần. (41319119)",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "li",
@@ -3004,7 +3319,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Cải thiện tuân thủ (ví dụ: > 25 ml/cm). (41319119)",
-     "compare": "Improvement in compliance (e.g., >25 ml/cm). ( 41319119 )"
+     "compare": "Improvement in compliance (e.g., >25 ml/cm). ( 41319119 )",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "li",
@@ -3028,12 +3346,18 @@
      "kind": "li",
      "depth": 1,
      "text": "Tương tự như trên, nhưng có thể tự do hóa thể tích thủy triều đến <8 cc/kg. (41319119)",
-     "compare": "Similar to above, but may liberalize tidal volume to <8 cc/kg. ( 41319119 )"
+     "compare": "Similar to above, but may liberalize tidal volume to <8 cc/kg. ( 41319119 )",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhắm mục tiêu P0.1 <3,5 cm nước. (41319119)"
+     "text": "Nhắm mục tiêu P0.1 <3,5 cm nước. (41319119)",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "li",
@@ -3053,7 +3377,11 @@
      "kind": "li",
      "depth": 2,
      "text": "Duy trì lưu lượng > 1-3 L/phút để tránh huyết khối. (33965970; 42087610)",
-     "compare": "Maintain flow >1-3 L/min to avoid thrombosis. ( 33965970 ; 42087610 )"
+     "compare": "Maintain flow >1-3 L/min to avoid thrombosis. ( 33965970 ; 42087610 )",
+     "pmids": [
+      "33965970",
+      "42087610"
+     ]
     },
     {
      "kind": "li",
@@ -3073,7 +3401,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Theo dõi độ bão hòa, pH và công thở. (33965970)"
+     "text": "Theo dõi độ bão hòa, pH và công thở. (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "s",
@@ -3095,7 +3426,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể xem xét đánh thức để RASS của -1 đến 0. Tuy nhiên, nếu ưu tiên cai ECMO, có thể cần phải dùng thuốc an thần sâu để duy trì thông khí an toàn và đồng bộ máy thở. (41319119)"
+     "text": "Có thể xem xét đánh thức để RASS của -1 đến 0. Tuy nhiên, nếu ưu tiên cai ECMO, có thể cần phải dùng thuốc an thần sâu để duy trì thông khí an toàn và đồng bộ máy thở. (41319119)",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "li",
@@ -3105,7 +3439,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Tương tự như trên, nhưng có thể tự do hóa thể tích thủy triều đến <8 cc/kg. (41319119)",
-     "compare": "Similar to above, but may liberalize tidal volume to <8 cc/kg. ( 41319119 )"
+     "compare": "Similar to above, but may liberalize tidal volume to <8 cc/kg. ( 41319119 )",
+     "pmids": [
+      "41319119"
+     ]
     },
     {
      "kind": "li",
@@ -3114,7 +3451,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ngừng hoàn toàn khí quét trong ít nhất 2 giờ (2-24 giờ). (Red Book, ấn bản 6) Kẹp ống dẫn khí để tránh hút oxy vào (tương tự hiện tượng cung cấp oxy khi ngừng thở). (Maybauer 2022) Trong một loạt 192 lần thử ngừng khí quét, không ghi nhận thay đổi đáng kể nào sau 2 giờ, cho thấy thời gian thử 2 giờ có thể là đủ. (31736407)"
+     "text": "Ngừng hoàn toàn khí quét trong ít nhất 2 giờ (2-24 giờ). (Red Book, ấn bản 6) Kẹp ống dẫn khí để tránh hút oxy vào (tương tự hiện tượng cung cấp oxy khi ngừng thở). (Maybauer 2022) Trong một loạt 192 lần thử ngừng khí quét, không ghi nhận thay đổi đáng kể nào sau 2 giờ, cho thấy thời gian thử 2 giờ có thể là đủ. (31736407)",
+     "pmids": [
+      "31736407"
+     ]
     },
     {
      "kind": "li",
@@ -3189,6 +3529,9 @@
        "extubation",
        "p0.1"
       ]
+     ],
+     "pmids": [
+      "33965970"
      ]
     },
     {
@@ -3258,7 +3601,10 @@
     },
     {
      "kind": "li",
-     "text": "Kiểm tra huyết khối tĩnh mạch sâu sau 24 giờ. (33965970) Nguy cơ DVT có thể > 60%. Các yếu tố nguy cơ bao gồm vị trí đùi, kích thước ống thông lớn hơn và chống đông ít hơn. (Sách đỏ 6e)"
+     "text": "Kiểm tra huyết khối tĩnh mạch sâu sau 24 giờ. (33965970) Nguy cơ DVT có thể > 60%. Các yếu tố nguy cơ bao gồm vị trí đùi, kích thước ống thông lớn hơn và chống đông ít hơn. (Sách đỏ 6e)",
+     "pmids": [
+      "33965970"
+     ]
     }
    ]
   },
@@ -3339,12 +3685,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hầu hết các rối loạn chức năng thất phải có thể được kiểm soát bằng ECMO VV, thường tạo ra ít biến chứng hơn. (31632747)"
+     "text": "Hầu hết các rối loạn chức năng thất phải có thể được kiểm soát bằng ECMO VV, thường tạo ra ít biến chứng hơn. (31632747)",
+     "pmids": [
+      "31632747"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với rối loạn chức năng thất phải dai dẳng, VV ECMO có thể được chuyển đổi thành VVA ECMO. Tuy nhiên, việc VV ECMO không thể cải thiện RV là một dấu hiệu đáng ngại cho thấy sự thiếu phục hồi. (30865613)"
+     "text": "Đối với rối loạn chức năng thất phải dai dẳng, VV ECMO có thể được chuyển đổi thành VVA ECMO. Tuy nhiên, việc VV ECMO không thể cải thiện RV là một dấu hiệu đáng ngại cho thấy sự thiếu phục hồi. (30865613)",
+     "pmids": [
+      "30865613"
+     ]
     }
    ]
   },
@@ -3355,7 +3707,8 @@
    "rows": [
     {
      "kind": "li",
-     "text": "[1] Đảm bảo F d O 2 được đặt thành 100% và chức năng quét đang hoạt động."
+     "text": "[1] Bảo đảm FdO₂ được đặt ở mức 100% và hệ thống khí quét đang hoạt động.",
+     "compare": "[1] Make sure F d O 2 is set to 100%, and the sweep is functioning."
     },
     {
      "kind": "li",
@@ -3443,7 +3796,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân có van tim cơ học (hoặc, ở mức độ thấp hơn, phẫu thuật van hai lá hoặc van động mạch chủ gần đây). (34559091)"
+     "text": "Bệnh nhân có van tim cơ học (hoặc, ở mức độ thấp hơn, phẫu thuật van hai lá hoặc van động mạch chủ gần đây). (34559091)",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "li",
@@ -3452,7 +3808,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều này cũng có thể thúc đẩy sự phát triển của tăng áp phổi. (31530454)"
+     "text": "Điều này cũng có thể thúc đẩy sự phát triển của tăng áp phổi. (31530454)",
+     "pmids": [
+      "31530454"
+     ]
     },
     {
      "kind": "li",
@@ -3470,7 +3829,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Gây suy giảm tưới máu vi tuần hoàn. (40106084)"
+     "text": "Gây suy giảm tưới máu vi tuần hoàn. (40106084)",
+     "pmids": [
+      "40106084"
+     ]
     },
     {
      "kind": "s",
@@ -3483,7 +3845,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Áp lực mạch lý tưởng nên > 10-15 mm. (31219839)"
+     "text": "Áp lực mạch lý tưởng nên > 10-15 mm. (31219839)",
+     "pmids": [
+      "31219839"
+     ]
     },
     {
      "kind": "li",
@@ -3497,7 +3862,11 @@
     },
     {
      "kind": "li",
-     "text": "etCO 2 < 15 mm nhạy cảm để xác định cung lượng tim tự nhiên < 1 L/phút. (32962727)"
+     "text": "etCO₂ <15 mm là dấu hiệu có độ nhạy cao để phát hiện cung lượng tim tự thân <1 L/phút. (32962727)",
+     "compare": "etCO 2 <15 mm is sensitive for identifying native cardiac output <1 L/min. ( 32962727 )",
+     "pmids": [
+      "32962727"
+     ]
     },
     {
      "kind": "li",
@@ -3539,7 +3908,10 @@
     },
     {
      "kind": "li",
-     "text": "Độ cao PCWP. (34339398)"
+     "text": "Độ cao PCWP. (34339398)",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "s",
@@ -3572,7 +3944,10 @@
     },
     {
      "kind": "li",
-     "text": "Đây có thể là chiến lược không xâm lấn hiệu quả nhất để điều trị chèn ép thất trái. (34339398)"
+     "text": "Đây có thể là chiến lược không xâm lấn hiệu quả nhất để điều trị chèn ép thất trái. (34339398)",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "li",
@@ -3653,7 +4028,10 @@
     },
     {
      "kind": "li",
-     "text": "Tuy nhiên, lợi tiểu có lẽ là liệu pháp ít hiệu quả nhất đối với chèn ép thất trái. (34339398)"
+     "text": "Tuy nhiên, lợi tiểu có lẽ là liệu pháp ít hiệu quả nhất đối với chèn ép thất trái. (34339398)",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "s",
@@ -3671,7 +4049,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phân tích tổng hợp cho thấy IABP tạo điều kiện cai ECMO. (31530454)"
+     "text": "Phân tích tổng hợp cho thấy IABP tạo điều kiện cai ECMO. (31530454)",
+     "pmids": [
+      "31530454"
+     ]
     },
     {
      "kind": "li",
@@ -3776,13 +4157,14 @@
     },
     {
      "kind": "li",
-     "text": "[3] Độ bão hòa oxy thoát tĩnh mạch (S v O 2) có thể cao bất thường.",
+     "text": "[3] Độ bão hòa oxy trong máu tĩnh mạch dẫn lưu (SvO₂) có thể cao bất thường.",
      "links": [
       [
        "ecmo",
        "svdo"
       ]
-     ]
+     ],
+     "compare": "[3] Venous drainage oxygen saturation (S v O 2 ⚡️ ) may be unusually high."
     },
     {
      "kind": "li",
@@ -3790,7 +4172,10 @@
     },
     {
      "kind": "li",
-     "text": "Rối loạn nhịp thất có thể là kết quả của việc tưới máu cho tim bằng máu khử oxy. (31219839)"
+     "text": "Rối loạn nhịp thất có thể là kết quả của việc tưới máu cho tim bằng máu khử oxy. (31219839)",
+     "pmids": [
+      "31219839"
+     ]
     },
     {
      "kind": "s",
@@ -4143,12 +4528,21 @@
      "kind": "li",
      "depth": 1,
      "text": "Vasopressin <0,03 ug/kg/phút. (34339398)",
-     "compare": "Vasopressin <0.03 ug/kg/min. ( 34339398 )"
+     "compare": "Vasopressin <0.03 ug/kg/min. ( 34339398 )",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Một cách khác để đánh giá điều này: Điểm co bóp vận mạch phải <10.) (Sách đỏ 6 e)"
+     "text": "(Một cách khác để đánh giá điều này: Điểm co bóp vận mạch phải <10.) (Sách đỏ 6 e)",
+     "resources": [
+      [
+       "medicine.iu.edu",
+       "https://medicine.iu.edu/pediatrics/clinical-care/vasoactive-ventilation-renal-score-calculator"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -4253,7 +4647,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CVP ≦ 10-18 cm. (34339398 ; Maybauer 2022)"
+     "text": "CVP ≦ 10-18 cm. (34339398 ; Maybauer 2022)",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "li",
@@ -4276,7 +4673,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "LVEF > ~ 25% (lý tưởng nhất là LV sẽ tăng trong quá trình cai ECMO, do giảm hậu tải và dự trữ hợp đồng được bảo tồn). (34339398, Maybauer 2022)"
+     "text": "LVEF > ~ 25% (lý tưởng nhất là LV sẽ tăng trong quá trình cai ECMO, do giảm hậu tải và dự trữ hợp đồng được bảo tồn). (34339398, Maybauer 2022)",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "li",
@@ -4298,7 +4698,10 @@
     },
     {
      "kind": "li",
-     "text": "Cân nhắc tăng truyền vận mạch nhẹ để cung cấp đệm trong trường hợp huyết động xấu đi một chút. (34559091)"
+     "text": "Cân nhắc tăng truyền vận mạch nhẹ để cung cấp đệm trong trường hợp huyết động xấu đi một chút. (34559091)",
+     "pmids": [
+      "34559091"
+     ]
     },
     {
      "kind": "li",
@@ -4327,7 +4730,8 @@
    "rows": [
     {
      "kind": "s",
-     "text": "nguyên nhân của việc bắt giữ dòng chảy mạch"
+     "text": "Nguyên nhân khiến dòng máu trong hệ thống ECMO ngừng lưu thông",
+     "compare": "causes of circuit flow arrest"
     },
     {
      "kind": "li",
@@ -4637,12 +5041,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân nên được đặt ở tư thế Trendelenburg để hướng bất kỳ luồng khí tắc nghẽn nào về phía chân. (Schmidt 2022) Tư thế nằm nghiêng bên trái cũng có thể hữu ích nếu có thể. (32197690)"
+     "text": "Bệnh nhân nên được đặt ở tư thế Trendelenburg để hướng bất kỳ luồng khí tắc nghẽn nào về phía chân. (Schmidt 2022) Tư thế nằm nghiêng bên trái cũng có thể hữu ích nếu có thể. (32197690)",
+     "pmids": [
+      "32197690"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng F d O 2 và F i O 2 lên 100% (trên mạch ECMO và máy thở, tương ứng)."
+     "text": "Tăng FdO₂ trên hệ thống ECMO và FiO₂ trên máy thở lên 100%.",
+     "compare": "Increase F d O 2 and F i O 2 to 100% (on the ECMO circuit and ventilator, respectively)."
     },
     {
      "kind": "li",
@@ -4686,7 +5094,10 @@
     },
     {
      "kind": "li",
-     "text": "Cần chụp CT não để đánh giá các bệnh lý thay thế. (31599814)"
+     "text": "Cần chụp CT não để đánh giá các bệnh lý thay thế. (31599814)",
+     "pmids": [
+      "31599814"
+     ]
     },
     {
      "kind": "li",
@@ -4906,7 +5317,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đặt F d O 2 thành 100%."
+     "text": "Đặt FdO₂ ở mức 100%.",
+     "compare": "Set F d O 2 to 100%."
     },
     {
      "kind": "li",
@@ -4934,7 +5346,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đặt F d O 2 thành 100%."
+     "text": "Đặt FdO₂ ở mức 100%.",
+     "compare": "Set F d O 2 to 100% ."
     },
     {
      "kind": "li",
@@ -5260,7 +5673,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Trong thời gian cai VA ECMO, lưu lượng mạch giảm, làm tăng nguy cơ huyết khối. (37763010)"
+     "text": "[2] Trong thời gian cai VA ECMO, lưu lượng mạch giảm, làm tăng nguy cơ huyết khối. (37763010)",
+     "pmids": [
+      "37763010"
+     ]
     },
     {
      "kind": "s",
@@ -5278,7 +5694,11 @@
     },
     {
      "kind": "li",
-     "text": "Thời gian lưu trú là thời gian trung bình máu tiêu thụ trong mạch. Một nghiên cứu ECMO ở trẻ em cho thấy tuổi thọ mạch có thể cải thiện khi tỷ lệ PTT/RT > 2,5. (31977350) Do đó, một mạch đơn giản hơn với tốc độ dòng chảy nhanh hơn có thể yêu cầu chống đông ít hơn. (38671589)"
+     "text": "Thời gian lưu trú là thời gian trung bình máu tiêu thụ trong mạch. Một nghiên cứu ECMO ở trẻ em cho thấy tuổi thọ mạch có thể cải thiện khi tỷ lệ PTT/RT > 2,5. (31977350) Do đó, một mạch đơn giản hơn với tốc độ dòng chảy nhanh hơn có thể yêu cầu chống đông ít hơn. (38671589)",
+     "pmids": [
+      "31977350",
+      "38671589"
+     ]
     },
     {
      "kind": "li",
@@ -5454,7 +5874,11 @@
     },
     {
      "kind": "li",
-     "text": "50 b/L là ngưỡng truyền máu thường được sử dụng cho bệnh nhân không chảy máu (đặc biệt là những người đang điều trị chống đông máu), mặc dù một số giao thức sử dụng mục tiêu 30 b/L. (35080509, 38457000)"
+     "text": "50 b/L là ngưỡng truyền máu thường được sử dụng cho bệnh nhân không chảy máu (đặc biệt là những người đang điều trị chống đông máu), mặc dù một số giao thức sử dụng mục tiêu 30 b/L. (35080509, 38457000)",
+     "pmids": [
+      "35080509",
+      "38457000"
+     ]
     },
     {
      "kind": "s",
@@ -5469,23 +5893,36 @@
      "kind": "li",
      "depth": 1,
      "text": "> ~ 100 mg/dL nếu không có chảy máu. (35080509)",
-     "compare": ">~100 mg/dL if there is no bleeding. ( 35080509 )"
+     "compare": ">~100 mg/dL if there is no bleeding. ( 35080509 )",
+     "pmids": [
+      "35080509"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "> 150 mg/dL nếu xuất huyết hoạt động. (35080509)",
-     "compare": ">150 mg/dL if active hemorrhage is present. ( 35080509 )"
+     "compare": ">150 mg/dL if active hemorrhage is present. ( 35080509 )",
+     "pmids": [
+      "35080509"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": ">200 mg/dL có thể được nhắm mục tiêu trong xuất huyết nặng, đặc biệt là trong bối cảnh rối loạn đông máu khác khó điều chỉnh (ví dụ, giảm tiểu cầu hoặc thuốc chống tiểu cầu). (38337414)",
-     "compare": ">200 mg/dL may be targeted in severe hemorrhage, especially in the context of other coagulopathies that are difficult to correct (e.g., thrombocytopenia or antiplatelet agents). ( 38337414 )"
+     "compare": ">200 mg/dL may be targeted in severe hemorrhage, especially in the context of other coagulopathies that are difficult to correct (e.g., thrombocytopenia or antiplatelet agents). ( 38337414 )",
+     "pmids": [
+      "38337414"
+     ]
     },
     {
      "kind": "li",
-     "text": "⚠ Nồng độ Fibrinogen có thể thấp giả ở những bệnh nhân đang nhận DTI. (32371744) TEG-6S có thể được ưa thích trong tình huống đó. (38337414)"
+     "text": "⚠ Nồng độ Fibrinogen có thể thấp giả ở những bệnh nhân đang nhận DTI. (32371744) TEG-6S có thể được ưa thích trong tình huống đó. (38337414)",
+     "pmids": [
+      "32371744",
+      "38337414"
+     ]
     },
     {
      "kind": "s",
@@ -5498,11 +5935,17 @@
     },
     {
      "kind": "li",
-     "text": "Một số nguồn khuyến cáo sử dụng FFP để \"điều chỉnh\" INR tăng cao, nhưng không có bằng chứng nào ủng hộ điều này. (38457000)"
+     "text": "Một số nguồn khuyến cáo sử dụng FFP để \"điều chỉnh\" INR tăng cao, nhưng không có bằng chứng nào ủng hộ điều này. (38457000)",
+     "pmids": [
+      "38457000"
+     ]
     },
     {
      "kind": "li",
-     "text": "Các thuật toán thông thường để truyền FFP ở những bệnh nhân nặng mà không có ECMO có thể được áp dụng. (38457000)"
+     "text": "Các thuật toán thông thường để truyền FFP ở những bệnh nhân nặng mà không có ECMO có thể được áp dụng. (38457000)",
+     "pmids": [
+      "38457000"
+     ]
     },
     {
      "kind": "li",
@@ -5511,7 +5954,10 @@
     },
     {
      "kind": "li",
-     "text": "INR có thể được kéo dài bởi DTI (chất ức chế thrombin trực tiếp). (36703184)"
+     "text": "INR có thể được kéo dài bởi DTI (chất ức chế thrombin trực tiếp). (36703184)",
+     "pmids": [
+      "36703184"
+     ]
     },
     {
      "kind": "s",
@@ -5534,7 +5980,10 @@
     },
     {
      "kind": "li",
-     "text": "Thời gian TEG R tương tự như PTT, nhưng nó nhạy cảm với thuốc chống đông nội sinh (cho phép nó phát hiện cầm máu cân bằng lại). Hầu hết các xét nghiệm TEG sử dụng một chất kích hoạt yếu tố tiếp xúc tương tự như PTT. Điều này làm cho thời gian R nhạy cảm với heparin, chất ức chế thrombin trực tiếp hoặc thiếu hụt trong hệ thống đông máu nội tại (VIII, IX, XI và XII). (36108651)"
+     "text": "Thời gian TEG R tương tự như PTT, nhưng nó nhạy cảm với thuốc chống đông nội sinh (cho phép nó phát hiện cầm máu cân bằng lại). Hầu hết các xét nghiệm TEG sử dụng một chất kích hoạt yếu tố tiếp xúc tương tự như PTT. Điều này làm cho thời gian R nhạy cảm với heparin, chất ức chế thrombin trực tiếp hoặc thiếu hụt trong hệ thống đông máu nội tại (VIII, IX, XI và XII). (36108651)",
+     "pmids": [
+      "36108651"
+     ]
     },
     {
      "kind": "li",
@@ -5547,7 +5996,10 @@
     {
      "kind": "li",
      "text": "Một thí điểm nhỏ RCT ngẫu nhiên bệnh nhân với một chiến lược liều heparin dựa trên PTT hoặc để chuẩn độ heparin để nhắm mục tiêu một TEG-5000 R-thời gian 16-24 phút. Kết cục lâm sàng tương tự nhau, nhưng vì đây là nghiên cứu thí điểm nên lực thống kê không đủ. Bệnh nhân trong nhóm TEG thường có nồng độ anti-Xa điều trị phụ 0,1-0,2 IU/ml. Ngoài ra, bệnh nhân trong nhóm chuẩn độ heparin dựa trên PTT có thời gian R trung bình là 62 phút (với 37% bệnh nhân có theo dõi TEG \"đường phẳng\"). Trong số các bệnh nhân có TEG đường phẳng, nồng độ anti-Xa trung vị là 0,36 IU/mL (trong phạm vi điều trị). Nhìn chung, nghiên cứu này có ý nghĩa quan trọng: (29340875)",
-     "compare": "One small pilot RCT randomized patients to a PTT-based heparin dosing strategy or to heparin titration to target a TEG-5000 R-time of 16-24 minutes. Clinical outcomes were similar, but, as a pilot study, the results were underpowered. Patients in the TEG group generally had subtherapeutic anti-Xa levels of 0.1-0.2 IU/ml. Alternatively, patients in the PTT-based heparin titration group had a median R-time of 62 minutes (with 37% of patients having a “flat line” TEG tracing). Among patients with flat-line TEG tracings, the median anti-Xa level was 0.36 IU/mL (within the therapeutic range). Overall, this study has important implications: ( 29340875 )"
+     "compare": "One small pilot RCT randomized patients to a PTT-based heparin dosing strategy or to heparin titration to target a TEG-5000 R-time of 16-24 minutes. Clinical outcomes were similar, but, as a pilot study, the results were underpowered. Patients in the TEG group generally had subtherapeutic anti-Xa levels of 0.1-0.2 IU/ml. Alternatively, patients in the PTT-based heparin titration group had a median R-time of 62 minutes (with 37% of patients having a “flat line” TEG tracing). Among patients with flat-line TEG tracings, the median anti-Xa level was 0.36 IU/mL (within the therapeutic range). Overall, this study has important implications: ( 29340875 )",
+     "pmids": [
+      "29340875"
+     ]
     },
     {
      "kind": "li",
@@ -5570,7 +6022,10 @@
     },
     {
      "kind": "li",
-     "text": "[1] PTT là xét nghiệm chính xét nghiệm để chuẩn độ DTI (chất ức chế thrombin trực tiếp). Thật không may, PTT có thể đánh giá thấp tác dụng chống đông máu thực tế của DTI ở nồng độ thuốc cao hơn. (35080509)"
+     "text": "[1] PTT là xét nghiệm chính xét nghiệm để chuẩn độ DTI (chất ức chế thrombin trực tiếp). Thật không may, PTT có thể đánh giá thấp tác dụng chống đông máu thực tế của DTI ở nồng độ thuốc cao hơn. (35080509)",
+     "pmids": [
+      "35080509"
+     ]
     },
     {
      "kind": "li",
@@ -5584,7 +6039,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PTT có thể là chỉ số toàn cầu chính xác nhất về nguy cơ chảy máu thay vì hiệu quả của heparin. Nồng độ PTT trên điều trị tương quan với chảy máu lâm sàng. (31045921)"
+     "text": "PTT có thể là chỉ số toàn cầu chính xác nhất về nguy cơ chảy máu thay vì hiệu quả của heparin. Nồng độ PTT trên điều trị tương quan với chảy máu lâm sàng. (31045921)",
+     "pmids": [
+      "31045921"
+     ]
     },
     {
      "kind": "s",
@@ -5615,17 +6073,27 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "50-70 giây hoặc 2-2,5 lần so với điểm giữa của phạm vi bình thường được khuyến nghị bởi hướng dẫn ISTH ECMO. (36700496)"
+     "text": "50-70 giây hoặc 2-2,5 lần so với điểm giữa của phạm vi bình thường được khuyến nghị bởi hướng dẫn ISTH ECMO. (36700496)",
+     "pmids": [
+      "36700496"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "40-60 giây có thể là đủ cho VV ECMO và cũng trong thai kỳ. (Sách đỏ 6e; mục tiêu đề nghị cho VV ECMO của Rodriguez et al.; Maybauer 2022; 40990339; Thử nghiệm EOLIA nhắm mục tiêu 40-55 giây, về cơ bản là giống nhau)"
+     "text": "40-60 giây có thể là đủ cho VV ECMO và cũng trong thai kỳ. (Sách đỏ 6e; mục tiêu đề nghị cho VV ECMO của Rodriguez et al.; Maybauer 2022; 40990339; Thử nghiệm EOLIA nhắm mục tiêu 40-55 giây, về cơ bản là giống nhau)",
+     "pmids": [
+      "38337414",
+      "40990339"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "> 75 giây có thể tương quan với tăng nguy cơ xuất huyết. (31045921)"
+     "text": "> 75 giây có thể tương quan với tăng nguy cơ xuất huyết. (31045921)",
+     "pmids": [
+      "31045921"
+     ]
     },
     {
      "kind": "li",
@@ -5645,7 +6113,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nói chung, các phạm vi mục tiêu tương tự được sử dụng như với heparin (được liệt kê ở trên). (36700496, Maybauer 2022)"
+     "text": "Nói chung, các phạm vi mục tiêu tương tự được sử dụng như với heparin (được liệt kê ở trên). (36700496, Maybauer 2022)",
+     "pmids": [
+      "36700496"
+     ]
     },
     {
      "kind": "li",
@@ -5655,12 +6126,26 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nói chung (không đặc biệt cho bệnh nhân ECMO): Mục tiêu PTT thường là 1,5-2,5 lần (bivalirudin) hoặc 1,5-3 lần (argatroban) giá trị cơ bản của chính bệnh nhân (nhưng thường không quá 100 giây). (25260718, 22315270, Erstad 2022, Sedhai et al 2020, Nhãn argatroban của FDA)"
+     "text": "Nói chung (không đặc biệt cho bệnh nhân ECMO): Mục tiêu PTT thường là 1,5-2,5 lần (bivalirudin) hoặc 1,5-3 lần (argatroban) giá trị cơ bản của chính bệnh nhân (nhưng thường không quá 100 giây). (25260718, 22315270, Erstad 2022, Sedhai et al 2020, Nhãn argatroban của FDA)",
+     "pmids": [
+      "25260718",
+      "22315270"
+     ],
+     "resources": [
+      [
+       "Sedhai et al 2020",
+       "https://www.ncbi.nlm.nih.gov/books/NBK555971/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Hướng dẫn của ISTH ECMO khuyên bạn nên nhắm mục tiêu 50-70 giây hoặc gấp 2-2,5 lần mức bình thường với argatroban. (Hướng dẫn của ISTH ECMO 36700496; 37763010)"
+     "text": "Hướng dẫn của ISTH ECMO khuyên bạn nên nhắm mục tiêu 50-70 giây hoặc gấp 2-2,5 lần mức bình thường với argatroban. (Hướng dẫn của ISTH ECMO 36700496; 37763010)",
+     "pmids": [
+      "36700496",
+      "37763010"
+     ]
     },
     {
      "kind": "li",
@@ -5684,15 +6169,24 @@
     },
     {
      "kind": "li",
-     "text": "Nồng độ Anti-Xa không thể hiện cân bằng cầm máu tổng thể của bệnh nhân. (38671589)"
+     "text": "Nồng độ Anti-Xa không thể hiện cân bằng cầm máu tổng thể của bệnh nhân. (38671589)",
+     "pmids": [
+      "38671589"
+     ]
     },
     {
      "kind": "li",
-     "text": "Nồng độ anti-Xa có thể là chỉ số tốt nhất về hiệu quả của heparin. Nồng độ anti-Xa dưới điều trị tương quan với huyết khối lâm sàng. (31045921)"
+     "text": "Nồng độ anti-Xa có thể là chỉ số tốt nhất về hiệu quả của heparin. Nồng độ anti-Xa dưới điều trị tương quan với huyết khối lâm sàng. (31045921)",
+     "pmids": [
+      "31045921"
+     ]
     },
     {
      "kind": "li",
-     "text": "Sai thấp chống Xa xảy ra với: (35080509)"
+     "text": "Sai thấp chống Xa xảy ra với: (35080509)",
+     "pmids": [
+      "35080509"
+     ]
     },
     {
      "kind": "li",
@@ -5710,7 +6204,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Triglyceride > 500 mg/dL. (36703184)",
-     "compare": "Triglycerides >500 mg/dL. ( 36703184 )"
+     "compare": "Triglycerides >500 mg/dL. ( 36703184 )",
+     "pmids": [
+      "36703184"
+     ]
     },
     {
      "kind": "li",
@@ -5737,19 +6234,28 @@
      "kind": "li",
      "depth": 1,
      "text": "0,3-0,5 IU/ml được khuyến nghị bởi hướng dẫn ISTH ECMO. (36700496)",
-     "compare": "0.3-0.5 IU/ml is recommended by ISTH ECMO guidelines. ( 36700496 )"
+     "compare": "0.3-0.5 IU/ml is recommended by ISTH ECMO guidelines. ( 36700496 )",
+     "pmids": [
+      "36700496"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "0,2-0,3 IU/ml được sử dụng cho VV ECMO trong thử nghiệm EOLIA. (29791822)",
-     "compare": "0.2-0.3 IU/ml was utilized for VV ECMO in the EOLIA trial. ( 29791822 )"
+     "compare": "0.2-0.3 IU/ml was utilized for VV ECMO in the EOLIA trial. ( 29791822 )",
+     "pmids": [
+      "29791822"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "ELSO khuyến cáo 0,2-0,4 IU/ml trong thai kỳ. (40990339)",
-     "compare": "0.2-0.4 IU/ml is recommended in pregnancy by ELSO. ( 40990339 )"
+     "compare": "0.2-0.4 IU/ml is recommended in pregnancy by ELSO. ( 40990339 )",
+     "pmids": [
+      "40990339"
+     ]
     },
     {
      "kind": "s",
@@ -5827,7 +6333,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nồng độ D-dimer tăng có thể phản ánh DIC hoặc sự hình thành cục máu đông trong máy bơm hoặc máy tạo oxy (đề xuất bằng cách tăng D-dimer ổn định). (36703184)"
+     "text": "Nồng độ D-dimer tăng có thể phản ánh DIC hoặc sự hình thành cục máu đông trong máy bơm hoặc máy tạo oxy (đề xuất bằng cách tăng D-dimer ổn định). (36703184)",
+     "pmids": [
+      "36703184"
+     ]
     },
     {
      "kind": "s",
@@ -5859,6 +6368,12 @@
        "dic",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/dic/#top"
+      ]
      ]
     }
    ]
@@ -5888,7 +6403,10 @@
     },
     {
      "kind": "li",
-     "text": "Lực cắt cao trong quá trình ECMO làm cạn kiệt các nhân tố von Willebrand có trọng lượng phân tử cao. (28898902, Sách đỏ 6e) Điều này gây ra hội chứng von Willebrand mắc phải (AVWS loại 2A)."
+     "text": "Lực cắt cao trong quá trình ECMO làm cạn kiệt các nhân tố von Willebrand có trọng lượng phân tử cao. (28898902, Sách đỏ 6e) Điều này gây ra hội chứng von Willebrand mắc phải (AVWS loại 2A).",
+     "pmids": [
+      "28898902"
+     ]
     },
     {
      "kind": "s",
@@ -5896,7 +6414,10 @@
     },
     {
      "kind": "li",
-     "text": "Hầu như tất cả các bệnh nhân ECMO đều mất một phần hoặc toàn bộ các đa phân tử trọng lượng phân tử cao vWF trong vòng vài giờ sau khi bắt đầu ECMO. (38925492)"
+     "text": "Hầu như tất cả các bệnh nhân ECMO đều mất một phần hoặc toàn bộ các đa phân tử trọng lượng phân tử cao vWF trong vòng vài giờ sau khi bắt đầu ECMO. (38925492)",
+     "pmids": [
+      "38925492"
+     ]
     },
     {
      "kind": "s",
@@ -5908,7 +6429,10 @@
     },
     {
      "kind": "li",
-     "text": "Chảy máu niêm mạc đột ngột. (38747332)"
+     "text": "Chảy máu niêm mạc đột ngột. (38747332)",
+     "pmids": [
+      "38747332"
+     ]
     },
     {
      "kind": "li",
@@ -5934,11 +6458,17 @@
        "coag",
        "platelet_function_analyzer_(PFA)"
       ]
+     ],
+     "pmids": [
+      "15982339"
      ]
     },
     {
      "kind": "li",
-     "text": "Các nghiên cứu dịch tễ học cho thấy AVWS xảy ra ở gần như tất cả các bệnh nhân trên ECMO. Vì vậy, không rõ liệu xét nghiệm có cần thiết hay không - bạn có thể giả định rằng bệnh nhân có AVWS. (38925492)"
+     "text": "Các nghiên cứu dịch tễ học cho thấy AVWS xảy ra ở gần như tất cả các bệnh nhân trên ECMO. Vì vậy, không rõ liệu xét nghiệm có cần thiết hay không - bạn có thể giả định rằng bệnh nhân có AVWS. (38925492)",
+     "pmids": [
+      "38925492"
+     ]
     },
     {
      "kind": "s",
@@ -5950,7 +6480,10 @@
     },
     {
      "kind": "li",
-     "text": "DDAVP có thể làm tăng nồng độ vWF thoáng qua. Điều này đã được tìm thấy là không hiệu quả trong một nghiên cứu liên quan đến bệnh nhân COVID-19. Tuy nhiên, tính tổng quát của nghiên cứu này có thể bị hạn chế do sự suy giảm vWF nội mô quan sát thấy trong COVID. (38925492)"
+     "text": "DDAVP có thể làm tăng nồng độ vWF thoáng qua. Điều này đã được tìm thấy là không hiệu quả trong một nghiên cứu liên quan đến bệnh nhân COVID-19. Tuy nhiên, tính tổng quát của nghiên cứu này có thể bị hạn chế do sự suy giảm vWF nội mô quan sát thấy trong COVID. (38925492)",
+     "pmids": [
+      "38925492"
+     ]
     },
     {
      "kind": "li",
@@ -5958,7 +6491,11 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc chống tiêu sợi huyết (ví dụ, axit tranexamic hoặc axit aminocaproic) đã chứng minh hiệu quả đối với các nguyên nhân khác của bệnh von Willebrand 2A, nhưng điều này chưa được đánh giá ở bệnh nhân ECMO. Điều này có thể được xem xét cho chảy máu đe dọa tính mạng, chịu lửa trong trường hợp không có lựa chọn tốt hơn. (39133377)"
+     "text": "Các thuốc chống tiêu sợi huyết (ví dụ acid tranexamic hoặc acid aminocaproic) đã cho thấy hiệu quả trong bệnh von Willebrand type 2A do các nguyên nhân khác, nhưng chưa được đánh giá ở bệnh nhân chạy ECMO. Có thể cân nhắc các thuốc này khi xuất huyết kháng trị đe dọa tính mạng và không còn lựa chọn nào tốt hơn. (39133377)",
+     "compare": "Antifibrinolytics (e.g., tranexamic acid or aminocaproic acid) have demonstrated efficacy for other etiologies of von Willebrand Disease 2A, but this hasn’t been evaluated in ECMO patients. This could be considered for refractory, life-threatening bleeding in the absence of better options. ( 39133377 )",
+     "pmids": [
+      "39133377"
+     ]
     },
     {
      "kind": "li",
@@ -5989,7 +6526,10 @@
     },
     {
      "kind": "li",
-     "text": "Các dấu hiệu để chẩn đoán HIT có thể bao gồm giảm số lượng tiểu cầu và huyết khối mạch. (38747332)"
+     "text": "Các dấu hiệu để chẩn đoán HIT có thể bao gồm giảm số lượng tiểu cầu và huyết khối mạch. (38747332)",
+     "pmids": [
+      "38747332"
+     ]
     },
     {
      "kind": "li",
@@ -5999,6 +6539,9 @@
        "thrombocytopenia",
        "4t"
       ]
+     ],
+     "pmids": [
+      "32232501"
      ]
     },
     {
@@ -6027,7 +6570,10 @@
     {
      "kind": "li",
      "text": "Lớp phủ heparin của mạch ECMO dường như không gây ra hoặc kéo dài giảm tiểu cầu hoặc huyết khối. (31632747) Tuy nhiên, nên tránh lớp phủ liên kết heparin yếu nếu có thể. (Sách đỏ 6e)",
-     "compare": "Heparin-coating of the ECMO circuit doesn’t appear to cause or perpetuate thrombocytopenia or thrombosis. ( 31632747 ) However, weakly heparin-bonded coating should be avoided if possible. (Red book 6e)"
+     "compare": "Heparin-coating of the ECMO circuit doesn’t appear to cause or perpetuate thrombocytopenia or thrombosis. ( 31632747 ) However, weakly heparin-bonded coating should be avoided if possible. (Red book 6e)",
+     "pmids": [
+      "31632747"
+     ]
     },
     {
      "kind": "li",
@@ -6064,7 +6610,10 @@
     },
     {
      "kind": "li",
-     "text": "Xuất huyết tiêu hóa (~ 5%). (36703184)"
+     "text": "Xuất huyết tiêu hóa (~ 5%). (36703184)",
+     "pmids": [
+      "36703184"
+     ]
     },
     {
      "kind": "li",
@@ -6124,7 +6673,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[iii] Rối loạn chức năng tiểu cầu là do mất thụ thể glycoprotein Ib và VI trên tiểu cầu do tiếp xúc với áp lực cắt cao trong mạch ECMO. (37519116)"
+     "text": "[iii] Rối loạn chức năng tiểu cầu là do mất thụ thể glycoprotein Ib và VI trên tiểu cầu do tiếp xúc với áp lực cắt cao trong mạch ECMO. (37519116)",
+     "pmids": [
+      "37519116"
+     ]
     },
     {
      "kind": "li",
@@ -6269,7 +6821,10 @@
     {
      "kind": "li",
      "text": "Hemoglobin > 7 g/dL là đủ cho hầu hết bệnh nhân. (38999360)",
-     "compare": "Hemoglobin >7 g/dL is adequate for most patients. ( 38999360 )"
+     "compare": "Hemoglobin >7 g/dL is adequate for most patients. ( 38999360 )",
+     "pmids": [
+      "38999360"
+     ]
     },
     {
      "kind": "li",
@@ -6279,7 +6834,10 @@
     {
      "kind": "li",
      "text": "Truyền máu để nhắm mục tiêu hemoglobin 10 g/dL đôi khi có thể được sử dụng để cải thiện việc cung cấp oxy (DO 2). Tuy nhiên, điều này lý tưởng nên tránh, với bằng chứng cho thấy chiến lược truyền máu hạn chế có thể cải thiện kết quả. (28704244)",
-     "compare": "Blood transfusion to target a hemoglobin of 10 g/dL may occasionally be used to improve oxygen delivery (DO2). However, this should ideally be avoided, given evidence that a restrictive transfusion strategy may improve outcomes. ( 28704244 )"
+     "compare": "Blood transfusion to target a hemoglobin of 10 g/dL may occasionally be used to improve oxygen delivery (DO2). However, this should ideally be avoided, given evidence that a restrictive transfusion strategy may improve outcomes. ( 28704244 )",
+     "pmids": [
+      "28704244"
+     ]
     },
     {
      "kind": "s",
@@ -6356,7 +6914,10 @@
      "kind": "li",
      "depth": 1,
      "text": "50-100 mg/dL cho thấy tan máu vừa phải (xảy ra ở ~ 3% bệnh nhân). Một loạt nghiên cứu cho thấy huyết sắc tố không có huyết tương > 50 mg/dL ở 4% số người sống sót và 16% số người không sống sót trong một quần thể hỗn hợp của VV ECMO và VA ECMO. (25902047)",
-     "compare": "50-100 mg/dL indicates moderate hemolysis (occurs in ~3% of patients). One series found that plasma-free hemoglobin >50 mg/dL in 4% of survivors and 16% of nonsurvivors among a mixed population of VV ECMO and VA ECMO. ( 25902047 )"
+     "compare": "50-100 mg/dL indicates moderate hemolysis (occurs in ~3% of patients). One series found that plasma-free hemoglobin >50 mg/dL in 4% of survivors and 16% of nonsurvivors among a mixed population of VV ECMO and VA ECMO. ( 25902047 )",
+     "pmids": [
+      "25902047"
+     ]
     },
     {
      "kind": "li",
@@ -6391,7 +6952,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "⚠ Lipemia hoặc tăng bilirubin máu nặng có thể ảnh hưởng đến huyết sắc tố không có huyết tương. (40730295)"
+     "text": "⚠ Lipemia hoặc tăng bilirubin máu nặng có thể ảnh hưởng đến huyết sắc tố không có huyết tương. (40730295)",
+     "pmids": [
+      "40730295"
+     ]
     },
     {
      "kind": "s",
@@ -6423,7 +6987,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chỉ số H tương quan tuyến tính với huyết sắc tố không có huyết tương, với các giá trị gần bằng huyết sắc tố không có huyết tương. (38611592)"
+     "text": "Chỉ số H tương quan tuyến tính với huyết sắc tố không có huyết tương, với các giá trị gần bằng huyết sắc tố không có huyết tương. (38611592)",
+     "pmids": [
+      "38611592"
+     ]
     },
     {
      "kind": "li",
@@ -6443,7 +7010,11 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Chỉ số H > 100 gợi ý tan máu nặng cần phải hành động ngay lập tức. (30735903, 34826395)"
+     "text": "Chỉ số H > 100 gợi ý tan máu nặng cần phải hành động ngay lập tức. (30735903, 34826395)",
+     "pmids": [
+      "30735903",
+      "34826395"
+     ]
     },
     {
      "kind": "li",
@@ -6463,7 +7034,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Chỉ số H không giống hệt về mặt số học với huyết sắc tố không có huyết tương. Nhưng trong trường hợp không có lipemia hoặc tăng bilirubin máu rõ rệt, hai thông số này là khá gần nhau. (30735903)"
+     "text": "Chỉ số H không giống hệt về mặt số học với huyết sắc tố không có huyết tương. Nhưng trong trường hợp không có lipemia hoặc tăng bilirubin máu rõ rệt, hai thông số này là khá gần nhau. (30735903)",
+     "pmids": [
+      "30735903"
+     ]
     },
     {
      "kind": "li",
@@ -6536,24 +7110,26 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "P Ven <-100 mm ; ống trò chuyện.",
+     "text": "P_ven <−100 mm, đường ống rung giật.",
      "links": [
       [
        "ecmo",
        "pven"
       ]
-     ]
+     ],
+     "compare": "P Ven <-100 mm ⚡️ ; tubing chatter."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "P Art > 250 mm.",
+     "text": "P_art >250 mm.",
      "links": [
       [
        "ecmo",
        "part"
       ]
-     ]
+     ],
+     "compare": "P Art >250 mm. ⚡️"
     },
     {
      "kind": "li",
@@ -6578,7 +7154,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Huyết khối đầu bơm (xảy ra trong <4% trường hợp nhưng có thể gây tan máu đột ngột và lớn). (34339398)"
+     "text": "Huyết khối đầu bơm (xảy ra trong <4% trường hợp nhưng có thể gây tan máu đột ngột và lớn). (34339398)",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "li",
@@ -6647,24 +7226,26 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thảo luận thêm về xử trí của P Ven:",
+     "text": "Xem thêm về cách xử trí liên quan đến P_ven:",
      "links": [
       [
        "ecmo",
        "pven"
       ]
-     ]
+     ],
+     "compare": "Further discussion on the management of P Ven : ⚡️"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thảo luận thêm về việc xử trí P Art:",
+     "text": "Xem thêm về cách xử trí liên quan đến P_art:",
      "links": [
       [
        "ecmo",
        "part"
       ]
-     ]
+     ],
+     "compare": "Further discussion on the management of P Art : ⚡️"
     },
     {
      "kind": "li",
@@ -6708,11 +7289,17 @@
     },
     {
      "kind": "li",
-     "text": "Chèn ép tim xảy ra ở 2,5% bệnh nhân ECMO, với VA ECMO chiếm 80% trong số này. (38233245)"
+     "text": "Chèn ép tim xảy ra ở 2,5% bệnh nhân ECMO, với VA ECMO chiếm 80% trong số này. (38233245)",
+     "pmids": [
+      "38233245"
+     ]
     },
     {
      "kind": "li",
-     "text": "Căn nguyên có thể bao gồm đặt ống thông với thủng cơ tim, gãy xương sườn do hồi sức tim phổi và/hoặc chống đông máu. (32197690)"
+     "text": "Căn nguyên có thể bao gồm đặt ống thông với thủng cơ tim, gãy xương sườn do hồi sức tim phổi và/hoặc chống đông máu. (32197690)",
+     "pmids": [
+      "32197690"
+     ]
     },
     {
      "kind": "li",
@@ -6830,7 +7417,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sàng lọc hệ thống cho thấy DVT xảy ra tại vị trí đặt ống thông ở ~ 50% bệnh nhân (nguy cơ cao hơn ở VV ECMO so với VA ECMO). (41139354)"
+     "text": "Sàng lọc hệ thống cho thấy DVT xảy ra tại vị trí đặt ống thông ở ~ 50% bệnh nhân (nguy cơ cao hơn ở VV ECMO so với VA ECMO). (41139354)",
+     "pmids": [
+      "41139354"
+     ]
     },
     {
      "kind": "li",
@@ -6876,6 +7466,12 @@
        "pe",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pe/#top"
+      ]
      ]
     }
    ]
@@ -6901,7 +7497,11 @@
     {
      "kind": "li",
      "text": "VA ECMO được xem là chống chỉ định với dinh dưỡng đường ruột do lo ngại về thiếu máu mạc treo. Tuy nhiên, bằng chứng gần đây đã làm giảm bớt những lo ngại này, thay vào đó, dinh dưỡng đường ruột có thể làm giảm nguy cơ thiếu máu cục bộ mạc treo. (33609105, 30030574) Sau hồi sức và ổn định ban đầu trên VA ECMO, dinh dưỡng đường ruột có vẻ an toàn và có lợi.",
-     "compare": "VA ECMO was historically considered a contraindication to enteral nutrition due to concerns about mesenteric ischemia. However, recent evidence has allayed these fears, suggesting instead that enteral nutrition might reduce the risk of mesenteric ischemia. ( 33609105 , 30030574 ) Following initial resuscitation and stabilization on VA ECMO, enteral nutrition appears to be safe and beneficial."
+     "compare": "VA ECMO was historically considered a contraindication to enteral nutrition due to concerns about mesenteric ischemia. However, recent evidence has allayed these fears, suggesting instead that enteral nutrition might reduce the risk of mesenteric ischemia. ( 33609105 , 30030574 ) Following initial resuscitation and stabilization on VA ECMO, enteral nutrition appears to be safe and beneficial.",
+     "pmids": [
+      "33609105",
+      "30030574"
+     ]
     },
     {
      "kind": "li",
@@ -6919,6 +7519,12 @@
        "food",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/food/#top"
+      ]
      ]
     },
     {
@@ -6935,7 +7541,10 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc ức chế bơm proton (PPI) có hiệu quả hơn thuốc chẹn H2 (giảm 0,5% xuất huyết tiêu hóa đáng kể về mặt lâm sàng dựa trên thử nghiệm PEPTIC). (31950977)"
+     "text": "Thuốc ức chế bơm proton (PPI) có hiệu quả hơn thuốc chẹn H2 (giảm 0,5% xuất huyết tiêu hóa đáng kể về mặt lâm sàng dựa trên thử nghiệm PEPTIC). (31950977)",
+     "pmids": [
+      "31950977"
+     ]
     }
    ]
   },
@@ -7096,7 +7705,10 @@
     },
     {
      "kind": "li",
-     "text": "Tổn thương não thiếu oxy-thiếu máu cục bộ là biến chứng thường gặp của ECMO, xảy ra ở 14-61% bệnh nhân. (31599814)"
+     "text": "Tổn thương não thiếu oxy-thiếu máu cục bộ là biến chứng thường gặp của ECMO, xảy ra ở 14-61% bệnh nhân. (31599814)",
+     "pmids": [
+      "31599814"
+     ]
     },
     {
      "kind": "li",
@@ -7126,7 +7738,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[4] Rối loạn điều hòa CO2 và co mạch não. (31599814)"
+     "text": "[4] Rối loạn điều hòa CO2 và co mạch não. (31599814)",
+     "pmids": [
+      "31599814"
+     ]
     },
     {
      "kind": "s",
@@ -7134,13 +7749,14 @@
     },
     {
      "kind": "li",
-     "text": "[1] Điều trị sau bắt giữ bao gồm các con đường hồi sức tiêu chuẩn (bao gồm cả xử trí nhiệt độ mục tiêu). Mạch ECMO có thể được sử dụng để kiểm soát nhiệt độ, loại bỏ sự cần thiết của các thiết bị kiểm soát nhiệt độ bổ sung.",
+     "text": "[1] Điều trị sau ngừng tuần hoàn theo các phác đồ hồi sức tiêu chuẩn (bao gồm kiểm soát thân nhiệt theo mục tiêu). Có thể dùng hệ thống ECMO để kiểm soát thân nhiệt, nhờ đó không cần thêm thiết bị kiểm soát nhiệt độ. 📖",
      "links": [
       [
        "post-arrest",
        ""
       ]
-     ]
+     ],
+     "compare": "[1] Post-arrest treatment involves standard resuscitative pathways (including targeted temperature management). The ECMO circuit may be used to control temperature, eliminating the need for additional temperature-control devices. 📖"
     },
     {
      "kind": "li",
@@ -7195,7 +7811,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chụp CT tĩnh mạch được khuyến cáo ở bệnh nhân VV-ECMO để loại trừ huyết khối xoang tĩnh mạch não. (31599814)"
+     "text": "Chụp CT tĩnh mạch được khuyến cáo ở bệnh nhân VV-ECMO để loại trừ huyết khối xoang tĩnh mạch não. (31599814)",
+     "pmids": [
+      "31599814"
+     ]
     },
     {
      "kind": "li",
@@ -7214,13 +7833,23 @@
        "ais",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ais/#initial_management_of_ischemic_stroke_in_ICU"
+      ]
      ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "alteplase đường tĩnh mạch chống chỉ định trong ECMO. (31599814, 39620302)",
-     "compare": "IV alteplase is contraindicated in ECMO. ( 31599814 , 39620302 )"
+     "compare": "IV alteplase is contraindicated in ECMO. ( 31599814 , 39620302 )",
+     "pmids": [
+      "31599814",
+      "39620302"
+     ]
     },
     {
      "kind": "li",
@@ -7239,7 +7868,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cân nhắc cường độ chống đông tối ưu. Điều này có thể rất phức tạp vì thuốc chống đông trong bối cảnh đột quỵ lớn có thể làm tăng nguy cơ biến đổi xuất huyết. Đối với đột quỵ từ trung bình đến lớn, có thể cân nhắc dùng thuốc chống đông trong vài ngày. (31599814)"
+     "text": "Cân nhắc cường độ chống đông tối ưu. Điều này có thể rất phức tạp vì thuốc chống đông trong bối cảnh đột quỵ lớn có thể làm tăng nguy cơ biến đổi xuất huyết. Đối với đột quỵ từ trung bình đến lớn, có thể cân nhắc dùng thuốc chống đông trong vài ngày. (31599814)",
+     "pmids": [
+      "31599814"
+     ]
     },
     {
      "kind": "li",
@@ -7248,7 +7880,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "VA ECMO: Chức năng tim thường không thể chịu được quá tải, do đó huyết áp rất cao không thể dung nạp được. (39620302)"
+     "text": "VA ECMO: Chức năng tim thường không thể chịu được quá tải, do đó huyết áp rất cao không thể dung nạp được. (39620302)",
+     "pmids": [
+      "39620302"
+     ]
     },
     {
      "kind": "s",
@@ -7276,11 +7911,17 @@
     },
     {
      "kind": "li",
-     "text": "Nguy cơ là ~ 4%. (33814895)"
+     "text": "Nguy cơ là ~ 4%. (33814895)",
+     "pmids": [
+      "33814895"
+     ]
     },
     {
      "kind": "li",
-     "text": "Hầu hết các ICH xuất hiện ngay sau khi đặt ống ECMO. (33814895)"
+     "text": "Hầu hết các ICH xuất hiện ngay sau khi đặt ống ECMO. (33814895)",
+     "pmids": [
+      "33814895"
+     ]
     },
     {
      "kind": "li",
@@ -7309,7 +7950,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Suy thận, lọc máu. (31599814, 33814895)"
+     "text": "Suy thận, lọc máu. (31599814, 33814895)",
+     "pmids": [
+      "31599814",
+      "33814895"
+     ]
     },
     {
      "kind": "li",
@@ -7340,7 +7985,10 @@
     },
     {
      "kind": "li",
-     "text": "Chẩn đoán phân biệt: Thuốc cản quang còn tồn lưu sau một thủ thuật gần đây có dùng thuốc cản quang chứa iod (ví dụ thông tim hoặc chụp mạch não). (41139354)"
+     "text": "Chẩn đoán phân biệt: Thuốc cản quang còn tồn lưu sau một thủ thuật gần đây có dùng thuốc cản quang chứa iod (ví dụ thông tim hoặc chụp mạch não). (41139354)",
+     "pmids": [
+      "41139354"
+     ]
     },
     {
      "kind": "s",
@@ -7349,7 +7997,10 @@
     {
      "kind": "li",
      "text": "Thuốc chống đông phải được giữ và có khả năng đảo ngược (mặc dù đảo ngược có thể mang nguy cơ cao bị huyết khối màng phổi). Lưu lượng mạch ECMO có thể được tăng lên để giảm nguy cơ huyết khối mạch. Thời gian giữ thuốc chống đông tùy thuộc vào từng bệnh nhân cụ thể. Theo dõi chặt chẽ bằng chứng huyết khối cũng có thể hướng dẫn xử trí (ví dụ, kiểm tra trực quan huyết khối và áp lực mạch). (33814895)",
-     "compare": "Anticoagulation must be held and potentially reversed (although reversal may carry high risks of membrane lung thrombosis). ECMO circuit flow may be increased to reduce the risk of circuit thrombosis. How long to hold anticoagulation depends on patient specifics. Close monitoring for evidence of thrombosis may also guide management (e.g., visual inspection for thrombi and circuit pressures). ( 33814895 )"
+     "compare": "Anticoagulation must be held and potentially reversed (although reversal may carry high risks of membrane lung thrombosis). ECMO circuit flow may be increased to reduce the risk of circuit thrombosis. How long to hold anticoagulation depends on patient specifics. Close monitoring for evidence of thrombosis may also guide management (e.g., visual inspection for thrombi and circuit pressures). ( 33814895 )",
+     "pmids": [
+      "33814895"
+     ]
     },
     {
      "kind": "li",
@@ -7377,7 +8028,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chiến lược điều trị chung cho xuất huyết nội sọ:"
+     "text": "Chiến lược điều trị chung cho xuất huyết nội sọ:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ich/#rapid_reference:_intracerebral_hemorrhage"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -7413,7 +8070,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể cân nhắc can thiệp nội mạch lấy huyết khối cơ học. (39620302)"
+     "text": "Có thể cân nhắc can thiệp nội mạch lấy huyết khối cơ học. (39620302)",
+     "pmids": [
+      "39620302"
+     ]
     },
     {
      "kind": "li",
@@ -7433,7 +8093,10 @@
     },
     {
      "kind": "li",
-     "text": "Động kinh được báo cáo ở 1-6% bệnh nhân ECMO. (31599814)"
+     "text": "Động kinh được báo cáo ở 1-6% bệnh nhân ECMO. (31599814)",
+     "pmids": [
+      "31599814"
+     ]
     },
     {
      "kind": "li",
@@ -7447,7 +8110,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Levetiracetam không bị cô lập đáng kể (liên kết protein < 10%, LogP-0,6). (31599814)"
+     "text": "Levetiracetam không bị cô lập đáng kể (liên kết protein < 10%, LogP-0,6). (31599814)",
+     "pmids": [
+      "31599814"
+     ]
     }
    ]
   },
@@ -7526,7 +8192,10 @@
     },
     {
      "kind": "li",
-     "text": "Đánh giá siêu âm (siêu âm Doppler phổ có thể đánh giá lưu lượng máu, so với chi đối diện, để giải thích cho những thay đổi trong tống máu thất trái). (25296619)"
+     "text": "Đánh giá siêu âm (siêu âm Doppler phổ có thể đánh giá lưu lượng máu, so với chi đối diện, để giải thích cho những thay đổi trong tống máu thất trái). (25296619)",
+     "pmids": [
+      "25296619"
+     ]
     },
     {
      "kind": "li",
@@ -7589,7 +8258,10 @@
     },
     {
      "kind": "li",
-     "text": "CRP hoặc procalcitonin không đặc hiệu và thường không được khuyến cáo cho bệnh nhân ECMO. (Sách đỏ 6e, 38442737)"
+     "text": "CRP hoặc procalcitonin không đặc hiệu và thường không được khuyến cáo cho bệnh nhân ECMO. (Sách đỏ 6e, 38442737)",
+     "pmids": [
+      "38442737"
+     ]
     },
     {
      "kind": "li",
@@ -7597,7 +8269,10 @@
     },
     {
      "kind": "li",
-     "text": "Thường không rõ làm thế nào để xác định chính xác nhiễm trùng ở bệnh nhân ECMO. (38442737)"
+     "text": "Thường không rõ làm thế nào để xác định chính xác nhiễm trùng ở bệnh nhân ECMO. (38442737)",
+     "pmids": [
+      "38442737"
+     ]
     },
     {
      "kind": "s",
@@ -7609,7 +8284,10 @@
     },
     {
      "kind": "li",
-     "text": "Viêm phổi liên quan thở máy (VPMP) là nhiễm trùng phổ biến nhất ở bệnh nhân VV ECMO. (38442737)"
+     "text": "Viêm phổi liên quan thở máy (VPMP) là nhiễm trùng phổ biến nhất ở bệnh nhân VV ECMO. (38442737)",
+     "pmids": [
+      "38442737"
+     ]
     },
     {
      "kind": "li",
@@ -7618,12 +8296,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nguy cơ nhiễm trùng vị trí đặt ống thông là 14% trong thử nghiệm EOLIA. (29791822) Nguy cơ tăng lên tuyến tính liên quan đến thời gian điều trị. (35326801)"
+     "text": "Nguy cơ nhiễm trùng vị trí đặt ống thông là 14% trong thử nghiệm EOLIA. (29791822) Nguy cơ tăng lên tuyến tính liên quan đến thời gian điều trị. (35326801)",
+     "pmids": [
+      "29791822",
+      "35326801"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Không nên tiếp cận trực tiếp mạch để nuôi cấy, vì điều này có thể gây nguy cơ làm nhiễm bẩn mạch. (38442737)"
+     "text": "Không nên tiếp cận trực tiếp mạch để nuôi cấy, vì điều này có thể gây nguy cơ làm nhiễm bẩn mạch. (38442737)",
+     "pmids": [
+      "38442737"
+     ]
     },
     {
      "kind": "li",
@@ -7643,7 +8328,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Kháng sinh thường cần được tiếp tục cho đến sau khi khử canxi. (38442737)"
+     "text": "Kháng sinh thường cần được tiếp tục cho đến sau khi khử canxi. (38442737)",
+     "pmids": [
+      "38442737"
+     ]
     },
     {
      "kind": "li",
@@ -7661,7 +8349,10 @@
     },
     {
      "kind": "li",
-     "text": "Nhiễm C. difficile. (38442737)"
+     "text": "Nhiễm C. difficile. (38442737)",
+     "pmids": [
+      "38442737"
+     ]
     },
     {
      "kind": "s",
@@ -7712,7 +8403,10 @@
     },
     {
      "kind": "li",
-     "text": "LogP có thể là yếu tố tiên lượng quan trọng nhất của sự cô lập thuốc: (41303095)"
+     "text": "LogP có thể là yếu tố tiên lượng quan trọng nhất của sự cô lập thuốc: (41303095)",
+     "pmids": [
+      "41303095"
+     ]
     },
     {
      "kind": "li",
@@ -7826,7 +8520,10 @@
     },
     {
      "kind": "p",
-     "text": "Hầu hết các loại thuốc thần kinh là lipophilic (vì điều này là cần thiết để thâm nhập vào não). Điều này khiến nhiều thuốc an thần và thuốc giảm đau hấp thụ tương đối mạnh vào mạch ECMO. Tuy nhiên, vì nhiều loại thuốc này được chuẩn độ để có hiệu lực, chúng vẫn có thể được sử dụng hiệu quả - mặc dù có lẽ với liều cao hơn và chú ý hơn đến việc chuẩn độ liều. Hiệu quả chính xác của mạch ECMO đối với nhu cầu về liều an thần và giảm đau không hoàn toàn rõ ràng; nó có thể không có tác dụng to lớn, đặc biệt là vào cuối quá trình chạy ECMO, sau khi mạch đã trở nên hơi bão hòa với thuốc. (36470736)"
+     "text": "Hầu hết các loại thuốc thần kinh là lipophilic (vì điều này là cần thiết để thâm nhập vào não). Điều này khiến nhiều thuốc an thần và thuốc giảm đau hấp thụ tương đối mạnh vào mạch ECMO. Tuy nhiên, vì nhiều loại thuốc này được chuẩn độ để có hiệu lực, chúng vẫn có thể được sử dụng hiệu quả - mặc dù có lẽ với liều cao hơn và chú ý hơn đến việc chuẩn độ liều. Hiệu quả chính xác của mạch ECMO đối với nhu cầu về liều an thần và giảm đau không hoàn toàn rõ ràng; nó có thể không có tác dụng to lớn, đặc biệt là vào cuối quá trình chạy ECMO, sau khi mạch đã trở nên hơi bão hòa với thuốc. (36470736)",
+     "pmids": [
+      "36470736"
+     ]
     },
     {
      "kind": "s",
@@ -7849,6 +8546,12 @@
       [
        "hypernatremia",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hypernatremia/#top"
       ]
      ]
     },
@@ -7990,7 +8693,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một số nghiên cứu cho thấy rằng việc sử dụng hydromorphone tương quan với việc giảm nhu cầu opioid và cải thiện số ngày sống mà không bị mê sảng hoặc hôn mê, so với fentanyl. (38999360)"
+     "text": "Một số nghiên cứu cho thấy rằng việc sử dụng hydromorphone tương quan với việc giảm nhu cầu opioid và cải thiện số ngày sống mà không bị mê sảng hoặc hôn mê, so với fentanyl. (38999360)",
+     "pmids": [
+      "38999360"
+     ]
     },
     {
      "kind": "li",
@@ -7999,7 +8705,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tần suất di căn thấp (< 10-20% mất trong 24 giờ). (36470736)"
+     "text": "Tần suất di căn thấp (< 10-20% mất trong 24 giờ). (36470736)",
+     "pmids": [
+      "36470736"
+     ]
     },
     {
      "kind": "li",
@@ -8031,7 +8740,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mất có thể là ~ 70% trong 30 phút và ~ 90% trong năm giờ. (36470736)"
+     "text": "Mất có thể là ~ 70% trong 30 phút và ~ 90% trong năm giờ. (36470736)",
+     "pmids": [
+      "36470736"
+     ]
     },
     {
      "kind": "li",
@@ -8063,7 +8775,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mạch sẽ hấp thụ đáng kể dexmedetomidine (30-90% mất trong 24 giờ). (36470736) Liều cao hơn có thể được yêu cầu, đặc biệt là nếu mạch thay đổi. (Sách đỏ 6e)"
+     "text": "Mạch sẽ hấp thụ đáng kể dexmedetomidine (30-90% mất trong 24 giờ). (36470736) Liều cao hơn có thể được yêu cầu, đặc biệt là nếu mạch thay đổi. (Sách đỏ 6e)",
+     "pmids": [
+      "36470736"
+     ]
     },
     {
      "kind": "li",
@@ -8078,7 +8793,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dược động học: LogP ~ 1,7; 70% protein liên kết. (PubChem)."
+     "text": "Dược động học: LogP ~ 1,7; 70% protein liên kết. (PubChem).",
+     "resources": [
+      [
+       "PubChem",
+       "https://pubchem.ncbi.nlm.nih.gov/compound/Guanfacine"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -8095,7 +8816,10 @@
     },
     {
      "kind": "li",
-     "text": "Sự di căn có thể ở mức độ trung bình. (36470736) Tuy nhiên, nhiều nghiên cứu mô tả việc sử dụng ketamine thành công ở bệnh nhân ECMO."
+     "text": "Sự di căn có thể ở mức độ trung bình. (36470736) Tuy nhiên, nhiều nghiên cứu mô tả việc sử dụng ketamine thành công ở bệnh nhân ECMO.",
+     "pmids": [
+      "36470736"
+     ]
     },
     {
      "kind": "s",
@@ -8113,7 +8837,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Midazolam: LogP 3.9; 97% liên kết protein. Mất mạch có thể lên tới 50% trong một giờ và ~ 85% trong một giờ. (36470736)"
+     "text": "Midazolam: LogP 3.9; 97% liên kết protein. Mất mạch có thể lên tới 50% trong một giờ và ~ 85% trong một giờ. (36470736)",
+     "pmids": [
+      "36470736"
+     ]
     },
     {
      "kind": "li",
@@ -8188,7 +8915,13 @@
     },
     {
      "kind": "li",
-     "text": "Phenobarbital có thể là một tác nhân hữu ích cho thuốc an thần bổ trợ trong bối cảnh ECMO. (Curran et al.)"
+     "text": "Phenobarbital có thể là một tác nhân hữu ích cho thuốc an thần bổ trợ trong bối cảnh ECMO. (Curran et al.)",
+     "resources": [
+      [
+       "Curran et al.",
+       "https://journals.lww.com/ccmjournal/citation/2022/01001/947__the_use_of_phenobarbital_in_ecmo.913.aspx"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -8214,7 +8947,11 @@
     },
     {
      "kind": "li",
-     "text": "Axit valproic đã được sử dụng thành công ở bệnh nhân ECMO để điều trị co giật. (33198577) Nó có thể được xem xét cho kích động vật liệu chịu lửa. Một lợi thế của axit valproic là khả năng đo nồng độ thuốc (tuy nhiên, cần thận trọng khi đo nồng độ valproate toàn phần vì mức tự do có thể cao hơn tỷ lệ thuận giữa các bệnh nhân bị giảm albumin máu)."
+     "text": "Acid valproic đã được dùng thành công để kiểm soát co giật ở bệnh nhân chạy ECMO. (33198577) Có thể cân nhắc dùng thuốc này khi kích động kháng trị. Một ưu điểm của acid valproic là có thể đo nồng độ thuốc. Tuy nhiên, cần thận trọng khi diễn giải nồng độ valproate toàn phần vì ở bệnh nhân giảm albumin máu, phần thuốc tự do có thể chiếm tỷ lệ cao hơn.",
+     "compare": "Valproic acid has been used successfully in ECMO patients for seizure management. ( 33198577 ) It could be considered for refractory agitation. An advantage of valproic acid is the ability to measure drug levels (however, caution is required when measuring total valproate level since the free level may be proportionally higher among patients with hypoalbuminemia).",
+     "pmids": [
+      "33198577"
+     ]
     },
     {
      "kind": "s",
@@ -8276,6 +9013,15 @@
        "antibiotics",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#ampicillin_&_ampicillin-sulbactam"
+      ]
+     ],
+     "pmids": [
+      "37243488"
      ]
     },
     {
@@ -8287,6 +9033,9 @@
        "antibiotics",
        "penicillins_(PCN_G,_ampicillin,_amoxicillin,_amp/sulbactam)"
       ]
+     ],
+     "pmids": [
+      "39367501"
      ]
     },
     {
@@ -8298,6 +9047,11 @@
        "antibiotics",
        "cephalosporin_G1:_cefazolin"
       ]
+     ],
+     "pmids": [
+      "31610538",
+      "35326801",
+      "39367501"
      ]
     },
     {
@@ -8308,6 +9062,9 @@
        "antibiotics",
        "cephalosporin_G3:_ceftazidime"
       ]
+     ],
+     "pmids": [
+      "35326801"
      ]
     },
     {
@@ -8319,6 +9076,11 @@
        "antibiotics",
        "cephalosporin_G3:_ceftriaxone"
       ]
+     ],
+     "pmids": [
+      "35253107",
+      "29732181",
+      "39367501"
      ]
     },
     {
@@ -8329,6 +9091,9 @@
        "antibiotics",
        "cephalosporin_G4:_cefepime"
       ]
+     ],
+     "pmids": [
+      "39367501"
      ]
     },
     {
@@ -8340,6 +9105,9 @@
        "antibiotics",
        "cephalosporin_G5:_ceftaroline"
       ]
+     ],
+     "pmids": [
+      "39367501"
      ]
     },
     {
@@ -8351,6 +9119,12 @@
        "antibiotics",
        "piperacillin-tazobactam"
       ]
+     ],
+     "pmids": [
+      "29732181",
+      "34460303",
+      "33569597",
+      "39367501"
      ]
     },
     {
@@ -8361,6 +9135,9 @@
        "antibiotics",
        "carbapenems_(meropenem,_ertapenem)"
       ]
+     ],
+     "pmids": [
+      "39367501"
      ]
     },
     {
@@ -8372,6 +9149,11 @@
        "antibiotics",
        "carbapenems_(meropenem,_ertapenem)"
       ]
+     ],
+     "pmids": [
+      "29732181",
+      "35326801",
+      "34460303"
      ]
     },
     {
@@ -8386,6 +9168,15 @@
        "antibiotics",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#macrolides_(azithromycin,_clarithromycin)"
+      ]
+     ],
+     "pmids": [
+      "39367501"
      ]
     },
     {
@@ -8396,6 +9187,19 @@
        "antibiotics",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#doxycycline"
+      ],
+      [
+       "Mehta et al.",
+       "https://academic.oup.com/ofid/article/2/suppl_1/804/2635020"
+      ]
+     ],
+     "pmids": [
+      "39367501"
      ]
     },
     {
@@ -8406,6 +9210,19 @@
        "antibiotics",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#linezolid"
+      ]
+     ],
+     "pmids": [
+      "32426841",
+      "35326801",
+      "33239110",
+      "23453617",
+      "39367501"
      ]
     },
     {
@@ -8416,6 +9233,10 @@
        "antibiotics",
        "daptomycin"
       ]
+     ],
+     "pmids": [
+      "38814793",
+      "39367501"
      ]
     },
     {
@@ -8437,6 +9258,9 @@
        "antibiotics",
        "trimethoprim-sulfamethoxazole"
       ]
+     ],
+     "pmids": [
+      "39367501"
      ]
     },
     {
@@ -8463,7 +9287,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Nồng độ fluoroquinolone vẫn được điều trị với liều chuẩn, nhưng fluoroquinolones thường không được ưa thích ở ICU. (29732181, 35326801)",
-     "compare": "Fluoroquinolone concentrations remain therapeutic with standard dosing, but fluoroquinolones aren’t usually preferred in the ICU. ( 29732181 , 35326801 )"
+     "compare": "Fluoroquinolone concentrations remain therapeutic with standard dosing, but fluoroquinolones aren’t usually preferred in the ICU. ( 29732181 , 35326801 )",
+     "pmids": [
+      "29732181",
+      "35326801"
+     ]
     },
     {
      "kind": "s",
@@ -8478,6 +9306,10 @@
        "antibiotics",
        "vancomycin_(intravenous)"
       ]
+     ],
+     "pmids": [
+      "35326801",
+      "29732181"
      ]
     },
     {
@@ -8503,6 +9335,16 @@
        "antifungal",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antifungal/#fpharm"
+      ]
+     ],
+     "pmids": [
+      "35326801",
+      "39367501"
      ]
     },
     {
@@ -8514,6 +9356,16 @@
        "antifungal",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antifungal/#vpharm"
+      ]
+     ],
+     "pmids": [
+      "29732181",
+      "39367501"
      ]
     },
     {
@@ -8524,6 +9376,10 @@
        "antifungal",
        "echinocandins_(micaFUNGIN,_caspoFUNGIN,_anidulaFUNGIN)"
       ]
+     ],
+     "pmids": [
+      "32816724",
+      "37300631"
      ]
     },
     {
@@ -8535,6 +9391,10 @@
        "antifungal",
        "echinocandins_(micaFUNGIN,_caspoFUNGIN,_anidulaFUNGIN)"
       ]
+     ],
+     "pmids": [
+      "37300631",
+      "39367501"
      ]
     }
    ]
@@ -8581,7 +9441,10 @@
     },
     {
      "kind": "li",
-     "text": "Ống thông dẫn lưu tĩnh mạch: Đầu xa ở IVC dưới, 5-10 cm dưới ngã ba RA/IVC, phía trên sự phân chia của tĩnh mạch chậu. (33272724)"
+     "text": "Ống thông dẫn lưu tĩnh mạch: Đầu xa ở IVC dưới, 5-10 cm dưới ngã ba RA/IVC, phía trên sự phân chia của tĩnh mạch chậu. (33272724)",
+     "pmids": [
+      "33272724"
+     ]
     },
     {
      "kind": "li",
@@ -8610,7 +9473,10 @@
     },
     {
      "kind": "li",
-     "text": "Các cổng thoát nước phải nhô ra trên tâm nhĩ phải. (33272724)"
+     "text": "Các cổng thoát nước phải nhô ra trên tâm nhĩ phải. (33272724)",
+     "pmids": [
+      "33272724"
+     ]
     },
     {
      "kind": "s",
@@ -8667,7 +9533,10 @@
     },
     {
      "kind": "li",
-     "text": "Ghép phổi. (33965970)"
+     "text": "Ghép phổi. (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "s",
@@ -8705,7 +9574,10 @@
     },
     {
      "kind": "li",
-     "text": "[4] Thông khí cơ học > 7 ngày với Pplat > 30 cm và FiO2 > 90%. (33965970)"
+     "text": "[4] Thông khí cơ học > 7 ngày với Pplat > 30 cm và FiO2 > 90%. (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "li",
@@ -8747,7 +9619,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tiêu chuẩn thử nghiệm EOLIA bao gồm những điều sau đây (mặc dù tối ưu hóa, bao gồm các biện pháp như tê liệt, lót và thuốc giãn mạch phổi hít). (38999360)"
+     "text": "Tiêu chuẩn thử nghiệm EOLIA bao gồm những điều sau đây (mặc dù tối ưu hóa, bao gồm các biện pháp như tê liệt, lót và thuốc giãn mạch phổi hít). (38999360)",
+     "pmids": [
+      "38999360"
+     ]
     },
     {
      "kind": "li",
@@ -8770,7 +9645,10 @@
     },
     {
      "kind": "li",
-     "text": "Ghép phổi: Hỗ trợ như một cầu nối đến ghép phổi hoặc rối loạn chức năng ghép chính sau ghép phổi. (33965970)"
+     "text": "Ghép phổi: Hỗ trợ như một cầu nối đến ghép phổi hoặc rối loạn chức năng ghép chính sau ghép phổi. (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "s",
@@ -8813,7 +9691,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hội chứng rò khí lớn (ví dụ, rò phế quản lớn). (38999360)"
+     "text": "Hội chứng rò khí lớn (ví dụ, rò phế quản lớn). (38999360)",
+     "pmids": [
+      "38999360"
+     ]
     },
     {
      "kind": "li",
@@ -8832,7 +9713,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ghép phổi quanh phổi (ví dụ, rối loạn chức năng ghép phổi nguyên phát và cầu nối để ghép). (33965970)"
+     "text": "Ghép phổi quanh phổi (ví dụ, rối loạn chức năng ghép phổi nguyên phát và cầu nối để ghép). (33965970)",
+     "pmids": [
+      "33965970"
+     ]
     },
     {
      "kind": "li",
@@ -8845,7 +9729,13 @@
     },
     {
      "kind": "li",
-     "text": "Có thể sử dụng thang điểm RESP để dự đoán tử vong."
+     "text": "Có thể sử dụng thang điểm RESP để dự đoán tử vong.",
+     "resources": [
+      [
+       "respscore.com",
+       "https://www.respscore.com/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -8918,11 +9808,20 @@
     },
     {
      "kind": "li",
-     "text": "Xơ gan (Child-Pugh lớp B và C; máy tính trực tuyến tại đây)."
+     "text": "Xơ gan (Child-Pugh lớp B và C; máy tính trực tuyến tại đây).",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/340/child-pugh-score-cirrhosis-mortality"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Tuổi cao (nguy cơ tử vong cao hơn; không có ngưỡng được thiết lập). (34339398, Sách đỏ 6e)"
+     "text": "Tuổi cao (nguy cơ tử vong cao hơn; không có ngưỡng được thiết lập). (34339398, Sách đỏ 6e)",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "s",
@@ -8954,7 +9853,10 @@
     },
     {
      "kind": "li",
-     "text": "VA ECMO nên được xem xét cho sốc tim trong vòng 6 giờ kể từ khi xảy ra, kháng với dược lý thông thường và liệu pháp bù dịch, ở những bệnh nhân bị suy tuần hoàn có thể hồi phục hoặc những người đủ điều kiện dùng LVAD hoặc ghép tạng. (34339398)"
+     "text": "VA ECMO nên được xem xét cho sốc tim trong vòng 6 giờ kể từ khi xảy ra, kháng với dược lý thông thường và liệu pháp bù dịch, ở những bệnh nhân bị suy tuần hoàn có thể hồi phục hoặc những người đủ điều kiện dùng LVAD hoặc ghép tạng. (34339398)",
+     "pmids": [
+      "34339398"
+     ]
     },
     {
      "kind": "li",
@@ -8963,8 +9865,1216 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thang điểm SAVE dự đoán thời gian sống thêm sau VA ECMO (MDCalc: S)."
+     "text": "Thang điểm SAVE dự đoán thời gian sống thêm sau VA ECMO (MDCalc: S).",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/10144/save-survival-veno-arterial-ecmo-score"
+      ]
+     ]
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "24977195 Chung M, Shiloh AL, Carlese A. Monitoring of the adult patient on venoarterial extracorporeal membrane oxygenation. ScientificWorldJournal. 2014;2014:393258. doi: 10.1155/2014/393258 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24977195/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1155/2014/393258"
+    ]
+   ]
+  },
+  {
+   "text": "25296619 Lee S, Chaturvedi A. Imaging adults on extracorporeal membrane oxygenation (ECMO). Insights Imaging. 2014 Dec;5(6):731-42. doi: 10.1007/s13244-014-0357-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25296619/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s13244-014-0357-x"
+    ]
+   ]
+  },
+  {
+   "text": "28033607 Beck L, Burg MC, Heindel W, Schülke C. Extracorporeal Membrane Oxygenation in Adults – Variants, Complications during Therapy, and the Role of Radiological Imaging. Rofo. 2017 Feb;189(2):119-127. English. doi: 10.1055/s-0042-118885 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28033607/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0042-118885"
+    ]
+   ]
+  },
+  {
+   "text": "28898902 Thomas J, Kostousov V, Teruya J. Bleeding and Thrombotic Complications in the Use of Extracorporeal Membrane Oxygenation. Semin Thromb Hemost. 2018 Feb;44(1):20-29. doi: 10.1055/s-0037-1606179 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28898902/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0037-1606179"
+    ]
+   ]
+  },
+  {
+   "text": "29340875 Panigada M, E Iapichino G, Brioni M, Panarello G, Protti A, Grasselli G, Occhipinti G, Novembrino C, Consonni D, Arcadipane A, Gattinoni L, Pesenti A. Thromboelastography-based anticoagulation management during extracorporeal membrane oxygenation: a safety and feasibility pilot study. Ann Intensive Care. 2018 Jan 16;8(1):7. doi: 10.1186/s13613-017-0352-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29340875/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13613-017-0352-8"
+    ]
+   ]
+  },
+  {
+   "text": "29732181 Cheng V, Abdul-Aziz MH, Roberts JA, Shekar K. Optimising drug dosing in patients receiving extracorporeal membrane oxygenation. J Thorac Dis. 2018 Mar;10(Suppl 5):S629-S641. doi: 10.21037/jtd.2017.09.154 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29732181/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.21037/jtd.2017.09.154"
+    ]
+   ]
+  },
+  {
+   "text": "30735903 Bosma M, Waanders F, Van Schaik HP, Van Loon D, Rigter S, Scholten E, Hackeng CM. Automated and cost-efficient early detection of hemolysis in patients with extracorporeal life support: Use of the hemolysis-index of routine clinical chemistry platforms. J Crit Care. 2019 Jun;51:29-33. doi: 10.1016/j.jcrc.2019.01.028 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30735903/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2019.01.028"
+    ]
+   ]
+  },
+  {
+   "text": "30865613 Krishnan S, Schmidt GA. Hemodynamic monitoring in the extracorporeal membrane oxygenation patient. Curr Opin Crit Care. 2019 Jun;25(3):285-291. doi: 10.1097/MCC.0000000000000602 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30865613/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000000602"
+    ]
+   ]
+  },
+  {
+   "text": "31045921 Arnouk S, Altshuler D, Lewis TC, Merchan C, Smith DE 3rd, Toy B, Zakhary B, Papadopoulos J. Evaluation of Anti-Xa and Activated Partial Thromboplastin Time Monitoring of Heparin in Adult Patients Receiving Extracorporeal Membrane Oxygenation Support. ASAIO J. 2020 Mar;66(3):300-306. doi: 10.1097/MAT.0000000000001004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31045921/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MAT.0000000000001004"
+    ]
+   ]
+  },
+  {
+   "text": "31219839 Keller SP. Management of Peripheral Venoarterial Extracorporeal Membrane Oxygenation in Cardiogenic Shock. Crit Care Med. 2019 Sep;47(9):1235-1242. doi: 10.1097/CCM.0000000000003879 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31219839/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000003879"
+    ]
+   ]
+  },
+  {
+   "text": "31364329 Choi MS, Sung K, Cho YH. Clinical Pearls of Venoarterial Extracorporeal Membrane Oxygenation for Cardiogenic Shock. Korean Circ J. 2019 Aug;49(8):657-677. doi: 10.4070/kcj.2019.0188 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31364329/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4070/kcj.2019.0188"
+    ]
+   ]
+  },
+  {
+   "text": "31530454 Desai SR, Hwang NC. Strategies for Left Ventricular Decompression During Venoarterial Extracorporeal Membrane Oxygenation – A Narrative Review. J Cardiothorac Vasc Anesth. 2020 Jan;34(1):208-218. doi: 10.1053/j.jvca.2019.08.024 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31530454/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.jvca.2019.08.024"
+    ]
+   ]
+  },
+  {
+   "text": "31599814 Cho SM, Farrokh S, Whitman G, Bleck TP, Geocadin RG. Neurocritical Care for Extracorporeal Membrane Oxygenation Patients. Crit Care Med. 2019 Dec;47(12):1773-1781. doi: 10.1097/CCM.0000000000004060 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31599814/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000004060"
+    ]
+   ]
+  },
+  {
+   "text": "31632747 Patel B, Arcaro M, Chatterjee S. Bedside troubleshooting during venovenous extracorporeal membrane oxygenation (ECMO). J Thorac Dis. 2019 Sep;11(Suppl 14):S1698-S1707. doi: 10.21037/jtd.2019.04.81 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31632747/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.21037/jtd.2019.04.81"
+    ]
+   ]
+  },
+  {
+   "text": "32197690 Vieira J, Frakes M, Cohen J, Wilcox S. Extracorporeal Membrane Oxygenation in Transport Part 2: Complications and Troubleshooting. Air Med J. 2020 Mar-Apr;39(2):124-132. doi: 10.1016/j.amj.2019.09.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32197690/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.amj.2019.09.009"
+    ]
+   ]
+  },
+  {
+   "text": "32371744 Maier CL, Barker NA, Sniecinski RM. Falsely Low Fibrinogen Levels in COVID-19 Patients on Direct Thrombin Inhibitors. Anesth Analg. 2020 Aug;131(2):e117-e119. doi: 10.1213/ANE.0000000000004949 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32371744/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1213/ANE.0000000000004949"
+    ]
+   ]
+  },
+  {
+   "text": "33272724 Gaddikeri R, Febbo J, Shah P. Imaging Adult ECMO. Curr Probl Diagn Radiol. 2021 Nov-Dec;50(6):884-898. doi: 10.1067/j.cpradiol.2020.10.018 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33272724/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1067/j.cpradiol.2020.10.018"
+    ]
+   ]
+  },
+  {
+   "text": "33814895 Illum B, Odish M, Minokadeh A, Yi C, Owens RL, Pollema T, LaBuzetta JN. Evaluation, Treatment, and Impact of Neurologic Injury in Adult Patients on Extracorporeal Membrane Oxygenation: a Review. Curr Treat Options Neurol. 2021;23(5):15. doi: 10.1007/s11940-021-00671-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33814895/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11940-021-00671-7"
+    ]
+   ]
+  },
+  {
+   "text": "33965970 Tonna JE, Abrams D, Brodie D, Greenwood JC, Rubio Mateo-Sidron JA, Usman A, Fan E. Management of Adult Patients Supported with Venovenous Extracorporeal Membrane Oxygenation (VV ECMO): Guideline from the Extracorporeal Life Support Organization (ELSO). ASAIO J. 2021 Jun 1;67(6):601-610. doi: 10.1097/MAT.0000000000001432 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33965970/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MAT.0000000000001432"
+    ]
+   ]
+  },
+  {
+   "text": "34219399 Douraghi-Zadeh D, Logaraj A, Lazoura O, Downey K, Gill S, Finney SJ, Padley S. Extracorporeal membrane oxygenation (ECMO): Radiographic appearances, complications and imaging artefacts for radiologists. J Med Imaging Radiat Oncol. 2021 Dec;65(7):888-895. doi: 10.1111/1754-9485.13280 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34219399/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/1754-9485.13280"
+    ]
+   ]
+  },
+  {
+   "text": "34339398 Lorusso R, Shekar K, MacLaren G, Schmidt M, Pellegrino V, Meyns B, Haft J, Vercaemst L, Pappalardo F, Bermudez C, Belohlavek J, Hou X, Boeken U, Castillo R, Donker DW, Abrams D, Ranucci M, Hryniewicz K, Chavez I, Chen YS, Salazar L, Whitman G. ELSO Interim Guidelines for Venoarterial Extracorporeal Membrane Oxygenation in Adult Cardiac Patients. ASAIO J. 2021 Aug 1;67(8):827-844. doi: 10.1097/MAT.0000000000001510 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34339398/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MAT.0000000000001510"
+    ]
+   ]
+  },
+  {
+   "text": "34559091 Mazzeffi MA, Rao VK, Dodd-O J, Del Rio JM, Hernandez A, Chung M, Bardia A, Bauer RM, Meltzer JS, Satyapriya S, Rector R, Ramsay JG, Gutsche J. Intraoperative Management of Adult Patients on Extracorporeal Membrane Oxygenation: An Expert Consensus Statement From the Society of Cardiovascular Anesthesiologists-Part II, Intraoperative Management and Troubleshooting. Anesth Analg. 2021 Dec 1;133(6):1478-1493. doi: 10.1213/ANE.0000000000005733 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34559091/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1213/ANE.0000000000005733"
+    ]
+   ]
+  },
+  {
+   "text": "35080509 McMichael ABV, Ryerson LM, Ratano D, Fan E, Faraoni D, Annich GM. 2021 ELSO Adult and Pediatric Anticoagulation Guidelines. ASAIO J. 2022 Mar 1;68(3):303-310. doi: 10.1097/MAT.0000000000001652 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35080509/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MAT.0000000000001652"
+    ]
+   ]
+  },
+  {
+   "text": "35279765 Gabelloni M, Faggioni L, Cioni D, Mendola V, Falaschi Z, Coppola S, Corradi F, Isirdi A, Brandi N, Coppola F, Granata V, Golfieri R, Grassi R, Neri E. Extracorporeal membrane oxygenation (ECMO) in COVID-19 patients: a pocket guide for radiologists. Radiol Med. 2022 Apr;127(4):369-382. doi: 10.1007/s11547-022-01473-w [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35279765/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11547-022-01473-w"
+    ]
+   ]
+  },
+  {
+   "text": "35326801 Gomez F, Veita J, Laudanski K. Antibiotics and ECMO in the Adult Population-Persistent Challenges and Practical Guides. Antibiotics (Basel). 2022 Mar 4;11(3):338. doi: 10.3390/antibiotics11030338 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35326801/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/antibiotics11030338"
+    ]
+   ]
+  },
+  {
+   "text": "35348527 Bridges BC, Dhar A, Ramanathan K, Steflik HJ, Schmidt M, Shekar K. Extracorporeal Life Support Organization Guidelines for Fluid Overload, Acute Kidney Injury, and Electrolyte Management. ASAIO J. 2022 May 1;68(5):611-618. doi: 10.1097/MAT.0000000000001702 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35348527/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MAT.0000000000001702"
+    ]
+   ]
+  },
+  {
+   "text": "35689697 Levy JH, Staudinger T, Steiner ME. How to manage anticoagulation during extracorporeal membrane oxygenation. Intensive Care Med. 2022 Aug;48(8):1076-1079. doi: 10.1007/s00134-022-06723-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35689697/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-022-06723-z"
+    ]
+   ]
+  },
+  {
+   "text": "36108651 Volod O, Wegner J. Viscoelastic Testing in the Management of Adult Patients on Mechanical Circulatory Support Devices with Focus on Extracorporeal Membrane Oxygenation. Semin Thromb Hemost. 2022 Oct;48(7):814-827. doi: 10.1055/s-0042-1756303 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36108651/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0042-1756303"
+    ]
+   ]
+  },
+  {
+   "text": "36167522 Scott EJ, Rotar E, Dahl JJ, Beller JP, Money DT, Chancellor WZ, Mehaffey JH, Morisette M, Yarboro LT, Teman NR. Discordance among assays for monitoring? Anticoagulation during extracorporeal life support. Perfusion. 2023 Nov;38(8):1714-1721. doi: 10.1177/02676591221129741 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36167522/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/02676591221129741"
+    ]
+   ]
+  },
+  {
+   "text": "36470736 Romera-Ortega MA, Chamorro-Jambrina C. Analgo-sedation strategies in patients with ECMO. Med Intensiva (Engl Ed). 2023 Mar;47(3):165-169. doi: 10.1016/j.medine.2022.10.013 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36470736/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.medine.2022.10.013"
+    ]
+   ]
+  },
+  {
+   "text": "36700496 Helms J, Frere C, Thiele T, Tanaka KA, Neal MD, Steiner ME, Connors JM, Levy JH. Anticoagulation in adult patients supported with extracorporeal membrane oxygenation: guidance from the Scientific and Standardization Committees on Perioperative and Critical Care Haemostasis and Thrombosis of the International Society on Thrombosis and Haemostasis. J Thromb Haemost. 2023 Feb;21(2):373-396. doi: 10.1016/j.jtha.2022.11.014 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36700496/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jtha.2022.11.014"
+    ]
+   ]
+  },
+  {
+   "text": "36703184 Zeibi Shirejini S, Carberry J, McQuilten ZK, Burrell AJC, Gregory SD, Hagemeyer CE. Current and future strategies to monitor and manage coagulation in ECMO patients. Thromb J. 2023 Jan 26;21(1):11. doi: 10.1186/s12959-023-00452-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36703184/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s12959-023-00452-z"
+    ]
+   ]
+  },
+  {
+   "text": "36978367 Peitz GJ, Murry DJ. The Influence of Extracorporeal Membrane Oxygenation on Antibiotic Pharmacokinetics. Antibiotics (Basel). 2023 Mar 2;12(3):500. doi: 10.3390/antibiotics12030500 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36978367/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/antibiotics12030500"
+    ]
+   ]
+  },
+  {
+   "text": "37300631 Lyster H, Shekar K, Watt K, Reed A, Roberts JA, Abdul-Aziz MH. Antifungal Dosing in Critically Ill Patients on Extracorporeal Membrane Oxygenation. Clin Pharmacokinet. 2023 Jul;62(7):931-942. doi: 10.1007/s40262-023-01264-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37300631/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s40262-023-01264-0"
+    ]
+   ]
+  },
+  {
+   "text": "37519116 Graboyes SDT, Owen PS, Evans RA, Berei TJ, Hryniewicz KM, Hollis IB. Review of anticoagulation considerations in extracorporeal membrane oxygenation support. Pharmacotherapy. 2023 Dec;43(12):1339-1363. doi: 10.1002/phar.2857 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37519116/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.2857"
+    ]
+   ]
+  },
+  {
+   "text": "37619694 Levy JH, Sniecinski RM, Rocca B, Ghadimi K, Douketis J, Frere C, Helms J, Iba T, Koster A, Lech TK, Maier CL, Neal MD, Scarlestscu E, Spyropoulos A, Steiner ME, Tafur AJ, Tanaka KA, Connors JM. Defining heparin resistance: communication from the ISTH SSC Subcommittee of Perioperative and Critical Care Thrombosis and Hemostasis. J Thromb Haemost. 2023 Dec;21(12):3649-3657. doi: 10.1016/j.jtha.2023.08.013 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37619694/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jtha.2023.08.013"
+    ]
+   ]
+  },
+  {
+   "text": "37671395 Navaei A, Kostousov V, Teruya J. Is it time to switch to bivalirudin for ECMO anticoagulation? Front Med (Lausanne). 2023 Aug 21;10:1237601. doi: 10.3389/fmed.2023.1237601 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37671395/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3389/fmed.2023.1237601"
+    ]
+   ]
+  },
+  {
+   "text": "37763010 Šoltés J, Skribuckij M, Říha H, Lipš M, Michálek P, Balík M, Pořízka M. Update on Anticoagulation Strategies in Patients with ECMO-A Narrative Review. J Clin Med. 2023 Sep 20;12(18):6067. doi: 10.3390/jcm12186067 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37763010/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm12186067"
+    ]
+   ]
+  },
+  {
+   "text": "37891688 Asija R, Fried JA, Siddall EC, Mullin DA, Agerstrand CL, Brodie D, Sonett JR, Lemaitre PH, Abrams D. How I manage differential gas exchange in peripheral venoarterial extracorporeal membrane oxygenation. Crit Care. 2023 Oct 27;27(1):408. doi: 10.1186/s13054-023-04703-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37891688/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-023-04703-3"
+    ]
+   ]
+  },
+  {
+   "text": "37954899 Aubron C, Chapalain X, Bailey M, Board J, Buhr H, Cartwright B, Dennis M, Hodgson C, Forrest P, McIlroy D, Murphy D, Murray L, Pellegrino V, Pilcher D, Sheldrake J, Tran H, Vallance S, Cooper DJ, McQuilten Z. Anti-Factor-Xa and Activated Partial Thromboplastin Time Concordance and Outcomes in Adults Undergoing Extracorporeal Membrane Oxygenation: A Secondary Analysis of the Pilot Low-Dose Heparin in Critically Ill Patients Undergoing Extracorporeal Membrane Oxygenation Randomized Trial. Crit Care Explor. 2023 Nov 8;5(11):e0999. doi: 10.1097/CCE.0000000000000999 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37954899/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCE.0000000000000999"
+    ]
+   ]
+  },
+  {
+   "text": "38337414 Rodrigues AB, Rodrigues A, Correia CJ, Jesus GN, Ribeiro JM. Anticoagulation Management in V-V ECMO Patients: A Multidisciplinary Pragmatic Protocol. J Clin Med. 2024 Jan 26;13(3):719. doi: 10.3390/jcm13030719 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38337414/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm13030719"
+    ]
+   ]
+  },
+  {
+   "text": "38442737 Marcus JE, Shah A, Peek GJ, MacLaren G. Nosocomial Infections in Adults Receiving Extracorporeal Membrane Oxygenation: A Review for Infectious Diseases Clinicians. Clin Infect Dis. 2024 Aug 16;79(2):412-419. doi: 10.1093/cid/ciae120 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38442737/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/ciae120"
+    ]
+   ]
+  },
+  {
+   "text": "38457000 Buchtele N, Levy JH. Between a rock and a hard place: anticoagulation management for ECMO. Med Klin Intensivmed Notfmed. 2024 Mar 8. English. doi: 10.1007/s00063-024-01116-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38457000/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00063-024-01116-0"
+    ]
+   ]
+  },
+  {
+   "text": "38611592 Zapletal B, Zimpfer D, Schlöglhofer T, Fritzer-Szekeres M, Szekeres T, Bernardi MH, Geilen J, Schultz MJ, Tschernko EM. Hemolysis Index Correlations with Plasma-Free Hemoglobin and Plasma Lactate Dehydrogenase in Critically Ill Patients under Extracorporeal Membrane Oxygenation or Mechanical Circulatory Support-A Single-Center Study. Diagnostics (Basel). 2024 Mar 23;14(7):680. doi: 10.3390/diagnostics14070680 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38611592/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/diagnostics14070680"
+    ]
+   ]
+  },
+  {
+   "text": "38671589 Priest JR, Hebert D, Jutras C. Anticoagulation during extracorporeal membrane oxygenation: A narrative review. Perfusion. 2024 Apr 26:2676591241250288. doi: 10.1177/02676591241250288 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38671589/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/02676591241250288"
+    ]
+   ]
+  },
+  {
+   "text": "38747332 Davidson S. Interpretation of coagulation laboratory tests for patients on ECMO. Int J Lab Hematol. 2024 Aug;46(4):606-612. doi: 10.1111/ijlh.14308 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38747332/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/ijlh.14308"
+    ]
+   ]
+  },
+  {
+   "text": "38925492 Frere C, Mazzeffi M, Maier CL, Helms J, Steiner ME, Sullenger BA, Tanaka KA, Connors JM, Levy JH. Acquired von Willebrand syndrome during extracorporeal membrane oxygenation support: a comprehensive review of current evidence: communication from the ISTH SSC on perioperative and critical care thrombosis and hemostasis. J Thromb Haemost. 2024 Sep;22(9):2608-2628. doi: 10.1016/j.jtha.2024.06.007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38925492/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jtha.2024.06.007"
+    ]
+   ]
+  },
+  {
+   "text": "38999360 Grotberg JC, Reynolds D, Kraft BD. Extracorporeal Membrane Oxygenation for Respiratory Failure: A Narrative Review. J Clin Med. 2024 Jun 28;13(13):3795. doi: 10.3390/jcm13133795 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38999360/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm13133795"
+    ]
+   ]
+  },
+  {
+   "text": "39133377 Trieu NHK, Mai TA, Pham HM. Critical hematological parameters in bleeding during extracorporeal membrane oxygenation support. J Artif Organs. 2024 Aug 12. doi: 10.1007/s10047-024-01466-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39133377/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10047-024-01466-8"
+    ]
+   ]
+  },
+  {
+   "text": "39259286 Dunham S, Wieruszewski PM, Gerrald JE. Bivalirudin in Extracorporeal Membrane Oxygenation. J Cardiovasc Pharmacol. 2024 Dec 1;84(6):553-561. doi: 10.1097/FJC.0000000000001633 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39259286/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/FJC.0000000000001633"
+    ]
+   ]
+  },
+  {
+   "text": "39367501 Kim M, Mahmood M, Estes LL, Wilson JW, Martin NJ, Marcus JE, Mittal A, O’Connell CR, Shah A. A narrative review on antimicrobial dosing in adult critically ill patients on extracorporeal membrane oxygenation. Crit Care. 2024 Oct 4;28(1):326. doi: 10.1186/s13054-024-05101-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39367501/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-024-05101-z"
+    ]
+   ]
+  },
+  {
+   "text": "39557688 Badulak J, Abrams D, Luks AM, Zakhary B, Conrad SA, Bartlett R, MacLaren G, Vercaemst L, Lorusso R, Broman LM, Agerstrand C, Price S, Combes A, Peek G, Fan E, Shekar K, Fraser J, Brodie D; Extracorporeal Life Support Organization (ELSO). Position paper on the physiology and nomenclature of dual circulation during venoarterial ECMO in adults. Intensive Care Med. 2024 Dec;50(12):1994-2004. doi: 10.1007/s00134-024-07645-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39557688/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-024-07645-8"
+    ]
+   ]
+  },
+  {
+   "text": "39620302 Cho SM, Hwang J, Chiarini G, Amer M, Antonini MV, Barrett N, Belohlavek J, Blatt JE, Brodie D, Dalton HJ, Diaz R, Elhazmi A, Tahsili-Fahadan P, Fanning J, Fraser J, Hoskote A, Jung JS, Lotz C, MacLaren G, Peek G, Polito A, Pudil J, Raman L, Ramanathan K, Dos Reis Miranda D, Rob D, Salazar Rojas L, Taccone FS, Whitman G, Zaaqoq AM, Lorusso R. Neurological Monitoring and Management for Adult Extracorporeal Membrane Oxygenation Patients: Extracorporeal Life Support Organization Consensus Guidelines. ASAIO J. 2024 Dec 1;70(12):e169-e181. doi: 10.1097/MAT.0000000000002312 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39620302/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MAT.0000000000002312"
+    ]
+   ]
+  },
+  {
+   "text": "39869669 Rosenberg A, Thakuria L, Vandenbriele C. Relatively Increased CO2 Delivered to the Brain From the Descending Aorta Leading to an Elevated Respiratory Rate Causing Differential Hypocapnia (RIDDLER or East-West Syndrome): New Pitfalls in Awake Peripheral V-A ECMO. Circulation. 2025 Jan 28;151(4):289-291. doi: 10.1161/CIRCULATIONAHA.124.071524 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39869669/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIRCULATIONAHA.124.071524"
+    ]
+   ]
+  },
+  {
+   "text": "40047223 Furfaro D, Supady A, Abrams D. Oxygen delivery and carbon dioxide removal on venovenous extracorporeal membrane oxygenation. Curr Opin Crit Care. 2025 Jun 1;31(3):328-336. doi: 10.1097/MCC.0000000000001259 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40047223/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000001259"
+    ]
+   ]
+  },
+  {
+   "text": "40106084 Jendoubi A, de Roux Q, Ribot S, Desauge V, Betbeder T, Picard L, Ghaleh B, Tissier R, Kohlhauer M, Mongardon N. Optimising fluid therapy during venoarterial extracorporeal membrane oxygenation: current evidence and future directions. Ann Intensive Care. 2025 Mar 19;15(1):32. doi: 10.1186/s13613-025-01458-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40106084/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13613-025-01458-8"
+    ]
+   ]
+  },
+  {
+   "text": "40144732 Vajter J, Volod O. Anticoagulation Management During ECMO: Narrative Review. JHLT Open. 2025 Jan 20;8:100216. doi: 10.1016/j.jhlto.2025.100216 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40144732/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jhlto.2025.100216"
+    ]
+   ]
+  },
+  {
+   "text": "40167014 Dauwe DF, Saugel B, De Backer D. Which cardiovascular monitoring on veno-arterial extracorporeal membrane oxygenation. Curr Opin Crit Care. 2025 Jun 1;31(3):345-353. doi: 10.1097/MCC.0000000000001277 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40167014/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000001277"
+    ]
+   ]
+  },
+  {
+   "text": "40990339 O’Neil ER, Shehatta AL, Agerstrand C, Sampson C, Siddiqui F, Nair P, Schou AL, Kattan J, Naoum EE, Anders M, Ramanathan K, Nardo MD; Reviewers:. ELSO 2025 NARRATIVE GUIDELINE ON PREGNANT AND PERIPARTUM EXTRACORPOREAL MEMBRANE OXYGENATION. ASAIO J. 2025 Sep 24. doi: 10.1097/MAT.0000000000002556 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40990339/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MAT.0000000000002556"
+    ]
+   ]
+  },
+  {
+   "text": "41139354 Lauriero F, Cicchetti G, Perazzolo A, De Vizio S, Perla D, Meduri A, Marano R, Larici AR, Natale L. Imaging insights in veno-venous and veno-arterial extracorporeal membrane oxygenation (ECMO): CT protocols, underlying pathophysiology, and main complications. Insights Imaging. 2025 Oct 26;16(1):229. doi: 10.1186/s13244-025-02100-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41139354/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13244-025-02100-8"
+    ]
+   ]
+  },
+  {
+   "text": "41319119 Greendyk RA, Abrams D, Agerstrand C. Weaning from venovenous extracorporeal membrane oxygenation for acute respiratory failure: challenges and opportunities. Curr Opin Crit Care. 2026 Feb 1;32(1):68-74. doi: 10.1097/MCC.0000000000001341 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41319119/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000001341"
+    ]
+   ]
+  },
+  {
+   "text": "42087610 Supady A. Improving outcomes of patients with venovenous extracorporeal membrane oxygenation. Perfusion. 2026 May;41(1_suppl):83S-94S. doi: 10.1177/02676591261424665 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42087610/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/02676591261424665"
+    ]
+   ]
+  },
+  {
+   "text": "MacLaren, G. (2022). Extracorporeal Life Support: The ELSO Red Book 6th Edition.",
+   "links": []
+  },
+  {
+   "text": "Maybauer, M. O. (2022). Extracorporeal membrane oxygenation: An Interdisciplinary Problem-Based Learning Approach. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "Schmidt, G. A. (2022). Extracorporeal membrane oxygenation for adults. Springer Nature.",
+   "links": []
+  },
+  {
+   "text": "Taha, A. R. (2024). ECMO: A practical guide to management. Springer. 38747332",
+   "links": []
+  },
+  {
+   "text": "PMID 41261273",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41261273/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32295631",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32295631/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34597688",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34597688/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23271823",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23271823/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29848162",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29848162/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38395004",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38395004/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35608503",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35608503/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32962727",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32962727/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 41085892",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41085892/"
+    ]
+   ]
+  },
+  {
+   "text": "academic.oup.com · 8671584",
+   "links": [
+    [
+     "academic.oup.com",
+     "https://academic.oup.com/ajrccm/article-abstract/212/8/1829/8671584?redirectedFrom=fulltext"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31736407",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31736407/"
+    ]
+   ]
+  },
+  {
+   "text": "medicine.iu.edu · vasoactive ventilation renal score calculator",
+   "links": [
+    [
+     "medicine.iu.edu",
+     "https://medicine.iu.edu/pediatrics/clinical-care/vasoactive-ventilation-renal-score-calculator"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31977350",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31977350/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25260718",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25260718/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22315270",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22315270/"
+    ]
+   ]
+  },
+  {
+   "text": "ncbi.nlm.nih.gov · Sedhai et al 2020",
+   "links": [
+    [
+     "ncbi.nlm.nih.gov",
+     "https://www.ncbi.nlm.nih.gov/books/NBK555971/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29791822",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29791822/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15982339",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15982339/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32232501",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32232501/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28704244",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28704244/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25902047",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25902047/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 40730295",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40730295/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34826395",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34826395/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38233245",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38233245/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33609105",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33609105/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30030574",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30030574/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31950977",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31950977/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 41303095",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41303095/"
+    ]
+   ]
+  },
+  {
+   "text": "pubchem.ncbi.nlm.nih.gov · PubChem",
+   "links": [
+    [
+     "pubchem.ncbi.nlm.nih.gov",
+     "https://pubchem.ncbi.nlm.nih.gov/compound/Guanfacine"
+    ]
+   ]
+  },
+  {
+   "text": "journals.lww.com · Curran et al.",
+   "links": [
+    [
+     "journals.lww.com",
+     "https://journals.lww.com/ccmjournal/citation/2022/01001/947__the_use_of_phenobarbital_in_ecmo.913.aspx"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33198577",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33198577/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37243488",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37243488/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31610538",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31610538/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35253107",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35253107/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34460303",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34460303/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33569597",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33569597/"
+    ]
+   ]
+  },
+  {
+   "text": "academic.oup.com · Mehta et al.",
+   "links": [
+    [
+     "academic.oup.com",
+     "https://academic.oup.com/ofid/article/2/suppl_1/804/2635020"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32426841",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32426841/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33239110",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33239110/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23453617",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23453617/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38814793",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38814793/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32816724",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32816724/"
+    ]
    ]
   }
  ]

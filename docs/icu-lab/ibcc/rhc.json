@@ -63,6 +63,10 @@
        "rhc",
        "wedge_pressure_(aka_PCWP)"
       ]
+     ],
+     "pmids": [
+      "38248013",
+      "30253970"
      ]
     },
     {
@@ -81,12 +85,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phạm vi bình thường: 2,5-4 L/phút/m2."
+     "text": "Phạm vi bình thường: 2,5-4 L/phút/m².",
+     "compare": "Normal range: 2.5-4 L/min/m2."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sốc tim được gợi ý bởi CI < 1,8 không có hỗ trợ hoặc < 2,2 có hỗ trợ. (28489331)"
+     "text": "Sốc tim được gợi ý bởi CI < 1,8 không có hỗ trợ hoặc < 2,2 có hỗ trợ. (28489331)",
+     "pmids": [
+      "28489331"
+     ]
     },
     {
      "kind": "li",
@@ -106,7 +114,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phạm vi bình thường: 800-1200 dyne-s/cm5 (mặc dù một số nguồn liệt kê 700-1600) (38248013, 24350972)"
+     "text": "Phạm vi bình thường: 800-1200 dyne-s/cm⁵ (mặc dù một số nguồn liệt kê 700-1600) (38248013, 24350972)",
+     "compare": "Normal range: 800-1200 dyne-s/cm5 (although some sources list 700-1600) ( 38248013 , 24350972 )",
+     "pmids": [
+      "38248013",
+      "24350972"
+     ]
     },
     {
      "kind": "li",
@@ -120,7 +133,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phạm vi bình thường: 1900-2400 dyne-s/cm5 (mặc dù một số nguồn liệt kê 1330-3040) (38248013)"
+     "text": "Phạm vi bình thường: 1900-2400 dyne-s/cm⁵ (mặc dù một số nguồn liệt kê 1330-3040) (38248013)",
+     "compare": "Normal range: 1900-2400 dyne-s/cm5 (although some sources list 1330-3040) ( 38248013 )",
+     "pmids": [
+      "38248013"
+     ]
     },
     {
      "kind": "li",
@@ -140,7 +157,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phạm vi bình thường: 24-160 dyne-sec/cm5"
+     "text": "Phạm vi bình thường: 24-160 dyne-sec/cm⁵",
+     "compare": "Normal range: 24-160 dyne-sec/cm5"
     },
     {
      "kind": "li",
@@ -159,7 +177,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phạm vi bình thường: 240-280 dyne-s/cm5"
+     "text": "Phạm vi bình thường: 240-280 dyne-s/cm⁵",
+     "compare": "Normal range: 240-280 dyne-s/cm5"
     },
     {
      "kind": "li",
@@ -168,7 +187,13 @@
     },
     {
      "kind": "li",
-     "text": "PAPi (chỉ số nhịp động mạch phổi):"
+     "text": "PAPi (chỉ số nhịp động mạch phổi):",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/rhc/#ventriclar_function_indicators_&_patterns_of_RV_or_LV_predominant_shock"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -182,7 +207,13 @@
     },
     {
      "kind": "li",
-     "text": "CPO (đầu ra năng lượng tim):"
+     "text": "CPO (đầu ra năng lượng tim):",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/rhc/#ventriclar_function_indicators_&_patterns_of_RV_or_LV_predominant_shock"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -206,7 +237,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CPOi bình thường: ~ 0,5-0,7 Watts/m2"
+     "text": "CPOi bình thường: ~ 0,5-0,7 Watts/m²",
+     "compare": "Normal CPOi: ~0.5-0.7 Watts/m2"
     },
     {
      "kind": "li",
@@ -215,17 +247,29 @@
     },
     {
      "kind": "li",
-     "text": "SVi (chỉ số thể tích đột quỵ): 33-47 ml/m2",
+     "text": "Chỉ số thể tích nhát bóp (SVi): 33–47 ml/m²",
      "compare": "SVi (stroke volume index): 33-47 ml/m2"
     },
     {
      "kind": "li",
-     "text": "MAP (áp lực động mạch trung bình): 65-110 mm (38248013)"
+     "text": "MAP (áp lực động mạch trung bình): 65-110 mm (38248013)",
+     "pmids": [
+      "38248013"
+     ]
     },
     {
      "kind": "s",
      "anchor": "rhccalculator",
-     "text": "Máy tính RHC"
+     "text": "Máy tính RHC",
+     "media": [
+      {
+       "kind": "sheet",
+       "url": "https://1drv.ms/x/c/1b870fff26d3d4ba/IQRwNoI9tq3xT7MPOckw5pr2AfJ85T0YJRluNUMUJN10FB4?em=2&wdAllowInteractivity=False&AllowTyping=True&Item='Sheet1'!A2%3AB54&wdHideGridlines=True&wdDownloadButton=True&wdInConfigurator=True&wdInConfigurator=True",
+       "number": 1,
+       "width": 329,
+       "height": 1800
+      }
+     ]
     },
     {
      "kind": "p",
@@ -241,7 +285,10 @@
    "rows": [
     {
      "kind": "li",
-     "text": "[1] Khối nhánh trái, vì đặt ống thông PA có thể gây ra khối nhánh phải. (30947630)"
+     "text": "[1] Khối nhánh trái, vì đặt ống thông PA có thể gây ra khối nhánh phải. (30947630)",
+     "pmids": [
+      "30947630"
+     ]
     },
     {
      "kind": "li",
@@ -249,7 +296,10 @@
     },
     {
      "kind": "li",
-     "text": "[3] Nguy cơ di chuyển các thiết bị khác (ví dụ, máy tạo nhịp tim qua tĩnh mạch hoặc máy tạo nhịp tim vĩnh viễn được đưa vào trong vòng < 1 tháng). (36017548)"
+     "text": "[3] Nguy cơ di chuyển các thiết bị khác (ví dụ, máy tạo nhịp tim qua tĩnh mạch hoặc máy tạo nhịp tim vĩnh viễn được đưa vào trong vòng < 1 tháng). (36017548)",
+     "pmids": [
+      "36017548"
+     ]
     },
     {
      "kind": "li",
@@ -273,7 +323,10 @@
     },
     {
      "kind": "li",
-     "text": "[9] ASD lớn (khiếm khuyết vách liên nhĩ). (33646499)"
+     "text": "[9] ASD lớn (khiếm khuyết vách liên nhĩ). (33646499)",
+     "pmids": [
+      "33646499"
+     ]
     },
     {
      "kind": "li",
@@ -300,7 +353,10 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Đánh giá huyết động nói chung có thể được thực hiện không xâm lấn. Hình ảnh siêu âm tim chất lượng cao với Doppler có thể cung cấp thông tin huyết động đáng kể (ví dụ, cung lượng tim dựa trên tích phân vận tốc-thời gian), làm cho tiện ích của RHC gây tranh cãi. (28595621)"
+     "text": "Đánh giá huyết động nói chung có thể được thực hiện không xâm lấn. Hình ảnh siêu âm tim chất lượng cao với Doppler có thể cung cấp thông tin huyết động đáng kể (ví dụ, cung lượng tim dựa trên tích phân vận tốc-thời gian), làm cho tiện ích của RHC gây tranh cãi. (28595621)",
+     "pmids": [
+      "28595621"
+     ]
     },
     {
      "kind": "s",
@@ -383,7 +439,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ưu tiên thứ 2: tĩnh mạch dưới đòn trái."
+     "text": "Ưu tiên thứ 2: tĩnh mạch dưới đòn trái.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/shrug-subclavian/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -403,7 +465,16 @@
     },
     {
      "kind": "li",
-     "text": "POCUS thời gian thực có thể được sử dụng để giúp hướng dẫn chèn RHC. (23132951) POCUS có thể đặc biệt hữu ích ở những bệnh nhân có sinh lý loạn trí hơn che giấu sự chuyển đổi dạng sóng điển hình (ví dụ, rung nhĩ; suy thất phải tạo ra áp lực tương tự trong RA và RV). (Tan CO et al. 2015)"
+     "text": "POCUS thời gian thực có thể được sử dụng để giúp hướng dẫn chèn RHC. (23132951) POCUS có thể đặc biệt hữu ích ở những bệnh nhân có sinh lý loạn trí hơn che giấu sự chuyển đổi dạng sóng điển hình (ví dụ, rung nhĩ; suy thất phải tạo ra áp lực tương tự trong RA và RV). (Tan CO et al. 2015)",
+     "pmids": [
+      "23132951"
+     ],
+     "resources": [
+      [
+       "Tan CO et al. 2015",
+       "https://www.wjgnet.com/2218-6182/full/v4/i2/30.htm"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -434,7 +505,10 @@
     },
     {
      "kind": "li",
-     "text": "Sau khi không đặt ống thông, giữ ống thông trên manubrium xương ức của bệnh nhân. Áp lực nên vào khoảng +4 mm Hg (vì bờ ức của xương ức nằm trên tâm nhĩ phải ~ 5 cm ở tư thế nằm ngửa). (27815151) Ghi lại áp lực này để tham khảo trong tương lai. Kiểm tra áp lực tại manubrium xương ức có lợi thế là nó dễ dàng được thực hiện bởi các thủ tục mà không cần thêm vật liệu."
+     "text": "Sau khi không đặt ống thông, giữ ống thông trên manubrium xương ức của bệnh nhân. Áp lực nên vào khoảng +4 mm Hg (vì bờ ức của xương ức nằm trên tâm nhĩ phải ~ 5 cm ở tư thế nằm ngửa). (27815151) Ghi lại áp lực này để tham khảo trong tương lai. Kiểm tra áp lực tại manubrium xương ức có lợi thế là nó dễ dàng được thực hiện bởi các thủ tục mà không cần thêm vật liệu.",
+     "pmids": [
+      "27815151"
+     ]
     },
     {
      "kind": "s",
@@ -478,7 +552,16 @@
     },
     {
      "kind": "s",
-     "text": "nhận dạng dạng sóng PA từ dạng sóng RV"
+     "text": "nhận dạng dạng sóng PA từ dạng sóng RV",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/rvvspa.jpg?resize=350%2C271&ssl=1",
+       "number": 1,
+       "width": 350,
+       "height": 271
+      }
+     ]
     },
     {
      "kind": "li",
@@ -506,7 +589,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Trong suy thất phải, áp lực cuối tâm trương thất phải có thể tăng lên. (33564995)"
+     "text": "[2] Trong suy thất phải, áp lực cuối tâm trương thất phải có thể tăng lên. (33564995)",
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "li",
@@ -515,25 +601,56 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong suy thất phải, áp lực cuối tâm trương thất phải có thể tăng lên (trên phạm vi bình thường 0-8 mm), và dạng sóng tâm trương thất phải có thể có độ dốc xiên tiến triển. (38248013) Trong suy thất phải nặng, dạng sóng có thể trở thành hình vuông (hình dưới đây). (33564995)"
+     "text": "Trong suy thất phải, áp lực cuối tâm trương thất phải có thể tăng lên (trên phạm vi bình thường 0-8 mm), và dạng sóng tâm trương thất phải có thể có độ dốc xiên tiến triển. (38248013) Trong suy thất phải nặng, dạng sóng có thể trở thành hình vuông (hình dưới đây). (33564995)",
+     "pmids": [
+      "38248013",
+      "33564995"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Áp lực cuối tâm trương thất phải > 1/3 áp lực tâm thu thất phải gợi ý bệnh cơ tim co thắt hoặc hạn chế. (30253970)"
+     "text": "Áp lực cuối tâm trương thất phải > 1/3 áp lực tâm thu thất phải gợi ý bệnh cơ tim co thắt hoặc hạn chế. (30253970)",
+     "pmids": [
+      "30253970"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Rất hiếm khi, tắc nghẽn đường ra RV có thể khiến áp lực tâm thu RV cao hơn đáng kể so với áp lực tâm thu PA (ví dụ: > 25 mm). (33564995)"
+     "text": "Rất hiếm khi, tắc nghẽn đường ra RV có thể khiến áp lực tâm thu RV cao hơn đáng kể so với áp lực tâm thu PA (ví dụ: > 25 mm). (33564995)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/rvdipplateau.jpg?resize=300%2C149&ssl=1",
+       "number": 2,
+       "width": 300,
+       "height": 149
+      }
+     ],
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "p",
-     "text": "Dấu hiệu nhúng và cao nguyên (dấu hiệu căn bậc hai) trong theo dõi thất phải do rối loạn chức năng thất phải nặng với quá tải áp lực tâm trương. (34389460)"
+     "text": "Dấu hiệu nhúng và cao nguyên (dấu hiệu căn bậc hai) trong theo dõi thất phải do rối loạn chức năng thất phải nặng với quá tải áp lực tâm trương. (34389460)",
+     "pmids": [
+      "34389460"
+     ]
     },
     {
      "kind": "s",
-     "text": "tìm kiếm dạng sóng nêm"
+     "text": "tìm kiếm dạng sóng nêm",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/waveformspac.jpg?resize=400%2C304&ssl=1",
+       "number": 3,
+       "width": 400,
+       "height": 304
+      }
+     ]
     },
     {
      "kind": "li",
@@ -541,7 +658,10 @@
     },
     {
      "kind": "li",
-     "text": "Khoảng cách trung bình từ khi vào động mạch phổi đến khi theo dõi áp lực nêm là 7 cm. (16793781)"
+     "text": "Khoảng cách trung bình từ khi vào động mạch phổi đến khi theo dõi áp lực nêm là 7 cm. (16793781)",
+     "pmids": [
+      "16793781"
+     ]
     },
     {
      "kind": "li",
@@ -550,7 +670,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Hở van hai lá có thể tạo ra sóng V lớn, có thể bắt chước dạng sóng PA. (33564995)"
+     "text": "[1] Hở van hai lá có thể tạo ra sóng V lớn, có thể bắt chước dạng sóng PA. (33564995)",
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "li",
@@ -569,7 +692,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Nổi RHC với bóng nửa phồng có thể được cố gắng để tạo thành một niêm phong tốt hơn với động mạch phổi (nhưng điều này sẽ dẫn đến một vị trí xa của RHC cuối cùng có thể có nguy cơ vỡ động mạch phổi, do đó RHC không nên để lại ở vị trí xa như vậy). (37633442, 20595458)"
+     "text": "[2] Nổi RHC với bóng nửa phồng có thể được cố gắng để tạo thành một niêm phong tốt hơn với động mạch phổi (nhưng điều này sẽ dẫn đến một vị trí xa của RHC cuối cùng có thể có nguy cơ vỡ động mạch phổi, do đó RHC không nên để lại ở vị trí xa như vậy). (37633442, 20595458)",
+     "pmids": [
+      "37633442",
+      "20595458"
+     ]
     },
     {
      "kind": "li",
@@ -635,7 +762,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Theo nguyên tắc chung, nếu ống thông kéo dài ra ngoài chuôi phổi, nó nên được rút lại. (22013292)"
+     "text": "Theo nguyên tắc chung, nếu ống thông kéo dài ra ngoài chuôi phổi, nó nên được rút lại. (22013292)",
+     "pmids": [
+      "22013292"
+     ]
     },
     {
      "kind": "s",
@@ -648,7 +778,10 @@
     },
     {
      "kind": "li",
-     "text": "X quang hàng ngày cho thấy RHC bị sai vị trí trong 4% phim. (12022489)"
+     "text": "X quang hàng ngày cho thấy RHC bị sai vị trí trong 4% phim. (12022489)",
+     "pmids": [
+      "12022489"
+     ]
     },
     {
      "kind": "li",
@@ -677,7 +810,10 @@
     },
     {
      "kind": "li",
-     "text": "Sóng C = Đóng van ba lá. (33564995)"
+     "text": "Sóng C = Đóng van ba lá. (33564995)",
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "li",
@@ -691,7 +827,10 @@
     },
     {
      "kind": "li",
-     "text": "X-descent = áp lực giảm trong khoang nhĩ do tâm thu thất và tâm trương nhĩ. (38248013)"
+     "text": "X-descent = áp lực giảm trong khoang nhĩ do tâm thu thất và tâm trương nhĩ. (38248013)",
+     "pmids": [
+      "38248013"
+     ]
     },
     {
      "kind": "li",
@@ -705,7 +844,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng V lớn có thể phản ánh tình trạng hở van hoặc giảm độ giãn nở của buồng tim. (37633442)"
+     "text": "Sóng V lớn có thể phản ánh tình trạng hở van hoặc giảm độ giãn nở của buồng tim. (37633442)",
+     "pmids": [
+      "37633442"
+     ]
     },
     {
      "kind": "li",
@@ -714,7 +856,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Y-descent > 4 mm ngụ ý một mô hình hạn chế bên phải với chức năng tâm thu được bảo tồn. Nếu nhìn thấy, điều này ngụ ý rằng lượng dịch bổ sung sẽ không cải thiện cung lượng tim. (27815151)"
+     "text": "Y-descent > 4 mm ngụ ý một mô hình hạn chế bên phải với chức năng tâm thu được bảo tồn. Nếu nhìn thấy, điều này ngụ ý rằng lượng dịch bổ sung sẽ không cải thiện cung lượng tim. (27815151)",
+     "pmids": [
+      "27815151"
+     ]
     },
     {
      "kind": "li",
@@ -724,7 +869,16 @@
     {
      "kind": "s",
      "anchor": "whip",
-     "text": "roi tạo tác ở dạng sóng PA"
+     "text": "roi tạo tác ở dạng sóng PA",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/whipartefact.jpg?resize=400%2C128&ssl=1",
+       "number": 5,
+       "width": 400,
+       "height": 128
+      }
+     ]
     },
     {
      "kind": "li",
@@ -742,17 +896,32 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đảm bảo ống giữa catheter và đầu dò không bị di chuyển. (38960519)"
+     "text": "Đảm bảo ống giữa catheter và đầu dò không bị di chuyển. (38960519)",
+     "pmids": [
+      "38960519"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đặt lại ống thông 1-2 cm có thể giúp loại bỏ roi và có được dạng sóng chính xác hơn. (33564995)"
+     "text": "Đặt lại ống thông 1-2 cm có thể giúp loại bỏ roi và có được dạng sóng chính xác hơn. (33564995)",
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "s",
      "anchor": "under",
-     "text": "giảm xóc"
+     "text": "giảm xóc",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/underdapming.jpg?resize=400%2C232&ssl=1",
+       "number": 6,
+       "width": 400,
+       "height": 232
+      }
+     ]
     },
     {
      "kind": "li",
@@ -779,7 +948,16 @@
     {
      "kind": "s",
      "anchor": "over",
-     "text": "giảm xóc quá mức"
+     "text": "giảm xóc quá mức",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/overdamping.jpg?resize=400%2C126&ssl=1",
+       "number": 7,
+       "width": 400,
+       "height": 126
+      }
+     ]
     },
     {
      "kind": "li",
@@ -801,7 +979,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đầu ống thông hướng lên thành mạch máu. (37633442)"
+     "text": "Đầu ống thông hướng lên thành mạch máu. (37633442)",
+     "pmids": [
+      "37633442"
+     ]
     },
     {
      "kind": "li",
@@ -825,12 +1006,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xả ống thông. (38960519)"
+     "text": "Xả ống thông. (38960519)",
+     "pmids": [
+      "38960519"
+     ]
     },
     {
      "kind": "s",
      "anchor": "af",
-     "text": "Rung nhĩ"
+     "text": "Rung nhĩ",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/afcvpwaveform.jpg?resize=400%2C154&ssl=1",
+       "number": 8,
+       "width": 400,
+       "height": 154
+      }
+     ]
     },
     {
      "kind": "li",
@@ -843,7 +1036,16 @@
     {
      "kind": "s",
      "anchor": "tr",
-     "text": "Hở van ba lá"
+     "text": "Hở van ba lá",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/trwaveform.jpg?resize=400%2C154&ssl=1",
+       "number": 9,
+       "width": 400,
+       "height": 154
+      }
+     ]
     },
     {
      "kind": "li",
@@ -856,7 +1058,16 @@
     {
      "kind": "s",
      "anchor": "rvf",
-     "text": "Suy thất phải (ví dụ, co thắt màng ngoài tim, nhồi máu thất phải, hoặc bệnh cơ tim hạn chế)"
+     "text": "Suy thất phải (ví dụ, co thắt màng ngoài tim, nhồi máu thất phải, hoặc bệnh cơ tim hạn chế)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/rvfailcvp.jpg?resize=400%2C152&ssl=1",
+       "number": 10,
+       "width": 400,
+       "height": 152
+      }
+     ]
     },
     {
      "kind": "li",
@@ -868,12 +1079,25 @@
     },
     {
      "kind": "li",
-     "text": "Dốc Y dốc: thất phải không đáp ứng dẫn đến dốc Y dốc khi máu chảy từ tâm nhĩ phải phình to và/hoặc không đáp ứng để nhanh chóng đổ đầy thất phải. (37633442) Y-descent > 4 mm ngụ ý một mô hình lấp đầy hạn chế bên phải với chức năng tâm thu được bảo tồn. (27815151)"
+     "text": "Dốc Y dốc: thất phải không đáp ứng dẫn đến dốc Y dốc khi máu chảy từ tâm nhĩ phải phình to và/hoặc không đáp ứng để nhanh chóng đổ đầy thất phải. (37633442) Y-descent > 4 mm ngụ ý một mô hình lấp đầy hạn chế bên phải với chức năng tâm thu được bảo tồn. (27815151)",
+     "pmids": [
+      "37633442",
+      "27815151"
+     ]
     },
     {
      "kind": "s",
      "anchor": "tamponade",
-     "text": "chèn ép"
+     "text": "chèn ép",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/tampwaveform.jpg?resize=400%2C152&ssl=1",
+       "number": 11,
+       "width": 400,
+       "height": 152
+      }
+     ]
     },
     {
      "kind": "s",
@@ -885,7 +1109,10 @@
     },
     {
      "kind": "li",
-     "text": "Vắng mặt hoặc giảm dần Y-descent. (33564995)"
+     "text": "Vắng mặt hoặc giảm dần Y-descent. (33564995)",
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "s",
@@ -900,7 +1127,16 @@
      "text": "Áp lực nêm tăng (trừ khi hít vào và thở ra sớm)."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/waveformspac.jpg?resize=400%2C304&ssl=1",
+     "number": 4,
+     "width": 400,
+     "height": 304
+    }
+   ]
   },
   {
    "title": "Áp lực tĩnh mạch trung tâm (CVP)",
@@ -909,7 +1145,16 @@
    "rows": [
     {
      "kind": "s",
-     "text": "bắt đầu: Đo CVP & giá trị bình thường"
+     "text": "bắt đầu: Đo CVP & giá trị bình thường",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/waveformspac.jpg?resize=400%2C304&ssl=1",
+       "number": 12,
+       "width": 400,
+       "height": 304
+      }
+     ]
     },
     {
      "kind": "s",
@@ -941,7 +1186,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Thật ra, CVP có thể được đo ở đáy sóng C vì điều này phản ánh áp suất cuối tâm trương.) (33564995)"
+     "text": "(Thật ra, CVP có thể được đo ở đáy sóng C vì điều này phản ánh áp suất cuối tâm trương.) (33564995)",
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "s",
@@ -961,7 +1209,16 @@
     },
     {
      "kind": "s",
-     "text": "CVP tăng (≧ 8 mm)"
+     "text": "CVP tăng (≧ 8 mm)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/rvfdef.jpg?resize=300%2C35&ssl=1",
+       "number": 13,
+       "width": 300,
+       "height": 35
+      }
+     ]
     },
     {
      "kind": "li",
@@ -970,7 +1227,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[i] Giãn đồng thời thất phải và RA hỗ trợ chẩn đoán suy thất phải. (35953675) Lưu ý rằng không có giãn RV không nhất thiết loại trừ suy RV vì rối loạn chức năng tâm trương RV mạn tính có thể gây tăng CVP mà không có giãn RV."
+     "text": "[i] Giãn đồng thời thất phải và RA hỗ trợ chẩn đoán suy thất phải. (35953675) Lưu ý rằng không có giãn RV không nhất thiết loại trừ suy RV vì rối loạn chức năng tâm trương RV mạn tính có thể gây tăng CVP mà không có giãn RV.",
+     "pmids": [
+      "35953675"
+     ]
     },
     {
      "kind": "li",
@@ -990,7 +1250,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Đặt nội khí quản với áp lực đường thở cao. Nhảy không cân xứng áp lực tĩnh mạch trung tâm sau khi tăng áp lực PEEP có thể chỉ ra rằng PEEP quá mức đang làm tăng sức cản mạch máu phổi bằng cách nén mao mạch phổi. (36322446)"
+     "text": "Đặt nội khí quản với áp lực đường thở cao. Nhảy không cân xứng áp lực tĩnh mạch trung tâm sau khi tăng áp lực PEEP có thể chỉ ra rằng PEEP quá mức đang làm tăng sức cản mạch máu phổi bằng cách nén mao mạch phổi. (36322446)",
+     "pmids": [
+      "36322446"
+     ]
     },
     {
      "kind": "li",
@@ -1029,7 +1292,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CVP tăng cao có thể là một dấu hiệu để xem xét nhắm mục tiêu MAP cao hơn. Chẳng hạn, MAP cao hơn (CVP + 60 mm) có thể liên quan đến kết cục tốt hơn về chức năng thận. (35953675)"
+     "text": "CVP tăng cao có thể là một dấu hiệu để xem xét nhắm mục tiêu MAP cao hơn. Chẳng hạn, MAP cao hơn (CVP + 60 mm) có thể liên quan đến kết cục tốt hơn về chức năng thận. (35953675)",
+     "pmids": [
+      "35953675"
+     ]
     },
     {
      "kind": "s",
@@ -1041,7 +1307,13 @@
     },
     {
      "kind": "li",
-     "text": "Giảm CVP không phải là dấu hiệu cho thấy cần phải truyền dịch. Ví dụ, phương pháp điều trị được lựa chọn cho bệnh nhân giãn mạch toàn thân gây ra CVP thấp thường có thể là thuốc vận mạch (sẽ làm tăng CVP gián tiếp)."
+     "text": "Giảm CVP không phải là dấu hiệu cho thấy cần phải truyền dịch. Ví dụ, phương pháp điều trị được lựa chọn cho bệnh nhân giãn mạch toàn thân gây ra CVP thấp thường có thể là thuốc vận mạch (sẽ làm tăng CVP gián tiếp).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/mythbusting-empty-ivc-hyperkinetic-heart-%E2%89%A0-volume-depletion/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1111,7 +1383,10 @@
     },
     {
      "kind": "li",
-     "text": "Tăng áp lực tĩnh mạch trung tâm kéo dài > 10 giây gợi ý suy thất phải với không có khả năng chấp nhận tiền gánh cao hơn. Trong số những thứ khác, nó ngụ ý thiếu phản ứng lỏng. (27815151)"
+     "text": "Tăng áp lực tĩnh mạch trung tâm kéo dài > 10 giây gợi ý suy thất phải với không có khả năng chấp nhận tiền gánh cao hơn. Trong số những thứ khác, nó ngụ ý thiếu phản ứng lỏng. (27815151)",
+     "pmids": [
+      "27815151"
+     ]
     }
    ],
    "figure": true
@@ -1268,12 +1543,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong rung nhĩ, có thể đo được nêm bằng sóng c. (38960519)"
+     "text": "Trong rung nhĩ, có thể đo được nêm bằng sóng c. (38960519)",
+     "pmids": [
+      "38960519"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong trường hợp không có sóng v lớn, PCWP trung bình trong suốt chu kỳ tim là một đại diện chính xác của áp lực nêm. (34511212)"
+     "text": "Trong trường hợp không có sóng v lớn, PCWP trung bình trong suốt chu kỳ tim là một đại diện chính xác của áp lực nêm. (34511212)",
+     "pmids": [
+      "34511212"
+     ]
     },
     {
      "kind": "s",
@@ -1300,11 +1581,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Sức cản mạch máu phổi sẽ giảm một cách nhân tạo (vì PVR = [mPAP-wedge]/CO). (37469534)"
+     "text": "[2] Sức cản mạch máu phổi sẽ giảm một cách nhân tạo (vì PVR = [mPAP-wedge]/CO). (37469534)",
+     "pmids": [
+      "37469534"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thường bị lún dưới nếp gấp. Ví dụ, điều này đã được quan sát thấy ở một nửa số bệnh nhân trong một nghiên cứu tiền cứu tại một trung tâm lớn. (33016102)"
+     "text": "Thường bị lún dưới nếp gấp. Ví dụ, điều này đã được quan sát thấy ở một nửa số bệnh nhân trong một nghiên cứu tiền cứu tại một trung tâm lớn. (33016102)",
+     "pmids": [
+      "33016102"
+     ]
     },
     {
      "kind": "li",
@@ -1325,7 +1612,10 @@
     },
     {
      "kind": "li",
-     "text": "[2] Máu lấy ra từ ống thông nêm nên có độ bão hòa oxy trong vòng 5% độ bão hòa oxy toàn thân (ví dụ: > 90-95% trong trường hợp không có tình trạng thiếu oxy máu). (38960519) Nếu độ bão hòa oxy thấp hơn, điều này cho thấy nó đang ở dưới nêm, khiến máu khử oxy bị rò rỉ xung quanh bóng."
+     "text": "[2] Máu lấy ra từ ống thông nêm nên có độ bão hòa oxy trong vòng 5% độ bão hòa oxy toàn thân (ví dụ: > 90-95% trong trường hợp không có tình trạng thiếu oxy máu). (38960519) Nếu độ bão hòa oxy thấp hơn, điều này cho thấy nó đang ở dưới nêm, khiến máu khử oxy bị rò rỉ xung quanh bóng.",
+     "pmids": [
+      "38960519"
+     ]
     },
     {
      "kind": "li",
@@ -1347,7 +1637,10 @@
     },
     {
      "kind": "li",
-     "text": "[1] Sự lây lan của bóng có thể làm cho đầu ống thông ép vào thành động mạch phổi, làm tắc nghẽn dòng chảy qua ống thông. Điều này tạo ra dạng sóng tăng liên tục khi dung dịch xả áp suất tích tụ trong hệ thống ống thông bị tắc nghẽn (hình dưới đây). (33564995)"
+     "text": "[1] Sự lây lan của bóng có thể làm cho đầu ống thông ép vào thành động mạch phổi, làm tắc nghẽn dòng chảy qua ống thông. Điều này tạo ra dạng sóng tăng liên tục khi dung dịch xả áp suất tích tụ trong hệ thống ống thông bị tắc nghẽn (hình dưới đây). (33564995)",
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "li",
@@ -1356,7 +1649,16 @@
     {
      "kind": "li",
      "text": "[3] Dấu vết nêm xuất hiện với lạm phát bóng tối thiểu (< 1-1,5 ml không khí).",
-     "compare": "[3] Wedge tracing appears with minimal balloon inflation (<1-1.5 ml of air)."
+     "compare": "[3] Wedge tracing appears with minimal balloon inflation (<1-1.5 ml of air).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2024/08/overwedge.jpg?resize=400%2C154&ssl=1",
+       "number": 14,
+       "width": 400,
+       "height": 154
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1385,7 +1687,10 @@
     },
     {
      "kind": "li",
-     "text": "Ở tư thế nằm ngửa, hầu hết phổi thường ở Vùng 3 (mặc dù điều này có thể không đúng ở những bệnh nhân đặt nội khí quản có áp lực đường thở cao). (37469534) Do dòng máu lưu thông, hầu hết các ống thông sẽ kết thúc ở Vùng 3 của phổi, nhưng ~ 30% có thể không. Nếu ống thông không được đặt ở Vùng 3, điều này thường có thể được điều chỉnh bằng cách rút nó về động mạch phổi chính và làm nổi lại."
+     "text": "Ở tư thế nằm ngửa, hầu hết phổi thường ở Vùng 3 (mặc dù điều này có thể không đúng ở những bệnh nhân đặt nội khí quản có áp lực đường thở cao). (37469534) Do dòng máu lưu thông, hầu hết các ống thông sẽ kết thúc ở Vùng 3 của phổi, nhưng ~ 30% có thể không. Nếu ống thông không được đặt ở Vùng 3, điều này thường có thể được điều chỉnh bằng cách rút nó về động mạch phổi chính và làm nổi lại.",
+     "pmids": [
+      "37469534"
+     ]
     },
     {
      "kind": "li",
@@ -1487,7 +1792,10 @@
     {
      "kind": "li",
      "text": "PEEP hoặc autoPEEP. Áp lực xuyên thành thất trái có thể được xấp xỉ bằng cách trừ đi khoảng một nửa PEEP (lưu ý rằng PEEP phải được nhân với 0,75 để chuyển đổi nó từ cm nước thành mm Hg). (33564995)",
-     "compare": "PEEP or autoPEEP. Left ventricular transmural pressure may be approximated by subtracting roughly half of the PEEP (noting that PEEP must be multiplied by 0.75 to convert it from cm water to mm Hg). ( 33564995 )"
+     "compare": "PEEP or autoPEEP. Left ventricular transmural pressure may be approximated by subtracting roughly half of the PEEP (noting that PEEP must be multiplied by 0.75 to convert it from cm water to mm Hg). ( 33564995 )",
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "li",
@@ -1497,7 +1805,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hiệu quả của PEEP thường không đáng kể khi PEEP < 10 cm. (24350972)"
+     "text": "Hiệu quả của PEEP thường không đáng kể khi PEEP < 10 cm. (24350972)",
+     "pmids": [
+      "24350972"
+     ]
     },
     {
      "kind": "li",
@@ -1509,7 +1820,10 @@
     },
     {
      "kind": "li",
-     "text": "Nhịp tim nhanh. (33564995)"
+     "text": "Nhịp tim nhanh. (33564995)",
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "s",
@@ -1525,7 +1839,10 @@
     },
     {
      "kind": "li",
-     "text": "Khối nhánh bó phải. (33564995)"
+     "text": "Khối nhánh bó phải. (33564995)",
+     "pmids": [
+      "33564995"
+     ]
     },
     {
      "kind": "s",
@@ -1562,7 +1879,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Áp suất nêm là áp suất làm đầy tĩnh, vì vậy một nêm thấp không dự đoán phản ứng của dịch. (24286266)"
+     "text": "[1] Áp suất nêm là áp suất làm đầy tĩnh, vì vậy một nêm thấp không dự đoán phản ứng của dịch. (24286266)",
+     "pmids": [
+      "24286266"
+     ]
     },
     {
      "kind": "li",
@@ -1596,7 +1916,10 @@
     },
     {
      "kind": "li",
-     "text": "Tiêm quá ấm. (33646499)"
+     "text": "Tiêm quá ấm. (33646499)",
+     "pmids": [
+      "33646499"
+     ]
     },
     {
      "kind": "s",
@@ -1604,7 +1927,11 @@
     },
     {
      "kind": "li",
-     "text": "Truyền dịch qua cổng tĩnh mạch của RHC hoặc cổng bên của vỏ bọc. (33646499) Ngay cả truyền dịch ngoại vi cũng có thể ảnh hưởng đến cung lượng tim. (30253970)"
+     "text": "Truyền dịch qua cổng tĩnh mạch của RHC hoặc cổng bên của vỏ bọc. (33646499) Ngay cả truyền dịch ngoại vi cũng có thể ảnh hưởng đến cung lượng tim. (30253970)",
+     "pmids": [
+      "33646499",
+      "30253970"
+     ]
     },
     {
      "kind": "s",
@@ -1620,11 +1947,20 @@
     },
     {
      "kind": "li",
-     "text": "Hạ thân nhiệt hoặc tăng thân nhiệt. (33646499)"
+     "text": "Hạ thân nhiệt hoặc tăng thân nhiệt. (33646499)",
+     "compare": "Hypothermia or hyperthermia . ( 33646499 )",
+     "pmids": [
+      "33646499"
+     ]
     },
     {
      "kind": "li",
-     "text": "(Hở van ba lá thường được trích dẫn là nguyên nhân gây ra các phép đo cung lượng tim pha loãng nhiệt không chính xác, nhưng dữ liệu cho thấy đây không phải là trường hợp). (10430725, 36607792, 37633442)"
+     "text": "(Hở van ba lá thường được trích dẫn là nguyên nhân gây ra các phép đo cung lượng tim pha loãng nhiệt không chính xác, nhưng dữ liệu cho thấy đây không phải là trường hợp). (10430725, 36607792, 37633442)",
+     "pmids": [
+      "10430725",
+      "36607792",
+      "37633442"
+     ]
     }
    ]
   },
@@ -1661,7 +1997,10 @@
     },
     {
      "kind": "li",
-     "text": "SvO2 < 50% có liên quan đến tăng tỷ lệ tử vong và nguy cơ suy tưới máu. (34511212)"
+     "text": "SvO2 < 50% có liên quan đến tăng tỷ lệ tử vong và nguy cơ suy tưới máu. (34511212)",
+     "pmids": [
+      "34511212"
+     ]
     },
     {
      "kind": "s",
@@ -1807,7 +2146,10 @@
     },
     {
      "kind": "li",
-     "text": "Sự thỏa thuận giữa ScvO2 và SvO2 thường kém. Ví dụ, một nghiên cứu so sánh ScvO2 với SvO2 trong nhiễm khuẩn huyết cho thấy khoảng tin cậy 95% cho sự khác biệt giữa cả hai giá trị là từ -12% đến 15,5%. (21114844)"
+     "text": "Sự thỏa thuận giữa ScvO2 và SvO2 thường kém. Ví dụ, một nghiên cứu so sánh ScvO2 với SvO2 trong nhiễm khuẩn huyết cho thấy khoảng tin cậy 95% cho sự khác biệt giữa cả hai giá trị là từ -12% đến 15,5%. (21114844)",
+     "pmids": [
+      "21114844"
+     ]
     },
     {
      "kind": "s",
@@ -1859,7 +2201,13 @@
     },
     {
      "kind": "s",
-     "text": "cung lượng tim Fick gián tiếp"
+     "text": "cung lượng tim Fick gián tiếp",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/cardiac-output-ficks-formula"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1867,7 +2215,11 @@
     },
     {
      "kind": "li",
-     "text": "Độ chính xác của cung lượng tim Fick gián tiếp so với cung lượng tim pha loãng nhiệt còn gây tranh cãi. Các bài báo về thông tim phải ủng hộ cung lượng tim pha loãng nhiệt hơn cung lượng tim Fick gián tiếp. (37469534, 34389460) Từ quan điểm thực tế, việc thu được đầu ra tim Fick lặp đi lặp lại là khó khăn vì điều này liên quan đến sự chậm trễ thời gian và rút máu."
+     "text": "Độ chính xác của cung lượng tim Fick gián tiếp so với cung lượng tim pha loãng nhiệt còn gây tranh cãi. Các bài báo về thông tim phải ủng hộ cung lượng tim pha loãng nhiệt hơn cung lượng tim Fick gián tiếp. (37469534, 34389460) Từ quan điểm thực tế, việc thu được đầu ra tim Fick lặp đi lặp lại là khó khăn vì điều này liên quan đến sự chậm trễ thời gian và rút máu.",
+     "pmids": [
+      "37469534",
+      "34389460"
+     ]
     },
     {
      "kind": "s",
@@ -1879,7 +2231,7 @@
     },
     {
      "kind": "p",
-     "text": "DO2 là lượng oxy được cung cấp cho các mô, được tính dưới đây. Một DO2 bình thường là 330-500 ml/phút/m2 (thường là khoảng 1.000 ml/phút):",
+     "text": "DO2 là lượng oxy được cung cấp cho các mô, được tính dưới đây. Một DO2 bình thường là 330-500 ml/phút/m² (thường là khoảng 1.000 ml/phút):",
      "compare": "DO2 is the amount of oxygen delivered to the tissues, calculated below. A normal DO2 is 330-500 ml/min/m2 (often roughly 1,000 ml/min):"
     },
     {
@@ -1893,7 +2245,7 @@
     },
     {
      "kind": "p",
-     "text": "VO2 là lượng oxy được sử dụng bởi các mô, được tính dưới đây. Một VO2 bình thường khi nghỉ ngơi thường là 3,5 ml/kg/phút hoặc 125 ml/phút/m2 diện tích bề mặt cơ thể (thường là khoảng 250 ml/phút):",
+     "text": "VO2 là lượng oxy được sử dụng bởi các mô, được tính dưới đây. Một VO2 bình thường khi nghỉ ngơi thường là 3,5 ml/kg/phút hoặc 125 ml/phút/m² diện tích bề mặt cơ thể (thường là khoảng 250 ml/phút):",
      "compare": "VO2 is the amount of oxygen utilized by the tissues, calculated below. A normal VO2 at rest is typically 3.5 ml/kg/min or 125 ml/min/m2 body surface area (often roughly 250 ml/min):"
     },
     {
@@ -1921,7 +2273,16 @@
     {
      "kind": "s",
      "anchor": "fickcalc",
-     "text": "Fick máy tính"
+     "text": "Fick máy tính",
+     "media": [
+      {
+       "kind": "sheet",
+       "url": "https://1drv.ms/x/c/1b870fff26d3d4ba/IQRk5Bnv97mNRpmIy91Gxko0AaA-cMEnNFALbg3imec65_I?em=2&wdAllowInteractivity=False&AllowTyping=True&Item='Sheet1'!A1%3AB24&wdHideGridlines=True&wdInConfigurator=True&wdInConfigurator=True",
+       "number": 2,
+       "width": 303,
+       "height": 798
+      }
+     ]
     }
    ],
    "figure": true
@@ -1941,7 +2302,12 @@
     },
     {
      "kind": "li",
-     "text": "Phạm vi bình thường: 800-1200 dyne-s/cm5 (mặc dù một số nguồn liệt kê 700-1600) (38248013, 24350972)"
+     "text": "Phạm vi bình thường: 800-1200 dyne-s/cm⁵ (mặc dù một số nguồn liệt kê 700-1600) (38248013, 24350972)",
+     "compare": "Normal range: 800-1200 dyne-s/cm5 (although some sources list 700-1600) ( 38248013 , 24350972 )",
+     "pmids": [
+      "38248013",
+      "24350972"
+     ]
     },
     {
      "kind": "s",
@@ -1980,7 +2346,8 @@
     },
     {
      "kind": "li",
-     "text": "Phạm vi bình thường: 24-160 dyne-sec/cm5"
+     "text": "Phạm vi bình thường: 24-160 dyne-sec/cm⁵",
+     "compare": "Normal range: 24-160 dyne-sec/cm5"
     },
     {
      "kind": "li",
@@ -2003,6 +2370,12 @@
        "rv",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/rv/#pulmonary_vasodilators"
+      ]
      ]
     }
    ]
@@ -2022,11 +2395,17 @@
     },
     {
      "kind": "li",
-     "text": "PAPi bình thường > 2. (38960519)"
+     "text": "PAPi bình thường > 2. (38960519)",
+     "pmids": [
+      "38960519"
+     ]
     },
     {
      "kind": "li",
-     "text": "PAPi 1-2 là đáng lo ngại nhưng không đặc hiệu. (37633442)"
+     "text": "PAPi 1-2 là đáng lo ngại nhưng không đặc hiệu. (37633442)",
+     "pmids": [
+      "37633442"
+     ]
     },
     {
      "kind": "li",
@@ -2035,12 +2414,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cụ thể hơn cho rối loạn chức năng thất phải so với tỷ lệ áp lực đổ đầy (ví dụ: CVP/PCWP > 0,86). (38248013)"
+     "text": "Cụ thể hơn cho rối loạn chức năng thất phải so với tỷ lệ áp lực đổ đầy (ví dụ: CVP/PCWP > 0,86). (38248013)",
+     "pmids": [
+      "38248013"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một yếu tố tiên lượng mạnh mẽ suy thất phải nặng sau nhồi máu cơ tim. (38248013)"
+     "text": "Một yếu tố tiên lượng mạnh mẽ suy thất phải nặng sau nhồi máu cơ tim. (38248013)",
+     "pmids": [
+      "38248013"
+     ]
     },
     {
      "kind": "li",
@@ -2049,7 +2434,10 @@
     },
     {
      "kind": "li",
-     "text": "🏆 Giá trị dự báo PAPi vượt trội so với các chỉ số truyền thống như chỉ số làm việc đột quỵ CVP/PCWP hoặc RV. (34511212)"
+     "text": "🏆 Giá trị dự báo PAPi vượt trội so với các chỉ số truyền thống như chỉ số làm việc đột quỵ CVP/PCWP hoặc RV. (34511212)",
+     "pmids": [
+      "34511212"
+     ]
     },
     {
      "kind": "s",
@@ -2075,7 +2463,10 @@
     },
     {
      "kind": "li",
-     "text": "Thông thường, CVP bằng khoảng một nửa PCWP. (37633442)"
+     "text": "Thông thường, CVP bằng khoảng một nửa PCWP. (37633442)",
+     "pmids": [
+      "37633442"
+     ]
     },
     {
      "kind": "li",
@@ -2083,11 +2474,17 @@
     },
     {
      "kind": "li",
-     "text": "Tỷ lệ CVP/PCWP > 0,86 có liên quan đến suy thất phải do RVMI cấp. (39132546)"
+     "text": "Tỷ lệ CVP/PCWP > 0,86 có liên quan đến suy thất phải do RVMI cấp. (39132546)",
+     "pmids": [
+      "39132546"
+     ]
     },
     {
      "kind": "li",
-     "text": "Tỷ lệ CVP/PCWP > 0,63 có liên quan đến thất bại RV sau khi đặt LVAD. (39132546)"
+     "text": "Tỷ lệ CVP/PCWP > 0,63 có liên quan đến thất bại RV sau khi đặt LVAD. (39132546)",
+     "pmids": [
+      "39132546"
+     ]
     },
     {
      "kind": "s",
@@ -2103,7 +2500,10 @@
     },
     {
      "kind": "li",
-     "text": "RVSWI < 10 là một chỉ số của thất bại RV sau MI. (39132546)"
+     "text": "RVSWI < 10 là một chỉ số của thất bại RV sau MI. (39132546)",
+     "pmids": [
+      "39132546"
+     ]
     },
     {
      "kind": "li",
@@ -2111,7 +2511,10 @@
     },
     {
      "kind": "li",
-     "text": "RVSWI thấp có liên quan đến suy thất phải sau cấy LVAD. (38960519)"
+     "text": "RVSWI thấp có liên quan đến suy thất phải sau cấy LVAD. (38960519)",
+     "pmids": [
+      "38960519"
+     ]
     },
     {
      "kind": "s",
@@ -2150,7 +2553,11 @@
     },
     {
      "kind": "li",
-     "text": "CPO là một trong những yếu tố tiên lượng tử vong mạnh nhất trong sốc tim. CPO < 0,6 tiên lượng tử vong nội viện và cho thấy lợi ích từ hỗ trợ cơ học. (Griffin 2022, 38960519) Sự kết hợp của CPO < 0,6 cộng với lactate > 4 mM sau can thiệp/tối ưu hóa đặc biệt đáng ngại. (38248013)"
+     "text": "CPO là một trong những yếu tố tiên lượng tử vong mạnh nhất trong sốc tim. CPO < 0,6 tiên lượng tử vong nội viện và cho thấy lợi ích từ hỗ trợ cơ học. (Griffin 2022, 38960519) Sự kết hợp của CPO < 0,6 cộng với lactate > 4 mM sau can thiệp/tối ưu hóa đặc biệt đáng ngại. (38248013)",
+     "pmids": [
+      "38960519",
+      "38248013"
+     ]
     },
     {
      "kind": "li",
@@ -2159,7 +2566,11 @@
     {
      "kind": "li",
      "text": "Một số tác giả khuyên bạn nên sử dụng (MAP-CVP) thay vì chỉ đơn giản là MAP. Bao gồm CVP được cho là vượt trội, để tránh đánh giá quá cao CPO ở bệnh nhân bị tắc nghẽn hệ thống. Tuy nhiên, hiện nay, hầu hết các học viên sử dụng công thức MAP * CO của cung lượng tim, vì vậy điều này được liệt kê ở trên để thúc đẩy giao tiếp thống nhất về CPO. (32993372, 37633442)",
-     "compare": "Some authors recommend using (MAP-CVP) rather than simply MAP. Including the CVP is arguably superior, to avoid over-estimating the CPO in patients with systemic congestion. However, currently, most practitioners use the MAP*CO formulation of cardiac power output, so this is listed above to promote uniform communication about the CPO. ( 32993372 , 37633442 )"
+     "compare": "Some authors recommend using (MAP-CVP) rather than simply MAP. Including the CVP is arguably superior, to avoid over-estimating the CPO in patients with systemic congestion. However, currently, most practitioners use the MAP*CO formulation of cardiac power output, so this is listed above to promote uniform communication about the CPO. ( 32993372 , 37633442 )",
+     "pmids": [
+      "32993372",
+      "37633442"
+     ]
     },
     {
      "kind": "s",
@@ -2171,11 +2582,15 @@
     },
     {
      "kind": "li",
-     "text": "Phạm vi bình thường có thể là khoảng ~ 45 - 75 gm-m/m2/nhịp. (Bojar 2021)"
+     "text": "Phạm vi bình thường có thể là khoảng ~ 45 - 75 gm-m/m²/nhịp. (Bojar 2021)",
+     "compare": "The normal range may be roughly ~45 – 75 gm-m/m2/beat. (Bojar 2021)"
     },
     {
      "kind": "li",
-     "text": "Thay đổi LVSWI có thể được sử dụng để đánh giá sự thay đổi chức năng tim do dobutamine (dự trữ tim). (2393609)"
+     "text": "Thay đổi LVSWI có thể được sử dụng để đánh giá sự thay đổi chức năng tim do dobutamine (dự trữ tim). (2393609)",
+     "pmids": [
+      "2393609"
+     ]
     }
    ]
   },
@@ -2283,7 +2698,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PAPi < 1-2. (34511212)"
+     "text": "PAPi < 1-2. (34511212)",
+     "pmids": [
+      "34511212"
+     ]
     },
     {
      "kind": "li",
@@ -2295,6 +2713,368 @@
      "depth": 1,
      "text": "LV CPO <0,6 Watts."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "23132951 Alraies MC, Alraiyes AH, Salerno D. Pulmonary artery catheter placement guided by echocardiography. QJM. 2013 Dec;106(12):1149-50. doi: 10.1093/qjmed/hcs215 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23132951/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/qjmed/hcs215"
+    ]
+   ]
+  },
+  {
+   "text": "24350972 Kelly CR, Rabbani LE. Videos in clinical medicine. Pulmonary-artery catheterization. N Engl J Med. 2013 Dec 19;369(25):e35. doi: 10.1056/NEJMvcm1212416 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24350972/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMvcm1212416"
+    ]
+   ]
+  },
+  {
+   "text": "27815151 Magder S. Right Atrial Pressure in the Critically Ill: How to Measure, What Is the Value, What Are the Limitations? Chest. 2017 Apr;151(4):908-916. doi: 10.1016/j.chest.2016.10.026 [PubMed]",
+   "links": [
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2016.10.026"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27815151/"
+    ]
+   ]
+  },
+  {
+   "text": "30253970 Krishnan A, Markham R, Savage M, Wong YW, Walters D. Right Heart Catheterisation: How To Do It. Heart Lung Circ. 2019 Apr;28(4):e71-e78. doi: 10.1016/j.hlc.2018.08.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30253970/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.hlc.2018.08.005"
+    ]
+   ]
+  },
+  {
+   "text": "33564995 Bootsma IT, Boerma EC, de Lange F, Scheeren TWL. The contemporary pulmonary artery catheter. Part 1: placement and waveform analysis. J Clin Monit Comput. 2022 Feb;36(1):5-15. doi: 10.1007/s10877-021-00662-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33564995/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10877-021-00662-8"
+    ]
+   ]
+  },
+  {
+   "text": "33646499 Bootsma IT, Boerma EC, Scheeren TWL, de Lange F. The contemporary pulmonary artery catheter. Part 2: measurements, limitations, and clinical applications. J Clin Monit Comput. 2022 Feb;36(1):17-31. doi: 10.1007/s10877-021-00673-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33646499/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10877-021-00673-5"
+    ]
+   ]
+  },
+  {
+   "text": "34389460 Hsu S, Fang JC, Borlaug BA. Hemodynamics for the Heart Failure Clinician: A State-of-the-Art Review. J Card Fail. 2022 Jan;28(1):133-148. doi: 10.1016/j.cardfail.2021.07.012 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34389460/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cardfail.2021.07.012"
+    ]
+   ]
+  },
+  {
+   "text": "34511212 Kittleson MM, Prestinenzi P, Potena L. Right Heart Catheterization in Patients with Advanced Heart Failure: When to Perform? How to Interpret? Heart Fail Clin. 2021 Oct;17(4):647-660. doi: 10.1016/j.hfc.2021.05.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34511212/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.hfc.2021.05.009"
+    ]
+   ]
+  },
+  {
+   "text": "35092204 Cochran JM, Alam A, Guerrero-Miranda CY. Importance of right heart catheterization in advanced heart failure management. Rev Cardiovasc Med. 2022 Jan 13;23(1):12. doi: 10.31083/j.rcm2301012 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35092204/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.31083/j.rcm2301012"
+    ]
+   ]
+  },
+  {
+   "text": "35953675 Hamzaoui O, Teboul JL. Central venous pressure (CVP). Intensive Care Med. 2022 Oct;48(10):1498-1500. doi: 10.1007/s00134-022-06835-6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35953675/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-022-06835-6"
+    ]
+   ]
+  },
+  {
+   "text": "37469534 Del Rio-Pertuz G, Nugent K, Argueta-Sosa E. Right heart catheterization in clinical practice: a review of basic physiology and important issues relevant to interpretation. Am J Cardiovasc Dis. 2023 Jun 25;13(3):122-137 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37469534/"
+    ]
+   ]
+  },
+  {
+   "text": "37633442 Grinstein J, Houston BA, Nguyen AB, Smith BA, Chinco A, Pinney SP, Tedford RJ, Belkin MN. Standardization of the Right Heart Catheterization and the Emerging Role of Advanced Hemodynamics in Heart Failure. J Card Fail. 2023 Nov;29(11):1543-1555. doi: 10.1016/j.cardfail.2023.08.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37633442/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cardfail.2023.08.009"
+    ]
+   ]
+  },
+  {
+   "text": "38248013 Manzi L, Sperandeo L, Forzano I, Castiello DS, Florimonte D, Paolillo R, Santoro C, Mancusi C, Di Serafino L, Esposito G, Gargiulo G. Contemporary Evidence and Practice on Right Heart Catheterization in Patients with Acute or Chronic Heart Failure. Diagnostics (Basel). 2024 Jan 7;14(2):136. doi: 10.3390/diagnostics14020136 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38248013/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/diagnostics14020136"
+    ]
+   ]
+  },
+  {
+   "text": "38960519 Rajagopalan N, Borlaug BA, Bailey AL, Eckman PM, Guglin M, Hall S, Montgomery M, Ramani G, Khazanie P. Practical Guidance for Hemodynamic Assessment by Right Heart Catheterization in Management of Heart Failure. JACC Heart Fail. 2024 Jul;12(7):1141-1156. doi: 10.1016/j.jchf.2024.03.020 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38960519/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jchf.2024.03.020"
+    ]
+   ]
+  },
+  {
+   "text": "39132546 Haloot J, Mahmoud M, Prasad A, Anderson AS, Aslam MI. Management of Post-Myocardial Infarction Right Ventricular Failure. J Soc Cardiovasc Angiogr Interv. 2022 Nov 26;2(1):100526. doi: 10.1016/j.jscai.2022.100526 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39132546/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jscai.2022.100526"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28489331",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28489331/"
+    ]
+   ]
+  },
+  {
+   "text": "30947630 Vahdatpour C, Collins D, Goldberg S. Cardiogenic Shock. J Am Heart Assoc. 2019 Apr 16;8(8):e011991. doi: 10.1161/JAHA.119.011991 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30947630/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/JAHA.119.011991"
+    ]
+   ]
+  },
+  {
+   "text": "36017548 Humbert M, Kovacs G, Hoeper MM, Badagliacca R, Berger RMF, Brida M, Carlsen J, Coats AJS, Escribano-Subias P, Ferrari P, Ferreira DS, Ghofrani HA, Giannakoulas G, Kiely DG, Mayer E, Meszaros G, Nagavci B, Olsson KM, Pepke-Zaba J, Quint JK, Rådegran G, Simonneau G, Sitbon O, Tonia T, Toshner M, Vachiery JL, Vonk Noordegraaf A, Delcroix M, Rosenkranz S; ESC/ERS Scientific Document Group. 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension. Eur Heart J. 2022 Oct 11;43(38):3618-3731. doi: 10.1093/eurheartj/ehac237 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36017548/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehac237"
+    ]
+   ]
+  },
+  {
+   "text": "28595621 Mercado P, Maizel J, Beyls C, Titeca-Beauport D, Joris M, Kontar L, Riviere A, Bonef O, Soupison T, Tribouilloy C, de Cagny B, Slama M. Transthoracic echocardiography: an accurate and precise method for estimating cardiac output in the critically ill patient. Crit Care. 2017 Jun 9;21(1):136. doi: 10.1186/s13054-017-1737-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28595621/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-017-1737-7"
+    ]
+   ]
+  },
+  {
+   "text": "wjgnet.com · Tan CO et al. 2015",
+   "links": [
+    [
+     "wjgnet.com",
+     "https://www.wjgnet.com/2218-6182/full/v4/i2/30.htm"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 16793781",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16793781/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 20595458",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20595458/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22013292",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22013292/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 12022489",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12022489/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36322446",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36322446/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33016102",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33016102/"
+    ]
+   ]
+  },
+  {
+   "text": "24286266 Marik PE. Obituary: pulmonary artery catheter 1970 to 2013. Ann Intensive Care. 2013 Nov 28;3(1):38. doi: 10.1186/2110-5820-3-38 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24286266/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/2110-5820-3-38"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 10430725",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10430725/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36607792",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36607792/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21114844",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21114844/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32993372",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32993372/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 2393609",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2393609/"
+    ]
    ]
   }
  ]

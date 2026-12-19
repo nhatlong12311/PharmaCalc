@@ -81,6 +81,12 @@
        "lung-abscess",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/lung-abscess/#top"
+      ]
      ]
     },
     {
@@ -164,6 +170,12 @@
       [
        "histoplasmosis",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/histoplasmosis/#chronic_pulmonary_histoplasmosis"
       ]
      ]
     },
@@ -278,7 +290,10 @@
     },
     {
      "kind": "li",
-     "text": "Ung thư phổi (~ 75% ung thư biểu mô tế bào vảy; ít thường xuyên hơn ung thư biểu mô tuyến hoặc ung thư biểu mô tế bào lớn). (25623513)"
+     "text": "Ung thư phổi (~ 75% ung thư biểu mô tế bào vảy; ít thường xuyên hơn ung thư biểu mô tuyến hoặc ung thư biểu mô tế bào lớn). (25623513)",
+     "pmids": [
+      "25623513"
+     ]
     },
     {
      "kind": "li",
@@ -317,7 +332,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh ác tính đường tiêu hóa hiếm khi gây ra nhiều nốt sần nhỏ (\"Dấu hiệu cổ vũ\"). (29518379)"
+     "text": "Bệnh ác tính đường tiêu hóa hiếm khi gây ra nhiều nốt sần nhỏ (\"Dấu hiệu cổ vũ\"). (29518379)",
+     "pmids": [
+      "29518379"
+     ]
     },
     {
      "kind": "li",
@@ -343,7 +361,13 @@
     },
     {
      "kind": "li",
-     "text": "Viêm khớp dạng thấp nốt hoại tử."
+     "text": "Viêm khớp dạng thấp nốt hoại tử.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ct-ild/#rheumatoid_nodules"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -352,7 +376,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sarcoidosis (sarcoidosis hang động nguyên phát). Tình trạng này hiếm gặp, vì vậy bạn nên cân nhắc đến việc đặt thêm vật liệu vào vết thương. (25623513)"
+     "text": "Sarcoidosis (sarcoidosis hang động nguyên phát). Tình trạng này hiếm gặp, vì vậy bạn nên cân nhắc đến việc đặt thêm vật liệu vào vết thương. (25623513)",
+     "pmids": [
+      "25623513"
+     ]
     },
     {
      "kind": "li",
@@ -422,7 +449,10 @@
     },
     {
      "kind": "li",
-     "text": "Áp xe phổi: có xu hướng xảy ra ở các phần sau của thùy trên hoặc các phần trên của thùy dưới. (32934178)"
+     "text": "Áp xe phổi: có xu hướng xảy ra ở các phần sau của thùy trên hoặc các phần trên của thùy dưới. (32934178)",
+     "pmids": [
+      "32934178"
+     ]
     },
     {
      "kind": "li",
@@ -504,7 +534,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nốt dạng thấp. (32934178)"
+     "text": "Nốt dạng thấp. (32934178)",
+     "pmids": [
+      "32934178"
+     ]
     },
     {
      "kind": "s",
@@ -518,12 +551,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "> 15-24 mm gợi ý ác tính (thường là ung thư biểu mô tế bào vảy). (40950898) Tuy nhiên, ~ 15% áp xe phổi có thể có độ dày thành > 15 mm. (Rosado-de-Christenson 2022)"
+     "text": "> 15-24 mm gợi ý ác tính (thường là ung thư biểu mô tế bào vảy). (40950898) Tuy nhiên, ~ 15% áp xe phổi có thể có độ dày thành > 15 mm. (Rosado-de-Christenson 2022)",
+     "pmids": [
+      "40950898"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thành < 7 mm gợi ý mạnh mẽ về tổn thương không ác tính. (40950898)"
+     "text": "Thành < 7 mm gợi ý mạnh mẽ về tổn thương không ác tính. (40950898)",
+     "pmids": [
+      "40950898"
+     ]
     },
     {
      "kind": "li",
@@ -537,7 +576,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một thành khoang nốt gợi ý ác tính. (29518379) Một nốt tăng cường trên thành có thể đặc biệt đáng lo ngại đối với bệnh ác tính. (25623513)"
+     "text": "Một thành khoang nốt gợi ý ác tính. (29518379) Một nốt tăng cường trên thành có thể đặc biệt đáng lo ngại đối với bệnh ác tính. (25623513)",
+     "pmids": [
+      "29518379",
+      "25623513"
+     ]
     },
     {
      "kind": "li",
@@ -547,15 +590,48 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Áp xe phổi thường có thành nhẵn (90%) hoặc xù xì (10%). (Rosado-de-Christenson 2022)"
+     "text": "Áp xe phổi thường có thành nhẵn (90%) hoặc xù xì (10%). (Rosado-de-Christenson 2022)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/01/squamousca.jpg?resize=350%2C518&ssl=1",
+       "number": 1,
+       "width": 350,
+       "height": 518
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cavitation/attachment/squamousca/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Ung thư biểu mô tế bào vảy: khoang vách dày với thành không đều."
+     "text": "Ung thư biểu mô tế bào vảy: khoang vách dày với thành không đều.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/10/noccavlesion.jpg?resize=400%2C329&ssl=1",
+       "number": 2,
+       "width": 400,
+       "height": 329
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/nocardia/attachment/noccavlesion/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Nocardia gây ra tổn thương hang có thành dày. Điều này có thể giống với bệnh ác tính. (28599947)"
+     "text": "Nocardia gây ra tổn thương hang có thành dày. Điều này có thể giống với bệnh ác tính. (28599947)",
+     "pmids": [
+      "28599947"
+     ]
     },
     {
      "kind": "s",
@@ -663,11 +739,29 @@
        "nodule",
        "centrilobular_branching_nodules_(tree-in-bud_pattern)"
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/01/tbcav.jpg?resize=400%2C302&ssl=1",
+       "number": 3,
+       "width": 400,
+       "height": 302
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cavitation/attachment/tbcav/"
+      ]
      ]
     },
     {
      "kind": "p",
-     "text": "Bệnh lao: khoang đỉnh với xung quanh cây trong chồi đục. (29518379)"
+     "text": "Bệnh lao: khoang đỉnh với xung quanh cây trong chồi đục. (29518379)",
+     "pmids": [
+      "29518379"
+     ]
     },
     {
      "kind": "s",
@@ -680,7 +774,10 @@
     },
     {
      "kind": "li",
-     "text": "Dấu hiệu tăng dần không khí được định nghĩa là một hình lưỡi liềm của không khí xung quanh một nốt hoặc khối nhu mô phổi. (30707061)"
+     "text": "Dấu hiệu tăng dần không khí được định nghĩa là một hình lưỡi liềm của không khí xung quanh một nốt hoặc khối nhu mô phổi. (30707061)",
+     "pmids": [
+      "30707061"
+     ]
     },
     {
      "kind": "li",
@@ -743,11 +840,29 @@
     },
     {
      "kind": "li",
-     "text": "U hạt với viêm đa mạch."
+     "text": "U hạt với viêm đa mạch.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/01/aircrescentsign.jpg?resize=400%2C244&ssl=1",
+       "number": 4,
+       "width": 400,
+       "height": 244
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cavitation/attachment/aircrescentsign/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Dấu hiệu tăng dần không khí do aspergillosis phổi xâm lấn. (28212835)"
+     "text": "Dấu hiệu tăng dần không khí do aspergillosis phổi xâm lấn. (28212835)",
+     "pmids": [
+      "28212835"
+     ]
     },
     {
      "kind": "s",
@@ -770,11 +885,29 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng cường yếu có thể được nhìn thấy với các khối u ác tính."
+     "text": "Tăng cường yếu có thể được nhìn thấy với các khối u ác tính.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/01/rasmussenans.jpg?resize=400%2C845&ssl=1",
+       "number": 5,
+       "width": 400,
+       "height": 845
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cavitation/attachment/rasmussenans/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Phình động mạch Rasmussen trong thành khoang lao. Tăng cường thuốc cản quang thiết lập bản chất mạch máu của tổn thương này. (29143119)"
+     "text": "Phình động mạch Rasmussen trong thành khoang lao. Tăng cường thuốc cản quang thiết lập bản chất mạch máu của tổn thương này. (29143119)",
+     "pmids": [
+      "29143119"
+     ]
     },
     {
      "kind": "s",
@@ -840,14 +973,200 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh mô bào Langerhans ở phổi (PLCH). (28212835)"
+     "text": "Bệnh mô bào Langerhans ở phổi (PLCH). (28212835)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/01/cherriossign.jpg?resize=400%2C262&ssl=1",
+       "number": 6,
+       "width": 400,
+       "height": 262
+      }
+     ],
+     "pmids": [
+      "28212835"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cavitation/attachment/cherriossign/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Dấu hiệu hoạt náo viên do ung thư biểu mô tuyến tụy di căn. (29518379)"
+     "text": "Dấu hiệu hoạt náo viên do ung thư biểu mô tuyến tụy di căn. (29518379)",
+     "pmids": [
+      "29518379"
+     ]
     }
    ],
    "figure": true
+  }
+ ],
+ "references": [
+  {
+   "text": "25623513 Mortensen KH, Babar JL, Balan A. Multidetector CT of pulmonary cavitation: filling in the holes. Clin Radiol. 2015 Apr;70(4):446-56. doi: 10.1016/j.crad.2014.12.010 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25623513/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.crad.2014.12.010"
+    ]
+   ]
+  },
+  {
+   "text": "28212835 Raju S, Ghosh S, Mehta AC. Chest CT Signs in Pulmonary Disease: A Pictorial Review. Chest. 2017 Jun;151(6):1356-1374. doi: 10.1016/j.chest.2016.12.033 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28212835/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2016.12.033"
+    ]
+   ]
+  },
+  {
+   "text": "29143119 Sevilha JB, Rodrigues RS, Barreto MM, Zanetti G, Hochhegger B, Marchiori E. Infectious and Non-Infectious Diseases Causing the Air Crescent Sign: A State-of-the-Art Review. Lung. 2018 Feb;196(1):1-10. doi: 10.1007/s00408-017-0069-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29143119/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00408-017-0069-3"
+    ]
+   ]
+  },
+  {
+   "text": "29518379 Gafoor K, Patel S, Girvin F, Gupta N, Naidich D, Machnicki S, Brown KK, Mehta A, Husta B, Ryu JH, Sarosi GA, Franquet T, Verschakelen J, Johkoh T, Travis W, Raoof S. Cavitary Lung Diseases: A Clinical-Radiologic Algorithmic Approach. Chest. 2018 Jun;153(6):1443-1465. doi: 10.1016/j.chest.2018.02.026 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29518379/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2018.02.026"
+    ]
+   ]
+  },
+  {
+   "text": "30707061 Fan K, Lee C. Imaging Evolution of an Invasive Fungal Infection in a Neutropenic Patient. Ann Am Thorac Soc. 2019 Feb;16(2):271-274. doi: 10.1513/AnnalsATS.201808-566CC [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30707061/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1513/AnnalsATS.201808-566CC"
+    ]
+   ]
+  },
+  {
+   "text": "31704148 Gruden JF, Naidich DP, Machnicki SC, Cohen SL, Girvin F, Raoof S. An Algorithmic Approach to the Interpretation of Diffuse Lung Disease on Chest CT Imaging: A Theory of Almost Everything. Chest. 2020 Mar;157(3):612-635. doi: 10.1016/j.chest.2019.10.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31704148/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2019.10.017"
+    ]
+   ]
+  },
+  {
+   "text": "32934178 Canan A, Batra K, Saboo SS, Landay M, Kandathil A. Radiological approach to cavitary lung lesions. Postgrad Med J. 2021 Aug;97(1150):521-531. doi: 10.1136/postgradmedj-2020-138694 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32934178/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/postgradmedj-2020-138694"
+    ]
+   ]
+  },
+  {
+   "text": "35680314 Shayani KE, Birnbaum B, Machnicki S, Hajiyeva S, Lazzaro R, Mina B. Cough and Progressive Pleuritic Chest Pain With an Enlarging Cavity on Imaging. Chest. 2022 Jun;161(6):e349-e354. doi: 10.1016/j.chest.2022.01.030 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35680314/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2022.01.030"
+    ]
+   ]
+  },
+  {
+   "text": "40950898 Nunes AG, Rodrigues MC, Carneiro C, Costa AC. Pulmonary cavitary lesions: a captivating visual review. J Thorac Dis. 2025 Aug 31;17(8):6296-6308. doi: 10.21037/jtd-2025-235 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40950898/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.21037/jtd-2025-235"
+    ]
+   ]
+  },
+  {
+   "text": "Shah, P. L., Herth, F. J., Lee, G., & Criner, G. J. (2018). Essentials of Clinical pulmonology. In CRC Press eBooks. https://doi.org/10.1201/9781315113807",
+   "links": [
+    [
+     "DOI",
+     "https://doi.org/10.1201/9781315113807"
+    ]
+   ]
+  },
+  {
+   "text": "Shepard, JO. (2019). Thoracic Imaging The Requisites (Requisites in Radiology) (3rd ed.). Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Walker C & Chung JH (2019). Muller’s Imaging of the Chest: Expert Radiology Series. Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Palange, P., & Rohde, G. (2019). ERS Handbook of Respiratory Medicine. European Respiratory Society.",
+   "links": []
+  },
+  {
+   "text": "Rosado-De-Christenson, M. L., Facr, M. L. R. M., & Martínez-Jiménez, S. (2021). Diagnostic imaging: chest. Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Murray & Nadel: Broaddus, V. C., Ernst, J. D., MD, King, T. E., Jr, Lazarus, S. C., Sarmiento, K. F., Schnapp, L. M., Stapleton, R. D., & Gotway, M. B. (2021). Murray & Nadel’s Textbook of Respiratory Medicine, 2-Volume set. Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Fishman’s: Grippi, M., Antin-Ozerkis, D. E., Cruz, C. D. S., Kotloff, R., Kotton, C. N., & Pack, A. (2023). Fishman’s Pulmonary Diseases and Disorders, Sixth Edition (6th ed.). McGraw Hill / Medical.",
+   "links": []
+  },
+  {
+   "text": "28599947 DeSilva P, Selvachandra A, Kanaan J, Datta D. An Elderly Man With Pancreatic Neuroendocrine Tumor and a Cavitary Right Upper Lobe Lung Mass. Chest. 2017 Jun;151(6):e135-e139. doi: 10.1016/j.chest.2016.11.058 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28599947/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2016.11.058"
+    ]
+   ]
   }
  ]
 }

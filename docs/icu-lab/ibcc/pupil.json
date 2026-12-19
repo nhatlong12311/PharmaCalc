@@ -13,7 +13,13 @@
     },
     {
      "kind": "li",
-     "text": "Kích thước đồng tử"
+     "text": "Kích thước đồng tử",
+     "resources": [
+      [
+       "Pupil size",
+       "https://emcrit.org/ibcc/pupil/#size"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -186,7 +192,8 @@
     },
     {
      "kind": "li",
-     "text": "Tăng thân nhiệt hoặc hạ thân nhiệt rõ rệt."
+     "text": "Tăng thân nhiệt hoặc hạ thân nhiệt rõ rệt.",
+     "compare": "Hyperthermia or marked hypothermia."
     },
     {
      "kind": "li",
@@ -364,7 +371,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sự co thắt% thường tăng lên khi tăng kích thước đồng tử cơ bản (hình dưới đây). Do đó, có thể hợp lý để giải thích tham số này kết hợp với kích thước đồng tử."
+     "text": "Sự co thắt% thường tăng lên khi tăng kích thước đồng tử cơ bản (hình dưới đây). Do đó, có thể hợp lý để giải thích tham số này kết hợp với kích thước đồng tử.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/urn_cambridge.org_id_binary_20241030142953492-0452_9781009436274_43629fig8_4.png?resize=391%2C372&ssl=1",
+       "number": 1,
+       "width": 391,
+       "height": 372
+      }
+     ]
     },
     {
      "kind": "p",
@@ -547,6 +563,9 @@
        "pupil",
        "horner"
       ]
+     ],
+     "pmids": [
+      "30846965"
      ]
     }
    ]
@@ -607,7 +626,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Độ trễ ít nhạy hơn các thông số vận tốc. Ví dụ, độ trễ không nhạy cảm với thoát vị do hội chứng MCA ác tính. (39792838)"
+     "text": "Độ trễ ít nhạy hơn các thông số vận tốc. Ví dụ, độ trễ không nhạy cảm với thoát vị do hội chứng MCA ác tính. (39792838)",
+     "pmids": [
+      "39792838"
+     ]
     },
     {
      "kind": "li",
@@ -677,7 +699,10 @@
     },
     {
      "kind": "li",
-     "text": "Shao và cộng sự thấy rằng MCV là yếu tố tiên lượng tốt hơn hạ huyết áp sau đặt nội khí quản so với CV ở những bệnh nhân được gây mê tự chọn. (36045336) Bệnh nhân có MCV thấp có nhiều khả năng bị hạ huyết áp sau khởi phát. Điều này có thể được hiểu là MCV thấp hơn phản ánh ít hơn giai điệu đối giao cảm."
+     "text": "Shao và cộng sự thấy rằng MCV là yếu tố tiên lượng tốt hơn hạ huyết áp sau đặt nội khí quản so với CV ở những bệnh nhân được gây mê tự chọn. (36045336) Bệnh nhân có MCV thấp có nhiều khả năng bị hạ huyết áp sau khởi phát. Điều này có thể được hiểu là MCV thấp hơn phản ánh ít hơn giai điệu đối giao cảm.",
+     "pmids": [
+      "36045336"
+     ]
     }
    ]
   },
@@ -715,7 +740,10 @@
     },
     {
      "kind": "li",
-     "text": "Rối loạn chức năng của các trung tâm não và trung tâm não giữa làm trung gian cho nhánh đối giao cảm của phản xạ ánh sáng đồng tử dường như đặc biệt nhạy cảm với chèn ép. (33367973)"
+     "text": "Rối loạn chức năng của các trung tâm não và trung tâm não giữa làm trung gian cho nhánh đối giao cảm của phản xạ ánh sáng đồng tử dường như đặc biệt nhạy cảm với chèn ép. (33367973)",
+     "pmids": [
+      "33367973"
+     ]
     },
     {
      "kind": "s",
@@ -731,7 +759,10 @@
     },
     {
      "kind": "li",
-     "text": "Mặc dù giả thuyết, đồng tử kế nối tiếp có thể giúp điều chỉnh liệu pháp tăng trương lực thích hợp để xử trí bệnh nhân tăng ICP (kết hợp với các thông số khác, chẳng hạn như khám lâm sàng và nồng độ natri). (31601157)"
+     "text": "Mặc dù giả thuyết, đồng tử kế nối tiếp có thể giúp điều chỉnh liệu pháp tăng trương lực thích hợp để xử trí bệnh nhân tăng ICP (kết hợp với các thông số khác, chẳng hạn như khám lâm sàng và nồng độ natri). (31601157)",
+     "pmids": [
+      "31601157"
+     ]
     },
     {
      "kind": "s",
@@ -743,7 +774,10 @@
     },
     {
      "kind": "li",
-     "text": "NPI > 4 cho thấy chống lại sự tăng ICP (độ nhạy ~ 90%). (B-ICONIC)"
+     "text": "NPI > 4 cho thấy chống lại sự tăng ICP (độ nhạy ~ 90%). (B-ICONIC)",
+     "pmids": [
+      "39847066"
+     ]
     },
     {
      "kind": "li",
@@ -752,20 +786,33 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ở bệnh nhân TBI, NPI <3 có giá trị tiên đoán dương 75% đối với tăng ICP. (B-ICONIC)"
+     "text": "Ở bệnh nhân TBI, NPI <3 có giá trị tiên đoán dương 75% đối với tăng ICP. (B-ICONIC)",
+     "pmids": [
+      "39847066"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian tích lũy với NPI < 3 có liên quan đến kết quả xấu hơn. (40850059)"
+     "text": "Thời gian tích lũy với NPI < 3 có liên quan đến kết quả xấu hơn. (40850059)",
+     "pmids": [
+      "40850059"
+     ]
     },
     {
      "kind": "li",
-     "text": "NPI < 1,6 gợi ý thoát vị. (40850059)"
+     "text": "NPI < 1,6 gợi ý thoát vị. (40850059)",
+     "pmids": [
+      "40850059"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thay đổi NPi trước thay đổi ICP trung bình 16 giờ, vì vậy điều này có thể dự đoán sự xấu đi. (40850059) Thay đổi NPi ít nhất 1 có thể được coi là có liên quan đến lâm sàng. (B-ICONIC)"
+     "text": "Thay đổi NPi trước thay đổi ICP trung bình 16 giờ, vì vậy điều này có thể dự đoán sự xấu đi. (40850059) Thay đổi NPi ít nhất 1 có thể được coi là có liên quan đến lâm sàng. (B-ICONIC)",
+     "pmids": [
+      "40850059",
+      "39847066"
+     ]
     }
    ]
   },
@@ -801,7 +848,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có khả năng theo dõi xu hướng theo thời gian và đánh giá sự bất đối xứng có thể cải thiện hiệu suất. (33367973)"
+     "text": "Có khả năng theo dõi xu hướng theo thời gian và đánh giá sự bất đối xứng có thể cải thiện hiệu suất. (33367973)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/plrich.jpg?resize=700%2C783&ssl=1",
+       "number": 2,
+       "width": 700,
+       "height": 783
+      }
+     ],
+     "pmids": [
+      "33367973"
+     ]
     }
    ],
    "figure": true
@@ -817,7 +876,10 @@
     },
     {
      "kind": "li",
-     "text": "Các tác giả so sánh đồng tử đồ nối tiếp giữa nhóm bệnh nhân nhồi máu cơ tim cục bộ thoát vị (màu đỏ) với nhóm bệnh nhân không thoát vị (màu xanh). (39792838)"
+     "text": "Các tác giả so sánh đồng tử đồ nối tiếp giữa nhóm bệnh nhân nhồi máu cơ tim cục bộ thoát vị (màu đỏ) với nhóm bệnh nhân không thoát vị (màu xanh). (39792838)",
+     "pmids": [
+      "39792838"
+     ]
     },
     {
      "kind": "li",
@@ -825,7 +887,19 @@
     },
     {
      "kind": "li",
-     "text": "Tỷ lệ co thắt% cao hơn NPi là yếu tố tiên lượng sớm thoát vị. (39792838)"
+     "text": "Tỷ lệ co thắt% cao hơn NPi là yếu tố tiên lượng sớm thoát vị. (39792838)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/mcaherniation.jpg?resize=700%2C726&ssl=1",
+       "number": 3,
+       "width": 700,
+       "height": 726
+      }
+     ],
+     "pmids": [
+      "39792838"
+     ]
     },
     {
      "kind": "s",
@@ -833,7 +907,10 @@
     },
     {
      "kind": "li",
-     "text": "Các tác giả theo dõi các thông số đồng tử ở 71 bệnh nhân đột quỵ não do tắc mạch não lớn, trong đó 32/71 bệnh nhân có biểu hiện suy giảm thần kinh. (39825740)"
+     "text": "Các tác giả theo dõi các thông số đồng tử ở 71 bệnh nhân đột quỵ não do tắc mạch não lớn, trong đó 32/71 bệnh nhân có biểu hiện suy giảm thần kinh. (39825740)",
+     "pmids": [
+      "39825740"
+     ]
     },
     {
      "kind": "li",
@@ -851,7 +928,10 @@
     },
     {
      "kind": "li",
-     "text": "Đánh giá xu hướng theo thời gian thực hiện tốt hơn so với đánh giá giá trị tuyệt đối của tham số. Trước khi suy giảm thần kinh, tốc độ giãn nở dường như giảm sớm hơn, do đó đóng vai trò là một dấu hiệu cảnh báo vượt trội. Các tác giả đưa ra giả thuyết rằng sự tham gia của vùng dưới đồi và locus coeruleus có thể nhạy cảm hơn với hiệu ứng khối lượng và/hoặc não úng thủy cục bộ hơn là con đường co thắt đồng tử. (39825740)"
+     "text": "Đánh giá xu hướng theo thời gian thực hiện tốt hơn so với đánh giá giá trị tuyệt đối của tham số. Trước khi suy giảm thần kinh, tốc độ giãn nở dường như giảm sớm hơn, do đó đóng vai trò là một dấu hiệu cảnh báo vượt trội. Các tác giả đưa ra giả thuyết rằng sự tham gia của vùng dưới đồi và locus coeruleus có thể nhạy cảm hơn với hiệu ứng khối lượng và/hoặc não úng thủy cục bộ hơn là con đường co thắt đồng tử. (39825740)",
+     "pmids": [
+      "39825740"
+     ]
     }
    ],
    "figure": true
@@ -863,15 +943,36 @@
    "rows": [
     {
      "kind": "li",
-     "text": "Phần trăm co thắt (còn gọi là co thắt%, qPLR) dường như là tham số chính xác nhất để dự đoán tiền triệu thần kinh. Co thắt% tốt hơn chỉ số đồng tử thần kinh. (39854734)"
+     "text": "Phần trăm co thắt (còn gọi là co thắt%, qPLR) dường như là tham số chính xác nhất để dự đoán tiền triệu thần kinh. Co thắt% tốt hơn chỉ số đồng tử thần kinh. (39854734)",
+     "pmids": [
+      "39854734"
+     ]
     },
     {
      "kind": "li",
-     "text": "Giá trị thấp: co thắt% < 4% đo từ 24-72 giờ có liên quan đến kết cục thần kinh không thuận lợi với tỷ lệ dương tính giả 0% trong thử nghiệm BOX (hình dưới đây). (39162825) Tuy nhiên, luôn luôn xem xét những yếu tố gây nhiễu tiềm ẩn cho kỳ thi đồng tử như được liệt kê ở trên."
+     "text": "Giá trị thấp: co thắt% < 4% đo từ 24-72 giờ có liên quan đến kết cục thần kinh không thuận lợi với tỷ lệ dương tính giả 0% trong thử nghiệm BOX (hình dưới đây). (39162825) Tuy nhiên, luôn luôn xem xét những yếu tố gây nhiễu tiềm ẩn cho kỳ thi đồng tử như được liệt kê ở trên.",
+     "pmids": [
+      "39162825"
+     ],
+     "resources": [
+      [
+       "above",
+       "https://emcrit.org/ibcc/pupil/#confounders"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Giá trị cao: Tỷ lệ co đồng tử (%) cao so với mức tham chiếu tại thời điểm tương ứng dự báo kết cục thuận lợi, dù độ đặc hiệu còn hạn chế. Ví dụ, co thắt > 10-15% ngay sau ROSC sẽ là một dấu hiệu lạc quan thận trọng. Tuy nhiên, thân não có khả năng chống lại chấn thương não thiếu oxy, vì vậy một số bệnh nhân sẽ có phản xạ thân não nguyên vẹn mặc dù chấn thương não thiếu oxy nặng."
+     "text": "Giá trị cao: Tỷ lệ co đồng tử (%) cao so với mức tham chiếu tại thời điểm tương ứng dự báo kết cục thuận lợi, dù độ đặc hiệu còn hạn chế. Ví dụ, co thắt > 10-15% ngay sau ROSC sẽ là một dấu hiệu lạc quan thận trọng. Tuy nhiên, thân não có khả năng chống lại chấn thương não thiếu oxy, vì vậy một số bệnh nhân sẽ có phản xạ thân não nguyên vẹn mặc dù chấn thương não thiếu oxy nặng.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/postarrestpx.jpg?resize=600%2C350&ssl=1",
+       "number": 4,
+       "width": 600,
+       "height": 350
+      }
+     ]
     }
    ],
    "figure": true
@@ -934,7 +1035,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phục hồi phản ứng ánh sáng hỗ trợ giải quyết cơn động kinh."
+     "text": "Phục hồi phản ứng ánh sáng hỗ trợ giải quyết cơn động kinh.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/pupilpostsz.jpg?resize=750%2C771&ssl=1",
+       "number": 5,
+       "width": 750,
+       "height": 771
+      }
+     ]
     },
     {
      "kind": "p",
@@ -981,7 +1091,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tỷ lệ co đồng tử (%) và các thông số vận tốc thường đều giảm nhẹ (thường giảm song song với kích thước đồng tử, xem bảng dưới đây). (36311337)"
+     "text": "Tỷ lệ co đồng tử (%) và các thông số vận tốc thường đều giảm nhẹ (thường giảm song song với kích thước đồng tử, xem bảng dưới đây). (36311337)",
+     "pmids": [
+      "36311337"
+     ]
     },
     {
      "kind": "li",
@@ -1000,7 +1113,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Suy gan kèm phù não có thể gây ra các thông số cực thấp."
+     "text": "Suy gan kèm phù não có thể gây ra các thông số cực thấp.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/toxmet.jpg?resize=600%2C237&ssl=1",
+       "number": 6,
+       "width": 600,
+       "height": 237
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1030,7 +1152,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Opioid thường gây ra chứng co đồng tử (do sự ức chế trung tâm của các tế bào thần kinh đối giao cảm). (38429209)"
+     "text": "Opioid thường gây ra chứng co đồng tử (do sự ức chế trung tâm của các tế bào thần kinh đối giao cảm). (38429209)",
+     "pmids": [
+      "38429209"
+     ]
     },
     {
      "kind": "li",
@@ -1045,7 +1170,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các bất thường đồng tử do opioid nên được hồi phục bằng naloxone đường tĩnh mạch. Do đó, nếu miosis là vật liệu chịu lửa với naloxone, nên tìm một nguyên nhân thay thế. (Larson 2025)"
+     "text": "Naloxone đường tĩnh mạch (IV) thường có thể đảo ngược các bất thường đồng tử do opioid. Do đó, nếu tình trạng co đồng tử không đáp ứng với naloxone, nên tìm nguyên nhân khác. (Larson 2025)",
+     "compare": "Pupillary abnormalities due to opioids should be reversible with IV naloxone. Thus, if miosis is refractory to naloxone, an alternative etiology should be sought. (Larson 2025)"
     },
     {
      "kind": "li",
@@ -1064,7 +1190,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng cường độ phản xạ ánh sáng (~ 33%). (30938123) Điều này có thể liên quan đến giảm trương lực giao cảm dẫn đến giảm lực giãn bổ trong cơ giãn mống mắt, cũng như giảm sự ức chế của nhân Edinger-Westphal."
+     "text": "Tăng cường độ phản xạ ánh sáng (~ 33%). (30938123) Điều này có thể liên quan đến giảm trương lực giao cảm dẫn đến giảm lực giãn bổ trong cơ giãn mống mắt, cũng như giảm sự ức chế của nhân Edinger-Westphal.",
+     "pmids": [
+      "30938123"
+     ]
     },
     {
      "kind": "li",
@@ -1124,7 +1253,16 @@
     {
      "kind": "s",
      "anchor": "sedationeffect",
-     "text": "Ảnh hưởng của thuốc giảm đau và an thần tĩnh mạch thường dùng (opioid, benzodiazepine, propofol)"
+     "text": "Ảnh hưởng của thuốc giảm đau và an thần tĩnh mạch thường dùng (opioid, benzodiazepine, propofol)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/urn_cambridge.org_id_binary_20241030142953492-0452_9781009436274_43629fig8_4.png?resize=391%2C372&ssl=1",
+       "number": 7,
+       "width": 391,
+       "height": 372
+      }
+     ]
     },
     {
      "kind": "p",
@@ -1141,7 +1279,10 @@
     },
     {
      "kind": "li",
-     "text": "Co thắt % tương quan mạnh nhất với RASS trong một nghiên cứu (xem bảng dưới đây). (38429209)"
+     "text": "Co thắt % tương quan mạnh nhất với RASS trong một nghiên cứu (xem bảng dưới đây). (38429209)",
+     "pmids": [
+      "38429209"
+     ]
     },
     {
      "kind": "li",
@@ -1155,7 +1296,10 @@
     },
     {
      "kind": "li",
-     "text": "Sinh lý học cơ bản? Điều này có thể được giải thích bởi sự giao cảm từ an thần, thúc đẩy sự co đồng tử. (37511713)"
+     "text": "Sinh lý học cơ bản? Điều này có thể được giải thích bởi sự giao cảm từ an thần, thúc đẩy sự co đồng tử. (37511713)",
+     "pmids": [
+      "37511713"
+     ]
     },
     {
      "kind": "li",
@@ -1165,6 +1309,15 @@
        "pupil",
        "specificmeds"
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/shisedation.jpg?resize=650%2C330&ssl=1",
+       "number": 8,
+       "width": 650,
+       "height": 330
+      }
      ]
     },
     {
@@ -1173,12 +1326,19 @@
     },
     {
      "kind": "li",
-     "text": "Tránh dùng thuốc quá liều: Ở những bệnh nhân đặt nội khí quản, thuốc an thần quá mức có thể trì hoãn rút nội khí quản và gây mê sảng. Như đã thảo luận ở trên, co thắt% <28% gợi ý quá mức, có khả năng ủng hộ cai thuốc an thần. Điều này có thể giải thích quan sát của một nhóm nghiên cứu khác rằng bệnh nhân bị co thắt thấp hơn% có nhiều khả năng phát triển sảng sau đó. (32093710)"
+     "text": "Tránh dùng thuốc quá liều: Ở những bệnh nhân đặt nội khí quản, thuốc an thần quá mức có thể trì hoãn rút nội khí quản và gây mê sảng. Như đã thảo luận ở trên, co thắt% <28% gợi ý quá mức, có khả năng ủng hộ cai thuốc an thần. Điều này có thể giải thích quan sát của một nhóm nghiên cứu khác rằng bệnh nhân bị co thắt thấp hơn% có nhiều khả năng phát triển sảng sau đó. (32093710)",
+     "pmids": [
+      "32093710"
+     ]
     },
     {
      "kind": "li",
      "text": "Đảm bảo đủ thuốc mê: Một nghiên cứu trên 37 bệnh nhân được đặt nội khí quản được phẫu thuật cắt lọc vết thương cho thấy co thắt > 19% có khả năng tiên đoán cao các dấu hiệu đau trong quá trình phẫu thuật (độ nhạy 100%, độ đặc hiệu 77%). (25993266) Tương tự, một báo cáo trường hợp cho thấy, trong số những bệnh nhân được an thần giảm nhẹ trong thời gian chăm sóc cuối đời, việc ức chế phản xạ ánh sáng đồng tử có thể giúp tránh các cơn đau không mong muốn do đau không kiểm soát được (ví dụ, chuẩn độ thuốc để nhắm mục tiêu co thắt% < 25%). (34472989) Rất khó để phân biệt được liệu những nghiên cứu này có đánh giá chính xác cơn đau, thuốc an thần hay cả hai (analgosedation). Bất kể, co thắt < 20% dường như tương quan với một bệnh nhân bất tỉnh lâm sàng và không đau.",
-     "compare": "Ensuring adequate analgosedation : One study of 37 intubated patients undergoing wound debridement found that constriction >19% was highly predictive of signs of pain during the procedure (sensitivity of 100%, specificity of 77%). ( 25993266 ) Similarly, one case report suggests that, among patients undergoing palliative sedation during end-of-life care, targeting suppression of the pupillary light reflex could help avoid unwanted arousals due to unmanaged pain (e.g., titrating medication to target %constriction <25%). ( 34472989 ) It’s difficult to disentangle whether these studies were exactly evaluating pain, sedation, or both (analgosedation). Irregardless, constriction <20% seems to correlate with a patient who is clinically unconscious and not suffering."
+     "compare": "Ensuring adequate analgosedation : One study of 37 intubated patients undergoing wound debridement found that constriction >19% was highly predictive of signs of pain during the procedure (sensitivity of 100%, specificity of 77%). ( 25993266 ) Similarly, one case report suggests that, among patients undergoing palliative sedation during end-of-life care, targeting suppression of the pupillary light reflex could help avoid unwanted arousals due to unmanaged pain (e.g., titrating medication to target %constriction <25%). ( 34472989 ) It’s difficult to disentangle whether these studies were exactly evaluating pain, sedation, or both (analgosedation). Irregardless, constriction <20% seems to correlate with a patient who is clinically unconscious and not suffering.",
+     "pmids": [
+      "25993266",
+      "34472989"
+     ]
     }
    ],
    "figure": true
@@ -1325,7 +1485,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian để tái tạo đến 75% kích thước cơ bản (T 75%) kéo dài > 2,6 giây. Trong thực hành lâm sàng, đo thời gian này là khó khăn, và khả năng tái tạo của nó là không rõ ràng."
+     "text": "Thời gian để tái tạo đến 75% kích thước cơ bản (T 75%) kéo dài > 2,6 giây. Trong thực hành lâm sàng, đo thời gian này là khó khăn, và khả năng tái tạo của nó là không rõ ràng.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/hornersynd.jpg?resize=650%2C268&ssl=1",
+       "number": 9,
+       "width": 650,
+       "height": 268
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1442,11 +1611,23 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đồng tử kế hàng loạt sẽ cho thấy sự ổn định theo thời gian."
+     "text": "Đồng tử kế hàng loạt sẽ cho thấy sự ổn định theo thời gian.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/physanisoc.jpg?resize=550%2C583&ssl=1",
+       "number": 10,
+       "width": 550,
+       "height": 583
+      }
+     ]
     },
     {
      "kind": "p",
-     "text": "Bất thường sinh lý gây ra sự thay đổi gần như ổn định về kích thước đồng tử tương đối không ảnh hưởng đến co thắt hoặc giãn nở. Tỷ lệ co đồng tử (%) tương tự nhau ở hai mắt (chênh lệch <5%) và nằm trong giới hạn bình thường (khoảng 30-40%). (34290440)"
+     "text": "Bất thường sinh lý gây ra sự thay đổi gần như ổn định về kích thước đồng tử tương đối không ảnh hưởng đến co thắt hoặc giãn nở. Tỷ lệ co đồng tử (%) tương tự nhau ở hai mắt (chênh lệch <5%) và nằm trong giới hạn bình thường (khoảng 30-40%). (34290440)",
+     "pmids": [
+      "34290440"
+     ]
     },
     {
      "kind": "s",
@@ -1577,7 +1758,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[iii] Khi tiến triển, liệt vận nhãn xảy ra (khiến mắt bị khóa theo hướng xuống và ra). Phì đại cơ nâng mi trên là kết quả của sự mất đi sự vững chắc của cơ nâng mi trên. (26704760)"
+     "text": "[iii] Khi tiến triển, liệt vận nhãn xảy ra (khiến mắt bị khóa theo hướng xuống và ra). Phì đại cơ nâng mi trên là kết quả của sự mất đi sự vững chắc của cơ nâng mi trên. (26704760)",
+     "pmids": [
+      "26704760"
+     ]
     },
     {
      "kind": "li",
@@ -1650,7 +1834,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu không điều trị, tình trạng này có thể gây chèn ép trung não (ví dụ gây giãn đồng tử cố định hai bên và tư thế gồng mất vỏ hoặc duỗi cứng mất não)."
+     "text": "Nếu không điều trị, tình trạng này có thể gây chèn ép trung não (ví dụ gây giãn đồng tử cố định hai bên và tư thế gồng mất vỏ hoặc duỗi cứng mất não).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/mcaherniation.jpg?resize=700%2C726&ssl=1",
+       "number": 11,
+       "width": 700,
+       "height": 726
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1666,7 +1859,16 @@
     },
     {
      "kind": "li",
-     "text": "Tràn dịch não có thể được nhìn thấy (đặc biệt là liên quan đến tâm thất bên đối diện)."
+     "text": "Tràn dịch não có thể được nhìn thấy (đặc biệt là liên quan đến tâm thất bên đối diện).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/05/uncalherniation.jpg?resize=600%2C816&ssl=1",
+       "number": 12,
+       "width": 600,
+       "height": 816
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1866,7 +2068,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Phình động mạch thông sau hoặc động mạch tiểu não trên (vì CN3 bị kẹp giữa các động mạch này). (Alpert 2019, 32924623) Phình động mạch thông trước hoặc động mạch não sau hiếm khi có thể gây rối loạn chức năng CN3 đối diện, có thể do chèn ép dây thần kinh chống lại lều. (32924623)"
+     "text": "Phình động mạch thông sau hoặc động mạch tiểu não trên (vì CN3 bị kẹp giữa các động mạch này). (Alpert 2019, 32924623) Phình động mạch thông trước hoặc động mạch não sau hiếm khi có thể gây rối loạn chức năng CN3 đối diện, có thể do chèn ép dây thần kinh chống lại lều. (32924623)",
+     "pmids": [
+      "32924623"
+     ]
     },
     {
      "kind": "li",
@@ -2004,7 +2209,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Viêm. (32924623)"
+     "text": "Viêm. (32924623)",
+     "pmids": [
+      "32924623"
+     ]
     },
     {
      "kind": "li",
@@ -2033,12 +2241,24 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[b] Một khả năng khác cần xem xét là liệt CN3 phân chia trên, biểu hiện như sụp mi và hạn chế chuyển động mắt lên mà không có sự tham gia của đồng tử. Điều này thường liên quan đến các tổn thương ở xoang hang trước hoặc nứt hốc mắt trên chèn ép sự phân chia trên của dây thần kinh. Tuy nhiên, các nguyên nhân khác có thể bao gồm bệnh thân não nội tại, phình mạch hoặc ung thư biểu mô màng não mềm. (32924623)"
+     "text": "[b] Một khả năng khác cần xem xét là liệt CN3 phân chia trên, biểu hiện như sụp mi và hạn chế chuyển động mắt lên mà không có sự tham gia của đồng tử. Điều này thường liên quan đến các tổn thương ở xoang hang trước hoặc nứt hốc mắt trên chèn ép sự phân chia trên của dây thần kinh. Tuy nhiên, các nguyên nhân khác có thể bao gồm bệnh thân não nội tại, phình mạch hoặc ung thư biểu mô màng não mềm. (32924623)",
+     "pmids": [
+      "32924623"
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "[c] Liệt CN3 thiếu máu cục bộ bảo tồn đồng tử cũng có thể xảy ra do một số bệnh hệ thống (ví dụ, viêm động mạch tế bào khổng lồ)."
+     "text": "[c] Liệt CN3 thiếu máu cục bộ bảo tồn đồng tử cũng có thể xảy ra do một số bệnh hệ thống (ví dụ, viêm động mạch tế bào khổng lồ).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/cn3palsy.jpg?resize=750%2C383&ssl=1",
+       "number": 13,
+       "width": 750,
+       "height": 383
+      }
+     ]
     },
     {
      "kind": "s",
@@ -2121,7 +2341,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đồng tử không co lại (không có sự co lại không đầy đủ) hỗ trợ một trong những điều sau đây: (34797334)"
+     "text": "Đồng tử không co lại (không có sự co lại không đầy đủ) hỗ trợ một trong những điều sau đây: (34797334)",
+     "pmids": [
+      "34797334"
+     ]
     },
     {
      "kind": "li",
@@ -2264,7 +2487,10 @@
     },
     {
      "kind": "li",
-     "text": "Một giọt pilocarpine 0,0625% là lý tưởng, vì nồng độ này đủ thấp để ít ảnh hưởng đến mắt bình thường. (33980910)"
+     "text": "Một giọt pilocarpine 0,0625% là lý tưởng, vì nồng độ này đủ thấp để ít ảnh hưởng đến mắt bình thường. (33980910)",
+     "pmids": [
+      "33980910"
+     ]
     },
     {
      "kind": "li",
@@ -2410,7 +2636,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Physostigmine: Ức chế acetylcholinesterase gây tăng nồng độ acetylcholine và tăng nồng độ acetylcholine sau đó."
+     "text": "Physostigmine: Ức chế acetylcholinesterase gây tăng nồng độ acetylcholine và tăng nồng độ acetylcholine sau đó.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/PLRanat.jpg?resize=750%2C649&ssl=1",
+       "number": 14,
+       "width": 750,
+       "height": 649
+      }
+     ]
     },
     {
      "kind": "s",
@@ -2572,6 +2807,12 @@
        "dissection",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/dissection/#top"
+      ]
      ]
     },
     {
@@ -2622,7 +2863,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "phenylephrine tại chỗ kích hoạt các cơ giãn, gây ra chứng co đồng tử."
+     "text": "phenylephrine tại chỗ kích hoạt các cơ giãn, gây ra chứng co đồng tử.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/sympnshorner.jpg?resize=500%2C502&ssl=1",
+       "number": 15,
+       "width": 500,
+       "height": 502
+      }
+     ]
     }
    ],
    "figure": true
@@ -2730,7 +2980,10 @@
     },
     {
      "kind": "li",
-     "text": "Hôn mê barbiturat sâu (nhưng không dùng liều cao các thuốc benzodiazepin hoặc propofol đường tĩnh mạch). (27907952)"
+     "text": "Hôn mê barbiturat sâu (nhưng không dùng liều cao các thuốc benzodiazepin hoặc propofol đường tĩnh mạch). (27907952)",
+     "pmids": [
+      "27907952"
+     ]
     },
     {
      "kind": "li",
@@ -2805,7 +3058,13 @@
     },
     {
      "kind": "li",
-     "text": "Hội chứng Horner trung tâm hai bên:"
+     "text": "Hội chứng Horner trung tâm hai bên:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pupil/#horner's_syndrome"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2824,7 +3083,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Được định nghĩa là đồng tử nhỏ, không đều và thường không đối xứng hai bên, duy trì khả năng phản ứng với chỗ ở, nhưng không phản ứng với ánh sáng (ví dụ video)."
+     "text": "Được định nghĩa là đồng tử nhỏ, không đều và thường không đối xứng hai bên, duy trì khả năng phản ứng với chỗ ở, nhưng không phản ứng với ánh sáng (ví dụ video).",
+     "resources": [
+      [
+       "youtube.com",
+       "https://www.youtube.com/watch?v=IbBYxGk1pUw"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2873,8 +3138,373 @@
     },
     {
      "kind": "li",
-     "text": "( : khiếm khuyết đồng tử hướng tâm tương đối.)"
+     "text": "( : khiếm khuyết đồng tử hướng tâm tương đối.)",
+     "resources": [
+      [
+       "youtube.com",
+       "https://www.youtube.com/watch?v=g0bmA2rS-0o&t=13s"
+      ]
+     ]
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "25993266 Lukaszewicz AC, Dereu D, Gayat E, Payen D. The relevance of pupillometry for evaluation of analgesia before noxious procedures in the intensive care unit. Anesth Analg. 2015 Jun;120(6):1297-300. doi: 10.1213/ANE.0000000000000609 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25993266/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1213/ANE.0000000000000609"
+    ]
+   ]
+  },
+  {
+   "text": "29240513 Radia M, Stahl M, Arunakirinathan M, Kadhim M. Examination of a third nerve palsy. Br J Hosp Med (Lond). 2017 Dec 2;78(12):C188-C192. doi: 10.12968/hmed.2017.78.12.C188 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29240513/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.12968/hmed.2017.78.12.C188"
+    ]
+   ]
+  },
+  {
+   "text": "30496292 Kim HM, Yang HK, Hwang JM. Quantitative analysis of pupillometry in isolated third nerve palsy. PLoS One. 2018 Nov 29;13(11):e0208259. doi: 10.1371/journal.pone.0208259 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30496292/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1371/journal.pone.0208259"
+    ]
+   ]
+  },
+  {
+   "text": "30938123 Morelli P, Oddo M, Ben-Hamouda N. Role of automated pupillometry in critically ill patients. Minerva Anestesiol. 2019 Sep;85(9):995-1002. doi: 10.23736/S0375-9393.19.13437-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30938123/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.23736/S0375-9393.19.13437-2"
+    ]
+   ]
+  },
+  {
+   "text": "31440851 Lussier BL, Olson DM, Aiyagari V. Automated Pupillometry in Neurocritical Care: Research and Practice. Curr Neurol Neurosci Rep. 2019 Aug 23;19(10):71. doi: 10.1007/s11910-019-0994-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31440851/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11910-019-0994-z"
+    ]
+   ]
+  },
+  {
+   "text": "31601157 Bower MM, Sweidan AJ, Xu JC, Stern-Neze S, Yu W, Groysman LI. Quantitative Pupillometry in the Intensive Care Unit. J Intensive Care Med. 2021 Apr;36(4):383-391. doi: 10.1177/0885066619881124 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31601157/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066619881124"
+    ]
+   ]
+  },
+  {
+   "text": "33367973 Giede-Jeppe A, Sprügel MI, Huttner HB, Borutta M, Kuramatsu JB, Hoelter P, Engelhorn T, Schwab S, Koehn J. Automated Pupillometry Identifies Absence of Intracranial Pressure Elevation in Intracerebral Hemorrhage Patients. Neurocrit Care. 2021 Aug;35(1):210-220. doi: 10.1007/s12028-020-01146-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33367973/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12028-020-01146-4"
+    ]
+   ]
+  },
+  {
+   "text": "34472989 Elyn A, Saffon N, Larson M. Monitoring the depth of palliative sedation by video-pupillometry: A case report. Palliat Med. 2021 Dec;35(10):2024-2027. doi: 10.1177/02692163211042770 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34472989/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/02692163211042770"
+    ]
+   ]
+  },
+  {
+   "text": "35773500 Sandroni C, Citerio G, Taccone FS. Automated pupillometry in intensive care. Intensive Care Med. 2022 Oct;48(10):1467-1470. doi: 10.1007/s00134-022-06772-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35773500/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-022-06772-4"
+    ]
+   ]
+  },
+  {
+   "text": "36311337 Jolkovsky EL, Fernandez-Penny FE, Alexis M, Benson LN, Wang BH, Abella BS. Impact of acute intoxication on quantitative pupillometry assessment in the emergency department. J Am Coll Emerg Physicians Open. 2022 Oct 26;3(5):e12825. doi: 10.1002/emp2.12825 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36311337/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/emp2.12825"
+    ]
+   ]
+  },
+  {
+   "text": "37511713 Hsu CH, Kuo LT. Application of Pupillometry in Neurocritical Patients. J Pers Med. 2023 Jul 5;13(7):1100. doi: 10.3390/jpm13071100 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37511713/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jpm13071100"
+    ]
+   ]
+  },
+  {
+   "text": "38276120 Vrettou CS, Fragkou PC, Mallios I, Barba C, Giannopoulos C, Gavrielatou E, Dimopoulou I. The Role of Automated Infrared Pupillometry in Traumatic Brain Injury: A Narrative Review. J Clin Med. 2024 Jan 22;13(2):614. doi: 10.3390/jcm13020614 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38276120/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm13020614"
+    ]
+   ]
+  },
+  {
+   "text": "38429209 Shi L, Jin DN, Cao XJ, Liu H, Gu WJ, Zhang M, Lu Q. Assessment of sedation by automated pupillometry in critically ill patients: a prospective observational study. Br J Anaesth. 2024 May;132(5):877-885. doi: 10.1016/j.bja.2024.02.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38429209/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.bja.2024.02.001"
+    ]
+   ]
+  },
+  {
+   "text": "Wijdicks, E. F. M., & Rabinstein, A. A. (2025a) Neurocritical Care, 3rd edition. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "Larson, M. D. (2025). A practical guide to portable pupillometry. Cambridge University Press.",
+   "links": []
+  },
+  {
+   "text": "York A, Rahman F, Bauerschmidt A. Use of quantitative pupillometry in the neuro intensive care unit setting. J Neurocrit Care. 2025;18(2):41-51.",
+   "links": []
+  },
+  {
+   "text": "39792838 Park C, Park SY, Kim M, Park B, Hong JM. Automated quantitative pupillometry as a predictor for transtentorial brain herniation in patients with malignant acute ischemic stroke. PLoS One. 2025 Jan 10;20(1):e0316358. doi: 10.1371/journal.pone.0316358 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39792838/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1371/journal.pone.0316358"
+    ]
+   ]
+  },
+  {
+   "text": "39815360 Zaccarelli M, Polato M, Taccone FS. Spectral edge frequency and dilation pupillary velocity in critically ill patients: a pilot study. Crit Care. 2025 Jan 15;29(1):25. doi: 10.1186/s13054-025-05265-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39815360/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-025-05265-2"
+    ]
+   ]
+  },
+  {
+   "text": "39825740 Du Y, Pohlmann JE, Chatzidakis S, Brush B, Malinger LA, Stafford RA, Cervantes-Arslanian AM, Benjamin EJ, Gilmore EJ, Dupuis J, Greer DM, Smirnakis SM, Mohammed S, Ong CJ. Quantitative Pupillometry Predicts Neurologic Deterioration in Patients with Large Middle Cerebral Artery Stroke. Ann Neurol. 2025 May;97(5):930-941. doi: 10.1002/ana.27178 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39825740/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ana.27178"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30846965",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30846965/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36045336",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36045336/"
+    ]
+   ]
+  },
+  {
+   "text": "39847066 Robba C, Picetti E, Vásquez-García S, et al. The Brussels consensus for non-invasive ICP monitoring when invasive systems are not available in the care of TBI patients (the B-ICONIC consensus, recommendations, and management algorithm). Intensive Care Med. 2025 Jan;51(1):4-20. doi: 10.1007/s00134-024-07756-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39847066/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-024-07756-2"
+    ]
+   ]
+  },
+  {
+   "text": "40850059 Deana C, Biasucci DG, Aspide R, Bagatto D, Brasil S, Brunetti D Jr, Saitta T, Vapireva M, Zanza C, Longhitano Y, Bignami EG, Vetrugno L. Non-invasive intracranial pressure assessment in adult critically ill patients: A narrative review on current approaches and future perspectives. J Clin Anesth. 2025 Sep;106:111977. doi: 10.1016/j.jclinane.2025.111977 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40850059/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jclinane.2025.111977"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39854734",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39854734/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39162825",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39162825/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32093710",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32093710/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34290440",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34290440/"
+    ]
+   ]
+  },
+  {
+   "text": "26704760 Lin AL, Avila EK. Neurologic Emergencies in the Patients With Cancer. J Intensive Care Med. 2017 Feb;32(2):99-115. doi: 10.1177/0885066615619582 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26704760/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066615619582"
+    ]
+   ]
+  },
+  {
+   "text": "32924623 Li B, Sursal T, Bowers C, Cole C, Gandhi C, Schmidt M, Mayer S, Al-Mufti F. Chameleons, red herrings, and false localizing signs in neurocritical care. Br J Neurosurg. 2022 Jun;36(3):298-306. doi: 10.1080/02688697.2020.1820945 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32924623/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/02688697.2020.1820945"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34797334",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34797334/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33980910",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33980910/"
+    ]
+   ]
+  },
+  {
+   "text": "27907952 Wijdicks EF. Neurology of Critical Care. Semin Neurol. 2016 Dec;36(6):483-491. doi: 10.1055/s-0036-1592108 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27907952/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0036-1592108"
+    ]
    ]
   }
  ]

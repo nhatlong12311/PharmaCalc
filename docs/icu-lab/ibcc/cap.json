@@ -28,6 +28,12 @@
        "pulm-id",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pulm-id/#animal_exposure_associations_with_pulmonary_pathogens"
+      ]
      ]
     },
     {
@@ -52,7 +58,10 @@
     },
     {
      "kind": "li",
-     "text": "[1] Triệu chứng đường hô hấp trên (ví dụ, viêm họng, viêm mũi, khàn giọng)? (Có thể gợi ý Mycoplasma, Chlamydia pneumoniae, Chlamydia psittaci, tularemia, cúm, RSV, metapneumovirus, adenovirus, EBV, HSV, liên cầu khuẩn nhóm A). (23594007)"
+     "text": "[1] Triệu chứng đường hô hấp trên (ví dụ, viêm họng, viêm mũi, khàn giọng)? (Có thể gợi ý Mycoplasma, Chlamydia pneumoniae, Chlamydia psittaci, tularemia, cúm, RSV, metapneumovirus, adenovirus, EBV, HSV, liên cầu khuẩn nhóm A). (23594007)",
+     "pmids": [
+      "23594007"
+     ]
     },
     {
      "kind": "li",
@@ -74,7 +83,10 @@
     },
     {
      "kind": "li",
-     "text": "[4] Ho? (88% nhạy cảm với viêm phổi). (39283629)"
+     "text": "[4] Ho? (88% nhạy cảm với viêm phổi). (39283629)",
+     "pmids": [
+      "39283629"
+     ]
     },
     {
      "kind": "li",
@@ -262,7 +274,10 @@
    "rows": [
     {
      "kind": "p",
-     "text": "⚠ CAP bị chẩn đoán sai đáng kể. ~ 10-30% bệnh nhân được chẩn đoán mắc CAP không thực sự có nó. (39283629) Thay vào đó, họ có thể có một trong những chẩn đoán sau:"
+     "text": "⚠ CAP bị chẩn đoán sai đáng kể. ~ 10-30% bệnh nhân được chẩn đoán mắc CAP không thực sự có nó. (39283629) Thay vào đó, họ có thể có một trong những chẩn đoán sau:",
+     "pmids": [
+      "39283629"
+     ]
     },
     {
      "kind": "s",
@@ -548,7 +563,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "X quang cho thấy có hốc, tổn thương thùy trên, hoặc không có phế quản khí. (30838060)"
+     "text": "X quang cho thấy có hốc, tổn thương thùy trên, hoặc không có phế quản khí. (30838060)",
+     "pmids": [
+      "30838060"
+     ]
     },
     {
      "kind": "li",
@@ -948,7 +966,13 @@
     },
     {
      "kind": "li",
-     "text": "Tăng lactate không phải là dấu hiệu của sự tưới máu cơ quan, cũng không nhất thiết là dấu hiệu của dịch."
+     "text": "Tăng lactate không phải là dấu hiệu của sự tưới máu cơ quan, cũng không nhất thiết là dấu hiệu của dịch.",
+     "resources": [
+      [
+       "not a sign of organ malperfusion",
+       "https://emcrit.org/pulmcrit/understanding-lactate-in-sepsis-using-it-to-our-advantage/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -966,7 +990,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một số RCT và phân tích tổng hợp đã chỉ ra rằng steroid có thể làm giảm thời gian lưu trú và nguy cơ đặt nội khí quản. (36087797) Do đó, hướng dẫn của SCCM/ESICM và ATS hiện khuyến nghị dùng steroid cho CAP nặng. (29090327)"
+     "text": "Một số RCT và phân tích tổng hợp đã chỉ ra rằng steroid có thể làm giảm thời gian lưu trú và nguy cơ đặt nội khí quản. (36087797) Do đó, hướng dẫn của SCCM/ESICM và ATS hiện khuyến nghị dùng steroid cho CAP nặng. (29090327)",
+     "pmids": [
+      "36087797",
+      "29090327"
+     ]
     },
     {
      "kind": "li",
@@ -1039,7 +1067,11 @@
      "kind": "li",
      "depth": 1,
      "text": "CRP > 150 mg/L: Cho thấy phản ứng viêm cao, ngụ ý tiện ích lớn hơn của steroid. (25688779, 36942789)",
-     "compare": "CRP >150 mg/L: Indicates a high inflammatory response, which implies greater utility of steroids. ( 25688779 , 36942789 )"
+     "compare": "CRP >150 mg/L: Indicates a high inflammatory response, which implies greater utility of steroids. ( 25688779 , 36942789 )",
+     "pmids": [
+      "25688779",
+      "36942789"
+     ]
     },
     {
      "kind": "s",
@@ -1098,7 +1130,22 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ngừng steroid khi bệnh nhân không còn bị bệnh nặng do viêm phổi."
+     "text": "Ngừng steroid khi bệnh nhân không còn bị bệnh nặng do viêm phổi.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/10/CAPECODsteroid.jpg?resize=400%2C138&ssl=1",
+       "number": 1,
+       "width": 400,
+       "height": 138
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cap/attachment/capecodsteroid/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1113,6 +1160,12 @@
       [
        "antibiotics",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#doxycycline"
       ]
      ]
     },
@@ -1160,6 +1213,12 @@
       [
        "antibiotics",
        "fluoroquinolones"
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/fluoroquinolone-critical-illness/"
       ]
      ]
     },
@@ -1215,7 +1274,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[ii] Procalcitonin tương đối thấp (điều này cho thấy chống lại viêm phổi gram âm). (27904585)"
+     "text": "[ii] Procalcitonin tương đối thấp (điều này cho thấy chống lại viêm phổi gram âm). (27904585)",
+     "pmids": [
+      "27904585"
+     ]
     },
     {
      "kind": "li",
@@ -1330,15 +1392,34 @@
     {
      "kind": "li",
      "text": "MRSA là nguyên nhân ít gặp của viêm phổi mắc phải tại cộng đồng, chiếm khoảng 1-3% số ca. (32101906, 32805298) Nhu cầu này thay đổi theo vùng địa lý và quần thể bệnh nhân. Tuy nhiên, nhìn chung, hầu hết bệnh nhân viêm phổi mắc phải tại cộng đồng không cần dùng kháng sinh có tác dụng trên MRSA.",
-     "compare": "MRSA is an uncommon cause of community-acquired pneumonia, with rates of ~1-3%. ( 32101906 , 32805298 ) This varies depending on geography and patient population; however, overall, most patients with community-acquired pneumonia do not require MRSA coverage ."
+     "compare": "MRSA is an uncommon cause of community-acquired pneumonia, with rates of ~1-3%. ( 32101906 , 32805298 ) This varies depending on geography and patient population; however, overall, most patients with community-acquired pneumonia do not require MRSA coverage .",
+     "pmids": [
+      "32101906",
+      "32805298"
+     ]
     },
     {
      "kind": "li",
-     "text": "Các yếu tố nguy cơ đối với MRSA khác với cáck sinh vật gram âm kháng thuốc. Do đó, áp dụng cùng một cách xử trí cho mọi vi sinh vật kháng thuốc là chưa tối ưu. Phần trên trình bày chiến lược lựa chọn điều trị bao phủ MRSA tùy theo từng trường hợp. (Xem thêm tại đây.)"
+     "text": "Các yếu tố nguy cơ đối với MRSA khác với cáck sinh vật gram âm kháng thuốc. Do đó, áp dụng cùng một cách xử trí cho mọi vi sinh vật kháng thuốc là chưa tối ưu. Phần trên trình bày chiến lược lựa chọn điều trị bao phủ MRSA tùy theo từng trường hợp. (Xem thêm tại đây.)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/pneumonia-mrsa/"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Có thể áp dụng cách tiếp cận dưới đây để xác định có cần dùng kháng sinh có tác dụng với MRSA hay không."
+     "text": "Có thể áp dụng cách tiếp cận dưới đây để xác định có cần dùng kháng sinh có tác dụng với MRSA hay không.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/12/mrsaalgo6.jpg?resize=399%2C600&ssl=1",
+       "number": 2,
+       "width": 399,
+       "height": 600
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1352,6 +1433,16 @@
        "antibiotics",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#linezolid"
+      ]
+     ],
+     "pmids": [
+      "26859379",
+      "22247123"
      ]
     },
     {
@@ -1373,6 +1464,10 @@
        "antibiotics",
        "cephalosporin_G5:_ceftaroline"
       ]
+     ],
+     "pmids": [
+      "28702467",
+      "29147471"
      ]
     },
     {
@@ -1395,7 +1490,11 @@
     },
     {
      "kind": "li",
-     "text": "Xét nghiệm PCR tìm MRSA có giá trị dự báo âm tính rất cao, vì vậy thường có thể ngừng điều trị bao phủ MRSA khi kết quả PCR âm tính. (32127438, 32101906)"
+     "text": "Xét nghiệm PCR tìm MRSA có giá trị dự báo âm tính rất cao, vì vậy thường có thể ngừng điều trị bao phủ MRSA khi kết quả PCR âm tính. (32127438, 32101906)",
+     "pmids": [
+      "32127438",
+      "32101906"
+     ]
     },
     {
      "kind": "li",
@@ -1403,7 +1502,10 @@
     },
     {
      "kind": "li",
-     "text": "Viêm phổi hang làm tăng khả năng cáck chủng MRSA sản xuất độc tố Panton-Valentine leukocidin (PVL). Những chủng này thường mắc phải trong cộng đồng và có độc lực cao, gây viêm phổi hoại tử ở những người khỏe mạnh. Liệu pháp tối ưu có thể bao gồm kháng sinh ức chế độc tố (ví dụ, linezolid). (35190510)"
+     "text": "Viêm phổi hang làm tăng khả năng cáck chủng MRSA sản xuất độc tố Panton-Valentine leukocidin (PVL). Những chủng này thường mắc phải trong cộng đồng và có độc lực cao, gây viêm phổi hoại tử ở những người khỏe mạnh. Liệu pháp tối ưu có thể bao gồm kháng sinh ức chế độc tố (ví dụ, linezolid). (35190510)",
+     "pmids": [
+      "35190510"
+     ]
     }
    ],
    "figure": true
@@ -1431,7 +1533,10 @@
     },
     {
      "kind": "li",
-     "text": "Viêm phổi cộng đồng nặng thường được định nghĩa là bệnh nhân nhập khoa Hồi sức tích cực. (35190510)"
+     "text": "Viêm phổi cộng đồng nặng thường được định nghĩa là bệnh nhân nhập khoa Hồi sức tích cực. (35190510)",
+     "pmids": [
+      "35190510"
+     ]
     },
     {
      "kind": "li",
@@ -1489,7 +1594,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dấu hiệu: Hạ oxy máu, thở nhanh, nghe phổi bất thường."
+     "text": "Dấu hiệu: Hạ oxy máu, thở nhanh, nghe phổi bất thường.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/12/vendiagram.jpg?resize=400%2C304",
+       "number": 3,
+       "width": 400,
+       "height": 304
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1557,12 +1671,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một loạt các nghiên cứu cho thấy một phần ba bệnh nhân nghi ngờ viêm phổi và X quang âm tính đã phát hiện thâm nhiễm bằng CT scan. Những bệnh nhân X quang âm tính, CT dương tính này có kết quả tương tự như những bệnh nhân bị thâm nhiễm trên X quang, chứng minh rằng đây là những bệnh viêm phổi \"thực sự\" được phát hiện trên CT scan. (26168322)"
+     "text": "Một loạt các nghiên cứu cho thấy một phần ba bệnh nhân nghi ngờ viêm phổi và X quang âm tính đã phát hiện thâm nhiễm bằng CT scan. Những bệnh nhân X quang âm tính, CT dương tính này có kết quả tương tự như những bệnh nhân bị thâm nhiễm trên X quang, chứng minh rằng đây là những bệnh viêm phổi \"thực sự\" được phát hiện trên CT scan. (26168322)",
+     "pmids": [
+      "26168322"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong số 188 bệnh nhân có hình ảnh thâm nhiễm trên X-quang, CT ngực giúp loại trừ viêm phổi ở gần một phần ba số bệnh nhân. Loại trừ viêm phổi kịp thời tạo điều kiện cho việc quản lý kháng sinh và (quan trọng hơn) chuyển hướng sự chú ý đến nguyên nhân thực sự của bệnh nhân. (26168322)"
+     "text": "Trong số 188 bệnh nhân có hình ảnh thâm nhiễm trên X-quang, CT ngực giúp loại trừ viêm phổi ở gần một phần ba số bệnh nhân. Loại trừ viêm phổi kịp thời tạo điều kiện cho việc quản lý kháng sinh và (quan trọng hơn) chuyển hướng sự chú ý đến nguyên nhân thực sự của bệnh nhân. (26168322)",
+     "pmids": [
+      "26168322"
+     ]
     },
     {
      "kind": "li",
@@ -1592,7 +1712,10 @@
     },
     {
      "kind": "li",
-     "text": "Khuyến cáo cho viêm phổi nặng, mặc dù năng suất thấp (~ 10%). (29968985)"
+     "text": "Khuyến cáo cho viêm phổi nặng, mặc dù năng suất thấp (~ 10%). (29968985)",
+     "pmids": [
+      "29968985"
+     ]
     },
     {
      "kind": "li",
@@ -1614,7 +1737,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân không đặt nội khí quản: đờm có thể được khử chỉ đôi khi hữu ích, nhưng vẫn được khuyến cáo. (29968985) M bất kỳ bệnh nhân nào không có khả năng sản xuất đờm."
+     "text": "Bệnh nhân không đặt nội khí quản: đờm có thể được khử chỉ đôi khi hữu ích, nhưng vẫn được khuyến cáo. (29968985) M bất kỳ bệnh nhân nào không có khả năng sản xuất đờm.",
+     "pmids": [
+      "29968985"
+     ]
     },
     {
      "kind": "li",
@@ -1667,7 +1793,10 @@
     },
     {
      "kind": "li",
-     "text": "Độ nhạy ~ 75% và độ đặc hiệu ~ 95%. (29968985)"
+     "text": "Độ nhạy ~ 75% và độ đặc hiệu ~ 95%. (29968985)",
+     "pmids": [
+      "29968985"
+     ]
     },
     {
      "kind": "li",
@@ -1688,7 +1817,11 @@
     },
     {
      "kind": "li",
-     "text": "Dương tính giả có thể xảy ra do viêm phổi trong vài tuần qua, hoặc tiêm vắc xin phế cầu gần đây. (29968985, 29119848)"
+     "text": "Dương tính giả có thể xảy ra do viêm phổi trong vài tuần qua, hoặc tiêm vắc xin phế cầu gần đây. (29968985, 29119848)",
+     "pmids": [
+      "29968985",
+      "29119848"
+     ]
     },
     {
      "kind": "s",
@@ -1696,7 +1829,11 @@
     },
     {
      "kind": "li",
-     "text": "MRSA nares PCR có thể được sử dụng đáng tin cậy để hướng dẫn điều trị kháng sinh theo kinh nghiệm và nhắm mục tiêu, với giá trị dự đoán âm tính là 96-99%. (32127438, 32101906)"
+     "text": "MRSA nares PCR có thể được sử dụng đáng tin cậy để hướng dẫn điều trị kháng sinh theo kinh nghiệm và nhắm mục tiêu, với giá trị dự đoán âm tính là 96-99%. (32127438, 32101906)",
+     "pmids": [
+      "32127438",
+      "32101906"
+     ]
     },
     {
      "kind": "s",
@@ -1704,11 +1841,17 @@
     },
     {
      "kind": "li",
-     "text": "Nếu PCR cúm mũi họng âm tính và vẫn còn nghi ngờ cao, PCR đường hô hấp dưới có thể dương tính. (21048054)"
+     "text": "Nếu PCR cúm mũi họng âm tính và vẫn còn nghi ngờ cao, PCR đường hô hấp dưới có thể dương tính. (21048054)",
+     "pmids": [
+      "21048054"
+     ]
     },
     {
      "kind": "li",
-     "text": "Hãy cẩn thận: bệnh nhân có thể bị đồng nhiễm mầm bệnh do virus và vi khuẩn. Chỉ vì PCR của virus dương tính không có nghĩa là bạn nên ngừng điều trị kháng khuẩn. (29968985)"
+     "text": "Hãy cẩn thận: bệnh nhân có thể bị đồng nhiễm mầm bệnh do virus và vi khuẩn. Chỉ vì PCR của virus dương tính không có nghĩa là bạn nên ngừng điều trị kháng khuẩn. (29968985)",
+     "pmids": [
+      "29968985"
+     ]
     },
     {
      "kind": "s",
@@ -1722,6 +1865,12 @@
        "antibiotics",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#procalcitonin"
+      ]
      ]
     },
     {
@@ -1731,6 +1880,12 @@
       [
        "antibiotics",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#C-reactive_protein_(CRP)"
       ]
      ]
     },
@@ -1861,6 +2016,12 @@
       [
        "endo",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "Septic pulmonary emboli",
+       "https://emcrit.org/ibcc/endo/#thoracic_radiology_of_tricuspid_endocarditis"
       ]
      ]
     },
@@ -2025,7 +2186,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Có thể phân bố quanh màng phổi. (31200868)"
+     "text": "Có thể phân bố quanh màng phổi. (31200868)",
+     "pmids": [
+      "31200868"
+     ]
     },
     {
      "kind": "li",
@@ -2135,7 +2299,10 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh nhân thường bị bệnh nặng, cấp tính: (30844921)"
+     "text": "Bệnh nhân thường bị bệnh nặng, cấp tính: (30844921)",
+     "pmids": [
+      "30844921"
+     ]
     },
     {
      "kind": "li",
@@ -2161,15 +2328,36 @@
     },
     {
      "kind": "li",
-     "text": "Các khoang chứa đầy dịch cũng có thể được nhìn thấy, với thành mỏng hoặc dày (nếu chúng được bao quanh bởi một bức tường dày, thì chúng sẽ được phân loại là áp xe). (30844921)"
+     "text": "Các khoang chứa đầy dịch cũng có thể được nhìn thấy, với thành mỏng hoặc dày (nếu chúng được bao quanh bởi một bức tường dày, thì chúng sẽ được phân loại là áp xe). (30844921)",
+     "pmids": [
+      "30844921"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thuốc cản quang không tăng cường xác định các khu vực của phổi hoại tử (hình dưới đây)."
+     "text": "Thuốc cản quang không tăng cường xác định các khu vực của phổi hoại tử (hình dưới đây).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/10/gangrenelung.jpg?resize=400%2C286&ssl=1",
+       "number": 4,
+       "width": 400,
+       "height": 286
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/cap/attachment/gangrenelung/"
+      ]
+     ]
     },
     {
      "kind": "p",
-     "text": "Viêm phổi hoại tử ở một phụ nữ 74 tuổi có cấy đờm dương tính với Stenotrophomonas và MSSA. Cavitation và phổi không tăng cường được ghi nhận ở bên phải (mũi tên màu vàng). (29518379)"
+     "text": "Viêm phổi hoại tử ở một phụ nữ 74 tuổi có cấy đờm dương tính với Stenotrophomonas và MSSA. Cavitation và phổi không tăng cường được ghi nhận ở bên phải (mũi tên màu vàng). (29518379)",
+     "pmids": [
+      "29518379"
+     ]
     },
     {
      "kind": "s",
@@ -2252,7 +2440,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Vi khuẩn kỵ khí có thể gây ra áp xe, nhưng điều này thường xảy ra trong bối cảnh áp xe phổi nguyên phát (chứ không phải viêm phổi nguyên phát với hoại tử thứ phát). Tuy nhiên, trong một số trường hợp, viêm phổi do vi khuẩn hiếu khí có thể bị bội nhiễm vi khuẩn kỵ khí từ khoang miệng, dẫn đến hình thành áp xe. (30844921)"
+     "text": "Vi khuẩn kỵ khí có thể gây ra áp xe, nhưng điều này thường xảy ra trong bối cảnh áp xe phổi nguyên phát (chứ không phải viêm phổi nguyên phát với hoại tử thứ phát). Tuy nhiên, trong một số trường hợp, viêm phổi do vi khuẩn hiếu khí có thể bị bội nhiễm vi khuẩn kỵ khí từ khoang miệng, dẫn đến hình thành áp xe. (30844921)",
+     "pmids": [
+      "30844921"
+     ]
     },
     {
      "kind": "s",
@@ -2303,7 +2494,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phẫu thuật có thể cần thiết cho nhiễm trùng hoại tử kháng trị dẫn đến hoại tử mô lan rộng (hoại thư phổi). (29518379)"
+     "text": "Phẫu thuật có thể cần thiết cho nhiễm trùng hoại tử kháng trị dẫn đến hoại tử mô lan rộng (hoại thư phổi). (29518379)",
+     "pmids": [
+      "29518379"
+     ]
     },
     {
      "kind": "s",
@@ -2395,7 +2589,11 @@
     },
     {
      "kind": "li",
-     "text": "Hiếm khi, bệnh viêm mủ màng phổi cần thiết có thể là do các bệnh nhiễm trùng do vi khuẩn khác (ví dụ, fusobacterium, Staphylococcus aureus, Streptococcus milleri, Bacteroides, Citrobacter freundii, Pseudomonas aeruginosa). (36759118) Điều này cũng có thể là kết quả của một mủ màng phổi xảy ra sau phẫu thuật ngực hoặc chấn thương (cho phép nhiễm trùng theo dõi các mô xung quanh). (36088098)"
+     "text": "Hiếm khi, bệnh viêm mủ màng phổi cần thiết có thể là do các bệnh nhiễm trùng do vi khuẩn khác (ví dụ, fusobacterium, Staphylococcus aureus, Streptococcus milleri, Bacteroides, Citrobacter freundii, Pseudomonas aeruginosa). (36759118) Điều này cũng có thể là kết quả của một mủ màng phổi xảy ra sau phẫu thuật ngực hoặc chấn thương (cho phép nhiễm trùng theo dõi các mô xung quanh). (36088098)",
+     "pmids": [
+      "36759118",
+      "36088098"
+     ]
     },
     {
      "kind": "s",
@@ -2417,16 +2615,25 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(2) Đánh giá sự xâm lấn/phá hủy xương (điều này có thể gợi ý một sinh vật độc hơn, chẳng hạn như bệnh lao, bệnh xơ cứng hoặc bệnh aspergillosis). (29090992)"
+     "text": "(2) Đánh giá sự xâm lấn/phá hủy xương (điều này có thể gợi ý một sinh vật độc hơn, chẳng hạn như bệnh lao, bệnh xơ cứng hoặc bệnh aspergillosis). (29090992)",
+     "pmids": [
+      "29090992"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "(3) Hướng dẫn giải phẫu cho can thiệp phẫu thuật. (29090992)"
+     "text": "(3) Hướng dẫn giải phẫu cho can thiệp phẫu thuật. (29090992)",
+     "pmids": [
+      "29090992"
+     ]
     },
     {
      "kind": "li",
-     "text": "Nếu có một bộ sưu tập có thể dẫn lưu trong thành ngực, điều này có thể được chẩn đoán bằng cách sử dụng hướng dẫn siêu âm. (24798841)"
+     "text": "Nếu có một bộ sưu tập có thể dẫn lưu trong thành ngực, điều này có thể được chẩn đoán bằng cách sử dụng hướng dẫn siêu âm. (24798841)",
+     "pmids": [
+      "24798841"
+     ]
     },
     {
      "kind": "s",
@@ -2552,7 +2759,12 @@
     },
     {
      "kind": "li",
-     "text": "Các tiêu chí này đã được xác nhận để sử dụng trong phân loại đến ICU so với phường. Viêm phổi nặng được xác định bằng cách có ít nhất một tiêu chí chính hoặc ít nhất ba tiêu chí phụ. (29609223, 21865188, 19789456)"
+     "text": "Các tiêu chí này đã được xác nhận để sử dụng trong phân loại đến ICU so với phường. Viêm phổi nặng được xác định bằng cách có ít nhất một tiêu chí chính hoặc ít nhất ba tiêu chí phụ. (29609223, 21865188, 19789456)",
+     "pmids": [
+      "29609223",
+      "21865188",
+      "19789456"
+     ]
     },
     {
      "kind": "li",
@@ -2561,7 +2773,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Suy hô hấp cần thở máy. Các tiêu chí này đã được tạo ra trước khi sử dụng phổ biến ống thông mũi lưu lượng cao. Một bệnh nhân có công thở đáng kể hoặc thở nhanh (ví dụ, nhịp thở > 30), người cần ống thông mũi lưu lượng cao nên được xem xét để nhập ICU. (29119848, 18513176)"
+     "text": "Suy hô hấp cần thở máy. Các tiêu chí này đã được tạo ra trước khi sử dụng phổ biến ống thông mũi lưu lượng cao. Một bệnh nhân có công thở đáng kể hoặc thở nhanh (ví dụ, nhịp thở > 30), người cần ống thông mũi lưu lượng cao nên được xem xét để nhập ICU. (29119848, 18513176)",
+     "pmids": [
+      "29119848",
+      "18513176"
+     ]
     },
     {
      "kind": "li",
@@ -2585,7 +2801,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PaO2/FiO2 <250 (rất gần có thể tương ứng với yêu cầu > 3 lít oxy). (17573487)"
+     "text": "PaO2/FiO2 <250 (rất gần có thể tương ứng với yêu cầu > 3 lít oxy). (17573487)",
+     "pmids": [
+      "17573487"
+     ]
     },
     {
      "kind": "li",
@@ -2611,12 +2830,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "WBC <4.000/mm3."
+     "text": "WBC <4.000/mm³.",
+     "compare": "WBC <4,000/mm3."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tiểu cầu <100.000/mm3."
+     "text": "Tiểu cầu <100.000/mm³.",
+     "compare": "Platelets <100,000/mm3."
     }
    ]
   },
@@ -2808,6 +3029,9 @@
        "bacterial-pneumonia",
        "Chlamydia_pneumoniae"
       ]
+     ],
+     "pmids": [
+      "38641389"
      ]
     }
    ]
@@ -2839,7 +3063,13 @@
     },
     {
      "kind": "li",
-     "text": "Tràn dịch lớn và không có tiếng vang ==> tràn dịch ống dẫn lưu khô khi chọc dò lồng ngực."
+     "text": "Tràn dịch lớn và không có tiếng vang ==> tràn dịch ống dẫn lưu khô khi chọc dò lồng ngực.",
+     "resources": [
+      [
+       "dry",
+       "https://emcrit.org/pulmcrit/large-volume-thoracentesis-how-much-can-safely-be-removed/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2858,7 +3088,10 @@
     },
     {
      "kind": "li",
-     "text": "Không có định nghĩa rõ ràng, nhưng cải thiện lâm sàng thường thấy trong vòng ~ 3 ngày ở những bệnh nhân suy giảm miễn dịch. (34481570)"
+     "text": "Không có định nghĩa rõ ràng, nhưng cải thiện lâm sàng thường thấy trong vòng ~ 3 ngày ở những bệnh nhân suy giảm miễn dịch. (34481570)",
+     "pmids": [
+      "34481570"
+     ]
     },
     {
      "kind": "li",
@@ -3099,7 +3332,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một số mầm bệnh có thể đáp ứng chậm ngay cả khi được điều trị đúng cách (ví dụ: Legionella, vi khuẩn gram âm, Staph. aureus). (35190510)"
+     "text": "Một số mầm bệnh có thể đáp ứng chậm ngay cả khi được điều trị đúng cách (ví dụ: Legionella, vi khuẩn gram âm, Staph. aureus). (35190510)",
+     "pmids": [
+      "35190510"
+     ]
     },
     {
      "kind": "li",
@@ -3148,7 +3384,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Ở những bệnh nhân suy thận, protein phản ứng C có thể được sử dụng theo cách tương tự (với nồng độ CRP < 30 mg/L tương tự như procalcitonin âm tính). (19762338)",
-     "compare": "Among patients with renal insufficiency, C-reactive protein might be used in an analogous fashion (with CRP levels <30 mg/L roughly analogous to a negative procalcitonin). ( 19762338 )"
+     "compare": "Among patients with renal insufficiency, C-reactive protein might be used in an analogous fashion (with CRP levels <30 mg/L roughly analogous to a negative procalcitonin). ( 19762338 )",
+     "pmids": [
+      "19762338"
+     ]
     }
    ]
   },
@@ -3165,9 +3404,25 @@
        "ams",
        "captx"
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/pitfalls2.gif?resize=750%2C182&ssl=1",
+       "number": 5,
+       "width": 750,
+       "height": 182
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/pneumonia/"
+      ]
      ]
     }
-   ]
+   ],
+   "figure": true
   },
   {
    "title": "Sai sót cần tránh",
@@ -3196,7 +3451,13 @@
     },
     {
      "kind": "li",
-     "text": "Phác đồ kháng sinh kỳ lạ cho bệnh nhân dị ứng penicillin đáng ngờ."
+     "text": "Phác đồ kháng sinh kỳ lạ cho bệnh nhân dị ứng penicillin đáng ngờ.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/penicillin/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3207,6 +3468,611 @@
      "kind": "li",
      "text": "Việc bổ sung lớp phủ yếm khí (điều này chỉ cần thiết cho viêm mủ màng phổi hoặc áp xe phổi, không phải viêm phổi mắc phải tại cộng đồng)."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "17452932 Rodríguez A, Mendia A, Sirvent JM, Barcenilla F, de la Torre-Prados MV, Solé-Violán J, Rello J; CAPUCI Study Group. Combination antibiotic therapy improves survival in patients with community-acquired pneumonia and shock. Crit Care Med. 2007 Jun;35(6):1493-8. doi: 10.1097/01.CCM.0000266755.75844.05 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17452932/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.CCM.0000266755.75844.05"
+    ]
+   ]
+  },
+  {
+   "text": "17573487 Rice TW, Wheeler AP, Bernard GR, Hayden DL, Schoenfeld DA, Ware LB; National Institutes of Health, National Heart, Lung, and Blood Institute ARDS Network. Comparison of the SpO2/FIO2 ratio and the PaO2/FIO2 ratio in patients with acute lung injury or ARDS. Chest. 2007 Aug;132(2):410-7. doi: 10.1378/chest.07-0617 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17573487/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1378/chest.07-0617"
+    ]
+   ]
+  },
+  {
+   "text": "18513176 Cretikos MA, Bellomo R, Hillman K, Chen J, Finfer S, Flabouris A. Respiratory rate: the neglected vital sign. Med J Aust. 2008 Jun 2;188(11):657-9. doi: 10.5694/j.1326-5377.2008.tb01825.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18513176/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.5694/j.1326-5377.2008.tb01825.x"
+    ]
+   ]
+  },
+  {
+   "text": "19762338 Menéndez R, Martinez R, Reyes S, Mensa J, Polverino E, Filella X, Esquinas C, Martinez A, Ramirez P, Torres A. Stability in community-acquired pneumonia: one step forward with markers? Thorax. 2009 Nov;64(11):987-92. doi: 10.1136/thx.2009.118612 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19762338/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/thx.2009.118612"
+    ]
+   ]
+  },
+  {
+   "text": "19789456 Brown SM, Jones BE, Jephson AR, Dean NC; Infectious Disease Society of America/American Thoracic Society 2007. Validation of the Infectious Disease Society of America/American Thoracic Society 2007 guidelines for severe community-acquired pneumonia. Crit Care Med. 2009 Dec;37(12):3010-6. doi: 10.1097/CCM.0b013e3181b030d9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19789456/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0b013e3181b030d9"
+    ]
+   ]
+  },
+  {
+   "text": "21048054 Ison MG, Lee N. Influenza 2010-2011: lessons from the 2009 pandemic. Cleve Clin J Med. 2010 Nov;77(11):812-20. doi: 10.3949/ccjm.77a.10135 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21048054/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3949/ccjm.77a.10135"
+    ]
+   ]
+  },
+  {
+   "text": "21865188 Chalmers JD, Taylor JK, Mandal P, Choudhury G, Singanayagam A, Akram AR, Hill AT. Validation of the Infectious Diseases Society of America/American Thoratic Society minor criteria for intensive care unit admission in community-acquired pneumonia patients without major criteria or contraindications to intensive care unit care. Clin Infect Dis. 2011 Sep;53(6):503-11. doi: 10.1093/cid/cir463 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21865188/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/cir463"
+    ]
+   ]
+  },
+  {
+   "text": "22247123 Wunderink RG, Niederman MS, Kollef MH, Shorr AF, Kunkel MJ, Baruch A, McGee WT, Reisman A, Chastre J. Linezolid in methicillin-resistant Staphylococcus aureus nosocomial pneumonia: a randomized, controlled study. Clin Infect Dis. 2012 Mar 1;54(5):621-9. doi: 10.1093/cid/cir895 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22247123/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/cir895"
+    ]
+   ]
+  },
+  {
+   "text": "24798841 Jones Q, Benamore R, Fryer E, Sykes A. A 50-year-old man with a cough and painful chest wall mass. Chest. 2014 May;145(5):1158-1161. doi: 10.1378/chest.13-2039 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24798841/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1378/chest.13-2039"
+    ]
+   ]
+  },
+  {
+   "text": "24893087 Mortensen EM, Halm EA, Pugh MJ, Copeland LA, Metersky M, Fine MJ, Johnson CS, Alvarez CA, Frei CR, Good C, Restrepo MI, Downs JR, Anzueto A. Association of azithromycin with mortality and cardiovascular events among older patients hospitalized with pneumonia. JAMA. 2014 Jun 4;311(21):2199-208. doi: 10.1001/jama.2014.4304 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24893087/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2014.4304"
+    ]
+   ]
+  },
+  {
+   "text": "26859379 Bender MT, Niederman MS. Improving outcomes in community-acquired pneumonia. Curr Opin Pulm Med. 2016 May;22(3):235-42. doi: 10.1097/MCP.0000000000000257 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26859379/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCP.0000000000000257"
+    ]
+   ]
+  },
+  {
+   "text": "27418577 Kalil AC, Metersky ML, Klompas M, et al. Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines by the Infectious Diseases Society of America and the American Thoracic Society. Clin Infect Dis. 2016 Sep 1;63(5):e61-e111. doi: 10.1093/cid/ciw353 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27418577/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/ciw353"
+    ]
+   ]
+  },
+  {
+   "text": "28702467 Cosimi RA, Beik N, Kubiak DW, Johnson JA. Ceftaroline for Severe Methicillin-Resistant Staphylococcus aureus Infections: A Systematic Review. Open Forum Infect Dis. 2017 May 2;4(2):ofx084. doi: 10.1093/ofid/ofx084 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28702467/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ofid/ofx084"
+    ]
+   ]
+  },
+  {
+   "text": "29090327 Pastores SM, Annane D, Rochwerg B; Corticosteroid Guideline Task Force of SCCM and ESICM. Guidelines for the diagnosis and management of critical illness-related corticosteroid insufficiency (CIRCI) in critically ill patients (Part II): Society of Critical Care Medicine (SCCM) and European Society of Intensive Care Medicine (ESICM) 2017. Intensive Care Med. 2018 Apr;44(4):474-477. doi: 10.1007/s00134-017-4951-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29090327/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-017-4951-5"
+    ]
+   ]
+  },
+  {
+   "text": "29090992 Ramadurai D, Kelmenson DA, Smith J, Dee E, Northcutt N. Progressive Dyspnea and Back Pain after Complicated Pneumonia. Ann Am Thorac Soc. 2017 Nov;14(11):1714-1717. doi: 10.1513/AnnalsATS.201703-256CC [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29090992/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1513/AnnalsATS.201703-256CC"
+    ]
+   ]
+  },
+  {
+   "text": "29119848 Athlin S, Lidman C, Lundqvist A, Naucler P, Nilsson AC, Spindler C, Strålin K, Hedlund J. Management of community-acquired pneumonia in immunocompetent adults: updated Swedish guidelines 2017. Infect Dis (Lond). 2018 Apr;50(4):247-272. doi: 10.1080/23744235.2017.1399316 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29119848/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/23744235.2017.1399316"
+    ]
+   ]
+  },
+  {
+   "text": "29147471 Karki A, Thurm C, Cervellione K. Experience with ceftaroline for treatment of methicillin-resistant Staphylococcus aureus pneumonia in a community hospital. J Community Hosp Intern Med Perspect. 2017 Oct 18;7(5):300-302. doi: 10.1080/20009666.2017.1374107 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29147471/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/20009666.2017.1374107"
+    ]
+   ]
+  },
+  {
+   "text": "29609223 Williams JM, Greenslade JH, Chu KH, et al. Utility of community-acquired pneumonia severity scores in guiding disposition from the emergency department: Intensive care or short-stay unit? Emerg Med Australas. 2018 Aug;30(4):538-546. doi: 10.1111/1742-6723.12947 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29609223/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/1742-6723.12947"
+    ]
+   ]
+  },
+  {
+   "text": "29968985 Lee MS, Oh JY, Kang CI, Kim ES, Park S, Rhee CK, Jung JY, Jo KW, Heo EY, Park DA, Suh GY, Kiem S. Guideline for Antibiotic Use in Adults with Community-acquired Pneumonia. Infect Chemother. 2018 Jun;50(2):160-198. doi: 10.3947/ic.2018.50.2.160 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29968985/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3947/ic.2018.50.2.160"
+    ]
+   ]
+  },
+  {
+   "text": "30118377 Garnacho-Montero J, Barrero-García I, Gómez-Prieto MG, Martín-Loeches I. Severe community-acquired pneumonia: current management and future therapeutic alternatives. Expert Rev Anti Infect Ther. 2018 Sep;16(9):667-677. doi: 10.1080/14787210.2018.1512403 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30118377/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/14787210.2018.1512403"
+    ]
+   ]
+  },
+  {
+   "text": "Walker C & Chung JH (2019). Muller’s Imaging of the Chest: Expert Radiology Series. Elsevier.",
+   "links": []
+  },
+  {
+   "text": "Shepard, JO. (2019). Thoracic Imaging The Requisites (Requisites in Radiology) (3rd ed.). Elsevier.",
+   "links": []
+  },
+  {
+   "text": "30838060 Natali D, Tran Pham H, Nguyen The H. A Vietnamese woman with a 2-week history of cough. Breathe (Sheff). 2019 Mar;15(1):55-59. doi: 10.1183/20734735.0256-2018 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30838060/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1183/20734735.0256-2018"
+    ]
+   ]
+  },
+  {
+   "text": "30844921 Krutikov M, Rahman A, Tiberi S. Necrotizing pneumonia (aetiology, clinical features and management). Curr Opin Pulm Med. 2019 May;25(3):225-232. doi: 10.1097/MCP.0000000000000571 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30844921/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCP.0000000000000571"
+    ]
+   ]
+  },
+  {
+   "text": "32101906 Gil R, Webb BJ. Strategies for prediction of drug-resistant pathogens and empiric antibiotic selection in community-acquired pneumonia. Curr Opin Pulm Med. 2020 May;26(3):249-259. doi: 10.1097/MCP.0000000000000670 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32101906/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCP.0000000000000670"
+    ]
+   ]
+  },
+  {
+   "text": "32127438 Modi AR, Kovacs CS. Community-acquired pneumonia: Strategies for triage and treatment. Cleve Clin J Med. 2020 Mar;87(3):145-151. doi: 10.3949/ccjm.87a.19067 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32127438/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3949/ccjm.87a.19067"
+    ]
+   ]
+  },
+  {
+   "text": "32805298 Nair GB, Niederman MS. Updates on community acquired pneumonia management in the ICU. Pharmacol Ther. 2021 Jan;217:107663. doi: 10.1016/j.pharmthera.2020.107663 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32805298/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.pharmthera.2020.107663"
+    ]
+   ]
+  },
+  {
+   "text": "33405483 Martin-Loeches I, Torres A. New guidelines for severe community-acquired pneumonia. Curr Opin Pulm Med. 2021 May 1;27(3):210-215. doi: 10.1097/MCP.0000000000000760 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33405483/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCP.0000000000000760"
+    ]
+   ]
+  },
+  {
+   "text": "34481570 Aliberti S, Dela Cruz CS, Amati F, Sotgiu G, Restrepo MI. Community-acquired pneumonia. Lancet. 2021 Sep 4;398(10303):906-919. doi: 10.1016/S0140-6736(21)00630-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34481570/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(21)00630-9"
+    ]
+   ]
+  },
+  {
+   "text": "35190510 Martin-Loeches I, Garduno A, Povoa P, Nseir S. Choosing antibiotic therapy for severe community-acquired pneumonia. Curr Opin Infect Dis. 2022 Apr 1;35(2):133-139. doi: 10.1097/QCO.0000000000000819 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35190510/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/QCO.0000000000000819"
+    ]
+   ]
+  },
+  {
+   "text": "35404672 Rothberg MB. Community-Acquired Pneumonia. Ann Intern Med. 2022 Apr;175(4):ITC49-ITC64. doi: 10.7326/AITC202204190 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35404672/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.7326/AITC202204190"
+    ]
+   ]
+  },
+  {
+   "text": "36517046 Niederman MS, Torres A. Severe community-acquired pneumonia. Eur Respir Rev. 2022 Dec 14;31(166):220123. doi: 10.1183/16000617.0123-2022 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36517046/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1183/16000617.0123-2022"
+    ]
+   ]
+  },
+  {
+   "text": "36942789 Dequin PF, Meziani F, Quenot JP, Kamel T, Ricard JD, Badie J, Reignier J, Heming N, Plantefève G, Souweine B, Voiriot G, Colin G, Frat JP, Mira JP, Barbarot N, François B, Louis G, Gibot S, Guitton C, Giacardi C, Hraiech S, Vimeux S, L’Her E, Faure H, Herbrecht JE, Bouisse C, Joret A, Terzi N, Gacouin A, Quentin C, Jourdain M, Leclerc M, Coffre C, Bourgoin H, Lengellé C, Caille-Fénérol C, Giraudeau B, Le Gouge A; CRICS-TriGGERSep Network. Hydrocortisone in Severe Community-Acquired Pneumonia. N Engl J Med. 2023 Mar 21. doi: 10.1056/NEJMoa2215145 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36942789/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa2215145"
+    ]
+   ]
+  },
+  {
+   "text": "37012484 Martin-Loeches I, Torres A, Nagavci B, Aliberti S, Antonelli M, Bassetti M, Bos LD, Chalmers JD, Derde L, de Waele J, Garnacho-Montero J, Kollef M, Luna CM, Menendez R, Niederman MS, Ponomarev D, Restrepo MI, Rigau D, Schultz MJ, Weiss E, Welte T, Wunderink R. ERS/ESICM/ESCMID/ALAT guidelines for the management of severe community-acquired pneumonia. Intensive Care Med. 2023 Jun;49(6):615-632. doi: 10.1007/s00134-023-07033-8. Epub 2023 Apr 4. Erratum in: Intensive Care Med. 2023 Aug;49(8):1040-1041. doi: 10.1007/s00134-023-07082-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37012484/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-023-07033-8"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-023-07082-z"
+    ]
+   ]
+  },
+  {
+   "text": "37585629 File TM Jr, Ramirez JA. Community-Acquired Pneumonia. N Engl J Med. 2023 Aug 17;389(7):632-641. doi: 10.1056/NEJMcp2303286 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37585629/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMcp2303286"
+    ]
+   ]
+  },
+  {
+   "text": "38641389 Hunold KM, Rozycki E, Brummel N. Optimizing Diagnosis and Management of Community-acquired Pneumonia in the Emergency Department. Emerg Med Clin North Am. 2024 May;42(2):231-247. doi: 10.1016/j.emc.2024.02.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38641389/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2024.02.001"
+    ]
+   ]
+  },
+  {
+   "text": "39283629 Vaughn VM, Dickson RP, Horowitz JK, Flanders SA. Community-Acquired Pneumonia: A Review. JAMA. 2024 Oct 15;332(15):1282-1295. doi: 10.1001/jama.2024.14796 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39283629/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2024.14796"
+    ]
+   ]
+  },
+  {
+   "text": "40027389 Bonsall JM. Community-Acquired Pneumonia for the Hospitalist: Updates and Controversies. J Brown Hosp Med. 2024 Jan 1;3(1):91180. doi: 10.56305/001c.91180 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40027389/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.56305/001c.91180"
+    ]
+   ]
+  },
+  {
+   "text": "40360263 Martin-Loeches I, Reyes LF, Rodriguez A. Severe community-acquired pneumonia (sCAP): advances in management and future directions. Thorax. 2025 Jul 15;80(8):565-575. doi: 10.1136/thorax-2024-222296 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40360263/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/thorax-2024-222296"
+    ]
+   ]
+  },
+  {
+   "text": "40679934 Jones BE, Ramirez JA, Oren E, Soni NJ, Sullivan LR, Restrepo MI, Musher DM, Erstad BL, Pickens C, Vaughn VM, Helgeson SA, Crothers K, Metlay JP, Bissell B, Cao B, Chalmers JD, Dela Cruz CS, Gendlina I, Hojat LS, Laguio-Vila M, Liang SY, Waterer GW, Paine M, Hawkins C, Wilson K. Diagnosis and Management of Community-acquired Pneumonia. An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med. 2025 Jul 18. doi: 10.1164/rccm.202507-1692ST [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40679934/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1164/rccm.202507-1692ST"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23594007",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23594007/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36087797",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36087797/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25688779",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25688779/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 27904585",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27904585/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26168322",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26168322/"
+    ]
+   ]
+  },
+  {
+   "text": "31200868 Ko JP, Girvin F, Moore W, Naidich DP. Approach to Peribronchovascular Disease on CT. Semin Ultrasound CT MR. 2019 Jun;40(3):187-199. doi: 10.1053/j.sult.2018.12.002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31200868/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.sult.2018.12.002"
+    ]
+   ]
+  },
+  {
+   "text": "29518379 Gafoor K, Patel S, Girvin F, Gupta N, Naidich D, Machnicki S, Brown KK, Mehta A, Husta B, Ryu JH, Sarosi GA, Franquet T, Verschakelen J, Johkoh T, Travis W, Raoof S. Cavitary Lung Diseases: A Clinical-Radiologic Algorithmic Approach. Chest. 2018 Jun;153(6):1443-1465. doi: 10.1016/j.chest.2018.02.026 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29518379/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2018.02.026"
+    ]
+   ]
+  },
+  {
+   "text": "36759118 Schluger B, Winston L, Juneja P, Stoner KC, Chandra S. A 25-Year-Old Patient With Chest Wall Erythema and Tenderness Who Was Ventilated Mechanically. Chest. 2023 Feb;163(2):e57-e61. doi: 10.1016/j.chest.2022.09.002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36759118/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2022.09.002"
+    ]
+   ]
+  },
+  {
+   "text": "36088098 Cho K, Lichtenberger J, Diab K. A 57-Year-Old Man With a Large Left Pleural Effusion. Chest. 2022 Sep;162(3):e127-e131. doi: 10.1016/j.chest.2022.04.015 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36088098/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2022.04.015"
+    ]
    ]
   }
  ]

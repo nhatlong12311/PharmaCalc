@@ -65,6 +65,12 @@
        "icp",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/icp/#continuous_invasive_ICP_monitoring"
+      ]
      ]
     },
     {
@@ -128,6 +134,12 @@
        "alf",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/alf/#neurology"
+      ]
      ]
     },
     {
@@ -150,11 +162,15 @@
     },
     {
      "kind": "li",
-     "text": "Số lượng tiểu cầu <100.000/mm3."
+     "text": "Số lượng tiểu cầu <100.000/mm³.",
+     "compare": "Platelet count <100,000/mm3."
     },
     {
      "kind": "li",
-     "text": "INR >1.4 (33497549)"
+     "text": "INR >1.4 (33497549)",
+     "pmids": [
+      "33497549"
+     ]
     },
     {
      "kind": "li",
@@ -186,10 +202,28 @@
     },
     {
      "kind": "li",
-     "text": "Hầu hết các EVD được đặt mù ở cạnh giường. Tuy nhiên, đối với những bệnh nhân có giải phẫu bất thường, có thể cần phải chèn EVD vào phòng phẫu thuật bằng cách sử dụng hướng dẫn lập thể. (33497549)"
+     "text": "Hầu hết các EVD được đặt mù ở cạnh giường. Tuy nhiên, đối với những bệnh nhân có giải phẫu bất thường, có thể cần phải chèn EVD vào phòng phẫu thuật bằng cách sử dụng hướng dẫn lập thể. (33497549)",
+     "pmids": [
+      "33497549"
+     ]
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2018/02/ventric.gif?resize=600%2C533&ssl=1",
+     "number": 1,
+     "width": 600,
+     "height": 533
+    }
+   ],
+   "resources": [
+    [
+     "emcrit.org",
+     "https://emcrit.org/ibcc/icp/attachment/ventric/"
+    ]
+   ]
   },
   {
    "title": "Các thông số cài đặt dẫn lưu",
@@ -225,7 +259,22 @@
     },
     {
      "kind": "li",
-     "text": "EVD có thể được kẹp hoặc mở bằng cách xoay khóa 90 độ, như hình dưới đây:"
+     "text": "EVD có thể được kẹp hoặc mở bằng cách xoay khóa 90 độ, như hình dưới đây:",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/02/evdinthewild.jpg?resize=650%2C680&ssl=1",
+       "number": 2,
+       "width": 650,
+       "height": 680
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/evd/attachment/evdinthewild/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -259,7 +308,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Áp lực cao hơn thường được sử dụng cho bệnh nhân xuất huyết dưới nhện và phình mạch không an toàn, để tránh tăng gradient áp lực có thể khuyến khích chảy máu tái phát phình mạch. (26069848)",
-     "compare": "Higher pressures are often used for patients with subarachnoid hemorrhage and an unsecured aneurysm, to avoid increasing a pressure gradient that could encourage aneurysmal rebleeding. ( 26069848 )"
+     "compare": "Higher pressures are often used for patients with subarachnoid hemorrhage and an unsecured aneurysm, to avoid increasing a pressure gradient that could encourage aneurysmal rebleeding. ( 26069848 )",
+     "pmids": [
+      "26069848"
+     ]
     },
     {
      "kind": "li",
@@ -283,7 +335,10 @@
     },
     {
      "kind": "li",
-     "text": "Sau khi dùng thuốc vào EVD, EVD thường được kẹp trong một giờ. (26069848)"
+     "text": "Sau khi dùng thuốc vào EVD, EVD thường được kẹp trong một giờ. (26069848)",
+     "pmids": [
+      "26069848"
+     ]
     },
     {
      "kind": "li",
@@ -300,7 +355,10 @@
     },
     {
      "kind": "li",
-     "text": "Trong SAH, dẫn lưu liên tục có liên quan đến các biến chứng lớn hơn dẫn lưu không liên tục (trong đó dịch não tủy chỉ được dẫn lưu khi ICP vượt quá ngưỡng quy định, chẳng hạn như > 20 mm trong > 5 phút). (36826162) Dẫn lưu liên tục dường như làm tăng nguy cơ tắc EVD, nhiễm trùng và chèn shunt tâm thất-phổi. Những lý do mà EVD đóng có thể vượt trội:"
+     "text": "Trong SAH, dẫn lưu liên tục có liên quan đến các biến chứng lớn hơn dẫn lưu không liên tục (trong đó dịch não tủy chỉ được dẫn lưu khi ICP vượt quá ngưỡng quy định, chẳng hạn như > 20 mm trong > 5 phút). (36826162) Dẫn lưu liên tục dường như làm tăng nguy cơ tắc EVD, nhiễm trùng và chèn shunt tâm thất-phổi. Những lý do mà EVD đóng có thể vượt trội:",
+     "pmids": [
+      "36826162"
+     ]
     },
     {
      "kind": "li",
@@ -340,7 +398,10 @@
     },
     {
      "kind": "li",
-     "text": "Tràn dịch não không truyền nhiễm có thể làm tăng nguy cơ thoát nước quá mức. (28169966)"
+     "text": "Tràn dịch não không truyền nhiễm có thể làm tăng nguy cơ thoát nước quá mức. (28169966)",
+     "pmids": [
+      "28169966"
+     ]
     },
     {
      "kind": "li",
@@ -436,7 +497,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu thấy vật liệu che khuất trong ống, ống có thể được xả ra khỏi bệnh nhân để loại bỏ các mảnh vụn (nếu có thể). (28169966)"
+     "text": "Nếu thấy vật liệu che khuất trong ống, ống có thể được xả ra khỏi bệnh nhân để loại bỏ các mảnh vụn (nếu có thể). (28169966)",
+     "pmids": [
+      "28169966"
+     ]
     }
    ]
   },
@@ -451,7 +515,10 @@
     },
     {
      "kind": "li",
-     "text": "Có tranh cãi về việc nên tăng dần áp lực hay tiến hành tích cực hơn để kẹp thử nghiệm. (31773310) Chiến lược tối ưu có thể phụ thuộc vào bệnh nhân cụ thể và bệnh lý cơ bản."
+     "text": "Có tranh cãi về việc nên tăng dần áp lực hay tiến hành tích cực hơn để kẹp thử nghiệm. (31773310) Chiến lược tối ưu có thể phụ thuộc vào bệnh nhân cụ thể và bệnh lý cơ bản.",
+     "pmids": [
+      "31773310"
+     ]
     },
     {
      "kind": "li",
@@ -479,7 +546,10 @@
     },
     {
      "kind": "li",
-     "text": "Các thử nghiệm kẹp được giám sát cẩn thận đã được chứng minh là an toàn. Những điều này có thể đẩy nhanh quá trình cai EVD (ví dụ, trong bối cảnh xuất huyết dưới nhện). (28929378)"
+     "text": "Các thử nghiệm kẹp được giám sát cẩn thận đã được chứng minh là an toàn. Những điều này có thể đẩy nhanh quá trình cai EVD (ví dụ, trong bối cảnh xuất huyết dưới nhện). (28929378)",
+     "pmids": [
+      "28929378"
+     ]
     },
     {
      "kind": "li",
@@ -577,12 +647,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian: Yếu tố nguy cơ chính là thời gian đặt ống thông (với nguy cơ nhiễm trùng ước tính khoảng 1 trên 100 ngày đặt ống thông, mặc dù nguy cơ gia tăng hàng ngày này giảm theo thời gian). (28203777)"
+     "text": "Thời gian: Yếu tố nguy cơ chính là thời gian đặt ống thông (với nguy cơ nhiễm trùng ước tính khoảng 1 trên 100 ngày đặt ống thông, mặc dù nguy cơ gia tăng hàng ngày này giảm theo thời gian). (28203777)",
+     "pmids": [
+      "28203777"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Máu: Xuất huyết não thất hoặc dưới nhện. (30241709)"
+     "text": "Máu: Xuất huyết não thất hoặc dưới nhện. (30241709)",
+     "pmids": [
+      "30241709"
+     ]
     },
     {
      "kind": "li",
@@ -617,7 +693,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Một liều kháng sinh duy nhất được khuyến cáo trước khi chọc EVD. (26738503) Tuy nhiên, không nên tiếp tục điều trị dự phòng bằng kháng sinh trong thời gian đặt EVD. (Demetriades 2018; 28203777)",
-     "compare": "A single dose of antibiotic is recommended prior to EVD insertion. ( 26738503 ) However, antibiotic prophylaxis should not be continued for the duration of EVD placement. (Demetriades 2018; 28203777 )"
+     "compare": "A single dose of antibiotic is recommended prior to EVD insertion. ( 26738503 ) However, antibiotic prophylaxis should not be continued for the duration of EVD placement. (Demetriades 2018; 28203777 )",
+     "pmids": [
+      "26738503",
+      "28203777"
+     ]
     },
     {
      "kind": "li",
@@ -711,7 +791,10 @@
     },
     {
      "kind": "li",
-     "text": "Không giống như viêm màng não mắc phải tại cộng đồng, viêm tâm thất có thể là do các sinh vật không gây đau với khả năng gây bệnh tương đối thấp. Những sinh vật này chỉ có thể gây bệnh khi có vật liệu nhân tạo (ví dụ, tụ cầu coagulase âm tính hoặc Propionibacterium acnes). Những mầm bệnh này có thể gây ra các triệu chứng tinh tế. (28203777)"
+     "text": "Không giống như viêm màng não mắc phải tại cộng đồng, viêm tâm thất có thể là do các sinh vật không gây đau với khả năng gây bệnh tương đối thấp. Những sinh vật này chỉ có thể gây bệnh khi có vật liệu nhân tạo (ví dụ, tụ cầu coagulase âm tính hoặc Propionibacterium acnes). Những mầm bệnh này có thể gây ra các triệu chứng tinh tế. (28203777)",
+     "pmids": [
+      "28203777"
+     ]
     },
     {
      "kind": "li",
@@ -749,7 +832,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ban đỏ, đau hoặc chảy mủ tại vị trí dẫn lưu. (28203777)"
+     "text": "Ban đỏ, đau hoặc chảy mủ tại vị trí dẫn lưu. (28203777)",
+     "pmids": [
+      "28203777"
+     ]
     },
     {
      "kind": "li",
@@ -777,7 +863,10 @@
     {
      "kind": "li",
      "text": "Lấy mẫu dịch não tủy thường nên được lấy từ cổng gần của EVD, thay vì buồng thu thập (để tránh sự xuống cấp nhanh chóng của các thành phần tế bào). (26069848) Hút phải rất chậm (không quá 1 ml/phút).",
-     "compare": "CSF sampling should generally be obtained from the proximal port of the EVD, rather than the collection chamber (to avoid rapid degradation of cellular components). ( 26069848 ) Aspiration should be very slow (no more than 1 ml/min)."
+     "compare": "CSF sampling should generally be obtained from the proximal port of the EVD, rather than the collection chamber (to avoid rapid degradation of cellular components). ( 26069848 ) Aspiration should be very slow (no more than 1 ml/min).",
+     "pmids": [
+      "26069848"
+     ]
     },
     {
      "kind": "li",
@@ -791,7 +880,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Số lượng tế bào CSF bình thường, glucose và protein có thể không loại trừ nhiễm trùng một cách đáng tin cậy. (28203777)"
+     "text": "Số lượng tế bào CSF bình thường, glucose và protein có thể không loại trừ nhiễm trùng một cách đáng tin cậy. (28203777)",
+     "pmids": [
+      "28203777"
+     ]
     },
     {
      "kind": "li",
@@ -800,7 +892,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nuôi cấy dịch não tủy là xét nghiệm quan trọng nhất. (28203777) Lưu ý rằng Candida hoặc các sinh vật da (như tụ cầu coagulase âm tính) có thể gây viêm tâm thất, vì vậy cần phải nuôi cấy dương tính với các sinh vật này. Nuôi cấy dịch não tủy có thể yêu cầu thời gian ủ bệnh kéo dài. (Smith 2025)"
+     "text": "Nuôi cấy dịch não tủy là xét nghiệm quan trọng nhất. (28203777) Lưu ý rằng Candida hoặc các sinh vật da (như tụ cầu coagulase âm tính) có thể gây viêm tâm thất, vì vậy cần phải nuôi cấy dương tính với các sinh vật này. Nuôi cấy dịch não tủy có thể yêu cầu thời gian ủ bệnh kéo dài. (Smith 2025)",
+     "pmids": [
+      "28203777"
+     ]
     },
     {
      "kind": "li",
@@ -822,6 +917,10 @@
        "id",
        "CSF_lactate"
       ]
+     ],
+     "pmids": [
+      "28203777",
+      "34680826"
      ]
     },
     {
@@ -834,11 +933,17 @@
     },
     {
      "kind": "li",
-     "text": "Chẩn đoán hình ảnh thần kinh được khuyến cáo ở những bệnh nhân nghi ngờ viêm tâm thất, lý tưởng là chụp MRI có tiêm thuốc cản quang. (28203777)"
+     "text": "Chẩn đoán hình ảnh thần kinh được khuyến cáo ở những bệnh nhân nghi ngờ viêm tâm thất, lý tưởng là chụp MRI có tiêm thuốc cản quang. (28203777)",
+     "pmids": [
+      "28203777"
+     ]
     },
     {
      "kind": "li",
-     "text": "Các dấu hiệu CT có thể bao gồm: (31964490)"
+     "text": "Các dấu hiệu CT có thể bao gồm: (31964490)",
+     "pmids": [
+      "31964490"
+     ]
     },
     {
      "kind": "li",
@@ -857,7 +962,10 @@
     },
     {
      "kind": "li",
-     "text": "MRI có thể cho thấy: (30761443)"
+     "text": "MRI có thể cho thấy: (30761443)",
+     "pmids": [
+      "30761443"
+     ]
     },
     {
      "kind": "li",
@@ -872,7 +980,11 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Tăng cường trên FLAIR; có thể trông giống như một mức dịch. (26046515; 23122257)"
+     "text": "Tăng cường trên FLAIR; có thể trông giống như một mức dịch. (26046515; 23122257)",
+     "pmids": [
+      "26046515",
+      "23122257"
+     ]
     },
     {
      "kind": "li",
@@ -887,7 +999,22 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hạn chế khuếch tán và tăng độ sáng trên FLAIR (vật liệu có mủ trong tâm thất)."
+     "text": "Hạn chế khuếch tán và tăng độ sáng trên FLAIR (vật liệu có mủ trong tâm thất).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/02/ventriculitis.jpg?resize=700%2C561&ssl=1",
+       "number": 3,
+       "width": 700,
+       "height": 561
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/evd/attachment/ventriculitis/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -914,7 +1041,10 @@
     },
     {
      "kind": "li",
-     "text": "Nhiễm trùng (tăng cường thường mỏng, <2 mm): (17374867)"
+     "text": "Nhiễm trùng (tăng cường thường mỏng, <2 mm): (17374867)",
+     "pmids": [
+      "17374867"
+     ]
     },
     {
      "kind": "li",
@@ -1023,7 +1153,11 @@
     },
     {
      "kind": "li",
-     "text": "Ống thông bị nhiễm trùng nên được loại bỏ. Nếu EVD vẫn cần thiết, nên đặt một ống thông mới tại một vị trí mới. (26069848; 28203777)"
+     "text": "Ống thông bị nhiễm trùng nên được loại bỏ. Nếu EVD vẫn cần thiết, nên đặt một ống thông mới tại một vị trí mới. (26069848; 28203777)",
+     "pmids": [
+      "26069848",
+      "28203777"
+     ]
     },
     {
      "kind": "li",
@@ -1054,7 +1188,13 @@
     },
     {
      "kind": "p",
-     "text": "(Để biết thêm thông tin, xem hướng dẫn IDSA 2017 về viêm tâm thất và viêm màng não liên quan đến chăm sóc sức khỏe.)"
+     "text": "(Để biết thêm thông tin, xem hướng dẫn IDSA 2017 về viêm tâm thất và viêm màng não liên quan đến chăm sóc sức khỏe.)",
+     "resources": [
+      [
+       "📄",
+       "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5848239/pdf/ciw861.pdf"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1133,12 +1273,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đây là một vấn đề phổ biến, với các biến chứng từ đau đầu tư thế đến di chứng nghiêm trọng (tụ máu dưới màng cứng/màng phổi, chảy máu tái phát do phình mạch vỡ, bệnh thần kinh sọ não, thoát vị amidan tiểu não, tràn dịch não). (32979671)"
+     "text": "Đây là một vấn đề phổ biến, với các biến chứng từ đau đầu tư thế đến di chứng nghiêm trọng (tụ máu dưới màng cứng/màng phổi, chảy máu tái phát do phình mạch vỡ, bệnh thần kinh sọ não, thoát vị amidan tiểu não, tràn dịch não). (32979671)",
+     "pmids": [
+      "32979671"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thải dịch quá mức có thể được kiểm soát bằng cách giảm tốc độ dẫn lưu và tạm thời đặt bệnh nhân ở tư thế Trendelenburg. Trong bối cảnh thoát vị, tiêm nước muối đẳng trương vào ống thoát vị thắt lưng để thay thế dịch não tủy bị mất có thể được thử như một can thiệp khẩn cấp. (28169966)"
+     "text": "Thải dịch quá mức có thể được kiểm soát bằng cách giảm tốc độ dẫn lưu và tạm thời đặt bệnh nhân ở tư thế Trendelenburg. Trong bối cảnh thoát vị, tiêm nước muối đẳng trương vào ống thoát vị thắt lưng để thay thế dịch não tủy bị mất có thể được thử như một can thiệp khẩn cấp. (28169966)",
+     "pmids": [
+      "28169966"
+     ]
     },
     {
      "kind": "li",
@@ -1154,7 +1300,10 @@
     },
     {
      "kind": "li",
-     "text": "Ống thông tĩnh mạch (do gãy ống thông). (32979671)"
+     "text": "Ống thông tĩnh mạch (do gãy ống thông). (32979671)",
+     "pmids": [
+      "32979671"
+     ]
     }
    ]
   },
@@ -1173,7 +1322,10 @@
     },
     {
      "kind": "li",
-     "text": "Cả hai phương pháp đặt và rút EVD đều có nguy cơ chảy máu đáng kể. (28169966)"
+     "text": "Cả hai phương pháp đặt và rút EVD đều có nguy cơ chảy máu đáng kể. (28169966)",
+     "pmids": [
+      "28169966"
+     ]
     },
     {
      "kind": "li",
@@ -1181,12 +1333,18 @@
     },
     {
      "kind": "li",
-     "text": "Dự phòng hóa học DVT thường có thể được tiếp tục > 24 giờ sau khi đặt hoặc loại bỏ (trừ khi đặt hoặc loại bỏ bị biến chứng do chảy máu). (Kumar 2018, 23991846)"
+     "text": "Dự phòng hóa học DVT thường có thể được tiếp tục > 24 giờ sau khi đặt hoặc loại bỏ (trừ khi đặt hoặc loại bỏ bị biến chứng do chảy máu). (Kumar 2018, 23991846)",
+     "pmids": [
+      "23991846"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Theo hướng dẫn năm 2017 của Hiệp hội Khoa học thần kinh về Gây mê và Chăm sóc quan trọng, \"Ngược lại với mối quan tâm phổ biến, dự phòng hóa học chống huyết khối tĩnh mạch bắt đầu trong vòng 24 giờ kể từ khi nhập viện và điều trị bằng heparin bắt đầu trong vòng 24 giờ sau khi đặt EVD không làm tăng nguy cơ chảy máu.\" (28169966)"
+     "text": "Theo hướng dẫn năm 2017 của Hiệp hội Khoa học thần kinh về Gây mê và Chăm sóc quan trọng, \"Ngược lại với mối quan tâm phổ biến, dự phòng hóa học chống huyết khối tĩnh mạch bắt đầu trong vòng 24 giờ kể từ khi nhập viện và điều trị bằng heparin bắt đầu trong vòng 24 giờ sau khi đặt EVD không làm tăng nguy cơ chảy máu.\" (28169966)",
+     "pmids": [
+      "28169966"
+     ]
     },
     {
      "kind": "s",
@@ -1199,8 +1357,307 @@
     {
      "kind": "li",
      "text": "Dự phòng huyết khối tĩnh mạch sâu thường được thực hiện trước khi đặt hoặc rút ống dẫn lưu thắt lưng. Sau đó, dự phòng huyết khối tĩnh mạch sâu thường có thể được tiếp tục mà không chậm trễ. (32979671) Tuy nhiên, nếu dịch não tủy có máu hoặc hít máu xảy ra trong quá trình đặt, nên tránh dùng thuốc chống đông trong 24 giờ. (28169966)",
-     "compare": "DVT prophylaxis is generally held prior to lumbar drain insertion or removal. Subsequently, DVT prophylaxis may often be resumed without delay. ( 32979671 ) However, if bloody CSF or aspiration of blood occurs during placement, anticoagulation should be avoided for 24 hours. ( 28169966 )"
+     "compare": "DVT prophylaxis is generally held prior to lumbar drain insertion or removal. Subsequently, DVT prophylaxis may often be resumed without delay. ( 32979671 ) However, if bloody CSF or aspiration of blood occurs during placement, anticoagulation should be avoided for 24 hours. ( 28169966 )",
+     "pmids": [
+      "32979671",
+      "28169966"
+     ]
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "26069848 Muralidharan R. External ventricular drains: Management and complications. Surg Neurol Int. 2015 May 25;6(Suppl 6):S271-4. doi: 10.4103/2152-7806.157620 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26069848/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4103/2152-7806.157620"
+    ]
+   ]
+  },
+  {
+   "text": "26738503 Fried HI, Nathan BR, Rowe AS, Zabramski JM, Andaluz N, Bhimraj A, Guanci MM, Seder DB, Singh JM. The Insertion and Management of External Ventricular Drains: An Evidence-Based Consensus Statement : A Statement for Healthcare Professionals from the Neurocritical Care Society. Neurocrit Care. 2016 Feb;24(1):61-81. doi: 10.1007/s12028-015-0224-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26738503/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12028-015-0224-8"
+    ]
+   ]
+  },
+  {
+   "text": "Greenberg, M. S. (2016). Handbook of Neurosurgery (8th ed.). Thieme.",
+   "links": []
+  },
+  {
+   "text": "28169966 Lele AV, Hoefnagel AL, Schloemerkemper N, Wyler DA, Chaikittisilpa N, Vavilala MS, Naik BI, Williams JH, Venkat Raghavan L, Koerner IP; Representing SNACC Task Force for Developing Guidelines for Perioperative Management of External Ventricular and Lumbar Drains. Perioperative Management of Adult Patients With External Ventricular and Lumbar Drains: Guidelines From the Society for Neuroscience in Anesthesiology and Critical Care. J Neurosurg Anesthesiol. 2017 Jul;29(3):191-210. doi: 10.1097/ANA.0000000000000407 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28169966/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/ANA.0000000000000407"
+    ]
+   ]
+  },
+  {
+   "text": "28203777 Tunkel AR, Hasbun R, Bhimraj A, Byers K, Kaplan SL, Scheld WM, van de Beek D, Bleck TP, Garton HJL, Zunt JR. 2017 Infectious Diseases Society of America’s Clinical Practice Guidelines for Healthcare-Associated Ventriculitis and Meningitis. Clin Infect Dis. 2017 Mar 15;64(6):e34-e65. doi: 10.1093/cid/ciw861 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28203777/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/cid/ciw861"
+    ]
+   ]
+  },
+  {
+   "text": "30241709 Seidelman J, Lewis SS. Neurosurgical Device-Related Infections. Infect Dis Clin North Am. 2018 Dec;32(4):861-876. doi: 10.1016/j.idc.2018.06.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30241709/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.idc.2018.06.006"
+    ]
+   ]
+  },
+  {
+   "text": "Kumar, M., Levine, J. M., Kofke, W. A., & Schuster, J. (2017). Neurocritical Care Management of the Neurosurgical Patient (1st ed.). Elsevier.",
+   "links": []
+  },
+  {
+   "text": "31773310 Chung DY, Olson DM, John S, Mohamed W, Kumar MA, Thompson BB, Rordorf GA. Evidence-Based Management of External Ventricular Drains. Curr Neurol Neurosci Rep. 2019 Nov 26;19(12):94. doi: 10.1007/s11910-019-1009-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31773310/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11910-019-1009-9"
+    ]
+   ]
+  },
+  {
+   "text": "Torbey, M. T. (2019). Neurocritical Care (2nd ed.). Cambridge University Press.",
+   "links": []
+  },
+  {
+   "text": "Demetriades, D., Inaba, K., & Lumb, P. D. (2019). Atlas of Critical Care Procedures (1st ed. 2018 ed.). Springer.",
+   "links": []
+  },
+  {
+   "text": "Shutter, L. A., Molyneaux, B. J. (2019). Neurocritical care. Oxford University press.",
+   "links": []
+  },
+  {
+   "text": "Wijdicks, E. F. M., Findlay, J. Y., Sen, A., & Freeman, W. D. (2019). Mayo Clinic Critical and Neurocritical Care Board Review. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "31994951 Dorresteijn KRIS, Brouwer MC, Jellema K, van de Beek D. Bacterial external ventricular catheter-associated infection. Expert Rev Anti Infect Ther. 2020 Mar;18(3):219-229. doi: 10.1080/14787210.2020.1717949 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31994951/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/14787210.2020.1717949"
+    ]
+   ]
+  },
+  {
+   "text": "32979671 Livingston AJ, Laing B, Zwagerman NT, Harris MS. Lumbar drains: Practical understanding and application for the otolaryngologist. Am J Otolaryngol. 2020 Nov-Dec;41(6):102740. doi: 10.1016/j.amjoto.2020.102740 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32979671/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.amjoto.2020.102740"
+    ]
+   ]
+  },
+  {
+   "text": "33497549 Dossani RH, Patra DP, Terrell DL, Willis B. Placement of an External Ventricular Drain. N Engl J Med. 2021 Jan 14;384(2):e3. doi: 10.1056/NEJMvcm1805314 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33497549/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMvcm1805314"
+    ]
+   ]
+  },
+  {
+   "text": "34618757 Liotta EM. Management of Cerebral Edema, Brain Compression, and Intracranial Pressure. Continuum (Minneap Minn). 2021 Oct 1;27(5):1172-1200. doi: 10.1212/CON.0000000000000988 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34618757/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000000988"
+    ]
+   ]
+  },
+  {
+   "text": "34680826 Ramanan M, Shorr A, Lipman J. Ventriculitis: Infection or Inflammation. Antibiotics (Basel). 2021 Oct 14;10(10):1246. doi: 10.3390/antibiotics10101246 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34680826/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/antibiotics10101246"
+    ]
+   ]
+  },
+  {
+   "text": "Jallo, J., I., & Urtecho, J. (2021). The Jefferson Manual for Neurocritical Care (1st ed.). Thieme.",
+   "links": []
+  },
+  {
+   "text": "Louis ED, Mayer SA, Noble JM. (2021). Merritt’s Neurology (Fourteenth). LWW.",
+   "links": []
+  },
+  {
+   "text": "Albin, C. S. W., & Zafar, S. F. (2022). The Acute Neurology Survival Guide: A Practical Resource for Inpatient and ICU Neurology (1st ed. 2022 ed.). Springer.",
+   "links": []
+  },
+  {
+   "text": "Naidech, A. M. (2022). Neurocritical Care (Cambridge Manuals in Neurology) (New ed.). Cambridge University Press.",
+   "links": []
+  },
+  {
+   "text": "Siddique, H.H., Elkambergy, H., Bayrlee, A. et al. Management of External Ventricular Drains and Related Complications: a Narrative Review. Curr Treat Options Neurol 24, 347–363 (2022). https://doi.org/10.1007/s11940-022-00725-4",
+   "links": [
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11940-022-00725-4"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36826162",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36826162/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28929378",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28929378/"
+    ]
+   ]
+  },
+  {
+   "text": "31964490 Nguyen I, Urbanczyk K, Mtui E, Li S. Intracranial CNS Infections: A Literature Review and Radiology Case Studies. Semin Ultrasound CT MR. 2020 Feb;41(1):106-120. doi: 10.1053/j.sult.2019.09.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31964490/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.sult.2019.09.003"
+    ]
+   ]
+  },
+  {
+   "text": "30761443 Haber MA, Abd-El-Barr M, Gormley W, Mukundan S, Sodickson AD, Potter CA. Neurosurgical complications: what the radiologist needs to know. Emerg Radiol. 2019 Jun;26(3):331-340. doi: 10.1007/s10140-019-01672-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30761443/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10140-019-01672-5"
+    ]
+   ]
+  },
+  {
+   "text": "26046515 Fink KR, Benjert JL. Imaging of Nontraumatic Neuroradiology Emergencies. Radiol Clin North Am. 2015 Jul;53(4):871-90, x. doi: 10.1016/j.rcl.2015.02.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26046515/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.rcl.2015.02.004"
+    ]
+   ]
+  },
+  {
+   "text": "23122257 Mohan S, Jain KK, Arabi M, Shah GV. Imaging of meningitis and ventriculitis. Neuroimaging Clin N Am. 2012 Nov;22(4):557-83. doi: 10.1016/j.nic.2012.04.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23122257/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.nic.2012.04.003"
+    ]
+   ]
+  },
+  {
+   "text": "17374867 Smirniotopoulos JG, Murphy FM, Rushing EJ, Rees JH, Schroeder JW. Patterns of contrast enhancement in the brain and meninges. Radiographics. 2007 Mar-Apr;27(2):525-51. doi: 10.1148/rg.272065155 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17374867/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1148/rg.272065155"
+    ]
+   ]
+  },
+  {
+   "text": "ncbi.nlm.nih.gov · PMC5848239",
+   "links": [
+    [
+     "PMC",
+     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5848239/pdf/ciw861.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23991846",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23991846/"
+    ]
    ]
   }
  ]

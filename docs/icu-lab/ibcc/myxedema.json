@@ -9,7 +9,16 @@
    "rows": [
     {
      "kind": "s",
-     "text": "Định nghĩa suy giáp mất bù trong thực hành"
+     "text": "Định nghĩa suy giáp mất bù trong thực hành",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/12/decomphypo.jpg?resize=400%2C320&ssl=1",
+       "number": 1,
+       "width": 400,
+       "height": 320
+      }
+     ]
     },
     {
      "kind": "li",
@@ -172,7 +181,10 @@
     },
     {
      "kind": "li",
-     "text": "Suy giáp trung ương (hiếm): (41053871)"
+     "text": "Suy giáp trung ương (hiếm): (41053871)",
+     "pmids": [
+      "41053871"
+     ]
     },
     {
      "kind": "li",
@@ -235,12 +247,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hạ thân nhiệt (có thể nặng; xuất hiện ở ~ 70-90% bệnh nhân). (37758421) Tuy nhiên, nhiễm trùng đồng thời có thể che giấu hạ thân nhiệt. (41053871)"
+     "text": "Hạ thân nhiệt (có thể nặng; xuất hiện ở ~ 70-90% bệnh nhân). (37758421) Tuy nhiên, nhiễm trùng đồng thời có thể che giấu hạ thân nhiệt. (41053871)",
+     "pmids": [
+      "37758421",
+      "41053871"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp tim chậm (~ 70%). (41053871)"
+     "text": "Nhịp tim chậm (~ 70%). (41053871)",
+     "pmids": [
+      "41053871"
+     ]
     },
     {
      "kind": "s",
@@ -310,7 +329,13 @@
     },
     {
      "kind": "li",
-     "text": "Các dấu hiệu trên điện tâm đồ trong suy giáp:."
+     "text": "Các dấu hiệu trên điện tâm đồ trong suy giáp:.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/voltage/#hypothyroidism"
+      ]
+     ]
     }
    ]
   },
@@ -370,7 +395,10 @@
     },
     {
      "kind": "li",
-     "text": "T4 tự do nên được giảm. Tuy nhiên, một số tác giả đã báo cáo các trường hợp suy giáp mất bù với mức T4 thấp/bình thường. Do đó, nếu TSH tăng rõ rệt và T4 thấp/bình thường, suy giáp mất bù vẫn có thể là một chẩn đoán có thể. (41053871)"
+     "text": "T4 tự do nên được giảm. Tuy nhiên, một số tác giả đã báo cáo các trường hợp suy giáp mất bù với mức T4 thấp/bình thường. Do đó, nếu TSH tăng rõ rệt và T4 thấp/bình thường, suy giáp mất bù vẫn có thể là một chẩn đoán có thể. (41053871)",
+     "pmids": [
+      "41053871"
+     ]
     },
     {
      "kind": "li",
@@ -510,7 +538,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Các yếu tố tiềm năng được liệt kê ở trên.)"
+     "text": "(Các yếu tố tiềm năng được liệt kê ở trên.)",
+     "resources": [
+      [
+       "above",
+       "https://emcrit.org/ibcc/myxedema/#epidemiology"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -579,7 +613,13 @@
     },
     {
      "kind": "li",
-     "text": "(Các yếu tố tiềm năng được liệt kê ở trên.)"
+     "text": "(Các yếu tố tiềm năng được liệt kê ở trên.)",
+     "resources": [
+      [
+       "above",
+       "https://emcrit.org/ibcc/myxedema/#epidemiology"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -716,7 +756,10 @@
     },
     {
      "kind": "li",
-     "text": "Tamponade hiếm khi có thể cần dẫn lưu. Tuy nhiên, những bệnh nhân này có xu hướng chảy máu, và tràn dịch màng ngoài tim sẽ cải thiện theo thời gian sau khi điều trị bằng hormone tuyến giáp. Do đó, nếu có thể tránh chọc dịch màng ngoài tim, thì có thể là khôn ngoan. (28255471)"
+     "text": "Tamponade hiếm khi có thể cần dẫn lưu. Tuy nhiên, những bệnh nhân này có xu hướng chảy máu, và tràn dịch màng ngoài tim sẽ cải thiện theo thời gian sau khi điều trị bằng hormone tuyến giáp. Do đó, nếu có thể tránh chọc dịch màng ngoài tim, thì có thể là khôn ngoan. (28255471)",
+     "pmids": [
+      "28255471"
+     ]
     },
     {
      "kind": "li",
@@ -724,7 +767,8 @@
     },
     {
      "kind": "li",
-     "text": "Sốc có thể là tăng áp kháng trị cho đến khi dùng hormone tuyến giáp. Đối với sốc chịu lửa, xem xét việc sử dụng T 3."
+     "text": "Sốc có thể không đáp ứng với thuốc vận mạch cho đến khi bệnh nhân được bổ sung hormon tuyến giáp. Nếu sốc kháng trị, cân nhắc dùng T3.",
+     "compare": "Shock may be pressor-refractory until thyroid hormone is administered . For refractory shock, consider the administration of T3."
     },
     {
      "kind": "s",
@@ -811,11 +855,17 @@
     },
     {
      "kind": "li",
-     "text": "Cổ trướng có thể xảy ra ở ~4% bệnh nhân. (37758421)"
+     "text": "Cổ trướng có thể xảy ra ở ~4% bệnh nhân. (37758421)",
+     "pmids": [
+      "37758421"
+     ]
     },
     {
      "kind": "li",
-     "text": "Khó nuốt thần kinh hầu họng có thể xảy ra với nuốt chậm và tăng nguy cơ hít phải. (41053871)"
+     "text": "Khó nuốt thần kinh hầu họng có thể xảy ra với nuốt chậm và tăng nguy cơ hít phải. (41053871)",
+     "pmids": [
+      "41053871"
+     ]
     },
     {
      "kind": "li",
@@ -833,6 +883,12 @@
       [
        "constipation",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/constipation/#top"
       ]
      ]
     },
@@ -878,7 +934,10 @@
     },
     {
      "kind": "li",
-     "text": "Hội chứng von Willebrand mắc phải có thể xảy ra do giảm tổng hợp yếu tố von Willebrand. Ngoài ra, các yếu tố V, VII, VIII, IX và X có thể được giảm. (31424777)"
+     "text": "Hội chứng von Willebrand mắc phải có thể xảy ra do giảm tổng hợp yếu tố von Willebrand. Ngoài ra, các yếu tố V, VII, VIII, IX và X có thể được giảm. (31424777)",
+     "pmids": [
+      "31424777"
+     ]
     },
     {
      "kind": "li",
@@ -891,7 +950,10 @@
     {
      "kind": "li",
      "text": "Đối với xuất huyết, cân nhắc thêm desmopressin 0,3 mcg/kg đường tĩnh mạch. (7750191) Hội chứng Von Willebrand sẽ không làm thay đổi các xét nghiệm đông máu tiêu chuẩn, vì vậy có thể cần điều trị theo kinh nghiệm.",
-     "compare": "For hemorrhage, consider adding desmopressin 0.3 mcg/kg IV. ( 7750191 ) Von Willebrand syndrome won’t alter standard coagulation labs, so empiric therapy may be needed."
+     "compare": "For hemorrhage, consider adding desmopressin 0.3 mcg/kg IV. ( 7750191 ) Von Willebrand syndrome won’t alter standard coagulation labs, so empiric therapy may be needed.",
+     "pmids": [
+      "7750191"
+     ]
     }
    ]
   },
@@ -940,7 +1002,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "T4 tự do nên bình thường hóa trong vòng bốn ngày kể từ khi bắt đầu điều trị. (31424777)"
+     "text": "T4 tự do nên bình thường hóa trong vòng bốn ngày kể từ khi bắt đầu điều trị. (31424777)",
+     "pmids": [
+      "31424777"
+     ]
     },
     {
      "kind": "li",
@@ -1106,7 +1171,10 @@
     {
      "kind": "li",
      "text": "Tải liều 200-400 microgram IV đẩy: (25266247)",
-     "compare": "Loading dose of 200-400 micrograms IV push : ( 25266247 )"
+     "compare": "Loading dose of 200-400 micrograms IV push : ( 25266247 )",
+     "pmids": [
+      "25266247"
+     ]
     },
     {
      "kind": "li",
@@ -1142,13 +1210,19 @@
      "kind": "li",
      "depth": 1,
      "text": "Sau đó, liều duy trì là 1,2 microgam/kg IV mỗi ngày. (25266247) Ngoài ra, đơn giản là liều 100 mcg IV hàng ngày có thể hợp lý cho hầu hết bệnh nhân.",
-     "compare": "Subsequently, the maintenance dose is 1.2 micrograms/kg IV daily. ( 25266247 ) Alternatively, simply a dose of 100 mcg IV daily may be reasonable for most patients."
+     "compare": "Subsequently, the maintenance dose is 1.2 micrograms/kg IV daily. ( 25266247 ) Alternatively, simply a dose of 100 mcg IV daily may be reasonable for most patients.",
+     "pmids": [
+      "25266247"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Thay thế tuyến giáp bằng đường uống không nên được sử dụng trong suy giáp mất bù, vì sự hấp thu GI có thể thất thường trong tình huống này. Tuy nhiên, nếu không thể tránh được việc uống, liều khuyến cáo là 1,6 mcg/kg PO mỗi ngày. (40553957)",
-     "compare": "Oral thyroid replacement shouldn’t be used in decompensated hypothyroidism, because GI absorption may be erratic in this situation. However, if oral administration is unavoidable, the recommended dose is 1.6 mcg/kg PO daily. ( 40553957 )"
+     "compare": "Oral thyroid replacement shouldn’t be used in decompensated hypothyroidism, because GI absorption may be erratic in this situation. However, if oral administration is unavoidable, the recommended dose is 1.6 mcg/kg PO daily. ( 40553957 )",
+     "pmids": [
+      "40553957"
+     ]
     },
     {
      "kind": "s",
@@ -1273,7 +1347,21 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Tuy nhiên, mặc dù hấp thu không hoàn hảo, uống dường như đủ để đạt được cải thiện lâm sàng. (2037720, 33777819) Một nghiên cứu gần đây hơn cho thấy sự hấp thu levothyroxine là đủ để điều trị suy giáp mất bù (sử dụng liều giảm dần được thiết kế đặc biệt; xem PDF này). (33777819) Nếu levothyroxine uống đang được sử dụng, hãy xem xét bổ sung liothyronine uống bổ trợ (vì khả dụng sinh học của liothyronine cao hơn khả dụng sinh học của levothyroxine)."
+     "text": "Tuy nhiên, mặc dù hấp thu không hoàn hảo, uống dường như đủ để đạt được cải thiện lâm sàng. (2037720, 33777819) Một nghiên cứu gần đây hơn cho thấy sự hấp thu levothyroxine là đủ để điều trị suy giáp mất bù (sử dụng liều giảm dần được thiết kế đặc biệt; xem PDF này). (33777819) Nếu levothyroxine uống đang được sử dụng, hãy xem xét bổ sung liothyronine uống bổ trợ (vì khả dụng sinh học của liothyronine cao hơn khả dụng sinh học của levothyroxine).",
+     "pmids": [
+      "2037720",
+      "33777819"
+     ],
+     "resources": [
+      [
+       "PDF)",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7983610/pdf/etj-0010-0052.pdf"
+      ],
+      [
+       ".",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC7983610/pdf/etj-0010-0052.pdf"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1446,12 +1534,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thông thường, cơ thể chuyển đổi T4 thành T3, nhưng sự chuyển đổi này có thể bị suy yếu trong suy giáp mất bù. Phải mất 4-6 ngày điều trị với T4 trong suy giáp quá mức trước khi mức T3 bình thường hóa. (40553957) Do đó, T3 có thể có lợi khi kết hợp với T4 để tăng tốc độ phục hồi."
+     "text": "Thông thường, cơ thể chuyển đổi T4 thành T3, nhưng sự chuyển đổi này có thể bị suy yếu trong suy giáp mất bù. Phải mất 4-6 ngày điều trị với T4 trong suy giáp quá mức trước khi mức T3 bình thường hóa. (40553957) Do đó, T3 có thể có lợi khi kết hợp với T4 để tăng tốc độ phục hồi.",
+     "pmids": [
+      "40553957"
+     ]
     },
     {
      "kind": "li",
      "text": "Nguyên nhân gây lo ngại: Các nghiên cứu cũ, hồi cứu, nhỏ đã báo cáo mối liên quan giữa việc sử dụng liothyronine liều lớn (> 75 mcg/ngày) và tử vong. (10646654) Điều này không hẳn là đáng ngạc nhiên vì nó là một liều liothyronine lớn, được sử dụng ở những bệnh nhân ốm yếu nhất.",
-     "compare": "The cause for concern : Old, retrospective, small studies have reported an association between the administration of massive doses of liothyronine (>75 mcg/day) and mortality. ( 10646654 ) This isn’t necessarily surprising since it’s a massive dose of liothyronine, which was utilized in the sickest patients."
+     "compare": "The cause for concern : Old, retrospective, small studies have reported an association between the administration of massive doses of liothyronine (>75 mcg/day) and mortality. ( 10646654 ) This isn’t necessarily surprising since it’s a massive dose of liothyronine, which was utilized in the sickest patients.",
+     "pmids": [
+      "10646654"
+     ]
     },
     {
      "kind": "li",
@@ -1465,7 +1559,20 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liothyronine có thể được dùng như liệu pháp bổ trợ kết hợp với thyroxine để tăng tốc độ phục hồi. Có lẽ hợp lý khi dự trữ liothyronine cho bệnh nhân bị bệnh nặng (ví dụ: bệnh nhân cần hỗ trợ huyết động hoặc thông khí). (25266247, 40553957)"
+     "text": "Liothyronine có thể được dùng như liệu pháp bổ trợ kết hợp với thyroxine để tăng tốc độ phục hồi. Có lẽ hợp lý khi dự trữ liothyronine cho bệnh nhân bị bệnh nặng (ví dụ: bệnh nhân cần hỗ trợ huyết động hoặc thông khí). (25266247, 40553957)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/12/thyroidguide.jpg?resize=400%2C489&ssl=1",
+       "number": 2,
+       "width": 400,
+       "height": 489
+      }
+     ],
+     "pmids": [
+      "25266247",
+      "40553957"
+     ]
     },
     {
      "kind": "s",
@@ -1491,12 +1598,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều duy trì 2,5-10 microgam IV q8hr T3. (25266247)"
+     "text": "Liều duy trì 2,5-10 microgam IV q8hr T3. (25266247)",
+     "pmids": [
+      "25266247"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sử dụng liều thấp hơn ở những bệnh nhân nhỏ hơn, cao tuổi, cũng như ở những người có tiền sử bệnh mạch vành hoặc rối loạn nhịp tim. (25266247)"
+     "text": "Sử dụng liều thấp hơn ở những bệnh nhân nhỏ hơn, cao tuổi, cũng như ở những người có tiền sử bệnh mạch vành hoặc rối loạn nhịp tim. (25266247)",
+     "pmids": [
+      "25266247"
+     ]
     },
     {
      "kind": "li",
@@ -1603,7 +1716,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hấp thu trong bối cảnh suy giáp mất bù là không rõ ràng và không nên được coi là đủ. Tuy nhiên, dựa trên ngoại suy từ một nghiên cứu về levothyroxine (có sinh khả dụng thấp hơn liothyronine), sự hấp thu của liothyronine có thể là đủ. (33777819)"
+     "text": "Hấp thu trong bối cảnh suy giáp mất bù là không rõ ràng và không nên được coi là đủ. Tuy nhiên, dựa trên ngoại suy từ một nghiên cứu về levothyroxine (có sinh khả dụng thấp hơn liothyronine), sự hấp thu của liothyronine có thể là đủ. (33777819)",
+     "pmids": [
+      "33777819"
+     ]
     },
     {
      "kind": "li",
@@ -1668,6 +1784,161 @@
     }
    ],
    "figure": true
+  }
+ ],
+ "references": [
+  {
+   "text": "7750191 Erfurth EM, Ericsson UB, Egervall K, Lethagen SR. Effect of acute desmopressin and of long-term thyroxine replacement on haemostasis in hypothyroidism. Clin Endocrinol (Oxf). 1995 Apr;42(4):373-8. doi: 10.1111/j.1365-2265.1995.tb02645.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7750191/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/j.1365-2265.1995.tb02645.x"
+    ]
+   ]
+  },
+  {
+   "text": "10646654 Yamamoto T, Fukuyama J, Fujiyoshi A. Factors associated with mortality of myxedema coma: report of eight cases and literature survey. Thyroid. 1999 Dec;9(12):1167-74. doi: 10.1089/thy.1999.9.1167 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10646654/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1089/thy.1999.9.1167"
+    ]
+   ]
+  },
+  {
+   "text": "25266247 Jonklaas J, Bianco AC, Bauer AJ, Burman KD, Cappola AR, Celi FS, Cooper DS, Kim BW, Peeters RP, Rosenthal MS, Sawka AM; American Thyroid Association Task Force on Thyroid Hormone Replacement. Guidelines for the treatment of hypothyroidism: prepared by the american thyroid association task force on thyroid hormone replacement. Thyroid. 2014 Dec;24(12):1670-751. doi: 10.1089/thy.2014.0028 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25266247/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1089/thy.2014.0028"
+    ]
+   ]
+  },
+  {
+   "text": "28255471 Kirsch M, Rimpau C, Nickel CH, Baier P. Intracerebral Bleeding and Massive Pericardial Effusion as Presenting Symptoms of Myxedema Crisis. Case Rep Emerg Med. 2017;2017:8512147. doi: 10.1155/2017/8512147 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28255471/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1155/2017/8512147"
+    ]
+   ]
+  },
+  {
+   "text": "31424777 Elshimy G, Chippa V, Correa R. Myxedema. 2021 Oct 1. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2021 Jan– [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31424777/"
+    ]
+   ]
+  },
+  {
+   "text": "33039222 Bridwell RE, Willis GC, Gottlieb M, Koyfman A, Long B. Decompensated hypothyroidism: A review for the emergency clinician. Am J Emerg Med. 2021 Jan;39:207-212. doi: 10.1016/j.ajem.2020.09.062 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33039222/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2020.09.062"
+    ]
+   ]
+  },
+  {
+   "text": "37758421 Cimino-Fiallos N, Hurt B. Hypothyroidism-Etiologies, Evaluation, and Emergency Care. Emerg Med Clin North Am. 2023 Nov;41(4):743-758. doi: 10.1016/j.emc.2023.07.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37758421/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2023.07.006"
+    ]
+   ]
+  },
+  {
+   "text": "40553957 Kruithoff ML, Gigliotti BJ. Thyroid Emergencies: A Narrative Review. Endocr Pract. 2025 Oct;31(10):1310-1318. doi: 10.1016/j.eprac.2025.06.010 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40553957/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.eprac.2025.06.010"
+    ]
+   ]
+  },
+  {
+   "text": "41053871 Zhang Y, Chu L, Han H. Myxedema coma: challenges and future directions, a systematic survey and review. Thyroid Res. 2025 Oct 7;18(1):48. doi: 10.1186/s13044-025-00268-1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41053871/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13044-025-00268-1"
+    ]
+   ]
+  },
+  {
+   "text": "39368843, 40900603",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39368843/"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40900603/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 2037720",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2037720/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33777819",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33777819/"
+    ]
+   ]
+  },
+  {
+   "text": "pmc.ncbi.nlm.nih.gov · PDF)",
+   "links": [
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC7983610/pdf/etj-0010-0052.pdf"
+    ]
+   ]
   }
  ]
 }

@@ -1,8 +1,8 @@
-import {useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
-import {ArrowLeft,BookOpen,BookOpenText,ChevronDown,ChevronLeft,ChevronRight,ExternalLink,FileText,LibraryBig,Search,X} from 'lucide-react';
+import {useCallback,useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
+import {ArrowLeft,BookOpen,BookOpenText,ChevronDown,ChevronRight,ExternalLink,FileText,LibraryBig,Search,X} from 'lucide-react';
 import {language} from '../../i18n/locale.js';
 import {isAndroidAsset} from '../../open-evidence.js';
-import {chapterCount,findInChapter,groups,locateSection,readChapter,relatedTitle,relatedTopic,scanChapters,searchIBCC,sourceUrl,topicCount} from './library.js';
+import {chapterCount,findInChapter,groups,locateSection,readChapter,relatedTitle,relatedTopic,scanChapters,searchIBCC,sourceUrl,topicCount,topicById,sectionCount} from './library.js';
 import './reader.css';
 
 const label=(vi,en)=>language==='en'?en:vi;
@@ -75,7 +75,7 @@ function Directory({query,setQuery,group,setGroup,open}){
         {results.slice(0,limit).map(({topic,anchor,title,en,excerpt,matches,resume})=><button type="button" key={topic.id+'-'+anchor}
           data-topic={topic.id} onClick={()=>open(topic,anchor,resume)}>
           <span translate="no">
-            <small>{topic.group}{topic.sub&&' · '+topic.sub}</small>
+            <small>{topic.group}{topic.sub&&' · '+topic.sub} · {sectionCount(topic.chapter)} {label('phần','sections')}</small>
             <strong>{excerpt&&title&&title!==topic.title?topic.title+' · '+title:title||topic.title}</strong>
             {excerpt?<span>{matches} {label('đoạn phù hợp','matching passages')} · {excerpt}</span>:
               <span>{title?topic.en+' · '+en:topic.en}</span>}
@@ -91,125 +91,237 @@ function Directory({query,setQuery,group,setGroup,open}){
   </div>;
 }
 
+const android=isAndroidAsset(location);
+function ResourceLink({href,children}){
+  if(!href.startsWith('https://'))return null;
+  return <a href={href} rel="noopener noreferrer" referrerPolicy="no-referrer" target={android?'_self':'_blank'}>{children}<ExternalLink size={12}/></a>;
+}
+function Media({item,section}){
+  const [shown,setShown]=useState(false),[failed,setFailed]=useState(false);
+  const {kind,url,number,alt,width,height}=item;
+  const name=({
+    image:label('Hình','Figure'),video:'Video',audio:'Audio',sheet:label('Bảng tính','Spreadsheet')
+  })[kind]+' '+number;
+  const inline=!android&&kind==='image';
+  return <figure className="ib-figure">
+    <figcaption>
+      {inline&&<button type="button" aria-expanded={shown} onClick={()=>{setFailed(false);setShown(!shown)}}>
+        {shown?label('Ẩn hình','Hide figure'):label('Xem hình','Show figure')} {number}
+      </button>}
+      <ResourceLink href={url}>{inline?label('Mở ảnh gốc','Open image'):name}</ResourceLink>
+      <small>{label('Cần mạng','Online')}</small>
+    </figcaption>
+    {shown&&(failed?<p role="status">{label('Không tải được ảnh. Xem bản gốc của phần này.','Image unavailable. See the original section.')}</p>:
+      <img src={url} alt={alt||name+' · '+section} width={width} height={height}
+        referrerPolicy="no-referrer" onError={()=>setFailed(true)}/>)}
+  </figure>;
+}
+function Resources({item,section}){
+  return <>
+    {(item.resources||item.pmids)&&<div className="ib-resources" translate="no">
+      {item.pmids?.map(id=><ResourceLink key={id} href={'https://pubmed.ncbi.nlm.nih.gov/'+id+'/'}>PMID {id}</ResourceLink>)}
+      {item.resources?.map(([name,href],i)=><ResourceLink key={'r'+i} href={href}>{name}</ResourceLink>)}
+    </div>}
+    {item.media?.map((media,i)=><Media key={i} item={media} section={section}/>)}
+  </>;
+}
+function Related({item,follow,index,row,skipFirst=false}){
+  return item.links?.slice(skipFirst?1:0).map(([key,id])=>
+    <button key={key+'#'+id} type="button" translate="no" className="ib-related" onClick={()=>follow(key,id,index,row)}>
+      <BookOpen size={14}/>{relatedTitle(key,id)}<ChevronRight size={14}/>
+    </button>);
+}
 function Section({chapter,section,go,index,count,focusRow,follow}){
-  const {title,en,anchor,rows,figure}=section;
-  return <section className="ib-section">
-    <p className="ib-index">{label('Phần','Section')} {index+1} / {count}</p>
+  const {title,en,anchor,rows}=section;
+  return <section className="ib-section" data-section={index}>
+    <div className="ib-section-head">
+      <p className="ib-index">{label('Phần','Section')} {index+1} / {count}</p>
+      <Source chapter={chapter} anchor={anchor}>{label('Bản gốc','Original')}</Source>
+    </div>
     <h3 translate="no">{title}</h3>
     {title!==en&&<p className="ib-en" lang="en" translate="no">{en}</p>}
-    <Source chapter={chapter} anchor={anchor}>{figure?label('Xem hình và bản gốc','Figures and original text'):label('Đối chiếu phần này','Check this section')}</Source>
+    <Resources item={section} section={title}/>
+    <Related item={section} index={index} row={-1} follow={follow}/>
     <div className="ib-prose" lang="vi">
-      {rows.map(({kind,text,depth,original,links,compare,caution},i)=>{
+      {rows.map((row,i)=>{
+        const {kind,text,depth,links,compare,caution}=row;
         const Tag=kind==='s'?'h4':'p';
+        const drug=chapter==='drugs'&&!!links?.length;
         return <div key={i} data-row={i} className={focusRow===i?'ib-highlight':''}>
           {caution&&<p className="ib-warning" translate="no"><strong>Lưu ý về nguồn. </strong>{caution}</p>}
+          {row.fromFigure&&<small className="ib-flag" translate="no">Nội dung dịch từ hình</small>}
           <Tag className={kind==='li'?'ib-bullet':''} style={{'--depth':Math.min(depth||0,4)}} translate="no">
-            {original&&<small className="ib-flag">Gốc · cần đối chiếu</small>}
-            {chapter==='drugs'&&links?.length?
-              <button className="ib-related" type="button" translate="no" onClick={()=>follow(...links[0],i)}>{text}<ChevronRight size={15}/></button>:text}
+            {drug?<button className="ib-related" type="button" translate="no" onClick={()=>follow(...links[0],index,i)}>{text}<ChevronRight size={15}/></button>:text}
           </Tag>
           {compare&&<details className="ib-compare">
             <summary>{label('Đối chiếu câu gốc','Compare with the original')}</summary>
             <p translate="no" lang="en">{compare}</p>
           </details>}
-          {chapter!=='drugs'&&links?.map(([key,id])=>
-            <button key={key+'#'+id} type="button" translate="no" className="ib-related" onClick={()=>follow(key,id,i)}>
-              <BookOpen size={14}/>{relatedTitle(key,id)}<ChevronRight size={14}/>
-            </button>)}
+          {links&&<Related item={row} index={index} row={i} follow={follow} skipFirst={drug}/>}
+          {(row.media||row.pmids||row.resources)&&<Resources item={row} section={title}/>}
         </div>;
       })}
     </div>
     <div className="ib-pages">
-      <button type="button" disabled={index===0} onClick={()=>go(index-1)}><ChevronLeft size={17}/>{label('Phần trước','Previous')}</button>
-      <button type="button" disabled={index+1===count} onClick={()=>go(index+1)}>{label('Phần sau','Next')}<ChevronRight size={17}/></button>
+      <button type="button" onClick={()=>go(-1)}>{label('Đầu chương','Chapter start')}</button>
+      {index+1<count&&<button type="button" onClick={()=>go(index+1)}>{label('Phần sau','Next')}<ChevronRight size={17}/></button>}
     </div>
   </section>;
 }
 
+function Bibliography({references}){
+  const [filter,setFilter]=useState('');
+  const rows=references.filter(ref=>ref.text.toLowerCase().includes(filter.trim().toLowerCase())||
+    ref.links.some(([,url])=>url.includes(filter.trim())));
+  return <div className="ib-bibliography">
+    <h3>{label('Tài liệu tham khảo','References')} · {references.length}</h3>
+    <SearchBox value={filter} onChange={setFilter} placeholder={label('Tác giả, tên bài, PMID, DOI…','Author, title, PMID, DOI…')}/>
+    {!rows.length&&<p role="status">{label('Không có kết quả','No results')}</p>}
+    <ol translate="no">{rows.map((ref,i)=><li key={i}>{ref.text}
+      <div className="ib-resources">{ref.links.map(([name,url],j)=><ResourceLink key={j} href={url}>{name}</ResourceLink>)}</div>
+    </li>)}</ol>
+  </div>;
+}
 function Chapter({topic,anchor,scroll,navigate,resume}){
   const {chapter}=topic;
   const [book,setBook]=useState(null);
   const [pos,setPos]=useState({section:0,row:-1});
   const [query,setQuery]=useState('');
   const [error,setError]=useState(false);
-  const panel=useRef(null);
+  const panel=useRef(null),selector=useRef(null),toolbar=useRef(null),returnTo=useRef(0);
+  const searching=!!query.trim();
   useEffect(()=>{
     let active=true;
     load(chapter).then(data=>{
       if(!active)return;
       const section=locateSection(data.sections,anchor);
       if(section<0)throw Error('Invalid anchor');
-      setPos(resume||{section,row:anchor?data.sections[section].rows.findIndex(r=>r.anchor===anchor):-1});
+      const row=anchor?data.sections[section].rows.findIndex(r=>r.anchor===anchor):-1;
+      setPos(resume||{section,row,scroll:section>0||row>=0});
       setBook(data);
     }).catch(()=>{if(active)setError(true)});
     return ()=>{active=false};
   },[chapter,anchor,resume]);
   const hits=useMemo(()=>book&&findInChapter(book.sections,query),[book,query]);
-  function go(section,row=-1){
+  const go=useCallback((section,row=-1)=>{
     setQuery('');setPos({section,row,scroll:true});
-  }
-  function follow(key,id,row){
-    if(key===chapter){
-      const section=locateSection(book.sections,id);
-      if(section>=0)go(section,id?book.sections[section].rows.findIndex(r=>r.anchor===id):-1);
-    }else{
-      navigate(relatedTopic(key,id),id,{section:pos.section,row});
+  },[]);
+  const follow=useCallback((key,id,index,row)=>{
+    if(key!==chapter){
+      navigate(relatedTopic(key,id),id,{section:index,row,scroll:true});
+      return;
     }
+    const section=locateSection(book.sections,id);
+    if(section>=0)go(section,id?book.sections[section].rows.findIndex(r=>r.anchor===id):-1);
+  },[book,chapter,navigate,go]);
+  // The chapter stays mounted while searching. Preserve open images, comparisons
+  // and the exact reading position when dismissing a search without choosing a hit.
+  const content=useMemo(()=>book&&book.sections.map((section,index)=>
+    <Section key={index} {...{section,index,chapter,go,follow}} count={book.sections.length}
+      focusRow={pos.section===index?pos.row:-1}/>),[book,pos,chapter,go,follow]);
+  function filter(value){
+    if(!searching&&value.trim())returnTo.current=scroll.current.scrollTop;
+    if(searching&&!value.trim())setPos(old=>({...old,restore:true}));
+    setQuery(value);
   }
   useLayoutEffect(()=>{
     if(!book)return;
-    const selected=pos.row>=0?panel.current.querySelector('[data-row="'+pos.row+'"]'):null;
-    if(pos.scroll||selected){
-      const target=selected||panel.current;
-      const box=scroll.current;
-      box.scrollTop+=target.getBoundingClientRect().top-box.getBoundingClientRect().top-
-        box.querySelector('.ib-reader-tools').offsetHeight-12;
+    const box=scroll.current;
+    const targetTop=()=>box.getBoundingClientRect().top+toolbar.current.offsetHeight+8;
+    if(searching){
+      box.scrollTop+=panel.current.getBoundingClientRect().top-targetTop();
+      return;
     }
-  },[book,pos,scroll]);
+    const sections=Array.from(panel.current.querySelectorAll('[data-section]'));
+    if(pos.restore)box.scrollTop=returnTo.current;
+    else if(pos.section<0)box.scrollTop=0;
+    else if(pos.scroll){
+      const section=sections[pos.section];
+      const target=pos.row>=0?section.querySelector('[data-row="'+pos.row+'"]'):section;
+      if(target)box.scrollTop+=target.getBoundingClientRect().top-targetTop();
+    }
+    // Track the visible section without rerendering thousands of rows on scroll.
+    function track(){
+      const y=targetTop()+20;
+      let a=0,b=sections.length;
+      while(a+1<b){
+        const m=(a+b)>>1;
+        if(sections[m].getBoundingClientRect().top<=y)a=m;
+        else b=m;
+      }
+      selector.current.value=String(a);
+    }
+    track();
+    box.addEventListener('scroll',track,{passive:true});
+    return ()=>box.removeEventListener('scroll',track);
+  },[book,pos,scroll,searching]);
+  const references=book?.references;
   return <article className="ib-chapter">
     <div className="ib-chapter-top">
       <p translate="no">{topic.group}{topic.sub&&' · '+topic.sub}</p>
       <h2 translate="no">{topic.title}</h2>
-      <p className="ib-en" translate="no" lang="en">{topic.en}</p>
-      <div className="ib-notes" lang="vi">
-        <h3 translate="no"><BookOpen size={17}/>Ghi nhớ nhanh</h3>
-        {topic.points.map(s=><p translate="no" key={s}>{s}</p>)}
-      </div>
+      <p className="ib-en" translate="no" lang="en">{book?.title||topic.en}</p>
       <p className="ib-credit">Josh Farkas · EMCrit {book&&'· '+book.date}{' '}
-        <Source chapter={chapter} anchor={anchor}>{label('Bản gốc','Original article')}</Source>
+        <Source chapter={chapter}>{label('Bản gốc','Original article')}</Source>
       </p>
-      <p className="ib-warning">{label('Bản dịch máy chưa thẩm định. Kiểm tra tên thuốc, liều, đơn vị, dấu so sánh và chống chỉ định trong bản gốc. Chỉ dùng để học.',
-        'Unreviewed machine translation for study only. Verify drug names, doses, units, comparisons and contraindications in the original.')}</p>
+      <p className="ib-warning">{label('Bản dịch máy chưa thẩm định. Chỉ dùng để học. Đối chiếu liều, đơn vị và chống chỉ định với nguồn gốc.',
+        'Unreviewed machine translation for study only. Check doses, units and contraindications in the original.')}</p>
     </div>
     {error?<p role="alert">{label('Không mở được chương. Hãy tải lại ứng dụng hoặc xem bản gốc.','Chapter unavailable. Reload or open the original.')}</p>:
       !book?<p role="status">{label('Đang mở chương…','Opening chapter…')}</p>:<>
-      <div className="ib-reader-tools">
+      <div className="ib-count">
+        <strong>{label('Toàn chương','Full chapter')} · {book.sections.length} {label('phần','sections')}</strong>
+        {!!references?.length&&<button type="button" onClick={()=>go(book.sections.length)}>
+          {references.length} {label('tài liệu tham khảo','references')}
+        </button>}
+      </div>
+      <div ref={toolbar} className="ib-reader-tools">
         <div className="ib-choice"><FileText size={17}/>
-          <select aria-label={label('Chọn phần trong chương','Section in chapter')} value={pos.section} onChange={e=>go(+e.target.value)}>
+          <select ref={selector} aria-label={label('Chọn phần trong chương','Section in chapter')} defaultValue={0} onChange={e=>go(+e.target.value)}>
+            <option value={-1}>{label('Đầu chương','Chapter start')}</option>
             {book.sections.map((s,i)=><option translate="no" key={i} value={i}>{i+1}. {s.title}</option>)}
+            {!!references?.length&&<option value={book.sections.length}>{label('Tài liệu tham khảo','References')}</option>}
           </select><ChevronDown size={16}/>
         </div>
-        <SearchBox value={query} onChange={s=>{setQuery(s);scroll.current.scrollTop=panel.current.offsetTop-scroll.current.querySelector('.ib-reader-tools').offsetHeight}}
-          placeholder={label('Tìm trong chương','Search chapter')}/>
+        <SearchBox value={query} onChange={filter} placeholder={label('Tìm trong chương','Search chapter')}/>
       </div>
       <div ref={panel}>
-        {query.trim()?<div className="ib-results">
+        {searching&&<div className="ib-results">
           <div className="ib-caption"><span role="status">{hits.length} {label('kết quả','results')}</span>
-            <button type="button" onClick={()=>go(pos.section,pos.row)}>{label('Đọc tiếp','Resume')}</button>
+            <button type="button" onClick={()=>filter('')}>{label('Đọc tiếp','Resume')}</button>
           </div>
           {hits.map(h=><button type="button" key={h.section+':'+h.row} onClick={()=>go(h.section,h.row)}>
             <span translate="no"><small>{book.sections[h.section].title}</small>{h.text}</span><ChevronRight size={16}/>
           </button>)}
-        </div>:<Section chapter={chapter} section={book.sections[pos.section]} index={pos.section} focusRow={pos.row} follow={follow} count={book.sections.length} go={go}/>}
+        </div>}
+        <div hidden={searching} className="ib-continuous">
+          {content}
+          {!!references?.length&&<section data-section={book.sections.length} className="ib-section ib-end">
+            <Bibliography references={references}/>
+            <button className="ib-related" type="button" onClick={()=>go(-1)}>{label('Đầu chương','Chapter start')}</button>
+          </section>}
+          <details className="ib-notes" lang="vi">
+            <summary translate="no">Ghi nhớ nhanh · PharmaCalc</summary>
+            {topic.points.map(s=><p translate="no" key={s}>{s}</p>)}
+          </details>
+        </div>
       </div>
     </>}
   </article>;
 }
 
-export function Reader({initialQuery,onExit,onClose,backRef}){
+export function Reader({initialId,initialQuery,onExit,onClose,backRef}){
   const [query,setQuery]=useState(initialQuery);
   const [group,setGroup]=useState('');
-  const [current,setCurrent]=useState(null);
+  const [current,setCurrent]=useState(()=>{
+    const topic=topicById(initialId);
+    return topic?{topic,anchor:topic.anchor}:null;
+  });
+  useEffect(()=>{
+    if(!location.hash.startsWith('#ibcc'))return;
+    const hash=current?'#ibcc/'+current.topic.id:'#ibcc';
+    if(location.hash!==hash)window.history.replaceState(null,'',hash);
+  },[current]);
   function navigate(topic,anchor,resume){
     setCurrent({topic,anchor,previous:{...current,resume}});
   }

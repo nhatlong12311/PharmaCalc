@@ -26,7 +26,8 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc (đặc biệt là thuốc hạ huyết áp & thuốc chống đông máu - bao gồm cả thời gian của liều cuối cùng)."
+     "text": "Các thuốc đang dùng, đặc biệt là thuốc hạ huyết áp và thuốc chống đông, kể cả thời điểm dùng liều gần nhất.",
+     "compare": "Medications (especially antihypertensives & anticoagulants – including timing of the last dose )."
     },
     {
      "kind": "s",
@@ -66,7 +67,11 @@
     },
     {
      "kind": "li",
-     "text": "CTA nên được thực hiện cho hầu hết mọi người, tại một số thời điểm (trừ khi hình ảnh và dịch tễ học phù hợp mạnh với ICH do tăng huyết áp mạn tính). (33288539) Các tình huống chụp CT mạch máu bắt buộc bao gồm: (2022 AHA/ASA; 35579034)"
+     "text": "CTA nên được thực hiện cho hầu hết mọi người, tại một số thời điểm (trừ khi hình ảnh và dịch tễ học phù hợp mạnh với ICH do tăng huyết áp mạn tính). (33288539) Các tình huống chụp CT mạch máu bắt buộc bao gồm: (2022 AHA/ASA; 35579034)",
+     "pmids": [
+      "33288539",
+      "35579034"
+     ]
     },
     {
      "kind": "li",
@@ -156,7 +161,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ở những bệnh nhân có khám ổn định và mức độ ý thức được bảo tồn, chụp CT theo dõi sau ~ 6 giờ và sau 24 giờ có vẻ đủ để đánh giá sự giãn nở của xuất huyết và thể tích khối máu tụ cuối cùng. (2022 AHA/ASA; 35579034)"
+     "text": "Ở những bệnh nhân có khám ổn định và mức độ ý thức được bảo tồn, chụp CT theo dõi sau ~ 6 giờ và sau 24 giờ có vẻ đủ để đánh giá sự giãn nở của xuất huyết và thể tích khối máu tụ cuối cùng. (2022 AHA/ASA; 35579034)",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
@@ -176,11 +184,18 @@
     {
      "kind": "p",
      "text": "Mỗi khi thể tích xuất huyết não (ICH) tăng 1 mL, nguy cơ tử vong hoặc tàn tật nặng tăng 5%. (38830066, 22744655)",
-     "compare": "Every 1 mL increase in ICH volume is associated with a 5% increase in the risk of death or major disability. ( 38830066 , 22744655 )"
+     "compare": "Every 1 mL increase in ICH volume is associated with a 5% increase in the risk of death or major disability. ( 38830066 , 22744655 )",
+     "pmids": [
+      "38830066",
+      "22744655"
+     ]
     },
     {
      "kind": "li",
-     "text": "⚠ Đừng trì hoãn việc đảo ngược warfarin/DOACs trong khi chờ xét nghiệm - đảo ngược theo kinh nghiệm nên được đưa ra ngay lập tức. (2022 AHA/ASA; 35579034)"
+     "text": "⚠ Đừng trì hoãn việc đảo ngược warfarin/DOACs trong khi chờ xét nghiệm - đảo ngược theo kinh nghiệm nên được đưa ra ngay lập tức. (2022 AHA/ASA; 35579034)",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
@@ -194,6 +209,12 @@
       [
        "reverse",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/reverse/#warfarin:_urgent_reversal"
       ]
      ]
     },
@@ -216,6 +237,12 @@
       [
        "reverse",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/reverse/#Direct_thrombin_inhibitor:_Dabigatran"
       ]
      ]
     },
@@ -266,6 +293,9 @@
        "reverse",
        "DDAVP"
       ]
+     ],
+     "pmids": [
+      "37353276"
      ]
     },
     {
@@ -290,7 +320,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Axit tranexamic làm giảm đáng kể sự giãn nở của khối máu tụ trong 24 giờ (OR 0,82, KTC 90% 0,70-0,97). Tuy nhiên, điều này không chuyển thành sự khác biệt có thể đo lường được về tỷ lệ tử vong hoặc sự phụ thuộc. Điều này phản ánh kết quả của thử nghiệm TICH-2. Axit tranexamic có thể được xem xét để giảm sự giãn nở khối máu tụ. (ESO/EAS 2025 trang 16) Thử nghiệm TICH-3 đang được tiến hành để đánh giá thêm điều này."
+     "text": "Axit tranexamic làm giảm đáng kể sự giãn nở của khối máu tụ trong 24 giờ (OR 0,82, KTC 90% 0,70-0,97). Tuy nhiên, điều này không chuyển thành sự khác biệt có thể đo lường được về tỷ lệ tử vong hoặc sự phụ thuộc. Điều này phản ánh kết quả của thử nghiệm TICH-2. Axit tranexamic có thể được xem xét để giảm sự giãn nở khối máu tụ. (ESO/EAS 2025 trang 16) Thử nghiệm TICH-3 đang được tiến hành để đánh giá thêm điều này.",
+     "resources": [
+      [
+       "ESO/EANS 2025 page 16",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC12098356/pdf/10.1177_23969873251340815.pdf#page=16"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -313,13 +349,19 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Giảm SBP xuống 130-150 mm là hợp lý. (2022 AHA/ASA; 35579034)"
+     "text": "Giảm SBP xuống 130-150 mm là hợp lý. (2022 AHA/ASA; 35579034)",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
      "text": "Giảm SBP < 130 mm có khả năng gây hại và nên tránh. (2022 AHA/ASA; 35579034)",
-     "compare": "Lowering SBP <130 mm is potentially harmful and should be avoided. (2022 AHA/ASA; 35579034 )"
+     "compare": "Lowering SBP <130 mm is potentially harmful and should be avoided. (2022 AHA/ASA; 35579034 )",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
@@ -343,12 +385,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lợi ích từ thuốc hạ huyết áp được tối đa hóa nếu chúng được bắt đầu ngay lập tức (khi nguy cơ khối máu tụ lan rộng nhất)."
+     "text": "Thuốc hạ huyết áp mang lại lợi ích lớn nhất nếu được dùng ngay, khi nguy cơ khối máu tụ tăng kích thước cao nhất.",
+     "compare": "The benefit from antihypertensives is maximized if they are started immediately (when the risk of hematoma expansion is greatest)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Theo thời gian, nguy cơ khối máu tụ giãn nở giảm, và do đó, lợi ích của thuốc hạ huyết áp cũng giảm."
+     "text": "Theo thời gian, nguy cơ khối máu tụ lan rộng giảm dần và lợi ích của thuốc hạ huyết áp cũng giảm theo.",
+     "compare": "Over time, the risk of hematoma expansion decreases, and so does the benefit of antihypertensives."
     },
     {
      "kind": "li",
@@ -357,7 +401,8 @@
     },
     {
      "kind": "li",
-     "text": "Chuyển sang dùng PO: Việc chuyển dần sang thuốc hạ huyết áp đường uống có thể hợp lý sau > 24 giờ ở những bệnh nhân đã ổn định. (Louis 2021)"
+     "text": "Ở bệnh nhân đã ổn định, có thể cân nhắc chuyển dần sang thuốc hạ huyết áp đường uống (PO) sau >24 giờ. (Louis 2021)",
+     "compare": "Transition to PO : A gradual transition to oral antihypertensives may be reasonable after >24 hours in patients who have stabilized. (Louis 2021)"
     },
     {
      "kind": "s",
@@ -365,7 +410,8 @@
     },
     {
      "kind": "li",
-     "text": "⚠ Luôn đảm bảo rằng cơn đau và lo lắng đã được điều trị trước khi bắt đầu dùng thuốc hạ huyết áp. Đặc biệt ở những bệnh nhân đặt nội khí quản, tăng huyết áp có thể là một biểu hiện của đau. Giảm đau và an thần thích hợp có thể đi một chặng đường dài hướng tới kiểm soát huyết áp."
+     "text": "⚠️ Luôn bảo đảm đã xử trí đau và lo âu trước khi bắt đầu dùng thuốc hạ huyết áp. Tăng huyết áp có thể là biểu hiện của đau, đặc biệt ở bệnh nhân đặt nội khí quản. Giảm đau và an thần thích hợp có thể giúp kiểm soát huyết áp đáng kể.",
+     "compare": "⚠️ Always make sure that pain and anxiety have been treated before starting antihypertensives . Especially among intubated patients, hypertension can be a manifestation of pain. Proper analgesia and sedation may go a long way towards blood pressure control."
     },
     {
      "kind": "li",
@@ -463,7 +509,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bệnh nhân có ICH > 1 cm từ bề mặt vỏ não hoặc GCS < 9 có xu hướng xấu đi khi phẫu thuật. (15680453)"
+     "text": "Bệnh nhân có ICH > 1 cm từ bề mặt vỏ não hoặc GCS < 9 có xu hướng xấu đi khi phẫu thuật. (15680453)",
+     "pmids": [
+      "15680453"
+     ]
     },
     {
      "kind": "li",
@@ -483,7 +532,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Kết quả gần như giống hệt nhau giữa hai nhóm. (23726393)"
+     "text": "Kết quả gần như giống hệt nhau giữa hai nhóm. (23726393)",
+     "pmids": [
+      "23726393"
+     ]
     },
     {
      "kind": "li",
@@ -515,7 +567,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng áp lực nội sọ chịu lửa để xử trí y tế."
+     "text": "Tăng áp lực nội sọ (ICP) không đáp ứng với điều trị nội khoa.",
+     "compare": "Elevated ICP refractory to medical management."
     },
     {
      "kind": "li",
@@ -635,13 +688,19 @@
     },
     {
      "kind": "li",
-     "text": "Chỉ định sơ tán phẫu thuật ngay lập tức theo AHA/ASA 2022: (2022 AHA/ASA; 35579034)"
+     "text": "Chỉ định sơ tán phẫu thuật ngay lập tức theo AHA/ASA 2022: (2022 AHA/ASA; 35579034)",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Thể tích lớn hơn (> 15 mL), có thể tương quan gần với đường kính > 3 cm. (38830066)",
-     "compare": "Larger volume (>15 mL), which may correlate roughly with >3 cm diameter. ( 38830066 )"
+     "compare": "Larger volume (>15 mL), which may correlate roughly with >3 cm diameter. ( 38830066 )",
+     "pmids": [
+      "38830066"
+     ]
     },
     {
      "kind": "li",
@@ -697,7 +756,10 @@
     },
     {
      "kind": "li",
-     "text": "Khuyến nghị của AHA/ASA 2022 & ESO/EANS 2025: Ở bệnh nhân não úng thủy góp phần làm giảm mức độ ý thức, nên thực hiện dẫn lưu não thất để giảm tỷ lệ tử vong. (35579034)"
+     "text": "Khuyến nghị của AHA/ASA 2022 & ESO/EANS 2025: Ở bệnh nhân não úng thủy góp phần làm giảm mức độ ý thức, nên thực hiện dẫn lưu não thất để giảm tỷ lệ tử vong. (35579034)",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
@@ -711,7 +773,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thật không may, bằng chứng tổng thể cho thấy dẫn lưu não thất làm tăng tỷ lệ sống sót mà không làm tăng khả năng kết quả thần kinh tốt. Điều này ngụ ý rằng những bệnh nhân được cứu sống bằng cách đặt ống dẫn lưu thường có kết quả thần kinh kém. (10751114, 22732889)"
+     "text": "Thật không may, bằng chứng tổng thể cho thấy dẫn lưu não thất làm tăng tỷ lệ sống sót mà không làm tăng khả năng kết quả thần kinh tốt. Điều này ngụ ý rằng những bệnh nhân được cứu sống bằng cách đặt ống dẫn lưu thường có kết quả thần kinh kém. (10751114, 22732889)",
+     "pmids": [
+      "10751114",
+      "22732889"
+     ]
     },
     {
      "kind": "s",
@@ -723,7 +789,10 @@
     },
     {
      "kind": "li",
-     "text": "Thử nghiệm CLEAR III là một RCT đa trung tâm đánh giá tPA trong não thất để xử trí bệnh nhân ICH có biến chứng do xuất huyết não thất và được xử trí bằng EVD. (28081952)"
+     "text": "Thử nghiệm CLEAR III là một RCT đa trung tâm đánh giá tPA trong não thất để xử trí bệnh nhân ICH có biến chứng do xuất huyết não thất và được xử trí bằng EVD. (28081952)",
+     "pmids": [
+      "28081952"
+     ]
     },
     {
      "kind": "li",
@@ -755,11 +824,17 @@
     },
     {
      "kind": "li",
-     "text": "Co giật co giật xảy ra ở ~ 10% bệnh nhân, nhưng tỷ lệ co giật cận lâm sàng có thể cao hơn đáng kể. (34618759, LaRoche 2018)"
+     "text": "Co giật co giật xảy ra ở ~ 10% bệnh nhân, nhưng tỷ lệ co giật cận lâm sàng có thể cao hơn đáng kể. (34618759, LaRoche 2018)",
+     "pmids": [
+      "34618759"
+     ]
     },
     {
      "kind": "li",
-     "text": "Các yếu tố nguy cơ co giật: (35420918)"
+     "text": "Các yếu tố nguy cơ co giật: (35420918)",
+     "pmids": [
+      "35420918"
+     ]
     },
     {
      "kind": "li",
@@ -836,7 +911,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Thử nghiệm PEACH đã cho thấy levetiracetam (500 mg BID) làm giảm tỷ lệ co giật lâm sàng hoặc điện đồ mới. Tuy nhiên, đây chủ yếu là các cơn động kinh điện đồ vầ dường như levetiracetam không ảnh hưởng đến kết quả lâm sàng. (35963261)",
-     "compare": "🍑 The PEACH trial did show that levetiracetam (500 mg BID) reduced the rate of new clinical or electrographic seizures. However, these were mostly electrographic seizures, and it didn’t appear that levetiracetam affected clinical outcomes. ( 35963261 )"
+     "compare": "🍑 The PEACH trial did show that levetiracetam (500 mg BID) reduced the rate of new clinical or electrographic seizures. However, these were mostly electrographic seizures, and it didn’t appear that levetiracetam affected clinical outcomes. ( 35963261 )",
+     "pmids": [
+      "35963261"
+     ]
     },
     {
      "kind": "li",
@@ -896,6 +974,12 @@
        "pupil",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pupil/#ICP_elevation"
+      ]
      ]
     },
     {
@@ -909,6 +993,12 @@
       [
        "icp",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/icp/#top"
       ]
      ]
     },
@@ -946,11 +1036,17 @@
        "fever",
        "neurogenic_fever"
       ]
+     ],
+     "pmids": [
+      "33952393"
      ]
     },
     {
      "kind": "li",
-     "text": "Thử nghiệm INTREPID cho thấy việc thực thi đẳng nhiệt bằng cách sử dụng thiết bị xử trí nhiệt độ bề mặt tự động không cải thiện kết quả chức năng. (39320879)"
+     "text": "Thử nghiệm INTREPID cho thấy việc thực thi đẳng nhiệt bằng cách sử dụng thiết bị xử trí nhiệt độ bề mặt tự động không cải thiện kết quả chức năng. (39320879)",
+     "pmids": [
+      "39320879"
+     ]
     },
     {
      "kind": "s",
@@ -963,11 +1059,17 @@
     },
     {
      "kind": "li",
-     "text": "Điều trị ban đầu là nén khí nén không liên tục. (35579034)"
+     "text": "Điều trị ban đầu là nén khí nén không liên tục. (35579034)",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
-     "text": "Sau 24-48 giờ, nếu ICH đã chứng minh sự ổn định trên hình ảnh nối tiếp, thì bắt đầu dùng heparin không phân đoạn liều thấp hoặc dự phòng heparin trọng lượng phân tử thấp có thể là hợp lý. (35579034)"
+     "text": "Sau 24-48 giờ, nếu ICH đã chứng minh sự ổn định trên hình ảnh nối tiếp, thì bắt đầu dùng heparin không phân đoạn liều thấp hoặc dự phòng heparin trọng lượng phân tử thấp có thể là hợp lý. (35579034)",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
@@ -990,7 +1092,10 @@
     },
     {
      "kind": "li",
-     "text": "Vị trí thường là cùng một vị trí nơi bệnh nhân bị đột quỵ khuyết (cả hai quá trình đều liên quan đến quá trình khử mỡ động mạch): (26046515)"
+     "text": "Vị trí thường là cùng một vị trí nơi bệnh nhân bị đột quỵ khuyết (cả hai quá trình đều liên quan đến quá trình khử mỡ động mạch): (26046515)",
+     "pmids": [
+      "26046515"
+     ]
     },
     {
      "kind": "li",
@@ -1052,7 +1157,10 @@
     {
      "kind": "p",
      "text": "Nguyên nhân do mạch máu lớn thường cần phẫu thuật cắt bỏ và/hoặc can thiệp thuyên tắc X quang để tránh chảy máu tái phát. Dị dạng mạch máu là nguyên nhân phổ biến nhất gây ICH ở người trẻ tuổi. (33288539)",
-     "compare": "Macrovascular etiologies often require surgical resection and/or interventional radiology embolization to avoid rebleeding. Vascular malformations are the most common cause of ICH in young adults. ( 33288539 )"
+     "compare": "Macrovascular etiologies often require surgical resection and/or interventional radiology embolization to avoid rebleeding. Vascular malformations are the most common cause of ICH in young adults. ( 33288539 )",
+     "pmids": [
+      "33288539"
+     ]
     },
     {
      "kind": "li",
@@ -1066,7 +1174,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "(1) Phình mạch thường có ít nhất một thành phần dưới nhện nhỏ, cùng với tụ máu trong nhu mô. (29262441)"
+     "text": "(1) Phình mạch thường có ít nhất một thành phần dưới nhện nhỏ, cùng với tụ máu trong nhu mô. (29262441)",
+     "pmids": [
+      "29262441"
+     ]
     },
     {
      "kind": "li",
@@ -1108,6 +1219,12 @@
        "sah",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sah/#prevention_of_rebleeding"
+      ]
      ]
     },
     {
@@ -1121,7 +1238,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các yếu tố nguy cơ và manh mối được thảo luận trong phần dưới đây."
+     "text": "Các yếu tố nguy cơ và manh mối được thảo luận trong phần dưới đây.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ICH/#which_scans_to_order_initially"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1227,7 +1350,16 @@
      "text": "Viêm mạch: Thường do viêm nút đa động mạch hoặc lupus, nhưng cũng có thể xảy ra với viêm mạch ANCA, viêm khớp dạng thấp, sarcoidosis, viêm mạch do thuốc hoặc ban xuất huyết Henoch-Schonlein."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/12/ichtypes.jpg?resize=700%2C531&ssl=1",
+     "number": 1,
+     "width": 700,
+     "height": 531
+    }
+   ]
   },
   {
    "title": "Chụp CT không tiêm thuốc cản quang",
@@ -1244,7 +1376,10 @@
     },
     {
      "kind": "li",
-     "text": "Quá trình đông máu xảy ra trong vòng vài phút đến vài giờ, làm cho khối máu tụ tăng đậm đặc. Tuy nhiên, ở những bệnh nhân dùng thuốc chống đông đường uống, khối máu tụ có thể vẫn còn đồng đặc hoặc giảm đậm đặc trong thời gian dài hơn. (33272397)"
+     "text": "Quá trình đông máu xảy ra trong vòng vài phút đến vài giờ, làm cho khối máu tụ tăng đậm đặc. Tuy nhiên, ở những bệnh nhân dùng thuốc chống đông đường uống, khối máu tụ có thể vẫn còn đồng đặc hoặc giảm đậm đặc trong thời gian dài hơn. (33272397)",
+     "pmids": [
+      "33272397"
+     ]
     },
     {
      "kind": "li",
@@ -1257,7 +1392,13 @@
     },
     {
      "kind": "li",
-     "text": "Thể tích khối máu tụ có thể được ước tính bằng tích của các đường kính chia cho hai (ABC/2). Hem"
+     "text": "Thể tích khối máu tụ có thể được ước tính bằng tích của các đường kính chia cho hai (ABC/2). Hem",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/abc2-formula-intracerebral-hemorrhage-volume"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1272,7 +1413,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "C là số lát cắt CT dọc trục cho thấy xuất huyết, nhân với độ dày lát cắt (có thể thay đổi từ 3-10 mm tùy theo máy quét). (34618759, Smith 2025)"
+     "text": "C là số lát cắt CT dọc trục cho thấy xuất huyết, nhân với độ dày lát cắt (có thể thay đổi từ 3-10 mm tùy theo máy quét). (34618759, Smith 2025)",
+     "pmids": [
+      "34618759"
+     ]
     },
     {
      "kind": "li",
@@ -1304,11 +1448,29 @@
      "kind": "li",
      "depth": 1,
      "text": "Tuy nhiên, vị trí của ICH thường quan trọng hơn thể tích máu tuyệt đối (ví dụ, 20 ml máu trong pons nguy hiểm hơn 40 ml ở thùy trán).",
-     "compare": "However, the location of the ICH is often more important than absolute blood volume (e.g., 20 ml of blood in the pons is more dangerous than 40 ml in the frontal lobe)."
+     "compare": "However, the location of the ICH is often more important than absolute blood volume (e.g., 20 ml of blood in the pons is more dangerous than 40 ml in the frontal lobe).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/06/abchematoma.jpg?resize=650%2C561&ssl=1",
+       "number": 2,
+       "width": 650,
+       "height": 561
+      }
+     ]
     },
     {
      "kind": "s",
-     "text": "Dấu hiệu dự báo khối máu tụ tăng thể tích trên CT không tiêm thuốc cản quang"
+     "text": "Dấu hiệu dự báo khối máu tụ tăng thể tích trên CT không tiêm thuốc cản quang",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/12/signshem.jpg?resize=650%2C559&ssl=1",
+       "number": 3,
+       "width": 650,
+       "height": 559
+      }
+     ]
     },
     {
      "kind": "li",
@@ -1324,16 +1486,34 @@
     },
     {
      "kind": "li",
-     "text": "Mức dịch-dịch: Điều này gợi ý rối loạn đông máu (mặc dù chỉ có độ nhạy vừa phải). (32299594)"
+     "text": "Mức dịch-dịch: Điều này gợi ý rối loạn đông máu (mặc dù chỉ có độ nhạy vừa phải). (32299594)",
+     "pmids": [
+      "32299594"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nồng độ dịch máu đặc hiệu cao đối với rối loạn đông máu hoặc sử dụng thuốc chống đông máu và nên nhanh chóng tìm kiếm các yếu tố này nếu không xác định được. (33288539)"
+     "text": "Nồng độ dịch máu đặc hiệu cao đối với rối loạn đông máu hoặc sử dụng thuốc chống đông máu và nên nhanh chóng tìm kiếm các yếu tố này nếu không xác định được. (33288539)",
+     "pmids": [
+      "33288539"
+     ]
     },
     {
      "kind": "li",
-     "text": "Dấu hiệu đảo: Ít nhất ba xuất huyết nhỏ được tách ra khỏi xuất huyết chính. (32224753)"
+     "text": "Dấu hiệu đảo: Ít nhất ba xuất huyết nhỏ được tách ra khỏi xuất huyết chính. (32224753)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/12/ichtriage.jpg?resize=650%2C514&ssl=1",
+       "number": 4,
+       "width": 650,
+       "height": 514
+      }
+     ],
+     "pmids": [
+      "32224753"
+     ]
     },
     {
      "kind": "s",
@@ -1427,17 +1607,26 @@
      "kind": "li",
      "depth": 1,
      "text": "Độ nhạy của khối máu tụ giãn nở trung bình (~ 50%). Cũng như thoát mạch chủ động ở các vị trí khác, chảy máu nhanh phải được tiến hành để được nhìn thấy trên chụp CT mạch. Ngoài ra, có thể thu được hình ảnh CTA pha động mạch trước khi thuốc cản quang có đủ thời gian để đến điểm thoát mạch. (38830066)",
-     "compare": "Sensitivity for hematoma expansion is moderate (~50%). As with active extravasation at other locations, a reasonably brisk bleed must be ongoing to be seen on CT angiography. Additionally, arterial-phase CTA images may be obtained before contrast has had sufficient time to reach the point of extravasation. ( 38830066 )"
+     "compare": "Sensitivity for hematoma expansion is moderate (~50%). As with active extravasation at other locations, a reasonably brisk bleed must be ongoing to be seen on CT angiography. Additionally, arterial-phase CTA images may be obtained before contrast has had sufficient time to reach the point of extravasation. ( 38830066 )",
+     "pmids": [
+      "38830066"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Độ đặc hiệu cho khối máu tụ giãn nở cao (~ 90%). (38830066)"
+     "text": "Độ đặc hiệu cho khối máu tụ giãn nở cao (~ 90%). (38830066)",
+     "pmids": [
+      "38830066"
+     ]
     },
     {
      "kind": "li",
      "text": "Dấu hiệu đốm không được liên tục về mặt giải phẫu với bất kỳ mạch máu liền kề nào. (32224753)",
-     "compare": "The spot sign must not be in anatomic continuity with any adjacent blood vessels. ( 32224753 )"
+     "compare": "The spot sign must not be in anatomic continuity with any adjacent blood vessels. ( 32224753 )",
+     "pmids": [
+      "32224753"
+     ]
     }
    ]
   },
@@ -1472,7 +1661,10 @@
     },
     {
      "kind": "li",
-     "text": "MRI là phương pháp nhạy nhất đối với dị dạng hang, có thể ẩn trên chụp CT mạch và chụp mạch xâm lấn. (33272397)"
+     "text": "MRI là phương pháp nhạy nhất đối với dị dạng hang, có thể ẩn trên chụp CT mạch và chụp mạch xâm lấn. (33272397)",
+     "pmids": [
+      "33272397"
+     ]
     },
     {
      "kind": "s",
@@ -1515,7 +1707,10 @@
     },
     {
      "kind": "li",
-     "text": "Chỉ định chụp mạch xâm lấn bao gồm các kịch bản lâm sàng sau đây, nếu chụp CT mạch không thể tiết lộ nguyên nhân: (2022 AHA/ASA; 35579034)"
+     "text": "Chỉ định chụp mạch xâm lấn bao gồm các kịch bản lâm sàng sau đây, nếu chụp CT mạch không thể tiết lộ nguyên nhân: (2022 AHA/ASA; 35579034)",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "li",
@@ -1535,7 +1730,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(4) Bệnh nhân xuất huyết não thất nguyên phát."
+     "text": "(4) Bệnh nhân xuất huyết não thất nguyên phát.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ICH/#intraventricular_hemorrhage"
+      ]
+     ]
     }
    ]
   },
@@ -1554,7 +1755,10 @@
     },
     {
      "kind": "li",
-     "text": "Chỉ có ~ 20% bệnh nhân đạt được sự độc lập về chức năng sau một năm. (33272397, Louis 2021)"
+     "text": "Chỉ có ~ 20% bệnh nhân đạt được sự độc lập về chức năng sau một năm. (33272397, Louis 2021)",
+     "pmids": [
+      "33272397"
+     ]
     },
     {
      "kind": "s",
@@ -1583,7 +1787,13 @@
     },
     {
      "kind": "s",
-     "text": "Điểm ICH"
+     "text": "Điểm ICH",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/intracerebral-hemorrhage-ich-score"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1617,7 +1827,13 @@
     },
     {
      "kind": "li",
-     "text": "Có nhiều hạn chế đối với điểm ICH. Ví dụ: (Alpin & Dangayach 2022)"
+     "text": "Có nhiều hạn chế đối với điểm ICH. Ví dụ: (Alpin & Dangayach 2022)",
+     "resources": [
+      [
+       "Alpin & Dangayach 2022",
+       "https://emcrit.org/emcrit/ich-score/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1651,7 +1867,13 @@
     },
     {
      "kind": "s",
-     "text": "Điểm FUNC"
+     "text": "Điểm FUNC",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/functional-outcome-patients-primary-intracerebral-hemorrhage-func-score"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1659,11 +1881,26 @@
     },
     {
      "kind": "li",
-     "text": "Các bảng dưới đây cung cấp chi tiết chi tiết hơn về cách tính điểm FUNC và diễn giải. (18556582)"
+     "text": "Các bảng dưới đây cung cấp chi tiết chi tiết hơn về cách tính điểm FUNC và diễn giải. (18556582)",
+     "resources": [
+      [
+       "18556582",
+       "https://pubmed.ncbi.nlm.nih.gov/18556582/'"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "⚠ Lưu ý rằng nhiều hạn chế của điểm số ICH thảo luận ở trên cũng áp dụng cho điểm số FUNC."
+     "text": "⚠ Lưu ý rằng nhiều hạn chế của điểm số ICH thảo luận ở trên cũng áp dụng cho điểm số FUNC.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/07/funcscorevert.jpg?resize=650%2C1554&ssl=1",
+       "number": 5,
+       "width": 650,
+       "height": 1554
+      }
+     ]
     }
    ],
    "figure": true
@@ -1754,7 +1991,10 @@
     },
     {
      "kind": "li",
-     "text": "Xuất huyết não thất nguyên phát hiếm gặp, chiếm 3% xuất huyết nội sọ không do chấn thương. (34618759)"
+     "text": "Xuất huyết não thất nguyên phát hiếm gặp, chiếm 3% xuất huyết nội sọ không do chấn thương. (34618759)",
+     "pmids": [
+      "34618759"
+     ]
     },
     {
      "kind": "li",
@@ -1807,7 +2047,10 @@
     },
     {
      "kind": "li",
-     "text": "Ở những bệnh nhân xuất huyết não thất tự phát và không phát hiện được xuất huyết nhu mô, nên chụp mạch số hóa trong động mạch bằng catheter để loại trừ nguyên nhân mạch máu. (2022 AHA/ASA; 35579034)"
+     "text": "Ở những bệnh nhân xuất huyết não thất tự phát và không phát hiện được xuất huyết nhu mô, nên chụp mạch số hóa trong động mạch bằng catheter để loại trừ nguyên nhân mạch máu. (2022 AHA/ASA; 35579034)",
+     "pmids": [
+      "35579034"
+     ]
     },
     {
      "kind": "s",
@@ -1820,7 +2063,10 @@
     },
     {
      "kind": "li",
-     "text": "Liệu pháp tiêu sợi huyết trong não thất có thể có lợi cho một số bệnh nhân, nếu có. (33272397)"
+     "text": "Liệu pháp tiêu sợi huyết trong não thất có thể có lợi cho một số bệnh nhân, nếu có. (33272397)",
+     "pmids": [
+      "33272397"
+     ]
     },
     {
      "kind": "li",
@@ -1857,12 +2103,19 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh mạch máu não do amyloid có tỷ lệ ~ 5% ở những người > 65 tuổi, chiếm ~ 15% tất cả các xuất huyết nội sọ tự phát. (34618759) Bệnh mạch máu Amyloid có liên quan đến bệnh Alzheimer. (33272397)"
+     "text": "Bệnh mạch máu não do amyloid có tỷ lệ ~ 5% ở những người > 65 tuổi, chiếm ~ 15% tất cả các xuất huyết nội sọ tự phát. (34618759) Bệnh mạch máu Amyloid có liên quan đến bệnh Alzheimer. (33272397)",
+     "pmids": [
+      "34618759",
+      "33272397"
+     ]
     },
     {
      "kind": "li",
      "text": "Đây là nguyên nhân thường gặp nhất gây xuất huyết thùy ở người cao tuổi bình thường. Tuy nhiên, một nửa ICH thùy ở người cao tuổi không phải do bệnh mạch máu dạng amyloid, do đó, chỉ riêng hai yếu tố này không thiết lập cơ chế cơ bản của xuất huyết. (32299594)",
-     "compare": "This is the most common cause of lobar hemorrhage in normotensive elderly patients. However, half of lobar ICH in the elderly isn’t due to amyloid angiopathy, so these two factors alone do not establish the underlying mechanism of the hemorrhage. ( 32299594 )"
+     "compare": "This is the most common cause of lobar hemorrhage in normotensive elderly patients. However, half of lobar ICH in the elderly isn’t due to amyloid angiopathy, so these two factors alone do not establish the underlying mechanism of the hemorrhage. ( 32299594 )",
+     "pmids": [
+      "32299594"
+     ]
     },
     {
      "kind": "li",
@@ -1879,7 +2132,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thông thường xuất huyết thùy (thường gặp hơn ở thùy chẩm và thùy đỉnh). (29262441)"
+     "text": "Thông thường xuất huyết thùy (thường gặp hơn ở thùy chẩm và thùy đỉnh). (29262441)",
+     "pmids": [
+      "29262441"
+     ]
     },
     {
      "kind": "li",
@@ -1918,7 +2174,13 @@
     },
     {
      "kind": "li",
-     "text": "Thiếu oxy/ARDS, bao gồm COVID."
+     "text": "Thiếu oxy/ARDS, bao gồm COVID.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/neurocovid/#intraparenchymal_hemorrhage_and_microbleeds"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1996,12 +2258,24 @@
     },
     {
      "kind": "li",
-     "text": "Tiên lượng ngắn hạn thường thuận lợi, nhưng có nguy cơ tái phát xuất huyết cao (~ 7,5%/năm) và suy giảm nhận thức sau đó. (32299594)"
+     "text": "Tiên lượng ngắn hạn thường thuận lợi, nhưng có nguy cơ tái phát xuất huyết cao (~ 7,5%/năm) và suy giảm nhận thức sau đó. (32299594)",
+     "pmids": [
+      "32299594"
+     ]
     },
     {
      "kind": "li",
      "text": "Nếu bạn chẩn đoán một người nào đó bị bệnh mạch máu não amyloid, những bệnh nhân đó không nên được khởi động lại bằng thuốc chống đông vì họ có nguy cơ xuất huyết tái phát rất cao.",
-     "compare": "💡 If you diagnose someone with cerebral amyloid angiopathy, those patients should not be restarted on anticoagulation as they carry a very high risk of recurrent hemorrhage."
+     "compare": "💡 If you diagnose someone with cerebral amyloid angiopathy, those patients should not be restarted on anticoagulation as they carry a very high risk of recurrent hemorrhage.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/07/amyloidhem.jpg?resize=650%2C763&ssl=1",
+       "number": 6,
+       "width": 650,
+       "height": 763
+      }
+     ]
     },
     {
      "kind": "s",
@@ -2017,7 +2291,10 @@
     },
     {
      "kind": "li",
-     "text": "Tuổi khởi phát trung bình là 70. (26425252)"
+     "text": "Tuổi khởi phát trung bình là 70. (26425252)",
+     "pmids": [
+      "26425252"
+     ]
     },
     {
      "kind": "li",
@@ -2112,6 +2389,527 @@
     }
    ],
    "figure": true
+  }
+ ],
+ "references": [
+  {
+   "text": "10751114 Nieuwkamp DJ, de Gans K, Rinkel GJ, Algra A. Treatment and outcome of severe intraventricular extension in patients with subarachnoid or intracerebral hemorrhage: a systematic review of the literature. J Neurol. 2000;247(2):117-121. doi:10.1007/pl00007792 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10751114/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/pl00007792"
+    ]
+   ]
+  },
+  {
+   "text": "15680453 Mendelow AD, Gregson BA, Fernandes HM, et al. Early surgery versus initial conservative treatment in patients with spontaneous supratentorial intracerebral haematomas in the International Surgical Trial in Intracerebral Haemorrhage (STICH): a randomised trial. Lancet. 2005;365(9457):387-397. doi:10.1016/S0140-6736(05)17826-X [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15680453/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(05)17826-X"
+    ]
+   ]
+  },
+  {
+   "text": "18556582 Rost NS, Smith EE, Chang Y, et al. Prediction of functional outcome in patients with primary intracerebral hemorrhage: the FUNC score. Stroke. 2008;39(8):2304-2309. doi:10.1161/STROKEAHA.107.512202 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18556582/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/STROKEAHA.107.512202"
+    ]
+   ]
+  },
+  {
+   "text": "1865215 Boeer A, Voth E, Henze T, Prange HW. Early heparin therapy in patients with spontaneous intracerebral haemorrhage. J Neurol Neurosurg Psychiatry. 1991;54(5):466-467. doi:10.1136/jnnp.54.5.466 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/1865215/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/jnnp.54.5.466"
+    ]
+   ]
+  },
+  {
+   "text": "22732889 Gaberel T, Magheru C, Emery E. Management of non-traumatic intraventricular hemorrhage. Neurosurg Rev. 2012;35(4):485-495. doi:10.1007/s10143-012-0399-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22732889/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10143-012-0399-9"
+    ]
+   ]
+  },
+  {
+   "text": "23713578 Anderson CS, Heeley E, Huang Y, et al. Rapid blood-pressure lowering in patients with acute intracerebral hemorrhage. N Engl J Med. 2013;368(25):2355-2365. doi:10.1056/NEJMoa1214609 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23713578/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1214609"
+    ]
+   ]
+  },
+  {
+   "text": "23726393 Mendelow AD, Gregson BA, Rowan EN, et al. Early surgery versus initial conservative treatment in patients with spontaneous supratentorial lobar intracerebral haematomas (STICH II): a randomised trial [published correction appears in Lancet. 2013 Aug 3;382(9890):396]. Lancet. 2013;382(9890):397-408. doi:10.1016/S0140-6736(13)60986-1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23726393/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(13)60986-1"
+    ]
+   ]
+  },
+  {
+   "text": "26022637 Hemphill JC 3rd, Greenberg SM, Anderson CS, et al. Guidelines for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline for Healthcare Professionals From the American Heart Association/American Stroke Association. Stroke. 2015;46(7):2032-2060. doi:10.1161/STR.0000000000000069 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26022637/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/STR.0000000000000069"
+    ]
+   ]
+  },
+  {
+   "text": "26425252 Reynolds A, Byrd E, Mossa-Basha M, Khot SP, Davis A. A 61-Year-Old Woman With Headaches and Aphasia. Neurohospitalist. 2015 Oct;5(4):245-50. doi: 10.1177/1941874415569071 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26425252/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/1941874415569071"
+    ]
+   ]
+  },
+  {
+   "text": "27178479 Baharoglu MI, Cordonnier C, Al-Shahi Salman R, et al. Platelet transfusion versus standard care after acute stroke due to spontaneous cerebral haemorrhage associated with antiplatelet therapy (PATCH): a randomised, open-label, phase 3 trial. Lancet. 2016;387(10038):2605-2613. doi:10.1016/S0140-6736(16)30392-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27178479/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(16)30392-0"
+    ]
+   ]
+  },
+  {
+   "text": "27276234 Qureshi AI, Palesch YY, Barsan WG, et al. Intensive Blood-Pressure Lowering in Patients with Acute Cerebral Hemorrhage. N Engl J Med. 2016;375(11):1033-1043. doi:10.1056/NEJMoa1603460 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27276234/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1603460"
+    ]
+   ]
+  },
+  {
+   "text": "28289239 Boulouis G, Morotti A, Charidimou A, Dowlatshahi D, Goldstein JN. Noncontrast Computed Tomography Markers of Intracerebral Hemorrhage Expansion. Stroke. 2017;48(4):1120-1125. doi:10.1161/STROKEAHA.116.015062 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28289239/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/STROKEAHA.116.015062"
+    ]
+   ]
+  },
+  {
+   "text": "29262441 Williamson C, Morgan L, Klein JP. Imaging in Neurocritical Care Practice. Semin Respir Crit Care Med. 2017 Dec;38(6):840-852. doi: 10.1055/s-0037-1608770 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29262441/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0037-1608770"
+    ]
+   ]
+  },
+  {
+   "text": "30516598 Ziai WC, Carhuapoma JR. Intracerebral Hemorrhage. Continuum (Minneap Minn). 2018;24(6):1603-1622. doi:10.1212/CON.0000000000000672 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30516598/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000000672"
+    ]
+   ]
+  },
+  {
+   "text": "LaRoche, S. M., & Haider, H. A. (2018). Handbook of ICU EEG Monitoring (2nd ed.). Demos Medical.",
+   "links": []
+  },
+  {
+   "text": "30938800 Gross BA, Jankowitz BT, Friedlander RM. Cerebral Intraparenchymal Hemorrhage: A Review. JAMA. 2019;321(13):1295-1303. doi:10.1001/jama.2019.2413 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30938800/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2019.2413"
+    ]
+   ]
+  },
+  {
+   "text": "31092052 Reyes R, Viswanathan M, Aiyagari V. An update on neurocritical care for intracerebral hemorrhage. Expert Rev Neurother. 2019;19(6):557-578. doi:10.1080/14737175.2019.1618709 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31092052/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/14737175.2019.1618709"
+    ]
+   ]
+  },
+  {
+   "text": "31188036 Hostettler IC, Seiffge DJ, Werring DJ. Intracerebral hemorrhage: an update on diagnosis and treatment. Expert Rev Neurother. 2019;19(7):679-694. doi:10.1080/14737175.2019.1623671 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31188036/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/14737175.2019.1623671"
+    ]
+   ]
+  },
+  {
+   "text": "Shutter, L. A., Molyneaux, B. J. (2019). Neurocritical care. Oxford University press.",
+   "links": []
+  },
+  {
+   "text": "Torbey, M. T. (2019). Neurocritical Care (2nd ed.). Cambridge University Press.",
+   "links": []
+  },
+  {
+   "text": "Wijdicks E.F.M., Findlay, J. Y., Freeman, W. D., Sen A. (2019). Mayo Clinic critical and Neurocritical Care Board Review. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "32224753 Menon BK. Neuroimaging in Acute Stroke. Continuum (Minneap Minn). 2020 Apr;26(2):287-309. doi: 10.1212/CON.0000000000000839 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32224753/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000000839"
+    ]
+   ]
+  },
+  {
+   "text": "32299594 Schrag M, Kirshner H. Management of Intracerebral Hemorrhage: JACC Focus Seminar. J Am Coll Cardiol. 2020 Apr 21;75(15):1819-1831. doi: 10.1016/j.jacc.2019.10.066 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32299594/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2019.10.066"
+    ]
+   ]
+  },
+  {
+   "text": "Nelson, S. E., & Nyquist, P. A. (2020). Neurointensive Care Unit: Clinical Practice and Organization (Current Clinical Neurology) (1st ed. 2020 ed.). Springer.",
+   "links": []
+  },
+  {
+   "text": "33272397 Montaño A, Hanley DF, Hemphill JC 3rd. Hemorrhagic stroke. Handb Clin Neurol. 2021;176:229-248. doi: 10.1016/B978-0-444-64034-5.00019-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33272397/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/B978-0-444-64034-5.00019-5"
+    ]
+   ]
+  },
+  {
+   "text": "33288539 McGurgan IJ, Ziai WC, Werring DJ, Al-Shahi Salman R, Parry-Jones AR. Acute intracerebral haemorrhage: diagnosis and management. Pract Neurol. 2020 Dec 7;21(2):128–36. doi: 10.1136/practneurol-2020-002763 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33288539/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/practneurol-2020-002763"
+    ]
+   ]
+  },
+  {
+   "text": "33896526 Kase CS, Hanley DF. Intracerebral Hemorrhage: Advances in Emergency Care. Neurol Clin. 2021 May;39(2):405-418. doi: 10.1016/j.ncl.2021.02.002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33896526/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ncl.2021.02.002"
+    ]
+   ]
+  },
+  {
+   "text": "33952393 O’Carroll CB, Brown BL, Freeman WD. Intracerebral Hemorrhage: A Common yet Disproportionately Deadly Stroke Subtype. Mayo Clin Proc. 2021 Jun;96(6):1639-1654. doi: 10.1016/j.mayocp.2020.10.034 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33952393/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.mayocp.2020.10.034"
+    ]
+   ]
+  },
+  {
+   "text": "34618759 Nobleza COS. Intracerebral Hemorrhage. Continuum (Minneap Minn). 2021 Oct 1;27(5):1246-1277. doi: 10.1212/CON.0000000000001018 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34618759/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000001018"
+    ]
+   ]
+  },
+  {
+   "text": "Louis ED, Mayer SA, Noble JM. (2021). Merritt’s Neurology (Fourteenth). LWW.",
+   "links": []
+  },
+  {
+   "text": "35420918 Magid-Bernstein J, Girard R, Polster S, Srinath A, Romanos S, Awad IA, Sansing LH. Cerebral Hemorrhage: Pathophysiology, Treatment, and Future Directions. Circ Res. 2022 Apr 15;130(8):1204-1229. doi: 10.1161/CIRCRESAHA.121.319949 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35420918/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIRCRESAHA.121.319949"
+    ]
+   ]
+  },
+  {
+   "text": "35579034 (AHA/ACC 2022) Greenberg SM, Ziai WC, Cordonnier C, et al.; American Heart Association/American Stroke Association. 2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association. Stroke. 2022 May 17:101161STR0000000000000407. doi: 10.1161/STR.0000000000000407 [PubMed] 📄",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35579034/"
+    ],
+    [
+     "ahajournals.org",
+     "https://www.ahajournals.org/doi/epdf/10.1161/STR.0000000000000407"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/STR.0000000000000407"
+    ]
+   ]
+  },
+  {
+   "text": "36333038 D’Amato SA, Chang TR. Advances in Intracranial Hemorrhage: Subarachnoid Hemorrhage and Intracerebral Hemorrhage. Crit Care Clin. 2023 Jan;39(1):71-85. doi: 10.1016/j.ccc.2022.06.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36333038/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2022.06.003"
+    ]
+   ]
+  },
+  {
+   "text": "38830066 Murthy SB. Emergent Management of Intracerebral Hemorrhage. Continuum (Minneap Minn). 2024 Jun 1;30(3):641-661. doi: 10.1212/CON.0000000000001422 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38830066/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000001422"
+    ]
+   ]
+  },
+  {
+   "text": "Wijdicks, E. F. M., & Rabinstein, A. A. (2025a) Neurocritical Care, 3rd edition. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "Smith, M., Citerio, G., Kofke, W. A., & Meyfroidt, G. (2025). Oxford Textbook of Neurocritical Care. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "39547736 Puissant MM, Mayer SA, Goldstein JN. Emergency Priorities in the Treatment of Cerebral Hemorrhage: Code-Intracerebral Hemorrhage. Neurol Clin. 2025 Feb;43(1):127-139. doi: 10.1016/j.ncl.2024.07.007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39547736/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ncl.2024.07.007"
+    ]
+   ]
+  },
+  {
+   "text": "40323128 Griffin M, Kwok CS, Qureshi AI, Lip GYH. The latest therapeutic advances with spontaneous intracerebral hemorrhage. Expert Rev Neurother. 2025 Jun;25(6):661-673. doi: 10.1080/14737175.2025.2502048 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40323128/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/14737175.2025.2502048"
+    ]
+   ]
+  },
+  {
+   "text": "40401775 (ESO/EANS 2025) Steiner T, Purrucker JC, Aguiar de Sousa D, Apostolaki-Hansson T, Beck J, Christensen H, Cordonnier C, Downer MB, Eilertsen H, Gartly R, Gerner ST, Ho L, Holt Jahr S, Klijn CJ, Martinez-Majander N, Orav K, Petersson J, Raabe A, Sandset EC, Schreuder FH, Seiffge D, Al-Shahi Salman R. European Stroke Organisation (ESO) and European Association of Neurosurgical Societies (EANS) guideline on stroke due to spontaneous intracerebral haemorrhage. Eur Stroke J. 2025 Dec;10(4):1007-1086. doi: 10.1177/23969873251340815 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40401775/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/23969873251340815"
+    ]
+   ]
+  },
+  {
+   "text": "41260847 Puissant MM, Hine J. Emergency Management of Spontaneous Intracerebral Hemorrhage. Emerg Med Clin North Am. 2026 Feb;44(1):107-121. doi: 10.1016/j.emc.2025.08.007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41260847/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2025.08.007"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22744655",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22744655/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37353276",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37353276/"
+    ]
+   ]
+  },
+  {
+   "text": "pmc.ncbi.nlm.nih.gov · ESO/EANS 2025 page 16",
+   "links": [
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC12098356/pdf/10.1177_23969873251340815.pdf#page=16"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28081952",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28081952/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35963261",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35963261/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39320879",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39320879/"
+    ]
+   ]
+  },
+  {
+   "text": "26046515 Fink KR, Benjert JL. Imaging of Nontraumatic Neuroradiology Emergencies. Radiol Clin North Am. 2015 Jul;53(4):871-90, x. doi: 10.1016/j.rcl.2015.02.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26046515/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.rcl.2015.02.004"
+    ]
+   ]
   }
  ]
 }

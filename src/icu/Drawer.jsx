@@ -54,7 +54,7 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
   const [scores,setScores]=useState(!!tool?.score||category==='scores');
   const [learning,setLearning]=useState(false);
   const labFrame=useRef(null),readerBack=useRef(null);
-  const [reading,setReading]=useState(category==='ibcc');
+  const [reading,setReading]=useState(!!category?.startsWith('ibcc'));
   const searching=!!query.trim();
   const showLab=!scores&&matchesLearning(query);
   const ibQuery=/^\s*(?:ibcc|emcrit)\s*$/i.test(query)?'':query;
@@ -97,7 +97,7 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
         if(e.key==='Escape'&&ref.current?.showModal&&!e.defaultPrevented){e.preventDefault();back()}
       }}
       onClick={e=>{if(e.target===ref.current)onClose()}}>
-    {reading&&<Reader backRef={readerBack} initialQuery={learning?'':ibQuery} onExit={()=>setReading(false)} onClose={onClose}/>}
+    {reading&&<Reader initialId={reading&&location.hash.startsWith('#ibcc/')?Number(location.hash.slice(6)):0} backRef={readerBack} initialQuery={learning?'':ibQuery} onExit={()=>setReading(false)} onClose={onClose}/>}
     {learning?<LearningLab frame={labFrame} reading={reading} onRead={()=>setReading(true)} onReturn={()=>setLearning(false)} onClose={onClose}/>:!reading&&<div className="drawer-in">
       <div className="drawer-top">
         {!studying&&<>

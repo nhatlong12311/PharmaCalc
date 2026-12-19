@@ -28,6 +28,12 @@
        "preeclampsia",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/preeclampsia/#HTN_&_volume_management"
+      ]
      ]
     },
     {
@@ -50,12 +56,24 @@
        "ais",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ais/#blood_pressure_control"
+      ]
      ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xuất huyết nội sọ"
+     "text": "Xuất huyết nội sọ",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ich/#blood_pressure_management"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -65,6 +83,12 @@
       [
        "sah",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sah/#prevention_of_rebleeding"
       ]
      ]
     },
@@ -88,10 +112,25 @@
        "pain",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pain/#top"
+      ]
      ]
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/htnemerg.jpg?resize=400%2C523&ssl=1",
+     "number": 1,
+     "width": 400,
+     "height": 523
+    }
+   ]
   },
   {
    "title": "(2) Đây có thực sự là tăng huyết áp cấp cứu?",
@@ -108,11 +147,17 @@
     },
     {
      "kind": "li",
-     "text": "Thông thường cần có MAP ít nhất > 135 mm để gây ra cấp cứu tăng huyết áp. (34670853)"
+     "text": "Thông thường cần có MAP ít nhất > 135 mm để gây ra cấp cứu tăng huyết áp. (34670853)",
+     "pmids": [
+      "34670853"
+     ]
     },
     {
      "kind": "li",
-     "text": "Tuy nhiên, điều này có thể thay đổi đáng kể tùy thuộc vào Bp cơ bản của bệnh nhân. Sự thay đổi tương đối huyết áp từ ban đầu quan trọng hơn giá trị tuyệt đối của nó. Tăng huyết áp khẩn cấp có thể xảy ra ở MAP thấp hơn ở những bệnh nhân bình thường trước đây bị tăng huyết áp cấp tính (ví dụ, phụ nữ mang thai bị tiền sản giật). (26674757) Ngoài ra, bệnh nhân tăng huyết áp mạn tính có thể có Bp rất cao mà không cần cấp cứu tăng huyết áp."
+     "text": "Tuy nhiên, điều này có thể thay đổi đáng kể tùy thuộc vào Bp cơ bản của bệnh nhân. Sự thay đổi tương đối huyết áp từ ban đầu quan trọng hơn giá trị tuyệt đối của nó. Tăng huyết áp khẩn cấp có thể xảy ra ở MAP thấp hơn ở những bệnh nhân bình thường trước đây bị tăng huyết áp cấp tính (ví dụ, phụ nữ mang thai bị tiền sản giật). (26674757) Ngoài ra, bệnh nhân tăng huyết áp mạn tính có thể có Bp rất cao mà không cần cấp cứu tăng huyết áp.",
+     "pmids": [
+      "26674757"
+     ]
     },
     {
      "kind": "p",
@@ -136,7 +181,10 @@
     },
     {
      "kind": "li",
-     "text": "Chảy máu cam, protein niệu, suy thận mạn tính, hoặc đau đầu không đủ tiêu chuẩn là tổn thương cơ quan đích. (34670853)"
+     "text": "Chảy máu cam, protein niệu, suy thận mạn tính, hoặc đau đầu không đủ tiêu chuẩn là tổn thương cơ quan đích. (34670853)",
+     "pmids": [
+      "34670853"
+     ]
     },
     {
      "kind": "li",
@@ -151,10 +199,28 @@
        "htn",
        "hypertensive_urgency"
       ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/autoreg.jpg?resize=500%2C327&ssl=1",
+       "number": 3,
+       "width": 500,
+       "height": 327
+      }
      ]
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/htnemerg.jpg?resize=400%2C523&ssl=1",
+     "number": 2,
+     "width": 400,
+     "height": 523
+    }
+   ]
   },
   {
    "title": "(3) Đánh giá lại bệnh lý nền gây tăng huyết áp (HTN)",
@@ -167,7 +233,8 @@
     },
     {
      "kind": "li",
-     "text": "Không tuân thủ với thuốc hạ huyết áp (đặc biệt là cai clonidine)."
+     "text": "Không tuân thủ điều trị bằng thuốc hạ huyết áp (đặc biệt là ngừng clonidine đột ngột).",
+     "compare": "Nonadherence with antihypertensive medications (especially clonidine withdrawal)."
     },
     {
      "kind": "li",
@@ -345,7 +412,10 @@
     },
     {
      "kind": "li",
-     "text": "Lặp lại đo huyết áp: Đo Bp ban đầu trong khoa cấp cứu thường tăng thoáng qua (có thể phản ánh hiện tượng \"tăng huyết áp áo khoác trắng\"). Chỉ cần cho bệnh nhân nghỉ ngơi yên tĩnh và lặp lại huyết áp thường sẽ dẫn đến giảm đáng kể. (34670853)"
+     "text": "Lặp lại đo huyết áp: Đo Bp ban đầu trong khoa cấp cứu thường tăng thoáng qua (có thể phản ánh hiện tượng \"tăng huyết áp áo khoác trắng\"). Chỉ cần cho bệnh nhân nghỉ ngơi yên tĩnh và lặp lại huyết áp thường sẽ dẫn đến giảm đáng kể. (34670853)",
+     "pmids": [
+      "34670853"
+     ]
     },
     {
      "kind": "li",
@@ -376,7 +446,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phác đồ hạ huyết áp?"
+     "text": "Phác đồ điều trị tăng huyết áp?",
+     "compare": "Antihypertensive regimen?"
     },
     {
      "kind": "li",
@@ -398,7 +469,10 @@
     },
     {
      "kind": "li",
-     "text": "Sử dụng ma túy bất hợp pháp? (31279421)"
+     "text": "Sử dụng ma túy bất hợp pháp? (31279421)",
+     "pmids": [
+      "31279421"
+     ]
     },
     {
      "kind": "s",
@@ -494,7 +568,16 @@
      "text": "Bí tiểu: Ống thông Foley."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/htnemerg.jpg?resize=400%2C523&ssl=1",
+     "number": 4,
+     "width": 400,
+     "height": 523
+    }
+   ]
   },
   {
    "title": "(4) Kiểm soát huyết áp (BP) bằng thuốc hạ áp đường tĩnh mạch (IV)",
@@ -507,7 +590,11 @@
     },
     {
      "kind": "li",
-     "text": "Không có bằng chứng vững chắc đằng sau điều này. Cách tiếp cận sau đây có vẻ hợp lý và phù hợp với hướng dẫn: (29133354, 30165588)"
+     "text": "Không có bằng chứng vững chắc đằng sau điều này. Cách tiếp cận sau đây có vẻ hợp lý và phù hợp với hướng dẫn: (29133354, 30165588)",
+     "pmids": [
+      "29133354",
+      "30165588"
+     ]
     },
     {
      "kind": "li",
@@ -540,11 +627,13 @@
     },
     {
      "kind": "li",
-     "text": "Bất cứ khi nào có thể, hãy cố gắng xác định rõ ràng chỉ số Bp cơ bản (ví dụ: lấy nhiều chỉ số Bp ở cả hai cánh tay trước khi bắt đầu dùng thuốc hạ huyết áp). Thiếu một đường cơ sở Bp xác định dẫn đến sự không chắc chắn liên quan đến tất cả các mục tiêu Bp hạ lưu."
+     "text": "💡 Mỗi khi có thể, hãy xác định rõ mức huyết áp nền (ví dụ đo huyết áp nhiều lần ở cả hai tay trước khi bắt đầu dùng thuốc hạ áp). Nếu không xác định được huyết áp nền, sẽ khó xác định tất cả các mục tiêu huyết áp về sau.",
+     "compare": "💡 Whenever possible, try to clearly define the baseline Bp (e.g., obtain multiple Bp readings in both arms before starting antihypertensives). Lack of a definite baseline Bp leads to uncertainty regarding all downstream Bp targets."
     },
     {
      "kind": "s",
-     "text": "Ba nhóm thuốc hạ huyết áp đường tĩnh mạch"
+     "text": "Có thể chia thuốc hạ huyết áp đường tĩnh mạch (IV) thành ba nhóm:",
+     "compare": "IV antihypertensives can be divided into three groups:"
     },
     {
      "kind": "li",
@@ -706,7 +795,16 @@
      "text": "(2) Kiểm soát giảm thể tích máu bằng cách dùng thể tích."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/htnemerg.jpg?resize=400%2C523&ssl=1",
+     "number": 5,
+     "width": 400,
+     "height": 523
+    }
+   ]
   },
   {
    "title": "(5) Chuyển sang thuốc hạ áp đường uống",
@@ -719,19 +817,23 @@
     },
     {
      "kind": "li",
-     "text": "Bắt đầu dùng thuốc hạ huyết áp đường uống sau khi bệnh nhân đã ổn định và cải thiện trên thuốc hạ huyết áp đường tĩnh mạch trong vài giờ."
+     "text": "Bắt đầu dùng thuốc hạ huyết áp đường uống sau khi bệnh nhân đã ổn định và cải thiện qua vài giờ điều trị bằng thuốc hạ huyết áp đường tĩnh mạch.",
+     "compare": "Start oral antihypertensives after the patient has stabilized and improved on IV antihypertensives for several hours."
     },
     {
      "kind": "li",
-     "text": "Thuốc hạ huyết áp đường uống có thể được tăng dần trong khi đồng thời cai thuốc hạ huyết áp đường tĩnh mạch."
+     "text": "Có thể tăng dần liều thuốc hạ huyết áp đường uống, đồng thời giảm dần liều thuốc hạ huyết áp đường tĩnh mạch (IV) cho đến khi ngừng hẳn.",
+     "compare": "Oral antihypertensives may be gradually up-titrated while simultaneously weaning off IV antihypertensives."
     },
     {
      "kind": "s",
-     "text": "các yếu tố cần xem xét khi lựa chọn thuốc hạ huyết áp đường uống"
+     "text": "Các yếu tố cần cân nhắc khi lựa chọn thuốc hạ huyết áp đường uống",
+     "compare": "factors to consider when selecting an oral antihypertensive"
     },
     {
      "kind": "li",
-     "text": "[1] Bệnh nhân phản ứng với các thuốc hạ huyết áp đường tĩnh mạch như thế nào?"
+     "text": "[1] Bệnh nhân đã đáp ứng như thế nào với từng thuốc hạ huyết áp đường tĩnh mạch (IV)?",
+     "compare": "[1] How has the patient responded to various IV antihypertensives?"
     },
     {
      "kind": "li",
@@ -741,11 +843,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu cần dùng thuốc hạ huyết áp liều cao, điều này cho thấy cần phải dùng thuốc hạ huyết áp đường uống liều khá cao."
+     "text": "Nếu trước đó phải dùng thuốc hạ áp liều cao thì nhiều khả năng cũng sẽ cần liều thuốc hạ áp đường uống khá cao.",
+     "compare": "If a high dose of antihypertensive medication has been required, this suggests that fairly high doses of oral antihypertensives will be required."
     },
     {
      "kind": "li",
-     "text": "[2] Xem xét phác đồ hạ huyết áp tại nhà của bệnh nhân:"
+     "text": "[2] Xem xét phác đồ thuốc hạ huyết áp bệnh nhân đang dùng tại nhà:",
+     "compare": "[2] Consider the patient’s home antihypertensive regimen:"
     },
     {
      "kind": "li",
@@ -755,11 +859,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong nhiều trường hợp, có thể thích hợp để tiếp tục một số hoặc tất cả phác đồ hạ huyết áp tại nhà của bệnh nhân (đặc biệt nếu nguyên nhân gây ra tình trạng tăng huyết áp khẩn cấp là không tuân thủ dùng thuốc)."
+     "text": "Trong nhiều trường hợp, có thể cho bệnh nhân dùng lại một phần hoặc toàn bộ phác đồ hạ huyết áp trước đó tại nhà, nhất là khi cơn tăng huyết áp cấp cứu khởi phát do không tuân thủ điều trị.",
+     "compare": "In many cases, it may be appropriate to resume some or all of the patient’s home antihypertensive regimen (especially if the trigger for the hypertensive emergency was medication nonadherence)."
     },
     {
      "kind": "li",
-     "text": "[3] Bệnh nhân có bệnh đi kèm có thể được hưởng lợi từ các thuốc hạ huyết áp cụ thể không?"
+     "text": "[3] Bệnh nhân có bệnh lý đồng mắc nào có thể hưởng lợi từ một số thuốc hạ huyết áp cụ thể không?",
+     "compare": "[3] Does the patient have comorbidities that would benefit from specific antihypertensive agents?"
     },
     {
      "kind": "li",
@@ -773,7 +879,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thuốc hạ huyết áp uống lý tưởng sẽ có hiệu lực trong vòng vài giờ. Điều này cho phép tăng liều nhanh chóng của liều uống, tạo điều kiện cho việc cai thuốc hạ huyết áp đường tĩnh mạch nhanh chóng."
+     "text": "Thuốc hạ huyết áp đường uống lý tưởng sẽ bắt đầu có tác dụng trong vòng vài giờ. Điều này cho phép sớm tăng dần liều uống, từ đó có thể nhanh chóng giảm liều rồi ngừng thuốc hạ huyết áp đường tĩnh mạch.",
+     "compare": "The ideal oral antihypertensive will take effect within a few hours . This allows prompt up-titration of oral doses, facilitating rapid weaning of the IV antihypertensive agent."
     },
     {
      "kind": "li",
@@ -796,7 +903,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "🏆 Nifedipine phát hành mở rộng"
+     "text": "🏆 Nifedipine phát hành mở rộng",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/htn/#nifedipine"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -816,7 +929,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Isradipine có thể được sử dụng thay thế cho nifedipine XR ở những bệnh nhân không thể nuốt thuốc."
+     "text": "Isradipine có thể được sử dụng thay thế cho nifedipine XR ở những bệnh nhân không thể nuốt thuốc.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/htn/#isradipine"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -830,6 +949,12 @@
       [
        "htn",
        "carvedilol"
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/htn/#IV_labetalol"
       ]
      ]
     },
@@ -888,12 +1013,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hydralazine"
+     "text": "Hydralazine",
+     "resources": [
+      [
+       "Hydralazine",
+       "https://emcrit.org/ibcc/htn/#hydralazine"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hydralazine uống cộng với isosorbide dinitrate"
+     "text": "Hydralazine uống cộng với isosorbide dinitrate",
+     "resources": [
+      [
+       "Oral hydralazine plus isosorbide dinitrate",
+       "https://emcrit.org/ibcc/htn/#oral_hydralazine_plus_isosorbide_dinitrate"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -984,7 +1121,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thuốc hạ huyết áp tương đối yếu; thường không được sử dụng để điều trị huyết áp."
+     "text": "Các thuốc này có tác dụng hạ huyết áp tương đối yếu nên thường không được dùng để điều trị tăng huyết áp.",
+     "compare": "Relatively weak antihypertensives; not generally used for treatment of BP."
     },
     {
      "kind": "li",
@@ -999,6 +1137,12 @@
       [
        "pain",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "Clonidine",
+       "https://emcrit.org/ibcc/pain/#clonidine"
       ]
      ]
     },
@@ -1067,12 +1211,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chuẩn độ truyền dịch hạ huyết áp chống lại MAP là đơn giản và hợp lý."
+     "text": "Điều chỉnh tốc độ truyền thuốc hạ áp theo huyết áp động mạch trung bình (MAP) là cách làm đơn giản và hợp lý.",
+     "compare": "Titrating an antihypertensive infusion against a MAP is simple and sensible."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong khi đó, cố gắng chuẩn độ truyền thuốc hạ huyết áp chống lại cả huyết áp tâm thu và tâm trương đồng thời thường không thể và khó hiểu (ví dụ, điều gì xảy ra nếu đạt được mục tiêu tâm thu nhưng không phải là tâm trương?)."
+     "text": "Trong khi đó, điều chỉnh tốc độ truyền thuốc hạ huyết áp theo cả huyết áp tâm thu và tâm trương cùng lúc thường không khả thi và dễ gây lúng túng (chẳng hạn, xử trí thế nào nếu huyết áp tâm thu đã đạt mục tiêu nhưng huyết áp tâm trương chưa đạt?).",
+     "compare": "In comparison, trying to titrate an antihypertensive infusion against both a systolic and diastolic blood pressure simultaneously is often impossible and confusing (for example, what happens if the systolic target is reached but not the diastolic?)."
     }
    ]
   },
@@ -1091,7 +1237,8 @@
     },
     {
      "kind": "li",
-     "text": "Thuật ngữ “tăng huyết áp ác tính” đã có phần lỗi thời. Trước đây, tình trạng này được xác định khi huyết áp tăng rất cao kèm bệnh võng mạc do tăng huyết áp và thường gây tử vong trước khi có thuốc hạ huyết áp. Tuy nhiên, như một khái niệm chung, điều này vẫn hữu ích."
+     "text": "Thuật ngữ “tăng huyết áp ác tính” đã có phần lỗi thời. Theo định nghĩa kinh điển, bệnh nhân có huyết áp tăng rất cao kèm bệnh võng mạc do tăng huyết áp. Trước khi có thuốc hạ huyết áp, tình trạng này thường gây tử vong. Tuy vậy, khái niệm chung này vẫn hữu ích.",
+     "compare": "The term “malignant hypertension” is somewhat outdated (classically this was defined based on the presence of extreme hypertension and hypertensive retinopathy – which was often lethal before the advent of antihypertensives). Nonetheless, as a general concept this remains useful."
     },
     {
      "kind": "li",
@@ -1100,7 +1247,16 @@
     },
     {
      "kind": "s",
-     "text": "Sinh lý bệnh tăng huyết áp ác tính"
+     "text": "Sinh lý bệnh tăng huyết áp ác tính",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/malightn.jpg?resize=550%2C285&ssl=1",
+       "number": 6,
+       "width": 550,
+       "height": 285
+      }
+     ]
     },
     {
      "kind": "li",
@@ -1151,15 +1307,31 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu có bất kỳ nghi ngờ nào về điều này, vui lòng xem hướng dẫn của AHA/ACC được sao chép bên dưới. (29133354) Giảm huyết áp tích cực có nhiều khả năng gây hại hơn là lợi ích trong bối cảnh lâm sàng này."
+     "text": "Nếu có bất kỳ nghi ngờ nào về điều này, vui lòng xem hướng dẫn của AHA/ACC được sao chép bên dưới. (29133354) Giảm huyết áp tích cực có nhiều khả năng gây hại hơn là lợi ích trong bối cảnh lâm sàng này.",
+     "pmids": [
+      "29133354"
+     ]
     },
     {
      "kind": "li",
-     "text": "Có lẽ sẽ là lý tưởng để loại bỏ thuật ngữ \"tăng huyết áp cấp bách\" và thay thế nó bằng thuật ngữ \"tăng huyết áp không kiểm soát được không triệu chứng\" (sẽ không khuyến khích phản ứng quá mức với tình trạng này). (34670853)"
+     "text": "Có lẽ sẽ là lý tưởng để loại bỏ thuật ngữ \"tăng huyết áp cấp bách\" và thay thế nó bằng thuật ngữ \"tăng huyết áp không kiểm soát được không triệu chứng\" (sẽ không khuyến khích phản ứng quá mức với tình trạng này). (34670853)",
+     "pmids": [
+      "34670853"
+     ]
     },
     {
      "kind": "li",
-     "text": "Nếu một bệnh nhân bị tăng huyết áp cấp tính gặp phải trong bối cảnh ngoại trú, có thể hợp lý để bắt đầu chúng với liều thấp của thuốc hạ huyết áp đường uống mãn tính với hồ sơ tác dụng phụ tương đối lành tính (ví dụ, amlodipine). Cũng nên cân nhắc sắp xếp để bác sĩ chăm sóc ban đầu theo dõi sát và kiểm soát huyết áp cho bệnh nhân. Theo dõi đầy đủ và đo huyết áp lưu động có lẽ quan trọng hơn việc xử trí bệnh nhân ngay lập tức. Đây không phải là một chủ đề quan trọng, vì vậy nó vượt ra ngoài phạm vi của cuốn sách này."
+     "text": "Khi gặp bệnh nhân tăng huyết áp khẩn trương trong bối cảnh ngoại trú, có thể cân nhắc bắt đầu điều trị lâu dài bằng thuốc hạ huyết áp đường uống liều thấp có tác dụng phụ tương đối nhẹ (ví dụ, amlodipine). Cũng nên sắp xếp để bác sĩ chăm sóc ban đầu theo dõi sát và kiểm soát huyết áp cho bệnh nhân. Việc đảm bảo theo dõi đầy đủ và đo huyết áp lưu động có lẽ quan trọng hơn xử trí ngay tại thời điểm khám. Chủ đề này nằm ngoài phạm vi hồi sức tích cực nên không được bàn sâu trong sách này.",
+     "compare": "If a patient with hypertensive urgency is encountered in the outpatient context, it might be reasonable to start them on a low dose of a chronic oral antihypertensive agent with a relatively benign side-effect profile (e.g., amlodipine). It might also be wise to arrange close follow-up with their primary care provider for management of their blood pressure. Obtaining adequate follow-up and ambulatory blood pressure measurement is probably more important than the immediate patient management. This is not a critical care topic, so it’s beyond the scope of this book.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/HTNguidelines.jpg?resize=500%2C332&ssl=1",
+       "number": 7,
+       "width": 500,
+       "height": 332
+      }
+     ]
     }
    ],
    "figure": true
@@ -1189,7 +1361,8 @@
     },
     {
      "kind": "li",
-     "text": "Giảm oxy máu chịu lửa (có thể làm giảm khớp V/Q)."
+     "text": "Giảm oxy máu kháng trị (có thể làm tăng bất tương xứng thông khí – tưới máu [V/Q]).",
+     "compare": "Refractory hypoxemia (may impair V/Q matching)."
     },
     {
      "kind": "li",
@@ -1240,7 +1413,8 @@
     },
     {
      "kind": "li",
-     "text": "Viêm tắc tĩnh mạch (truyền tĩnh mạch kéo dài có thể làm tăng nguy cơ; bắt đầu dùng thuốc hạ huyết áp đường uống và cai nicardipine khi có thể)."
+     "text": "Viêm tĩnh mạch huyết khối (nguy cơ có thể tăng khi truyền tĩnh mạch kéo dài). Khi có thể, bắt đầu dùng thuốc hạ huyết áp đường uống và giảm dần nicardipine đến khi ngừng hẳn.",
+     "compare": "Venous thrombophlebitis (prolonged intravenous infusion may increase risk; start oral antihypertensive and wean off nicardipine when able)."
     },
     {
      "kind": "s",
@@ -1314,7 +1488,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chuyển hóa gan với phân suất chiết gan cao (E H cao)."
+     "text": "Chuyển hóa tại gan với hệ số chiết xuất qua gan cao (Eₕ cao).",
+     "compare": "Hepatic metabolism with a high liver extraction fraction (high E H )."
     },
     {
      "kind": "li",
@@ -1383,7 +1558,8 @@
     },
     {
      "kind": "li",
-     "text": "Tăng triglyceride máu (Không phổ biến, thường xảy ra ở liều cao trong thời gian dài. Luôn nhớ bắt đầu chuyển sang dùng thuốc hạ huyết áp đường uống ngay khi an toàn.)"
+     "text": "Tăng triglyceride máu (ít gặp, thường xảy ra khi dùng liều cao kéo dài. Luôn nhớ bắt đầu chuyển sang thuốc hạ áp đường uống ngay khi có thể thực hiện an toàn.)",
+     "compare": "Hypertriglyceridemia (Uncommon, usually occurring at high doses for prolonged duration. Always remember to start transitioning to oral antihypertensives as soon as it is safe.)"
     },
     {
      "kind": "li",
@@ -1415,7 +1591,10 @@
     },
     {
      "kind": "li",
-     "text": "Clevidipine thành công hơn nicardipine trong việc kiểm soát huyết áp chặt chẽ. (18806012) Loại thuốc này dễ sử dụng hơn nicardipine, với nguy cơ hạ huyết áp quá mức thấp hơn."
+     "text": "Clevidipine thành công hơn nicardipine trong việc kiểm soát huyết áp chặt chẽ. (18806012) Loại thuốc này dễ sử dụng hơn nicardipine, với nguy cơ hạ huyết áp quá mức thấp hơn.",
+     "pmids": [
+      "18806012"
+     ]
     },
     {
      "kind": "s",
@@ -1690,7 +1869,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nifedipine XR nói chung là thuốc hạ huyết áp tuyệt vời."
+     "text": "Nifedipine XR nhìn chung là thuốc hạ huyết áp rất hiệu quả.",
+     "compare": "Nifedipine XR is generally an excellent antihypertensive."
     },
     {
      "kind": "li",
@@ -1728,7 +1908,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Felodipine khởi phát chậm hơn một chút so với isradipine. Tuy nhiên, nhìn chung, nó là một loại thuốc rất giống nhau. (8466725)"
+     "text": "Felodipine khởi phát chậm hơn một chút so với isradipine. Tuy nhiên, nhìn chung, nó là một loại thuốc rất giống nhau. (8466725)",
+     "pmids": [
+      "8466725"
+     ]
     },
     {
      "kind": "li",
@@ -1835,7 +2018,8 @@
     },
     {
      "kind": "li",
-     "text": "Bắt đầu isradipine trong ICU để cai truyền thuốc hạ huyết áp trong bối cảnh cấp cứu tăng huyết áp:"
+     "text": "Khởi trị isradipine tại ICU để giảm dần và ngừng truyền thuốc hạ huyết áp trong cơn tăng huyết áp cấp cứu",
+     "compare": "Initiation of isradipine in ICU to wean off antihypertensive infusions in the context of hypertensive emergency:"
     },
     {
      "kind": "li",
@@ -1887,7 +2071,8 @@
     },
     {
      "kind": "li",
-     "text": "Bắt đầu felodipine trong ICU để cai truyền thuốc hạ huyết áp trong bối cảnh cấp cứu tăng huyết áp:"
+     "text": "Khởi trị felodipine tại ICU để giảm dần rồi ngừng truyền thuốc hạ huyết áp trong trường hợp tăng huyết áp cấp cứu",
+     "compare": "Initiation of felodipine in ICU to wean off antihypertensive infusions in the context of hypertensive emergency:"
     },
     {
      "kind": "li",
@@ -2259,7 +2444,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hạ huyết áp: Diltiazem có xu hướng gây hạ huyết áp. Trong RCT duy nhất liên quan đến truyền diltiazem ở bệnh nhân ICU, 30% bệnh nhân được điều trị bằng truyền diltiazem bị hạ huyết áp, cần phải ngừng thuốc. (11395591)"
+     "text": "Hạ huyết áp: Diltiazem có xu hướng gây hạ huyết áp. Trong RCT duy nhất liên quan đến truyền diltiazem ở bệnh nhân ICU, 30% bệnh nhân được điều trị bằng truyền diltiazem bị hạ huyết áp, cần phải ngừng thuốc. (11395591)",
+     "pmids": [
+      "11395591"
+     ]
     },
     {
      "kind": "li",
@@ -2349,7 +2537,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Diltiazem có thể có tác dụng lớn đối với các loại thuốc được xử lý bởi cả CYP3A4 và P-glycoprotein. (37345492, 31504425)"
+     "text": "Diltiazem có thể có tác dụng lớn đối với các loại thuốc được xử lý bởi cả CYP3A4 và P-glycoprotein. (37345492, 31504425)",
+     "pmids": [
+      "37345492",
+      "31504425"
+     ]
     },
     {
      "kind": "s",
@@ -2420,16 +2612,23 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Verapamil và diltiazem dường như có hiệu quả tương đương. Trong RCT lớn nhất có sẵn, verapamil chuyển đổi 47/48 bệnh nhân, trong khi diltiazem chuyển đổi 52/53 bệnh nhân. (19261367)"
+     "text": "Verapamil và diltiazem dường như có hiệu quả tương đương. Trong RCT lớn nhất có sẵn, verapamil chuyển đổi 47/48 bệnh nhân, trong khi diltiazem chuyển đổi 52/53 bệnh nhân. (19261367)",
+     "pmids": [
+      "19261367"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Diltiazem gây hạ huyết áp ít hơn verapamil. Trong RCT đã đề cập ở trên, verapamil làm giảm huyết áp trung bình ~ 13/10 mm (SBP/DBP) và một bệnh nhân bị hạ huyết áp đáng kể về mặt lâm sàng. Ngược lại, diltiazem làm giảm huyết áp trung bình ~ 5/7 mm và không có bệnh nhân nào bị hạ huyết áp. (19261367)"
+     "text": "Diltiazem gây hạ huyết áp ít hơn verapamil. Trong RCT đã đề cập ở trên, verapamil làm giảm huyết áp trung bình ~ 13/10 mm (SBP/DBP) và một bệnh nhân bị hạ huyết áp đáng kể về mặt lâm sàng. Ngược lại, diltiazem làm giảm huyết áp trung bình ~ 5/7 mm và không có bệnh nhân nào bị hạ huyết áp. (19261367)",
+     "pmids": [
+      "19261367"
+     ]
     },
     {
      "kind": "s",
-     "text": "diltiazem sử dụng như một thuốc hạ huyết áp"
+     "text": "Dùng diltiazem để hạ huyết áp",
+     "compare": "diltiazem use as an antihypertensive"
     },
     {
      "kind": "li",
@@ -2448,7 +2647,8 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc hạ huyết áp mạn tính:"
+     "text": "Thuốc hạ huyết áp dùng dài hạn:",
+     "compare": "Chronic antihypertensive :"
     },
     {
      "kind": "li",
@@ -2532,7 +2732,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều dùng cho truyền tĩnh mạch 20 phút có kiểm soát, chậm: (19261367)",
-     "compare": "Dosing protocol for controlled, slow 20-minute infusion: ( 19261367 )"
+     "compare": "Dosing protocol for controlled, slow 20-minute infusion: ( 19261367 )",
+     "pmids": [
+      "19261367"
+     ]
     },
     {
      "kind": "li",
@@ -2568,7 +2771,13 @@
     {
      "kind": "li",
      "text": "Tốc độ truyền tối ưu có thể được ước tính là ~ 0,18 nhân với liều nạp (nghĩa là liều nạp 25 mg tương quan xấp xỉ với truyền 5 mg/giờ).",
-     "compare": "The optimal infusion rate can be roughly estimated as ~0.18 multiplied by the loading dose (i.e., a 25 mg loading dose correlates roughly with a 5 mg/hour infusion). 📖"
+     "compare": "The optimal infusion rate can be roughly estimated as ~0.18 multiplied by the loading dose (i.e., a 25 mg loading dose correlates roughly with a 5 mg/hour infusion). 📖",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/infusion-rate/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2734,7 +2943,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Diltiazem có độ chọn lọc 3: 1 đối với các hiệu ứng mạch máu: tim (có thể được so sánh, ví dụ, với nifedipine, có độ chọn lọc 10: 1 đối với các hiệu ứng mạch máu: tim). (25719531) Mặc dù diltiazem nói chung tương tự như metoprolol (về tác dụng co bóp âm tính và tác dụng chronotropic âm tính), tác dụng giãn mạch trực tiếp của nó không giống như thuốc chẹn beta tinh khiết (và tương tự hơn với thuốc chẹn alpha-beta)."
+     "text": "Diltiazem có độ chọn lọc 3: 1 đối với các hiệu ứng mạch máu: tim (có thể được so sánh, ví dụ, với nifedipine, có độ chọn lọc 10: 1 đối với các hiệu ứng mạch máu: tim). (25719531) Mặc dù diltiazem nói chung tương tự như metoprolol (về tác dụng co bóp âm tính và tác dụng chronotropic âm tính), tác dụng giãn mạch trực tiếp của nó không giống như thuốc chẹn beta tinh khiết (và tương tự hơn với thuốc chẹn alpha-beta).",
+     "pmids": [
+      "25719531"
+     ]
     },
     {
      "kind": "li",
@@ -2764,7 +2976,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp nhanh thất: Propranolol có lẽ vượt trội hơn metoprolol và esmolol vì nó đối kháng với cả thụ thể beta-1 và beta-2. Bệnh nhân thường bị suy tim mạn tính, có thể dẫn đến điều hòa giảm thụ thể beta-1 và điều hòa tăng thụ thể beta-2. (36837606) Propranolol cũng có thể có thâm nhập CNS vượt trội, làm giảm dòng chảy giao cảm. (37257955)"
+     "text": "Nhịp nhanh thất: Propranolol có lẽ vượt trội hơn metoprolol và esmolol vì nó đối kháng với cả thụ thể beta-1 và beta-2. Bệnh nhân thường bị suy tim mạn tính, có thể dẫn đến điều hòa giảm thụ thể beta-1 và điều hòa tăng thụ thể beta-2. (36837606) Propranolol cũng có thể có thâm nhập CNS vượt trội, làm giảm dòng chảy giao cảm. (37257955)",
+     "pmids": [
+      "36837606",
+      "37257955"
+     ]
     },
     {
      "kind": "li",
@@ -2932,7 +3148,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Labetalol (PO nhiều hơn IV)"
+     "text": "Labetalol (PO nhiều hơn IV)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/htn/#IV_labetalol"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3102,7 +3324,13 @@
     },
     {
      "kind": "li",
-     "text": "Liều uống ban đầu có thể được ước tính dựa trên liều IV cần thiết, dựa trên chuyển đổi 1: 2,5 từ IV sang PO: (Giao thức của Đại học Wisconsin)"
+     "text": "Liều uống ban đầu có thể được ước tính dựa trên liều IV cần thiết, dựa trên chuyển đổi 1: 2,5 từ IV sang PO: (Giao thức của Đại học Wisconsin)",
+     "resources": [
+      [
+       "University of Wisconsin protocol",
+       "https://www.uwhealth.org/cckm/cpg/cardiovascular/related/Atrial-Fibrillation-Mgt---Rate-Control-Drugs-190312.pdf"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3471,7 +3699,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khởi phát trong 1-2 phút. (30165588)"
+     "text": "Khởi phát trong 1-2 phút. (30165588)",
+     "pmids": [
+      "30165588"
+     ]
     },
     {
      "kind": "li",
@@ -3513,7 +3744,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Kéo dài 10-30 phút. (30165588) Các sự kiện bất lợi sẽ được giải quyết trong vòng 30 phút. (Paw và Shulman 2025)"
+     "text": "Kéo dài 10-30 phút. (30165588) Các sự kiện bất lợi sẽ được giải quyết trong vòng 30 phút. (Paw và Shulman 2025)",
+     "pmids": [
+      "30165588"
+     ]
     },
     {
      "kind": "li",
@@ -3562,7 +3796,7 @@
     },
     {
      "kind": "li",
-     "text": "Ức chế CYP2D6 bằng SSRI hoặc SNRI có thể làm tăng nồng độ propranolol. Tuy nhiên, các nghiên cứu lâm sàng cho thấy các kiểu gen CYP2D6 khác nhau không ảnh hưởng đến độ thanh thải propranolol, cho thấy tác động lâm sàng của ức chế CYP2D6 có thể là tối thiểu. Propranolol có thể được chuyển hóa qua một số con đường, vì vậy các con đường chuyển hóa thay thế có thể bù đắp. Ngoài ra, với hiệu quả chuyển hóa propranolol (E H cao với sự trao đổi chất hạn chế dựa trên lưu lượng máu gan), giảm nhẹ hoạt động enzyme có thể không liên quan.",
+     "text": "Ức chế CYP2D6 do SSRI hoặc SNRI có thể làm tăng nồng độ propranolol. Tuy nhiên, các nghiên cứu lâm sàng cho thấy các kiểu gen CYP2D6 khác nhau không ảnh hưởng đến độ thanh thải propranolol, gợi ý rằng tác động lâm sàng của việc ức chế CYP2D6 có thể rất nhỏ. Propranolol có thể được chuyển hóa qua nhiều con đường nên các đường chuyển hóa khác có thể bù trừ. Ngoài ra, propranolol được chuyển hóa rất hiệu quả (Eₕ cao và mức chuyển hóa bị giới hạn bởi lưu lượng máu qua gan), nên hoạt tính enzyme giảm nhẹ có thể không đáng kể.",
      "compare": "CYP2D6 inhibition by SSRIs or SNRIs may increase propranolol levels. However, clinical studies show that different CYP2D6 genotypes do not affect propranolol clearance, suggesting that the clinical impact of CYP2D6 inhibition may be minimal . Propranolol may be metabolized via several pathways, so alternative metabolic pathways may compensate. Also, given how efficient propranolol metabolism is (high E H with metabolism limited based on hepatic blood flow), a mild reduction in enzymatic activity may be irrelevant."
     },
     {
@@ -3619,7 +3853,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Donwar J và cộng sự nhận thấy propranolol 20-60 mg qua ống thông tiêu hóa mỗi 6 giờ có hiệu quả giảm lo âu ở bệnh nhân đặt nội khí quản. Tuy nhiên, đây là một nghiên cứu nhỏ (n= 72) không có điểm cuối mạnh mẽ. (39982178)",
-     "compare": "Donwar J et al. found 20-60 mg propranolol per tube q6hrs to be effective for anxiolysis among intubated patients. However, this is a small study (n=72) without robust endpoints. ( 39982178 )"
+     "compare": "Donwar J et al. found 20-60 mg propranolol per tube q6hrs to be effective for anxiolysis among intubated patients. However, this is a small study (n=72) without robust endpoints. ( 39982178 )",
+     "pmids": [
+      "39982178"
+     ]
     },
     {
      "kind": "li",
@@ -3664,7 +3901,12 @@
     },
     {
      "kind": "li",
-     "text": "Phác đồ IV: (10942741, 25745472, 32345562)"
+     "text": "Phác đồ IV: (10942741, 25745472, 32345562)",
+     "pmids": [
+      "10942741",
+      "25745472",
+      "32345562"
+     ]
     },
     {
      "kind": "li",
@@ -3686,13 +3928,19 @@
      "kind": "li",
      "depth": 1,
      "text": "Propranolol 40 mg PO q6hr đã được chứng minh là vượt trội so với metoprolol (50 mg q6hr), với việc giảm 2,7 lần rối loạn nhịp tim. (29699616)",
-     "compare": "Propranolol 40 mg PO q6hr has been shown to be superior to metoprolol (50 mg q6hr), with a 2.7-fold reduction in arrhythmias. ( 29699616 )"
+     "compare": "Propranolol 40 mg PO q6hr has been shown to be superior to metoprolol (50 mg q6hr), with a 2.7-fold reduction in arrhythmias. ( 29699616 )",
+     "pmids": [
+      "29699616"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Liều có thể tăng lên khi dung nạp, lên đến ~ 80 mg PO q6h. (36837606)",
-     "compare": "The dose may be increased as tolerated, up to ~80 mg PO q6h. ( 36837606 )"
+     "compare": "The dose may be increased as tolerated, up to ~80 mg PO q6h. ( 36837606 )",
+     "pmids": [
+      "36837606"
+     ]
     },
     {
      "kind": "s",
@@ -3707,7 +3955,10 @@
     {
      "kind": "li",
      "text": "Liều tiêm tĩnh mạch: Ít thông tin về điều này có sẵn. 1 mg IV q6hr có thể là liều khởi đầu hợp lý, với sự tăng cường như chỉ định lâm sàng. (30429730)",
-     "compare": "Intravenous dose: Less information on this is available. 1 mg IV q6hr might be a reasonable starting dose, with uptitration as clinically indicated. ( 30429730 )"
+     "compare": "Intravenous dose: Less information on this is available. 1 mg IV q6hr might be a reasonable starting dose, with uptitration as clinically indicated. ( 30429730 )",
+     "pmids": [
+      "30429730"
+     ]
     },
     {
      "kind": "s",
@@ -3717,7 +3968,10 @@
     {
      "kind": "li",
      "text": "Donwar J et al. sử dụng 20-60 mg mỗi ống q6hrs. (39982178)",
-     "compare": "Donwar J et al. utilized 20-60 mg per tube q6hrs . ( 39982178 )"
+     "compare": "Donwar J et al. utilized 20-60 mg per tube q6hrs . ( 39982178 )",
+     "pmids": [
+      "39982178"
+     ]
     },
     {
      "kind": "s",
@@ -3821,7 +4075,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chuyển hóa ở gan liên quan đến CYP2D6, CYP1A2 và CYP2C19. Quá trình thanh thải rất hiệu quả (E_H cao) và có thể chịu ảnh hưởng của lưu lượng máu qua gan."
+     "text": "Thuốc được chuyển hóa tại gan qua CYP2D6, CYP1A2 và CYP2C19. Quá trình thanh thải rất hiệu quả (Eₕ cao) và có thể chịu ảnh hưởng của lưu lượng máu qua gan.",
+     "compare": "Hepatic metabolism involving CYP2D6, CYP1A2, and CYP2C19. Clearance is very efficient (high E H ) and may be affected by hepatic blood flow ."
     },
     {
      "kind": "li",
@@ -4114,7 +4369,10 @@
     {
      "kind": "li",
      "text": "Liều labetalol cao trong thai kỳ có thể gây nhịp tim chậm của thai nhi (> 800 mg mỗi ngày). (30165588)",
-     "compare": "High labetalol doses in pregnancy may cause fetal bradycardia (>800 mg per day). ( 30165588 )"
+     "compare": "High labetalol doses in pregnancy may cause fetal bradycardia (>800 mg per day). ( 30165588 )",
+     "pmids": [
+      "30165588"
+     ]
     },
     {
      "kind": "li",
@@ -4142,7 +4400,10 @@
     },
     {
      "kind": "li",
-     "text": "IV Labetalol là một tác nhân hợp lý trong hầu hết các trường hợp cấp cứu tăng huyết áp, đặc biệt nếu bạn đang cố gắng giảm huyết áp chỉ với một lượng vừa phải (ví dụ: 10-30 mm). Đối với tăng huyết áp nặng, labetalol đường tĩnh mạch ít hiệu quả hơn nicardipine. (21707983)"
+     "text": "IV Labetalol là một tác nhân hợp lý trong hầu hết các trường hợp cấp cứu tăng huyết áp, đặc biệt nếu bạn đang cố gắng giảm huyết áp chỉ với một lượng vừa phải (ví dụ: 10-30 mm). Đối với tăng huyết áp nặng, labetalol đường tĩnh mạch ít hiệu quả hơn nicardipine. (21707983)",
+     "pmids": [
+      "21707983"
+     ]
     },
     {
      "kind": "li",
@@ -4169,7 +4430,8 @@
     },
     {
      "kind": "li",
-     "text": "Labetalol theo truyền thống là thuốc hạ huyết áp đường uống được ưa thích cho các trường hợp cấp cứu tăng huyết áp."
+     "text": "Theo thông lệ, labetalol là một trong những thuốc hạ áp đường uống được ưu tiên trong tăng huyết áp cấp cứu.",
+     "compare": "Labetalol is traditionally a preferred oral antihypertensive for hypertensive emergencies."
     },
     {
      "kind": "li",
@@ -4192,12 +4454,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khởi phát trong 5-10 phút. (30165588)"
+     "text": "Khởi phát trong 5-10 phút. (30165588)",
+     "pmids": [
+      "30165588"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Kéo dài ~ 3-6 giờ. (30165588)"
+     "text": "Kéo dài ~ 3-6 giờ. (30165588)",
+     "pmids": [
+      "30165588"
+     ]
     },
     {
      "kind": "li",
@@ -4237,7 +4505,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Theo dõi huyết áp cẩn thận, sử dụng liều PRN lặp lại khi cần thiết (hình dưới đây)."
+     "text": "Theo dõi huyết áp cẩn thận, sử dụng liều PRN lặp lại khi cần thiết (hình dưới đây).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/labetalolprn.jpg?resize=500%2C307&ssl=1",
+       "number": 8,
+       "width": 500,
+       "height": 307
+      }
+     ]
     },
     {
      "kind": "s",
@@ -4271,7 +4548,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "⚠ Trong thai kỳ, liều cao có thể gây nguy cơ nhịp tim chậm của thai nhi. (30165588)"
+     "text": "⚠ Trong thai kỳ, liều cao có thể gây nguy cơ nhịp tim chậm của thai nhi. (30165588)",
+     "pmids": [
+      "30165588"
+     ]
     },
     {
      "kind": "li",
@@ -4297,7 +4577,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hấp thu từ ruột gần như hoàn toàn. Tuy nhiên, chuyển hóa lần đầu tiên cao dẫn đến sinh khả dụng đường uống ~ 25-33% (khoảng báo cáo: 11-86%). Thực phẩm làm tăng sinh khả dụng (ví dụ, từ ~ 26% đến ~ 36%). (7104169) Mặc dù sinh khả dụng đường uống thấp, mối quan hệ tuyến tính chung tồn tại giữa liều uống và nồng độ đỉnh trong huyết tương."
+     "text": "Hấp thu từ ruột gần như hoàn toàn. Tuy nhiên, chuyển hóa lần đầu tiên cao dẫn đến sinh khả dụng đường uống ~ 25-33% (khoảng báo cáo: 11-86%). Thực phẩm làm tăng sinh khả dụng (ví dụ, từ ~ 26% đến ~ 36%). (7104169) Mặc dù sinh khả dụng đường uống thấp, mối quan hệ tuyến tính chung tồn tại giữa liều uống và nồng độ đỉnh trong huyết tương.",
+     "pmids": [
+      "7104169"
+     ]
     },
     {
      "kind": "li",
@@ -4443,7 +4726,10 @@
     },
     {
      "kind": "li",
-     "text": "Carvedilol là một chất ức chế P-glycoprotein rất yếu (AUCR chỉ ~ 1,2). (40349292) Vì vậy, đây thường không phải là một vấn đề lớn, nhưng nó có thể ảnh hưởng đến một số loại thuốc đòi hỏi chuẩn độ rất chính xác:"
+     "text": "Carvedilol là một chất ức chế P-glycoprotein rất yếu (AUCR chỉ ~ 1,2). (40349292) Vì vậy, đây thường không phải là một vấn đề lớn, nhưng nó có thể ảnh hưởng đến một số loại thuốc đòi hỏi chuẩn độ rất chính xác:",
+     "pmids": [
+      "40349292"
+     ]
     },
     {
      "kind": "li",
@@ -4481,15 +4767,24 @@
     },
     {
      "kind": "li",
-     "text": "Carvedilol có ái lực cao với các thụ thể trong tim, vì vậy nó vẫn hoạt động trong mô ngay cả sau khi được loại bỏ khỏi huyết thanh. (22149523)"
+     "text": "Carvedilol có ái lực cao với các thụ thể trong tim, vì vậy nó vẫn hoạt động trong mô ngay cả sau khi được loại bỏ khỏi huyết thanh. (22149523)",
+     "pmids": [
+      "22149523"
+     ]
     },
     {
      "kind": "li",
-     "text": "Carvedilol cũng có một loạt các tác dụng kỳ diệu tiềm năng (ví dụ, chống oxy hóa, chống tăng sinh, giảm di chuyển cơ trơn mạch máu và thâm nhiễm bạch cầu trung tính, ức chế apoptosis). (25719531)"
+     "text": "Carvedilol cũng có một loạt các tác dụng kỳ diệu tiềm năng (ví dụ, chống oxy hóa, chống tăng sinh, giảm di chuyển cơ trơn mạch máu và thâm nhiễm bạch cầu trung tính, ức chế apoptosis). (25719531)",
+     "pmids": [
+      "25719531"
+     ]
     },
     {
      "kind": "li",
-     "text": "Carvedilol có thể được dung nạp tốt hơn các thuốc chọn lọc beta-1 ở bệnh nhân tiểu đường. (25719531)"
+     "text": "Carvedilol có thể được dung nạp tốt hơn các thuốc chọn lọc beta-1 ở bệnh nhân tiểu đường. (25719531)",
+     "pmids": [
+      "25719531"
+     ]
     },
     {
      "kind": "s",
@@ -4514,7 +4809,8 @@
     },
     {
      "kind": "li",
-     "text": "Đối với cấp cứu tăng huyết áp trong ICU (trong khi truyền tĩnh mạch hạ huyết áp):"
+     "text": "Đối với tăng huyết áp cấp cứu tại ICU (trong khi đang giảm dần tốc độ truyền thuốc hạ huyết áp đường tĩnh mạch [IV]):",
+     "compare": "For hypertensive emergency in ICU (while down-titrating IV antihypertensive infusion):"
     },
     {
      "kind": "li",
@@ -4674,7 +4970,10 @@
     },
     {
      "kind": "li",
-     "text": "Mang thai: Prazosin có khả năng an toàn trong thai kỳ, nhưng hiếm khi được sử dụng cho tiền sản giật (có thể có một số lo ngại chưa được chứng minh liên quan đến nguy cơ thai chết lưu). (34327714)"
+     "text": "Mang thai: Prazosin có khả năng an toàn trong thai kỳ, nhưng hiếm khi được sử dụng cho tiền sản giật (có thể có một số lo ngại chưa được chứng minh liên quan đến nguy cơ thai chết lưu). (34327714)",
+     "pmids": [
+      "34327714"
+     ]
     },
     {
      "kind": "s",
@@ -4710,7 +5009,10 @@
     },
     {
      "kind": "li",
-     "text": "Terazosin hoặc doxazosin có thể liên quan đến rối loạn nhịp tim (ví dụ SVT, AF). (26033778)"
+     "text": "Terazosin hoặc doxazosin có thể liên quan đến rối loạn nhịp tim (ví dụ SVT, AF). (26033778)",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "li",
@@ -4741,7 +5043,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thuốc chẹn alpha gây giãn mạch các tiểu động mạch và giường điện dung tĩnh mạch, do đó làm giảm hậu tải và tiền tải. Prazosin cũng có thể hoạt động tập trung để ngăn chặn dòng chảy giao cảm. (34327714) Đánh giá huyết động cho thấy prazosin có tác dụng sinh lý ngắn hạn tương tự như natri nitroprusside. (534583)"
+     "text": "Thuốc chẹn alpha gây giãn mạch các tiểu động mạch và giường điện dung tĩnh mạch, do đó làm giảm hậu tải và tiền tải. Prazosin cũng có thể hoạt động tập trung để ngăn chặn dòng chảy giao cảm. (34327714) Đánh giá huyết động cho thấy prazosin có tác dụng sinh lý ngắn hạn tương tự như natri nitroprusside. (534583)",
+     "pmids": [
+      "34327714",
+      "534583"
+     ]
     },
     {
      "kind": "li",
@@ -4834,13 +5140,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nửa đời 2-3 giờ, nhưng có thể kéo dài đến 6-8 giờ trong suy tim. (26033778)"
+     "text": "Nửa đời 2-3 giờ, nhưng có thể kéo dài đến 6-8 giờ trong suy tim. (26033778)",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Thời gian tác dụng thường là 7-10 giờ, cần dùng liều q8 hoặc q12. (26033778)",
-     "compare": "Duration of action is typically 7-10 hours, requiring q8 or q12 dosing. ( 26033778 )"
+     "compare": "Duration of action is typically 7-10 hours, requiring q8 or q12 dosing. ( 26033778 )",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "li",
@@ -4872,7 +5184,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều tối đa 10 mg q12. (26033778)",
-     "compare": "Maximal dose 10 mg q12. ( 26033778 )"
+     "compare": "Maximal dose 10 mg q12. ( 26033778 )",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "li",
@@ -4970,7 +5285,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Terazosin có thể được sử dụng như một chất bổ sung cho tăng huyết áp chịu lửa, nhưng nó không hiệu quả lắm."
+     "text": "Có thể dùng thêm terazosin để điều trị tăng huyết áp kháng trị, nhưng hiệu quả không cao.",
+     "compare": "Terazosin could be utilized as an add-on agent for refractory hypertension, but it’s not very effective."
     },
     {
      "kind": "li",
@@ -4999,7 +5315,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều tối đa là 20 mg/ngày. (26033778)",
-     "compare": "Maximal dose is 20 mg/day. ( 26033778 )"
+     "compare": "Maximal dose is 20 mg/day. ( 26033778 )",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "s",
@@ -5078,7 +5397,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "HTN chịu lửa với các tác nhân miệng khác. (Wellington 3e)"
+     "text": "Tăng huyết áp (HTN) không đáp ứng với các thuốc đường uống khác. (Wellington 3e)",
+     "compare": "HTN refractory to other oral agents. (Wellington 3e)"
     },
     {
      "kind": "li",
@@ -5095,7 +5415,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều tối đa 16 mg/ngày. (26033778)",
-     "compare": "Maximal dose 16 mg/day. ( 26033778 )"
+     "compare": "Maximal dose 16 mg/day. ( 26033778 )",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "li",
@@ -5106,7 +5429,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Doxazosin có liên quan đến sự gia tăng tỷ lệ suy tim trong thử nghiệm ALLHAT, nhưng điều này có thể liên quan đến tăng tỷ lệ phù ngoại biên và giảm sử dụng thuốc lợi tiểu ở những bệnh nhân được điều trị bằng doxazosin. Trong thử nghiệm ASCOT, doxazosin không liên quan đến sự gia tăng suy tim. (37345492)"
+     "text": "Doxazosin có liên quan đến sự gia tăng tỷ lệ suy tim trong thử nghiệm ALLHAT, nhưng điều này có thể liên quan đến tăng tỷ lệ phù ngoại biên và giảm sử dụng thuốc lợi tiểu ở những bệnh nhân được điều trị bằng doxazosin. Trong thử nghiệm ASCOT, doxazosin không liên quan đến sự gia tăng suy tim. (37345492)",
+     "pmids": [
+      "37345492"
+     ]
     },
     {
      "kind": "li",
@@ -5159,7 +5485,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tổn thương hạn chế dòng chảy (ví dụ, hẹp động mạch chủ, hẹp van hai lá, tăng áp phổi nặng). (26033778)"
+     "text": "Tổn thương hạn chế dòng chảy (ví dụ, hẹp động mạch chủ, hẹp van hai lá, tăng áp phổi nặng). (26033778)",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "li",
@@ -5226,7 +5555,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nhịp tim nhanh phản xạ; đánh trống ngực. (26033778)"
+     "text": "Nhịp tim nhanh phản xạ; đánh trống ngực. (26033778)",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "li",
@@ -5297,7 +5629,10 @@
     },
     {
      "kind": "li",
-     "text": "Hydralazine là một thuốc giãn mạch động mạch làm giảm sức cản mạch máu hệ thống và thường làm tăng cung lượng tim. (25719531)"
+     "text": "Hydralazine là một thuốc giãn mạch động mạch làm giảm sức cản mạch máu hệ thống và thường làm tăng cung lượng tim. (25719531)",
+     "pmids": [
+      "25719531"
+     ]
     },
     {
      "kind": "li",
@@ -5306,7 +5641,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tiền sản giật: Hydralazine thường được coi là an toàn trong thai kỳ và đã được sử dụng trong tiền sản giật. Tuy nhiên, hydralazine có thể liên quan đến tăng nguy cơ suy thai, so với thuốc chẹn kênh canxi dihydropyridine. Nhìn chung, hydralazine dường như kém hơn nifedipine hoặc isradipine trong tiền sản giật. (26033778) Hydralazine có thể đi qua nhau thai và gây nhịp tim nhanh của thai nhi. (Peck 2021)"
+     "text": "Tiền sản giật: Hydralazine thường được coi là an toàn trong thai kỳ và đã được sử dụng trong tiền sản giật. Tuy nhiên, hydralazine có thể liên quan đến tăng nguy cơ suy thai, so với thuốc chẹn kênh canxi dihydropyridine. Nhìn chung, hydralazine dường như kém hơn nifedipine hoặc isradipine trong tiền sản giật. (26033778) Hydralazine có thể đi qua nhau thai và gây nhịp tim nhanh của thai nhi. (Peck 2021)",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "li",
@@ -5540,7 +5878,11 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Thời gian tác dụng là ~ 3-8 giờ, nhưng tác dụng mạch máu có thể kéo dài hơn (24-100 giờ). (26033778, 25719531)"
+     "text": "Thời gian tác dụng là ~ 3-8 giờ, nhưng tác dụng mạch máu có thể kéo dài hơn (24-100 giờ). (26033778, 25719531)",
+     "pmids": [
+      "26033778",
+      "25719531"
+     ]
     },
     {
      "kind": "li",
@@ -5554,7 +5896,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IV: Chuyển đổi PO là khoảng 1:2 đến 1: 4 (sinh khả dụng đường uống thay đổi từ 25-50%). (26033778)"
+     "text": "IV: Chuyển đổi PO là khoảng 1:2 đến 1: 4 (sinh khả dụng đường uống thay đổi từ 25-50%). (26033778)",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "li",
@@ -5601,7 +5946,10 @@
      "kind": "li",
      "depth": 1,
      "text": "⚠ Thời gian bán hủy thường là 2-8 giờ, nhưng có thể kéo dài tới ~ 7-16 giờ ở những bệnh nhân có GFR <20 ml/phút, hoặc giảm xuống còn 45 phút trong các acetylators nhanh. (26033778, Peck 2021)",
-     "compare": "⚠️ Half-life is usually 2-8 hours, but may be prolonged up to ~7-16 hours in patients with GFR <20 ml/min, or decreased to 45 minutes in rapid acetylators. ( 26033778 , Peck 2021)"
+     "compare": "⚠️ Half-life is usually 2-8 hours, but may be prolonged up to ~7-16 hours in patients with GFR <20 ml/min, or decreased to 45 minutes in rapid acetylators. ( 26033778 , Peck 2021)",
+     "pmids": [
+      "26033778"
+     ]
     },
     {
      "kind": "li",
@@ -5773,7 +6121,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Có thể sử dụng nitroglycerin thận trọng trong hẹp động mạch chủ). (26002298)"
+     "text": "(Có thể sử dụng nitroglycerin thận trọng trong hẹp động mạch chủ). (26002298)",
+     "pmids": [
+      "26002298"
+     ]
     },
     {
      "kind": "li",
@@ -5845,6 +6196,12 @@
       [
        "rv",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/rv/#pulmonary_vasodilators"
       ]
      ]
     },
@@ -5927,7 +6284,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Bắt đầu với liều nitroglycerin đường tĩnh mạch ban đầu ~ 1.000-2.000 microgam. (29887195, 31327485) Điều này có thể được cung cấp theo một trong hai cách:",
-     "compare": "Start with an initial loading dose of IV nitroglycerin of ~1,000-2,000 micrograms. ( 29887195 , 31327485 ) This may be provided in one of two ways:"
+     "compare": "Start with an initial loading dose of IV nitroglycerin of ~1,000-2,000 micrograms. ( 29887195 , 31327485 ) This may be provided in one of two ways:",
+     "pmids": [
+      "29887195",
+      "31327485"
+     ]
     },
     {
      "kind": "li",
@@ -5949,12 +6310,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nguy cơ chính của bolus nitroglycerine là hạ huyết áp. Tuy nhiên, điều này khó xảy ra nếu đã chẩn đoán chắc chắn SCAPE (vì các bệnh nhân này bị co mạch rất mạnh). Một số nghiên cứu đã tìm thấy bolus nitroglycerine là an toàn trong bối cảnh SCAPE. Đôi khi những bệnh nhân bị SCAPE cùng với giảm thể tích máu cơ bản có thể phát triển hạ huyết áp thường đáp ứng với việc quan sát hoặc sử dụng một lượng nhỏ tinh thể, vì nồng độ nitroglycerine sẽ tự nhiên giảm trong vòng vài phút. (34215472)"
+     "text": "Nguy cơ chính của bolus nitroglycerine là hạ huyết áp. Tuy nhiên, điều này khó xảy ra nếu đã chẩn đoán chắc chắn SCAPE (vì các bệnh nhân này bị co mạch rất mạnh). Một số nghiên cứu đã tìm thấy bolus nitroglycerine là an toàn trong bối cảnh SCAPE. Đôi khi những bệnh nhân bị SCAPE cùng với giảm thể tích máu cơ bản có thể phát triển hạ huyết áp thường đáp ứng với việc quan sát hoặc sử dụng một lượng nhỏ tinh thể, vì nồng độ nitroglycerine sẽ tự nhiên giảm trong vòng vài phút. (34215472)",
+     "pmids": [
+      "34215472"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Truyền tĩnh mạch nitroglycerine boluses đã được chứng minh là an toàn, ngay cả khi các nhân viên y tế quản lý chúng trong lĩnh vực này. (33023684, 31900011) Do đó, các bác sĩ hồi sức làm việc trong môi trường chăm sóc quan trọng cũng nên cảm thấy thoải mái với điều này."
+     "text": "Truyền tĩnh mạch nitroglycerine boluses đã được chứng minh là an toàn, ngay cả khi các nhân viên y tế quản lý chúng trong lĩnh vực này. (33023684, 31900011) Do đó, các bác sĩ hồi sức làm việc trong môi trường chăm sóc quan trọng cũng nên cảm thấy thoải mái với điều này.",
+     "pmids": [
+      "33023684",
+      "31900011"
+     ]
     },
     {
      "kind": "li",
@@ -5964,13 +6332,20 @@
      "kind": "li",
      "depth": 1,
      "text": "Truyền nitroglycerine có thể được bắt đầu ở mức ~ 100-300 mcg/phút (tùy thuộc vào huyết áp cơ bản và mức độ nghiêm trọng của bệnh). (34215472) Cần phải có một liều nitroglycerin cao để đạt được giãn mạch máu, có thể ít nhất ~ 150 mcg/phút. (14715359) Dựa trên sinh lý hô hấp luẩn quẩn của SCAPE, nói chung tốt hơn là bắt đầu với liều cao, kiểm soát huyết áp kịp thời, và sau đó trở lại.",
-     "compare": "The nitroglycerine infusion may be initiated at ~100-300 mcg/min (depending on baseline blood pressure and illness severity). ( 34215472 ) A high dose of nitroglycerin is required to achieve arterial vasodilation, possibly at least ~150 mcg/min. ( 14715359 ) Based on the vicious-spiral physiology of SCAPE, it’s generally better to start at a high dose, control blood pressure promptly, and then back down."
+     "compare": "The nitroglycerine infusion may be initiated at ~100-300 mcg/min (depending on baseline blood pressure and illness severity). ( 34215472 ) A high dose of nitroglycerin is required to achieve arterial vasodilation, possibly at least ~150 mcg/min. ( 14715359 ) Based on the vicious-spiral physiology of SCAPE, it’s generally better to start at a high dose, control blood pressure promptly, and then back down.",
+     "pmids": [
+      "34215472",
+      "14715359"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Nếu huyết áp không được kiểm soát kịp thời, hãy chuẩn độ nitroglycerin lên mạnh mẽ. Liều rất cao (ví dụ, 800 mcg/phút) có thể được yêu cầu trong thời gian giới hạn thời gian để phá vỡ chu kỳ tăng huyết áp tiến triển. (32278569)",
-     "compare": "If blood pressure isn’t controlled promptly, titrate nitroglycerin up aggressively . Very high doses (e.g., 800 mcg/min) may be required for limited periods of time to break the cycle of progressive hypertension. ( 32278569 )"
+     "compare": "If blood pressure isn’t controlled promptly, titrate nitroglycerin up aggressively . Very high doses (e.g., 800 mcg/min) may be required for limited periods of time to break the cycle of progressive hypertension. ( 32278569 )",
+     "pmids": [
+      "32278569"
+     ]
     },
     {
      "kind": "li",
@@ -6084,7 +6459,10 @@
     },
     {
      "kind": "li",
-     "text": "[1] Thai kỳ. (37345492)"
+     "text": "[1] Thai kỳ. (37345492)",
+     "pmids": [
+      "37345492"
+     ]
     },
     {
      "kind": "li",
@@ -6103,7 +6481,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hẹp động mạch thận hai bên, hoặc hẹp động mạch thận với một thận chức năng đơn độc. (37345492)"
+     "text": "Hẹp động mạch thận hai bên, hoặc hẹp động mạch thận với một thận chức năng đơn độc. (37345492)",
+     "pmids": [
+      "37345492"
+     ]
     },
     {
      "kind": "li",
@@ -6339,7 +6720,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng huyết áp dai dẳng. (23256914, 31815570)"
+     "text": "Tăng huyết áp dai dẳng. (23256914, 31815570)",
+     "pmids": [
+      "23256914",
+      "31815570"
+     ]
     },
     {
      "kind": "li",
@@ -6440,7 +6825,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Thực phẩm làm giảm sinh khả dụng ~ 25-40%. (25719531)"
+     "text": "Thực phẩm làm giảm sinh khả dụng ~ 25-40%. (25719531)",
+     "pmids": [
+      "25719531"
+     ]
     },
     {
      "kind": "li",
@@ -6512,7 +6900,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Captopril có khởi phát nhanh và thời gian tác dụng ngắn (cho phép chuẩn độ uống dễ dàng). Liều captopril nhỏ có thể được bắt đầu thận trọng và tăng dần theo dung nạp. Một khi bệnh nhân đã được ổn định trên captopril, cuối cùng có thể được chuyển sang liều lisinopril tương đương bằng cách sử dụng chuyển đổi 5: 1 (tổng liều captopril hàng ngày chia cho năm sẽ xấp xỉ liều lisinopril tương đương). (8773158) Lisinopril được ưu tiên cho liệu pháp mãn tính vì nó có thể được cung cấp một lần mỗi ngày."
+     "text": "Captopril có khởi phát nhanh và thời gian tác dụng ngắn (cho phép chuẩn độ uống dễ dàng). Liều captopril nhỏ có thể được bắt đầu thận trọng và tăng dần theo dung nạp. Một khi bệnh nhân đã được ổn định trên captopril, cuối cùng có thể được chuyển sang liều lisinopril tương đương bằng cách sử dụng chuyển đổi 5: 1 (tổng liều captopril hàng ngày chia cho năm sẽ xấp xỉ liều lisinopril tương đương). (8773158) Lisinopril được ưu tiên cho liệu pháp mãn tính vì nó có thể được cung cấp một lần mỗi ngày.",
+     "pmids": [
+      "8773158"
+     ],
+     "resources": [
+      [
+       "wikem.org",
+       "https://wikem.org/wiki/ACE_inhibitor"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -6611,7 +7008,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu chuyển từ captopril sang lisinopril, tổng liều captopril hàng ngày chia cho năm có thể xấp xỉ một liều lisinopril tương đương. Khi nghi ngờ, hãy làm tròn xuống và bắt đầu với liều lisinopril bảo thủ hơn. (8773158)"
+     "text": "Nếu chuyển từ captopril sang lisinopril, tổng liều captopril hàng ngày chia cho năm có thể xấp xỉ một liều lisinopril tương đương. Khi nghi ngờ, hãy làm tròn xuống và bắt đầu với liều lisinopril bảo thủ hơn. (8773158)",
+     "pmids": [
+      "8773158"
+     ],
+     "resources": [
+      [
+       "wikem.org",
+       "https://wikem.org/wiki/ACE_inhibitor"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -6648,7 +7054,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "EnalaPRILAT IV là 100% sinh khả dụng. Khởi phát xảy ra trong vòng ~ 15-30 phút. Hiệu ứng đỉnh xảy ra trong vòng 1-4 giờ (trung bình 3 giờ). (8522669)"
+     "text": "EnalaPRILAT IV là 100% sinh khả dụng. Khởi phát xảy ra trong vòng ~ 15-30 phút. Hiệu ứng đỉnh xảy ra trong vòng 1-4 giờ (trung bình 3 giờ). (8522669)",
+     "pmids": [
+      "8522669"
+     ]
     },
     {
      "kind": "li",
@@ -6770,7 +7179,10 @@
      "kind": "li",
      "depth": 2,
      "text": "Bảo trì 10-40 mg/ngày hoặc hàng ngày hoặc chia BID. (25719531)",
-     "compare": "Maintenance 10-40 mg/day either daily or divided BID. ( 25719531 )"
+     "compare": "Maintenance 10-40 mg/day either daily or divided BID. ( 25719531 )",
+     "pmids": [
+      "25719531"
+     ]
     },
     {
      "kind": "li",
@@ -6815,7 +7227,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Tohmo thấy rằng ~ 1,25 mg gây ra trung bình ~ 20 mm giảm MAP trong 3 giờ ở những bệnh nhân sau phẫu thuật thần kinh. (8522669)",
-     "compare": "Tohmo found that ~1.25 mg caused an average of ~20 mm decrease in the MAP over 3 hours among post-neurosurgery patients. ( 8522669 )"
+     "compare": "Tohmo found that ~1.25 mg caused an average of ~20 mm decrease in the MAP over 3 hours among post-neurosurgery patients. ( 8522669 )",
+     "pmids": [
+      "8522669"
+     ]
     },
     {
      "kind": "li",
@@ -6913,7 +7328,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "~ 60% được bài tiết qua phân. (25719531)"
+     "text": "~ 60% được bài tiết qua phân. (25719531)",
+     "pmids": [
+      "25719531"
+     ]
     },
     {
      "kind": "li",
@@ -6937,7 +7355,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Losartan có thời gian bán hủy ngắn hơn các ARB khác và có thể có ít tác dụng hạ huyết áp hơn. (25719531)"
+     "text": "Losartan có thời gian bán thải ngắn hơn các ARB khác và tác dụng hạ huyết áp có thể yếu hơn. (25719531)",
+     "compare": "Losartan has a shorter half-life than other ARBs and may have fewer antihypertensive effects. ( 25719531 )",
+     "pmids": [
+      "25719531"
+     ]
     },
     {
      "kind": "li",
@@ -7015,7 +7437,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Độ thanh thải thận là ~ 13%. (25719531)"
+     "text": "Độ thanh thải thận là ~ 13%. (25719531)",
+     "pmids": [
+      "25719531"
+     ]
     },
     {
      "kind": "li",
@@ -7075,7 +7500,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Sau khi giảm cân: Bắt đầu 20 mg BID, có thể tăng lên 40 mg PO BID trong vòng một tuần, với nồng độ cuối cùng lên đến mục tiêu 160 mg BID (nếu dung nạp). (14610160) Thử nghiệm Valiant cho thấy valsartan không thua kém captopril ở những bệnh nhân NMCT gần đây cộng với suy tim hoặc phân suất tống máu < 40%. (14610160)",
-     "compare": "Post-MI : Start 20 mg BID, may increase to 40 mg PO BID within a week, with eventual up-titration to target 160 mg BID (if tolerated). ( 14610160 ) The VALIANT trial found that valsartan was non-inferior to captopril in patients with recent MI plus either heart failure or ejection fraction <40%. ( 14610160 )"
+     "compare": "Post-MI : Start 20 mg BID, may increase to 40 mg PO BID within a week, with eventual up-titration to target 160 mg BID (if tolerated). ( 14610160 ) The VALIANT trial found that valsartan was non-inferior to captopril in patients with recent MI plus either heart failure or ejection fraction <40%. ( 14610160 )",
+     "pmids": [
+      "14610160"
+     ]
     }
    ]
   },
@@ -7302,7 +7730,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Truyền kéo dài trong > 24-48 giờ (thường, thiocyanate có thời gian bán hủy 3-4 ngày). (18158484)"
+     "text": "Truyền kéo dài trong > 24-48 giờ (thường, thiocyanate có thời gian bán hủy 3-4 ngày). (18158484)",
+     "pmids": [
+      "18158484"
+     ]
     },
     {
      "kind": "li",
@@ -7373,6 +7804,12 @@
        "methemoglobinemia",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/methemoglobinemia/#top"
+      ]
      ]
     },
     {
@@ -7399,7 +7836,10 @@
     },
     {
      "kind": "li",
-     "text": "Đối với trường hợp cấp cứu tăng huyết áp, có thể cần liều nitroprusside cao hơn, do đó độc tính trở thành một vấn đề đáng kể. Nói chung, nitroprusside không phải là một tác nhân được ưa thích để điều trị các trường hợp cấp cứu tăng huyết áp. Một phân tích tổng hợp cho thấy nitroprusside có liên quan đến tỷ lệ tử vong cao hơn so với clevidipine. (18806012)"
+     "text": "Đối với trường hợp cấp cứu tăng huyết áp, có thể cần liều nitroprusside cao hơn, do đó độc tính trở thành một vấn đề đáng kể. Nói chung, nitroprusside không phải là một tác nhân được ưa thích để điều trị các trường hợp cấp cứu tăng huyết áp. Một phân tích tổng hợp cho thấy nitroprusside có liên quan đến tỷ lệ tử vong cao hơn so với clevidipine. (18806012)",
+     "pmids": [
+      "18806012"
+     ]
     },
     {
      "kind": "li",
@@ -7451,7 +7891,12 @@
      "kind": "li",
      "depth": 1,
      "text": "Tốc độ tối đa lý tưởng là ~ 2 ug/kg/phút. Ở liều cao hơn, có nguy cơ tích lũy xyanua hoặc thiocyanate ngày càng tăng. (19723460; 25425768, 35944767)",
-     "compare": "The maximal rate should ideally be ~2 ug/kg/min . At higher doses, there is an increasing risk of cyanide or thiocyanate accumulation. ( 19723460 ; 25425768 , 35944767 )"
+     "compare": "The maximal rate should ideally be ~2 ug/kg/min . At higher doses, there is an increasing risk of cyanide or thiocyanate accumulation. ( 19723460 ; 25425768 , 35944767 )",
+     "pmids": [
+      "19723460",
+      "25425768",
+      "35944767"
+     ]
     },
     {
      "kind": "li",
@@ -7461,11 +7906,15 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ngoài ra, sốc phản vệ nhanh thường phát triển trong vòng 24-48 giờ."
+     "text": "Ngoài ra, hiện tượng giảm nhanh đáp ứng với thuốc (tachyphylaxis) thường xuất hiện trong vòng 24–48 giờ.",
+     "compare": "Also, tachyphylaxis often develops within 24-48 hours."
     },
     {
      "kind": "li",
-     "text": "Theo dõi nồng độ xyanua và/hoặc thiocyanate nên được xem xét nếu có các xét nghiệm này. (25425768)"
+     "text": "Theo dõi nồng độ xyanua và/hoặc thiocyanate nên được xem xét nếu có các xét nghiệm này. (25425768)",
+     "pmids": [
+      "25425768"
+     ]
     },
     {
      "kind": "s",
@@ -7543,6 +7992,576 @@
      "depth": 2,
      "text": "Cyanide có thể liên kết với methemoglobin, tạo thành cyanomethemoglobin."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "18158484 Elkayam U, Janmohamed M, Habib M, Hatamizadeh P. Vasodilators in the management of acute heart failure. Crit Care Med. 2008 Jan;36(1 Suppl):S95-105. doi: 10.1097/01.CCM.0000297161.41559.93 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18158484/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/01.CCM.0000297161.41559.93"
+    ]
+   ]
+  },
+  {
+   "text": "18806012 Aronson S, Dyke CM, Stierer KA, Levy JH, Cheung AT, Lumb PD, Kereiakes DJ, Newman MF. The ECLIPSE trials: comparative studies of clevidipine to nitroglycerin, sodium nitroprusside, and nicardipine for acute hypertension treatment in cardiac surgery patients. Anesth Analg. 2008 Oct;107(4):1110-21. doi: 10.1213/ane.0b013e31818240db [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18806012/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1213/ane.0b013e31818240db"
+    ]
+   ]
+  },
+  {
+   "text": "19261367 Lim SH, Anantharaman V, Teo WS, Chan YH. Slow infusion of calcium channel blockers compared with intravenous adenosine in the emergency treatment of supraventricular tachycardia. Resuscitation. 2009 May;80(5):523-8. doi: 10.1016/j.resuscitation.2009.01.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19261367/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.resuscitation.2009.01.017"
+    ]
+   ]
+  },
+  {
+   "text": "19723460 Opasich C, Cioffi G, Gualco A. Nitroprusside in decompensated heart failure: what should a clinician really know? Curr Heart Fail Rep. 2009 Sep;6(3):182-90. doi: 10.1007/s11897-009-0026-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19723460/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11897-009-0026-4"
+    ]
+   ]
+  },
+  {
+   "text": "22149523 DiNicolantonio JJ, Hackam DG. Carvedilol: a third-generation β-blocker should be a first-choice β-blocker. Expert Rev Cardiovasc Ther. 2012 Jan;10(1):13-25. doi: 10.1586/erc.11.166 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22149523/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1586/erc.11.166"
+    ]
+   ]
+  },
+  {
+   "text": "22661898 Leonetti G, Egan CG. Use of carvedilol in hypertension: an update. Vasc Health Risk Manag. 2012;8:307-22. doi: 10.2147/VHRM.S31578 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22661898/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2147/VHRM.S31578"
+    ]
+   ]
+  },
+  {
+   "text": "25425768 Hottinger DG, Beebe DS, Kozhimannil T, Prielipp RC, Belani KG. Sodium nitroprusside in 2014: A clinical concepts review. J Anaesthesiol Clin Pharmacol. 2014 Oct;30(4):462-71. doi: 10.4103/0970-9185.142799 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25425768/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4103/0970-9185.142799"
+    ]
+   ]
+  },
+  {
+   "text": "25719531 Reddy P, Dupree L. Approach to Antihypertensive Therapy. Am J Ther. 2016 Mar-Apr;23(2):e451-73. doi: 10.1097/MJT.0000000000000224 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25719531/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MJT.0000000000000224"
+    ]
+   ]
+  },
+  {
+   "text": "26033778 McComb MN, Chao JY, Ng TM. Direct Vasodilators and Sympatholytic Agents. J Cardiovasc Pharmacol Ther. 2016 Jan;21(1):3-19. doi: 10.1177/1074248415587969 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26033778/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/1074248415587969"
+    ]
+   ]
+  },
+  {
+   "text": "26674757 Leiba A, Cohen-Arazi O, Mendel L, Holtzman EJ, Grossman E. Incidence, aetiology and mortality secondary to hypertensive emergencies in a large-scale referral centre in Israel (1991-2010). J Hum Hypertens. 2016 Aug;30(8):498-502. doi: 10.1038/jhh.2015.115 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26674757/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1038/jhh.2015.115"
+    ]
+   ]
+  },
+  {
+   "text": "29133354 Whelton PK, Carey RM, Aronow WS, et al. 2017 ACC/AHA/AAPA/ABC/ACPM /AGS/APhA/ASH/ ASPC/NMA/PCNA Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults: Executive Summary: A Report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines. Hypertension. 2018 Jun;71(6):1269-1324. doi: 10.1161/HYP.0000000000000066 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29133354/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/HYP.0000000000000066"
+    ]
+   ]
+  },
+  {
+   "text": "30165588 van den Born BH, Lip GYH, Brguljan-Hitij J, Cremer A, Segura J, Morales E, Mahfoud F, Amraoui F, Persu A, Kahan T, Agabiti Rosei E, de Simone G, Gosse P, Williams B. ESC Council on hypertension position document on the management of hypertensive emergencies. Eur Heart J Cardiovasc Pharmacother. 2019 Jan 1;5(1):37-46. doi: 10.1093/ehjcvp/pvy032 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30165588/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ehjcvp/pvy032"
+    ]
+   ]
+  },
+  {
+   "text": "31279421 Brathwaite L, Reif M. Hypertensive Emergencies: A Review of Common Presentations and Treatment Options. Cardiol Clin. 2019 Aug;37(3):275-286. doi: 10.1016/j.ccl.2019.04.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31279421/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccl.2019.04.003"
+    ]
+   ]
+  },
+  {
+   "text": "31504425 Brugada J, Katritsis DG, Arbelo E, Arribas F, Bax JJ, Blomström-Lundqvist C, Calkins H, Corrado D, Deftereos SG, Diller GP, Gomez-Doblas JJ, Gorenek B, Grace A, Ho SY, Kaski JC, Kuck KH, Lambiase PD, Sacher F, Sarquella-Brugada G, Suwalski P, Zaza A; ESC Scientific Document Group. 2019 ESC Guidelines for the management of patients with supraventricular tachycardiaThe Task Force for the management of patients with supraventricular tachycardia of the European Society of Cardiology (ESC). Eur Heart J. 2020 Feb 1;41(5):655-720. doi: 10.1093/eurheartj/ehz467 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31504425/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehz467"
+    ]
+   ]
+  },
+  {
+   "text": "34670853 Jolly H, Freel EM, Isles C. Management of hypertensive emergencies and urgencies: narrative review. Postgrad Med J. 2021 Oct 20. doi: 10.1136/postgradmedj-2021-140899 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34670853/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/postgradmedj-2021-140899"
+    ]
+   ]
+  },
+  {
+   "text": "34878631 Ojha U, Ruddaraju S, Sabapathy N, Ravindran V, Worapongsatitaya P, Haq J, Mohammed R, Patel V. Current and Emerging Classes of Pharmacological Agents for the Management of Hypertension. Am J Cardiovasc Drugs. 2022 May;22(3):271-285. doi: 10.1007/s40256-021-00510-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34878631/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s40256-021-00510-9"
+    ]
+   ]
+  },
+  {
+   "text": "35944767 Garatti L, Frea S, Bocchino PP, Angelini F, Cingolani M, Sacco A, Rondinara GM, Bagnardi V, Sala IM, Kapur NK, Colombo PC, De Ferrari GM, Morici N. Sodium nitroprusside in acute heart failure: A multicenter historic cohort study. Int J Cardiol. 2022 Dec 15;369:37-44. doi: 10.1016/j.ijcard.2022.08.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35944767/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijcard.2022.08.009"
+    ]
+   ]
+  },
+  {
+   "text": "37345492 Mancia G, Kreutz R, Brunström M, et al. 2023 ESH Guidelines for the management of arterial hypertension The Task Force for the management of arterial hypertension of the European Society of Hypertension: Endorsed by the International Society of Hypertension (ISH) and the European Renal Association (ERA). J Hypertens. 2023 Dec 1;41(12):1874-2071. doi: 10.1097/HJH.0000000000003480 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37345492/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/HJH.0000000000003480"
+    ]
+   ]
+  },
+  {
+   "text": "39982178 Downar J, Lapenskie J, Kanji S, Watpool I, Haines J, Saeed U, Porteous R, Polskaia N, Burry L, Himed S, Anderson K, Fox-Robichaud A. Propranolol As an Anxiolytic to Reduce the Use of Sedatives for Critically Ill Adults Receiving Mechanical Ventilation (PROACTIVE): An Open-Label Randomized Controlled Trial. Crit Care Med. 2025 Feb 1;53(2):e257-e268. doi: 10.1097/CCM.0000000000006534 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39982178/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000006534"
+    ]
+   ]
+  },
+  {
+   "text": "38658108",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38658108/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 8466725",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8466725/"
+    ]
+   ]
+  },
+  {
+   "text": "11395591 Delle Karth G, Geppert A, Neunteufl T, et al. Amiodarone versus diltiazem for rate control in critically ill patients with atrial tachyarrhythmias. Crit Care Med. 2001 Jun;29(6):1149-53. doi: 10.1097/00003246-200106000-00011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11395591/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/00003246-200106000-00011"
+    ]
+   ]
+  },
+  {
+   "text": "36837606 Guarracini F, Bonvicini E, Zanon S, Martin M, Casagranda G, Mochen M, Coser A, Quintarelli S, Branzoli S, Mazzone P, Bonmassari R, Marini M. Emergency Management of Electrical Storm: A Practical Overview. Medicina (Kaunas). 2023 Feb 19;59(2):405. doi: 10.3390/medicina59020405 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36837606/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/medicina59020405"
+    ]
+   ]
+  },
+  {
+   "text": "37257955 Jentzer JC, Noseworthy PA, Kashou AH, May AM, Chrispin J, Kabra R, Arps K, Blumer V, Tisdale JE, Solomon MA; American College of Cardiology Critical Care Cardiology and Electrophysiology Sections. Multidisciplinary Critical Care Management of Electrical Storm: JACC State-of-the-Art Review. J Am Coll Cardiol. 2023 Jun 6;81(22):2189-2206. doi: 10.1016/j.jacc.2023.03.424 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37257955/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2023.03.424"
+    ]
+   ]
+  },
+  {
+   "text": "uwhealth.org · University of Wisconsin protocol",
+   "links": [
+    [
+     "uwhealth.org",
+     "https://www.uwhealth.org/cckm/cpg/cardiovascular/related/Atrial-Fibrillation-Mgt---Rate-Control-Drugs-190312.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "10942741 Nademanee K, Taylor R, Bailey WE, Rieders DE, Kosar EM. Treating electrical storm : sympathetic blockade versus advanced cardiac life support-guided therapy. Circulation. 2000 Aug 15;102(7):742-7. doi: 10.1161/01.cir.102.7.742 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10942741/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/01.cir.102.7.742"
+    ]
+   ]
+  },
+  {
+   "text": "25745472 Sorajja D, Munger TM, Shen WK. Optimal antiarrhythmic drug therapy for electrical storm. J Biomed Res. 2015 Jan;29(1):20-34. doi: 10.7555/JBR.29.20140147 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25745472/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.7555/JBR.29.20140147"
+    ]
+   ]
+  },
+  {
+   "text": "32345562 Dyer S, Mogni B, Gottlieb M. Electrical storm: A focused review for the emergency physician. Am J Emerg Med. 2020 Jul;38(7):1481-1487. doi: 10.1016/j.ajem.2020.04.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32345562/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2020.04.017"
+    ]
+   ]
+  },
+  {
+   "text": "29699616 Chatzidou S, Kontogiannis C, Tsilimigras DI, Georgiopoulos G, Kosmopoulos M, Papadopoulou E, Vasilopoulos G, Rokas S. Propranolol Versus Metoprolol for Treatment of Electrical Storm in Patients With Implantable Cardioverter-Defibrillator. J Am Coll Cardiol. 2018 May 1;71(17):1897-1906. doi: 10.1016/j.jacc.2018.02.056 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29699616/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2018.02.056"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30429730",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30429730/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21707983",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21707983/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 7104169",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7104169/"
+    ]
+   ]
+  },
+  {
+   "text": "40349292 Coumau C, Csajka C. A Systematic Review and Classification of the Effects of P-glycoprotein Inhibitors and Inducers in Humans, Using Digoxin, Fexofenadine, and Dabigatran as Probe Drugs. Clin Pharmacokinet. 2025 Jun;64(6):849-863. doi: 10.1007/s40262-025-01514-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40349292/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s40262-025-01514-3"
+    ]
+   ]
+  },
+  {
+   "text": "34327714 Poon LC, Magee LA, Verlohren S, Shennan A, von Dadelszen P, Sheiner E, Hadar E, Visser G, Da Silva Costa F, Kapur A, McAuliffe F, Nazareth A, Tahlak M, Kihara AB, Divakar H, McIntyre HD, Berghella V, Yang H, Romero R, Nicolaides KH, Melamed N, Hod M. A literature review and best practice advice for second and third trimester risk stratification, monitoring, and management of pre-eclampsia: Compiled by the Pregnancy and Non-Communicable Diseases Committee of FIGO (the International Federation of Gynecology and Obstetrics). Int J Gynaecol Obstet. 2021 Jul;154 Suppl 1(Suppl 1):3-31. doi: 10.1002/ijgo.13763 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34327714/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ijgo.13763"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 534583",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/534583/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26002298",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26002298/"
+    ]
+   ]
+  },
+  {
+   "text": "29887195 Long B, Koyfman A, Chin EJ. Misconceptions in acute heart failure diagnosis and Management in the Emergency Department. Am J Emerg Med. 2018 Sep;36(9):1666-1673. doi: 10.1016/j.ajem.2018.05.077 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29887195/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2018.05.077"
+    ]
+   ]
+  },
+  {
+   "text": "31327485 Wang K, Samai K. Role of high-dose intravenous nitrates in hypertensive acute heart failure. Am J Emerg Med. 2020 Jan;38(1):132-137. doi: 10.1016/j.ajem.2019.06.046 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31327485/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2019.06.046"
+    ]
+   ]
+  },
+  {
+   "text": "34215472 Mathew R, Kumar A, Sahu A, Wali S, Aggarwal P. High-Dose Nitroglycerin Bolus for Sympathetic Crashing Acute Pulmonary Edema: A Prospective Observational Pilot Study. J Emerg Med. 2021 Jun 29:S0736-4679(21)00467-4. doi: 10.1016/j.jemermed.2021.05.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34215472/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2021.05.011"
+    ]
+   ]
+  },
+  {
+   "text": "33023684 Perlmutter MC, Cohen MW, Stratton NS, Conterato M. Prehospital Treatment of Acute Pulmonary Edema with Intravenous Bolus and Infusion Nitroglycerin. Prehosp Disaster Med. 2020 Dec;35(6):663-668. doi: 10.1017/S1049023X20001193 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33023684/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1017/S1049023X20001193"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31900011",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31900011/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 14715359",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14715359/"
+    ]
+   ]
+  },
+  {
+   "text": "32278569 Stemple K, DeWitt KM, Porter BA, Sheeser M, Blohm E, Bisanzo M. High-dose nitroglycerin infusion for the management of sympathetic crashing acute pulmonary edema (SCAPE): A case series. Am J Emerg Med. 2021 Jun;44:262-266. doi: 10.1016/j.ajem.2020.03.062 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32278569/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2020.03.062"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23256914",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23256914/"
+    ]
+   ]
+  },
+  {
+   "text": "31815570 Pollack CV, Amin A, Wang T, Deitelzweig S, Cohen M, Slattery D, Fanikos J, DiLascia C, Tuder R, Kaatz S. Contemporary NSTEMI management: the role of the hospitalist. Hosp Pract (1995). 2020 Feb;48(1):1-11. doi: 10.1080/21548331.2020.1701329 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31815570/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/21548331.2020.1701329"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 8773158",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8773158/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 8522669",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8522669/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 14610160",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14610160/"
+    ]
    ]
   }
  ]

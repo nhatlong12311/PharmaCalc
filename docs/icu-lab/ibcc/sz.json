@@ -88,8 +88,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bằng chứng tốt nhất hỗ trợ liều lorazepam IV 0,1 mg/kg. (9738086, 33664203) Cụ thể, VA Cooperative RCT đã sử dụng liều này (thử nghiệm này đóng vai trò là xương sống bằng chứng để xử trí ban đầu tình trạng động kinh). (9738086)",
-     "compare": "The best evidence supports a lorazepam IV dose of 0.1 mg/kg . ( 9738086 , 33664203 ) Specifically, the VA Cooperative RCT used this dose (this trial serves as the evidentiary backbone for initial management of status epilepticus). ( 9738086 )"
+     "text": "Bằng chứng tốt nhất hiện có ủng hộ liều lorazepam 0,1 mg/kg đường tĩnh mạch (IV). (9738086, 33664203) Cụ thể, thử nghiệm đối chứng ngẫu nhiên VA Cooperative đã sử dụng liều này. Đây là thử nghiệm cung cấp bằng chứng nền tảng cho xử trí ban đầu trạng thái động kinh. (9738086)",
+     "compare": "The best evidence supports a lorazepam IV dose of 0.1 mg/kg . ( 9738086 , 33664203 ) Specifically, the VA Cooperative RCT used this dose (this trial serves as the evidentiary backbone for initial management of status epilepticus). ( 9738086 )",
+     "pmids": [
+      "9738086",
+      "33664203"
+     ]
     },
     {
      "kind": "li",
@@ -99,12 +103,15 @@
      "kind": "li",
      "depth": 1,
      "text": "Midazolam tiêm bắp (10 mg) dựa trên bằng chứng cho bệnh nhân không có đường truyền tĩnh mạch. (21967361) Midazolam là thuốc được lựa chọn cho những bệnh nhân không có đường truyền tĩnh mạch.",
-     "compare": "Intramuscular midazolam (10 mg) is evidence-based for patients without IV access. ( 21967361 ) Midazolam is the drug of choice for patients who don’t have IV access."
+     "compare": "Intramuscular midazolam (10 mg) is evidence-based for patients without IV access. ( 21967361 ) Midazolam is the drug of choice for patients who don’t have IV access.",
+     "pmids": [
+      "21967361"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu bạn không có quyền truy cập vào midazolam, IM lorazepam (0,1 mg/kg) có thể được sử dụng. IM lorazepam ít được mong muốn hơn do khởi phát cực kỳ chậm. Trong tình huống này, hãy xem xét thêm ketamine tiêm bắp sớm ~ 3 mg/kg (~ 200 mg tiêm bắp) nếu bệnh nhân thực sự đang trong tình trạng động kinh co giật toàn thân (vì cả lorazepam tiêm bắp và ketamine tiêm bắp sẽ khởi phát chậm).",
+     "text": "Nếu không có midazolam, có thể dùng lorazepam tiêm bắp (IM) với liều 0,1 mg/kg. Lorazepam tiêm bắp ít được ưu tiên vì khởi phát tác dụng rất chậm. Trong trường hợp này, nếu bệnh nhân thực sự đang trong trạng thái động kinh co giật toàn thể kéo dài, cần đặc biệt cân nhắc bổ sung sớm ketamine tiêm bắp ~3 mg/kg (~200 mg IM), vì cả lorazepam và ketamine đường tiêm bắp đều khởi phát tác dụng chậm.",
      "compare": "If you don’t have access to midazolam , IM lorazepam (0.1 mg/kg) could be used. IM lorazepam is less desirable due to its incredibly slow onset. In this situation, strongly consider adding IM ketamine early ~3 mg/kg (~200 mg IM) if the patient is truly in ongoing generalized convulsive status epilepticus (since both the IM lorazepam and IM ketamine will have a sluggish onset)."
     },
     {
@@ -126,7 +133,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Diazepam phân phối lại ra khỏi não vào các mô ngoại vi sau khoảng 30 phút, điều này có thể làm tăng nguy cơ co giật tái phát khi diazepam hết tác dụng. (38580318) Diazepam không được ưa thích vì lý do này. Nếu dùng diazepam, bạn có thể cân nhắc tái sử dụng hoặc cho dùng benzodiazepine tác dụng kéo dài hơn để ngăn ngừa tái phát cơn động kinh.",
-     "compare": "Diazepam redistributes out of the brain into the peripheral tissues after about 30 minutes, which may increase the risk of recurrent seizures as the diazepam wears off. ( 38580318 ) Diazepam is not preferred for this reason. If diazepam is used, you might consider re-dosing or giving a longer-acting benzodiazepine to prevent seizure recurrence."
+     "compare": "Diazepam redistributes out of the brain into the peripheral tissues after about 30 minutes, which may increase the risk of recurrent seizures as the diazepam wears off. ( 38580318 ) Diazepam is not preferred for this reason. If diazepam is used, you might consider re-dosing or giving a longer-acting benzodiazepine to prevent seizure recurrence.",
+     "pmids": [
+      "38580318"
+     ]
     },
     {
      "kind": "s",
@@ -243,32 +253,54 @@
     },
     {
      "kind": "li",
-     "text": "Dữ liệu mới nổi hỗ trợ rằng ketamine an toàn và hiệu quả trong tình trạng động kinh, bao gồm cả những bệnh nhân không được đặt nội khí quản. Các nghiên cứu gần đây liên quan đến bệnh nhân người lớn:"
+     "text": "Các dữ liệu mới cho thấy ketamine an toàn và hiệu quả trong điều trị trạng thái động kinh, kể cả ở bệnh nhân chưa đặt nội khí quản. Dưới đây là các nghiên cứu gần đây trên người lớn.",
+     "compare": "Emerging data support that ketamine is safe and effective in status epilepticus, including patients who are not intubated. Recent studies involving adult patients:"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Garcia-Ruiz và cộng sự, 2024, đăng trên tạp chí Seizure. (38301485)"
+     "text": "Garcia-Ruiz và cộng sự, 2024, đăng trên tạp chí Seizure. (38301485)",
+     "pmids": [
+      "38301485"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Syed et al. 20204 NeuroCritical Care. (37783825)"
+     "text": "Syed et al. 20204 NeuroCritical Care. (37783825)",
+     "pmids": [
+      "37783825"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Kimmons và cộng sự, 2024, trên tạp chí NeuroCritical Care. (37610640)"
+     "text": "Kimmons và cộng sự, 2024, trên tạp chí NeuroCritical Care. (37610640)",
+     "pmids": [
+      "37610640"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Scheppke và cộng sự, 2024, đăng trên Critical Care Explorations. (39642307)"
+     "text": "Scheppke và cộng sự, 2024, đăng trên Critical Care Explorations. (39642307)",
+     "pmids": [
+      "39642307"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Để tìm hiểu sâu hơn về tất cả các lý do sử dụng ketamine, hãy xem bài viết này: For (36609129)"
+     "text": "Để tìm hiểu sâu hơn về tất cả các lý do sử dụng ketamine, hãy xem bài viết này: For (36609129)",
+     "resources": [
+      [
+       "📄",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC10073319/pdf/nihms-1860641.pdf"
+      ]
+     ],
+     "pmids": [
+      "36609129"
+     ]
     },
     {
      "kind": "s",
@@ -278,7 +310,11 @@
     {
      "kind": "li",
      "text": "Một liều 100 mg ketamine có vẻ hợp lý tại thời điểm này. (39642307) Điều này thường phù hợp với liều lượng được báo cáo trong các nghiên cứu ở trên và liều ban đầu được đề xuất bởi các chuyên gia. (36609129)",
-     "compare": "A 100 mg dose of ketamine seems reasonable at this point 💯 . ( 39642307 ) This is generally consistent with the doses reported in the studies above and the initial dose suggested by experts. ( 36609129 )"
+     "compare": "A 100 mg dose of ketamine seems reasonable at this point 💯 . ( 39642307 ) This is generally consistent with the doses reported in the studies above and the initial dose suggested by experts. ( 36609129 )",
+     "pmids": [
+      "39642307",
+      "36609129"
+     ]
     },
     {
      "kind": "li",
@@ -465,7 +501,16 @@
      "text": "Nếu có sự chậm trễ trong khởi đầu EEG và mối quan tâm liên tục về hoạt động co giật, đảo ngược liệt là hợp lý."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/07/statusepi.jpg?resize=450%2C701&ssl=1",
+     "number": 1,
+     "width": 450,
+     "height": 701
+    }
+   ]
   },
   {
    "title": "Điều trị phần 2a – Nguyên nhân và thăm dò chẩn đoán",
@@ -479,7 +524,8 @@
     },
     {
      "kind": "p",
-     "text": "Nhiều yếu tố thường kết hợp để hạ thấp ngưỡng động kinh của bệnh nhân, dẫn đến tình trạng động kinh. Lý tưởng nhất, tất cả các yếu tố cần được giải quyết để giảm khả năng tái phát."
+     "text": "Nhiều yếu tố thường phối hợp làm giảm ngưỡng khởi phát cơn động kinh của bệnh nhân, dẫn đến trạng thái động kinh. Tốt nhất nên xử trí tất cả các yếu tố này để giảm nguy cơ tái phát.",
+     "compare": "Many factors often combine to lower the patient’s seizure threshold, leading to status epilepticus. Ideally, all factors should be addressed to reduce the likelihood of recurrence."
     },
     {
      "kind": "s",
@@ -630,7 +676,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hóa trị liệu & immunomodulators (ví dụ, amsacrine, asparaginase, blinatumomab, busulfan, carmustine, chlorambucil, cisplatin, cyclophosphamide, cyclosporine, cytarabine, dacarbazine, etoposide, fludarabine, 5-fluorouracil, gemcitabine, ifosfamide, methotrexate, nelarabine, paclitaxel, tacrolimus, thalidomide, vincristine). (33273175; 32487905)"
+     "text": "Hóa trị liệu & immunomodulators (ví dụ, amsacrine, asparaginase, blinatumomab, busulfan, carmustine, chlorambucil, cisplatin, cyclophosphamide, cyclosporine, cytarabine, dacarbazine, etoposide, fludarabine, 5-fluorouracil, gemcitabine, ifosfamide, methotrexate, nelarabine, paclitaxel, tacrolimus, thalidomide, vincristine). (33273175; 32487905)",
+     "pmids": [
+      "33273175",
+      "32487905"
+     ]
     },
     {
      "kind": "li",
@@ -866,6 +916,16 @@
        "preeclampsia",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pres/#top"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/preeclampsia/#top"
+      ]
      ]
     },
     {
@@ -944,7 +1004,10 @@
     },
     {
      "kind": "li",
-     "text": "Ngay sau cơn động kinh, bệnh nhân có thể có các thiếu sót thần kinh khu trú tương ứng với vùng bị ảnh hưởng trong cơn (ví dụ liệt Todd, tăng phản xạ khu trú hoặc mất ngôn ngữ). (34697528)"
+     "text": "Ngay sau cơn động kinh, bệnh nhân có thể có các thiếu sót thần kinh khu trú tương ứng với vùng bị ảnh hưởng trong cơn (ví dụ liệt Todd, tăng phản xạ khu trú hoặc mất ngôn ngữ). (34697528)",
+     "pmids": [
+      "34697528"
+     ]
     },
     {
      "kind": "li",
@@ -1054,7 +1117,10 @@
     },
     {
      "kind": "li",
-     "text": "Mức pyridoxine hoặc mức pyridoxal 5 - phosphate. (38830068)"
+     "text": "Mức pyridoxine hoặc mức pyridoxal 5 - phosphate. (38830068)",
+     "pmids": [
+      "38830068"
+     ]
     },
     {
      "kind": "s",
@@ -1123,7 +1189,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(a) Tăng cường trên DWI (chụp ảnh khuếch tán) là bất thường thường thấy nhất, có thể kèm theo tăng cường T 2. Điều này có thể phản ánh phù mạch hoặc gây độc tế bào, với sau này được chỉ định bằng cách giảm ADC (hệ số khuếch tán rõ ràng). (34034086) Sự khuếch tán hạn chế có thể xảy ra ở dải vỏ não, đồi hải mã hoặc đồi thị (đặc biệt là pulvinar). Tiểu não đối bên cũng có thể bị ảnh hưởng. Một loạt nghiên cứu cho thấy hạn chế khuếch tán đồi thị ở một nửa số bệnh nhân động kinh khởi phát khu trú. (35393970) Thay đổi khuếch tán không tương ứng với sự phân bố mạch máu hỗ trợ chẩn đoán động kinh trạng thái, thay vì đột quỵ thiếu máu cục bộ cấp tính. (34034086)"
+     "text": "(a) Tăng cường trên DWI (chụp ảnh khuếch tán) là bất thường thường thấy nhất, có thể kèm theo tăng cường T 2. Điều này có thể phản ánh phù mạch hoặc gây độc tế bào, với sau này được chỉ định bằng cách giảm ADC (hệ số khuếch tán rõ ràng). (34034086) Sự khuếch tán hạn chế có thể xảy ra ở dải vỏ não, đồi hải mã hoặc đồi thị (đặc biệt là pulvinar). Tiểu não đối bên cũng có thể bị ảnh hưởng. Một loạt nghiên cứu cho thấy hạn chế khuếch tán đồi thị ở một nửa số bệnh nhân động kinh khởi phát khu trú. (35393970) Thay đổi khuếch tán không tương ứng với sự phân bố mạch máu hỗ trợ chẩn đoán động kinh trạng thái, thay vì đột quỵ thiếu máu cục bộ cấp tính. (34034086)",
+     "pmids": [
+      "34034086",
+      "35393970"
+     ]
     },
     {
      "kind": "li",
@@ -1133,12 +1203,18 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Tăng độ tương phản có thể xảy ra. (38830068)"
+     "text": "Tăng độ tương phản có thể xảy ra. (38830068)",
+     "pmids": [
+      "38830068"
+     ]
     },
     {
      "kind": "li",
      "depth": 2,
-     "text": "Đôi khi có thể thấy tăng cường thuốc cản quang màng não màng cứng. (34034086)"
+     "text": "Đôi khi có thể thấy tăng cường thuốc cản quang màng não màng cứng. (34034086)",
+     "pmids": [
+      "34034086"
+     ]
     },
     {
      "kind": "s",
@@ -1176,7 +1252,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Không có nguyên nhân rõ ràng cho tình trạng động kinh của bệnh nhân."
+     "text": "Không thấy nguyên nhân rõ ràng gây trạng thái động kinh ở bệnh nhân.",
+     "compare": "No apparent cause for the patient’s status epilepticus."
     },
     {
      "kind": "li",
@@ -1200,7 +1277,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lưu ý rằng bản thân trạng thái động kinh kéo dài có thể gây tăng protein và tổng số tế bào (nhưng không quá ~ 80-100/mm3)."
+     "text": "Lưu ý rằng bản thân trạng thái động kinh kéo dài có thể gây tăng protein và tổng số tế bào (nhưng không quá ~ 80-100/mm³).",
+     "compare": "Note that prolonged status epilepticus itself can cause elevation of protein and total cell count (but not above ~80-100/mm3)."
     }
    ]
   },
@@ -1263,7 +1341,8 @@
     },
     {
      "kind": "s",
-     "text": "chỉ định pyridoxine trong tình trạng động kinh"
+     "text": "Chỉ định dùng pyridoxine trong trạng thái động kinh",
+     "compare": "indications for pyridoxine in status epilepticus"
     },
     {
      "kind": "li",
@@ -1272,7 +1351,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thiếu hụt là cực kỳ phổ biến ở những bệnh nhân bị động kinh (nó làm giảm ngưỡng co giật). (38830068, 36071331)"
+     "text": "Thiếu hụt là cực kỳ phổ biến ở những bệnh nhân bị động kinh (nó làm giảm ngưỡng co giật). (38830068, 36071331)",
+     "pmids": [
+      "38830068",
+      "36071331"
+     ]
     },
     {
      "kind": "li",
@@ -1326,7 +1409,12 @@
     {
      "kind": "li",
      "text": "Xử trí tác dụng phụ hành vi Levetiracetam: 100 mg PO BID-TID. (Albin 2022; 33823377, 37083708, 36791631)",
-     "compare": "Levetiracetam behavior side-effect management: 100 mg PO BID-TID. (Albin 2022; 33823377 , 37083708 , 36791631 )"
+     "compare": "Levetiracetam behavior side-effect management: 100 mg PO BID-TID. (Albin 2022; 33823377 , 37083708 , 36791631 )",
+     "pmids": [
+      "33823377",
+      "37083708",
+      "36791631"
+     ]
     },
     {
      "kind": "li",
@@ -1507,7 +1595,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian có thể được cá nhân hóa dựa trên các đặc điểm EEG (ví dụ, các cơn bùng phát biên độ > 125 mV hoặc các cơn động kinh mạnh gợi ý sự kích thích vỏ não với khả năng co giật tái phát). (39637874)"
+     "text": "Thời gian có thể được cá nhân hóa dựa trên các đặc điểm EEG (ví dụ, các cơn bùng phát biên độ > 125 mV hoặc các cơn động kinh mạnh gợi ý sự kích thích vỏ não với khả năng co giật tái phát). (39637874)",
+     "pmids": [
+      "39637874"
+     ]
     },
     {
      "kind": "li",
@@ -1521,7 +1612,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong trường hợp không có bằng chứng rõ ràng, chỉ cần nhắm mục tiêu không có cơn động kinh có thể giảm thiểu tác hại của iatrogen. (33664203, Smith 2025) Thật vậy, Rossetti và cộng sự tuyên bố rằng \"mặc dù có rất ít bằng chứng hỗ trợ, nhiều chuyên gia sẽ chịu đựng được một vài cơn động kinh hàng ngày để giảm thiểu nguy cơ biến chứng liên quan đến an thần sâu sắc.\" (38117319)"
+     "text": "Trong trường hợp không có bằng chứng rõ ràng, chỉ cần nhắm mục tiêu không có cơn động kinh có thể giảm thiểu tác hại của iatrogen. (33664203, Smith 2025) Thật vậy, Rossetti và cộng sự tuyên bố rằng \"mặc dù có rất ít bằng chứng hỗ trợ, nhiều chuyên gia sẽ chịu đựng được một vài cơn động kinh hàng ngày để giảm thiểu nguy cơ biến chứng liên quan đến an thần sâu sắc.\" (38117319)",
+     "pmids": [
+      "33664203",
+      "38117319"
+     ]
     },
     {
      "kind": "s",
@@ -1543,6 +1638,10 @@
        "eeg",
        "GPDs_–_Generalized_Periodic_Discharges"
       ]
+     ],
+     "pmids": [
+      "34618762",
+      "38117319"
      ]
     },
     {
@@ -1579,7 +1678,7 @@
     },
     {
      "kind": "li",
-     "text": "Levetiracetam không có chống chỉ định, vì vậy đây là một tác nhân thuận tiện để đặt hàng cho những bệnh nhân cón trong tình trạng động kinh (không cón bất kỳ thông tin bổ sung nào được biết về bệnh nhân).",
+     "text": "Theo tác giả, levetiracetam không có chống chỉ định nên thuận tiện để chỉ định cho bệnh nhân nhập viện trong trạng thái động kinh khi chưa biết thêm thông tin nào khác về bệnh nhân.",
      "compare": "Levetiracetam has no contraindications, so this is a convenient agent to order for patients who present in status epilepticus (without any additional information known about the patient)."
     },
     {
@@ -1609,13 +1708,19 @@
      "kind": "li",
      "depth": 1,
      "text": "Một RCT so sánh axit valproic và lacosamide cho thấy các tác nhân có hiệu quả như nhau khi dùng đủ liều (ví dụ, 400 mg lacosamide đường tĩnh mạch). (28213908)",
-     "compare": "An RCT comparing valproic acid and lacosamide found that the agents were equally efficacious when adequately dosed (e.g., 400 mg IV lacosamide). ( 28213908 )"
+     "compare": "An RCT comparing valproic acid and lacosamide found that the agents were equally efficacious when adequately dosed (e.g., 400 mg IV lacosamide). ( 28213908 )",
+     "pmids": [
+      "28213908"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Một RCT so sánh lacosamide và fosphenytoin cho thấy hiệu quả tương tự ở những bệnh nhân bị co giật không co giật (sử dụng liều 400 mg lacosamide đường tĩnh mạch). (29733464)",
-     "compare": "An RCT comparing lacosamide and fosphenytoin found similar efficacy among patients with nonconvulsive seizures (using the 400 mg IV dose of lacosamide). ( 29733464 )"
+     "compare": "An RCT comparing lacosamide and fosphenytoin found similar efficacy among patients with nonconvulsive seizures (using the 400 mg IV dose of lacosamide). ( 29733464 )",
+     "pmids": [
+      "29733464"
+     ]
     },
     {
      "kind": "li",
@@ -1731,7 +1836,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[i] Fosphenytoin có cơ chế tương tự như lacosamide (cả hai đều là thuốc chẹn kênh natri). Do đó, kết hợp fosphenytoin và lacosamide có thể làm tăng độc tính mà không cải thiện đáng kể hiệu quả. (30921021, 33176370, 37259844) Ngược lại, axit valproic và phenobarbital đều hoạt động thông qua các cơ chế khác nhau (phần lớn bằng cách điều chỉnh hệ thống GABA), nên phối hợp tốt hơn với lacosamide."
+     "text": "[i] Fosphenytoin có cơ chế tương tự như lacosamide (cả hai đều là thuốc chẹn kênh natri). Do đó, kết hợp fosphenytoin và lacosamide có thể làm tăng độc tính mà không cải thiện đáng kể hiệu quả. (30921021, 33176370, 37259844) Ngược lại, axit valproic và phenobarbital đều hoạt động thông qua các cơ chế khác nhau (phần lớn bằng cách điều chỉnh hệ thống GABA), nên phối hợp tốt hơn với lacosamide.",
+     "pmids": [
+      "30921021",
+      "33176370",
+      "37259844"
+     ]
     },
     {
      "kind": "li",
@@ -1760,7 +1870,11 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Phenobarbital có thể hiệu quả hơn. Hai RCT nhỏ cho thấy hiệu quả cao hơn từ phenobarbital so với axit valproic trong điều trị động kinh do tình trạng kháng benzodiazepine. (27878767, 34517272)"
+     "text": "Phenobarbital có thể hiệu quả hơn. Hai RCT nhỏ cho thấy hiệu quả cao hơn từ phenobarbital so với axit valproic trong điều trị động kinh do tình trạng kháng benzodiazepine. (27878767, 34517272)",
+     "pmids": [
+      "27878767",
+      "34517272"
+     ]
     },
     {
      "kind": "li",
@@ -1828,7 +1942,10 @@
     },
     {
      "kind": "li",
-     "text": "Midazolam hoặc propofol theo truyền thống đã được sử dụng như một thuốc gây mê tiền tuyến. (34300194)"
+     "text": "Midazolam hoặc propofol theo truyền thống đã được sử dụng như một thuốc gây mê tiền tuyến. (34300194)",
+     "pmids": [
+      "34300194"
+     ]
     },
     {
      "kind": "li",
@@ -1853,6 +1970,9 @@
        "sz",
        "midazolam_infusion"
       ]
+     ],
+     "pmids": [
+      "38117319"
      ]
     },
     {
@@ -1875,7 +1995,12 @@
     },
     {
      "kind": "li",
-     "text": "Trong một đợt động kinh trạng thái đang diễn ra, có sự giảm số lượng thụ thể GABA ức chế và tăng số lượng thụ thể glutamate kích thích, chẳng hạn như thụ thể NMDA. Do đó, hiệu quả của các tác nhân nhắm mục tiêu thụ thể GABA có thể giảm theo thời gian, trong khi hiệu quả của các tác nhân nhắm mục tiêu thụ thể glutamate có thể vẫn ổn định hoặc thậm chí tăng theo thời gian. (34221552) Điều này cung cấp một lý do cho việc sử dụng ketamine trong động kinh trạng thái siêu chịu lửa (vì nó hoạt động như một thụ thể NMDA)."
+     "text": "Trong quá trình trạng thái động kinh tiếp diễn, số lượng thụ thể GABA có tác dụng ức chế giảm, còn số lượng thụ thể glutamate có tác dụng kích thích, chẳng hạn thụ thể NMDA, tăng lên. Do đó, hiệu lực của các thuốc tác động lên thụ thể GABA có thể giảm dần theo thời gian, trong khi hiệu lực của các thuốc tác động lên thụ thể glutamate có thể ổn định hoặc thậm chí tăng dần. (34221552) Đây là cơ sở để dùng ketamine trong trạng thái động kinh siêu kháng trị vì thuốc tác động lên thụ thể NMDA.",
+     "compare": "During an episode of ongoing status epilepticus, there is a reduction in the number of inhibitory GABA receptors and an increase in the number of excitatory glutamate receptors, such as NMDA receptors. Thus, the efficacy of agents targeting GABA receptors may decrease over time, whereas the efficacy of agents targeting glutamate receptors may remain stable or even increase over time. ( 34221552 ) This provides a rationale for the use of ketamine in super-refractory status epilepticus (since it functions as an NMDA receptor).",
+     "caution": "Câu cuối trong nguồn mô tả nhầm ketamine là một thụ thể. Ketamine là thuốc đối kháng thụ thể NMDA.",
+     "pmids": [
+      "34221552"
+     ]
     },
     {
      "kind": "s",
@@ -1904,7 +2029,10 @@
     },
     {
      "kind": "li",
-     "text": "Định nghĩa về động kinh trạng thái đã trải qua sự tiến hóa đáng kể trong hai thập kỷ qua, dẫn đến sự mâu thuẫn. Sau đây là các định nghĩa hiện tại: (33896531)"
+     "text": "Định nghĩa về động kinh trạng thái đã trải qua sự tiến hóa đáng kể trong hai thập kỷ qua, dẫn đến sự mâu thuẫn. Sau đây là các định nghĩa hiện tại: (33896531)",
+     "pmids": [
+      "33896531"
+     ]
     },
     {
      "kind": "li",
@@ -1955,7 +2083,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "T2 = 30 phút. (30516601)"
+     "text": "T2 = 30 phút. (30516601)",
+     "pmids": [
+      "30516601"
+     ]
     },
     {
      "kind": "li",
@@ -1984,7 +2115,10 @@
      "kind": "li",
      "depth": 1,
      "text": "T2 = Có lẽ không bao giờ. (38117319)",
-     "compare": "T2 = Probably never. ( 38117319 )"
+     "compare": "T2 = Probably never. ( 38117319 )",
+     "pmids": [
+      "38117319"
+     ]
     },
     {
      "kind": "s",
@@ -1992,15 +2126,26 @@
     },
     {
      "kind": "li",
-     "text": "Trạng thái chịu lửa Động kinh (RSE): Chịu được thuốc chống động kinh bậc một và bậc hai (ví dụ, benzodiazepine cộng với levetiracetam). Điều này xảy ra ở khoảng một phần tư số bệnh nhân có biểu hiện động kinh. (34798964)"
+     "text": "Trạng thái động kinh kháng trị (RSE) là tình trạng không đáp ứng với các thuốc chống động kinh hàng thứ nhất và hàng thứ hai (ví dụ, benzodiazepine phối hợp levetiracetam). Tình trạng này gặp ở khoảng một phần tư số bệnh nhân đến viện trong trạng thái động kinh. (34798964)",
+     "compare": "Refractory Status Epilepticus (RSE) : Refractory to first- and second-line antiseizure medications (e.g., benzodiazepine plus levetiracetam). This occurs in about a quarter of patients presenting with status epilepticus. ( 34798964 )",
+     "pmids": [
+      "34798964"
+     ]
     },
     {
      "kind": "li",
-     "text": "Trạng thái siêu kháng động kinh (SRSE): Chịu được hai loại thuốc chống co giật và điều trị gây mê toàn thân trong 24 giờ, hoặc khi cơn co giật tái phát trong khi cố gắng cai thuốc mê. (33896531) Điều này có nhiều khả năng là do viêm não cấp tính (xem NORSE và FIRES trong phần dưới đây). (30516601)"
+     "text": "Trạng thái siêu kháng động kinh (SRSE): Chịu được hai loại thuốc chống co giật và điều trị gây mê toàn thân trong 24 giờ, hoặc khi cơn co giật tái phát trong khi cố gắng cai thuốc mê. (33896531) Điều này có nhiều khả năng là do viêm não cấp tính (xem NORSE và FIRES trong phần dưới đây). (30516601)",
+     "pmids": [
+      "33896531",
+      "30516601"
+     ]
     },
     {
      "kind": "li",
-     "text": "Động kinh trạng thái siêu kháng kéo dài (PSRSE): Động kinh trạng thái siêu kháng kéo dài > 7 ngày, bao gồm nhu cầu tiếp tục dùng thuốc gây mê. (33896531)"
+     "text": "Động kinh trạng thái siêu kháng kéo dài (PSRSE): Động kinh trạng thái siêu kháng kéo dài > 7 ngày, bao gồm nhu cầu tiếp tục dùng thuốc gây mê. (33896531)",
+     "pmids": [
+      "33896531"
+     ]
     },
     {
      "kind": "li",
@@ -2039,7 +2184,8 @@
     },
     {
      "kind": "li",
-     "text": "Trạng thái chịu lửa mới khởi phát Động kinh (NORSE):"
+     "text": "Trạng thái động kinh kháng trị mới khởi phát (NORSE)",
+     "compare": "New-onset Refractory Status Epilepticus (NORSE) :"
     },
     {
      "kind": "li",
@@ -2105,7 +2251,11 @@
     {
      "kind": "li",
      "text": "Hoặc trao đổi huyết tương (5-7 lần trao đổi) hoặc IVIG (0,4 g/kg/ngày trong năm ngày). (33896531) Đối với bệnh nhân được trao đổi huyết tương, tương tác với dược động học của thuốc chống động kinh phải được đánh giá cẩn thận. (38117319)",
-     "compare": "Either plasma exchange (5-7 exchanges) or IVIG (0.4 g/kg/day for five days). ( 33896531 ) For patients undergoing plasma exchange, interactions with the pharmacokinetics of the antiseizure medication must be carefully evaluated. ( 38117319 )"
+     "compare": "Either plasma exchange (5-7 exchanges) or IVIG (0.4 g/kg/day for five days). ( 33896531 ) For patients undergoing plasma exchange, interactions with the pharmacokinetics of the antiseizure medication must be carefully evaluated. ( 38117319 )",
+     "pmids": [
+      "33896531",
+      "38117319"
+     ]
     }
    ]
   },
@@ -2145,6 +2295,12 @@
       [
        "move",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/move/#propofol_neuroexcitation_(%E2%80%9Cpropofol_frenzy%E2%80%9D)"
       ]
      ]
     },
@@ -2294,12 +2450,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đẩy khung chậu hoặc bao quát thân cây (tư thếopisthotonic). (35393970)"
+     "text": "Đẩy khung chậu hoặc bao quát thân cây (tư thếopisthotonic). (35393970)",
+     "pmids": [
+      "35393970"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thay đổi các bên và các vùng của cơ thể đột ngột, mà không có một tuyên truyền giống như diễu hành. (35393970)"
+     "text": "Thay đổi các bên và các vùng của cơ thể đột ngột, mà không có một tuyên truyền giống như diễu hành. (35393970)",
+     "pmids": [
+      "35393970"
+     ]
     },
     {
      "kind": "li",
@@ -2318,7 +2480,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chứng giật nhãn cầu do optokinetic: Xem trống hoặc video optokinetic sẽ gợi ra chứng giật nhãn cầu (ví dụ: sử dụng video YouTube này để cung cấp một dải optokinetic)."
+     "text": "Chứng giật nhãn cầu do optokinetic: Xem trống hoặc video optokinetic sẽ gợi ra chứng giật nhãn cầu (ví dụ: sử dụng video YouTube này để cung cấp một dải optokinetic).",
+     "resources": [
+      [
+       "this YouTube",
+       "https://www.youtube.com/watch?v=UJVFFqZJKGo&w=350"
+      ],
+      [
+       "video",
+       "https://www.youtube.com/watch?v=UJVFFqZJKGo&w=350"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2336,7 +2508,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một sự kiện kéo dài > 5 phút và tự kết thúc có thể gợi ý một cơn động kinh giả. (36988597)"
+     "text": "Một sự kiện kéo dài > 5 phút và tự kết thúc có thể gợi ý một cơn động kinh giả. (36988597)",
+     "pmids": [
+      "36988597"
+     ]
     },
     {
      "kind": "s",
@@ -2352,7 +2527,10 @@
     },
     {
      "kind": "li",
-     "text": "Nồng độ lactate tăng (> 2,9 mM có độ đặc hiệu 82% đối với cơn động kinh thực sự). (36988597)"
+     "text": "Nồng độ lactate tăng (> 2,9 mM có độ đặc hiệu 82% đối với cơn động kinh thực sự). (36988597)",
+     "pmids": [
+      "36988597"
+     ]
     },
     {
      "kind": "li",
@@ -2415,7 +2593,10 @@
      "kind": "li",
      "depth": 1,
      "text": "[1] Suy thận nặng (có thể làm cho liều lặp lại khó hiểu). (34221552)",
-     "compare": "[1] Profound renal failure (may make repeat dosing confusing). ( 34221552 )"
+     "compare": "[1] Profound renal failure (may make repeat dosing confusing). ( 34221552 )",
+     "pmids": [
+      "34221552"
+     ]
     },
     {
      "kind": "li",
@@ -2452,7 +2633,11 @@
     {
      "kind": "li",
      "text": "[2] An thần/buồn ngủ (không phổ biến; có thể xảy ra ở bệnh nhân quá liều lớn hoặc người cao tuổi). (33480193; 34619776)",
-     "compare": "[2] Sedation/somnolence (uncommon; could occur in massive overdose or elderly patients). ( 33480193 ; 34619776 )"
+     "compare": "[2] Sedation/somnolence (uncommon; could occur in massive overdose or elderly patients). ( 33480193 ; 34619776 )",
+     "pmids": [
+      "33480193",
+      "34619776"
+     ]
     },
     {
      "kind": "li",
@@ -2460,7 +2645,10 @@
     },
     {
      "kind": "li",
-     "text": "[4] Giảm tiểu cầu và/hoặc giảm bạch cầu (hiếm). (29666958)"
+     "text": "[4] Giảm tiểu cầu và/hoặc giảm bạch cầu (hiếm). (29666958)",
+     "pmids": [
+      "29666958"
+     ]
     },
     {
      "kind": "s",
@@ -2468,11 +2656,16 @@
     },
     {
      "kind": "li",
-     "text": "Levetiracetam đang nhanh chóng trở thành tác nhân tiên phong trong xử trí tình trạng động kinh."
+     "text": "Levetiracetam đang nhanh chóng trở thành thuốc đầu tay trong xử trí trạng thái động kinh.",
+     "compare": "Levetiracetam is rapidly becoming the front-line agent for the management of status epilepticus."
     },
     {
      "kind": "li",
-     "text": "Một thử nghiệm ngẫu nhiên, mù gần đây cho thấy levetiracetam, fosphenytoin vầ valproate có hiệu quả tương đương trong việc quản lý tình trạng động kinh. (31774955)"
+     "text": "Một thử nghiệm ngẫu nhiên có làm mù gần đây cho thấy levetiracetam, fosphenytoin và valproate có hiệu quả tương đương trong điều trị trạng thái động kinh. (31774955)",
+     "compare": "A recent randomized, blinded trial showed that levetiracetam, fosphenytoin, and valproate have equivalent efficacy in managing status epilepticus. ( 31774955 )",
+     "pmids": [
+      "31774955"
+     ]
     },
     {
      "kind": "li",
@@ -2492,7 +2685,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nó cực kỳ an toàn; đặc biệt, nó không có khả năng thay đổi ý thức. (31766004)"
+     "text": "Nó cực kỳ an toàn; đặc biệt, nó không có khả năng thay đổi ý thức. (31766004)",
+     "pmids": [
+      "31766004"
+     ]
     },
     {
      "kind": "li",
@@ -2507,7 +2703,16 @@
     {
      "kind": "s",
      "text": "[1c] levetiracetam: liều dùng",
-     "compare": "[1c] levetiracetam: dosing"
+     "compare": "[1c] levetiracetam: dosing",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/07/sqload.jpg?resize=400%2C207&ssl=1",
+       "number": 2,
+       "width": 400,
+       "height": 207
+      }
+     ]
     },
     {
      "kind": "li",
@@ -2524,22 +2729,35 @@
      "kind": "li",
      "depth": 1,
      "text": "Nếu cơn co giật vẫn còn, có thể tiêm thêm 20 mg/kg đường tĩnh mạch (tối đa 1500 mg) trong 5 phút. (33896531) Tuy nhiên, lợi ích bổ sung của liều bổ sung này là không rõ ràng.",
-     "compare": "If seizures persist, an additional 20 mg/kg IV (max 1500 mg) may be administered over 5 minutes. ( 33896531 ) However, the added benefit of this additional dose is unclear."
+     "compare": "If seizures persist, an additional 20 mg/kg IV (max 1500 mg) may be administered over 5 minutes. ( 33896531 ) However, the added benefit of this additional dose is unclear.",
+     "pmids": [
+      "33896531"
+     ]
     },
     {
      "kind": "li",
-     "text": "Liều duy trì trong tình trạng động kinh:"
+     "text": "Liều duy trì trong trạng thái động kinh",
+     "compare": "Maintenance dose in status epilepticus :"
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Thông thường 1 - 1,5 gram q12hr (với một loạt các 1.500-4.500 mg/ngày chia q6hr-q12hr). (33896531, 36333031) Một bài báo gần đây liệt kê liều duy trì lên đến 6.000 mg/ngày. (38830068)",
-     "compare": "Usually 1 – 1.5 grams q12hr (with a range of 1,500-4,500 mg/day divided q6hr-q12hr). ( 33896531 , 36333031 ) A recent article lists the maintenance dose as up to 6,000 mg/day. ( 38830068 )"
+     "compare": "Usually 1 – 1.5 grams q12hr (with a range of 1,500-4,500 mg/day divided q6hr-q12hr). ( 33896531 , 36333031 ) A recent article lists the maintenance dose as up to 6,000 mg/day. ( 38830068 )",
+     "pmids": [
+      "33896531",
+      "36333031",
+      "38830068"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Gần đây, có xu hướng sử dụng liều duy trì cao hơn, với 1,5 gram q12 được sử dụng ban đầu cho hầu hết bệnh nhân trong tình trạng động kinh. (34798964) Sau khi bệnh nhân không bị co giật trong vài ngày, có thể giảm liều để tối ưu hóa dung nạp lâu dài."
+     "text": "Gần đây có xu hướng dùng liều duy trì cao hơn, với liều ban đầu 1,5 g mỗi 12 giờ cho hầu hết bệnh nhân trong trạng thái động kinh. (34798964) Khi bệnh nhân đã hết cơn động kinh được vài ngày, có thể giảm liều để tối ưu hóa khả năng dung nạp lâu dài.",
+     "compare": "Recently, there has been a trend towards using higher maintenance doses, with 1.5 grams q12 being used initially for most patients in status epilepticus. ( 34798964 ) After patients are seizure-free for a few days, the dose may be stepped down to optimize long-term tolerance .",
+     "pmids": [
+      "34798964"
+     ]
     },
     {
      "kind": "li",
@@ -2568,6 +2786,9 @@
        "antibiotics",
        "augmented_renal_clearance"
       ]
+     ],
+     "pmids": [
+      "35449037"
      ]
     },
     {
@@ -2598,18 +2819,27 @@
      "kind": "li",
      "depth": 1,
      "text": "Lọc máu ngắt quãng: 500-1000 mg mỗi 24 giờ, với liều bổ sung 250-500 mg sau mỗi lần IHD. Tránh các công thức phóng thích kéo dài. (36999346)",
-     "compare": "Intermittent hemodialysis : 500-1000 mg every 24 hours, with a supplemental dose of 250-500 mg after each IHD session. Avoid extended-release formulations. ( 36999346 )"
+     "compare": "Intermittent hemodialysis : 500-1000 mg every 24 hours, with a supplemental dose of 250-500 mg after each IHD session. Avoid extended-release formulations. ( 36999346 )",
+     "pmids": [
+      "36999346"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "CRRT: Đối với tốc độ dòng chảy 1500-3000 ml/giờ, cho 750-1250 mg q12hr. Có thể cần liều cao hơn cho tốc độ dòng chảy cao hơn. (36999346)",
-     "compare": "CRRT : For flow rates of 1500-3000 ml/hour, give 750-1250 mg q12hr. Higher doses may be needed for higher flow rates. ( 36999346 )"
+     "compare": "CRRT : For flow rates of 1500-3000 ml/hour, give 750-1250 mg q12hr. Higher doses may be needed for higher flow rates. ( 36999346 )",
+     "pmids": [
+      "36999346"
+     ]
     },
     {
      "kind": "li",
      "text": "ECMO: Không cần điều chỉnh liều. (36999346)",
-     "compare": "ECMO : No dose adjustment required. ( 36999346 )"
+     "compare": "ECMO : No dose adjustment required. ( 36999346 )",
+     "pmids": [
+      "36999346"
+     ]
     },
     {
      "kind": "s",
@@ -2626,7 +2856,10 @@
     {
      "kind": "li",
      "text": "Hấp thu: Sinh khả dụng cao, thường cho phép chuyển đổi 1: 1 giữa liều uống và tiêm tĩnh mạch. Tuy nhiên, một nghiên cứu đã báo cáo giảm 30% nồng độ trong huyết thanh sau khi chuyển từ tiêm tĩnh mạch sang uống. (21703756)",
-     "compare": "Absorption : Bioavailability is high, usually allowing for a 1:1 conversion between oral and intravenous dosing. However, one study reported a 30% reduction in serum levels after transitioning from intravenous to oral administration. ( 21703756 )"
+     "compare": "Absorption : Bioavailability is high, usually allowing for a 1:1 conversion between oral and intravenous dosing. However, one study reported a 30% reduction in serum levels after transitioning from intravenous to oral administration. ( 21703756 )",
+     "pmids": [
+      "21703756"
+     ]
     },
     {
      "kind": "li",
@@ -2644,7 +2877,10 @@
     },
     {
      "kind": "li",
-     "text": "Chuyển hóa: ~ 25-33% được làm sạch thông qua thủy phân ngoài gan. (38117319)"
+     "text": "Chuyển hóa: ~ 25-33% được làm sạch thông qua thủy phân ngoài gan. (38117319)",
+     "pmids": [
+      "38117319"
+     ]
     },
     {
      "kind": "li",
@@ -2660,16 +2896,26 @@
        "antibiotics",
        "augmented_renal_clearance"
       ]
+     ],
+     "pmids": [
+      "33176370"
      ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chu kỳ bán rã là ~ 6-8 giờ. (30921021)"
+     "text": "Chu kỳ bán rã là ~ 6-8 giờ. (30921021)",
+     "pmids": [
+      "30921021"
+     ]
     },
     {
      "kind": "li",
-     "text": "Cơ chế hoạt động: Cơ chế hoạt động không rõ ràng; nó có thể liên kết với protein túi synap SV2A, dẫn đến giảm giải phóng chất dẫn truyền thần kinh không đặc hiệu. (34300194; 30921021)"
+     "text": "Cơ chế hoạt động: Cơ chế hoạt động không rõ ràng; nó có thể liên kết với protein túi synap SV2A, dẫn đến giảm giải phóng chất dẫn truyền thần kinh không đặc hiệu. (34300194; 30921021)",
+     "pmids": [
+      "34300194",
+      "30921021"
+     ]
     }
    ],
    "figure": true
@@ -2722,7 +2968,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Block nhĩ thất độ cao đã được báo cáo trong một số báo cáo trường hợp, thường kết hợp với các loại thuốc khác gây block nhĩ thất. (21411374)"
+     "text": "Block nhĩ thất độ cao đã được báo cáo trong một số báo cáo trường hợp, thường kết hợp với các loại thuốc khác gây block nhĩ thất. (21411374)",
+     "pmids": [
+      "21411374"
+     ]
     },
     {
      "kind": "li",
@@ -2735,7 +2984,13 @@
     },
     {
      "kind": "li",
-     "text": "Rối loạn chức năng gan nặng (Child-Pugh class C)."
+     "text": "Rối loạn chức năng gan nặng (Child-Pugh class C).",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/340/child-pugh-score-cirrhosis-mortality"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2774,7 +3029,10 @@
     },
     {
      "kind": "li",
-     "text": "Các tác dụng phụ thường gặp bao gồm buồn nôn, nôn, nhức đầu, chóng mặt, nhìn đôi và an thần. Các tác dụng phụ có thể xảy ra nhiều hơn ở liều cao hơn hoặc khi lacosamide được kết hợp với các thuốc chống động kinh chặn kênh natri khác. (30921021)"
+     "text": "Các tác dụng phụ thường gặp bao gồm buồn nôn, nôn, nhức đầu, chóng mặt, nhìn đôi và an thần. Các tác dụng phụ có thể xảy ra nhiều hơn ở liều cao hơn hoặc khi lacosamide được kết hợp với các thuốc chống động kinh chặn kênh natri khác. (30921021)",
+     "pmids": [
+      "30921021"
+     ]
     },
     {
      "kind": "s",
@@ -2786,7 +3044,11 @@
     },
     {
      "kind": "li",
-     "text": "Hiệu quả trong động kinh trạng thái siêu kháng thuốc xuất hiện tương tự như các loại thuốc chống động kinh khác, bao gồm phenytoin. (34221552, 33999428)"
+     "text": "Hiệu quả trong động kinh trạng thái siêu kháng thuốc xuất hiện tương tự như các loại thuốc chống động kinh khác, bao gồm phenytoin. (34221552, 33999428)",
+     "pmids": [
+      "34221552",
+      "33999428"
+     ]
     },
     {
      "kind": "li",
@@ -2794,7 +3056,10 @@
     },
     {
      "kind": "li",
-     "text": "Lacosamide có thể có hiệu quả cao hơn và khả năng dung nạp tốt hơn khi kết hợp với thuốc chống động kinh với cơ chế hoạt động khác (ví dụ, thuốc chống động kinh ngoài phenytoin). (30921021)"
+     "text": "Lacosamide có thể có hiệu quả cao hơn và khả năng dung nạp tốt hơn khi kết hợp với thuốc chống động kinh với cơ chế hoạt động khác (ví dụ, thuốc chống động kinh ngoài phenytoin). (30921021)",
+     "pmids": [
+      "30921021"
+     ]
     },
     {
      "kind": "s",
@@ -2816,18 +3081,31 @@
      "kind": "li",
      "depth": 1,
      "text": "Một nghiên cứu quan sát tiến cứu cho thấy hiệu quả được cải thiện với liều 400 mg IV so với liều 200 mg IV. (23896816) Ngoài ra, các nghiên cứu hiệu quả khác đã thảo luận ở trên sử dụng liều nạp 400 mg. (28213908, 29733464)",
-     "compare": "A prospective observational study showed improved efficacy with a 400 mg IV loading dose compared with a 200 mg IV loading dose. ( 23896816 ) Additionally, the other efficacy studies discussed above used 400-mg loading doses. ( 28213908 , 29733464 )"
+     "compare": "A prospective observational study showed improved efficacy with a 400 mg IV loading dose compared with a 200 mg IV loading dose. ( 23896816 ) Additionally, the other efficacy studies discussed above used 400-mg loading doses. ( 28213908 , 29733464 )",
+     "pmids": [
+      "23896816",
+      "28213908",
+      "29733464"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "(Thay thế: 8 mg/kg, tối đa 600 mg). (Rossetti AO, Claassen J, Gaspard N, ICM 2024; 38117319, 38830068)",
-     "compare": "(Alternative: 8 mg/kg, max 600 mg). (Rossetti AO, Claassen J, Gaspard N, ICM 2024; 38117319 , 38830068 )"
+     "compare": "(Alternative: 8 mg/kg, max 600 mg). (Rossetti AO, Claassen J, Gaspard N, ICM 2024; 38117319 , 38830068 )",
+     "pmids": [
+      "38117319",
+      "38830068"
+     ]
     },
     {
      "kind": "li",
      "text": "Liều nạp lại: Nếu cơn co giật tiếp tục, có thể thêm 5 mg/kg (tối đa 250 mg) hoặc 200 mg trong 5 phút. (33896531; 29733464) Tuy nhiên, có thể hợp lý để hạn chế tải tích lũy cộng với liều nạp lại thành 600 mg.",
-     "compare": "Re-loading dose : If the seizure continues, an additional 5 mg/kg (max 250 mg) or 200 mg over 5 minutes may be given. ( 33896531 ; 29733464 ) However, it might be reasonable to limit the cumulative loading plus reloading doses to 600 mg."
+     "compare": "Re-loading dose : If the seizure continues, an additional 5 mg/kg (max 250 mg) or 200 mg over 5 minutes may be given. ( 33896531 ; 29733464 ) However, it might be reasonable to limit the cumulative loading plus reloading doses to 600 mg.",
+     "pmids": [
+      "33896531",
+      "29733464"
+     ]
     },
     {
      "kind": "li",
@@ -2843,7 +3121,12 @@
      "kind": "li",
      "depth": 1,
      "text": "Phạm vi liều có thể tăng lên 600 mg/ngày (200 mg IV q8hr). (33896531, 38117319, 38830068)",
-     "compare": "The dose range may be increased to 600 mg/day (200 mg IV q8hr). ( 33896531 , 38117319 , 38830068 )"
+     "compare": "The dose range may be increased to 600 mg/day (200 mg IV q8hr). ( 33896531 , 38117319 , 38830068 )",
+     "pmids": [
+      "33896531",
+      "38117319",
+      "38830068"
+     ]
     },
     {
      "kind": "li",
@@ -2852,12 +3135,18 @@
     },
     {
      "kind": "li",
-     "text": "IHD: 50% dialyzable. Giảm 25% liều duy trì và bổ sung tối đa 50% liều duy trì sau mỗi lần điều trị IHD. (36999346)"
+     "text": "IHD: 50% dialyzable. Giảm 25% liều duy trì và bổ sung tối đa 50% liều duy trì sau mỗi lần điều trị IHD. (36999346)",
+     "pmids": [
+      "36999346"
+     ]
     },
     {
      "kind": "li",
      "text": "CRRT: Không cần điều chỉnh liều khi bắt đầu lacosamide trên CRRT. Đối với bệnh nhân bị bệnh thận giai đoạn cuối trước đây trên IHD đang dùng lacosamide tại nhà, tăng liều được chỉ định trong khi dùng CRRT. (36999346)",
-     "compare": "CRRT : No dose adjustment is needed when starting lacosamide on CRRT. For patients with end-stage renal disease previously on IHD who are on lacosamide at home, a dose increase is indicated while on CRRT. ( 36999346 )"
+     "compare": "CRRT : No dose adjustment is needed when starting lacosamide on CRRT. For patients with end-stage renal disease previously on IHD who are on lacosamide at home, a dose increase is indicated while on CRRT. ( 36999346 )",
+     "pmids": [
+      "36999346"
+     ]
     },
     {
      "kind": "li",
@@ -2867,13 +3156,25 @@
      "kind": "li",
      "depth": 1,
      "text": "Child-Pugh Class AB: giảm 25% liều (liều duy trì tối đa 300 mg/ngày).",
-     "compare": "Child-Pugh Class A-B: 🧮 dose reduction by 25% (maximal maintenance dose 300 mg/day)."
+     "compare": "Child-Pugh Class A-B: 🧮 dose reduction by 25% (maximal maintenance dose 300 mg/day).",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/340/child-pugh-score-cirrhosis-mortality"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Child-Pugh Class C: lacosamide chống chỉ định.",
-     "compare": "Child-Pugh Class C: 🧮 lacosamide is contraindicated."
+     "compare": "Child-Pugh Class C: 🧮 lacosamide is contraindicated.",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/340/child-pugh-score-cirrhosis-mortality"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2907,7 +3208,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một số bất hoạt gan (thông qua CYP 2 C9, 3 A 4 và 2 C 19). (30921021)"
+     "text": "Một số bất hoạt gan (thông qua CYP 2 C9, 3 A 4 và 2 C 19). (30921021)",
+     "pmids": [
+      "30921021"
+     ]
     },
     {
      "kind": "li",
@@ -2940,12 +3244,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có chọn lọc tăng cường bất hoạt chậm các kênh natri phụ thuộc vào điện áp, do đó ức chế phóng điện thần kinh. (34221552)"
+     "text": "Có chọn lọc tăng cường bất hoạt chậm các kênh natri phụ thuộc vào điện áp, do đó ức chế phóng điện thần kinh. (34221552)",
+     "pmids": [
+      "34221552"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các tác nhân khác ngăn chặn các kênh natri điện áp bao gồm: phenytoin, carbamazepine, oxcarbazine, eslicarbazepine acetate, và lamotrigine. (37259844)"
+     "text": "Các tác nhân khác ngăn chặn các kênh natri điện áp bao gồm: phenytoin, carbamazepine, oxcarbazine, eslicarbazepine acetate, và lamotrigine. (37259844)",
+     "pmids": [
+      "37259844"
+     ]
     }
    ]
   },
@@ -3002,7 +3312,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Tránh kết hợp axit valproic với fosphenytoin, carbapenems, lamotrigine hoặc topiramate. (33896531)",
-     "compare": "🛑 Avoid combining valproic acid with fosphenytoin , carbapenems , lamotrigine , or topiramate . ( 33896531 )"
+     "compare": "🛑 Avoid combining valproic acid with fosphenytoin , carbapenems , lamotrigine , or topiramate . ( 33896531 )",
+     "pmids": [
+      "33896531"
+     ]
     },
     {
      "kind": "li",
@@ -3062,7 +3375,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Axit valproic ức chế CYP3A4 yếu; không đáng kể về mặt lâm sàng). (11736863)"
+     "text": "(Axit valproic ức chế CYP3A4 yếu; không đáng kể về mặt lâm sàng). (11736863)",
+     "pmids": [
+      "11736863"
+     ]
     },
     {
      "kind": "s",
@@ -3109,7 +3425,11 @@
     },
     {
      "kind": "li",
-     "text": "Buồn nôn, nôn, và chán ăn. (30921021) Axit valproic lỏng đường ruột có thể gây ra tình trạng suy tiêu hóa. (34697528)"
+     "text": "Buồn nôn, nôn, và chán ăn. (30921021) Axit valproic lỏng đường ruột có thể gây ra tình trạng suy tiêu hóa. (34697528)",
+     "pmids": [
+      "30921021",
+      "34697528"
+     ]
     },
     {
      "kind": "li",
@@ -3135,7 +3455,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Axit valproic có thể đặc biệt hữu ích trong tình trạng cơ tim hoặc vắng mặt. (36333039)"
+     "text": "Axit valproic có thể đặc biệt hữu ích trong tình trạng cơ tim hoặc vắng mặt. (36333039)",
+     "pmids": [
+      "36333039"
+     ]
     },
     {
      "kind": "li",
@@ -3143,7 +3466,8 @@
     },
     {
      "kind": "s",
-     "text": "sử dụng trong mê sảng kích động chịu lửa"
+     "text": "Sử dụng trong mê sảng kèm kích động kháng trị",
+     "compare": "use in refractory agitated delirium"
     },
     {
      "kind": "li",
@@ -3167,12 +3491,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Valproate có thể có hiệu quả ở những bệnh nhân chịu được các liệu pháp khác (ví dụ, thuốc chống loạn thần). (32273047)"
+     "text": "Valproate có thể có hiệu quả ở những bệnh nhân chịu được các liệu pháp khác (ví dụ, thuốc chống loạn thần). (32273047)",
+     "pmids": [
+      "32273047"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "🏆 Valproate có thể đặc biệt hữu ích cho những bệnh nhân có tiền sử nhân cách ranh giới, tâm thần phân liệt, rối loạn nhân cách bùng nổ hoặc chấn thương sọ não. (28833346)"
+     "text": "🏆 Valproate có thể đặc biệt hữu ích cho những bệnh nhân có tiền sử nhân cách ranh giới, tâm thần phân liệt, rối loạn nhân cách bùng nổ hoặc chấn thương sọ não. (28833346)",
+     "pmids": [
+      "28833346"
+     ]
     },
     {
      "kind": "li",
@@ -3215,7 +3545,16 @@
     {
      "kind": "s",
      "text": "liều cho trạng thái động kinh",
-     "compare": "dosing for status epilepticus"
+     "compare": "dosing for status epilepticus",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/07/sqload.jpg?resize=500%2C259&ssl=1",
+       "number": 3,
+       "width": 500,
+       "height": 259
+      }
+     ]
     },
     {
      "kind": "li",
@@ -3226,13 +3565,19 @@
      "kind": "li",
      "depth": 1,
      "text": "40 mg/kg lên đến 3.000 mg, hơn 5-10 phút. (34300194)",
-     "compare": "40 mg/kg up to 3,000 mg, over 5-10 min . ( 34300194 )"
+     "compare": "40 mg/kg up to 3,000 mg, over 5-10 min . ( 34300194 )",
+     "pmids": [
+      "34300194"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Nếu cơn co giật vẫn còn, có thể bổ sung thêm 20 mg/kg (lên đến 2.000 mg) trong 5 phút. (38830068)",
-     "compare": "If seizures persist, an additional 20 mg/kg (up to 2,000 mg) may be administered over 5 minutes. ( 38830068 )"
+     "compare": "If seizures persist, an additional 20 mg/kg (up to 2,000 mg) may be administered over 5 minutes. ( 38830068 )",
+     "pmids": [
+      "38830068"
+     ]
     },
     {
      "kind": "li",
@@ -3248,7 +3593,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Phạm vi liều thông thường là 15-60 mg/kg/ngày chia q6h-q8h. (34798964) Bắt đầu từ 30 mg/kg/ngày đối với động kinh nặng ở ICU có thể có ý nghĩa. Lưu ý rằng nồng độ máu mục tiêu trong trạng thái động kinh có thể cao hơn so với động kinh mạn tính, ổn định (được thảo luận thêm dưới đây).",
-     "compare": "The usual dosing range is 15-60 mg/kg/day divided q6h-q8h . ( 34798964 ) Starting at 30 mg/kg/day for severe status epilepticus in the ICU could make sense. Note that the target blood level in status epilepticus may be higher than for chronic, stable epilepsy (discussed further below)."
+     "compare": "The usual dosing range is 15-60 mg/kg/day divided q6h-q8h . ( 34798964 ) Starting at 30 mg/kg/day for severe status epilepticus in the ICU could make sense. Note that the target blood level in status epilepticus may be higher than for chronic, stable epilepsy (discussed further below).",
+     "pmids": [
+      "34798964"
+     ]
     },
     {
      "kind": "li",
@@ -3259,7 +3607,10 @@
     {
      "kind": "li",
      "text": "Liều dùng trong suy thận (bao gồm lọc máu): Không cần điều chỉnh, nhưng nồng độ valproic tự do có thể tăng lên do giảm liên kết với albumin. (36999346)",
-     "compare": "Dosing in renal impairment (including dialysis) : No adjustment necessary, but free valproic levels may be elevated due to reduced binding to albumin. ( 36999346 )"
+     "compare": "Dosing in renal impairment (including dialysis) : No adjustment necessary, but free valproic levels may be elevated due to reduced binding to albumin. ( 36999346 )",
+     "pmids": [
+      "36999346"
+     ]
     },
     {
      "kind": "li",
@@ -3273,18 +3624,28 @@
     },
     {
      "kind": "s",
-     "text": "liều dùng cho mê sảng kích động chịu lửa",
+     "text": "Liều dùng trong mê sảng thể kích động kháng trị",
      "compare": "dosing for refractory agitated delirium"
     },
     {
      "kind": "li",
      "text": "[#1] Liều nạp: 40 mg/kg lên đến 3.000 mg, trên 5-10 phút. (34300194) Đối với các vấn đề hành vi ít nghiêm trọng hơn, có thể sử dụng liều nạp thấp hơn (30 mg/kg IV). (10372567, 28833346, Dược liệu chăm sóc quan trọng 2e)",
-     "compare": "[#1] Loading dose: 40 mg/kg up to 3,000 mg, over 5-10 min . ( 34300194 ) For less severe behavioral problems, a lower loading dose (30 mg/kg IV) may be used. ( 10372567 , 28833346 , Critical Care Pharmacotherapy 2e)"
+     "compare": "[#1] Loading dose: 40 mg/kg up to 3,000 mg, over 5-10 min . ( 34300194 ) For less severe behavioral problems, a lower loading dose (30 mg/kg IV) may be used. ( 10372567 , 28833346 , Critical Care Pharmacotherapy 2e)",
+     "pmids": [
+      "34300194",
+      "10372567",
+      "28833346"
+     ]
     },
     {
      "kind": "li",
      "text": "[#2] Liều duy trì: Liều duy trì ban đầu là 20-30 mg/kg mỗi ngày chia liều (q6hr hoặc q8hr). Liều Q6hr có thể tối ưu hóa hiệu quả (mức máng) và giảm thiểu độc tính (mức đỉnh cao). (28833346, 27693975) Dựa trên hướng dẫn liều lượng cho rối loạn lưỡng cực, văn bản Dược lý Chăm sóc Quan trọng khuyến cáo liều duy trì 30 mg/kg/ngày. (11958165)",
-     "compare": "[#2] Maintenance dose: The initial maintenance dose is 20-30 mg/kg daily in divided doses (q6hr or q8hr). Q6hr dosing may optimize efficacy (trough levels) and minimize toxicity (high peak levels). ( 28833346 , 27693975 ) Based on dosing guidelines for bipolar disorder, the Critical Care Pharmacotherapy text recommends 30 mg/kg/day as a maintenance dose . ( 11958165 )"
+     "compare": "[#2] Maintenance dose: The initial maintenance dose is 20-30 mg/kg daily in divided doses (q6hr or q8hr). Q6hr dosing may optimize efficacy (trough levels) and minimize toxicity (high peak levels). ( 28833346 , 27693975 ) Based on dosing guidelines for bipolar disorder, the Critical Care Pharmacotherapy text recommends 30 mg/kg/day as a maintenance dose . ( 11958165 )",
+     "pmids": [
+      "28833346",
+      "27693975",
+      "11958165"
+     ]
     },
     {
      "kind": "li",
@@ -3305,7 +3666,13 @@
      "kind": "li",
      "depth": 1,
      "text": "(ii) Nếu nồng độ axit valproic rất thấp và cần tăng liều đáng kể, có thể sử dụng thêm liều nạp lại. Với liều q8hr, liều nạp lại phải gấp khoảng ba lần mức leo thang liều (ví dụ: nếu tăng từ 500 mg TID lên 700 mg TID, liều nạp lại bổ sung sẽ là 3 x 200 = 600 mg).",
-     "compare": "(ii) If the valproic acid level is very low and a substantial dose escalation is needed, an additional re-loading dose may be utilized. With q8hr dosing, the re-loading dose should be approximately three times the dose escalation (e.g., if increasing from 500 mg TID to 700 mg TID, an additional re-loading dose would be 3 x 200 = 600 mg). 🌊"
+     "compare": "(ii) If the valproic acid level is very low and a substantial dose escalation is needed, an additional re-loading dose may be utilized. With q8hr dosing, the re-loading dose should be approximately three times the dose escalation (e.g., if increasing from 500 mg TID to 700 mg TID, an additional re-loading dose would be 3 x 200 = 600 mg). 🌊",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/ld/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3319,7 +3686,11 @@
     {
      "kind": "li",
      "text": "20 mg/kg mỗi ngày chia liều (10 mg/kg BID) đã cho thấy hiệu quả trong một số nghiên cứu nhỏ. (11916372, 32794143)",
-     "compare": "20 mg/kg daily in divided doses (10 mg/kg BID) has shown efficacy in some small studies. ( 11916372 , 32794143 )"
+     "compare": "20 mg/kg daily in divided doses (10 mg/kg BID) has shown efficacy in some small studies. ( 11916372 , 32794143 )",
+     "pmids": [
+      "11916372",
+      "32794143"
+     ]
     },
     {
      "kind": "li",
@@ -3370,8 +3741,9 @@
     },
     {
      "kind": "li",
-     "text": "Tình trạng động kinh: Mức VPA điều trị là ~ 75-140 mg/dL. (Smith 2025)",
-     "compare": "Status epilepticus : The therapeutic VPA level is ~75-140 mg/dL. (Smith 2025)"
+     "text": "Trong trạng thái động kinh, nồng độ VPA điều trị vào khoảng 75–140 mg/dL. (Smith 2025)",
+     "compare": "Status epilepticus : The therapeutic VPA level is ~75-140 mg/dL. (Smith 2025)",
+     "caution": "Nồng độ valproat trong nguồn có đơn vị mg/dL bất thường. Không dùng khoảng này để chỉnh liều. Kiểm tra đơn vị báo cáo của phòng xét nghiệm và tài liệu dược."
     },
     {
      "kind": "li",
@@ -3393,7 +3765,13 @@
     },
     {
      "kind": "li",
-     "text": "Mức VPA tự do có thể được ước tính bằng cách sử dụng phương trình Fraser ở đây."
+     "text": "Mức VPA tự do có thể được ước tính bằng cách sử dụng phương trình Fraser ở đây.",
+     "resources": [
+      [
+       "neurowiserx.com",
+       "https://www.neurowiserx.com/p/fraser-free-vpa-equation.html"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3407,7 +3785,10 @@
     },
     {
      "kind": "li",
-     "text": "Nồng độ axit valproic tự do có thể tăng tương đối trong các tình huống sau: (28833346)"
+     "text": "Nồng độ axit valproic tự do có thể tăng tương đối trong các tình huống sau: (28833346)",
+     "pmids": [
+      "28833346"
+     ]
     },
     {
      "kind": "li",
@@ -3481,7 +3862,10 @@
     },
     {
      "kind": "li",
-     "text": "Hấp thụ: Valproate có sinh khả dụng> 90%, cho phép nó được tiêm vào ruột hoặc tiêm tĩnh mạch với tỷ lệ chuyển đổi 1: 1. Tuy nhiên, công thức giải phóng kéo dài của axit valproic ít sinh khả dụng hơn ~ 15%. (34697528; Albin 2022)"
+     "text": "Hấp thụ: Valproate có sinh khả dụng> 90%, cho phép nó được tiêm vào ruột hoặc tiêm tĩnh mạch với tỷ lệ chuyển đổi 1: 1. Tuy nhiên, công thức giải phóng kéo dài của axit valproic ít sinh khả dụng hơn ~ 15%. (34697528; Albin 2022)",
+     "pmids": [
+      "34697528"
+     ]
     },
     {
      "kind": "li",
@@ -3500,7 +3884,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liên kết protein là > 90%. Valproate cạnh tranh với phenytoin và phenobarbital để liên kết với albumin. (38117319)"
+     "text": "Liên kết protein là > 90%. Valproate cạnh tranh với phenytoin và phenobarbital để liên kết với albumin. (38117319)",
+     "pmids": [
+      "38117319"
+     ]
     },
     {
      "kind": "li",
@@ -3514,7 +3901,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Valproate trải qua quá trình chuyển hóa ở gan. Nó được chuyển hóa chủ yếu thông qua glucuronid hóa và oxy hóa beta ty thể, thường với sự đóng góp nhỏ từ CYP2C9 và CYP2C19. Tuy nhiên, việc sử dụng đồng thời các thuốc gây ra CYP có thể làm giảm thời gian bán hủy xuống ~ 9 giờ. (30921021)"
+     "text": "Valproate trải qua quá trình chuyển hóa ở gan. Nó được chuyển hóa chủ yếu thông qua glucuronid hóa và oxy hóa beta ty thể, thường với sự đóng góp nhỏ từ CYP2C9 và CYP2C19. Tuy nhiên, việc sử dụng đồng thời các thuốc gây ra CYP có thể làm giảm thời gian bán hủy xuống ~ 9 giờ. (30921021)",
+     "pmids": [
+      "30921021"
+     ]
     },
     {
      "kind": "li",
@@ -3527,7 +3917,11 @@
     },
     {
      "kind": "li",
-     "text": "Cơ chế tác dụng: (34300194, 32794143)"
+     "text": "Cơ chế tác dụng: (34300194, 32794143)",
+     "pmids": [
+      "34300194",
+      "32794143"
+     ]
     },
     {
      "kind": "li",
@@ -3639,7 +4033,10 @@
     },
     {
      "kind": "li",
-     "text": "[1] Phenobarbital là chất gây cảm ứng của CYP 2B6, 3A4, 2C9 và 2C19, có thể dẫn đến mức độ thuốc được chuyển hóa không đầy đủ theo các con đường này. (33176370) Có thể cần điều chỉnh liều của các loại thuốc khác mà bệnh nhân đang dùng (ví dụ, phenytoin và valproate)."
+     "text": "[1] Phenobarbital là chất gây cảm ứng của CYP 2B6, 3A4, 2C9 và 2C19, có thể dẫn đến mức độ thuốc được chuyển hóa không đầy đủ theo các con đường này. (33176370) Có thể cần điều chỉnh liều của các loại thuốc khác mà bệnh nhân đang dùng (ví dụ, phenytoin và valproate).",
+     "pmids": [
+      "33176370"
+     ]
     },
     {
      "kind": "li",
@@ -3722,12 +4119,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phenobarbital có hiệu quả trong động kinh trạng thái kháng trị. (30159873) Nó cũng hữu ích trong động kinh trạng thái siêu kháng trị để hỗ trợ cai thuốc cho bệnh nhân hôn mê pentobarbital."
+     "text": "Phenobarbital có hiệu quả trong động kinh trạng thái kháng trị. (30159873) Nó cũng hữu ích trong động kinh trạng thái siêu kháng trị để hỗ trợ cai thuốc cho bệnh nhân hôn mê pentobarbital.",
+     "pmids": [
+      "30159873"
+     ]
     },
     {
      "kind": "li",
      "text": "Phenobarbital (15 mg/kg) được tìm thấy có hiệu quả tương đương so với lorazepam (0,1 mg/kg) khi điều trị bước đầu cho bệnh động kinh trong thử nghiệm VA-Cooperative. Do đó, phenobarbital có thể hiệu quả hơn và dung nạp tốt hơn so với thường được công nhận. (9738086)",
-     "compare": "Phenobarbital (15 mg/kg) was found to be equally effective as compared to lorazepam (0.1 mg/kg) as first-line therapy for status epilepticus in the VA-Cooperative trial. Thus, phenobarbital may be more effective and better tolerated than is commonly recognized. 📄 ( 9738086 )"
+     "compare": "Phenobarbital (15 mg/kg) was found to be equally effective as compared to lorazepam (0.1 mg/kg) as first-line therapy for status epilepticus in the VA-Cooperative trial. Thus, phenobarbital may be more effective and better tolerated than is commonly recognized. 📄 ( 9738086 )",
+     "resources": [
+      [
+       "📄",
+       "https://www.nejm.org/doi/pdf/10.1056/NEJM199809173391202?articleTools=true"
+      ]
+     ],
+     "pmids": [
+      "9738086"
+     ]
     },
     {
      "kind": "s",
@@ -3737,18 +4146,33 @@
     },
     {
      "kind": "s",
-     "text": "tình trạng động kinh hoặc co giật"
+     "text": "Trạng thái động kinh hoặc cơn động kinh",
+     "compare": "status epilepticus or seizure"
     },
     {
      "kind": "li",
      "text": "[#1] Tải trọng: 15-20 mg/kg ở mức 100 mg/phút. (34221552, 9738086, 38830068) Nếu bệnh nhân tiếp tục co giật, có thể dùng thêm liều để đạt được tổng liều tích lũy là 30 mg/kg.",
-     "compare": "[#1] Load : 15-20 mg/kg at 100 mg/min. ( 34221552 , 9738086 , 38830068 ) If the patient continues to seize, additional doses may be administered to achieve a cumulative total dose of 30 mg/kg."
+     "compare": "[#1] Load : 15-20 mg/kg at 100 mg/min. ( 34221552 , 9738086 , 38830068 ) If the patient continues to seize, additional doses may be administered to achieve a cumulative total dose of 30 mg/kg.",
+     "pmids": [
+      "34221552",
+      "9738086",
+      "38830068"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "15 mg/kg đã được sử dụng trong thử nghiệm VA Cooperative, vì vậy liều này được hỗ trợ bởi bằng chứng ở những bệnh nhân không được đặt nội khí quản. (9738086)",
-     "compare": "15 mg/kg was used in the VA Cooperative trial, so this dose is supported by evidence among patients who are not intubated. 📄 ( 9738086 )"
+     "compare": "15 mg/kg was used in the VA Cooperative trial, so this dose is supported by evidence among patients who are not intubated. 📄 ( 9738086 )",
+     "resources": [
+      [
+       "📄",
+       "https://www.nejm.org/doi/pdf/10.1056/NEJM199809173391202?articleTools=true"
+      ]
+     ],
+     "pmids": [
+      "9738086"
+     ]
     },
     {
      "kind": "li",
@@ -3769,7 +4193,13 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều truyền thống: 2-3 mg/kg/ngày cho hàng ngày hoặc chia q12hr (ví dụ, 50-100 mg IV q12hr). (33896531; 34300194, 34798964, 38580318)",
-     "compare": "Traditional dosing: 2-3 mg/kg/day given daily or divided q12hr (e.g., 50-100 mg IV q12hr). ( 33896531 ; 34300194 , 34798964 , 38580318 )"
+     "compare": "Traditional dosing: 2-3 mg/kg/day given daily or divided q12hr (e.g., 50-100 mg IV q12hr). ( 33896531 ; 34300194 , 34798964 , 38580318 )",
+     "pmids": [
+      "33896531",
+      "34300194",
+      "34798964",
+      "38580318"
+     ]
     },
     {
      "kind": "li",
@@ -3788,16 +4218,25 @@
     },
     {
      "kind": "li",
-     "text": "IHD: 20-50% dialyzable. Dùng liều trước khi lọc máu và một nửa liều duy trì sau mỗi lần lọc máu. Theo dõi mức độ. (36999346)"
+     "text": "IHD: 20-50% dialyzable. Dùng liều trước khi lọc máu và một nửa liều duy trì sau mỗi lần lọc máu. Theo dõi mức độ. (36999346)",
+     "pmids": [
+      "36999346"
+     ]
     },
     {
      "kind": "li",
      "text": "CRRT: Không cần điều chỉnh liều. Theo dõi mức độ. (36999346)",
-     "compare": "CRRT : No dose adjustment required. Monitor levels. ( 36999346 )"
+     "compare": "CRRT : No dose adjustment required. Monitor levels. ( 36999346 )",
+     "pmids": [
+      "36999346"
+     ]
     },
     {
      "kind": "li",
-     "text": "Béo phì bệnh lý: Các nguồn không đồng ý về việc sử dụng tổng trọng lượng cơ thể hoặc trọng lượng cơ thể được điều chỉnh. Một báo cáo trường hợp được trích dẫn nổi bật thúc đẩy việc sử dụng tổng trọng lượng cơ thể, nhưng tôi sẽ không khuyên bạn nên điều này. (1587059)"
+     "text": "Béo phì bệnh lý: Các nguồn không đồng ý về việc sử dụng tổng trọng lượng cơ thể hoặc trọng lượng cơ thể được điều chỉnh. Một báo cáo trường hợp được trích dẫn nổi bật thúc đẩy việc sử dụng tổng trọng lượng cơ thể, nhưng tôi sẽ không khuyên bạn nên điều này. (1587059)",
+     "pmids": [
+      "1587059"
+     ]
     },
     {
      "kind": "li",
@@ -3840,8 +4279,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thể tích phân phối (V D) có thể được xấp xỉ là 0,6 (trọng lượng), trừ khi nó được biết cụ thể. Đối với những bệnh nhân có cân nặng bất thường (như béo phì), có thể hữu ích để kiểm tra mức phenobarbital 2 giờ sau liều nạp ban đầu (để xác nhận mức độ đầy đủ đã đạt được và để tính V D).",
-     "compare": "The volume of distribution (V D ) can be approximated as 0.6(weight), unless it is specifically known. For patients with unusual weight (such as morbid obesity), it may be helpful to check a phenobarbital level 2 hours after the initial loading dose (to confirm an adequate level was achieved and to calculate V D )."
+     "text": "Nếu chưa biết chính xác thể tích phân bố (Vd), có thể ước tính Vd ≈ 0,6 × cân nặng. Với bệnh nhân có cân nặng bất thường (ví dụ béo phì bệnh lý), có thể định lượng phenobarbital 2 giờ sau liều nạp ban đầu để xác nhận đã đạt nồng độ thích hợp và tính Vd.",
+     "compare": "The volume of distribution (V D ) can be approximated as 0.6(weight), unless it is specifically known. For patients with unusual weight (such as morbid obesity), it may be helpful to check a phenobarbital level 2 hours after the initial loading dose (to confirm an adequate level was achieved and to calculate V D ).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/04/pbtxprecise.jpg?resize=750%2C118&ssl=1",
+       "number": 4,
+       "width": 750,
+       "height": 118
+      }
+     ]
     },
     {
      "kind": "s",
@@ -3875,7 +4323,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Tuy nhiên, một số tác giả khuyến nghị nhắm mục tiêu 20-50 ug/mL. (34798964, Erstad 2022)",
-     "compare": "However, some authors recommend targeting 20-50 ug/mL. ( 34798964 , Erstad 2022)"
+     "compare": "However, some authors recommend targeting 20-50 ug/mL. ( 34798964 , Erstad 2022)",
+     "pmids": [
+      "34798964"
+     ]
     },
     {
      "kind": "li",
@@ -3956,7 +4407,10 @@
     },
     {
      "kind": "li",
-     "text": "Loại bỏ: ~ 25% có thể được bài tiết dưới dạng không đổi qua nước tiểu. (30921021)"
+     "text": "Loại bỏ: ~ 25% có thể được bài tiết dưới dạng không đổi qua nước tiểu. (30921021)",
+     "pmids": [
+      "30921021"
+     ]
     },
     {
      "kind": "li",
@@ -3979,7 +4433,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Kéo dài thời gian mở kênh (trong khi các thuốc benzodiazepin làm tăng tần suất mở kênh). (36807987)"
+     "text": "Kéo dài thời gian mở kênh (trong khi các thuốc benzodiazepin làm tăng tần suất mở kênh). (36807987)",
+     "pmids": [
+      "36807987"
+     ]
     },
     {
      "kind": "li",
@@ -3989,7 +4446,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ức chế dòng canxi hoạt hóa cao áp. (36807987)"
+     "text": "Ức chế dòng canxi hoạt hóa cao áp. (36807987)",
+     "pmids": [
+      "36807987"
+     ]
     },
     {
      "kind": "li",
@@ -4061,7 +4521,10 @@
     },
     {
      "kind": "li",
-     "text": "[7] Sự vắng mặt hoặc co giật cơ có thể trầm trọng hơn do phenytoin. Valproate hoặc levetiracetam có hiệu quả hơn đối với các loại động kinh này. (34798964)"
+     "text": "[7] Sự vắng mặt hoặc co giật cơ có thể trầm trọng hơn do phenytoin. Valproate hoặc levetiracetam có hiệu quả hơn đối với các loại động kinh này. (34798964)",
+     "pmids": [
+      "34798964"
+     ]
     },
     {
      "kind": "s",
@@ -4097,11 +4560,23 @@
        "pharmacokinetics",
        "3a4"
       ]
+     ],
+     "pmids": [
+      "34300194"
      ]
     },
     {
      "kind": "s",
-     "text": "tương tác giữa phenytoin và valproate"
+     "text": "tương tác giữa phenytoin và valproate",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/12/phenytoinvpa.jpg?resize=400%2C204&ssl=1",
+       "number": 5,
+       "width": 400,
+       "height": 204
+      }
+     ]
     },
     {
      "kind": "li",
@@ -4115,12 +4590,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Valproate cạnh tranh với phenytoin để liên kết với albumin, làm tăng mức độ tự do của phenytoin. Điều này làm cho việc theo dõi điều trị tổng nồng độ phenytoin không chính xác. (33896531)"
+     "text": "Valproate cạnh tranh với phenytoin để liên kết với albumin, làm tăng mức độ tự do của phenytoin. Điều này làm cho việc theo dõi điều trị tổng nồng độ phenytoin không chính xác. (33896531)",
+     "pmids": [
+      "33896531"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sự tích lũy phenytoin, cũng như tăng phần tự do của phenytoin, có thể có xu hướng gây độc tính phenytoin. (24381240)"
+     "text": "Sự tích lũy phenytoin, cũng như tăng phần tự do của phenytoin, có thể có xu hướng gây độc tính phenytoin. (24381240)",
+     "pmids": [
+      "24381240"
+     ]
     },
     {
      "kind": "li",
@@ -4154,7 +4635,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu phenytoin và valproate được sử dụng cùng nhau, hãy theo dõi chặt chẽ mức độ tự do của cả hai loại thuốc. Thật không may, hầu hết các bệnh viện thiếu khả năng đo nhanh nồng độ thuốc tự do của cả hai tác nhân. (121944)"
+     "text": "Nếu phenytoin và valproate được sử dụng cùng nhau, hãy theo dõi chặt chẽ mức độ tự do của cả hai loại thuốc. Thật không may, hầu hết các bệnh viện thiếu khả năng đo nhanh nồng độ thuốc tự do của cả hai tác nhân. (121944)",
+     "pmids": [
+      "121944"
+     ]
     },
     {
      "kind": "s",
@@ -4181,7 +4665,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Biểu hiện rối loạn chức năng tiểu não gồm rung giật nhãn cầu, thất điều, chóng mặt kiểu xoay, rối loạn vận ngôn và run. (34221552)"
+     "text": "Biểu hiện rối loạn chức năng tiểu não gồm rung giật nhãn cầu, thất điều, chóng mặt kiểu xoay, rối loạn vận ngôn và run. (34221552)",
+     "pmids": [
+      "34221552"
+     ]
     },
     {
      "kind": "li",
@@ -4202,7 +4689,10 @@
      "kind": "li",
      "depth": 2,
      "text": "⚠ Sự gia tăng nghịch lý trong cơn động kinh có thể xảy ra với nồng độ > 30 mg/L. (30921021)",
-     "compare": "⚠️ A paradoxical increase in seizures may occur with concentrations >30 mg/L. ( 30921021 )"
+     "compare": "⚠️ A paradoxical increase in seizures may occur with concentrations >30 mg/L. ( 30921021 )",
+     "pmids": [
+      "30921021"
+     ]
     },
     {
      "kind": "li",
@@ -4223,7 +4713,10 @@
     },
     {
      "kind": "li",
-     "text": "Tác dụng phụ phổi không phổ biến. Tuy nhiên, phenytoin có thể gây viêm phổi mẫn cảm, viêm phổi tăng bạch cầu ái toan hoặc LIP (viêm phổi kẽ bạch cầu lympho). (35131079)"
+     "text": "Tác dụng phụ phổi không phổ biến. Tuy nhiên, phenytoin có thể gây viêm phổi mẫn cảm, viêm phổi tăng bạch cầu ái toan hoặc LIP (viêm phổi kẽ bạch cầu lympho). (35131079)",
+     "pmids": [
+      "35131079"
+     ]
     },
     {
      "kind": "s",
@@ -4250,11 +4743,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Động học bậc không khiến việc điều chỉnh liều từng bước trở nên khó khăn. (29666958)"
+     "text": "Động học bậc không khiến việc điều chỉnh liều từng bước trở nên khó khăn. (29666958)",
+     "pmids": [
+      "29666958"
+     ]
     },
     {
      "kind": "li",
-     "text": "[4] Phenytoin không hiệu quả đối với co giật cơ toàn thân hoặc vắng mặt, và thậm chí có thể làm trầm trọng thêm những điều này. (35393968) Do đó, phenytoin là thuốc chống động kinh phổ hẹp hơn levetiracetam, phenobarbital hoặc axit valproic (có hiệu quả chống co giật cơ)."
+     "text": "[4] Phenytoin không hiệu quả đối với co giật cơ toàn thân hoặc vắng mặt, và thậm chí có thể làm trầm trọng thêm những điều này. (35393968) Do đó, phenytoin là thuốc chống động kinh phổ hẹp hơn levetiracetam, phenobarbital hoặc axit valproic (có hiệu quả chống co giật cơ).",
+     "pmids": [
+      "35393968"
+     ]
     },
     {
      "kind": "s",
@@ -4271,7 +4770,16 @@
     {
      "kind": "s",
      "text": "[5c] fosphenytoin: liều lượng",
-     "compare": "[5c] fosphenytoin: dosing"
+     "compare": "[5c] fosphenytoin: dosing",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/07/sqload.jpg?resize=400%2C207&ssl=1",
+       "number": 6,
+       "width": 400,
+       "height": 207
+      }
+     ]
     },
     {
      "kind": "li",
@@ -4307,7 +4815,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Mục tiêu là tổng mức phenytoin là 15-20 ug/mL, hoặc mức phenytoin tự do ước tính là 1,5-2 ug/mL sau khi hiệu chỉnh albumin (thêm về điều này bên dưới). (34798964; 34619776)",
-     "compare": "The target is a total phenytoin level of 15-20 ug/mL, or an estimated free phenytoin level of 1.5-2 ug/mL after albumin correction (more on this below). ( 34798964 ; 34619776 )"
+     "compare": "The target is a total phenytoin level of 15-20 ug/mL, or an estimated free phenytoin level of 1.5-2 ug/mL after albumin correction (more on this below). ( 34798964 ; 34619776 )",
+     "pmids": [
+      "34798964",
+      "34619776"
+     ]
     },
     {
      "kind": "li",
@@ -4347,12 +4859,24 @@
     },
     {
      "kind": "li",
-     "text": "Béo phì bệnh lý: Có thể dùng liều dựa trên trọng lượng cơ thể được điều chỉnh. (Torbey, 2019; 35839643)"
+     "text": "Béo phì bệnh lý: Có thể dùng liều dựa trên trọng lượng cơ thể được điều chỉnh. (Torbey, 2019; 35839643)",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/ideal-body-weight-adjusted-body-weight"
+      ]
+     ],
+     "pmids": [
+      "35839643"
+     ]
     },
     {
      "kind": "li",
      "text": "Suy thận, bao gồm lọc máu: Nói chung, không cần điều chỉnh liều (có thể có sự gia tăng phân số tự do, nhưng tăng độ thanh thải và khối lượng phân phối có xu hướng bù đắp điều này). (36999346 ; Scarth & Smith 2025)",
-     "compare": "Renal failure, including dialysis : Generally, no dose adjustment is required (there may be an increase in the free fraction, but increased clearance and volume of distribution tend to offset this). ( 36999346 ; Scarth & Smith 2025)"
+     "compare": "Renal failure, including dialysis : Generally, no dose adjustment is required (there may be an increase in the free fraction, but increased clearance and volume of distribution tend to offset this). ( 36999346 ; Scarth & Smith 2025)",
+     "pmids": [
+      "36999346"
+     ]
     },
     {
      "kind": "li",
@@ -4392,11 +4916,17 @@
     {
      "kind": "li",
      "text": "Tổng mức phenytoin mục tiêu là ~ 10-25 ug/mL. (33176370; Albin 2022; Erstad 2022)",
-     "compare": "The target total phenytoin level is ~10-25 ug/mL . ( 33176370 ; Albin 2022; Erstad 2022)"
+     "compare": "The target total phenytoin level is ~10-25 ug/mL . ( 33176370 ; Albin 2022; Erstad 2022)",
+     "pmids": [
+      "33176370"
+     ]
     },
     {
      "kind": "li",
-     "text": "Nguyên nhân của nồng độ phenytoin tự do tăng không tương xứng (khi so sánh với tổng nồng độ phenytoin) được liệt kê dưới đây. (30921021) Hầu hết các bệnh nhân nặng đều có một hoặc nhiều yếu tố này, do đó tổng nồng độ phenytoin thường không chính xác trong ICU."
+     "text": "Nguyên nhân của nồng độ phenytoin tự do tăng không tương xứng (khi so sánh với tổng nồng độ phenytoin) được liệt kê dưới đây. (30921021) Hầu hết các bệnh nhân nặng đều có một hoặc nhiều yếu tố này, do đó tổng nồng độ phenytoin thường không chính xác trong ICU.",
+     "pmids": [
+      "30921021"
+     ]
     },
     {
      "kind": "li",
@@ -4434,7 +4964,16 @@
     },
     {
      "kind": "li",
-     "text": "Phương trình chính xác nhất để ước tính phenytoin tự do ở bệnh nhân nặng dường như là phương trình Barra: (32049893)"
+     "text": "Phương trình chính xác nhất để ước tính phenytoin tự do ở bệnh nhân nặng dường như là phương trình Barra: (32049893)",
+     "resources": [
+      [
+       "📄",
+       "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7377971/pdf/nihms-1557475.pdf"
+      ]
+     ],
+     "pmids": [
+      "32049893"
+     ]
     },
     {
      "kind": "li",
@@ -4491,7 +5030,11 @@
      "kind": "li",
      "depth": 1,
      "text": "PO phenytoin có ~ 90% sinh khả dụng, vì vậy chuyển đổi 1: 1 thường được sử dụng để chuyển đổi giữa PO và IV. Tuy nhiên, sinh khả dụng là khác nhau (vì vậy cần theo dõi mức độ khi chuyển từ IV sang PO). Sự hấp thu phenytoin đường ruột giảm khi dùng với cho ăn bằng ống lên đến 75%. (34697528, 35521821) Nhiều tùy chọn để tránh vấn đề này:",
-     "compare": "PO phenytoin has ~90% bioavailability, so a 1:1 conversion is often used to convert between PO and IV administration. However, bioavailability is variable (so levels should be monitored when transitioning from IV to PO). Enteral phenytoin absorption is decreased when administered with tube feeding by up to 75%. ( 34697528 , 35521821 ) Various options to avoid this issue:"
+     "compare": "PO phenytoin has ~90% bioavailability, so a 1:1 conversion is often used to convert between PO and IV administration. However, bioavailability is variable (so levels should be monitored when transitioning from IV to PO). Enteral phenytoin absorption is decreased when administered with tube feeding by up to 75%. ( 34697528 , 35521821 ) Various options to avoid this issue:",
+     "pmids": [
+      "34697528",
+      "35521821"
+     ]
     },
     {
      "kind": "li",
@@ -4501,13 +5044,14 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Chuyển đổi quản lý dinh dưỡng sang cho ăn bolus, với quản lý phenytoin giữa các thức ăn bolus. (Thêm thông tin về cho ăn bolus ở đây:)",
+     "text": "Chuyển sang nuôi ăn từng bữa qua ống (bolus), dùng phenytoin giữa các bữa. (Xem thêm về nuôi ăn từng bữa tại đây 📖)",
      "links": [
       [
        "food",
        "intermittent_versus_continuous_feeding"
       ]
-     ]
+     ],
+     "compare": "Convert nutritional administration to bolus feedings , with phenytoin administration between bolus feeds. (More on bolus feeding here: 📖 )"
     },
     {
      "kind": "li",
@@ -4569,7 +5113,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mặc dù chu kỳ bán rã đôi khi được trích dẫn là khoảng 7-42 giờ, thực sự không có chu kỳ bán rã cố định. Ở nồng độ huyết thanh cao hơn, thời gian bán hủy hiệu quả tăng lên, thúc đẩy tích lũy thuốc. (30921021)"
+     "text": "Mặc dù chu kỳ bán rã đôi khi được trích dẫn là khoảng 7-42 giờ, thực sự không có chu kỳ bán rã cố định. Ở nồng độ huyết thanh cao hơn, thời gian bán hủy hiệu quả tăng lên, thúc đẩy tích lũy thuốc. (30921021)",
+     "pmids": [
+      "30921021"
+     ]
     },
     {
      "kind": "li",
@@ -4583,12 +5130,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cơ chế chính là chặn các kênh natri điện áp. Phenytoin kéo dài sự phục hồi của các kênh này, ngăn ngừa bắn nơ-ron lặp đi lặp lại. (34221552)"
+     "text": "Cơ chế chính là chặn các kênh natri điện áp. Phenytoin kéo dài sự phục hồi của các kênh này, ngăn ngừa bắn nơ-ron lặp đi lặp lại. (34221552)",
+     "pmids": [
+      "34221552"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Các cơ chế khác có thể bao gồm giảm canxi xâm nhập vào tế bào thần kinh và tăng cường hoạt động GABA. (Peck 2021)"
+     "text": "Các cơ chế khác có thể bao gồm giảm canxi xâm nhập vào tế bào thần kinh và tăng cường hoạt động GABA. (Peck 2021)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/12/phenytoinmet.jpg?resize=400%2C663&ssl=1",
+       "number": 7,
+       "width": 400,
+       "height": 663
+      }
+     ]
     }
    ],
    "figure": true
@@ -4631,7 +5190,13 @@
     },
     {
      "kind": "li",
-     "text": "(Tiền sử sốc phản vệ với propofol. Dị ứng qua trung gian IgE thực sự với propofol là cực kỳ hiếm. Những bệnh nhân dị ứng với trứng, đậu phộng hoặc đậu nành có thể được cho dùng propofol một cách an toàn.) (Harper 2016, Paw and Shulman 2025)"
+     "text": "(Tiền sử sốc phản vệ với propofol. Dị ứng qua trung gian IgE thực sự với propofol là cực kỳ hiếm. Những bệnh nhân dị ứng với trứng, đậu phộng hoặc đậu nành có thể được cho dùng propofol một cách an toàn.) (Harper 2016, Paw and Shulman 2025)",
+     "resources": [
+      [
+       "Harper 2016",
+       "https://academic.oup.com/bja/article-abstract/116/1/11/2566111?redirectedFrom=PDF"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -4719,7 +5284,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Nếu nồng độ triglyceride lớn hơn 500-800 mg/dL, propofol có thể nên ngưng thuốc. (32844730) Tuy nhiên, một số cơ sở gần đây đã bắt đầu dung nạp mức triglyceride lên đến 1.000 mg/dL trước khi ngừng propofol. (33068459)",
-     "compare": "If triglyceride levels are greater than 500-800 mg/dL, propofol should probably be discontinued. ( 32844730 ) However, some institutions have recently started tolerating triglyceride levels up to 1,000 mg/dL before stopping propofol. ( 33068459 )"
+     "compare": "If triglyceride levels are greater than 500-800 mg/dL, propofol should probably be discontinued. ( 32844730 ) However, some institutions have recently started tolerating triglyceride levels up to 1,000 mg/dL before stopping propofol. ( 33068459 )",
+     "pmids": [
+      "32844730",
+      "33068459"
+     ]
     },
     {
      "kind": "li",
@@ -4798,12 +5367,24 @@
        "move",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/move/#propofol_neuroexcitation_(%E2%80%9Cpropofol_frenzy%E2%80%9D)"
+      ]
      ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mở mắt apraxia."
+     "text": "Mở mắt apraxia.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/propofol-eye-opening/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -4903,7 +5484,10 @@
     },
     {
      "kind": "li",
-     "text": "Xem xét bắt đầu sớm dinh dưỡng đường ruột để giảm nguy cơ hội chứng truyền propofol. (33480193)"
+     "text": "Xem xét bắt đầu sớm dinh dưỡng đường ruột để giảm nguy cơ hội chứng truyền propofol. (33480193)",
+     "pmids": [
+      "33480193"
+     ]
     },
     {
      "kind": "li",
@@ -4918,7 +5502,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Sử dụng trọng lượng cơ thể điều chỉnh có thể là hợp lý để tránh liều quá mức. (32513237)",
-     "compare": "Using adjusted body weight might be reasonable to avoid excessive doses. ( 32513237 )"
+     "compare": "Using adjusted body weight might be reasonable to avoid excessive doses. ( 32513237 )",
+     "pmids": [
+      "32513237"
+     ]
     },
     {
      "kind": "s",
@@ -4957,7 +5544,8 @@
     },
     {
      "kind": "li",
-     "text": "Béo phì bệnh lý: xem ở trên để biết tình trạng động kinh."
+     "text": "Béo phì bệnh lý (xem phần trạng thái động kinh ở trên).",
+     "compare": "Morbid obesity : see above for status epilepticus."
     },
     {
      "kind": "s",
@@ -5002,7 +5590,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "LogP của 4,16 (32513237)"
+     "text": "LogP của 4,16 (32513237)",
+     "pmids": [
+      "32513237"
+     ]
     },
     {
      "kind": "li",
@@ -5011,7 +5602,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Gan có hiệu quả cao trong việc chuyển hóa propofol, với E H là 90%. Ngoài ra, thận có thể chuyển hóa tới 30% propofol. (Peck 2021)"
+     "text": "Gan chuyển hóa propofol rất hiệu quả, với Eₕ là 90%. Ngoài ra, thận có thể chuyển hóa tới 30% lượng propofol. (Peck 2021)",
+     "compare": "The liver is highly efficient at metabolizing propofol, with an E H of 90%. Additionally, the kidneys may metabolize up to 30% of propofol. (Peck 2021)"
     },
     {
      "kind": "li",
@@ -5049,11 +5641,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Với truyền kéo dài, chất béo có thể trở nên bão hòa, dẫn đến thời gian bán hủy cuối cùng kéo dài (lên đến 30 giờ). (38117319) Tuy nhiên, tác dụng của thuốc vẫn có thể hết tương đối nhanh vì quá trình tái phân bố từ mô mỡ diễn ra chậm so với tốc độ chuyển hóa và bài tiết. (Peck 2021)"
+     "text": "Với truyền kéo dài, chất béo có thể trở nên bão hòa, dẫn đến thời gian bán hủy cuối cùng kéo dài (lên đến 30 giờ). (38117319) Tuy nhiên, tác dụng của thuốc vẫn có thể hết tương đối nhanh vì quá trình tái phân bố từ mô mỡ diễn ra chậm so với tốc độ chuyển hóa và bài tiết. (Peck 2021)",
+     "pmids": [
+      "38117319"
+     ]
     },
     {
      "kind": "li",
-     "text": "Cơ chế tác dụng: (34300194, 33480193)"
+     "text": "Cơ chế tác dụng: (34300194, 33480193)",
+     "pmids": [
+      "34300194",
+      "33480193"
+     ]
     },
     {
      "kind": "li",
@@ -5103,7 +5702,10 @@
     },
     {
      "kind": "li",
-     "text": "Mang thai (dựa trên sự chậm phát triển trong các nghiên cứu trên động vật). (29870457)"
+     "text": "Mang thai (dựa trên sự chậm phát triển trong các nghiên cứu trên động vật). (29870457)",
+     "pmids": [
+      "29870457"
+     ]
     },
     {
      "kind": "li",
@@ -5215,7 +5817,8 @@
     },
     {
      "kind": "li",
-     "text": "Ketamine là thuốc chống động kinh rất hiệu quả nhưng thường chưa được đánh giá đúng mức. Ketamine đang nổi lên như một tác nhân được ưa thích để kiểm soát động kinh trạng thái siêu chịu lửa."
+     "text": "Ketamine là thuốc chống động kinh rất hiệu quả nhưng thường chưa được đánh giá đúng mức. Thuốc này ngày càng được ưu tiên để kiểm soát trạng thái động kinh siêu kháng trị.",
+     "compare": "Ketamine is an excellent and underappreciated anti-epileptic agent. Ketamine is emerging as a preferred agent to control super-refractory status epilepticus."
     },
     {
      "kind": "li",
@@ -5223,7 +5826,8 @@
     },
     {
      "kind": "li",
-     "text": "Ưu điểm của ketamine đối với động kinh trạng thái siêu chịu lửa, so với hôn mê barbiturat:"
+     "text": "Ưu điểm của ketamine so với gây hôn mê bằng barbiturate trong điều trị trạng thái động kinh siêu kháng trị",
+     "compare": "Advantages of ketamine for super-refractory status epilepticus, as compared to barbiturate coma:"
     },
     {
      "kind": "li",
@@ -5243,7 +5847,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thuốc đối kháng thụ thể NMDA thường vẫn có hiệu quả trong động kinh trạng thái đang diễn ra (trong khi các thuốc benzodiazepin, barbiturat và phenytoin mất hiệu lực theo thời gian khi cơn động kinh tiến triển). (33896531)"
+     "text": "Thuốc đối kháng thụ thể NMDA thường vẫn có hiệu quả trong động kinh trạng thái đang diễn ra (trong khi các thuốc benzodiazepin, barbiturat và phenytoin mất hiệu lực theo thời gian khi cơn động kinh tiến triển). (33896531)",
+     "pmids": [
+      "33896531"
+     ]
     },
     {
      "kind": "s",
@@ -5251,7 +5858,13 @@
     },
     {
      "kind": "li",
-     "text": "Truyền ketamine liều đau cung cấp mức độ giảm đau nhẹ đến trung bình (với một số biến thể giữa các bệnh nhân). Điều này thường không đủ để kiểm soát cơn đau hoàn toàn, nhưng nó có thể cung cấp một mức độ giảm đau cơ bản liên tục với tác dụng tiết kiệm opioid. (25530168) Tăng bằng chứng hỗ trợ việc sử dụng truyền ketamine liều đau ở những bệnh nhân nặng. (12933413, 26025196, 28468568)"
+     "text": "Truyền ketamine liều đau cung cấp mức độ giảm đau nhẹ đến trung bình (với một số biến thể giữa các bệnh nhân). Điều này thường không đủ để kiểm soát cơn đau hoàn toàn, nhưng nó có thể cung cấp một mức độ giảm đau cơ bản liên tục với tác dụng tiết kiệm opioid. (25530168) Tăng bằng chứng hỗ trợ việc sử dụng truyền ketamine liều đau ở những bệnh nhân nặng. (12933413, 26025196, 28468568)",
+     "pmids": [
+      "25530168",
+      "12933413",
+      "26025196",
+      "28468568"
+     ]
     },
     {
      "kind": "li",
@@ -5259,15 +5872,29 @@
     },
     {
      "kind": "li",
-     "text": "Ketamine có thể ức chế sự phát triển dung nạp với opioid và sự xuất hiện của tăng đau do opioid gây ra. (15983467, 16854557, 23269131, 14581110) Do đó, ketamine có thể giảm thiểu một số tác dụng phụ của opioid."
+     "text": "Ketamine có thể ức chế sự phát triển dung nạp với opioid và sự xuất hiện của tăng đau do opioid gây ra. (15983467, 16854557, 23269131, 14581110) Do đó, ketamine có thể giảm thiểu một số tác dụng phụ của opioid.",
+     "pmids": [
+      "15983467",
+      "16854557",
+      "23269131",
+      "14581110"
+     ]
     },
     {
      "kind": "li",
-     "text": "Ketamine có tác dụng chống trầm cảm, có thể cải thiện tâm trạng của bệnh nhân và thúc đẩy sự tham gia vào phục hồi chức năng. (26025196, 23428794, 16894061)"
+     "text": "Ketamine có tác dụng chống trầm cảm, có thể cải thiện tâm trạng của bệnh nhân và thúc đẩy sự tham gia vào phục hồi chức năng. (26025196, 23428794, 16894061)",
+     "pmids": [
+      "26025196",
+      "23428794",
+      "16894061"
+     ]
     },
     {
      "kind": "li",
-     "text": "Một thử nghiệm ngẫu nhiên có đối chứng cho thấy truyền ketamine liều đau làm giảm nguy cơ mê sảng. (30268528). Điều này cho thấy rằng khả năng tác dụng phụ psychomimetic không ngụ ý một nguy cơ biến chứng thần kinh nghiêm trọng hơn từ ketamine."
+     "text": "Một thử nghiệm ngẫu nhiên có đối chứng cho thấy truyền ketamine liều đau làm giảm nguy cơ mê sảng. (30268528). Điều này cho thấy rằng khả năng tác dụng phụ psychomimetic không ngụ ý một nguy cơ biến chứng thần kinh nghiêm trọng hơn từ ketamine.",
+     "pmids": [
+      "30268528"
+     ]
     },
     {
      "kind": "s",
@@ -5296,7 +5923,13 @@
     },
     {
      "kind": "li",
-     "text": "[ii] Kết hợp midazolam cộng với ketamine (MidaKet) - thảo luận thêm ở đây."
+     "text": "[ii] Kết hợp midazolam cộng với ketamine (MidaKet) - thảo luận thêm ở đây.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/midaket/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -5309,7 +5942,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(1) Kích động chịu lửa cho các tác nhân khác."
+     "text": "(1) Kích động không đáp ứng với các thuốc khác.",
+     "compare": "(1) Agitation refractory to other agents."
     },
     {
      "kind": "li",
@@ -5365,7 +5999,12 @@
     {
      "kind": "li",
      "text": "Truyền duy trì: Phạm vi liều truyền là 1-7,5 mg/kg/giờ. (33896531, 34221552) Liều dưới 1 mg/kg/giờ dường như không có hiệu quả. (33664203)",
-     "compare": "Maintenance infusion : The infusion dose range is 1-7.5 mg/kg/hr. ( 33896531 , 34221552 ) Doses below 1 mg/kg/hr do not appear to be effective. ( 33664203 )"
+     "compare": "Maintenance infusion : The infusion dose range is 1-7.5 mg/kg/hr. ( 33896531 , 34221552 ) Doses below 1 mg/kg/hr do not appear to be effective. ( 33664203 )",
+     "pmids": [
+      "33896531",
+      "34221552",
+      "33664203"
+     ]
     },
     {
      "kind": "li",
@@ -5380,7 +6019,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mô hình EEG liên quan đến hiệu quả lâm sàng của ketamine là không đồng nhất. Ngừng các cơn động kinh có thể là một mục tiêu điều trị thích hợp hơn so với ức chế bùng nổ. (33480193)"
+     "text": "Mô hình EEG liên quan đến hiệu quả lâm sàng của ketamine là không đồng nhất. Ngừng các cơn động kinh có thể là một mục tiêu điều trị thích hợp hơn so với ức chế bùng nổ. (33480193)",
+     "pmids": [
+      "33480193"
+     ]
     },
     {
      "kind": "li",
@@ -5389,7 +6031,10 @@
     {
      "kind": "li",
      "text": "Bệnh béo phì: Mặc dù ketamine có tính ưa mỡ (LogP 3.1), với truyền liên tục, ketamine và chất chuyển hóa hoạt động của nó norketamine có thể tích lũy. Do đó, liều lượng dựa trên trọng lượng cơ thể điều chỉnh hoặc trọng lượng cơ thể gầy có thể là hợp lý. (32513237)",
-     "compare": "Morbid obesity : Despite ketamine’s lipophilicity (LogP 3.1), with ongoing infusion, ketamine and its active metabolite norketamine can accumulate. Therefore, dosing based on an adjusted body weight or lean body weight might be reasonable. ( 32513237 )"
+     "compare": "Morbid obesity : Despite ketamine’s lipophilicity (LogP 3.1), with ongoing infusion, ketamine and its active metabolite norketamine can accumulate. Therefore, dosing based on an adjusted body weight or lean body weight might be reasonable. ( 32513237 )",
+     "pmids": [
+      "32513237"
+     ]
     },
     {
      "kind": "s",
@@ -5399,7 +6044,10 @@
     {
      "kind": "li",
      "text": "Ketamine có thể được sử dụng để giảm đau theo liều ngắt quãng, khi cần thiết (với liều khoảng 0,1-0,3 mg/kg, tiêm tĩnh mạch trong 5-15 phút). Khi sử dụng 0,3 mg/kg, truyền dần dần trong 15 phút làm giảm tỷ lệ tác dụng phụ tâm thần. (28283340)",
-     "compare": "Ketamine may be used for analgesia as intermittent doses, given as needed (at a dose of approximately 0.1-0.3 mg/kg, administered intravenously over 5-15 minutes). When using 0.3 mg/kg, a gradual infusion over 15 minutes reduces the incidence of psychomimetic side effects. ( 28283340 )"
+     "compare": "Ketamine may be used for analgesia as intermittent doses, given as needed (at a dose of approximately 0.1-0.3 mg/kg, administered intravenously over 5-15 minutes). When using 0.3 mg/kg, a gradual infusion over 15 minutes reduces the incidence of psychomimetic side effects. ( 28283340 )",
+     "pmids": [
+      "28283340"
+     ]
     },
     {
      "kind": "li",
@@ -5413,13 +6061,31 @@
     {
      "kind": "li",
      "text": "Phạm vi liều lượng điển hình là 0,1-0,3 mg/kg ketamine mỗi giờ (ví dụ: ~ 8-20 mg/giờ). Tuy nhiên, hướng dẫn cho thấy liều lên đến 1 mg/kg/giờ có thể được sử dụng, với sự theo dõi chặt chẽ các tác dụng phụ của thuốc đối với tâm thần. (29870457) 📄",
-     "compare": "The typical dosing range is 0.1-0.3 mg/kg ketamine per hour (e.g., ~8-20 mg/hour). However, guidelines suggest that doses up to 1 mg/kg/hour may be used, with close monitoring for psychomimetic side effects. ( 29870457 ) 📄"
+     "compare": "The typical dosing range is 0.1-0.3 mg/kg ketamine per hour (e.g., ~8-20 mg/hour). However, guidelines suggest that doses up to 1 mg/kg/hour may be used, with close monitoring for psychomimetic side effects. ( 29870457 ) 📄",
+     "pmids": [
+      "29870457"
+     ],
+     "resources": [
+      [
+       "📄",
+       "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6023582/pdf/aap-43-456.pdf"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Sự kết hợp của ketamine cộng với chất chủ vận alpha-2 (dexmedetomidine, clonidine hoặc guanfacine), benzodiazepine hoặc propofol dường như ngăn ngừa sự xuất hiện của các tác dụng phụ tâm thần. (15235947) Điều này có thể cho phép dùng liều ketamine cao hơn (ví dụ: ~ 0,5 mg/kg/giờ).",
-     "compare": "The combination of ketamine plus an alpha-2 agonist (dexmedetomidine, clonidine, or guanfacine), benzodiazepine , or propofol appears to prevent the occurrence of psychomimetic side effects. ( 15235947 ) This may allow higher doses of ketamine to be given (e.g., ~0.5 mg/kg/hr). 📖"
+     "compare": "The combination of ketamine plus an alpha-2 agonist (dexmedetomidine, clonidine, or guanfacine), benzodiazepine , or propofol appears to prevent the occurrence of psychomimetic side effects. ( 15235947 ) This may allow higher doses of ketamine to be given (e.g., ~0.5 mg/kg/hr). 📖",
+     "pmids": [
+      "15235947"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sz/#alpha-2_agonist_plus_ketamine"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -5429,7 +6095,12 @@
     {
      "kind": "li",
      "text": "Nếu bạn rất lo lắng về tác dụng phụ psychomimetic, bạn có thể để lại truyền ở một tỷ lệ cố định 0,12 mg/kg/giờ. Một số nghiên cứu cho thấy nguy cơ tác dụng tâm thần ở liều đó là rất thấp. (25530168, 15983467, 21676160) Chiến lược này có thể hợp lý ở một bệnh nhân được đặt nội khí quản bị kích động ban đầu, trong đó có thể khó xác định liệu bệnh nhân có gặp tác dụng phụ giả tâm thần hay không.",
-     "compare": "If you’re very worried about psychomimetic side effects, you could leave the infusion at a fixed rate of 0.12 mg/kg/hour. Several studies suggest that the risk of psychomimetic effects at that dose is very low. ( 25530168 , 15983467 , 21676160 ) This strategy might be reasonable in an intubated patient with baseline agitation, where it may be challenging to determine whether the patient is experiencing psychomimetic side effects."
+     "compare": "If you’re very worried about psychomimetic side effects, you could leave the infusion at a fixed rate of 0.12 mg/kg/hour. Several studies suggest that the risk of psychomimetic effects at that dose is very low. ( 25530168 , 15983467 , 21676160 ) This strategy might be reasonable in an intubated patient with baseline agitation, where it may be challenging to determine whether the patient is experiencing psychomimetic side effects.",
+     "pmids": [
+      "25530168",
+      "15983467",
+      "21676160"
+     ]
     },
     {
      "kind": "li",
@@ -5489,7 +6160,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian bán hủy phân phối ban đầu (alpha) là 2-20 phút; điều này giải thích tác dụng ngắn của một viên ketamine bolus duy nhất. (32513237)"
+     "text": "Thời gian bán hủy phân phối ban đầu (alpha) là 2-20 phút; điều này giải thích tác dụng ngắn của một viên ketamine bolus duy nhất. (32513237)",
+     "pmids": [
+      "32513237"
+     ]
     },
     {
      "kind": "li",
@@ -5516,7 +6190,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nửa đời: 2-3 giờ. (33480193)"
+     "text": "Nửa đời: 2-3 giờ. (33480193)",
+     "pmids": [
+      "33480193"
+     ]
     },
     {
      "kind": "li",
@@ -5527,7 +6204,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Suy gan: Xem xét giảm liều duy trì/truyền. (33896531)"
+     "text": "Suy gan: Xem xét giảm liều duy trì/truyền. (33896531)",
+     "pmids": [
+      "33896531"
+     ]
     },
     {
      "kind": "li",
@@ -5576,7 +6256,8 @@
     },
     {
      "kind": "li",
-     "text": "Dùng midazolam liên tục có thể dẫn đến kháng midazolam (sốc phản vệ nhanh), cần phải tăng liều. Một lần nữa, điều này gây khó khăn vô cùng lớn trong việc đánh thức bệnh nhân."
+     "text": "Dùng midazolam liên tục có thể dẫn đến kháng midazolam do giảm nhanh đáp ứng với thuốc (tachyphylaxis), khiến phải tăng dần liều. Điều này cũng khiến việc đánh thức bệnh nhân trở nên vô cùng khó khăn.",
+     "compare": "Ongoing midazolam administration can lead to midazolam resistance (tachyphylaxis), necessitating escalating doses. Again, this makes it incredibly difficult to wake patients up."
     },
     {
      "kind": "li",
@@ -5644,7 +6325,10 @@
     },
     {
      "kind": "li",
-     "text": "Viêm phổi liên quan thở máy (VAP). (34300194)"
+     "text": "Viêm phổi liên quan thở máy (VAP). (34300194)",
+     "pmids": [
+      "34300194"
+     ]
     },
     {
      "kind": "li",
@@ -5668,7 +6352,8 @@
     },
     {
      "kind": "li",
-     "text": "Tác nhân cuối cùng cho động kinh trạng thái siêu chịu lửa."
+     "text": "Thuốc lựa chọn cuối cùng trong điều trị trạng thái động kinh siêu kháng trị.",
+     "compare": "Last-line agent for super-refractory status epilepticus."
     },
     {
      "kind": "li",
@@ -5687,7 +6372,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong một thử nghiệm ngẫu nhiên có đối chứng nhỏ so sánh propofol với barbiturat, tỷ lệ kiểm soát cơn động kinh là tương tự nhau; tuy nhiên, bệnh nhân được điều trị bằng barbiturat có thời gian thở máy dài hơn đáng kể. (20878265)"
+     "text": "Trong một thử nghiệm ngẫu nhiên có đối chứng nhỏ so sánh propofol với barbiturat, tỷ lệ kiểm soát cơn động kinh là tương tự nhau; tuy nhiên, bệnh nhân được điều trị bằng barbiturat có thời gian thở máy dài hơn đáng kể. (20878265)",
+     "pmids": [
+      "20878265"
+     ]
     },
     {
      "kind": "s",
@@ -5702,7 +6390,10 @@
     {
      "kind": "li",
      "text": "Lây truyền: Bắt đầu từ 1 mg/kg/giờ, sau đó chuẩn độ từ 0,5-5 mg/kg/giờ. (34300194) Chuẩn độ dựa trên EEG như mô tả dưới đây.",
-     "compare": "Infuse : Start at 1 mg/kg/hr, then titrate between 0.5-5 mg/kg/hr. ( 34300194 ) Titrate based on EEG as described below."
+     "compare": "Infuse : Start at 1 mg/kg/hr, then titrate between 0.5-5 mg/kg/hr. ( 34300194 ) Titrate based on EEG as described below.",
+     "pmids": [
+      "34300194"
+     ]
     },
     {
      "kind": "s",
@@ -5725,7 +6416,10 @@
     {
      "kind": "li",
      "text": "[2] Nồng độ huyết thanh mục tiêu 10-20 ug/mL. (33176370) Tuy nhiên, đây thường là một xét nghiệm gửi đi, vì vậy nó không hữu ích cho việc chuẩn độ liều ngay lập tức.",
-     "compare": "[2] Target serum level 10-20 ug/mL. ( 33176370 ) However, this is often a send-out laboratory test, so it’s not helpful for immediate dose titration."
+     "compare": "[2] Target serum level 10-20 ug/mL. ( 33176370 ) However, this is often a send-out laboratory test, so it’s not helpful for immediate dose titration.",
+     "pmids": [
+      "33176370"
+     ]
     },
     {
      "kind": "s",
@@ -5757,12 +6451,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xem xét giảm liều trong suy gan. (33896531)"
+     "text": "Xem xét giảm liều trong suy gan. (33896531)",
+     "pmids": [
+      "33896531"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cuộn cảm của CYP2A6, với cảm ứng tự động chuyển hóa của chính nó. (33176370)"
+     "text": "Cuộn cảm của CYP2A6, với cảm ứng tự động chuyển hóa của chính nó. (33176370)",
+     "pmids": [
+      "33176370"
+     ]
     },
     {
      "kind": "li",
@@ -5784,12 +6484,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ức chế thụ thể glutamate loại AMPA. Điều này rất quan trọng vì hoạt động của thụ thể AMPA tăng cường là một cơ chế liên quan đến động kinh trạng thái kháng trị. (35001380)"
+     "text": "Ức chế thụ thể glutamate loại AMPA. Điều này rất quan trọng vì hoạt động của thụ thể AMPA tăng cường là một cơ chế liên quan đến động kinh trạng thái kháng trị. (35001380)",
+     "pmids": [
+      "35001380"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ức chế thụ thể NMDA. (38117319)"
+     "text": "Ức chế thụ thể NMDA. (38117319)",
+     "pmids": [
+      "38117319"
+     ]
     }
    ]
   },
@@ -5818,7 +6524,10 @@
     },
     {
      "kind": "li",
-     "text": "Glôcôm góc hẹp. (37844924)"
+     "text": "Glôcôm góc hẹp. (37844924)",
+     "pmids": [
+      "37844924"
+     ]
     },
     {
      "kind": "li",
@@ -5844,12 +6553,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Topiramate ức chế CYP 2 C 19. (38117319)"
+     "text": "Topiramate ức chế CYP 2 C 19. (38117319)",
+     "pmids": [
+      "38117319"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Topiramate có thể làm tăng nồng độ phenytoin. (38580318)"
+     "text": "Topiramate có thể làm tăng nồng độ phenytoin. (38580318)",
+     "pmids": [
+      "38580318"
+     ]
     },
     {
      "kind": "li",
@@ -5858,7 +6573,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dùng đồng thời với axit valproic có thể làm tăng nguy cơ tăng amoniac máu (topiramate ức chế glutamine synthetase, dẫn đến giảm chuyển hóa amoniac). (33176370)"
+     "text": "Dùng đồng thời với axit valproic có thể làm tăng nguy cơ tăng amoniac máu (topiramate ức chế glutamine synthetase, dẫn đến giảm chuyển hóa amoniac). (33176370)",
+     "pmids": [
+      "33176370"
+     ]
     },
     {
      "kind": "s",
@@ -5903,7 +6621,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể là một loại thuốc bổ sung hợp lý, nhưng ít kinh nghiệm trong tình trạng động kinh kháng trị."
+     "text": "Có thể là lựa chọn hợp lý để điều trị bổ sung, nhưng kinh nghiệm sử dụng trong trạng thái động kinh kháng trị còn ít.",
+     "compare": "May be a reasonable add-on drug, but little experience in refractory status epilepticus."
     },
     {
      "kind": "li",
@@ -5929,13 +6648,16 @@
     },
     {
      "kind": "s",
-     "text": "liều trong động kinh trạng thái chịu lửa",
+     "text": "Liều dùng trong trạng thái động kinh kháng trị",
      "compare": "dosing in refractory status epilepticus"
     },
     {
      "kind": "li",
      "text": "Tải trọng: 300-800 mg PO. (31766004)",
-     "compare": "Load: 300-800 mg PO. ( 31766004 )"
+     "compare": "Load: 300-800 mg PO. ( 31766004 )",
+     "pmids": [
+      "31766004"
+     ]
     },
     {
      "kind": "li",
@@ -5945,7 +6667,11 @@
      "kind": "li",
      "depth": 1,
      "text": "200-500 mg ĐẤU THẦU PO (31766004) hoặc có thể lên đến 1.600 mg/ngày trong 2-4 chia liều. (34619776)",
-     "compare": "200-500 mg BID PO ( 31766004 ) or possibly up to 1,600 mg/day in 2-4 divided doses. ( 34619776 )"
+     "compare": "200-500 mg BID PO ( 31766004 ) or possibly up to 1,600 mg/day in 2-4 divided doses. ( 34619776 )",
+     "pmids": [
+      "31766004",
+      "34619776"
+     ]
     },
     {
      "kind": "li",
@@ -5989,11 +6715,17 @@
     {
      "kind": "li",
      "text": "Liều điều trị tối ưu có thể nằm trong khoảng ~ 100-150 mg BID. (12767733) Điều này có thể cần phải được cá nhân hóa tùy thuộc vào hiệu quả và tác dụng phụ. Các hướng dẫn của VA khuyến cáo nhắm mục tiêu liều 100 mg BID, có thể đại diện cho sự cân bằng hợp lý về hiệu quả và độc tính đối với hầu hết bệnh nhân.",
-     "compare": "The optimal treatment dose might be in the range of ~100-150 mg BID. ( 12767733 ) This may need to be personalized depending on efficacy and side effects. The VA guidelines recommend targeting a dose of 100 mg BID , which could represent a reasonable balance of efficacy and toxicity for most patients."
+     "compare": "The optimal treatment dose might be in the range of ~100-150 mg BID. ( 12767733 ) This may need to be personalized depending on efficacy and side effects. The VA guidelines recommend targeting a dose of 100 mg BID , which could represent a reasonable balance of efficacy and toxicity for most patients.",
+     "pmids": [
+      "12767733"
+     ]
     },
     {
      "kind": "li",
-     "text": "Cần phải giảm liều để dừng lại. (40305713)"
+     "text": "Cần phải giảm liều để dừng lại. (40305713)",
+     "pmids": [
+      "40305713"
+     ]
     },
     {
      "kind": "s",
@@ -6131,7 +6863,10 @@
     {
      "kind": "li",
      "text": "Perampanel không được khuyến cáo trong rối loạn chức năng gan nặng hoặc rối loạn chức năng thận với GFR < 30 ml/phút. (33830480)",
-     "compare": "Perampanel isn’t recommended in severe hepatic dysfunction or renal dysfunction with GFR < 30 ml/min. ( 33830480 )"
+     "compare": "Perampanel isn’t recommended in severe hepatic dysfunction or renal dysfunction with GFR < 30 ml/min. ( 33830480 )",
+     "pmids": [
+      "33830480"
+     ]
     },
     {
      "kind": "s",
@@ -6151,7 +6886,11 @@
     },
     {
      "kind": "li",
-     "text": "Tác dụng phụ chính của mối quan tâm là tâm thần (gây hấn, rối loạn tâm thần, ý tưởng tự tử/tự sát). (33830480) Hầu hết các tác dụng phụ khác tương đối nhẹ, bao gồm chóng mặt, buồn ngủ, đau đầu và mất điều hòa. (35393968)"
+     "text": "Tác dụng phụ chính của mối quan tâm là tâm thần (gây hấn, rối loạn tâm thần, ý tưởng tự tử/tự sát). (33830480) Hầu hết các tác dụng phụ khác tương đối nhẹ, bao gồm chóng mặt, buồn ngủ, đau đầu và mất điều hòa. (35393968)",
+     "pmids": [
+      "33830480",
+      "35393968"
+     ]
     },
     {
      "kind": "li",
@@ -6163,11 +6902,19 @@
     },
     {
      "kind": "li",
-     "text": "Perampanel có thể được sử dụng cho các cơn động kinh cục bộ, co giật tonic-clonic toàn thân vầ có thể là co giật cơ toàn thân. (35393968)"
+     "text": "Perampanel có thể được sử dụng cho các cơn động kinh cục bộ, co giật tonic-clonic toàn thân vầ có thể là co giật cơ toàn thân. (35393968)",
+     "pmids": [
+      "35393968"
+     ]
     },
     {
      "kind": "li",
-     "text": "Bằng chứng có sẵn liên quan đến việc sử dụng perampanel cho động kinh trạng thái siêu chịu lửa là đáng khích lệ. Tuy nhiên, có rất ít bằng chứng. (30613951, 31565443)"
+     "text": "Các bằng chứng hiện có về việc dùng perampanel để điều trị trạng thái động kinh siêu kháng trị cho kết quả đáng khích lệ. Tuy nhiên, số lượng bằng chứng còn ít. (30613951, 31565443)",
+     "compare": "Available evidence regarding the use of perampanel for super-refractory status epilepticus is encouraging. However, little evidence is available. ( 30613951 , 31565443 )",
+     "pmids": [
+      "30613951",
+      "31565443"
+     ]
     },
     {
      "kind": "s",
@@ -6187,18 +6934,33 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều nạp 32 mg thường được sử dụng. (31766004; 31565443)",
-     "compare": "The loading dose of 32 mg is often used. ( 31766004 ; 31565443 )"
+     "compare": "The loading dose of 32 mg is often used. ( 31766004 ; 31565443 )",
+     "pmids": [
+      "31766004"
+     ],
+     "resources": [
+      [
+       "31565443",
+       "https://www.hindawi.com/journals/cricc/2019/3218231/"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Một chế độ dược lý cao cấp được mô tả trong tài liệu là 36 mg vào ngày #1, 24 mg vào ngày #2, và sau đó 12 mg/ngày. (35605086)",
-     "compare": "A pharmacokinetically superior regimen described in the literature is 36 mg on day #1, 24 mg on day #2, and then 12 mg/day. ( 35605086 )"
+     "compare": "A pharmacokinetically superior regimen described in the literature is 36 mg on day #1, 24 mg on day #2, and then 12 mg/day. ( 35605086 )",
+     "pmids": [
+      "35605086"
+     ]
     },
     {
      "kind": "li",
      "text": "[#2] Liều duy trì: ~ 8-12 mg/ngày. (33830480)",
-     "compare": "[#2] Maintenance dose: ~8-12 mg/day. ( 33830480 )"
+     "compare": "[#2] Maintenance dose: ~8-12 mg/day. ( 33830480 )",
+     "pmids": [
+      "33830480"
+     ]
     },
     {
      "kind": "li",
@@ -6207,7 +6969,10 @@
     },
     {
      "kind": "li",
-     "text": "Rối loạn chức năng gan: Xem xét giảm liều duy trì ở bệnh nhân suy gan nhẹ đến trung bình. (33830480)"
+     "text": "Rối loạn chức năng gan: Xem xét giảm liều duy trì ở bệnh nhân suy gan nhẹ đến trung bình. (33830480)",
+     "pmids": [
+      "33830480"
+     ]
     },
     {
      "kind": "s",
@@ -6321,7 +7086,10 @@
     {
      "kind": "li",
      "text": "Thận trọng trong rối loạn chức năng thận (GFR < 30 ml/phút). (36333031)",
-     "compare": "Caution in renal dysfunction (GFR < 30 ml/min). ( 36333031 )"
+     "compare": "Caution in renal dysfunction (GFR < 30 ml/min). ( 36333031 )",
+     "pmids": [
+      "36333031"
+     ]
     },
     {
      "kind": "li",
@@ -6345,7 +7113,10 @@
     },
     {
      "kind": "li",
-     "text": "An thần và ức chế hô hấp (tương tự như các loại thuốc benzodiazepin khác, mặc dù ít nổi bật hơn). (30921021)"
+     "text": "An thần và ức chế hô hấp (tương tự như các loại thuốc benzodiazepin khác, mặc dù ít nổi bật hơn). (30921021)",
+     "pmids": [
+      "30921021"
+     ]
     },
     {
      "kind": "s",
@@ -6367,7 +7138,11 @@
     {
      "kind": "li",
      "text": "Tải liều 20-60 mg. Chỉ sử dụng liều cao ở những bệnh nhân có đường thở được bảo vệ. (36333031, 38830068)",
-     "compare": "Loading dose of 20-60 mg. Only use high loading doses in patients with a protected airway. ( 36333031 , 38830068 )"
+     "compare": "Loading dose of 20-60 mg. Only use high loading doses in patients with a protected airway. ( 36333031 , 38830068 )",
+     "pmids": [
+      "36333031",
+      "38830068"
+     ]
     },
     {
      "kind": "li",
@@ -6973,7 +7748,10 @@
     },
     {
      "kind": "li",
-     "text": "Phản ứng da nghiêm trọng (ví dụ, hội chứng Stevens-Johnson, DRESS) - một trong những người phạm tội đáng chú ý nhất; zonisamide nên ngưng thuốc khi có dấu hiệu phát ban đầu tiên. (38170117)"
+     "text": "Phản ứng da nghiêm trọng (ví dụ, hội chứng Stevens-Johnson, DRESS) - một trong những người phạm tội đáng chú ý nhất; zonisamide nên ngưng thuốc khi có dấu hiệu phát ban đầu tiên. (38170117)",
+     "pmids": [
+      "38170117"
+     ]
     },
     {
      "kind": "li",
@@ -7015,7 +7793,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cũng có thể có hiệu quả đối với co giật toàn thân (ví dụ, co giật cơ, co giật tonic-clonic, tonic, clonic và vắng mặt). (38170117)"
+     "text": "Cũng có thể có hiệu quả đối với co giật toàn thân (ví dụ, co giật cơ, co giật tonic-clonic, tonic, clonic và vắng mặt). (38170117)",
+     "pmids": [
+      "38170117"
+     ]
     },
     {
      "kind": "li",
@@ -7082,7 +7863,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Liều nạp 900 mg là an toàn và dung nạp tốt để đạt được mức độ điều trị nhanh chóng. (26552566) Một chiến lược tải thay thế, bảo thủ hơn là gấp ba lần liều duy trì, được chia thành hai liều cách nhau 6 giờ. (38830068)",
-     "compare": "A loading dose of 900 mg is safe and well-tolerated for rapid attainment of therapeutic levels. ( 26552566 ) An alternative, more conservative loading strategy is three times the maintenance dose, administered in two divided doses 6 hours apart. ( 38830068 )"
+     "compare": "A loading dose of 900 mg is safe and well-tolerated for rapid attainment of therapeutic levels. ( 26552566 ) An alternative, more conservative loading strategy is three times the maintenance dose, administered in two divided doses 6 hours apart. ( 38830068 )",
+     "pmids": [
+      "26552566",
+      "38830068"
+     ]
     },
     {
      "kind": "li",
@@ -7897,7 +8682,11 @@
    "rows": [
     {
      "kind": "li",
-     "text": "Điều này có thể có hiệu quả, ngay cả đối với động kinh trạng thái siêu kháng trị. (24453083, 30638692)"
+     "text": "Điều này có thể có hiệu quả, ngay cả đối với động kinh trạng thái siêu kháng trị. (24453083, 30638692)",
+     "pmids": [
+      "24453083",
+      "30638692"
+     ]
     },
     {
      "kind": "li",
@@ -7918,7 +8707,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Nên tránh kết hợp chế độ ăn ketogenic với propofol, vì điều này có thể làm tăng nguy cơ hội chứng truyền propofol. (34300194)",
-     "compare": "The combination of a ketogenic diet with propofol should be avoided, as this may increase the risk of propofol infusion syndrome. ( 34300194 )"
+     "compare": "The combination of a ketogenic diet with propofol should be avoided, as this may increase the risk of propofol infusion syndrome. ( 34300194 )",
+     "pmids": [
+      "34300194"
+     ]
     },
     {
      "kind": "li",
@@ -7938,13 +8730,1313 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lamotrigine có thể làm giảm khả năng đạt được ketosis. (33176370)"
+     "text": "Lamotrigine có thể làm giảm khả năng đạt được ketosis. (33176370)",
+     "pmids": [
+      "33176370"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Yêu cầu sự đồng thuận từ dược sĩ, những người sẽ cần tính toán tất cả hàm lượng carbohydrate trong thuốc của bệnh nhân và xác định xem ketosis có thể đạt được hay không."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "09738086 Treiman DM, Meyers PD, Walton NY, Collins JF, Colling C, Rowan AJ, Handforth A, Faught E, Calabrese VP, Uthman BM, Ramsay RE, Mamdani MB. A comparison of four treatments for generalized convulsive status epilepticus. Veterans Affairs Status Epilepticus Cooperative Study Group. N Engl J Med. 1998 Sep 17;339(12):792-8. doi: 10.1056/NEJM199809173391202 [PubMed] 📄",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9738086/"
+    ],
+    [
+     "nejm.org",
+     "https://www.nejm.org/doi/pdf/10.1056/NEJM199809173391202?articleTools=true"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJM199809173391202"
+    ]
+   ]
+  },
+  {
+   "text": "20878265 Rossetti AO, Milligan TA, Vulliémoz S, Michaelides C, Bertschi M, Lee JW. A randomized trial for the treatment of refractory status epilepticus. Neurocrit Care. 2011 Feb;14(1):4-10. doi: 10.1007/s12028-010-9445-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20878265/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12028-010-9445-z"
+    ]
+   ]
+  },
+  {
+   "text": "21967361 Silbergleit R, Lowenstein D, Durkalski V, Conwit R; Neurological Emergency Treatment Trials (NETT) Investigators. RAMPART (Rapid Anticonvulsant Medication Prior to Arrival Trial): a double-blind randomized clinical trial of the efficacy of intramuscular midazolam versus intravenous lorazepam in the prehospital treatment of status epilepticus by paramedics. Epilepsia. 2011 Oct;52 Suppl 8(Suppl 8):45-7. doi: 10.1111/j.1528-1167.2011.03235.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21967361/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/j.1528-1167.2011.03235.x"
+    ]
+   ]
+  },
+  {
+   "text": "22335736 Silbergleit R, Durkalski V, Lowenstein D, Conwit R, Pancioli A, Palesch Y, Barsan W; NETT Investigators. Intramuscular versus intravenous therapy for prehospital status epilepticus. N Engl J Med. 2012 Feb 16;366(7):591-600. doi: 10.1056/NEJMoa1107494 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22335736/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1107494"
+    ]
+   ]
+  },
+  {
+   "text": "24453083 Thakur KT, Probasco JC, Hocker SE, Roehl K, Henry B, Kossoff EH, Kaplan PW, Geocadin RG, Hartman AL, Venkatesan A, Cervenka MC. Ketogenic diet for adults in super-refractory status epilepticus. Neurology. 2014 Feb 25;82(8):665-70. doi: 10.1212/WNL.0000000000000151 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24453083/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/WNL.0000000000000151"
+    ]
+   ]
+  },
+  {
+   "text": "28833346 Gagnon DJ, Fontaine GV, Riker RR, Fraser GL. Repurposing Valproate, Enteral Clonidine, and Phenobarbital for Comfort in Adult ICU Patients: A Literature Review with Practical Considerations. Pharmacotherapy. 2017 Oct;37(10):1309-1321. doi: 10.1002/phar.2017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28833346/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.2017"
+    ]
+   ]
+  },
+  {
+   "text": "29666958 Osman GM, Araújo DF, Maciel CB. Ictal Interictal Continuum Patterns. Curr Treat Options Neurol. 2018 Apr 18;20(5):15. doi: 10.1007/s11940-018-0500-y [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29666958/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11940-018-0500-y"
+    ]
+   ]
+  },
+  {
+   "text": "30516601 Nelson SE, Varelas PN. Status Epilepticus, Refractory Status Epilepticus, and Super-refractory Status Epilepticus. Continuum (Minneap Minn). 2018 Dec;24(6):1683-1707. doi: 10.1212/CON.0000000000000668 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30516601/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000000668"
+    ]
+   ]
+  },
+  {
+   "text": "LaRoche, S. M., & Haider, H. A. (2018). Handbook of ICU EEG Monitoring (2nd ed.). Demos Medical.",
+   "links": []
+  },
+  {
+   "text": "30638692 Park EG, Lee J, Lee J. The ketogenic diet for super-refractory status epilepticus patients in intensive care units. Brain Dev. 2019 May;41(5):420-427. doi: 10.1016/j.braindev.2018.12.007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30638692/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.braindev.2018.12.007"
+    ]
+   ]
+  },
+  {
+   "text": "30921018 VanHaerents S, Gerard EE. Epilepsy Emergencies: Status Epilepticus, Acute Repetitive Seizures, and Autoimmune Encephalitis. Continuum (Minneap Minn). 2019 Apr;25(2):454-476. doi: 10.1212/CON.0000000000000716 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30921018/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000000716"
+    ]
+   ]
+  },
+  {
+   "text": "30921021 Abou-Khalil BW. Update on Antiepileptic Drugs 2019. Continuum (Minneap Minn). 2019 Apr;25(2):508-536. doi: 10.1212/CON.0000000000000715 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30921021/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000000715"
+    ]
+   ]
+  },
+  {
+   "text": "31766004 Minicucci F, Ferlisi M, Brigo F, Mecarelli O, Meletti S, Aguglia U, Michelucci R, Mastrangelo M, Specchio N, Sartori S, Tinuper P. Management of status epilepticus in adults. Position paper of the Italian League against Epilepsy. Epilepsy Behav. 2020 Jan;102:106675. doi: 10.1016/j.yebeh.2019.106675 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31766004/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.yebeh.2019.106675"
+    ]
+   ]
+  },
+  {
+   "text": "31774955 Kapur J, Elm J, Chamberlain JM, Barsan W, Cloyd J, Lowenstein D, Shinnar S, Conwit R, Meinzer C, Cock H, Fountain N, Connor JT, Silbergleit R; NETT and PECARN Investigators. Randomized Trial of Three Anticonvulsant Medications for Status Epilepticus. N Engl J Med. 2019 Nov 28;381(22):2103-2113. doi: 10.1056/NEJMoa1905795 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31774955/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1905795"
+    ]
+   ]
+  },
+  {
+   "text": "32049893 Barra ME, Phillips KM, Chung DY, Rosenthal ES. A Novel Correction Equation Avoids High-Magnitude Errors in Interpreting Therapeutic Drug Monitoring of Phenytoin Among Critically Ill Patients. Ther Drug Monit. 2020 Aug;42(4):617-625. doi: 10.1097/FTD.0000000000000739 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32049893/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/FTD.0000000000000739"
+    ]
+   ]
+  },
+  {
+   "text": "Torbey, M. T. (2019). Neurocritical Care (2nd ed.). Cambridge University Press.",
+   "links": []
+  },
+  {
+   "text": "Shutter, L. A., Molyneaux, B. J. (2019). Neurocritical care. Oxford University press.",
+   "links": []
+  },
+  {
+   "text": "Wijdicks E.F.M., Findlay, J. Y., Freeman, W. D., Sen A. (2019). Mayo Clinic critical and Neurocritical Care Board Review. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "33176370 Der-Nigoghossian C, Tesoro EP, Strein M, Brophy GM. Principles of Pharmacotherapy of Seizures and Status Epilepticus. Semin Neurol. 2020 Dec;40(6):681-695. doi: 10.1055/s-0040-1718721 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33176370/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0040-1718721"
+    ]
+   ]
+  },
+  {
+   "text": "33273175 Lee EQ. Neurologic Complications in Patients With Cancer. Continuum (Minneap Minn). 2020 Dec;26(6):1629-1645. doi: 10.1212/CON.0000000000000937 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33273175/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000000937"
+    ]
+   ]
+  },
+  {
+   "text": "Nelson, S. E., & Nyquist, P. A. (2020). Neurointensive Care Unit: Clinical Practice and Organization (Current Clinical Neurology) (1st ed. 2020 ed.). Springer.",
+   "links": []
+  },
+  {
+   "text": "33480193 Kim D, Kim JM, Cho YW, Yang KI, Kim DW, Lee ST, No YJ, Seo JG, Byun JI, Kang KW, Kim KT; Drug Committee of Korean Epilepsy Society. Antiepileptic Drug Therapy for Status Epilepticus. J Clin Neurol. 2021 Jan;17(1):11-19. doi: 10.3988/jcn.2021.17.1.11 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33480193/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3988/jcn.2021.17.1.11"
+    ]
+   ]
+  },
+  {
+   "text": "33664203 Rossetti AO, Alvarez V. Update on the management of status epilepticus. Curr Opin Neurol. 2021 Apr 1;34(2):172-181. doi: 10.1097/WCO.0000000000000899 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33664203/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/WCO.0000000000000899"
+    ]
+   ]
+  },
+  {
+   "text": "33896531 Ameli PA, Ammar AA, Owusu KA, Maciel CB. Evaluation and Management of Seizures and Status Epilepticus. Neurol Clin. 2021 May;39(2):513-544. doi: 10.1016/j.ncl.2021.01.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33896531/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ncl.2021.01.009"
+    ]
+   ]
+  },
+  {
+   "text": "34221552 Kirmani BF, Au K, Ayari L, John M, Shetty P, Delorenzo RJ. Super-Refractory Status Epilepticus: Prognosis and Recent Advances in Management. Aging Dis. 2021 Jul 1;12(4):1097-1119. doi: 10.14336/AD.2021.0302 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34221552/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.14336/AD.2021.0302"
+    ]
+   ]
+  },
+  {
+   "text": "34300194 Alolayan YS, McKinley K, Bhatia R, Alkhachroum A. Review and Updates on the Treatment of Refractory and Super Refractory Status Epilepticus. J Clin Med. 2021 Jul 7;10(14):3028. doi: 10.3390/jcm10143028 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34300194/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm10143028"
+    ]
+   ]
+  },
+  {
+   "text": "34618762 Rosenthal ES. Seizures, Status Epilepticus, and Continuous EEG in the Intensive Care Unit. Continuum (Minneap Minn). 2021 Oct 1;27(5):1321-1343. doi: 10.1212/CON.0000000000001012 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34618762/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000001012"
+    ]
+   ]
+  },
+  {
+   "text": "34619776 Al-Faraj AO, Abdennadher M, Pang TD. Diagnosis and Management of Status Epilepticus. Semin Neurol. 2021 Oct;41(5):483-492. doi: 10.1055/s-0041-1733787 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34619776/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0041-1733787"
+    ]
+   ]
+  },
+  {
+   "text": "34697528 Boggs JG. Seizure Management in the Intensive Care Unit. Curr Treat Options Neurol. 2021;23(11):36. doi: 10.1007/s11940-021-00692-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34697528/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11940-021-00692-2"
+    ]
+   ]
+  },
+  {
+   "text": "LaHue S.C. and Levin M. (2021). Emergency Neurology (What Do I Do Now) (2nd ed.). Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "Louis ED, Mayer SA, Noble JM. (2021). Merritt’s Neurology (Fourteenth). LWW.",
+   "links": []
+  },
+  {
+   "text": "34798964 Fan JM, Singhal NS, Guterman EL. Management of Status Epilepticus and Indications for Inpatient Electroencephalography Monitoring. Neurol Clin. 2022 Feb;40(1):1-16. doi: 10.1016/j.ncl.2021.08.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34798964/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ncl.2021.08.001"
+    ]
+   ]
+  },
+  {
+   "text": "35001380 Migdady I, Rosenthal ES, Cock HR. Management of status epilepticus: a narrative review. Anaesthesia. 2022 Jan;77 Suppl 1:78-91. doi: 10.1111/anae.15606 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35001380/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/anae.15606"
+    ]
+   ]
+  },
+  {
+   "text": "35131079 Walker A, Rupal A, Jani C, Al Omari O, Singh H, Patel D, Perrino C, McCannon J. Longstanding Phenytoin Use as a Cause of Progressive Dyspnea. Chest. 2022 Feb;161(2):e91-e96. doi: 10.1016/j.chest.2021.08.079 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35131079/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.chest.2021.08.079"
+    ]
+   ]
+  },
+  {
+   "text": "Peck T and Harris B, 2021. Pharmacology for Anaesthesia and Intensive Care 5th Edition. Cambridge University Press.",
+   "links": []
+  },
+  {
+   "text": "35393968 Abou-Khalil BW. Update on Antiseizure Medications 2022. Continuum (Minneap Minn). 2022 Apr 1;28(2):500-535. doi: 10.1212/CON.0000000000001104 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35393968/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000001104"
+    ]
+   ]
+  },
+  {
+   "text": "35393970 Trinka E, Leitinger M. Management of Status Epilepticus, Refractory Status Epilepticus, and Super-refractory Status Epilepticus. Continuum (Minneap Minn). 2022 Apr 1;28(2):559-602. doi: 10.1212/CON.0000000000001103 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35393970/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000001103"
+    ]
+   ]
+  },
+  {
+   "text": "35449037 Bilbao-Meseguer I, Barrasa H, Rodríguez-Gascón A, Asín-Prieto E, Maynar J, Sánchez-Izquierdo JÁ, Solinís MÁ, Isla A. Optimization of levetiracetam dosing regimen in critically ill patients with augmented renal clearance: a Monte Carlo simulation study. J Intensive Care. 2022 Apr 21;10(1):21. doi: 10.1186/s40560-022-00611-w [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35449037/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s40560-022-00611-w"
+    ]
+   ]
+  },
+  {
+   "text": "35605086 Heuser K, Olsen KB, Ulvin LB, Gjerstad L, Taubøll E. Modern Treatment of Status Epilepticus in Adults. In: Czuczwar SJ, editor. Epilepsy [Internet]. Brisbane (AU): Exon Publications; 2022 Apr 2. Chapter 5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35605086/"
+    ]
+   ]
+  },
+  {
+   "text": "Albin, C. S. W., & Zafar, S. F. (2022). The Acute Neurology Survival Guide: A Practical Resource for Inpatient and ICU Neurology (1st ed. 2022 ed.). Springer.",
+   "links": []
+  },
+  {
+   "text": "Erstad BL. Critical Care Pharmacotherapy, second edition. American College of Clinical Pharmacy 2022.",
+   "links": []
+  },
+  {
+   "text": "Riederer, P., Laux, G., Nagatsu, T., Le, W., & Riederer, C. (2022). NeuroPsychopharmacotherapy. Springer Nature.",
+   "links": []
+  },
+  {
+   "text": "36333031 Ammar A, Ammar MA, Tesoro EP. Neuropharmacology in the Intensive Care Unit. Crit Care Clin. 2023 Jan;39(1):171-213. doi: 10.1016/j.ccc.2022.07.007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36333031/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2022.07.007"
+    ]
+   ]
+  },
+  {
+   "text": "36333039 Coppler PJ, Elmer J. Status Epilepticus: A Neurologic Emergency. Crit Care Clin. 2023 Jan;39(1):87-102. doi: 10.1016/j.ccc.2022.07.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36333039/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2022.07.006"
+    ]
+   ]
+  },
+  {
+   "text": "36807987 Trinka E. Phenobarbital in Status epilepticus – Rediscovery of an effective drug. Epilepsy Behav. 2023 Apr;141:109104. doi: 10.1016/j.yebeh.2023.109104 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36807987/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.yebeh.2023.109104"
+    ]
+   ]
+  },
+  {
+   "text": "36988597 Perez DL, Hoch DB, Cohen JN. Case 10-2023: A 27-Year-Old Man with Convulsions. N Engl J Med. 2023 Mar 30;388(13):1210-1218. doi: 10.1056/NEJMcpc2211365 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36988597/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMcpc2211365"
+    ]
+   ]
+  },
+  {
+   "text": "36999346 Almohaish S, Cook AM, Brophy GM, Rhoney DH. Personalized antiseizure medication therapy in critically ill adult patients. Pharmacotherapy. 2023 Nov;43(11):1166-1181. doi: 10.1002/phar.2797 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36999346/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.2797"
+    ]
+   ]
+  },
+  {
+   "text": "37259844 Johannessen Landmark C, Eyal S, Burns ML, Franco V, Johannessen SI. Pharmacological aspects of antiseizure medications: From basic mechanisms to clinical considerations of drug interactions and use of therapeutic drug monitoring. Epileptic Disord. 2023 Aug;25(4):454-471. doi: 10.1002/epd2.20069 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37259844/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/epd2.20069"
+    ]
+   ]
+  },
+  {
+   "text": "38117319 Rossetti AO, Claassen J, Gaspard N. Status epilepticus in the ICU. Intensive Care Med. 2024 Jan;50(1):1-16. doi: 10.1007/s00134-023-07263-w [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38117319/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-023-07263-w"
+    ]
+   ]
+  },
+  {
+   "text": "38170117 Gidal BE, Resnick T, Smith MC, Wheless JW. Zonisamide: A Comprehensive, Updated Review for the Clinician. Neurol Clin Pract. 2024 Feb;14(1):e200210. doi: 10.1212/CPJ.0000000000200210 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38170117/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CPJ.0000000000200210"
+    ]
+   ]
+  },
+  {
+   "text": "38441162 Benghanem S, Pruvost-Robieux E, Neligan A, Walker MC. Status epilepticus: what’s new for the intensivist. Curr Opin Crit Care. 2024 Apr 1;30(2):131-141. doi: 10.1097/MCC.0000000000001137 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38441162/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000001137"
+    ]
+   ]
+  },
+  {
+   "text": "38580318 Almohaish S, Tesoro EP, Brophy GM. Status Epilepticus: An Update on Pharmacological Management. Semin Neurol. 2024 Jun;44(3):324-332. doi: 10.1055/s-0044-1785503 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38580318/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0044-1785503"
+    ]
+   ]
+  },
+  {
+   "text": "38830068 Rubinos C. Emergent Management of Status Epilepticus. Continuum (Minneap Minn). 2024 Jun 1;30(3):682-720. doi: 10.1212/CON.0000000000001445 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38830068/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000001445"
+    ]
+   ]
+  },
+  {
+   "text": "Smith, M., Citerio, G., Kofke, W. A., & Meyfroidt, G. (2025). Oxford Textbook of Neurocritical Care. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "39637874 Gettings JV, Mohammad Alizadeh Chafjiri F, Patel AA, Shorvon S, Goodkin HP, Loddenkemper T. Diagnosis and management of status epilepticus: improving the status quo. Lancet Neurol. 2025 Jan;24(1):65-76. doi: 10.1016/S1474-4422(24)00430-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39637874/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S1474-4422(24)00430-7"
+    ]
+   ]
+  },
+  {
+   "text": "41260851 Siegel CR, Khoujah D. Status Epilepticus. Emerg Med Clin North Am. 2026 Feb;44(1):187-202. doi: 10.1016/j.emc.2025.08.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41260851/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2025.08.011"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38301485",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38301485/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37783825",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37783825/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37610640",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37610640/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39642307",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39642307/"
+    ]
+   ]
+  },
+  {
+   "text": "pmc.ncbi.nlm.nih.gov · PMC10073319",
+   "links": [
+    [
+     "PMC",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC10073319/pdf/nihms-1860641.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36609129",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36609129/"
+    ]
+   ]
+  },
+  {
+   "text": "32487905 Santomasso BD. Anticancer Drugs and the Nervous System. Continuum (Minneap Minn). 2020 Jun;26(3):732-764. doi: 10.1212/CON.0000000000000873 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32487905/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000000873"
+    ]
+   ]
+  },
+  {
+   "text": "34034086 Gelisse P, Crespel A, Genton P, Jallon P, Kaplan PW. Lateralized Periodic Discharges: Which patterns are interictal, ictal, or peri-ictal? Clin Neurophysiol. 2021 Jul;132(7):1593-1603. doi: 10.1016/j.clinph.2021.04.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34034086/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.clinph.2021.04.003"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36071331",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36071331/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33823377",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33823377/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37083708",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37083708/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36791631",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36791631/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28213908",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28213908/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29733464",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29733464/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 27878767",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27878767/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34517272",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34517272/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21703756",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21703756/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21411374",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21411374/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 33999428",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33999428/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23896816",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23896816/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11736863",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11736863/"
+    ]
+   ]
+  },
+  {
+   "text": "32273047 Crowley KE, Urben L, Hacobian G, Geiger KL. Valproic Acid for the Management of Agitation and Delirium in the Intensive Care Setting: A Retrospective Analysis. Clin Ther. 2020 Apr;42(4):e65-e73. doi: 10.1016/j.clinthera.2020.02.007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32273047/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.clinthera.2020.02.007"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 10372567",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10372567/"
+    ]
+   ]
+  },
+  {
+   "text": "27693975 Gagnon DJ, Fontaine GV, Smith KE, Riker RR, Miller RR 3rd, Lerwick PA, Lucas FL, Dziodzio JT, Sihler KC, Fraser GL. Valproate for agitation in critically ill patients: A retrospective study. J Crit Care. 2017 Feb;37:119-125. doi: 10.1016/j.jcrc.2016.09.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27693975/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2016.09.006"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11958165",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11958165/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11916372",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11916372/"
+    ]
+   ]
+  },
+  {
+   "text": "32794143 Farrokh S, Roels C, Owusu KA, Nelson SE, Cook AM. Alcohol Withdrawal Syndrome in Neurocritical Care Unit: Assessment and Treatment Challenges. Neurocrit Care. 2021 Apr;34(2):593-607. doi: 10.1007/s12028-020-01061-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32794143/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12028-020-01061-8"
+    ]
+   ]
+  },
+  {
+   "text": "neurowiserx.com · fraser free vpa equation.html",
+   "links": [
+    [
+     "neurowiserx.com",
+     "https://www.neurowiserx.com/p/fraser-free-vpa-equation.html"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30159873",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30159873/"
+    ]
+   ]
+  },
+  {
+   "text": "01587059 Wilkes L, Danziger LH, Rodvold KA. Phenobarbital pharmacokinetics in obesity. A case report. Clin Pharmacokinet. 1992 Jun;22(6):481-4. doi: 10.2165/00003088-199222060-00006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/1587059/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2165/00003088-199222060-00006"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 24381240",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24381240/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 121944",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/121944/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35839643",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35839643/"
+    ]
+   ]
+  },
+  {
+   "text": "ncbi.nlm.nih.gov · PMC7377971",
+   "links": [
+    [
+     "PMC",
+     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7377971/pdf/nihms-1557475.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "35521821 Forsberg J, Bedard E, Mahmoud SH. Bioavailability of Orally Administered Drugs in Critically Ill Patients. J Pharm Pract. 2023 Aug;36(4):967-979. doi: 10.1177/08971900221100205 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35521821/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/08971900221100205"
+    ]
+   ]
+  },
+  {
+   "text": "academic.oup.com · Harper 2016",
+   "links": [
+    [
+     "academic.oup.com",
+     "https://academic.oup.com/bja/article-abstract/116/1/11/2566111?redirectedFrom=PDF"
+    ]
+   ]
+  },
+  {
+   "text": "32844730 Ammar MA, Sacha GL, Welch SC, Bass SN, Kane-Gill SL, Duggal A, Ammar AA. Sedation, Analgesia, and Paralysis in COVID-19 Patients in the Setting of Drug Shortages. J Intensive Care Med. 2020 Aug 26:885066620951426. doi: 10.1177/0885066620951426 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32844730/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066620951426"
+    ]
+   ]
+  },
+  {
+   "text": "33068459 Adams CD, Altshuler J, Barlow BL, Dixit D, Droege CA, Effendi MK, Heavner MS, Johnston JP, Kiskaddon AL, Lemieux D, Lemieux SM, Littlefield AJ, Owusu KA, Rouse GE, Thompson Bastin ML, Berger K. Analgesia and Sedation Strategies in Mechanically Ventilated Adults with COVID-19. Pharmacotherapy. 2020 Oct 17. doi: 10.1002/phar.2471 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33068459/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.2471"
+    ]
+   ]
+  },
+  {
+   "text": "32513237 Erstad BL, Barletta JF. Drug dosing in the critically ill obese patient-a focus on sedation, analgesia, and delirium. Crit Care. 2020 Jun 8;24(1):315. doi: 10.1186/s13054-020-03040-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32513237/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-020-03040-z"
+    ]
+   ]
+  },
+  {
+   "text": "29870457 Schwenk ES, Viscusi ER, Buvanendran A, Hurley RW, Wasan AD, Narouze S, Bhatia A, Davis FN, Hooten WM, Cohen SP. Consensus Guidelines on the Use of Intravenous Ketamine Infusions for Acute Pain Management From the American Society of Regional Anesthesia and Pain Medicine, the American Academy of Pain Medicine, and the American Society of Anesthesiologists. Reg Anesth Pain Med. 2018 Jul;43(5):456-466. doi: 10.1097/AAP.0000000000000806 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29870457/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/AAP.0000000000000806"
+    ]
+   ]
+  },
+  {
+   "text": "25530168 Jouguelet-Lacoste J, La Colla L, Schilling D, Chelly JE. The use of intravenous infusion or single dose of low-dose ketamine for postoperative analgesia: a review of the current literature. Pain Med. 2015 Feb;16(2):383-403. doi: 10.1111/pme.12619 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25530168/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/pme.12619"
+    ]
+   ]
+  },
+  {
+   "text": "12933413 Guillou N, Tanguy M, Seguin P, Branger B, Campion JP, Mallédant Y. The effects of small-dose ketamine on morphine consumption in surgical intensive care unit patients after major abdominal surgery. Anesth Analg. 2003 Sep;97(3):843-847. doi: 10.1213/01.ANE.0000075837.67275.36 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12933413/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1213/01.ANE.0000075837.67275.36"
+    ]
+   ]
+  },
+  {
+   "text": "26025196 Moitra VK, Patel MK, Darrah D, Moitra A, Wunsch H. Low-Dose Ketamine in Chronic Critical Illness. J Intensive Care Med. 2016 Mar;31(3):216-20. doi: 10.1177/0885066615587868 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26025196/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066615587868"
+    ]
+   ]
+  },
+  {
+   "text": "28468568 Buchheit JL, Yeh DD, Eikermann M, Lin H. Impact of Low-Dose Ketamine on the Usage of Continuous Opioid Infusion for the Treatment of Pain in Adult Mechanically Ventilated Patients in Surgical Intensive Care Units. J Intensive Care Med. 2019 Aug;34(8):646-651. doi: 10.1177/0885066617706907 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28468568/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066617706907"
+    ]
+   ]
+  },
+  {
+   "text": "15983467 Joly V, Richebe P, Guignard B, Fletcher D, Maurette P, Sessler DI, Chauvin M. Remifentanil-induced postoperative hyperalgesia and its prevention with small-dose ketamine. Anesthesiology. 2005 Jul;103(1):147-55. doi: 10.1097/00000542-200507000-00022 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15983467/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/00000542-200507000-00022"
+    ]
+   ]
+  },
+  {
+   "text": "16854557 Visser E, Schug SA. The role of ketamine in pain management. Biomed Pharmacother. 2006 Aug;60(7):341-8. doi: 10.1016/j.biopha.2006.06.021 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16854557/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.biopha.2006.06.021"
+    ]
+   ]
+  },
+  {
+   "text": "23269131 Barr J, Fraser GL, Puntillo K, Ely EW, Gélinas C, Dasta JF, Davidson JE, Devlin JW, Kress JP, Joffe AM, Coursin DB, Herr DL, Tung A, Robinson BR, Fontaine DK, Ramsay MA, Riker RR, Sessler CN, Pun B, Skrobik Y, Jaeschke R; American College of Critical Care Medicine. Clinical practice guidelines for the management of pain, agitation, and delirium in adult patients in the intensive care unit. Crit Care Med. 2013 Jan;41(1):263-306. doi: 10.1097/CCM.0b013e3182783b72 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23269131/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0b013e3182783b72"
+    ]
+   ]
+  },
+  {
+   "text": "14581110 Angst MS, Koppert W, Pahl I, Clark DJ, Schmelz M. Short-term infusion of the mu-opioid agonist remifentanil in humans causes hyperalgesia during withdrawal. Pain. 2003 Nov;106(1-2):49-57. doi: 10.1016/s0304-3959(03)00276-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14581110/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0304-3959(03)00276-8"
+    ]
+   ]
+  },
+  {
+   "text": "23428794 Rasmussen KG, Lineberry TW, Galardy CW, et al. Serial infusions of low-dose ketamine for major depression. J Psychopharmacol. 2013;27(5):444-450. doi:10.1177/0269881113478283 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23428794/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0269881113478283"
+    ]
+   ]
+  },
+  {
+   "text": "16894061 Zarate CA Jr, Singh JB, Carlson PJ, et al. A randomized trial of an N-methyl-D-aspartate antagonist in treatment-resistant major depression. Arch Gen Psychiatry. 2006;63(8):856-864. doi:10.1001/archpsyc.63.8.856 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16894061/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/archpsyc.63.8.856"
+    ]
+   ]
+  },
+  {
+   "text": "30268528 Perbet S, Verdonk F, Godet T, et al. Low doses of ketamine reduce delirium but not opiate consumption in mechanically ventilated and sedated ICU patients: A randomised double-blind control trial. Anaesth Crit Care Pain Med. 2018;37(6):589-595. doi:10.1016/j.accpm.2018.09.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30268528/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.accpm.2018.09.006"
+    ]
+   ]
+  },
+  {
+   "text": "28283340 Motov S, Mai M, Pushkar I, Likourezos A, Drapkin J, Yasavolian M, Brady J, Homel P, Fromm C. A prospective randomized, double-dummy trial comparing IV push low dose ketamine to short infusion of low dose ketamine for treatment of pain in the ED. Am J Emerg Med. 2017 Aug;35(8):1095-1100. doi: 10.1016/j.ajem.2017.03.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28283340/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2017.03.004"
+    ]
+   ]
+  },
+  {
+   "text": "ncbi.nlm.nih.gov · PMC6023582",
+   "links": [
+    [
+     "PMC",
+     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6023582/pdf/aap-43-456.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "15235947 Ishihara H, Satoh Y, Kudo H, Yasuda T, Koh H, Matsuki A. No psychological emergence reactions in schizophrenic surgical patients immediately after propofol, fentanyl, and ketamine intravenous anesthesia. J Anesth. 1999;13(1):17-22. doi:10.1007/s005400050016 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15235947/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s005400050016"
+    ]
+   ]
+  },
+  {
+   "text": "21676160 Forero M, Chan PS, Restrepo-Garces CE. Successful reversal of hyperalgesia/myoclonus complex with low-dose ketamine infusion. Pain Pract. 2012;12(2):154-158. doi:10.1111/j.1533-2500.2011.00475.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21676160/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/j.1533-2500.2011.00475.x"
+    ]
+   ]
+  },
+  {
+   "text": "37844924 Wood E, Bright J, Hsu K, Goel N, Ross JWG, Hanson A, Teed R, Poulin G, Denning B, Corace K, Chase C, Halpape K, Lim R, Kealey T, Rehm J; Canadian Alcohol Use Disorder Guideline Committee. Canadian guideline for the clinical management of high-risk drinking and alcohol use disorder. CMAJ. 2023 Oct 16;195(40):E1364-E1379. doi: 10.1503/cmaj.230715 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37844924/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1503/cmaj.230715"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 12767733",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12767733/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 40305713",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40305713/"
+    ]
+   ]
+  },
+  {
+   "text": "33830480 Bravo P, Vaddiparti A, Hirsch LJ. Pharmacotherapy for Nonconvulsive Seizures and Nonconvulsive Status Epilepticus. Drugs. 2021 May;81(7):749-770. doi: 10.1007/s40265-021-01502-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33830480/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s40265-021-01502-4"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30613951",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30613951/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31565443",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31565443/"
+    ]
+   ]
+  },
+  {
+   "text": "hindawi.com · 31565443",
+   "links": [
+    [
+     "hindawi.com",
+     "https://www.hindawi.com/journals/cricc/2019/3218231/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26552566",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26552566/"
+    ]
    ]
   }
  ]

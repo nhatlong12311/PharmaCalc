@@ -13,7 +13,10 @@
     },
     {
      "kind": "li",
-     "text": "Đối với mục đích lâm sàng chung, NMCT được định nghĩa như sau: (22923432)"
+     "text": "Đối với mục đích lâm sàng chung, NMCT được định nghĩa như sau: (22923432)",
+     "pmids": [
+      "22923432"
+     ]
     },
     {
      "kind": "li",
@@ -33,6 +36,12 @@
        "troponin",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/troponin/#step_2-_does_this_trop-positive_patient_have_a_MI?"
+      ]
      ]
     },
     {
@@ -44,6 +53,12 @@
       [
        "troponin",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/troponin/#step_2-_does_this_trop-positive_patient_have_a_MI?"
       ]
      ]
     },
@@ -68,6 +83,9 @@
        "troponin",
        "treatment_of_type-2_MI"
       ]
+     ],
+     "pmids": [
+      "31815570"
      ]
     },
     {
@@ -77,6 +95,21 @@
       [
        "troponin",
        ""
+      ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/mi12.jpg?resize=400%2C404&ssl=1",
+       "number": 2,
+       "width": 400,
+       "height": 404
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/troponin/#step_3-_type-1_versus_type-2_MI?"
       ]
      ]
     },
@@ -107,7 +140,22 @@
      "text": "Các sơ đồ phân loại này hữu ích, nhưng không hoàn hảo. Ví dụ, khi huyết khối động mạch vành lan truyền và sau đó giảm dần theo thời gian, bệnh nhân có thể chuyển đổi giữa các kiểu OMI và NOMI. Tương tự như vậy, sự hiện diện hoặc vắng mặt của căng thẳng sinh lý có thể ảnh hưởng lớn đến ECG (ví dụ, ngừng tim hoặc epinephrine có thể gây ra những thay đổi thiếu máu cục bộ sau đó được giải quyết). Cuối cùng, xử trí bệnh nhân nên dựa trên đánh giá chu đáo của tất cả các dữ liệu lâm sàng."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/11/tropclass.jpg?resize=500%2C309&ssl=1",
+     "number": 1,
+     "width": 500,
+     "height": 309
+    }
+   ],
+   "resources": [
+    [
+     "emcrit.org",
+     "https://emcrit.org/ibcc/mi/attachment/tropclass/"
+    ]
+   ]
   },
   {
    "title": "Chẩn đoán nhồi máu cơ tim (MI)",
@@ -125,7 +173,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đau lan tỏa đến vai, cả hai cánh tay, cánh tay phải/vai, cổ hoặc hàm. (31855327)"
+     "text": "Đau lan tỏa đến vai, cả hai cánh tay, cánh tay phải/vai, cổ hoặc hàm. (31855327)",
+     "pmids": [
+      "31855327"
+     ]
     },
     {
      "kind": "li",
@@ -486,7 +537,16 @@
      "text": "Phân tầng nguy cơ và tình trạng huyết động có thể được xác định nhanh chóng tại giường bệnh, như hình trên. Điều này có thể rất hữu ích trong việc sắp xếp và xử trí. Ví dụ, giảm chức năng tâm thu thất trái nghiêm trọng cho thấy bệnh nhân có thể đáp ứng kém với thuốc chẹn beta."
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/riskstratmi.jpg?resize=400%2C439&ssl=1",
+     "number": 3,
+     "width": 400,
+     "height": 439
+    }
+   ]
   },
   {
    "title": "Các biện pháp hỗ trợ chung",
@@ -532,7 +592,10 @@
     },
     {
      "kind": "li",
-     "text": "Hồ sơ lipid (được khuyến cáo càng sớm càng tốt sau khi xuất hiện, vì nồng độ LDL-C giảm khiêm tốn bắt đầu 24 giờ kể từ khi khởi phát triệu chứng). (40014670)"
+     "text": "Hồ sơ lipid (được khuyến cáo càng sớm càng tốt sau khi xuất hiện, vì nồng độ LDL-C giảm khiêm tốn bắt đầu 24 giờ kể từ khi khởi phát triệu chứng). (40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "s",
@@ -584,12 +647,24 @@
      "kind": "li",
      "depth": 1,
      "text": "Theo ACC 2025, có thể cân nhắc truyền máu để đạt nồng độ hemoglobin ≧10 g/dL nhằm giảm các biến cố tim mạch. (Khuyến cáo mức IIb, 40014670)",
-     "compare": "ACC 2025: Transfusion to ≧10 g/dL may be reasonable to reduce cardiovascular events. (Class IIb; 40014670 )"
+     "compare": "ACC 2025: Transfusion to ≧10 g/dL may be reasonable to reduce cardiovascular events. (Class IIb; 40014670 )",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
      "text": "THỬ NGHIỆM THỰC TẾ (2021) - Không tìm thấy sự khác biệt giữa mục tiêu huyết sắc tố> 7 mg/dL so với> 10 mg/dL. (33560322)",
-     "compare": "REALITY trial (2021) – No difference found between hemoglobin target of >7 mg/dL vs. >10 mg/dL. 🌊 ( 33560322 )"
+     "compare": "REALITY trial (2021) – No difference found between hemoglobin target of >7 mg/dL vs. >10 mg/dL. 🌊 ( 33560322 )",
+     "resources": [
+      [
+       "thebottomline.org.uk",
+       "https://www.thebottomline.org.uk/summaries/icm/reality/"
+      ]
+     ],
+     "pmids": [
+      "33560322"
+     ]
     },
     {
      "kind": "li",
@@ -610,7 +685,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điểm cuối nghiên cứu trung tính (bao gồm điểm cuối hỗn hợp, tử vong và tái nhồi máu), nhưng có xu hướng tích cực. (37952133)"
+     "text": "Điểm cuối nghiên cứu trung tính (bao gồm điểm cuối hỗn hợp, tử vong và tái nhồi máu), nhưng có xu hướng tích cực. (37952133)",
+     "pmids": [
+      "37952133"
+     ]
     },
     {
      "kind": "s",
@@ -636,7 +714,10 @@
     },
     {
      "kind": "li",
-     "text": "Thiếu sắt cơ tim có thể làm giảm khả năng phục hồi sau NMCT. (37722377)"
+     "text": "Thiếu sắt cơ tim có thể làm giảm khả năng phục hồi sau NMCT. (37722377)",
+     "pmids": [
+      "37722377"
+     ]
     },
     {
      "kind": "li",
@@ -699,7 +780,10 @@
     },
     {
      "kind": "li",
-     "text": "[3] Acetaminophen là hợp lý. (39450757)"
+     "text": "[3] Acetaminophen là hợp lý. (39450757)",
+     "pmids": [
+      "39450757"
+     ]
     },
     {
      "kind": "s",
@@ -762,11 +846,17 @@
     },
     {
      "kind": "li",
-     "text": "Nếu độ bão hòa oxy <90%, khuyến cáo bổ sung oxy để nâng độ bão hòa lên ≥90%. (ACC 2025, khuyến cáo nhóm I, 40014670)"
+     "text": "Nếu độ bão hòa oxy <90%, khuyến cáo bổ sung oxy để nâng độ bão hòa lên ≥90%. (ACC 2025, khuyến cáo nhóm I, 40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
-     "text": "Nếu độ bão hòa oxy ≥90%, không khuyến cáo bổ sung oxy thường quy vì không cải thiện kết cục tim mạch. (ACC 2025, nhóm III, 40014670)"
+     "text": "Nếu độ bão hòa oxy ≥90%, không khuyến cáo bổ sung oxy thường quy vì không cải thiện kết cục tim mạch. (ACC 2025, nhóm III, 40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "s",
@@ -775,7 +865,13 @@
     {
      "kind": "li",
      "text": "Tránh dùng thử:",
-     "compare": "AVOID trial : 🌊"
+     "compare": "AVOID trial : 🌊",
+     "resources": [
+      [
+       "thebottomline.org.uk",
+       "https://www.thebottomline.org.uk/summaries/icm/avoid/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -785,11 +881,20 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Việc dùng oxy không có tác dụng. Nó có thể làm tăng kích thước nhồi máu. (26002889)"
+     "text": "Việc dùng oxy không có tác dụng. Nó có thể làm tăng kích thước nhồi máu. (26002889)",
+     "pmids": [
+      "26002889"
+     ]
     },
     {
      "kind": "li",
-     "text": "DETO2X-AMI:"
+     "text": "DETO2X-AMI:",
+     "resources": [
+      [
+       "thebottomline.org.uk",
+       "https://www.thebottomline.org.uk/summaries/icm/deto2x-ami/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -834,7 +939,13 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "GRACE Điểm nguy cơ 2.0 có thể được ưu tiên hơn (với > 140 gợi ý PCI)."
+     "text": "GRACE Điểm nguy cơ 2.0 có thể được ưu tiên hơn (với > 140 gợi ý PCI).",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/1099/grace-acs-risk-mortality-calculator"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -856,7 +967,10 @@
     },
     {
      "kind": "li",
-     "text": "Đau ngực tái phát hoặc dai dẳng không thể chữa khỏi bằng liệu pháp y tế. (ESC 2023, 37622654)"
+     "text": "Đau ngực tái phát hoặc dai dẳng không thể chữa khỏi bằng liệu pháp y tế. (ESC 2023, 37622654)",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "s",
@@ -897,7 +1011,13 @@
     },
     {
      "kind": "li",
-     "text": "[5] Bệnh nhân có tiền sử CABG trước đây có thể ít được hưởng lợi từ PCI."
+     "text": "[5] Bệnh nhân có tiền sử CABG trước đây có thể ít được hưởng lợi từ PCI.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/pci-nstemi-cabg/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -913,7 +1033,10 @@
     },
     {
      "kind": "li",
-     "text": "Một chiến lược xâm lấn sớm thường làm giảm nguy cơ thiếu máu cơ tim tái phát hoặc tái nhập viện vì hội chứng mạch vành cấp tính. Tuy nhiên, phân tích tổng hợp liên quan đến 10.150 bệnh nhân không tìm thấy sự khác biệt về nguy cơ tử vong sau một năm (4,3% so với 4,4%) hoặc tái nhập viện vì suy tim. (18594042)"
+     "text": "Một chiến lược xâm lấn sớm thường làm giảm nguy cơ thiếu máu cơ tim tái phát hoặc tái nhập viện vì hội chứng mạch vành cấp tính. Tuy nhiên, phân tích tổng hợp liên quan đến 10.150 bệnh nhân không tìm thấy sự khác biệt về nguy cơ tử vong sau một năm (4,3% so với 4,4%) hoặc tái nhập viện vì suy tim. (18594042)",
+     "pmids": [
+      "18594042"
+     ]
     },
     {
      "kind": "li",
@@ -958,7 +1081,10 @@
     },
     {
      "kind": "li",
-     "text": "Aspirin đã được chứng minh mạnh mẽ là gây ra lợi ích tử vong sau MI. Ví dụ, ISIS-2 thấy rằng aspirin làm giảm 2,4% tỷ lệ tử vong mạch máu sau 5 tuần. (2899772)"
+     "text": "Aspirin đã được chứng minh mạnh mẽ là gây ra lợi ích tử vong sau MI. Ví dụ, ISIS-2 thấy rằng aspirin làm giảm 2,4% tỷ lệ tử vong mạch máu sau 5 tuần. (2899772)",
+     "pmids": [
+      "2899772"
+     ]
     },
     {
      "kind": "li",
@@ -984,7 +1110,11 @@
     {
      "kind": "p",
      "text": "Điều trị P2Y12 trước khi đặt ống thông tim thường không được khuyến cáo, vì điều này có thể trì hoãn phẫu thuật CABG. (35367005, 35166796) Quyết định đầy thách thức là có nên sử dụng thuốc ức chế P2Y12 cho những bệnh nhân không trải qua con đường điều trị xâm lấn hay không.",
-     "compare": "P2Y12 treatment before cardiac catheterization is usually not recommended, as this may delay CABG surgery. ( 35367005 , 35166796 ) The challenging decision is whether to utilize P2Y12 inhibitors for patients who aren’t undergoing an invasive treatment pathway."
+     "compare": "P2Y12 treatment before cardiac catheterization is usually not recommended, as this may delay CABG surgery. ( 35367005 , 35166796 ) The challenging decision is whether to utilize P2Y12 inhibitors for patients who aren’t undergoing an invasive treatment pathway.",
+     "pmids": [
+      "35367005",
+      "35166796"
+     ]
     },
     {
      "kind": "s",
@@ -992,7 +1122,10 @@
     },
     {
      "kind": "p",
-     "text": "Hiệp hội Nghiên cứu Học thuật về Nguy cơ Chảy máu Cao (ACR-HBR) có thể cung cấp một khuôn khổ hữu ích. Nguy cơ chảy máu cao được xác định là ít nhất một hoặc hai yếu tố nguy cơ chính. (31116032)"
+     "text": "Hiệp hội Nghiên cứu Học thuật về Nguy cơ Chảy máu Cao (ACR-HBR) có thể cung cấp một khuôn khổ hữu ích. Nguy cơ chảy máu cao được xác định là ít nhất một hoặc hai yếu tố nguy cơ chính. (31116032)",
+     "pmids": [
+      "31116032"
+     ]
     },
     {
      "kind": "s",
@@ -1091,11 +1224,17 @@
     },
     {
      "kind": "li",
-     "text": "Hướng dẫn của ESC khuyến nghị sử dụng thuốc ức chế P2Y12 cho những bệnh nhân không trải qua PCI và những người không có nguy cơ chảy máu cao. (Hướng dẫn của ESC2020 NSTEMI IIB; 32860058)"
+     "text": "Hướng dẫn của ESC khuyến nghị sử dụng thuốc ức chế P2Y12 cho những bệnh nhân không trải qua PCI và những người không có nguy cơ chảy máu cao. (Hướng dẫn của ESC2020 NSTEMI IIB; 32860058)",
+     "pmids": [
+      "32860058"
+     ]
     },
     {
      "kind": "li",
-     "text": "Hướng dẫn của ACC khuyến nghị sử dụng thuốc ức chế P2Y12 cho tất cả bệnh nhân có hội chứng mạch vành cấp tính. (Lớp IA, 40014670)"
+     "text": "Hướng dẫn của ACC khuyến nghị sử dụng thuốc ức chế P2Y12 cho tất cả bệnh nhân có hội chứng mạch vành cấp tính. (Lớp IA, 40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "s",
@@ -1112,12 +1251,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn ESC và NICE: Ticagrelor nên được xem xét cho bệnh nhân NMCT không dùng thuốc chống đông đường uống và không có nguy cơ chảy máu cao. (32860058, 33301270)"
+     "text": "Hướng dẫn ESC và NICE: Ticagrelor nên được xem xét cho bệnh nhân NMCT không dùng thuốc chống đông đường uống và không có nguy cơ chảy máu cao. (32860058, 33301270)",
+     "pmids": [
+      "32860058",
+      "33301270"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn của ACC: Ticagrelor được khuyến cáo để giảm MACE ở bệnh nhân NSTE-ACS được quản lý mà không cần đánh giá xâm lấn theo kế hoạch. (Lớp IB, 40014670) Tuy nhiên, văn bản hỗ trợ thừa nhận rằng clopidogrel có thể hữu ích cho bệnh nhân có nguy cơ chảy máu cao."
+     "text": "Hướng dẫn của ACC: Ticagrelor được khuyến cáo để giảm MACE ở bệnh nhân NSTE-ACS được quản lý mà không cần đánh giá xâm lấn theo kế hoạch. (Lớp IB, 40014670) Tuy nhiên, văn bản hỗ trợ thừa nhận rằng clopidogrel có thể hữu ích cho bệnh nhân có nguy cơ chảy máu cao.",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
@@ -1141,13 +1287,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn ESC 2023 khuyến cáo nên xem xét clopidogrel ở bệnh nhân > 70 tuổi, đặc biệt nếu có nguy cơ chảy máu tăng lên. (Loại IIb, LOE B) (37622654)"
+     "text": "Hướng dẫn ESC 2023 khuyến cáo nên xem xét clopidogrel ở bệnh nhân > 70 tuổi, đặc biệt nếu có nguy cơ chảy máu tăng lên. (Loại IIb, LOE B) (37622654)",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Hướng dẫn của ACC: Clopidogrel được khuyến cáo nếu ticagrelor không thể dung nạp hoặc chống chỉ định. (Lớp IB, 40014670)",
-     "compare": "ACC guidelines: Clopidogrel is recommended if ticagrelor can’t be tolerated or is contraindicated. (Class IB, 40014670 )"
+     "compare": "ACC guidelines: Clopidogrel is recommended if ticagrelor can’t be tolerated or is contraindicated. (Class IB, 40014670 )",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
@@ -1157,13 +1309,20 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu nguy cơ chảy máu rất cao, thì nên bỏ qua hoàn toàn các chất ức chế P2Y12. Sự khác biệt về nguy cơ chảy máu giữa giả dược so với clopidogrel lớn hơn đáng kể so với sự khác biệt về nguy cơ chảy máu giữa clopidogrel so với ticagrelor. (11519503, 24727884)"
+     "text": "Nếu nguy cơ chảy máu rất cao, thì nên bỏ qua hoàn toàn các chất ức chế P2Y12. Sự khác biệt về nguy cơ chảy máu giữa giả dược so với clopidogrel lớn hơn đáng kể so với sự khác biệt về nguy cơ chảy máu giữa clopidogrel so với ticagrelor. (11519503, 24727884)",
+     "pmids": [
+      "11519503",
+      "24727884"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Ví dụ, clopidogrel không được khuyến cáo ở bệnh nhân ung thư có số lượng tiểu cầu < 30.000/uL. (ESC 2023, 37622654)",
-     "compare": "⚠️ For example, clopidogrel is not recommended in cancer patients with a platelet count <30,000 /uL. (ESC 2023, 37622654 )"
+     "compare": "⚠️ For example, clopidogrel is not recommended in cancer patients with a platelet count <30,000 /uL. (ESC 2023, 37622654 )",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
@@ -1190,7 +1349,10 @@
     },
     {
      "kind": "li",
-     "text": "Lợi ích của clopidogrel dựa trên thử nghiệm CURE điều tra việc sử dụng clopidogrel khi thêm vào aspirin trong vòng < 24 giờ sau khi nhập viện ở những bệnh nhân NSTEMI và đau thắt ngực không ổn định. (11519503) Đa số bệnh nhân không được chụp mạch. Nghiên cứu cho thấy lợi ích của clopidogrel, được thúc đẩy chủ yếu bằng cách giảm 1,5% tỷ lệ tái nhồi máu cơ tim. Tuy nhiên, lợi ích này đã được bù đắp bằng sự gia tăng 1% về số lượng tương tự tỷ lệ chảy máu lớn."
+     "text": "Lợi ích của clopidogrel dựa trên thử nghiệm CURE điều tra việc sử dụng clopidogrel khi thêm vào aspirin trong vòng < 24 giờ sau khi nhập viện ở những bệnh nhân NSTEMI và đau thắt ngực không ổn định. (11519503) Đa số bệnh nhân không được chụp mạch. Nghiên cứu cho thấy lợi ích của clopidogrel, được thúc đẩy chủ yếu bằng cách giảm 1,5% tỷ lệ tái nhồi máu cơ tim. Tuy nhiên, lợi ích này đã được bù đắp bằng sự gia tăng 1% về số lượng tương tự tỷ lệ chảy máu lớn.",
+     "pmids": [
+      "11519503"
+     ]
     },
     {
      "kind": "li",
@@ -1218,7 +1380,10 @@
     },
     {
      "kind": "li",
-     "text": "Thử nghiệm PLATO là một RCT so sánh clopidogrel so với ticagrelor trong số 18.000 bệnh nhân mắc hội chứng mạch vành cấp tính. (24727884)"
+     "text": "Thử nghiệm PLATO là một RCT so sánh clopidogrel so với ticagrelor trong số 18.000 bệnh nhân mắc hội chứng mạch vành cấp tính. (24727884)",
+     "pmids": [
+      "24727884"
+     ]
     },
     {
      "kind": "li",
@@ -1227,7 +1392,13 @@
     {
      "kind": "li",
      "text": "Trong số các bệnh nhân NSTEMI, ticagrelor làm tăng 1% chảy máu lớn không liên quan đến CABG. Tuy nhiên, sự gia tăng nguy cơ chảy máu này phần lớn chỉ giới hạn ở những bệnh nhân được PCI. Không có sự gia tăng chảy máu đe dọa tính mạng, ICH hoặc chảy máu gây tử vong.",
-     "compare": "Among patients with NSTEMI, ticagrelor did cause a 1% increase in non-CABG related major bleeding. However, this increase in bleeding risk was largely restricted to patients undergoing PCI. 📄 There was no increase in life-threatening bleeding, ICH, or fatal bleeding."
+     "compare": "Among patients with NSTEMI, ticagrelor did cause a 1% increase in non-CABG related major bleeding. However, this increase in bleeding risk was largely restricted to patients undergoing PCI. 📄 There was no increase in life-threatening bleeding, ICH, or fatal bleeding.",
+     "resources": [
+      [
+       "📄",
+       "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4132637/pdf/ehu160.pdf"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1297,7 +1468,13 @@
     {
      "kind": "s",
      "text": "Thuốc chống đông máu bậc 1 nếu PCI trong tương lai có thể: Fondaparinux 2,5 mg/ngày",
-     "compare": "1st-line anticoagulant if future PCI is possible : Fondaparinux 2.5 mg sq daily 💊"
+     "compare": "1st-line anticoagulant if future PCI is possible : Fondaparinux 2.5 mg sq daily 💊",
+     "resources": [
+      [
+       "💊",
+       "https://reference.medscape.com/drug/arixtra-fondaparinux-342172"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1306,12 +1483,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thử nghiệm OASIS-5: so với enoxaparin, fondaparinux gây chảy máu ít hơn và giảm tỷ lệ tử vong. (16537663)"
+     "text": "Thử nghiệm OASIS-5: so với enoxaparin, fondaparinux gây chảy máu ít hơn và giảm tỷ lệ tử vong. (16537663)",
+     "pmids": [
+      "16537663"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thử nghiệm OASIS-6: Một phân tích phân nhóm được định trước cho thấy fondaparinux vượt trội so với heparin ở bệnh nhân STEMI không được điều trị tái tưới máu. (18084015)"
+     "text": "Thử nghiệm OASIS-6: Một phân tích phân nhóm được định trước cho thấy fondaparinux vượt trội so với heparin ở bệnh nhân STEMI không được điều trị tái tưới máu. (18084015)",
+     "pmids": [
+      "18084015"
+     ]
     },
     {
      "kind": "li",
@@ -1320,17 +1503,28 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn NSTEMI của ESC 2020, hướng dẫn NICE 2020 và hướng dẫn ESC 2023 đều khuyến nghị fondaparinux là thuốc chống đông máu hàng đầu cho bệnh nhân không được đặt ống thông ngay lập tức (nghĩa là bệnh nhân đang được quản lý y tế hoặc nhận PCI trì hoãn). (32860058, 33301270, 37622654)"
+     "text": "Hướng dẫn NSTEMI của ESC 2020, hướng dẫn NICE 2020 và hướng dẫn ESC 2023 đều khuyến nghị fondaparinux là thuốc chống đông máu hàng đầu cho bệnh nhân không được đặt ống thông ngay lập tức (nghĩa là bệnh nhân đang được quản lý y tế hoặc nhận PCI trì hoãn). (32860058, 33301270, 37622654)",
+     "pmids": [
+      "32860058",
+      "33301270",
+      "37622654"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn ESC 2023 khuyến nghị fondaparinux cho những bệnh nhân không dự đoán được PCI trong vòng 24 giờ (khuyến nghị IB). (37622654)"
+     "text": "Hướng dẫn ESC 2023 khuyến nghị fondaparinux cho những bệnh nhân không dự đoán được PCI trong vòng 24 giờ (khuyến nghị IB). (37622654)",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn ACC 2025 khuyến nghị sử dụng enoxaparin hoặc fondaparinux thay thế cho heparin không phân đoạn. đối với những bệnh nhân không lường trước được phương pháp xâm lấn sớm. (40014670)"
+     "text": "Hướng dẫn ACC 2025 khuyến nghị sử dụng enoxaparin hoặc fondaparinux thay thế cho heparin không phân đoạn. đối với những bệnh nhân không lường trước được phương pháp xâm lấn sớm. (40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
@@ -1366,7 +1560,11 @@
     },
     {
      "kind": "li",
-     "text": "Heparin trọng lượng phân tử thấp có dược lý dự đoán được nhiều hơn heparin không phân đoạn, thường làm cho nó an toàn hơn và hiệu quả hơn. Thật vậy, các phân tích tổng hợp đã phát hiện ra rằng heparin trọng lượng phân tử thấp vượt trội hơn heparin không phân đoạn trong nhồi máu cơ tim. (22306479, 15238596)"
+     "text": "Heparin trọng lượng phân tử thấp có dược lý dự đoán được nhiều hơn heparin không phân đoạn, thường làm cho nó an toàn hơn và hiệu quả hơn. Thật vậy, các phân tích tổng hợp đã phát hiện ra rằng heparin trọng lượng phân tử thấp vượt trội hơn heparin không phân đoạn trong nhồi máu cơ tim. (22306479, 15238596)",
+     "pmids": [
+      "22306479",
+      "15238596"
+     ]
     },
     {
      "kind": "li",
@@ -1393,11 +1591,23 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc chống đông Heparin làm giảm ngắn hạn tái nhồi máu. Tuy nhiên, sau khi ngừng heparin có sự hồi phục trong các sự kiện. Cuối cùng, không có sự khác biệt ròng trong tổng số lần tái nhồi máu. (1976875) Do đó, việc sử dụng heparin hợp lý là cầu nối tạm thời để ổn định hẹp động mạch vành trước PCI."
+     "text": "Thuốc chống đông Heparin làm giảm ngắn hạn tái nhồi máu. Tuy nhiên, sau khi ngừng heparin có sự hồi phục trong các sự kiện. Cuối cùng, không có sự khác biệt ròng trong tổng số lần tái nhồi máu. (1976875) Do đó, việc sử dụng heparin hợp lý là cầu nối tạm thời để ổn định hẹp động mạch vành trước PCI.",
+     "pmids": [
+      "1976875"
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/mythbusting-heparin-isnt-beneficial-for-noninvasive-management-of-nstemi/"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Không có bằng chứng hỗ trợ chống đông máu ở những bệnh nhân không có kế hoạch đặt ống thông. (31855327) Tuy nhiên, thuốc chống đông ngắn hạn có thể hợp lý ở những bệnh nhân đang phát triển nhanh chóng và có thể trở thành ứng cử viên cho việc đặt ống thông."
+     "text": "Không có bằng chứng hỗ trợ chống đông máu ở những bệnh nhân không có kế hoạch đặt ống thông. (31855327) Tuy nhiên, thuốc chống đông ngắn hạn có thể hợp lý ở những bệnh nhân đang phát triển nhanh chóng và có thể trở thành ứng cử viên cho việc đặt ống thông.",
+     "pmids": [
+      "31855327"
+     ]
     },
     {
      "kind": "li",
@@ -1439,7 +1649,11 @@
     },
     {
      "kind": "li",
-     "text": "⚠ Sốc tim, hoặc có nguy cơ phát triển sốc: (21570515, 30285644)"
+     "text": "⚠ Sốc tim, hoặc có nguy cơ phát triển sốc: (21570515, 30285644)",
+     "pmids": [
+      "21570515",
+      "30285644"
+     ]
     },
     {
      "kind": "li",
@@ -1509,17 +1723,29 @@
      "kind": "li",
      "depth": 1,
      "text": "Hướng dẫn của ESC khuyến nghị nên xem xét sử dụng thuốc chẹn beta đường tĩnh mạch cho bệnh nhân PCI nguyên phát và có Bp tâm thu > 120 mm, không có dấu hiệu suy tim cấp và không có chống chỉ định khác. (Khuyến nghị của ESC 2023 IIa, 37622654)",
-     "compare": "ESC guidelines recommend considering IV beta-blockers for patients undergoing primary PCI and with systolic Bp >120 mm, no signs of acute heart failure, and no other contraindications. (ESC 2023 IIa recommendation, 37622654 )"
+     "compare": "ESC guidelines recommend considering IV beta-blockers for patients undergoing primary PCI and with systolic Bp >120 mm, no signs of acute heart failure, and no other contraindications. (ESC 2023 IIa recommendation, 37622654 )",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn ACC 2025 nêu rõ bằng chứng không hỗ trợ việc sử dụng thuốc chẹn beta đường tĩnh mạch thường quy trước PCI vì kết quả không nhất quán về việc liệu chúng có ảnh hưởng thuận lợi đến kích thước nhồi máu hay kết quả lâm sàng hay không. (40014670)"
+     "text": "Hướng dẫn ACC 2025 nêu rõ bằng chứng không hỗ trợ việc sử dụng thuốc chẹn beta đường tĩnh mạch thường quy trước PCI vì kết quả không nhất quán về việc liệu chúng có ảnh hưởng thuận lợi đến kích thước nhồi máu hay kết quả lâm sàng hay không. (40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
      "text": "Liều dùng: liều 5 mg metoprolol tuần tự (lên đến 15 mg, theo dung nạp/yêu cầu).",
-     "compare": "Dosing: sequential 5-mg doses of metoprolol (up to 15 mg, as tolerated/required). 💊"
+     "compare": "Dosing: sequential 5-mg doses of metoprolol (up to 15 mg, as tolerated/required). 💊",
+     "resources": [
+      [
+       "💊",
+       "https://reference.medscape.com/drug/lopressor-toprol-xl-metoprolol-342360"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1533,7 +1759,11 @@
      "kind": "li",
      "depth": 1,
      "text": "[1] Ở những bệnh nhân HCVC không có chống chỉ định, nên bắt đầu sớm (< 24 giờ) điều trị bằng thuốc chẹn beta đường uống để giảm nguy cơ tái nhồi máu và rối loạn nhịp thất. (Lớp IA, ACC 2025) Điều này cũng phù hợp với các hướng dẫn khác. (25260718, 23256914)",
-     "compare": "[1] In patients with ACS without contraindications, early (<24 hours) initiation of oral beta-blocker therapy is recommended to reduce the risk of reinfarction and ventricular arrhythmias. (Class IA, ACC 2025) This is consistent with other guidelines as well. ( 25260718 , 23256914 )"
+     "compare": "[1] In patients with ACS without contraindications, early (<24 hours) initiation of oral beta-blocker therapy is recommended to reduce the risk of reinfarction and ventricular arrhythmias. (Class IA, ACC 2025) This is consistent with other guidelines as well. ( 25260718 , 23256914 )",
+     "pmids": [
+      "25260718",
+      "23256914"
+     ]
     },
     {
      "kind": "li",
@@ -1559,7 +1789,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Carvedilol là một lựa chọn tốt khác. RCT so sánh metoprolol và carvedilol cho kết quả tương tự. (28882337)"
+     "text": "Carvedilol là một lựa chọn tốt khác. RCT so sánh metoprolol và carvedilol cho kết quả tương tự. (28882337)",
+     "pmids": [
+      "28882337"
+     ]
     },
     {
      "kind": "s",
@@ -1568,11 +1801,17 @@
     {
      "kind": "li",
      "text": "Thuốc chẹn beta làm giảm nguy cơ rối loạn nhịp tim ác tính, nhưng chúng cũng có thể làm tăng nguy cơ sốc tim. Sự cân bằng của các tác dụng này phụ thuộc vào dân số bệnh nhân, liều lượng và thời gian bắt đầu. Ví dụ, thử nghiệm COMMIT cho thấy một chế độ metoprolol tích cực (lên đến 15 mg IV, sau đó là 200 mg/ngày) làm giảm tử vong do rối loạn nhịp tim ác tính, tăng tử vong do sốc tim - và cuối cùng không có tác dụng ròng đối với tỷ lệ tử vong chung. (16271643)",
-     "compare": "Beta-blockers reduce the risk of malignant arrhythmia, but they may also increase the risk of cardiogenic shock. The balance of these effects depends on the patient population, dose, and timing of initiation. For example, the COMMIT trial found that an aggressive regimen of metoprolol (up to 15 mg IV, followed by 200 mg/day) reduced death due to malignant arrhythmia, increased death due to cardiogenic shock – and ultimately had no net effect on the overall mortality. ( 16271643 )"
+     "compare": "Beta-blockers reduce the risk of malignant arrhythmia, but they may also increase the risk of cardiogenic shock. The balance of these effects depends on the patient population, dose, and timing of initiation. For example, the COMMIT trial found that an aggressive regimen of metoprolol (up to 15 mg IV, followed by 200 mg/day) reduced death due to malignant arrhythmia, increased death due to cardiogenic shock – and ultimately had no net effect on the overall mortality. ( 16271643 )",
+     "pmids": [
+      "16271643"
+     ]
     },
     {
      "kind": "li",
-     "text": "Nguy cơ gây hại từ thuốc chẹn beta do sốc tim dường như xảy ra sớm (trong ngày đầu tiên), trong khi lợi ích do giảm tái nhồi máu và rung thất xuất hiện dần dần. (16271643) Điều này ngụ ý rằng một cách tiếp cận thận trọng, dần dần để bắt đầu dùng thuốc chẹn beta có thể là lý tưởng."
+     "text": "Nguy cơ gây hại từ thuốc chẹn beta do sốc tim dường như xảy ra sớm (trong ngày đầu tiên), trong khi lợi ích do giảm tái nhồi máu và rung thất xuất hiện dần dần. (16271643) Điều này ngụ ý rằng một cách tiếp cận thận trọng, dần dần để bắt đầu dùng thuốc chẹn beta có thể là lý tưởng.",
+     "pmids": [
+      "16271643"
+     ]
     }
    ]
   },
@@ -1628,7 +1867,10 @@
     },
     {
      "kind": "li",
-     "text": "[3] Nhịp tim chậm hoặc nhịp tim nhanh được đánh dấu. (ESC 2023, 37622654)"
+     "text": "[3] Nhịp tim chậm hoặc nhịp tim nhanh được đánh dấu. (ESC 2023, 37622654)",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
@@ -1673,6 +1915,12 @@
        "scape",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/scape/#nitroglycerin"
+      ]
      ]
     },
     {
@@ -1695,7 +1943,12 @@
     },
     {
      "kind": "li",
-     "text": "Bằng chứng hỗ trợ việc sử dụng nitroglycerin là không mạnh mẽ. Các thử nghiệm lâm sàng chưa tìm thấy lợi ích từ nitrat (GISSI-3, ISIS-4). (7910229, 7661937) Hơn nữa, giảm đau ngực sau nitroglycerin không phải là một chỉ số chẩn đoán hữu ích của thiếu máu cơ tim. (14678917) Tuy nhiên, nitroglycerine vẫn hữu ích trên lâm sàng cho các chỉ định cụ thể như được liệt kê ở trên."
+     "text": "Bằng chứng hỗ trợ việc sử dụng nitroglycerin là không mạnh mẽ. Các thử nghiệm lâm sàng chưa tìm thấy lợi ích từ nitrat (GISSI-3, ISIS-4). (7910229, 7661937) Hơn nữa, giảm đau ngực sau nitroglycerin không phải là một chỉ số chẩn đoán hữu ích của thiếu máu cơ tim. (14678917) Tuy nhiên, nitroglycerine vẫn hữu ích trên lâm sàng cho các chỉ định cụ thể như được liệt kê ở trên.",
+     "pmids": [
+      "7910229",
+      "7661937",
+      "14678917"
+     ]
     },
     {
      "kind": "p",
@@ -1704,6 +1957,12 @@
       [
        "htn",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/htn/#nitroglycerin"
       ]
      ]
     }
@@ -1741,7 +2000,11 @@
     },
     {
      "kind": "li",
-     "text": "Chỉ định loại IA: (Hướng dẫn ACC 2025, 23256914, 31815570)"
+     "text": "Chỉ định loại IA: (Hướng dẫn ACC 2025, 23256914, 31815570)",
+     "pmids": [
+      "23256914",
+      "31815570"
+     ]
     },
     {
      "kind": "li",
@@ -1787,7 +2050,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(2) Đối với bệnh nhân suy tim và phân suất tống máu < 40%, sự kết hợp của sacubitril cộng với valsartan có thể vượt trội hơn thuốc ức chế men chuyển. (25176015) Liệu pháp phối hợp Valsartan-sacubitril chưa được chứng minh là có lợi trong điều trị NMCT cấp. Tuy nhiên, việc bắt đầu dùng valsartan có thể tạo điều kiện thuận lợi cho việc chuyển sang dùng valsartan-sacubitril sau này để điều trị suy tim mạn tính."
+     "text": "(2) Đối với bệnh nhân suy tim và phân suất tống máu < 40%, sự kết hợp của sacubitril cộng với valsartan có thể vượt trội hơn thuốc ức chế men chuyển. (25176015) Liệu pháp phối hợp Valsartan-sacubitril chưa được chứng minh là có lợi trong điều trị NMCT cấp. Tuy nhiên, việc bắt đầu dùng valsartan có thể tạo điều kiện thuận lợi cho việc chuyển sang dùng valsartan-sacubitril sau này để điều trị suy tim mạn tính.",
+     "pmids": [
+      "25176015"
+     ]
     },
     {
      "kind": "s",
@@ -1803,12 +2069,24 @@
     {
      "kind": "li",
      "text": "Chuẩn độ captopril đường uống Oral có thể hữu ích khi có nghi ngờ về khả năng dung nạp ACE-i của bệnh nhân. Captopril được hấp thu nhanh và tác dụng ngắn, cho phép độ chuẩn độ cao hơn. Captopril có thể được bắt đầu ở mức 6,25 mg ban đầu, tiếp theo là 12,5 mg q8hr. Thông thường, liều này được tăng lên 25 mg q8hr trong vài ngày tới, với liều tăng lên đến 50 mg q8hr (nếu dung nạp). Captopril có thể được chuẩn độ theo áp lực động mạch trung bình (MAP), với MAP đích trong phạm vi bình thường thấp (ví dụ: ~ 70-80 mm). Khi bệnh nhân ổn định, captopril có thể được chuyển đổi thành liều lisinopril tương đương bằng cách sử dụng chuyển đổi ~ 5: 1, như được thảo luận dưới đây.",
-     "compare": "Oral captopril titration 💊 may be useful when there is doubt about the patient’s ability to tolerate an ACE-i. Captopril is rapidly absorbed and short acting, allowing for greater titratability. Captopril may be started at 6.25 mg initially, followed by 12.5 mg q8hr. Typically this is increased to 25 mg q8hr over the next few days, with eventual up-titration to 50 mg q8hr (if tolerated). Captopril may be titrated against the mean arterial pressure (MAP), with a target MAP in the low-normal range (e.g., ~70-80 mm). Once the patient is stabilized, captopril may be converted to an equivalent dose of lisinopril using a ~5:1 conversion, as discussed below."
+     "compare": "Oral captopril titration 💊 may be useful when there is doubt about the patient’s ability to tolerate an ACE-i. Captopril is rapidly absorbed and short acting, allowing for greater titratability. Captopril may be started at 6.25 mg initially, followed by 12.5 mg q8hr. Typically this is increased to 25 mg q8hr over the next few days, with eventual up-titration to 50 mg q8hr (if tolerated). Captopril may be titrated against the mean arterial pressure (MAP), with a target MAP in the low-normal range (e.g., ~70-80 mm). Once the patient is stabilized, captopril may be converted to an equivalent dose of lisinopril using a ~5:1 conversion, as discussed below.",
+     "resources": [
+      [
+       "💊",
+       "https://reference.medscape.com/drug/capoten-captoril-captopril-342315"
+      ]
+     ]
     },
     {
      "kind": "li",
      "text": "Lisinopril Li thường hữu ích cho quản trị lâu dài, với liều dùng một lần mỗi ngày thuận tiện hơn.",
-     "compare": "Lisinopril 💊 is often useful for longer term administration, with more convenient once-daily dosing."
+     "compare": "Lisinopril 💊 is often useful for longer term administration, with more convenient once-daily dosing.",
+     "resources": [
+      [
+       "💊",
+       "https://reference.medscape.com/drug/prinivil-zestril-lisinopril-342321"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -1819,7 +2097,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu chuyển từ captopril sang lisinopril: Tổng liều captopril hàng ngày chia cho năm có thể xấp xỉ một liều lisinopril tương đương. Khi nghi ngờ, hãy làm tròn xuống và bắt đầu với liều lisinopril bảo thủ hơn. (8773158)"
+     "text": "Nếu chuyển từ captopril sang lisinopril: Tổng liều captopril hàng ngày chia cho năm có thể xấp xỉ một liều lisinopril tương đương. Khi nghi ngờ, hãy làm tròn xuống và bắt đầu với liều lisinopril bảo thủ hơn. (8773158)",
+     "pmids": [
+      "8773158"
+     ],
+     "resources": [
+      [
+       "wikem.org",
+       "https://wikem.org/wiki/ACE_inhibitor"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -1835,7 +2122,16 @@
     {
      "kind": "li",
      "text": "Valsartan Val thường được ưa thích: Bắt đầu từ 20 mg PO BID, có thể tăng lên 40 mg PO BID trong vòng một tuần, với liều lượng cuối cùng lên đến mục tiêu 160 mg BID (nếu dung nạp). (14610160)",
-     "compare": "Valsartan 💊 is often preferred: Start at 20 mg PO BID, may increase to 40 mg PO BID within a week, with eventual up-titration to target 160 mg BID (if tolerated). ( 14610160 )"
+     "compare": "Valsartan 💊 is often preferred: Start at 20 mg PO BID, may increase to 40 mg PO BID within a week, with eventual up-titration to target 160 mg BID (if tolerated). ( 14610160 )",
+     "resources": [
+      [
+       "💊",
+       "https://reference.medscape.com/drug/diovan-valsartan-342325"
+      ]
+     ],
+     "pmids": [
+      "14610160"
+     ]
     },
     {
      "kind": "s",
@@ -1843,11 +2139,17 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc ức chế men chuyển đã được nghiên cứu chủ yếu ở bệnh nhân OMI, với nhiều nghiên cứu chứng minh lợi ích tử vong trong bối cảnh MI nặng hơn. Một RCT cho thấy lợi ích có thể mở rộng cho bệnh nhân NOMI. (16923416)"
+     "text": "Thuốc ức chế men chuyển đã được nghiên cứu chủ yếu ở bệnh nhân OMI, với nhiều nghiên cứu chứng minh lợi ích tử vong trong bối cảnh MI nặng hơn. Một RCT cho thấy lợi ích có thể mở rộng cho bệnh nhân NOMI. (16923416)",
+     "pmids": [
+      "16923416"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thử nghiệm Valiant cho thấy valsartan không thua kém captopril ở những bệnh nhân NMCT gần đây cộng với suy tim hoặc phân suất tống máu < 40%. (14610160)"
+     "text": "Thử nghiệm Valiant cho thấy valsartan không thua kém captopril ở những bệnh nhân NMCT gần đây cộng với suy tim hoặc phân suất tống máu < 40%. (14610160)",
+     "pmids": [
+      "14610160"
+     ]
     }
    ]
   },
@@ -1904,7 +2206,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tuy nhiên, mối quan hệ liều-phản ứng rõ ràng không được thể hiện trực tiếp. (36229988)"
+     "text": "Tuy nhiên, mối quan hệ liều-phản ứng rõ ràng không được thể hiện trực tiếp. (36229988)",
+     "pmids": [
+      "36229988"
+     ]
     },
     {
      "kind": "li",
@@ -2251,7 +2556,11 @@
      "kind": "li",
      "depth": 1,
      "text": "Atorvastatin 40-80 mg (80 mg/ngày thường được sử dụng). (11277825, 19958964)",
-     "compare": "Atorvastatin 40-80 mg (80 mg/day is often utilized). ( 11277825 , 19958964 )"
+     "compare": "Atorvastatin 40-80 mg (80 mg/day is often utilized). ( 11277825 , 19958964 )",
+     "pmids": [
+      "11277825",
+      "19958964"
+     ]
     },
     {
      "kind": "li",
@@ -2593,7 +2902,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Biểu hiện VAgotonic có thể nổi bật (buồn nôn, nôn, vã mồ hôi). (38692829)"
+     "text": "Biểu hiện VAgotonic có thể nổi bật (buồn nôn, nôn, vã mồ hôi). (38692829)",
+     "pmids": [
+      "38692829"
+     ]
     },
     {
      "kind": "li",
@@ -2633,12 +2945,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] RVMI trong bối cảnh IMI"
+     "text": "[1] RVMI trong bối cảnh IMI",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/imi/#combined_IMI_and_RVMI"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] RVMI đơn độc (MI giả vách ngăn)"
+     "text": "[2] RVMI đơn độc (MI giả vách ngăn)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/ste/#rprervmi"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2661,7 +2985,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giảm TAPSE (chuyến tham quan tâm thu phẳng hình khuyên ba lá). (34957766)"
+     "text": "Giảm TAPSE (chuyến tham quan tâm thu phẳng hình khuyên ba lá). (34957766)",
+     "pmids": [
+      "34957766"
+     ]
     },
     {
      "kind": "li",
@@ -2713,6 +3040,12 @@
       [
        "rv",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/rv/#top"
       ]
      ]
     },
@@ -2824,7 +3157,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp nhanh thất (VT)."
+     "text": "Nhịp nhanh thất (VT).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/mi/#ventricular_tachycardia"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -3007,7 +3346,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chụp CT không khảo sát mạch máu có rất ít hoặc không có giá trị. Chỉ xác định xuất huyết không hữu ích, vì điều này không hướng dẫn bước tiếp theo trong xử trí. (28707444)"
+     "text": "Chụp CT không khảo sát mạch máu có rất ít hoặc không có giá trị. Chỉ xác định xuất huyết không hữu ích, vì điều này không hướng dẫn bước tiếp theo trong xử trí. (28707444)",
+     "pmids": [
+      "28707444"
+     ]
     },
     {
      "kind": "s",
@@ -3195,7 +3537,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Aspirin liều cao có thể được sử dụng nếu các triệu chứng kéo dài theo thời gian. (40014670)"
+     "text": "Aspirin liều cao có thể được sử dụng nếu các triệu chứng kéo dài theo thời gian. (40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "s",
@@ -3219,11 +3564,17 @@
     },
     {
      "kind": "li",
-     "text": "Điều này hiếm gặp trong thời đại hiện đại của liệu pháp tái tưới máu sớm (0,1-0,5%). (40014670)"
+     "text": "Điều này hiếm gặp trong thời đại hiện đại của liệu pháp tái tưới máu sớm (0,1-0,5%). (40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
-     "text": "Xảy ra từ một tuần đến ba tháng sau NMCT (thường xuyên nhất sau 1-2 tuần). (ESC 2023, 37622654)"
+     "text": "Xảy ra từ một tuần đến ba tháng sau NMCT (thường xuyên nhất sau 1-2 tuần). (ESC 2023, 37622654)",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "s",
@@ -3281,7 +3632,10 @@
     },
     {
      "kind": "li",
-     "text": "Hai trong số các phương pháp sau đây hỗ trợ chẩn đoán viêm màng ngoài tim: (ESC 2023, 37622654)"
+     "text": "Hai trong số các phương pháp sau đây hỗ trợ chẩn đoán viêm màng ngoài tim: (ESC 2023, 37622654)",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
@@ -3337,7 +3691,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Sau đó giảm dần 250-500 mg mỗi hai tuần. (ESC 2023, 37622654)",
-     "compare": "Then taper by 250-500 mg every two weeks. (ESC 2023, 37622654 )"
+     "compare": "Then taper by 250-500 mg every two weeks. (ESC 2023, 37622654 )",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
@@ -3352,18 +3709,27 @@
      "kind": "li",
      "depth": 1,
      "text": "Colchicine thường được khuyến cáo cho bệnh nhân không có chống chỉ định (ví dụ, suy thận). (30987913)",
-     "compare": "Colchicine is often recommended for patients without contraindications (e.g., renal insufficiency). ( 30987913 )"
+     "compare": "Colchicine is often recommended for patients without contraindications (e.g., renal insufficiency). ( 30987913 )",
+     "pmids": [
+      "30987913"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Colchicine bổ trợ có thể được sử dụng trong ba tháng (0,5 mg PO hai lần mỗi ngày). (ESC 2023, 37622654)",
-     "compare": "Adjunctive colchicine may be used for three months (0.5 mg PO twice daily). (ESC 2023, 37622654 )"
+     "compare": "Adjunctive colchicine may be used for three months (0.5 mg PO twice daily). (ESC 2023, 37622654 )",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "li",
      "text": "Tràn dịch màng ngoài tim không phải là chống chỉ định với việc sử dụng thuốc chống huyết khối và/hoặc thuốc chống đông máu nếu những thuốc này được chỉ định khác. (ESC 2023, 37622654)",
-     "compare": "Pericardial effusion isn’t a contraindication to using antithrombotics and/or anticoagulants if these are otherwise indicated. (ESC 2023, 37622654 )"
+     "compare": "Pericardial effusion isn’t a contraindication to using antithrombotics and/or anticoagulants if these are otherwise indicated. (ESC 2023, 37622654 )",
+     "pmids": [
+      "37622654"
+     ]
     }
    ]
   },
@@ -3390,7 +3756,10 @@
     },
     {
      "kind": "li",
-     "text": "Vỡ chiếm hơn một nửa số hở van hai lá cấp tính, nặng xảy ra sau NMCT. (33295949)"
+     "text": "Vỡ chiếm hơn một nửa số hở van hai lá cấp tính, nặng xảy ra sau NMCT. (33295949)",
+     "pmids": [
+      "33295949"
+     ]
     },
     {
      "kind": "s",
@@ -3433,7 +3802,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nói chung cho thấy hở van hai lá với một lá chét. Tuy nhiên, điều này có thể bị bỏ qua nếu có một phản lực hở hẹp và lệch tâm. Siêu âm tim qua thành ngực chỉ có độ nhạy ~ 80%, vì vậy siêu âm tim qua thực quản có thể cần thiết. (30987913)"
+     "text": "Nói chung cho thấy hở van hai lá với một lá chét. Tuy nhiên, điều này có thể bị bỏ qua nếu có một phản lực hở hẹp và lệch tâm. Siêu âm tim qua thành ngực chỉ có độ nhạy ~ 80%, vì vậy siêu âm tim qua thực quản có thể cần thiết. (30987913)",
+     "pmids": [
+      "30987913"
+     ]
     },
     {
      "kind": "li",
@@ -3506,7 +3878,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thông khí không xâm lấn hoặc đặt nội khí quản có thể được yêu cầu để kiểm soát phù phổi. (33295949)"
+     "text": "Thông khí không xâm lấn hoặc đặt nội khí quản có thể được yêu cầu để kiểm soát phù phổi. (33295949)",
+     "pmids": [
+      "33295949"
+     ]
     },
     {
      "kind": "li",
@@ -3525,10 +3900,22 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(2) Sửa van hai lá qua ống thông có thể là một lựa chọn khác. (33295949)"
+     "text": "(2) Sửa van hai lá qua ống thông có thể là một lựa chọn khác. (33295949)",
+     "pmids": [
+      "33295949"
+     ]
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/papanatomy2.jpg?resize=400%2C317&ssl=1",
+     "number": 4,
+     "width": 400,
+     "height": 317
+    }
+   ]
   },
   {
    "title": "Thông liên thất (VSD)",
@@ -3541,7 +3928,10 @@
     },
     {
      "kind": "li",
-     "text": "Hiếm gặp (~ 0,3%), thường trong tuần đầu sau khi có chỉ số khối cơ tim. Có thể có tỷ lệ mắc bệnh hai phương thức, với đỉnh đầu tiên trong vòng < 24 giờ và lần thứ hai sau 3-5 ngày. (33295949, Griffin 2022)"
+     "text": "Hiếm gặp (~ 0,3%), thường trong tuần đầu sau khi có chỉ số khối cơ tim. Có thể có tỷ lệ mắc bệnh hai phương thức, với đỉnh đầu tiên trong vòng < 24 giờ và lần thứ hai sau 3-5 ngày. (33295949, Griffin 2022)",
+     "pmids": [
+      "33295949"
+     ]
     },
     {
      "kind": "li",
@@ -3588,7 +3978,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhồi máu cơ tim dưới hoặc bên có thể gây ra các VSD cơ bản có thể bị bỏ qua trên siêu âm tim qua thành ngực thường quy. (33295949)"
+     "text": "Nhồi máu cơ tim dưới hoặc bên có thể gây ra các VSD cơ bản có thể bị bỏ qua trên siêu âm tim qua thành ngực thường quy. (33295949)",
+     "pmids": [
+      "33295949"
+     ]
     },
     {
      "kind": "li",
@@ -3652,15 +4045,30 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ngay cả những VSD nhỏ cũng cần được sửa chữa (chúng có thể đột ngột to ra). Các nghiên cứu tiền sử cho thấy tỷ lệ tử vong ~ 95% mà không cần phẫu thuật. (10618300)"
+     "text": "Ngay cả những VSD nhỏ cũng cần được sửa chữa (chúng có thể đột ngột to ra). Các nghiên cứu tiền sử cho thấy tỷ lệ tử vong ~ 95% mà không cần phẫu thuật. (10618300)",
+     "pmids": [
+      "10618300"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Phẫu thuật thường được ưu tiên hơn, nhưng đóng ống thông là một lựa chọn khác. Trong một số trường hợp, đóng ống thông có thể được sử dụng để ổn định bệnh nhân như một cầu nối để sửa chữa phẫu thuật dứt điểm. Các biến chứng của đóng thông liên thất qua da có thể bao gồm co giật dai dẳng, rối loạn nhịp tim, chèn ép, chảy máu, thuyên tắc dụng cụ, tan máu và vỡ dây chằng lá ba lá. (33295949)"
+     "text": "Phẫu thuật thường được ưu tiên hơn, nhưng đóng ống thông là một lựa chọn khác. Trong một số trường hợp, đóng ống thông có thể được sử dụng để ổn định bệnh nhân như một cầu nối để sửa chữa phẫu thuật dứt điểm. Các biến chứng của đóng thông liên thất qua da có thể bao gồm co giật dai dẳng, rối loạn nhịp tim, chèn ép, chảy máu, thuyên tắc dụng cụ, tan máu và vỡ dây chằng lá ba lá. (33295949)",
+     "pmids": [
+      "33295949"
+     ]
     }
    ],
-   "figure": true
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/postmivsd.gif?resize=400%2C322&ssl=1",
+     "number": 5,
+     "width": 400,
+     "height": 322
+    }
+   ]
   },
   {
    "title": "Vỡ thành tự do tâm thất",
@@ -3677,7 +4085,10 @@
     },
     {
      "kind": "li",
-     "text": "Thông thường xảy ra trong bối cảnh MI trước lớn với LAD bị tắc (mặc dù LCX gây ra 40% vỡ và tắc RCA gây ra 18%). (30987913)"
+     "text": "Thông thường xảy ra trong bối cảnh MI trước lớn với LAD bị tắc (mặc dù LCX gây ra 40% vỡ và tắc RCA gây ra 18%). (30987913)",
+     "pmids": [
+      "30987913"
+     ]
     },
     {
      "kind": "li",
@@ -3718,7 +4129,10 @@
     },
     {
      "kind": "li",
-     "text": "Hai loại biểu hiện được mô tả trong các tài liệu phẫu thuật là biểu hiện \"blowout\" hoặc \"oozing\". (33295949) Nhìn chung, biểu hiện có xu hướng giống như chèn ép màng ngoài tim."
+     "text": "Hai loại biểu hiện được mô tả trong các tài liệu phẫu thuật là biểu hiện \"blowout\" hoặc \"oozing\". (33295949) Nhìn chung, biểu hiện có xu hướng giống như chèn ép màng ngoài tim.",
+     "pmids": [
+      "33295949"
+     ]
     },
     {
      "kind": "li",
@@ -3785,6 +4199,12 @@
        "tamponade",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/tamponade/#top"
+      ]
      ]
     },
     {
@@ -3805,7 +4225,11 @@
     },
     {
      "kind": "li",
-     "text": "Trong chèn ép màng ngoài tim, chọc hút màng ngoài tim có thể được sử dụng làm cầu nối để phẫu thuật. Tuy nhiên, cũng có nguy cơ chọc dịch màng ngoài tim có thể làm tăng huyết áp và chênh áp trên cơ tim, khiến vỡ thành mạch lan rộng hơn. (30987913) Nếu siêu âm tim cho thấy màng ngoài tim chứa máu đông chủ yếu, thì chọc hút màng ngoài tim có thể thất bại. (33295949)"
+     "text": "Trong chèn ép màng ngoài tim, chọc hút màng ngoài tim có thể được sử dụng làm cầu nối để phẫu thuật. Tuy nhiên, cũng có nguy cơ chọc dịch màng ngoài tim có thể làm tăng huyết áp và chênh áp trên cơ tim, khiến vỡ thành mạch lan rộng hơn. (30987913) Nếu siêu âm tim cho thấy màng ngoài tim chứa máu đông chủ yếu, thì chọc hút màng ngoài tim có thể thất bại. (33295949)",
+     "pmids": [
+      "30987913",
+      "33295949"
+     ]
     },
     {
      "kind": "li",
@@ -3814,7 +4238,10 @@
     },
     {
      "kind": "li",
-     "text": "Phẫu thuật sửa chữa khẩn cấp thường được yêu cầu. Tỷ lệ tử vong với xử trí y tế được trích dẫn là ~ 90%. (33295949)"
+     "text": "Phẫu thuật sửa chữa khẩn cấp thường được yêu cầu. Tỷ lệ tử vong với xử trí y tế được trích dẫn là ~ 90%. (33295949)",
+     "pmids": [
+      "33295949"
+     ]
     }
    ]
   },
@@ -3867,7 +4294,10 @@
     },
     {
      "kind": "li",
-     "text": "Chẩn đoán thường dựa trên siêu âm tim (so với phình mạch thực sự, cổ thường hẹp hơn). Trong một số trường hợp, chụp CT tim hoặc MRI tim có thể giúp làm rõ giải phẫu. (33295949)"
+     "text": "Chẩn đoán thường dựa trên siêu âm tim (so với phình mạch thực sự, cổ thường hẹp hơn). Trong một số trường hợp, chụp CT tim hoặc MRI tim có thể giúp làm rõ giải phẫu. (33295949)",
+     "pmids": [
+      "33295949"
+     ]
     },
     {
      "kind": "li",
@@ -3903,7 +4333,10 @@
     },
     {
      "kind": "li",
-     "text": "Tỷ lệ huyết khối thất trái tăng trong hai tuần đầu sau NMCT. (ESC 2023, 37622654)"
+     "text": "Tỷ lệ huyết khối thất trái tăng trong hai tuần đầu sau NMCT. (ESC 2023, 37622654)",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "s",
@@ -3941,7 +4374,10 @@
     },
     {
      "kind": "li",
-     "text": "MRI tim là xét nghiệm tiêu chuẩn vàng cuối cùng. MRI tim nên được sử dụng nếu siêu âm tim cho kết quả không rõ ràng. (ESC 2023, 37622654)"
+     "text": "MRI tim là xét nghiệm tiêu chuẩn vàng cuối cùng. MRI tim nên được sử dụng nếu siêu âm tim cho kết quả không rõ ràng. (ESC 2023, 37622654)",
+     "pmids": [
+      "37622654"
+     ]
     },
     {
      "kind": "s",
@@ -3975,7 +4411,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian điều trị thường có thể dao động từ 3-6 tháng. Lặp lại hình ảnh là rất quan trọng để đảm bảo độ phân giải. (ESC 2023, 37622654)"
+     "text": "Thời gian điều trị thường có thể dao động từ 3-6 tháng. Lặp lại hình ảnh là rất quan trọng để đảm bảo độ phân giải. (ESC 2023, 37622654)",
+     "pmids": [
+      "37622654"
+     ]
     }
    ]
   },
@@ -4041,6 +4480,12 @@
        "af",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/af/#top"
+      ]
      ]
     }
    ]
@@ -4069,7 +4514,11 @@
     },
     {
      "kind": "li",
-     "text": "Thử nghiệm CAMIAT (Thử nghiệm Nhồi máu cơ tim Canada Amiodarone) đã đánh giá vai trò của amiodarone ở những bệnh nhân bị PVC thường xuyên hoặc một lần chạy VT. Amiodarone làm giảm nguy cơ rung thất hồi sức hoặc tử vong do rối loạn nhịp từ 7% xuống 4,5% (p = 0,016). (9078198) Tuy nhiên, kết quả này đòi hỏi phải điều trị lâu dài với amiodarone.Một phân tích tổng hợp của 13 thử nghiệm amiodarone ở những bệnh nhân suy tim hoặc sau NMCT cho thấy giảm tỷ lệ tử vong. (9371164)"
+     "text": "Thử nghiệm CAMIAT (Thử nghiệm Nhồi máu cơ tim Canada Amiodarone) đã đánh giá vai trò của amiodarone ở những bệnh nhân bị PVC thường xuyên hoặc một lần chạy VT. Amiodarone làm giảm nguy cơ rung thất hồi sức hoặc tử vong do rối loạn nhịp từ 7% xuống 4,5% (p = 0,016). (9078198) Tuy nhiên, kết quả này đòi hỏi phải điều trị lâu dài với amiodarone.Một phân tích tổng hợp của 13 thử nghiệm amiodarone ở những bệnh nhân suy tim hoặc sau NMCT cho thấy giảm tỷ lệ tử vong. (9371164)",
+     "pmids": [
+      "9078198",
+      "9371164"
+     ]
     },
     {
      "kind": "s",
@@ -4111,7 +4560,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dấu hiệu ngoại tâm thu thất tăng dần, nhịp nhanh thất kéo dài gần như đáp ứng tiêu chuẩn của nhịp nhanh thất kéo dài). (37009192)"
+     "text": "Dấu hiệu ngoại tâm thu thất tăng dần, nhịp nhanh thất kéo dài gần như đáp ứng tiêu chuẩn của nhịp nhanh thất kéo dài). (37009192)",
+     "pmids": [
+      "37009192"
+     ]
     },
     {
      "kind": "s",
@@ -4124,7 +4576,10 @@
     },
     {
      "kind": "li",
-     "text": "NSVT sớm (< 48 giờ sau NMCT) có thể không liên quan đến nguy cơ đột tử do tim, vì điều này phản ánh sự tự động tăng thoáng qua hoặc hoạt động được kích hoạt trong cơ tim thiếu máu cục bộ. NSVT sau 48 giờ có nhiều khả năng phản ánh sự hình thành sẹo, có thể liên quan đến nguy cơ đột tử do tim cao trong thời gian dài. (37009192)"
+     "text": "NSVT sớm (< 48 giờ sau NMCT) có thể không liên quan đến nguy cơ đột tử do tim, vì điều này phản ánh sự tự động tăng thoáng qua hoặc hoạt động được kích hoạt trong cơ tim thiếu máu cục bộ. NSVT sau 48 giờ có nhiều khả năng phản ánh sự hình thành sẹo, có thể liên quan đến nguy cơ đột tử do tim cao trong thời gian dài. (37009192)",
+     "pmids": [
+      "37009192"
+     ]
     },
     {
      "kind": "li",
@@ -4145,7 +4600,13 @@
     },
     {
      "kind": "li",
-     "text": "Lưu ý rằng nếu nhịp tim thấp (<~ 110 b/m) thì có thể biểu hiện nhịp thất tự phát tăng tốc (AIVR Note) – thường là rối loạn nhịp lành tính liên quan đến tái tưới máu."
+     "text": "Lưu ý rằng nếu nhịp tim thấp (<~ 110 b/m) thì có thể biểu hiện nhịp thất tự phát tăng tốc (AIVR Note) – thường là rối loạn nhịp lành tính liên quan đến tái tưới máu.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/wct/#AIVR_(accelerated_idioventricular_rhythm)"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -4157,7 +4618,13 @@
     },
     {
      "kind": "li",
-     "text": "(Thảo luận thêm về cách tiếp cận nhịp tim nhanh phức tạp rộng:.)"
+     "text": "(Thảo luận thêm về cách tiếp cận nhịp tim nhanh phức tạp rộng:.)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/wct/#top"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -4166,7 +4633,13 @@
     {
      "kind": "li",
      "text": "Điều trị ban đầu dựa trên thuật toán ACLS (DC Cardioversion cho bệnh nhân không ổn định so với amiodarone cho bệnh nhân ổn định huyết động). Sau khi chuyển sang nhịp xoang, bệnh nhân thường được điều trị bằng truyền amiodarone để ngăn ngừa tái phát. Lidocaine Li có thể được sử dụng như thuốc chống loạn nhịp bậc hai (với liều thông thường bao gồm một bolus ~ 100 mg sau đó truyền 1-4 mg/phút).",
-     "compare": "Initial management is based on ACLS algorithms (DC Cardioversion for unstable patients versus amiodarone for hemodynamically stable patients). Following conversion to sinus rhythm, patients will often be treated with an amiodarone infusion to prevent recurrence. Lidocaine 💊 may be used as a second-line anti-arrhythmic (with typical dosing including a bolus of ~100 mg followed by 1-4 mg/min infusion)."
+     "compare": "Initial management is based on ACLS algorithms (DC Cardioversion for unstable patients versus amiodarone for hemodynamically stable patients). Following conversion to sinus rhythm, patients will often be treated with an amiodarone infusion to prevent recurrence. Lidocaine 💊 may be used as a second-line anti-arrhythmic (with typical dosing including a bolus of ~100 mg followed by 1-4 mg/min infusion).",
+     "resources": [
+      [
+       "💊",
+       "https://reference.medscape.com/drug/lidocaine-cv-lidopen-342302"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -4217,16 +4690,25 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Những bệnh nhân này có thể được hưởng lợi từ việc dùng thuốc chẹn beta và/hoặc liệu pháp chống loạn nhịp kéo dài hơn (thường là amiodarone). Nguy cơ đột tử do tim cao nhất trong tháng đầu sau NMCT. (40014670)"
+     "text": "[1] Những bệnh nhân này có thể được hưởng lợi từ việc dùng thuốc chẹn beta và/hoặc liệu pháp chống loạn nhịp kéo dài hơn (thường là amiodarone). Nguy cơ đột tử do tim cao nhất trong tháng đầu sau NMCT. (40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Hướng dẫn 2025 của AHA/ACC nêu rõ rằng cấy ICD là hợp lý cho bệnh nhân rối loạn nhịp thất liên quan đến lâm sàng > 48 giờ và trong vòng 40 ngày sau NMCT để cải thiện tỷ lệ sống sót (khuyến nghị Loại IIa). (40014670)"
+     "text": "[2] Hướng dẫn 2025 của AHA/ACC nêu rõ rằng cấy ICD là hợp lý cho bệnh nhân rối loạn nhịp thất liên quan đến lâm sàng > 48 giờ và trong vòng 40 ngày sau NMCT để cải thiện tỷ lệ sống sót (khuyến nghị Loại IIa). (40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
-     "text": "Chỉ định bổ sung cho chèn AICD được liệt kê dưới đây. (40014670) Quyết định đặt AICD thường bị trì hoãn ít nhất một tháng sau khi nhồi máu cơ tim, để xác định xem LVEF có cải thiện theo thời gian hay không:"
+     "text": "Chỉ định bổ sung cho chèn AICD được liệt kê dưới đây. (40014670) Quyết định đặt AICD thường bị trì hoãn ít nhất một tháng sau khi nhồi máu cơ tim, để xác định xem LVEF có cải thiện theo thời gian hay không:",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
@@ -4378,11 +4860,17 @@
     },
     {
      "kind": "li",
-     "text": "Nhịp tim chậm có thể là kết quả của tổn thương thiếu máu cục bộ ở nút nhĩ thất, hoặc tăng trương lực phế vị do kích thích các dây thần kinh lân cận nút nhĩ thất (hiện tượng Balezold-Jarisch). (34957766)"
+     "text": "Nhịp tim chậm có thể là kết quả của tổn thương thiếu máu cục bộ ở nút nhĩ thất, hoặc tăng trương lực phế vị do kích thích các dây thần kinh lân cận nút nhĩ thất (hiện tượng Balezold-Jarisch). (34957766)",
+     "pmids": [
+      "34957766"
+     ]
     },
     {
      "kind": "li",
-     "text": "Nhịp tim chậm thường đáp ứng với các liệu pháp y tế và tự khỏi trong vòng 24 giờ. (34957766)"
+     "text": "Nhịp tim chậm thường đáp ứng với các liệu pháp y tế và tự khỏi trong vòng 24 giờ. (34957766)",
+     "pmids": [
+      "37009192"
+     ]
     },
     {
      "kind": "s",
@@ -4390,7 +4878,13 @@
     },
     {
      "kind": "li",
-     "text": "Xem xét các nguyên nhân khác gây nhịp tim chậm xoang như đã thảo luận ở đây (đặc biệt là thuốc bao gồm ticagrelor): Consider"
+     "text": "Xem xét các nguyên nhân khác gây nhịp tim chậm xoang như đã thảo luận ở đây (đặc biệt là thuốc bao gồm ticagrelor): Consider",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/brady/#sinus_bradycardia"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -4399,7 +4893,10 @@
     {
      "kind": "li",
      "text": "Xử trí nhanh chóng được đảm bảo cho HR <50 b/m, ngay cả khi không bị hạ huyết áp. (38692829) Đặc biệt ở những bệnh nhân có RVMI, nhịp tim chậm có thể bắt đầu một chuỗi các sự kiện dẫn đến suy RV và sốc tim.",
-     "compare": "⚠️ Prompt management is warranted for HR <50 b/m, even without hypotension. ( 38692829 ) Especially in patients with RVMI, bradycardia may initiate a chain of events leading to RV failure and cardiogenic shock."
+     "compare": "⚠️ Prompt management is warranted for HR <50 b/m, even without hypotension. ( 38692829 ) Especially in patients with RVMI, bradycardia may initiate a chain of events leading to RV failure and cardiogenic shock.",
+     "pmids": [
+      "38692829"
+     ]
     },
     {
      "kind": "li",
@@ -4417,7 +4914,10 @@
     },
     {
      "kind": "li",
-     "text": "Atropine hoặc glycopyrrolate có thể có hiệu quả đối với bệnh nhân nhịp tim chậm do trương lực phế vị quá mức (như một thành phần của hiện tượng Bezold-Jarisch do kích thích các dây thần kinh liền kề với nút AV). (34957766)"
+     "text": "Atropine hoặc glycopyrrolate có thể có hiệu quả đối với bệnh nhân nhịp tim chậm do trương lực phế vị quá mức (như một thành phần của hiện tượng Bezold-Jarisch do kích thích các dây thần kinh liền kề với nút AV). (34957766)",
+     "pmids": [
+      "34957766"
+     ]
     },
     {
      "kind": "li",
@@ -4435,7 +4935,10 @@
     },
     {
      "kind": "li",
-     "text": "Chỉ định đặt máy tạo nhịp vĩnh viễn có thể bao gồm: (40014670)"
+     "text": "Chỉ định đặt máy tạo nhịp vĩnh viễn có thể bao gồm: (40014670)",
+     "pmids": [
+      "40014670"
+     ]
     },
     {
      "kind": "li",
@@ -4465,7 +4968,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[ii] Block nhĩ thất độ 3 kéo dài (ví dụ: có thể > 72 giờ). (37009192)"
+     "text": "[ii] Block nhĩ thất độ 3 kéo dài (ví dụ: có thể > 72 giờ). (37009192)",
+     "pmids": [
+      "37009192"
+     ]
     }
    ]
   },
@@ -4587,7 +5093,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Block bên dưới nút AV có thể bị trầm trọng hơn bởi atropine, vì vậy điều này nên tránh. (37009192, Griffin 2022)",
-     "compare": "⚠️ Block below the AV node can be exacerbated by atropine, so this should be avoided. ( 37009192 , Griffin 2022)"
+     "compare": "⚠️ Block below the AV node can be exacerbated by atropine, so this should be avoided. ( 37009192 , Griffin 2022)",
+     "pmids": [
+      "37009192"
+     ]
     },
     {
      "kind": "li",
@@ -4662,9 +5171,25 @@
     },
     {
      "kind": "li",
-     "text": "Sau ba tháng, có thể chụp lại hình ảnh để xác định xem huyết khối có tồn tại dai dẳng hay không."
+     "text": "Sau ba tháng, có thể chụp lại hình ảnh để xác định xem huyết khối có tồn tại dai dẳng hay không.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/pitfalls2.gif?resize=750%2C182&ssl=1",
+       "number": 6,
+       "width": 750,
+       "height": 182
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/mi/"
+      ]
+     ]
     }
-   ]
+   ],
+   "figure": true
   },
   {
    "title": "Sai sót cần tránh",
@@ -4694,7 +5219,13 @@
     {
      "kind": "li",
      "text": "Chẩn đoán sai PE dưới khối lượng là NOMI (sử dụng echo thường xuyên nên tránh điều này; cũng có các mẫu ECG đặc trưng của PE).",
-     "compare": "Misdiagnosis of submassive PE as NOMI (routine use of echo should avoid this; there are also characteristic ECG patterns of PE). 🌊"
+     "compare": "Misdiagnosis of submassive PE as NOMI (routine use of echo should avoid this; there are also characteristic ECG patterns of PE). 🌊",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/two-ekg-patterns-of-pulmonary-embolism-which-mimic-mi/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -4708,6 +5239,941 @@
      "kind": "li",
      "text": "Một số bệnh nhân có thể đến bệnh viện với suy tim do vỡ dây chằng gân (sau nhồi máu cơ tim thầm lặng hoặc có triệu chứng nhẹ). Đối với bệnh nhân suy tim và tâm thất xuất hiện bình thường, hãy cẩn thận tìm một tia hở lệch tâm nhỏ từ van hai lá."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "European Society of Cardiology (ESC) guidelines: 2017 ESC guidelines for STEMI.",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28886621/"
+    ]
+   ]
+  },
+  {
+   "text": "European Society of Cardiology (ESC) guidelines: 2020 ESC guidelines for NSTEMI.",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32860058/"
+    ]
+   ]
+  },
+  {
+   "text": "European Society of Cardiology (ESC) guidelines: 2023 ESC unified guidelines for STEMI & NSTEMI.",
+   "links": [
+    [
+     "2023 ESC unified guidelines for STEMI & NSTEMI",
+     "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Coronary-Syndromes-ACS-Guidelines"
+    ]
+   ]
+  },
+  {
+   "text": "NICE guidelines from the UK:* 2020 MI guidelines.",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33301270/"
+    ]
+   ]
+  },
+  {
+   "text": "American guidelines: 2025 unified guidelines for acute coronary syndrome.",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40014670/"
+    ]
+   ]
+  },
+  {
+   "text": "10618300 Crenshaw BS, Granger CB, Birnbaum Y, Pieper KS, Morris DC, Kleiman NS, Vahanian A, Califf RM, Topol EJ. Risk factors, angiographic patterns, and outcomes in patients with ventricular septal defect complicating acute myocardial infarction. GUSTO-I (Global Utilization of Streptokinase and TPA for Occluded Coronary Arteries) Trial Investigators. Circulation. 2000 Jan 4-11;101(1):27-32. doi: 10.1161/01.cir.101.1.27 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/10618300/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/01.cir.101.1.27"
+    ]
+   ]
+  },
+  {
+   "text": "11519503 Yusuf S, Zhao F, Mehta SR, Chrolavicius S, Tognoni G, Fox KK; Clopidogrel in Unstable Angina to Prevent Recurrent Events Trial Investigators. Effects of clopidogrel in addition to aspirin in patients with acute coronary syndromes without ST-segment elevation. N Engl J Med. 2001 Aug 16;345(7):494-502. doi: 10.1056/NEJMoa010746 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11519503/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa010746"
+    ]
+   ]
+  },
+  {
+   "text": "15312861 Inglessis I, Shin JT, Lepore JJ, Palacios IF, Zapol WM, Bloch KD, Semigran MJ. Hemodynamic effects of inhaled nitric oxide in right ventricular myocardial infarction and cardiogenic shock. J Am Coll Cardiol. 2004 Aug 18;44(4):793-8. doi: 10.1016/j.jacc.2004.05.047 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15312861/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2004.05.047"
+    ]
+   ]
+  },
+  {
+   "text": "15915398 Smith SW. T/QRS ratio best distinguishes ventricular aneurysm from anterior myocardial infarction. Am J Emerg Med. 2005 May;23(3):279-87. doi: 10.1016/j.ajem.2005.01.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15915398/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2005.01.003"
+    ]
+   ]
+  },
+  {
+   "text": "16537663 Fifth Organization to Assess Strategies in Acute Ischemic Syndromes Investigators, Yusuf S, Mehta SR, Chrolavicius S, Afzal R, Pogue J, Granger CB, Budaj A, Peters RJ, Bassand JP, Wallentin L, Joyner C, Fox KA. Comparison of fondaparinux and enoxaparin in acute coronary syndromes. N Engl J Med. 2006 Apr 6;354(14):1464-76. doi: 10.1056/NEJMoa055443 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16537663/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa055443"
+    ]
+   ]
+  },
+  {
+   "text": "18084015 Oldgren J, Wallentin L, Afzal R, Bassand JP, Budaj A, Chrolavicius S, Fox KA, Granger CB, Mehta SR, Pais P, Peters RJ, Xavier D, Zhu J, Yusuf S; OASIS-6 Investigators. Effects of fondaparinux in patients with ST-segment elevation acute myocardial infarction not receiving reperfusion treatment. Eur Heart J. 2008 Feb;29(3):315-23. doi: 10.1093/eurheartj/ehm578 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18084015/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehm578"
+    ]
+   ]
+  },
+  {
+   "text": "18359315 Bowry AD, Brookhart MA, Choudhry NK. Meta-analysis of the efficacy and safety of clopidogrel plus aspirin as compared to antiplatelet monotherapy for the prevention of vascular events. Am J Cardiol. 2008 Apr 1;101(7):960-6. doi: 10.1016/j.amjcard.2007.11.057 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18359315/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.amjcard.2007.11.057"
+    ]
+   ]
+  },
+  {
+   "text": "1976875 Risk of myocardial infarction and death during treatment with low dose aspirin and intravenous heparin in men with unstable coronary artery disease. The RISC Group. Lancet. 1990 Oct 6;336(8719):827-30 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/1976875/"
+    ]
+   ]
+  },
+  {
+   "text": "20674235 Valenti V, Patel AJ, Sciarretta S, Kandil H, Bettini F, Ballotta A. Use of inhaled nitric oxide in the treatment of right ventricular myocardial infarction. Am J Emerg Med. 2011 May;29(4):473.e3-5. doi: 10.1016/j.ajem.2010.04.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20674235/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2010.04.017"
+    ]
+   ]
+  },
+  {
+   "text": "22923432 Thygesen K, Alpert JS, Jaffe AS, et al. Third universal definition of myocardial infarction. Circulation. 2012 Oct 16;126(16):2020-35. doi: 10.1161/CIR.0b013e31826e1058 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22923432/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIR.0b013e31826e1058"
+    ]
+   ]
+  },
+  {
+   "text": "22939607 Smith SW, Dodd KW, Henry TD, Dvorak DM, Pearce LA. Diagnosis of ST-elevation myocardial infarction in the presence of left bundle branch block with the ST-elevation to S-wave ratio in a modified Sgarbossa rule. Ann Emerg Med. 2012 Dec;60(6):766-76. doi: 10.1016/j.annemergmed.2012.07.119 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22939607/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.annemergmed.2012.07.119"
+    ]
+   ]
+  },
+  {
+   "text": "24222834 Inohara T, Kohsaka S, Fukuda K, Menon V. The challenges in the management of right ventricular infarction. Eur Heart J Acute Cardiovasc Care. 2013 Sep;2(3):226-34. doi: 10.1177/2048872613490122 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24222834/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/2048872613490122"
+    ]
+   ]
+  },
+  {
+   "text": "24294033 Ondrus T, Kanovsky J, Novotny T, Andrsova I, Spinar J, Kala P. Right ventricular myocardial infarction: From pathophysiology to prognosis. Exp Clin Cardiol. 2013 Winter;18(1):27-30 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24294033/"
+    ]
+   ]
+  },
+  {
+   "text": "24727884 Lindholm D, Varenhorst C, Cannon CP, Harrington RA, Himmelmann A, Maya J, Husted S, Steg PG, Cornel JH, Storey RF, Stevens SR, Wallentin L, James SK. Ticagrelor vs. clopidogrel in patients with non-ST-elevation acute coronary syndrome with or without revascularization: results from the PLATO trial. Eur Heart J. 2014 Aug 14;35(31):2083-93. doi: 10.1093/eurheartj/ehu160 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24727884/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehu160"
+    ]
+   ]
+  },
+  {
+   "text": "26002889 Stub D, Smith K, Bernard S, Nehme Z, Stephenson M, Bray JE, Cameron P, Barger B, Ellims AH, Taylor AJ, Meredith IT, Kaye DM; AVOID Investigators. Air Versus Oxygen in ST-Segment-Elevation Myocardial Infarction. Circulation. 2015 Jun 16;131(24):2143-50. doi: 10.1161/CIRCULATIONAHA.114.014494 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26002889/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIRCULATIONAHA.114.014494"
+    ]
+   ]
+  },
+  {
+   "text": "26295381 Bajaj A, Sethi A, Rathor P, Suppogu N, Sethi A. Acute Complications of Myocardial Infarction in the Current Era: Diagnosis and Management. J Investig Med. 2015 Oct;63(7):844-55. doi: 10.1097/JIM.0000000000000232 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26295381/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/JIM.0000000000000232"
+    ]
+   ]
+  },
+  {
+   "text": "28298620 Held N, Little N, Krantz MJ, Stauffer BL. Refractory Cardiogenic Shock from Right Ventricular Infarction Successfully Managed with Inhaled Epoprostenol. Am J Case Rep. 2017 Mar 16;18:271-275. doi: 10.12659/ajcr.901975 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28298620/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.12659/ajcr.901975"
+    ]
+   ]
+  },
+  {
+   "text": "28538121 Anderson JL, Morrow DA. Acute Myocardial Infarction. N Engl J Med. 2017 May 25;376(21):2053-2064. doi: 10.1056/NEJMra1606915 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28538121/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMra1606915"
+    ]
+   ]
+  },
+  {
+   "text": "28707444 Safian RD. Current approaches to retroperitoneal hemorrhage: Too little, too late. Catheter Cardiovasc Interv. 2017 Jul;90(1):112-113. doi: 10.1002/ccd.27168 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28707444/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ccd.27168"
+    ]
+   ]
+  },
+  {
+   "text": "28886621 Ibanez B, James S, Agewall S, et al.; ESC Scientific Document Group. 2017 ESC Guidelines for the management of acute myocardial infarction in patients presenting with ST-segment elevation: The Task Force for the management of acute myocardial infarction in patients presenting with ST-segment elevation of the European Society of Cardiology (ESC). Eur Heart J. 2018 Jan 7;39(2):119-177. doi: 10.1093/eurheartj/ehx393 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28886621/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehx393"
+    ]
+   ]
+  },
+  {
+   "text": "29407007 Miranda DF, Lobo AS, Walsh B, Sandoval Y, Smith SW. New Insights Into the Use of the 12-Lead Electrocardiogram for Diagnosing Acute Myocardial Infarction in the Emergency Department. Can J Cardiol. 2018 Feb;34(2):132-145. doi: 10.1016/j.cjca.2017.11.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29407007/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cjca.2017.11.011"
+    ]
+   ]
+  },
+  {
+   "text": "29902098 Albulushi A, Giannopoulos A, Kafkas N, Dragasis S, Pavlides G, Chatzizisis YS. Acute right ventricular myocardial infarction. Expert Rev Cardiovasc Ther. 2018 Jul;16(7):455-464. doi: 10.1080/14779072.2018.1489234 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29902098/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/14779072.2018.1489234"
+    ]
+   ]
+  },
+  {
+   "text": "30987913 Montrief T, Davis WT, Koyfman A, Long B. Mechanical, inflammatory, and embolic complications of myocardial infarction: An emergency medicine review. Am J Emerg Med. 2019 Jun;37(6):1175-1183. doi: 10.1016/j.ajem.2019.04.003 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30987913/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2019.04.003"
+    ]
+   ]
+  },
+  {
+   "text": "31455501 Tzimas G, Antiochos P, Monney P, Eeckhout E, Meier D, Fournier S, Harbaoui B, Muller O, Schläpfer J. Atypical Electrocardiographic Presentations in Need of Primary Percutaneous Coronary Intervention. Am J Cardiol. 2019 Oct 15;124(8):1305-1314. doi: 10.1016/j.amjcard.2019.07.027 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31455501/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.amjcard.2019.07.027"
+    ]
+   ]
+  },
+  {
+   "text": "31815570 Pollack CV, Amin A, Wang T, Deitelzweig S, Cohen M, Slattery D, Fanikos J, DiLascia C, Tuder R, Kaatz S. Contemporary NSTEMI management: the role of the hospitalist. Hosp Pract (1995). 2020 Feb;48(1):1-11. doi: 10.1080/21548331.2020.1701329 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31815570/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/21548331.2020.1701329"
+    ]
+   ]
+  },
+  {
+   "text": "31855327 Jung J, Bord S. Emergency department management of non-ST-segment elevation myocardial infarction. Emerg Med Pract. 2020 Jan;22(1):1-24 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31855327/"
+    ]
+   ]
+  },
+  {
+   "text": "32860058 Collet JP, Thiele H, Barbato E, et al.; ESC Scientific Document Group. 2020 ESC Guidelines for the management of acute coronary syndromes in patients presenting without persistent ST-segment elevation. Eur Heart J. 2021 Apr 7;42(14):1289-1367. doi: 10.1093/eurheartj/ehaa575 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32860058/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehaa575"
+    ]
+   ]
+  },
+  {
+   "text": "33295949 Gong FF, Vaitenas I, Malaisrie SC, Maganti K. Mechanical Complications of Acute Myocardial Infarction: A Review. JAMA Cardiol. 2021 Mar 1;6(3):341-349. doi: 10.1001/jamacardio.2020.3690 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33295949/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jamacardio.2020.3690"
+    ]
+   ]
+  },
+  {
+   "text": "33320487 Frank M, Sanders C, Berry BP. Evaluation and management of ST-segment elevation myocardial infarction in the emergency department. Emerg Med Pract. 2021 Jan;23(1):1-28 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33320487/"
+    ]
+   ]
+  },
+  {
+   "text": "33353817 Bracey A, Meyers HP, Smith SW. Post-arrest wide complex rhythm: What is the cause of death? Am J Emerg Med. 2021 Jul;45:683.e5-683.e7. doi: 10.1016/j.ajem.2020.12.028 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33353817/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2020.12.028"
+    ]
+   ]
+  },
+  {
+   "text": "33560322 Ducrocq G, Gonzalez-Juanatey JR, Puymirat E, et al.; REALITY Investigators. Effect of a Restrictive vs Liberal Blood Transfusion Strategy on Major Cardiovascular Events Among Patients With Acute Myocardial Infarction and Anemia: The REALITY Randomized Clinical Trial. JAMA. 2021 Feb 9;325(6):552-560. doi: 10.1001/jama.2021.0135 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33560322/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2021.0135"
+    ]
+   ]
+  },
+  {
+   "text": "33877270 Kamran H, Jneid H, Kayani WT, Virani SS, Levine GN, Nambi V, Khalid U. Oral Antiplatelet Therapy After Acute Coronary Syndrome: A Review. JAMA. 2021 Apr 20;325(15):1545-1555. doi: 10.1001/jama.2021.0716 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33877270/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2021.0716"
+    ]
+   ]
+  },
+  {
+   "text": "34316902 Asatryan B, Vaisnora L, Manavifar N. Electrocardiographic Diagnosis of Life-Threatening STEMI Equivalents: When Every Minute Counts. JACC Case Rep. 2019 Dec 4;1(4):666-668. doi: 10.1016/j.jaccas.2019.10.030 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34316902/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jaccas.2019.10.030"
+    ]
+   ]
+  },
+  {
+   "text": "34957766 Femia G, French JK, Juergens C, Leung D, Lo S. Right ventricular myocardial infarction: pathophysiology, clinical implications and management. Rev Cardiovasc Med. 2021 Dec 22;22(4):1229-1240. doi: 10.31083/j.rcm2204131 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34957766/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.31083/j.rcm2204131"
+    ]
+   ]
+  },
+  {
+   "text": "35126871 Khan MY, Ponde CK, Kumar V, Gaurav K. Fondaparinux: A cornerstone drug in acute coronary syndromes. World J Cardiol. 2022 Jan 26;14(1):40-53. doi: 10.4330/wjc.v14.i1.40 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35126871/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4330/wjc.v14.i1.40"
+    ]
+   ]
+  },
+  {
+   "text": "35166796 Bhatt DL, Lopes RD, Harrington RA. Diagnosis and Treatment of Acute Coronary Syndromes: A Review. JAMA. 2022 Feb 15;327(7):662-675. doi: 10.1001/jama.2022.0358 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35166796/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2022.0358"
+    ]
+   ]
+  },
+  {
+   "text": "35367005 Bergmark BA, Mathenge N, Merlini PA, Lawrence-Wright MB, Giugliano RP. Acute coronary syndromes. Lancet. 2022 Apr 2;399(10332):1347-1358. doi: 10.1016/S0140-6736(21)02391-6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35367005/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(21)02391-6"
+    ]
+   ]
+  },
+  {
+   "text": "37009192 Frampton J, Ortengren AR, Zeitler EP. Arrhythmias After Acute Myocardial Infarction. Yale J Biol Med. 2023 Mar 31;96(1):83-94. doi: 10.59249/LSWK8578 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37009192/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.59249/LSWK8578"
+    ]
+   ]
+  },
+  {
+   "text": "37622654 Byrne RA, Rossello X, Coughlan JJ, Barbato E, Berry C, Chieffo A, Claeys MJ, Dan GA, Dweck MR, Galbraith M, Gilard M, Hinterbuchner L, Jankowska EA, Jüni P, Kimura T, Kunadian V, Leosdottir M, Lorusso R, Pedretti RFE, Rigopoulos AG, Rubini Gimenez M, Thiele H, Vranckx P, Wassmann S, Wenger NK, Ibanez B; ESC Scientific Document Group. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J. 2023 Oct 12;44(38):3720-3826. doi: 10.1093/eurheartj/ehad191 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37622654/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartj/ehad191"
+    ]
+   ]
+  },
+  {
+   "text": "38483761 Sadat B, Al Taii H, Sabayon M, Narayanan CA. Atrial Fibrillation Complicating Acute Myocardial Infarction: Prevalence, Impact, and Management Considerations. Curr Cardiol Rep. 2024 May;26(5):313-323. doi: 10.1007/s11886-024-02040-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38483761/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11886-024-02040-7"
+    ]
+   ]
+  },
+  {
+   "text": "38692829 Goldstein JA, Lerakis S, Moreno PR. Right Ventricular Myocardial Infarction-A Tale of Two Ventricles: JACC Focus Seminar 1/5. J Am Coll Cardiol. 2024 May 7;83(18):1779-1798. doi: 10.1016/j.jacc.2023.09.839 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38692829/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2023.09.839"
+    ]
+   ]
+  },
+  {
+   "text": "39132546 Haloot J, Mahmoud M, Prasad A, Anderson AS, Aslam MI. Management of Post-Myocardial Infarction Right Ventricular Failure. J Soc Cardiovasc Angiogr Interv. 2022 Nov 26;2(1):100526. doi: 10.1016/j.jscai.2022.100526 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39132546/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jscai.2022.100526"
+    ]
+   ]
+  },
+  {
+   "text": "39184160 Upadhyaya VD, Wong C, Zakir RM, Aghili N, Faraz H, Kapur NK. Management of Myocardial Infarction: Emerging Paradigms for the Future. Methodist Debakey Cardiovasc J. 2024 Aug 20;20(4):54-63. doi: 10.14797/mdcvj.1393 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39184160/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.14797/mdcvj.1393"
+    ]
+   ]
+  },
+  {
+   "text": "39450757 Hyland SJ, Eaton RE, Max ME, Egbert SB, Wong SA, Blais DM. Pharmacotherapy of acute ST-elevation myocardial infarction and the pharmacist’s role, part 1: Patient presentation through revascularization. Am J Health Syst Pharm. 2024 Oct 25:zxae303. doi: 10.1093/ajhp/zxae303 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39450757/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ajhp/zxae303"
+    ]
+   ]
+  },
+  {
+   "text": "40014670 Rao SV, O’Donoghue ML, Ruel M, Rab T, Tamis-Holland JE, Alexander JH, Baber U, Baker H, Cohen MG, Cruz-Ruiz M, Davis LL, de Lemos JA, DeWald TA, Elgendy IY, Feldman DN, Goyal A, Isiadinso I, Menon V, Morrow DA, Mukherjee D, Platz E, Promes SB, Sandner S, Sandoval Y, Schunder R, Shah B, Stopyra JP, Talbot AW, Taub PR, Williams MS. 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines. Circulation. 2025 Feb 27. doi: 10.1161/CIR.0000000000001309 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40014670/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIR.0000000000001309"
+    ]
+   ]
+  },
+  {
+   "text": "thebottomline.org.uk · reality",
+   "links": [
+    [
+     "thebottomline.org.uk",
+     "https://www.thebottomline.org.uk/summaries/icm/reality/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37952133",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37952133/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 37722377",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37722377/"
+    ]
+   ]
+  },
+  {
+   "text": "thebottomline.org.uk · avoid",
+   "links": [
+    [
+     "thebottomline.org.uk",
+     "https://www.thebottomline.org.uk/summaries/icm/avoid/"
+    ]
+   ]
+  },
+  {
+   "text": "thebottomline.org.uk · deto2x ami",
+   "links": [
+    [
+     "thebottomline.org.uk",
+     "https://www.thebottomline.org.uk/summaries/icm/deto2x-ami/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 18594042",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18594042/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 2899772",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2899772/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31116032",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31116032/"
+    ]
+   ]
+  },
+  {
+   "text": "ncbi.nlm.nih.gov · PMC4132637",
+   "links": [
+    [
+     "PMC",
+     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4132637/pdf/ehu160.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "reference.medscape.com · arixtra fondaparinux 342172",
+   "links": [
+    [
+     "reference.medscape.com",
+     "https://reference.medscape.com/drug/arixtra-fondaparinux-342172"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22306479",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22306479/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 15238596",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/15238596/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21570515",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21570515/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30285644",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30285644/"
+    ]
+   ]
+  },
+  {
+   "text": "reference.medscape.com · lopressor toprol xl metoprolol 342360",
+   "links": [
+    [
+     "reference.medscape.com",
+     "https://reference.medscape.com/drug/lopressor-toprol-xl-metoprolol-342360"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25260718",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25260718/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 23256914",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23256914/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28882337",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28882337/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 16271643",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16271643/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 7910229",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7910229/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 7661937",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7661937/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 14678917",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14678917/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25176015",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25176015/"
+    ]
+   ]
+  },
+  {
+   "text": "reference.medscape.com · capoten captoril captopril 342315",
+   "links": [
+    [
+     "reference.medscape.com",
+     "https://reference.medscape.com/drug/capoten-captoril-captopril-342315"
+    ]
+   ]
+  },
+  {
+   "text": "reference.medscape.com · prinivil zestril lisinopril 342321",
+   "links": [
+    [
+     "reference.medscape.com",
+     "https://reference.medscape.com/drug/prinivil-zestril-lisinopril-342321"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 8773158",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8773158/"
+    ]
+   ]
+  },
+  {
+   "text": "reference.medscape.com · diovan valsartan 342325",
+   "links": [
+    [
+     "reference.medscape.com",
+     "https://reference.medscape.com/drug/diovan-valsartan-342325"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 14610160",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14610160/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 16923416",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16923416/"
+    ]
+   ]
+  },
+  {
+   "text": "36229988 Abdin A, Bauersachs J, Soltani S, Eden M, Frey N, Böhm M. A practical approach to the guideline-directed pharmacological treatment of heart failure with reduced ejection fraction. ESC Heart Fail. 2023 Feb;10(1):24-31. doi: 10.1002/ehf2.14197 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36229988/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ehf2.14197"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11277825",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11277825/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 19958964",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19958964/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 9078198",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9078198/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 9371164",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9371164/"
+    ]
+   ]
+  },
+  {
+   "text": "reference.medscape.com · lidocaine cv lidopen 342302",
+   "links": [
+    [
+     "reference.medscape.com",
+     "https://reference.medscape.com/drug/lidocaine-cv-lidopen-342302"
+    ]
    ]
   }
  ]

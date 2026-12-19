@@ -94,7 +94,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "GFR <60 ml/phút/1,73 m 2.",
+     "text": "GFR <60 ml/phút/1,73 m².",
      "compare": "GFR <60 ml/min/1.73 m 2 ."
     },
     {
@@ -117,7 +117,7 @@
     },
     {
      "kind": "li",
-     "text": "CKD được định nghĩa là mức lọc cầu thận < 60 ml/phút/1,73 m2 trong > 3 tháng.",
+     "text": "CKD được định nghĩa là GFR <60 ml/phút/1,73 m² kéo dài >3 tháng.",
      "compare": "CKD is defined as a GFR <60 ml/min/1.73 m 2 for >3 months."
     },
     {
@@ -127,37 +127,37 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giai đoạn 1: GFR < 90 ml/phút/1,73 m2 nhưng có tổn thương thận (ví dụ: protein niệu).",
+     "text": "Giai đoạn 1: GFR <90 ml/phút/1,73 m² nhưng đã có tổn thương thận (ví dụ protein niệu).",
      "compare": "Stage 1: GFR <90 ml/min/1.73 m 2 but kidney damage is present (e.g., proteinuria)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giai đoạn 2: GFR 60-90 ml/phút/1,73 m2 – chức năng thận giảm nhẹ.",
+     "text": "Giai đoạn 2: GFR 60–90 ml/phút/1,73 m², chức năng thận giảm nhẹ.",
      "compare": "Stage 2: GFR 60-90 ml/min/1.73 m 2 – mild decrease in kidney function."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giai đoạn 3a: GFR 45-60 ml/phút/1,73 m 2 - giảm chức năng thận từ nhẹ đến trung bình.",
+     "text": "Giai đoạn 3a: GFR 45–60 ml/phút/1,73 m², chức năng thận giảm nhẹ đến trung bình.",
      "compare": "Stage 3a: GFR 45-60 ml/min/1.73 m 2 – mild-to-moderate decrease in kidney function."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giai đoạn 3b: GFR 30-45 ml/phút/1,73 m2 – giảm chức năng thận từ trung bình đến nặng.",
+     "text": "Giai đoạn 3b: GFR 30–45 ml/phút/1,73 m², chức năng thận giảm trung bình đến nặng.",
      "compare": "Stage 3b: GFR 30-45 ml/min/1.73 m 2 – moderate-to-severe decrease in kidney function."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giai đoạn 4: GFR 15-30 ml/phút/1,73 m 2 - giảm chức năng thận nặng; các triệu chứng có thể xảy ra.",
+     "text": "Giai đoạn 4: GFR 15–30 ml/phút/1,73 m², chức năng thận giảm nặng và có thể xuất hiện triệu chứng.",
      "compare": "Stage 4: GFR 15-30 ml/min/1.73 m 2 – severe decrease in kidney function; symptoms may occur."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giai đoạn 5: GFR <15 ml/phút/1,73 m 2 - thường cần lọc máu hoặc ghép.",
+     "text": "Giai đoạn 5: GFR <15 ml/phút/1,73 m², thường cần lọc máu hoặc ghép thận.",
      "compare": "Stage 5: GFR <15 ml/min/1.73 m 2 – dialysis or transplant is typically required."
     },
     {
@@ -166,7 +166,19 @@
     },
     {
      "kind": "p",
-     "text": "Tiên lượng phụ thuộc vào sự thay đổi lượng nước tiểu và creatinine: (25568178)"
+     "text": "Tiên lượng phụ thuộc vào sự thay đổi lượng nước tiểu và creatinine: (25568178)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/10/kellum.jpg?resize=600%2C201&ssl=1",
+       "number": 1,
+       "width": 600,
+       "height": 201
+      }
+     ],
+     "pmids": [
+      "25568178"
+     ]
     },
     {
      "kind": "s",
@@ -282,7 +294,10 @@
     },
     {
      "kind": "li",
-     "text": "Hội chứng gan thận (chỉ chiếm ~ 20% AKI trong xơ gan, do đó, đánh giá đầy đủ là bắt buộc). (32832400)"
+     "text": "Hội chứng gan thận (chỉ chiếm ~ 20% AKI trong xơ gan, do đó, đánh giá đầy đủ là bắt buộc). (32832400)",
+     "pmids": [
+      "32832400"
+     ]
     },
     {
      "kind": "li",
@@ -436,7 +451,10 @@
     },
     {
      "kind": "li",
-     "text": "Pentamidine. (31665764)"
+     "text": "Pentamidine. (31665764)",
+     "pmids": [
+      "31665764"
+     ]
     },
     {
      "kind": "s",
@@ -554,7 +572,10 @@
     },
     {
      "kind": "li",
-     "text": "NSAIDs. (39230007)"
+     "text": "NSAIDs. (39230007)",
+     "pmids": [
+      "39230007"
+     ]
     }
    ]
   },
@@ -810,7 +831,16 @@
     {
      "kind": "s",
      "anchor": "approach_to_oliguria",
-     "text": "[3/4] Nếu không có sỏi niệu thì đánh giá và điều trị suy giảm tưới máu thận (nếu không có sỏi niệu thì tiến hành #4)"
+     "text": "[3/4] Nếu không có sỏi niệu thì đánh giá và điều trị suy giảm tưới máu thận (nếu không có sỏi niệu thì tiến hành #4)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2018/12/oliguricnon.jpg?resize=400%2C236",
+       "number": 2,
+       "width": 400,
+       "height": 236
+      }
+     ]
     },
     {
      "kind": "s",
@@ -819,7 +849,10 @@
     {
      "kind": "li",
      "text": "Tiểu không đều là một tập hợp con của tổn thương thận cấp tính được xác định bởi lượng nước tiểu thấp (< 0,3-0,5 ml/kg/giờ trong vài giờ, hoặc khoảng < 500 ml/ngày). (29156029)",
-     "compare": "Oliguria is a subset of acute kidney injury defined by low urine output (<0.3-0.5 ml/kg/hr for several hours, or roughly <500 ml/day). ( 29156029 )"
+     "compare": "Oliguria is a subset of acute kidney injury defined by low urine output (<0.3-0.5 ml/kg/hr for several hours, or roughly <500 ml/day). ( 29156029 )",
+     "pmids": [
+      "29156029"
+     ]
     },
     {
      "kind": "li",
@@ -952,6 +985,12 @@
       [
        "shock",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/shock/#top"
       ]
      ]
     },
@@ -1108,12 +1147,13 @@
     },
     {
      "kind": "s",
-     "text": "ngừng thuốc hạ huyết áp/thuốc tăng co bóp cơ tim âm tính",
+     "text": "Ngừng các thuốc hạ huyết áp và thuốc làm giảm sức co bóp cơ tim",
      "compare": "discontinue antihypertensives/negative inotropes"
     },
     {
      "kind": "li",
-     "text": "Thuốc hạ huyết áp và thuốc co bóp âm tính nói chung sẽ làm giảm tưới máu thận."
+     "text": "Thuốc hạ huyết áp và thuốc làm giảm sức co bóp cơ tim thường làm giảm tưới máu thận.",
+     "compare": "Antihypertensives and negative inotropes will generally reduce renal perfusion."
     },
     {
      "kind": "li",
@@ -1125,7 +1165,10 @@
     },
     {
      "kind": "li",
-     "text": "MAP > 65 mm thường là MAP đích cho bệnh nhân AKI. MAP > 80 mm có thể cải thiện kết cục thận ở một số bệnh nhân, đặc biệt là những người bị tăng huyết áp mạn tính hoặc sinh lý gan thận. (27230984)"
+     "text": "MAP > 65 mm thường là MAP đích cho bệnh nhân AKI. MAP > 80 mm có thể cải thiện kết cục thận ở một số bệnh nhân, đặc biệt là những người bị tăng huyết áp mạn tính hoặc sinh lý gan thận. (27230984)",
+     "pmids": [
+      "27230984"
+     ]
     },
     {
      "kind": "li",
@@ -1186,7 +1229,12 @@
     {
      "kind": "li",
      "text": "Đối với bệnh nhân giảm thể tích máu và bicarbonate huyết thanh bình thường, dịch được lựa chọn là một tinh thể cân bằng (ví dụ, Ringer cho con bú hoặc Plasmalyte). Tránh dùng nước muối sinh lý thông thường. (27230984, 29485926, 29485925)",
-     "compare": "For patients with hypovolemia and normal serum bicarbonate, the fluid of choice is a balanced crystalloid (e.g., lactated Ringer’s or Plasmalyte). Avoid normal saline. ( 27230984 , 29485926 , 29485925 )"
+     "compare": "For patients with hypovolemia and normal serum bicarbonate, the fluid of choice is a balanced crystalloid (e.g., lactated Ringer’s or Plasmalyte). Avoid normal saline. ( 27230984 , 29485926 , 29485925 )",
+     "pmids": [
+      "27230984",
+      "29485926",
+      "29485925"
+     ]
     },
     {
      "kind": "s",
@@ -1245,12 +1293,18 @@
     {
      "kind": "li",
      "text": "Các bác sĩ thận học đã sử dụng bicarbonate để ngăn chặn lọc máu trong nhiều thập kỷ. Gần đây, các thử nghiệm BICAR-ICU và BICAR-ICU-2 đã chứng minh rằng việc sử dụng bicarbonate trong ICU để điều trị nhiễm toan chuyển hóa khoảng trống anion thực sự tránh được lọc máu. (29910040) Không hoàn toàn rõ ràng liệu bicarbonate thực sự cải thiện chức năng thận hay chỉ làm giảm tình trạng nhiễm toan. Bất kể, tránh lọc máu là một kết quả có ý nghĩa tập trung vào bệnh nhân.",
-     "compare": "Nephrologists have used bicarbonate to stave off dialysis for decades. More recently, the BICAR-ICU and BICAR-ICU-2 trials demonstrated that bicarbonate use in the ICU to treat anion-gap metabolic acidosis does indeed avoid dialysis. ( 29910040 ) It’s not entirely clear whether bicarbonate actually improves renal function or merely alleviates acidosis. Regardless, avoidance of dialysis is a meaningful patient-centered outcome."
+     "compare": "Nephrologists have used bicarbonate to stave off dialysis for decades. More recently, the BICAR-ICU and BICAR-ICU-2 trials demonstrated that bicarbonate use in the ICU to treat anion-gap metabolic acidosis does indeed avoid dialysis. ( 29910040 ) It’s not entirely clear whether bicarbonate actually improves renal function or merely alleviates acidosis. Regardless, avoidance of dialysis is a meaningful patient-centered outcome.",
+     "pmids": [
+      "29910040"
+     ]
     },
     {
      "kind": "li",
      "text": "Natri bicarbonate thường là liệu pháp đầu tiên cho nhiễm toan niệu. Mức đích chính xác không rõ ràng, nhưng nhằm mục đích pH > 7,2 có thể hợp lý (thường tương đương với mức bicarbonate > 17 mEq/L). (29910040)",
-     "compare": "Sodium bicarbonate is generally the first-line therapy for uremic acidosis. The exact target level isn’t clear, but aiming for a pH >7.2 may be reasonable (often equivalent to a bicarbonate level >17 mEq/L). ( 29910040 )"
+     "compare": "Sodium bicarbonate is generally the first-line therapy for uremic acidosis. The exact target level isn’t clear, but aiming for a pH >7.2 may be reasonable (often equivalent to a bicarbonate level >17 mEq/L). ( 29910040 )",
+     "pmids": [
+      "29910040"
+     ]
     },
     {
      "kind": "li",
@@ -1357,7 +1411,8 @@
     },
     {
      "kind": "li",
-     "text": "Quá tải dịch chịu lửa với thuốc lợi tiểu."
+     "text": "Quá tải dịch không đáp ứng với thuốc lợi tiểu.",
+     "compare": "Fluid overload refractory to diuretics."
     },
     {
      "kind": "li",
@@ -1420,7 +1475,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một số tài liệu đề xuất chia nhỏ liều (ví dụ 25 gam mỗi 6 giờ). (31723234)"
+     "text": "Một số tài liệu đề xuất chia nhỏ liều (ví dụ 25 gam mỗi 6 giờ). (31723234)",
+     "pmids": [
+      "31723234"
+     ]
     },
     {
      "kind": "li",
@@ -1434,7 +1492,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian tối ưu của liệu pháp albumin vẫn chưa rõ ràng. (37939273)"
+     "text": "Thời gian tối ưu của liệu pháp albumin vẫn chưa rõ ràng. (37939273)",
+     "pmids": [
+      "37939273"
+     ]
     },
     {
      "kind": "s",
@@ -1464,7 +1525,10 @@
     {
      "kind": "li",
      "text": "Hầu hết dữ liệu về tổn thương thận cấp do hội chứng gan thận (HRS-AKI) dựa trên định nghĩa cũ đòi hỏi nồng độ creatinine >2,5 mg/dL. (37939273) Điều này có thể khiến cho nó không rõ ràng khi thuốc vận mạch được chỉ định cho bệnh nhân có nồng độ creatinine < 2,5 mg/dL.",
-     "compare": "Most data on HRS-AKI were based on an outdated definition that required a creatinine value >2.5 mg/dL. ( 37939273 ) This may leave it unclear when vasopressors are indicated for patients with a creatinine level <2.5 mg/dL."
+     "compare": "Most data on HRS-AKI were based on an outdated definition that required a creatinine value >2.5 mg/dL. ( 37939273 ) This may leave it unclear when vasopressors are indicated for patients with a creatinine level <2.5 mg/dL.",
+     "pmids": [
+      "37939273"
+     ]
     },
     {
      "kind": "li",
@@ -1475,12 +1539,19 @@
      "depth": 1,
      "text": "Các hướng dẫn của châu Âu khuyến cáo chỉ dùng thuốc co mạch cho bệnh nhân HRS-AKI giai đoạn IB (creatinine huyết thanh >1.5 g/dL) vì các thể nhẹ hơn có khả năng hồi phục chỉ với bù dịch để tăng thể tích tuần hoàn. (29653741)",
      "compare": "European guidelines recommend reserving vasoconstrictors for patients with HRS-AKI Stage IB (serum creatinine >1.5 g/dL) since milder forms are likely to resolve with fluid expansion alone. ( 29653741 )",
-     "caution": "Nguồn ghi creatinin theo g/dL, một đơn vị bất thường cho xét nghiệm này. Không áp dụng ngưỡng trong câu này."
+     "caution": "Nguồn ghi creatinin theo g/dL, một đơn vị bất thường cho xét nghiệm này. Không áp dụng ngưỡng trong câu này.",
+     "pmids": [
+      "29653741"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hướng dẫn ACG (2021) và hướng dẫn AASLD (2024) khuyến nghị dùng thuốc co mạch cho giai đoạn 2-3 AKI. (35006099, 37939273)"
+     "text": "Hướng dẫn ACG (2021) và hướng dẫn AASLD (2024) khuyến nghị dùng thuốc co mạch cho giai đoạn 2-3 AKI. (35006099, 37939273)",
+     "pmids": [
+      "35006099",
+      "37939273"
+     ]
     },
     {
      "kind": "li",
@@ -1492,7 +1563,10 @@
     },
     {
      "kind": "li",
-     "text": "RCT thường thấy norepinephrine có hiệu quả tương đương với terlipressin, có thể có hồ sơ an toàn vượt trội (terlipressin có thể gây phù phổi). (25203311)"
+     "text": "RCT thường thấy norepinephrine có hiệu quả tương đương với terlipressin, có thể có hồ sơ an toàn vượt trội (terlipressin có thể gây phù phổi). (25203311)",
+     "pmids": [
+      "25203311"
+     ]
     },
     {
      "kind": "li",
@@ -1508,11 +1582,19 @@
     },
     {
      "kind": "li",
-     "text": "Đạt được MAP tăng có liên quan đến sự cải thiện chức năng thận. (32928750)"
+     "text": "Đạt được MAP tăng có liên quan đến sự cải thiện chức năng thận. (32928750)",
+     "pmids": [
+      "32928750"
+     ]
     },
     {
      "kind": "li",
-     "text": "Một mục tiêu thông thường là MAP > 15 mm trên đường cơ sở. (31723234, 40473434, 38527522)"
+     "text": "Một mục tiêu thông thường là MAP > 15 mm trên đường cơ sở. (31723234, 40473434, 38527522)",
+     "pmids": [
+      "31723234",
+      "40473434",
+      "38527522"
+     ]
     },
     {
      "kind": "s",
@@ -1520,7 +1602,10 @@
     },
     {
      "kind": "li",
-     "text": "Thời gian tối ưu của liệu pháp vận mạch đường tĩnh mạch chưa được biết, với các nghiên cứu lâm sàng dao động từ 5 đến 14 ngày. (31723234)"
+     "text": "Thời gian tối ưu của liệu pháp vận mạch đường tĩnh mạch chưa được biết, với các nghiên cứu lâm sàng dao động từ 5 đến 14 ngày. (31723234)",
+     "pmids": [
+      "31723234"
+     ]
     },
     {
      "kind": "li",
@@ -1545,7 +1630,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(d) Phản ứng bất lợi nghiêm trọng phát triển đối với thuốc vận mạch. (38527522)"
+     "text": "(d) Phản ứng bất lợi nghiêm trọng phát triển đối với thuốc vận mạch. (38527522)",
+     "pmids": [
+      "38527522"
+     ]
     },
     {
      "kind": "li",
@@ -1554,12 +1642,18 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Một RCT ở bệnh nhân xơ gan và cổ trướng kháng trị cho thấy điều trị mạn tính với midodrine cải thiện kiểm soát cổ trướng và giảm tỷ lệ tử vong. (21749847) Mặc dù đây là một nghiên cứu nhỏ, nhưng nó hỗ trợ khái niệm sử dụng liệu pháp midodrine mãn tính để hỗ trợ bệnh nhân xơ gan và giãn mạch hệ thống mãn tính."
+     "text": "Một RCT ở bệnh nhân xơ gan và cổ trướng kháng trị cho thấy điều trị mạn tính với midodrine cải thiện kiểm soát cổ trướng và giảm tỷ lệ tử vong. (21749847) Mặc dù đây là một nghiên cứu nhỏ, nhưng nó hỗ trợ khái niệm sử dụng liệu pháp midodrine mãn tính để hỗ trợ bệnh nhân xơ gan và giãn mạch hệ thống mãn tính.",
+     "pmids": [
+      "21749847"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thử nghiệm MIDAS không hỗ trợ sử dụng midodrine đường uống ở một quần thể bệnh nhân ICU nói chung đang cai thuốc vận mạch. (32885276) Tuy nhiên, midodrine có thể có lợi hơn ở những bệnh nhân xơ gan, giãn mạch mạn tính và chức năng thận kém (chức năng thận suy giảm có thể cho phép midodrine tích lũy và có tác dụng mượt mà hơn)."
+     "text": "Thử nghiệm MIDAS không hỗ trợ sử dụng midodrine đường uống ở một quần thể bệnh nhân ICU nói chung đang cai thuốc vận mạch. (32885276) Tuy nhiên, midodrine có thể có lợi hơn ở những bệnh nhân xơ gan, giãn mạch mạn tính và chức năng thận kém (chức năng thận suy giảm có thể cho phép midodrine tích lũy và có tác dụng mượt mà hơn).",
+     "pmids": [
+      "32885276"
+     ]
     },
     {
      "kind": "s",
@@ -1572,13 +1666,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Terlipressin là một chất chủ vận chọn lọc của thụ thể vasopressin V 1. Đây thường là thuốc vận mạch được khuyến cáo dùng đầu tay trong HRS-AKI. Tuy nhiên, không có bằng chứng rõ ràng rằng terlipressin thực sự vượt trội hơn các thuốc co mạch khác. (28953318)"
+     "text": "Terlipressin là một chất chủ vận chọn lọc của thụ thể vasopressin V 1. Đây thường là thuốc vận mạch được khuyến cáo dùng đầu tay trong HRS-AKI. Tuy nhiên, không có bằng chứng rõ ràng rằng terlipressin thực sự vượt trội hơn các thuốc co mạch khác. (28953318)",
+     "pmids": [
+      "28953318"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Terlipressin có liên quan đến phù phổi, vì vậy nó có thể chống chỉ định ở những bệnh nhân có bằng chứng quá tải thể tích trong mạch máu (ví dụ, anasarca, tĩnh mạch cảnh tĩnh mạch, thiếu oxy máu, tắc nghẽn phổi trên X quang ngực, hoặc tăng áp lực tâm thu thất phải trên siêu âm tim). (36812435)",
-     "compare": "Terlipressin has been associated with pulmonary edema , so it may be contraindicated among patients with evidence of intravascular volume overload (e.g., anasarca, jugular venous distension, hypoxemia, pulmonary congestion on chest radiograph, or elevated right ventricular systolic pressure on echocardiography). ( 36812435 )"
+     "compare": "Terlipressin has been associated with pulmonary edema , so it may be contraindicated among patients with evidence of intravascular volume overload (e.g., anasarca, jugular venous distension, hypoxemia, pulmonary congestion on chest radiograph, or elevated right ventricular systolic pressure on echocardiography). ( 36812435 )",
+     "pmids": [
+      "36812435"
+     ]
     },
     {
      "kind": "li",
@@ -1602,7 +1702,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sự kết hợp này đã được tìm thấy là ít hiệu quả hơn đáng kể so với terlipressin hoặc norepinephrine. (25644760) Midodrine-octreotide có thể được xem xét trong bối cảnh nguồn lực thấp, nhưng không nên sử dụng cho bệnh nhân nhập khoa Hồi sức tích cực."
+     "text": "Sự kết hợp này đã được tìm thấy là ít hiệu quả hơn đáng kể so với terlipressin hoặc norepinephrine. (25644760) Midodrine-octreotide có thể được xem xét trong bối cảnh nguồn lực thấp, nhưng không nên sử dụng cho bệnh nhân nhập khoa Hồi sức tích cực.",
+     "pmids": [
+      "25644760"
+     ]
     },
     {
      "kind": "li",
@@ -1613,12 +1716,24 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Xin lưu ý rằng octreotide là không cần thiết cho những bệnh nhân đang được điều trị bằng norepinephrine hoặc vasopressin. Vai trò dựa trên bằng chứng duy nhất của octreotide là một phần của hỗn hợp kết hợp với midodrine. (12830007)"
+     "text": "Xin lưu ý rằng octreotide là không cần thiết cho những bệnh nhân đang được điều trị bằng norepinephrine hoặc vasopressin. Vai trò dựa trên bằng chứng duy nhất của octreotide là một phần của hỗn hợp kết hợp với midodrine. (12830007)",
+     "pmids": [
+      "12830007"
+     ]
     },
     {
      "kind": "s",
      "anchor": "hrspara",
-     "text": "[11/12] chọc hút trong HRS-AKI"
+     "text": "[11/12] chọc hút trong HRS-AKI",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/veleznippi.jpg?resize=400%2C365&ssl=1",
+       "number": 3,
+       "width": 400,
+       "height": 365
+      }
+     ]
     },
     {
      "kind": "li",
@@ -1630,11 +1745,18 @@
     },
     {
      "kind": "li",
-     "text": "Chọc hút khối lượng lớn cộng với albumin đã được chứng minh là cải thiện chức năng thận. (18197961, 18802688)"
+     "text": "Chọc hút khối lượng lớn cộng với albumin đã được chứng minh là cải thiện chức năng thận. (18197961, 18802688)",
+     "pmids": [
+      "18197961",
+      "18802688"
+     ]
     },
     {
      "kind": "li",
-     "text": "Một số thận trọng được đảm bảo, vì chọc hút khối lượng lớn mà không dùng albumin là một yếu tố kích hoạt HRS-AKI. Tuy nhiên, bằng chứng có sẵn cho thấy chọc hút kết hợp với albumin thực sự có thể cải thiện (chứ không phải làm xấu đi) chức năng thận. (32775831)"
+     "text": "Một số thận trọng được đảm bảo, vì chọc hút khối lượng lớn mà không dùng albumin là một yếu tố kích hoạt HRS-AKI. Tuy nhiên, bằng chứng có sẵn cho thấy chọc hút kết hợp với albumin thực sự có thể cải thiện (chứ không phải làm xấu đi) chức năng thận. (32775831)",
+     "pmids": [
+      "32775831"
+     ]
     },
     {
      "kind": "li",
@@ -1673,7 +1795,11 @@
     },
     {
      "kind": "li",
-     "text": "Nhìn chung, không khuyến cáo lọc máu đơn thuần để điều trị HRS-AKI, trừ khi bệnh nhân là ứng viên ghép gan. Nếu ghép gan là không thể, sau đó lọc máu là không có khả năng ảnh hưởng đến quá trình tổng thể hoặc tiên lượng của bệnh. (32928750, Hướng dẫn AASLD 37939273)"
+     "text": "Nhìn chung, không khuyến cáo lọc máu đơn thuần để điều trị HRS-AKI, trừ khi bệnh nhân là ứng viên ghép gan. Nếu ghép gan là không thể, sau đó lọc máu là không có khả năng ảnh hưởng đến quá trình tổng thể hoặc tiên lượng của bệnh. (32928750, Hướng dẫn AASLD 37939273)",
+     "pmids": [
+      "32928750",
+      "37939273"
+     ]
     },
     {
      "kind": "li",
@@ -1767,7 +1893,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tiểu ít (mặc dù không có thiểu niệu không loại trừ HRS-AKI). Vô niệu xuất hiện sớm và đột ngột ít gặp trong HRS-AKI và gợi ý chẩn đoán khác, chẳng hạn như tắc nghẽn đường tiết niệu hoặc hoại tử ống thận cấp (ATN) nặng. (40473434)"
+     "text": "Tiểu ít (mặc dù không có thiểu niệu không loại trừ HRS-AKI). Vô niệu xuất hiện sớm và đột ngột ít gặp trong HRS-AKI và gợi ý chẩn đoán khác, chẳng hạn như tắc nghẽn đường tiết niệu hoặc hoại tử ống thận cấp (ATN) nặng. (40473434)",
+     "pmids": [
+      "40473434"
+     ]
     },
     {
      "kind": "li",
@@ -1827,7 +1956,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[4] Tình trạng thể tích nội mạch được coi là đầy đủ. Nếu hồi sức bằng thể tích được coi là cần thiết, nên cung cấp dịch tinh thể và bệnh nhân sẽ không đáp ứng trong vòng 24 giờ sau khi hồi sức. (38527522)"
+     "text": "[4] Tình trạng thể tích nội mạch được coi là đầy đủ. Nếu hồi sức bằng thể tích được coi là cần thiết, nên cung cấp dịch tinh thể và bệnh nhân sẽ không đáp ứng trong vòng 24 giờ sau khi hồi sức. (38527522)",
+     "pmids": [
+      "38527522"
+     ]
     },
     {
      "kind": "li",
@@ -1842,11 +1974,23 @@
     },
     {
      "kind": "li",
-     "text": "Trước đây, chỉ chẩn đoán HRS-AKI sau khi thực hiện nghiệm pháp bù dịch trong hai ngày bằng albumin 20–25% với liều 1 g/kg/ngày. Điều này cản trở việc điều trị HRS-AKI kịp thời (suy thận thường nặng thêm trước khi can thiệp, khiến bệnh nhân bỏ lỡ thời điểm can thiệp tối ưu). (32928750) Hơn nữa, một số bệnh nhân HRS-AKI thực tế có thể bị quá tải dịch thay vì giảm thể tích tuần hoàn. Do đó, việc bù một lượng dịch cố định cho mọi bệnh nhân mà không đánh giá tình trạng thể tích là không hợp lý."
+     "text": "Trước đây, chỉ chẩn đoán HRS-AKI sau khi thực hiện nghiệm pháp bù dịch trong hai ngày bằng albumin 20–25% với liều 1 g/kg/ngày. Điều này cản trở việc điều trị HRS-AKI kịp thời (suy thận thường nặng thêm trước khi can thiệp, khiến bệnh nhân bỏ lỡ thời điểm can thiệp tối ưu). (32928750) Hơn nữa, một số bệnh nhân HRS-AKI thực tế có thể bị quá tải dịch thay vì giảm thể tích tuần hoàn. Do đó, việc bù một lượng dịch cố định cho mọi bệnh nhân mà không đánh giá tình trạng thể tích là không hợp lý.",
+     "pmids": [
+      "32928750"
+     ]
     },
     {
      "kind": "li",
-     "text": "Định nghĩa HRS-AKI hiện nay là một bước tiến lớn so với các định nghĩa trước đây. Tuy nhiên, cần lưu ý rằng HRS-AKI có thể xuất hiện đồng thời với các nguyên nhân suy thận khác, đặc biệt ở những bệnh nhân có bệnh cảnh phức tạp. Do đó, sự hiện diện của các tổn thương thận bổ sung không nhất thiết loại trừ một thành phần của HRS-AKI:"
+     "text": "Định nghĩa HRS-AKI hiện nay là một bước tiến lớn so với các định nghĩa trước đây. Tuy nhiên, cần lưu ý rằng HRS-AKI có thể xuất hiện đồng thời với các nguyên nhân suy thận khác, đặc biệt ở những bệnh nhân có bệnh cảnh phức tạp. Do đó, sự hiện diện của các tổn thương thận bổ sung không nhất thiết loại trừ một thành phần của HRS-AKI:",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/hrsdxexclusion.jpg?resize=550%2C353&ssl=1",
+       "number": 4,
+       "width": 550,
+       "height": 353
+      }
+     ]
     },
     {
      "kind": "s",
@@ -1854,7 +1998,10 @@
     },
     {
      "kind": "li",
-     "text": "HRS-AKI là một cấp cứu y tế. Nếu được cho phép tiến triển mà không cần can thiệp, nó sẽ trở nên tồi tệ hơn và khó điều trị hơn (cuối cùng, giảm tưới máu sâu có thể gây ra sự chuyển đổi từ HRS-AKI sang ATN). (32928750)"
+     "text": "HRS-AKI là một cấp cứu y tế. Nếu được cho phép tiến triển mà không cần can thiệp, nó sẽ trở nên tồi tệ hơn và khó điều trị hơn (cuối cùng, giảm tưới máu sâu có thể gây ra sự chuyển đổi từ HRS-AKI sang ATN). (32928750)",
+     "pmids": [
+      "32928750"
+     ]
     },
     {
      "kind": "li",
@@ -1902,7 +2049,10 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nếu MAP nền >90-95 mm thì rất ít khả năng bệnh nhân mắc HRS-AKI. (40473434)"
+     "text": "Nếu MAP nền >90-95 mm thì rất ít khả năng bệnh nhân mắc HRS-AKI. (40473434)",
+     "pmids": [
+      "40473434"
+     ]
     },
     {
      "kind": "li",
@@ -1964,7 +2114,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ngoài một điểm nhất định, bệnh nhân phát triển giãn mạch hệ thống chịu lửa. Thật không may, norepinephrine nội sinh và angiotensin II vẫn có hiệu quả trong việc gây co mạch thận. Kết quả cuối cùng là giãn mạch toàn thân và co mạch thận, dẫn đến tưới máu thận không đầy đủ."
+     "text": "Khi bệnh tiến triển đến một mức nhất định, bệnh nhân xuất hiện tình trạng giãn mạch toàn thân kháng trị. Đáng tiếc là norepinephrine và angiotensin II nội sinh vẫn gây co mạch thận hiệu quả. Kết quả cuối cùng là giãn mạch toàn thân đi kèm co mạch thận, khiến thận không được tưới máu đầy đủ.",
+     "compare": "Beyond a certain point, patients develop refractory systemic vasodilation . Unfortunately, endogenous norepinephrine and angiotensin II remain effective at causing renal vasoconstriction . The ultimate result is systemic vasodilation and renal vasoconstriction, leading to inadequate renal perfusion."
     },
     {
      "kind": "s",
@@ -1976,7 +2127,10 @@
     },
     {
      "kind": "li",
-     "text": "Tuy nhiên, nếu không điều trị HRS-AKI, tình trạng giảm tưới máu về lâu dài có thể gây rối loạn chức năng ống thận (hoại tử ống thận cấp), dẫn đến suy thận tại thận. Do đó, HRS-AKI cuối cùng có thể chuyển sang trạng thái hoại tử ống thận cấp tính (ATN). (31723234)"
+     "text": "Tuy nhiên, nếu không điều trị HRS-AKI, tình trạng giảm tưới máu về lâu dài có thể gây rối loạn chức năng ống thận (hoại tử ống thận cấp), dẫn đến suy thận tại thận. Do đó, HRS-AKI cuối cùng có thể chuyển sang trạng thái hoại tử ống thận cấp tính (ATN). (31723234)",
+     "pmids": [
+      "31723234"
+     ]
     },
     {
      "kind": "s",
@@ -1984,7 +2138,11 @@
     },
     {
      "kind": "li",
-     "text": "Đối với chọc hút thể tích lớn (> ~ 5 lít), dùng ~ 8 gram albumin mỗi lít dịch được loại bỏ có thể làm giảm nguy cơ hội chứng gan thận. (3360270, 38527522)"
+     "text": "Đối với chọc hút thể tích lớn (> ~ 5 lít), dùng ~ 8 gram albumin mỗi lít dịch được loại bỏ có thể làm giảm nguy cơ hội chứng gan thận. (3360270, 38527522)",
+     "pmids": [
+      "3360270",
+      "38527522"
+     ]
     },
     {
      "kind": "li",
@@ -2021,7 +2179,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tuy nhiên, bệnh não do ure máu có thể tương quan kém với BUN. (39137901)"
+     "text": "Tuy nhiên, bệnh não do ure máu có thể tương quan kém với BUN. (39137901)",
+     "pmids": [
+      "39137901"
+     ]
     },
     {
      "kind": "li",
@@ -2059,7 +2220,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể xảy ra tăng phản xạ (Wijdicks 2025a, 39137901)"
+     "text": "Có thể xảy ra tăng phản xạ (Wijdicks 2025a, 39137901)",
+     "pmids": [
+      "39137901"
+     ]
     },
     {
      "kind": "li",
@@ -2110,7 +2274,10 @@
     },
     {
      "kind": "li",
-     "text": "Ba mô hình có thể được nhìn thấy: (31589567)"
+     "text": "Ba mô hình có thể được nhìn thấy: (31589567)",
+     "pmids": [
+      "31589567"
+     ]
     },
     {
      "kind": "li",
@@ -2138,7 +2305,22 @@
     },
     {
      "kind": "li",
-     "text": "(3) Bệnh não chất trắng độc cấp tính."
+     "text": "(3) Bệnh não chất trắng độc cấp tính.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/06/lentiformfork.jpg?resize=275%2C439&ssl=1",
+       "number": 5,
+       "width": 275,
+       "height": 439
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/aki/attachment/lentiformfork/"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -2151,6 +2333,12 @@
       [
        "delirium",
        ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/delirium/#top"
       ]
      ]
     },
@@ -2173,11 +2361,17 @@
     {
      "kind": "li",
      "text": "Tụ máu dưới màng cứng (nguy cơ có thể tăng khi BUN > 150 mg/dL). (39137901)",
-     "compare": "Subdural hematoma (risk may increase with BUN >150 mg/dL). ( 39137901 )"
+     "compare": "Subdural hematoma (risk may increase with BUN >150 mg/dL). ( 39137901 )",
+     "pmids": [
+      "39137901"
+     ]
     },
     {
      "kind": "li",
-     "text": "Thiếu thiamine (rất phổ biến ở những bệnh nhân chạy thận nhân tạo mạn tính hoặc lọc màng bụng có bệnh não không giải thích được trong ICU). (11684545)"
+     "text": "Thiếu thiamine (rất phổ biến ở những bệnh nhân chạy thận nhân tạo mạn tính hoặc lọc màng bụng có bệnh não không giải thích được trong ICU). (11684545)",
+     "pmids": [
+      "11684545"
+     ]
     },
     {
      "kind": "li",
@@ -2573,6 +2767,12 @@
        "alf",
        ""
       ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/alf/#neurology"
+      ]
      ]
     },
     {
@@ -2588,7 +2788,10 @@
      "kind": "li",
      "depth": 1,
      "text": "CRRT có thể tránh sự dịch chuyển natri nhanh chóng bằng cách điều chỉnh dịch lọc (bảng dưới đây). Một chiến lược thay thế là truyền dịch hypotonic riêng biệt độc lập với lọc máu. (34218456)",
-     "compare": "CRRT may avoid rapid sodium shifts by adjusting the dialysate fluid (table below). An alternative strategy is to run a separate infusion of hypotonic fluid independent of the dialysate. ( 34218456 )"
+     "compare": "CRRT may avoid rapid sodium shifts by adjusting the dialysate fluid (table below). An alternative strategy is to run a separate infusion of hypotonic fluid independent of the dialysate. ( 34218456 )",
+     "pmids": [
+      "34218456"
+     ]
     },
     {
      "kind": "li",
@@ -2597,7 +2800,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CRRT có thể hiệu quả hơn IHD trong việc làm sạch tăng phospho máu."
+     "text": "CRRT có thể hiệu quả hơn IHD trong việc làm sạch tăng phospho máu.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2023/03/hyponatremidial.jpg?resize=500%2C311&ssl=1",
+       "number": 6,
+       "width": 500,
+       "height": 311
+      }
+     ]
     },
     {
      "kind": "s",
@@ -2657,7 +2869,10 @@
      "kind": "li",
      "depth": 1,
      "text": "Độ thanh thải creatinin > 20 ml/phút: Ngừng CRRT. (18492867)",
-     "compare": "Creatinine clearance >20 ml/min: Discontinue CRRT. ( 18492867 )"
+     "compare": "Creatinine clearance >20 ml/min: Discontinue CRRT. ( 18492867 )",
+     "pmids": [
+      "18492867"
+     ]
     }
    ],
    "figure": true
@@ -2678,11 +2893,19 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trước đây, người ta tin rằng bài tiết natri qua nước tiểu và bài tiết natri phân đoạn (FENa) có thể giúp phân biệt giữa suy thận \"trước thận\" và \"thận nội tại\". Tuy nhiên, bằng chứng gần đây cho thấy FENa hoạt động kém. (27236480, 26689284, 27670788)"
+     "text": "Trước đây, người ta tin rằng bài tiết natri qua nước tiểu và bài tiết natri phân đoạn (FENa) có thể giúp phân biệt giữa suy thận \"trước thận\" và \"thận nội tại\". Tuy nhiên, bằng chứng gần đây cho thấy FENa hoạt động kém. (27236480, 26689284, 27670788)",
+     "pmids": [
+      "27236480",
+      "26689284",
+      "27670788"
+     ]
     },
     {
      "kind": "li",
-     "text": "Bạch cầu ái toan nước tiểu có giá trị chẩn đoán hạn chế đối với viêm thận kẽ ống thận cấp. (24052222)"
+     "text": "Bạch cầu ái toan nước tiểu có giá trị chẩn đoán hạn chế đối với viêm thận kẽ ống thận cấp. (24052222)",
+     "pmids": [
+      "24052222"
+     ]
     },
     {
      "kind": "s",
@@ -2690,11 +2913,23 @@
     },
     {
      "kind": "li",
-     "text": "Nồng độ natri niệu và phân suất thải natri qua nước tiểu (FeNa) không còn nằm trong tiêu chuẩn chẩn đoán HRS-AKI vì không giúp phân biệt HRS-AKI với hoại tử ống thận cấp. (32928750)"
+     "text": "Nồng độ natri niệu và phân suất thải natri qua nước tiểu (FeNa) không còn nằm trong tiêu chuẩn chẩn đoán HRS-AKI vì không giúp phân biệt HRS-AKI với hoại tử ống thận cấp. (32928750)",
+     "pmids": [
+      "32928750"
+     ]
     },
     {
      "kind": "li",
-     "text": "Bài tiết phân đoạn urê (FeUrea) có thể hữu ích hơn. Nó có thể được tính bằng MDCalc. Một nghiên cứu gần đây đã tìm thấy các giá trị sau: (29315697)"
+     "text": "Bài tiết phân đoạn urê (FeUrea) có thể hữu ích hơn. Nó có thể được tính bằng MDCalc. Một nghiên cứu gần đây đã tìm thấy các giá trị sau: (29315697)",
+     "resources": [
+      [
+       "MDCalc",
+       "https://www.mdcalc.com/fractional-excretion-urea-feurea"
+      ]
+     ],
+     "pmids": [
+      "29315697"
+     ]
     },
     {
      "kind": "li",
@@ -2762,7 +2997,13 @@
     },
     {
      "kind": "li",
-     "text": "Thất bại trong việc đáp ứng với xét nghiệm căng thẳng furosemide cho thấy suy thận (với nguy cơ phải chạy thận nhân tạo tăng lên)."
+     "text": "Thất bại trong việc đáp ứng với xét nghiệm căng thẳng furosemide cho thấy suy thận (với nguy cơ phải chạy thận nhân tạo tăng lên).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/furosemide-stress-test/"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -2798,7 +3039,16 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sử dụng liều furosemide được quy định trong xét nghiệm căng thẳng furosemide có thể giúp giải thích phản ứng của bệnh nhân một cách nghiêm ngặt hơn."
+     "text": "Sử dụng liều furosemide được quy định trong xét nghiệm căng thẳng furosemide có thể giúp giải thích phản ứng của bệnh nhân một cách nghiêm ngặt hơn.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2018/12/fst.jpg?resize=400%2C300",
+       "number": 7,
+       "width": 400,
+       "height": 300
+      }
+     ]
     }
    ],
    "figure": true
@@ -2840,12 +3090,19 @@
     },
     {
      "kind": "li",
-     "text": "uACR > 70 có thể phù hợp với tiền sản giật. (38763516)"
+     "text": "uACR > 70 có thể phù hợp với tiền sản giật. (38763516)",
+     "pmids": [
+      "38763516"
+     ]
     },
     {
      "kind": "li",
      "text": "uACR > 85-100 ug/mg có thể hỗ trợ suy thận nội tại cấp tính. (26042740, 40473434)",
-     "compare": "uACR >85-100 ug/mg may support acute intrinsic renal failure. ( 26042740 , 40473434 )"
+     "compare": "uACR >85-100 ug/mg may support acute intrinsic renal failure. ( 26042740 , 40473434 )",
+     "pmids": [
+      "26042740",
+      "40473434"
+     ]
     },
     {
      "kind": "li",
@@ -2869,12 +3126,21 @@
      "kind": "li",
      "depth": 1,
      "text": "ATN có thể được gợi ý bởi uACR > 85 ug/mg (nhạy cảm 75% và đặc hiệu 85% trong một nghiên cứu về bệnh nhân xơ gan). (26042740, 24375576, 21147844)",
-     "compare": "ATN may be suggested by uACR >85 ug/mg (75% sensitive and 85% specific in one study of patients with cirrhosis). ( 26042740 , 24375576 , 21147844 )"
+     "compare": "ATN may be suggested by uACR >85 ug/mg (75% sensitive and 85% specific in one study of patients with cirrhosis). ( 26042740 , 24375576 , 21147844 )",
+     "pmids": [
+      "26042740",
+      "24375576",
+      "21147844"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ở bệnh nhân mắc bệnh cấp tính, uACR là một chỉ dấu tổn thương tại thận và có thể có giá trị tương đương các dấu ấn sinh học khác của thận (ví dụ, NGAL). (21147844, 26113474)"
+     "text": "Ở bệnh nhân mắc bệnh cấp tính, uACR là một chỉ dấu tổn thương tại thận và có thể có giá trị tương đương các dấu ấn sinh học khác của thận (ví dụ, NGAL). (21147844, 26113474)",
+     "pmids": [
+      "21147844",
+      "26113474"
+     ]
     },
     {
      "kind": "li",
@@ -2888,7 +3154,10 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong số những bệnh nhân NMCT tắc, tăng uACR dự đoán sự phát triển của suy thận sau đó. (26113474)"
+     "text": "Trong số những bệnh nhân NMCT tắc, tăng uACR dự đoán sự phát triển của suy thận sau đó. (26113474)",
+     "pmids": [
+      "26113474"
+     ]
     },
     {
      "kind": "li",
@@ -2901,7 +3170,10 @@
     {
      "kind": "li",
      "text": "uACR <85-100 ug/mg hỗ trợ giảm tưới máu đơn độc (ví dụ, giảm thể tích máu, HRS-AKI). (40473434)",
-     "compare": "uACR <85-100 ug/mg supports isolated hypoperfusion (e.g., hypovolemia, HRS-AKI). ( 40473434)"
+     "compare": "uACR <85-100 ug/mg supports isolated hypoperfusion (e.g., hypovolemia, HRS-AKI). ( 40473434)",
+     "pmids": [
+      "40473434"
+     ]
     },
     {
      "kind": "li",
@@ -2923,7 +3195,16 @@
     },
     {
      "kind": "li",
-     "text": "Ở các giá trị thấp hơn, mối tương quan yếu hơn."
+     "text": "Ở các giá trị thấp hơn, mối tương quan yếu hơn.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2025/11/uACRpcr.jpg?resize=600%2C1037&ssl=1",
+       "number": 8,
+       "width": 600,
+       "height": 1037
+      }
+     ]
     }
    ],
    "figure": true
@@ -2966,7 +3247,10 @@
     },
     {
      "kind": "li",
-     "text": "Viêm mạch ANCA (~ 80% viêm cầu thận tiến triển nhanh ở bệnh nhân > 60 tuổi là do viêm mạch ANCA). (42054683)"
+     "text": "Viêm mạch ANCA (~ 80% viêm cầu thận tiến triển nhanh ở bệnh nhân > 60 tuổi là do viêm mạch ANCA). (42054683)",
+     "pmids": [
+      "42054683"
+     ]
     },
     {
      "kind": "li",
@@ -3091,6 +3375,735 @@
      "depth": 1,
      "text": "Phù mạch di truyền hoặc mắc phải (thiếu C1 esterase)."
     }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "03360270 Ginès P, Titó L, Arroyo V, et al. Randomized comparative study of therapeutic paracentesis with and without intravenous albumin in cirrhosis. Gastroenterology. 1988 Jun;94(6):1493-502. doi: 10.1016/0016-5085(88)90691-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/3360270/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/0016-5085(88)90691-9"
+    ]
+   ]
+  },
+  {
+   "text": "12830007 Pomier-Layrargues G, Paquin SC, Hassoun Z, Lafortune M, Tran A. Octreotide in hepatorenal syndrome: a randomized, double-blind, placebo-controlled, crossover study. Hepatology. 2003 Jul;38(1):238-43. doi: 10.1053/jhep.2003.50276 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/12830007/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/jhep.2003.50276"
+    ]
+   ]
+  },
+  {
+   "text": "18197961 Umgelter A, Reindl W, Wagner KS, et al. Effects of plasma expansion with albumin and paracentesis on haemodynamics and kidney function in critically ill cirrhotic patients with tense ascites and hepatorenal syndrome: a prospective uncontrolled trial. Crit Care. 2008;12(1):R4. doi: 10.1186/cc6765 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18197961/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/cc6765"
+    ]
+   ]
+  },
+  {
+   "text": "21749847 Singh V, Dhungana SP, Singh B, et al. Midodrine in patients with cirrhosis and refractory or recurrent ascites: a randomized pilot study. J Hepatol. 2012 Feb;56(2):348-54. doi: 10.1016/j.jhep.2011.04.027 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21749847/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jhep.2011.04.027"
+    ]
+   ]
+  },
+  {
+   "text": "23355628 Wang HE, Jain G, Glassock RJ, Warnock DG. Comparison of absolute serum creatinine changes versus Kidney Disease: Improving Global Outcomes consensus definitions for characterizing stages of acute kidney injury. Nephrol Dial Transplant. 2013 Jun;28(6):1447-54. doi: 10.1093/ndt/gfs533 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23355628/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ndt/gfs533"
+    ]
+   ]
+  },
+  {
+   "text": "24052222 Muriithi AK, Nasr SH, Leung N. Utility of urine eosinophils in the diagnosis of acute interstitial nephritis. Clin J Am Soc Nephrol. 2013 Nov;8(11):1857-62. doi: 10.2215/CJN.01330213 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24052222/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2215/CJN.01330213"
+    ]
+   ]
+  },
+  {
+   "text": "24053972 Chawla LS, Davison DL, Brasha-Mitchell E, Koyner JL, Arthur JM, Shaw AD, Tumlin JA, Trevino SA, Kimmel PL, Seneff MG. Development and standardization of a furosemide stress test to predict the severity of acute kidney injury. Crit Care. 2013 Sep 20;17(5):R207. doi: 10.1186/cc13015 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24053972/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/cc13015"
+    ]
+   ]
+  },
+  {
+   "text": "25568178 Kellum JA, Sileanu FE, Murugan R, Lucko N, Shaw AD, Clermont G. Classifying AKI by Urine Output versus Serum Creatinine Level. J Am Soc Nephrol. 2015 Sep;26(9):2231-8. doi: 10.1681/ASN.2014070724 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25568178/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1681/ASN.2014070724"
+    ]
+   ]
+  },
+  {
+   "text": "25644760 Cavallin M, Kamath PS, Merli M, et al. Terlipressin plus albumin versus midodrine and octreotide plus albumin in the treatment of hepatorenal syndrome: A randomized trial. Hepatology. 2015 Aug;62(2):567-74. doi: 10.1002/hep.27709 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25644760/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/hep.27709"
+    ]
+   ]
+  },
+  {
+   "text": "25655065 Koyner JL, Davison DL, Brasha-Mitchell E, Chalikonda DM, Arthur JM, Shaw AD, Tumlin JA, Trevino SA, Bennett MR, Kimmel PL, Seneff MG, Chawla LS. Furosemide Stress Test and Biomarkers for the Prediction of AKI Severity. J Am Soc Nephrol. 2015 Aug;26(8):2023-31. doi: 10.1681/ASN.2014060535 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25655065/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1681/ASN.2014060535"
+    ]
+   ]
+  },
+  {
+   "text": "26689284 Pahwa AK, Sperati CJ. Urinary fractional excretion indices in the evaluation of acute kidney injury. J Hosp Med. 2016 Jan;11(1):77-80. doi: 10.1002/jhm.2501 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26689284/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/jhm.2501"
+    ]
+   ]
+  },
+  {
+   "text": "27230984 Ichai C, Vinsonneau C, Souweine B, et al.; Société française d’anesthésie et de réanimation (Sfar); Société de réanimation de langue française (SRLF); Groupe francophone de réanimation et urgences pédiatriques (GFRUP); Société française de néphrologie (SFN). Acute kidney injury in the perioperative period and in intensive care units (excluding renal replacement therapies). Ann Intensive Care. 2016 Dec;6(1):48. doi: 10.1186/s13613-016-0145-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27230984/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13613-016-0145-5"
+    ]
+   ]
+  },
+  {
+   "text": "27236480 Legrand M, Le Cam B, Perbet S, Roger C, Darmon M, Guerci P, Ferry A, Maurel V, Soussi S, Constantin JM, Gayat E, Lefrant JY, Leone M; support of the AZUREA network. Urine sodium concentration to predict fluid responsiveness in oliguric ICU patients: a prospective multicenter observational study. Crit Care. 2016 May 29;20(1):165. doi: 10.1186/s13054-016-1343-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27236480/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-016-1343-0"
+    ]
+   ]
+  },
+  {
+   "text": "27483065 Gordon AC, Mason AJ, Thirunavukkarasu N, Perkins GD, Cecconi M, Cepkova M, Pogson DG, Aya HD, Anjum A, Frazier GJ, Santhakumaran S, Ashby D, Brett SJ; VANISH Investigators. Effect of Early Vasopressin vs Norepinephrine on Kidney Failure in Patients With Septic Shock: The VANISH Randomized Clinical Trial. JAMA. 2016 Aug 2;316(5):509-18. doi: 10.1001/jama.2016.10485 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27483065/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2016.10485"
+    ]
+   ]
+  },
+  {
+   "text": "27670788 Ostermann M, Joannidis M. Acute kidney injury 2016: diagnosis and diagnostic workup. Crit Care. 2016 Sep 27;20(1):299. doi: 10.1186/s13054-016-1478-z [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27670788/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-016-1478-z"
+    ]
+   ]
+  },
+  {
+   "text": "29156029 Kunst G, Ostermann M. Intraoperative permissive oliguria – how much is too much? Br J Anaesth. 2017 Dec 1;119(6):1075-1077. doi: 10.1093/bja/aex387 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29156029/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/bja/aex387"
+    ]
+   ]
+  },
+  {
+   "text": "29315697 Patidar KR, Kang L, Bajaj JS, Carl D, Sanyal AJ. Fractional excretion of urea: A simple tool for the differential diagnosis of acute kidney injury in cirrhosis. Hepatology. 2018 Jul;68(1):224-233. doi: 10.1002/hep.29772 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29315697/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/hep.29772"
+    ]
+   ]
+  },
+  {
+   "text": "29344743 Matsuura R, Komaru Y, Miyamoto Y, Yoshida T, Yoshimoto K, Isshiki R, Mayumi K, Yamashita T, Hamasaki Y, Nangaku M, Noiri E, Morimura N, Doi K. Response to different furosemide doses predicts AKI progression in ICU patients with elevated plasma NGAL levels. Ann Intensive Care. 2018 Jan 17;8(1):8. doi: 10.1186/s13613-018-0355-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29344743/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13613-018-0355-0"
+    ]
+   ]
+  },
+  {
+   "text": "29485925 Semler MW, Self WH, Wanderer JP, Ehrenfeld JM, Wang L, Byrne DW, Stollings JL, Kumar AB, Hughes CG, Hernandez A, Guillamondegui OD, May AK, Weavind L, Casey JD, Siew ED, Shaw AD, Bernard GR, Rice TW; SMART Investigators and the Pragmatic Critical Care Research Group. Balanced Crystalloids versus Saline in Critically Ill Adults. N Engl J Med. 2018 Mar 1;378(9):829-839. doi: 10.1056/NEJMoa1711584 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29485925/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1711584"
+    ]
+   ]
+  },
+  {
+   "text": "29485926 Self WH, Semler MW, Wanderer JP, Wang L, Byrne DW, Collins SP, Slovis CM, Lindsell CJ, Ehrenfeld JM, Siew ED, Shaw AD, Bernard GR, Rice TW; SALT-ED Investigators. Balanced Crystalloids versus Saline in Noncritically Ill Adults. N Engl J Med. 2018 Mar 1;378(9):819-828. doi: 10.1056/NEJMoa1711586 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29485926/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1711586"
+    ]
+   ]
+  },
+  {
+   "text": "29653741 European Association for the Study of the Liver. Electronic address: easloffice@easloffice.eu; European Association for the Study of the Liver. EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis. J Hepatol. 2018 Aug;69(2):406-460. doi: 10.1016/j.jhep.2018.03.024 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29653741/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jhep.2018.03.024"
+    ]
+   ]
+  },
+  {
+   "text": "29673370 Lumlertgul N, Peerapornratana S, Trakarnvanich T, Pongsittisak W, Surasit K, Chuasuwan A, Tankee P, Tiranathanagul K, Praditpornsilpa K, Tungsanga K, Eiam-Ong S, Kellum JA, Srisawat N; FST Study Group. Early versus standard initiation of renal replacement therapy in furosemide stress test non-responsive acute kidney injury patients (the FST trial). Crit Care. 2018 Apr 19;22(1):101. doi: 10.1186/s13054-018-2021-1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29673370/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-018-2021-1"
+    ]
+   ]
+  },
+  {
+   "text": "29910040 Jaber S, Paugam C, Futier E, et al.; BICAR-ICU Study Group. Sodium bicarbonate therapy for patients with severe metabolic acidaemia in the intensive care unit (BICAR-ICU): a multicentre, open-label, randomised controlled, phase 3 trial. Lancet. 2018 Jul 7;392(10141):31-40. doi: 10.1016/S0140-6736(18)31080-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29910040/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(18)31080-8"
+    ]
+   ]
+  },
+  {
+   "text": "30076614 Arora V, Maiwall R, Rajan V, et al. Terlipressin Is Superior to Noradrenaline in the Management of Acute Kidney Injury in Acute on Chronic Liver Failure. Hepatology. 2020 Feb;71(2):600-610. doi: 10.1002/hep.30208 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30076614/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/hep.30208"
+    ]
+   ]
+  },
+  {
+   "text": "31262415 Co I, Gunnerson K. Emergency Department Management of Acute Kidney Injury, Electrolyte Abnormalities, and Renal Replacement Therapy in the Critically Ill. Emerg Med Clin North Am. 2019 Aug;37(3):459-471. doi: 10.1016/j.emc.2019.04.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31262415/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2019.04.006"
+    ]
+   ]
+  },
+  {
+   "text": "31394538 Velez JCQ, Petkovich B, Karakala N, Huggins JT. Point-of-Care Echocardiography Unveils Misclassification of Acute Kidney Injury as Hepatorenal Syndrome. Am J Nephrol. 2019;50(3):204-211. doi: 10.1159/000501299 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31394538/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1159/000501299"
+    ]
+   ]
+  },
+  {
+   "text": "31589567 de Oliveira AM, Paulino MV, Vieira APF, McKinney AM, da Rocha AJ, Dos Santos GT, Leite CDC, Godoy LFS, Lucato LT. Imaging Patterns of Toxic and Metabolic Brain Disorders. Radiographics. 2019 Oct;39(6):1672-1695. doi: 10.1148/rg.2019190016 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31589567/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1148/rg.2019190016"
+    ]
+   ]
+  },
+  {
+   "text": "31665764 Goswami E, Ogden RK, Bennett WE, Goldstein SL, Hackbarth R, Somers MJG, Yonekawa K, Misurac J. Evidence-based development of a nephrotoxic medication list to screen for acute kidney injury risk in hospitalized children. Am J Health Syst Pharm. 2019 Oct 30;76(22):1869-1874. doi: 10.1093/ajhp/zxz203 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31665764/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ajhp/zxz203"
+    ]
+   ]
+  },
+  {
+   "text": "31723234 Velez JCQ, Therapondos G, Juncos LA. Reappraising the spectrum of AKI and hepatorenal syndrome in patients with cirrhosis. Nat Rev Nephrol. 2020 Mar;16(3):137-155. doi: 10.1038/s41581-019-0218-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31723234/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1038/s41581-019-0218-4"
+    ]
+   ]
+  },
+  {
+   "text": "31777389 Ronco C, Bellomo R, Kellum JA. Acute kidney injury. Lancet. 2019 Nov 23;394(10212):1949-1964. doi: 10.1016/S0140-6736(19)32563-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31777389/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(19)32563-2"
+    ]
+   ]
+  },
+  {
+   "text": "32832400 Tariq R, Singal AK. Management of Hepatorenal Syndrome: A Review. J Clin Transl Hepatol. 2020 Jun 28;8(2):192-199. doi: 10.14218/JCTH.2020.00011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32832400/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.14218/JCTH.2020.00011"
+    ]
+   ]
+  },
+  {
+   "text": "32846202 Ojeda-Yuren AS, Cerda-Reyes E, Herrero-Maceda MR, Castro-Narro G, Piano S. An Integrated Review of the Hepatorenal Syndrome. Ann Hepatol. 2020 Aug 23;22:100236. doi: 10.1016/j.aohep.2020.07.008 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32846202/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.aohep.2020.07.008"
+    ]
+   ]
+  },
+  {
+   "text": "32885276 Santer P, Anstey MH, Patrocínio MD, et al.; MIDAS Study Group. Effect of midodrine versus placebo on time to vasopressor discontinuation in patients with persistent hypotension in the intensive care unit (MIDAS): an international randomised clinical trial. Intensive Care Med. 2020 Oct;46(10):1884-1893. doi: 10.1007/s00134-020-06216-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32885276/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-020-06216-x"
+    ]
+   ]
+  },
+  {
+   "text": "32928750 Simonetto DA, Gines P, Kamath PS. Hepatorenal syndrome: pathophysiology, diagnosis, and management. BMJ. 2020 Sep 14;370:m2687. doi: 10.1136/bmj.m2687 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32928750/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bmj.m2687"
+    ]
+   ]
+  },
+  {
+   "text": "34213593 Pickkers P, Darmon M, Hoste E, Joannidis M, Legrand M, Ostermann M, Prowle JR, Schneider A, Schetz M. Acute kidney injury in the critically ill: an updated review on pathophysiology and management. Intensive Care Med. 2021 Jul 2:1–16. doi: 10.1007/s00134-021-06454-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34213593/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-021-06454-7"
+    ]
+   ]
+  },
+  {
+   "text": "34397647 Khemichian S, Francoz C, Nadim MK. Advances in management of hepatorenal syndrome. Curr Opin Nephrol Hypertens. 2021 Sep 1;30(5):501-506. doi: 10.1097/MNH.0000000000000730 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34397647/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MNH.0000000000000730"
+    ]
+   ]
+  },
+  {
+   "text": "34518967 Ramírez-Guerrero G, Baghetti-Hernández R, Ronco C. Acute Kidney Injury at the Neurocritical Care Unit. Neurocrit Care. 2022 Apr;36(2):640-649. doi: 10.1007/s12028-021-01345-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34518967/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12028-021-01345-7"
+    ]
+   ]
+  },
+  {
+   "text": "35373127 Velez JCQ. Hepatorenal Syndrome Type 1: From Diagnosis Ascertainment to Goal-Oriented Pharmacologic Therapy. Kidney360. 2021 Dec 3;3(2):382-395. doi: 10.34067/KID.0006722021 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35373127/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.34067/KID.0006722021"
+    ]
+   ]
+  },
+  {
+   "text": "36812435 Nadim MK, Garcia-Tsao G. Acute Kidney Injury in Patients with Cirrhosis. N Engl J Med. 2023 Feb 23;388(8):733-745. doi: 10.1056/NEJMra2215289 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36812435/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMra2215289"
+    ]
+   ]
+  },
+  {
+   "text": "38527522 Nadim MK, Kellum JA, Forni L, Francoz C, Asrani SK, Ostermann M, Allegretti AS, Neyra JA, Olson JC, Piano S, VanWagner LB, Verna EC, Akcan-Arikan A, Angeli P, Belcher JM, Biggins SW, Deep A, Garcia-Tsao G, Genyk YS, Gines P, Kamath PS, Kane-Gill SL, Kaushik M, Lumlertgul N, Macedo E, Maiwall R, Marciano S, Pichler RH, Ronco C, Tandon P, Velez JQ, Mehta RL, Durand F. Acute kidney injury in patients with cirrhosis: Acute Disease Quality Initiative (ADQI) and International Club of Ascites (ICA) joint multidisciplinary consensus meeting. J Hepatol. 2024 Jul;81(1):163-183. doi: 10.1016/j.jhep.2024.03.031 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38527522/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jhep.2024.03.031"
+    ]
+   ]
+  },
+  {
+   "text": "39137901 Albin CSW, Cunha CB, Glaser TP, Schachter M, Snow JW, Oto B. The Approach to Altered Mental Status in the Intensive Care Unit. Semin Neurol. 2024 Dec;44(6):634-651. doi: 10.1055/s-0044-1788894 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39137901/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1055/s-0044-1788894"
+    ]
+   ]
+  },
+  {
+   "text": "39230007 Barreto EF, Gaggani AM, Hernandez BN, Amatullah N, Culley CM, Stottlemyer B, Murugan R, Ozrazgat-Baslanti T, Bihorac A, Kellum JA, Kashani KB, Rule AD, Kane-Gill SL; MEnD-AKI Study Group. The Acute Kidney Intervention and Pharmacotherapy (AKIP) List: Standardized List of Medications That Are Renally Eliminated and Nephrotoxic in the Acutely Ill. Ann Pharmacother. 2024 Sep 4:10600280241273191. doi: 10.1177/10600280241273191 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39230007/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/10600280241273191"
+    ]
+   ]
+  },
+  {
+   "text": "Wijdicks, E. F. M., & Rabinstein, A. A. (2025a) Neurocritical Care, 3rd edition. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "39826969 Ostermann M, Lumlertgul N, Jeong R, See E, Joannidis M, James M. Acute kidney injury. Lancet. 2025 Jan 18;405(10474):241-256. doi: 10.1016/S0140-6736(24)02385-7 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39826969/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/S0140-6736(24)02385-7"
+    ]
+   ]
+  },
+  {
+   "text": "40473434 Teixeira JP, Karvellas CJ, Velez JCQ. The Diagnosis and Management of Hepatorenal Syndrome: A Comprehensive Update for the Intensivist. J Intensive Care Med. 2025 Jun 5:8850666251345408. doi: 10.1177/08850666251345408 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40473434/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/08850666251345408"
+    ]
+   ]
+  },
+  {
+   "text": "42054683 Cortazar FB, Sise ME, Rapalino O, Branagan AR, Trivin-Avillach C. Case 13-2026: A 76-Year-Old Woman with Fatigue, Rash, and Kidney Failure. N Engl J Med. 2026 Apr 30;394(17):1737-1748. doi: 10.1056/NEJMcpc2517862 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/42054683/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMcpc2517862"
+    ]
+   ]
+  },
+  {
+   "text": "37939273 Karvellas CJ, Bajaj JS, Kamath PS, Napolitano L, O’Leary JG, Solà E, Subramanian R, Wong F, Asrani SK. AASLD Practice Guidance on Acute-on-chronic liver failure and the management of critically ill patients with cirrhosis. Hepatology. 2024 Jun 1;79(6):1463-1502. doi: 10.1097/HEP.0000000000000671 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37939273/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/HEP.0000000000000671"
+    ]
+   ]
+  },
+  {
+   "text": "35006099 Bajaj JS, O’Leary JG, Lai JC, Wong F, Long MD, Wong RJ, Kamath PS. Acute-on-Chronic Liver Failure Clinical Guidelines. Am J Gastroenterol. 2022 Feb 1;117(2):225-252. doi: 10.14309/ajg.0000000000001595 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35006099/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.14309/ajg.0000000000001595"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 25203311",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25203311/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28953318",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28953318/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 18802688",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18802688/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32775831",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32775831/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11684545",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11684545/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34218456",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34218456/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 18492867",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18492867/"
+    ]
+   ]
+  },
+  {
+   "text": "38763516 Shanmugalingam R, Barrett HL, Beech A, Bowyer L, Crozier T, Davidson A, Dekker Nitert M, Doyle K, Grzeskowiak L, Hall N, Cheikh Hassan HI, Hennessy A, Henry A, Langsford D, Lee VW, Munn Z, Peek MJ, Said JM, Tanner H, Taylor R, Ward M, Waugh J, Yen LL, Medcalf E, Bell KJ, Ackermann D, Turner R, Makris A. A summary of the 2023 Society of Obstetric Medicine of Australia and New Zealand (SOMANZ) hypertension in pregnancy guideline. Med J Aust. 2024 Jun 17;220(11):582-591. doi: 10.5694/mja2.52312 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38763516/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.5694/mja2.52312"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26042740",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26042740/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 24375576",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24375576/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21147844",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21147844/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 26113474",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26113474/"
+    ]
    ]
   }
  ]
