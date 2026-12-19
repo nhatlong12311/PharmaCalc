@@ -8,7 +8,7 @@ const {outputFiles}=await build({
   entryPoints:['src/main.jsx'],bundle:true,jsx:'automatic',jsxImportSource:'pharmadesk',
   alias:{'pharmadesk/jsx-runtime':'./src/i18n/jsx-runtime.js'},format:'iife',target:['safari15','chrome95'],
   define:{'process.env.NODE_ENV':'"production"'},write:false,outfile:'site.js',minify:true,charset:'utf8',
-  loader:{'.woff2':'dataurl','.svg':'dataurl'},
+  loader:{'.html':'text','.woff2':'dataurl','.svg':'dataurl'},
   plugins:[{
     name:'pdf-worker',
     setup(b){

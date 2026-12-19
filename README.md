@@ -16,6 +16,16 @@ APK chạy ngoại tuyến. Chọn **Đồng bộ qua trình duyệt** rồi ch�
 
 [Xem báo cáo đối chiếu công thức với 5 sổ tay](KIEM-TRA-CONG-THUC.md) để kiểm tra từng ví dụ, các điểm chưa rõ và danh sách biểu mẫu đã thử.
 
+## Bộ công cụ học ICU
+
+Chọn **Sổ tay ICU → Bộ công cụ học ICU** để mở ICU Lab tiếng Việt. Thử thay đổi một thông số trong ca làm quen hoặc vào **Thư viện ca** để chọn một trong 86 tình huống. Mục **Sổ tay ICU** bên trong phòng mô phỏng có 30 chương học và liên kết tới các ca ở chương 26–29.
+
+- [Hướng dẫn và cách kiểm tra bản tích hợp](docs/icu-lab/README.md)
+- [ICU Lab tiếng Việt chạy độc lập](docs/icu-lab/ICU-Lab-Viet.html) · Tải tệp rồi mở trong trình duyệt.
+- [Giáo trình ICU](docs/icu-lab/ICU-tieng-Viet.pdf) · [86 ca và phân tích](docs/icu-lab/86-ca-mo-phong-ICU.pdf)
+
+Các ca và mô hình sinh lý được giản lược để tự học, chưa được thẩm định lâm sàng. Không dùng các giá trị mô phỏng để đặt máy, kê đơn hoặc điều trị.
+
 ## Mở ứng dụng
 
 [Mở PharmaDesk trên web](https://pharmacalc.bountifulhornbill2.chatgpt.site/) để tra cứu Anh – Việt và dùng tất cả công cụ trên cùng một trang công khai. Không cần tài khoản hay mã kích hoạt. Đường dẫn thư viện cũ tự chuyển về trang này.
