@@ -1,0 +1,1515 @@
+{
+ "title": "Pulmonary Function Tests (PFTs)",
+ "date": "2024-03-06",
+ "sections": [
+  {
+   "title": "Tra cứu nhanh",
+   "en": "rapid reference",
+   "anchor": "rapid_reference",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "approachspiro",
+     "text": "phương pháp tiếp cận thông thường: bắt đầu với hô hấp ký"
+    },
+    {
+     "kind": "s",
+     "text": "Trước tiên, kiểm tra đường cong lưu lượng – thể tích"
+    },
+    {
+     "kind": "li",
+     "text": "Là vòng lặp phù hợp và chất lượng cao?"
+    },
+    {
+     "kind": "li",
+     "text": "Có bằng chứng nào về tắc nghẽn đường thở không?"
+    },
+    {
+     "kind": "s",
+     "text": "thuật toán diễn giải bắt đầu với hô hấp ký:"
+    },
+    {
+     "kind": "li",
+     "text": "FEV1/FVC là bình thường/cao ➡"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FVC là bình thường ➡"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "FEV1 thấp ➡ Giới hạn thông khí không đặc hiệu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "FEV1 là bình thường ➡"
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "DLCO bình thường ➡ Hoàn toàn bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "DLCO thấp gợi ý bệnh mạch máu phổi, bệnh phổi kẽ sớm, khí phế thũng sớm hoặc một số kết hợp của các quá trình này (ví dụ: xơ phổi kết hợp và khí phế thũng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FVC thấp ➡"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "TLC bình thường ➡ Hạn chế thông khí không đặc hiệu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "TLC thấp ➡ Hạn chế."
+    },
+    {
+     "kind": "li",
+     "text": "FEV1/FVC thấp ➡"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEV1 là bình thường ➡"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "FVC là bình thường ➡ Tắc nghẽn nhẹ hoặc biến thể bình thường (tìm kiếm các dấu hiệu tắc nghẽn nhẹ)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "FVC thấp ➡"
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "TLC là bình thường/cao ➡ Tắc nghẽn"
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "TLC thấp ➡ Tắc nghẽn hỗn hợp & hạn chế"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEV1 thấp ➡"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "FVC là bình thường ➡ Tắc nghẽn"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "FVC thấp ➡"
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "TLC là bình thường/cao ➡ Tắc nghẽn"
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "TLC thấp ➡ Tắc nghẽn hỗn hợp & hạn chế."
+    },
+    {
+     "kind": "s",
+     "anchor": "applungvol",
+     "text": "Diễn giải các thể tích phổi và phân loại rối loạn thông khí hạn chế"
+    },
+    {
+     "kind": "s",
+     "text": "Rối loạn thông khí tắc nghẽn"
+    },
+    {
+     "kind": "li",
+     "text": "FRC (công suất dư chức năng) và tỷ lệ FRC/TLC được nâng lên."
+    },
+    {
+     "kind": "li",
+     "text": "Thể tích tồn dư (RV) và RV/TLC tăng (mặc dù lưu ý rằng điều này cũng có thể xảy ra với yếu thần kinh cơ hoặc nỗ lực kém)."
+    },
+    {
+     "kind": "li",
+     "text": "Khả năng hít vào (IC) giảm."
+    },
+    {
+     "kind": "s",
+     "text": "Rối loạn thông khí hạn chế đơn giản do bệnh nhu mô phổi"
+    },
+    {
+     "kind": "li",
+     "text": "Phát hiện chính: tất cả các thể tích đều giảm, với tỷ lệ bình thường giữa các thể tích."
+    },
+    {
+     "kind": "li",
+     "text": "Các tính năng khác gợi ý hạn chế đơn giản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm DLCO gợi ý hạn chế trong nhu mô. Ngoài ra, DLCO thường được bảo tồn ở những bệnh nhân bị hạn chế ngoài nhu mô. Tuy nhiên, DLCO có thể giảm trong hạn chế ngoài nhu mô, nếu có xẹp phổi hoặc giảm thể tích phổi rõ rệt. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng FEV1/FVC và đường cong thể tích dòng chảy lồi gợi ý hạn chế trong nhu mô. (Murray 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "rối loạn hỗn hợp (hạn chế + tắc nghẽn)"
+    },
+    {
+     "kind": "li",
+     "text": "Các đặc điểm chính của rối loạn hỗn hợp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Tắc nghẽn (ví dụ, dựa trên giảm FEV1/FVC)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Hạn chế, dựa trên TLC giảm (tổng dung tích phổi)."
+    },
+    {
+     "kind": "s",
+     "text": "Yếu cơ do bệnh thần kinh cơ và các bệnh cảnh liên quan"
+    },
+    {
+     "kind": "li",
+     "text": "Tìm kiếm chính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dung tích cặn chức năng (FRC) gần bình thường vì FRC chỉ do sự cân bằng giữa lực co hồi đàn hồi của phổi và độ giãn nở của thành ngực quyết định."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cả khả năng hít vào và khả năng dự trữ thở ra đều giảm (yếu làm giảm khả năng hít vào hoặc thở ra)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thể tích tồn dư và RV/TLC tăng lên (do không thể thở ra hoàn toàn)."
+    },
+    {
+     "kind": "li",
+     "text": "Các phát hiện khác hỗ trợ chẩn đoán này:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DLCO bình thường (trừ khi xẹp phổi đồng thời)."
+    },
+    {
+     "kind": "li",
+     "text": "Liên quan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nỗ lực dưới mức tối ưu: có thể có cùng một mô hình bất thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạn chế thành ngực: Điều này thường tương tự như yếu thần kinh cơ, nhưng FRC (khả năng tồn dư chức năng) có thể thấp. Những phát hiện chính xác có thể khác nhau tùy thuộc vào nguyên nhân chính xác của sự hạn chế."
+    },
+    {
+     "kind": "s",
+     "text": "béo phì"
+    },
+    {
+     "kind": "li",
+     "text": "Thể tích phổi của hầu hết người béo phì nằm trong phạm vi giá trị bình thường cho đến khi BMI trên ~ 40 kg/m2. (ATS/ERS 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Béo phì có xu hướng gây ra những thay đổi sau đây về thể tích phổi: (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Giảm ERV (thể tích dự trữ thở ra)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thứ 2: Giảm FRC (công suất dự trữ chức năng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thứ 3: Giảm TLC (tổng dung tích phổi). Nhiều bệnh nhân béo phì có thể có TLC tương đối giảm nhưng vẫn nằm trong phạm vi của các giá trị bình thường. (hình dưới đây từ DerangedPhysiology)"
+    },
+    {
+     "kind": "li",
+     "text": "DLCO có thể tăng (có thể liên quan đến tăng lưu lượng máu), bình thường hoặc có thể giảm (do xẹp phổi nền)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Chống chỉ định thăm dò chức năng hô hấp (PFTs)",
+   "en": "contraindications to PFTs",
+   "anchor": "contraindications_to_PFTs",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Hô hấp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hen suyễn nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy hô hấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ho ra máu."
+    },
+    {
+     "kind": "li",
+     "text": "MI hoặc đột quỵ trong vòng 3 tháng."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng huyết áp không kiểm soát."
+    },
+    {
+     "kind": "li",
+     "text": "Phình mạch (trong lồng ngực, bụng hoặc não)."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật gần đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật mắt hoặc tai."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật lồng ngực hoặc bụng"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật thần kinh."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh có khả năng lây truyền (ví dụ, bệnh lao, COVID)."
+    },
+    {
+     "kind": "li",
+     "text": "Không thể làm theo hướng dẫn."
+    },
+    {
+     "kind": "li",
+     "text": "Đau (ví dụ, đau ngực, bụng hoặc đau mặt)."
+    }
+   ]
+  },
+  {
+   "title": "Tổng quan các phép đo thường dùng",
+   "en": "brief discussion of commonly utilized tests",
+   "anchor": "brief_discussion_of_commonly_utilized_tests",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "hô hấp ký"
+    },
+    {
+     "kind": "li",
+     "text": "Đo lưu lượng kế đề cập đến các phép đo thể tích và lưu lượng không khí trong quá trình hít vào và thở ra. Điều này tạo ra các dữ liệu sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEV1: Thể tích khí thở ra trong giây đầu tiên của thở ra cưỡng bức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FVC: Thể tích khí thở ra trong toàn bộ quá trình thở ra cưỡng bức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường cong lưu lượng-khối lượng: Đồ thị luồng không khí như một chức năng của thể tích trong quá trình hít vào và thở ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường cong thể tích-thời gian: Đồ thị thể tích thở ra theo thời gian."
+    },
+    {
+     "kind": "li",
+     "text": "Đo chức năng hô hấp là xét nghiệm chức năng phổi đơn giản nhất. Ví dụ, nó có thể được lấy trong văn phòng của một số bác sĩ chăm sóc chính."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ đo hô hấp ký có thể đủ để theo dõi sự tiến triển của bệnh nhân mắc bệnh phổi tắc nghẽn đã biết (ví dụ: hen suyễn hoặc COPD), hoặc như một xét nghiệm sàng lọc."
+    },
+    {
+     "kind": "s",
+     "text": "Đo thể tích ký toàn thân bằng buồng kín"
+    },
+    {
+     "kind": "li",
+     "text": "Chụp plethysmography cơ thể liên quan đến bệnh nhân ngồi trong một hộp kín. Bằng cách đo áp suất trong hộp và trong đường thở trong khi bệnh nhân thở, thể tích phổi có thể được tính toán."
+    },
+    {
+     "kind": "li",
+     "text": "Cần phải chụp phổi toàn thân để tính thể tích phổi tuyệt đối (ví dụ, tổng dung tích phổi). Điều này là cần thiết để xác nhận chẩn đoán sinh lý hạn chế."
+    },
+    {
+     "kind": "s",
+     "text": "Khả năng khuếch tán khí carbon monoxide qua phổi (DLCO)"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá chức năng phổi liên quan đến việc đo lượng carbon monoxide có thể được vận chuyển qua phổi của bệnh nhân trong một lần thở (DLCO)."
+    },
+    {
+     "kind": "li",
+     "text": "DLCO có thể hữu ích cho chẩn đoán các bất thường mạch máu phổi, hoặc các bất thường kẽ tinh tế không ảnh hưởng đến tổng thể tích khí di chuyển vào và ra khỏi phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm về DLCO dưới đây:",
+     "links": [
+      [
+       "pfts",
+       "DLCO"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Nghiệm pháp kích thích phế quản và đánh giá đáp ứng với thuốc giãn phế quản"
+    },
+    {
+     "kind": "li",
+     "text": "Luồng khí qua phổi có thể bị ảnh hưởng bởi thuốc giãn phế quản, hoặc bởi các chất kích thích phế quản (methacholine). Đánh giá những thay đổi này có thể hữu ích cho chẩn đoán và xử trí các bệnh phổi tắc nghẽn (đặc biệt là hen suyễn)."
+    },
+    {
+     "kind": "li",
+     "text": "Thêm thông tin về phế quản dưới đây:",
+     "links": [
+      [
+       "pfts",
+       "methacholine_bronchoprovocation_test"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tìm hiểu thêm về đáp ứng giãn phế quản dưới đây:",
+     "links": [
+      [
+       "pfts",
+       "bronchodilator_response"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rối loạn thông khí tắc nghẽn",
+   "en": "obstruction",
+   "anchor": "obstruction",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chẩn đoán rối loạn thông khí tắc nghẽn"
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm chính của rối loạn thông khí tắc nghẽn đơn thuần"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Giảm FEV1/FVC là tham số chính. Có nhiều tranh cãi về việc sử dụng một ngưỡng cố định (< 0,7) hay các giá trị quy phạm phù hợp với lứa tuổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEV1/FVC thường giảm theo tuổi, vì vậy sử dụng một ngưỡng cố định có thể chẩn đoán tắc nghẽn ở bệnh nhân trẻ tuổi và chẩn đoán quá mức tắc nghẽn ở bệnh nhân cao tuổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với COPD, một ngưỡng cố định (FEV 1/FVC < 0,7) có thể cung cấp dự đoán tốt hơn về nhập viện và tử vong liên quan đến COPD (có lẽ vì nó gián tiếp ảnh hưởng đến tuổi tác vào phương trình). Ngoài ra, tất cả các thử nghiệm lâm sàng về COPD đều dựa trên sự cắt giảm này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "So với các chỉ tiêu điều chỉnh theo tuổi, Z-score < 1,65 được hiểu là dấu hiệu của tắc nghẽn."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Giảm FEV1."
+    },
+    {
+     "kind": "li",
+     "text": "[3] FVC có thể bình thường hoặc giảm (giảm FVC có thể xảy ra do bẫy khí nghiêm trọng)."
+    },
+    {
+     "kind": "s",
+     "text": "Các dấu hiệu kín đáo gợi ý tắc nghẽn"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Việc vỗ đường cong thể tích dòng chảy, đặc biệt là vào cuối thời gian thở ra (điều này thường cho thấy tắc nghẽn, nhưng nó có thể là bình thường ở bệnh nhân cao tuổi)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Công suất sống chậm (SVC) lớn hơn công suất sống cưỡng bức (FVC). Bệnh nhân bị bệnh phổi tắc nghẽn có thể bị chèn ép động đường thở của họ trong quá trình thở ra nhanh, cưỡng bức liên quan đến việc đo FVC. Nếu SVC (dung tích sống còn chậm) lớn hơn > 100 ml so với FVC (dung tích sống còn cưỡng bức), điều này hỗ trợ sự hiện diện của sự sụp đổ đường thở động trong quá trình thở ra cưỡng bức. (ATS/ERS 2022)",
+     "compare": "[2] Slow vital capacity (SVC) is greater than forced vital capacity (FVC). Patients with obstructive lung disease may experience dynamic compression of their airways during a rapid, forced exhalation maneuver involved in measuring FVC. If SVC (slow vital capacity) is >100 ml larger than the FVC (forced vital capacity), this supports the presence of dynamic airway collapse during forced exhalation. (ATS/ERS 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "[3] Phản ứng tích cực với thuốc giãn phế quản. Sự cải thiện trong FEV1, FVC hoặc cả hai hỗ trợ sự hiện diện của sinh lý tắc nghẽn.",
+     "links": [
+      [
+       "pfts",
+       "bronchodilator_response"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[4] Dòng thở ra liên tục trong > 6 giây trên đường cong thời gian thể tích (thông thường, thở ra hoàn thành trong vòng <6 giây). (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "[5] FEF 25-75 (dòng chảy giữa thở ra tối đa)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEF 25-75 là tốc độ dòng chảy giữa 25-75% của FVC."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEF 25-75 có thể nhạy hơn với tắc nghẽn so với FEV 1/FVC, nhưng ít đặc hiệu hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn ATS/ERS 2022 nêu rõ FEF 25-75% rất biến đổi, tái tạo kém và không đặc hiệu cho bệnh đường thở nhỏ."
+    },
+    {
+     "kind": "li",
+     "text": "[6] FEV3/FVC: Tắc nghẽn có thể trở nên đáng chú ý hơn đối với thở ra, vì vậy FEV3/FVC có thể nhạy hơn FEV1/FVC đối với tắc nghẽn nhẹ."
+    },
+    {
+     "kind": "li",
+     "text": "[7] Thay đổi thể tích phổi phản ánh bẫy khí: đã thảo luận ở trên.",
+     "links": [
+      [
+       "pfts",
+       "applungvol"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[8] Phổi bị tăng áp trên X quang:",
+     "links": [
+      [
+       "copd",
+       "hyperinflationradiograph"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên nhân và đánh giá tắc nghẽn"
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân gây tắc nghẽn"
+    },
+    {
+     "kind": "li",
+     "text": "Tắc nghẽn đường thở trên (thảo luận thêm trong phần dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Giãn phế quản (bao gồm xơ nang)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh đường hô hấp nhỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hen phế quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COPD (bao gồm khí phế thũng và viêm phế quản mãn tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phế quản cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm tiểu phế quản do nhiều nguyên nhân khác nhau (đặc biệt là viêm tiểu phế quản tắc nghẽn)."
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh phổi kẽ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LAM (bệnh u cơ hạch bạch huyết)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh mô bào Langerhans ở phổi (PLCH)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh sarcoidosis."
+    },
+    {
+     "kind": "s",
+     "text": "phương pháp tiếp cận để phân loại nguyên nhân gây tắc nghẽn"
+    },
+    {
+     "kind": "li",
+     "text": "DLCO bình thường gợi ý hen suyễn hoặc viêm phế quản mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm DLCO gợi ý khí phế thũng hoặc rối loạn kết hợp (ví dụ, xơ phổi kết hợp và khí phế thũng)."
+    },
+    {
+     "kind": "s",
+     "text": "mức độ tắc nghẽn dựa trên FEV1"
+    },
+    {
+     "kind": "li",
+     "text": "Hệ thống phân loại GOLD cho COPD:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEV1 > 80% dự đoán = Nhẹ (GOLD 1)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEV1 50-80% dự đoán = Trung bình (GOLD 2)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEV1 30-50% dự đoán = Nặng (GOLD 3)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEV1 < 30% dự đoán = Rất nặng (GOLD 4)"
+    },
+    {
+     "kind": "li",
+     "text": "Hệ thống chấm điểm ATS/ERS 2022 để giảm FEV1:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm nhẹ: Z-score -1,65 đến -2,5"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm vừa phải: Z-score -2.51 đến -4.0"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm nghiêm trọng: Z-score <-4,1"
+    }
+   ]
+  },
+  {
+   "title": "Thăm dò chức năng hô hấp khi tắc nghẽn đường thở lớn",
+   "en": "pulmonary function testing in large airway obstruction",
+   "anchor": "pulmonary_function_testing_in_large_airway_obstruction",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Tắc nghẽn đường thở lớn ban đầu sẽ không ảnh hưởng đến FEV1 hoặc FVC. Ví dụ, lòng khí quản < 8 mm có thể gây ra một vòng lặp lưu lượng-khối lượng bất thường. Ngược lại, FEV1 có thể vẫn > 90% dự đoán cho đến khi khí quản <6 mm! (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá các vòng lặp lưu lượng thể tích nói chung là chiến lược tốt nhất để phát hiện tắc nghẽn đường thở trên. Lý tưởng nhất là thực hiện trực quan trên mỗi bộ xét nghiệm chức năng phổi. Tắc nghẽn đường thở trên thường gây ra những bất thường có thể nhận biết bằng mắt."
+    },
+    {
+     "kind": "s",
+     "text": "Đường cong lưu lượng – thể tích để chẩn đoán tắc nghẽn đường thở lớn"
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Tắc nghẽn ngoài thành ngực biến đổi sẽ gây ra sự làm phẳng có chọn lọc luồng khí hít vào."
+    },
+    {
+     "kind": "li",
+     "text": "Tắc nghẽn trong lồng ngực biến đổi sẽ gây ra sự làm phẳng có chọn lọc luồng khí thở ra."
+    },
+    {
+     "kind": "li",
+     "text": "Một tổn thương cố định ở bất cứ đâu sẽ làm phẳng cả luồng khí hít vào và thở ra."
+    },
+    {
+     "kind": "s",
+     "text": "Một số đặc điểm có thể đặc biệt gợi ý rối loạn đường thở lớn."
+    },
+    {
+     "kind": "li",
+     "text": "Dòng thở ra giảm đột ngột (bảng bên trái của hình dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Vết khít của dòng thở ra (bảng giữa, bên dưới)."
+    },
+    {
+     "kind": "li",
+     "text": "Dao động của dòng thở ra (bảng bên phải, bên dưới)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm trong phần về nhuyễn khí phế quản:)",
+     "links": [
+      [
+       "airway",
+       "tracheobronchomalacia"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "các dấu hiệu khác của tắc nghẽn đường thở trên"
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ số Empey"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ số Empey = (FEV1 tính bằng ml)/(Tốc độ dòng chảy cực đại tính bằng L/phút)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tắc nghẽn đường thở trên thường gây ra giảm tốc độ dòng thở ra đỉnh không tương xứng so với FEV 1."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể nhạy hơn đối với tắc nghẽn cố định hoặc tắc nghẽn trong lồng ngực thay đổi (vì nó đánh giá luồng khí thở ra)."
+    },
+    {
+     "kind": "li",
+     "text": "Giá trị bình thường của chỉ số Empey dưới ~ 8-10 ml/L/phút.",
+     "compare": "A normal value of the Empey index is below ~8-10 ml/L/min."
+    },
+    {
+     "kind": "li",
+     "text": "Các giá trị > 8 ml/L/phút cho thấy sự hiện diện của tắc nghẽn đường thở trung tâm hoặc trên. (ATS/ERS 2022) Những điều này sẽ nhắc nhở một đánh giá cẩn thận về vòng lặp lưu lượng-khối lượng. (Fishman 2023)",
+     "compare": "Values >8 ml/L/min suggest the presence of central or upper airway obstruction. (ATS/ERS 2022) These should prompt a careful review of the flow-volume loop. (Fishman 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "So sánh lưu lượng hít vào và thở ra (tỷ số FIF/FEF)"
+    },
+    {
+     "kind": "li",
+     "text": "FIF = tốc độ dòng thở vào cưỡng bức (tức là tốc độ hít vào)."
+    },
+    {
+     "kind": "li",
+     "text": "FEF = tốc độ dòng thở ra cưỡng bức (tức là vận tốc thở ra)."
+    },
+    {
+     "kind": "li",
+     "text": "FIF 50%/FEF 50%:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là tỷ lệ lưu lượng thở vào ở 50% dung tích sống bắt buộc, so với tốc độ thở ra ở 50% dung tích sống bắt buộc. Về cơ bản tỷ lệ so sánh vận tốc dòng chảy trong thời gian giữa hơi thở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FIF50/FEF50 < 1: Tắc nghẽn biến đổi ngoài thành ngực hoặc có thể là yếu thần kinh cơ (yếu thần kinh cơ có thể ảnh hưởng không tương xứng đến dòng chảy hít vào)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FIF50/FEF50 ~ 1: Tắc nghẽn ngoài thành ngực cố định."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FIF50/FEF50 > 1: Tắc nghẽn trong lồng ngực. (ATS/ESR 2022)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Rối loạn thông khí hạn chế",
+   "en": "restriction",
+   "anchor": "restriction",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Định nghĩa rối loạn thông khí hạn chế đơn thuần"
+    },
+    {
+     "kind": "li",
+     "text": "FEV 1/FVC bình thường hoặc tăng."
+    },
+    {
+     "kind": "li",
+     "text": "FVC giảm."
+    },
+    {
+     "kind": "li",
+     "text": "TLC (tổng dung tích phổi) phải được giảm.",
+     "compare": "TLC (total lung capacity) must be reduced ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý rằng chẩn đoán xác định hạn chế đòi hỏi phải đo tổng dung tích phổi bằng cách sử dụng chụp phổi cơ thể. Chỉ ~ 50% bệnh nhân dường như có hạn chế về hô hấp ký (ví dụ, FEV1/FVC bình thường với FVC giảm) thực sự có hạn chế khi được kiểm tra bằng chụp plethysmography cơ thể. (Murray 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên nhân gây rối loạn thông khí hạn chế"
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế nhu mô:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh phổi kẽ (ví dụ, IPF, NSIP, sarcoidosis, do thuốc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá trình làm đầy phế nang (ví dụ, viêm phổi, viêm phổi tổ chức cryptogenic)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xẹp phổi (ví dụ, tắc nghẽn hoàn toàn phế quản)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tình trạng sau cắt phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế ngoài nhu mô:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yếu cơ do bệnh thần kinh cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thành ngực: Vẹo cột sống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Màng phổi: Tràn dịch màng phổi, tràn khí màng phổi, hoặc dày màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bụng: Béo phì, mang thai, hội chứng khoang bụng."
+    },
+    {
+     "kind": "p",
+     "text": "Thể tích phổi có thể được sử dụng để phân biệt các loại hạn chế khác nhau, như đã thảo luận ở trên:",
+     "links": [
+      [
+       "pfts",
+       "applungvol"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kiểu rối loạn không đặc hiệu và giảm chức năng hô hấp với tỷ số FEV₁/FVC bảo tồn (PRISM)",
+   "en": "nonspecific pattern & PRISM (preserved ratio impaired spirometry)",
+   "anchor": "nonspecific_pattern_&_PRISM_(preserved_ratio_impaired_spirometry)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Định nghĩa kiểu rối loạn thông khí không đặc hiệu"
+    },
+    {
+     "kind": "li",
+     "text": "(a) Giảm FEV1 và/hoặc FVC."
+    },
+    {
+     "kind": "li",
+     "text": "(b) Tỷ lệ FEV1/FVC bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "(c) TLC bình thường (tổng dung tích phổi)."
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên nhân của kiểu rối loạn thông khí không đặc hiệu"
+    },
+    {
+     "kind": "li",
+     "text": "Tắc nghẽn nhẹ: Tắc nghẽn gây ra thể tích dư cao. Điều này làm giảm FVC, mà không làm giảm TLC. Hơn nữa, nếu bệnh nhân không thể thở ra hoàn toàn trong thời gian quy định, điều này có thể làm giảm FVC sai. Việc giảm FVC sẽ có xu hướng làm tăng FEV 1/FVC (có thể che giấu sự tắc nghẽn)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế nhẹ, đặc biệt là các quá trình hạn chế ngoài phổi nhẹ (ví dụ, béo phì và/hoặc suy nhược thần kinh cơ). Các quá trình này có thể liên quan đến thể tích dư cao. Khi thể tích còn lại tăng lên cùng với bệnh ngày càng trầm trọng, bất thường đầu tiên trên bề mặt có thể là giảm FEV1 và/hoặc FVC."
+    },
+    {
+     "kind": "li",
+     "text": "Kết hợp một quá trình hạn chế và một quá trình tắc nghẽn che lấp lẫn nhau (ví dụ, xơ phổi kết hợp và khí phế thũng)."
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu suất kiểm tra kém (ví dụ: nỗ lực kém)."
+    },
+    {
+     "kind": "li",
+     "text": "Khi theo dõi theo thời gian, một số bệnh nhân cuối cùng có thể biểu hiện với sự tắc nghẽn rõ ràng hoặc hạn chế rõ ràng. Do đó, bệnh nhân có hạn chế thông khí không đặc hiệu có thể có những bất thường sinh lý tắc nghẽn hoặc hạn chế."
+    },
+    {
+     "kind": "s",
+     "text": "Tìm nguyên nhân của kiểu rối loạn thông khí không đặc hiệu"
+    },
+    {
+     "kind": "li",
+     "text": "Tìm các dấu hiệu tắc nghẽn nhẹ (được thảo luận ở trên:).",
+     "links": [
+      [
+       "pfts",
+       "obstruction"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tìm dấu hiệu gắng sức kém: Đường cong thể tích dòng chảy có thể cho thấy đóng thanh môn sớm hoặc gián đoạn thở ra do gắng sức kém. (ATS/ERS 2022)"
+    },
+    {
+     "kind": "s",
+     "anchor": "PRISM_(preserved_ratio_impaired_spirometry)",
+     "text": "PRISM – suy giảm chức năng hô hấp trên hô hấp ký với tỷ số FEV1/FVC bảo tồn"
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu chuẩn xác định PRISM trên hô hấp ký"
+    },
+    {
+     "kind": "li",
+     "text": "(a) FEV1 <80% tham chiếu."
+    },
+    {
+     "kind": "li",
+     "text": "(b) Tỷ lệ FEV 1/FVC bình thường sau khi giãn phế quản. (Hướng dẫn GOLD 2024)"
+    },
+    {
+     "kind": "s",
+     "text": "ý nghĩa lâm sàng của PRISM"
+    },
+    {
+     "kind": "li",
+     "text": "PRISM có mặt ở ~ 10% dân số bệnh nhân. (Vàng 2024)"
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố rủi ro cho PRISM có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hút thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Béo phì."
+    },
+    {
+     "kind": "li",
+     "text": "Đo TLC (tổng dung tích phổi) có thể giúp làm rõ sinh lý học cơ bản."
+    },
+    {
+     "kind": "s",
+     "text": "tiên lượng PRISM"
+    },
+    {
+     "kind": "li",
+     "text": "Theo thời gian, PRISM có thể chuyển sang hô hấp ký bình thường, hạn chế hoặc tắc nghẽn."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển sang tắc nghẽn xảy ra ở ~ 25% bệnh nhân. Các yếu tố nguy cơ cho sự chuyển đổi này bao gồm FEV1 cơ bản thấp hơn, tuổi già và hút thuốc lá hiện tại. (Vàng 2024)"
+    }
+   ]
+  },
+  {
+   "title": "Khả năng khuếch tán CO qua phổi (DLCO)",
+   "en": "DLCO",
+   "anchor": "DLCO",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "giảm DLCO"
+    },
+    {
+     "kind": "s",
+     "text": "hiểu được ý nghĩa của giảm DLCO"
+    },
+    {
+     "kind": "li",
+     "text": "DLCO dưới < 50% rất gần với dự đoán mất bão hòa khi tập thể dục. Tuy nhiên, phần lớn mức giảm độ bão hòa oxy khi gắng sức thường do mất cân bằng thông khí/tưới máu hơn là do bất thường khuếch tán. Vì vậy, không có mối liên hệ chính xác giữa DLCO và độ bão hòa oxy."
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân giảm DLCO"
+    },
+    {
+     "kind": "li",
+     "text": "Quá trình mạch phổi (đây là xem xét chính để giảm DLCO đơn độc và nghiêm trọng, vì ILD nặng sẽ gây hạn chế)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dị dạng động tĩnh mạch phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng gan phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Khí phế thũng (đây là nguyên nhân phổ biến nhất của giảm DLCO đơn độc, nhẹ. Giảm DLCO có thể xảy ra trước khi một bất thường tắc nghẽn trở nên rõ ràng.)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh phổi kẽ."
+    },
+    {
+     "kind": "li",
+     "text": "Thể tích thủy triều thấp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yếu cơ do bệnh thần kinh cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mất nhu mô phổi cục bộ (ví dụ, cắt phổi, tắc nghẽn phế quản hoàn toàn gây ra cắt phổi chức năng)."
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường huyết học ít có khả năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu (nếu DLCO không được điều chỉnh cho huyết sắc tố)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngộ độc carbon monoxide hoặc hút thuốc nặng."
+    },
+    {
+     "kind": "s",
+     "text": "Phân tích hai thành phần Va và Kco của DLCO"
+    },
+    {
+     "kind": "li",
+     "text": "DLCO bằng tích của hai đại lượng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Va, thể tích phế nang, là phép đo thể tích hơi thở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kco, hệ số chuyển giao, là thước đo hiệu quả của việc trao đổi khí."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá các thành phần riêng lẻ (Va và Kco) có thể giúp phân loại các nguyên nhân khác nhau của giảm DLCO:"
+    },
+    {
+     "kind": "s",
+     "text": "một số tỷ lệ hữu ích"
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ FVC/DLCO:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ này thu được bằng cách chia FVC (% dự đoán) cho DLCO (% dự đoán)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ FVC/DLCO cao hơn đáng kể so với ~ 1,3-1,6 cho thấy sự hiện diện của tăng áp phổi (hoặc có lẽ là một rối loạn mạch máu phổi khác). (27888395, ERJ 50: PA861; 36196716, 26936321)"
+    },
+    {
+     "kind": "li",
+     "text": "Va/TLC tỷ lệ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là tỷ lệ Va (thể tích phế nang) chia cho tổng dung tích phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ bình thường của Va/TLC là khoảng 0,85 đến 0,9"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ Va/TLC thấp hơn đáng kể so với 0,85 cho thấy sự phân bố khí đáng kể trong phổi. (ATS/ERS 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân tăng DLCO"
+    },
+    {
+     "kind": "li",
+     "text": "Béo phì (nghĩ phản ánh tăng thể tích máu phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết phế nang (DLCO tăng > 30% là gợi ý cao)."
+    },
+    {
+     "kind": "li",
+     "text": "Sự tắc nghẽn của mạch máu phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim sớm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Shunt toàn thân đến phổi (tức là shunt trái sang phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hen phế quản."
+    },
+    {
+     "kind": "li",
+     "text": "Đa hồng cầu (chỉ khi DLCO không được điều chỉnh dựa trên hemoglobin)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Đáp ứng với thuốc giãn phế quản",
+   "en": "bronchodilator response",
+   "anchor": "bronchodilator_response",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Tiêu chuẩn xác định đáp ứng dương tính"
+    },
+    {
+     "kind": "li",
+     "text": "Đáp ứng giãn phế quản dương tính được định nghĩa là sự cải thiện FEV1 hoặc FVC > 10% giá trị dự đoán bình thường. (ATS/ERS 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Lưu ý rằng đây không phải là mức tăng tương đối 10% so với giá trị cơ sở của bệnh nhân. Đó là sự gia tăng lớn hơn 10% giá trị dự đoán bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Các vòng lặp lưu lượng thể tích nên trông giống nhau khi so sánh trước và sau khi dùng thuốc giãn phế quản (nếu không, nỗ lực thay đổi có thể gây ra thay đổi thực tế)."
+    },
+    {
+     "kind": "s",
+     "text": "Ý nghĩa lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "COPD :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Chẩn đoán COPD: Thất bại trong việc giãn phế quản để cải thiện FEV 1/FVC trên 0,7 là một phần của định nghĩa về COPD (tức là tắc nghẽn luồng khí không thể đảo ngược)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Điều trị COPD: Trong bối cảnh COPD đã biết, đáp ứng thuốc giãn phế quản không ảnh hưởng đến điều trị lâm sàng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này được thảo luận thêm trong chương COPD:",
+     "links": [
+      [
+       "copd",
+       "PFTs_in_COPD"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hen phế quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự hiện diện của đáp ứng thuốc giãn phế quản có thể hỗ trợ chẩn đoán lâm sàng hen suyễn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức độ đáp ứng rất cao (ví dụ, FEV1 > 50% được cải thiện) cho thấy đường thở rất không ổn định với nguy cơ kiểm soát hen suyễn và tử vong kém."
+    }
+   ]
+  },
+  {
+   "title": "Nghiệm pháp kích thích phế quản bằng methacholine",
+   "en": "methacholine bronchoprovocation test",
+   "anchor": "methacholine_bronchoprovocation_test",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Giá trị ứng dụng"
+    },
+    {
+     "kind": "li",
+     "text": "Công dụng chính của nó là loại trừ hen suyễn nếu PC20 > 16 mg/ml. Tuy nhiên, bệnh nhân hen suyễn có thể có thử thách methacholine âm tính nếu họ hiện không có triệu chứng (ví dụ, trong bối cảnh hen suyễn do tập thể dục, hen suyễn nghề nghiệp sớm hoặc liệu pháp steroid gần đây). (Murray 2022)",
+     "compare": "Its primary use is to exclude asthma if PC20 is >16 mg/ml. However, patients with asthma can have a negative methacholine challenge if they are currently asymptomatic (e.g., in the context of exercise-induced asthma, early occupational asthma, or recent steroid therapy). (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Kích thích phế quản thường hữu ích hơn ở những bệnh nhân có hô hấp ký cơ bản bình thường."
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "FEV1 dưới 60% (< 60% là chống chỉ định tương đối; < 50% là chống chỉ định tuyệt đối). (Fishman 2023) Nếu FEV1 ban đầu giảm, đáp ứng giãn phế quản thường thích hợp hơn.",
+     "compare": "FEV1 below 60% (<60% is a relative contraindication; <50% is an absolute contraindication). (Fishman 2023) If baseline FEV1 is reduced, bronchodilator responsiveness is usually more appropriate."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng đường hô hấp trên gần đây."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng thuốc giãn phế quản gần đây."
+    },
+    {
+     "kind": "li",
+     "text": "Uống cà phê trong vòng 6 giờ sau khi thử nghiệm."
+    },
+    {
+     "kind": "li",
+     "text": "Thở không khí lạnh, tăng thông khí, hoặc tập thể dục trong vòng sáu giờ thử nghiệm. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định khác với các xét nghiệm chức năng phổi nói chung.",
+     "compare": "Other contraindications to pulmonary function tests in general. ⚡️",
+     "links": [
+      [
+       "pfts",
+       "contraindications_to_PFTs"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Diễn giải"
+    },
+    {
+     "kind": "li",
+     "text": "Điểm cuối chính là nồng độ làm giảm 20% FEV1 (PC 20):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PC20 > 16 mg/ml: bình thường.",
+     "compare": "PC20 >16 mg/ml: normal."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PC20 4-16 mg/ml: phản ứng quá mức đường thở biên giới.",
+     "compare": "PC20 4-16 mg/ml: borderline airway hyperresponsiveness."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PC20 1-4 mg/ml: phản ứng quá mức đường thở nhẹ.",
+     "compare": "PC20 1-4 mg/ml: mild airway hyperresponsiveness."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PC20 0,25-1 mg/ml: phản ứng quá mức đường thở vừa phải.",
+     "compare": "PC20 0.25-1 mg/ml: moderate airway hyperresponsiveness."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PC20 < 0,25 mg/ml: đánh dấu phản ứng quá mức đường thở.",
+     "compare": "PC20 <0.25 mg/ml: marked airway hyperresponsiveness."
+    },
+    {
+     "kind": "li",
+     "text": "Các hướng dẫn cập nhật gần đây khuyến cáo báo cáo liều methacholine kích thích tích lũy (PD 20) gây giảm 20% FEV1 để đảm bảo khả năng tái sản xuất trên toàn bệnh viện. (28461290) Điều này được hiểu như sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PD20 > 2 uM (> 400 ug): bình thường.",
+     "compare": "PD20 >2 uM (>400 ug): normal."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PD20 0,5-2 uM (100-400 ug): phản ứng quá mức đường thở biên giới.",
+     "compare": "PD20 0.5-2 uM (100-400 ug): borderline airway hyperresponsiveness."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PD20 0,13-0,5 uM (25-100 ug): phản ứng quá mức đường thở nhẹ.",
+     "compare": "PD20 0.13-0.5 uM (25-100 ug): mild airway hyperresponsiveness."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PD20 0,03-0,13 uM (6-25 ug): phản ứng quá mức đường thở vừa phải.",
+     "compare": "PD20 0.03-0.13 uM (6-25 ug): moderate airway hyperresponsiveness."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PD20 < 0,03 uM (< 6 ug): đánh dấu phản ứng quá mức đường thở.",
+     "compare": "PD20 <0.03 uM (<6 ug): marked airway hyperresponsiveness."
+    },
+    {
+     "kind": "li",
+     "text": "Các triệu chứng cũng nên được ghi lại, vì chúng có thể hỗ trợ đánh giá kết quả xét nghiệm biên giới."
+    },
+    {
+     "kind": "li",
+     "text": "Methacholine hiếm khi có thể gây ra rối loạn chức năng dây thanh âm, có thể được phân biệt dựa trên tiếng rít có thể nghe được và các vết cắt thay đổi trong vòng lặp thể tích dòng chảy hít vào."
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân tăng phản ứng đường thở"
+    },
+    {
+     "kind": "li",
+     "text": "Hen suyễn (chỉ 70% đặc hiệu cho hen suyễn)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm mũi dị ứng (~ 1/3 bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "text": "COPD, hút thuốc."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng đường hô hấp gần đây (có thể gây tăng phản ứng đường thở trong tối đa sáu tuần ở người bình thường). (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh xơ nang."
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim sung huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh sarcoidosis."
+    },
+    {
+     "kind": "li",
+     "text": "Đối tượng bình thường (5-15%)."
+    }
+   ]
+  },
+  {
+   "title": "Yếu cơ do bệnh thần kinh cơ",
+   "en": "neuromuscular weakness",
+   "anchor": "neuromuscular_weakness",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Điều này đã được chuyển đến chương về điểm yếu thần kinh cơ ở đây:",
+     "links": [
+      [
+       "nm",
+       "bedside_pulmonary_function_tests"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Thay đổi kết quả thăm dò chức năng hô hấp (PFTs) theo thời gian",
+   "en": "changes in PFTs over time",
+   "anchor": "changes_in_PFTs_over_time",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "FEV1"
+    },
+    {
+     "kind": "li",
+     "text": "Những người khỏe mạnh không hút thuốc trên ~ 30-40 tuổi mất ~ 30 mL/năm trong FEV1.",
+     "compare": "Healthy nonsmokers over ~30-40 years of age lose ~30 mL/year in the FEV1."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân COPD hút thuốc lá có thể mất ~ 45-70 mL/năm trong FEV1 của họ, nhưng có sự thay đổi đáng kể. (Fishman 2023)",
+     "compare": "Patients with COPD who smoke may lose ~45-70 mL/year in their FEV1, but there is substantial variability. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm FEV1 > 10% trong vòng < 2 năm là một thành phần của tiêu chuẩn chẩn đoán tình trạng BOS (hội chứng viêm tiểu phế quản) sau ghép tủy xương.",
+     "links": [
+      [
+       "bronchiolitis",
+       "diagnostic_criteria_for_bronchiolitis_obliterans"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "tiêu chuẩn cho xơ phổi tiến triển (PPF)"
+    },
+    {
+     "kind": "li",
+     "text": "Trong số những bệnh nhân bị bệnh phổi kẽ, một trong những điều sau đây có thể cho thấy sự tiến triển của bệnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FVC giảm > 5% dự đoán trong vòng một năm theo dõi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DLCO giảm > 10% dự đoán trong vòng một năm theo dõi (được điều chỉnh huyết sắc tố)."
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm về xơ phổi tiến triển ở đây:",
+     "links": [
+      [
+       "ipf",
+       "progressive_pulmonary_fibrosis"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

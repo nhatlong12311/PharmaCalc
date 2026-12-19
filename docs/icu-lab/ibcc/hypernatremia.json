@@ -1,0 +1,1226 @@
+{
+ "title": "Hypernatremia & dehydration in the ICU",
+ "date": "2024-07-05",
+ "sections": [
+  {
+   "title": "Tra cứu nhanh",
+   "en": "rapid reference",
+   "anchor": "rapid_reference",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "xử trí tăng natri máu nhẹ/trung bình phát sinh trong ICU"
+    },
+    {
+     "kind": "li",
+     "text": "[#0] Nếu bệnh nhân tỉnh, khát và có thể uống được thì khuyến khích họ uống nước. Nếu không:"
+    },
+    {
+     "kind": "li",
+     "text": "[#1] Xác định natri mục tiêu trong 24 giờ tới:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu natri của bệnh nhân nằm trong khoảng 140-152 mM: nhắm mục tiêu natri 140 mM."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu natri của bệnh nhân > 152 mM: nhắm mục tiêu giảm 12 mM so với giá trị hiện tại."
+    },
+    {
+     "kind": "li",
+     "text": "[#2] Tính toán lượng nước tự do cần thiết để đạt được mục tiêu natri:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Tính toán lượng nước thiếu hụt bằng MDCalc hoặc một ứng dụng tương tự."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Thêm một lít mỗi ngày để giải thích cho các tổn thất không thể nhận thấy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(c) Cân nhắc bổ sung thêm nước tự do cho bệnh nhân bị mất nước tự do liên tục (tiêu chảy hoặc đa niệu)."
+    },
+    {
+     "kind": "li",
+     "text": "[#3] Cung cấp lượng nước này trong 24 giờ tới:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có thể, bạn nên cho chó uống qua đường ruột."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không, bạn có thể cho chó uống nước D5W đường tĩnh mạch. Theo dõi glucose và điều trị tăng đường huyết nếu cần thiết."
+    },
+    {
+     "kind": "li",
+     "text": "[#4] Kiểm tra điện giải q12 giờ để đảm bảo giảm natri đầy đủ."
+    }
+   ]
+  },
+  {
+   "title": "Tầm quan trọng của tăng natri máu trong ICU",
+   "en": "why hypernatremia is important in the ICU",
+   "anchor": "why_hypernatremia_is_important_in_the_ICU",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "tăng natri máu cấp tính, nặng 🚨"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu cấp tính nặng hiếm gặp, nhưng đây là một cấp cứu y tế."
+    },
+    {
+     "kind": "li",
+     "text": "Hậu quả tiềm ẩn có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng mất myelin do thẩm thấu (ODS)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Máu tụ dưới màng cứng hoặc chảy máu nội sọ khác do co rút não."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêu cơ vân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sảng, hôn mê, và chết."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị nên bao gồm điều chỉnh ngay lập tức trở lại natri cơ bản (thảo luận thêm dưới đây).",
+     "links": [
+      [
+       "hypernatremia",
+       "acutena"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "tăng natri máu bán cấp, trung bình"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu rất phổ biến ở ICU. (22762930) Nó thường phát triển trong quá trình nhập ICU do bù nước tự do không đầy đủ (như một biến chứng do điều trị của bệnh nguy kịch)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu không lành tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng natri máu gây khát nước sâu. Đặc biệt ở những bệnh nhân đặt nội khí quản, điều này có thể gây đau khổ và kích động (có thể được điều trị không thích hợp bằng thuốc an thần hoặc thuốc chống loạn thần)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng natri máu có thể gây mê sảng, do đó làm tăng thời gian thông khí và thời gian nằm ICU."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu nên luôn được điều chỉnh kịp thời."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Để tình trạng tăng natri máu không được điều trị là dấu hiệu điển hình của chăm sóc hồi sức kém chất lượng, thiếu chuyên nghiệp. (10397213)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng natri máu thường không tự cải thiện (nó thường biểu hiện thiếu nước và có xu hướng xấu đi theo thời gian)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngay cả tăng natri máu nhẹ (ví dụ, natri 146-148 mEq/L) cũng có thể gây khó chịu và không nên bỏ qua.",
+     "compare": "Even mild hypernatremia (e.g., sodium 146-148 mEq/L) may cause discomfort and shouldn’t be ignored."
+    }
+   ]
+  },
+  {
+   "title": "Biểu hiện lâm sàng của tăng natri máu",
+   "en": "clinical manifestations of hypernatremia",
+   "anchor": "clinical_manifestations_of_hypernatremia",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Biểu hiện lâm sàng có nhiều khả năng là do tăng natri máu cấp tính, trái ngược với tăng natri máu mạn tính. Các triệu chứng nghiêm trọng thường tương quan với sự gia tăng cấp tính của natri lên > 158 mM. (Irwin 2023) Các phát hiện có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Sảng tiến triển đến hôn mê."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng phản xạ, giật cơ, rung giật nhãn cầu. (36578134)"
+    },
+    {
+     "kind": "li",
+     "text": "Yếu cơ."
+    },
+    {
+     "kind": "li",
+     "text": "Khát nước thường là triệu chứng nổi bật nhất:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là triệu chứng bình thường của tăng natri máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất kỳ bệnh nhân nào có natri > 150 mEq/L tỉnh táo nhưng không khát đều bị rối loạn chức năng vùng dưới đồi (cấu trúc hoặc chức năng). (Irwin 2023)",
+     "compare": "Any patient with a sodium >150 mEq/L who is alert but not thirsty has hypothalamic dysfunction (either structural or functional). (Irwin 2023)"
+    }
+   ]
+  },
+  {
+   "title": "Các nguyên nhân thường gặp gây tăng natri máu",
+   "en": "common causes of hypernatremia",
+   "anchor": "common_causes_of_hypernatremia",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1/7] lượng nước tự do không đủ"
+    },
+    {
+     "kind": "li",
+     "text": "Mọi người cần ~ 10 ml/kg/ngày nước (nhiều hơn nếu sốt, thở nhanh).",
+     "compare": "Everyone requires ~10 ml/kg/day of water (more if febrile, tachypneic)."
+    },
+    {
+     "kind": "li",
+     "text": "Nguyên nhân phổ biến của lượng không đủ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có khả năng tiếp cận và uống nước (ví dụ, bệnh nhân suy nhược hoặc mê sảng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không cung cấp đủ nước sạch cho bệnh nhân đặt nội khí quản."
+    },
+    {
+     "kind": "s",
+     "text": "[2/7] quản lý natri/kali"
+    },
+    {
+     "kind": "li",
+     "text": "Hypertonic bicarbonate (ví dụ, nhiều ống tiêm được đưa ra trong một mã)."
+    },
+    {
+     "kind": "li",
+     "text": "Nước muối ưu trương."
+    },
+    {
+     "kind": "li",
+     "text": "Thay thế mất dịch hạ trương lực bằng dịch đẳng trương tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Quản lý kali. (Natri và kali được trao đổi qua màng tế bào, vì vậy chúng có tác dụng tương đương với độ săn chắc.)"
+    },
+    {
+     "kind": "li",
+     "text": "Ăn phải natri (ví dụ, uống nước tương hoặc nước biển)."
+    },
+    {
+     "kind": "s",
+     "text": "[3/7] thận giữ natri"
+    },
+    {
+     "kind": "li",
+     "text": "Hoạt động khoáng chất dư thừa có thể gây tái hấp thu natri quá mức (không tương xứng với hấp thu nước). Thông thường, điều này chỉ gây ra tăng natri máu nhẹ. Nguyên nhân có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng aldosteron nguyên phát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng cortisol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mineralocorticoids ngoại sinh hoặc glucocorticoids. (36868726)"
+    },
+    {
+     "kind": "s",
+     "text": "[4/7] tăng mất nước đường tiêu hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Nôn hoặc các chất thải đường tiêu hóa khác (ví dụ, ống thông mũi dạ dày, rò)."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các dạng tiêu chảy. (Nhưng không phải tiêu chảy tiết, có xu hướng sản xuất tiêu chảy có nồng độ natri cộng với kali tương tự như huyết tương.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bao gồm các chất tẩy rửa thẩm thấu (ví dụ, lactulose, bột polyethylene glycol)."
+    },
+    {
+     "kind": "s",
+     "text": "[5/7] Suy thận do lợi tiểu"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc lợi tiểu vòng (ví dụ, furosemide). (Chúng kích thích sản xuất nước tiểu loãng, gây mất nước tương ứng lớn hơn natri.)"
+    },
+    {
+     "kind": "li",
+     "text": "Quản lý Mannitol."
+    },
+    {
+     "kind": "li",
+     "text": "Glucosuria:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng đường huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế SGLT2."
+    },
+    {
+     "kind": "li",
+     "text": "Giải phóng tình trạng urê tích lũy sau AKI. (Sau khi hồi phục sau tổn thương thận cấp, urê nội sinh đã tích lũy cuối cùng sẽ được bài tiết, mang theo nước cùng với nó. Điều này gây ra tăng natri máu, nhưng nó thực sự là một dấu hiệu của sự phục hồi thận.)"
+    },
+    {
+     "kind": "s",
+     "text": "[6/7] Suy thận do đái tháo nhạt do thận"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amphotericin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cidofovir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cisplatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Demeclocycline."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Foscarnet."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ifosfamide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng lithium (mãn tính):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đái tháo nhạt do thận xảy ra ở ~ 25% bệnh nhân điều trị lithium mạn tính. (36868726)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nhân thường bù đắp cho đái tháo nhạt một phần do thận tại nhà bằng cách uống nhiều nước. Nếu họ trở nên mất khả năng (ví dụ, mê sảng hoặc đặt nội khí quản), họ sẽ mất sự bù đắp này và phát triển tăng natri máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vaptans."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng calci máu."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu nặng."
+    },
+    {
+     "kind": "li",
+     "text": "AKI (tổn thương thận cấp) và/hoặc bệnh thận mạn tính thường gây ra nồng độ nước tiểu bị suy giảm, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa niệu sau ATN."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa niệu sau tắc nghẽn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa u tủy, thoái hóa tinh bột."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh hồng cầu hình liềm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng Sjögren."
+    },
+    {
+     "kind": "s",
+     "text": "[7/7] Suy thận do đái tháo nhạt trung ương"
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết nội sọ."
+    },
+    {
+     "kind": "li",
+     "text": "TBI (chấn thương sọ não)."
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng phẫu thuật thần kinh."
+    },
+    {
+     "kind": "li",
+     "text": "Thoát vị, chết não."
+    },
+    {
+     "kind": "li",
+     "text": "Bất kỳ tổn thương khối lượng (ví dụ, khối u não, phình mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng (viêm màng não, viêm não)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm tuyến yên ức chế điểm kiểm soát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm hạ thân nhiệt liên quan đến IgG4."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm tuyến yên tự miễn tự phát."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh xâm nhập, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sarcoidosis hệ thần kinh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh mô bào Langerhans."
+    },
+    {
+     "kind": "li",
+     "text": "GBS (hội chứng Guillain-Barre). (36578134)"
+    },
+    {
+     "kind": "li",
+     "text": "Đái tháo nhạt thai kỳ. (Vasopressinase tiết ra bởi nhau thai có thể làm suy giảm vasopressin của mẹ, do đó gây ra sự thiếu hụt vasopressin bắt chước đái tháo nhạt trung ương. DDAVP không bị suy giảm, vì vậy DDAVP có thể được sử dụng để điều trị nếu cần thiết.)"
+    },
+    {
+     "kind": "s",
+     "text": "(rối loạn chức năng vùng dưới đồi là hiếm)"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Khát nước suy giảm (hypodipsia). Điều này có thể được điều trị đơn giản bằng cách uống nước ép."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Đái tháo nhạt Adipsic: Bài tiết Vasopressin chỉ đáp ứng với giảm thể tích tuần hoàn (không thay đổi độ săn chắc)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Đặt lại thẩm thấu xảy ra ở những bệnh nhân bị dư thừa mineralocorticoid nguyên phát, khiến natri thường nằm trong khoảng ~ 141-145 mOsm. Điều này có thể phản ánh tăng thể tích máu gây ức chế bài tiết vasopressin. (Irwin 2023)"
+    }
+   ]
+  },
+  {
+   "title": "Đánh giá nguyên nhân",
+   "en": "evaluation of cause",
+   "anchor": "evaluation_of_cause",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1] Tiền sử và khám lâm sàng thường có thể tiết lộ nguyên nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Xem lại đầu vào/đầu ra:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa niệu (> 3 lít/ngày) gợi ý sự hiện diện của một số dạng đái tháo nhạt hoặc lợi tiểu thẩm thấu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêu chảy hoặc mất tiêu hóa khối lượng lớn?"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có được cung cấp đủ nước tự do không?"
+    },
+    {
+     "kind": "li",
+     "text": "Có thuốc nào gây tăng natri máu không?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amphotericin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cidofovir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cisplatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Foscarnet."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước muối ưu trương hoặc bicarbonate ưu trương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ifosfamide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lactulose."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lithium."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mannitol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kali liều cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế SGLT2."
+    },
+    {
+     "kind": "li",
+     "text": "Có những tình trạng bệnh cụ thể gây tăng natri máu không?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng đường huyết nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh thần kinh hoạt động (đặc biệt là chết não)."
+    },
+    {
+     "kind": "s",
+     "text": "[2] xét nghiệm thẩm thấu nước tiểu là xét nghiệm quan trọng"
+    },
+    {
+     "kind": "li",
+     "text": "Độ thẩm thấu nước tiểu < 300 mOsm gợi ý đái tháo nhạt hoàn toàn (hoặc thận hư hoặc trung ương). Điều này có thể được gợi ý bởi trọng lượng riêng của nước tiểu < 1,010."
+    },
+    {
+     "kind": "li",
+     "text": "Độ thẩm thấu nước tiểu ~ 300-500 mOsm gợi ý đái tháo nhạt một phần (tình trạng thận hư hoặc trung ương)."
+    },
+    {
+     "kind": "li",
+     "text": "Độ thẩm thấu nước tiểu > ~ 600 mOsm: Đây là một phản ứng sinh lý bình thường đối với tăng natri máu. Nó tương thích với hầu hết các nguyên nhân gây tăng natri máu (trừ đái tháo nhạt)."
+    },
+    {
+     "kind": "s",
+     "text": "[3] đánh giá đáp ứng với DDAVP đường tĩnh mạch"
+    },
+    {
+     "kind": "p",
+     "text": "Một thử nghiệm DDAVP có thể hữu ích cho những bệnh nhân có áp lực thẩm thấu nước tiểu dưới ~ 500 mOsm khi đối mặt với tăng natri máu:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Có được độ thẩm thấu nước tiểu cơ bản ngay trước khi dùng DDAVP."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Dùng 2 microgram DDAVP đường tĩnh mạch một lần. (Điều này sẽ kích thích tối đa sự tái hấp thu nước ở thận.)"
+    },
+    {
+     "kind": "li",
+     "text": "[3] Theo dõi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ thẩm thấu nước tiểu sau 2 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "phản ứng tiềm năng với DDAVP ngoại sinh"
+    },
+    {
+     "kind": "li",
+     "text": "Nephrogenic DI: DDAVP không có tác dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ĐM thận toàn phần: Độ thẩm thấu nước tiểu vẫn ổn định ở < 300 mOsm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DI thận một phần: Độ thẩm thấu nước tiểu vẫn ổn định ở ~ 300-500 mOsm."
+    },
+    {
+     "kind": "li",
+     "text": "DI trung ương: DDAVP làm tăng thẩm thấu nước tiểu rõ rệt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DI trung tâm hoàn toàn: Độ thẩm thấu nước tiểu ban đầu < 300 mOsm; sau DDAVP, điều này tăng đáng kể (> 200 mOsm, thường là giá trị > 500 mOsm/kg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DI một phần trung tâm: Độ thẩm thấu nước tiểu cơ bản là ~ 200-500 mOsm; sau DDAVP, điều này tăng đáng kể (> 200 mOsm). (Koyner 2021)"
+    }
+   ]
+  },
+  {
+   "title": "Điều trị theo từng nguyên nhân",
+   "en": "treatment: addressing specific causes",
+   "anchor": "treatment:_addressing_specific_causes",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Việc điều trị hầu hết các nguyên nhân gây tăng natri máu bao gồm điều trị chung các rối loạn cơ bản và chăm sóc hỗ trợ (ví dụ, thay thế nước và chất điện giải bị mất). Các tình huống sau đây yêu cầu xử trí nâng cao hơn:"
+    },
+    {
+     "kind": "s",
+     "anchor": "centraldi",
+     "text": "điều trị đái tháo nhạt trung ương"
+    },
+    {
+     "kind": "p",
+     "text": "Đái tháo nhạt trung ương sẽ đáp ứng với sự thay thế hoạt động của vasopressin. Tuy nhiên, điều này có thể khiến bệnh nhân giữ nước tự do, có nguy cơ phát triển hạ natri máu. Do đó, cần phải theo dõi chặt chẽ."
+    },
+    {
+     "kind": "s",
+     "text": "Các lựa chọn điều trị bao gồm"
+    },
+    {
+     "kind": "li",
+     "text": "Cần ít điều trị tích cực hơn ở những bệnh nhân có quyền truy cập ad librium vào nước (những người sẽ có thể bù đắp cho tổn thất nước thận bằng cách uống nước)."
+    },
+    {
+     "kind": "li",
+     "text": "Kẹp DDAVP: một liều cao desmopressin (2 microgram IV q8 giờ) sẽ làm cho thận giữ nước tự do. Điều này cực kỳ hiệu quả trong điều trị tăng natri máu. Tuy nhiên, nếu cung cấp quá nhiều dịch, hạ natri máu sẽ xảy ra. Khi kiểm soát được tăng natri máu, liều có thể giảm xuống liều thấp hơn có thể cho phép tiết nước tự do (ví dụ: 1-2 microgam IV BID)."
+    },
+    {
+     "kind": "li",
+     "text": "DDAVP mũi: liều thông thường 10 mcg bơm vào hai lần mỗi ngày, với một khoảng 10-40 mcg liều tích lũy hàng ngày. Điều này có thể ít mạnh hơn DDAVP tiêm tĩnh mạch, nhưng nó có lợi thế là có khả năng đại diện cho một chiến lược điều trị lâu dài.",
+     "compare": "Intranasal DDAVP : the usual dose 10 mcg insufflated twice daily, with a range of 10-40 mcg cumulative daily dose. This may be less potent than intravenous DDAVP, but it has the advantage of potentially representing a long-term treatment strategy."
+    },
+    {
+     "kind": "li",
+     "text": "DDAVP đường uống có sẵn, nhưng điều này có thể không tối ưu vì sinh khả dụng đường uống có thể thay đổi."
+    },
+    {
+     "kind": "li",
+     "text": "Truyền vasopressin ở mức 0,001-0,01 đơn vị/phút đôi khi có thể được sử dụng trong một số tình huống (ví dụ: nếu cần dùng thuốc vận mạch để điều trị hạ huyết áp). Điều này có lợi thế là nó có thể chuẩn độ, do đó nó có thể được dừng lại nếu hạ natri máu xảy ra.",
+     "compare": "Vasopressin infusion at 0.001-0.01 units/minute may occasionally be utilized in some situations (e.g., if a vasopressor is required for management of hypotension). This has the advantage that it is titratable, so that it can be stopped if hyponatremia occurs."
+    },
+    {
+     "kind": "s",
+     "anchor": "nephdi",
+     "text": "điều trị đái tháo nhạt do thận"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có thể có nhu cầu nước tự do tăng cao mãn tính (ví dụ, đái tháo nhạt mạn tính do đái tháo nhạt do lithium). Thành phần quan trọng nhất của xử trí chỉ đơn giản là cung cấp đủ nước tự do để theo kịp với tổn thất."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc lợi tiểu thiazide có thể hữu ích (ngoại trừ những bệnh nhân vẫn đang dùng lithium, những người có nguy cơ giảm thể tích và tăng tái hấp thu lithium):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Giảm thể tích máu nhẹ gây ra bởi thiazide kích thích tăng tái hấp thu nước ở ống lượn gần."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Thiazide hạn chế khả năng pha loãng nước tiểu, gây tăng thẩm thấu nước tiểu. (Irwin 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Amiloride có thể được sử dụng để tăng hiệu quả của thiazides:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiloride có thể làm tăng tiết nước bọt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiloride làm giảm lãng phí kali gây ra bởi thuốc lợi tiểu thiazide. (Irwin 2023)"
+    }
+   ]
+  },
+  {
+   "title": "Tốc độ hạ natri máu tối ưu khi điều trị",
+   "en": "treatment: optimal rate of sodium reduction",
+   "anchor": "treatment:_optimal_rate_of_sodium_reduction",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "acutena",
+     "text": "tăng natri máu cấp tính (<<48 giờ)"
+    },
+    {
+     "kind": "li",
+     "text": "Nên điều chỉnh nhanh tình trạng tăng natri máu cấp (mô não chưa có thời gian thích nghi với tăng natri máu nên không có nguy cơ phù não)."
+    },
+    {
+     "kind": "li",
+     "text": "Tốc độ chính xác của sự thay đổi an toàn là không rõ. Đối với bệnh nhân suy giảm thần kinh do tăng natri máu cấp tính, điều chỉnh rất nhanh có lẽ an toàn hơn so với điều chỉnh chậm hơn (để bệnh nhân tăng natri trong một thời gian dài về mặt lý thuyết có thể tạo ra nguy cơ mất myelin thẩm thấu !)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong một trường hợp sử thi, một người đàn ông 19 tuổi uống một lít nước tương và bị tăng natri máu cấp tính với natri 196 mM, co giật và hôn mê. Ông được xử lý với sáu lít nước tự do trong 30 phút và hồi phục tốt. (23735849)"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân tăng natri máu cấp tính và thiểu niệu, chạy thận nhân tạo có thể cần thiết để nhanh chóng điều chỉnh natri (mà không bắt buộc bệnh nhân phải nhận một lượng lớn nước tự do)."
+    },
+    {
+     "kind": "s",
+     "anchor": "chronicna",
+     "text": "tăng natri máu mãn tính (>> 48 giờ)"
+    },
+    {
+     "kind": "s",
+     "text": "khái niệm cơ bản của tăng natri máu mãn tính"
+    },
+    {
+     "kind": "li",
+     "text": "Mô não sẽ thích nghi với tình trạng tăng natri máu theo thời gian. Sau đó, nồng độ natri giảm nhanh về mặt lý thuyết có thể gây phù não và thoát vị (nếu nặng)."
+    },
+    {
+     "kind": "li",
+     "text": "Giảng dạy truyền thống là nhắm mục tiêu giảm natri 12 mEq/L mỗi ngày (0,5 mEq/L/giờ). Tuy nhiên, một số tác giả khuyến nghị nên dùng gấp đôi tỷ lệ này (1 mEq/L/giờ). (24559470) Cả hai lựa chọn dường như đều tùy ý như nhau.",
+     "compare": "Traditional teaching is to target a sodium decrease of 12 mEq/L per day (0.5 mEq/L/hr). However, some authors recommend twice this rate (1 mEq/L/hr). ( 24559470 ) Both choices appear to be equally arbitrary ."
+    },
+    {
+     "kind": "s",
+     "text": "tăng natri máu mạn tính ở bệnh nhân trên ~ 40 tuổi"
+    },
+    {
+     "kind": "li",
+     "text": "Không có bằng chứng cho thấy việc điều chỉnh natri nhanh chóng gây hại cho hầu hết bệnh nhân cao tuổi. Các nghiên cứu hồi cứu thực sự tương quan với việc điều chỉnh natri chậm hơn với kết quả tồi tệ hơn. (24559470, 21358313)"
+    },
+    {
+     "kind": "li",
+     "text": "Dường như không có nghiên cứu trường hợp nào về những bệnh nhân bị thoát vị do điều chỉnh natri quá mức (không giống như điều chỉnh quá mức hạ natri, trong đó các nghiên cứu trường hợp ghi nhận tác hại từ mất myelin thẩm thấu). Một nghiên cứu trường hợp mô tả một bệnh nhân có natri đã giảm 20 mEq/L trong hai giờ giờ bằng cách lọc máu, mà không có bất kỳ vấn đề. (25431600)",
+     "compare": "There don’t appears to be case studies of patients who developed herniation due to over-aggressive sodium correction (unlike overcorrection of hyponatremia , wherein scores of case studies document harm from osmotic demyelination). One case study described a patient whose sodium was dropped by 20 mEq/L in two hours hour by dialysis, without any problems. ( 25431600 )"
+    },
+    {
+     "kind": "li",
+     "text": "Thỉnh thoảng bệnh nhân có thể có nguy cơ cao bị phù não (ví dụ, bệnh nhân có bệnh thần kinh hoạt động và phù não từ trước)."
+    },
+    {
+     "kind": "li",
+     "text": "Tóm lại: Đối với bệnh nhân >> 40 tuổi không có bệnh thần kinh hoạt động, đừng lo lắng về việc vượt quá 12 mM/ngày. Cho đến nay vấn đề phổ biến nhất là giảm natri quá chậm."
+    },
+    {
+     "kind": "s",
+     "text": "tăng natri máu mạn tính ở bệnh nhân dưới 40 tuổi"
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ phù não cao hơn ở những người trẻ tuổi, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân rất trẻ (ví dụ, ~ 18-25 tuổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phụ nữ tiền mãn kinh (có rất ít khoảng trống trong não)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhắm mục tiêu giảm 12 mM mỗi ngày có thể là hợp lý cho những bệnh nhân này, nhưng điều này vẫn chưa được biết đến."
+    }
+   ]
+  },
+  {
+   "title": "Bù nước tự do",
+   "en": "treatment: free water replacement",
+   "anchor": "treatment:_free_water_replacement",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "ad librium so với liệu pháp hướng mục tiêu"
+    },
+    {
+     "kind": "li",
+     "text": "Nền tảng của điều trị tăng natri máu là bù nước tự do. Có hai chiến lược chung để đạt được điều này:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chiến lược Ad librium: Đối với những bệnh nhân cảnh giác với tăng natri máu nhẹ và trung bình khát và có thể uống, cách điều trị tốt nhất là cung cấp cho họ nước tự do. Cách này dễ dàng và hiệu quả."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chiến lược hướng mục tiêu: Đối với bệnh nhân hôn mê hoặc bệnh nhân tăng natri máu nặng, cần tính toán nhu cầu nước và theo dõi. Phần còn lại của chương này sẽ mô tả cách thực hiện."
+    },
+    {
+     "kind": "s",
+     "text": "tính toán lượng nước tự do cần thiết trong 24 giờ"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Tính lượng nước tự do cần thiết để giảm lượng natri hiện tại của bệnh nhân xuống lượng natri mục tiêu trong ngày hôm sau. Natri mục tiêu thường sẽ giảm 12 mM so với natri hiện tại. Nếu natri của bệnh nhân hiện đang là 145-152 mM, thì mục tiêu có thể là 140 mM."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bạn không cố gắng tính tổng lượng nước thiếu hụt ở đây, mà chỉ cần những gì bạn cần cung cấp cho họ trong 24 giờ tới. Ví dụ, hình ảnh dưới đây cho thấy cách tính lượng nước cần thiết để giảm natri của bệnh nhân từ 160 mEq/L xuống 148 mEq/L (sử dụng MDCalc).",
+     "compare": "You are not trying to calculate the total free water deficit here, only what you need to give them in the next 24 hours. For example, the image below shows how to calculate the amount of water required to drop a patient’s sodium from 160 mEq/L to 148 mEq/L (using MDCalc )."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Cân nhắc bổ sung khoảng một lít nước ngoài lượng đã tính để bù cho lượng nước tự do vẫn đang mất."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Đối với những bệnh nhân có thêm nguồn mất nước liên tục (ví dụ, tiêu chảy hoạt động), liều nước tự do ban đầu cao hơn có thể thích hợp. Đối với bệnh nhân bị đa niệu liên tục (> 3 lít/ngày lượng nước tiểu), hãy xem xét thay thế bất kỳ tổn thất nước tiểu nào vượt quá 3 lít/ngày bằng một lượng nước tự do bằng nhau. (Koyner 2021)"
+    },
+    {
+     "kind": "s",
+     "text": "bù nước tự do"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng nước đường ruột là cách tốt nhất, thường là thông qua ống cho ăn đường ruột."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu không có đường ruột, nước tự do nên được cung cấp dưới dạng D5W (hoặc có thể là D3W nếu có sẵn).",
+     "links": [
+      [
+       "fluid",
+       "lowerlimit"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "theo dõi điều trị và điều chỉnh khi cần thiết"
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải cần được theo dõi (ví dụ, q12hr)."
+    },
+    {
+     "kind": "li",
+     "text": "Không giống như hạ natri máu, điều chỉnh quá mức đáng kể tăng natri máu hiếm khi là một vấn đề (thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều chỉnh dưới mức sẽ xảy ra nếu mất nước tự do liên tục (ví dụ, sử dụng lactulose liên tục để điều trị bệnh não gan). Tăng nồng độ nước tự do nếu cần để đạt được mục tiêu natri."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Xử trí tăng natri máu kèm quá tải dịch",
+   "en": "management of the hypernatremic patient with volume overload",
+   "anchor": "management_of_the_hypernatremic_patient_with_volume_overload",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "giới thiệu về bệnh nhân tăng natri máu với quá tải thể tích"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu và quá tải thể tích đều phổ biến ở ICU, vì vậy không có gì lạ khi thấy sự kết hợp này."
+    },
+    {
+     "kind": "li",
+     "text": "Một nguyên nhân phổ biến của tình trạng này là một bệnh nhân được nhập viện với quá tải thể tích sâu (ví dụ, 10-20 lít dương tính). Vài lít được lợi tiểu bằng furosemide. Furosemide kích thích sản xuất nước tiểu loãng, vì vậy điều này khiến bệnh nhân bị tăng natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "Các học viên thiếu kinh nghiệm có thể bị tê liệt về cách khắc phục tình trạng này:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide sẽ làm tăng natri máu nặng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước sạch sẽ khiến thể tích nước quá tải trở nên tồi tệ hơn."
+    },
+    {
+     "kind": "s",
+     "text": "xử trí tăng natri máu với quá tải thể tích"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Lợi tiểu bao gồm 1-2 thuốc lợi tiểu natriuretic để thúc đẩy bài tiết natri:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc lợi tiểu thiazide là nền tảng của natriuresis ở đây. Việc bổ sung thuốc lợi tiểu thiazide đã được chứng minh trong RCT để thúc đẩy mất natri. (26948252)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiloride cũng sẽ giúp thúc đẩy bài tiết natri. Nó cũng sẽ giúp ngăn ngừa hạ kali máu và kiềm chuyển hóa (có thể là kết quả của việc sử dụng thuốc lợi tiểu quai kết hợp với thiazide)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ví dụ: phác đồ lợi tiểu có thể bao gồm thuốc lợi tiểu thiazide đường uống theo lịch trình (ví dụ: indapamide 5 mg mỗi ngày hoặc metolazone 5 mg BID) cộng với amiloride (ví dụ: 10 mg/ngày) cộng với furosemide (liều trong boluses IV chuẩn độ để đạt được mục tiêu lợi tiểu mong muốn).",
+     "compare": "For example: the diuretic regimen might involve a scheduled oral thiazide diuretic (e.g., indapamide 5 mg daily or metolazone 5 mg BID) plus amiloride (e.g., 10 mg/day) plus furosemide (dosed in titrated IV boluses to achieve the desired diuretic target)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Sử dụng tích cực nước tự do (nước đường ruột hoặc D5W tiêm tĩnh mạch), dựa trên tính toán thâm hụt nước tự do như mô tả ở trên."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Theo dõi và chuẩn độ cẩn thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi cân bằng đầu vào/đầu ra và chuẩn độ furosemide boluses để đạt được mục tiêu lợi tiểu mong muốn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi chất điện giải, bao gồm magiê; bổ sung chất điện giải khi cần thiết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều chỉnh lượng nước tự do để đạt được mục tiêu natri."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi huyết động (ví dụ, với POCUS) nếu có bất kỳ lo ngại nào rằng bệnh nhân đang đạt đến thể tích bình thường hoặc giảm thể tích."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về khái niệm natriuresis ở đây:)"
+    }
+   ]
+  },
+  {
+   "title": "Vì sao người cao tuổi tăng natri máu không phải lúc nào cũng cần nhập ICU?",
+   "en": "ICU admission isn’t needed for elderly patients with hypernatremia",
+   "anchor": "ICU_admission_isn’t_needed_for_elderly_patients_with_hypernatremia",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Nguyên nhân phổ biến nhất gây tăng natri máu nặng ở khoa cấp cứu là bệnh nhân cao tuổi bị sa sút trí tuệ khó ăn uống. Những bệnh nhân này có thể dần dần phát triển tăng natri máu sâu (ví dụ, natri > 170 mEq/L). Điều này sẽ gây hoảng loạn và mong muốn đưa bệnh nhân vào ICU. Tuy nhiên, việc nhập ICU thường không cần thiết cho những bệnh nhân này vì những lý do sau.",
+     "compare": "The most common cause of severe hypernatremia in the emergency department is an elderly patient with dementia who has difficulty eating and drinking. These patients may gradually develop profound hypernatremia (e.g., sodium >170 mEq/L). This will trigger panic and a desire to admit the patient to the ICU. However, ICU admission is generally not needed for these patients for the following reasons."
+    },
+    {
+     "kind": "s",
+     "text": "[1] Rất hiếm khi xảy ra điều chỉnh quá mức tình trạng tăng natri máu"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu trong tình huống này đại diện cho một thiếu hụt nước tự do."
+    },
+    {
+     "kind": "li",
+     "text": "Vì con người không có khả năng tạo ra nước, nên bệnh nhân sẽ không đột nhiên điều chỉnh quá mức (và đột ngột giảm mức natri)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cách duy nhất để điều chỉnh quá mức có thể xảy ra là nếu bệnh nhân đột ngột tỉnh dậy và bắt đầu uống nhiều nước."
+    },
+    {
+     "kind": "li",
+     "text": "Sự điều chỉnh quá mức natri thường thấy trong hạ natri máu, do bài tiết nhanh nước tự do. Cơ chế này không thể xảy ra ở những bệnh nhân tăng natri máu do thiếu nước."
+    },
+    {
+     "kind": "s",
+     "text": "[2] điều chỉnh quá mức sẽ an toàn"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu điều chỉnh quá mức đã xảy ra (ví dụ, nồng độ natri giảm > 12 mEq/L) thì có thể an toàn.",
+     "compare": "If overcorrection did occur (e.g., sodium levels falling >12 mEq/L) this would probably be safe."
+    },
+    {
+     "kind": "li",
+     "text": "Như đã thảo luận ở trên, không có bằng chứng cho thấy giảm natri nhanh là nguy hiểm ở người cao tuổi. Điều này có thể đặc biệt đúng ở người cao tuổi, những người thường bị giảm kích thước não và do đó có nhiều chỗ để sưng hơn (nên xảy ra phù nề).",
+     "compare": "As discussed above, there is no evidence that rapid falls in sodium are dangerous in older adults. This is likely to be especially true among the elderly, who often have decreased brain size and thus greater room in which to swell (should edema occur)."
+    },
+    {
+     "kind": "s",
+     "text": "chiến lược điều trị hợp lý"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Tính lượng nước tự do thích hợp để đạt được mức giảm natri 12 mEq/ngày (như mô tả ở trên). Trong tăng natri máu nặng, cách an toàn nhất để cung cấp điều này là truyền D5W liên tục hoặc qua ống dạ dày.",
+     "compare": "[1] Calculate the appropriate volume of free water to achieve a 12 mEq/day drop in sodium (as described above). In severe hypernatremia, the safest way to provide this is either as a continuous infusion of D5W or via gastric tube."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Kiểm tra nồng độ natri huyết thanh q 6-q 8 giờ và điều chỉnh lượng nước tự do cho phù hợp."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Hạn chế lượng nước uống có chủ ý của bệnh nhân xuống <1 lít mỗi ngày, để tránh sự thay đổi đột ngột về natri.",
+     "compare": "[3] Restrict the patient’s intentional water intake to <1 liter per day, to avoid abrupt shifts in sodium."
+    },
+    {
+     "kind": "s",
+     "text": "xem xét chăm sóc giảm nhẹ"
+    },
+    {
+     "kind": "li",
+     "text": "Mất nước đôi khi là một cơ chế tự nhiên, không đau đớn ở người cao tuổi bị sa sút trí tuệ nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Trước khi hồi sức bằng nước, hãy xem xét mong muốn của bệnh nhân và chất lượng cuộc sống cơ bản."
+    }
+   ]
+  },
+  {
+   "title": "Tiếp cận chung khi có đa niệu",
+   "en": "general approach to polyuria",
+   "anchor": "general_approach_to_polyuria",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "nguyên nhân gây đa niệu"
+    },
+    {
+     "kind": "li",
+     "text": "Tự lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc gây ra:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phơi nhiễm thuốc lợi tiểu gần đây."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệu pháp Mannitol."
+    },
+    {
+     "kind": "li",
+     "text": "Glucosuria:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng đường huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế SGLT2."
+    },
+    {
+     "kind": "li",
+     "text": "Đái tháo nhạt trung ương (nguyên nhân được liệt kê ở trên).",
+     "links": [
+      [
+       "hypernatremia",
+       "common_causes_of_hypernatremia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "lãng phí dịch thận, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa niệu sau ATN."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa niệu sau tắc nghẽn."
+    },
+    {
+     "kind": "s",
+     "text": "Thăm dò"
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét tiền sử dùng thuốc và các sự kiện gần đây."
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm tra điện giải đồ huyết thanh."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu tăng natri máu: kiểm tra điện giải đồ nước tiểu để đánh giá đái tháo nhạt."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá tình trạng thể tích (huy động dịch phù hợp hay bệnh lý?)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Sai sót cần tránh",
+   "en": "Pitfalls",
+   "anchor": "pitfalls",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Tăng natri máu khiến bệnh nhân ICU bị mê sảng, khát nước, kích động và đau khổ. Nó đòi hỏi phải được xử trí kịp thời và dứt khoát. Đây là năng lực cốt lõi cho bất kỳ ai xử trí bệnh nhân bị bệnh nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu nên được tiếp cận với cùng mức độ khẩn cấp mà chúng ta sẽ sử dụng khi điều trị tăng kali máu."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu thấy lượng natri của bệnh nhân tăng dần, bạn không nên chờ cho đến khi nó tăng nghiêm trọng. Nước tự do nên được cung cấp với dự đoán tình trạng thiếu nước tự do ngày càng trầm trọng, để ngăn ngừa tăng natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "Việc không tính toán được lượng nước tự do cần thiết thường sẽ gây ra lượng nước không đủ để cung cấp. Nhu cầu nước tự do thường cao đến mức đáng ngạc nhiên."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu một bệnh nhân bị chấn thương não bắt đầu sản xuất một lượng lớn nước tiểu nhạt, loãng, đừng bỏ qua điều này - kiểm tra chất điện giải và xem xét khả năng đái tháo nhạt trung ương."
+    }
+   ]
+  }
+ ]
+}

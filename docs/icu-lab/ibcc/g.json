@@ -1,0 +1,2631 @@
+{
+ "title": "Guide to supportive care in critical illness",
+ "date": "2024-06-29",
+ "sections": [
+  {
+   "title": "Tóm tắt chăm sóc hỗ trợ tại ICU",
+   "en": "supportive care in ICU, extremely brief version",
+   "anchor": "supportive_care_in_ICU,_extremely_brief_version",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dự phòng huyết khối tĩnh mạch sâu (DVT)",
+     "links": [
+      [
+       "g",
+       "DVT_prophylaxis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tất cả bệnh nhân ICU nên được điều trị dự phòng DVT trừ khi có chống chỉ định (ví dụ, xuất huyết, số lượng tiểu cầu < 30-50, chọc dò tủy sống theo kế hoạch).",
+     "compare": "All ICU patients should receive DVT prophylaxis unless there is a contraindication (e.g., hemorrhage, platelet count <30-50, planned lumbar puncture)."
+    },
+    {
+     "kind": "li",
+     "text": "GFR > 30 ml/phút: Nói chung enoxaparin 40 mg mỗi ngày.",
+     "compare": "GFR >30 ml/min: Generally enoxaparin 40 mg daily."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nặng <50 kg: sử dụng enoxaparin 30 mg mỗi ngày.",
+     "compare": "Weight <50 kg: use enoxaparin 30 mg daily."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nặng > 120 kg: xem xét ~ 0,25 mg/kg q12hr.",
+     "compare": "Weight >120 kg: consider ~0.25 mg/kg q12hr."
+    },
+    {
+     "kind": "li",
+     "text": "GFR < 30 ml/phút: Dùng heparin 5.000 IU TID.",
+     "compare": "GFR <30 ml/min: Use heparin 5,000 IU TID."
+    },
+    {
+     "kind": "s",
+     "text": "Dự phòng xuất huyết tiêu hóa",
+     "links": [
+      [
+       "g",
+       "GI_prophylaxis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Theo nguyên tắc đơn giản, chỉ sử dụng dự phòng đường tiêu hóa cho bệnh nhân đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Tác nhân được ưu tiên là pantoprazole 40 mg PO/IV mỗi ngày.",
+     "compare": "Preferred agent is pantoprazole 40 mg PO/IV daily."
+    },
+    {
+     "kind": "s",
+     "text": "Các thuốc nên tránh tại ICU",
+     "compare": "Medications to avoid in ICU 📖",
+     "links": [
+      [
+       "g",
+       "Medications_to_avoid_in_ICU"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống viêm không steroid (NSAID) có nguy cơ gây suy thận và chảy máu."
+    },
+    {
+     "kind": "li",
+     "text": "ACEi/ARB (tránh trừ khi có chỉ định mạnh cụ thể cho chúng, chẳng hạn như phù phổi hoặc suy tim tâm thu nặng).",
+     "compare": "ACEi/ARBs (avoid unless there is a specific strong indication for them, such as flash pulmonary edema or severe systolic heart failure)."
+    },
+    {
+     "kind": "li",
+     "text": "Fluoroquinolones."
+    },
+    {
+     "kind": "li",
+     "text": "Benzodiazepine, zolpidem, diphenhydramine (mê sảng). (Tuy nhiên, đối với bệnh nhân dùng các loại thuốc này mãn tính, họ thường phải tiếp tục).",
+     "compare": "Benzodiazepines, zolpidem, diphenhydramine (delirium). (However, for patients on these medications chronically they often must be continued)."
+    },
+    {
+     "kind": "s",
+     "text": "Thiếu máu",
+     "links": [
+      [
+       "g",
+       "Anemia_&_transfusion_targets"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tránh truyền máu nếu huyết sắc tố > 7.",
+     "compare": "Avoid transfusions if hemoglobin is >7."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ truyền một đơn vị tại một thời điểm (trừ khi huyết động không ổn định hoặc thiếu máu nặng)."
+    },
+    {
+     "kind": "s",
+     "text": "Kiểm soát đường huyết",
+     "links": [
+      [
+       "g",
+       "Glycemic_control"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hạ đường huyết có thể giết chết bệnh nhân vì vậy điều quan trọng nhất là tránh làm điều đó.",
+     "compare": "Hypoglycemia can kill patients so the most important thing is to avoid doing that."
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu đường huyết tối ưu là gây tranh cãi, nhưng có thể có thể là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân không đái tháo đường: 140-220 mg/dL.",
+     "compare": "Non-diabetic patients: 140-220 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đái tháo đường với A1C > 7: 180-250 mg/dL.",
+     "compare": "Diabetes with A1C >7: 180-250 mg/dL."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có thể, insulin PRN tác dụng ngắn được ưu tiên hơn truyền insulin."
+    },
+    {
+     "kind": "s",
+     "text": "Tình trạng dịch và hạ huyết áp",
+     "links": [
+      [
+       "g",
+       "Volume_status_&_diuresis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân hồi sức tích cực thường giữ lại dịch và phát triển quá tải thể tích."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh cho búi truyền dịch trừ khi bệnh nhân rõ ràng đã cạn kiệt thể tích.",
+     "compare": "Avoid giving fluid boluses unless the patient is clearly volume depleted."
+    },
+    {
+     "kind": "li",
+     "text": "Thực hiện theo cân bằng I/O hàng ngày và tránh quá tải thể tích tiến bộ (ví dụ, với lợi tiểu).",
+     "compare": "Follow I/O balance daily and avoid progressive volume overload (e.g., with diuresis)."
+    },
+    {
+     "kind": "s",
+     "text": "Tăng natri máu",
+     "links": [
+      [
+       "g",
+       "Electrolyte_management"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu không nên được dung nạp, vì nó sẽ làm cho bệnh nhân mê sảng và đau khổ (khát). (Một ngoại lệ = tăng áp lực nội sọ.)",
+     "compare": "Hypernatremia should not be tolerated , as it will make patients delirious and miserable (thirsty). (One exception = intracranial pressure elevation.)"
+    },
+    {
+     "kind": "li",
+     "text": "Tính số lượng thâm hụt tự do (nếu không chúng ta có xu hướng đánh giá thấp nhu cầu nước)."
+    },
+    {
+     "kind": "li",
+     "text": "Cung cấp nước tự do dưới dạng nước uống (ví dụ: qua ống ruột) hoặc dưới dạng D5W tiêm tĩnh mạch."
+    },
+    {
+     "kind": "s",
+     "text": "Hạ kali máu",
+     "links": [
+      [
+       "g",
+       "Electrolyte_management"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nói chung nhắm mục tiêu K> 3,5 (không > 4, điều này làm cho cuộc sống của bạn dễ dàng hơn!). General",
+     "links": [
+      [
+       "hypokalemia",
+       "target_potassium_level?"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bất cứ khi nào có thể sử dụng kali ruột (nó an toàn hơn và không xơ cứng tĩnh mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "Thận trọng khi bị suy thận."
+    },
+    {
+     "kind": "s",
+     "text": "Hạ calci máu",
+     "links": [
+      [
+       "g",
+       "Electrolyte_management"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các bệnh nhân nặng đều bị hạ canxi máu, và điều tốt nhất thường là bỏ qua nó."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh dùng canxi đường tĩnh mạch để đáp ứng với mức canxi thấp trừ khi bệnh nhân có triệu chứng hoặc canxi ion hóa cực thấp (ví dụ, có lẽ < 0,8 mM). Canxi đường tĩnh mạch chủ yếu hữu ích cho các giao thức truyền máu lớn hoặc tăng kali máu.",
+     "compare": "Avoid administration of IV calcium in response to a low calcium level unless the patient is symptomatic or the ionized calcium is extremely low (e.g., perhaps <0.8 mM). IV calcium is primarily useful for massive transfusion protocols or hyperkalemia."
+    },
+    {
+     "kind": "li",
+     "text": "Canxi đường tĩnh mạch tương đối chống chỉ định trong tăng phospho máu (nguy cơ calciphylaxis).",
+     "compare": "IV calcium is relatively contraindicated in hyperphosphatemia (risk of calciphylaxis)."
+    },
+    {
+     "kind": "s",
+     "text": "Troponin và đánh giá thiếu máu cơ tim",
+     "links": [
+      [
+       "g",
+       "MI_&_ischemia_evaluation_in_the_non-cardiac_patient"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Sàng lọc thiếu máu cục bộ với tiền sử tốt và đánh giá cẩn thận EKG."
+    },
+    {
+     "kind": "li",
+     "text": "Không đo troponin trừ khi có mối quan tâm chính đáng đối với NMCT dựa trên tiền sử và/hoặc ECG và/hoặc siêu âm tim."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các bệnh nhân nặng sẽ có nồng độ troponin tăng cao. Kiểm tra troponin trên mỗi bệnh nhân sẽ tạo ra kết quả dương tính giả và dẫn đến tác hại của điều trị."
+    },
+    {
+     "kind": "s",
+     "text": "Sốt và cấy máu",
+     "links": [
+      [
+       "g",
+       "Approach_to_fever_in_the_ICU"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tránh các nền văn hóa thường cung cấp kết quả dương tính giả, sai lệch:",
+     "compare": "Avoid cultures that often provide misleading, false-positive results:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh phân tích nước tiểu và nuôi cấy từ ống thông foley lưu lại, trừ khi có tắc nghẽn đường tiết niệu hoặc phẫu thuật tiết niệu gần đây.",
+     "compare": "Avoid urinalysis & culture from an indwelling foley catheter , unless there is urinary obstruction or recent urological surgery. 📖",
+     "links": [
+      [
+       "cauti",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong số những bệnh nhân được đặt nội khí quản, tránh kiểm tra chọc hút nội khí quản trừ khi có nghi ngờ lâm sàng chính xác về viêm phổi (ví dụ, dựa trên tình trạng thiếu oxy máu và bất thường trên X quang ngực).",
+     "compare": "Among intubated patients, avoid checking an endotracheal aspirate unless there is genuine clinical suspicion for pneumonia (e.g., based on hypoxemia and chest radiograph abnormalities). 📖",
+     "links": [
+      [
+       "vap",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nói chung tránh bắt đầu dùng kháng sinh dựa trên một mẫu máu nuôi cấy cho thấy cầu khuẩn gram dương hoặc trực khuẩn gram dương. Nếu chỉ có một bộ nuôi cấy dương tính, đây thường là nhiễm bẩn.",
+     "compare": "Generally avoid starting antibiotics based on a single blood culture that shows gram-positive cocci or gram-positive bacilli. If only one set of cultures is positive, this is often contamination."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều quan trọng là số lượng các bộ dương, không phải số chai. Một bộ nuôi cấy = hai chai (hiếu khí & kỵ khí). Sự ô nhiễm của việc lấy máu có thể khiến cả hai chai trong một bộ trở nên dương tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Một mẫu máu nuôi cấy cho thấy nấm men, hoặc trực khuẩn gram âm thường không cần điều trị)."
+    }
+   ]
+  },
+  {
+   "title": "Chăm sóc hỗ trợ chất lượng cao",
+   "en": "High-quality supportive care",
+   "anchor": "High-quality_supportive_care",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Chăm sóc hỗ trợ chất lượng cao bao gồm xử trí cơ bản, hàng ngày cần thiết cho bất kỳ bệnh nhân bị bệnh nặng nào để ngăn ngừa hoặc khắc phục các vấn đề phổ biến. Điều này không hào nhoáng hay thú vị. Tuy nhiên, điều này là cần thiết cho mọi bệnh nhân đi qua đơn vị chăm sóc đặc biệt. Các can thiệp nhỏ, khi được sử dụng trên hàng ngàn bệnh nhân, có thể có tác động đáng kể."
+    },
+    {
+     "kind": "p",
+     "text": "Chương này cung cấp một cái nhìn tổng quan về các vấn đề thường phát sinh trong thực hành chăm sóc quan trọng hàng ngày. Mục tiêu là nhanh chóng cung cấp một nền tảng kiến thức cơ bản, đặc biệt là cho những người không làm việc toàn thời gian trong ICU (ví dụ: cư dân luân phiên qua đơn vị). Các liên kết được cung cấp cho các chương đầy đủ về các chủ đề này, để cung cấp thêm chi tiết khi cần thiết."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Các thuốc nên tránh tại ICU",
+   "en": "Medications to avoid in ICU",
+   "anchor": "Medications_to_avoid_in_ICU",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Benzodiazepine, diphenhydramine và zolpidem"
+    },
+    {
+     "kind": "li",
+     "text": "Những loại thuốc này từng được sử dụng phổ biến để điều trị chứng mất ngủ hoặc kích động. Tuy nhiên, chúng thúc đẩy sảng và nên tránh.",
+     "compare": "These drugs used to be popular for treatment of insomnia or agitation. However, they promote delirium and should be avoided."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những loại thuốc này sẽ tạm thời làm dịu bệnh nhân kích động, do đó dường như có tác dụng. Tuy nhiên, cuối cùng chúng làm cho bệnh nhân tồi tệ hơn bằng cách làm trầm trọng thêm cơn mê sảng cơ bản của họ."
+    },
+    {
+     "kind": "li",
+     "text": "Trong hầu hết các trường hợp, các tùy chọn tốt hơn tồn tại:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với chứng mất ngủ: quetiapine, guanfacine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với kích động cấp tính: haloperidol, olanzapine, dexmedetomidine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với thuốc an thần: dexmedetomidine, propofol, có thể là quetiapine."
+    },
+    {
+     "kind": "li",
+     "text": "Benzodiazepine thường nên được giới hạn trong các tình huống sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trạng thái động kinh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ketamine tái xuất hiện, an thần theo thủ thuật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân đang sử dụng thuốc benzodiazepin mạn tính như một loại thuốc tại nhà."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "An thần giảm nhẹ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các trường hợp cai rượu phức tạp (phenobarbital phần lớn đã thay thế chỉ định này cho các thuốc benzodiazepin).",
+     "links": [
+      [
+       "etoh",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Các tác nhân gây độc thận",
+     "links": [
+      [
+       "aki",
+       "nephrotoxins"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thận thường là cơ quan đầu tiên bị tổn thương do giảm tưới máu. Tổn thương thận có mối tương quan chặt chẽ với tăng tỷ lệ tử vong. Do đó, các loại thuốc sau đây nên tránh bất cứ khi nào có thể."
+    },
+    {
+     "kind": "li",
+     "text": "Theo nguyên tắc chung, nên tránh dùng NSAID ở ICU vì cả độc tính trên thận lẫn nguy cơ xuất huyết tiêu hóa. Phần dưới trình bày chi tiết hơn về điều trị đau ở bệnh nhân nguy kịch. Điều trị này không bao gồm NSAID. (11979336)",
+     "compare": "NSAIDs should be avoided as a rule in the ICU (due to both nephrotoxicity and risk of GI bleeding). Treatment of pain in critically ill patients is explored further below. 📖 This does not involve NSAIDs. ( 11979336 )",
+     "links": [
+      [
+       "g",
+       "Analgesia_&_pain_management"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế men chuyển & thuốc chẹn thụ thể angiotensin (ARB)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ACEi/ARB thường không nên được bắt đầu để kiểm soát huyết áp, ngoại trừ trong một số tình huống được chọn (ví dụ suy thận mãn tính, SCAPE, hoặc nhồi máu cơ tim loại I). Đối với bệnh nhân ACEi/ARB chỉ dùng cho tăng huyết áp, cân nhắc giữ các thuốc này.",
+     "links": [
+      [
+       "scape",
+       ""
+      ],
+      [
+       "mi",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ACEi/ARB thường nên được tiếp tục cho những bệnh nhân suy tim và giảm phân suất tống máu đã dùng các thuốc này mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Vancomycin được sử dụng quá mức. Vancomycin không có vai trò đối với nhiễm khuẩn huyết ổ bụng hoặc nhiễm khuẩn tiết niệu do cộng đồng. Hầu hết bệnh nhân viêm mô tế bào không mủ có thể được điều trị đơn giản bằng cefazolin. Linezolid có thể thích hợp hơn vancomycin đối với viêm phổi do MRSA, đặc biệt là ở những bệnh nhân có chức năng thận yếu."
+    },
+    {
+     "kind": "s",
+     "text": "tramadol"
+    },
+    {
+     "kind": "li",
+     "text": "Tramadol là một opioid yếu với một loạt các tác dụng phụ (co giật, mê sảng, hội chứng serotonin, hạ đường huyết)."
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu quả của tramadol là thất thường, tùy thuộc vào biến thể di truyền và các loại thuốc tương tác. (23509136)"
+    },
+    {
+     "kind": "li",
+     "text": "Tramadol đôi khi được quảng cáo là \"không chứa opioid\" nhưng điều này không đúng. Tramadol là một loại thuốc phiện, nó chỉ là một loại thuốc rất kém."
+    },
+    {
+     "kind": "li",
+     "text": "Lý do duy nhất để xem xét sử dụng tramadol là nếu bệnh nhân đang sử dụng tramadol như một loại thuốc tại nhà."
+    },
+    {
+     "kind": "s",
+     "text": "Nhóm fluoroquinolone"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng quá mức fluoroquinolone đã làm tăng đáng kể tình trạng kháng kháng sinh. (21996380, 21144988) Trong khi đó, các vấn đề với C. difficile, MRSA, bệnh thần kinh, sảng và bệnh gân đã trở nên rõ ràng hơn. (17884829, 16477553, 16206099, 22921930, 25700059, 26330729, 25423877, 11793615) Do đó, FDA đã ban hành một loạt các cảnh báo hộp đen về fluoroquinolones."
+    },
+    {
+     "kind": "li",
+     "text": "Fluoroquinolones hầu như không bao giờ là lựa chọn tốt nhất cho bệnh nhân bị bệnh nặng. Trước đây, fluoroquinolones thường được sử dụng để điều trị viêm phổi ở bệnh nhân dị ứng penicillin, nhưng bằng chứng mới hơn đã chỉ ra rằng cephalosporin thế hệ thứ 3-4 thường tốt cho những bệnh nhân như vậy. (21742459)",
+     "compare": "Fluoroquinolones are almost never the best choice for critically ill patients. Previously, fluoroquinolones were frequently used for treatment of pneumonia in patients with penicillin allergy, but newer evidence has shown that 3rd-4th generation cephalosporins are generally fine for such patients. 📖 ( 21742459 )",
+     "links": [
+      [
+       "penicillin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Nhóm aminoglycoside"
+    },
+    {
+     "kind": "li",
+     "text": "Không có bằng chứng thuyết phục nào cho thấy việc che phủ kép các mầm bệnh gram âm là có lợi (ngay cả đối với viêm phổi liên quan đến máy thở hoặc nhiễm trùng giả phổi - những tình huống mà việc che phủ kép dường như có lợi nhất). (18091545, 9377880, 24395715, 22763634, 24139926, 23410791)"
+    },
+    {
+     "kind": "li",
+     "text": "Một beta-lactam phổ rộng duy nhất nói chung là đủ. Thêm một aminoglycoside chỉ mở rộng phổ kháng khuẩn rất ít nhưng lại làm tăng độc tính trên thận."
+    }
+   ]
+  },
+  {
+   "title": "Dự phòng huyết khối tĩnh mạch sâu (DVT)",
+   "en": "DVT prophylaxis",
+   "anchor": "DVT_prophylaxis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dự phòng huyết khối tĩnh mạch sâu cho mọi người bệnh trừ khi có một trong các chống chỉ định sau",
+     "compare": "all patients should get DVT prophylaxis unless they have one of the following contraindications:"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Xuất huyết."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Giảm tiểu cầu (số lượng tiểu cầu <~ 30.000 hoặc <~ 50.000 và giảm) (22929300)"
+    },
+    {
+     "kind": "li",
+     "text": "(3) Thủ tục dự kiến:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dự phòng huyết khối tĩnh mạch sâu không phải là vấn đề đáng kể đối với hầu hết các thủ thuật ICU, ngoại trừ chọc dò tủy sống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "X quang can thiệp có thể thích giữ dự phòng huyết khối tĩnh mạch sâu; khi nghi ngờ điều này nên được làm rõ với họ trước."
+    },
+    {
+     "kind": "li",
+     "text": "(Lưu ý: Bệnh nhân xơ gan và INR tăng thường không rối loạn đông máu và thường cần điều trị dự phòng huyết khối tĩnh mạch sâu.) (23506859)"
+    },
+    {
+     "kind": "s",
+     "text": "Dự phòng huyết khối tĩnh mạch sâu (DVT) khi GFR >30 ml/min",
+     "compare": "DVT prophylaxis if GFR >30 ml/min"
+    },
+    {
+     "kind": "li",
+     "text": "Enoxaparin là tác nhân được ưa thích vì những lý do sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ít tiêm hơn heparin không phân đoạn, hạn chế sự khó chịu của bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm nguy cơ HIT so với heparin không phân đoạn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Enoxaparin có thể hiệu quả hơn. (23782973)"
+    },
+    {
+     "kind": "li",
+     "text": "Liều thông thường là 40 mg enoxaparin sq mỗi ngày.",
+     "compare": "The usual dose is 40 mg enoxaparin sq daily."
+    },
+    {
+     "kind": "li",
+     "text": "Điều chỉnh liều dựa trên trọng lượng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nặng < 50 kg: giảm liều xuống 30 mg/sq mỗi ngày.",
+     "compare": "Weight <50 kg: decrease the dose to 30 mg sq daily."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng > 120 kg: tăng liều lên 0,25 mg/kg enoxaparin q12hr. (19272635, 24136071, 27714833)",
+     "compare": "Weight >120 kg: increase dose to 0.25 mg/kg enoxaparin q12hr. ( 19272635 , 24136071 , 27714833 )"
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi mức độ chống yếu tố Xa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc điều này cho những bệnh nhân có cân nặng bất thường, mang thai hoặc chức năng thận biên giới."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra mức kháng yếu tố Xa bốn giờ sau liều thứ ba (mức mục tiêu ~ 0,3-0,5 IU/ml).",
+     "compare": "Check an anti-factor Xa level four hours after the third dose (target level ~0.3-0.5 IU/ml). 📖",
+     "links": [
+      [
+       "heparin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Dự phòng huyết khối tĩnh mạch sâu (DVT) khi GFR <30 ml/min",
+     "compare": "DVT prophylaxis if GFR <30 ml/min"
+    },
+    {
+     "kind": "li",
+     "text": "Heparin không phân đoạn được sử dụng ở đây, vì nó không được thận làm sạch."
+    },
+    {
+     "kind": "li",
+     "text": "Liều thông thường: 5.000 IU sq TID.",
+     "compare": "Usual dose: 5,000 IU s.q. TID."
+    },
+    {
+     "kind": "li",
+     "text": "Điều chỉnh liều dựa trên trọng lượng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân nặng < 50 kg, giảm liều xuống 5.000 sq BID."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân nặng > 120 kg, cân nhắc tăng liều lên tỷ lệ thuận với trọng lượng của bệnh nhân."
+    }
+   ]
+  },
+  {
+   "title": "Dự phòng xuất huyết tiêu hóa (GI)",
+   "en": "GI prophylaxis",
+   "anchor": "GI_prophylaxis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "biện pháp không dùng thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Luôn tránh dùng NSAIDs ở người bệnh ICU. (11979336)",
+     "compare": "Always avoid NSAIDs in ICU patients. ( 11979336 )"
+    },
+    {
+     "kind": "li",
+     "text": "Dinh dưỡng đường ruột nên được cung cấp bất cứ khi nào có thể."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định dùng thuốc dự phòng xuất huyết tiêu hóa"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Bệnh nhân thực sự trong tình trạng nguy kịch (ví dụ không chỉ nằm tạm tại ICU để chờ giường ở khoa khác)."
+    },
+    {
+     "kind": "li",
+     "text": "-PLUS-"
+    },
+    {
+     "kind": "li",
+     "text": "[2] Một trong những điều sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn đông máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh gan mạn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân chăm sóc thần kinh quan trọng (chủ yếu là về áp lực nội sọ cao)."
+    },
+    {
+     "kind": "s",
+     "text": "Ưu tiên thuốc ức chế bơm proton (PPI) để dự phòng xuất huyết tiêu hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Pantoprazole 40 mg PO/IV mỗi ngày được ưu tiên sử dụng vì những lý do sau:",
+     "compare": "Pantoprazole 40 mg PO/IV daily is preferable for the following reasons:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Hiệu quả cao hơn so với thuốc chẹn thụ thể H2. (23318494, 15996033)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Có thể làm giảm nguy cơ sảng so với thuốc chẹn thụ thể H2. (22949902, 11573854)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Những lo ngại trước đây về nguy cơ gia tăng C. difficile hoặc viêm phổi đã được vạch trần bằng bằng chứng từ thử nghiệm SUP-ICU và thử nghiệm REVISE. (30354950)"
+    },
+    {
+     "kind": "p",
+     "text": "(Xem thêm thảo luận về dự phòng đường tiêu hóa tại đây:)",
+     "links": [
+      [
+       "gib",
+       "SUP_(stress_ulcer_prophylaxis)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Thiếu máu và mục tiêu truyền máu",
+   "en": "Anemia & transfusion targets",
+   "anchor": "Anemia_&_transfusion_targets",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Xu hướng giảm dần hemoglobin tại ICU"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết bệnh nhân trong ICU sẽ bị giảm dần huyết sắc tố, nguyên nhân do một số yếu tố: (12576944)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Ức chế tạo máu do bệnh nguy kịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Lấy máu từ các phép đo xét nghiệm nối tiếp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Mất cận lâm sàng từ đường tiêu hóa (loét do căng thẳng nhẹ)."
+    },
+    {
+     "kind": "s",
+     "text": "Tiếp cận tình trạng hemoglobin giảm"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hemoglobin giảm cấp tính chỉ có thể do chảy máu hoặc tan máu (không làm giảm tổng hợp máu, chỉ có thể gây thiếu máu mãn tính). Do đó, việc điều tra thiếu máu cấp nên tập trung vào các nguồn mất máu và tan máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều tra có thể bao gồm: Lặp lại CBC, LDH để loại trừ tan máu, siêu âm để tìm hemoperitoneum/hemothorax, CT chụp mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Trị liệu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền máu bảo tồn, nếu cần."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh vẽ theo kiểu xét nghiệm.",
+     "compare": "Avoid lab draws as able."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị bất kỳ nguyên nhân nào gây chảy máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân liên tục giảm hemoglobin mà không có bất kỳ lời giải thích nào, hãy xem xét thuốc ức chế bơm proton theo kinh nghiệm để điều trị loét do căng thẳng có thể xảy ra (ví dụ, 40 mg pantoprazole PO BID).",
+     "compare": "For patients with persistently dropping hemoglobin without any explanation, consider empiric proton pump inhibitor for therapy of probable stress ulceration (e.g., 40 mg pantoprazole PO BID)."
+    },
+    {
+     "kind": "s",
+     "text": "Chiến lược truyền máu hạn chế",
+     "links": [
+      [
+       "transfusion",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân thiếu máu ổn định huyết động nên được điều trị bằng chiến lược truyền máu bảo tồn. Truyền máu gây ra nhiều biến chứng (ví dụ, quá tải thể tích, tổn thương phổi cấp tính liên quan đến truyền máu, phản ứng truyền máu). Thực hành truyền máu bảo tồn cải thiện kết quả - trong một số trường hợp thậm chí tử vong. (23281973)"
+    },
+    {
+     "kind": "li",
+     "text": "Truyền máu nên được thực hiện nếu huyết sắc tố giảm xuống dưới mục tiêu truyền máu: (28284299)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân sau CABG và bệnh nhân thiếu máu cơ tim hoạt động: truyền máu nếu hemoglobin < 8 mg/dL.",
+     "compare": "For post-CABG patients and patients with active myocardial ischemia: transfuse if hemoglobin <8 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những người khác (phần lớn bệnh nhân): truyền nếu huyết sắc tố <7 mg/dL.",
+     "compare": "For everyone else (the vast majority of patients): transfuse if hemoglobin <7 mg/dL ."
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, máu nên được truyền một đơn vị một lần (trừ khi bệnh nhân đang chảy máu tích cực hoặc huyết sắc tố chắc chắn rất thấp). (19773646) Tại sao? Hai lý do:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Hemoglobin bị trả lại xung quanh do sự thay đổi ngẫu nhiên trong phòng thí nghiệm. Phản ứng quá mức với huyết sắc tố thấp với hai đơn vị máu thường sẽ điều chỉnh thiếu máu quá mức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Truyền máu có xu hướng gây phù phổi (nhiều hơn so với tinh thể). Hai đơn vị máu là một thách thức về thể tích đáng kể đối với bệnh nhân ICU, những người thường bị thiếu máu thể tích bình thường hoặc tăng thể tích."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Kiểm soát đường huyết",
+   "en": "Glycemic control",
+   "anchor": "Glycemic_control",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Ưu tiên tránh hạ đường huyết"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ đường huyết có thể gây tổn thương não vĩnh viễn và ngừng tim phổi. Điều này đặc biệt nguy hiểm ở những bệnh nhân được đặt nội khí quản và an thần, những người có thể bị hạ đường huyết nặng mà không có bất kỳ dấu hiệu hoặc triệu chứng nào (tình trạng tâm thần thay đổi sẽ được che giấu bằng thuốc an thần).",
+     "compare": "Hypoglycemia may cause permanent brain damage and cardiopulmonary arrest. This is especially dangerous among intubated and sedated patients, who can develop severe hypoglycemia without any signs or symptoms (altered mental status will be masked by sedation)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng đường huyết sẽ không giết chết bệnh nhân. Nó gây tranh cãi đến mức độ nào tăng đường huyết có thể nguy hiểm. Tăng đường huyết chắc chắn có liên quan đến kết quả xấu, nhưng không rõ mức độ gây hại.",
+     "compare": "Hyperglycemia will not kill the patient. It’s controversial to what extent hyperglycemia may be dangerous. Hyperglycemia undoubtedly correlates with poor outcomes, but it’s unclear to what extent it causes harm."
+    },
+    {
+     "kind": "li",
+     "text": "Khi nghi ngờ, err về phía tránh hạ đường huyết. Sử dụng insulin thận trọng, chú ý đến những thay đổi trong liều lượng steroid và lượng calo (ví dụ, đơn đặt hàng NPO mới).",
+     "compare": "When in doubt, err on the side of avoiding hypoglycemia. Use insulin cautiously , paying attention to changes in steroid dosing and caloric intake (e.g., new NPO orders)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân ICU nên được kiểm tra đường huyết thường xuyên để tránh tình trạng hạ đường huyết ẩn.",
+     "compare": "ICU patients should receive occasional glucose checks to avoid occult hypoglycemia."
+    },
+    {
+     "kind": "s",
+     "text": "mục tiêu đường huyết"
+    },
+    {
+     "kind": "li",
+     "text": "Chưa biết khi nào nên điều trị tăng đường huyết. Năng lượng khổng lồ được dành để đạt được các mục tiêu đường huyết khác nhau, nhưng các mục tiêu này là tùy ý. Không có RCT nào cho thấy điều trị tăng đường huyết ở những bệnh nhân nặng cải thiện kết quả (ngoại trừ nghiên cứu Leuven 2001, sau đó đã bị VICEP và NICE-SUGAR vạch trần). (11794168, 18184958, 19318384)"
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn gần đây nhất của Đại học Bác sĩ Hoa Kỳ khuyến nghị mục tiêu glucose là 140-200 mg/dL (7,8-11,1 mM). (23709472) Các tác giả khác đã đề xuất 140-220 mg/dL (7,8-12,2 mM). (23470218)",
+     "compare": "The most recent American College of Physicians guideline recommends a glucose target of 140-200 mg/dL (7.8-11.1 mM). ( 23709472 ) Other authors have suggested 140-220 mg/dL (7.8-12.2 mM). ( 23470218 )"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân tiểu đường bị tăng đường huyết mãn tính có thể được hưởng lợi từ mức độ tăng đường huyết cho phép lớn hơn, bởi vì đó là những gì họ đã quen. Trong số những bệnh nhân có hemoglobin A1C > 7%, tăng đường huyết nhẹ có thể thực sự tương quan với kết quả tốt hơn. Một nghiên cứu thử nghiệm đã chứng minh sự an toàn của việc nhắm mục tiêu mức glucose 180-250 mg/dL (10-14 mM) ở những bệnh nhân như vậy. (27315191)",
+     "compare": "Diabetic patients with chronic hyperglycemia may benefit from a greater degree of permissive hyperglycemia, because that’s what they are used to. Among patients with hemoglobin A1C >7%, mild hyperglycemia may actually correlate with better outcomes. One pilot study demonstrated the safety of targeting a glucose level of 180-250 mg/dL (10-14 mM) among such patients. ( 27315191 )"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Dinh dưỡng cho người bệnh đặt nội khí quản",
+   "en": "Nutrition for the intubated patient",
+   "anchor": "Nutrition_for_the_intubated_patient",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Hầu hết người bệnh đặt nội khí quản nên được nuôi dưỡng",
+     "links": [
+      [
+       "food",
+       "when_to_initiate_enteral_nutrition"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Lợi ích của dinh dưỡng đường ruột bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Duy trì tính toàn vẹn của ruột, ngăn ngừa sự chuyển vị của vi khuẩn vào máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngăn ngừa sự phát triển của hồi tràng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm loét căng thẳng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngăn ngừa suy dinh dưỡng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh sự phát triển của nhiễm toan ceton do đói."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nên được cho ăn trừ khi có chống chỉ định hợp pháp để cho ăn:",
+     "compare": "Patients should be fed unless there is a legitimate contraindication to feeding:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảm họa đường tiêu hóa (tắc nghẽn, thủng, thiếu máu mạc treo, chảy máu đường tiêu hóa trên lớn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thủ tục theo kế hoạch yêu cầu NPO."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Lưu ý: Viêm tụy không phải là chống chỉ định với dinh dưỡng đường ruột). (26773077, 29409760)",
+     "compare": "(Note: Pancreatitis is not a contraindication to enteral nutrition). 📖 ( 26773077 , 29409760 )",
+     "links": [
+      [
+       "pancreatitis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Khi nghi ngờ, bắt đầu cho ăn ở mức thấp và tiến lên như được dung nạp."
+    },
+    {
+     "kind": "li",
+     "text": "Không có tiếng ruột không phải là chống chỉ định cho ăn. Có rất ít bằng chứng cho thấy có thể nghe được tiếng ruột, vì vậy nói chung việc này chỉ lãng phí thời gian. (19966732)",
+     "compare": "Absence of bowel sounds isn’t a contraindication to feeding. There is little evidentiary support for listening to bowel sounds at all, so this is generally a waste of time. ( 19966732 )"
+    },
+    {
+     "kind": "s",
+     "text": "Đường nuôi dưỡng",
+     "links": [
+      [
+       "food",
+       "enteric_tube_type_&_location"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các bệnh nhân được đặt nội khí quản ban đầu sẽ được đặt ống thông dạ dày miệng (OG). Bạn có thể dùng loại bột này để cho cá ăn."
+    },
+    {
+     "kind": "li",
+     "text": "Sau đó, có thể đặt một ống cho ăn mềm sau môn vị nhỏ, vì một trong những lý do sau."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Cho ăn sau khi hạ sốt có thể hữu ích cho bệnh nhân bị đau dạ dày hoặc nôn (vì nó đi qua dạ dày)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Một ống thông mũi nhỏ hơn sẽ thoải mái hơn và có thể để nguyên vị trí lâu hơn (ví dụ, sau khi bệnh nhân đã được rút nội khí quản). Điều này có thể hữu ích ở những bệnh nhân bị bệnh não gan hoặc chấn thương thần kinh, trong đó điều quan trọng là duy trì đường ruột sau khi rút nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Một nhược điểm nhỏ của ống nòng nhỏ là nó không thể được sử dụng để hút dạ dày (ví dụ, để làm rỗng dạ dày trước khi rút nội khí quản)."
+    },
+    {
+     "kind": "s",
+     "text": "Y lệnh dinh dưỡng ban đầu",
+     "links": [
+      [
+       "food",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu với thức ăn ống 1 kCal/ml tiêu chuẩn (ví dụ: Hoàn thành). Nhắm mục tiêu tỷ lệ mục tiêu dưới mức ~ 1 ml/giờ/kg. Ví dụ, một bệnh nhân nặng 77 kg sẽ nhận được ~ 60 ml/giờ. Trong bệnh béo phì sử dụng trọng lượng cơ thể lý tưởng.",
+     "compare": "Start with a standard 1 kCal/ml tube feed (e.g. Replete). Target a goal rate of somewhat below ~1 ml/hr/kg. For example, a 77 kg patient would receive ~60 ml/hour. In morbid obesity use the ideal body weight."
+    },
+    {
+     "kind": "li",
+     "text": "Trong suy thận nặng, sử dụng thức ăn ống thận 2 kCal/ml (ví dụ: Novasource Renal) với tốc độ 0,5 cc/kg/giờ.",
+     "compare": "In severe renal failure, use a 2 kCal/ml renal tube feed (e.g. Novasource Renal) at a rate of 0.5 cc/kg/hour."
+    },
+    {
+     "kind": "li",
+     "text": "Đội ngũ dinh dưỡng sẽ điều chỉnh đơn đặt hàng của bạn, nhưng khía cạnh quan trọng nhất là cung cấp một số dinh dưỡng đường ruột. Số lượng calo chính xác dường như không có tác động lớn - điều quan trọng là cung cấp một lượng dinh dưỡng hợp lý. (30346225)"
+    },
+    {
+     "kind": "s",
+     "text": "Thể tích dịch tồn dư dạ dày",
+     "links": [
+      [
+       "food",
+       "avoiding_&_mitigating_interruptions"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Các hướng dẫn dinh dưỡng gần đây khuyến cáo không nên kiểm tra thể tích dạ dày còn lại. (26773077, 19861528, 23321763)"
+    },
+    {
+     "kind": "li",
+     "text": "Không nên giữ ống dẫn thức ăn dựa trên thể tích dư thừa dạ dày tăng cao. Cho ăn có thể được tiếp tục trừ khi có dấu hiệu lâm sàng của không dung nạp thức ăn (ví dụ như chướng bụng/khó chịu, nôn)."
+    }
+   ]
+  },
+  {
+   "title": "Giảm đau và kiểm soát đau",
+   "en": "Analgesia & pain management",
+   "anchor": "Analgesia_&_pain_management",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Cách tiếp cận tốt nhất để giảm đau là chiến lược đa mô thức, có cấu trúc, sử dụng một số loại thuốc với liều thấp. Sử dụng liều thấp hơn tránh độc tính từ mỗi loại thuốc, trong khi việc sử dụng một số loại thuốc mang lại hiệu quả hiệp đồng.",
+     "links": [
+      [
+       "pain",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "#1 Acetaminophen",
+     "links": [
+      [
+       "pain",
+       "acetaminophen"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tác nhân hữu ích, hoặc là một liệu pháp bổ trợ hoặc duy nhất cho đau nhẹ. (20189753)"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết bệnh nhân có thể nhận được tối đa 4 gram/ngày. Dùng thuốc theo giờ cố định (ví dụ 1 g mỗi 6 giờ) thường giúp kiểm soát đau chủ động."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nghiện rượu hoặc bệnh gan mãn tính có thể nhận được tối đa 2 gram/ngày. (25477978)"
+    },
+    {
+     "kind": "li",
+     "text": "Acetaminophen chống chỉ định trong chấn thương gan cấp tính.",
+     "compare": "Acetaminophen is contraindicated in acute hepatic injury."
+    },
+    {
+     "kind": "s",
+     "text": "#2 Opioid khi cần (PRN)",
+     "links": [
+      [
+       "pain",
+       "opioids"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thường được sử dụng như liệu pháp thứ hai, chủ yếu là do sự tiện lợi."
+    },
+    {
+     "kind": "li",
+     "text": "Fentanyl đường tĩnh mạch hoạt động nhanh chóng và thường được sử dụng."
+    },
+    {
+     "kind": "li",
+     "text": "Hydromorphone đường tĩnh mạch có thể hữu ích nếu bệnh nhân cần liều fentanyl thường xuyên. Hydromorphone đòi hỏi liều lượng ít thường xuyên hơn, vì nó có chu kỳ bán rã lâu hơn. Lưu ý rằng hydromorphone mạnh hơn nhiều so với morphin, vì vậy nên dùng liều tương đối thấp (ví dụ: 0,2-0,4 mg IV).",
+     "compare": "IV hydromorphone may be useful if patients are requiring frequent fentanyl doses. Hydromorphone requires less frequent dosing, since it has a longer half-life. Note that hydromorphone is much more potent than morphine, so relatively low doses should be given (e.g., 0.2-0.4 mg IV)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc opioid đường uống có thể thích hợp hơn cho những bệnh nhân ổn định hơn với cơn đau vừa phải có thể dùng thuốc uống."
+    },
+    {
+     "kind": "s",
+     "text": "#3 Truyền ketamine có hoặc không phối hợp clonidine/dexmedetomidine"
+    },
+    {
+     "kind": "li",
+     "text": "Ketamine cung cấp một lượng giảm đau vừa phải nhẹ. Ketamine đã được chứng minh là làm giảm nhu cầu opioid và giảm tỷ lệ buồn nôn/nôn. (12933413, 26025196, 28468568) Ketamine cũng có thể làm giảm sự phát triển của dung nạp opioid và tăng đau do opioid gây ra, do đó làm cho opioid dùng chung an toàn hơn và hiệu quả hơn. (23269131, 14581110, 15983467, 16854557)",
+     "links": [
+      [
+       "pain",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ketamine cực kỳ an toàn. Mặc dù đôi khi người ta lo ngại vì được phân loại là chất \"gây mê\", nhưng ketamine thực sự là loại thuốc an toàn nhất được liệt kê ở đây (đặc biệt là ở liều cực thấp được sử dụng để điều trị đau). (25530168, 10499950)"
+    },
+    {
+     "kind": "li",
+     "text": "Liều truyền ketamine để điều trị đau thường là 0,1-0,3 mg/kg/giờ. Ở cuối cao hơn của phạm vi liều này, một số bệnh nhân có thể gặp tác dụng phụ hướng tâm thần nhẹ thường dễ chịu (nhưng có thể đáng sợ). Nếu tác dụng phụ tâm thần xảy ra, ngừng truyền trong 30-60 phút và bắt đầu lại với liều thấp hơn. Nó thường có thể tìm thấy một điểm ngọt nơi giảm đau đạt được mà không có tác dụng phụ.",
+     "compare": "The dose for a ketamine infusion to treat pain typically 0.1-0.3 mg/kg/hr. At the higher end of this dose range, some patients may experience mild psychotropic side-effects which are often pleasurable (but can be scary). If psychomimetic side-effects occur, stop the infusion for 30-60 minutes and re-start at a lower dose. It’s generally possible to find a sweet spot where pain relief is achieved without side-effects."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chủ vận alpha-2 (dexmedetomidine, clonidine hoặc guanfacine) có thể phối hợp với ketamine để cải thiện giảm đau. (23711600, 20648205, 19095506) Các chất chủ vận alpha-2 cũng ngăn ngừa tác dụng phụ gây ảo giác của ketamine, do đó tăng cường hơn nữa sự an toàn của ketamine. (29870458, 19783371, 9507131, 27656531, 10773503, 26919405)",
+     "links": [
+      [
+       "pain",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "#4 Truyền fentanyl"
+    },
+    {
+     "kind": "li",
+     "text": "Nên tránh truyền Fentanyl bất cứ khi nào có thể, vì nhiều lý do. Trong vài ngày, bệnh nhân sẽ nhanh chóng trở nên dung nạp với opioid, sau đó có thể gây ra hội chứng cai khi ngừng fentanyl. (22420584) Fentanyl tích tụ trong mô mỡ, khiến thuốc tồn tại sau khi ngừng truyền, dẫn đến thức dậy muộn. (26346209)",
+     "compare": "Fentanyl infusions should be avoided whenever possible , for many reasons. Over several days patients will rapidly become tolerant to opioid, which may subsequently cause withdrawal when fentanyl is discontinued. ( 22420584 ) Fentanyl accumulates in adipose tissue, causing the drug to linger after the infusion is stopped, leading to delayed awakening. 🌊 ( 26346209 )"
+    },
+    {
+     "kind": "li",
+     "text": "Truyền fentanyl 25 mcg/giờ tương đương với 120 mg oxycodone mỗi ngày. Trừ khi bệnh nhân có một số nguồn đau bất thường, 25-50 mcg/giờ fentanyl là đủ. Truyền fentanyl liều cao thực sự có thể làm trầm trọng thêm cơn đau, một hiện tượng được gọi là tăng đau do opioid gây ra. (26095487)",
+     "compare": "A 25 mcg/hr fentanyl infusion is equivalent to 120 mg oxycodone per day. Unless the patient has some extraordinary source of pain, 25-50 mcg/hr of fentanyl should be sufficient. High-dose fentanyl infusions can actually exacerbate pain, a phenomenon known as opioid-induced hyperalgesia. ( 26095487 )"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu truyền fentanyl được sử dụng, nên cố gắng thường xuyên để giảm liều (tối thiểu, mỗi sáng)."
+    },
+    {
+     "kind": "s",
+     "text": "Xác định và xử trí đúng tình trạng đau"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc giảm đau không nên được sử dụng như thuốc \"bình tĩnh\" không đặc hiệu cho bất kỳ bệnh nhân kích động nào. Lý tưởng nhất là tập trung vào cơn đau."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân không thể giao tiếp, thang đo đau hành vi có thể giúp xác định xem bệnh nhân có bị đau hay không."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "An thần cho người bệnh đặt nội khí quản",
+   "en": "Sedation of the intubated patient",
+   "anchor": "Sedation_of_the_intubated_patient",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Bệnh nhân được đặt nội khí quản thường sẽ cần truyền thuốc an thần. Propofol hoặc dexmedetomidine là những lựa chọn hàng đầu, không có bằng chứng chắc chắn nào cho thấy loại này vượt trội hơn loại kia. Trong thực tế, propofol thường được sử dụng ban đầu. Dexmedetomidine thường hữu ích khi bệnh nhân nằm trong vòng vài ngày sau khi rút nội khí quản."
+    },
+    {
+     "kind": "s",
+     "text": "Propofol"
+    },
+    {
+     "kind": "li",
+     "text": "Dễ dàng và nhanh chóng chuẩn độ."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể gây hạ huyết áp, nhưng điều này có thể được chống lại bằng cách truyền norepinephrine liều thấp (ví dụ ~ 0-8 mcg/phút).",
+     "compare": "May cause hypotension, but this can be counteracted with an infusion of low-dose norepinephrine (e.g. ~0-8 mcg/min)."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng liều propofol cao trong thời gian dài có thể gây tăng triglyceride máu và nguy cơ hội chứng truyền propofol. Trong thời gian dài, lý tưởng là giảm liều xuống <50 mcg/kg/phút.",
+     "compare": "Use of high propofol doses for prolonged periods of time may cause hypertriglyceridemia and a risk of propofol infusion syndrome. Over extended periods of time, it’s ideal to wean the dose down to <50 mcg/kg/min."
+    },
+    {
+     "kind": "s",
+     "text": "dexmedetomidine"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm chính của dexmedetomidine là nó không ức chế hô hấp, làm cho nó an toàn khi sử dụng ở bệnh nhân không đặt nội khí quản. Do đó, dexmedetomidine có thể được tiếp tục trong suốt quá trình cai sữa (không giống như propofol, phải được tắt trước khi rút ống nội khí quản). Đây là một lựa chọn tuyệt vời cho những bệnh nhân lo lắng và thở nhanh bất cứ khi nào thuốc an thần được nâng lên, khiến họ khó rút ống thở. (26975647)",
+     "compare": "The major advantage of dexmedetomidine is that it doesn’t suppress respiration, making it safe to use in a non-intubated patient. Therefore, dexmedetomidine may be continued throughout the weaning process (unlike propofol, which must be shut off prior to extubation). This is an excellent option for patients who develop anxiety and tachypnea whenever sedation is lifted, making it difficult to extubate them. ( 26975647 )"
+    },
+    {
+     "kind": "li",
+     "text": "Dexmedetomidine có thể gây hạ huyết áp do nhịp tim chậm, nhưng điều này có thể được chống lại bằng cách truyền epinephrine liều thấp nếu sử dụng dexmedetomidine là rất quan trọng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần tránh các bolus của dexmedetomidine, vì những điều này có thể gây ra nhịp tim chậm trong sự bất ổn huyết động. Thay vào đó, truyền dịch có thể được bắt đầu với tốc độ tương đối cao (ví dụ 1-1,4 mcg/kg/phút) mà không cần bolus, và sau đó giảm dần trong vòng 30-60 phút.",
+     "compare": "Boluses of dexmedetomidine should be avoided , as these can cause bradycardia in hemodynamic instability. Instead, the infusion can be started at a relatively high rate (e.g. 1-1.4 mcg/kg/min) without a bolus, and then down-titrated within 30-60 minutes."
+    },
+    {
+     "kind": "li",
+     "text": "Dexmedetomidine có thể gây dung nạp trong ~ 4-5 ngày, với việc hội chứng cai tiếp theo khi ngưng thuốc. (22477787) Tránh tiếp tục truyền dexmedetomidine trong thời gian dài hơn, đặc biệt là ở liều cao. Nếu dung nạp xảy ra, dexmedetomidine có thể được chuyển sang clonidine uống hoặc guanfacine. (25809176)",
+     "compare": "Dexmedetomidine can cause tolerance over ~4-5 days, with subsequent withdrawal when it is discontinued. ( 22477787 ) Avoid continuing dexmedetomidine infusions for longer periods of time, especially at high doses. If tolerance occurs, dexmedetomidine may be transitioned to oral clonidine or guanfacine. 📖 ( 25809176 )"
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc chống loạn thần không điển hình có tác dụng an thần"
+    },
+    {
+     "kind": "li",
+     "text": "Quetiapine có tác dụng an thần và hiệu quả trong rối loạn lo âu. (29110139) Quetiapine có thể hữu ích cho các đặc tính an thần của nó, để cho phép giảm liều propofol hoặc dexmedetomidine cần thiết. (19915454)",
+     "links": [
+      [
+       "delirium",
+       "quetiapine"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Nhóm benzodiazepine"
+    },
+    {
+     "kind": "li",
+     "text": "Benzodiazepine là thuốc an thần cuối cùng. Bạn nên tránh dùng chúng bất cứ khi nào có thể.",
+     "compare": "Benzodiazepines are the sedative of last resort. They should be avoided whenever possible. 📖"
+    },
+    {
+     "kind": "li",
+     "text": "Benzodiazepine đôi khi có thể cần thiết cho những bệnh nhân bị mất ổn định huyết động sâu, trong đó propofol hoặc dexmedetomidine bị chống chỉ định.",
+     "compare": "Benzodiazepines may occasionally be needed for patients with profound hemodynamic instability, in whom propofol or dexmedetomidine are contraindicated."
+    }
+   ]
+  },
+  {
+   "title": "Phòng ngừa sảng",
+   "en": "Delirium prevention",
+   "anchor": "Delirium_prevention",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Sảng là cực kỳ phổ biến ở ICU (tỷ lệ ~ 50%). Điều này làm cho nó đáng để triển khai các biện pháp phòng ngừa rộng rãi."
+    },
+    {
+     "kind": "s",
+     "text": "Các biện pháp chung phòng ngừa sảng",
+     "links": [
+      [
+       "delirium",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Buộc tai và che mắt vào ban đêm, nếu dung nạp. (26741578)"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh gián đoạn giấc ngủ không cần thiết (ví dụ, theo dõi huyết áp thường xuyên, kiểm tra thần kinh).",
+     "compare": "Avoid unnecessary sleep interruption (e.g., frequent blood pressure cuff monitoring, neuro checks)."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng kính và máy trợ thính trong ngày."
+    },
+    {
+     "kind": "li",
+     "text": "Vật lý trị liệu tích cực và huy động sớm."
+    },
+    {
+     "kind": "s",
+     "text": "chiến lược điều trị mất ngủ"
+    },
+    {
+     "kind": "li",
+     "text": "Quetiapine 25-50 mg thường có hiệu quả, nhưng lý tưởng nhất nên được dùng vào sáng sớm (để ngăn ngừa buồn ngủ vào ngày hôm sau và đảo ngược ngày/đêm).",
+     "compare": "Quetiapine 25-50 mg is often effective, but ideally should be given early in the night (to prevent somnolence the following day and day/night reversal). 📖",
+     "links": [
+      [
+       "delirium",
+       "quetiapine"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Truyền Dexmedetomidine là một lựa chọn tuyệt vời cho chứng mất ngủ và kích động về đêm. (29498534) Hạn chế chính là hậu cần (đây là một can thiệp tốn kém không thể sử dụng trên phường chung)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu dexmedetomidine được sử dụng cho chứng mất ngủ hoặc kích động về đêm, nên ngưng hoặc giảm dần vào sáng hôm sau. Việc dự trữ dexmedetomidine để sử dụng về đêm cón thể thúc đẩy bảo tồn nhịp sinh học bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clonidine uống (0,2-0,3 mg QHS) hoặc guanfacine (2 mg QHS) có thể được coi là một thay thế cho dexmedetomidine cho chứng mất ngủ nhẹ.",
+     "compare": "Oral clonidine (0.2-0.3 mg QHS) or guanfacine (2 mg QHS) may be considered as an alternative to dexmedetomidine for mild insomnia."
+    }
+   ]
+  },
+  {
+   "title": "Tình trạng dịch và sử dụng thuốc lợi tiểu",
+   "en": "Volume status & diuresis",
+   "anchor": "Volume_status_&_diuresis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "tránh quá tải âm lượng",
+     "compare": "avoid volume overload"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nặng thường có xu hướng giữ lại dịch và trở nên quá tải thể tích. Nếu không chú ý đến trạng thái thể tích, điều này có thể dẫn đến quá tải thể tích sâu. Nhiều nghiên cứu cho thấy cân bằng dịch dương tính có liên quan đến tử vong. (26073560, 28130687)"
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi tình trạng thể tích của bệnh nhân một cách cẩn thận. Nếu bệnh nhân liên tục tăng dịch hoặc trở nên > 4-5 lít dương tính, đây là một vấn đề đòi hỏi phải xử trí tích cực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cho phép bệnh nhân phát triển cân bằng dịch dương tính cao (ví dụ: > 4-6 lít dương tính) là một dấu hiệu của chăm sóc quan trọng chất lượng kém."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh dùng dịch bảo dưỡng. Hầu hết bệnh nhân sẽ nhận được nhiều dịch thông qua thuốc, truyền dịch và dinh dưỡng đường ruột. (26768425) Nên hạn chế truyền dịch duy trì trừ khi có chỉ định cụ thể (ví dụ, tiêu cơ vân hoặc nhiễm toan ceton do tiểu đường).",
+     "compare": "Avoid maintenance fluids. Most patients will receive plenty of fluid via medications, infusions, and enteral nutrition. ( 26768425 ) Maintenance fluid should be restricted unless there is a specific indication (e.g., rhabdomyolysis or diabetic ketoacidosis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngoại lệ: Đối với những bệnh nhân khỏe mạnh có thận và tim hoạt động bình thường (ví dụ, bệnh nhân say trẻ tuổi), việc duy trì dịch là hợp lý vì những bệnh nhân này không có xu hướng giữ lại dịch. Tuy nhiên, bạn vẫn nên theo dõi đầu vào/đầu ra để đảm bảo rằng bệnh nhân không giữ lại dịch."
+    },
+    {
+     "kind": "s",
+     "text": "Không truyền dịch một cách máy móc chỉ vì thiểu niệu hoặc lactat tăng"
+    },
+    {
+     "kind": "li",
+     "text": "Nó là khá phổ biến cho các bệnh nhân trong ICU để được thực sự khối lượng cạn kiệt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân sẽ được hồi sức đầy đủ dịch trong khoa cấp cứu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân thường sẽ giữ lại dịch, vì vậy họ thường có xu hướng phát triển quá tải dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ nên truyền dịch nếu, sau khi kiểm tra cẩn thận (thường là POCUS) và xem xét tiền sử lâm sàng, có bằng chứng về sự suy giảm thể tích thực sự."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng lactate có thể xảy ra vì nhiều lý do, hầu hết trong số đó ít liên quan đến tình trạng thể tích (ví dụ, albuterol hoặc epinephrine, nhiễm trùng không xác định, sốc tim). Mức lactate tăng đòi hỏi phải đánh giá lại toàn cầu bệnh nhân, không phải quản lý dịch đầu gối. Dù sao thì cũng không chắc chắn rằng chu trình lactate có lợi, bởi vì nó thường không phản ánh sự tưới máu mô."
+    },
+    {
+     "kind": "li",
+     "text": "Không kiểm tra áp lực tĩnh mạch trung tâm hoặc sử dụng điều này để hướng dẫn hồi sức thể tích (ngoại trừ bệnh nhân bị rối loạn chức năng thất phải). Áp lực tĩnh mạch trung tâm thường không tương quan với tình trạng thể tích hoặc đáp ứng với dịch. (23774337, 18628220)"
+    },
+    {
+     "kind": "s",
+     "text": "Khi cần truyền dịch, Ringer lactat (LR) thường có lợi hơn nước muối sinh lý"
+    },
+    {
+     "kind": "li",
+     "text": "LR thường là dịch được lựa chọn trong ICU với hai trường hợp ngoại lệ sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Bệnh nhân có áp lực nội sọ cao (nước muối sinh lý bình thường có thể thích hợp hơn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Bệnh nhân bị nhiễm toan lactic do metformin (dịch tối ưu trong tình huống này đang được tranh luận sôi nổi, nhưng nó không phải là LR).",
+     "links": [
+      [
+       "metformin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đừng ngại sử dụng LR trong tăng kali máu, đây không phải là chống chỉ định với việc sử dụng LR. (15845718, 18569935, 22237237, 29121282)",
+     "compare": "Don’t be afraid to use LR in hyperkalemia, this is not a contraindication to the use of LR. 🌊 ( 15845718 , 18569935 , 22237237 , 29121282 )"
+    },
+    {
+     "kind": "li",
+     "text": "Nước muối sinh lý bình thường gây ra nhiễm toan loãng và cũng có thể làm giảm tưới máu thận. (23073953, 22580944) RCT đã chứng minh rằng NS có thể làm tăng nguy cơ suy thận. (29485926, 29485925)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc sử dụng nước muối sinh lý bình thường thường nên được hạn chế ở những bệnh nhân bị kiềm chuyển hóa hoặc tăng áp lực nội sọ."
+    },
+    {
+     "kind": "s",
+     "text": "Lợi tiểu cân bằng thải nước và natri",
+     "links": [
+      [
+       "diurese",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Không có gì lạ khi gặp phải những bệnh nhân dương tính với 5-10 lít, thường là do hồi sức quá mức tại một bệnh viện bên ngoài. Những bệnh nhân này sẽ được hưởng lợi từ lợi tiểu tích cực nếu dung nạp."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng furosemide đơn độc có xu hướng gây bài tiết nước tiểu loãng, gây tăng natri máu. Tăng natri máu này sau đó phải được điều trị bằng cách sử dụng nước tự do, do đó kết quả cuối cùng là lợi tiểu không hiệu quả."
+    },
+    {
+     "kind": "li",
+     "text": "Bổ sung thuốc lợi tiểu thiazide (ví dụ indapamide 5 mg PO mỗi ngày) sẽ tăng cường bài tiết natri qua thận, tạo điều kiện lợi tiểu hiệu quả mà không phát triển tăng natri máu. (26948252)",
+     "compare": "Addition of a thiazide diuretic (e.g. indapamide 5 mg PO daily) will enhance renal excretion of sodium, facilitating effective diuresis without the development of hypernatremia. ( 26948252 ) 📖"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu nhiễm kiềm co thắt đang phát triển và bệnh nhân vẫn tăng thể tích, có thể cần acetazolamide đường tĩnh mạch để ngăn ngừa nhiễm kiềm nặng hơn. Đối với những bệnh nhân đang trải qua lợi tiểu hoạt động, liều hợp lý là 500-1000 mg IV q12 giờ. (26836730)",
+     "compare": "If contraction alkalosis is developing and the patient remains hypervolemic, IV acetazolamide may be needed to prevent worsening alkalosis. For patients who are undergoing active diuresis, a reasonable dose is 500-1000 mg IV q12 hr. ( 26836730 )"
+    },
+    {
+     "kind": "li",
+     "text": "Thực hiện theo các chất điện giải, với việc bổ sung tích cực kali và magiê khi cần thiết."
+    }
+   ]
+  },
+  {
+   "title": "Xử trí rối loạn điện giải",
+   "en": "Electrolyte management",
+   "anchor": "Electrolyte_management",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Tăng natri máu",
+     "links": [
+      [
+       "hypernatremia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu không bao giờ nên được dung nạp, bởi vì điều này sẽ khiến bệnh nhân đau khổ (họ sẽ khát nước sâu nhưng không thể uống).",
+     "compare": "Hypernatremia should never be tolerated , because this will cause the patient to be miserable (they will be profoundly thirsty yet unable to drink)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng natri máu chưa được điều trị là một nguyên nhân gây kích động thường bị bỏ sót và chưa được điều trị đúng mức ở bệnh nhân đặt nội khí quản. Thường thì nó được điều trị bằng thuốc an thần, chứ không phải nước."
+    },
+    {
+     "kind": "li",
+     "text": "Phần lớn tăng natri máu ở ICU là do sử dụng nước tự do không đầy đủ. Một công việc chẩn đoán thường không cần thiết (trừ khi bệnh nhân bị chấn thương não và có mối quan tâm đối với đái tháo nhạt trung ương)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu nên được điều trị bằng cách uống nước tự do (tốt nhất là qua đường ruột, hoặc dưới dạng D5W tiêm tĩnh mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu hụt nước tự do thường bị đánh giá thấp. Tính toán chúng rất hữu ích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đừng chỉ tùy tiện cho một lượng nước ngẫu nhiên - tính toán chính xác lượng nước cần thiết để đạt được mức giảm natri huyết thanh mong muốn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở bệnh nhân tăng natri máu mạn tính (tăng ổn định >48 giờ), mục tiêu là giảm nồng độ natri 12 mM mỗi ngày. Đừng lo lắng về việc vượt quá mức này một chút trừ khi bệnh nhân của bạn <30-40 tuổi (nguy cơ phù não dường như rất thấp ở bệnh nhân lớn tuổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu natri đang leo lên, hãy chủ động trong điều trị tăng natri máu. Nếu tăng natri máu nhẹ bị bỏ qua, nó thường sẽ trở nên tồi tệ hơn theo thời gian (tăng natri máu thường đại diện cho thiếu nước tự do, không thể tự cải thiện)."
+    },
+    {
+     "kind": "li",
+     "text": "Không điều trị tăng natri máu bằng nước muối sinh lý nửa bình thường (đây là một điều trị tăng natri máu không hiệu quả sẽ có xu hướng gây quá tải natri/thể tích)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân quá tải thể tích đồng thời cộng với tăng natri máu, cả hai quá trình nên được điều trị đồng thời:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide cộng với thiazide liều cao có thể được sử dụng để thúc đẩy bài tiết natri (natriuresis; thảo luận trong phần trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bù nước tự do được cung cấp để điều trị tăng natri máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thực hiện theo các chất điện giải, với việc bổ sung tích cực kali và magiê. Theo dõi cân bằng đầu vào/đầu ra và nhắm mục tiêu cân bằng dịch âm."
+    },
+    {
+     "kind": "s",
+     "text": "Hạ natri máu",
+     "links": [
+      [
+       "hyponatremia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hạ natri máu bán cấp hoặc mạn tính nhẹ là phổ biến trong bệnh nặng (ví dụ natri dao động 125-135 mEq/L). Điều này không đòi hỏi phải có sự xử trí hoặc đánh giá tích cực.",
+     "compare": "Mild subacute or chronic hyponatremia is common in critical illness (e.g. sodium ranging 125-135 mEq/L). This doesn’t require aggressive management or evaluation."
+    },
+    {
+     "kind": "s",
+     "text": "Tăng kali máu",
+     "links": [
+      [
+       "hyperkalemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị truyền thống với kayexalate không hiệu quả và không nên sử dụng. Điều trị hiệu quả nhất cho tăng kali máu thường là kali niệu: kích thích bài tiết kali qua thận bằng cách sử dụng kết hợp thuốc lợi tiểu và dịch. Tuy nhiên, bệnh nhân bệnh thận giai đoạn cuối lọc máu chu kỳ sẽ chỉ cần lọc máu."
+    },
+    {
+     "kind": "li",
+     "text": "Lợi tiểu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng kali máu nhẹ: Furosemide đơn thuần có thể ổn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng kali máu nặng: Có thể chỉ định một chế độ lợi tiểu tích cực hơn, đặc biệt đối với những bệnh nhân bị tăng kali máu nặng, những người sẽ cần lọc máu khẩn cấp nếu họ không đáp ứng. Một sự kết hợp lợi tiểu tích cực tối đa là bom nephron bao gồm ~ 200 mg furosemide đường tĩnh mạch, 500-1000 mg chlorothiazide đường tĩnh mạch và 500-1000 mg acetazolamide đường tĩnh mạch.",
+     "compare": "Severe hyperkalemia: A more aggressive diuretic regimen may be indicated, especially for patients with severe hyperkalemia who will require urgent dialysis if they don’t respond. A maximally aggressive diuretic combination is the nephron bomb which consists of ~200 mg IV furosemide, 500-1000 mg IV chlorothiazide, and 500-1000 mg IV acetazolamide."
+    },
+    {
+     "kind": "li",
+     "text": "Dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mục đích ở đây là đưa bệnh nhân đến mức thể tích tuần hoàn bình thường và giữ họ ở đó. Bệnh nhân sản xuất nhiều nước tiểu để đáp ứng với lợi tiểu nên thay thế thể tích dịch này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân có toan chuyển hóa đáng kể (bicarbonate huyết thanh <20 mEq/L), dịch ưu tiên là bicarbonate đẳng trương (D5W cộng với ba ống bicarbonate 50 mEq để tạo ra dung dịch natri bicarbonate 150 mEq/L).",
+     "compare": "For patients with significant metabolic acidosis (serum bicarbonate <20 mEq/L), the preferred fluid is isotonic bicarbonate (D5W plus three 50-mEq ampules of bicarbonate to generate a 150 mEq/L solution of sodium bicarbonate). 📖",
+     "links": [
+      [
+       "fluid",
+       "hypertonic_&_isotonic_bicarbonate"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân không bị toan chuyển hóa, dịch ưu tiên là chuông sữa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước muối sinh lý bình thường chống chỉ định trong tăng kali máu, vì nó sẽ làm trầm trọng thêm. (15845718, 18569935, 22237237, 29121282)",
+     "compare": "Normal saline is contraindicated in hyperkalemia, because it will worsen it. ( 15845718 , 18569935 , 22237237 , 29121282 )"
+    },
+    {
+     "kind": "li",
+     "text": "Fludrocortisone (0,2 mg PO) có thể hữu ích để thúc đẩy bài tiết kali, đặc biệt là ở những bệnh nhân dùng thuốc ức chế men chuyển hoặc ARB.",
+     "compare": "Fludrocortisone (0.2 mg PO) may be useful to promote potassium excretion, particularly among patients taking ACE-inhibitors or ARBs."
+    },
+    {
+     "kind": "s",
+     "text": "Hạ kali máu",
+     "links": [
+      [
+       "hypokalemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu không nguy hiểm như thường thấy (hạ kali máu nhẹ thường được dung nạp tốt khi không sử dụng digoxin hoặc hạ magiê máu).",
+     "compare": "Hypokalemia isn’t as dangerous as commonly perceived (mild hypokalemia is generally well tolerated in the absence of digoxin use or hypomagnesemia)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có thể, kali nên được đưa vào cơ thể qua đường ruột. Sử dụng kali đường ruột dễ dàng hơn, rẻ hơn và an toàn hơn so với kali đường tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm tra mức magiê và bổ sung nếu cần thiết. Hạ kali máu và hạ magie máu thường cùng tồn tại. Hạ magiê máu sẽ gây lãng phí kali liên tục, do đó việc bổ sung kali thành công cũng phụ thuộc vào việc cố định magiê."
+    },
+    {
+     "kind": "li",
+     "text": "Hãy rất thận trọng về điều trị hạ kali máu ở bệnh nhân suy thận nặng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong trường hợp này, nồng độ kali mục tiêu có thể vào khoảng 3-3,5 mEq/L (không nên bắn vào nồng độ kali \"bình thường\" lạnh như đá; nồng độ kali sẽ tăng theo thời gian).",
+     "compare": "The target potassium might be around 3-3.5 mEq/L in this scenario (don’t shoot for a stone-cold “normal” potassium level; the potassium level will rise over time)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra và bổ sung mức magiê (mục tiêu > 2 mg/dL), vì điều này sẽ bảo vệ chống lại Torsade de pointes và tăng biên độ an toàn cho hạ kali máu nhẹ.",
+     "compare": "Check and replete the magnesium level (target >2 mg/dL), as this will protect against Torsade de pointes and increase the safety margin for mild hypokalemia."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngừng sử dụng chế độ uống PRN.",
+     "compare": "Discontinue PRN potassium orders."
+    },
+    {
+     "kind": "s",
+     "text": "Hạ magnesi máu",
+     "links": [
+      [
+       "hypomagnesemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thường gặp ở bệnh nhân nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Nên điều trị bằng magiê sulfate đường tĩnh mạch (magiê đường uống gây tiêu chảy và không hiệu quả trong việc cải thiện nồng độ magiê huyết thanh). Tuy nhiên, magiê oxit đường uống có thể rất tốt cho những bệnh nhân bị hạ magiê máu nhẹ và táo bón (một sự kết hợp khá phổ biến)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân bị suy giảm magiê toàn thân (ví dụ, người nghiện rượu) có thể cần điều trị liên tục để đạt được Eumangemia."
+    },
+    {
+     "kind": "s",
+     "text": "Hạ calci máu",
+     "links": [
+      [
+       "hypocalcemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nặng thường bị hạ canxi máu. Đây là một hiện tượng biểu hiện của bệnh hiểm nghèo, dường như không thực sự gây hại (với một số ngoại lệ nhất định, đáng chú ý nhất là truyền máu ồ ạt)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị hạ canxi máu nhẹ nói chung là không hiệu quả và thực sự có thể gây hại. (26836894)"
+    },
+    {
+     "kind": "li",
+     "text": "Trừ khi canxi rất thấp (ví dụ, canxi ion hóa < 0,7 mM) và/hoặc bệnh nhân dường như có triệu chứng hạ canxi máu, tốt nhất là không nên dùng canxi."
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, tốt nhất là không nên kiểm tra nồng độ canxi, ngoại trừ phòng xét nghiệm hoặc lý do cụ thể để dự kiến hạ canxi máu (ví dụ: quy trình truyền máu lớn)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Đánh giá nhồi máu cơ tim (MI) và thiếu máu cơ tim ở người bệnh nhập viện vì nguyên nhân ngoài tim",
+   "en": "MI & ischemia evaluation in the non-cardiac patient",
+   "anchor": "MI_&_ischemia_evaluation_in_the_non-cardiac_patient",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Phần này mô tả cách tiếp cận tăng troponin ở bệnh nhân \"không phải tim\" - nghĩa là bệnh nhân nhập viện vào ICU vì một vấn đề không phải tim (ví dụ: sốc nhiễm khuẩn, DKA, suy hô hấp, v.v.)."
+    },
+    {
+     "kind": "s",
+     "text": "không kiểm tra troponin thường quy ở tất cả bệnh nhân ICU",
+     "compare": "do not check troponin routinely in all ICU patients"
+    },
+    {
+     "kind": "li",
+     "text": "Khoảng ~40% bệnh nhân ICU sẽ có tăng troponin, nhưng phần lớn những bệnh nhân này không bị MI vỡ mảng (loại I). (28979516)"
+    },
+    {
+     "kind": "li",
+     "text": "ECG nên được thực hiện thường xuyên trên tất cả các bệnh nhân ICU (nếu không có gì khác, đây là cơ sở để so sánh trong suốt thời gian nằm viện của bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "text": "Troponin chỉ nên được kiểm tra nếu có nghi ngờ lâm sàng chính xác về nhồi máu cơ tim dựa trên EKG và biểu hiện lâm sàng."
+    },
+    {
+     "kind": "s",
+     "text": "Phân biệt ba nhóm tăng troponin",
+     "links": [
+      [
+       "troponin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thật không may, nồng độ troponin thường thu được khi chúng không thực sự được chỉ định. Khi điều này xảy ra, chúng ta cần phải phân loại ra nguyên nhân gây ra sự tăng troponin."
+    },
+    {
+     "kind": "li",
+     "text": "Một khái niệm quan trọng ở đây là định nghĩa phổ quát về nhồi máu cơ tim, đòi hỏi cả hai tính năng sau: (30571511)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Nồng độ troponin tăng giảm động"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Ít nhất một trong các trường hợp sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiền sử lâm sàng gợi ý NMCT (ví dụ, đau ngực thắt ngực)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Điện tâm đồ thiếu máu cục bộ mới thay đổi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bất thường chuyển động thành mới trên siêu âm tim."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng định nghĩa này, độ cao troponin có thể được sắp xếp thành ba loại:"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng troponin không phải là chỉ số MI (tổn thương cơ tim)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những bệnh nhân này có tăng troponin mà không có các đặc điểm khác của NMCT (họ không đáp ứng định nghĩa NMCT ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này cực kỳ phổ biến ở những bệnh nhân nặng và không cần điều trị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có lợi ích điều trị cho chu kỳ liên tục của troponin trong tình huống này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không cần điều trị tình trạng này (bệnh nhân không bị nhồi máu cơ tim [MI])."
+    },
+    {
+     "kind": "li",
+     "text": "Type-I MI (MI vỡ mảng bám)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những bệnh nhân này có NMCT cổ điển do vỡ mảng bám và huyết khối mạch vành cấp. Hầu hết bệnh nhân NMCT type I sẽ xuất hiện ban đầu tại bệnh viện với các dấu hiệu hoặc triệu chứng liên quan đến tim. NMCT type I có thể phát sinh như một biến chứng của bệnh hiểm nghèo, nhưng điều này không phổ biến."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MI loại I nên được điều trị bằng phác đồ điều trị điển hình thường liên quan đến MI nếu có thể (ví dụ, aspirin, thuốc ức chế P2Y12, có thể đặt ống thông tim). Tuy nhiên, khả năng cung cấp các phương pháp điều trị như vậy thường bị hạn chế do chảy máu, hạ huyết áp và tổn thương thận cấp tính."
+    },
+    {
+     "kind": "li",
+     "text": "MI loại II (thiếu máu cục bộ theo yêu cầu)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những bệnh nhân này có NMCT do tổn thương mạch vành cố định cộng với căng thẳng sinh lý (hình trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc phân loại MI loại I và loại II có thể khó khăn (bảng dưới đây có thể giúp hướng dẫn điều này). Khi nghi ngờ, siêu âm tim khẩn cấp có thể hữu ích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc điều trị NMCT type II tập trung vào điều trị các bệnh lý nền (ví dụ thiếu máu, nhiễm trùng huyết, thiếu oxy máu). Aspirin là hợp lý, nhưng nếu không những bệnh nhân này không cần điều trị đặc hiệu hướng tới ổn định mảng bám."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ truyền heparin khi thực sự có chỉ định"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng Troponin là một tình trạng đáng sợ và chúng ta có thể cảm thấy bị thôi thúc phải làm một điều gì đó. Tuy nhiên, bắt đầu truyền heparin hiếm khi là khôn ngoan ở đây. Heparin chỉ được chỉ định nếu đáp ứng cả hai điều kiện sau:",
+     "compare": "Troponin elevations are scary and we may feel compelled to do something. However, initiating a heparin infusion is rarely wise here. Heparin is indicated only if both of the following two conditions are met: 🌊"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Bệnh nhân có NMCT type I (mảng vỡ). Điều này có thể xảy ra ở những bệnh nhân có chẩn đoán không phải tim, nhưng nó không phổ biến."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Có kế hoạch đưa bệnh nhân đi thông tim khẩn cấp/cấp cứu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thực hành truyền thống sử dụng truyền heparin 48 giờ để \"xử trí y tế\" NMCT mà không cần PCI không dựa trên bằng chứng. (8006281, 1976875, 8596317) Vai trò rõ ràng duy nhất của truyền heparin là ổn định mảng bám như một cầu nối để thông tim."
+    },
+    {
+     "kind": "li",
+     "text": "Thông tin thêm về xử trí Type-I MI tại đây.",
+     "links": [
+      [
+       "mi",
+       ""
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Hỗ trợ hô hấp không xâm lấn (HFNC và BiPAP)",
+   "en": "Noninvasive respiratory support (HFNC & BiPAP)",
+   "anchor": "Noninvasive_respiratory_support_(HFNC_&_BiPAP)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Khi nào chọn BiPAP?",
+     "links": [
+      [
+       "support",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định với BiPAP:",
+     "compare": "Contraindications to BiPAP:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dịch tiết (BiPAP thường làm suy yếu đờm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ hít phải, thay đổi trạng thái tâm thần."
+    },
+    {
+     "kind": "li",
+     "text": "Các bệnh đáp ứng BiPAP một cách tinh tế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COPD, hen suyễn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù phổi do tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng giảm thông khí do béo phì."
+    },
+    {
+     "kind": "li",
+     "text": "An thần để tạo điều kiện cho dung sai BiPAP"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung, nên thử cho những bệnh nhân COPD/hen suyễn hoặc suy tim gặp khó khăn trong việc dung nạp BiPAP."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dexmedetomidine là lý tưởng, do tính chuẩn độ và thiếu ức chế hô hấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh dùng benzodiazepin (chúng đôi khi có tác dụng, nhưng thường khiến bệnh nhân bị kích động/bối rối do đó làm tình hình xấu đi).",
+     "compare": "Avoid benzodiazepines (they occasionally work, but often cause patients to be agitated/confused thereby worsening the situation)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số lựa chọn có thể bao gồm: haloperidol, fentanyl chuẩn độ cẩn thận cho bệnh nhân đói không khí nghiêm trọng."
+    },
+    {
+     "kind": "s",
+     "text": "Cách điều chỉnh thông số BiPAP"
+    },
+    {
+     "kind": "li",
+     "text": "Đơn giản chỉ cần gắn bó bệnh nhân trên BiPAP là không đủ - bạn cần chuẩn độ cài đặt để có được lợi ích tối ưu. FiO2 có thể được chuẩn độ theo độ bão hòa oxy của bệnh nhân. Phần khó khăn là điều chỉnh áp lực thở vào và thở ra."
+    },
+    {
+     "kind": "li",
+     "text": "Phù phổi do tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yếu tố then chốt ở đây là áp lực thì thở ra (áp lực này làm tăng áp lực đường thở trung bình, qua đó giảm cả tiền tải và hậu tải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp lực thở ra cho đến khi bệnh nhân cải thiện (ví dụ 10/5 ==> 15/10 ==> 18/15), Bạn cũng có thể chỉ cần sử dụng áp lực đường thở dương liên tục (CPAP). Trong trường hợp này, áp lực CPAP tăng từ 5 ==> 10 ==> 15 cm."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng CO2 máu (ví dụ, do COPD hoặc hội chứng giảm thông khí do béo phì)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chìa khóa ở đây là điều khiển p ressure (áp lực hít vào trừ áp lực thở ra), hỗ trợ công thở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp lực lái xe cho đến khi bệnh nhân cải thiện (ví dụ 10/5 ==> 15/5 ==> 18/5)."
+    },
+    {
+     "kind": "s",
+     "text": "Khi nào chọn HFNC?"
+    },
+    {
+     "kind": "li",
+     "text": "Bất kỳ bệnh nhân nào bị suy hô hấp đáng kể không có chỉ định cụ thể cho BiPAP (ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ định phổ biến nhất là viêm phổi. (25981908)"
+    },
+    {
+     "kind": "li",
+     "text": "HFNC có thể được sử dụng trong các tình huống mà BiPAP được ưa thích, nhưng bệnh nhân không thể dung nạp BiPAP (ví dụ COPD, phù phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "HFNC là phương thức hỗ trợ không xâm lấn an toàn nhất, vì vậy khi nghi ngờ đây là một lựa chọn hợp lý."
+    },
+    {
+     "kind": "s",
+     "text": "Cách điều chỉnh thông số HFNC"
+    },
+    {
+     "kind": "li",
+     "text": "FiO2 được chuẩn độ theo độ bão hòa oxy của bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Ban đầu khi bệnh nhân bị suy nhược, tốc độ dòng chảy nên được tăng lên cao nhất có thể, thường là 50-60 lít/phút (điều này cung cấp lượng thông khí và hỗ trợ PEEP tối đa)."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi bệnh nhân được cải thiện, tốc độ dòng chảy có thể được giảm xuống. Nếu có dấu hiệu thở nhanh hoặc khó thở, điều này có thể cho thấy bệnh nhân chưa sẵn sàng cai sữa."
+    },
+    {
+     "kind": "s",
+     "text": "HFNC dự phòng sau rút ống nội khí quản",
+     "links": [
+      [
+       "extubation",
+       "post-extubation_support"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Việc rút nội khí quản trực tiếp vào HFNC đã được chứng minh là làm giảm nguy cơ tái đặt nội khí quản, ngay cả ở những bệnh nhân có nguy cơ tái đặt nội khí quản thấp. (25003980, 26975498)"
+    },
+    {
+     "kind": "li",
+     "text": "Ngoại trừ những bệnh nhân được đặt nội khí quản rất ngắn để làm thủ thuật, HFNC sau rút ống thường đáng giá."
+    },
+    {
+     "kind": "li",
+     "text": "Để có lợi ích tối đa, HFNC nên được tăng lên tốc độ dòng chảy cao nhất được dung nạp (lý tưởng là 50-60 lít/phút) và tiếp tục trong ~ 24 giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Cơ chế hoạt động dường như là HFNC làm giảm công thở, do đó ngăn ngừa bệnh nhân phát triển mệt mỏi hô hấp. Để điều này có hiệu quả, nó nên được bắt đầu ngay sau khi rút nội khí quản (không phải theo cách chậm trễ sau khi bệnh nhân bị khó thở nặng)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Theo dõi hô hấp bằng khí máu động mạch (ABG), khí máu tĩnh mạch (VBG) và etCO2",
+   "en": "Respiratory monitoring (including ABG, VBG and etCO2)",
+   "anchor": "Respiratory_monitoring_(including_ABG,_VBG_and_etCO2)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Oxy hóa máu"
+    },
+    {
+     "kind": "li",
+     "text": "Cách tốt nhất để theo dõi mức ô-xy hóa là đo ô-xy máu theo mạch đập. Đo độ bão hòa oxy trong máu được ưu tiên hơn theo dõi ABG vì đo độ bão hòa oxy trong máu trực tiếp đo độ bão hòa oxy (trong khi máy đo ABG cầm tay tính toán độ bão hòa oxy)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ bão hòa oxy (không phải pO 2) là biến quan trọng nhất vì điều này trực tiếp đo lường sự cung cấp oxy cho các mô của cơ thể."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp cho độ bão hòa oxy mục tiêu ~ 90-96% thường là tối ưu, vì một vài lý do: (30355567)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lượng oxy quá mức (hyperoxia) có thể nguy hiểm, đặc biệt là sau khi ngừng tim.",
+     "compare": "Excessive amounts of oxygen (hyperoxia) can be dangerous, especially following cardiac arrest."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu sử dụng một lượng oxy cao không cần thiết, điều này sẽ che giấu sự suy giảm lâm sàng sớm (bệnh nhân sẽ cần phải xấu đi rất nhiều trước khi chúng bị khử bão hòa)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân suy hô hấp mạn tính (ví dụ COPD), nhắm mục tiêu độ bão hòa 88-92%. (30355567) PO2 thấp hơn trong phổi có thể cải thiện sự phù hợp thông khí/tưới máu, do đó cải thiện việc loại bỏ CO2."
+    },
+    {
+     "kind": "s",
+     "text": "Mục tiêu thông khí là gì?"
+    },
+    {
+     "kind": "li",
+     "text": "Thật ra, không ai biết cả. Điều này ngụ ý rằng chúng ta không nên giáo điều hay ám ảnh về việc điều chỉnh/theo dõi thông khí."
+    },
+    {
+     "kind": "li",
+     "text": "Giới hạn an toàn cao hơn cho pCO2?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân thường dung nạp rất tốt tình trạng tăng CO2 máu (ví dụ, hiện vẫn có những bệnh nhân COPD sinh sống trong cộng đồng với pCO2 >80 mm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chiến lược cho phép tăng CO₂ máu dựa trên quan điểm rằng có thể chấp nhận mức tăng CO₂ máu nhất định. Ở bệnh nhân COPD/hen hoặc ARDS, nên chấp nhận tăng CO₂ máu ở một mức độ nhất định vì điều này giúp thực hiện chiến lược thông khí cơ học bảo vệ phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chưa rõ ngưỡng pH mà khi xuống thấp hơn, tăng CO₂ máu bắt đầu gây hại. Mức pH >7,2 chắc chắn có thể chấp nhận được và pH >7,1 có lẽ cũng chấp nhận được miễn là bệnh nhân dung nạp được về mặt huyết động. Có vẻ như không có bất kỳ sự cắt giảm pH cụ thể nào dưới đó bệnh nhân sẽ biến thành một quả bí ngô."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ giới hạn an toàn của pCO2?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có thể dung nạp kiềm hô hấp (giảm CO2 máu) kém hơn tăng CO2 máu. Có nguy cơ co giật ở pH > 7,5"
+    },
+    {
+     "kind": "li",
+     "text": "Vì vậy, đối với hầu hết bệnh nhân, chúng tôi đang nhắm mục tiêu pH khoảng 7,2-7,5"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phạm vi mục tiêu của pCO2 sẽ phụ thuộc vào bicarbonate (sử dụng phương trình Henderson-Hasselbalch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ví dụ, đối với một bệnh nhân có bicarbonate 24, pCO2 an toàn sẽ là 30-65 mm."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân tăng áp lực nội sọ, mang thai hoặc tăng áp phổi nặng, có thể an toàn hơn khi nhắm mục tiêu normocarbia (pCO 2 35-45 mm). Cần chú ý hơn nữa đến các thông số khí máu ở những bệnh nhân này."
+    },
+    {
+     "kind": "s",
+     "text": "Khi nào cần làm khí máu động mạch (ABG) hoặc tĩnh mạch (VBG)?"
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, những điều này được kiểm tra quá thường xuyên, với phần lớn các kết quả có ảnh hưởng tối thiểu/không ảnh hưởng đến xử trí lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "Giá trị ABG/VBG thường không cung cấp thông tin chẩn đoán về lý do tại sao bệnh nhân bị suy hô hấp (ngoại trừ tăng thông khí do lo lắng). (21663600) Kiểm tra khí máu cho bệnh nhân suy hô hấp không rõ nguyên nhân có khả năng đưa ra chẩn đoán (trong khi các xét nghiệm như X quang ngực và siêu âm phổi có nhiều khả năng giúp ích hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "Đôi khi, xét nghiệm khí máu động mạch hoặc tĩnh mạch (ABG/VBG) có thể phát hiện bệnh não do tăng CO2 máu ở bệnh nhân ngủ gà mà không có dấu hiệu suy giảm hô hấp rõ ràng. Những bệnh nhân này thường có tiền sử tăng CO2 máu mạn tính (ví dụ, do COPD nặng hoặc hội chứng giảm thông khí do béo phì)."
+    },
+    {
+     "kind": "li",
+     "text": "ABG/VBG có thể hữu ích để theo dõi thông khí, đặc biệt là ở những bệnh nhân được đặt nội khí quản hoặc trên BiPAP/HFNC. Tuy nhiên, đây chỉ là một mẩu thông tin cần được tích hợp cẩn thận với bức tranh lâm sàng tổng thể."
+    },
+    {
+     "kind": "s",
+     "text": "Chọn khí máu tĩnh mạch (VBG) hay động mạch (ABG)?"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với hầu hết bệnh nhân, oxy hóa có thể được đo bằng đo oxy xung. Do đó, thông tin duy nhất chúng ta nhận được từ VBG/ABG là pH và pCO 2. Nếu chúng ta đã biết bicarbonate của bệnh nhân từ hóa học huyết thanh, thì VBG/ABG chỉ cung cấp một thông tin độc lập (vì pCO2 sẽ xác định độ pH dựa trên phương trình Henderson-Hasselbach)."
+    },
+    {
+     "kind": "li",
+     "text": "Giá trị VBG cực kỳ gần với giá trị ABG miễn là độ bão hòa oxy từ khí máu tĩnh mạch không quá thấp (độ bão hòa oxy VBG > 75%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân có ống thông tĩnh mạch ngoại vi cho phép loại bỏ máu. Một lượng nhỏ máu có thể được loại bỏ, cho phép theo dõi chính xác và không đau các thông số khí máu. Nếu máu tĩnh mạch được lấy mà không có ga rô và được phân tích ngay lập tức, nó thường sẽ có độ bão hòa > 75%, cho thông tin chính xác."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu độ bão hòa oxy trong khí máu động mạch phổi rất thấp (< 50-60%), thì giá trị pH và pCO2 sẽ giảm nhẹ. Tuy nhiên, chúng sẽ không xa và hướng lệch có thể dự đoán được:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "VBG pCO2 > ABG pCO 2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "pH VBG < pH ABG."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị lâm sàng không bao giờ nên dựa trên sự khác biệt nhỏ về các thông số ABG/VGB. Do đó, bạn có thể sử dụng các thông số của VBG. Hãy nhớ rằng: quyết định đặt nội khí quản dựa trên đánh giá lâm sàng, không phải là số liệu.",
+     "compare": "Clinical management should never hinge on tiny differences in ABG/VBG parameters. Therefore, it’s generally fine to use VBG parameters. Remember: the decision to intubate is based on clinical judgement, not numbers."
+    },
+    {
+     "kind": "s",
+     "text": "CO2 cuối thì thở ra (etCO2)",
+     "links": [
+      [
+       "co2",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân đặt nội khí quản, etCO2 có thể được sử dụng để ước tính và xu hướng pCO2 động mạch của bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "etCO2 sẽ luôn đánh giá thấp pCO2 trong máu, vì khí trong khí quản làm loãng CO2 khi nó đi từ phế nang đến máy thở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu etCO2 >45 mm, bệnh nhân chắc chắn có tăng CO₂ máu."
+    },
+    {
+     "kind": "li",
+     "text": "Khoảng cách giữa etCO2 và pCO2 phụ thuộc vào mức độ khỏe mạnh của phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở phổi khỏe mạnh, khoảng cách này thường < 15 mm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân mắc bệnh phổi (ví dụ COPD, viêm phổi, ARDS, PE, dập phổi), khoảng cách sẽ mở rộng."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với hầu hết bệnh nhân, sau khi đặt nội khí quản, nhịp thở thường phải được điều chỉnh để đạt được etCO2 ~ 30 mm. Điều này sẽ giúp đưa pCO2 vào khoảng an toàn (~ 35-50 mm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một ngoại lệ sẽ là ở những bệnh nhân bị nhiễm toan chuyển hóa nặng, trong đó nhịp hô hấp ban đầu nên được tối đa hóa trong nỗ lực cung cấp kiềm hô hấp bù đắp."
+    },
+    {
+     "kind": "s",
+     "text": "Thông khí phút"
+    },
+    {
+     "kind": "li",
+     "text": "Thông khí phút là thể tích khí di chuyển vào/ra khỏi phổi mỗi phút. Thông khí phút bình thường là ~ 6-7 lít/phút."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân thở máy không hiệu quả (ví dụ, không phù hợp thông khí/tưới máu, do COPD hoặc ARDS) sẽ cần thông khí nhiều hơn trong phút để đạt được mức pCO2 bình thường (ví dụ 10-14 lít/phút)."
+    },
+    {
+     "kind": "li",
+     "text": "Thông khí phút được hiển thị trên màn hình của máy thở hoặc máy BiPAP. Đối với bệnh nhân thở BiPAP, thông khí phút chỉ chính xác khi không có rò rỉ không khí xung quanh mặt nạ."
+    },
+    {
+     "kind": "li",
+     "text": "Việc chú ý đến thông khí phút có thể cực kỳ hữu ích, đặc biệt là đối với bệnh nhân dùng BiPAP. Ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân COPD thở máy > 9 lít/phút: bệnh nhân này có thể thở máy tốt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân COPD có thông khí phút <6 lít/phút nhiều khả năng bị tăng CO₂ máu."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tiếp cận sốt tại ICU",
+   "en": "Approach to fever in the ICU",
+   "anchor": "Approach_to_fever_in_the_ICU",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Nguyên nhân thường gặp",
+     "links": [
+      [
+       "fever",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng: (~ 50% trường hợp)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "C. difficile, viêm túi mật do sỏi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm khuẩn liên quan catheter nội mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm khuẩn vết mổ."
+    },
+    {
+     "kind": "li",
+     "text": "Không nhiễm trùng: (~ 50% trường hợp)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên quan đến thủ thuật (chạy thận nhân tạo, nội soi phế quản, 1-3 ngày sau phẫu thuật)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt do thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phản ứng truyền sốt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm vô trùng (viêm tụy, viêm phổi hít, ARDS)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng cai rượu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt trung ương (xuất huyết nội sọ)."
+    },
+    {
+     "kind": "s",
+     "text": "Thăm dò chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Khám thực thể, tập trung vào:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vị trí của bất kỳ ống thông nội mạch hoặc vết mổ phẫu thuật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bụng (căng hoặc đau)?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất lượng và khối lượng đờm."
+    },
+    {
+     "kind": "li",
+     "text": "X quang ngực nếu đặt nội khí quản hoặc các triệu chứng của viêm phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Cấy máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ít nhất hai bộ nuôi cấy từ các vị trí chọc tĩnh mạch khác nhau, với ít nhất một lần nuôi cấy ngoại vi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất kỳ dòng nào tại chỗ > 48 giờ nên được nuôi cấy."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm C. difficile, nếu tiêu chảy."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm thêm theo đánh giá lâm sàng (ví dụ: chụp CT bụng, chụp CT mạch cho PE)."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm thường nên tránh",
+     "compare": "test to usually avoid"
+    },
+    {
+     "kind": "li",
+     "text": "Phân tích nước tiểu và nuôi cấy từ ống thông foley: Trong trường hợp không có tắc nghẽn đường tiết niệu hoặc thao tác đường tiết niệu gần đây, viêm bàng quang hiếm khi là nguyên nhân gây sốt mới khởi phát. Nuôi cấy nước tiểu thường xuyên ở tất cả các bệnh nhân sốt ICU sẽ có xu hướng gây ra chẩn đoán dương tính giả về nhiễm trùng đường tiết niệu.",
+     "links": [
+      [
+       "cauti",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nuôi cấy dịch hút khí quản: Những xét nghiệm này thường dương tính do sự xâm lấn ở bất kỳ ai bị COPD, xơ nang hoặc đặt nội khí quản prolo-nged. Chỉ nuôi cấy đờm nếu có nghi ngờ lâm sàng chính xác về viêm phổi (ví dụ, dựa trên tăng sản xuất đờm, giảm oxy máu hoặc thâm nhiễm X quang ngực).",
+     "links": [
+      [
+       "vap",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tránh dùng thuốc hạ sốt (acetaminophen) chỉ nhằm hạ thân nhiệt khi sốt",
+     "compare": "avoid antipyretics (acetaminophen) solely for the management of fever"
+    },
+    {
+     "kind": "li",
+     "text": "Nói chung, tốt nhất là tránh dùng thuốc hạ sốt để điều trị sốt (vì chúng sẽ che khuất đường cong sốt thực sự).",
+     "compare": "It’s generally best to avoid using antipyretics with the intention of treating fever (as these will obscure the true fever curve)."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho thuốc hạ sốt có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương thần kinh (ví dụ, đột quỵ, chấn thương não thiếu oxy)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt nặng (ví dụ: > 40 C/104 F)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt dường như gây ra suy giảm lâm sàng (sốt có thể khiến một số bệnh nhân trở nên mê sảng hoặc nhịp tim nhanh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetaminophen theo lịch trình để kiểm soát cơn đau."
+    },
+    {
+     "kind": "s",
+     "text": "tránh dùng kháng sinh theo kinh nghiệm",
+     "compare": "avoid empiric antibiotics"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt không phải là dấu hiệu của kháng sinh."
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh chỉ được chỉ định trong các tình huống cụ thể:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Sốt trung tính (số lượng bạch cầu trung tính tuyệt đối <500 -or- <1,000 và giảm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Biết hoặc nghi ngờ sốc nhiễm khuẩn (bằng chứng nhiễm trùng cộng với sốc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Chỉ số nghi ngờ cao đối với nhiễm trùng khu trú cụ thể (ví dụ C. difficile, hoặc nghi ngờ viêm phổi liên quan đến thở máy). Trong tình huống này, kháng sinh theo kinh nghiệm nên được hướng vào nguồn này (trong khi chờ kết quả xét nghiệm)."
+    }
+   ]
+  },
+  {
+   "title": "Bảng kiểm an toàn khi chuyển người bệnh ra khỏi ICU",
+   "en": "safety checklist for transferring a patient out of the ICU",
+   "anchor": "safety_checklist_for_transferring_a_patient_out_of_the_ICU",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Chuyển bệnh nhân ra khỏi ICU là một quá trình phức tạp không thể dễ dàng kết tinh ở đây. Nếu bạn đang cân nhắc gọi bệnh nhân ra ngoài, sau đây là những mối quan tâm cần thiết để giải thích."
+    },
+    {
+     "kind": "li",
+     "text": "V Ý:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá các dấu hiệu quan trọng cho bất kỳ xu hướng đáng lo ngại nào (đặc biệt là nhịp tim nhanh không giải thích được/làm suy yếu hoặc thở nhanh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu sinh tồn không cần phải bình thường đối với bệnh nhân rời khỏi ICU. Tuy nhiên, các bất thường cần được điều tra đầy đủ và không xấu đi."
+    },
+    {
+     "kind": "li",
+     "text": "L abs:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét các xét nghiệm mới nhất để biết giá trị nào cần can thiệp trước khi chuyển."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm có khả năng giữ một chuyển giao: kali, lactate, hemoglobin, và giá trị khí máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giống như các chỉ số sinh tồn, các xét nghiệm không cần phải bình thường. Tuy nhiên, các bất thường cần được điều tra và quản lý thích hợp."
+    },
+    {
+     "kind": "li",
+     "text": "R N:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận với bác sĩ sản khoa bên giường bệnh xem có bất kỳ rào cản nào khi chuyển lên sàn không."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "RN biết chính xác bệnh nhân cần bao nhiêu chăm sóc và liệu chúng có phù hợp với sàn nhà hay không."
+    },
+    {
+     "kind": "li",
+     "text": "R T:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận với RT xem nhu cầu chăm sóc hô hấp có thể được đáp ứng trên sàn nhà hay không."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Chỉ cần thiết cho bệnh nhân bị rối loạn chức năng hô hấp.)"
+    },
+    {
+     "kind": "li",
+     "text": "M eds:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem lại danh sách thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại bỏ bất kỳ loại thuốc đặc hiệu nào của ICU (ví dụ: dự phòng đường tiêu hóa)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại bỏ các loại thuốc PRN có thể bị sử dụng sai."
+    },
+    {
+     "kind": "li",
+     "text": "L ines:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại bỏ bất kỳ đường động mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tháo đường truyền trung tâm hoặc ống thông HD nếu có thể. Nếu buộc phải lưu ống thông, hãy bảo đảm một khoa khác biết bệnh nhân còn ống thông và nhận trách nhiệm rút ống kịp thời. (40423960)"
+    },
+    {
+     "kind": "p",
+     "text": "Tiếng nhớ: V ery L azy R abbits R arely M ake L emonade."
+    }
+   ]
+  }
+ ]
+}

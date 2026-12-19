@@ -1,0 +1,3509 @@
+{
+ "title": "Septic Shock",
+ "date": "2025-11-11",
+ "sections": [
+  {
+   "title": "Các định nghĩa sốc nhiễm khuẩn",
+   "en": "definitions of septic shock",
+   "anchor": "definitions_of_septic_shock",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Các định nghĩa thường được sử dụng về sốc nhiễm khuẩn bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Theo định nghĩa Sepsis II, sốc nhiễm khuẩn là tình trạng nhiễm trùng gây hạ huyết áp kéo dài dù đã hồi sức dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Theo định nghĩa Sepsis III, sốc nhiễm khuẩn là tình trạng nhiễm trùng khiến bệnh nhân cần dùng thuốc vận mạch để duy trì MAP >65 mm dù đã hồi sức dịch, đồng thời lactate huyết thanh >2 mM."
+    },
+    {
+     "kind": "p",
+     "text": "Cả hai định nghĩa này đều không hoàn hảo, nhưng chúng tập trung sự chú ý của chúng ta vào hai bit chính cùng nhau giúp phân định sốc nhiễm khuẩn:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Hạ huyết áp."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Tăng lactate máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này thường là sự phản ánh của sản xuất lactate hiếu khí do epinephrine nội sinh. Nó có thể được khái niệm hóa một cách thô thiển ở đây như là một phép đo giải phóng epinephrine nội sinh của bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lactate không đặc hiệu cho sốc nhiễm khuẩn. Lactate có thể tăng lên do nhiều tình trạng nghiêm trọng (bao gồm bất kỳ trạng thái sốc, căng thẳng sinh lý, chất chủ vận beta, co giật hoặc rối loạn chức năng gan - thêm về điều này ở đây).",
+     "links": [
+      [
+       "agma",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Sepsis III đòi hỏi phải có cả hai tiêu chí, qua đó xác định nhóm bệnh nhân nặng nhất (hình bên dưới). Tuy nhiên, trên lâm sàng, bệnh nhân hạ huyết áp do nhiễm trùng đến mức phụ thuộc vào thuốc vận mạch được xem là sốc nhiễm khuẩn, bất kể nồng độ lactate."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Các bệnh cảnh lâm sàng",
+   "en": "clinical presentations",
+   "anchor": "clinical_presentations",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Sốc nhiễm khuẩn bao gồm một loạt các bệnh nhiễm trùng ở nhiều bệnh nhân khác nhau. Đây có thể là một chẩn đoán khó khăn vì bệnh nhân có thể có các chòm sao khác nhau của những phát hiện này."
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm lâm sàng sốc nhiễm khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "[#1] Đặc điểm nhiễm khuẩn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng thân nhiệt/hạ thân nhiệt/giảm thân nhiệt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng procalcitonin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CRP tăng cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Văn hóa tích cực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các dấu hiệu nhiễm trùng khu trú (ví dụ, viêm mô tế bào, viêm phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "[#2] Bằng chứng về căng thẳng sinh lý (cortisol nội sinh & giải phóng epinephrine):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng lactate máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ đường huyết hoặc tăng đường huyết (bao gồm DKA/HHS)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "NLR tăng (tỷ lệ bạch cầu trung tính/bạch cầu lympho)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim nhanh; hạ huyết áp; chỉ số sốc tăng (HR/SBP)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thở nhanh, giảm pCO2 (có thể phản ánh nhiễm toan, lipopolysacarit)."
+    },
+    {
+     "kind": "li",
+     "text": "[#3] Tổn thương cơ quan nội tạng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương thận cấp tính (bao gồm giảm lượng nước tiểu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sảng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp cần dùng thuốc vận mạch hoặc thuốc tăng co bóp cơ tim."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Siêu âm tim sẽ xác định hầu hết các nguyên nhân gây sốc không phân bố (ví dụ, rối loạn chức năng RV, rối loạn chức năng LV, chèn ép màng ngoài tim, giảm thể tích máu rõ ràng). Nếu một bệnh nhân bị sốc với siêu âm tim trông bình thường, thì họ có thể bị sốc phân tán. Nguyên nhân phổ biến nhất của sốc phân tán là sốc nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DIC (đông máu nội mạch lan tỏa)."
+    }
+   ]
+  },
+  {
+   "title": "Các ổ nhiễm trùng thường gặp và cách xác định nguồn nhiễm",
+   "en": "common sources & evaluation of source",
+   "anchor": "common_sources_&_evaluation_of_source",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "[1] Viêm phổi (~ 50%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu: Triệu chứng hô hấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: X quang ngực, POCUS phổi (Lưu ý: nếu kết quả hình ảnh không rõ ràng thì hãy tìm thêm nguồn thay thế. Bệnh nhân nhiễm trùng huyết do viêm phổi nên có viêm phổi rõ ràng.)"
+    },
+    {
+     "kind": "li",
+     "text": "[2] Urosepsis (~ 20%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu: Tiểu khó/tần suất, đau hông lưng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: Phân tích nước tiểu bất thường, cấy nước tiểu dương tính, bám mỡ quanh thận trên CT scan."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Nhiễm khuẩn huyết trong ổ bụng (~20%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm đường mật tăng dần"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đầu mối: Đau hạ sườn phải hoặc thượng vị, vàng da, co cứng, vãng khuẩn gram âm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xét nghiệm: Bilirubin tăng, siêu âm/CT cho thấy ống mật chủ giãn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm C. difficile"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Dấu hiệu: Phơi nhiễm kháng sinh gần đây, tiêu chảy, đau bụng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xét nghiệm: Phân tìm C. difficile, CT cho thấy viêm đại tràng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng ổ bụng khác (ví dụ, viêm ruột thừa, viêm túi thừa, tắc nghẽn, thủng)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Dấu hiệu: Có thể bao gồm đau, chướng bụng, buồn nôn, nôn, phẫu thuật gần đây."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xét nghiệm: CT scan, siêu âm."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Nhiễm trùng da và mô mềm"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm mô tế bào liên cầu với sốc độc"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Dấu hiệu: Viêm mô tế bào điển hình, nhưng bệnh nhân cũng có nhiễm trùng huyết. Erythroderma có thể được nhìn thấy trong một số trường hợp."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xét nghiệm: Cấy máu có thể dương tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm cân mạc hoại tử"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Dấu hiệu: Đau không tương xứng với khám lâm sàng; hoại tử/hình thành bọng nước."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xét nghiệm: CT scan, thăm dò phẫu thuật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng vết mổ (thảo luận thêm ở đây)",
+     "links": [
+      [
+       "necfas",
+       "surgical_site_infection"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[5] Nhiễm trùng nội mạch"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm khuẩn liên quan catheter nội mạch"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các dấu hiệu gợi ý gồm đỏ da hoặc nóng tại vị trí đặt catheter tĩnh mạch trung tâm hay buồng tiêm truyền, hoặc catheter hoạt động không bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xét nghiệm: Cấy máu ghép nối từ nuôi cấy dòng và ngoại vi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm nội tâm mạc"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đầu mối: Tiếng thổi, hiện tượng tắc mạch, tiền sử bệnh van tim."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xét nghiệm: Siêu âm tim, cấy máu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thận trọng: Viêm nội tâm mạc thường gây sốc tim do rối loạn chức năng van tim, chứ không phải sốc nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "text": "[6] Khác"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng nặng ở bất cứ nơi nào trong cơ thể có thể gây sốc nhiễm khuẩn. (39774315)"
+    }
+   ]
+  },
+  {
+   "title": "Các bệnh cảnh dễ nhầm với nhiễm khuẩn huyết",
+   "en": "sepsis mimics",
+   "anchor": "sepsis_mimics",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Khi nhiễm khuẩn huyết và sốc nhiễm khuẩn ngày càng được chú trọng, các bệnh lý khác cũng dễ bị chẩn đoán nhầm là sốc nhiễm khuẩn hơn. (27692840) Nên nghĩ đến bệnh lý có biểu hiện giống sốc nhiễm khuẩn khi không thấy ổ nhiễm trùng rõ ràng, thiếu bằng chứng nhiễm trùng hoặc procalcitonin thấp hơn dự kiến. Sau đây là các bệnh lý thường gây nhầm lẫn."
+    },
+    {
+     "kind": "s",
+     "text": "Bệnh nhiễm trùng dễ nhầm với sốc nhiễm khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm nội tâm mạc gây suy van tim (chi tiết)",
+     "links": [
+      [
+       "endo",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra: siêu âm tim hoàn chỉnh."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh do ve gây ra, đặc biệt là anaplasmosis (chi tiết)",
+     "links": [
+      [
+       "tick",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các dấu hiệu tiềm ẩn: Phơi nhiễm, giảm tiểu cầu, phát ban da, tan máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: PCR cho anaplasmosis, phết máu cho babesiosis (sẽ thay đổi theo địa lý)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng huyết do Candida (chi tiết)",
+     "links": [
+      [
+       "candida",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố gợi ý gồm tình trạng bệnh nguy kịch còn tiếp diễn, có ống thông tĩnh mạch trung tâm, có Candida cư trú, ức chế miễn dịch, phẫu thuật hoặc thủng đường tiêu hóa và nuôi dưỡng đường tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: Cấy máu, nồng độ beta-D-glucan."
+    },
+    {
+     "kind": "li",
+     "text": "Aspergillus xâm lấn (chi tiết)",
+     "links": [
+      [
+       "aspergillosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu: Giảm bạch cầu trung tính kéo dài, ác tính huyết học, sử dụng steroid kéo dài hoặc liều cao, viêm phổi, ho ra máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: Nồng độ Beta-D-glucan, galactomannan, nuôi cấy đờm."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi PJP (chi tiết)",
+     "links": [
+      [
+       "pjp",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu mối: Viêm phổi lan tỏa, ức chế miễn dịch (HIV, sử dụng steroid mạn tính, ức chế TNF, ác tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: Beta-D-glucan, PCR đờm gây ra."
+    },
+    {
+     "kind": "s",
+     "text": "Rối loạn nội tiết dễ nhầm với sốc nhiễm khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Khủng hoảng tuyến thượng thận (chi tiết)",
+     "links": [
+      [
+       "adrenal-crisis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu: Gần đây đã ngừng điều trị steroid, tiền sử suy thượng thận, số lượng bạch cầu ái toan bình thường hoặc tăng, \"sốc nhiễm khuẩn\" kháng thuốc vận mạch. Có thể gây đau bụng và buồn nôn/nôn, dẫn đến nhầm lẫn với nhiễm trùng huyết bụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra: Mức Cortisol (thu được trước khi điều trị steroid)."
+    },
+    {
+     "kind": "li",
+     "text": "Bão giáp (chi tiết)",
+     "links": [
+      [
+       "tstorm",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu mối: Run, to tuyến ức, nhịp tim nhanh, bệnh não."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra: TSH, T4 tự do."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm toan ceton tiểu đường (DKA) (chi tiết)",
+     "links": [
+      [
+       "dka",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu: Đái tháo đường, tăng đường huyết, khoảng trống anion lớn không giải thích được. Lưu ý rằng DKA và sốc nhiễm khuẩn thường cùng tồn tại, vì vậy chẩn đoán bệnh nhân bị DKA không loại trừ nhiễm trùng huyết đồng thời!"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: Nồng độ ketone trong nước tiểu, xét nghiệm ưu tiên là tăng nồng độ beta-hydroxybutyrat (> 3 mM)."
+    },
+    {
+     "kind": "s",
+     "text": "Bệnh tiêu hóa dễ nhầm với sốc nhiễm khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu máu mạc treo cấp tính"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu: Rung nhĩ, bệnh lý mạch máu, đau không tương xứng với khám."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: Chụp CT mạch máu bụng/xương chậu."
+    },
+    {
+     "kind": "li",
+     "text": "Tắc ruột"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: CT bụng/xương chậu."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm tụy (chi tiết)",
+     "links": [
+      [
+       "pancreatitis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu: Đau thượng vị, buồn nôn/nôn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: Lipase, CT bụng/xương chậu."
+    },
+    {
+     "kind": "li",
+     "text": "Suy gan cấp tính (more)",
+     "links": [
+      [
+       "alf",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: Xét nghiệm chức năng gan."
+    },
+    {
+     "kind": "li",
+     "text": "Xơ gan mất bù (thêm)",
+     "links": [
+      [
+       "aclf",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu mối: Hạ huyết áp mạn tính, INR tăng, giảm tiểu cầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: Các xét nghiệm chức năng gan và siêu âm có thể cho thấy dấu hiệu xơ gan. Tuy nhiên, lưu ý rằng ngay cả khi bệnh nhân bị xơ gan thì điều này cũng không loại trừ sốc nhiễm khuẩn đồng thời."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu thiamine (nhiều hơn)",
+     "links": [
+      [
+       "wernicke",
+       "decompensated_heart_failure_(shoshin_beriberi)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu: Tăng lactate máu, triệu chứng đường tiêu hóa (chán ăn, không đi tiểu, đau bụng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lấy mẫu định lượng thiamine và lập tức bắt đầu dùng thiamine đường tĩnh mạch theo kinh nghiệm.",
+     "compare": "Test: Send a thiamine level and immediately initiate empiric IV thiamine."
+    },
+    {
+     "kind": "s",
+     "text": "Ngộ độc dễ nhầm với sốc nhiễm khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm độc salicylate (chi tiết)",
+     "links": [
+      [
+       "salicylates",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các dấu hiệu gợi ý: Tiền sử sử dụng salicylat, thở nhanh, mê sảng, tăng khoảng trống anion không rõ nguyên nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra: Mức độ Salicylate."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chẹn beta hoặc nhiễm độc kênh canxi (chi tiết)",
+     "links": [
+      [
+       "ccb-2",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu mối: Nhịp tim chậm không cân xứng, tiền sử phơi nhiễm."
+    },
+    {
+     "kind": "li",
+     "text": "Ngộ độc carbon monoxide (chi tiết)",
+     "links": [
+      [
+       "co",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu: Phơi nhiễm (thường là mùa đông), thành viên trong gia đình bị bệnh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra: Mức độ Carboxyhemoglobin."
+    },
+    {
+     "kind": "li",
+     "text": "Metformin (nhiều hơn)",
+     "links": [
+      [
+       "metformin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu mối: Tiền sử phơi nhiễm, tăng lactate máu nặng không tương xứng, lactate máu ổn định."
+    },
+    {
+     "kind": "s",
+     "text": "Các bệnh cảnh khác dễ nhầm với sốc nhiễm khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Phản vệ (more)",
+     "links": [
+      [
+       "anaphylaxis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu mối: Khởi phát nhanh sau kích hoạt, nổi mề đay, ngứa, co thắt phế quản, phù mạch, biểu hiện đường tiêu hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm: Khi nghi ngờ điều trị cho cả hai quá trình (ví dụ: kháng sinh, steroid và truyền epinephrine). Theo dõi diễn biến bệnh theo thời gian. Bệnh nhân sốc phản vệ sẽ hồi phục trong vòng vài giờ (nhanh hơn bệnh nhân nhiễm trùng) và đánh giá nhiễm trùng của họ sẽ âm tính."
+    },
+    {
+     "kind": "li",
+     "text": "Thực bào máu lymphohistiocytosis (chi tiết)",
+     "links": [
+      [
+       "hlh",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu mối: Giảm tế bào, gan lách to, sốt cao, mê sảng, tăng chức năng gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra: Nồng độ ferritin tăng."
+    },
+    {
+     "kind": "li",
+     "text": "Da liễu (DRESS rất nặng hoặc AGEP)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu mối: Khám da, xem xét các thuốc có hoạt tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra: Tham khảo ý kiến bác sĩ da liễu để sinh thiết da."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi hóa học do hít sặc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu mối: Khởi phát nhanh và thường hồi phục nhanh (nhanh hơn viêm phổi do vi khuẩn thực sự)."
+    }
+   ]
+  },
+  {
+   "title": "Gói biện pháp hồi sức ban đầu trong sốc nhiễm khuẩn",
+   "en": "initial resuscitative package for septic shock",
+   "anchor": "initial_resuscitative_package_for_septic_shock",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "sepsiseval",
+     "text": "[1] Đánh giá, chỉ định xét nghiệm và rà soát dữ liệu hiện có"
+    },
+    {
+     "kind": "s",
+     "text": "xét nghiệm chung"
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải, bao gồm Ca/Mg/Phos (& canxi ion hóa trong sốc chịu lửa)."
+    },
+    {
+     "kind": "li",
+     "text": "Lactat."
+    },
+    {
+     "kind": "li",
+     "text": "CBC có sự khác biệt."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm chức năng gan."
+    },
+    {
+     "kind": "li",
+     "text": "INR, PTT."
+    },
+    {
+     "kind": "li",
+     "text": "Procalcitonin (+/- CRP trong suy thận)."
+    },
+    {
+     "kind": "li",
+     "text": "ABG/VGB (đặc biệt là đối với bệnh nhân đặt nội khí quản)."
+    },
+    {
+     "kind": "s",
+     "text": "vi sinh"
+    },
+    {
+     "kind": "li",
+     "text": "Cấy máu ngoại vi x 2."
+    },
+    {
+     "kind": "li",
+     "text": "Nuôi cấy bất kỳ dòng nào tại chỗ trong > 48 giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Nhuộm gram đờm & nuôi cấy nếu đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm nước tiểu và nuôi cấy (đặt Foley sạch)."
+    },
+    {
+     "kind": "li",
+     "text": "Các nền văn hóa có liên quan khác (ví dụ, dịch não tủy, cổ trướng)."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán hình ảnh"
+    },
+    {
+     "kind": "li",
+     "text": "X-quang ngực."
+    },
+    {
+     "kind": "li",
+     "text": "ECG."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim chính thức."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc chụp CT vùng tập trung nhiễm trùng."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét chụp CT bụng/xương chậu nếu không có nguồn xác định. (39892181)"
+    },
+    {
+     "kind": "s",
+     "anchor": "sepsisabx",
+     "text": "[2] Kháng sinh"
+    },
+    {
+     "kind": "s",
+     "text": "[#2.1] Xem lại kết quả vi sinh"
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận về dữ liệu văn hóa cũ:)",
+     "links": [
+      [
+       "ams",
+       "approach_to_archival_culture_data_showing_drug-resistant_organisms"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#2.2] Rà soát tiền sử dị ứng thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "(Phương pháp tiếp cận dị ứng beta-lactam:)",
+     "links": [
+      [
+       "penicillin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#2.3] Rà soát các kháng sinh đã dùng gần đây"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh dùng kháng sinh mà bệnh nhân mới tiếp xúc.",
+     "compare": "Avoid antibiotics to which the patient has recently been exposed."
+    },
+    {
+     "kind": "s",
+     "text": "[#2.4] Cân nhắc về dược lý"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng thanh thải qua thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét nếu GFR > ~💯 ml/phút/1,73m2 sử dụng CKD-EPI."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Xử trí thảo luận ở đây:).",
+     "links": [
+      [
+       "antibiotics",
+       "augmented_renal_clearance"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Béo phì:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CKD-EPI tính chỉ số GFR tính bằng ml/phút/1,73m2"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng sinh được định lượng dựa trên GFR tuyệt đối (ml/phút)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu diện tích bề mặt cơ thể trên 1,73 m2, chuyển đổi từ GFR được lập chỉ mục sang GFR tuyệt đối bằng cách nhân với (diện tích bề mặt cơ thể/1,73)."
+    },
+    {
+     "kind": "li",
+     "text": "Luôn luôn cho một liều nạp đầy đủ (bất kể GFR). Suy thận chỉ ảnh hưởng đến liều duy trì.",
+     "compare": "Always give a FULL loading dose (regardless of the GFR). Renal impairment only affects the maintenance doses ."
+    },
+    {
+     "kind": "li",
+     "text": "Truyền dịch kéo dài cho liều duy trì được khuyến cáo cho beta-lactam. (39996161)"
+    },
+    {
+     "kind": "s",
+     "text": "[#2.5] Lựa chọn kháng sinh thường dùng trong sốc nhiễm khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Xương sống Beta-lactam, thường là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Piperacillin-tazobactam.",
+     "links": [
+      [
+       "antibiotics",
+       "piperacillin-tazobactam"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cefepime.",
+     "links": [
+      [
+       "antibiotics",
+       "cephalosporin_G4:_cefepime"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lựa chọn piperacillin-tazobactam so với cefepime:.",
+     "links": [
+      [
+       "antibiotics",
+       "piperacillin-tazobactam_vs._cefepime"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Meropenem.",
+     "links": [
+      [
+       "antibiotics",
+       "carbapenems_(meropenem,_ertapenem)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "CHỈ dùng kháng sinh nhắm vào MRSA cho bệnh nhân có nguy cơ cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ định bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhiễm trùng mô mềm (đặc biệt là áp xe)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhiễm trùng đường (bao gồm cả bệnh nhân chạy thận nhân tạo)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chọn bệnh nhân VPCĐ.",
+     "links": [
+      [
+       "cap",
+       "mrsatx"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhiễm trùng bệnh viện (ví dụ, nhiễm trùng vết mổ)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sử dụng ma túy đường tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lựa chọn điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vancomycin.",
+     "links": [
+      [
+       "antibiotics",
+       "vancomycin_(intravenous)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Linezolid.",
+     "links": [
+      [
+       "antibiotics",
+       "oxazolidinones_(linezolid,_tedizolid)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Daptomycin.",
+     "links": [
+      [
+       "antibiotics",
+       "daptomycin"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lựa chọn tác nhân chống MRSA:.",
+     "links": [
+      [
+       "antibiotics",
+       "therapy_for_resistant_gram_positives:_vancomycin_vs._linezolid_vs._daptomycin_vs._ceftaroline"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Trong viêm phổi mắc phải tại cộng đồng, bổ sung kháng sinh có tác dụng trên các tác nhân không điển hình."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Doxycycline (thường được ưa thích).",
+     "links": [
+      [
+       "antibiotics",
+       "tetracyclines_(doxycycline,_minocycline,_tigecycline)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Azithromycin.",
+     "links": [
+      [
+       "antibiotics",
+       "azithromycin"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Lựa chọn azithromycin so với doxycycline.)",
+     "links": [
+      [
+       "antibiotics",
+       "azithromycin_vs._doxycycline"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh do ve gây ra: Doxycycline (tối thiểu).",
+     "links": [
+      [
+       "antibiotics",
+       "tetracyclines_(doxycycline,_minocycline,_tigecycline)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "C. difficile: vancomycin đường uống +/- metronidazole đường tĩnh mạch.",
+     "links": [
+      [
+       "antibiotics",
+       "metronidazole"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "source_control",
+     "text": "[3] Các ví dụ về kiểm soát ổ nhiễm"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể cần rút bỏ các dụng cụ bị nhiễm khuẩn (ví dụ ống thông tĩnh mạch trung tâm)."
+    },
+    {
+     "kind": "li",
+     "text": "Sỏi thận gây tắc nghẽn và nhiễm trùng cần phải giải ép."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm đường mật tiến triển cần ERCP hoặc giải ép qua da."
+    },
+    {
+     "kind": "li",
+     "text": "Đục hoặc tắc ruột đòi hỏi phải phẫu thuật sửa chữa."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm cân hoại tử cần phải cắt lọc."
+    },
+    {
+     "kind": "li",
+     "text": "Dẫn lưu áp xe."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng sốc độc tố: bất kỳ sự tập trung nào của nhiễm trùng gây ra sự tiết độc tố (ngay cả nhiễm trùng nhẹ) nên được dẫn lưu hoặc cắt bỏ nếu có thể.",
+     "links": [
+      [
+       "tss",
+       "source_control"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "steroid",
+     "text": "[4] Corticosteroid liều đáp ứng stress"
+    },
+    {
+     "kind": "s",
+     "text": "Nguy cơ khi dùng steroid"
+    },
+    {
+     "kind": "li",
+     "text": "Steroid liều căng thẳng không làm tăng nguy cơ bội nhiễm. Khái niệm này được thúc đẩy bởi một cách giải thích không phù hợp về kết quả thứ cấp trong thử nghiệm CORTIUS. (18184957) Nỗi sợ hãi này đã được vạch trần trong các phân tích tổng hợp và trong thử nghiệm ADRENAL lớn hơn nhiều. (19489712, 29347874)"
+    },
+    {
+     "kind": "li",
+     "text": "Các thử nghiệm ngẫu nhiên có đối chứng quy mô lớn chưa ghi nhận nguy cơ bệnh cơ do steroid. Tuy nhiên, nguy cơ này có thể tồn tại ở những bệnh nhân đang được dùng thuốc phong bế thần kinh cơ để điều trị."
+    },
+    {
+     "kind": "li",
+     "text": "Steroid làm tăng tỷ lệ tăng đường huyết (thể hiện trong nhiều RCT ở trên)."
+    },
+    {
+     "kind": "s",
+     "text": "lợi ích của steroid"
+    },
+    {
+     "kind": "li",
+     "text": "Cả phân tích tổng hợp và thử nghiệm ADRENAL cho thấy steroid làm giảm thời gian dùng thuốc vận mạch, thời gian đặt nội khí quản và thời gian nằm ICU. (29347874, 29761216) Đây là những kết quả quan trọng giúp đẩy nhanh quá trình phục hồi, tránh tác hại của điều trị và giảm chi phí.",
+     "compare": "Both the meta-analysis and the ADRENAL trial show that steroids reduce the time on vasopressors, the duration of intubation, and the length of ICU stay. ( 29347874 , 29761216 ) These are important outcomes that hasten recovery, avoid iatrogenic harms, and reduce costs."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lợi ích của steroid trong việc giảm tử vong vẫn còn gây tranh luận. Lợi ích này có thể có ở những bệnh nhân nặng nhất nếu được dùng steroid sớm. (29490185) Tuy nhiên, gần như không thể chứng minh chắc chắn có hay không có lợi ích này, vì vậy không nên quá tập trung vào câu hỏi đó."
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh thường gây ly giải tế bào vi khuẩn, giải phóng các sản phẩm của vi khuẩn vào máu và gây ra sự suy giảm lâm sàng (phản ứng Jarisch-Herxheimer). Liệu pháp steroid nạp trước có thể làm giảm hiện tượng này."
+    },
+    {
+     "kind": "s",
+     "anchor": "initialpressor",
+     "text": "[5] Khởi trị thuốc vận mạch sớm và mục tiêu MAP ban đầu"
+    },
+    {
+     "kind": "s",
+     "text": "lựa chọn thuốc vận mạch ban đầu"
+    },
+    {
+     "kind": "li",
+     "text": "🏆 Norepinephrine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Norepinephrine được khuyến cáo rộng rãi trong các hướng dẫn khác nhau. Đây là thuốc vận mạch mặc định và là thuốc chủ lực cho hồi sức nhiễm khuẩn huyết ban đầu."
+    },
+    {
+     "kind": "li",
+     "text": "Epinephrine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc dùng epinephrine cho một số bệnh nhân được chọn có nhịp tim chậm và/hoặc rối loạn chức năng tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm CAT đã chứng minh rằng epinephrine mang lại kết quả tương tự như những người có norepinephrine. (18654759)"
+    },
+    {
+     "kind": "li",
+     "text": "Cả norepinephrine và epinephrine đều làm giảm tính thấm nội mô bằng cách kích hoạt thụ thể beta-1 và beta-2. (33481407, 40176108)"
+    },
+    {
+     "kind": "li",
+     "text": "Phenylephrine thường không được ưu tiên trong sốc nhiễm khuẩn, nhưng có thể được xem xét cho những bệnh nhân thỉnh thoảng có nhịp tim nhanh không kiểm soát được (ví dụ, rung nhĩ nhanh). Nếu sử dụng phenylephrine, cần theo dõi tưới máu để đảm bảo bệnh nhân đáp ứng thuận lợi (thảo luận thêm dưới đây). (19017409, 17885646)",
+     "links": [
+      [
+       "sepsis",
+       "personalized_hemodynamic_resuscitation"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "mục tiêu MAP ban đầu thường là > 65 mm"
+    },
+    {
+     "kind": "li",
+     "text": "Trong thời gian hồi sức ban đầu, mục tiêu MAP > 65 mm nói chung là hợp lý (phù hợp với hướng dẫn của xã hội)."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi ổn định ban đầu, các mục tiêu MAP có thể được cá nhân hóa như được mô tả thêm dưới đây. Trong các nghiên cứu đánh giá mục tiêu MAP thấp hơn, nhóm nghiên cứu hạ mục tiêu MAP vài giờ sau khi bắt đầu hồi sức (ở thử nghiệm 65, thời gian trung vị đến khi hạ mục tiêu MAP là 3 giờ). (32049269)",
+     "links": [
+      [
+       "sepsis",
+       "personalized_hemodynamic_resuscitation"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "fluid",
+     "text": "[6] Hồi sức bằng dịch truyền"
+    },
+    {
+     "kind": "s",
+     "text": "Hồi sức ban đầu bằng dịch truyền"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với hầu hết các bệnh nhân không mất nhiều dịch, lượng dịch vừa phải là hợp lý (~ 30 cc/kg hoặc ~ 2 lít).",
+     "compare": "For most patients without major fluid losses, a moderate fluid volume is reasonable (~30 cc/kg or ~2 liters)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân hiếm gặp có thể có tiền sử mất thể tích đáng kể (ví dụ: buồn nôn, nôn, tiêu chảy, lượng PO kém). Những bệnh nhân này có thể được hưởng lợi từ hồi sức dịch thể tích lớn hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh nhân có thể có thể trạng thể tích bình thường hoặc tăng thể tích (ví dụ, do suy tim hoặc suy thận khi lọc máu). Nên giữ lại dịch ở những bệnh nhân như vậy."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân viêm phổi và hạ huyết áp nhẹ, vấn đề sinh lý chính của họ thường là thiếu oxy máu và tăng công thở. Những bệnh nhân này được hưởng lợi từ chiến lược bảo tồn dịch bao gồm liệu pháp vận mạch sớm."
+    },
+    {
+     "kind": "s",
+     "text": "Lựa chọn dịch truyền"
+    },
+    {
+     "kind": "li",
+     "text": "Nói chung: Ringer cho con bú."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có chỉ định cho bicarbonate (phần dưới đây): Isotonic bicarbonate (150 mEq NaBicarb trong một lít D5W).",
+     "compare": "If there is an indication for bicarbonate (section below): Isotonic bicarbonate (150 mEq NaBicarb in a liter of D5W)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về lựa chọn dịch là ở đây.).",
+     "links": [
+      [
+       "fluid",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "(Hồi sức dịch sau đó được thảo luận thêm dưới đây.)",
+     "links": [
+      [
+       "sepsis",
+       "fr"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "bicarb",
+     "text": "[7] Điều chỉnh pH"
+    },
+    {
+     "kind": "s",
+     "text": "bicarbonate"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho bicarbonate:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Toan chuyển hóa khoảng trống anion bình thường (NAGMA)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận có toan chuyển hóa (pH < 7,20)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc kháng trị với axit máu nặng (ví dụ, pH < 7,1-7.2). (37176628, 39996161)"
+    },
+    {
+     "kind": "li",
+     "text": "(Việc lựa chọn hypertonic so với bicarbonate đẳng trương được thảo luận ở đây.)",
+     "links": [
+      [
+       "fluid",
+       "hypertonic_&_isotonic_bicarbonate"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Điều chỉnh máy thở cho người bệnh đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc sử dụng VBG/ABG cho bệnh nhân đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét tăng thông khí bù trừ cho bệnh nhân bị toan chuyển hóa."
+    },
+    {
+     "kind": "s",
+     "anchor": "thiamine",
+     "text": "[8] thiamine"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho thiamine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiện rượu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy dinh dưỡng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lactate tăng không cân xứng trong bối cảnh lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng là 100 mg tiêm tĩnh mạch trực tiếp mỗi ngày.",
+     "compare": "Dose: 100 mg IV push daily."
+    },
+    {
+     "kind": "s",
+     "anchor": "DVT_prophylaxis_with_heparin",
+     "text": "[9] Dự phòng huyết khối tĩnh mạch sâu (DVT)"
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu dự phòng DVT ngay lập tức, trừ khi chống chỉ định. (33849098)",
+     "compare": "Start DVT prophylaxis immediately, unless contraindicated . ( 33849098 )"
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng cho enoxaparin trong bệnh béo phì:",
+     "compare": "Dosing for enoxaparin in morbid obesity: 💉",
+     "links": [
+      [
+       "heparin",
+       "dvtpxenoxadose"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Cơ sở của cách tiếp cận này"
+    },
+    {
+     "kind": "li",
+     "text": "Glycocalyx nội mô bao gồm các heparinoids, có cấu trúc phân tử tương tự như heparin ngoại sinh. Điều này làm tăng khả năng heparin ngoại sinh có thể ức chế hoạt động của heparinase nội sinh làm suy giảm glycocalyx nội mô (do đó bảo vệ nó). Một số xét nghiệm cho thấy heparin trọng lượng phân tử thấp có thể bảo vệ glycocalyx nội mô. (28347755, 30046671, 22507823, 22310127) Lợi ích từ heparin có thể vượt ra ngoài điều này, bao gồm cả điều hòa miễn dịch. (28832958)"
+    },
+    {
+     "kind": "s",
+     "anchor": "sup",
+     "text": "[10] Dự phòng loét do stress"
+    },
+    {
+     "kind": "li",
+     "text": "Dự phòng loét do căng thẳng được khuyến cáo cho tất cả các bệnh nhân bị sốc nhiễm khuẩn, theo các hướng dẫn khác nhau (bao gồm hướng dẫn 2024 SCCM/ASHP). (39007570, 39996161)"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế bơm proton có hiệu quả hơn thuốc ức chế thụ thể H2 và dễ sử dụng hơn (không điều chỉnh liều cho rối loạn chức năng thận).",
+     "compare": "Proton pump inhibitors are more effective than H2-receptor inhibitors and are easier to administer properly (no dose adjustment for renal dysfunction)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về dự phòng loét căng thẳng ở đây.)",
+     "links": [
+      [
+       "gib",
+       "SUP_(stress_ulcer_prophylaxis)"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Cá thể hóa hồi sức huyết động",
+   "en": "personalized hemodynamic resuscitation",
+   "anchor": "personalized_hemodynamic_resuscitation",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Điểm cuối hồi sức"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tưới máu da:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "CRT",
+     "links": [
+      [
+       "sepsis",
+       "crt"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PI (chỉ số tưới máu)",
+     "links": [
+      [
+       "sepsis",
+       "perfusionindex"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(Đổ & nhiệt độ)",
+     "links": [
+      [
+       "sepsis",
+       "mottling"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(Độ dốc nhiệt độ lõi đến ngón tay ➡)",
+     "links": [
+      [
+       "pocit",
+       "corefinger"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sản lượng nước tiểu",
+     "links": [
+      [
+       "sepsis",
+       "resus_targets:_urine_output"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim",
+     "links": [
+      [
+       "sepsis",
+       "resus_targets:_heart_rate"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp tâm trương (DBP)",
+     "links": [
+      [
+       "sepsis",
+       "dbp"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Cho con bú)",
+     "links": [
+      [
+       "sepsis",
+       "resus_targets:_lactate"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Can thiệp cốt lõi hỗ trợ tưới máu"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiệm pháp giảm liều thuốc vận mạch",
+     "links": [
+      [
+       "sepsis",
+       "vasopressorreduction"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thách thức Thuốc tăng co bóp cơ tim",
+     "links": [
+      [
+       "sepsis",
+       "inotropechallenge"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử thách Norepinephrine",
+     "links": [
+      [
+       "sepsis",
+       "nechallenge"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đáp ứng dịch & thách thức dịch",
+     "links": [
+      [
+       "sepsis",
+       "fr"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Can thiệp bổ sung & chủ đề liên quan"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vasopressin trong sốc nhiễm khuẩn (& thách thức vaso) ➡",
+     "links": [
+      [
+       "shock",
+       "vasoinsepsis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Methylene xanh ➡",
+     "links": [
+      [
+       "shock",
+       "methylene_blue_(MB)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc chịu lửa ➡",
+     "links": [
+      [
+       "shock",
+       "approach_to_refractory_shock"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chương về thuốc vận mạch ➡",
+     "links": [
+      [
+       "shock",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "crt",
+     "text": "Thời gian làm đầy mao mạch (CRT)"
+    },
+    {
+     "kind": "s",
+     "text": "Cách đo thời gian làm đầy mao mạch (CRT)"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc chung (bất kể kỹ thuật chính xác):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bàn tay nên nằm trên giường (gần ngang tim)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi có thể, tránh đo CRT ngược dòng của ống thông động mạch quay.",
+     "compare": "When possible, avoid measuring CRT upstream of a radial arterial catheter."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ánh sáng tốt là điều cần thiết để quan sát chính xác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngón trỏ thường được sử dụng (nhưng không có dữ liệu so sánh nó với các chữ số khác). Sự thay đổi giữa các ngón tay có lẽ không đáng kể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lặp lại phép đo 2-3 lần cải thiện khả năng tái tạo. Điều này đặc biệt quan trọng khi thực hiện thử thách truyền dịch hoặc vận mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng máy đo thời gian để đo thời gian chính xác được khuyến nghị rộng rãi để cải thiện tính khách quan. (41173409)"
+    },
+    {
+     "kind": "li",
+     "text": "Kỹ thuật ANDROMEDA-SHOCK:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kỹ thuật:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ấn vào mặt gan tay của đầu ngón trỏ trong mười giây. Dùng ống trượt thủy tinh để xác định áp suất thích hợp (đủ để làm trắng). (27908340)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thả tay ra và đo thời gian cho đến khi đầu ngón tay giống như các ngón tay bên cạnh."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các bác sĩ lâm sàng tham gia thử nghiệm ANDROMEDA-SHOCK đã được đào tạo bằng video này:."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Được xác nhận trong hai RCT đa trung tâm (ANDROMEDA-SHOCK I và II)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhược điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Yêu cầu sử dụng một slide kính hiển vi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chưa bao giờ được chứng minh là vượt trội so với đo thủ công của CRT (chưa có bất kỳ so sánh trực tiếp nào về các kỹ thuật này).",
+     "compare": "Never shown to be superior to manual measurement of CRT (there hasn’t yet been any head-to-head comparison of these techniques)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "ANDROMEDA-SHOCK I và II liên quan đến nhiều bộ phận chuyển động, vì vậy không rõ liệu các chi tiết cụ thể của kỹ thuật này là cần thiết hay phụ trợ."
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận thủ công để đo CRT (Ait-Oufella & Morin et al.):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kỹ thuật:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ấn ngón tay vào phía lòng bàn tay của ngón trỏ trong 15 giây. Dùng lực vừa đủ để chần phần đầu xa của móng (tạo ra lưỡi liềm mỏng và chần)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thả tay ra và dùng máy đo thời gian để đo xem ngón tay mất bao lâu để trở về đường cơ sở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đơn giản hơn là cái kính hiển vi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đã được nghiên cứu với chi tiết chi tiết hơn so với kỹ thuật kính hiển vi trượt (được mô tả trong một số lượng lớn các ấn phẩm tổng thể). (35962860, 39905546)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhược điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Từ quan điểm EBM, điều này được cho là được hỗ trợ bởi bằng chứng ít mạnh mẽ hơn về sốc nhiễm khuẩn (không được xác nhận trong RCT đa trung tâm)."
+    },
+    {
+     "kind": "s",
+     "text": "Diễn giải thời gian làm đầy mao mạch (CRT)"
+    },
+    {
+     "kind": "li",
+     "text": "<3 giây là yên tâm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này gợi ý tưới máu bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân nhiễm trùng với CRT < 3 giây có thể bị tổn hại do hồi sức dịch liên tục. (33852500; 30772908)"
+    },
+    {
+     "kind": "li",
+     "text": "3-5 giây là đáng lo ngại và có khả năng bất thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này gợi ý tưới máu bất thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân cao tuổi và ở nhiệt độ môi trường lạnh hơn, một số bệnh nhân bình thường có thể rơi vào phạm vi này, vì vậy nó không phải là bệnh lý rõ ràng. (3415066, 18082783)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong bối cảnh sốc tim, CRT > 3 có liên quan đến tỷ lệ tử vong cao hoặc hỗ trợ VA-ECMO (HR 12). (35849736)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong bối cảnh kích hoạt đáp ứng nhanh, CRT > 3 làm tăng gấp đôi nguy cơ tử vong. (32504768)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian CRT > 3 mặc dù đã hồi sức ngày càng đáng lo ngại trong bối cảnh hồi sức sốc."
+    },
+    {
+     "kind": "li",
+     "text": "> 5 giây là bất thường rõ ràng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này cho thấy sự tưới máu mô bất thường. (24894892, 39905546)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bằng chứng liên quan đến một cắt 5 giây là không mạnh mẽ. Ví dụ, một số nghiên cứu đã tìm thấy 4-4,5 giây là một điểm cắt. (30001815, 33769108) Trong thực tế, CRT và tưới máu có mối quan hệ liên tục (chứ không phải là mối quan hệ phân đôi). Tuy nhiên, bạn có thể dùng một số con số làm điểm chuẩn. Điểm cắt 3 giây nhạy nhưng không đặc hiệu đối với tưới máu kém, trong khi điểm cắt 5 giây đặc hiệu nhưng không nhạy."
+    },
+    {
+     "kind": "p",
+     "text": "Bảng này cho thấy CRT từ bệnh nhân ANDROMEDA-SHOCK-2. (41159835) Hai điểm đáng chú ý. Đầu tiên, với hồi sức liên tục, CRT lý tưởng nên xu hướng giảm (vì vậy CRT tăng là đáng lo ngại). Thứ hai, khoảng 15% bệnh nhân sẽ có CRT tăng liên tục mặc dù hồi sức tối ưu."
+    },
+    {
+     "kind": "s",
+     "text": "hạn chế của CRT"
+    },
+    {
+     "kind": "li",
+     "text": "CRT được xác định chủ quan, dẫn đến sự biến đổi giữa các quan sát viên. Ngay cả trong một nghiên cứu với một giao thức CRT được xác định nghiêm ngặt, các phép đo thường khác nhau +/- 1-2 giây. (37032676) Do đó, nếu CRT gần với ngưỡng quyết định (ví dụ: CRT đo được 3,5 giây), thì các toán tử khác nhau có thể đưa ra kết luận khác nhau về việc CRT có > 3 giây hay không."
+    },
+    {
+     "kind": "li",
+     "text": "Cạm bẫy cũng bao gồm những điều sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan (có thể có xu hướng giảm CRT)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ thân nhiệt (sẽ làm tăng CRT)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiệt độ môi trường thấp (sẽ tăng CRT)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh mạch máu ngoại biên (ví dụ, bệnh động mạch ngoại biên). (40999130)"
+    },
+    {
+     "kind": "s",
+     "anchor": "perfusionindex",
+     "text": "Chỉ số tưới máu (Pi) từ máy đo SpO₂"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này đã chuyển sang chương về độ bão hòa ABG/BVG/O2 ở đây.",
+     "links": [
+      [
+       "vbg",
+       "perfusion_index_(PI)"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "mottling",
+     "text": "Da nổi vân tím và đánh giá sơ bộ nhiệt độ da"
+    },
+    {
+     "kind": "p",
+     "text": "Gia B 2015"
+    },
+    {
+     "kind": "s",
+     "text": "da nổi vân tím"
+    },
+    {
+     "kind": "li",
+     "text": "Mottling đề cập đến co mạch quá mức của các mạch máu da, tạo ra một sự xuất hiện loang lổ (khu vực có tưới máu rất kém xuất hiện violaceous)."
+    },
+    {
+     "kind": "li",
+     "text": "Hiện tượng bong gân thường bắt đầu ở đầu gối và lan ra ngoài (hình trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm CLASSIC đã sử dụng điểm số lốm đốm > 2 (lốm đốm vượt quá xương bánh chè) như một yếu tố kích hoạt can thiệp để cải thiện tưới máu. (35709019)"
+    },
+    {
+     "kind": "li",
+     "text": "Mottling có liên quan đến tỷ lệ tử vong trong một số nghiên cứu."
+    },
+    {
+     "kind": "s",
+     "text": "nhiệt độ da"
+    },
+    {
+     "kind": "li",
+     "text": "Độ ấm của các chi có thể được sử dụng như một phép đo gián tiếp cung lượng tim."
+    },
+    {
+     "kind": "li",
+     "text": "Sốc nhiễm khuẩn ban đầu thường được đặc trưng bởi trạng thái tăng động, với các chi ấm và cung lượng tim tăng (\"sốc ấm\"). Một số bệnh nhân sau đó có thể chuyển sang trạng thái giảm cung lượng tim (ví dụ, do bệnh cơ tim nhiễm trùng hoặc dùng thuốc vận mạch quá mức). Một dấu hiệu của sự chuyển đổi này có thể là sự phát triển của các chi lạnh (\"sốc lạnh\")."
+    },
+    {
+     "kind": "s",
+     "text": "Chênh lệch nhiệt độ giữa trung tâm cơ thể và ngón tay qua ảnh nhiệt hồng ngoại"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này đã được chuyển đến chương về nhiệt kế hồng ngoại tại chỗ ở đây.",
+     "links": [
+      [
+       "pocit",
+       "corefinger"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "resus_targets:_urine_output",
+     "text": "lượng nước tiểu"
+    },
+    {
+     "kind": "s",
+     "text": "lượng nước tiểu điển hình"
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu thông thường là > 0,3-0,5 cc/kg/giờ trọng lượng cơ thể lý tưởng.",
+     "compare": "The usual goal is >0.3-0.5 cc/kg/hr ideal body weight."
+    },
+    {
+     "kind": "li",
+     "text": "Không có tỷ lệ cắt cụ thể, duy nhất cho lượng nước tiểu. Nguy cơ suy thận tăng lên dựa trên lượng nước tiểu thấp và thiểu niệu kéo dài bao lâu. Ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sản lượng nước tiểu 0,4 cc/kg trong một giờ với sự cải thiện tiếp theo có thể là tốt.",
+     "compare": "Urine output 0.4 cc/kg for an hour with subsequent improvement is probably fine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lượng nước tiểu < 0,3 cc/kg trong vài giờ gợi ý tăng nguy cơ suy thận.",
+     "compare": "Urine output <0.3 cc/kg for several hours suggests an increased risk of renal failure."
+    },
+    {
+     "kind": "s",
+     "text": "Lượng nước tiểu bảo đảm là dấu hiệu khả quan"
+    },
+    {
+     "kind": "li",
+     "text": "Một số yếu tố có thể làm tăng sản lượng nước tiểu giả: thuốc lợi tiểu, tăng đường huyết nặng (lợi tiểu thẩm thấu) hoặc hạ thân nhiệt (\"lợi tiểu lạnh\")."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu không có các yếu tố này, lượng nước tiểu đầy đủ là bằng chứng mạnh mẽ cho thấy tưới máu đầy đủ."
+    },
+    {
+     "kind": "s",
+     "text": "Thiểu niệu là dấu hiệu không đặc hiệu"
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm khi, thiểu niệu hoặc vô niệu có thể là do tắc nghẽn đường tiểu (ví dụ, ống thông Foley bị rối loạn chức năng)."
+    },
+    {
+     "kind": "li",
+     "text": "Thiểu niệu có thể phản ánh tình trạng giảm tưới máu khởi phát cấp tính (AKI trước thận) và sẽ đáp ứng khi tưới máu được cải thiện. Tuy nhiên, thiểu niệu thường là biểu hiện của hoại tử ống thận cấp (AKI tại thận), vốn không đáp ứng với các can thiệp điều chỉnh huyết động. Ở bệnh nhân suy thận do nguyên nhân tại thận, cố tăng lượng nước tiểu sẽ không hiệu quả và có thể gây hại, đặc biệt khi dùng dịch truyền."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về cách tiếp cận thiểu niệu là ở đây.)",
+     "links": [
+      [
+       "aki",
+       "approach_to_oliguria"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "resus_targets:_heart_rate",
+     "text": "nhịp tim"
+    },
+    {
+     "kind": "s",
+     "text": "nhịp tim tối ưu?"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nhiễm khuẩn nên có nhịp tim nhanh một chút. Đây là một phản ứng bù trừ giúp cải thiện cung lượng tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần nhớ công thức Cung lượng tim = Tần số tim × Thể tích nhát bóp"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim tối ưu cho bệnh nhân sốc nhiễm khuẩn có thể thay đổi giữa các bệnh nhân (ví dụ, bệnh nhân rối loạn chức năng tâm trương sẽ làm tốt hơn với nhịp tim tương đối chậm hơn). Nói chung, nhịp nhanh nhẹ có thể là tối ưu cho hầu hết bệnh nhân."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí nhịp chậm hoặc nhịp bình thường không tương xứng (ví dụ <80 nhịp/phút) kèm giảm tưới máu toàn thân"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu tưới máu hệ thống không đủ, nhịp tim bình thường thường không lý tưởng."
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim thấp có thể gợi ý lợi ích tiềm năng từ thử thách tăng co bóp."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân có máy tạo nhịp điện tử, tốc độ tạo nhịp có thể tăng lên."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí nhịp tim quá nhanh (ví dụ >140 nhịp/phút)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim nhanh quá mức có lẽ cũng không tuyệt vời:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể làm giảm sự làm đầy thất (đặc biệt là rối loạn chức năng tâm trương)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo thời gian, nhịp tim nhanh quá mức có thể làm tăng nguy cơ bệnh cơ tim do căng thẳng."
+    },
+    {
+     "kind": "li",
+     "text": "Các can thiệp tiềm năng có thể được xem xét:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Chuyển sang thuốc vận mạch với ít kích thích beta-adrenergic hơn (ví dụ, vasopressin hoặc phenylephrine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Loại bỏ các kích thích khác có thể gây nhịp tim nhanh (ví dụ, kích động, đau hoặc cai thuốc chưa được điều trị)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Bắt đầu dùng Digoxin ở bệnh nhân rung nhĩ mạn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Truyền Esmolol được tìm thấy là có lợi trong một nghiên cứu. Tuy nhiên, không thể khái quát hóa kết quả nghiên cứu đó vì bệnh nhân được dùng thuốc vận mạch liều cao và thường dùng cả levosimendan. (24108526) Có khả năng lợi ích từ esmolol phản ánh việc sử dụng beta-adrenergic quá mức. Truyền Esmolol trong sốc nhiễm khuẩn thường không được khuyến cáo.)",
+     "compare": "(Esmolol infusion was found to be beneficial in one study. However, generalization from that study is impossible because patients were on high-dose pressors and often levosimendan. ( 24108526 ) It’s likely that the benefit from esmolol reflected excessive beta-adrenergic administration. Esmolol infusion in septic shock is generally not recommended.)"
+    },
+    {
+     "kind": "s",
+     "anchor": "dbp",
+     "text": "Ý nghĩa của huyết áp tâm trương (DBP)"
+    },
+    {
+     "kind": "s",
+     "text": "Một số lưu ý về huyết áp tâm trương (DBP)"
+    },
+    {
+     "kind": "li",
+     "text": "DBP vẫn ổn định đáng kể trong toàn bộ cây động mạch (thậm chí còn hơn cả MAP). (38787296) Tuy nhiên, còng áp lực dao động ước tính DBP, vì vậy họ có thể không đo chính xác."
+    },
+    {
+     "kind": "li",
+     "text": "DBP là áp lực tưới máu của cơ tim thất trái (được tưới máu chỉ trong thời gian tâm trương)."
+    },
+    {
+     "kind": "s",
+     "text": "Yếu tố chính quyết định huyết áp tâm trương (DBP)"
+    },
+    {
+     "kind": "li",
+     "text": "Trình điều khiển chính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tông mạch máu động mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố khác tiềm năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hở van động mạch chủ (nếu có)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng độ cứng động mạch (không có khả năng được nhìn thấy trong bối cảnh sốc nhiễm khuẩn)."
+    },
+    {
+     "kind": "s",
+     "text": "ý nghĩa lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "DBP <40 mm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân có nhịp tim nhanh, DBP < 40 mm gợi ý mạnh mẽ sự giảm trương lực động mạch rõ rệt và nên nhắc nhở bắt đầu dùng thuốc vận mạch. (30447892)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông thường, áp lực đóng tới hạn > 40 mm, do đó DBP < 40 mm thường chỉ ra liệt mạch. (40668153)"
+    },
+    {
+     "kind": "li",
+     "text": "DBP <50 mm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân sốc nhiễm khuẩn và HATT < 50 mm mặc dù MAP đầy đủ (> 65 mm), điều này ngụ ý giãn mạch với áp lực mạch rộng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian có HATT < 50 mm có thể tương quan với nguy cơ tử vong và suy thận. (41120869, 30447892)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân HTN mạn tính có thể cần DBP 54-62 mm để đạt được tưới máu đầy đủ. (40668153)"
+    },
+    {
+     "kind": "s",
+     "anchor": "resus_targets:_lactate",
+     "text": "Có nên dùng lactat làm mục tiêu hồi sức?"
+    },
+    {
+     "kind": "s",
+     "text": "Cách tiếp cận chung khi đánh giá lactat"
+    },
+    {
+     "kind": "li",
+     "text": "Lactate không phải là một chỉ số về tưới máu, oxy hóa toàn thân, suy tạng hoặc chuyển hóa kỵ khí. Trong hầu hết các trường hợp, lactate đóng vai trò là một chỉ số sản xuất epinephrine nội sinh."
+    },
+    {
+     "kind": "li",
+     "text": "ANDROMEDA-SHOCK 1 đã chứng minh rằng nhắm mục tiêu tưới máu có hiệu quả hơn so với nhắm mục tiêu giảm lactate. Với việc sử dụng tưới máu ngày càng tăng như một mục tiêu hồi sức, mức độ lactate xu hướng dường như không có lợi. Thật không may, hiện tại, các bác sĩ ở Hoa Kỳ thường bị mắc kẹt với mức lactate nối tiếp để đáp ứng các số liệu nhiễm trùng huyết do tiểu bang yêu cầu khác nhau."
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi diễn biến lactat ở người bệnh không dùng epinephrine"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu lactate tiếp tục tăng, đây có thể là dấu hiệu của tổn thương bị bỏ lỡ, chẳng hạn như:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguồn lây nhiễm không bị hạn chế."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lựa chọn kháng sinh không phù hợp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chẩn đoán không chính xác hoàn toàn."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng lactate không phải là dấu hiệu cho thấy có gì đó không ổn và toàn bộ bệnh nhân cần được xem xét lại cẩn thận."
+    },
+    {
+     "kind": "li",
+     "text": "Khi mức lactate giảm đáng kể, hãy ngừng kiểm tra nó. Một khi lactate đã giảm đáng kể, nó thường dao động nhẹ theo thời gian. Dấu hiệu nhỏ ở mức lactate thường không đáng kể, nhưng có thể gây lo lắng cho bác sĩ lâm sàng."
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi diễn biến lactat ở người bệnh đang dùng epinephrine"
+    },
+    {
+     "kind": "li",
+     "text": "Epinephrine nên làm tăng nồng độ lactate. Trên thực tế, tăng lactate sau khi bắt đầu dùng epinephrine nói chung là một dấu hiệu tiên lượng tích cực! (20016405)"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu lactate tăng rất cao (ví dụ, >10 mM), bệnh nhân có thể bị toan máu đáng kể. Trong tình huống này, nên giảm dần tốc độ truyền epinephrine và thay bằng dobutamine nếu vẫn cần thuốc tăng co bóp cơ tim."
+    },
+    {
+     "kind": "s",
+     "anchor": "nechallenge",
+     "text": "[i] Nghiệm pháp thử norepinephrine"
+    },
+    {
+     "kind": "s",
+     "text": "Khi nào nên cân nhắc nghiệm pháp thử norepinephrine?"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng huyết áp mạn tính: Thử nghiệm SEPSISPAM cho thấy mục tiêu MAP 80-85 mm cải thiện chức năng thận ở nhóm bệnh nhân tăng huyết áp mạn tính, nhưng mục tiêu MAP cao hơn có liên quan đến tăng nguy cơ rung nhĩ. (24635770)"
+    },
+    {
+     "kind": "li",
+     "text": "Sinh lý gan thận: Bệnh nhân xơ gan và suy thận có thành phần hội chứng gan thận có thể được hưởng lợi từ các mục tiêu MAP cao hơn.",
+     "links": [
+      [
+       "aki",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tăng CVP (áp lực tĩnh mạch trung tâm) và/hoặc IAP (áp lực trong ổ bụng): Những áp lực tăng cao này sẽ làm giảm áp lực lái xe hiệu quả cung cấp máu cho các cơ quan nội tạng như thận (ví dụ: MAP-CVP hoặc MAP-IAP). (39904062)"
+    },
+    {
+     "kind": "li",
+     "text": "Huyết áp tâm trương < 50 mm: Huyết áp thấp có thể cho thấy giãn mạch dai dẳng. Thời gian có HATT < 50 mm có thể tương quan với nguy cơ tử vong và suy thận (xem thêm thảo luận về HATT ở đây). (41120869, 30447892)",
+     "links": [
+      [
+       "sepsis",
+       "dbp"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "chống chỉ định tương đối",
+     "compare": "relative contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Ở bệnh nhân đang dùng vasopressin, tăng liều norepinephrine có thể làm kéo dài thời gian làm đầy mao mạch. (38558268) Điều này có thể giải thích vì sao mục tiêu MAP cao hơn đi kèm tỷ lệ tử vong cao hơn trong thử nghiệm OPTIPRESS, trong đó đa số bệnh nhân dùng vasopressin liều thấp. (40358717)"
+    },
+    {
+     "kind": "li",
+     "text": "Liều norepinephrine cao: Đối với những bệnh nhân đã dùng liều norepinephrine cao, lợi ích của norepinephrine bổ sung là không rõ ràng."
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim tâm thu: LVEF giảm cho thấy tim có thể không thể đối phó với hậu gánh."
+    },
+    {
+     "kind": "s",
+     "text": "Cách thực hiện nghiệm pháp thử norepinephrine"
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu huyết áp phụ thuộc vào bối cảnh lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thách thức NE nhỏ: Nếu DBP <50, rất hợp lý để nhắm mục tiêu DBP > 50 mm và MAP > 65 mm. Điều này có thể được sử dụng trong một phạm vi rộng hơn của bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thách thức NE lớn: Thách thức MAP cao hơn tích cực hơn để nhắm mục tiêu MAP 80-85 mm. (24635770)"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá lại sau ~ 1 giờ để cải thiện tưới máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có lợi ích: giảm mục tiêu huyết áp đến mức trước."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lợi ích: tiếp tục với mục tiêu MAP cao hơn."
+    },
+    {
+     "kind": "s",
+     "anchor": "vasopressorreduction",
+     "text": "[ii] Nghiệm pháp giảm liều thuốc vận mạch"
+    },
+    {
+     "kind": "s",
+     "text": "Khi nào nên cân nhắc nghiệm pháp giảm liều thuốc vận mạch?"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân bị hạ huyết áp mạn tính (ví dụ, phụ nữ trẻ). (31990655)"
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim tâm thu: giảm hậu gánh (MAP) có thể thúc đẩy lưu lượng máu về phía trước."
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực mạch < 40 mm (điều này có thể dự đoán thể tích đột quỵ thấp; hữu ích nếu không có siêu âm tim). (40537864)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân dùng phối hợp vasopressin và norepinephrine: Sự kết hợp của hai thuốc vận mạch gây giảm tưới máu ở một số bệnh nhân do co mạch quá mức. Những bệnh nhân này có thể được hưởng lợi từ việc giảm liều vận mạch (đôi khi có thêm đồng thời một thuốc tăng co bóp cơ tim như epinephrine)."
+    },
+    {
+     "kind": "li",
+     "text": "Liều norepinephrine cực cao: Nếu cần một liều norepinephrine lớn để đạt được các mục tiêu MAP thông thường, đôi khi điều này có thể gây hại. Nhắm mục tiêu MAP thấp hơn có thể cho phép giảm liều norepinephrine xuống mức hợp lý hơn, đôi khi có cải thiện tưới máu."
+    },
+    {
+     "kind": "s",
+     "text": "Cách thực hiện nghiệm pháp giảm liều thuốc vận mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm mục tiêu MAP xuống 60-70 mm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mục tiêu MAP > 60 mm đã được chứng minh là an toàn ở 65-TRIAL, liên quan đến bệnh nhân nhiễm khuẩn cao tuổi. (32049269)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bạn chỉ đơn giản nhắm mục tiêu MAP> 60, MAP thường sẽ là ~ 70-75 mm. Do đó, có thể hữu ích khi nhắm mục tiêu rõ ràng phạm vi MAP 60-70 mm."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá lại nhu cầu tưới máu và vận mạch sau 1 giờ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự cải thiện tưới máu cho thấy thử thách giảm MAP đã thành công."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự suy giảm tưới máu cho thấy thử thách giảm MAP thất bại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu giảm mạnh liều thuốc vận mạch mà tưới máu không thay đổi, có thể trước đó bệnh nhân đã dùng thuốc vận mạch với liều cao hơn mức cần thiết. Mục tiêu của hồi sức nói chung là đạt được các mục tiêu hồi sức với liều thuốc vận mạch thấp nhất có thể. Do đó, giảm thuốc vận mạch mà không có bất kỳ thay đổi tưới máu nào được cho là có lợi."
+    },
+    {
+     "kind": "s",
+     "anchor": "inotropechallenge",
+     "text": "[iii] Nghiệm pháp thử thuốc tăng co bóp cơ tim (epinephrine hoặc dobutamine)"
+    },
+    {
+     "kind": "s",
+     "text": "Khi nào nên cân nhắc nghiệm pháp thử thuốc tăng co bóp cơ tim?"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm phân suất tống máu thất trái (cấp tính hoặc mạn tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy RV (cấp tính hoặc mãn tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực mạch < 40 mm (điều này có thể dự đoán thể tích đột quỵ thấp; hữu ích nếu không có siêu âm tim). (40537864)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim xuất hiện thấp không phù hợp (ví dụ, HR < 80 bpm)."
+    },
+    {
+     "kind": "li",
+     "text": "Lactate thấp không phù hợp so với mức độ nghiêm trọng của bệnh (normolactate không phù hợp, gợi ý giải phóng epinephrine nội sinh không đầy đủ; thảo luận ở đây)."
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định tương đối của nghiệm pháp thử thuốc tăng co bóp cơ tim",
+     "compare": "relative contraindications to an inotrope challenge"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim nhanh hoặc nhịp tim nhanh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim nhanh không kiểm soát được (ví dụ, HR > 120 b/m)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng nguy cơ rối loạn nhịp tim (ví dụ, nhịp nhanh thất gần đây, rung nhĩ kịch phát)."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim cho thấy tim tăng động."
+    },
+    {
+     "kind": "s",
+     "text": "Lựa chọn giữa epinephrine và dobutamine"
+    },
+    {
+     "kind": "li",
+     "text": "BP :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp tăng có lợi cho dobutamine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp thấp thích epinephrine."
+    },
+    {
+     "kind": "li",
+     "text": "Mức lactate:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ưu tiên dobutamine khi lactate tăng rõ rệt (>5 mM) hoặc toan chuyển hóa chưa kiểm soát được, hoặc khi có cả hai tình trạng. Epinephrine có thể làm tăng sản xuất lactate trong điều kiện hiếu khí, làm nặng thêm tình trạng toan chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ lactate thấp (dưới ~ < 4 mM) ủng hộ epinephrine. Nồng độ lactate thấp gợi ý thiếu hụt epinephrine nội sinh (thảo luận thêm ở đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu việc theo dõi diễn biến nồng độ lactate có vai trò quan trọng, nên ưu tiên dobutamine. Epinephrine sẽ làm tăng lactate, khiến diễn biến nồng độ lactate khó diễn giải."
+    },
+    {
+     "kind": "s",
+     "text": "Cách thực hiện nghiệm pháp thử epinephrine"
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu truyền epinephrine ở mức 4-5 mcg/phút.",
+     "compare": "Start an epinephrine infusion at 4-5 mcg/min."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu huyết áp tăng, norepinephrine giảm."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá lại sau một giờ. Dấu hiệu của phản ứng tích cực với epinephrine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cải thiện tưới máu (điểm cuối chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu epinephrine gây ra huyết áp tăng đáng kể, cho phép truyền norepinephrine giảm >> 4 mcg/phút, điều này cho thấy epinephrine có lợi.",
+     "compare": "If epinephrine causes a dramatic elevation in BP, allowing the norepinephrine infusion to be decreased by >>4 mcg/min, this suggests that epinephrine is beneficial."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có nhịp tim nhanh bệnh lý hoặc rối loạn nhịp tim."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu epinephrine có tác dụng, bạn có thể tiếp tục dùng. Nếu không, bạn có thể ngừng sử dụng.",
+     "compare": "If epinephrine is helpful, then continue it. Otherwise, discontinue it."
+    },
+    {
+     "kind": "s",
+     "text": "Cách thực hiện nghiệm pháp thử dobutamine"
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu truyền dobutamine với liều 5 mcg/kg/phút.",
+     "compare": "Start a dobutamine infusion at 5 mcg/kg/min."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu huyết áp giảm, norepinephrine tăng nồng độ. Tuy nhiên, giảm huyết áp rõ rệt cho thấy đáp ứng kém với dobutamine, vì vậy nếu huyết áp giảm đột ngột, thì chỉ cần tắt dobutamine."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá lại sau một giờ. Dấu hiệu phản ứng tích cực với dobutamine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Điểm cuối chính: Cải thiện tưới máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Huyết áp ổn định cho thấy phản ứng tích cực (trong khi huyết áp có nhiều khả năng giảm ở những người không đáp ứng). (38792934)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Không có nhịp tim nhanh quá mức hoặc nhịp tim nhanh."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu dobutamine có tác dụng, bạn có thể tiếp tục dùng. Nếu không, bạn có thể ngừng sử dụng.",
+     "compare": "If dobutamine is helpful, then continue it. Otherwise, discontinue it."
+    },
+    {
+     "kind": "s",
+     "anchor": "fr",
+     "text": "[iv] Khả năng đáp ứng với dịch và nghiệm pháp truyền dịch"
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên tắc xử trí dịch trong sốc nhiễm khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực tĩnh mạch trung tâm thấp và tĩnh mạch chủ dưới bị sụp đổ có thể là kết quả của sự giãn mạch và phân phối máu ra khỏi tĩnh mạch trung tâm (chứ không phải là giảm thể tích máu thực sự). Do đó, IVC bị sụp đổ không nên được hiểu là một dấu hiệu cho thấy cung cấp dịch. Hơn nữa, áp lực tĩnh mạch trung tâm thấp có thể tạo điều kiện tưới máu mô bằng cách tăng gradient áp lực trên các mô (bằng MAP-CVP)."
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải thể tích do sử dụng tinh thể quá mức có thể làm hỏng glycocalyx nội mô và làm suy giảm trở lại tĩnh mạch (do đó làm suy giảm tưới máu cơ quan). (38658435)"
+    },
+    {
+     "kind": "li",
+     "text": "Phần lớn các tinh thể quản lý trong boluses dịch sẽ rò rỉ ra khỏi mạch máu vào mô kẽ (95% trong một số nghiên cứu!). (22165353) Thảo luận thêm tại đây:"
+    },
+    {
+     "kind": "li",
+     "text": "Nói chung, tránh dùng dịch liên tục sau khi hồi sức ban đầu:",
+     "compare": "⚠️ Generally, avoid ongoing fluid administration after the initial resuscitation :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau hồi sức ban đầu, hầu hết các RCT có xu hướng ủng hộ chiến lược hạn chế dịch. (39996161)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân ICU thường nhận khoảng 1,5 lít dịch mỗi ngày qua các đường truyền tĩnh mạch và khi dùng kháng sinh. Dinh dưỡng qua đường tiêu hóa có thể làm tổng lượng này tăng lên >2-3 lít mỗi ngày. Chỉ riêng lượng dịch này đã là quá nhiều, ngay cả khi chưa truyền thêm dịch tinh thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi cẩn thận cân bằng dịch ròng của bệnh nhân (đầu vào - đầu ra). Trong trường hợp không có giảm thể tích máu rõ rệt trước khi nhập viện, có lẽ khôn ngoan là tránh cho phép bệnh nhân chạy nhiều hơn ~ 4-5 lít net dương tính.",
+     "compare": "💡 Keep careful track of the patient’s net fluid balance (inputs – outputs). In the absence of marked hypovolemia prior to admission, it’s probably wise to avoid allowing the patient to run more than ~4-5 liters net positive."
+    },
+    {
+     "kind": "s",
+     "text": "Khái niệm đáp ứng với bù dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu đáp ứng với dịch cho thấy dịch sẽ không có lợi."
+    },
+    {
+     "kind": "li",
+     "text": "Sự hiện diện của đáp ứng với dịch cho thấy dịch có thể có lợi tạm thời. Tuy nhiên, phần lớn dịch được tiêm sẽ thoát ra khỏi mạch máu. Do đó, đánh giá liên tục về đáp ứng với dịch có thể dẫn đến một chu kỳ luẩn quẩn của việc sử dụng dịch vĩnh viễn (hình trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Đáp ứng dịch được hiểu tốt nhất là tín hiệu nguy hiểm cho thấy rằng dịch tiếp tục có hại:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đáp ứng với dịch là bình thường và không nhất thiết cho thấy cần phải truyền dịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự vắng mặt của đáp ứng với dịch là bệnh lý và gợi ý rằng bệnh nhân đã phát triển quá tải dịch."
+    },
+    {
+     "kind": "s",
+     "text": "Các nghiệm pháp đánh giá khả năng đáp ứng với bù dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng chân thụ động, với phép đo các biến như:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi thể tích nhát bóp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng etCO2 (> ~ 5% tăng) hoặc CO2 thể tích (> ~ 7,5% tăng).",
+     "links": [
+      [
+       "co2",
+       "etCO2_to_determine_fluid_responsiveness"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng chỉ số tưới máu đo oxy máu (tăng > 10-20%). (33332814)"
+    },
+    {
+     "kind": "li",
+     "text": "Biến thể hồi phục trong lưu thông:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này đòi hỏi: hô hấp thụ động trên máy thở, thể tích thủy triều > 8 cc/kg, nhịp xoang.",
+     "compare": "This requires: passive respiration on a ventilator, tidal volume >8 cc/kg, sinus rhythm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các biến số có thể được đánh giá bao gồm: biến thiên IVC, biến thiên áp lực mạch."
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu chí truyền dịch trong thử nghiệm CLASSIC"
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm CLASSIC đã chứng minh rằng chiến lược hạn chế dịch là an toàn và có lẽ có lợi (với xu hướng giảm đặt nội khí quản ở những bệnh nhân được chọn ngẫu nhiên theo chiến lược hạn chế dịch)."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chí quản lý dịch trong nhóm chiến lược hạn chế dịch bao gồm một trong các tiêu chí sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lactate > 4 mM."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MAP <50 mm dù đang truyền thuốc vận mạch, có hoặc không kèm thuốc tăng co bóp cơ tim (hạ huyết áp kháng trị)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lốm đốm phía trên xương bánh chè."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sản lượng nước tiểu <0,1 ml/kg/giờ trong hai giờ đầu tiên.",
+     "compare": "Urine output <0.1 ml/kg/hr for the first two hours."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mất nước liên tục (ví dụ, nôn, tiêu chảy)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế sử dụng tinh thể có thể gây khó chịu. Tuy nhiên, nếu bệnh nhân không đáp ứng được các tiêu chí trên, chiến lược này phù hợp với bằng chứng dựa trên RCT. (35709019)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Bệnh cơ tim do nhiễm khuẩn huyết",
+   "en": "septic cardiomyopathy",
+   "anchor": "septic_cardiomyopathy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Những điểm dễ nhầm lẫn về bệnh cơ tim do nhiễm khuẩn huyết"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Không có tên đồng thuận. Các bài báo khác nhau đề cập đến bệnh cơ tim do nhiễm khuẩn huyết, rối loạn chức năng cơ tim do nhiễm khuẩn huyết, rối loạn chức năng tim do nhiễm khuẩn huyết và bệnh cơ tim liên quan đến nhiễm khuẩn huyết."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Không có định nghĩa lâm sàng đồng thuận về bệnh cơ tim nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Do đó, không có dữ liệu dịch tễ học chính xác về bệnh cơ tim nhiễm khuẩn. Tuy nhiên, nó dường như phổ biến (xảy ra ở khoảng một nửa số bệnh nhân bị sốc nhiễm khuẩn, ở các mức độ khác nhau)."
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm chính của bệnh cơ tim do nhiễm khuẩn huyết"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Rối loạn chức năng cơ tim thường toàn bộ và hai thất. Tuy nhiên, có thể hiểu rằng các yếu tố tồn tại trước hoặc chồng lên nhau có thể gây ra thất bại chủ yếu của một trong hai tâm thất, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thất bại chiếm ưu thế thất phải có thể xảy ra trong bối cảnh sức cản mạch phổi tăng do thông khí với áp lực đường thở cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy đa tạng thất trái có thể xảy ra ở bệnh nhân có rối loạn chức năng thất trái từ trước."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn mạch không kiểm soát được có thể làm giảm sau tải tâm thất trái, khiến LVEF vẫn được bảo tồn."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Giãn thất trái."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Giảm đáp ứng với hồi sức dịch và catecholamine (ví dụ, tăng vận mạch đột ngột mà không có đáp ứng lâm sàng rõ ràng)."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Nguyên nhân do hội chứng mạch vành cấp không có."
+    },
+    {
+     "kind": "li",
+     "text": "[5] Cấp tính và có thể đảo ngược:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường bắt đầu trong vòng ~ 2-3 ngày kể từ khi bắt đầu sốc nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường giải quyết trong vòng 7-10 ngày. (32377972)"
+    },
+    {
+     "kind": "s",
+     "text": "đầu mối lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Cung lượng tim thấp (ví dụ, chi mát)."
+    },
+    {
+     "kind": "li",
+     "text": "Sốc kháng thuốc vận mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Không đáp ứng với tăng tiền gánh."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm toàn thân sâu (ví dụ, hội chứng sốc nhiễm độc hoặc sốc nhiễm khuẩn gram âm sâu)."
+    },
+    {
+     "kind": "li",
+     "text": "Tiền sử suy tim trước đó (bệnh cơ tim nhiễm trùng có thể làm trầm trọng thêm). (36893835)"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán bệnh cơ tim do nhiễm khuẩn huyết"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "NMCT cấp.",
+     "links": [
+      [
+       "mi",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Viêm cơ tim, ví dụ:",
+     "links": [
+      [
+       "myocarditis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên quan đến nhiễm trùng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên quan đến HLH."
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim mạn tính ổn định so với trước điều trị."
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim mạn tính cộng với bệnh cơ tim nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh cơ tim do căng thẳng (hay còn gọi là bệnh cơ tim Takotsubo).",
+     "links": [
+      [
+       "takotsubo",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Căng thẳng CM thường không liên quan đến RV, trong khi bệnh cơ tim nhiễm khuẩn thì có."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Căng thẳng CM thường cho thấy các bất thường đặc hiệu trên siêu âm tim (ví dụ, phình đỉnh), trong khi bệnh cơ tim nhiễm khuẩn cho thấy rối loạn chức năng cơ tim lan tỏa."
+    },
+    {
+     "kind": "li",
+     "text": "LVOTO (tắc nghẽn đường ra LV).",
+     "links": [
+      [
+       "lvoto",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Suy thất phải do tắc mạch phổi."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "[1] ECG"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có bất thường đặc hiệu phù hợp với bệnh cơ tim nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ECG là cần thiết để giúp loại trừ hội chứng mạch vành cấp."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Troponin"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng Troponin trong nhiễm trùng huyết là phổ biến. Nhìn chung, điều này có liên quan đến tăng tỷ lệ tử vong."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Troponin thường chỉ tăng tối thiểu trong bệnh cơ tim nhiễm khuẩn. (36893835)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Troponin có thể giúp loại trừ nhồi máu cơ tim (MI) típ 1 và có lẽ cả viêm cơ tim. (36789232)"
+    },
+    {
+     "kind": "li",
+     "text": "[3] Mức Ferritin (nếu HLH là một cân nhắc).",
+     "links": [
+      [
+       "hlh",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[4] Siêu âm tim (Phạm vi của các dấu hiệu bất thường được thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "[5] Chụp CT mạch máu để loại trừ PE: Nếu suy thất phải là một đặc điểm chủ yếu."
+    },
+    {
+     "kind": "li",
+     "text": "[6] Đánh giá chẩn đoán thêm về nhiễm trùng huyết, nếu cần. Nếu chẩn đoán nhiễm trùng huyết không rõ ràng, các nghiên cứu tiếp theo có thể bao gồm procalcitonin, CRP và đánh giá nhiễm trùng bổ sung. Chẩn đoán bệnh cơ tim nhiễm khuẩn sẽ được dự kiến sẽ xảy ra trong bối cảnh nhiễm khuẩn huyết không rõ ràng."
+    },
+    {
+     "kind": "s",
+     "text": "Chức năng tâm thu thất trái (LV)"
+    },
+    {
+     "kind": "li",
+     "text": "LVEF (phân suất tống máu thất trái):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LVEF bị ảnh hưởng mạnh bởi các điều kiện tải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc nhiễm khuẩn có thể gây ra sự giả bình thường hóa LVEF do giãn mạch toàn thân, gây giảm hậu gánh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EF < 45% phù hợp với bệnh cơ tim nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "text": "MAPSE (chuyến tham quan tâm thu mặt phẳng hình khuyên trung gian):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây có thể là một chỉ số hữu ích của chức năng thất trái tâm thu trong bệnh cơ tim nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MAPSE có thể là một tiên lượng tương đối mạnh về tử vong. (33388489)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MAPSE có thể có những điểm tương đồng với GLS (căng thẳng theo chiều dọc toàn cầu), nhưng phép đo của nó không yêu cầu theo dõi đốm"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạn chế đối với MAPSE có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bất thường chuyển động thành khu vực."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Góc phụ thuộc."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vôi hóa và van nhân tạo. (33388489)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chỉ khả thi ở ~60% bệnh nhân nặng. (36789232)"
+    },
+    {
+     "kind": "li",
+     "text": "GLS (chủng dọc toàn cầu):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm sức căng dọc toàn bộ có thể là chỉ số nhạy cảm nhất của bệnh cơ tim nhiễm khuẩn (với trung bình -14%, so với giá trị bình thường dưới -17%). GLS giảm vào ngày thứ 1 có thể dự báo phân suất tống máu sẽ giảm trong vài ngày tiếp theo. (36789232)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Căng thẳng theo chiều dọc toàn cầu ít bị ảnh hưởng bởi những thay đổi về hậu tải. (32377972)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GLS < 20% có thể phù hợp với bệnh cơ tim nhiễm khuẩn. (36789232)"
+    },
+    {
+     "kind": "s",
+     "text": "Rối loạn chức năng tâm trương thất trái (LV)"
+    },
+    {
+     "kind": "li",
+     "text": "Sóng e 'bên:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "E 'bên < 8 cm/s có giá trị tiên lượng tử vong cao trong sốc nhiễm khuẩn. (32377972)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là một trong những biện pháp độc lập nhất về chức năng tâm trương nội tại. (36893835)"
+    },
+    {
+     "kind": "li",
+     "text": "E/đ ':"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "E/e bên > 13 cm/s hoặc E/e vách ngăn > 15 cm/s gợi ý bệnh cơ tim nhiễm khuẩn. (38669408)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "E/e 'thường tương quan với áp lực tâm trương cuối LV. Tuy nhiên, trong nhiễm trùng huyết, mối quan hệ này ít mạnh hơn so với suy tim sung huyết. (36893835)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng E/e' dự đoán tử vong. (32377972)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuy nhiên, E/e 'có thể bị hạn chế ở những bệnh nhân có bất thường chuyển động thành vùng, bệnh van hai lá, thở máy, tuổi và bệnh màng ngoài tim. (33388489)"
+    },
+    {
+     "kind": "s",
+     "text": "Rối loạn chức năng thất phải"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng thất phải thường gặp ở bệnh nhân nhiễm trùng huyết. Mối liên quan giữa rối loạn chức năng thất phải và bệnh cơ tim nhiễm khuẩn có thể đơn giản hơn vì nhiễm khuẩn huyết không gây giảm hậu gánh của tâm thất phải."
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu siêu âm tim của rối loạn chức năng RV có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn RV/LV> 0,6"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TAPSE < 16 mm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sóng TDI STr (vận tốc vòng ngoài tâm thu ba lá) < 10 cm/s."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diện tích thay đổi phân đoạn RV < 35%."
+    },
+    {
+     "kind": "s",
+     "text": "Cộng hưởng từ tim (CMRI)"
+    },
+    {
+     "kind": "li",
+     "text": "CMRI không được sử dụng rộng rãi do những hạn chế về hậu cần."
+    },
+    {
+     "kind": "li",
+     "text": "CMRI có thể hữu ích trong việc phân biệt bệnh cơ tim nhiễm khuẩn với viêm cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh cơ tim nhiễm khuẩn được đánh dấu bằng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng cường cơ tim đồng nhất trên hình ảnh T2 (phù)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có tăng gadolinium muộn. (36893835)"
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "p",
+     "text": "Không có bằng chứng chất lượng cao về điều trị bệnh cơ tim nhiễm khuẩn. Như vậy, sau đây chỉ là một số khái niệm cần xem xét:"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh các yếu tố làm nặng thêm:",
+     "compare": "Avoid aggravating factors :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid liều căng thẳng có thể có lợi (cytokine viêm có thể làm nặng thêm bệnh cơ tim nhiễm khuẩn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị sốt (để giảm giãn mạch hệ thống và tiêu thụ oxy toàn thân)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị run rẩy hoặc kích động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có một công thở rất cao và sốc chịu lửa, hãy xem xét đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc giảm/ngừng dexmedetomidine (một chất giao cảm), đặc biệt nếu nhịp tim dưới mức tối ưu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng thiamine có thể có lợi nếu thiếu hụt."
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí khối lượng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh quá tải âm lượng.",
+     "compare": "Avoid volume overload."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc việc lấy dịch nếu có nghẹt hệ thống đáng kể hoặc phù phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Co thắt mạch máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh sử dụng quá nhiều thuốc co mạch, vì chúng có thể thúc đẩy quá tải.",
+     "compare": "Avoid excessive use of vasoconstrictors, as these may promote excessive afterload."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự kết hợp của norepinephrine cộng với vasopressin (không có bất kỳ sự co bóp nào) thường là không tối ưu."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp tăng co bóp theo yêu cầu để thúc đẩy tưới máu đầy đủ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dobutamine có thể hữu ích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Epinephrine có khả năng mạnh hơn dobutamine nhưng có thể làm tăng nồng độ lactate nhân tạo."
+    },
+    {
+     "kind": "li",
+     "text": "Canxi truyền tĩnh mạch?",
+     "links": [
+      [
+       "hypocalcemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm độ nhạy canxi cơ tim có thể góp phần gây trầm cảm cơ tim. (36788939)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền canxi tĩnh mạch liều thấp có ý nghĩa đối với bệnh nhân có nồng độ canxi ion hóa giảm rõ rệt (ví dụ, có lẽ iCa < 0,8 mM). Tuy nhiên, lưu ý rằng việc sử dụng canxi quá mức có thể làm trầm trọng thêm tình trạng suy tạng."
+    },
+    {
+     "kind": "li",
+     "text": "Xanh methylen?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh lý bệnh của bệnh cơ tim nhiễm khuẩn có thể liên quan đến mức độ quá mức của oxit nitric và rối loạn chức năng ty thể. Về mặt lý thuyết, methylene xanh có thể giải quyết những vấn đề này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số nghiên cứu tiến cứu đã phát hiện ra rằng xanh methylene cải thiện hiệu suất cơ tim trong sốc nhiễm khuẩn. (20109575, 7634806)"
+    },
+    {
+     "kind": "li",
+     "text": "Hỗ trợ tim mạch cơ học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số ít các báo cáo mô tả xử trí thành công với sự hỗ trợ cơ học (ví dụ, ECMO)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hỗ trợ cơ học rất có thể có lợi cho những bệnh nhân có thể điều trị giãn mạch thành công để kiểu hình sinh lý bị chi phối bởi cung lượng tim kém (nghĩa là hồ sơ huyết động suy tim \"tinh khiết\")."
+    },
+    {
+     "kind": "li",
+     "text": "Các phương pháp điều trị bổ sung phù hợp với kiểu hình lâm sàng, tương tự như các bệnh nhân suy tim khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thất bại LV:",
+     "links": [
+      [
+       "chf",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lỗi RV:",
+     "links": [
+      [
+       "rv",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc vật liệu chịu lửa:",
+     "links": [
+      [
+       "shock",
+       "approach_to_refractory_shock"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bệnh não do nhiễm khuẩn huyết",
+   "en": "septic encephalopathy",
+   "anchor": "septic_encephalopathy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Khái niệm bệnh não do nhiễm khuẩn huyết chưa được định nghĩa rõ ràng và bao hàm nhiều tình trạng không đồng nhất."
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Sảng có lẽ là biểu hiện lâm sàng phổ biến nhất."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu sót thần kinh khu trú nên không có."
+    },
+    {
+     "kind": "s",
+     "text": "Điện não đồ (EEG) trong bệnh não do nhiễm khuẩn huyết"
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu sau đây có thể xảy ra khi mức độ nghiêm trọng của bệnh tăng lên. Chúng có thể được sử dụng để theo dõi sự tiến triển."
+    },
+    {
+     "kind": "li",
+     "text": "[#1] Theta-phạm vi làm chậm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh não lâm sàng có thể không phải là bằng chứng ở giai đoạn này."
+    },
+    {
+     "kind": "li",
+     "text": "[#2] Hoạt động delta nhịp nhàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ban đầu, hoạt động delta nhịp nhàng có thể không liên tục."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi tiến triển xấu đi, hoạt động nhịp nhàng của delta có thể trở nên dai dẳng và nổi bật hơn."
+    },
+    {
+     "kind": "li",
+     "text": "[#3] Sóng ba pha."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xảy ra ở ~ 10% bệnh nhân nhiễm trùng huyết. (39547740)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể liên quan đến suy thận."
+    },
+    {
+     "kind": "li",
+     "text": "[#4] Ức chế là dấu hiệu nặng nhất. (39014421)"
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên nhân và các chẩn đoán phân biệt có thể trùng lặp"
+    },
+    {
+     "kind": "li",
+     "text": "Sảng do nhiễm trùng huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng của thuốc (thuốc an thần, opioid)."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương hạ đường huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương giảm tưới máu (bao gồm đột quỵ đầu nguồn)."
+    },
+    {
+     "kind": "li",
+     "text": "Đột quỵ thiếu máu não cấp tính có biến chứng nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận."
+    },
+    {
+     "kind": "li",
+     "text": "Suy gan."
+    },
+    {
+     "kind": "li",
+     "text": "DIC (đông máu nội mạch khuếch tán)."
+    },
+    {
+     "kind": "li",
+     "text": "NCSE (động kinh trạng thái không co giật)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm nội tâm mạc có liên quan đến một loạt các biến chứng CNS bổ sung (thảo luận ở đây).",
+     "links": [
+      [
+       "endo",
+       "neurologic_complications"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi khuẩn huyết thường không dẫn đến viêm màng não hoặc áp xe não, trừ khi có viêm nội tâm mạc đồng thời. (Wijdicks 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "(Chẩn đoán phân biệt hoàn chỉnh hơn trong chương về tình trạng tâm thần thay đổi ở đây.)",
+     "links": [
+      [
+       "coma",
+       "differential"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Các xét nghiệm và thăm dò có thể cân nhắc"
+    },
+    {
+     "kind": "li",
+     "text": "CT scan có thể được thực hiện nếu có lo ngại về đột quỵ cấp tính hoặc xuất huyết (nhưng thường âm tính)."
+    },
+    {
+     "kind": "li",
+     "text": "MRI có giá trị chẩn đoán xác định hơn trong việc loại trừ các tổn thương cấu trúc."
+    },
+    {
+     "kind": "li",
+     "text": "Điện não đồ có thể giúp loại trừ động kinh không co giật."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm trong chương về tình trạng tâm thần thay đổi ở đây.)",
+     "links": [
+      [
+       "coma",
+       ""
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

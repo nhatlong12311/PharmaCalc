@@ -1,0 +1,1653 @@
+{
+ "title": "Atrial Fibrillation (AF) & Flutter complicating critical illness",
+ "date": "2024-04-10",
+ "sections": [
+  {
+   "title": "Giới thiệu",
+   "en": "introduction",
+   "anchor": "introduction",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chương này nói về"
+    },
+    {
+     "kind": "li",
+     "text": "AF là rối loạn nhịp tim thường gặp nhất ở ICU. (29627355) Hai kịch bản phổ biến nhất là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Bệnh nhân rung nhĩ mạn tính phát triển bệnh nguy kịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Một bệnh nhân trước đây có nhịp xoang phát triển AF mới (NOAF) trong khi ở ICU, thứ phát do căng thẳng sinh lý của bệnh nguy kịch (ví dụ, thứ phát do nhiễm trùng huyết hoặc thuyên tắc phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Những tình huống này khác với AF trong các bối cảnh khác, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân ICU thường có huyết động yếu, vì vậy họ có thể đáp ứng kém với các liệu pháp AF thông thường (ví dụ, diltiazem)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ chuyển nhịp nhanh một mình có tỷ lệ thành công thấp ở những bệnh nhân nặng (bệnh nhân thường sẽ trở lại AF)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim tối ưu cho bệnh nhân nặng vẫn chưa được biết, nhưng một số bệnh nhân có thể được hưởng lợi từ nhịp tim nhanh bù nhẹ. Ngay lập tức đẩy nhịp tim xuống mức \"bình thường\" (ví dụ: < 100) có thể nguy hiểm.",
+     "compare": "The optimal heart rate for critically ill patients is unknown, but some patients may benefit from a mild compensatory tachycardia. Immediately pushing the heart rate down to a “normal” range (e.g., <100) can be dangerous."
+    },
+    {
+     "kind": "s",
+     "text": "phân loại rung nhĩ"
+    },
+    {
+     "kind": "li",
+     "text": "AF đơn độc: Bệnh nhân < 60 tuổi không có các yếu tố ảnh hưởng đến AF (ví dụ: không có bệnh tim phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "AF khởi phát mới (NOAF): Tập đầu tiên của AF (thảo luận thêm dưới đây:).",
+     "links": [
+      [
+       "af",
+       "noaf"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "AF tái phát: Hai hoặc nhiều đợt AF kịch phát hoặc dai dẳng."
+    },
+    {
+     "kind": "li",
+     "text": "AF kịch phát: AF kéo dài < 7 ngày (do tự chấm dứt hoặc can thiệp)."
+    },
+    {
+     "kind": "li",
+     "text": "AF kéo dài: AF kéo dài > 7 ngày."
+    },
+    {
+     "kind": "li",
+     "text": "AF kéo dài dai dẳng: AF kéo dài > 1 năm."
+    },
+    {
+     "kind": "li",
+     "text": "AF không do van tim: AF trong trường hợp không có hẹp van hai lá do thấp khớp, van tim nhân tạo hoặc sửa chữa van hai lá. (Sadhu 2023; Griffin 2022)"
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán rung nhĩ (AF)",
+   "en": "diagnosis of AF",
+   "anchor": "diagnosis_of_AF",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "AF có thể được nghi ngờ trên cơ sở nhịp tim bất thường bất thường (khi khám lâm sàng hoặc đo từ xa)."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán AF nên luôn được xác nhận bằng điện tâm đồ 12 đầu đầy đủ."
+    },
+    {
+     "kind": "s",
+     "text": "tiêu chuẩn chẩn đoán rung nhĩ trên điện tâm đồ"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Không nên có sự đều đặn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở nhịp tim rất cao, nhịp tim có thể xuất hiện đều đặn (\"giả điều hòa\")."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nghi ngờ, bạn có thể dùng thước kẹp để xác định xem liệu có bất kỳ sự đều đặn nào không."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Không thấy sóng P; thay vào đó chúng có thể được thay thế bằng sóng rung."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sóng rung có thể được nhìn thấy rõ nhất ở các dây dẫn trước dưới và bên phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở một số bệnh nhân, sóng rung có thể nhỏ và khó phân biệt với hiện vật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không rõ liệu có sóng P hay sóng rung, hãy xem xét lấy điện tâm đồ Lewis Lead. Cũng nên xem xét so sánh với hình thái sóng P trong các ECG trước đó (nếu trước đây bệnh nhân có sóng P lớn, được xác định rõ và bây giờ chúng đã biến mất, thì điều này hỗ trợ chẩn đoán AF)."
+    },
+    {
+     "kind": "li",
+     "text": "(Một ngoại lệ đối với các tiêu chí này là nếu AF được kết hợp với block tim, thì đáp ứng thất có thể là thường xuyên.)"
+    },
+    {
+     "kind": "s",
+     "text": "nhịp tim ở bệnh nhân nhồi máu cơ tim cấp"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với hầu hết bệnh nhân không dùng thuốc ức chế nút nhĩ thất, rung nhĩ sẽ có nhịp tim ~ 120-180."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu tần số tim >>200, hãy nghĩ đến khả năng có đường dẫn truyền phụ (rung nhĩ [AF] kèm hội chứng Wolff-Parkinson-White)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu nhịp tim < 100, có thể là bệnh dẫn truyền."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cẩn thận khi dùng thuốc cho bệnh nhân có nhịp tim < 100, vì có thể tăng nguy cơ nhịp tim chậm."
+    }
+   ]
+  },
+  {
+   "title": "Đánh giá nguyên nhân rung nhĩ (AF) mới khởi phát",
+   "en": "evaluating the etiology of new-onset AF",
+   "anchor": "evaluating_the_etiology_of_new-onset_AF",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "nguyên nhân phổ biến của AF mới khởi phát"
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường điện giải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ magnesi máu."
+    },
+    {
+     "kind": "li",
+     "text": "Độc tính/thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chủ vận beta (norepinephrine, epinephrine, dobutamine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theophylline."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rượu (hội chứng tim kỳ nghỉ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng chất (đặc biệt là cocaine, amphetamine, methamphetamine)."
+    },
+    {
+     "kind": "li",
+     "text": "Trạng thái adrenergic:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng cai rượu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau, kích động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn thần kinh nguyên phát (ví dụ, xuất huyết nội sọ, đột quỵ thiếu máu cục bộ)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy hô hấp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm oxy máu, tăng CO₂ máu (ví dụ như trong viêm phổi, COPD)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh tim mạch nguyên phát:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu cơ tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm khuẩn huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Trạng thái sau phẫu thuật (đặc biệt là phẫu thuật tim lồng ngực)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ thể tích hoặc quá tải dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm độc giáp."
+    },
+    {
+     "kind": "li",
+     "text": "Đặt ống thông Swan-Ganz."
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá cơ bản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ECG."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất điện giải, bao gồm magiê."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét danh sách thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét sự hiện diện của bất kỳ thiết bị tim mạch nào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu âm tim."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm bổ sung theo yêu cầu lâm sàng. Ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu đánh giá kỹ lưỡng điện tâm đồ và tiền sử cho thấy thiếu máu cục bộ, thì lấy troponin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có bằng chứng khác cho thấy PE, chụp CT mạch có thể được chỉ định."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TSH nên được xem xét nếu không có nguyên nhân rõ ràng của AF, hoặc nếu các đặc điểm lâm sàng khác gợi ý nhiễm độc giáp."
+    }
+   ]
+  },
+  {
+   "title": "Tiếp cận chung với rung nhĩ (AF)",
+   "en": "overall approach to AF",
+   "anchor": "overall_approach_to_AF",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Chuyển nhịp tim khẩn cấp hiếm khi được yêu cầu cho bệnh nhân bị rung nhĩ trong ICU. Điều này được mô tả trong hai phần sau, nhưng nói chung là không nên."
+    },
+    {
+     "kind": "p",
+     "text": "Ba thành phần chính của xử trí là:"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Gói ổn định AF phổ quát (chăm sóc hỗ trợ chung).",
+     "links": [
+      [
+       "af",
+       "universal_AF_stabilization_package"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(2) Tốc độ so với kiểm soát nhịp điệu.",
+     "links": [
+      [
+       "af",
+       "rate_control_versus_rhythm_control"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(3) Xử trí chống đông máu.",
+     "links": [
+      [
+       "af",
+       "anticoagulation?"
+      ]
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Trong số này, chăm sóc hỗ trợ chung thường là quan trọng nhất. Rung nhĩ (AF) không kiểm soát được ở ICU thường do một nguyên nhân tiềm ẩn (như nhiễm khuẩn huyết hoặc xuất huyết). Xử trí nguyên nhân đó thường là can thiệp quan trọng nhất."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Có chỉ định chuyển nhịp không?",
+   "en": "is cardioversion indicated?",
+   "anchor": "is_cardioversion_indicated?",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "AF thực sự đóng góp bao nhiêu vào sự bất ổn của bệnh nhân?"
+    },
+    {
+     "kind": "li",
+     "text": "Câu hỏi chính là: Điều gì đang dẫn đến sự bất ổn định? Rung nhĩ có làm cho bệnh nhân không ổn định không? Hay rung nhĩ chỉ đơn thuần được kích hoạt bởi sự bất ổn định tiềm ẩn?"
+    },
+    {
+     "kind": "li",
+     "text": "Một số thông tin quan trọng có thể giúp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Nhịp tim: Theo nguyên tắc chung, nhịp tim <150 ít có khả năng gây mất ổn định huyết động. Nhịp tim càng nhanh thì càng dễ gây ra vấn đề."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Các bất thường về cấu trúc tim (đặc biệt là tăng áp phổi, hẹp van hai lá hoặc suy tim tâm trương) có thể khiến bệnh nhân phụ thuộc vào đá nhĩ. Những bệnh nhân này có thể dung nạp AF kém."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Bối cảnh lâm sàng tổng thể."
+    },
+    {
+     "kind": "li",
+     "text": "Cố gắng sắp xếp điều này ra là quan trọng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển nhịp DC sẽ ổn định bệnh nhân chỉ khi AF gây ra sự bất ổn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nhịp tim nhanh là do một quá trình cơ bản, thì những nỗ lực quá tích cực để giảm nhịp tim xuống phạm vi \"bình thường\" có thể làm cho vấn đề tồi tệ hơn (vì nhịp tim nhanh nhẹ thực sự có tác dụng bù trừ, có lợi)."
+    },
+    {
+     "kind": "s",
+     "text": "xem xét chuyển nhịp tim DC ngay lập tức"
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển nhịp nhanh DC được chỉ định nếu AF mới khởi phát rõ ràng khiến bệnh nhân không ổn định nghiêm trọng. Điều này là bất thường - đối với hầu hết các bệnh nhân bị bệnh nặng, AF không phải là nguyên nhân chính gây ra sự bất ổn.",
+     "compare": "DC cardioversion is indicated if new-onset AF clearly caused the patient to be severely unstable. This is unusual – for most critically ill patients, the AF isn’t the primary driver of instability."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Đoản mạch độc lập thường sẽ thất bại như một chiến lược để xử trí AF trong bệnh hiểm nghèo. (12576943) Ngay cả khi chuyển nhịp thành công, bệnh nhân thường sẽ trở lại AF sau đó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có thể, tiền xử lý hoặc sau điều trị bằng amiodarone +/- magiê có thể tăng khả năng đạt được và duy trì nhịp xoang."
+    },
+    {
+     "kind": "s",
+     "text": "AF với một con đường phụ (Wolff Parkinson White)"
+    },
+    {
+     "kind": "li",
+     "text": "Một đường dẫn truyền phụ là một kết nối điện bất thường giữa tâm nhĩ và tâm thất không nên tồn tại."
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, khi trong AF, nhịp tim bị giới hạn bởi thời gian chịu lửa của nút nhĩ thất. Mặc dù nút nhĩ thất có thể cho phép nhịp tim nhanh (ví dụ ~ 120-180), nhưng nhịp tim này thường được dung nạp tốt."
+    },
+    {
+     "kind": "li",
+     "text": "Khi rung nhĩ xảy ra trong bối cảnh đường dẫn truyền phụ, cả nút nhĩ thất và đường dẫn truyền phụ đều có thể truyền nhịp đến tâm thất. Vì con đường phụ thường có thời gian chịu lửa ngắn hơn nút nhĩ thất, nó có thể điều khiển tâm thất rất nhanh (ví dụ > 200). Điều này nguy hiểm vì các cơn co thắt tâm thất cực kỳ nhanh và không phối hợp có thể thúc đẩy nhịp nhanh thất hoặc suy tim.",
+     "compare": "When AF occurs in the context of an accessory pathway, both the AV node and the accessory pathway can transmit beats to the ventricles. Since the accessory pathway often has a shorter refractory period than the AV node, it may drive the ventricle very rapidly (e.g. >200). This is dangerous because the extremely fast and uncoordinated contractions of the ventricle can promote ventricular tachycardia or cardiovascular collapse."
+    },
+    {
+     "kind": "li",
+     "text": "AF với một con đường phụ tạo ra một mô hình khá đặc biệt của các phát hiện ECG:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim bất thường không đều có thể cực nhanh (ví dụ > 200)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim phức tạp rộng có thể là kết quả của việc truyền qua đường dẫn truyền phụ kiện."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hình thái học khác nhau giữa các nhịp đập khác nhau (một số nhịp đập là phức hợp hợp nhất nếu nút nhĩ thất và đường dẫn truyền phụ cùng một lúc)."
+    },
+    {
+     "kind": "li",
+     "text": "AF có đường phụ không nên được điều trị bằng các thuốc làm suy yếu nút nhĩ thất (ví dụ: thuốc chẹn beta, thuốc chẹn kênh canxi hoặc amiodarone). Sự phong tỏa của nút nhĩ thất có thể chỉ gây ra sự thống trị lớn hơn của con đường phụ, làm trầm trọng thêm các vấn đề (ở một mức độ nhất định, nút nhĩ thất và con đường phụ đang cạnh tranh để kiểm soát tâm thất). Thuốc chống loạn nhịp có thể được sử dụng là Procainamide hoặc Ibutilide."
+    },
+    {
+     "kind": "li",
+     "text": "Đây là một tình huống duy nhất mà chuyển nhịp tim DC thường là lựa chọn điều trị (dựa trên hiệu quả và tốc độ của nó). Nếu bệnh nhân bị rung nhĩ và đường dẫn truyền phụ cho thấy sự bất ổn, chỉ định chuyển trực tiếp sang chuyển nhịp DC.",
+     "compare": "This is a unique situation where DC cardioversion is usually the treatment of choice (based on its efficacy and speed). If a patient with AF and an accessory pathway is displaying instability, proceeding directly to DC cardioversion is indicated."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Kỹ thuật chuyển nhịp bằng điện cho người bệnh nặng bị rung nhĩ hoặc cuồng nhĩ",
+   "en": "how to perform electrical cardioversion for atrial fibrillation or flutter in critical illness",
+   "anchor": "how_to_perform_electrical_cardioversion_for_atrial_fibrillation_or_flutter_in_critical_illness",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1] trước và sau điều trị với thuốc chống loạn nhịp"
+    },
+    {
+     "kind": "li",
+     "text": "Trong số những bệnh nhân nặng, chỉ số chuyển nhịp DC thường không đạt được nhịp xoang bền vững. Ví dụ, chuyển nhịp DC thường thoáng qua sẽ gợi ra nhịp xoang bình thường, với sự đảo ngược tiếp theo thành rung nhĩ."
+    },
+    {
+     "kind": "li",
+     "text": "Trước và sau điều trị với amiodarone có thể thúc đẩy chuyển nhịp thành công và kéo dài. Amiodarone sau đó có thể được tiếp tục cho đến khi bệnh nhân hồi phục sau khi bị bệnh nghiêm trọng (ví dụ, trong 1-2 tuần)."
+    },
+    {
+     "kind": "li",
+     "text": "Magiê tiêm tĩnh mạch cũng nên được xem xét."
+    },
+    {
+     "kind": "s",
+     "text": "[2] An thần"
+    },
+    {
+     "kind": "p",
+     "text": "Đối với bệnh nhân đặt nội khí quản, có nhiều chiến lược an thần (vì vậy điều này sẽ không được thảo luận thêm). Đối với bệnh nhân không đặt nội khí quản, midazolam hoặc MidaKet rất hấp dẫn (đặc biệt là đối với những bệnh nhân không ổn định có thể khó dung nạp propofol)."
+    },
+    {
+     "kind": "s",
+     "text": "Giao thức midazolam cho chuyển nhịp tim"
+    },
+    {
+     "kind": "li",
+     "text": "Lưu ý: Có rất nhiều chiến lược an thần tiềm năng cho chuyển nhịp tim. Việc sử dụng midazolam đơn trị liệu đã được xác nhận là an toàn và hiệu quả, ngay cả khi được thực hiện bởi các bác sĩ tim mạch. (32842955, 26734338, 25176628, 24157233, 17461869, 17312434)"
+    },
+    {
+     "kind": "li",
+     "text": "[0] Ứng viên tối ưu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Không sử dụng lâu dài các thuốc benzodiazepin hoặc rượu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Không có tiền sử co giật."
+    },
+    {
+     "kind": "li",
+     "text": "[1] Tải với midazolam 3-5 mg bolus IV (tùy thuộc vào độ tuổi, cân nặng).",
+     "compare": "[1] Load with midazolam 3-5 mg IV bolus (depending on age, weight)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Cho 2 mg midazolam q2min PRN đường tĩnh mạch để đạt mục tiêu an thần đầy đủ:",
+     "compare": "[2] Give 2 mg IV midazolam q2min PRN to target adequate sedation:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhắm mắt lại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không đáp ứng với các kích thích bằng lời nói/xúc giác nhẹ nhàng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phản ứng chậm chạp với các mệnh lệnh lớn bằng lời nói hoặc kích thích xúc giác mạnh hơn."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Thực hiện bài tập cardioversion."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Đảo ngược với 0,5-1 mg flumazenil IV nếu tác dụng phụ là do an thần (ví dụ, giảm oxy máu nhẹ, buồn ngủ quá mức, co thắt thanh quản).",
+     "compare": "[4] Reversal with 0.5-1 mg flumazenil IV if adverse effects result from sedation (e.g., mild hypoxemia, excessive somnolence, laryngospasm)."
+    },
+    {
+     "kind": "s",
+     "text": "MidaKet an thần"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể hữu ích cho những bệnh nhân kháng midazolam."
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm về MidaKet là ở đây:"
+    },
+    {
+     "kind": "s",
+     "text": "[3] chi tiết về thủ tục chuyển nhịp tim"
+    },
+    {
+     "kind": "s",
+     "text": "vị trí pad"
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm EPIC gần đây cho thấy đặt miếng đệm trước/bên hiệu quả hơn đặt miếng đệm trước/sau. (34814700)"
+    },
+    {
+     "kind": "li",
+     "text": "Siêu lạm phát có thể làm giảm dẫn điện đến tim. Tăng lạm phát có thể được chống lại bằng cách thực hiện chuyển nhịp tim khi thở ra. Nếu chuyển nhịp thất bại do tăng thông khí rõ rệt, có thể ngắt kết nối bệnh nhân khỏi máy thở trong thời gian ngắn để thúc đẩy xẹp ngực (nếu cho phép oxy hóa)."
+    },
+    {
+     "kind": "s",
+     "text": "điện & đồng bộ"
+    },
+    {
+     "kind": "li",
+     "text": "Đảm bảo đồng bộ hóa việc truyền sốc."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng năng lượng tối đa có sẵn (ví dụ: 200-360 J). Lý do cho điều này là như sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Không có bằng chứng cho thấy một cú sốc năng lượng cao duy nhất nguy hiểm hơn một cú sốc năng lượng thấp. Ngược lại, một cú sốc năng lượng cao về mặt lý thuyết có thể ít có khả năng làm tim đập nhanh thất nếu sốc không được đồng bộ hóa chính xác.",
+     "compare": "(1) There is no evidence that a single high-energy shock is more dangerous than a low-energy shock. On the contrary, a high-energy shock might theoretically be less likely to knock the heart into ventricular tachycardia if shock isn’t correctly synchronized."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Sử dụng ban đầu năng lượng cao nhất làm giảm khả năng lặp lại chuyển nhịp tim sẽ cần thiết. Điều này đặc biệt quan trọng ở những bệnh nhân không đặt nội khí quản, trong đó thuốc an thần có thể hết tác dụng theo thời gian."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Các biện pháp cơ bản để ổn định người bệnh rung nhĩ (AF)",
+   "en": "universal AF stabilization package",
+   "anchor": "universal_AF_stabilization_package",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Can thiệp quan trọng nhất cho bệnh nhân nặng bị AF thường là điều trị nguyên nhân gây AF. Có nguy cơ tập trung quá mức vào thuốc chống loạn nhịp và chuyển nhịp tim, nhưng các can thiệp quan trọng nhất thường như sau:"
+    },
+    {
+     "kind": "s",
+     "text": "tối ưu hóa huyết động"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Ngừng thuốc vận mạch beta-adrenergic càng tốt.",
+     "compare": "(1) Discontinue beta-adrenergic vasopressors as able ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặc biệt epinephrine và dobutamine có thể làm tăng nhịp tim và nên cai sữa nếu có thể."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Đối với hạ huyết áp, thêm thuốc co mạch không kích thích thụ thể beta."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenylephrine là một lựa chọn tốt nếu cần thiết để hỗ trợ huyết áp, mà không làm tăng nhịp tim nhanh. Truyền phenylephrine thường tránh được do sợ rằng chúng sẽ làm giảm cung lượng tim, nhưng chúng thường không làm giảm cung lượng tim. Phenylephrine thường làm tăng tiền gánh bằng cách gây ra sự co thắt tĩnh mạch, do đó cân bằng các tác động của việc tăng hậu gánh. (được thảo luận ở đây)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vasopressin là một lựa chọn khác."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Tối ưu hóa trạng thái âm lượng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "AF có thể do quá tải thể tích, gây giãn nhĩ. Nếu có quá tải thể tích, lợi tiểu có thể có lợi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có giảm thể tích máu rõ ràng, thì việc sử dụng thể tích có thể có lợi. Tuy nhiên, lưu ý rằng giảm thể tích máu là tương đối hiếm gặp ở những bệnh nhân được đưa vào ICU."
+    },
+    {
+     "kind": "s",
+     "text": "điều trị đau/lo âu/hội chứng cai"
+    },
+    {
+     "kind": "li",
+     "text": "Tình trạng khó chịu không được xử trí có thể làm tăng trương lực giao cảm và khiến rung nhĩ (AF) nặng hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Đau và lo lắng nên luôn được điều trị đầy đủ. Tuy nhiên, RN không kiểm soát có thể là lời nhắc nhở để đảm bảo rằng những vấn đề này đang được chú ý.",
+     "links": [
+      [
+       "pain",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đối với lo lắng không kiểm soát được, dexmedetomidine có thể được coi là một thuốc giải lo âu sẽ làm giảm trương lực giao cảm và giảm nhịp tim."
+    },
+    {
+     "kind": "s",
+     "text": "điều trị các bất thường điện giải"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu và hạ magiê máu có thể thúc đẩy AF, vì vậy nếu có những điều này nên được điều trị tích cực."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu magiê chưa được kiểm tra gần đây, sẽ hợp lý khi cho 2-4 gram magiê sulfat theo kinh nghiệm với điều kiện chức năng thận của bệnh nhân là bình thường. (30025177) Nồng độ magiê nên được kiểm tra, nhưng việc sử dụng magiê không cần phải đợi cho đến khi mức độ trở lại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân hạ magiê máu đáng kể, truyền magiê có thể giúp nhanh chóng bổ sung tổng lượng magiê dự trữ trong cơ thể và làm giảm AF (xem quy trình truyền magiê ở đây)."
+    },
+    {
+     "kind": "s",
+     "text": "Hỗ trợ hô hấp"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ oxy máu hoặc suy hô hấp có thể là nguyên nhân gây AF."
+    },
+    {
+     "kind": "li",
+     "text": "Suy hô hấp nên được điều trị tích cực (ví dụ, CPAP cho suy tim, BiPAP cho COPD, HFNC cho viêm phổi)."
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá và điều trị các nguyên nhân khác gây mất ổn định huyết động"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh neo quá mức trên AF là nguyên nhân gây ra sự bất ổn huyết động của bệnh nhân.",
+     "compare": "Avoid anchoring excessively on AF as the cause of the patient’s hemodynamic instability."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với sự bất ổn liên tục, đánh giá rộng rãi và điều trị thích hợp. Ví dụ, rung nhĩ không kiểm soát được có thể là biểu hiện của nhiễm trùng huyết, PE, nhiễm độc giáp hoặc bất kỳ nguyên nhân gây sốc nào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu AF đang được điều khiển bởi một quá trình cơ bản khác, chỉ tập trung vào việc ức chế nhịp tim bằng thuốc sẽ thất bại - và thực sự có thể làm cho bệnh nhân trở nên tồi tệ hơn."
+    }
+   ]
+  },
+  {
+   "title": "So sánh kiểm soát tần số thất với kiểm soát nhịp",
+   "en": "rate control versus rhythm control",
+   "anchor": "rate_control_versus_rhythm_control",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Tổng quan về cơ sở bằng chứng để kiểm soát nhịp so với kiểm soát nhịp"
+    },
+    {
+     "kind": "li",
+     "text": "Không có RCT nào được thực hiện so sánh kiểm soát nhịp tim với kiểm soát nhịp tim trong một quần thể ICU nói chung. Tuy nhiên, một số RCT đã được thực hiện trong các bối cảnh khác (ví dụ: bệnh nhân cấp cứu, tình trạng bệnh nhân sau phẫu thuật tim)."
+    },
+    {
+     "kind": "li",
+     "text": "Các nghiên cứu hiện có cho thấy không có sự khác biệt về điểm cuối cứng (ví dụ: tử vong hoặc đột quỵ). Tuy nhiên, điều này không loại trừ khả năng một số nhóm bệnh nhân có thể được hưởng lợi nhiều hơn từ một chiến lược."
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, cả hai chiến lược nói chung là hợp lý và sự lựa chọn có thể phụ thuộc vào đặc điểm cụ thể của bệnh nhân."
+    },
+    {
+     "kind": "s",
+     "text": "các yếu tố ủng hộ một chiến lược kiểm soát tỷ lệ"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian AF dài hơn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "AF mạn tính có lẽ là chỉ số mạnh nhất cho chiến lược kiểm soát nhịp tim. AF dẫn đến tái cấu trúc điện, khiến tâm nhĩ ít có khả năng chuyển đổi thành nhịp xoang. Bệnh nhân càng có thời gian RN dài thì càng khó chuyển sang nhịp xoang."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khởi phát AF > 48 giờ trước đó, ở bệnh nhân không chống đông máu: Trong tình huống này, việc chuyển đổi sang nhịp xoang về mặt lý thuyết có thể làm tăng nguy cơ đột quỵ do đánh bật cục máu đông ra khỏi phần phụ tâm nhĩ. Loại trừ huyết khối phần phụ nhĩ có thể đạt được bằng cách sử dụng siêu âm tim qua thực quản hoặc chụp CT tim."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm khả năng thành công với chiến lược kiểm soát nhịp điệu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đang trải qua căng thẳng sinh lý nghiêm trọng (ví dụ, nhiều thuốc vận mạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm độc giáp không kiểm soát được (ví dụ, bão giáp hoạt động)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn nhĩ trái nặng."
+    },
+    {
+     "kind": "s",
+     "text": "các yếu tố ủng hộ một chiến lược kiểm soát nhịp điệu"
+    },
+    {
+     "kind": "li",
+     "text": "Không có khả năng dung nạp AF về huyết động học: AF có thể gây ra sự bất ổn về huyết động, đặc biệt ở những bệnh nhân được hưởng lợi từ đá nhĩ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh van tim (đặc biệt là hẹp van hai lá)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng tâm trương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim với phân suất tống máu giảm. (AF là một trong những nguyên nhân của phân suất tống máu giảm. Duy trì nhịp xoang đôi khi sẽ cải thiện phân suất tống máu.) (38033089)"
+    },
+    {
+     "kind": "li",
+     "text": "NOAF (RN mới khởi phát): Bệnh nhân thường xuất hiện RN mới trong bối cảnh bệnh nguy kịch. Nếu điều này xảy ra trong khi được theo dõi trong bệnh viện, nó có thể đảm bảo một nỗ lực kiểm soát nhịp tim (được khám phá thêm trong phần tiếp theo)."
+    },
+    {
+     "kind": "li",
+     "text": "Cuồng nhĩ: Đây thường là trạng thái chuyển tiếp, vì tâm nhĩ đang quyết định có nên lắng xuống nhịp xoang hay rung nhĩ. Cuồng nhĩ thường khó điều trị bằng cách sử dụng kiểm soát tốc độ, vì tốc độ có xu hướng bị mắc kẹt ở khoảng 150. (Xem thêm về cuồng nhĩ dưới đây.)",
+     "links": [
+      [
+       "af",
+       "atrial_flutter"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thất bại trong chiến lược kiểm soát tốc độ (ví dụ: không có khả năng đạt được kiểm soát tốc độ). (36912134)"
+    },
+    {
+     "kind": "s",
+     "anchor": "noaf",
+     "text": "lập luận cho việc cố gắng kiểm soát nhịp tim ở những bệnh nhân bị bệnh nặng với AF mới khởi phát (NOAF)"
+    },
+    {
+     "kind": "s",
+     "text": "NOAF là gì?"
+    },
+    {
+     "kind": "li",
+     "text": "AF mới khởi phát (NOAF) đề cập đến đây là AF bắt đầu trong thời gian nhập viện vì bệnh nguy kịch, ở một bệnh nhân trước đây không bị AF mạn tính hoặc kịch phát. Một ví dụ phổ biến là ở những bệnh nhân bị sốc nhiễm khuẩn, trong đó tỷ lệ NOAF là ~ 10%. (32983720)"
+    },
+    {
+     "kind": "li",
+     "text": "Tiền sử tự nhiên của NOAF thường tự trở lại nhịp xoang, khi bệnh lý nguy kịch tiềm ẩn được giải quyết."
+    },
+    {
+     "kind": "li",
+     "text": "NOAF có tương quan với kết cục xấu hơn, bao gồm tử vong. Tuy nhiên, vẫn còn mơ hồ liệu NOAF có gây ra kết quả tồi tệ hơn hay không, liệu NOAF chỉ đơn thuần là dấu hiệu của bệnh nhân nặng hơn, hay cả hai. (31089761)"
+    },
+    {
+     "kind": "s",
+     "text": "một số lập luận có thể được thực hiện để cố gắng kiểm soát nhịp tim ở những bệnh nhân này:"
+    },
+    {
+     "kind": "li",
+     "text": "(#1) Hầu hết bệnh nhân NOAF cuối cùng sẽ tự trở lại nhịp xoang. Tuy nhiên, nguy cơ đột quỵ có thể liên quan đến thời gian bệnh nhân nằm trong AF (ví dụ: > 48 giờ trong NOAF có thể làm tăng nguy cơ đột quỵ). Nếu chúng ta có thể nhanh chóng chuyển bệnh nhân ra khỏi NOAF, điều này sẽ làm giảm nguy cơ đột quỵ."
+    },
+    {
+     "kind": "li",
+     "text": "(#2) Không phải tất cả bệnh nhân NOAF sẽ tự trở lại nhịp xoang (ví dụ, một loạt nghiên cứu cho thấy 44% bệnh nhân được xuất viện trong AF). (32983720) AF càng được phép tiếp tục lâu, thì càng ít có khả năng trở lại nhịp xoang. Rung nhĩ đang diễn ra gây ra sự tái cấu trúc điện của tâm nhĩ, kéo dài rung nhĩ (do đó có câu ngạn ngữ lâm sàng, \"AF sinh ra AF\"). Về mặt lý thuyết, chuyển nhịp nhanh ra khỏi NOAF có thể làm tăng khả năng bệnh nhân có thể trở lại nhịp xoang thành công và duy trì nhịp xoang lâu dài."
+    },
+    {
+     "kind": "li",
+     "text": "(#3) AF có thể làm suy giảm chức năng tim ở một nhóm bệnh nhân, do suy giảm chức năng nhĩ. Do đó, chuyển nhịp tim ra khỏi NOAF có thể cải thiện chức năng tim ở một số bệnh nhân, cho phép họ bù đắp tốt hơn cho bệnh nguy kịch cấp tính của họ."
+    },
+    {
+     "kind": "li",
+     "text": "(#4) Nỗ lực kiểm soát nhịp cho NOAF thường sẽ liên quan đến magiê và amiodarone (thêm về điều này dưới đây). Ngay cả khi các chiến lược này không đạt được chuyển nhịp tim, chúng thường sẽ đạt được kiểm soát tốc độ - vì vậy chúng có thể vẫn có lợi về mặt lâm sàng."
+    },
+    {
+     "kind": "s",
+     "text": "bằng chứng hỗ trợ liên quan:"
+    },
+    {
+     "kind": "li",
+     "text": "Bằng chứng từ AF sau phẫu thuật cung cấp một số hỗ trợ cho việc theo đuổi chiến lược kiểm soát nhịp tim ở những bệnh nhân bị bệnh nặng khác. Ví dụ, một RCT đa trung tâm cho thấy đối với AF sau phẫu thuật tim, chiến lược kiểm soát nhịp tim làm tăng khả năng không bị rung nhĩ hai tháng sau đó (94% so với 98%; p = 0,02). (27043047)"
+    },
+    {
+     "kind": "li",
+     "text": "Một nghiên cứu RCT đa trung tâm gần đây trên bệnh nhân ngoại trú cho thấy chiến lược kiểm soát nhịp tim ở những bệnh nhân khởi phát AF trong vòng < 1 năm dẫn đến nguy cơ kết cục tim mạch bất lợi thấp hơn. (32865375) Tương tự như vậy, thử nghiệm J-RHYTHM, một nghiên cứu đa trung tâm liên quan đến bệnh nhân khởi phát AF trong vòng < 48 giờ, cho thấy kiểm soát nhịp điệu có liên quan đến sự cải thiện kết quả tổng hợp. (19060419)"
+    }
+   ]
+  },
+  {
+   "title": "Chiến lược kiểm soát nhịp ở người bệnh nặng",
+   "en": "rhythm control strategy for critically ill patients",
+   "anchor": "rhythm_control_strategy_for_critically_ill_patients",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Đối với những bệnh nhân không bị nghẹt thở, kiểm soát nhịp có thể thực hiện theo từng bước:"
+    },
+    {
+     "kind": "s",
+     "text": "(#1) truyền magiê"
+    },
+    {
+     "kind": "li",
+     "text": "Magiê là nguyên liệu tốt để bắt đầu."
+    },
+    {
+     "kind": "li",
+     "text": "Trong số những bệnh nhân bị bệnh nặng, magiê dường như có hiệu quả tương tự khi so sánh với các thuốc chống loạn nhịp khác. Trong một RCT, truyền magiê liên tục thực sự vượt trội so với amiodarone. (7587256)"
+    },
+    {
+     "kind": "li",
+     "text": "Magiê có hồ sơ an toàn tuyệt vời, với một phân tích tổng hợp phát hiện không có tác dụng phụ được báo cáo do magiê trong bất kỳ nghiên cứu nào. (32209631) Sự kết hợp hiệu quả hợp lý cộng với hồ sơ an toàn phần lớn chưa từng có làm cho magiê trở thành tác nhân tiền tuyến dựa trên bằng chứng cho bệnh nhân bị bệnh nặng. (29627355)"
+    },
+    {
+     "kind": "li",
+     "text": "Ngay cả khi magiê đơn thuần không gây ra chuyển nhịp tim, nó vẫn mang lại lợi ích tiềm năng cho bệnh nhân. Magiê làm tăng hiệu quả của các thuốc chống loạn nhịp khác hoặc chuyển nhịp DC. (23731344, 21815963, 32861384) Nếu kiểm soát nhịp tim không thành công, magiê cũng có một số hiệu quả trong việc giảm nhịp tim. (15795711)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngay cả khi magiê đã không hoạt động một mình, việc tiếp tục truyền magiê vẫn có thể có lợi (kết hợp với amiodarone hoặc ibutilide). Ví dụ, sự kết hợp của tải magiê tích cực cộng với liều amiodarone thích hợp đã đạt được tỷ lệ chuyển nhịp tim là 90% trong một loạt bệnh nhân bị bệnh nặng. (18320707)"
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng:",
+     "compare": "Dosing:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu GFR > 30 ml/phút, truyền magiê là thích hợp hơn.",
+     "compare": "If GFR >30 ml/min, a magnesium infusion is preferable."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu GFR <30 ml/phút, có thể sử dụng bolus ngắt quãng để nhắm mục tiêu mức ~3-4 mg/dL.",
+     "compare": "If GFR <30 ml/min, intermittent boluses may be used to target a level of ~3-4 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thêm về liều lượng magiê dưới đây.",
+     "compare": "More on magnesium dosing below. 📖",
+     "links": [
+      [
+       "af",
+       "magnesium_for_AF"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "(#2) amiodarone hoặc ibutilide"
+    },
+    {
+     "kind": "s",
+     "text": "amiodarone"
+    },
+    {
+     "kind": "li",
+     "text": "Amiodarone thường là thuốc chống loạn nhịp được ưu tiên cho bệnh nhân ICU do khả năng của nó đối với cả bệnh nhân có tim và sau đó ngăn ngừa tái phát AF."
+    },
+    {
+     "kind": "li",
+     "text": "Amiodarone có thể được sử dụng nếu truyền magiê không hiệu quả. Tùy thuộc vào mức độ khẩn cấp, amiodarone có thể được bắt đầu ngay sau khi dùng magiê hoặc sau khi chờ vài giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Amiodarone có hiệu quả hợp lý nếu dùng liều thích hợp (nhiều hơn về liều dưới đây).",
+     "links": [
+      [
+       "af",
+       "amiodarone"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nếu amiodarone không hoạt động ngay lập tức, tiếp tục truyền dịch. Một số bệnh nhân có thể bị chậm chuyển nhịp tim (ví dụ, trong vòng 24 giờ đầu sau khi bắt đầu truyền amiodarone)."
+    },
+    {
+     "kind": "s",
+     "text": "ibutilide"
+    },
+    {
+     "kind": "li",
+     "text": "Ibutilide có thể được sử dụng để đạt được chuyển nhịp tim hóa học nhanh chóng (ví dụ, trong vòng 1-2 giờ). Đây là một lựa chọn mong muốn nếu ưu tiên chuyển nhịp tim khẩn cấp."
+    },
+    {
+     "kind": "li",
+     "text": "Tải magiê tích cực trước khi ibutilide cải thiện sự an toàn và hiệu quả của ibutilide."
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định với ibutilide và liều lượng được thảo luận thêm trong phần dưới đây về ibutilide.",
+     "compare": "Contraindications to ibutilide and dosing are discussed further in the section below on ibutilide. 📖"
+    },
+    {
+     "kind": "s",
+     "text": "(#3) Có thể cân nhắc chuyển nhịp DC ở những bệnh nhân đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết bệnh nhân bị NOAF sẽ tim đập để đáp ứng với các bước # 1-2 ở trên (đặc biệt nếu ~ 24 giờ được cho phép truyền magiê và amiodarone có hiệu lực)."
+    },
+    {
+     "kind": "li",
+     "text": "Thất bại trong việc sử dụng magiê và amiodarone cho thấy tim của bệnh nhân không muốn đi vào nhịp xoang (ví dụ, có lẽ do giãn nhĩ mạn tính đáng kể, bệnh tim cấu trúc cơ bản hoặc viêm hệ thống sâu). Trong trường hợp này, rất khó để biết liệu có chấp nhận rung nhĩ hay tiếp tục nỗ lực chuyển sang nhịp xoang bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân đặt nội khí quản, một nỗ lực chuyển nhịp tim có thể là hợp lý (vì nguy cơ an thần là tối thiểu)."
+    },
+    {
+     "kind": "s",
+     "text": "chăm sóc theo dõi sau chuyển nhịp tim sang nhịp xoang"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân được điều trị tim mạch thành công, hãy xem xét liệu pháp amiodarone liên tục cho đến khi bệnh nghiêm trọng của họ được cải thiện đáng kể. Nếu ngừng amiodarone trong khi bệnh nhân vẫn còn bệnh nặng, bệnh nhân có khả năng trở lại AF. Một nghiên cứu đa trung tâm cho thấy amiodarone có tỷ lệ thành công 87% khi đạt được chuyển nhịp tim, nhưng 42% bệnh nhân quay trở lại AF trong thời gian nằm ICU. (22226423)"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với những bệnh nhân được điều trị bằng ibutilide, amiodarone có thể được bắt đầu ~ 6-12 giờ sau đó."
+    },
+    {
+     "kind": "li",
+     "text": "Thông tin thêm về liều amiodarone dưới đây.",
+     "compare": "More on amiodarone dosing below. 📖",
+     "links": [
+      [
+       "af",
+       "amiodarone"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kiểm soát tần số thất",
+   "en": "rate control",
+   "anchor": "rate_control",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "#1/3: đặt mục tiêu nhịp tim an toàn"
+    },
+    {
+     "kind": "p",
+     "text": "Cung lượng tim = Tần số tim × Thể tích nhát bóp"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim mục tiêu cho bệnh nhân ngoại trú thường được coi là < 110 (dựa trên thử nghiệm RACE II). (20231232) Tuy nhiên, không ai biết nhịp tim lý tưởng là gì đối với bệnh nhân nặng. Một số bệnh nhân có thể được hưởng lợi từ nhịp tim nhanh bù nhẹ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Như đã trình bày ở trên, cung lượng tim bằng nhịp tim nhân với thể tích đột quỵ. Ở nhịp tim rất nhanh (>> 150), làm đầy tâm trương sẽ bị suy giảm, do đó thể tích đột quỵ sẽ giảm. Tuy nhiên, ở nhịp tim dưới ~ 150, việc đổ đầy tâm trương thường có thể ổn, vì vậy động lực chi phối của cung lượng tim có thể là nhịp tim. Do đó, ví dụ, làm giảm nhịp tim từ 130 xuống 90 thường có thể làm giảm cung lượng tim."
+    },
+    {
+     "kind": "li",
+     "text": "Cố gắng \"bình thường hóa\" nhịp tim (ví dụ, nhắm mục tiêu tốc độ dưới 100) có thể làm tăng nguy cơ gây hại cho iatrogen ở bệnh nhân có huyết động mong manh."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với nhiều bệnh nhân nặng, mục tiêu nhịp tim dưới ~ 130 có thể là hợp lý. Mục tiêu có thể thay đổi tùy thuộc vào đặc điểm cụ thể của bệnh nhân và đáp ứng lâm sàng. Mục tiêu tối ưu cũng có thể thay đổi theo thời gian - ví dụ, ban đầu mục tiêu < 130 có thể hợp lý, nhưng khi bệnh nhân hồi phục, mục tiêu thấp hơn có thể trở nên phù hợp."
+    },
+    {
+     "kind": "s",
+     "text": "#2/3: chọn một đại lý để kiểm soát tỷ lệ"
+    },
+    {
+     "kind": "s",
+     "text": "cách tiếp cận chung để lựa chọn một đại lý"
+    },
+    {
+     "kind": "li",
+     "text": "Bốn tác nhân thường được sử dụng để kiểm soát tốc độ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin",
+     "links": [
+      [
+       "af",
+       "digoxin"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiodarone",
+     "links": [
+      [
+       "af",
+       "amiodarone"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chặn beta",
+     "links": [
+      [
+       "htn",
+       "beta-blockers_and_alpha/beta-blockers"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diltiazem",
+     "links": [
+      [
+       "htn",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Việc xem xét chính khi lựa chọn một tác nhân thường là mức độ ổn định của bệnh nhân (hình dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với hầu hết các bệnh nhân không ổn định (đặc biệt là bệnh nhân suy tim tâm thu nặng và AF lâu dài), digoxin có thể được xem xét."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiodarone thường là một lựa chọn vững chắc cho bệnh nhân ICU có khả năng bất ổn huyết động (như đúng với hầu hết bệnh nhân ICU)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân có huyết động mạnh hơn và nguy cơ hạ huyết áp thấp hơn, có thể chọn thuốc chẹn beta hoặc diltiazem (nhiều hơn về điều này dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "beta-blocker (thường là metoprolol) so với diltiazem?"
+    },
+    {
+     "kind": "li",
+     "text": "Một trong những tranh cãi lâu dài trong xử trí AF luôn là lựa chọn giữa metoprolol và diltiazem. Không có dữ liệu tốt về điều này, cụ thể:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Không có bằng chứng về mức độ RCT liên quan đến việc so sánh các tác nhân này để kiểm soát tốc độ trong ICU."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Không có bằng chứng về mức độ RCT so sánh metoprolol so với truyền diltiazem (tất cả các RCT có sẵn chỉ liên quan đến một bolus diltiazem, có khả năng an toàn hơn so với bắt đầu truyền liên tục)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chẹn beta được ưa thích ở những bệnh nhân suy tim tâm thu (HFrEF)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều bệnh nhân nặng phát triển AF do tăng trương lực giao cảm. (24685669) Điều này ngụ ý một tiện ích lớn hơn của thuốc chẹn beta ở bệnh nhân ICU, vì họ giải quyết vấn đề sinh lý cơ bản. Một số dữ liệu bổ sung hỗ trợ công dụng của thuốc chẹn beta trong AF ở bệnh nhân ICU:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một nghiên cứu trước/sau khi thiếu diltiazem cho thấy chuyển từ diltiazem sang metoprolol dẫn đến cải thiện thành công và giảm tỷ lệ hạ huyết áp ở bệnh nhân ICU. Một nghiên cứu hồi cứu ở những bệnh nhân bị bệnh nặng cũng cho thấy tỷ lệ thất bại thấp hơn khi sử dụng metoprolol, khi so sánh với diltiazem. (28328711)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chẹn beta được khuyến cáo là thuốc đầu tay để kiểm soát nhịp tim sau phẫu thuật tim (một tình huống có một số điểm tương đồng với AF trong số các bệnh nhân bị bệnh nặng khác). (31700500)"
+    },
+    {
+     "kind": "li",
+     "text": "Quan trọng hơn việc lựa chọn thuốc có thể là chuẩn độ liều thích hợp. Cụ thể, truyền diltiazem liên tục có thể gây ra vấn đề nếu chúng được tăng cường và sau đó được phép tích lũy theo thời gian. Ngoài ra, liều metoprolol ngắt quãng tự nhiên khuyến khích các y tá suy nghĩ về từng liều và giữ liều ở những bệnh nhân bắt đầu bị hạ huyết áp.",
+     "compare": "More important than the drug selection might be proper dose titration . Specifically, continuous diltiazem infusions can cause problems if they are up-titrated and subsequently allowed to accumulate over time. Alternatively, intermittent dosing of metoprolol naturally encourages nurses to think about each dose and hold doses in patients who are beginning to become hypotensive."
+    },
+    {
+     "kind": "s",
+     "text": "#3/3: nếu bệnh nhân tiếp tục có tốc độ nhanh:"
+    },
+    {
+     "kind": "p",
+     "text": "Quan trọng nhất: đánh giá lại để đảm bảo không có vấn đề tiềm ẩn (ví dụ: nhiễm trùng huyết, giảm thể tích máu). Đảm bảo rằng bệnh nhân đã được cung cấp gói ổn định AF đầy đủ.",
+     "links": [
+      [
+       "af",
+       "universal_AF_stabilization_package"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "tùy chọn bao gồm"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Bổ sung magiê."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Bổ sung digoxin có thể được xem xét kết hợp với thuốc chẹn beta hoặc diltiazem. (Khuyến nghị 2A, hướng dẫn 2023 của AHA/ACC)"
+    },
+    {
+     "kind": "li",
+     "text": "(3) Chuyển sang amiodarone thường hữu ích (amiodarone ổn định huyết động hơn và ít có khả năng gây hạ huyết áp hiệp đồng kết hợp với các thuốc khác)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Tránh kết hợp thuốc chẹn beta và thuốc chẹn kênh canxi (chồng chéo các thuốc này có thể làm tăng nguy cơ hạ huyết áp).",
+     "compare": "⚠️ Avoid combining beta-blockers and calcium-channel blockers (overlapping these agents may increase the risk of hypotension)."
+    },
+    {
+     "kind": "li",
+     "text": "(4) Thất bại trong chiến lược kiểm soát nhịp là một dấu hiệu để xem xét thử chiến lược kiểm soát nhịp."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Có cần dùng thuốc chống đông không?",
+   "en": "anticoagulation?",
+   "anchor": "anticoagulation?",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "phạm vi của vấn đề"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nặng thường bị viêm toàn thân, và có thể làm tăng nguy cơ đột quỵ do huyết khối so với bệnh nhân ngoại trú."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nặng có nhiều yếu tố nguy cơ chảy máu (ví dụ: rối loạn chức năng thận, sử dụng thuốc chống tiểu cầu, thủ thuật xâm lấn)."
+    },
+    {
+     "kind": "li",
+     "text": "Điểm nguy cơ chảy máu và huyết khối chưa được xác nhận tại ICU (ví dụ: CHA 2 DS 2 - VASc, HAS-BLED). Điều này gây khó khăn cho việc cân bằng rủi ro so với lợi ích của thuốc chống đông máu một cách chính xác."
+    },
+    {
+     "kind": "s",
+     "text": "bằng chứng có sẵn trên AF mới khởi phát"
+    },
+    {
+     "kind": "li",
+     "text": "Không có bằng chứng chất lượng cao để hỗ trợ chống đông cho bệnh nhân AF mới khởi phát thứ phát do bệnh nguy kịch."
+    },
+    {
+     "kind": "li",
+     "text": "Các nghiên cứu hồi cứu cho thấy thuốc chống đông cho rung nhĩ thứ phát do bệnh nguy kịch làm tăng nguy cơ chảy máu, mà không làm giảm tỷ lệ đột quỵ. (30089566) Phát hiện này có vẻ mạnh mẽ, ngay cả khi kết hợp xu hướng được sử dụng trong nỗ lực loại bỏ các biến gây nhiễu. (27487456)"
+    },
+    {
+     "kind": "li",
+     "text": "Một cuộc khảo sát của các chuyên gia hồi sức ở Anh cho thấy hầu hết (64%) không thường xuyên chống đông máu cho bệnh nhân rung nhĩ mới khởi phát. (28929012)"
+    },
+    {
+     "kind": "s",
+     "text": "Thực hành hiện tại?"
+    },
+    {
+     "kind": "li",
+     "text": "AF mới (NOAF)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với hầu hết các bệnh nhân AF mới khởi phát do bệnh lý nguy kịch, nguy cơ của thuốc chống đông dường như lớn hơn lợi ích tiềm năng. (32968991, 29627355) Tuy nhiên, điều này vẫn còn chưa được biết đến. Đối với một số bệnh nhân có nguy cơ đột quỵ cao và nguy cơ chảy máu thấp, thuốc chống đông máu có thể có lợi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn năm 2020 của Canada nêu rõ rằng \"Trong một số trường hợp, chẳng hạn như nhiễm trùng huyết, việc sử dụng thuốc chống đông máu tiêm tĩnh mạch cấp tính làm tăng nguy cơ chảy máu, nhưng dường như không làm giảm nguy cơ biến cố thiếu máu cục bộ.\" (33191198)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu AF kéo dài trong nhiều tuần, thì ngày càng có nhiều khả năng bệnh nhân có thể phát triển AF liên tục. Trong tình huống này, thuốc chống đông có thể có lợi."
+    },
+    {
+     "kind": "li",
+     "text": "AF mãn tính"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân xuất hiện AF mạn tính, thuốc chống đông máu có thể được xem xét tương tự như bệnh nhân ngoại trú (ví dụ, dựa trên điểm CHA 2 DS 2 - VASC)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong số những bệnh nhân AF lâu năm đã từng dùng thuốc chống đông máu, điều này thường sẽ được tiếp tục (trừ khi cần phải giữ nó để làm thủ thuật hoặc chảy máu)."
+    }
+   ]
+  },
+  {
+   "title": "Cuồng nhĩ",
+   "en": "atrial flutter",
+   "anchor": "atrial_flutter",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Chất lỏng thường là trạng thái chuyển tiếp ngắn ngủi, hoặc thoái hóa thành rung nhĩ hoặc chuyển thành nhịp xoang. Ở trạng thái chuyển tiếp, cuồng nhĩ thường giống như rung nhĩ mới khởi phát (NOAF)."
+    },
+    {
+     "kind": "li",
+     "text": "Việc điều trị cuồng nhĩ tương tự như rung nhĩ, nhưng chiến lược kiểm soát nhịp điệu hiệu quả hơn vì những lý do sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Kiểm soát nhịp tim trong cuồng nhĩ thường khó khăn (nhịp tim có xu hướng bị \"kẹt\" ở ~ 150 b/m)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Cuồng nhĩ thường là một trạng thái thoáng qua tương đối dễ dàng để chuyển nhịp tim thành nhịp xoang bình thường."
+    },
+    {
+     "kind": "s",
+     "text": "điều trị cấp tính cuồng nhĩ"
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm soát nhịp điệu có thể được xem xét, nhưng điều này đặc biệt khó khăn và thường thất bại. (31504425)"
+    },
+    {
+     "kind": "li",
+     "text": "Điện chuyển nhịp tim có hiệu quả cao (nhưng nó đòi hỏi phải có thuốc an thần theo thủ thuật)."
+    },
+    {
+     "kind": "li",
+     "text": "Ibutilide nói chung là hiệu quả. (31504425)"
+    },
+    {
+     "kind": "li",
+     "text": "Amiodarone ít hiệu quả hơn ở chuyển nhịp tim cấp tính, nhưng nó giúp kiểm soát nhịp thất. (31504425)",
+     "links": [
+      [
+       "af",
+       "amiodarone"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí chống đông máu được mô hình hóa trong điều trị rung nhĩ (mặc dù nguy cơ huyết khối tắc mạch có thể thấp hơn so với rung nhĩ). (31504425)"
+    },
+    {
+     "kind": "s",
+     "text": "điều trị cuồng nhĩ mạn tính"
+    },
+    {
+     "kind": "li",
+     "text": "Cắt đốt catheter có hiệu quả."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị bằng thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dòng 1: Kiểm soát tốc độ bằng thuốc chẹn beta, diltiazem hoặc verapamil."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dòng 2: Kiểm soát nhịp tim bằng amiodarone. (31504425)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Amiodarone",
+   "en": "amiodarone",
+   "anchor": "amiodarone",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Vai trò của amiodarone trong kiểm soát nhịp tim"
+    },
+    {
+     "kind": "li",
+     "text": "Amiodarone thường hữu ích cho những bệnh nhân có khả năng mất ổn định huyết động."
+    },
+    {
+     "kind": "li",
+     "text": "Có một nguy cơ lý thuyết gây đột quỵ ở những bệnh nhân không bị chống đông máu và có thể chuyển nhịp tim thành nhịp xoang. Tuy nhiên:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Đối với những bệnh nhân bị bệnh nặng, huyết động yếu, nguy cơ lý thuyết này thường được thay thế bằng nhu cầu đạt được sự ổn định huyết động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Nguy cơ đột quỵ liên quan nhiều hơn đến thời gian rung nhĩ so với hành động chuyển nhịp tim. Vì hầu hết bệnh nhân nặng cuối cùng sẽ chuyển sang nhịp xoang một cách tự nhiên, khiến bệnh nhân rung nhĩ lâu hơn thực sự có thể làm tăng nguy cơ đột quỵ."
+    },
+    {
+     "kind": "s",
+     "text": "dùng amiodarone để kiểm soát tốc độ",
+     "compare": "amiodarone dosing for rate control"
+    },
+    {
+     "kind": "li",
+     "text": "Tải với 150 mg bolus, sau đó truyền ở mức 1 mg/phút.",
+     "compare": "Load with 150 mg bolus, then infuse at 1 mg/minute."
+    },
+    {
+     "kind": "li",
+     "text": "Để đạt được kiểm soát tốc độ có thể yêu cầu nạp lại với 150 mg amiodarone 2-3 lần (tổng cộng ~ 150-450 mg được đưa ra dưới dạng boluses).",
+     "compare": "Achieving rate control may require reloading with 150 mg amiodarone 2-3 times (for a total of ~150-450 mg given in the form of boluses)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đừng kết luận rằng amiodarone đã không hoạt động mà không tăng cường lại đầy đủ."
+    },
+    {
+     "kind": "s",
+     "text": "amiodarone liều để kiểm soát nhịp tim",
+     "compare": "amiodarone dosing for rhythm control"
+    },
+    {
+     "kind": "li",
+     "text": "Liều nạp là 300 mg hoặc 5-7 mg/kg. (38033089) Trong thực tế 300 mg thường được sử dụng, với boluses bổ sung khi cần thiết lên đến tổng cộng ~ 450-600 mg quản lý trong boluses.",
+     "compare": "The loading dose is either 300 mg or 5-7 mg/kg. ( 38033089 ) In practice 300 mg is often utilized, with additional boluses as needed up to a total of ~450-600 mg administered in boluses."
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp theo là truyền dịch ở mức ~ 1 mg/phút (hướng dẫn của AHA/ACC khuyến cáo liều duy trì 1.200-3.000 mg qua truyền liên tục trong 24 giờ).",
+     "compare": "This is followed by an infusion at ~1 mg/min (AHA/ACC guidelines recommend a maintenance dose of 1,200-3,000 mg via continuous infusion over 24 hours)."
+    },
+    {
+     "kind": "li",
+     "text": "Hóa chất cardioversion với amiodarone đòi hỏi liều lượng đáng kể."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị duy trì amiodarone"
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển đổi sang uống:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền dịch có thể được chuyển đổi thành uống sau > 24 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu từ 400 mg PO BID, cho đến khi bệnh nhân nhận được tổng cộng 10 gram liều tích lũy (IV cộng với PO). Sau đó, liều có thể giảm xuống còn 200 mg mỗi ngày.",
+     "compare": "Start at 400 mg PO BID, until the patient has received a total of 10 grams cumulative dose (IV plus PO). Subsequently, the dose may be decreased to 200 mg daily."
+    },
+    {
+     "kind": "li",
+     "text": "Cuối cùng chuyển sang một agent khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng amiodarone mãn tính gây ra một loạt các tác dụng phụ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau khi bệnh nhân hồi phục sau khi mắc bệnh nguy kịch, họ thường sẽ được chuyển sang một phác đồ dài hạn an toàn hơn (ví dụ, thuốc chẹn beta)."
+    }
+   ]
+  },
+  {
+   "title": "Digoxin",
+   "en": "digoxin",
+   "anchor": "digoxin",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Chỉ định - khi nào nên xem xét digoxin",
+     "links": [
+      [
+       "dig",
+       "digcandidate"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng",
+     "compare": "Dosing",
+     "links": [
+      [
+       "dig",
+       "dosemonitor"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi nồng độ digoxin",
+     "links": [
+      [
+       "dig",
+       "digoxin_levels"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Magnesi trong xử trí rung nhĩ (AF)",
+   "en": "magnesium for AF",
+   "anchor": "magnesium_for_AF",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Tổng quan"
+    },
+    {
+     "kind": "li",
+     "text": "Magiê có thể thúc đẩy cả kiểm soát nhịp tim và kiểm soát nhịp tim."
+    },
+    {
+     "kind": "li",
+     "text": "Magiê đặc biệt hữu ích ở những bệnh nhân bị hạ magiê máu."
+    },
+    {
+     "kind": "li",
+     "text": "Đạt được mức magiê hơi cao hơn bình thường có thể có lợi, đặc biệt là kiểm soát nhịp tim."
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Truyền magiê:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chống chỉ định ở những bệnh nhân suy thận (GFR < 30 ml/phút hoặc thiểu niệu).",
+     "compare": "Contraindicated among patients with renal failure (GFR <30 ml/min or oliguria)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ định:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cardioversion (kiểm soát nhịp tim)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nhân bị hạ magiê máu đáng kể (ví dụ, nghiện rượu)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(Đối với những bệnh nhân có mức magiê tương đối bình thường đang được kiểm soát tốc độ, truyền magiê thường không đáng để nỗ lực.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giao thức dưới đây có thể được sử dụng. Hầu hết magiê được quản lý sẽ được bài tiết, do đó, truyền liên tục có thể được yêu cầu để bổ sung hiệu quả nồng độ magiê nội bào. (18320707)"
+    },
+    {
+     "kind": "li",
+     "text": "(2) bolus magiê PRN:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các viên magiê có thể hữu ích cho những bệnh nhân không đủ điều kiện tiêm truyền magiê (trong trường hợp không có tăng magiê máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể sử dụng bolus không liên tục, nhắm mục tiêu mức ~ 3-4 mg/dL.",
+     "compare": "Intermittent boluses may be utilized, targeting a level of ~3-4 mg/dL."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Sai sót cần tránh",
+   "en": "Pitfalls",
+   "anchor": "pitfalls",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Luôn tìm kiếm các nguyên nhân khác gây mất ổn định ở bệnh nhân rung nhĩ và sốc hoặc khó kiểm soát nhịp thất. Ở một số bệnh nhân, đây có thể là \"tương đương xoang\" do một vấn đề tiềm ẩn (ví dụ, nhiễm trùng huyết, PE). Ở những bệnh nhân như vậy, việc điều trị thành công phụ thuộc vào việc điều trị vấn đề tiềm ẩn. Chỉ cố gắng ép nhịp tim có thể nguy hiểm ở những bệnh nhân này, vì nó có thể ức chế nhịp tim nhanh bù trừ.",
+     "compare": "Always look for other causes of instability among patients with AF and shock or difficulty controlling the ventricular rate. In some patients, this may be a “sinus tach equivalent” which is due to an underlying problem (e.g., sepsis, PE). In such patients, successful management depends on treating the underlying problem. Merely trying to squash the heart rate can be dangerous among these patients, as it may suppress a compensatory tachycardia."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn ACLS thường khuyến cáo chuyển nhịp tim ngay lập tức cho bệnh nhân không ổn định với AF. Tuy nhiên, trong số những bệnh nhân nặng, tỷ lệ thành công thấp."
+    }
+   ]
+  }
+ ]
+}

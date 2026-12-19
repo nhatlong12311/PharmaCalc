@@ -1,0 +1,1051 @@
+{
+ "title": "Massive Transfusion/Hemorrhage Protocol (MTP or MHP)",
+ "date": "2025-12-25",
+ "sections": [
+  {
+   "title": "Triển khai quy trình truyền máu khối lượng lớn (MTP)",
+   "en": "running the MTP",
+   "anchor": "running_the_MTP",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "mtplabs",
+     "text": "[#1/11] Xét nghiệm MTP"
+    },
+    {
+     "kind": "p",
+     "text": "Đặt xét nghiệm MTP theo khoảng thời gian đều đặn (ví dụ: q30-60 phút). (39730103) Các xét nghiệm này có thể không trở lại đủ nhanh để hướng dẫn liệu pháp ban đầu, nhưng chúng có thể giúp ngăn chặn MTP trở nên quá mất cân bằng."
+    },
+    {
+     "kind": "li",
+     "text": "CBC (công thức máu toàn phần)."
+    },
+    {
+     "kind": "li",
+     "text": "Cá chẽm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "INR/PTT/fibrinogen."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ kháng Xa (nếu dùng heparin hoặc thuốc ức chế Xa đường uống)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TEG :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "TEG-5000 ⤴",
+     "links": [
+      [
+       "coag",
+       "TEG_5000_interpretation"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "TEG-6S ⤴",
+     "links": [
+      [
+       "coag",
+       "TEG_6S_interpretation"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hóa chất:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất điện giải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "iCal (mức canxi ion hóa)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ABG/VGB (nếu lo ngại về axit máu)."
+    },
+    {
+     "kind": "li",
+     "text": "(Type & crossmatch đã được thực hiện.)"
+    },
+    {
+     "kind": "s",
+     "anchor": "procedural_concerns",
+     "text": "[#2/11] tiếp cận mạch máu & theo dõi huyết áp động mạch"
+    },
+    {
+     "kind": "s",
+     "text": "Thiết lập đường truyền tĩnh mạch (IV)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều IV ngoại vi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiều đường truyền tĩnh mạch ngoại vi với ≧ 18 gauge nên là đủ."
+    },
+    {
+     "kind": "li",
+     "text": "Ống thông RIC:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là một lựa chọn nổi bật cho phép truy cập ngoại vi có lỗ khoan lớn (được thảo luận thêm dưới đây).",
+     "links": [
+      [
+       "mtp",
+       "rapid_infusion_catheter_(RIC)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ống thông thận nhân tạo"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ưu điểm là tốc độ dòng chảy vượt trội."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một catheter thử nghiệm (một catheter lọc máu có lòng thứ ba) cũng cung cấp một lòng thứ ba."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạn chế chính là nó không phải là thuốc tiêm áp lực, vì vậy nó không thể được sử dụng cho chụp CT mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Ống thông truy cập đa luồng (ống thông MAC)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tùy chọn nổi bật cung cấp nhiều truy cập, bao gồm truy cập lỗ khoan lớn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạn chế chính là nó không phải là áp lực tiêm, vì vậy nó không thể được sử dụng cho một CT scan."
+    },
+    {
+     "kind": "li",
+     "text": "Ống thông tĩnh mạch trung tâm tiêu chuẩn"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cách làm này thường không được khuyến khích vì chiều dài của ống thông tĩnh mạch trung tâm làm giảm lưu lượng truyền. Tuy nhiên, khi kết hợp với máy truyền dịch áp lực Belmont, ống thông tĩnh mạch trung tâm thường có thể đạt lưu lượng truyền khá cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi sử dụng catheter tĩnh mạch trung tâm, có hai điểm đặc biệt quan trọng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[1] Tháo nắp đầu nối trước khi nối ống thông tĩnh mạch trung tâm với máy truyền dịch áp lực (nắp đầu nối làm tăng đáng kể sức cản dòng chảy)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[2] Hãy dùng nòng lớn nhất của ống thông tĩnh mạch trung tâm vì kích thước các nòng có thể chênh lệch đáng kể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết ống thông tĩnh mạch trung tâm đều chịu được áp lực bơm cao nên có thể dùng để tiêm thuốc cản quang khi chụp CT. Điều này có thể quan trọng đối với những bệnh nhân cần chụp CT mạch và thiếu một vị trí thay thế cho thủ thuật (ví dụ, IV ngoại vi 18 gauge)."
+    },
+    {
+     "kind": "li",
+     "text": "(Vỏ bọc của thuốc giới thiệu có vấn đề và nên tránh.) Về mặt lý thuyết, chúng rất lớn, cho phép tốc độ dòng chảy cao. Tuy nhiên, trong thực tế, những phương pháp này có tỷ lệ thất bại cao. Nếu không có ống thông đi qua vỏ bọc, vỏ bọc có thể bị xoắn (gây mất khả năng tiếp cận IV). Với một ống thông đi qua vỏ bọc, vỏ bọc sẽ không bị xoắn. Tuy nhiên, tốc độ dòng chảy giảm (đánh bại mục đích của vỏ bọc).",
+     "compare": "(Introducer sheaths are problematic & should be avoided.) Theoretically, these are very large, allowing a high flow rate. However, in practice, these have a high failure rate. Without a catheter passing through the sheath, the sheath may kink (causing loss of IV access). With a catheter passing through the sheath, the sheath won’t become kinked. However, the flow rate is reduced (which defeats the purpose of the sheath)."
+    },
+    {
+     "kind": "s",
+     "text": "catheter động mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Kiến thức chính xác, tức thời về huyết áp có thể cực kỳ hữu ích ở những bệnh nhân này."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể nhanh chóng thiết lập đường vào động mạch và tĩnh mạch bằng cách đặt ống thông tĩnh mạch trung tâm qua tĩnh mạch đùi và ống thông động mạch đùi ngay cạnh nhau ở cùng một bên (kỹ thuật “dirty double” mô tả tại đây)."
+    },
+    {
+     "kind": "s",
+     "anchor": "3)_tranexamic_acid?",
+     "text": "[#3/11] xem xét chống tiêu sợi huyết cho các trạng thái hyperfibrinolytic"
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định"
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết sớm do chấn thương (<3 giờ sau chấn thương)."
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết sản khoa."
+    },
+    {
+     "kind": "li",
+     "text": "TEG LY-30 > ~ 3%."
+    },
+    {
+     "kind": "li",
+     "text": "Xơ gan với AICF (đông máu nội mạch tăng tốc và tăng tiêu sợi huyết)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm về hyperfibrinolysis:)",
+     "links": [
+      [
+       "dic",
+       "hyperfibrinolysis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "tùy chọn"
+    },
+    {
+     "kind": "li",
+     "text": "Axit tranexamic (1 gram bolus trong 10 phút, sau đó 1 gram trong 8 giờ)."
+    },
+    {
+     "kind": "li",
+     "text": "Aminocaproic acid (4-5 gram tải trong một giờ, sau đó truyền 1 gram/giờ)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm về dược lý:)",
+     "links": [
+      [
+       "reverse",
+       "tranexamic_acid_&_aminocaproic_acid"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "2)_fibrinogen_supplementation?",
+     "text": "[#4/11] cân nhắc bổ sung fibrinogen"
+    },
+    {
+     "kind": "s",
+     "text": "điểm mấu chốt"
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét tỷ lệ 1: 1: 1: 1 theo kinh nghiệm của PRBC: FFP: Tiểu cầu: Cryo (đặc biệt nếu có nhiều vòng truyền máu lớn)."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cụ thể để cung cấp fibrinogen:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức độ Fibrinogen <150-200 mg/dL.",
+     "compare": "Fibrinogen level <150-200 mg/dL ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TEG-6S CCF-MA <15-20 mm.",
+     "links": [
+      [
+       "coag",
+       "TEG_6S_interpretation"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hyperfibrinolysis (ví dụ, xuất huyết sản khoa)."
+    },
+    {
+     "kind": "s",
+     "text": "(nền)"
+    },
+    {
+     "kind": "li",
+     "text": "Fibrinogen nói chung là yếu tố đầu tiên đạt mức cực thấp trong xuất huyết ồ ạt. (36424044) Có một số fibrinogen trong huyết tương tươi đông lạnh, nhưng không nhất thiết phải đủ. Fibrinogen có thể được bổ sung với fibrinogen cô đặc hoặc cryoprecipitate. Tại Hoa Kỳ, cryoprecipitate được sử dụng phổ biến nhất (10 đơn vị nên tăng fibrinogen ~ 75 mg/dL).",
+     "compare": "Fibrinogen is generally the first factor to reach critically low levels during massive hemorrhage. ( 36424044 ) There is some fibrinogen in fresh frozen plasma, but not necessarily enough. Fibrinogen can be supplemented with fibrinogen concentrates or cryoprecipitate. In the United States, cryoprecipitate is most commonly used (10 units should increase the fibrinogen by ~75 mg/dL)."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn gần đây về chảy máu do chấn thương gợi ý nhắm mục tiêu nồng độ fibrinogen > 150-200 mg/dL. Tốt nhất là bạn nên bổ sung sớm thay vì chờ cho nồng độ cồn hạ xuống. (25519751) Xuất huyết sản khoa cũng có thể được hưởng lợi nhiều hơn từ việc bổ sung fibrinogen.",
+     "compare": "Recent guidelines for trauma-induced bleeding suggest targeting a fibrinogen level >150-200 mg/dL. It may be best to replenish this early, rather than waiting for levels to drop. ( 25519751 ) Obstetric hemorrhage may also benefit more from fibrinogen supplementation."
+    },
+    {
+     "kind": "s",
+     "anchor": "ddavp",
+     "text": "[#5/11] xem xét DDAVP",
+     "links": [
+      [
+       "reverse",
+       "DDAVP"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định tiềm năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm tiểu cầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống tiểu cầu."
+    },
+    {
+     "kind": "li",
+     "text": "Liều là 0,3 mcg/kg IV (tối đa 21 mcg).",
+     "compare": "Dose is 0.3 mcg/kg IV (max 21 mcg)."
+    },
+    {
+     "kind": "s",
+     "anchor": "4)_reversal_of_other_coagulopathies",
+     "text": "[#6/11] cân nhắc đảo ngược các rối loạn đông máu/chất chống đông máu khác"
+    },
+    {
+     "kind": "li",
+     "text": "Giao thức MTP sẽ không điều chỉnh rối loạn đông máu đã có từ trước (nó được thiết kế để tránh gây ra rối loạn đông máu loãng). Do đó, bất kỳ rối loạn đông máu tiềm ẩn nào cũng phải được điều chỉnh độc lập, ví dụ:",
+     "compare": "The MTP protocol won’t correct a pre-existing coagulopathy (it’s designed to avoid causing a dilutional coagulopathy). Thus, any underlying coagulopathy must be independently corrected, for example:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng Warfarin.",
+     "links": [
+      [
+       "reverse",
+       "urgent_reversal_of_warfarin"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế kháng Xa đường uống.",
+     "links": [
+      [
+       "reverse",
+       "factor_Xa_inhibitors_(riveroXaBAN,_apiXaBAN,_edoXaBAN,_fondaparinux)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dabigatran.",
+     "links": [
+      [
+       "reverse",
+       "dabigatran_reversal"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng heparin.",
+     "links": [
+      [
+       "reverse",
+       "protamine_for_reversal_of_heparin_&_LMWH"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đảo ngược tiêu sợi huyết:",
+     "links": [
+      [
+       "reverse",
+       "thrombolytics_(e.g._tPA)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đảo ngược chống tiểu cầu:",
+     "links": [
+      [
+       "reverse",
+       "anti-platelet_agent_reversal"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "5)_calcium",
+     "text": "[#7/11] canxi"
+    },
+    {
+     "kind": "s",
+     "text": "điểm mấu chốt"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với mỗi vòng MTP (6 PRBC), cho 1-2 gram CaCl2 hoặc 3-6 gram canxi gluconate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Canxi gluconate được ưu tiên nếu được cung cấp qua đường ngoại vi.)"
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi iCa nếu có thể, nhắm mục tiêu iCa bình thường đến tăng nhẹ (ví dụ: ~ 1-3 mM)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ICa tăng nhẹ là an toàn (ví dụ, 1-3 mM)."
+    },
+    {
+     "kind": "s",
+     "text": "(sinh lý cơ bản)"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ canxi máu có thể xảy ra vì nhiều lý do:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân bị bệnh nặng thường bị hạ canxi máu nhẹ (vì nhiều lý do, nhiều hơn về điều này ở đây).",
+     "links": [
+      [
+       "hypocalcemia",
+       "etiology"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Citrate trong các chế phẩm máu chelate canxi, dẫn đến hạ canxi máu. Khi máu được đưa ra dần dần, citrate được chuyển hóa bởi gan - vì vậy đây không phải là vấn đề. Tuy nhiên, khi máu được truyền nhanh, citrate có thể tạm thời tích tụ và thúc đẩy hạ canxi máu."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ canxi máu là vấn đề vì nó gây ra rối loạn đông máu."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng canxi máu vừa phải được dung nạp tốt (ví dụ, xem bảng dưới đây). Do đó, mục tiêu điều trị là mức canxi bình thường cao (ở một bệnh nhân xuất huyết ồ ạt, có lẽ tốt hơn là nên sai ở phía tăng canxi máu)."
+    },
+    {
+     "kind": "s",
+     "anchor": "6)_avoid_acidosis",
+     "text": "[#8/11] tránh nhiễm toan",
+     "compare": "[#8/11] avoid acidosis"
+    },
+    {
+     "kind": "li",
+     "text": "Nhắm mục tiêu pH bình thường để tránh rối loạn đông máu.",
+     "compare": "Target normal pH to avoid coagulopathy ."
+    },
+    {
+     "kind": "s",
+     "text": "(lý do sinh lý)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm toan làm suy yếu sự tương tác giữa canxi và phospholipid tích điện âm, ngăn chặn các bước ban đầu trong thác đông máu."
+    },
+    {
+     "kind": "li",
+     "text": "Ngay cả nhiễm toan nhẹ (ví dụ pH 7,20) cũng có thể làm giảm đáng kể tình trạng đông máu (hình dưới đây). (14608161)"
+    },
+    {
+     "kind": "s",
+     "anchor": "7)_avoid_hypothermia",
+     "text": "[#9/11] tránh hạ thân nhiệt",
+     "compare": "[#9/11] avoid hypothermia"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Truyền các chế phẩm máu đã được làm ấm (ví dụ bằng máy truyền nhanh Level-1 hoặc Belmont có bộ làm ấm trên đường truyền)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Sử dụng trước các thiết bị làm ấm không khí cưỡng bức để đáp ứng với bất kỳ bằng chứng hạ thân nhiệt hoặc run rẩy."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Theo dõi nhiệt độ của bệnh nhân (lý tưởng là nhiệt độ cơ thể)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân đặt nội khí quản, làm ấm khí hít vào càng nhiều càng tốt (một số máy thở có thể cho phép kiểm soát mức độ ấm lên)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm thông tin về điều trị hạ thân nhiệt:).",
+     "links": [
+      [
+       "hypothermia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "8)_hemodynamic_management",
+     "text": "[#10/11] xử trí huyết động"
+    },
+    {
+     "kind": "s",
+     "text": "điểm mấu chốt"
+    },
+    {
+     "kind": "li",
+     "text": "Nói chung, nhắm mục tiêu MAP ~ 50-60 mm cho đến khi đạt được sự cầm máu. (39730103)"
+    },
+    {
+     "kind": "s",
+     "text": "(nền)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này là cực kỳ khó khăn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hồi sức đầy đủ là cần thiết để tưới các cơ quan quan trọng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hồi sức quá mức có thể thúc đẩy chảy máu. Điều này đặc biệt đúng với chảy máu từ bất kỳ tĩnh mạch nào (ví dụ, chảy máu do giãn tĩnh mạch), bởi vì tăng áp lực tĩnh mạch trung tâm trực tiếp làm tăng áp lực đằng sau chảy máu. Tuy nhiên, tăng áp lực động mạch cũng có thể đánh bật cục máu đông và khuyến khích các nguồn chảy máu động mạch (\"bật cục máu đông\")."
+    },
+    {
+     "kind": "li",
+     "text": "Có lẽ lý tưởng nhất là nhắm mục tiêu huyết áp thấp (ví dụ, MAP ~ 60 mm) cho đến khi đạt được sự cầm máu. Tuy nhiên, đối với bệnh nhân chấn thương sọ não, mục tiêu MAP cao hơn một chút có thể là thích hợp."
+    },
+    {
+     "kind": "s",
+     "anchor": "9)_source_control",
+     "text": "[#11/11] kiểm soát nguồn"
+    },
+    {
+     "kind": "li",
+     "text": "Nhấn mạnh có thể được đặt vào chiến lược nhanh nhất (ví dụ, phẫu thuật đóng gói hoặc X quang can thiệp, thay vì sửa chữa phẫu thuật dứt khoát)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Điều chỉnh thiếu hụt yếu tố đông máu sau MTP theo kết quả xét nghiệm",
+   "en": "post-MTP laboratory-based correction of coagulation factors",
+   "anchor": "post-MTP_laboratory-based_correction_of_coagulation_factors",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "đánh giá sau xét nghiệm MTP:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Lặp lại các xét nghiệm MTP (được liệt kê ở trên).",
+     "links": [
+      [
+       "mtp",
+       "mtplabs"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[2] Kiểm tra nhiệt độ của bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "[3] POCUS để đánh giá tình trạng thể tích."
+    },
+    {
+     "kind": "s",
+     "text": "sửa chữa các bất thường"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị hạ thân nhiệt."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị bất thường điện giải."
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu của yếu tố đông máu và tiểu cầu sẽ phụ thuộc vào mức độ cầm máu an toàn đã đạt được."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu đã đạt được sự cầm máu một cách dứt khoát (ví dụ, với thuyên tắc hồng ngoại), thì việc bổ sung yếu tố đông máu có thể ít quan trọng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu cầm máu là mong manh, đạt được các thông số đông máu mạnh mẽ hơn là rất quan trọng."
+    }
+   ]
+  },
+  {
+   "title": "Giới thiệu quy trình truyền máu khối lượng lớn (MTP)",
+   "en": "introduction to massive transfusion protocol (MTP)",
+   "anchor": "introduction_to_massive_transfusion_protocol_(MTP)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "khái niệm về một giao thức truyền máu lớn (MTP)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân xuất huyết nặng có thể phát triển xuất huyết kháng trị do thu thập các yếu tố:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự pha loãng các yếu tố đông máu (bao gồm tiểu cầu và fibrinogen)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ thân nhiệt do truyền các sản phẩm lạnh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn đông máu do hạ canxi máu (do citrate trong các chế phẩm máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Toan."
+    },
+    {
+     "kind": "li",
+     "text": "Các phác đồ truyền máu lớn liên quan đến việc sử dụng truyền máu cân bằng (bao gồm cả PRBC và các yếu tố đông máu), trong nỗ lực tránh rối loạn đông máu pha loãng. Các xét nghiệm truyền thống thường sẽ không trở lại đủ nhanh để hướng dẫn việc sử dụng các yếu tố đông máu, vì vậy điều này được giao thức (ví dụ dưới đây).",
+     "compare": "Massive transfusion protocols involve the use of balanced transfusion (including PRBCs and clotting factors), in efforts to avoid dilutional coagulopathy. Traditional labs generally won’t return fast enough to guide the use of clotting factors, so this is protocoled (example below)."
+    },
+    {
+     "kind": "s",
+     "text": "Khi nào nên bắt đầu giao thức truyền máu lớn?"
+    },
+    {
+     "kind": "li",
+     "text": "Không có tiêu chuẩn đơn giản nào cho điều này. Cuối cùng, việc bắt đầu một giao thức truyền máu lớn dựa trên đánh giá lâm sàng, xem xét các yếu tố sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân không ổn định như thế nào?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân chảy máu nhanh như thế nào?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường đi dự kiến của loại chảy máu này là gì?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có chắc chắn bị sốc xuất huyết không? (Nếu nghi ngờ về việc bệnh nhân có bị sốc xuất huyết hay không, siêu âm tim có thể hữu ích để xác nhận sự hiện diện của giảm thể tích máu.)"
+    },
+    {
+     "kind": "li",
+     "text": "Mức hemoglobin mất vài giờ để giảm sau khi chảy máu. Do đó, kiểm tra hemoglobin có ít vai trò trong việc xác định nhu cầu MTP."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ huyết áp thường là biểu hiện muộn của xuất huyết. Hạ huyết áp nặng hơn và cần dùng thuốc vận mạch nên xem xét nhanh chóng MTP."
+    },
+    {
+     "kind": "s",
+     "text": "phát triển so với thực tế của MTP"
+    },
+    {
+     "kind": "li",
+     "text": "MTP được thiết kế và thẩm định chủ yếu để điều trị xuất huyết do chấn thương."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các bệnh viện dường như có một giao thức MTP duy nhất được sử dụng trong các bối cảnh khác nhau."
+    },
+    {
+     "kind": "li",
+     "text": "Trong thực tế, việc sử dụng MTP phổ biến nhất là cho các ứng dụng không chấn thương (ví dụ, xuất huyết sản khoa, chảy máu phẫu thuật, xuất huyết tiêu hóa). (29607593) Những vấn đề đa dạng này không đồng nhất và do đó khó nghiên cứu hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vẫn chưa rõ liệu MTP có được thiết kế hoàn hảo để đối phó với những tình huống này hay không."
+    },
+    {
+     "kind": "s",
+     "text": "chế phẩm máu theo tỷ lệ 1: 1: 1"
+    },
+    {
+     "kind": "li",
+     "text": "1: 1: 1 tỷ lệ PRBC: FFP: tiểu cầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nền tảng của MTP là truyền cân bằng với PRBC, tiểu cầu và huyết tương tươi đông lạnh (FFP)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết các bệnh viện nên có một quy trình để cung cấp các sản phẩm này nhanh chóng và theo tỷ lệ thích hợp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bằng chứng hiện tại thường hỗ trợ tỷ lệ 1: 1: 1, được sử dụng trong hầu hết các giao thức truyền máu lớn."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh hồi sức tinh thể:",
+     "compare": "Avoid crystalloid resuscitation:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với sốc xuất huyết với chảy máu liên tục, dùng tinh thể có thể làm loãng các yếu tố đông máu và nồng độ hồng cầu. Cuối cùng, các chế phẩm máu sẽ cần thiết (để đạt được nồng độ hemoglobin mục tiêu và mức độ yếu tố đông máu), vì vậy việc hồi sức trước bằng tinh thể cuối cùng có thể phục vụ để thúc đẩy quá tải thể tích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất cứ khi nào có thể, nên hồi sức sốc xuất huyết bằng các chế phẩm máu."
+    },
+    {
+     "kind": "s",
+     "text": "xét nghiệm đông máu & MTP"
+    },
+    {
+     "kind": "li",
+     "text": "Trong quá trình MTP, các chế phẩm máu đang được đưa ra nhanh chóng đến mức thực tế không thể sử dụng các phòng thí nghiệm đông máu tiêu chuẩn để hướng dẫn quản lý sản phẩm. Khi một loạt các phòng thí nghiệm đã trở lại, nó đã lỗi thời. Do đó, các chế phẩm máu được quản lý theo kinh nghiệm theo tỷ lệ 1: 1: 1 của PRBC: FFP: Tiểu cầu, với mục đích ngăn ngừa sự hình thành rối loạn đông máu loãng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một ngoại lệ tiềm năng cho điều này là một số cơ sở có thể có khả năng thực hiện xét nghiệm viscoelastic thời gian thực tại giường trong một quy trình truyền máu lớn (ví dụ: phòng phẫu thuật có khả năng chụp huyết khối trong phẫu thuật ngay lập tức). Bằng chứng dường như ủng hộ điều này, nhưng nó sẽ không được thảo luận thêm ở đây vì phần lớn các MTP phải được thực hiện khi không có công nghệ này. (29607593)",
+     "compare": "One potential exception to this is that some institutions may have the capacity to run real-time viscoelastic testing at the bedside during a massive transfusion protocol (e.g., an operating room with the capacity for immediate intraoperative thromboelastography). Evidence does seem to support this, but it won’t be discussed further here because the vast majority of MTPs must be performed in the absence of this technology. ( 29607593 )"
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, các bất thường về đông máu đã biết có thể chỉ ra cách điều trị cụ thể. Ví dụ, nếu bệnh nhân có fibrinogen thấp hoặc nếu bệnh nhân dùng warfarin trước khi bắt đầu MTP, thì các chế phẩm máu bổ sung có thể được chỉ định để kiểm soát điều này."
+    },
+    {
+     "kind": "s",
+     "text": "làm rõ một số thuật ngữ: \"truyền khối lượng\" và \"giao thức truyền khối lượng\""
+    },
+    {
+     "kind": "li",
+     "text": "\"Truyền máu khối\" đề cập đến bất kỳ tình huống nào mà bệnh nhân được truyền máu nhiều. Các định nghĩa khác nhau tồn tại, với một định nghĩa chung là > 10 đơn vị trong 24 giờ. Các định nghĩa liên quan đến gia tăng thời gian ngắn hơn (ví dụ: > 5 đơn vị trong vòng bốn giờ), có thể hữu ích hơn để xác định truyền máu lớn sớm.",
+     "compare": "“Massive Transfusion” refers to any situation where a patient is getting a lot of blood transfusions. Different definitions exist, with a common one being >10 units in 24 hours. Definitions involving shorter time increments (e.g., >5 units within four hours), could be more useful for identifying massive transfusion early."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Do các định nghĩa khác nhau và thiếu ý nghĩa lâm sàng rõ ràng, thuật ngữ \"truyền khối lượng\" có thể không hữu ích cho việc sử dụng lâm sàng hàng ngày. Nó hơi giống với thuật ngữ phổ biến và luôn ám ảnh \"ho ra máu ồ ạt\"."
+    },
+    {
+     "kind": "li",
+     "text": "“Phác đồ truyền máu khối lượng lớn” (MTP) là việc truyền nhanh một lượng lớn chế phẩm máu (ít nhất 6 đơn vị khối hồng cầu [PRBC]) theo tỷ lệ cố định (thường là 1:1:1) để xử trí sốc mất máu.",
+     "compare": "“Massive Transfusion Protocol” (MTP) refers to rapid administration of large amounts of blood products (at least 6 units of PRBC) in fixed ratios (usually 1:1:1) for the management of hemorrhagic shock."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ một nhóm nhỏ bệnh nhân có \"truyền máu ồ ạt\" sẽ nhận được một quy trình truyền máu ồ ạt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chương này đặc biệt nói về các quy trình truyền máu lớn. Tuy nhiên, các nguyên tắc chung tương tự có thể áp dụng cho bất kỳ bệnh nhân nào đang nhận được số lượng lớn các chế phẩm máu."
+    },
+    {
+     "kind": "li",
+     "text": "\"Truyền siêu khối\" đã được định nghĩa là việc sử dụng > 20 đơn vị PRBC trong khoảng thời gian 48 giờ.",
+     "compare": "“Ultramassive transfusion” has been defined as the administration of >20 units PRBC within a 48-hour time span."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Catheter truyền dịch nhanh (RIC)",
+   "en": "rapid infusion catheter (RIC)",
+   "anchor": "rapid_infusion_catheter_(RIC)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "RIC là một thiết bị truy cập IV ngoại vi có lỗ khoan lớn được thiết kế đặc biệt được chèn bằng kỹ thuật Seldinger. RIC 17-Fr tương đương với đường truyền tĩnh mạch ngoại vi 13,3 gague. (39906702)"
+    },
+    {
+     "kind": "s",
+     "text": "điều kiện tiên quyết để chuyển đổi từ PIV sang RICC"
+    },
+    {
+     "kind": "li",
+     "text": "[1] 20G (màu hồng) hoặc 18G (màu xanh lá cây) ngoại vi IV. (Một 16G ngoại vi IV có thể đạt được ~ 300-500 ml mỗi phút với một Belmont, đó là đủ cho truyền máu lớn. Có lẽ không đáng để mạo hiểm thổi dòng để tăng kích thước IV ngoại vi 16G lên RIC.)",
+     "compare": "[1] 20G (pink) or 18G (green) peripheral IV. (A 16G peripheral IV can achieve ~300-500 ml per minute with a Belmont, which is adequate for massive transfusion. It’s probably not worth the risk of blowing the line to upsize a 16G peripheral IV to an RIC.)"
+    },
+    {
+     "kind": "li",
+     "text": "[2] Lý tưởng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu âm cho thấy có một số chỗ trống xung quanh đường truyền tĩnh mạch và tĩnh mạch hạ lưu tương đối thẳng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 6-7 cm tĩnh mạch thẳng là cần thiết để đặt RIC. (39906702)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường kính tĩnh mạch lý tưởng ít nhất là 4 mm. (40307107)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các vị trí điển hình sẽ bao gồm các tĩnh mạch cánh tay, đầu hoặc thân nền của cánh tay, tĩnh mạch hiển ở chân hoặc hiếm khi là tĩnh mạch cảnh ngoài. (39906702, 40307107)"
+    },
+    {
+     "kind": "s",
+     "text": "vật liệu để chuyển đổi từ PIV sang RIC"
+    },
+    {
+     "kind": "li",
+     "text": "7 Bộ RIC của Pháp (dễ dàng và an toàn hơn so với 8.5 RIC của Pháp và hoàn toàn đầy đủ)."
+    },
+    {
+     "kind": "li",
+     "text": "Vật liệu khâu."
+    },
+    {
+     "kind": "li",
+     "text": "Khử trùng."
+    },
+    {
+     "kind": "li",
+     "text": "Xả nước gắn vào ống truyền tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Thay đồ Tegaderm."
+    },
+    {
+     "kind": "li",
+     "text": "Gây tê cục bộ."
+    },
+    {
+     "kind": "s",
+     "text": "kỹ thuật chèn RIC"
+    },
+    {
+     "kind": "li",
+     "text": "Một dây được truyền qua tĩnh mạch ngoại vi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu dây không đi qua trơn tru, hãy thử đặt lại ống thông và thực hiện lần thứ hai."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu hai lần thử không hiệu quả, bạn nên cân nhắc bỏ qua và thử một trang khác."
+    },
+    {
+     "kind": "li",
+     "text": "Dao mổ được sử dụng để tạo ra một vết đứt nhỏ trên bề mặt da."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh vết đứt sâu có thể làm rách tĩnh mạch.",
+     "compare": "AVOID a deep nick that will lacerate the vein."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khoảng cách từ da đến tĩnh mạch thường rất ngắn (khác với khi đặt ống thông tĩnh mạch trung tâm)."
+    },
+    {
+     "kind": "li",
+     "text": "Lắp ráp ống thông/giãn được nâng lên nhẹ nhàng cùng nhau."
+    },
+    {
+     "kind": "li",
+     "text": "Khi accordion cách da ~ 2 cm, ống thông có thể được nâng lên một mình (trong khi giữ dây và bộ giãn cố định)."
+    },
+    {
+     "kind": "li",
+     "text": "Tháo dây và bộ giãn ra cùng nhau (đảm bảo tháo bộ giãn ra - có thể để nó đúng vị trí!)."
+    },
+    {
+     "kind": "li",
+     "text": "Gắn ống thông vào ống."
+    },
+    {
+     "kind": "li",
+     "text": "Xác nhận vị trí thích hợp với 10-20 ml bolus dịch truyền tĩnh mạch để kiểm tra dòng chảy. (39906702)",
+     "compare": "Confirm proper placement with a 10-20 ml bolus of IV fluid to check flow. ( 39906702 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý rằng bạn có thể nhận được tương đối ít máu chảy ngược (đặc biệt là nếu ống thông tắc nghẽn lưu lượng máu qua tĩnh mạch). Không sao đâu. Miễn là RIC dễ xả nước thì bạn có thể sử dụng an toàn."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với truyền máu lớn, kết nối RIC trực tiếp với ống truyền Belmont (không có bất kỳ sự xen kẽ nào của bất kỳ nhánh hoặc van nào sẽ tăng thêm sức cản dòng chảy)."
+    },
+    {
+     "kind": "li",
+     "text": "Khâu RIC tại chỗ."
+    },
+    {
+     "kind": "s",
+     "text": "ghi chú kỹ thuật bổ sung: tĩnh mạch hiển lớn hơn"
+    },
+    {
+     "kind": "li",
+     "text": "Tĩnh mạch hiển lớn hơn theo truyền thống được sử dụng làm vị trí tiếp cận cắt trong xuất huyết, vì vậy có một tiền lệ lịch sử cho việc sử dụng tĩnh mạch này trong trường hợp khẩn cấp. Các bằng chứng gần đây cho thấy việc tiếp cận tĩnh mạch hiển lớn dưới hướng dẫn siêu âm dường như là một hiện đại hóa an toàn và khả thi của kỹ thuật này. (34996672)"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của tĩnh mạch hiển lớn hơn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Đó là một tĩnh mạch lớn thường có thể đặt ống thông."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Tĩnh mạch hiển thường nguyên sơ (trong khi tĩnh mạch cánh tay có thể bị hẹp do tiếp cận tĩnh mạch trước đó)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Tĩnh mạch có thể được căng giãn bằng cách sử dụng ga rô và/hoặc định vị Trendelenberg (không giống như tĩnh mạch cảnh ngoài). Khả năng chủ động làm căng tĩnh mạch có thể đóng vai trò quyết định ở bệnh nhân đang mất máu ồ ạt có tĩnh mạch rất dễ xẹp (khiến việc đặt ống thông tĩnh mạch trung tâm gần như không thể thực hiện được)."
+    },
+    {
+     "kind": "li",
+     "text": "Chi tiết kỹ thuật:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mục tiêu tối ưu thường nằm trên mắt cá trong (nơi tĩnh mạch lớn và nông). (25953210) Tuy nhiên, tránh đặt ống thông quá gần mắt cá chân, vì điều này có thể khiến nó bị xoắn khi bàn chân di chuyển.",
+     "compare": "The optimal target is often above the medial malleolus (where the vein is large and superficial). ( 25953210 ) However, avoid placing the catheter too close to the ankle, as this might cause it to kink when the foot moves."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quét cả hai chân để tìm tĩnh mạch lớn hơn (phía bên trái thường lớn hơn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp dụng ga rô và/hoặc xem xét đặt bệnh nhân ở tư thế Trendelenberg để làm giãn tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tĩnh mạch thường rất nông, do đó góc tiếp cận nông có thể hữu ích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tĩnh mạch chân thường dày hơn tĩnh mạch cánh tay với xu hướng cuộn lớn hơn, vì vậy có thể cần đặt ống thông nhanh hơn (thay vì đâm kim rất chậm vào tĩnh mạch)."
+    },
+    {
+     "kind": "s",
+     "text": "biến chứng/hạn chế"
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, RICs an toàn và dung nạp tốt. Đặt RICC có ưu thế về độ an toàn so với các thủ thuật thay thế (như đặt ống thông tĩnh mạch trung tâm hoặc bộc lộ tĩnh mạch hiển)."
+    },
+    {
+     "kind": "li",
+     "text": "[1] Có nguy cơ không thể đưa RIC vào và làm hỏng tĩnh mạch, do đó mất một điểm truy cập."
+    },
+    {
+     "kind": "li",
+     "text": "[2] RIC không phải là thuốc tiêm điện, vì vậy nó không thể được sử dụng để thực hiện chụp CT tương phản."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Có nguy cơ nhiễm trùng hoặc huyết khối tĩnh mạch. Những biến chứng này có thể được giảm thiểu bằng cách:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng 7 RIC của Pháp (chứ không phải 8,5 RIC của Pháp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại bỏ RIC sớm (lý tưởng trong vòng < 24 giờ). (39906702)"
+    }
+   ]
+  }
+ ]
+}

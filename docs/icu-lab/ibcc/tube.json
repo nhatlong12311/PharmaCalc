@@ -1,0 +1,3359 @@
+{
+ "title": "Intubation for the critically ill patient",
+ "date": "2026-08-12",
+ "sections": [
+  {
+   "title": "Đánh giá và tối ưu hóa tình trạng người bệnh trước đặt nội khí quản",
+   "en": "preintubation evaluation & optimization",
+   "anchor": "preintubation_evaluation_&_optimization",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "airwayanatomy",
+     "text": "truy cập mạch máu"
+    },
+    {
+     "kind": "li",
+     "text": "Ít nhất 2 IV."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có nguy cơ cao: xem xét thêm truy cập & A-line."
+    },
+    {
+     "kind": "s",
+     "text": "khám cơ bản: giải phẫu đường thở"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Tóc mặt? Cân nhắc cạo râu cho một số bệnh nhân có nguy cơ cao (thảo luận ở đây)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Tháo bất kỳ răng giả."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Đánh giá mở miệng."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Đánh giá điểm Mallampati: (bệnh nhân nên ngồi với lưỡi nhô ra, nhưng không có âm vị)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mallampati 1: Toàn bộ lưỡi gà có thể nhìn thấy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mallampati 2: Tầm nhìn một phần của trụ lưỡi gà và amidan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mallampati 3: Chỉ có thể nhìn thấy phần gốc của lưỡi gà."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mallampati 4: Chỉ có thể nhìn thấy vòm miệng cứng."
+    },
+    {
+     "kind": "li",
+     "text": "[5] Đánh giá khả năng vận động cổ (đặc biệt là duỗi đầu)."
+    },
+    {
+     "kind": "s",
+     "text": "kiểm tra nâng cao: siêu âm"
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "💣 Hạ thể tích máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "💣 Rối loạn chức năng RV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "💣 rối loạn chức năng thất trái."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hẹp động mạch chủ nghiêm trọng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "💣 Tamponade."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm dạ dày:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tư thế bệnh nhân nằm ngửa hoặc (lý tưởng) tư thế nằm nghiêng bên phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quét gan theo mặt phẳng dọc qua động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Để biết thêm thông tin, xem gastricultrasound.org.)"
+    },
+    {
+     "kind": "s",
+     "anchor": "respoptimization",
+     "text": "yếu tố nguy cơ cho tình trạng thiếu oxy máu"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm oxy máu từ trước (yếu tố nguy cơ mạnh nhất)."
+    },
+    {
+     "kind": "li",
+     "text": "Béo phì hoặc mang thai."
+    },
+    {
+     "kind": "li",
+     "text": "Tràn khí màng phổi."
+    },
+    {
+     "kind": "s",
+     "text": "can thiệp cần xem xét"
+    },
+    {
+     "kind": "li",
+     "text": "BiPAP/CPAP cho tuyển dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này thực sự nên được sử dụng cho tất cả các bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp lực cao hơn (EPAP) có thể giúp thu nhận phổi ở những bệnh nhân bị giảm oxy máu khó chữa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm dưới đây).",
+     "links": [
+      [
+       "tube",
+       "preoxi"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc giãn mạch phổi dạng hít:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc cho bệnh nhân suy thất phải hoặc giảm oxy máu kháng trị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thêm về thuốc giãn mạch phổi dạng hít:)",
+     "links": [
+      [
+       "pulmvaso",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Can thiệp màng phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ống thông ngực cho tràn khí màng phổi (không bắt buộc đối với tất cả các tràn khí màng phổi, nhưng xem xét cẩn thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chọc dò tủy sống hoặc đặt ống dẫn lưu ngực trong tràn dịch màng phổi lớn."
+    },
+    {
+     "kind": "s",
+     "anchor": "hemodynamicopt",
+     "text": "yếu tố nguy cơ hạ huyết áp/ngừng tuần hoàn"
+    },
+    {
+     "kind": "li",
+     "text": "MAP trước khi đặt nội khí quản <75 mm."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ số sốc (HR/SBP)> 0,8"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh tim tiềm ẩn, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hẹp động mạch chủ nguy kịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng thất phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tamponade."
+    },
+    {
+     "kind": "li",
+     "text": "BMI > 25, mang thai, hoặc hội chứng khoang bụng. (29261566)"
+    },
+    {
+     "kind": "li",
+     "text": "Mức độ bệnh tật toàn cầu và tuổi tác."
+    },
+    {
+     "kind": "s",
+     "text": "can thiệp cần xem xét"
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu norepinephrine và/hoặc epinephrine gtt (hoặc ít nhất có một số trong phòng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Norepinephrine thường là tác nhân được lựa chọn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Epinephrine có thể hiệu quả hơn cho bệnh nhân nhịp tim chậm và/hoặc suy giảm chức năng tim (bao gồm suy RV)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhắm mục tiêu MAP> ~ 80 mm trước khi đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Đặt ống thông động mạch để có thể nhanh chóng điều chỉnh liều thuốc tăng co bóp cơ tim và vận mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh áp lực quá mức trong lồng ngực sau khi đặt nội khí quản:",
+     "compare": "Avoid excessive intrathoracic pressure postintubation :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không dùng mặt nạ túi thông khí cho bệnh nhân ngay sau khi đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặt máy thở với PEEP thấp (5 cm) ban đầu. Sau đó dần dần chuẩn độ nếu PEEP bổ sung là thích hợp. (42126552)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị giảm thể tích máu nếu thực sự có mặt. Bolusing dịch trước khi đặt nội khí quản thường không được chứng minh là có lợi trong RCT trên quần thể bệnh nhân rộng, không phân biệt. (PREPARE I và II thử nghiệm 31585796, thảo luận ở đây) Quản lý dịch là hợp lý cho những bệnh nhân bị giảm thể tích rõ ràng và cần dịch bất kể đặt nội khí quản. Để làm việc, bạn có thể cần cung cấp một lượng dịch đáng kể (≧ 1 lít) trước khi đặt nội khí quản. Trong thực tế, hiếm khi có đủ thời gian để thực sự cung cấp nhiều dịch này."
+    },
+    {
+     "kind": "li",
+     "text": "Trong trường hợp hạ canxi máu nặng (iCa < 0,8): xem xét cho canxi đường tĩnh mạch sau khi đặt nội khí quản. Đôi khi canxi có thể gây nôn, vì vậy hãy thận trọng với canxi trước khi đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "An thần từng bước để tối đa hóa sự ổn định huyết động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét an thần dựa trên etomidate với chuẩn độ từng bước. Điều này có thể được xem xét cho những bệnh nhân không ổn định nhất cần RSI. Đặt nội khí quản với rocuronium và etomidate. Năm phút sau khi đặt nội khí quản, sau khi huyết động đã ổn định một chút, cung cấp thêm thuốc an thần (midazolam, fentanyl)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chiến lược DSI-Sedation với độ an thần tăng dần (được thảo luận dưới đây).",
+     "links": [
+      [
+       "tube",
+       "hemodsi"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị suy RV (đặc biệt là thuốc giãn mạch phổi dạng hít). Bắt đầu điều này trước khi đặt nội khí quản, sau đó đưa nó qua máy thở. (Thêm thông tin về điều trị suy RV là ở đây.)",
+     "links": [
+      [
+       "rv",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "DSI-NPV (đặt nội khí quản với thông khí áp suất âm, thảo luận dưới đây).",
+     "links": [
+      [
+       "tube",
+       "inpv"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "phoptimization",
+     "text": "yếu tố nguy cơ làm giảm pH"
+    },
+    {
+     "kind": "li",
+     "text": "Toan chuyển hóa nặng (ví dụ, bicarb <10 mM)."
+    },
+    {
+     "kind": "li",
+     "text": "Bù hô hấp mạnh (pCO 2) thấp rõ rệt."
+    },
+    {
+     "kind": "s",
+     "text": "can thiệp cần xem xét"
+    },
+    {
+     "kind": "li",
+     "text": "Đặt nội khí quản chậm để cho phép điều chỉnh quá trình cơ bản (ví dụ, DKA)."
+    },
+    {
+     "kind": "li",
+     "text": "Bicacbonat đường tĩnh mạch (phải được cho > 10 phút trước khi đặt nội khí quản để cho phép thổi pCO2 ra).",
+     "compare": "IV bicarbonate (must be given >10 minutes before intubation to allow pCO2 to be blown off)."
+    },
+    {
+     "kind": "li",
+     "text": "Đặt nội khí quản với ETT nòng lớn để giảm thiểu sức cản đường thở."
+    },
+    {
+     "kind": "li",
+     "text": "DSI-NPV (DSI kết hợp thông khí áp lực âm, xem phần dưới).",
+     "links": [
+      [
+       "tube",
+       "inpv"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "aspirationrisk",
+     "text": "Yếu tố nguy cơ hít sặc"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh lý GI hoạt động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết tiêu hóa cấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tắc nghẽn, tắc ruột."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buồn nôn và nôn mửa lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "Gastroparesis (ví dụ, tiểu đường)."
+    },
+    {
+     "kind": "li",
+     "text": "Bữa ăn gần đây."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng GLP1 chủ vận."
+    },
+    {
+     "kind": "li",
+     "text": "Béo phì."
+    },
+    {
+     "kind": "li",
+     "text": "Thai kỳ."
+    },
+    {
+     "kind": "li",
+     "text": "Thoát vị khe, tình trạng sau cắt thực quản."
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Xem lại bất kỳ hình ảnh chụp CT hoặc X-quang gần đây nào (tìm dấu hiệu chướng bụng hoặc tắc ruột)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Xem xét siêu âm dạ dày (thảo luận ở trên).",
+     "links": [
+      [
+       "tube",
+       "airwayanatomy"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "can thiệp cần xem xét"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Không có bằng chứng mạnh mẽ để hỗ trợ bất kỳ can thiệp nào trong số này. Hãy cân nhắc các phương pháp điều trị này nhưng cuối cùng sử dụng đánh giá lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "[1] Đặt nội khí quản ở tư thế thẳng đứng. Điều này có lẽ nên được thực hiện cho hầu hết bệnh nhân. (Đặt nội khí quản được thảo luận thêm ở đây.)",
+     "links": [
+      [
+       "tube",
+       "positioning"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[2] Khuyến khích nôn ở bệnh nhân tỉnh táo. Một số bệnh nhân sẽ kìm chế cơn buồn nôn. Với sự khuyến khích và có lẽ một số áp lực nhẹ vùng thượng vị, những bệnh nhân này thường có thể nôn và làm rỗng dạ dày ngay trước khi đặt nội khí quản. Chiến lược này đòi hỏi bệnh nhân phải tỉnh táo và có thể bảo vệ đường thở của họ. Một số bệnh nhân nôn ra máu đã có chu kỳ nôn mửa – thời điểm tốt nhất để đặt nội khí quản là ngay sau khi nôn."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Erythromycin 250 mg tiêm tĩnh mạch:",
+     "compare": "[3] Erythromycin 250 mg IV :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chống chỉ định với erythromycin đường tĩnh mạch:",
+     "compare": "Contraindications to IV erythromycin :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "a] Kéo dài QT."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "b] Bệnh nhược cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "c] Không có khả năng kiểm soát đường thở (có thể gây nôn mửa)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "d] Tắc ruột."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "e] Không đủ thời gian để thu được erythromycin từ nhà thuốc và sử dụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạt và bu lông:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Dùng erythromycin 250 mg đường tĩnh mạch trong 5-15 phút. (26083537)",
+     "compare": "Administer erythromycin 250 mg IV over 5-15 minutes. ( 26083537 )"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Để erythromycin phát huy tác dụng trước khi đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hỗ trợ chứng cứ"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Một RCT đã chứng minh rằng erythromycin đường tĩnh mạch làm tăng khả năng dạ dày trống rỗng tại thời điểm đặt nội khí quản (80% so với 64%). (26083537)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Erythromycin được hỗ trợ mạnh mẽ nhất cho bệnh nhân xuất huyết tiêu hóa (trong đó nên dùng trước khi EGD để cải thiện thị lực).",
+     "links": [
+      [
+       "gib",
+       "basicorders"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Dược lý của Erythromycin thảo luận ở đây.)",
+     "links": [
+      [
+       "antibiotics",
+       "macrolides_(azithromycin,_erythromycin)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[4] Xem xét dẫn lưu NG."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn của SCCM đề nghị dẫn lưu ống NG (trong trường hợp không có bằng chứng hỗ trợ). (37707379)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dẫn lưu NG không nhất thiết phải hiệu quả 100% (ống có thể bị tắc nghẽn bởi các mảnh vụn). Một ống NG lớn hơn có thể làm giảm nguy cơ tắc nghẽn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ chèn NG bao gồm nôn mửa (có thể dẫn đến hít phải nếu bệnh nhân không thể kiểm soát đường thở) và tràn khí màng phổi (có thể là kết quả của việc đặt ống vào phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dẫn lưu NG có thể có lợi nhất cho việc dẫn lưu chất lỏng ở bệnh nhân tắc nghẽn hoặc hồi tràng."
+    },
+    {
+     "kind": "li",
+     "text": "[5] URSEI (đặt nội khí quản thực quản siêu nhanh):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là chiến lược mạnh nhất để tránh trào ngược.",
+     "compare": "This is the most aggressive strategy to avoid regurgitation."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó có thể thích hợp ở những bệnh nhân có nguy cơ hở cao nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm dưới đây.)",
+     "links": [
+      [
+       "tube",
+       "ultra_rapid_sequence_esophageal_intubation_(URSEI)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "anchor": "diffairway",
+     "text": "Khó thở?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tìm các ghi chú về thủ thuật đặt nội khí quản trước đó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tìm kiếm hồ sơ điện tử cho \"đường thở khó khăn\"."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét tình trạng dị ứng với thuốc điều trị đường thở."
+    },
+    {
+     "kind": "s",
+     "anchor": "considerawake",
+     "text": "Các chỉ định để cân nhắc đặt nội khí quản khi tỉnh táo bao gồm"
+    },
+    {
+     "kind": "li",
+     "text": "Giải phẫu méo mó (phù mạch, viêm nắp thanh quản, nhiễm trùng không gian cổ, khối u hầu họng, xạ trị cổ) (có thể làm suy yếu đặt nội khí quản & LMA)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế mở miệng (đặt nội khí quản và LMA)."
+    },
+    {
+     "kind": "li",
+     "text": "Độ giãn nở lồng ngực giảm nặng (gây khó khăn khi thông khí bằng bóng qua mặt nạ [BVM] và qua mặt nạ thanh quản [LMA]):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cực kỳ béo phì."
+    },
+    {
+     "kind": "li",
+     "text": "Mở rộng cổ hạn chế, C-spine không ổn định (có thể chỉ định tùy thuộc vào ngữ cảnh)."
+    },
+    {
+     "kind": "li",
+     "text": "Tiền sử đặt nội khí quản khó."
+    },
+    {
+     "kind": "s",
+     "text": "chống chỉ định đặt nội khí quản tỉnh táo",
+     "compare": "contraindications to awake intubation"
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ nôn cao (thảo luận ở trên). Một bệnh nhân tỉnh táo có thể bảo vệ đường thở của họ. Tuy nhiên, việc bôi thuốc lên đường thở chắc chắn sẽ làm tắc nghẽn phản xạ đường thở. Nguy cơ nôn cao có thể tranh luận về chiến lược RSI.",
+     "links": [
+      [
+       "tube",
+       "aspirationrisk"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Không có khả năng hợp tác với các thủ tục."
+    },
+    {
+     "kind": "s",
+     "anchor": "monitoring",
+     "text": "Theo dõi"
+    },
+    {
+     "kind": "li",
+     "text": "Âm thanh oxy nghe được bật."
+    },
+    {
+     "kind": "li",
+     "text": "Chu kỳ BP q1-2 phút."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết áp cao không nằm trên cùng một cánh tay với máy đo oxy máu."
+    },
+    {
+     "kind": "s",
+     "text": "Vật liệu"
+    },
+    {
+     "kind": "li",
+     "text": "Máy hút (lý tưởng là thiết bị hút chuyên dụng có nòng lớn, không phải Yankauer)."
+    },
+    {
+     "kind": "li",
+     "text": "Đường thở miệng."
+    },
+    {
+     "kind": "li",
+     "text": "Đường thở mũi họng."
+    },
+    {
+     "kind": "li",
+     "text": "ETT được nạp vào phong cách cứng nhắc hyperangulated."
+    },
+    {
+     "kind": "li",
+     "text": "BVM với oxy đang chạy."
+    },
+    {
+     "kind": "li",
+     "text": "LMA."
+    },
+    {
+     "kind": "li",
+     "text": "Bougie."
+    },
+    {
+     "kind": "s",
+     "text": "kế hoạch ETT độ sâu và khối lượng thủy triều"
+    },
+    {
+     "kind": "p",
+     "text": "Chiều cao dự đoán độ sâu ETT thích hợp (đo từ răng cửa trên). Theo nguyên tắc chung, 21 cm thường là đủ cho những người thấp hơn và 23 cm là đủ cho những người cao hơn. (Công thức & tài liệu tham khảo ở đây)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Thuốc dùng khi đặt nội khí quản",
+   "en": "intubation medications",
+   "anchor": "intubation_medications",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "paralytic",
+     "text": "liệt"
+    },
+    {
+     "kind": "s",
+     "text": "rocuronium"
+    },
+    {
+     "kind": "li",
+     "text": "Rocuronium gần như luôn là thuốc được lựa chọn."
+    },
+    {
+     "kind": "li",
+     "text": "Liều cho bệnh nhân sẽ ở lại đặt nội khí quản (hầu hết bệnh nhân ICU):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều đặt nội khí quản thông thường là ~ 1,2 mg/kg (thường làm tròn lên đến 100 mg; liều tối đa ~ 150 mg). (34178382, 41951238)",
+     "compare": "The usual intubating dose is ~1.2 mg/kg (often round up to 100 mg; maximal dose ~150 mg). ( 34178382 , 41951238 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Với rocuronium liều cao, một số dữ liệu gợi ý rằng liều >1,2-1,5 mg/kg giúp tăng tỷ lệ đặt nội khí quản thành công nhờ gây giãn cơ nhanh hơn và hiệu quả hơn. (35649634, 42149702, 33837951)",
+     "compare": "High-dose rocuronium : Some data suggest that doses >1.2-1.5 mg/kg improve intubation success by resulting in faster and more effective paralysis. ( 35649634 , 42149702 , 33837951 )"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Khi nghi ngờ về rocuronium, err ở phía cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rocuronium khởi phát chậm ở những bệnh nhân bị sốc và tưới máu mô chậm. Do đó, sử dụng liều rocuronium cao hơn có thể đặc biệt thích hợp cho những bệnh nhân này."
+    },
+    {
+     "kind": "li",
+     "text": "Liều cho bệnh nhân sẽ được rút nội khí quản sau đó trong ngày (ví dụ, đặt nội khí quản cho thủ thuật):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc \"liều gây mê\" 0,6 mg/kg.",
+     "compare": "Consider “anesthesiology dosing” of 0.6 mg/kg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này chỉ áp dụng cho những bệnh nhân ổn định với tưới máu tốt và nguy cơ bị bỏ sót thấp trong quá trình khởi phát."
+    },
+    {
+     "kind": "li",
+     "text": "Liều trong béo phì nặng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rocuronium, ketamine và etomidate đều được định lượng dựa trên trọng lượng cơ thể gầy (máy tính LbW ở đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "150 mg nói chung là đủ trong béo phì nặng.",
+     "compare": "150 mg is generally sufficient in severe obesity."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không dùng liều 1,2 mg/kg trọng lượng cơ thể thực tế (điều này có thể dẫn đến liều cao điên rồ, chẳng hạn như 200-300 mg).",
+     "compare": "Do not dose 1.2 mg/kg actual body weight (this may result in insanely high doses, such as 200-300 mg)."
+    },
+    {
+     "kind": "s",
+     "text": "(succinylcholine)"
+    },
+    {
+     "kind": "li",
+     "text": "Succinylcholine thường không được ưa thích."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định tiềm năng cho succinylcholine?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Dị ứng Rocuronium."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Bệnh nhân mới được điều trị sugammadex."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Toan chuyển hóa nặng cộng với đường thở dễ dàng dự đoán (về mặt giải phẫu). Điều này có thể cho phép bệnh nhân thở tự nhiên sau khi đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định với succinylcholine:",
+     "compare": "Contraindications to succinylcholine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng thân nhiệt ác tính (lịch sử cá nhân hoặc gia đình)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhược cơ (kháng succinylcholine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim chậm (chống chỉ định tương đối; succinylcholine hiếm khi có thể gây nhịp tim chậm).",
+     "compare": "Bradycardia (relative contraindication; succinylcholine may rarely cause bradycardia)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng kali máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bỏng nặng hoặc chấn thương đè bẹp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất động > 14 ngày; bệnh cơ nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn thần kinh cơ gây mất chức năng > 2 ngày hoặc bệnh cơ xương, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đột quỵ, viêm não, xơ cứng teo cơ một bên."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh tủy sống."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh thần kinh (ví dụ, hội chứng Guillain-Barré)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Loạn dưỡng cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thâm nhập chấn thương mắt (có thể làm tăng nhãn áp)."
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều thông thường: 1,5 mg/kg. (41203471)",
+     "compare": "Usual dose: 1.5 mg/kg. ( 41203471 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh béo phì: liều dựa trên tổng trọng lượng cơ thể. (42126552)"
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm về dược lý succinylcholine ở đây.)",
+     "links": [
+      [
+       "paralysis",
+       "succinylcholine"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "(cisatracurium)"
+    },
+    {
+     "kind": "li",
+     "text": "Cisatracurium có thể được sử dụng nếu cả rocuronium và succinylcholine đều chống chỉ định hoặc không có sẵn.",
+     "compare": "Cisatracurium could be used if both rocuronium and succinylcholine are contraindicated or unavailable."
+    },
+    {
+     "kind": "li",
+     "text": "Một liều bolus 0,2-0,4 mg/kg có thể được sử dụng cho RSI. (38666183)",
+     "compare": "A bolus dose of 0.2-0.4 mg/kg can be used for RSI. ( 38666183 )"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát có thể chậm (~ 2-3 phút), nhưng điều này có thể được khắc phục với liều leo thang (0,4 mg/kg).",
+     "compare": "Onset may be slow (~2-3 minutes), but this can be overcome with dose escalation (0.4 mg/kg)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm về dược lý cisatracurium ở đây.)",
+     "links": [
+      [
+       "paralysis",
+       "cisatracurium"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "sedative",
+     "text": "chiến lược an thần & giảm đau"
+    },
+    {
+     "kind": "s",
+     "text": "[1/3] ketamine"
+    },
+    {
+     "kind": "li",
+     "text": "Khái niệm cơ bản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ketamine là thuốc chủ lực trong gây mê hồi sức tích cực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ketamine cung cấp giảm đau cộng với an thần, khởi phát nhanh và ổn định huyết động."
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều thông thường là ~ 1-2 mg/kg trọng lượng cơ thể thực tế. (Thử nghiệm RSI 41369227)",
+     "compare": "Usual dose is ~1-2 mg/kg actual body weight. (RSI trial 41369227 )"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nặng, người cao tuổi, sốc: liều thấp hơn có thể là đủ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nghiện rượu mãn tính, trẻ trung, mạnh mẽ hơn: xem xét liều cao hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Béo phì bệnh lý: Trọng lượng cơ thể nạc có thể là tốt nhất (máy tính LbW ở đây). Trọng lượng cơ thể gầy chỉ tăng vừa phải với béo phì, vì vậy liều lượng ketamine thường tương tự như liều thông thường (ví dụ: ~ 100-150 mg). Trọng lượng cơ thể gầy cũng được sử dụng cho rocuronium, giúp duy trì tính nhất quán.",
+     "compare": "Morbid obesity : Lean body weight might be the best (LBW calculator here ). Lean body weight increases only moderately with obesity, so ketamine dosing is generally similar to usual doses (e.g., ~100-150 mg). Lean body weight is also used for rocuronium, which helps maintain consistency."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thêm về dược lý ketamine ở đây.)",
+     "links": [
+      [
+       "sz",
+       "ketamine"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Trình tự điển hình của thuốc: (thảo luận dưới đây)",
+     "links": [
+      [
+       "tube",
+       "sequencingofmedications"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "#1 Rocuronium."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "# 2 Ketamine."
+    },
+    {
+     "kind": "s",
+     "text": "[2/3] etomidate/midazolam/fentanyl"
+    },
+    {
+     "kind": "li",
+     "text": "Etomidate so với ketamine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Etomidate gây ức chế tuyến thượng thận thoáng qua. Một số RCT đã liên kết việc sử dụng etomidate với tăng tỷ lệ tử vong, nhưng dữ liệu RCT gần đây nhất cho thấy việc sử dụng etomidate không làm tăng tỷ lệ tử vong. Ức chế tuyến thượng thận có thể ít gặp hơn hiện nay do tăng sử dụng steroid liều căng thẳng trong sốc nhiễm khuẩn và ARDS."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm RSI cho thấy etomidate có thể ổn định về mặt huyết động hơn ketamine. Tuy nhiên, huyết áp (BP) cao hơn sau khởi mê bằng etomidate có thể là do bệnh nhân được đặt nội khí quản với etomidate vẫn còn đau mà chưa được điều trị (xem thêm tại đây). (41369227)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tóm lại: Hoặc etomidate hoặc ketamine là tốt nếu bạn sử dụng chúng một cách thích hợp. ETOMIDATE CHỈ LASTS 5 PHÚT VÀ MẤT PHÂN TÍCH, vì vậy nó nên được kết hợp với fentanyl và midazolam như được nêu dưới đây. (Vincent 2024) Nếu bạn cho etomidate một mình với rocuronium, bệnh nhân của bạn sẽ bị tê liệt và đau khổ bắt đầu ~ 5 phút sau khi đặt nội khí quản (đó là lý do tại sao các nghiên cứu cho thấy huyết áp của họ cao hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "Midazolam (~ 5 mg) được sử dụng để duy trì an thần sau khi etomidate hết tác dụng.",
+     "compare": "Midazolam (~5 mg) is used to sustain sedation after etomidate wears off."
+    },
+    {
+     "kind": "li",
+     "text": "Fentanyl là cần thiết để giảm đau (~ 50 mcg IV).",
+     "compare": "Fentanyl is required for analgesia (~50 mcg IV)."
+    },
+    {
+     "kind": "li",
+     "text": "Etomidate :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều thông thường là 0,3 mg/kg (hoặc ~ 20 mg).",
+     "compare": "The usual dose is 0.3 mg/kg (or ~20 mg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Béo phì bệnh lý: trọng lượng cơ thể nạc có thể là hợp lý (máy tính LbW ở đây). Cân nhắc tăng liều midazolam để tránh nhận thức. Một liều etomidate rất cao có thể kéo dài thời gian ức chế tuyến thượng thận.",
+     "compare": "Morbid obesity: lean body weight may be reasonable (LBW calculator here ). Consider increasing the midazolam dose to avoid awareness. A very high etomidate dose may extend the duration of adrenal suppression."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thêm về dược lý etomidate đây.)",
+     "links": [
+      [
+       "pain",
+       "etomidate"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Trình tự điển hình của thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "#1 Midazolam (mất nhiều thời gian nhất để làm việc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "# 2 Fentanyl."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "#2 Rocuronium."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "#3 Etomidate (khởi phát nhanh nhất)."
+    },
+    {
+     "kind": "s",
+     "text": "[3/3] chuẩn độ thuốc an thần có hiệu lực (DSI-Sedation)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này được thảo luận thêm dưới đây.",
+     "links": [
+      [
+       "tube",
+       "hemodsi"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "sequencingofmedications",
+     "text": "trình tự của thuốc: khái niệm cảm ứng đầu tiên rocuronium"
+    },
+    {
+     "kind": "s",
+     "text": "khái niệm cơ bản"
+    },
+    {
+     "kind": "li",
+     "text": "Rocuronium mất nhiều thời gian để hoạt động (~ 1 phút), trong khi ketamine hoặc etomidate hoạt động rất nhanh (~ 30-40 giây)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân bị oxy hóa hoặc thông khí kém, nên gây cho bệnh nhân rất nhanh. Bạn cần giảm thiểu thời gian trì hoãn thuốc an thần xảy ra khi bệnh nhân bắt đầu được an thần (vì vậy họ không thở tốt), nhưng họ chưa bị liệt (vì vậy bạn không thể đặt nội khí quản cho họ một cách an toàn). Thời gian trễ này thúc đẩy sự sa thải và tăng pCO 2."
+    },
+    {
+     "kind": "li",
+     "text": "Dùng rocuronium ngay trước khi dùng ketamine hoặc etomidate làm tăng tốc độ đặt nội khí quản nhanh (hình trên). Khi rocuronium được cho trước, nó phải được theo sau ngay lập tức bởi etomidate hoặc ketamine (không có bất kỳ sự bốc hỏa nào ở giữa).",
+     "compare": "Administering rocuronium immediately before ketamine or etomidate accelerates rapid sequence intubation (figure above). When rocuronium is given first, it must be immediately followed by etomidate or ketamine (without any flushes in between)."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng rocuronium trước khi dùng ketamine đã được chứng minh là an toàn và hiệu quả, với những lợi ích tiềm năng bao gồm đẩy nhanh việc đặt nội khí quản và cải thiện thành công đầu tiên. (39425254, 30834639, 41951238; Thảo luận thêm ở đây.)"
+    },
+    {
+     "kind": "s",
+     "text": "trình tự rocuronium đầu tiên quan trọng như thế nào?"
+    },
+    {
+     "kind": "li",
+     "text": "Việc sử dụng Rocuronium trước tiên là quan trọng hơn trước khi chúng tôi thường xuyên sử dụng BiPAP để tiền oxy hóa (vì bệnh nhân có xu hướng giảm oxy trong giai đoạn khởi phát)."
+    },
+    {
+     "kind": "li",
+     "text": "Trình tự Rocuronium đầu tiên có thể không quan trọng nếu bạn đang sử dụng BiPAP trong giai đoạn cảm ứng và bệnh nhân không bị hạ oxy máu hoặc axit máu."
+    },
+    {
+     "kind": "li",
+     "text": "Cho dù rocuronium có được dùng trước hay sau khi dùng thuốc an thần hay không, có lẽ điều quan trọng là cho các loại thuốc này ngay lập tức liên tiếp với nhau (không có sự tuôn ra xen kẽ giữa chúng). Trong trường hợp đó, thứ tự chính xác có thể ít quan trọng hơn."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tiền oxy hóa",
+   "en": "preoxygenation",
+   "anchor": "preoxygenation",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "preoxi",
+     "text": "preoxygenation với BiPAP"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho tất cả các ICU đặt nội khí quản (bất kể bệnh nhân trông tuyệt vời như thế nào):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm PREOXI đã chứng minh rằng tiền oxy hóa với BiPAP làm giảm sự mất bão hòa trong một quần thể rộng lớn của bệnh nhân bị bệnh nặng. (38869091) Một phân tích tổng hợp đã xác nhận rằng BiPAP làm giảm nguy cơ biến chứng nghiêm trọng so với khẩu trang HFNC hoặc n onrebreather. (41951238)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lợi ích của quá trình tiền oxy hóa với BiPAP:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[1] Quản lý 100% FiO2 thực sự để đạt được khử nitơ hoàn toàn."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[2] Tuyển dụng mô phổi xẹp phổi và duy trì tuyển dụng trong giai đoạn khởi phát."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[3] Áp lực chuẩn độ chính xác tránh được sự bơm phồng dạ dày."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[4] Hơi thở có tần số trong giai đoạn khởi phát có thể tránh được chứng tăng carbon huyết (mặc dù hiệu ứng này là nhỏ và thường không liên quan đến lâm sàng).",
+     "compare": "[4] Titrated breaths during the induction period may avoid hypercarbia (although this effect is small and not generally clinically relevant)."
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định:",
+     "compare": "Contraindications :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nôn mửa tích cực: Xem xét các chiến lược tiền oxy hóa thay thế dưới đây.",
+     "links": [
+      [
+       "tube",
+       "alternativemodes"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không thể dung nạp mặt nạ BiPAP: Xem xét Oxy-DSI nếu bệnh nhân có nguy cơ bị mất bão hòa (thảo luận dưới đây).",
+     "links": [
+      [
+       "tube",
+       "oxydsi"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Các thông số cài đặt dẫn lưu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ hít phải cao: Dùng áp lực thấp (10 cm/5 cm; điều này sẽ không làm phồng dạ dày)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ oxy máu hoặc nguy cơ bị đào thải: Xem xét áp lực cao hơn (hình dưới đây). Bạn cũng có thể sử dụng CPAP mà không cần áp lực lái xe (áp lực lái xe không cần thiết, nhưng nó có thể giúp xác định xem bệnh nhân có đường thở bằng sáng chế hay không, như được thảo luận dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường đặt tốc độ dự phòng ở mức ~ 18 nhịp thở/phút. Hầu hết bệnh nhân thở thường xuyên hơn trước khi đặt nội khí quản, do đó, tốc độ dự phòng chỉ có hiệu lực khi họ an thần."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn đường thở khuyến nghị ≧ 3 phút tiền oxy hóa. (37221087)"
+    },
+    {
+     "kind": "li",
+     "text": "Giữ mặt nạ trong suốt giai đoạn cảm ứng cho đến khi bạn sắp đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc ấn hàm nhẹ nhàng để duy trì thông thoáng đường thở khi bệnh nhân bị liệt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân tiếp tục nhận được thể tích thủy triều sau khi bị liệt, điều này là yên tâm vì nó ngụ ý bạn có thể thông khí cho bệnh nhân bằng mặt nạ túi."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm và bằng chứng đằng sau điều này ở đây.)"
+    },
+    {
+     "kind": "s",
+     "anchor": "alternativemodes",
+     "text": "phương thức thay thế của preoxygenation"
+    },
+    {
+     "kind": "li",
+     "text": "Các lựa chọn thay thế đôi khi có thể được sử dụng (ví dụ, trong nôn mửa tích cực, đặt nội khí quản cấp cứu mà không có thời gian cho BiPAP preoxygenation)."
+    },
+    {
+     "kind": "li",
+     "text": "Ống thông mũi cao dòng chảy:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HFNC đặt thành 100% FiO2 và 40-50 lít/phút cung cấp 100% oxy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây có thể là lựa chọn tốt nhất vì nó có thể được tiếp tục cung cấp oxy cho quá trình ngừng thở trong quá trình nội soi thanh quản. (41203471) Tuy nhiên, bằng chứng nói chung không hỗ trợ oxy hóa ngưng thở, cho thấy cơ chế chính của tình trạng thiếu oxy máu là sự thoái hóa. (41951238)"
+    },
+    {
+     "kind": "li",
+     "text": "Ống thông mũi dòng chảy thấp mở ra lưu lượng 30-60 lít (\"HFNC bẩn\"):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong các tình huống tai nạn, ống thông mũi dòng chảy thấp có thể gần đúng HFNC bằng cách tăng tốc độ dòng chảy trên 15 L/phút (chỉ cần tiếp tục tăng tốc độ dòng oxy cho đến khi nó tạo ra tiếng gầm ngu si đần độn). (Điều này được thảo luận thêm ở đây.)",
+     "links": [
+      [
+       "support",
+       "dirty_high-flow_nasal_cannula"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ống thông mũi lưu lượng thấp cộng với khẩu trang không tái sử dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một khẩu trang không tái sử dụng ở 15 L/phút cộng với 15 L/phút oxy bên dưới nó sẽ cung cấp gần 100% FiO2."
+    },
+    {
+     "kind": "li",
+     "text": "Khẩu trang không tái sử dụng ở tốc độ xả."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tư thế người bệnh",
+   "en": "positioning",
+   "anchor": "positioning",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "vị trí đánh hơi"
+    },
+    {
+     "kind": "li",
+     "text": "Không sử dụng tư thế trung tính: Một chỉ trích phổ biến của nội soi thanh quản bằng ống soi tăng áp là nó cung cấp một cái nhìn tuyệt vời về thanh quản, nhưng việc đi qua ETT rất khó. Vấn đề này thực sự xảy ra nếu nội soi thanh quản được thực hiện ở vị trí trung lập. Ở vị trí trung lập, kính soi đáy mắt sẽ nhìn xung quanh góc đường thở. Điều này tạo ra một cái nhìn tuyệt vời về thanh quản, nhưng rất khó để vượt qua ETT xung quanh một góc (ETT không thẳng hàng với khí quản, khiến ETT bị kẹt trên các vòng khí quản trước)."
+    },
+    {
+     "kind": "li",
+     "text": "Tư thế ngửi đề cập đến việc gập và duỗi cổ (như thể bạn đang ngửi cà phê buổi sáng). Điều này giúp sắp xếp các trục đường thở, cải thiện sự thành công của hầu hết các thủ thuật đường thở (ví dụ: đặt nội khí quản, nội soi phế quản và thông khí bằng mặt nạ túi). Giải phẫu đường thở thẳng hàng là rất quan trọng cho đường thở ETT với nội soi ống mềm tăng áp (hình trên). (41349843)"
+    },
+    {
+     "kind": "li",
+     "text": "Cố gắng lấy tai của bệnh nhân bằng khía xương ức của họ. Nếu giường được nâng lên, đường từ rãnh xương ức đến tai phải song song với giường (hình dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "độ cao của đầu giường"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của đầu giường cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Tăng khả năng tồn dư chức năng (FRC), giúp kéo dài thời gian ngưng thở an toàn. (41203471, 41182388)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Giảm nguy cơ hở. Ví dụ, nếu bệnh nhân cần thông khí bằng mặt nạ túi, điều này có thể làm cho dạ dày có không khí. Ở tư thế nằm sấp, khí có thể dâng lên trên dịch trong dạ dày (đẩy dịch lên thực quản). Ngoài ra, nếu bệnh nhân đứng thẳng, khí sẽ bay lên thực quản (vì vậy bệnh nhân sẽ ợ chứ không ợ lại dịch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Cải thiện độ giãn nở của phổi có thể giúp thông khí cho bệnh nhân dễ dàng hơn bằng bóng và mặt nạ hoặc mặt nạ thanh quản (LMA) nếu cần. (37707379)"
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn của Hiệp hội Đường thở Khó khăn khuyến cáo nên dự trữ oxy ở tư thế ngẩng đầu (> 30 độ). (41203471)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Đặt ống lần đầu bằng đèn soi thanh quản có video và lưỡi cong góc lớn (HAVL)",
+   "en": "first pass with hyperangulated videolaryngoscopy (HAVL)",
+   "anchor": "first_pass_with_hyperangulated_videolaryngoscopy_(HAVL)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "tại sao sử dụng HAVL cho lần vượt qua đầu tiên"
+    },
+    {
+     "kind": "p",
+     "text": "Dữ liệu và hướng dẫn mở rộng hỗ trợ nội soi thanh quản qua video hơn là nội soi thanh quản trực tiếp (nội soi thanh quản trực tiếp không có vai trò trong việc đặt nội khí quản ICU). (41203471) Cuộc tranh luận hiện tại là HAVL so với SGVL (s tandard g eometry v ideo l aryngoscopy, aka videolaryngoscopy với lưỡi dao Macintosh). (Thảo luận bổ sung ở đây)"
+    },
+    {
+     "kind": "s",
+     "text": "lợi thế của HAVL so với SGVL"
+    },
+    {
+     "kind": "li",
+     "text": "HAVL thúc đẩy việc sử dụng tiêu chuẩn hóa của một stylet cứng nhắc được cấu hình đúng cách."
+    },
+    {
+     "kind": "li",
+     "text": "HAVL làm giảm nguy cơ tổn thương môi và răng (điều này có vẻ không phải là vấn đề lớn, cho đến khi nó được)."
+    },
+    {
+     "kind": "li",
+     "text": "HAVL thường được coi là vượt trội đối với bệnh nhân có đường thở khó khăn về mặt giải phẫu. Chúng ta nên tiếp cận mọi đường thở như thể đó là đường thở khó khăn - có nghĩa là sử dụng HAVL."
+    },
+    {
+     "kind": "li",
+     "text": "Một số dữ liệu mới nổi hỗ trợ HAVL (bất kể khó khăn khi đặt nội khí quản). (COVALENT RCT 42545700)"
+    },
+    {
+     "kind": "li",
+     "text": "HAVL đặc biệt hiệu quả trong việc tái hiển thị ETT trong dây thần kinh (thảo luận dưới đây).",
+     "links": [
+      [
+       "tube",
+       "confirmation_of_ETT_placement"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "HAVL ít gây đau cho bệnh nhân vì nó đòi hỏi ít lực tác động lên cấu trúc đường thở (đặc biệt là với tư thế đầu thích hợp, nó có thể là một kỹ thuật rất nhẹ nhàng). Điều này có thể giảm thiểu sự thay đổi huyết áp giao cảm sau khi đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "HAVL loại bỏ một cạm bẫy cực kỳ phổ biến của SGVL, đó là cố gắng sử dụng SGVL như thể nó là HAVL. Cách lý tưởng để thực hiện SGVL là thực hiện nội soi thanh quản trực tiếp và tránh nhìn vào màn hình (cho đến khi ETT đi qua dây). Thật không may, sự thôi thúc nhìn vào màn hình là gần như không thể cưỡng lại. Điều này dẫn đến một lỗi cực kỳ phổ biến với SGVL: nhìn vào màn hình sớm và không tối ưu hóa chế độ xem thanh quản trực tiếp. Điều này tạo ra một sự kết hợp khó xử khủng khiếp giữa nội soi thanh quản trực tiếp và nội soi thanh quản video, trong đó cả chế độ xem thanh quản và độ cong ETT đều không tối ưu (được thảo luận thêm ở đây).",
+     "compare": "HAVL eliminates an extremely common pitfall of SGVL, which is trying to use SGVL as if it were HAVL . The ideal way to perform SGVL is to perform direct laryngoscopy and avoid looking at the screen (until the ETT is passing through the cords). Unfortunately, the urge to look at the screen is nearly irresistible. This leads to an extremely common error with SGVL: looking at the screen prematurely and failing to optimize the direct laryngoscopic view. This creates a horribly awkward hybrid between direct laryngoscopy and videolaryngoscopy, wherein both the laryngoscopic view and ETT curvature are suboptimal (discussed further here )."
+    },
+    {
+     "kind": "s",
+     "text": "cơ bản của kỹ thuật HAVL"
+    },
+    {
+     "kind": "s",
+     "text": "Vật liệu"
+    },
+    {
+     "kind": "li",
+     "text": "ETT: # 8 cho người lớn lớn hơn, # 7.5 cho người lớn nhỏ hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Blade: # 3 thường được ưa thích để tránh chèn quá mức và duy trì đủ không gian để điều khiển ETT (dự trữ # 4 cho bệnh nhân đặc biệt cao).",
+     "compare": "Blade: #3 is generally preferred to avoid excessive insertion and maintain enough space for maneuvering the ETT (reserve the #4 for exceptionally tall patients)."
+    },
+    {
+     "kind": "li",
+     "text": "Luôn luôn sử dụng dụng cụ tạo kiểu cứng siêu đông chuyên dụng."
+    },
+    {
+     "kind": "s",
+     "text": "[1/4] Chèn ống soi thanh quản"
+    },
+    {
+     "kind": "li",
+     "text": "Chèn lưỡi dao vào đường giữa."
+    },
+    {
+     "kind": "li",
+     "text": "Vị trí ngửi (với đầu nâng cao) sẽ có xu hướng làm cho miệng rơi ra, tạo điều kiện cho lưỡi dao chèn vào."
+    },
+    {
+     "kind": "li",
+     "text": "Không cần phải quét lưỡi (như bạn sẽ làm với nội soi thanh quản trực tiếp)."
+    },
+    {
+     "kind": "li",
+     "text": "Tiến lên chậm cho đến khi thanh quản được hiển thị ở nửa trên của màn hình:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh đến quá gần thanh quản. Nếu thanh quản chiếm toàn bộ màn hình, sẽ khó nhìn thấy ống nội khí quản khi nó tiếp cận thanh quản.",
+     "compare": "Avoid getting too close to the larynx. If the larynx occupies the whole screen, it will be difficult to see the endotracheal tube as it approaches the larynx."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiến lên chậm và nhẹ nhàng để tránh bị quá tải hoặc chấn thương.",
+     "compare": "Advance slowly and gently to avoid overshoot or trauma."
+    },
+    {
+     "kind": "li",
+     "text": "Chì bằng hút:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có dịch tiết, hãy hút chúng ra khỏi đường đi của lưỡi dao tiến lên (để tránh làm bẩn máy ảnh).",
+     "compare": "If there are secretions, suction them out of the way of the advancing blade (to avoid soiling the camera)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh tiếp xúc giữa lưỡi dao và thành sau họng cũng có thể giúp ngăn ngừa làm bẩn camera."
+    },
+    {
+     "kind": "li",
+     "text": "Tối ưu hóa PRN xem của bạn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân đã ở tư thế ngửi trước khi soi thanh quản, điều này thường không cần thiết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các thao tác để tối ưu hóa chế độ xem của bạn có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[1] Nâng lưỡi dao theo chiều dọc (và/hoặc có một trợ lý kéo dài đầu lên trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[2] Thao tác thanh quản bên ngoài (một trợ lý ấn xuống thanh quản)."
+    },
+    {
+     "kind": "s",
+     "text": "[2/4] Đặt ETT vào miệng"
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn ra xa màn hình và nhẹ nhàng đưa ETT vào trong khi nhìn vào miệng."
+    },
+    {
+     "kind": "li",
+     "text": "Trượt ETT ngay bên cạnh lưỡi ống soi thanh quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưỡi ống soi thanh quản đã đẩy mô mềm ra ngoài, tạo ra một con đường xuyên qua hầu họng. Việc ôm ống soi thanh quản cho phép ETT đi theo con đường này qua hầu họng và các mô mềm, tạo điều kiện thuận lợi cho việc đi qua và tránh chấn thương họng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lý tưởng nhất là ETT sẽ nằm song song với lưỡi dao và bên phải (không nằm dưới lưỡi dao)."
+    },
+    {
+     "kind": "li",
+     "text": "Giữ ETT ở phía trên cùng (điều này cho phép bạn thao tác cả ETT và stylet)."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Đặt ETT mù hoặc lực quá mức có thể gây thương tích miệng hoặc họng."
+    },
+    {
+     "kind": "s",
+     "text": "[3/4] Đưa ETT vào khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Nâng ETT theo chiều dọc có thể giúp định vị nó ngang với dây thanh âm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🙅♂ Góc nghiêng hoặc nghiêng ETT về phía trước sẽ làm cho đầu ETT di chuyển về phía trước dây rốn, nhưng điều này làm tăng góc giữa ETT và dây rốn (có thể làm giảm khả năng sinh ETT)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nâng ETT theo chiều dọc di chuyển đầu về phía thanh môn trong khi giữ góc ETT thẳng hàng với khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi vật lộn, luôn luôn nâng đồ vật theo chiều dọc (nâng đầu, nâng lưỡi dao, nâng ETT)."
+    },
+    {
+     "kind": "li",
+     "text": "Khi ETT nằm giữa các dây, hãy tháo stylet cứng ~ 4 cm (mà không di chuyển ETT)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đảm bảo đầu nhọn của dây thanh đới nằm trong dây thanh đới."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tháo nẹp vít nhẹ giúp tránh treo lên các vòng khí quản trước.",
+     "compare": "Removing the stylet slightly helps avoid hang-up on the anterior tracheal rings."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại bỏ hoàn toàn stylet tại thời điểm này có thể khiến ETT bị xoắn trong hầu họng sau. (Tội ác 2026 PUMA)"
+    },
+    {
+     "kind": "li",
+     "text": "Đẩy ETT vào khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giữ cố định stylet và đẩy ETT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xoay nhẹ ống nội khí quản có thể giúp ích nếu bạn gặp khó khăn trong việc đẩy ống lên."
+    },
+    {
+     "kind": "li",
+     "text": "Tháo stylet."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lấy phong bì ra bằng cách xoay về phía bàn chân (thay vì kéo thẳng ra). Điều này tuân theo đường cong tự nhiên của phong cách và tránh đánh bật ETT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong thực tế, stylet thường được gỡ bỏ đồng thời trong khi tiến hành ETT."
+    },
+    {
+     "kind": "s",
+     "text": "[4/4] Hình dung lại thanh quản"
+    },
+    {
+     "kind": "li",
+     "text": "Ngay cả khi ETT ban đầu nằm giữa các dây, nó có thể vô tình bị kéo ra khỏi thanh môn khi nẹp thanh môn được lấy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi đặt ETT, hãy nhìn lại thanh quản một lần nữa để đảm bảo rằng ETT thực sự nằm trong dây thanh âm (thảo luận thêm dưới đây).",
+     "links": [
+      [
+       "tube",
+       "confirmation_of_ETT_placement"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "video & liên kết"
+    },
+    {
+     "kind": "li",
+     "text": "Tổng quan cơ bản về HAVL tại đây."
+    },
+    {
+     "kind": "li",
+     "text": "Levitan về định vị lưỡi kiếm (ở đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Cliff Reid & Nicholas Crimes (đây) – Có lẽ là video tốt nhất trên HAVL. Lưu ý rằng đặt bệnh nhân ở tư thế ngửi với độ cao đầu trước khi làm thủ thuật sẽ đạt được kết quả tương đương với việc nâng lưỡi dao lên trên (thực tế, định vị trước đường thở giúp đơn giản hóa thủ thuật vì bạn không phải nhớ dừng lại và nâng lưỡi dao)."
+    },
+    {
+     "kind": "li",
+     "text": "EMCrit 390: Nội soi ống mềm siêu âm ở đây."
+    }
+   ]
+  },
+  {
+   "title": "Sử dụng bóng bóp có van và mặt nạ (BVM)",
+   "en": "BVM (bag valve mask) use",
+   "anchor": "BVM_(bag_valve_mask)_use",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "(A) Kỹ thuật CE. Với kỹ thuật C-E, người vận hành thực hiện đẩy hàm bằng cách đặt ngón cái [và ngón trỏ] lên mặt nạ trong khi đồng thời móc hàm dưới trước về phía trước bằng ngón thứ 3-5 của cả hai tay. (B) Đối với kỹ thuật V-E, giữ mặt nạ trên mặt bằng ngón cái dọc theo các cạnh của mặt nạ trong khi đồng thời thực hiện thao tác đẩy hàm hai tay với ngón trỏ và ngón giữa phía sau góc của hàm dưới. (28403406)"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Tư thế ngửi có thể giúp mở hầu họng sau."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Bao bì hai tay với tay cầm VE:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng bất cứ khi nào có thể (một nhà điều hành thứ hai nên bóp túi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kẹp vát V-E có thể vượt trội so với kỹ thuật EC truyền thống (hình trên). Điều này liên quan đến việc đặt ngón cái xuống dọc theo đỉnh của mặt nạ, trong khi sử dụng các ngón tay còn lại để kéo hàm dưới lên trên bằng cách nâng hàm (hình dưới)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Đường thở miệng họng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường thở hầu họng thường là thiết bị đầu tiên và chính được sử dụng để cải thiện hiệu quả của túi khí (với tốc độ nhanh chóng có thể được đưa vào). Hạn chế chính của đường thở hầu họng là nó có thể gây nôn hoặc nôn ở bệnh nhân tỉnh táo, nhưng điều này không liên quan sau khi gây mê."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kích thước: Nếu đặt dọc theo răng cửa hàm trên của bệnh nhân, nó nên mở rộng đến góc hàm. (26908003)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chèn: Tiến lên nhẹ nhàng theo hướng ngược lại. Xoay 180 độ khi bạn gặp phải lực cản khi đặt nó lên lưỡi."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Đường thở mũi họng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường thở mũi họng có thể được sử dụng ngoài hoặc thay thế cho đường thở miệng họng (ví dụ: giảm mở miệng không cho phép chèn đường thở miệng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chống chỉ định ở bệnh nhân gãy nền sọ.",
+     "compare": "Contraindicated in patients with skull base fracture."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kích thước: Nói chung #6-7 (tùy thuộc vào đánh giá sơ bộ về chiều cao của bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chèn: Bôi trơn và chèn nhẹ nhàng, vuông góc với mặt (không hướng lên trên!)."
+    },
+    {
+     "kind": "li",
+     "text": "Xoay đầu có thể được thử như một thao tác cứu hộ (dữ liệu đang xung đột về việc liệu điều này có lợi hay không)."
+    },
+    {
+     "kind": "li",
+     "text": "Cung cấp đủ thể tích để làm tăng ngực (~ 500 mL, thường là khoảng một nửa túi chứa) nhẹ nhàng trong một giây. Tránh thở quá nhanh.",
+     "compare": "Deliver enough volume to cause chest rise (~500 mL, usually about half of the reservoir bag) gently over one second. Avoid the tendency to over-ventilate."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Mặt nạ thanh quản (LMA)",
+   "en": "LMA (laryngeal mask airway)",
+   "anchor": "LMA_(laryngeal_mask_airway)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "kỹ thuật chung để đặt LMA"
+    },
+    {
+     "kind": "li",
+     "text": "Tư thế: Vị trí đánh hơi mở ra đường thở. Điều này thường được mong muốn cho hầu hết các thủ thuật đường thở, bao gồm cả đặt LMA. Tuy nhiên, nó thực sự có thể làm suy yếu niêm phong mặt nạ LMA (bằng cách tạo ra không gian dư thừa phía sau LMA). Do đó, sau khi đặt LMA, đặt đầu ở vị trí trung tính hoặc thậm chí uốn cong có thể cải thiện niêm phong mặt nạ LMA. (31071171)"
+    },
+    {
+     "kind": "li",
+     "text": "Kích thước:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kích thước 4-5 cho hầu hết người lớn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi nghi ngờ, chọn LMA lớn hơn (sử dụng thể tích bơm phồng dưới cổ tay)."
+    },
+    {
+     "kind": "li",
+     "text": "Bôi trơn có thể giúp tránh chấn thương đường thở (nhưng chỉ bôi vào mặt sau của LMA, không phải mặt đối diện với khí quản).",
+     "compare": "Lubrication may help avoid airway trauma (but apply it only to the back of the LMA, not the side facing the trachea)."
+    },
+    {
+     "kind": "li",
+     "text": "Kỹ thuật chèn thay đổi theo mô hình LMA."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Với các LMA linh hoạt hơn (ví dụ: LMA cổ điển), bạn có thể cần ngón tay để giúp hướng LMA vào vị trí (và ngăn không cho nó bị xoắn). Điều này không bắt buộc với các LMA cứng hơn (ví dụ, LMA thế hệ thứ 2)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiến lên bằng áp lực lên vòm miệng cứng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiếp tục tiến lên cho đến khi cảm thấy có sức cản rõ ràng (đầu nằm ở cơ thắt thực quản trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Khối lượng lạm phát cuff:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc bắt đầu với một nửa thể tích vòng bít tối đa được khuyến nghị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "~ 30 mL thường là hợp lý. (24224639)",
+     "compare": "~30 mL is often reasonable. ( 24224639 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lạm phát quá mức có thể làm cho vòng bít khó phù hợp với đường thở hơn, làm cho niêm phong trở nên tồi tệ hơn."
+    },
+    {
+     "kind": "s",
+     "text": "Xử lý sự cố LMA"
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi đặt LMA, đặt lại vị trí của bệnh nhân ra khỏi vị trí đánh hơi vào vị trí trung lập (và thử gập cổ)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều chỉnh thể tích vòng bít theo kinh nghiệm (đôi khi thể tích thấp hơn hoặc cao hơn có thể giúp ích)."
+    },
+    {
+     "kind": "li",
+     "text": "Rút ~ 5 cm mà không xẹp và sau đó đặt lại LMA có thể giải phóng nắp thanh môn và đặt lại LMA."
+    },
+    {
+     "kind": "li",
+     "text": "Tháo LMA hoàn toàn và thử lại (đặc biệt là với thiết kế hoặc kích thước LMA khác)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét đặt LMA dưới hướng dẫn của nội soi ống mềm (phần dưới). (38215712)"
+    },
+    {
+     "kind": "s",
+     "text": "gắn LMA vào máy thở"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bạn có thể đặt LMA ở bệnh nhân có đường thở khó khăn không lường trước được, hãy cân nhắc gắn nó vào máy thở với theo dõi CO2 cuối triều."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu LMA đạt được độ kín mặt nạ tốt (phân suất rò rỉ thấp), theo dõi etCO2 bình thường và độ bão hòa oxy tốt, điều này đảm bảo với bạn rằng bạn đang thông khí và cung cấp oxy đầy đủ cho bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Để LMA tại chỗ, tiếp tục thông khí với máy thở cơ học và gọi trợ giúp."
+    },
+    {
+     "kind": "s",
+     "anchor": "vllma",
+     "text": "nội soi mũi họng để hướng dẫn đặt LMA"
+    },
+    {
+     "kind": "s",
+     "text": "Ưu điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Ống soi thanh quản có thể mở đường thở, do đó ngăn ngừa các lỗi sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LMA có thể bắt được nắp thanh môn và uốn cong nó xuống (loại trừ đường thở)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu LMA bị bắt trong thung lũng (chứ không phải thực quản). (31888511)"
+    },
+    {
+     "kind": "li",
+     "text": "Hình dung cũng có thể giúp phát hiện các sai lệch khác (hình dưới đây). (38215712)"
+    },
+    {
+     "kind": "s",
+     "text": "kỹ thuật"
+    },
+    {
+     "kind": "li",
+     "text": "Làm xẹp LMA trước khi đặt."
+    },
+    {
+     "kind": "li",
+     "text": "LMA được đưa vào trong khi ống soi thanh quản video đang quan sát thanh quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh chèn quá nhiều kính soi đáy mắt.",
+     "compare": "Avoid over-inserting the videolaryngoscope."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh để lưỡi dao bị tăng áp lực đẩy LMA ra khỏi đường giữa.",
+     "compare": "Avoid letting the hyperangulated blade force the LMA off midline."
+    },
+    {
+     "kind": "li",
+     "text": "Xác nhận vị trí đầy đủ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LMA nên nằm ở đường giữa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LMA đã đi qua thanh môn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nắp thanh môn không gập xuống hoặc sang một bên (hình trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Bơm LMA dưới hình ảnh. Xác nhận vị trí đúng."
+    },
+    {
+     "kind": "li",
+     "text": "Cẩn thận tháo ống soi thanh quản."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc chuyển bệnh nhân về vị trí trung lập."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Mô hình xử trí đường thở khó Vortex",
+   "en": "vortex concept",
+   "anchor": "vortex_concept",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Đối với đường thở khó khăn, có ba điểm cuối an toàn:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lý tưởng, nhưng KHÔNG phải là điểm cuối an toàn duy nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạn chế đặt nội khí quản ở mức ≦ 3-4."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Thông khí LMA:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một LMA được chèn ổn định, niêm phong tốt có thể giữ nguyên vị trí trong nhiều giờ (thảo luận ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Bóp bóng qua mặt nạ"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bạn có thể an toàn túi bệnh nhân, bạn đang an toàn cho thời điểm này."
+    },
+    {
+     "kind": "p",
+     "text": "Nếu bạn không thể đạt được bất kỳ điểm cuối nào ở trên, thì hãy tiến hành mở màng nhẫn giáp."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Mở màng nhẫn giáp",
+   "en": "cricothyrotomy",
+   "anchor": "cricothyrotomy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định cho cricothyrotomy"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cơ bản là không có khả năng đặt nội khí quản hoặc oxy hóa bằng LMA/BVM (khái niệm Vortex như trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét di chuyển nhanh chóng để mở màng nhẫn giáp trong các tình huống sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Bệnh nhân đang tích cực mã hóa hoặc giữ lại quanh (thời gian là điều cốt yếu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Phù mạch hoặc các vấn đề giải phẫu đường thở trên nghiêm trọng (không có khả năng giải quyết dễ dàng hoặc ngay lập tức)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Đường thở bị chết đuối (thảo luận thêm dưới đây; tỷ lệ tử vong ở đây đạt ~ 50%, vì vậy phẫu thuật mở màng nhẫn giáp sớm có thể hợp lý để bảo vệ đường thở và tránh hít phải thêm).",
+     "compare": "[3] Drowned airway (discussed further below; mortality here approaches ~50%, so early cricothyrotomy may be reasonable to secure the airway and avoid further aspiration )."
+    },
+    {
+     "kind": "s",
+     "text": "Skalpel-finger-bougie mở nhẫn giáp"
+    },
+    {
+     "kind": "li",
+     "text": "Thủ tục được thảo luận ở đây."
+    },
+    {
+     "kind": "li",
+     "text": "Không cần thiết bị phức tạp (các bộ dụng cụ mở màng nhẫn giáp cồng kềnh không hữu ích)."
+    },
+    {
+     "kind": "s",
+     "text": "một số ghi chú kỹ thuật"
+    },
+    {
+     "kind": "li",
+     "text": "Mở rộng cổ tối đa là rất quan trọng để thành công. Quá trình này mất vài giây và cải thiện đáng kể khả năng tiếp xúc (ví dụ, đẩy gối dưới vai). (41203471)"
+    },
+    {
+     "kind": "li",
+     "text": "Đừng bận tâm đến tình trạng vô sinh da (dù sao dịch tiết khí quản cũng thường làm đất trên cánh đồng)."
+    },
+    {
+     "kind": "li",
+     "text": "Ở bệnh nhân có thể hình lớn, cân nhắc dùng ống nội khí quản (ETT) cỡ 7-7,5 thay cho cỡ 6 (ETT cỡ 6 hẹp như ống hút, không cho phép hút dịch đường thở)."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh lắp ETT quá xa (vào thân chính bên phải). Lý tưởng nhất là dùng ống nối khí quản Shiley số 7 (để giữ chặt ống dẫn khí và tránh cạn kiệt), nhưng loại này thường không có sẵn.",
+     "compare": "Avoid inserting the ETT too far (into the right mainstem). Ideally, use something like a #7 Shiley tracheostomy tube (which would secure the tube well and avoid mainstemming), but this usually isn’t available."
+    },
+    {
+     "kind": "li",
+     "text": "Khi trường hợp khẩn cấp đã qua, bệnh nhân thường có thể được đặt nội khí quản từ trên cao một cách bình tĩnh với việc loại bỏ ETT trong màng nhẫn giáp."
+    }
+   ]
+  },
+  {
+   "title": "Xác nhận vị trí ống nội khí quản (ETT)",
+   "en": "confirmation of ETT placement",
+   "anchor": "confirmation_of_ETT_placement",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Không có kỹ thuật đơn lẻ nào nhạy 100% và đặc hiệu 100% để phát hiện đặt nội khí quản thực quản. Sau đây là hữu ích nhất:"
+    },
+    {
+     "kind": "s",
+     "text": "nội soi thanh quản lặp lại với HAVL"
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi đặt ống nội khí quản, HAVL được sử dụng để xem xét lại thanh quản. Quá trình này chỉ mất thêm vài giây, và lý tưởng nhất là bạn nên thực hiện thường xuyên."
+    },
+    {
+     "kind": "li",
+     "text": "ETT nên được nhìn thấy đi qua giữa các dây thanh âm và phía trên các phễu sau."
+    },
+    {
+     "kind": "li",
+     "text": "Xác nhận vị trí chính xác với hai thành viên khác nhau của nhóm đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Các thành bên của thực quản đôi khi có thể bắt chước sự xuất hiện của dây thanh âm. Do đó, xác nhận thị giác dứt khoát đòi hỏi phải hình dung cả dây thanh âm và phễu sau."
+    },
+    {
+     "kind": "s",
+     "text": "chụp mạch định lượng"
+    },
+    {
+     "kind": "li",
+     "text": "Đây thường được coi là một xét nghiệm tiêu chuẩn vàng về đặt ống nội khí quản. Tuy nhiên, nó không hoàn hảo:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[i] Dạng sóng chụp cắt lớp thông thường không đảm bảo vị trí của ETT trong khí quản. Một ống nội khí quản ở phế quản chính bên phải sẽ có dạng sóng chụp bình thường. Nguy hiểm hơn, ETT nằm phía trên khí quản ở hạ họng hiếm khi có thể tạo ra dạng sóng capnographic bình thường (tức là ETT hoạt động như một LMA). (Thảo luận ở đây)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[ii] Hiếm khi, sự cố thiết bị có thể gây mất dạng sóng etCO2 mặc dù đã đặt đầy đủ trong khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Theo nguyên tắc chung, nếu không ghi nhận được dạng sóng CO₂ thở ra đạt yêu cầu thì phải xem như ống nội khí quản (ETT) đang sai vị trí cho đến khi chứng minh được điều ngược lại (“không có sóng, ống sai chỗ”)."
+    },
+    {
+     "kind": "s",
+     "text": "chụp cắt lớp định tính"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này thường tương tự như chụp cắt lớp định lượng, nhưng ít chính xác hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi màu sắc có thể tái tạo cho 7⃣ hơi thở hỗ trợ vị trí ETT đầy đủ. Xịt khí vào thực quản có thể gây ra sự thay đổi màu sắc trong một vài hơi thở khi ETT ở trong thực quản. Tuy nhiên, tín hiệu này sẽ biến mất trước khi 7⃣ thở."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp mạch định tính thường không đủ nhạy để phát hiện CO2 sau ngừng tim. (41951238)"
+    },
+    {
+     "kind": "s",
+     "text": "các bài kiểm tra khác (có hiệu suất thay đổi)"
+    },
+    {
+     "kind": "li",
+     "text": "Tiếng thở bình thường hai bên (và không có âm thanh trên thượng vị)."
+    },
+    {
+     "kind": "li",
+     "text": "Độ bão hòa oxy:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng độ bão hòa oxy là khá yên tâm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ bão hòa oxy ổn định có thể được trấn an sai (với quá trình tiền oxy hóa tốt, nhiều bệnh nhân sẽ không khử oxy trong vài phút)."
+    }
+   ]
+  },
+  {
+   "title": "Các biện pháp chăm sóc sau đặt nội khí quản",
+   "en": "postintubation management package",
+   "anchor": "postintubation_management_package",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "giảm đau và an thần"
+    },
+    {
+     "kind": "li",
+     "text": "Rocuronium sẽ kéo dài hơn thuốc an thần cảm ứng."
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu truyền propofol ngay lập tức.",
+     "compare": "Initiate a propofol infusion promptly."
+    },
+    {
+     "kind": "li",
+     "text": "Các opioid PRN (ví dụ fentanyl) cũng thường hữu ích."
+    },
+    {
+     "kind": "s",
+     "text": "đặt ống orogastric"
+    },
+    {
+     "kind": "li",
+     "text": "Đặt ống thông dạ dày miệng cho những bệnh nhân sẽ vẫn được đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận bổ sung về các loại ống và vị trí cho ăn là ở đây.)",
+     "links": [
+      [
+       "food",
+       "enteric_tube_type_&_location"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "X quang"
+    },
+    {
+     "kind": "li",
+     "text": "X quang ngực để xác minh vị trí đặt ống nội khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở vị trí trung lập, ETT phải ở trên carina 5 cm +/- 1-2 cm. (Shepard 2019; 36832087; 22391269) (Thảo luận thêm ở đây)",
+     "links": [
+      [
+       "cxr",
+       "endotracheal_tube"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "X quang bụng để xác minh vị trí đặt ống dạ dày miệng."
+    },
+    {
+     "kind": "s",
+     "text": "điều chỉnh máy thở và ABG/VGB"
+    },
+    {
+     "kind": "li",
+     "text": "FiO2:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu ngay sau khi đặt nội khí quản 100%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường giảm FiO2 để đạt độ bão hòa ~ 92-96%."
+    },
+    {
+     "kind": "li",
+     "text": "PEEP :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc PEEP 5 cm sau đặt nội khí quản nếu có lo ngại về sụp đổ huyết động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuẩn độ PEEP tăng lên sau 5-10 phút nếu huyết động cho phép (dựa trên bối cảnh lâm sàng)."
+    },
+    {
+     "kind": "li",
+     "text": "Thông khí phút và pCO2"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều chỉnh thông khí phút để nhắm mục tiêu CO2 cuối triều bằng bảng dưới đây (dựa trên mức bicarbonate cơ bản của bệnh nhân). (Thảo luận ở đây)",
+     "links": [
+      [
+       "co2",
+       "etCO2_to_guide_initial_ventilator_settings"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc phương pháp bơm máu tĩnh mạch hoặc bơm máu động mạch, như được yêu cầu trên lâm sàng, để xác minh pH và pCO 2 đầy đủ."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Đặt nội khí quản theo trình tự trì hoãn (DSI)",
+   "en": "delayed sequence intubation (DSI)",
+   "anchor": "delayed_sequence_intubation_(DSI)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Đặt nội khí quản theo trình tự chậm đề cập đến một cách tiếp cận theo giai đoạn bắt đầu bằng thông khí không xâm lấn và tiến triển có chủ ý về phía đặt nội khí quản."
+    },
+    {
+     "kind": "s",
+     "anchor": "oxydsi",
+     "text": "DSI-oxy hóa (DSI cho preoxygenation)"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng điều này cho một bệnh nhân quá kích động để dung nạp BiPAP cho tiền oxy hóa."
+    },
+    {
+     "kind": "li",
+     "text": "DSI-oxy hóa là thuốc an thần theo thủ tục để cho phép dung nạp tiền oxy hóa BiPAP."
+    },
+    {
+     "kind": "li",
+     "text": "Ketamine được sử dụng thường xuyên nhất. Các lựa chọn thay thế bao gồm haloperidol, droperidol hoặc midazolam."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm ở đây.)"
+    },
+    {
+     "kind": "s",
+     "anchor": "hemodsi",
+     "text": "DSI-Sedation (DSI cho chuẩn độ an thần)"
+    },
+    {
+     "kind": "p",
+     "text": "DSI-Sedation liên quan đến việc chuẩn độ dần dần an thần trước khi đặt nội khí quản, thay vì theo kinh nghiệm dùng một liều thuốc an thần lớn."
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định tiềm năng cho DSI-Sedation"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Bệnh nhân được dự đoán là khó gây mê (ví dụ: tiền sử nghiện rượu hoặc sử dụng chất kích thích, và/hoặc tiền sử khó gây mê trong các thủ thuật trước đó). DSI-Sedation có thể được sử dụng để xác nhận theo kinh nghiệm rằng bệnh nhân được gây mê đầy đủ trước khi tê liệt."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Bệnh nhân có huyết động mong manh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DSI-Sedation cho phép điều trị bằng liều an thần nhỏ trong khi vẫn đảm bảo dung nạp huyết động. Điều này cho phép sử dụng liều an thần thích hợp nhỏ nhất (do đó tránh các bolus an thần lớn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cảm ứng an thần dần dần cho phép tăng dần các thuốc vận mạch và các biện pháp hồi sức khác theo cách có kiểm soát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Đối với hầu hết các bệnh nhân không ổn định, DSI-Sedation có thể được sử dụng như một thành phần của DSI-NPV như được thảo luận trong phần dưới đây.)",
+     "links": [
+      [
+       "tube",
+       "inpv"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "chống chỉ định tiềm năng với DSI-Sedation",
+     "compare": "potential contraindication to DSI-Sedation"
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế của DSI-Sedation là nó liên quan đến một khoảng thời gian dài hơn với một ổ hô hấp cùn, có thể gây ra sự suy giảm và thiếu oxy máu. Đối với hầu hết bệnh nhân, áp dụng BiPAP trong giai đoạn này là đủ để duy trì oxy hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định chính với DSI-Sedation là nguy cơ suy hô hấp cao nếu ổ hô hấp bị ẩm (ví dụ, giảm oxy máu nghiêm trọng).",
+     "compare": "The primary contraindication to DSI-Sedation is a high risk of respiratory deterioration if the respiratory drive is dampened (e.g., severe hypoxemia)."
+    },
+    {
+     "kind": "s",
+     "text": "làm thế nào để thực hiện DSI-Sedation"
+    },
+    {
+     "kind": "li",
+     "text": "Đặt bệnh nhân trên BiPAP với tốc độ dự phòng (ví dụ: 15 cm/10 cm, tốc độ 18 nhịp thở/phút). Bệnh nhân thường thở nhanh, vì vậy họ sẽ thở quá mức tốc độ dự phòng này."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá huyết áp. Nếu huyết áp giảm trên BiPAP, hồi sức thêm để thiết lập huyết áp đầy đủ (thường là với tăng nồng độ thuốc vận mạch và/hoặc thuốc tăng co bóp)."
+    },
+    {
+     "kind": "li",
+     "text": "Cung cấp liều chuẩn độ của thuốc an thần trong ~ 5-10 phút để dần dần gây ra sự tắc nghẽn sâu. Các thuốc an thần tốt nhất để lựa chọn ở đây là các tác nhân bảo tồn ổ hô hấp, chẳng hạn như:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều lượng ketamine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều midazolam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một sự kết hợp giữa midazolam và ketamine, giới hạn liều của mỗi yêu cầu (MidaKet)."
+    },
+    {
+     "kind": "li",
+     "text": "Khi bệnh nhân bất tỉnh và huyết động ổn định, có thể đẩy liệt và đặt ống nội khí quản."
+    },
+    {
+     "kind": "s",
+     "anchor": "inpv",
+     "text": "DSI-NPV (dùng DSI để tạo thuận lợi cho thông khí áp lực âm)"
+    },
+    {
+     "kind": "p",
+     "text": "DSI-NPV liên quan đến việc đặt nội khí quản sau đó là thông khí áp lực âm (nghĩa là bệnh nhân thở tự nhiên trên máy thở và thực hiện hầu hết công thở). Điều này rất hữu ích cho một nhóm nhỏ bệnh nhân có nguy cơ cao bị tổn hại do thở máy thụ động, áp lực dương."
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định tiềm năng cho NPV"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Nguy cơ suy tim cực kỳ cao, có thể được gợi ý bởi một hoặc nhiều tính năng sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chèn ép tim do dịch màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thất phải cấp:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thuyên tắc phổi nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng áp phổi mạn tính nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp kháng trị dù đã dùng thuốc tăng co bóp cơ tim và vận mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không thể theo dõi độ bão hòa oxy trong mạch (mặc dù đã thử nhiều lần, do không có tưới máu vi tuần hoàn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ấn tượng lâm sàng chung cho thấy bệnh nhân là periarrest."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Nhiễm toan chuyển hóa nặng (ví dụ nhiễm toan ceton do đái tháo đường chưa được điều trị) và sức cơ hoành còn bảo tồn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặt nội khí quản thông thường với thông khí áp lực dương liên quan đến thở ra thụ động. Ngược lại, với NPV, bệnh nhân có thể chủ động hít vào và chủ động thở ra bằng cách sử dụng cơ bắp của họ. Đối với bệnh nhân bị nhiễm toan chuyển hóa nặng chưa đến mức kiệt sức hô hấp, NPV có thể cho phép thông khí nhiều hơn và thanh thải CO 2."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Hội chứng chèn ép khoang bụng. Ở bệnh nhân có hội chứng khoang bụng, chuyển đổi lồng ngực từ áp lực âm sang thông khí áp lực dương sẽ đẩy cơ hoành xuống và tăng thêm áp lực trong ổ bụng (chuyển đổi hội chứng khoang bụng thành hội chứng đa khoang). Ở một số bệnh nhân, điều này sẽ dẫn đến suy tim phổi.",
+     "links": [
+      [
+       "abdominal-compartment-syndrome",
+       "physiological_relationships_between_various_compartments"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "các phương pháp tiếp cận để đạt được NPV"
+    },
+    {
+     "kind": "li",
+     "text": "Dạng tinh khiết nhất của NPV là đặt nội khí quản tỉnh táo. Kỹ thuật này sử dụng đặt nội khí quản tỉnh táo để tránh nhiễu loạn huyết động (đặt nội khí quản trung tính huyết động). Đặt nội khí quản khi thức tối ưu hóa huyết động, nhưng nó có thể làm tăng thêm sự phức tạp và các biến chứng tiềm ẩn của chính nó (ví dụ, nôn, co thắt thanh quản, khó khăn kỹ thuật hơn khi đặt nội khí quản).",
+     "compare": "The purest form of NPV is awake bronchoscopic intubation. This technique uses awake intubation to avoid hemodynamic perturbations (hemodynamically neutral intubation 🌊 ). Awake intubation optimizes hemodynamics, but it can add complexity and its own potential complications (e.g., emesis, laryngospasm, greater technical difficulty with intubation)."
+    },
+    {
+     "kind": "li",
+     "text": "DSI-NPV là một chiến lược để đạt được NPV bằng cách sử dụng các kỹ thuật đặt nội khí quản tiêu chuẩn. Như một sự thay đổi của các thực hành đặt nội khí quản thông thường, nó dễ thực hiện hơn và ít có khả năng đi ra khỏi đường ray. Hạn chế là bệnh nhân mất thông khí áp suất âm trong vài phút."
+    },
+    {
+     "kind": "s",
+     "text": "[#1/7] Tối ưu hóa huyết động, oxy hóa, và trạng thái pH càng nhiều càng tốt"
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng sau đặt nội khí quản thường phản ánh một số kết hợp của hạ huyết áp, giảm oxy máu và nhiễm toan."
+    },
+    {
+     "kind": "li",
+     "text": "Tối ưu hóa tất cả các khía cạnh của sinh lý bệnh nhân, vì thời gian cho phép:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tối ưu hóa huyết động học như đã thảo luận ở trên.",
+     "links": [
+      [
+       "tube",
+       "hemodynamicopt"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tối ưu hóa oxy hóa như đã thảo luận ở trên.",
+     "links": [
+      [
+       "tube",
+       "respoptimization"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tối ưu hóa pH như đã thảo luận ở trên.",
+     "links": [
+      [
+       "tube",
+       "phoptimization"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#2/7] Thực hiện DSI-dấu phẩy để đạt được bất tỉnh"
+    },
+    {
+     "kind": "li",
+     "text": "Đặt bệnh nhân trên BiPAP với 100% FiO2 và áp suất thấp (ví dụ: 10 cm/5 cm) và tốc độ dự phòng (ví dụ: 18 nhịp thở/phút). Bệnh nhân thường thở nhanh, vì vậy họ sẽ thở quá mức tốc độ dự phòng này."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá huyết áp. Nếu huyết áp giảm trên BiPAP, hồi sức thêm để thiết lập huyết áp đầy đủ."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân tăng áp phổi hoặc PE, dùng thuốc giãn mạch phổi dạng hít qua máy BiPAP."
+    },
+    {
+     "kind": "li",
+     "text": "Dần dần cung cấp liều midazolam chuẩn độ để đạt được bất tỉnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Midazolam có tác dụng huyết động tối thiểu và không ức chế hô hấp rất nhiều."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Midazolam có thể đạt được chứng mất trí nhớ dày đặc. Nếu anh làm cho bệnh nhân bất tỉnh bằng midazolam, anh có thể khá tự tin là họ sẽ không nhớ gì hết."
+    },
+    {
+     "kind": "s",
+     "text": "[#3/7] Đặt nội khí quản với rocuronium theo cách thông thường"
+    },
+    {
+     "kind": "li",
+     "text": "Đẩy ~ 1-1,2 mg/kg rocuronium (liều dựa trên trọng lượng cơ thể nạc trong béo phì).",
+     "compare": "Push ~1-1.2 mg/kg rocuronium (dose based on lean body weight in obesity 🧮 )."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều lượng chính xác rocuronium ở đây là rất quan trọng để tạo điều kiện thuận lợi cho sự đảo ngược tiếp theo.",
+     "compare": "Precisely dosing the rocuronium here is important to facilitate subsequent reversal."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng liều thấp hơn một chút so với bình thường (ví dụ: 1 mg/kg) có thể thúc đẩy sự đảo ngược nhanh chóng.",
+     "compare": "Using a slightly lower dose than usual (e.g., 1 mg/kg) may promote rapid reversal."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm về dược lý rocuronium là ở đây.)",
+     "links": [
+      [
+       "paralysis",
+       "aminosteroid_paralytics_(rocuronium,_vecuronium)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Để mặt nạ BiPAP trên người bệnh nhân cho đến khi bệnh nhân bị liệt hoàn toàn và sẵn sàng đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Đặt nội khí quản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bạn đang thực hiện NPV để thúc đẩy thanh thải CO2 (ví dụ, DKA), hãy cân nhắc sử dụng ống nội khí quản có nòng lớn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bạn đang thực hiện NPV để ổn định huyết động trong tăng áp phổi hoặc PE, hãy chuyển thuốc giãn mạch phổi dạng hít từ máy BiPAP sang ống nội khí quản."
+    },
+    {
+     "kind": "s",
+     "text": "[#4/7] Xác nhận vị trí ETT"
+    },
+    {
+     "kind": "li",
+     "text": "Đảm bảo ETT được đặt đúng vị trí trước khi tiếp tục. Việc đảo ngược tình trạng liệt sớm mà không có ETT được xác nhận có thể dẫn đến thảm họa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu tất cả các thành viên trong nhóm đồng ý rằng ETT rõ ràng đi qua dây rốn và trước phễu trên một góc nhìn videolaryngoscopic rõ ràng, thì nói chung là đủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(ETT xác nhận được thảo luận thêm ở đây.)",
+     "links": [
+      [
+       "tube",
+       "confirmation_of_ETT_placement"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tránh thở máy tích cực bằng mặt nạ túi trong các bước # 4-6! pCO2 tăng dần trong quá trình ngưng thở, vì vậy bệnh nhân có tình trạng axit-bazơ bình thường có thể dễ dàng chịu đựng được vài phút ngưng thở. Một số hơi thở nhẹ nhàng là tốt, nhưng tránh áp lực quá mức trong lồng ngực.",
+     "compare": "Avoid aggressive bag-mask ventilation during steps #4-6! pCO2 rises gradually during apnea, so patients with normal acid-base status can easily tolerate a few minutes of apnea. Some gentle breaths are fine, but avoid excessive intrathoracic pressurization ."
+    },
+    {
+     "kind": "s",
+     "text": "[#5/7] Dùng sugammadex để đảo ngược tác dụng giãn cơ của rocuronium"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Bạn sẽ cần đặt hàng sugammadex trước thời hạn."
+    },
+    {
+     "kind": "li",
+     "text": "16 mg/kg sugammadex là cần thiết (một liều cao bất thường so với hồi phục gây mê tiêu chuẩn).",
+     "compare": "16 mg/kg sugammadex is required (an unusually high dose as compared to standard anesthesiology reversal)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về dược lý sugammadex là ở đây.)",
+     "links": [
+      [
+       "paralysis",
+       "sugammadex"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#6/7] Chuyển sang chế độ thở tự nhiên với áp suất thấp"
+    },
+    {
+     "kind": "li",
+     "text": "Thở tự nhiên nên xuất hiện ~ 2 phút sau khi đẩy sugammadex."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi bệnh nhân được đảo ngược, chuyển sang chế độ CPAP với ~ 5 cm PEEP. Điều này cho phép bệnh nhân lái máy thở và thực hiện công thở trong khi tránh áp lực trong lồng ngực dương tính đáng kể. Một chút CPAP tránh được xẹp phổi hoặc bỏ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi thể tích khí lưu thông, thông khí phút và CO2 cuối thì thở ra để đảm bảo thải trừ đủ CO2."
+    },
+    {
+     "kind": "s",
+     "text": "[#7/7] Quan sát và chuẩn độ cẩn thận"
+    },
+    {
+     "kind": "li",
+     "text": "Điểm dễ bị tổn thương nhất là giờ đầu tiên sau khi đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Chú ý các thông số huyết động và hô hấp."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Tránh sự cám dỗ để cung cấp tê liệt, an thần sâu, hoặc các loại thuốc mà cắt bỏ các ổ đĩa hô hấp – toàn bộ mục đích của DSI-NPV là tránh những!",
+     "compare": "⚠️ Avoid the temptation to provide paralysis, deep sedation, or drugs that ablate the respiratory drive – the entire purpose of DSI-NPV is avoiding these!"
+    },
+    {
+     "kind": "li",
+     "text": "Nhắm mục tiêu thoải mái với việc sử dụng các tác nhân ổn định huyết động (ví dụ, midazolam nhỏ và bolus ketamine). Hãy nhớ rằng những bệnh nhân này sẽ không bao giờ trông đẹp và thoải mái như một bệnh nhân bị tê liệt hóa học. Miễn là bệnh nhân bất tỉnh, họ thường có dấu hiệu gắng sức hô hấp (ví dụ, một bệnh nhân bất tỉnh có biểu hiện \"hơi thở có mùi\" ở một mức độ nào đó có thể là mục tiêu hợp lý).",
+     "compare": "Target comfort with the use of hemodynamically stable agents (e.g., small midazolam and ketamine boluses). Bear in mind that these patients will never look as beautiful and as comfortable as a chemically paralyzed patient . As long as the patient is unconscious , it’s generally ideal for them to show signs of respiratory effort (e.g., an unconscious patient who is displaying some degree of “guppy breathing” might be a reasonable target)."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc ABG/VBG sớm để đánh giá tình trạng axit máu và đảm bảo thông khí đầy đủ."
+    },
+    {
+     "kind": "li",
+     "text": "Tùy thuộc vào tình hình lâm sàng, bạn thường muốn tăng dần lượng máy thở hỗ trợ để tránh kiệt sức cơ hoành (ví dụ, chuyển dần sang thở máy hỗ trợ áp lực với áp lực lái xe tăng dần trong một khoảng thời gian).",
+     "compare": "Depending on the clinical context, you will generally want to very gradually escalate the amount of ventilator support to avoid diaphragmatic exhaustion (e.g., gradually transition to pressure support ventilation with slowly escalating driving pressures over a period of hours)."
+    }
+   ]
+  },
+  {
+   "title": "Đường thở ngập máu hoặc dịch nôn",
+   "en": "drowned airway",
+   "anchor": "drowned_airway",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Đường thở bị chết đuối đề cập đến sự hở máu hoặc nôn mửa lớn ngăn cản việc đặt nội khí quản hoặc thông khí mặt nạ. Đây là một tình trạng hiếm gặp và cực kỳ nguy hiểm (tỷ lệ tử vong đạt 50%). Nôn mửa nhiều đồng thời làm suy yếu nhiều kỹ thuật đường thở (ví dụ, nội soi thanh quản trực tiếp, nội soi thanh quản gián tiếp, thông khí mặt nạ, đặt nội khí quản sợi quang).",
+     "compare": "Drowned airway refers to massive regurgitation of blood or vomitus that prevents intubation or mask ventilation. This is a rare and extremely dangerous condition (mortality rates approach 50%). Massive vomiting simultaneously impairs many airway techniques (e.g., direct laryngoscopy, indirect laryngoscopy, mask ventilation, fiberoptic intubation)."
+    },
+    {
+     "kind": "s",
+     "text": "Bước 1. Thử làm thông đường thở bằng dụng cụ hút có đường kính lớn"
+    },
+    {
+     "kind": "li",
+     "text": "Lý tưởng nhất là thực hiện đặt nội khí quản với ống thông hút có lỗ khoan lớn (không phải hút Yankauer, không đủ)."
+    },
+    {
+     "kind": "li",
+     "text": "Bước đầu tiên trong điều trị hở là hút. Nếu có dòng máu hoặc chất nôn liên tục chảy ra từ thực quản, bạn có thể kiểm soát bằng cách để ống hút \"đậu\" với đầu của nó trong thực quản trong khi đặt ống nội khí quản."
+    },
+    {
+     "kind": "s",
+     "text": "Bước #2: Cố gắng đặt nội khí quản Seldinger của khí quản bằng ống thông hút có lỗ khoan lớn"
+    },
+    {
+     "kind": "p",
+     "text": "Trong một số trường hợp, bạn sẽ không thể duy trì tầm nhìn của thanh môn (ví dụ, đường thở bị đầy chất nôn). Tuy nhiên, có thể nhìn thấy thanh môn không liên tục. Trong tình huống này, kỹ thuật sau đây có thể được sử dụng:"
+    },
+    {
+     "kind": "li",
+     "text": "Đưa thiết bị hút có lỗ lớn qua dây thanh âm vào khí quản trong khi bạn có tầm nhìn đầy đủ."
+    },
+    {
+     "kind": "li",
+     "text": "Đưa một ống thông bougie hoặc ống thông trao đổi khí qua ống thông hút vào khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Rút ống thông hút, để lại ống thông bougie hoặc ống thông trao đổi khí trong khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Đường sắt và ETT vào khí quản."
+    },
+    {
+     "kind": "s",
+     "text": "bước #3: Chuyển hướng thực quản với ETT"
+    },
+    {
+     "kind": "li",
+     "text": "Mù quáng đặt ETT và thổi phồng vòng bít."
+    },
+    {
+     "kind": "li",
+     "text": "Quan sát xem chất gì thoát ra từ ETT (lý tưởng nhất là ETT phải được gắn vào ống hút, nhưng không nhất thiết phải như vậy). Nếu không có máy hút, bạn có thể đặt đầu ETT vào chậu và để cho dịch chảy ra ngoài."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết thời gian, ETT sẽ kết thúc trong thực quản. Nôn mửa hoặc máu sẽ bắt đầu trào ngược lên qua ETT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiếm khi, ETT có thể kết thúc trong khí quản. Nếu chuyện này xảy ra, mày tiêu đời!"
+    },
+    {
+     "kind": "li",
+     "text": "ETT thực quản nên chuyển hướng dòng chảy của vật liệu ợ lại. Với ETT thực quản được đặt đúng vị trí, thử nội soi thanh quản một lần nữa. Bây giờ có thể hút hầu họng và hình dung thanh môn. Chọc ETT thứ hai vào khí quản. (25577031, 25943615)"
+    },
+    {
+     "kind": "s",
+     "text": "bước #4/4: Cricothyrotomy"
+    },
+    {
+     "kind": "li",
+     "text": "Mở màng nhẫn giáp là rất hợp lý ở đây do tỷ lệ tử vong cao của đường thở bị chết đuối. Không đạt được kiểm soát đường thở nhanh có thể có nguy cơ chấn thương não thiếu oxy hoặc hít phải khối lượng lớn (dẫn đến ARDS)."
+    },
+    {
+     "kind": "li",
+     "text": "Mở màng nhẫn giáp nói chung là một chiến lược nhanh chóng và dứt khoát để kiểm soát đường thở."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc đặt ETT # 7 hoặc # 7.5 để cho phép hút đường thở (thay vì ETT # 6, dễ bị tắc nghẽn trong đường thở đầy nôn)."
+    },
+    {
+     "kind": "li",
+     "text": "(Mở nhẫn giáp được thảo luận thêm ở đây.)",
+     "links": [
+      [
+       "tube",
+       "cricothyrotomy"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Đặt ống thực quản theo trình tự cực nhanh (URSEI)",
+   "en": "ultra rapid sequence esophageal intubation (URSEI)",
+   "anchor": "ultra_rapid_sequence_esophageal_intubation_(URSEI)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Phần cuối cùng thảo luận về đặt nội khí quản thực quản có chủ ý để quản lý hít phải lớn. URSEI cũng tương tự, ngoại trừ việc đặt nội khí quản thực quản được thực hiện như một thao tác dự phòng đầy đủ, được lên kế hoạch ngay sau khi gây mê. Mục tiêu của URSEI là ngăn ngừa hít phải hoàn toàn, thay vì cứu sống bệnh nhân sau khi đã bắt đầu hít phải."
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định cho URSEI"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ dẫn chung:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có nguy cơ cao bị hở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chiến lược khác để giảm nguy cơ hở miệng không thể được sử dụng (thảo luận ở trên).",
+     "links": [
+      [
+       "tube",
+       "aspirationrisk"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ, URSEI có thể hợp lý cho một bệnh nhân bị tắc ruột non mà không thể đặt ống NG."
+    },
+    {
+     "kind": "s",
+     "text": "làm thế nào để thực hiện URSEI"
+    },
+    {
+     "kind": "li",
+     "text": "Preoxygenate bệnh nhân như có thể."
+    },
+    {
+     "kind": "li",
+     "text": "Đẩy thuốc an thần và tê liệt."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi liệt, đưa ETT # 7.5 gắn vào ống hút qua miệng và hướng dẫn thủ công qua lưỡi vào hầu họng sau. Ống nội khí quản được nâng lên độ sâu ~ 25 cm ở răng hàm."
+    },
+    {
+     "kind": "li",
+     "text": "Khi ETT được đặt vào thực quản, vòng bít sẽ được bơm phồng. Bật ống thông hút gắn vào ống nội khí quản. Điều này thiết lập một ống dẫn cho vật liệu dạ dày thoát ra khỏi thực quản."
+    },
+    {
+     "kind": "li",
+     "text": "Sau đó, đặt nội khí quản được thực hiện theo cách thông thường (tất nhiên là sử dụng ống nội khí quản thứ hai)."
+    },
+    {
+     "kind": "s",
+     "text": "so sánh URSEI với các phương pháp khác để tránh khát vọng lớn"
+    },
+    {
+     "kind": "li",
+     "text": "So sánh với đặt nội khí quản nhanh: Mục tiêu của đặt nội khí quản nhanh là đặt nội khí quản kịp thời trước khi có thể xảy ra bất kỳ sự hít phải nào. Tuy nhiên, điều này không phải lúc nào cũng có thể. Hồi sức có thể bắt đầu rất nhanh sau khi gây mê. Ngay cả đặt nội khí quản theo trình tự \"nhanh\" cũng có thể mất vài phút (đặc biệt nếu không thành công lần đầu). So sánh, URSEI có thể hạn chế hít phải nhanh hơn và đáng tin cậy hơn."
+    },
+    {
+     "kind": "li",
+     "text": "So sánh với đặt ống thông mũi dạ dày: Ống thông mũi dạ dày thường thành công để dẫn lưu chất lỏng, nhưng chúng có thể bị tắc nghẽn bởi vật liệu dày hoặc hạt. Đôi khi đặt ống thông mũi dạ dày là không thể về mặt kỹ thuật."
+    },
+    {
+     "kind": "li",
+     "text": "So sánh với erythromycin đường tĩnh mạch: Erythromycin thường rất hữu ích trong việc gây co thắt dạ dày, do đó làm giảm nguy cơ hít phải. Tuy nhiên, những hạn chế của erythromycin bao gồm trì hoãn thời gian trước khi dùng vầ nguy cơ nôn do erythromycin gây ra (làm cho việc dùng erythromycin có khả năng không an toàn cho bệnh nhân bị giảm oxy máu khó chữa trên BiPAP)."
+    },
+    {
+     "kind": "li",
+     "text": "So sánh với hút bằng ống thông hút lớn: Ống thông hút lớn thường là một kỹ thuật tuyệt vời để quản lý hở trong khi đặt nội khí quản. Tuy nhiên, điều này đòi hỏi phải thực hành đáng kể. Hơn nữa, ống thông hút có thể bị tắc nghẽn và có thể không theo kịp với hở hang. Ngược lại, URSEI đòi hỏi kỹ năng tối thiểu và có thể ít có khả năng bị tắc nghẽn (do tính chất lỗ khoan lớn của ống nội khí quản). Điều quan trọng là hai kỹ thuật này không loại trừ lẫn nhau; thay vào đó, URSEI có thể được sử dụng như một biện pháp phòng thủ đầu tiên chống lại sự hít phải, với một ống thông hút được sử dụng để kiểm soát bất kỳ sự hở còn lại nào."
+    }
+   ]
+  },
+  {
+   "title": "Đặt nội khí quản khi người bệnh tỉnh theo cách tiếp cận của chuyên khoa hô hấp",
+   "en": "awake intubation (pulmonology style)",
+   "anchor": "awake_intubation_(pulmonology_style)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Đây là nội soi phế quản qua miệng sau đó đặt ETT qua ống soi phế quản vào khí quản. Hầu hết các thủ tục giống hệt với nội soi phế quản, đó là lãnh thổ quen thuộc đối với các bác sĩ phổi. Có rất nhiều cách để đặt nội khí quản khi tỉnh táo; đây chỉ là một cách."
+    },
+    {
+     "kind": "s",
+     "text": "Ưu điểm của đặt nội khí quản qua đường miệng"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của việc tránh mũi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh nguy cơ chảy máu mũi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh hắt hơi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh sự cần thiết phải bôi, co mạch, và/hoặc giãn mũi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vị trí ETT đường miệng thường được ưa thích hơn ETT đường mũi (ví dụ, nguy cơ viêm xoang thấp hơn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể sử dụng ETT có độ dài tiêu chuẩn (không cần ETT dài hơn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cho phép bạn sử dụng ống thông mũi lưu lượng cao trong quá trình làm thủ thuật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bạn có thể dùng ống soi phế quản lớn hơn có khả năng hút tốt hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của việc sử dụng ống soi phế quản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nội soi phế quản ít gây áp lực lên các mô miệng họng (ngay cả khi bôi thuốc tốt, áp lực sâu lên các mô vẫn có thể gây đau). Điều này cho phép bệnh nhân chịu đựng được thủ thuật ngay cả khi bôi tại chỗ không hoàn hảo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nội soi phế quản có thể hoạt động tốt hơn ở những đường thở rất đông hoặc bất thường về mặt giải phẫu (so với ống soi videolaryngoscope, có thể không phù hợp với những bệnh nhân bị sưng lưỡi rõ rệt hoặc hạn chế mở miệng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nội soi phế quản thích hợp hơn để hút dịch tiết trong đường thở phức tạp về mặt giải phẫu (vì nó không cần một ống thông hút độc lập)."
+    },
+    {
+     "kind": "s",
+     "text": "Vật liệu"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc đặt hàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Glycopyrrolate 0,2 mg đường tĩnh mạch.",
+     "compare": "Glycopyrrolate 0.2 mg IV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "4% lidocaine (40 mg/ml):",
+     "compare": "4% lidocaine (40 mg/ml) :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liều lidocain an toàn tối đa trong gây mê đường thở là 9 mg/kg thể trọng (máy tính LbW tại đây). (Hướng dẫn DAS; 31729018, 31729018, 39480375) Liều cao hơn có thể được cho an toàn do sự hấp thu hệ thống thấp của lidocain qua niêm mạc đường thở trên. (2914478, 3954113, 7071796) Vì vậy, các học viên nên cảm thấy thoải mái khi dùng liều đầy đủ 9 mg/kg trọng lượng cơ thể nạc.",
+     "compare": "The maximal safe dose of lidocaine for airway anesthesia is 9 mg/kg lean body weight (LBW calculator here ). (DAS guidelines; 31729018 , 31729018 , 39480375 ) Higher doses can probably be given safely due to the low systemic absorption of lidocaine via the upper airway mucosae. ( 2914478 , 3954113 , 7071796 ) Thus, practitioners should feel comfortable administering the full 9 mg/kg lean body weight dose."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chia liều (mg) cho 40 mg/mL để tính thể tích 4% lidocaine. Thường dùng khoảng 10-18 mL lidocaine 4%.",
+     "compare": "Divide the dose (mg) by 40 mg/mL to calculate the volume of 4% lidocaine. It’s often ~10-18 mL of 4% lidocaine."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sử dụng phần lớn lượng thuốc này để làm nguyên tử hóa đường thở trên. Để một vài mL nạp vào ống tiêm 10 cc để tiêm qua ống soi phế quản vào nắp thanh môn. 1 mL lidocaine 4% trong mỗi ống tiêm 10 cc có thể là đủ.",
+     "compare": "Use most of this to atomize the upper airway. Set aside a few mL loaded into 10-cc syringes to inject through the bronchoscope onto the epiglottis. 1 mL of 4% lidocaine in each 10-cc syringe may be adequate."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đặt một nồng độ lidocaine duy nhất (ví dụ, chỉ 4%) đơn giản hóa toán học, giảm nguy cơ độc tính và đơn giản hóa việc nhập thứ tự."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Midazolam và fentanyl (chia liều, chuẩn độ để có hiệu lực)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Naloxone và flumazenil (có ở cạnh giường để quản lý PRN an thần dư thừa)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ketamine (để quản lý sau khi đặt nội khí quản ETT)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cân nhắc dùng bolus liều thấp (ví dụ: 50 mg). Bệnh nhân sẽ được an thần nhẹ với midazolam và fentanyl, do đó không cần dùng liều cảm ứng đầy đủ của ketamine.",
+     "compare": "Consider a low-dose bolus (e.g., 50 mg). The patient will already be mildly sedated with midazolam and fentanyl, so a full induction dose of ketamine isn’t required."
+    },
+    {
+     "kind": "li",
+     "text": "Vật liệu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiết bị phun sương:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tốt nhất là bạn nên dùng thiết bị phun sương chuyên dụng. Thiết bị này có đầu dẻo cho phép phun lidocaine theo hướng xuống đường thở."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "MADgic thiết bị phun sương dường như có sẵn rộng rãi hơn (ở đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "EZ Spray phun trông rất đẹp (ở đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ống soi phế quản với ETT được nạp vào nó:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sử dụng ống soi phế quản có lỗ lớn nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "Một ống soi phế quản lớn hơn làm giảm khoảng cách giữa ETT và ống soi, do đó về mặt lý thuyết tránh được ETT treo."
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "Ống soi phế quản lớn hơn có kênh làm việc lớn hơn, sẽ hiệu quả hơn trong việc hút dịch tiết. Tránh dùng ống soi sợi gây mê mỏng có khả năng hút không hiệu quả.",
+     "compare": "A larger bronchoscope has a larger working channel, which will be more effective at suctioning secretions. Avoid thin anesthesiology fiberoscopes with ineffective suction capabilities."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cân nhắc sử dụng ETT tương đối nhỏ hơn (để giảm khoảng cách giữa ống soi phế quản và ETT, do đó tránh treo và tạo điều kiện thuận lợi cho việc đi qua dây thanh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cannula mũi dòng chảy cao (lý tưởng; không phải nhiệm vụ quan trọng; thảo luận dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Tất cả các loại thuốc và vật liệu cho RSI ngay lập tức có sẵn như là một bản sao lưu."
+    },
+    {
+     "kind": "s",
+     "text": "kỹ thuật chung"
+    },
+    {
+     "kind": "li",
+     "text": "[0] Glycopyrrolate :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "0,2 mg glycopyrrolate đường tĩnh mạch có thể làm khô đường thở và do đó cải thiện việc bôi tại chỗ.",
+     "compare": "0.2 mg IV glycopyrrolate may dry the airway and thereby improve topicalization."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cho điều này ít nhất > 20 phút trước khi bôi thuốc (và có lẽ 40-60 phút trước đó để có hiệu quả cao nhất). (36097573)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có bằng chứng mạnh mẽ cho thấy glycopyrrolate hoạt động. Các tài liệu gây mê thường khuyến cáo dùng nó cho đường thở tỉnh táo, nhưng các tài liệu phổi không khuyến cáo dùng nó cho nội soi phế quản. (19318667) Nếu có thời gian, có lẽ nó sẽ giúp ích. Nếu bạn không có thời gian, đừng lo lắng về nó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chống chỉ định với glycopyrrolate: Tăng huyết áp không kiểm soát được hoặc nhịp tim nhanh, tăng nhãn áp góc đóng.",
+     "compare": "⚠️ Contraindications to glycopyrrolate: Uncontrolled hypertension or tachycardia, angle-closure glaucoma."
+    },
+    {
+     "kind": "li",
+     "text": "[1] Gây mê đường hô hấp trên rộng rãi, với các tùy chọn bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguyên tử hóa 4% lidocaine:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Quản lý bởi các bác sĩ lâm sàng trong một thời trang nhắm mục tiêu bằng cách sử dụng một atomizer chuyên dụng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bắt đầu từ phía sau miệng và dần dần tiến sâu hơn vào đường thở."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Máy phun có đầu hướng dẫn trực tiếp cho phép bạn hướng lidocaine xuống đường thở về phía thanh quản."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cố gắng xịt thuốc khi bệnh nhân hít vào để thuốc ngấm sâu hơn vào đường thở."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liều thông thường có thể là ~ 12 mL lidocaine 4% (480 mg).",
+     "compare": "Typical dose might be ~12 mL of 4% lidocaine (480 mg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lidocaine phun sương:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Không tốt bằng lidocaine."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có thể được sử dụng thay thế cho lidocaine nguyên tử ở những bệnh nhân không thể dung nạp được."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lidocaine phun sương không cung cấp thêm lợi ích khi thêm vào lidocaine nguyên tử."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liều lượng tương tự như đối với lidocaine nguyên tử (xem ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Thuốc bôi ngoài da sẽ hết tác dụng trong 10-20 phút. Sau khi bệnh nhân được bôi thuốc, tiến hành ngay phần còn lại của thủ thuật. Để đẩy nhanh quá trình, thường sẽ hữu ích khi bắt đầu cho liều an thần nhỏ, có độ trong khi bạn bôi thuốc cho bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "[2] An thần có ý thức bằng cách sử dụng midazolam và fentanyl."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều dùng thường tương tự như thủ thuật nội soi phế quản.",
+     "compare": "Dosing is generally similar to bronchoscopy procedures."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự trấn an và giải thích về thủ thuật có thể làm giảm yêu cầu về thuốc và cải thiện sự hợp tác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Midazolam :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cung cấp an thần +/- mất trí nhớ thuận chiều."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có thể được sử dụng một cách tiết kiệm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fentanyl :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ức chế ho và đau."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Trực tiếp cải thiện khả năng chịu đựng của thủ tục."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sự hợp tác của bệnh nhân thường được bảo tồn."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có thể đảo ngược hoàn toàn và đáng tin cậy hơn midazolam."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có thể thích hợp hơn như là tác nhân điều trị chính. (36097573)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không gian ra liều để tránh xếp chồng liều (bắt đầu chuẩn độ an thần sớm, như đã thảo luận ở trên).",
+     "compare": "Space out doses to avoid dose stacking (start titrating sedation early , as discussed above)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giữ naloxone và flumazenil trong phòng (trong trường hợp quá mức an thần xảy ra)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số người theo chủ nghĩa thuần túy sẽ nhấn mạnh rằng không nên sử dụng thuốc an thần cho việc đặt nội khí quản tỉnh táo. Bằng chứng sẵn có hỗ trợ rằng an thần thận trọng cải thiện thành công khi đặt nội khí quản tỉnh táo bằng cách giảm ho, ợ hơi và kích động. (42228499) ]"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[⚠ Ketamine có thể kích thích co thắt thanh quản và tiết nước bọt, vì vậy tôi không khuyên dùng ketamine cho nội soi phế quản. Co thắt thanh quản do Ketamine ở người lớn rất hiếm nhưng có thể được kích hoạt bằng thao tác nội soi phế quản thanh quản (điều này đã xảy ra với tôi hai lần). Sử dụng Ketamine cũng có liên quan đến ho và kích động. (36097573) Midazolam và fentanyl có một lịch sử lâu dài trong nội soi phế quản; chúng khởi phát nhanh, và có thể đảo ngược, vì vậy tôi nghĩ đây là chiến lược an thần lý tưởng ở đây. Về mặt lý thuyết, remifentanil và remimazolam có thể tốt hơn, nhưng các thuốc này không có sẵn rộng rãi.]"
+    },
+    {
+     "kind": "li",
+     "text": "[3] Áp dụng oxy lưu lượng cao mũi ở 100% FiO2 và 40 lít/phút. (26253608)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp dụng HFNC ngay khi bạn phun sương cho bệnh nhân xong."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc dán ống thông mũi tại chỗ để tránh làm ống thông bị dịch chuyển trong khi đặt nội khí quản.",
+     "compare": "Consider taping the nasal cannula in place to avoid displacing it during intubation."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không có oxy ẩm được làm nóng, bạn có thể sử dụng ống thông mũi ở lưu lượng > 15 L/phút (\"HFNC bẩn\", được thảo luận ở đây). Điều này an toàn nhưng ít thoải mái hơn so với một thiết bị HFNC chuyên dụng.",
+     "links": [
+      [
+       "support",
+       "dirty_high-flow_nasal_cannula"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[4] Vị trí ở vị trí đánh hơi với đầu giường lên > 30 độ (nếu có thể ; thảo luận ở đây).",
+     "links": [
+      [
+       "tube",
+       "positioning"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vị trí này tạo điều kiện thuận lợi cho việc chuyển đổi dễ dàng sang các kỹ thuật xử trí đường thở tiêu chuẩn như một biện pháp bảo lãnh, nếu cần (ví dụ: thông khí mặt nạ van túi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tư thế này quen thuộc với các bác sĩ nội soi phế quản."
+    },
+    {
+     "kind": "li",
+     "text": "[5] Nội soi phế quản qua miệng với ETT được nạp sẵn trên ống soi phế quản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gắn hút vào ống soi phế quản để làm sạch dịch tiết (nếu cần)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi bạn có thể nhìn thấy nắp thanh môn bằng ống soi phế quản, hãy cân nhắc cho 2-3 liều lidocaine bổ sung qua ống soi phế quản (trong 1 mL lệ 4% lidocaine kết hợp với 9 mL không khí).",
+     "compare": "When you can see the epiglottis with the bronchoscope, consider giving 2-3 additional doses of lidocaine through the bronchoscope (in 1 mL aliquots of 4% lidocaine combined with 9 mL of air)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đưa ống soi phế quản lên khí quản dưới (nhưng tránh chạm vào carina, vì điều này thường gây ho). (40725623)",
+     "compare": "Advance the bronchoscope to the lower trachea (but avoid touching the carina, as this often triggers coughing). ( 40725623 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặt vát ETT hướng ra sau để tránh treo. (15851876) Sau đó nhẹ nhàng đẩy ETT qua ống soi phế quản. Nếu bệnh nhân có thể, hãy yêu cầu họ hít thở sâu trong khi bạn tiến hành ETT. (39480375)",
+     "compare": "Position the ETT bevel facing posteriorly to avoid hang-up. ( 15851876 ) Then gently advance the ETT over the bronchoscope. If the patient is able, ask them to take a deep breath while you are advancing the ETT. ( 39480375 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu ETT bắt trên các arytenoids/dây, rút nó một vài cm, xoay 90 độ ngược chiều kim đồng hồ, và tái tiến. Ngoài ra, có thể dễ dàng xoay toàn bộ ống soi phế quản và ETT en bloc (một thao tác tương đương)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xác nhận vị trí ETT bằng nội soi phế quản (lý tưởng là ~ 4-5 cm trên carina)."
+    },
+    {
+     "kind": "li",
+     "text": "[6a] Khi bạn xác nhận ETT đang ở trong khí quản, hãy tiêm một viên ketamine để nhanh chóng cung cấp giảm đau và an thần bổ sung. Tháo ống soi phế quản và gắn ETT vào mặt nạ túi van."
+    },
+    {
+     "kind": "li",
+     "text": "[6b] Nếu các nỗ lực đặt nội khí quản không thành công, hãy dừng thủ thuật và cho phép thuốc an thần giảm bớt. Điều này hiếm khi xảy ra, nhưng điều quan trọng là phải nhận ra rằng đặt nội khí quản tỉnh táo không làm cháy bất kỳ cây cầu nào, vì vậy thủ thuật có thể bị gián đoạn."
+    }
+   ]
+  }
+ ]
+}

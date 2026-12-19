@@ -1799,7 +1799,7 @@ function note(title,body='',id='',before=null){
 }
 function frame(now){
  const dt=lastTick?clamp((now-lastTick)/1000,0,.20):0;lastTick=now;
- if(S&&!document.hidden&&!$('modal').open&&!$('reader').open&&!S.paused){
+ if(S&&!document.hidden&&!readingIBCC&&!$('modal').open&&!$('reader').open&&!S.paused){
    tick(S,dt*S.speed);
    if(now-lastText>170){updateUI();lastText=now}
    if(now-lastFrame>=1000/50){plot();lastFrame=now}
@@ -2237,7 +2237,7 @@ requestAnimationFrame(frame)
 
 // The handbook is a second local document. Sandboxed WebViews cannot
 // directly call functions or access storage across the two frame boundaries.
-let learningHost=false, lessonCodes=[], persistent=false;
+let readingIBCC=false, learningHost=false, lessonCodes=[], persistent=false;
 function sendLearningProgress(){
  if(learningHost)parent.postMessage({type:'icu:progress',cases:Object.keys(saved),lessons:lessonCodes},'*');
 }
@@ -2260,6 +2260,9 @@ window.addEventListener('message',({source,data})=>{
   learningHost=true;persistent=!!data.persistent;
   saved=Object.fromEntries(data.cases.map(id=>[id,true]));lessonCodes=data.lessons;
   restoreHandbook();
+ }
+ if(data.type==='icu:reading'){
+  readingIBCC=data.reading===true;lastTick=performance.now();
  }
  if(data.type==='icu:back'){
   if($('modal').open)closeDialog();

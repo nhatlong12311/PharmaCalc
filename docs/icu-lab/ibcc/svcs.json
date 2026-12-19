@@ -1,0 +1,792 @@
+{
+ "title": "Superior vena cava syndrome (SVCS)",
+ "date": "2024-03-04",
+ "sections": [
+  {
+   "title": "Nguyên nhân hội chứng tĩnh mạch chủ trên (SVC)",
+   "en": "causes of SVC syndrome",
+   "anchor": "causes_of_SVC_syndrome",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Bệnh ác tính (~70%)"
+    },
+    {
+     "kind": "li",
+     "text": "Ung thư phổi không tế bào nhỏ (~ 50% nguyên nhân ác tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Ung thư phổi tế bào nhỏ (~ 25% nguyên nhân ác tính)."
+    },
+    {
+     "kind": "li",
+     "text": "U lympho (~ 10% nguyên nhân ác tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U tuyến ức hoặc tuyến giáp ác tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U tế bào mầm nguyên phát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U trung biểu mô."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ung thư thực quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các khối u rắn với di căn hạch trung thất (ví dụ, ung thư vú)."
+    },
+    {
+     "kind": "s",
+     "text": "huyết khối liên quan đến thiết bị (~ 25%)"
+    },
+    {
+     "kind": "li",
+     "text": "Máy tạo nhịp/máy khử rung tim."
+    },
+    {
+     "kind": "li",
+     "text": "Ống thông thận nhân tạo."
+    },
+    {
+     "kind": "li",
+     "text": "Ống thông tĩnh mạch trung tâm."
+    },
+    {
+     "kind": "li",
+     "text": "Cổng tĩnh mạch trung tâm mạn tính."
+    },
+    {
+     "kind": "s",
+     "text": "Hạch to."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng (ví dụ, histoplasmosis, bệnh lao)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh sarcoidosis."
+    },
+    {
+     "kind": "s",
+     "text": "xơ hóa trung thất"
+    },
+    {
+     "kind": "li",
+     "text": "Xơ hóa phóng xạ."
+    },
+    {
+     "kind": "li",
+     "text": "Xơ hóa vô căn."
+    },
+    {
+     "kind": "s",
+     "text": "Khác"
+    },
+    {
+     "kind": "li",
+     "text": "Tuyến giáp sau xương ức."
+    },
+    {
+     "kind": "li",
+     "text": "Phình động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "text": "Máu tụ trung thất."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối tự phát do thrombophilia hoặc bệnh Behcet. (33103626)"
+    }
+   ]
+  },
+  {
+   "title": "Dấu hiệu và triệu chứng",
+   "en": "signs & symptoms",
+   "anchor": "signs_&_symptoms",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Mức độ nghiêm trọng liên quan đến tốc độ tắc nghẽn, vì tắc nghẽn phát triển dần dần có thể dẫn đến dẫn lưu tĩnh mạch bên."
+    },
+    {
+     "kind": "s",
+     "text": "Phù và sung huyết (đỏ da)"
+    },
+    {
+     "kind": "li",
+     "text": "Phù mặt và cổ (bao gồm phù quanh ổ mắt/kết mạc)."
+    },
+    {
+     "kind": "li",
+     "text": "Sưng cánh tay."
+    },
+    {
+     "kind": "li",
+     "text": "Plethora (đỏ) của mặt và cổ."
+    },
+    {
+     "kind": "s",
+     "text": "giãn tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Tĩnh mạch cổ giãn."
+    },
+    {
+     "kind": "li",
+     "text": "Tĩnh mạch ngực giãn (tĩnh mạch ngực giãn dần, do đó tĩnh mạch dưới da giãn nổi bật trên ngực có thể ngụ ý một quá trình bệnh bán cấp hơn)."
+    },
+    {
+     "kind": "s",
+     "text": "Tổn thương hô hấp chủ yếu do phù nề đường thở"
+    },
+    {
+     "kind": "li",
+     "text": "Khàn tiếng, khàn tiếng."
+    },
+    {
+     "kind": "li",
+     "text": "Khó thở, đôi khi với orthopnea."
+    },
+    {
+     "kind": "li",
+     "text": "Sưng lưỡi."
+    },
+    {
+     "kind": "li",
+     "text": "Ho."
+    },
+    {
+     "kind": "s",
+     "text": "tưới máu não bị ảnh hưởng (bao gồm phù não)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhức đầu (có thể nặng hơn khi nằm thẳng hoặc cúi xuống). (30037444)"
+    },
+    {
+     "kind": "li",
+     "text": "Mờ mắt."
+    },
+    {
+     "kind": "li",
+     "text": "Chóng mặt, đặc biệt là khi nghiêng người về phía trước. (33357528)"
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi trạng thái tinh thần (bao gồm nhầm lẫn, bối rối)."
+    },
+    {
+     "kind": "s",
+     "text": "suy giảm cung lượng tim"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này là không phổ biến, nhưng có thể có nhiều khả năng trong một số tình huống:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết khối cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim từ trước."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc phổi do huyết khối hình thành trong ống động mạch phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khối lượng nén cả SVC và cả tim và/hoặc động mạch phổi. (33103626)"
+    },
+    {
+     "kind": "p",
+     "text": "Huyết khối tĩnh mạch phổi cấp trong bối cảnh thiết bị truy cập tĩnh mạch trung tâm mạn tính có biểu hiện tắc nghẽn và ban đỏ. (25229918)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Đặc điểm CT trong hội chứng tĩnh mạch chủ trên (SVC)",
+   "en": "CT scan findings in SVC syndrome",
+   "anchor": "CT_scan_findings_in_SVC_syndrome",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Nếu nghi ngờ hội chứng SVC, điều này nên được thông báo với khoa X quang, vì hình ảnh đa pha có thể cải thiện năng suất chẩn đoán. (33103626)"
+    },
+    {
+     "kind": "s",
+     "text": "bằng chứng trực tiếp của tắc nghẽn"
+    },
+    {
+     "kind": "li",
+     "text": "Nén bên ngoài so với huyết khối."
+    },
+    {
+     "kind": "s",
+     "text": "bằng chứng gián tiếp"
+    },
+    {
+     "kind": "li",
+     "text": "Sự giãn nở mạch máu bên liên quan ngụ ý tắc nghẽn có liên quan đến lâm sàng hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Dẫn lưu tĩnh mạch bên vào hệ thống tĩnh mạch cửa hiếm khi có thể gây tăng cường thuốc cản quang xảy ra gần dây chằng hình con chim (\"dấu hiệu điểm nóng thùy tứ giác CT\"). (36062219)"
+    }
+   ]
+  },
+  {
+   "title": "Phân độ nặng của hội chứng tĩnh mạch chủ trên (SVC) theo Yu",
+   "en": "Yu grading system for the severity of SVC syndrome",
+   "anchor": "Yu_grading_system_for_the_severity_of_SVC_syndrome",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Độ 0 (không triệu chứng, ~10%)"
+    },
+    {
+     "kind": "li",
+     "text": "Tắc tĩnh mạch chủ trên trên X quang khi không có triệu chứng."
+    },
+    {
+     "kind": "s",
+     "text": "Độ 1 (nhẹ, ~25%) – các triệu chứng có thể gặp"
+    },
+    {
+     "kind": "li",
+     "text": "Phù nề ở đầu hoặc cổ (trướng mạch máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Xanh tím và/hoặc nhiều."
+    },
+    {
+     "kind": "s",
+     "text": "Độ 2 (trung bình, ~50%)"
+    },
+    {
+     "kind": "li",
+     "text": "Phù nề ở đầu hoặc cổ với suy giảm chức năng, chẳng hạn như:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khó nuốt nhẹ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ho."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giảm nhẹ-vừa phải của đầu, hàm, hoặc chuyển động mí mắt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn thị giác do phù mắt."
+    },
+    {
+     "kind": "s",
+     "text": "Độ 3 (nặng, ~10%) – có ít nhất một trong các biểu hiện sau"
+    },
+    {
+     "kind": "li",
+     "text": "Phù não nhẹ/trung bình (ví dụ, nhức đầu, chóng mặt)."
+    },
+    {
+     "kind": "li",
+     "text": "Phù thanh quản nhẹ/vừa phải."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm dự trữ tim (ví dụ, ngất sau khi uốn cong hoặc ho)."
+    },
+    {
+     "kind": "s",
+     "text": "Độ 4 (đe dọa tính mạng, ~5%) – có ít nhất một trong các biểu hiện sau"
+    },
+    {
+     "kind": "li",
+     "text": "Phù não đáng kể (ví dụ, nhầm lẫn, obtundation)."
+    },
+    {
+     "kind": "li",
+     "text": "Phù thanh quản đáng kể (ví dụ, thở rít)."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương huyết động đáng kể:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngất không có yếu tố thúc đẩy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận. (18670297 ;)"
+    }
+   ]
+  },
+  {
+   "title": "Các lựa chọn điều trị hội chứng tĩnh mạch chủ trên (SVC)",
+   "en": "management: range of different treatment options for SVC syndrome",
+   "anchor": "management:_range_of_different_treatment_options_for_SVC_syndrome",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Điện quang can thiệp"
+    },
+    {
+     "kind": "s",
+     "text": "Đặt stent"
+    },
+    {
+     "kind": "li",
+     "text": "Đại cương:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian cải thiện: ~ 0-72 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặt stent ngày càng được coi là tiêu chuẩn chăm sóc cho cả nguyên nhân lành tính và ác tính. (33357528)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặt stent được sử dụng như một liệu pháp tiền tuyến cho bệnh nhân mắc hội chứng SVC nặng (ví dụ, phù não hoặc thanh quản, hoặc ngất tư thế). (33357528)"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ thành công cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giải quyết nhanh nhất các triệu chứng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể kết hợp với các phương thức khác (ví dụ, xạ trị, hóa trị)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhược điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Biến chứng chính rất hiếm, nhưng có thể xảy ra: (33103626)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Di chuyển stent, tái tắc, hoặc sai vị trí."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chèn ép màng ngoài tim nếu thủng SVC xảy ra dưới mức tĩnh mạch đơn tĩnh mạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tràn máu màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phù phổi (do tăng trở lại tĩnh mạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ bền lâu dài thấp hơn so với phẫu thuật, do đó có thể ít lý tưởng hơn cho bệnh nhân có tuổi thọ dài."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể không phải là một lựa chọn ở những bệnh nhân có máy tạo nhịp tim/máy khử rung tim (stenting có thể bẫy chì pacer)."
+    },
+    {
+     "kind": "s",
+     "text": "Lấy huyết khối"
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối có thể được lấy ra bằng cách hút huyết khối và/hoặc tiêu huyết khối bằng ống thông."
+    },
+    {
+     "kind": "s",
+     "text": "Tạo hình mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Tạo hình mạch mà không cần đặt stent có thể được sử dụng cho bệnh nhân hẹp van hai lá liên quan đến máy tạo nhịp tim/máy khử rung tim."
+    },
+    {
+     "kind": "s",
+     "text": "Sinh thiết mô"
+    },
+    {
+     "kind": "li",
+     "text": "Sinh thiết mô có thể được thực hiện để xác định chẩn đoán ở bệnh nhân có hạch to hoặc khối u chèn ép tĩnh mạch chủ trên."
+    },
+    {
+     "kind": "s",
+     "text": "Phẫu thuật"
+    },
+    {
+     "kind": "li",
+     "text": "Đại cương:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian cải thiện: ~ 0-72 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường liên quan đến việc sử dụng một mảnh ghép tĩnh mạch hiển để bỏ qua SVC. (33357528)"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể được xem xét trong hội chứng SVC từ nguyên nhân lành tính (ví dụ, huyết khối tĩnh mạch lan rộng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể được xem xét trong hội chứng SVC không thể đặt stent."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể bền hơn trong một số trường hợp. Tuy nhiên, phẫu thuật bắc cầu tĩnh mạch hiển vẫn dễ bị tắc lại."
+    },
+    {
+     "kind": "li",
+     "text": "Nhược điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật xâm lấn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể liên quan đến đặt nội khí quản kéo dài."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ biến chứng cao hơn so với đặt stent (ví dụ: thuyên tắc phổi, huyết khối tĩnh mạch sâu, tụ máu trung thất)."
+    },
+    {
+     "kind": "s",
+     "text": "Hóa trị"
+    },
+    {
+     "kind": "li",
+     "text": "Hóa trị là một lựa chọn cho các khối u nhạy cảm với hóa chất (ví dụ, ung thư biểu mô phổi tế bào nhỏ, u lympho không Hodgkin, khối u tế bào mầm)."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian cải thiện: ~ 1-2 tuần (tùy thuộc vào bệnh ác tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị bệnh ác tính toàn thân."
+    },
+    {
+     "kind": "li",
+     "text": "Nhược điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm triệu chứng chậm trễ."
+    },
+    {
+     "kind": "s",
+     "text": "Xạ trị"
+    },
+    {
+     "kind": "li",
+     "text": "Xạ trị là một lựa chọn cho các khối u nhạy cảm với phóng xạ (bao gồm ung thư biểu mô phổi không tế bào nhỏ và u lympho độ thấp có thể không nhạy cảm hóa học cao)."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian cải thiện: ~ 3-30 ngày."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong một số trường hợp, có thể được sử dụng để điều trị dứt điểm bệnh ác tính (ví dụ, hóa xạ trị dứt điểm cho ung thư biểu mô phổi không tế bào nhỏ)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhược điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm triệu chứng chậm trễ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không hiệu quả ở 20% bệnh nhân. (33357528)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xạ trị có thể làm trầm trọng thêm tắc nghẽn SVC bằng cách gây phù nề. (36062219)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các biến chứng có thể bao gồm thủng SVC, ức chế sự phát triển tĩnh mạch bàng hệ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xạ trị trước khi chẩn đoán mô ác tính sau đó có thể che khuất chẩn đoán. (33357528)"
+    }
+   ]
+  },
+  {
+   "title": "Xử trí hội chứng tĩnh mạch chủ trên (SVC) nguy kịch",
+   "en": "management of critical SVC syndrome",
+   "anchor": "management_of_critical_SVC_syndrome",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chăm sóc hỗ trợ chung"
+    },
+    {
+     "kind": "li",
+     "text": "Nâng cao đầu giường."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể cần đặt nội khí quản cho bệnh nhân bị tắc nghẽn đường thở nặng và/hoặc tắc nghẽn."
+    },
+    {
+     "kind": "s",
+     "text": "lợi tiểu"
+    },
+    {
+     "kind": "li",
+     "text": "Lợi tiểu nhẹ có thể được xem xét để giảm áp lực tĩnh mạch, nhưng điều này không được hỗ trợ bởi dữ liệu chất lượng cao."
+    },
+    {
+     "kind": "s",
+     "text": "Chống đông"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có huyết khối trong SVC, thường sử dụng thuốc chống đông toàn thân với truyền heparin."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố có thể gợi ý sự hiện diện của huyết khối: (33103626)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng tĩnh mạch chủ trên (SVC) liên quan đến dụng cụ đặt lưu (ví dụ catheter tĩnh mạch trung tâm, catheter lọc máu, thiết bị tim mạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khởi phát các triệu chứng cấp tính hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bằng chứng X quang của huyết khối (ví dụ, thuyên tắc phổi)."
+    },
+    {
+     "kind": "s",
+     "text": "Steroid"
+    },
+    {
+     "kind": "li",
+     "text": "Steroid là một liệu pháp thích hợp có thể được xem xét cho những bệnh nhân được lựa chọn cẩn thận."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định tiềm năng cho steroid:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Steroid có thể thu nhỏ bất kỳ hạch bạch huyết phản ứng hoặc u lympho (với nhược điểm là điều này có thể ảnh hưởng đến chẩn đoán mô sau đó của u lympho)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Dự phòng phù do phóng xạ."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị theo căn nguyên đã xác định"
+    },
+    {
+     "kind": "li",
+     "text": "X quang can thiệp thường là liệu pháp được ưu tiên cho hội chứng SVC nguy kịch, vì nó có thể cho phép giải quyết ngay lập tức (không giống như hóa trị hoặc xạ trị, có thể mất vài tuần để có hiệu quả)."
+    }
+   ]
+  },
+  {
+   "title": "Sinh lý bệnh và giải phẫu",
+   "en": "pathophysiology & anatomy",
+   "anchor": "pathophysiology_&_anatomy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "cơ chế của hội chứng SVC có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Một hoặc nhiều điều sau đây có thể liên quan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ép ngoài hoặc xâm lấn trực tiếp vào ống thông."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hẹp nội tại của SVC (ví dụ, sau khi đặt catheter hoặc máy tạo nhịp tim/máy khử rung tim)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết khối của SVC (huyết khối cấp tính có thể xảy ra chồng lên chèn ép hoặc hẹp, dẫn đến suy giảm cấp tính)."
+    },
+    {
+     "kind": "s",
+     "text": "giải phẫu cơ bản của SVC"
+    },
+    {
+     "kind": "li",
+     "text": "SVC có ba nhánh chính: tĩnh mạch cánh tay phải và trái và tĩnh mạch đơn tĩnh mạch."
+    },
+    {
+     "kind": "s",
+     "text": "Phân loại giải phẫu tắc tĩnh mạch chủ trên (SVC)"
+    },
+    {
+     "kind": "li",
+     "text": "Tắc nghẽn tĩnh mạch não (bảng màu hồng ở trên):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tĩnh mạch cánh tay phải có thể rỗng qua mạng đơn tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "text": "SVC trên, trên tĩnh mạch azygos (bảng màu vàng ở trên):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hệ thống Azygos có chức năng như một mạng lưới thoát nước tài sản thế chấp, dẫn lưu máu vào SVC (còn lại)."
+    },
+    {
+     "kind": "li",
+     "text": "Ở cấp độ của tĩnh mạch azygos (bảng màu xanh ở trên):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây có thể là vị trí tắc nghẽn khó xử lý nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cả hệ thống SVC và Azygos đều bị chặn."
+    },
+    {
+     "kind": "li",
+     "text": "SVC dưới, dưới tĩnh mạch azygos (bảng màu tím ở trên):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Máu chảy ngược qua tĩnh mạch Azygos để chảy vào IVC."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các triệu chứng ít nghiêm trọng hơn xảy ra, vì máu có thể được định tuyến lại xung quanh vật cản thông qua một mạng lưới tĩnh mạch tương đối mạnh."
+    }
+   ],
+   "figure": true
+  }
+ ]
+}

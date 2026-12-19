@@ -1,0 +1,601 @@
+{
+ "title": "Pulmonary alveolar proteinosis (PAP)",
+ "date": "2024-03-05",
+ "sections": [
+  {
+   "title": "Kiến thức cơ bản về chậm làm rỗng dạ dày",
+   "en": "basics",
+   "anchor": "basics",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "PAP là kết quả của sự suy giảm độ thanh thải chất hoạt động bề mặt, dẫn đến sự tích tụ vật liệu lipoproteinaceous trong phế nang."
+    },
+    {
+     "kind": "li",
+     "text": "> 90% trường hợp là do một kháng thể mắc phải ức chế chức năng của GM-CSF (yếu tố kích thích khuẩn lạc bạch cầu hạt-thực vật). Các nguyên nhân khác của PAP bao gồm một loạt các rối loạn làm suy giảm chức năng bạch cầu đơn nhân/đại thực bào (thông thường, bạch cầu đơn nhân lưu hành là tiền thân của tế bào đối với đại thực bào cư trú trong mô)."
+    }
+   ]
+  },
+  {
+   "title": "Dịch tễ học",
+   "en": "epidemiology",
+   "anchor": "epidemiology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "PAP vô căn (nguyên phát hoặc tự miễn) (>90%)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này là do một tự kháng thể chống lại GM-CSF."
+    },
+    {
+     "kind": "li",
+     "text": "Tuổi điển hình của biểu hiện là ~ 30-60 tuổi."
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ nam giới chiếm ưu thế 2,5:1."
+    },
+    {
+     "kind": "li",
+     "text": "~ 60% bệnh nhân hút thuốc lá. (Walker 2019; 35486081)"
+    },
+    {
+     "kind": "s",
+     "text": "Thứ phát do rối loạn chức năng bạch cầu đơn nhân hoặc đại thực bào (~10%)"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn huyết học (thường được đánh dấu bằng giảm bạch cầu đơn nhân):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng loạn sản tủy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh bạch cầu tủy hoặc bạch cầu lympho."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu bất sản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa u tủy xương, Waldenstrom macroglobulinemia."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U lympho."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau khi cấy ghép tế bào gốc."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn suy giảm miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Alymphoplasia tuyến ức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giảm miễn dịch kết hợp bán cấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu IgA."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HIV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu hụt GATA2. (34625181)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng mãn tính (ví dụ, Pneumocystis, bệnh lao). (Shah 2019)"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc (danh sách đầy đủ trong pneumotox.com:)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Anabolic androgenic steroid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hóa trị (đặc biệt là busulfan, chlorambucil)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cyclosporine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dasatinib, Imatinib."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fentanyl."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Leflunomide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mycophenolate mofetil."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sirolimus."
+    },
+    {
+     "kind": "li",
+     "text": "Phơi nhiễm môi trường: (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khói (ví dụ: xăng, sơn, clo, sản phẩm tẩy rửa, axit flohydric)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bụi hữu cơ (ví dụ: phân bón, mùn cưa, bột bánh, nông nghiệp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bụi vô cơ (ví dụ: silica, xi măng, nhôm, indium, titan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần sa."
+    }
+   ]
+  },
+  {
+   "title": "Biểu hiện lâm sàng",
+   "en": "clinical presentation",
+   "anchor": "clinical_presentation",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "(1) khởi phát thường là bán cấp"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát âm thầm thường xảy ra trong nhiều năm, bao gồm: (18202348)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khó thở (~ 50%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ho (~ 25%) thường không hiệu quả nhưng có thể tạo ra các khối vật liệu gelatin."
+    },
+    {
+     "kind": "li",
+     "text": "Mệt mỏi và sụt cân có thể xảy ra (nhưng sốt sẽ làm tăng lo ngại về bội nhiễm). (30855747, 32684997)"
+    },
+    {
+     "kind": "li",
+     "text": "Quá trình bệnh biến đổi: (30855747)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các triệu chứng ổn định, dai dẳng có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giảm liên tục có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên giảm tự phát xảy ra ở ~ 6% bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu nhiễm trùng có thể gây suy giảm cấp tính (thêm về điều này trong phần dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Quá trình chẩn đoán cũng thay đổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chẩn đoán thường bị trì hoãn khoảng một năm sau khi bắt đầu có triệu chứng. (Fishman 2023) Bệnh nhân có thể bị chẩn đoán nhầm là bị hen suyễn hoặc viêm phế quản mãn tính. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngoài ra, khoảng một phần ba số bệnh nhân có thể được phát hiện tình cờ bằng X quang - mặc dù không có bất kỳ triệu chứng nào."
+    },
+    {
+     "kind": "s",
+     "text": "(2) Bội nhiễm tác nhân cơ hội có thể khiến bệnh diễn tiến xấu đột ngột"
+    },
+    {
+     "kind": "li",
+     "text": "Các khái niệm chính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) PAP thường không gây suy hô hấp cấp tính. Nếu các triệu chứng cấp tính xảy ra, nghi ngờ bội nhiễm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) PAP là tình trạng suy giảm miễn dịch do rối loạn chức năng bạch cầu hạt hệ thống. Mặc dù nhiễm trùng cơ hội thường liên quan đến phổi, các vị trí ngoài phổi cũng có thể liên quan. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân PAP dễ bị một loạt các mầm bệnh, đáng chú ý là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng Nocardia là một cơ hội tương đối phổ biến ở đây."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm nấm (ví dụ, Cryptococcus, Histoplasma, và đặc biệt là Aspergillus). (32684997)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm khuẩn Mycobacterial."
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán hình ảnh",
+   "en": "radiology",
+   "anchor": "radiology",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Chẩn đoán hình ảnh có thể bất thường đáng chú ý mặc dù chỉ có rối loạn chức năng hô hấp nhẹ."
+    },
+    {
+     "kind": "li",
+     "text": "(1) Quá trình làm đầy phế nang:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các đục thủy tinh thể hai bên trong một phân bố trung tâm, tương tự như phù phổi (hai bên, nổi bật nhất ở hila, với sự tiết kiệm tương đối của các góc sườn và ngoại vi phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự hợp nhất có thể xảy ra, đặc biệt là ở vùng phổi lưng. (Walker 2019)"
+    },
+    {
+     "kind": "li",
+     "text": "(2) Tăng dấu kẽ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một mô hình lát điên có thể được tạo ra bởi sự kết hợp của các vết mờ thủy tinh khảm cộng với sự dày lên của vách ngăn giữa các thùy. Tuy nhiên, mô hình lát điên điển hình thường không được thấy trong PAP thứ cấp. (ERS handbook 3rd ed.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mô phổi bất thường thường được phân định rõ ràng với mô phổi bình thường. (Walker 2019)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận thêm về lát điên:",
+     "links": [
+      [
+       "reticular",
+       "crazy_paving"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường không do PAP: (Murray 2022, 32684997)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạch to."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn dịch màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bẫy không khí."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nốt phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Các biến chứng hiếm khi có thể xảy ra: (Walker 2019)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Xơ hóa kẽ đôi khi phát triển (ví dụ, với giãn phế quản kéo)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Khí phế thũng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(4) Nhiễm trùng chồng."
+    }
+   ]
+  },
+  {
+   "title": "Nội soi phế quản",
+   "en": "bronchoscopy",
+   "anchor": "bronchoscopy",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Nội soi phế quản có hiệu suất ~ 90% để chẩn đoán PAP. Điều này thậm chí có thể cao hơn so với sinh thiết phổi phẫu thuật (vì phổi ngoại vi có thể được tha, dẫn đến sinh thiết âm tính giả)."
+    },
+    {
+     "kind": "li",
+     "text": "Rửa phế quản phế nang cho thấy dịch đục, màu trắng đục. Trầm tích có thể được ghi nhận, lắng đọng trong container theo thời gian. (de Moraes 2024)"
+    },
+    {
+     "kind": "li",
+     "text": "Tế bào học cho thấy các đại thực bào bọt với các tạp chất PAS dương tính (axit định kỳ-Schiff dương tính). Nếu nhuộm PAS âm tính, điều này có thể gợi ý chẩn đoán thay thế. (27144799)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhuộm PAS không được thực hiện thường xuyên, vì vậy điều này có thể cần phải được yêu cầu cụ thể."
+    },
+    {
+     "kind": "li",
+     "text": "Số lượng tế bào khác biệt có thể cho thấy sự gia tăng tế bào lympho."
+    }
+   ]
+  },
+  {
+   "title": "Xét nghiệm",
+   "en": "laboratory studies",
+   "anchor": "laboratory_studies",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Các tự kháng thể GM-CSF thường được phát hiện ở những bệnh nhân PAP vô căn (với độ nhạy và độ đặc hiệu gần 100%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ tự kháng thể > 5 ug/mL cho thấy PAP vô căn. (32684997)",
+     "compare": "Autoantibody level >5 ug/mL indicates idiopathic PAP. ( 32684997 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ kháng thể thấp (thường < 1 ug/mL) không đặc hiệu.",
+     "compare": "Low levels of antibodies (usually <1 ug/mL) are nonspecific."
+    },
+    {
+     "kind": "li",
+     "text": "Giả sử mức độ tự kháng thể GM-CSF gần với giá trị cắt. Trong trường hợp đó, các xét nghiệm chức năng dựa trên tế bào có thể được sử dụng để đánh giá lượng GM-CSF hiệu quả trong máu của bệnh nhân (thử nghiệm chỉ số kích thích CD11B hoặc thử nghiệm chỉ số STAT5 - phosphoryl hóa). (Murray 2022)"
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán sốc",
+   "en": "diagnosis",
+   "anchor": "diagnosis",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Sinh thiết phổi không cần thiết để chẩn đoán nếu có những điều sau đây: (ERS handbook 3rd ed.)"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Mô hình lát điên điển hình trên CT scan."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Rửa phế quản phế nang cho thấy một hình dạng sữa điển hình, với tế bào học thể hiện các đại thực bào bọt."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Nồng độ tự kháng thể GM-CSF trong huyết thanh tăng cao."
+    }
+   ]
+  },
+  {
+   "title": "Điều trị",
+   "en": "treatment",
+   "anchor": "treatment",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định điều trị PAP"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị được chỉ định cho khó thở khi gắng sức hoặc thiếu oxy máu.",
+     "compare": "Treatment is indicated for dyspnea on exertion or hypoxemia."
+    },
+    {
+     "kind": "li",
+     "text": "Khoảng 6% bệnh nhân có thuyên giảm tự phát, vì vậy nếu các triệu chứng là nhỏ, thì việc quan sát có thể hợp lý."
+    },
+    {
+     "kind": "s",
+     "text": "Rửa toàn bộ phổi là biện pháp điều trị nền tảng cho mọi thể PAP"
+    },
+    {
+     "kind": "li",
+     "text": "Các chỉ định tiềm năng cho rửa toàn bộ phổi có thể bao gồm những điều sau đây (nhưng các trung tâm sẽ khác nhau): (Murray 2022, 32684997)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khó thở làm hạn chế hoạt động hàng ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PaO2 <60 mm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khử ẩm > 5% khi tập thể dục."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xạ trị suy giảm theo thời gian."
+    },
+    {
+     "kind": "li",
+     "text": "Rửa phổi toàn bộ bao gồm gây mê toàn thân và đặt ống nội khí quản hai nòng. Nước muối ấm được sử dụng để rửa mỗi phổi cho đến khi trở lại rõ ràng."
+    },
+    {
+     "kind": "li",
+     "text": "~90% bệnh nhân cải thiện, thường là đáng kể. Tuy nhiên, bệnh nhân thường sẽ cần phải rửa lại."
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định:",
+     "compare": "Contraindications:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi do vi khuẩn hoạt động (lavage có thể kết tủa nhiễm trùng huyết và sốc). (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ oxy máu nặng. Tuy nhiên, ECMO tĩnh mạch có thể được thêm vào để hỗ trợ oxy hóa trong quá trình thực hiện thủ thuật. Ngoài ra, rửa thùy tuần tự có thể được sử dụng. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng tiềm ẩn có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm oxy máu trầm trọng hơn (ví dụ, do tràn dịch vào cả hai phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu nhiễm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn khí màng phổi. (32684997)"
+    },
+    {
+     "kind": "s",
+     "text": "GM-CSF tiêm dưới da hoặc đường hít trong PAP vô căn hoặc nguyên phát"
+    },
+    {
+     "kind": "li",
+     "text": "GM-CSF chỉ được chỉ định cho PAP nguyên phát.",
+     "compare": "GM-CSF is indicated only for primary PAP."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp GM-CSF đơn thuần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể hữu ích cho những bệnh nhân ít bị bệnh nặng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ đáp ứng là ~ 60%. Lợi ích có thể phụ thuộc vào liều lượng và thời gian điều trị. Liệu pháp hít có thể hiệu quả hơn so với tiêm dưới da."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể có sự chậm trễ ít nhất tám tuần trước khi đáp ứng điều trị. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp hít có ưu điểm là nó không gây kích thích tủy xương toàn thân. (32684997)"
+    },
+    {
+     "kind": "li",
+     "text": "Kết hợp rửa toàn bộ phổi cộng với GM-CSF hít tiếp theo có thể cải thiện chức năng phổi so với rửa toàn bộ phổi đơn thuần."
+    },
+    {
+     "kind": "s",
+     "text": "PAP thứ phát"
+    },
+    {
+     "kind": "li",
+     "text": "Bất kỳ quá trình bệnh tiềm ẩn nào cũng cần được điều trị."
+    }
+   ]
+  }
+ ]
+}

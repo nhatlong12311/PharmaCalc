@@ -18,6 +18,23 @@ Muốn dùng riêng, tải [ICU-Lab-Viet.html](ICU-Lab-Viet.html) rồi mở tro
 3. Dùng **Bàn giao**, **Can thiệp**, **Nhật ký** và **Tổng kết** để đối chiếu mục tiêu với diễn biến. Trình duyệt hỗ trợ tải tệp có thể xuất CSV.
 4. Đọc thêm trong **Sổ tay ICU** của phòng mô phỏng. Sổ tay có 369 mục thuộc 30 chương. Ở chương 26–29, chọn **Thực hành tiếng Việt** để chuyển tới ca tương ứng.
 
+## Đọc IBCC trong PharmaCalc
+
+Chọn **IBCC** ở thanh trên của Bộ công cụ học ICU. Mũi tên quay lại lần lượt đưa bạn về kết quả tra cứu, mục lục hoặc phòng mô phỏng. Bấm **×** sẽ đóng cả sổ tay và kết thúc ca. Tệp mô phỏng độc lập `ICU-Lab-Viet.html` vẫn dùng riêng cho 30 chương và 86 ca. Trình đọc IBCC nằm trong ứng dụng PharmaCalc.
+
+Mục lục tiếng Việt dựa trên [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của Josh Farkas, © Farkas Medical LLC. Mỗi mục có tên gốc, ghi chú học tập, ngày ghi trên trang nguồn và đường dẫn về EMCrit. Thư viện có phần giới thiệu và 13 chuyên khoa. Các liên kết trùng nguồn vẫn có thể dẫn đến các tiểu mục khác nhau. Bản dịch dựa trên nội dung văn bản tại thời điểm biên soạn. Bản trên EMCrit có thể được sửa về sau.
+
+427 mục tra cứu dẫn đến 3.362 phần thuộc 280 trang nguồn. Tìm theo tên Việt hoặc Anh ở mục lục, kể cả khi gõ không dấu. Dùng **Tìm toàn văn** để tìm trong nội dung tiếng Việt. Dùng **Tìm trong chương** để xem từng đoạn khớp. Trong bản ngoại tuyến, **Đối chiếu câu gốc** mở nguyên văn tiếng Anh cho một số đoạn về liều, chống chỉ định và các điểm cần kiểm tra. Ở những đoạn đã phát hiện nghi vấn về nguồn, cảnh báo cũng xuất hiện trong kết quả tìm kiếm. Những đoạn khác vẫn có thể chứa lỗi.
+
+Dữ liệu tiếng Việt được dịch máy cục bộ bằng [VinAI Translate English to Vietnamese](https://huggingface.co/handez911/vinai-translate-en2vi-ct2-int8) kết hợp biên tập thuật ngữ và kiểm tra tự động. Chưa có thẩm định lâm sàng. Đối chiếu hình, bảng dạng ảnh, tài liệu tham khảo và các điểm chưa rõ bằng liên kết nguồn ngay dưới tiêu đề phần. Không dùng bản dịch này để quyết định điều trị. Từ khóa tìm kiếm và vị trí đọc chỉ nằm trong bộ nhớ của ứng dụng. Liên kết dẫn tới trang gốc không kèm từ khóa hay dữ liệu biểu mẫu.
+
+### Cập nhật thư viện IBCC
+
+- `src/icu/ibcc/topics.json` chứa các mục tra cứu, ghi nhớ nhanh, từ khóa, mã chương và điểm bắt đầu. Các số 136 và 209 được bỏ qua vì chỉ là một liên kết ẩn trùng lặp và một lối chuyển nhóm.
+- `docs/icu-lab/ibcc/*.json` lưu mỗi chương theo thứ tự phần và đoạn. `anchor` trỏ đến vị trí trong trang nguồn. `links` dẫn tới nội dung có trong ứng dụng. `figure` báo có tài liệu minh họa ở bài gốc. `compare` chứa câu gốc để đối chiếu. `caution` là ghi chú biên tập tách khỏi phần dịch.
+- `src/icu/ibcc/outlines.json` chứa tiêu đề Việt – Anh và mã phần dùng cho tìm kiếm nhanh. Cập nhật cùng lúc khi thay đổi tiêu đề hay mã phần. `tests/ibcc.test.js` đối chiếu danh sách này với từng chương và kiểm tra các liên kết nội bộ.
+- `scripts/ibcc.mjs` đóng gói từng chương thành ZIP khi chạy lệnh build. Gói IBCC tách riêng với thư viện thuốc. Tra nhanh chỉ dùng chỉ mục. Tìm toàn văn giải nén lần lượt các chương trong phạm vi đã chọn.
+
 ## Dữ liệu và giới hạn
 
 - Khi ra khỏi bộ công cụ, phiên đang chạy và nhật ký sẽ kết thúc. Chỉ mã bài đã học và mã ca đã xem tổng kết được lưu trên thiết bị nếu trình duyệt cho phép. Tiến độ này độc lập với đồng bộ ghim và lịch sử tính của PharmaCalc.

@@ -1,0 +1,2435 @@
+{
+ "title": "Idiopathic pulmonary fibrosis (IPF)",
+ "date": "2026-09-10",
+ "sections": [
+  {
+   "title": "Kiến thức cơ bản về chậm làm rỗng dạ dày",
+   "en": "basics",
+   "anchor": "basics",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Xơ phổi tự phát (IPF) là bệnh phổi kẽ tự phát phổ biến nhất. Đây là một rối loạn mạn tính, vô căn gây xơ phổi tiến triển, không liên quan đến bất kỳ bệnh mô hệ thống hoặc mô liên kết nào."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các bệnh phổi kẽ gây viêm, cuối cùng tiến triển thành xơ hóa. IPF có phần bất thường ở chỗ nó tiến triển trực tiếp đến xơ hóa (không có viêm can thiệp). Điều này giải thích tại sao các liệu pháp chống viêm không hiệu quả đối với IPF."
+    },
+    {
+     "kind": "s",
+     "text": "mối quan hệ giữa UIP và IPF:"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi kẽ thông thường (UIP) đề cập đến một mô hình mô học và X quang có liên quan đến xơ phổi vô căn, cũng như các bệnh phổi xơ hóa liên quan khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IPF = UIP vô căn."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "IPF là một tập hợp con của bệnh nhân UIP."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "IPF đề cập đến một bệnh lâm sàng (trong khi UIP mô tả một mô hình mô học và X quang)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "UIP cũng có thể là kết quả của các rối loạn khác (ví dụ, bệnh mô liên kết). Điều này sẽ bắt chước IPF."
+    },
+    {
+     "kind": "li",
+     "text": "(Trong thực hành lâm sàng, các thuật ngữ này được sử dụng thay thế cho nhau, gây nhầm lẫn.)"
+    }
+   ]
+  },
+  {
+   "title": "Dịch tễ học",
+   "en": "epidemiology",
+   "anchor": "epidemiology",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "IPF là bệnh lão hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân > 50-55 tuổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi < 50 làm cho IPF ít có khả năng hơn nhiều. (36630775) Bệnh nhân trẻ tuổi có nhiều khả năng mắc bệnh phổi kẽ liên quan đến mô liên kết. Tuy nhiên, một nguyên nhân gây ra IPF ở bệnh nhân trẻ tuổi là hội chứng telomere ngắn.",
+     "links": [
+      [
+       "ipf",
+       "short_telomere_syndromes"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi > 75 có giá trị tiên đoán dương tính cao trong chẩn đoán IPF. (20056903)"
+    },
+    {
+     "kind": "li",
+     "text": "Nam giới chiếm ưu thế (75%)."
+    },
+    {
+     "kind": "li",
+     "text": "Liên quan đến hút thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử hút thuốc lá có tỷ lệ chênh lệch ~ 2 để chẩn đoán IPF."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "~75% bệnh nhân có tiền sử hút thuốc lá. (36630775)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có tiền sử hút thuốc có thể phát triển CPFE (kết hợp xơ phổi và khí phế thũng). Patient",
+     "links": [
+      [
+       "ipf",
+       "combined_pulmonary_fibrosis_and_emphysema_(CPFE)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tiền sử gia đình:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IPF có thể có tính chất gia đình ở khoảng ~ 8% bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có, tiền sử gia đình mắc bệnh phổi xơ hóa là một yếu tố nguy cơ mạnh. (36702498)"
+    }
+   ]
+  },
+  {
+   "title": "Biểu hiện lâm sàng",
+   "en": "clinical presentation",
+   "anchor": "clinical_presentation",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Triệu chứng"
+    },
+    {
+     "kind": "li",
+     "text": "IPF thường biểu hiện với khó thở tiến triển âm thầm khi gắng sức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có thể nhanh chóng xấu đi và phát triển suy hô hấp cấp tính - điều này được thảo luận thêm trong chương về đợt cấp của bệnh phổi kẽ:"
+    },
+    {
+     "kind": "li",
+     "text": "Thường có ho khan."
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng hiến pháp là không phổ biến. (Murray 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "kiểm tra"
+    },
+    {
+     "kind": "li",
+     "text": "Rales Velcro có mặt ở đáy phổi ở > 85% bệnh nhân. Những điều này thường xảy ra ở cuối thì hít vào. Chúng nghe như xé rách khóa dán, hoặc như đi trên tuyết Vermont khô và giòn. (37055085) Với sự tiến triển của bệnh, rales cũng có thể lan đến các vùng phổi trên. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh gậy xảy ra ở ~ 50% bệnh nhân và có thể có trước các triệu chứng hô hấp. (Shah 2019, 41762087)"
+    },
+    {
+     "kind": "li",
+     "text": "Trong bệnh tiến triển, tăng áp phổi và rối loạn chức năng thất phải có thể gây phù ngoại biên."
+    }
+   ]
+  },
+  {
+   "title": "Xét nghiệm",
+   "en": "laboratory studies",
+   "anchor": "laboratory_studies",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Xét nghiệm khi nghi ngờ xơ phổi vô căn (IPF)"
+    },
+    {
+     "kind": "li",
+     "text": "Công thức máu toàn phần có sự khác biệt."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm chức năng gan."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết thanh học để đánh giá bệnh mô liên kết:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng nguyên hạt nhân có thể chiết xuất (bảng ENA) - RNP, Sm, SSa, SSb."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bảng MyoMarker – đánh giá viêm cơ vô căn. (34488971) Đây là một thử nghiệm gửi đến Phòng khám Mayo (thử nghiệm ID FMYO3)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các xét nghiệm bổ sung yêu cầu một thứ tự cụ thể:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kháng thể kháng nhân (ANA)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "RF (yếu tố thấp khớp) và tự kháng thể protein chống thụ thể (ACPA)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chống SCL-70."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "DNA chống xoắn kép."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Creatine kinase (CK)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Aldolase."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "CRP (protein phản ứng C)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kháng thể kháng bào tương bạch cầu trung tính (ANCA)."
+    },
+    {
+     "kind": "s",
+     "text": "Kết quả thường gặp ở người bệnh IPF"
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm thông thường sẽ hỗ trợ chẩn đoán IPF."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, bệnh nhân IPF có thể có ANA dương tính (kháng thể kháng nhân) hoặc RF (yếu tố thấp khớp) trong ~ 25%."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có hội chứng telomere ngắn có thể hiển thị bằng chứng xét nghiệm về:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tủy xương loạn sản tủy (ví dụ, giảm tiểu cầu, thiếu máu, tăng bạch cầu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan."
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán hình ảnh",
+   "en": "radiology",
+   "anchor": "radiology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "X-quang ngực"
+    },
+    {
+     "kind": "li",
+     "text": "Chụp X-quang thường là bình thường ban đầu."
+    },
+    {
+     "kind": "li",
+     "text": "Thể tích phổi có thể giảm."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể thấy có sự xuất hiện của các tế bào dưới màng phổi, với ưu thế là nền."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể có dấu hiệu tăng áp phổi."
+    },
+    {
+     "kind": "s",
+     "text": "Bốn dấu hiệu chính trên CT ủng hộ kiểu hình viêm phổi kẽ thông thường (UIP)"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Phân phối là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lắc ráp (không đồng nhất về địa lý)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Song phương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa số là dưới màng phổi (gần như tất cả các bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Basilar chiếm ưu thế ở ~ 80% bệnh nhân (trong ~ 15% tất cả các vùng phổi có liên quan đến một mức độ tương tự, nhưng điều này cũng sẽ làm tăng khả năng viêm khớp dạng thấp)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Bất thường võng mạc (dày không đều của vách liên thùy)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Xơ hóa: Tổ ong +/- giãn phế quản kéo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổ ong là phát hiện cụ thể nhất hỗ trợ IPF. (Tuy nhiên, tổ ong có thể được nhìn thấy trong các rối loạn khác, như được thảo luận ở đây:)",
+     "links": [
+      [
+       "reticular",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn phế quản kéo và giãn phế quản thường có dạng dạng hạt, dạng varicoid."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Không có các tính năng sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ưu thế trên hoặc giữa phổi (xem xét viêm phổi quá mẫn xơ hóa, bệnh phổi kẽ liên quan đến bệnh mô liên kết, sarcoidosis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi kẽ không đặc hiệu chiếm ưu thế với tiết kiệm dưới màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiết kiệm dưới màng phổi (xem xét viêm phổi kẽ không đặc hiệu, viêm phổi tổ chức hoặc viêm phổi kẽ liên quan đến hút thuốc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GGO mở rộng (độ mờ kính mặt đất):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Một số kính mờ thường có trong IPF, nhưng nó nên được hạn chế."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Trong IPF, GGO thường xảy ra ở những khu vực có mô hình lưới tinh và giãn phế quản/giãn phế quản kéo. Hình thức GGO \"kết cấu\" này phản ánh xơ hóa phế nang, thay vì viêm phế nang cấp tính. (36630775) Theo thời gian, những khu vực mờ đục thủy tinh mặt đất thường tiến triển thành xơ hóa thẳng (kết tủa và tổ ong). (Walker 2019)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nếu tổn thương dạng kính mờ chiếm ưu thế thì ít có khả năng là IPF. Tuy nhiên, một ngoại lệ là đợt cấp IPF, trong đó lượng kính mờ có thể tăng đáng kể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các vi hạt trung tâm Profuse."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nang rời rạc (nhiều, hai bên và cách xa các khu vực của tổ ong)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự suy giảm khảm khuếch tán hoặc bẫy không khí (song phương, trong ba hoặc nhiều thùy - xem xét BIP)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự kết hợp trong (các) đoạn phế quản phổi hoặc thùy."
+    },
+    {
+     "kind": "s",
+     "text": "Các dấu hiệu hình ảnh khác"
+    },
+    {
+     "kind": "li",
+     "text": "Xương hóa phổi - các vi hạt vôi hóa có thể được tìm thấy trong các khu vực xơ hóa. Điều này có thể được nhìn thấy trong các bệnh phổi kẽ xơ hóa khác, nhưng phổ biến hơn trong IPF. (36630775)"
+    },
+    {
+     "kind": "li",
+     "text": "PPFE (màng sợi phổi) có thể được nhìn thấy ở đỉnh phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Tràn khí màng phổi đôi khi có thể xảy ra do vỡ vùng xơ hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Hạch bạch huyết trung thất thường được ghi nhận, nhưng thường chỉ liên quan đến 1-2 trạm hạch và các hạch bạch huyết thường < 15 mm. Điều này không tương quan với hoạt động chung của bệnh. Hạch to hoặc lan rộng sẽ cho thấy chẩn đoán thay thế."
+    },
+    {
+     "kind": "li",
+     "text": "Tràn dịch thường không có (mặc dù tràn dịch có thể do một bệnh lý khác, chẳng hạn như suy tim)."
+    },
+    {
+     "kind": "s",
+     "text": "phân loại các dấu hiệu CT"
+    },
+    {
+     "kind": "li",
+     "text": "Dựa trên chòm sao phát hiện tổng thể, chụp CT có thể được phân loại thành bốn loại:"
+    },
+    {
+     "kind": "li",
+     "text": "Điển hình của UIP:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tất cả bốn đặc điểm chính được liệt kê ở trên đều có mặt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh thiết phổi phẫu thuật cho thấy mô hình UIP ở ~ 95% bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "UIP có thể xảy ra:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các tính năng #1, #2 và #4 có mặt (nhưng thiếu xơ hóa)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh thiết phổi phẫu thuật cho thấy mô hình UIP ở ~ 85% bệnh nhân (đặc biệt là bệnh nhân > 65 tuổi, tiếp xúc với thuốc lá và không có lời giải thích thay thế)."
+    },
+    {
+     "kind": "li",
+     "text": "Không xác định đối với UIP:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Các tính năng gợi ý của IPF, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xơ hóa (ví dụ, tổ ong, giãn phế quản kéo)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Rãnh mạng dưới màng phổi, không có dấu hiệu xơ hóa rõ ràng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Tiêu chí cho IPF điển hình/có thể xảy ra không được đáp ứng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Không nên có dấu hiệu gợi ý chẩn đoán thay thế."
+    },
+    {
+     "kind": "li",
+     "text": "Không phù hợp với UIP:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các tính năng không phù hợp với IPF có mặt (như được liệt kê trong #4 ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh thiết phổi phẫu thuật có thể cho thấy một mô hình UIP, nhưng điều này ít có khả năng hơn nhiều (và sẽ thay đổi tùy thuộc vào các phát hiện lâm sàng và chụp CT cụ thể)."
+    },
+    {
+     "kind": "s",
+     "text": "Hình ảnh CTD-UIP (kiểu hình UIP do bệnh mô liên kết)"
+    },
+    {
+     "kind": "li",
+     "text": "Phân định rõ ràng thùy dưới tổ ong."
+    },
+    {
+     "kind": "li",
+     "text": "Tạo tổ ong."
+    },
+    {
+     "kind": "li",
+     "text": "Thực quản mất răng."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương phổi hỗn hợp, bao gồm viêm phổi tổ chức."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng phổi hoặc tràn dịch màng phổi. (40774805)"
+    },
+    {
+     "kind": "s",
+     "text": "Phân biệt UIP và NSIP trên hình ảnh"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này được thảo luận thêm ở đây:",
+     "links": [
+      [
+       "nsip",
+       "radiologic_differentiation_of_IPF_vs._NSIP"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nội soi phế quản và rửa phế quản phế nang (BAL)",
+   "en": "bronchoscopy & bronchoalveolar lavage (BAL)",
+   "anchor": "bronchoscopy_&_bronchoalveolar_lavage_(BAL)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Vai trò của rửa phế quản phế nang (BAL)"
+    },
+    {
+     "kind": "li",
+     "text": "Nội soi phế quản có thể giúp loại trừ một số chẩn đoán thay thế. Hiệu suất tương quan nghịch với khả năng bệnh nhân bị IPF."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn khuyến cáo rửa phế quản phế nang cho bệnh nhân có thể bị IPF, nếu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Chụp CT không xác định được UIP (viêm phổi kẽ thông thường) hoặc gợi ý chẩn đoán thay thế."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Nguy cơ liên quan đến nội soi phế quản được coi là thấp. (36630775; 30168753)"
+    },
+    {
+     "kind": "s",
+     "text": "Thành phần tế bào trong dịch rửa phế quản phế nang (BAL)"
+    },
+    {
+     "kind": "li",
+     "text": "Thường thấy bạch cầu trung tính."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng bạch cầu ái toan nhẹ có thể được nhìn thấy (có thể là một phát hiện tiên lượng kém)."
+    },
+    {
+     "kind": "li",
+     "text": "IPF thường gây ra một số ít tế bào lympho."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng lympho bào đáng kể (> 30%) sẽ phản đối mạnh mẽ chẩn đoán IPF. Điều này có thể gợi ý viêm phổi kẽ không đặc hiệu tế bào hoặc viêm phổi quá mẫn. Tuy nhiên, có rất nhiều bệnh có thể gây ra lymphocytosis, như được liệt kê ở đây: However",
+     "links": [
+      [
+       "bedside",
+       "lybal"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không có tế bào lympho (< ~ 15%), điều này phù hợp với IPF. Tuy nhiên, điều này có thể được nhìn thấy với các bệnh phổi kẽ khác, chẳng hạn như NSIP xơ hóa (viêm phổi kẽ không đặc hiệu)."
+    },
+    {
+     "kind": "s",
+     "text": "Không nên sinh thiết xuyên phế quản bằng kẹp.",
+     "compare": "forceps transbronchial biopsy is not recommended"
+    },
+    {
+     "kind": "li",
+     "text": "Sinh thiết xuyên phế quản kẹp cho mẫu mô quá nhỏ để làm rõ chẩn đoán IPF. Tuy nhiên, những sinh thiết này vẫn khiến bệnh nhân có nguy cơ đáng kể (ví dụ, 10% tỷ lệ tràn khí màng phổi). (36630775)"
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn không khuyến cáo sử dụng sinh thiết kẹp ở những bệnh nhân nghi ngờ IPF. (36630775)",
+     "compare": "Guidelines do not recommend the use of forceps biopsy in patients with suspected IPF. ( 36630775 )"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "So sánh sinh thiết phổi bằng phẫu thuật và sinh thiết lạnh",
+   "en": "biopsy (surgical vs cryobiopsy)",
+   "anchor": "biopsy_(surgical_vs_cryobiopsy)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "ai có thể hưởng lợi từ sinh thiết?"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh sinh thiết nếu hình ảnh và các đặc điểm lâm sàng gợi ý mạnh mẽ về IPF (ví dụ, CT cho thấy một mẫu UIP điển hình hoặc có thể xảy ra trong bối cảnh lâm sàng gợi ý IPF). Nếu bệnh nhân thực sự bị IPF, sinh thiết phổi rất nguy hiểm (vì điều này có thể gây ra đợt cấp của IPF ở ~ 5% bệnh nhân).",
+     "compare": "Avoid biopsy if imaging and clinical features strongly suggest IPF (e.g., CT shows a typical or probable UIP pattern in a clinical context suggestive of IPF). If the patient does indeed have IPF, lung biopsy is dangerous (since this may provoke an acute exacerbation of IPF in ~5% of patients)."
+    },
+    {
+     "kind": "li",
+     "text": "Trong số ~ 10-30% bệnh nhân, sinh thiết phổi được sử dụng để hỗ trợ chẩn đoán IPF (ví dụ, đối với bệnh nhân trẻ tuổi có đặc điểm lâm sàng và hình ảnh không đặc hiệu). (Shah 2019) Lợi ích lớn nhất của sinh thiết là khi nó cho thấy một chẩn đoán thay thế có thể điều trị được nhiều hơn IPF (ví dụ, sarcoidosis, viêm phổi quá mẫn, viêm phổi có tổ chức)."
+    },
+    {
+     "kind": "li",
+     "text": "Lưu ý rằng chỉ sinh thiết không thể chẩn đoán IPF!"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều cần thiết là phải nhận ra rằng việc tìm thấy UIP trên sinh thiết phổi phẫu thuật không thiết lập chẩn đoán IPF. UIP trên sinh thiết phẫu thuật thiết lập chẩn đoán IPF chỉ khi các mô hình lâm sàng và X quang cũng phù hợp với IPF (thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong thực tế, sinh thiết thường cho thấy một loạt các phát hiện bệnh lý có thể không đặc hiệu tổng thể (ví dụ: \"mô hình UIP có thể\")."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Cần có đầu vào đa ngành trước khi thực hiện bất kỳ xét nghiệm xâm lấn nào. (36702498)"
+    },
+    {
+     "kind": "s",
+     "text": "sinh thiết phẫu thuật so với sinh thiết lạnh"
+    },
+    {
+     "kind": "s",
+     "text": "Tổng quan về sinh thiết lạnh so với sinh thiết phẫu thuật"
+    },
+    {
+     "kind": "li",
+     "text": "Cryobiopsy là một thủ thuật phổi can thiệp bao gồm việc đưa một cryoprobe vào nhu mô phổi, nhanh chóng đóng băng các mô phổi xung quanh, và sau đó loại bỏ các mô đông lạnh. Khái niệm tổng thể tương tự như sinh thiết kẹp phế quản, nhưng mẫu mô lớn hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh thiết phẫu thuật thường bao gồm thông khí phổi một phổi và VATS (phẫu thuật nội soi lồng ngực có hỗ trợ video). Phương pháp này xâm lấn hơn so với sinh thiết lạnh, nhưng nó cho phép lấy mẫu mô lớn hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Các hướng dẫn gần đây công nhận cả sinh thiết lạnh và sinh thiết phẫu thuật là phương pháp tiếp cận hợp lý để lấy mẫu mô bệnh học. (35486072)"
+    },
+    {
+     "kind": "li",
+     "text": "Cả hai thủ thuật (sinh thiết phẫu thuật và sinh thiết lạnh) đều có chỉ định tương tự (như đã thảo luận ở trên)."
+    },
+    {
+     "kind": "s",
+     "text": "chống chỉ định sinh thiết:",
+     "compare": "contraindications to biopsy:"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định sinh thiết phẫu thuật có thể bao gồm: (36630775)",
+     "compare": "Contraindications to surgical biopsy may include: ( 36630775 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giảm nhanh chóng của bệnh (sinh thiết ngoài kế hoạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dự trữ hô hấp thấp (FVC <60%, hoặc DLCO < 35%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệu pháp oxy khi nghỉ ngơi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh lý đi kèm đáng kể hoặc nhiều."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi > 75 tuổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ức chế miễn dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định với cryobiopsy có thể bao gồm: (35486072)",
+     "compare": "Contraindications to cryobiopsy may include: ( 35486072 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng phổi nặng (ví dụ, FVC < 50%, DLCO < 35%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp động mạch phổi với áp lực động mạch phổi tâm thu ước tính > 40 mm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn đông máu không thể điều chỉnh, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiểu cầu < 50 b/L (chống chỉ định tuyệt đối).",
+     "compare": "Platelets <50 b/L (absolute contraindication)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Điều trị bằng thuốc chống đông máu hoặc thuốc chống tiểu cầu (aspirin là chống chỉ định tương đối, trong khi clopidogrel là chống chỉ định tuyệt đối). (36630775)",
+     "compare": "Treatment with anticoagulants or antiplatelet agents (aspirin is a relative contraindication, whereas clopidogrel is an absolute contraindication). ( 36630775 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ oxy máu đáng kể (PaO2 < 55-60 mm)."
+    },
+    {
+     "kind": "s",
+     "text": "Tỷ lệ chẩn đoán được bằng sinh thiết"
+    },
+    {
+     "kind": "li",
+     "text": "Sinh thiết lạnh có hiệu suất ~ 84%, với độ nhạy ~ 87% và độ đặc hiệu ~ 57%. (36630775) Năng suất Cryobiopsy được tối đa hóa bằng cách lấy ít nhất ba mẫu. (35486072)"
+    },
+    {
+     "kind": "li",
+     "text": "Sinh thiết phẫu thuật có năng suất ~ 93%, với độ nhạy ~ 91% và độ đặc hiệu ~ 58%. (36630775)"
+    },
+    {
+     "kind": "s",
+     "text": "biến chứng & nguy cơ"
+    },
+    {
+     "kind": "li",
+     "text": "Cả hai thủ thuật đều có nguy cơ làm trầm trọng thêm đợt cấp IPF, tràn khí màng phổi +/- rò rỉ khí dai dẳng và xuất huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh thiết phổi phẫu thuật có thêm các nguy cơ bao gồm chậm lành vết thương và đau thần kinh dai dẳng."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh thiết lạnh có thể có nguy cơ chảy máu nội phế quản cao hơn, vì mô được lấy ra từ bên trong phế quản."
+    },
+    {
+     "kind": "li",
+     "text": "So sánh trực tiếp các rủi ro là khó khăn. Nhìn chung, sinh thiết lạnh có thể an toàn hơn sinh thiết phẫu thuật."
+    },
+    {
+     "kind": "s",
+     "text": "Mô bệnh học của viêm phổi kẽ thông thường (UIP)"
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm mô học điển hình của viêm phổi kẽ thông thường (UIP)"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Không đồng nhất về thời gian và không gian:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không đồng nhất về không gian: các mảng phổi bị bệnh có thể tiếp giáp với các mảng phổi bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không đồng nhất tạm thời: một số phổi bị xơ hóa, trong khi phổi khác có dấu hiệu của các ổ xơ hóa và viêm hoạt động."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Điểm nhấn dưới màng phổi và cạnh vách."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Nhiều ổ xơ hóa dưới biểu mô."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Thay đổi tổ ong đáng kể."
+    },
+    {
+     "kind": "li",
+     "text": "(Viêm kẽ thường thấy, nhưng nó thường nhẹ và loang lổ.) (Walker 2019)"
+    },
+    {
+     "kind": "s",
+     "text": "phân loại các kết quả sinh thiết"
+    },
+    {
+     "kind": "li",
+     "text": "Tương tự như các phát hiện trên CT, chòm sao tổng thể của các phát hiện mô học có thể được phân loại thành bốn loại:"
+    },
+    {
+     "kind": "li",
+     "text": "Mô hình UIP xác định:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Xơ hóa dày đặc với biến dạng kiến trúc (tức là sẹo phá hủy và/hoặc tổ ong)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Dự đoán nhu mô phổi dưới màng phổi và cạnh vách."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Tiêu điểm sợi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(4) Thiếu các đặc điểm gợi ý chẩn đoán thay thế (văn bản màu đỏ bên dưới). (35486072)"
+    },
+    {
+     "kind": "li",
+     "text": "Mô hình UIP có thể xảy ra:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bằng chứng về xơ hóa/biến dạng kiến trúc +/- tổ ong."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có tổn thương loang lổ hoặc các ổ xơ hóa (nhưng không phải cả hai)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một trong những điều sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thiếu sáu tính năng không phù hợp với UIP (văn bản màu đỏ bên dưới)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "-OR-"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chỉ có tổ ong thay đổi."
+    },
+    {
+     "kind": "li",
+     "text": "Mẫu UIP khả thi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự tham gia lan tỏa hoặc lan tỏa của nhu mô phổi do xơ hóa, có hoặc không có viêm kẽ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có các tiêu chí khác cho UIP (xem văn bản màu xanh lá cây ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu sáu tính năng không phù hợp với UIP (xem văn bản màu đỏ bên dưới)."
+    },
+    {
+     "kind": "li",
+     "text": "Ít có khả năng mẫu UIP nếu có bất kỳ tính năng nào được liệt kê dưới đây. Tuy nhiên, xin lưu ý rằng DAD (ví dụ, màng hyaline) hoặc viêm phổi có tổ chức có thể được đặt trên UIP trong bối cảnh đợt cấp của UIP. (40774805)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Màng hyalin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Viêm phổi có tổ chức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] U hạt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Tế bào viêm kẽ thâm nhiễm ra khỏi tổ ong."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[5] Thay đổi đường thở chủ yếu tập trung (đề nghị BIP)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[6] Các đặc điểm khác gợi ý chẩn đoán thay thế."
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán phân biệt",
+   "en": "differential diagnosis",
+   "anchor": "differential_diagnosis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1] Các nguyên nhân khác gây hình ảnh UIP dễ nhầm với xơ phổi vô căn (IPF) nhất"
+    },
+    {
+     "kind": "li",
+     "text": "[a] Bệnh bụi phổi (chủ yếu là amiăng)."
+    },
+    {
+     "kind": "li",
+     "text": "[b] ILD liên quan đến mô liên kết (đặc biệt là viêm khớp dạng thấp; bảng dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "c] Bệnh phổi do thuốc."
+    },
+    {
+     "kind": "s",
+     "text": "[2] Các chẩn đoán phân biệt thường gặp khác"
+    },
+    {
+     "kind": "li",
+     "text": "NSIP (viêm phổi kẽ không đặc hiệu)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi quá mẫn xơ hóa (BIP)."
+    },
+    {
+     "kind": "li",
+     "text": "Hút dịch mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Phục hồi từ ARDS, với xơ phổi tiếp theo."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tiếp cận chẩn đoán",
+   "en": "approach to the diagnosis",
+   "anchor": "approach_to_the_diagnosis",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Quá trình chẩn đoán thay đổi theo từng bệnh nhân, tùy thuộc vào đặc điểm cá nhân và sở thích của bệnh nhân. Chẩn đoán IPF bao gồm các thành phần sau:"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Loại trừ các nguyên nhân thay thế của bệnh phổi kẽ xơ hóa (xem phần chẩn đoán phân biệt ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Một số kết hợp chụp CT +/- mô bệnh học hỗ trợ chẩn đoán IPF (xem hình dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân trẻ tuổi, chẩn đoán xác định có thể quan trọng hơn (ví dụ, để hỗ trợ ứng cử cho ghép phổi). Do đó, theo đuổi chẩn đoán mô có thể đáng để mạo hiểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân cao tuổi và/hoặc đa bệnh, liệu pháp theo kinh nghiệm dựa trên chẩn đoán IPF có thể an toàn hơn so với theo đuổi chẩn đoán mô."
+    },
+    {
+     "kind": "p",
+     "text": "‡ IPF có khả năng nếu có bất kỳ điều nào sau đây: (1) Giãn phế quản kéo nhẹ và/hoặc giãn phế quản ở ít nhất bốn thùy. (2) Giãn phế quản kéo từ trung bình đến nặng ở hai hoặc nhiều thùy ở nam > 50 tuổi hoặc nữ > 60 tuổi. (3) > 30% tế bào võng mạc trên CT scan và tuổi > 70 tuổi. (4) Tăng bạch cầu trung tính và/hoặc không có tế bào lympho trên dịch BAL. (5) Thảo luận đa ngành tạo ra một chẩn đoán tự tin về IPF. (35486072)"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán sơ bộ xơ phổi vô căn (IPF)"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán tạm thời về IPF thường có thể đạt được mà không cần sinh thiết. Điều này là hợp lý về mặt lâm sàng nếu: (36630775, 36702498)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khả năng IPF là ~ 60-90%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các bệnh khác có thể điều trị được đã được loại trừ một cách hợp lý."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh thiết chứng minh IPF sẽ không ảnh hưởng đến xử trí."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị có thể bao gồm chăm sóc hỗ trợ và liệu pháp chống xơ hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi liên tục theo thời gian có thể xác nhận hoặc bác bỏ chẩn đoán IPF: (36630775)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ hóa tiến triển với chụp CT điển hình hơn của IPF có thể xác nhận chẩn đoán."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ phân giải theo thời gian sẽ bác bỏ chẩn đoán IPF."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Điều trị",
+   "en": "treatment",
+   "anchor": "treatment",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "(Cuộc thảo luận sau đây khám phá điều trị bệnh ổn định; để thảo luận về điều trị đợt cấp IPF, xem chương này:)"
+    },
+    {
+     "kind": "s",
+     "text": "điều trị cơ bản"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị chống xơ hóa có thể là can thiệp quan trọng nhất (như được thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp oxy: Chỉ định oxy dường như tương tự như chỉ định cho bệnh nhân COPD, như được thảo luận thêm ở đây:",
+     "links": [
+      [
+       "copd",
+       "oxygen"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh trào ngược dạ dày thực quản nên được điều trị tích cực nếu có (mặc dù bằng chứng hỗ trợ ức chế axit trong IPF là hỗn hợp). Hướng dẫn không khuyến cáo điều trị tất cả bệnh nhân mắc IPF bằng thuốc ức chế axit. (35486072)",
+     "compare": "Gastroesophageal reflux disease should be treated aggressively if it is present (although evidence supporting acid suppression in IPF is mixed). Guidelines do not recommend treating all patients with IPF with acid-suppressive medication. ( 35486072 )"
+    },
+    {
+     "kind": "li",
+     "text": "Các biện pháp hỗ trợ phổi khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phục hồi chức năng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cai thuốc lá.",
+     "links": [
+      [
+       "copd",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêm chủng thích hợp."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp ức chế miễn dịch chưa được chứng minh là hữu ích. Đối với bệnh nhân bị IPF xác định, steroid thường nên tránh bên ngoài đợt cấp IPF."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm PANTHER của prednisolone, azathioprine và N-acetylcysteine cho thấy những liệu pháp này có hại. (22607134)"
+    }
+   ]
+  },
+  {
+   "title": "Điều trị chống xơ hóa trong xơ phổi vô căn (IPF) và các bệnh phổi kẽ khác",
+   "en": "antifibrotic therapy (including IPF and other interstitial lung diseases)",
+   "anchor": "antifibrotic_therapy_(including_IPF_and_other_interstitial_lung_diseases)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Nhìn chung, tất cả các thuốc uống có vẻ hiệu quả tương tự. Việc lựa chọn tác nhân có thể phụ thuộc vào các yếu tố hậu cần (ví dụ, tương tác thuốc, chống chỉ định).",
+     "compare": "Overall, all oral agents seem similarly effective. The choice of agent may depend on logistical factors (e.g., drug interactions, contraindications)."
+    },
+    {
+     "kind": "s",
+     "anchor": "pirfenidone",
+     "text": "Pirfenidone"
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc uống có đặc tính chống viêm và chống xơ hóa. Pirfenidone dường như làm giảm sự tăng sinh nguyên bào sợi thông qua một cơ chế không rõ ràng. (Fishman 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và bằng chứng"
+    },
+    {
+     "kind": "li",
+     "text": "IPF:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị nên được bắt đầu sau khi chẩn đoán IPF. (36630775)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pirfenidone làm giảm tỷ lệ FVC (cưỡng bức công suất quan trọng) giảm trong một năm ~ 50%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong một phân tích kết hợp của các thử nghiệm ASCEND và CAPACITY, pirfenidone có liên quan đến giảm tỷ lệ tử vong. (26647432)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một nghiên cứu quan sát tiền cứu cho thấy pirfenidone có thể cải thiện ho ~ 30%. (36630775)"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định:",
+     "compare": "contraindications:"
+    },
+    {
+     "kind": "li",
+     "text": "Xơ gan Child-Pugh loại C."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận nặng (GFR < 30 ml/phút).",
+     "compare": "Severe renal failure (GFR < 30 ml/min)."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật: Ngừng trước khi phẫu thuật và tiếp tục đến ba tuần sau khi phẫu thuật để cải thiện quá trình lành vết thương. (36630775)",
+     "compare": "Surgery: Discontinue before surgery and resume up to three weeks after surgery to improve wound healing. ( 36630775 )"
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý"
+    },
+    {
+     "kind": "li",
+     "text": "801 mg PO TID với thức ăn. Nó có thể được bắt đầu dần dần (267 mg TID trong một tuần, sau đó là 534 mg TID, sau đó là 801 mg TID). (37055085)",
+     "compare": "801 mg PO TID with food. It may be initiated gradually (267 mg TID for a week, then 534 mg TID, then 801 mg TID). ( 37055085 )"
+    },
+    {
+     "kind": "li",
+     "text": "Tương tác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất ức chế CYP-1A2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cuộn cảm của CYP-1A2."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Phát ban nhạy cảm ánh sáng (có thể tránh được bằng cách sử dụng kem chống nắng)."
+    },
+    {
+     "kind": "li",
+     "text": "Sự kiện GI (chán ăn, buồn nôn, nôn, tiêu chảy)."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm cân."
+    },
+    {
+     "kind": "li",
+     "text": "Mất ngủ."
+    },
+    {
+     "kind": "li",
+     "text": "DILI (tổn thương gan do thuốc) - xét nghiệm chức năng gan cần được theo dõi. Đây dường như là tác dụng phụ nghiêm trọng duy nhất có thể xảy ra."
+    },
+    {
+     "kind": "s",
+     "anchor": "nintedanib",
+     "text": "Nintedanib"
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế tyrosine kinase đường uống đối kháng với các thụ thể đối với yếu tố tăng trưởng có nguồn gốc tiểu cầu (PDGF), yếu tố tăng trưởng nội mô mạch máu (VEGF) và yếu tố tăng trưởng nguyên bào sợi."
+    },
+    {
+     "kind": "s",
+     "text": "Các chỉ định và bằng chứng"
+    },
+    {
+     "kind": "li",
+     "text": "IPF:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị nên được bắt đầu sau khi chẩn đoán IPF. (36630775)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong IPF, INPULSIS-1 và INPULSIS-2 cho thấy giảm tiến triển bệnh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nintedanib cũng dường như làm giảm tỷ lệ đợt cấp của bệnh. (ERS handbook 3rd ed.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các thử nghiệm bao gồm các bệnh nhân có UIP có thể. (36630775)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh xơ phổi tiến triển không do ung thư phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Ung thư phổi (có lẽ liên quan đến ức chế VEGF)."
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có nguy cơ chảy máu cao đã được loại trừ khỏi các thử nghiệm INPULSIS 1-2 (ví dụ, liệu pháp chống đông máu, liệu pháp chống tiểu cầu kép, tiền sử xuất huyết)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh tim thiếu máu cục bộ (tiền sử nhồi máu cơ tim gần đây hoặc đau thắt ngực không ổn định)."
+    },
+    {
+     "kind": "li",
+     "text": "Xơ gan, Child-Pugh loại B hoặc C."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận với GFR < 30 ml/phút.",
+     "compare": "Renal failure with GFR <30 ml/min."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật: Ngừng trước và đến ba tuần sau phẫu thuật có thể cải thiện quá trình lành vết thương và giúp tránh biến chứng chảy máu tăng lên. (36630775)",
+     "compare": "Surgery: Discontinuation before and up to three weeks after surgery may improve wound healing and help avoid increased bleeding complications. ( 36630775 )"
+    },
+    {
+     "kind": "li",
+     "text": "Thai kỳ. (37055085)"
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý"
+    },
+    {
+     "kind": "li",
+     "text": "Liều: 150 mg PO BID, uống cùng với thức ăn.",
+     "compare": "Dose: 150 mg PO BID, taken with food."
+    },
+    {
+     "kind": "li",
+     "text": "Tương tác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế P-glycoprotein (ví dụ, ketoconazole, erythromycin, cyclosporine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất gây cảm ứng P-glycoprotein (ví dụ, rifampin, carbamazepine, phenytoin)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pirfenidone."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng phụ đường tiêu hóa là phổ biến nhất (tiêu chảy ở hầu hết bệnh nhân; buồn nôn; nôn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêu chảy thường có thể được kiểm soát bằng các thuốc thông thường như loperamide. (41762087)",
+     "links": [
+      [
+       "opioid",
+       "loperamide_(therapeutic_use_&_intoxication)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Giảm cân."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ chảy máu (liên quan đến ức chế VEGFR); tránh thuốc chống đông máu. (ERS handbook 3rd ed.)",
+     "compare": "Bleeding risk (related to VEGFR inhibition); avoid anticoagulants. (ERS handbook 3rd ed.)"
+    },
+    {
+     "kind": "li",
+     "text": "Phát ban do ánh sáng."
+    },
+    {
+     "kind": "li",
+     "text": "Transaminitis (theo dõi các xét nghiệm chức năng gan)."
+    },
+    {
+     "kind": "s",
+     "anchor": "nerandomilast",
+     "text": "Nerandomilast (JASCAYD)"
+    },
+    {
+     "kind": "s",
+     "text": "Kiến thức cơ bản và cách sử dụng chung"
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế phosphodiesterase 4B với tác dụng chống xơ hóa và điều hòa miễn dịch. Nó có liên quan đến roflumilast It (một chất ức chế phosphodiesterase-4), nhưng được thiết kế để chọn lọc hơn để giảm tác dụng phụ của GI.",
+     "links": [
+      [
+       "copd",
+       "roflumilast"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nerandomilast có thể được sử dụng một mình (đặc biệt ở những bệnh nhân không thể dung nạp các thuốc chống xơ khác). So với pirfenidone hoặc nintedanib, nerandomilast có thể cung cấp hiệu quả tương đương (về mặt suy giảm FVC) với hồ sơ dung nạp và an toàn tốt hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Nerandomilast có thể được sử dụng như một liệu pháp bổ sung cho bệnh nhân đã dùng nintedanib hoặc perfenidone. Tuy nhiên, một vài cảnh báo được sắp xếp theo thứ tự:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Perfenidone + nerandolimast: Perfenidone là một chất cảm ứng CYP3A4 vừa phải sẽ làm giảm phơi nhiễm nerandolimast, vì vậy phải sử dụng liều 18 mg BID của nerandolimast.",
+     "compare": "Perfenidone + nerandolimast: Perfenidone is a moderate CYP3A4 inducer that will reduce nerandolimast exposure, so the 18 mg BID dose of nerandolimast must be used."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nintedanib + nerandolimast: Tỷ lệ tiêu chảy phối hợp rất cao. Có thể cần giảm liều nerandomilast xuống còn 9 mg BID.",
+     "compare": "Nintedanib + nerandolimast: The combined rate of diarrhea is very high. It may be necessary to reduce the dose of nerandomilast to 9 mg BID."
+    },
+    {
+     "kind": "s",
+     "text": "Các chỉ định và bằng chứng"
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm FIBRONEER-IPF: (40387033, 41738262)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối tượng nghiên cứu: 1177 bệnh nhân suy thận mạn giai đoạn cuối. Đa số (77%) đã được điều trị kháng xơ hóa nền (nintedanib hoặc pirfenidone)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Can thiệp: ngẫu nhiên 1: 1: 1 với giả dược, 9 hoặc 18 mg BID.",
+     "compare": "Interventions : 1:1:1 randomization to placebo, 9, or 18 mg BID."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kết quả:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sau một năm, FVC thay đổi trung bình −115 mL (nhóm 18 mg), −140 mL (nhóm 9 mg) hoặc −180 mL (nhóm chứng).",
+     "compare": "Mean reduction in FVC after one year was -115 mL (18 mg group), -140 (9 mg group), or -180 (control)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liều BID 9 mg cho thấy không có lợi ở những bệnh nhân dùng pirfenidone nền (do tương tác thuốc-thuốc làm giảm 50% nồng độ nerandolimast). Trong khi đó, ở những bệnh nhân không điều trị nền, hoặc trên nintedanib, hiệu quả của liều 9 mg và 18 mg phần lớn tương đương. Như vậy, sự khác biệt về hiệu quả giữa liều 9 mg và 18 mg được xác định bởi phân nhóm bệnh nhân trên nền pirfenidone.",
+     "compare": "The 9 mg BID dose showed no benefit in patients on background pirfenidone (due to a drug-drug interaction that lowers nerandolimast levels by 50%). Meanwhile, in patients not on background therapy, or on nintedanib, the efficacy of the 9-mg and 18-mg doses was largely equivalent. Thus, the efficacy difference between the 9-mg and 18-mg doses was driven by the patient subgroup on background pirfenidone."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiêu chảy là một tác dụng phụ thường gặp (40% ở nhóm 18 mg), nhưng không có sự gia tăng rõ rệt các tác dụng phụ nghiêm trọng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Không có sự cải thiện có thể đo lường được trong thời gian đợt cấp IPF đầu tiên, nhập viện vì nguyên nhân hô hấp hoặc tử vong."
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm FIBRONEER-ILD: (40388329)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối tượng nghiên cứu: 1176 bệnh nhân xơ phổi tiến triển, 44% đang điều trị nền nintedanib."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Can thiệp: ngẫu nhiên 1: 1: 1 với giả dược, 9 hoặc 18 mg BID.",
+     "compare": "Interventions : 1:1:1 randomization to placebo, 9, or 18 mg BID."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kết quả:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Mức giảm FVC trung bình sau một năm là −100 ml (nhóm 18 mg), 85 ml (nhóm 9 mg) và 165 ml (nhóm chứng).",
+     "compare": "Mean reduction in FVC after one year was -100 ml (18 mg group), 85 ml (9 mg group), and 165 ml (control).",
+     "caution": "Dấu âm của mức thay đổi FVC không nhất quán giữa các nhóm trong nguồn."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiêu chảy là một tác dụng phụ thường gặp (40% bệnh nhân ở nhóm 18 mg, 30% bệnh nhân ở nhóm 9 mg, 25% bệnh nhân ở nhóm giả dược)."
+    },
+    {
+     "kind": "li",
+     "text": "Phân tích tổng hợp các thử nghiệm FIBRONEER-ILD và FIBRONEER-IPF: (42532543)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ nguy cơ tử vong do giảm liều 9 mg (0,67; 95% CI 0,49-0,90; p = 0,009)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều 18 mg giảm tỷ lệ nguy cơ tử vong (0,57; 95% CI 0,41-0,68; p < 0,001)."
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Các cuộn cảm CYP3A mạnh có thể làm giảm phơi nhiễm nerandomilast, vì vậy tránh kết hợp này.",
+     "compare": "Strong CYP3A inducers may lower nerandomilast exposure, so avoid this combination."
+    },
+    {
+     "kind": "li",
+     "text": "Trầm cảm nặng hoặc hành vi/ý định tự tử (tiêu chí loại trừ trong các thử nghiệm chính)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm mạch hoạt động (tiêu chí loại trừ trong các thử nghiệm chính)."
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý"
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng:",
+     "compare": "Dosing :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "18 mg PO BID là liều chuẩn.",
+     "compare": "18 mg PO BID is the standard dose."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "9 mg PO BID có thể được sử dụng ở những bệnh nhân dùng thuốc ức chế CYP3A mạnh hoặc những người không dung nạp 18 mg BID (nhưng không phải ở những bệnh nhân cũng dùng perfenidone).",
+     "compare": "9 mg PO BID may be used in patients taking a strong CYP3A inhibitor or those intolerant of 18 mg BID (but not among patients also on perfenidone)."
+    },
+    {
+     "kind": "li",
+     "text": "Dược lý cơ bản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "75% sinh khả dụng đường uống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian bán hủy là ~ 17 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển hóa chủ yếu là do CYP3A."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không cần điều chỉnh liều cho GFR xuống > 15 hoặc suy gan từ nhẹ đến trung bình (Child-Pugh A/B).",
+     "compare": "No dose adjustment is needed for GFR down to >15 or mild-to-moderate hepatic impairment (Child-Pugh A/B)."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chảy là tác dụng chủ yếu. Thật không may, nintedanib đồng thời có thể làm tăng điều này."
+    },
+    {
+     "kind": "li",
+     "text": "Trầm cảm."
+    },
+    {
+     "kind": "li",
+     "text": "Sụt cân, chán ăn, buồn nôn, nôn."
+    },
+    {
+     "kind": "s",
+     "anchor": "treprostanil",
+     "text": "Treprostinil đường hít trong bệnh phổi xơ hóa và tăng áp phổi"
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Treprostanil là một thuốc giãn mạch phổi dạng hít có đặc tính chống xơ hóa. Lợi ích sinh lý có thể bao gồm cải thiện oxy hóa (do phù hợp V/Q), giảm áp lực phổi và hoạt động chống xơ hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Hiện nay, treprostanil dạng hít được FDA chấp thuận cho tăng áp phổi liên quan đến ILD, nhưng chưa được phân lập cho ILD. Điều này có thể thay đổi theo thời gian."
+    },
+    {
+     "kind": "li",
+     "text": "Lý do sử dụng trong tăng áp phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vì prostacyclin hít vào được phân phối qua đường hô hấp đến phế nang được thông khí tốt nhất, chúng có thể cải thiện sự phù hợp thông khí-tưới máu (tương ứng V/Q), do đó cải thiện oxy hóa và thông khí. Prostacyclins hít cũng có thể đồng thời cải thiện áp lực phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Prostacyclin dạng hít có thể đặc biệt hữu ích cho bệnh nhân mắc bệnh phổi (ví dụ, tăng áp phổi nhóm III), trong đó prostacyclin toàn thân làm giảm kết hợp thông khí-tưới máu và làm giảm oxy máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Prostacyclins dạng hít cũng có thể tránh được các tác dụng phụ toàn thân.",
+     "compare": "Inhaled prostacyclins may also theoretically avoid systemic side effects."
+    },
+    {
+     "kind": "s",
+     "text": "Các chỉ định và bằng chứng"
+    },
+    {
+     "kind": "li",
+     "text": "Triumph-1 RCT cho thấy treprostinil dạng hít cải thiện khoảng cách đi bộ 6 phút và chất lượng cuộc sống ở bệnh nhân PH điều trị nền với thuốc đối kháng thụ thể endothelin hoặc thuốc ức chế phosphodiesterase 5. (20430262)"
+    },
+    {
+     "kind": "li",
+     "text": "TĂNG THUẾ TTĐB NĂM 2021 (33440084)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối tượng nghiên cứu: 326 bệnh nhân THA và THA phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Can thiệp: Thử nghiệm lâm sàng 16 tuần với treprostanil 72 ug QID.",
+     "compare": "Intervention: 16-week trial of treprostanil 72 ug QID."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kết quả: Điểm cuối chính, khoảng cách đi bộ 6 phút, cao hơn 31 mét ở nhóm treprostanil (p < 0,001). Ở nhóm treprostanil, NT-proBNP giảm 15% so với nhóm chứng, trong đó NT-proBNP tăng 50% (p < 0,001). Đánh giá sau giờ làm việc cho thấy nhóm treprostanil bất ngờ có FVC tương đối cao hơn (chênh lệch 170 mL; p = 0,01).",
+     "compare": "Results: The primary endpoint, 6-minute walk distance, was 31 meters higher in the treprostanil group (p < 0.001). In the treprostanil group, NT-proBNP decreased by 15%, compared to the control group, where NT-proBNP increased by 50% (p < 0.001). A post-hoc evaluation found that the treprostanil group unexpectedly had a relatively higher FVC (difference of 170 mL; p = 0.01)."
+    },
+    {
+     "kind": "li",
+     "text": "Nghiên cứu cắt lớp vi tính PERFECT năm 2024 trên bệnh nhân PH và COPD đã được dừng sớm vì hít treprostanil gây hại. (38811045) Có vẻ như bệnh nhân COPD có thể đáp ứng kém hơn với treprostanil dạng hít so với bệnh nhân ILD-PH."
+    },
+    {
+     "kind": "li",
+     "text": "TETON-2 RCT (41812190)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân: 593 bệnh nhân IPF, trong đó 75% được điều trị xơ hóa nền."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiên cứu so sánh giả dược với treprostinil dạng hít, mỗi lần 12 nhát hít, ngày bốn lần trong một năm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kết quả: Trung vị giảm FVC là -50 mL (nhóm Treprostinil) so với -140 mL (nhóm chứng); p < 0,001. Tình trạng lâm sàng xấu đi xảy ra ở 27% bệnh nhân ở nhóm treprostinil so với 40% ở nhóm chứng (p = 0,02). Tác dụng phụ chính là ho (được báo cáo ở 50% nhóm điều trị so với 25% nhóm chứng).",
+     "compare": "Results: The median FVC reduction was -50 mL (treprostinil group) versus -140 mL (control group); p < 0.001. Clinical worsening occurred in 27% of patients in the treprostinil group versus 40% in the control group (p = 0.02). The primary side effect was cough (reported in 50% of the treatment group compared to 25% of the control group)."
+    },
+    {
+     "kind": "li",
+     "text": "TETON-1 RCT (42149993)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân: 598 bệnh nhân xơ gan, trong đó 80% điều trị xơ hóa nền."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiên cứu so sánh giả dược với treprostinil dạng hít, mỗi lần 12 nhát hít, ngày bốn lần trong một năm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau một năm, mức thay đổi trung vị của FVC là -40 mL ở nhóm treprostinil so với -200 mL ở nhóm chứng. Tình trạng xấu đi về mặt lâm sàng ít có khả năng xảy ra ở nhóm treprostinil (32% so với 45%; p = 0,003). Tuy nhiên, thời gian đến đợt cấp IPF không khác biệt đáng kể. Tác dụng phụ chủ yếu là ho (55% bệnh nhân ở nhóm treprostinil so với 33% ở nhóm chứng).",
+     "compare": "Results: The median reduction in FVC after one year was -40 mL (treprostinil group) versus -200 mL (control group). Clinical worsening was less likely in patients in the treprostinil group (32% vs 45%; p = 0.003). However, time to an IPF exacerbation did not differ significantly. The primary side effect was cough (55% of patients in the treprostinil group vs 33% in the control group)."
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Co thắt phế quản (về mặt lý thuyết có thể có vấn đề trong hen suyễn hoạt động hoặc COPD). Điều này có thể giải thích sự thất bại của treprostinil trong thử nghiệm PERFECT (đã thảo luận ở trên)."
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý"
+    },
+    {
+     "kind": "li",
+     "text": "Máy phun sương:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với dung dịch Tyvasco xông khí, mỗi hơi thở cung cấp 6 mcg treprostanil.",
+     "compare": "For nebulized Tyvasco solution, each breath delivers 6 mcg of treprostanil."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mục tiêu thông thường là 12 lần hít thở/buổi, bốn lần mỗi ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TETON-1 và TETON-2 đều sử dụng 12 hơi thở treprostanil phun sương, bốn lần mỗi ngày"
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng giảm trong ~ 4 giờ, đòi hỏi phải dùng thường xuyên."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Vấn đề chính là khả năng dung nạp đường thở, với ho tăng lên."
+    },
+    {
+     "kind": "li",
+     "text": "Các mối quan tâm ít phổ biến hơn bao gồm hạ huyết áp có triệu chứng, chảy máu và co thắt phế quản."
+    }
+   ]
+  },
+  {
+   "title": "Xử trí tăng áp phổi",
+   "en": "management of pulmonary hypertension",
+   "anchor": "management_of_pulmonary_hypertension",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dịch tễ học tăng áp phổi tiền mao mạch ở người xơ phổi vô căn (IPF)"
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh nhân có thể bị tăng áp phổi mặc dù chức năng phổi được bảo tồn tốt, trong khi những bệnh nhân khác bị tăng áp phổi trong bối cảnh thiếu oxy máu đáng kể (tăng áp phổi không cân xứng)."
+    },
+    {
+     "kind": "li",
+     "text": "Giá tổng thể: (36630775)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi chẩn đoán, ~ 10% bệnh nhân bị tăng áp phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi trải qua đánh giá ghép phổi, ~ 30% bệnh nhân bị tăng áp phổi."
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân đã biết IPF vẫn nên được đánh giá các nguyên nhân khác của tăng áp phổi (ví dụ, ngưng thở khi ngủ do tắc nghẽn, tăng áp phổi do huyết khối tắc mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá bệnh nhân tăng áp phổi được mô tả ở đây:",
+     "links": [
+      [
+       "pah",
+       "evaluation_for_the_cause_of_pulmonary_hypertension"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Những vấn đề khác trong xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp hỗ trợ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oxy bổ sung."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị lợi tiểu để thiết lập thể tích tuần hoàn."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Treprostinil dạng hít. (33440084)"
+    },
+    {
+     "kind": "li",
+     "text": "ARTEMIS-IPF và RISE-IIP (Riociguat cho viêm phổi kẽ tự phát liên quan đến PH) đánh giá hiệu quả của ambresentan và riociguat, tương ứng. Thật không may, cả hai đã bị ngừng sớm do tăng nguy cơ tiến triển bệnh và các tác dụng phụ. (41762087)"
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm về xử trí tăng áp phổi do bệnh phổi:",
+     "links": [
+      [
+       "pah",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tiên lượng",
+   "en": "prognosis",
+   "anchor": "prognosis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "bệnh khóa học"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh diễn biến thay đổi, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số bệnh nhân có thể tiến triển nhanh và không thể lay chuyển."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số bệnh nhân có thể có thời gian ổn định, chấm dứt bởi sự suy giảm nhanh chóng do đợt cấp tính (sao trong hình dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Trong số những bệnh nhân suy giảm chức năng phổi từ nhẹ đến trung bình, FVC giảm trung bình ~ 150-200 ml/năm. (36702498)",
+     "compare": "Among patients with mild-to-moderate impairment in lung function, FVC decreases by an average of ~150-200 ml/year. ( 36702498 )"
+    },
+    {
+     "kind": "p",
+     "text": "Quỹ đạo biến thiên của IPF. (20935110)"
+    },
+    {
+     "kind": "s",
+     "text": "Trung vị thời gian sống"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian sống thêm trung bình sau chẩn đoán là 3-5 năm. Tuy nhiên, bệnh nhân thường được chẩn đoán vài năm sau khi khởi phát bệnh. Đối với những bệnh nhân được chẩn đoán tình cờ bằng X quang, thời gian sống thêm trung bình sẽ lâu hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Mô hình GAP có thể được sử dụng để tiên lượng dựa trên giới tính, tuổi tác và sinh lý."
+    },
+    {
+     "kind": "s",
+     "text": "yếu tố tiên lượng bất lợi"
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố nhân khẩu học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi già."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giới tính nam."
+    },
+    {
+     "kind": "li",
+     "text": "Dấu hiệu và triệu chứng ban đầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "BMI (chỉ số khối cơ thể) < 25 kg/m2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cường độ khó thở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PFT bị suy giảm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "DLCO < ~ 35-40%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "FVC < 60%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ bão hòa oxy giảm xuống <88% trong nghiệm pháp đi bộ sáu phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hình ảnh tổ ong đáng kể trên CT scan ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạch to trung thất (> 10 mm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp phổi trước mao mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu và triệu chứng xuất hiện trong quá trình theo dõi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm cân > 5% trọng lượng cơ thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khó thở nặng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PFT giảm (ví dụ: giảm 10% FVC hoặc giảm 15% DLCO trong vòng sáu tháng). (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phụ thuộc vào lượng oxy bổ sung cao hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm khoảng cách đi bộ sáu phút > 50 mét."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ hóa nặng hơn trên CT scan ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phát triển/tăng áp phổi; mất bù phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đợt cấp của IPF. (36630775)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Xơ phổi kết hợp khí phế thũng (CPFE)",
+   "en": "combined pulmonary fibrosis and emphysema (CPFE)",
+   "anchor": "combined_pulmonary_fibrosis_and_emphysema_(CPFE)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Xơ phổi kết hợp và khí phế thũng (CPFE) được xác định bởi sự kết hợp của khí phế thũng thùy trên cộng với xơ phổi thùy dưới."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết các trường hợp liên quan đến sự kết hợp của khí phế thũng cộng với IPF. Khoảng một phần ba bệnh nhân IPF cũng bị khí phế thũng (cả hai rối loạn có thể liên quan đến hút thuốc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CPFE không được xác định chính xác. Ví dụ, mức độ nghiêm trọng của xơ phổi và khí phế thũng cần thiết để chẩn đoán này là không rõ ràng. (Walker 2019)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CPFE cũng bao gồm khí phế thũng kết hợp với các bệnh phổi xơ hóa khác (ví dụ, bệnh phổi kẽ liên quan đến mô liên kết). (33965153)"
+    },
+    {
+     "kind": "li",
+     "text": "CPFE gây suy nhược cao vì cả trường phổi trên và dưới đều bị tổn thương, thường để lại ít mô phổi còn sót lại."
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "~ 98% bệnh nhân có CPFE có tiền sử hút thuốc. (33965153)"
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ nam: nữ là 9:1. (33965153)"
+    },
+    {
+     "kind": "li",
+     "text": "Tuổi trung bình khi chẩn đoán là ~ 60-70 tuổi (lớn hơn IPF một chút). (33965153, Walker 2019)"
+    },
+    {
+     "kind": "s",
+     "text": "Thăm dò chức năng hô hấp"
+    },
+    {
+     "kind": "li",
+     "text": "Đo xoắn ốc có thể tương đối không đáng kể do tác dụng ngược của xơ phổi (hạn chế) và khí phế thũng (tắc nghẽn)."
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu điển hình về xét nghiệm chức năng phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gần TLC, FEV1, và FVC bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FEV1/FVC bình thường hoặc giảm nhẹ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm DLCO rõ rệt (vì cả khí phế thũng và xơ phổi sẽ làm giảm DLCO)."
+    },
+    {
+     "kind": "li",
+     "text": "FVC (cưỡng bức khả năng sống) không thể được theo sau như một chỉ số về mức độ nghiêm trọng của bệnh phổi kẽ."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán hình ảnh"
+    },
+    {
+     "kind": "li",
+     "text": "Những phát hiện cốt lõi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thùy trên có thể biểu hiện khí phế thũng trung tâm và/hoặc cạnh vách."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Căn cứ phổi cho thấy xơ hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Các phát hiện khác có thể được nhìn thấy:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm tiểu phế quản hô hấp đồng thời (RB-ILD) hoặc viêm phổi kẽ bong vảy (DIP) có thể gây đục thủy tinh thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bằng chứng về tăng áp phổi thường có mặt."
+    },
+    {
+     "kind": "p",
+     "text": "Xơ phổi kết hợp và khí phế thũng (CPFE): Các trường phổi trên cho thấy khí phế thũng cạnh vách và trung tâm, trong khi các bazơ phổi cho thấy xơ hóa. (33965153)"
+    },
+    {
+     "kind": "s",
+     "text": "đánh giá chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT đặc trưng ở bệnh nhân có tiền sử hút thuốc lá đáng kể là gợi ý cao về CPFE."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, điều tra nên đánh giá khả năng của một quá trình khác dẫn đến xơ phổi (ví dụ, bệnh phổi kẽ liên quan đến mô liên kết)."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị bao gồm kết hợp điều trị khí phế thũng và điều trị xơ phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có nguy cơ tăng huyết áp phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có nguy cơ ung thư phổi rất cao. Thật không may, sự hiện diện của xơ phổi làm cho nhiều liệu pháp khó hoặc không thể dung nạp được (ví dụ, cắt bỏ phổi có thể là không thể; hóa trị và/hoặc xạ trị có nguy cơ gây ra đợt cấp của bệnh phổi kẽ). (33965153)"
+    },
+    {
+     "kind": "li",
+     "text": "Cai thuốc lá là đặc biệt quan trọng."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Các hội chứng telomere ngắn",
+   "en": "short telomere syndromes",
+   "anchor": "short_telomere_syndromes",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng telomere ngắn là một nhóm các rối loạn di truyền hiếm gặp liên quan đến việc rút ngắn telomere sớm, gây lão hóa sớm các cơ quan khác nhau."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét chẩn đoán ở bệnh nhân IPF < 50 tuổi."
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể chiếm ~ 15% IPF."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể khiến bệnh nhân có biểu hiện IPF ở độ tuổi trẻ bất thường."
+    },
+    {
+     "kind": "li",
+     "text": "Tiền sử gia đình: Một số dạng có lây truyền gen trội trên nhiễm sắc thể thường (xơ phổi gia đình)."
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện lâm sàng ngoài phổi"
+    },
+    {
+     "kind": "li",
+     "text": "Ngụ ý:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xám sớm (< 30 tuổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sắc tố da dạng lưới."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loạn dưỡng móng tay."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bạch sản niêm mạc miệng."
+    },
+    {
+     "kind": "li",
+     "text": "Suy tủy xương Myelodysplastic:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm tiểu cầu, tăng hồng cầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu bất sản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh bạch cầu cấp tính."
+    },
+    {
+     "kind": "li",
+     "text": "Xơ gan."
+    },
+    {
+     "kind": "li",
+     "text": "Độ nhạy bức xạ."
+    },
+    {
+     "kind": "li",
+     "text": "Nhạy cảm với một số thuốc ức chế miễn dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Vô sinh."
+    },
+    {
+     "kind": "s",
+     "text": "xét nghiệm chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Chiều dài Telomere của máu ngoại vi có thể được kiểm tra. Chiều dài dưới bách phân vị thứ mười cho tuổi hỗ trợ chẩn đoán hội chứng telomere ngắn. Đánh giá chiều dài telomere có lợi thế là xét nghiệm này phải tương đối mạnh mẽ bất kể đột biến gen cơ bản có được biết đến hay không. (33258668)"
+    },
+    {
+     "kind": "li",
+     "text": "Bảng gen có thể đánh giá các đột biến cơ bản."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Quản lý IPF tương tự như IPF vô căn."
+    },
+    {
+     "kind": "li",
+     "text": "Chăm sóc hỗ trợ chung:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc xét nghiệm chức năng gan để đánh giá xơ gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chống chỉ định với thuốc ức chế xương.",
+     "compare": "Bone-marrow suppressive medications are contraindicated."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng telomere ngắn có thể gây ra các vấn đề với ghép phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Một số thuốc chống thải ghép tiêu chuẩn ức chế tủy xương, làm cho chúng có khả năng chống chỉ định (đặc biệt là azathioprine). (33258668; 36630775)",
+     "compare": "(1) Some standard anti-rejection medications suppress bone marrow, making them potentially contraindicated (especially azathioprine). ( 33258668 ; 36630775 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Bệnh nhân có thể có tỷ lệ tử vong tăng và tăng tỷ lệ rối loạn chức năng đồng loại mạn tính. (33258668)"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc tư vấn di truyền cho các thành viên trong gia đình."
+    }
+   ]
+  },
+  {
+   "title": "Xơ phổi tiến triển",
+   "en": "progressive pulmonary fibrosis",
+   "anchor": "progressive_pulmonary_fibrosis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "khái niệm về xơ phổi tiến triển (PPF)"
+    },
+    {
+     "kind": "li",
+     "text": "PPF đề cập đến những bệnh nhân bị ILD có nguyên nhân đã biết hoặc chưa biết ngoài IPF, với bằng chứng về xơ hóa tiến triển."
+    },
+    {
+     "kind": "li",
+     "text": "Hình dưới đây minh họa những bệnh nào có khả năng gây ra PPF nhất:"
+    },
+    {
+     "kind": "p",
+     "text": "Bệnh phổi kẽ biểu hiện xơ phổi tiến triển (PPF). Diện tích bóng mờ đại diện cho tỷ lệ ước tính của bệnh nhân với các loại ILD khác nhau biểu hiện PPF. AFOP = viêm phổi kẽ cấp tính và viêm phổi tổ chức; AIP = viêm phổi kẽ cấp tính; COP = viêm phổi tổ chức mật mã; DM = viêm da cơ; HP = viêm phổi quá mẫn; iDIP = DIP vô căn; IIP = viêm phổi kẽ vô căn; iLIP = viêm phổi kẽ bạch huyết vô căn; iNSIP = viêm phổi kẽ vô căn không đặc hiệu; iPPFE = viêm xơ hóa nhu mô phổi vô căn; LAM = lymphangioleiomyomatosis; LCH = Langerhans cell histiocytosis; MCTD = bệnh mô liên kết hỗn hợp; PAP = protein phế nang phổi; PM = viêm đa cơ; RA = viêm khớp dạng thấp; SLE = lupus ban đỏ hệ thống; SSc = xơ cứng hệ thống. (35486072)"
+    },
+    {
+     "kind": "s",
+     "text": "định nghĩa xơ phổi tiến triển"
+    },
+    {
+     "kind": "li",
+     "text": "Trong năm qua phải có ít nhất hai trong ba tiêu chí sau đây, không có giải thích thay thế:"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Các triệu chứng hô hấp nặng hơn."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Bằng chứng sinh lý về sự tiến triển của bệnh (hoặc sau đây):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FVC giảm > 5% dự đoán trong vòng một năm theo dõi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DLCO giảm > 10% dự đoán trong vòng một năm theo dõi (được điều chỉnh huyết sắc tố)."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Bằng chứng phóng xạ về sự tiến triển của bệnh (một hoặc nhiều điều sau đây):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng mức độ hoặc mức độ nghiêm trọng của giãn phế quản kéo và giãn phế quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ mờ kính mặt đất mới với giãn phế quản kéo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "- Kính mới."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng mức độ hoặc tăng độ thô của bất thường lưới."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tạo tổ ong mới hoặc tăng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng mất thể tích thùy."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị rõ ràng sẽ khác nhau, tùy thuộc vào bệnh phổi cụ thể."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị chống xơ hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nintedanib được khuyến cáo cho bệnh nhân bị xơ hóa tiến triển mặc dù xử trí bệnh cụ thể theo tiêu chuẩn. (35486072) Khuyến nghị này chủ yếu dựa trên thử nghiệm INBUILD."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pirfenidone cũng có vẻ có hiệu quả đối với PPF. Bằng chứng ít mạnh mẽ hơn, nhưng bằng chứng ở mức RCT hỗ trợ điều này. (33798455, 37055085, 31578169)"
+    }
+   ],
+   "figure": true
+  }
+ ]
+}

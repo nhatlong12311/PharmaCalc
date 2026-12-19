@@ -1,0 +1,4506 @@
+{
+ "title": "Pharmacotherapy basics",
+ "date": "2025-04-12",
+ "sections": [
+  {
+   "title": "Nguyên tắc chung về quản lý sử dụng thuốc toàn diện (CMM)",
+   "en": "general principles of comprehensive medication management (CMM)",
+   "anchor": "general_principles_of_comprehensive_medication_management_(CMM)",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "shortmedlist",
+     "text": "Rút gọn danh sách thuốc tối đa bằng cách ngừng các thuốc không cần thiết"
+    },
+    {
+     "kind": "li",
+     "text": "Số lượng tương tác thuốc tiềm năng bằng n (n-1)/2, trong đó n là số lượng thuốc mà bệnh nhân hiện đang dùng. Như được hiển thị dưới đây, đây là một chức năng parabol tăng đáng kể với số lượng thuốc ngày càng tăng."
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ các tác dụng phụ của thuốc ở ICU cao gấp đôi so với ở khoa chung. Tuy nhiên, tỷ lệ này tương đương với tỷ lệ phòng chung khi điều chỉnh cho số lượng thuốc cao hơn được dùng trong ICU. Điều này cho thấy rằng sử dụng ít thuốc hơn sẽ khiến bệnh nhân có nguy cơ thấp hơn về các tác dụng phụ của thuốc. (Erstad 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân thường dùng một số loại thuốc tại nhà. Nếu tất cả các loại thuốc này vẫn tiếp tục được sử dụng, danh sách thuốc có thể trở nên dài không thể kiểm soát. Khi nghi ngờ, thuốc tại nhà thường nên được tổ chức tại thời điểm nhập ICU. (Điều này được thảo luận thêm trong chương về hòa giải thuốc trong ICU:)",
+     "links": [
+      [
+       "medrec",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "problemmeds",
+     "text": "Tránh các thuốc dễ gây biến cố",
+     "compare": "avoid problematic drugs"
+    },
+    {
+     "kind": "s",
+     "text": "Thế nào là thuốc dễ gây biến cố?"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc có vấn đề là bất kỳ loại thuốc nào gây khó khăn cho việc cung cấp dược lý trị liệu ICU an toàn, hiệu quả."
+    },
+    {
+     "kind": "li",
+     "text": "Lý do mà một loại thuốc có thể có vấn đề bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Chỉ số điều trị hẹp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Nồng độ thuốc nên được theo dõi, nhưng không thể theo dõi nhanh tại bệnh viện của bạn (nồng độ thuốc gửi đi thường trở lại quá muộn để có bất kỳ trợ giúp nào)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Thuốc có liên quan đến nhiều tương tác thuốc-thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Thuốc có tác dụng độc hại (ví dụ, độc tính trên thận, tác dụng pro-delirium), đặc biệt nếu nguy cơ này xảy ra ở mức độ thuốc điều trị."
+    },
+    {
+     "kind": "li",
+     "text": "Chúng tôi thường buộc phải sử dụng một loại thuốc có vấn đề (ví dụ, tacrolimus cho người nhận ghép tạng). Tuy nhiên, thường cón thể tránh cáck loại thuốc cón vấn đề (ví dụ, chọn sử dụng levetiracetam thay vì phenytoin để kiểm soát cơn động kinh).",
+     "compare": "We are often forced to use a problematic drug (e.g., tacrolimus for organ transplant recipients). However, often it’s possible to avoid problematic drugs (e.g., choosing to use levetiracetam rather than phenytoin for the management of seizures)."
+    },
+    {
+     "kind": "s",
+     "text": "Ví dụ về các thuốc dễ gây biến cố"
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế CYP3A4 mạnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clarithromycin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ritonavir, Indinavir (bao gồm PaxlovidTM cho COVID)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống nấm Azole (hầu hết)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số thuốc SSRI (fluvoxamine, nefazodone)."
+    },
+    {
+     "kind": "li",
+     "text": "Cuộn cảm CYP3A4:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rifampin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carbamazepine > oxcarbazepine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Efavirenz, nevirapine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nafcillin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenobarbital (tiếp xúc liên tục)."
+    },
+    {
+     "kind": "li",
+     "text": "Chất cảm ứng P-glycoprotein:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carbamazepine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dexamethasone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rifampin."
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế P-glycoprotein:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diltiazem/verapamil, nicardipine (cũng ức chế CYP3A4)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ranolazine (chất ức chế P-gp vừa phải, cũng là chất ức chế CYP3A4 yếu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc kháng nấm Azole."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lopinavir, ritonavir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Erythromycin."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc độc thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh những điều này, đặc biệt là kết hợp (trừ bệnh nhân vô niệu mãn tính khi chạy thận nhân tạo).",
+     "compare": "Avoid these, especially in combination (except for patients with chronic anuria on hemodialysis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vancomycin đáng được đề cập đặc biệt ở đây vì độc tính trên thận và cửa sổ điều trị hẹp. Trong số những bệnh nhân nặng có chức năng thận thay đổi, thường rất khó đạt được liều vancomycin an toàn và hiệu quả.",
+     "compare": "Vancomycin deserves special mention here because of its nephrotoxicity and narrow therapeutic window. Among critically ill patients with shifting renal function, it’s often difficult to achieve safe and effective vancomycin dosing."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nephrotoxin được liệt kê ở đây.",
+     "links": [
+      [
+       "aki",
+       "nephrotoxins"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Khó đo mức trong thời gian thực (sẽ phụ thuộc vào khả năng phòng thí nghiệm địa phương):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền Lidocaine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenytoin kết hợp với axit valproic (đây là sự kết hợp khủng khiếp của các loại thuốc mà nói chung nên tránh; cách duy nhất để làm tốt điều này là với sự hỗ trợ của xét nghiệm có thể nhanh chóng xoay quanh nồng độ valproic và phenytoin tự do)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Bảng kiểm hằng ngày về quản lý sử dụng thuốc toàn diện (CMM)",
+   "en": "daily checklist for comprehensive medication management (CMM)",
+   "anchor": "daily_checklist_for_comprehensive_medication_management_(CMM)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Danh sách kiểm tra sau đây có thể mất ~ 5-10 phút để hoàn thành (tùy thuộc vào mức độ phức tạp của bệnh nhân). Nếu không có dược sĩ, sẽ không có thời gian để thực hiện CMM trong các buổi sáng. Trong tình huống đó, thuốc có thể được xem xét và tối ưu hóa trong các vòng buổi sáng, với CMM được thực hiện sau đó như một kiểm tra an toàn thứ cấp. Một cụm từ thông minh để giúp tạo điều kiện cho việc này bằng cách sử dụng hồ sơ y tế điện tử Epic là đây."
+    },
+    {
+     "kind": "s",
+     "text": "[#1] Rà soát danh sách thuốc hiện tại và các thuốc dùng tại nhà"
+    },
+    {
+     "kind": "s",
+     "text": "Rà soát nhanh danh sách thuốc đang dùng"
+    },
+    {
+     "kind": "li",
+     "text": "Dọn dẹp danh sách thuốc bằng cách ngừng sử dụng các loại thuốc đã lỗi thời."
+    },
+    {
+     "kind": "li",
+     "text": "Luôn luôn hỏi: Chúng ta có thể dừng lại điều gì?"
+    },
+    {
+     "kind": "s",
+     "text": "xem xét danh sách thuốc tại nhà"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc tại nhà chủ yếu có liên quan trong vài ngày đầu tiên nhập ICU."
+    },
+    {
+     "kind": "li",
+     "text": "Tập trung vào các loại thuốc không nên ngừng sử dụng (ví dụ, benzodiazepin mạn tính, opioid mạn tính, clonidine, thuốc Parkinson, thuốc chống động kinh, glucocorticoid)."
+    },
+    {
+     "kind": "li",
+     "text": "Lưu ý rằng hầu hết các loại thuốc tại nhà thường phải ngưng sử dụng ở ICU."
+    },
+    {
+     "kind": "s",
+     "text": "[#2] Tính liều thuốc dựa trên mức lọc cầu thận (GFR) phù hợp"
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ creatinine động: Ước tính GFR tĩnh sẽ không chính xác."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng thanh thải qua thận (ARC)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức lọc cầu thận gợi ý ARC:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Mức lọc cầu thận > 87 ml/phút/1.73m2 (96% sens/58% spec)",
+     "compare": "GFR >87 ml/min/1.73m2 (96% sens/58% spec)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Mức lọc cầu thận > 97 ml/phút/1.73m2 (86% sens/71% spec)",
+     "compare": "GFR >97 ml/min/1.73m2 (86% sens/71% spec)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "GFR > 125 ml/phút/1,73m2 (31% sens/95% spec)",
+     "compare": "GFR >125 ml/min/1.73m2 (31% sens/95% spec)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố nguy cơ của ARC:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tuổi <50"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nam"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh ít sâu sắc hơn (không có suy đa tạng)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Trạng thái tăng chuyển hóa (nhiễm trùng huyết, chấn thương, chấn thương thần kinh)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Creatinin thấp không phải do khối lượng cơ thấp"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận thêm về tăng cường thanh thải thận là ở đây.",
+     "links": [
+      [
+       "gfr",
+       "augmented_renal_clearance"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh béo phì: Sử dụng GFR không chỉ số (GFR x BSA/1,73)."
+    },
+    {
+     "kind": "li",
+     "text": "CRRT :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xác định tỷ lệ dịch thải (bằng tỷ lệ thanh thải)."
+    },
+    {
+     "kind": "s",
+     "text": "[#3] Xác định cân nặng phù hợp để tính liều",
+     "compare": "[#3] determine the correct dosing weight"
+    },
+    {
+     "kind": "s",
+     "text": "Béo phì nặng"
+    },
+    {
+     "kind": "li",
+     "text": "Các loại thuốc khác nhau được định lượng dựa trên trọng lượng khác nhau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng thực tế."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều chỉnh trọng lượng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng cơ thể lý tưởng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng cơ thể gầy."
+    },
+    {
+     "kind": "li",
+     "text": "Trọng lượng chính xác để sử dụng phụ thuộc vào thuốc và phải được tìm kiếm riêng lẻ.",
+     "compare": "The correct weight to use depends on the drug and must be looked up individually."
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm thông tin về điều này dưới đây.)",
+     "links": [
+      [
+       "pharmacokinetics",
+       "obesitytx"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "trọng lượng cơ thể thấp"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân có trọng lượng cơ thể thấp (ví dụ: <50 kg), hãy cân nhắc điều này khi dùng thuốc.",
+     "compare": "For patients with low body weight (e.g., <50 kg), consider this when dosing medications."
+    },
+    {
+     "kind": "li",
+     "text": "(Liều Enoxaparin được thảo luận dưới đây trong phần dự phòng DVT)",
+     "compare": "(Enoxaparin dosing is discussed below in the section on DVT prophylaxis)"
+    },
+    {
+     "kind": "s",
+     "text": "[#4] Theo dõi nồng độ thuốc trong điều trị – Kiểm tra hằng ngày một số thuốc nguy cơ cao"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc kiểm tra các mức sau hàng ngày ở những bệnh nhân nặng, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "INR (để chuẩn độ warfarin)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tacrolimus."
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi hàng ngày theo lịch trình có thể giúp tự động hóa quá trình giám sát và ngăn mọi người quên về các loại thuốc này."
+    },
+    {
+     "kind": "s",
+     "text": "[#5] Đường dùng thuốc và chế độ dinh dưỡng đã phù hợp chưa?"
+    },
+    {
+     "kind": "p",
+     "text": "Dinh dưỡng đầy đủ?"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân NPO?"
+    },
+    {
+     "kind": "li",
+     "text": "Nên bắt đầu dinh dưỡng?"
+    },
+    {
+     "kind": "li",
+     "text": "(Khả năng nhận được dinh dưỡng có thể tương quan với khả năng dùng thuốc đường ruột.)"
+    },
+    {
+     "kind": "p",
+     "text": "Xem xét chuyển đổi IV -> PO"
+    },
+    {
+     "kind": "li",
+     "text": "Cải thiện và có thể nuốt thuốc."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc có sinh khả dụng cao."
+    },
+    {
+     "kind": "li",
+     "text": "Cẩn thận với tương tác đường ruột (ví dụ, canxi, magiê)."
+    },
+    {
+     "kind": "p",
+     "text": "Xem xét chuyển đổi PO> IV"
+    },
+    {
+     "kind": "li",
+     "text": "NPO cho thủ tục."
+    },
+    {
+     "kind": "li",
+     "text": "Lượng PO không đáng tin cậy do buồn nôn/nôn/vôi."
+    },
+    {
+     "kind": "li",
+     "text": "Sốc."
+    },
+    {
+     "kind": "li",
+     "text": "Cho ăn qua ống thông (sinh khả dụng của thuốc nghiền, thuốc được phân phối qua ống thường không rõ ràng)."
+    },
+    {
+     "kind": "s",
+     "text": "Đường tiêm dưới da"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh dùng ở bệnh nhân bị giảm tưới máu hoặc đang dùng thuốc vận mạch.",
+     "compare": "Avoid in patients on malperfusion/pressors."
+    },
+    {
+     "kind": "s",
+     "text": "[#6] tìm kiếm tương tác thuốc-thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với các phác đồ thuốc phức tạp, chương trình kiểm tra tương tác có thể được sử dụng để tìm kiếm tương tác thuốc-thuốc."
+    },
+    {
+     "kind": "s",
+     "text": "[#7] Quản lý sử dụng thuốc kháng vi sinh vật"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dữ liệu vi sinh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng sinh hiện tại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ Procalcitonin."
+    },
+    {
+     "kind": "li",
+     "text": "Hành động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thu hẹp hoặc ngừng sử dụng kháng sinh.",
+     "compare": "Narrow or discontinue antibiotics as able."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc kéo dài thời gian truyền beta-lactam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xác định thời gian ngừng uống kháng sinh."
+    },
+    {
+     "kind": "s",
+     "text": "[#8] Đánh giá đau, giảm đau và xử trí sảng"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc uống acetaminophen theo lịch trình."
+    },
+    {
+     "kind": "li",
+     "text": "Propofol:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc chuyển từ propofol sang dexmedetomidine để tạo điều kiện rút ống nội khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét nồng độ triglyceride cho bệnh nhân truyền propofol."
+    },
+    {
+     "kind": "s",
+     "text": "[#9] SUP (dự phòng loét do stress)"
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định dự phòng loét do stress (SUP) theo từ gợi nhớ SICC"
+    },
+    {
+     "kind": "li",
+     "text": "Lưng."
+    },
+    {
+     "kind": "li",
+     "text": "Nâng CP."
+    },
+    {
+     "kind": "li",
+     "text": "C rối loạn đông máu."
+    },
+    {
+     "kind": "li",
+     "text": "C. irrhosis."
+    },
+    {
+     "kind": "li",
+     "text": "Tiền nhập học PUD/GERD."
+    },
+    {
+     "kind": "s",
+     "text": "Biện pháp ưu tiên để dự phòng loét do stress (SUP)"
+    },
+    {
+     "kind": "li",
+     "text": "PPI liều thấp (thường là 40 mg mỗi ngày; thảo luận thêm ở đây).",
+     "compare": "Low-dose PPI (usually 40 mg daily; discussed further here ).",
+     "links": [
+      [
+       "gib",
+       "SUP_(stress_ulcer_prophylaxis)"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#10] Dự phòng huyết khối tĩnh mạch sâu (DVT) và quản lý sử dụng thuốc chống đông"
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét bằng chứng chảy máu (huyết sắc tố giảm)."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét các thuốc chống đông máu hiện tại và chỉ định của chúng."
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên tắc tính liều dự phòng huyết khối tĩnh mạch sâu (DVT)",
+     "compare": "general dosing of DVT prophylaxis"
+    },
+    {
+     "kind": "li",
+     "text": "GFR <30 ml/phút: 5000 U SQ heparin q8hr.",
+     "compare": "GFR <30 ml/min: 5000 U SQ heparin q8hr."
+    },
+    {
+     "kind": "li",
+     "text": "GFR > 30 ml/phút:",
+     "compare": "GFR >30 ml/min:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thừa cân (< 45 kg): 30 mg enoxaparin mỗi ngày.",
+     "compare": "Underweight (<45 kg): 30 mg enoxaparin daily."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân: 40 mg enoxaparin mỗi ngày.",
+     "compare": "Most patients: 40 mg enoxaparin daily."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nặng > 120 kg: Xem xét 0,25 mg/kg enoxaparin SQ mỗi 12 giờ. (Rodina 2010; Hướng dẫn của Canada)",
+     "compare": "Weight >120 kg: Consider 0.25 mg/kg enoxaparin SQ every 12 hours. ( Rondina 2010 ; Canadian guidelines )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm ở đây.)",
+     "links": [
+      [
+       "heparin",
+       "dvtpxenoxadose"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "P-glycoprotein",
+   "en": "p-glycoprotein",
+   "anchor": "p-glycoprotein",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Cơ chất của P-glycoprotein"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc tim mạch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DOACs: Apixaban, rivaroxaban, edoxaban, dabigatran."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ticagrelor."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Colchicine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Verapamil."
+    },
+    {
+     "kind": "li",
+     "text": "Linh tinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Linezolid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dexamethasone, hydrocortisone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ondansetron."
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cyclosporine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Methotrexate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loperamide (ức chế P-glycoprotein có thể làm tăng thâm nhập CNS & tác dụng an thần)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế protease."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống ung thư."
+    },
+    {
+     "kind": "s",
+     "text": "chất ức chế P-glycoprotein"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Nhiều loại thuốc được xử lý bởi cả P-glycoprotein và CYP3A4 (ví dụ, colchicine). Những loại thuốc này có thể có tương tác mạnh với các thuốc ức chế kép cả P-glycoprotein và CYP3A4 (xem văn bản màu tím bên dưới). Các loại thuốc thường được sử dụng là chất ức chế kép P-glycoprotein và CYP3A4 bao gồm: amiodarone, diltiazem, ranolazine, ticagrelor và thuốc chống nấm azole."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc tim mạch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Amiodarone/Ronaderone nhóm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Amiodarone (P-gp-i yếu, AUCR 1.4) - cũng ức chế CYP3A4, CYP2C9, CYP2D6 và OCT 2."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Dronaderone (P-gp-i yếu, AUCR 1.9) - cũng là một chất ức chế vừa phải ở CYP3A4, CYP2D6."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] CCBs Nondihyropyridine và nicardipine:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Diltiazem (P-gp-i vừa phải) - cũng là một chất ức chế vừa phải của CYP3A4."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Verapamil (P-gp-i vừa phải) - cũng ức chế CYP3A4."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nicardipine (P-gp-i mạnh) - cũng ức chế CYP3A4, CYP2D6, CYP2C8, CYP2C19"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(Carvedilol gây ức chế P-glycoprotein tối thiểu với AURC 1,2). (40349292)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Các thuốc tim khác bao gồm ticagrelor, ranolazine:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ticagrelor (P-gp-i tối thiểu, AURC 1.3) - cũng ức chế vận chuyển CYP3A4, BCRP. (40349292)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ranolazine (P-gp-i vừa phải) - cũng yếu CYP3A4i, CYP2D6i vừa phải, chất ức chế OCT2."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Quinidine (P-gp-i yếu, AUCR 2) - cũng là chất ức chế mạnh CYP 2 D 6."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Propafenone."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống nấm Azole:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Voriconazole (P-gp-i mạnh) - cũng mạnh CYP3A4i, CYP2C19i vừa phải, CYP2C9i yếu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Posaconazole (P-gp-i vừa phải nhẹ) - cũng mạnh CYP3A4i."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Itraconazole (P-gp-i mạnh) - cũng mạnh CYP3A4i."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Isavuconazole (P-gp-i nhẹ) - cũng CYP3A4i vừa phải, CYP2C9i nhẹ, CYP2C19i nhẹ."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cyclosporine (P-gp-i nhẹ AUCR 1.8) - cũng ức chế các chất vận chuyển CYP3A4, OATP1B1."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tacrolimus (P-gp-i nhẹ)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc kháng vi-rút (thường cũng ức chế CYP3A4):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lopinavir (P-gp-i mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ritonavir (P-gp-i mạnh, cũng ức chế sự hấp thu OATP)."
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Azithromycin (P-gp-i yếu với AURC 1,6; có thể đảo ngược)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Erythromycin (P-gp-i vừa phải; không thể đảo ngược) - cũng CYP1A2i, CYP3A4i vừa phải."
+    },
+    {
+     "kind": "s",
+     "text": "Chất cảm ứng P-glycoprotein"
+    },
+    {
+     "kind": "li",
+     "text": "Carbamazepine (mạnh) - cũng gây ra CYP1A2 (mạnh), CYP2B6 (vừa phải), CYP2C9 (vừa phải), CYP2C19, CYP3A4 (mạnh)."
+    },
+    {
+     "kind": "li",
+     "text": "Dexamethasone (mạnh mẽ; điều này có thể hạn chế hiệu quả của dexamethasone theo thời gian) - cũng gây ra CYP2C9, CYP2C19, CYP3A4."
+    },
+    {
+     "kind": "li",
+     "text": "Phenytoin (mạnh) - cũng gây ra CYP2C9, CYP2C19, CYP3A4."
+    },
+    {
+     "kind": "li",
+     "text": "Rifampin (cảm ứng P-gp mạnh và cũng là chất ức chế P-gp thoáng qua sau mỗi liều) - cũng gây ra CYP1A2, CYP2B6 (vừa phải), CYP2C9 (vừa phải), CYP2C19 (vừa phải), CYP3A4 (mạnh) và ức chế chất vận chuyển OATP1B1."
+    },
+    {
+     "kind": "li",
+     "text": "Cảm ứng CYP3A4 là một yếu tố dự đoán cảm ứng P-glycoprotein (chúng được điều chỉnh bởi kích hoạt phiên mã thông qua cùng một thụ thể hạt nhân). (40349292)"
+    },
+    {
+     "kind": "s",
+     "text": "Cơ bản về P-glycoprotein"
+    },
+    {
+     "kind": "li",
+     "text": "P-glycoprotein là một bơm thuốc trào ngược nằm trong nhiều rào cản trong cơ thể con người:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường ruột: P-glycoprotein hạn chế hấp thu thuốc. Nó cũng có thể tăng cường thời gian thuốc tiếp xúc với CYP 3 A 4."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gan, thận: P-glycoprotein thúc đẩy loại bỏ thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hàng rào máu não: P-glycoprotein bơm thuốc ra khỏi não."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rau thai: P-glycoprotein bơm thuốc ra khỏi thai nhi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lymphocyte: P-glycoprotein bơm thuốc ra khỏi tế bào."
+    },
+    {
+     "kind": "li",
+     "text": "Các chất cảm ứng P-glycoprotein chủ yếu hoạt động để giảm sinh khả dụng."
+    },
+    {
+     "kind": "li",
+     "text": "Các chất ức chế P-glycoprotein có thể làm tăng sinh khả dụng và/hoặc giảm độ thanh thải."
+    },
+    {
+     "kind": "s",
+     "text": "Ức chế P-glycoprotein quan trọng như thế nào?"
+    },
+    {
+     "kind": "li",
+     "text": "Cảm ứng hoặc ức chế P-glycoprotein đơn độc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường có một tác động hạn chế."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngoại lệ: digoxin, dabigatran. (Erstad 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng phối hợp trên hệ enzyme P-glycoprotein PLUS CYP: có thể có tác động lớn hơn (đặc biệt khi ức chế CYP mạnh)."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn của FDA chỉ ra rằng chất ức chế P-glycoprotein được định nghĩa là một loại thuốc gây ức chế P-glycoprotein trong ống nghiệm và gây ra > 1,5 lần tăng diện tích dưới đường cong đối với dabigatran, digoxin hoặc edoxaban. (40349292)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin là đầu dò tham chiếu cho hoạt động P-glycoprotein thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dabigatran và fexofenidine là các đầu dò tham chiếu cho hoạt động P-glycoprotein đường ruột."
+    }
+   ]
+  },
+  {
+   "title": "Sự đẩy thuốc khỏi vị trí gắn trên protein vận chuyển",
+   "en": "displacement from a carrier protein",
+   "anchor": "displacement_from_a_carrier_protein",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, sự dịch chuyển chỉ gây ra những thay đổi nhỏ về mức độ thuốc tự do (nồng độ thuốc tự do tăng có thể làm tăng chuyển hóa thuốc và phân bố mô, dẫn đến nồng độ thuốc tự do tương đối ổn định). Tuy nhiên, tiêm tĩnh mạch nhanh có thể có nhiều thay đổi đáng kể hơn về mức độ thuốc tự do."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc có nhiều khả năng bị ảnh hưởng nhất có các đặc tính sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Khối lượng phân phối nhỏ (đối với các thuốc có Vd lớn hơn, sự gia tăng mức độ tự do có thể làm tăng sự thâm nhập mô với việc duy trì mức độ thuốc tương tự)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] > 80% liên kết protein."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Chỉ số điều trị hẹp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Phân số tự do so với liên kết không ảnh hưởng đến chuyển hóa thuốc. Điều này có thể xảy ra trong các tình huống sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[i] Tỷ lệ chiết xuất gan cao (tất cả các loại thuốc trong máu được làm sạch, ví dụ có thể bao gồm lidocaine, verapamil, propafenone). (Levenson 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[ii] Chuyển hóa phenytoin dễ dàng bão hòa, do đó phenytoin được loại bỏ thông qua dược động học không thứ tự. Tỷ lệ thanh thải phenytoin vẫn không đổi bất kể nồng độ của thuốc. (Erstad 2022, Peck 2021)"
+    },
+    {
+     "kind": "li",
+     "text": "Sự dịch chuyển có thể gây ra sai sót khi chuẩn độ thuốc so với tổng mức thuốc (chứ không phải là mức thuốc tự do)."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết những gì được gọi là tương tác \"liên kết protein\" thực sự phản ánh các biến thể trong chuyển hóa thuốc. (Peck 2021)"
+    },
+    {
+     "kind": "s",
+     "text": "albumin"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể liên kết với thuốc có tính axit, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống động kinh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhóm benzodiazepine."
+    },
+    {
+     "kind": "li",
+     "text": "Phản ứng giai đoạn cấp tính âm tính (mức độ giảm nhiễm trùng huyết hoặc căng thẳng cấp tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Phenytoin có thể bị ảnh hưởng; thảo luận ở đây:"
+    },
+    {
+     "kind": "s",
+     "text": "glycoprotein axit alpha-1"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể liên kết các thuốc cơ bản, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lidocaine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Opioid tổng hợp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngộ độc thuốc chống trầm cảm ba vòng."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố ảnh hưởng đến mức độ glycoprotein alpha-1-acid:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm trong:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thai kỳ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Urê huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Viêm gan, xơ gan."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Suy dinh dưỡng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cường giáp."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hội chứng thận hư."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng trong:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phản ứng căng thẳng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh viêm ruột, RA, SLE."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "NMCT cấp."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chấn thương."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Động kinh."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đột quỵ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phẫu thuật."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bỏng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hầu hết các bệnh ung thư (trừ tuyến tụy)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Viêm cầu thận cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ghép tạng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Béo phì. (Levenson 2023)"
+    }
+   ]
+  },
+  {
+   "title": "Các enzym CYP",
+   "en": "CYP enzymes",
+   "anchor": "CYP_enzymes",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương về hệ enzym CYP"
+    },
+    {
+     "kind": "li",
+     "text": "Các enzyme CYP thực hiện chuyển hóa giai đoạn I (oxy hóa, thủy phân, khử), làm cho thuốc trở nên ưa nước hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Enzyme CYP chủ yếu nằm ở gan, nhưng cũng nằm ở ruột non, phổi và thận."
+    },
+    {
+     "kind": "s",
+     "text": "Nguy cơ tương tác thuốc do chất ức chế CYP"
+    },
+    {
+     "kind": "li",
+     "text": "Ức chế CYP có thể gây tích tụ thuốc nền."
+    },
+    {
+     "kind": "li",
+     "text": "Sự tích lũy đáng kể về mặt lâm sàng có thể xảy ra nếu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ số điều trị hẹp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc không được chuyển hóa bằng các con đường thay thế."
+    },
+    {
+     "kind": "s",
+     "text": "Nguy cơ tương tác thuốc do chất cảm ứng CYP"
+    },
+    {
+     "kind": "li",
+     "text": "Cảm ứng CYP có thể gây ra loại bỏ thuốc nền."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ đáng kể về mặt lâm sàng có thể xảy ra nếu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ số điều trị hẹp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Enzyme CYP gây ra sự thanh thải đáng kể của thuốc."
+    },
+    {
+     "kind": "li",
+     "text": "Lưu ý rằng nếu một số con đường chuyển hóa chuyển hóa một loại thuốc, điều này có thể bảo vệ khỏi chất ức chế CYP nhưng không nhất thiết phải từ chất gây cảm ứng CYP."
+    },
+    {
+     "kind": "s",
+     "anchor": "1a2",
+     "text": "CYP 1A2"
+    },
+    {
+     "kind": "s",
+     "text": "Cơ chất của CYP1A2"
+    },
+    {
+     "kind": "li",
+     "text": "Acetaminophen."
+    },
+    {
+     "kind": "li",
+     "text": "Cloazpine (chính)."
+    },
+    {
+     "kind": "li",
+     "text": "Duloxetine (chính)."
+    },
+    {
+     "kind": "li",
+     "text": "Lidocaine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Melatonin (chính)."
+    },
+    {
+     "kind": "li",
+     "text": "Olanzapine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Theophylline (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Tizanidine (chính; độc tính nghiêm trọng có thể xảy ra khi kết hợp với một chất ức chế mạnh như ciprofloxacin)."
+    },
+    {
+     "kind": "s",
+     "text": "Chất ức chế CYP1A2"
+    },
+    {
+     "kind": "li",
+     "text": "Ciprofloxacin (mạnh; levofloxacin hoặc moxifloxacin có ít/không ức chế và có thể được sử dụng thay thế). (Muller 2016)"
+    },
+    {
+     "kind": "li",
+     "text": "Erythromycin (không thể đảo ngược)."
+    },
+    {
+     "kind": "li",
+     "text": "Fluvoxamine (LUVOX) (mạnh)."
+    },
+    {
+     "kind": "li",
+     "text": "Ethinyl estradiol."
+    },
+    {
+     "kind": "li",
+     "text": "Mexilitine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm vừa đến nặng có thể làm tăng nồng độ thuốc gấp đôi. (Erstad 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Chất cảm ứng CYP1A2"
+    },
+    {
+     "kind": "li",
+     "text": "Carbamazepine (mạnh)."
+    },
+    {
+     "kind": "li",
+     "text": "Rifampin (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital."
+    },
+    {
+     "kind": "li",
+     "text": "Hút thuốc lá."
+    },
+    {
+     "kind": "s",
+     "anchor": "2b6",
+     "text": "CYP 2B6"
+    },
+    {
+     "kind": "s",
+     "text": "Cơ chất của CYP2B6"
+    },
+    {
+     "kind": "li",
+     "text": "Bupropion (chính)."
+    },
+    {
+     "kind": "li",
+     "text": "Efavirenz (chính)."
+    },
+    {
+     "kind": "li",
+     "text": "Methadone."
+    },
+    {
+     "kind": "li",
+     "text": "Prasugrel."
+    },
+    {
+     "kind": "li",
+     "text": "Propofol (yếu)."
+    },
+    {
+     "kind": "li",
+     "text": "Ketamine (nhỏ, rõ rệt hơn ở liều cao)."
+    },
+    {
+     "kind": "s",
+     "text": "Chất ức chế CYP2B6"
+    },
+    {
+     "kind": "li",
+     "text": "Voriconazole (vừa phải)."
+    },
+    {
+     "kind": "s",
+     "text": "Chất cảm ứng CYP2B6"
+    },
+    {
+     "kind": "li",
+     "text": "Carbamazepine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Rifampin (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Mang thai."
+    },
+    {
+     "kind": "s",
+     "text": "nhận xét"
+    },
+    {
+     "kind": "li",
+     "text": "CYP 2B6 thường hoạt động kết hợp với các CYP khác."
+    },
+    {
+     "kind": "s",
+     "anchor": "2c9",
+     "text": "CYP 2C9"
+    },
+    {
+     "kind": "s",
+     "text": "Cơ chất của CYP2C9"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống động kinh và nồng độ thuốc tự do:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ketamine (nhỏ, không đáng kể về mặt lâm sàng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenobarbital (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenytoin (chính; ~ 90%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Axit valproic (yếu)."
+    },
+    {
+     "kind": "li",
+     "text": "NSAIDs :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Celecoxib (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diclofenac (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ibuprofen (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Indomethacin (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ketorolac (nhỏ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Meloxicam (chính)."
+    },
+    {
+     "kind": "li",
+     "text": "Rosuvastatin."
+    },
+    {
+     "kind": "li",
+     "text": "Ruxolitinib (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "S-warfarin (vừa phải; tương tác với amiodarone có thể gây tăng đáng kể nồng độ trong huyết tương). (Peck 2021)"
+    },
+    {
+     "kind": "li",
+     "text": "Voriconazole (yếu)."
+    },
+    {
+     "kind": "s",
+     "text": "Chất ức chế CYP2C9"
+    },
+    {
+     "kind": "li",
+     "text": "Amiodarone (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Azoles:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fluconazole (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Voriconazole (yếu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Isavuconazole (yếu)."
+    },
+    {
+     "kind": "li",
+     "text": "Isoniazid (yếu)."
+    },
+    {
+     "kind": "li",
+     "text": "Metronidazole (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Sulfamethoxazole (nhẹ)."
+    },
+    {
+     "kind": "li",
+     "text": "Axit Valproic."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm vừa đến nặng có thể làm tăng nồng độ thuốc gấp đôi. (Erstad 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Chất cảm ứng CYP2C9"
+    },
+    {
+     "kind": "li",
+     "text": "Carbamazepine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Dexamethasone."
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital (nhẹ; gây ra sự trao đổi chất của chính nó)."
+    },
+    {
+     "kind": "li",
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "text": "Rifampin (vừa phải)."
+    },
+    {
+     "kind": "s",
+     "text": "Lưu ý khác về CYP2C9"
+    },
+    {
+     "kind": "li",
+     "text": "Đa hình di truyền tồn tại, bao gồm CYP2C9 * 3, đã làm giảm hoạt động."
+    },
+    {
+     "kind": "s",
+     "anchor": "2c19",
+     "text": "CYP 2C19"
+    },
+    {
+     "kind": "s",
+     "text": "Cơ chất của CYP2C19"
+    },
+    {
+     "kind": "li",
+     "text": "Citalopram."
+    },
+    {
+     "kind": "li",
+     "text": "Clobazam (mạnh)."
+    },
+    {
+     "kind": "li",
+     "text": "Kích hoạt clopidogrel (mạnh)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "2C19 là cần thiết để chuyển đổi clopidogrel (một tiền chất) thành chất chuyển hóa hoạt động của nó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Omeprazole hoặc esomeprazole về mặt lý thuyết có thể ức chế sự kích hoạt clopidogrel, do đó làm giảm hoạt tính chống tiểu cầu của nó."
+    },
+    {
+     "kind": "li",
+     "text": "Diazepam (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Labetalol (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Lacosamide."
+    },
+    {
+     "kind": "li",
+     "text": "Phenytoin (nhỏ; ~ 10%)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế bơm proton:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Esomeprazole (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pantoprazole (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lansoprazole (mạnh)."
+    },
+    {
+     "kind": "li",
+     "text": "R-warfarin."
+    },
+    {
+     "kind": "li",
+     "text": "Venlafaxine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Voriconazole (mạnh)."
+    },
+    {
+     "kind": "s",
+     "text": "Chất ức chế CYP2C19"
+    },
+    {
+     "kind": "li",
+     "text": "Armodafinil (yếu)."
+    },
+    {
+     "kind": "li",
+     "text": "Hoa cúc"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fluconazole (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Voriconazole (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Isavuconazole (yếu; tác động lâm sàng tối thiểu)."
+    },
+    {
+     "kind": "li",
+     "text": "Fluoxetine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Isoniazid (yếu)"
+    },
+    {
+     "kind": "li",
+     "text": "Ketoconazole (vừa phải)"
+    },
+    {
+     "kind": "li",
+     "text": "Modafinil (vừa phải)"
+    },
+    {
+     "kind": "li",
+     "text": "Oxcarbazepine."
+    },
+    {
+     "kind": "li",
+     "text": "PPI"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Esomeprazole (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lansoprazole."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Omeprazole (yếu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Không phải pantoprazole.)"
+    },
+    {
+     "kind": "li",
+     "text": "Nước ép bưởi."
+    },
+    {
+     "kind": "s",
+     "text": "Chất cảm ứng CYP2C19"
+    },
+    {
+     "kind": "li",
+     "text": "Carbamazepine."
+    },
+    {
+     "kind": "li",
+     "text": "Dexamethasone."
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital."
+    },
+    {
+     "kind": "li",
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "text": "Rifampin (vừa phải)."
+    },
+    {
+     "kind": "s",
+     "text": "Nhận xét khác"
+    },
+    {
+     "kind": "li",
+     "text": "Tương tự như CYP2D6, có sự biến đổi di truyền đáng kể. ~ 25% dân số châu Á có thể là chất chuyển hóa kém. (Levenson 2023)"
+    },
+    {
+     "kind": "s",
+     "anchor": "2d6",
+     "text": "CYP 2D6"
+    },
+    {
+     "kind": "s",
+     "text": "Cơ chất của CYP2D6"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Thuốc chống loạn thần & chống nôn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Haloperidol (nhỏ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metoclopramide (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ondansetron (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quetiapine (nhỏ)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Chặn beta:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carvedilol (chính; ức chế mạnh làm tăng mức 2-3 lần)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metoprolol (chính; ức chế mạnh làm tăng mức độ 2-5x)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Propranolol (ít quan trọng hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Nhóm opioid:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Codeine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oxycodone (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tramadol (chính)."
+    },
+    {
+     "kind": "li",
+     "text": "[4] SSRIs và cộng sự:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Escitalopram (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Paroxetine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Venlafaxine (chính)."
+    },
+    {
+     "kind": "li",
+     "text": "Khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mexilitine (vừa phải)."
+    },
+    {
+     "kind": "s",
+     "text": "Chất ức chế CYP2D6"
+    },
+    {
+     "kind": "li",
+     "text": "Amiodarone (yếu)."
+    },
+    {
+     "kind": "li",
+     "text": "Celecoxib (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Metoclopramide."
+    },
+    {
+     "kind": "li",
+     "text": "Tâm linh/tinh thần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "propi Bupropion (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Citalopram (yếu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clobazam (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diphenhydramine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Doxepin (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Duloxetine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Escitalopram (yếu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fluoxetine (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Haloperidol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hydroxyzine (vừa phải; Ki 4-6 uM)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Paroxetine (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sertraline (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Qunidine (mạnh)."
+    },
+    {
+     "kind": "li",
+     "text": "Ranolazine (vừa phải)"
+    },
+    {
+     "kind": "li",
+     "text": "Ritonavir (yếu)."
+    },
+    {
+     "kind": "s",
+     "text": "Chất cảm ứng CYP2D6"
+    },
+    {
+     "kind": "li",
+     "text": "Không có."
+    },
+    {
+     "kind": "s",
+     "text": "Nhận xét khác"
+    },
+    {
+     "kind": "li",
+     "text": "Biến thể di truyền:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất chuyển hóa kém (không có alen chức năng) phổ biến nhất ở người da trắng (~ 10%), tiếp theo là người Mỹ gốc Phi (~ 5%), người Tây Ban Nha (~ 4%) và người châu Á (~ 1%). (32115202)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất chuyển hóa trung gian (một alen chức năng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển hóa mở rộng (hai alen chức năng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất chuyển hóa siêu nhanh (nhiều bản sao của một alen chức năng) phổ biến hơn ở các quần thể châu Phi và Địa Trung Hải."
+    },
+    {
+     "kind": "s",
+     "anchor": "3a4",
+     "text": "CYP3A4"
+    },
+    {
+     "kind": "s",
+     "text": "Nhận xét chung"
+    },
+    {
+     "kind": "li",
+     "text": "CYP3A4 nằm trong thành ruột, có thể làm tăng sự trao đổi chất lần đầu tiên của thuốc uống. (Levenson 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "Cơ chất của CYP3A4"
+    },
+    {
+     "kind": "li",
+     "text": "Tim mạch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiodarone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atorvastatin, simvastatin (nguy cơ tiêu cơ vân khi kết hợp với thuốc ức chế CYP3A4). (Muller 2016) Statin ít bị ảnh hưởng bao gồm pravastatin và rosuvastatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngộ độc thuốc chẹn kênh calci:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Amlodipin."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nifedipine."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Felodipine."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nicardipine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nimodopine (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Diltiazem."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Verapamil."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Prasugrel, ticargrelor."
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clarithromycin, erythromycin."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống đông"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rivaroxaban (50%; tăng nguy cơ chảy máu với verapamil/diltiazem; cũng lưu ý rằng verapamil/diltiazem ức chế P-glycoprotein, do đó có nhiều đường dẫn, theo đó chúng sẽ làm tăng nồng độ rivaroxaban). (37259844)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Apixaban (20%). (37259844)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "R-warfarin."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc kháng vi-rút:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nelfinavir, ritonavir, saquinavir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Boceprevir, Telaprevir."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế calcineurin (cyclosporine, tacrolimus)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sirolimus (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cyclophosphamide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dexamethasone > methylprednisolone, prednisolone > hydrocortisone. (Erstad 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Thần kinh"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhóm benzodiazepine:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Diazepam (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Midazolam (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhóm opioid:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Buprenorphine. (Chính)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Fentanyl **"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Methadone** (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Oxycodone ** (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống loạn thần:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Haloperidol (chính; 65%)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Quetiapine (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ketamine (tiểu học)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buspirone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carbamazepine (chính).**"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ondansetron ** (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trazodone ** (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Venlafaxine ** (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "PPI:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Esomeprazole (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lansoprazole (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Omeprazole (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pantoprazole (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Linh tinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bosentan (chính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Colchicine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc tránh thai."
+    },
+    {
+     "kind": "li",
+     "text": "** Chỉ định các loại thuốc có thể thúc đẩy hội chứng serotonin."
+    },
+    {
+     "kind": "s",
+     "text": "Chất ức chế CYP3A4"
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ciprofloxacin (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clarithromycin (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Erythromycin (vừa phải, không hồi phục)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc kháng vi-rút, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ritonavir, Indinavir (mạnh, không thể đảo ngược)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Điều này có thể được sử dụng có chủ ý để tăng mức độ ức chế protease."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có thể tăng gấp đôi nồng độ isavuconazole."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PAXLOVID (nirmatrelvir/ritonavir; mạnh, không thể đảo ngược)."
+    },
+    {
+     "kind": "li",
+     "text": "Azoles (vori > posa > fluc)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Voriconazole (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Posaconazole (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ketoconazole (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Itraconazole (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fluconazole ~ Isavuconazole (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Tim mạch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiodarone ; dronaderone (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amlodipine (vừa phải), nifedipine, nicardipine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diltiazem (vừa phải); verapamil (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ranolazine (yếu; chỉ phù hợp với các chất nhạy cảm với phạm vi điều trị hẹp)."
+    },
+    {
+     "kind": "li",
+     "text": "PPIs:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Esomeprazole (nhẹ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Omeprazole (nhẹ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Không dùng pantoprazole hoặc lansoprazole.)"
+    },
+    {
+     "kind": "li",
+     "text": "SSRIs:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fluvoxamine (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nefazodone (mạnh)."
+    },
+    {
+     "kind": "li",
+     "text": "(Axit valproic là chất ức chế yếu, không có ý nghĩa lâm sàng). (11736863)"
+    },
+    {
+     "kind": "s",
+     "text": "Chất cảm ứng CYP3A4"
+    },
+    {
+     "kind": "li",
+     "text": "Chống động kinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carbamazepine (mạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oxcarbazepine (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenobarbital & primidone (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenytoin (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc kháng virus & CF:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Efavirenz (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lumacaftor, lumacaftor-ivacaftor."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nevirapine."
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nafcillin (vừa phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rifampin (mạnh; có thể làm giảm một số mức thuốc 90%); rifabutin."
+    },
+    {
+     "kind": "li",
+     "text": "Dexamethasone (nhẹ)."
+    },
+    {
+     "kind": "li",
+     "text": "Cuộn cảm không dùng thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chấn thương sọ não có thể tăng gấp đôi hoạt động trong nhiều ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Saint John 's Wort."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mang thai."
+    }
+   ]
+  },
+  {
+   "title": "Bài tiết thuốc ở ống thận",
+   "en": "renal tubular secretion",
+   "anchor": "renal_tubular_secretion",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Những tương tác này thường không phải là vấn đề đáng kể. Chất ức chế duy nhất được thiết lập tốt của hệ thống OAT là probenecid (kết quả là giảm 30-90% độ thanh thải thận). Sự liên quan lâm sàng của các tương tác này có thể lớn hơn ở suy thận và đối với các thuốc có chỉ số điều trị rất hẹp (ví dụ, procainamide, methotrexate). (Erstad 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Chất vận chuyển anion hữu cơ 1 (OAT1)"
+    },
+    {
+     "kind": "li",
+     "text": "Chất nền:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acyclovir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Adefovir, Acidofovir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Methotrexate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oseltamavir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pravastatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Raltegravir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tenofovir."
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Probenecid."
+    },
+    {
+     "kind": "s",
+     "text": "Chất vận chuyển anion hữu cơ 2 (OAT2)"
+    },
+    {
+     "kind": "li",
+     "text": "Chất nền:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cidofovir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Famotidine, Ranitidine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oseltamavir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pravastatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Valacyclovir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tenofovir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Meropenem."
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bumetanide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Probenecid."
+    },
+    {
+     "kind": "s",
+     "text": "Chất vận chuyển cation hữu cơ 2 (OCT2)"
+    },
+    {
+     "kind": "li",
+     "text": "Chất nền:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiodarone, dofetilide, Procainamide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cisplatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diltiazem, verapamil."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Levofloxacin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metformin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lamivudine"
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc diệt cỏ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dolutegravir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quinolones."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "RilpiririneGenericName"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ritonavir."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trimethoprim."
+    }
+   ]
+  },
+  {
+   "title": "Xác định liều thuốc ở người béo phì",
+   "en": "drug dosing in obesity",
+   "anchor": "drug_dosing_in_obesity",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "obesitytx",
+     "text": "Hướng dẫn nhanh về sử dụng thuốc ở người béo phì"
+    },
+    {
+     "kind": "s",
+     "text": "[#1/5] Tính liều theo mức lọc cầu thận (GFR) chưa chuẩn hóa theo diện tích cơ thể"
+    },
+    {
+     "kind": "li",
+     "text": "CKD-EPI tính chỉ số lọc cầu thận (ml/phút/1,73 m2 BSA)."
+    },
+    {
+     "kind": "li",
+     "text": "Nên tính liều thuốc dựa trên GFR tuyệt đối, chưa chuẩn hóa theo diện tích bề mặt cơ thể. (29431542)"
+    },
+    {
+     "kind": "li",
+     "text": "GFR không chỉ mục = (GFR có chỉ mục) * (BSA của bệnh nhân/1,73 m 2)"
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về ước tính GFR trong béo phì là ở đây.)",
+     "links": [
+      [
+       "gfr",
+       "GFR_estimation_in_obesity"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#2/5] Tính đúng liều enoxaparin dự phòng"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc 0,25 mg/kg q12 giờ.",
+     "compare": "Consider 0.25 mg/kg q12 hours."
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm ở đây.",
+     "links": [
+      [
+       "heparin",
+       "enoxaparin"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#3/5] Tính liều propofol theo cân nặng hiệu chỉnh"
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi thứ tự để đảm bảo nó được tính ra khỏi trọng lượng cơ thể điều chỉnh."
+    },
+    {
+     "kind": "s",
+     "text": "[#4/5] Tra cứu các thuốc quan trọng để kiểm tra liều ở người béo phì nặng",
+     "compare": "[#4/5] Look up key medications to interrogate dosing in morbid obesity"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với BMI > 35, liều lượng thuốc có thể cần phải được chuẩn độ cụ thể (ví dụ: dựa trên trọng lượng điều chỉnh hoặc trọng lượng cơ thể gầy).",
+     "compare": "For BMI >35, drug dosing may need to be specifically titrated (e.g., based on adjusted weight or lean body weight)."
+    },
+    {
+     "kind": "li",
+     "text": "Tra cứu liều lượng của từng loại thuốc điều trị béo phì.",
+     "compare": "Look up the dosing of each drug for morbid obesity."
+    },
+    {
+     "kind": "s",
+     "text": "[#5/5] Tăng cường theo dõi nồng độ thuốc trong điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital nói riêng có thể không hoàn toàn dự đoán được, vì vậy kiểm tra mức độ có thể hữu ích."
+    },
+    {
+     "kind": "li",
+     "text": "Heparin hoặc enoxaparin: Nồng độ UFH hoặc nồng độ anti-Xa có thể hữu ích."
+    },
+    {
+     "kind": "s",
+     "anchor": "bodysize",
+     "text": "Các chỉ số về kích thước cơ thể"
+    },
+    {
+     "kind": "s",
+     "text": "béo phì & BMI"
+    },
+    {
+     "kind": "li",
+     "text": "Béo phì = BMI > 30 (~ 1/3 dân số Hoa Kỳ)"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp I = BMI 30-35 (liều thông thường thường là đủ)",
+     "compare": "Class I = BMI 30-35 (usual dosing is often adequate)"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp II = BMI 35-40"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp III = BMI > 40 (~ 10% dân số Hoa Kỳ; bệnh nhân thường bị loại trừ hoặc không có mặt trong các nghiên cứu thông thường, điều này làm phức tạp việc dùng thuốc). (Erstad 2022)",
+     "compare": "Class III = BMI >40 (~10% of the US population; patients often excluded or under-represented in usual studies, which complicates dosing). (Erstad 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Cân nặng nạc (LBW, khối lượng cơ thể không chứa mỡ)"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ số tốt nhất của khối nạc."
+    },
+    {
+     "kind": "li",
+     "text": "Trọng lượng cơ thể gầy có thể tương quan tốt nhất với độ thanh thải thuốc và chức năng thận."
+    },
+    {
+     "kind": "li",
+     "text": "Formulae (phương pháp Janmahastian):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "♂ (9270 x wt tính bằng kg)/(6680+216*BMI)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "♀(9270 x wt tính bằng kg)/(8780+244*BMI)"
+    },
+    {
+     "kind": "li",
+     "text": "Máy tính trực tuyến tại đây"
+    },
+    {
+     "kind": "s",
+     "text": "Cân nặng hiệu chỉnh"
+    },
+    {
+     "kind": "p",
+     "text": "Điều chỉnh wt = lý tưởng wt + 0.4 (Thực tế - Lý tưởng)"
+    },
+    {
+     "kind": "li",
+     "text": "Được sử dụng cho liều aminoglycoside.",
+     "compare": "Used for aminoglycoside dosing."
+    },
+    {
+     "kind": "li",
+     "text": "0,4 là hệ số được sử dụng phổ biến nhất."
+    },
+    {
+     "kind": "s",
+     "anchor": "obesea",
+     "text": "Hấp thu"
+    },
+    {
+     "kind": "s",
+     "text": "Sinh khả dụng đường uống"
+    },
+    {
+     "kind": "li",
+     "text": "Sinh khả dụng nói chung dường như không thay đổi trong béo phì."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh khả dụng của midazolam có thể tăng lên do tăng tưới máu ruột hoặc giảm biểu hiện của enzyme CYP3A4 ruột. (29431542)"
+    },
+    {
+     "kind": "s",
+     "anchor": "obesed",
+     "text": "Phân bố thuốc và vai trò của thể tích phân bố (Vd) trong tính liều nạp",
+     "compare": "distribution (Vd determines the loading dose)"
+    },
+    {
+     "kind": "s",
+     "text": "thuốc ưa nước (Vd/wt nhỏ)"
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: aminoglycosides, lithium, acyclovir, beta-lactam, heparin trọng lượng phân tử thấp."
+    },
+    {
+     "kind": "li",
+     "text": "Vd thường tương quan với trọng lượng cơ thể nạc."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, vancomycin Vd dường như thay đổi tuyến tính với tổng trọng lượng cơ thể (mặc dù LogP là -3). (29431542)"
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc ưa lipid"
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: phenytoin, midazolam, voriconazole."
+    },
+    {
+     "kind": "li",
+     "text": "Vd tương quan với tổng trọng lượng cơ thể."
+    },
+    {
+     "kind": "li",
+     "text": "Cẩn thận: Vd chỉ áp dụng sau khi phân phối thuốc khắp cơ thể. Đối với các loại thuốc có sinh lý đa khoang và phân phối chậm, có thể cần phải dùng liều nạp chậm để tránh nồng độ đỉnh trong huyết thanh cao.",
+     "compare": "Careful: Vd only applies after distribution of the drug throughout the body. For medications with multi-compartment physiology and slow distribution, a loading dose may need to be given slowly to avoid high peak serum levels."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng Vd cũng có thể làm tăng chu kỳ bán rã (như thể hiện trong phương trình dưới đây)."
+    },
+    {
+     "kind": "p",
+     "text": "t 1/2 = [0,693V D]/CL"
+    },
+    {
+     "kind": "s",
+     "anchor": "obeseh",
+     "text": "chuyển hóa gan"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể phức tạp do MAFLD (bệnh gan nhiễm mỡ liên quan đến rối loạn chức năng chuyển hóa)."
+    },
+    {
+     "kind": "li",
+     "text": "Lưu lượng máu gan có thể tăng lên, làm tăng sự trao đổi chất của thuốc chiết xuất cao (E H)."
+    },
+    {
+     "kind": "li",
+     "text": "Hoạt động CYP có thể bị thay đổi (nhưng điều này chủ yếu ảnh hưởng đến thuốc -E H thấp):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CYP3A4 có thể giảm 10-35%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CYP2D6 có thể tăng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CYP2C9 có thể tăng lên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CYP2C19 có thể giảm (có khả năng làm suy yếu hoạt hóa clopidogrel)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CYP2E1 có thể tăng (có khả năng làm tăng chất chuyển hóa NAPQI độc hại của acetaminophen)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CYP1A2 có thể ổn định. (29431542)"
+    },
+    {
+     "kind": "li",
+     "text": "Phản ứng giai đoạn II có thể tăng lên (đặc biệt là liên hợp glucurono). (29431542)"
+    }
+   ]
+  },
+  {
+   "title": "Thai kỳ",
+   "en": "pregnancy",
+   "anchor": "pregnancy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Các mục về dược lý trong thai kỳ"
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh➡",
+     "links": [
+      [
+       "antibiotics",
+       "antibiotic_use_in_pregnancy"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống đông",
+     "links": [
+      [
+       "pharmacokinetics",
+       "anticoag"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống nôn ➡",
+     "links": [
+      [
+       "antiemetic",
+       "antiemetics_in_pregnancy"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống co giật ➡",
+     "links": [
+      [
+       "ob",
+       "seizures_in_pregnancy"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc tim mạch",
+     "links": [
+      [
+       "pharmacokinetics",
+       "cardiacmeds"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "An thần & giảm đau",
+     "links": [
+      [
+       "pharmacokinetics",
+       "pregsedation"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Steroid",
+     "links": [
+      [
+       "pharmacokinetics",
+       "steroid"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "thay đổi dược lý trong thai kỳ"
+    },
+    {
+     "kind": "s",
+     "text": "Hấp thu"
+    },
+    {
+     "kind": "li",
+     "text": "nhu động ruột giảm, với chậm làm rỗng dạ dày và thời gian vận chuyển ruột non kéo dài. (Hameed 2020)"
+    },
+    {
+     "kind": "li",
+     "text": "pH dạ dày tăng trong thai kỳ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm hấp thu axit yếu (ví dụ, aspirin)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng hấp thu các bazơ yếu (ví dụ, caffeine). (32115202)"
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, các nghiên cứu về sotalol và propranolol chưa cho thấy sinh khả dụng khác nhau. (30704579)"
+    },
+    {
+     "kind": "li",
+     "text": "Buồn nôn và nôn có thể tăng lên, đặc biệt là trong ba tháng đầu. (40221297)"
+    },
+    {
+     "kind": "s",
+     "text": "Phân bố"
+    },
+    {
+     "kind": "li",
+     "text": "Thể tích máu tăng đáng kể (lên đến 50%). Điều này làm tăng V d đối với các loại thuốc ưa nước."
+    },
+    {
+     "kind": "li",
+     "text": "Khối lượng chất béo tăng, tăng Vd cho các thuốc lipophilic. Tuy nhiên, sự gia tăng trung bình khối lượng chất béo không đáng kể (4 kg), vì vậy điều này có thể không gây ra sự khác biệt đáng kể của Vd. (36938691)"
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ albumin giảm ~ 75%, và alpha 1 - axit-glycoprotein giảm ~ 50%. (32115202)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tốt nhất, nồng độ thuốc tự do nên được đo trong thai kỳ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc liên kết với protein cao có thể có khối lượng phân phối lớn hơn, mức độ tự do cao hơn và thời gian bán hủy thấp hơn (vì mức độ thuốc tự do cao hơn có thể đẩy nhanh quá trình thanh thải)."
+    },
+    {
+     "kind": "s",
+     "text": "Chuyển hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc có tỷ lệ chiết xuất gan cao (ER) được loại bỏ dựa trên tưới máu gan, có thể tăng trong thai kỳ (ví dụ, propranolol, verapamil, nitroglycerine). (30704579)"
+    },
+    {
+     "kind": "li",
+     "text": "Độ thanh thải của thuốc tỷ lệ chiết xuất thấp (ER) ít bị ảnh hưởng. Tuy nhiên, nếu albumin thấp gây ra một phần tự do tăng của thuốc, chuyển hóa ở gan có thể tăng lên."
+    },
+    {
+     "kind": "li",
+     "text": "Enzyme CYP thường bị thay đổi trong thai kỳ"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều hòa: CYP3A4, CYP2B6, CYP2C9."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều hòa ngược: CYP1A2, CYP2C19."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CYP2D6 có thể tăng trong số các chất chuyển hóa nhanh, nhưng giảm ở những chất chuyển hóa kém. (32115202)"
+    },
+    {
+     "kind": "li",
+     "text": "UGT1A1 và UGT1A4 tăng. Điều này có thể làm tăng sự trao đổi chất của một số loại thuốc (ví dụ, labetalol, lamotrigine)."
+    },
+    {
+     "kind": "s",
+     "text": "Thải trừ"
+    },
+    {
+     "kind": "li",
+     "text": "GFR thường tăng 50% vào cuối ba tháng đầu và có thể tiếp tục tăng cao tới 85% so với đường cơ sở vào cuối ba tháng thứ ba. (Hameed 2020)"
+    },
+    {
+     "kind": "li",
+     "text": "Vận chuyển thận được điều chỉnh tăng. Điều này bao gồm P-glycoprotein, một số chất vận chuyển cation hữu cơ (OCT) và chất vận chuyển anion hữu cơ (OAT). (32115202)"
+    },
+    {
+     "kind": "li",
+     "text": "PEPT1 (chất vận chuyển peptide 1), bơm chất nền ra khỏi nước tiểu và trở lại tế bào ống thận, được điều hòa. Điều này có thể góp phần làm giảm nồng độ ampicillin huyết thanh. (32115202)"
+    },
+    {
+     "kind": "s",
+     "anchor": "anticoag",
+     "text": "Thuốc chống đông và thuốc kháng kết tập tiểu cầu trong thai kỳ"
+    },
+    {
+     "kind": "p",
+     "text": "Warfarin hoặc DOAC (thuốc chống đông đường uống tác dụng trực tiếp) chống chỉ định trước khi sinh. Do đó, điều trị thường bao gồm heparin không phân đoạn hoặc heparin trọng lượng phân tử thấp. Sau khi sinh, các lựa chọn điều trị rộng hơn (ví dụ, heparin, heparin trọng lượng phân tử thấp hoặc warfarin đều an toàn trong thời kỳ cho con bú).",
+     "compare": "Warfarin or DOACs (direct-acting oral anticoagulants) are contraindicated prior to delivery. Consequently, treatment generally involves either unfractionated heparin or low molecular-weight heparin. Following delivery, therapeutic options are broader (e.g., heparin, low molecular-weight heparin, or warfarin are all safe during lactation)."
+    },
+    {
+     "kind": "s",
+     "text": "LMWH (heparin trọng lượng phân tử thấp)"
+    },
+    {
+     "kind": "li",
+     "text": "Liều dự phòng huyết khối tĩnh mạch sâu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ban đầu 40 mg/ngày vuông cho bệnh nhân nặng 50-90 kg.",
+     "compare": "Initially 40 mg/day s.q. for patients weighing 50-90 kg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi trọng lượng của bệnh nhân tăng trong thai kỳ, nên tăng liều (ví dụ: 0,25 mg/kg enoxaparin q12 giờ; xem bảng dưới đây).",
+     "compare": "As the patient’s weight increases during pregnancy, the dose should be increased (e.g., 0.25 mg/kg enoxaparin q12 hours; see the table below)."
+    },
+    {
+     "kind": "li",
+     "text": "Liều điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Enoxaparin 1 mg/kg q12 giờ nên được sử dụng ban đầu. (Fishman 2023)",
+     "compare": "Enoxaparin 1 mg/kg q12 hours should be used initially. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng liều chính xác không rõ ràng. Trọng lượng được sử dụng để liều enoxaparin lý tưởng có thể là trọng lượng thu được trong tam cá nguyệt thứ 1-2. (Lapinsky 2020)",
+     "compare": "The precise dosing weight is unclear. The weight utilized to dose enoxaparin might ideally be a weight obtained during the 1st-2nd trimesters. (Lapinsky 2020)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dược động học của LMWH trong thai kỳ có thể bị thay đổi. Do đó, theo dõi nồng độ anti-Xa là thận trọng, bốn giờ sau liều thứ ba (đặc biệt là trong bối cảnh béo phì cộng với mang thai).",
+     "links": [
+      [
+       "heparin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nên tạm ngừng heparin trọng lượng phân tử thấp (LMWH) ít nhất 24 giờ trước khi sinh hoặc thực hiện thủ thuật. Đôi khi, truyền heparin không phân đoạn có thể được sử dụng như liệu pháp bắc cầu."
+    },
+    {
+     "kind": "s",
+     "text": "Heparin không phân đoạn"
+    },
+    {
+     "kind": "li",
+     "text": "Liều dự phòng huyết khối tĩnh mạch sâu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ba tháng đầu: 5000 đơn vị tiêm dưới da mỗi 12 giờ.",
+     "compare": "First trimester: 5000 units subcutaneously every 12 hours."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tam cá nguyệt thứ hai: 7500 đơn vị tiêm dưới da mỗi 12 giờ.",
+     "compare": "Second trimester: 7500 units subcutaneously every 12 hours."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tam cá nguyệt thứ ba: 10.000 đơn vị tiêm dưới da mỗi 12 giờ. (32360109, Erstad 2022)",
+     "compare": "Third trimester: 10,000 units subcutaneously every 12 hours. ( 32360109 , Erstad 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc kiểm tra mức kháng yếu tố Xa (ví dụ: với ≥10.000 đơn vị).",
+     "compare": "Consider checking an anti-factor Xa level (e.g., with ≥10,000 units)."
+    },
+    {
+     "kind": "li",
+     "text": "Truyền heparin điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có thể được chuyển từ enoxaparin sang truyền heparin khi họ sắp sinh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều heparin có thể cần phải tăng lên gấp đôi liều thông thường do tăng protein liên kết heparin trong tuần hoàn, tăng thể tích huyết tương và tăng thoái hóa heparin ở nhau thai. (36938691)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể ngừng nhỏ giọt Heparin 4-6 giờ trước khi gây tê ngoài màng cứng. (Hameed 2020)"
+    },
+    {
+     "kind": "s",
+     "text": "thuốc chống đông máu khác"
+    },
+    {
+     "kind": "li",
+     "text": "Fondaparinux không đi qua nhau thai, vì vậy nó có thể là thuốc được ưu tiên cho những bệnh nhân không thể dùng heparin (ví dụ, do giảm tiểu cầu do heparin). Đây là loại B trong thai kỳ. (34405872)"
+    },
+    {
+     "kind": "li",
+     "text": "Argatroban có thể xâm nhập vào nhau thai, nhưng nó cũng có vẻ an toàn hợp lý."
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc kháng kết tập tiểu cầu"
+    },
+    {
+     "kind": "li",
+     "text": "Aspirin :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspirin liều thấp thường an toàn (ví dụ 81 mg/ngày). Nó thường được sử dụng trong phòng ngừa tiền sản giật. (30704579)",
+     "compare": "Low-dose aspirin is generally safe (e.g., 81 mg/day). It is commonly used in the prevention of preeclampsia. ( 30704579 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nên tránh dùng aspirin liều cao do nguy cơ đóng ống động mạch sớm. (30704579)",
+     "compare": "High-dose aspirin should be avoided due to the risk of premature closure of the ductus arteriosus. ( 30704579 )"
+    },
+    {
+     "kind": "li",
+     "text": "Clopidogrel là chất ức chế P2Y12 được ưa thích trong thai kỳ (Loại B). Tuy nhiên, bạn nên dùng trong thời gian ngắn nhất có thể. Clopidogrel nên được giữ trong một tuần trước khi gây tê ngoài màng cứng. (30704579)"
+    },
+    {
+     "kind": "s",
+     "anchor": "cardiacmeds",
+     "text": "Thuốc tim mạch trong thai kỳ"
+    },
+    {
+     "kind": "s",
+     "text": "thuốc lợi tiểu"
+    },
+    {
+     "kind": "li",
+     "text": "Furosemide là thuốc chính trong điều trị trong thai kỳ."
+    },
+    {
+     "kind": "li",
+     "text": "Thiazide có thể được sử dụng nếu cần. Hydrochlorothiazide thuộc nhóm B trong thai kỳ và có thể được hỗ trợ bởi hầu hết các kinh nghiệm. Có một số lo ngại về khả năng gây mất cân bằng điện giải trong thai nhi, vì vậy cần thận trọng. Các thử nghiệm ngẫu nhiên liên quan đến hydrochlorothiazide để điều trị tăng huyết áp trong thai kỳ đã phát hiện ra giảm nguy cơ tiền sản giật và không có bằng chứng về tác hại. (3917318)"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc đối kháng thụ thể Mineralocorticoid không được nghiên cứu kỹ trong thai kỳ, vì vậy chúng thường không được sử dụng."
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc chống loạn nhịp"
+    },
+    {
+     "kind": "li",
+     "text": "Adenosine: Nói chung là an toàn."
+    },
+    {
+     "kind": "li",
+     "text": "Amiodarone :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại D; có thể gây bướu cổ bẩm sinh, nhịp tim chậm và kéo dài QT. (33832606) Bất thường tuyến giáp ở thai nhi có thể làm suy giảm sự phát triển nhận thức thần kinh. (30704579)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiodarone có thể được sử dụng, nhưng chỉ khi thực sự cần thiết."
+    },
+    {
+     "kind": "li",
+     "text": "Atropine nói chung là an toàn. (Hameed 2020)"
+    },
+    {
+     "kind": "li",
+     "text": "Beta-blockers nói chung là an toàn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các tác nhân chọn lọc beta-1 thường được ưa thích (ví dụ, metoprolol - có hồ sơ theo dõi về hiệu quả và an toàn). (Hameed 2020) Chọn lọc thụ thể beta-1 có thể tránh hạ đường huyết thai nhi và cũng tránh thay đổi thư giãn tử cung qua trung gian beta-2 và giãn mạch ngoại vi. (30704579)",
+     "compare": "Beta-1 selective agents are often preferred (e.g., metoprolol – which has a track record for efficacy and safety). (Hameed 2020) Selectivity for the beta-1 receptor may avoid fetal hypoglycemia and also avoid alteration of beta-2 mediated uterine relaxation and peripheral vasodilation. ( 30704579 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Labetalol an toàn. Thật không may, sự điều hòa tăng UGT1A1 có thể làm tăng chuyển hóa labetalol, giảm thời gian bán hủy từ 6-8 giờ xuống còn 2 giờ. (32115202)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Propranolol thường được coi là an toàn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Esmolol có thể gây nhịp tim chậm cho thai nhi nên không lý tưởng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atenolol được chống chỉ định (đó là một loại thuốc không mong muốn bất kể, do thanh thải thận với một xu hướng tích lũy).",
+     "compare": "🚫 Atenolol is contraindicated (it’s an undesirable drug regardless, due to renal clearance with a tendency to accumulate)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chẹn kênh canxi: Diltiazem thường được ưa thích hơn verapamil trong rung nhĩ (dựa trên sự ổn định huyết động lớn hơn). Tuy nhiên, verapamil có thể được ưu tiên điều trị SVT (nhịp nhanh trên thất). (30704579) Thuốc chẹn kênh canxi có thể có tác dụng giảm co. (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Digoxin nói chung là an toàn, nhưng đòi hỏi phải theo dõi chặt chẽ mức độ. Tăng tốc chuyển hóa thuốc và thể tích tuần hoàn cao hơn trong thai kỳ có thể yêu cầu sử dụng liều cao hơn bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Dofetilide: Loại C trong thai kỳ; được cho là thích hợp hơn amiodarone."
+    },
+    {
+     "kind": "li",
+     "text": "Ibutilide."
+    },
+    {
+     "kind": "li",
+     "text": "Lidocaine nói chung là an toàn (Loại B). Có thể có nguy cơ ức chế hệ thần kinh trung ương (CNS) ở trẻ sơ sinh. (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Magiê."
+    },
+    {
+     "kind": "li",
+     "text": "Sotalol là loại B (nguy cơ tiềm ẩn của nhịp tim chậm của thai nhi hoặc hạn chế tăng trưởng trong tử cung). (Griffin 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "thuốc giãn mạch & thuốc hạ huyết áp khác"
+    },
+    {
+     "kind": "li",
+     "text": "Hydralazine thường được sử dụng để giảm hậu tải (nhưng tránh hydralazine đường tĩnh mạch nếu có thể).",
+     "compare": "Hydralazine is commonly utilized for afterload reduction (but avoid IV hydralazine if possible)."
+    },
+    {
+     "kind": "li",
+     "text": "Nitroglycerine đường tĩnh mạch hoặc dinitrate isosorbide đường uống là an toàn."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chẹn kênh canxi an toàn: amlodipine, nifedipine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CYP3A4 chuyển hóa Nifedipine. Do cảm ứng CYP3A4, có thể cần liều thường xuyên hơn. (32115202)"
+    },
+    {
+     "kind": "li",
+     "text": "Clonidine có vẻ an toàn, nhưng có thể cần khoảng thời gian dùng thuốc ngắn hơn. (30704579) Có một nguy cơ hiếm gặp của tăng huyết áp sơ sinh. (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế men chuyển/ARB/thuốc ức chế renin bị chống chỉ định do gây quái thai.",
+     "compare": "🚫 ACE inhibitors / ARBs / renin inhibitors are contraindicated due to teratogenicity."
+    },
+    {
+     "kind": "li",
+     "text": "Nitroprusside có thể gây ngộ độc xyanua thai nhi."
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm về thuốc hạ huyết áp trong chương về tiền sản giật:",
+     "links": [
+      [
+       "preeclampsia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "pregsedation",
+     "text": "An thần, giảm đau và phong bế thần kinh cơ"
+    },
+    {
+     "kind": "p",
+     "text": "Điều này phần lớn giống như đối với bệnh nhân không mang thai."
+    },
+    {
+     "kind": "s",
+     "text": "An thần"
+    },
+    {
+     "kind": "li",
+     "text": "Propofol thường được sử dụng."
+    },
+    {
+     "kind": "li",
+     "text": "Dexmedetomidine thường được coi là an toàn. Có thể có khả năng nhịp tim chậm của thai nhi, nhưng dữ liệu có sẵn đang trấn an. (36938691)"
+    },
+    {
+     "kind": "li",
+     "text": "Benzodiazepine có vẻ an toàn, mặc dù lorazepam liều cao có thể liên quan đến tăng nguy cơ ngộ độc propylene glycol ở trẻ sơ sinh. Việc sử dụng của mẹ có thể mang nguy cơ suy hô hấp sơ sinh, hội chứng em bé mềm và hội chứng cai sữa sơ sinh. (36938691)"
+    },
+    {
+     "kind": "s",
+     "text": "Giảm đau"
+    },
+    {
+     "kind": "li",
+     "text": "Acetaminophen thường được coi là an toàn và là liệu pháp tiền tuyến để giảm đau."
+    },
+    {
+     "kind": "li",
+     "text": "Opioid nói chung là an toàn. Morphine, fentanyl, hydromorphone là nhóm C."
+    },
+    {
+     "kind": "li",
+     "text": "Ketamine nói chung là an toàn (loại B). Tuy nhiên, nó có thể làm tăng trương lực tử cung, đặc biệt là ở liều cao hơn. Có một số dữ liệu cho thấy nó có thể ảnh hưởng đến sự phát triển thần kinh của thai nhi, vì vậy hạn chế tiếp xúc có thể là thận trọng. (36938691)"
+    },
+    {
+     "kind": "s",
+     "text": "Phong bế thần kinh cơ"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này phần lớn giống như đối với các bệnh nhân khác."
+    },
+    {
+     "kind": "li",
+     "text": "Rocuronium có thể được sử dụng để đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Cisatracurium đã được đề xuất là tác nhân ưa thích nếu cần truyền dịch tê liệt (như ở những bệnh nhân khác). (36938691)"
+    },
+    {
+     "kind": "s",
+     "anchor": "steroid",
+     "text": "steroid toàn thân"
+    },
+    {
+     "kind": "li",
+     "text": "Mạo hiểm?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng steroid toàn thân trong ba tháng đầu trước đây được cho là có liên quan đến nguy cơ rất nhỏ (~ 0,2%) hở hàm ếch ở thai nhi. Tuy nhiên, các nghiên cứu mới hơn đã phát hiện ra rằng thực sự không có nguy cơ. (24777675, 21482652, 23011170)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid làm tăng nguy cơ đái tháo đường thai kỳ và tiền sản giật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu thực sự chỉ định (ví dụ:, hen suyễn không kiểm soát được), lợi ích của steroid lớn hơn rủi ro."
+    },
+    {
+     "kind": "li",
+     "text": "Steroid khác nhau mang rủi ro khác nhau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Prednisone, prednisolone, và methylprednisolone có sự hấp thu của thai nhi bị hạn chế do vận chuyển ngược dòng hoạt động bởi P-glycoprotein và chuyển hóa thành các chất chuyển hóa không hoạt động bằng nhau thai 11-beta-hydroxysteroid dehydrogenase. (26590298) Bằng cách sử dụng các tác nhân này, lợi ích có thể đạt được trong khi giảm thiểu tác dụng đối với thai nhi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dexamethasone và betamethasone đi qua nhau thai."
+    },
+    {
+     "kind": "li",
+     "text": "Steroid để gây ra sự trưởng thành phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này thường được sử dụng trong thai kỳ non tháng (< 37 tuần) nếu có nguy cơ sinh sớm. Mục tiêu là giảm nguy cơ NRDS (hội chứng suy hô hấp sơ sinh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều dùng là 6 mg dexamethasone hai lần mỗi ngày trong 48 giờ.",
+     "compare": "The dose is 6 mg dexamethasone twice daily for 48 hours."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân dùng steroid toàn thân kéo dài nên xem xét steroid liều căng thẳng trong quá trình chuyển dạ. (Fishman 2023)"
+    },
+    {
+     "kind": "s",
+     "anchor": "uterotonic",
+     "text": "Ảnh hưởng của thuốc tăng co tử cung lên tim phổi"
+    },
+    {
+     "kind": "li",
+     "text": "Đại lý dòng 1: Oxytocin"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gây giảm huyết áp với áp lực phổi tăng nhẹ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tác nhân gây tử cung hiệu quả nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh dùng bolus ở bệnh nhân bị bệnh tim.",
+     "compare": "Avoid bolus administration in patients with cardiac disease."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn mạch có thể cần phải được chống lại bằng cách sử dụng thuốc vận mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Tác nhân dòng 2 ở bệnh nhân không ổn định: misoprostol"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là tác nhân ít hiệu quả nhất nhưng dường như ổn định về huyết động."
+    },
+    {
+     "kind": "li",
+     "text": "Viet Nam"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể gây tăng sức cản mạch máu toàn thân, sức cản mạch phổi và co thắt mạch vành."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung tránh ở bệnh nhân tim. (Hameed 2020)"
+    },
+    {
+     "kind": "li",
+     "text": "Tinhy"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gây tăng áp lực động mạch phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể gây co thắt phế quản với sự không phù hợp thông khí/tưới máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh ở bệnh nhân hen suyễn hoặc bệnh nhân không thể chịu được áp lực phổi tăng. (Hameed 2020)",
+     "compare": "Avoid in patients with asthma or patients unable to tolerate increased pulmonary pressure. (Hameed 2020)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Độ thanh thải thuốc qua gan",
+   "en": "hepatic drug clearance",
+   "anchor": "hepatic_drug_clearance",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "So sánh thuốc có hệ số chiết xuất qua gan (Eₕ) cao và thấp"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc có tỷ lệ chiết xuất gan cao (E H):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Thuốc có độ thanh thải gan nội tại cao (CL int) được chuyển hóa rất hiệu quả bởi gan. Chuyển hóa nhanh tạo ra một gradient nồng độ dốc, cho phép gan chiết xuất các loại thuốc từ máu một cách hiệu quả."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Sự trao đổi chất bị giới hạn bởi lưu lượng máu gan (trong khi tương đối không nhạy cảm với những thay đổi trong liên kết protein huyết tương và hoạt động của các enzyme chuyển hóa thuốc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Có sự trao đổi chất đầu tiên cao. Rối loạn chức năng gan có thể dẫn đến nồng độ huyết thanh cao hơn nhiều sau khi uống. Trong suy gan, có thể ưu tiên dùng đường tĩnh mạch (để tránh sự thay đổi trong chuyển hóa lần đầu).",
+     "compare": "[3] There is a high first-pass metabolism. Hepatic dysfunction may result in much higher serum levels following oral administration. In hepatic failure, IV administration might be preferred (to avoid variations in first-pass metabolism)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Nồng độ thuốc giảm trong suy tim hoặc xơ gan (tình trạng làm giảm lưu lượng máu gan). Tương tác thuốc có thể được gây ra bởi sự thay đổi lưu lượng máu ở gan (ví dụ, giảm bởi thuốc chẹn beta; tăng bởi nitrat)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cân nhắc liều ban đầu thấp hơn với lưu lượng máu gan giảm.",
+     "compare": "Consider lower initial dosing with reduced hepatic blood flow."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc có tỷ lệ chiết xuất gan thấp (E H):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Thuốc có độ thanh thải gan nội tại thấp (CL int), có nghĩa là gan chuyển hóa chúng kém hiệu quả hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Sự trao đổi chất bị hạn chế bởi sự thay đổi chức năng enzyme gan và liên kết protein huyết tương (ít phụ thuộc vào lưu lượng máu gan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Có sự trao đổi chất đầu tiên thấp. Rối loạn chức năng gan nên ít ảnh hưởng đến sinh khả dụng đường uống. (Erstad 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Nồng độ thuốc có thể giảm do thay đổi hoạt động của men gan và liên kết protein. Điều này có thể làm tăng tính nhạy cảm với tương tác thuốc-thuốc."
+    },
+    {
+     "kind": "s",
+     "text": "phân loại thuốc ICU thường dùng"
+    },
+    {
+     "kind": "li",
+     "text": "Cao EH (> 60%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buspirone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chlorpromazine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cyclosporine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Doxepin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fluvastatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Imipramine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Isosorbide dinitrate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Labetalol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lovastatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metoprolol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Midazolam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Morphine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nicardipine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nitroglycerine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Perphenazine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Propranolol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quetiapine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sertraline."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sirolimus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tacrolimus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Venlafaxine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Verapamil."
+    },
+    {
+     "kind": "li",
+     "text": "Trung cấp EH (30-60%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiodarone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amitriptyline."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atorvastatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Azathioprine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carvedilol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ciprofloxacin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clomipramine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clozapine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Codeine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diltiazem."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Erythromycin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Felodipine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fluphenazine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Haloperidol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Itraconazole."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lidocaine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nifedipine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nortriptyline."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Olanzapine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Omeprazole."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pareoxetine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pravastatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ranitidine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Simvastatin."
+    },
+    {
+     "kind": "li",
+     "text": "Thấp ETH (<30%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetaminophen."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Alprazolam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carbamazepine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ceftriaxone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chlordiazepoxide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clarithromycin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clindamycin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diazepam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diphenhydramine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Glipizide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Isoniazid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lamotrigine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lansoprazole."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Levetiracetam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lorazepam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Methadone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Methylprednisolone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metoclopramide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metronidazole."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mycophenolate mofetil."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oxazepam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenobarbital."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Prednisolone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Prednisone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rifampin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Risperidone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Temazepam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theophylline."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Topiramate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trazodone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Valproic acid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Zolpidem. (Erstad 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Mức độ ảnh hưởng của suy giảm chức năng gan lên từng enzym"
+    },
+    {
+     "kind": "li",
+     "text": "Enzyme Cytochrom P450 (giai đoạn I) bị ảnh hưởng nhiều hơn giai đoạn II."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CYP3A4, CYP1A2 và CYP2C19 có thể dễ bị ảnh hưởng bởi hiệu ứng này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CYP2D6 và CYP2C9 có thể ít bị ảnh hưởng hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Giai đoạn II ít bị ảnh hưởng. Phản ứng sulfonation bị ảnh hưởng nhiều hơn glucuronidation. (Erstad 2022)"
+    }
+   ]
+  },
+  {
+   "title": "Sinh khả dụng đường uống ở người bệnh nặng",
+   "en": "oral bioavailability in critically ill patients",
+   "anchor": "oral_bioavailability_in_critically_ill_patients",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Một số yếu tố có thể ảnh hưởng đến sinh khả dụng đường uống. Điều này thường bị ảnh hưởng nhiều nhất ở giai đoạn sớm, khi bệnh nhân bị bệnh nặng nhất. Các loại thuốc có sinh khả dụng đường uống thấp hơn ở thời điểm ban đầu có thể thay đổi giữa các cá nhân lớn hơn."
+    },
+    {
+     "kind": "s",
+     "text": "[1] Các vấn đề liên quan đến nuôi ăn qua ống"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc có thể liên kết với ống cho ăn: ví dụ, carbamazepine, clonazepam, diazepam, hydralazine và phenytoin. (36942898)"
+    },
+    {
+     "kind": "li",
+     "text": "Viên nghiền: Điều này có thể làm thay đổi cách thuốc được giải phóng từ tá dược trong viên thuốc."
+    },
+    {
+     "kind": "li",
+     "text": "Vị trí sau môn vị của ống cho ăn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết các loại thuốc đều có ít dữ liệu để hỗ trợ quản lý sau khi hạ sốt. (36942898)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với một số loại thuốc, dùng sau khi hạ sốt hạn chế chuyển hóa lần đầu và có thể gây độc tính (ví dụ azathioprine, morphine) hoặc thất bại điều trị (các tiền chất cần kích hoạt gan). (36942898)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bỏ qua dạ dày làm giảm hiệu quả của aspirin, cyclosporine, sucralfate, rivaroxaban và axit valproic. (36942898)"
+    },
+    {
+     "kind": "li",
+     "text": "Tương tác với dinh dưỡng đường ruột: Tăng độ nhớt có thể làm giảm sự phân tán của thuốc có độ hòa tan cao."
+    },
+    {
+     "kind": "s",
+     "text": "[2] Rối loạn nhu động đường tiêu hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể xảy ra ở khoảng một nửa số bệnh nhân bị bệnh nặng. (36942898)"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn nhu động thường làm giảm hấp thu."
+    },
+    {
+     "kind": "li",
+     "text": "Việc truyền chậm làm giảm thời gian đạt đến mức thuốc cao nhất (có thể là vấn đề đối với kháng sinh phụ thuộc vào tỷ lệ đỉnh/MIC cao)."
+    },
+    {
+     "kind": "s",
+     "text": "[3] pH dạ dày tăng"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể làm giảm hấp thu các thuốc có tính base yếu (ví dụ thuốc kháng nấm nhóm azole, “defpodoxime” theo nguyên văn, dipyridamole).",
+     "caution": "Tên thuốc “defpodoxime” trong nguồn có thể bị viết sai. Xác minh tên hoạt chất trước khi tra tương tác.",
+     "compare": "This may decrease absorption of drugs that are weak bases (E.g., azole antifungals, defpodoxime, dipyridamole)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể làm tăng sự hấp thu các axit yếu (ví dụ, một số thuốc chẹn beta) và các loại thuốc ít bị thoái hóa do tránh môi trường axit (ví dụ, digoxin, erythromycin, Penicillin G). (36942898)"
+    },
+    {
+     "kind": "s",
+     "text": "[4] teo niêm mạc ruột và/hoặc giảm tưới máu"
+    },
+    {
+     "kind": "li",
+     "text": "Teo có thể là kết quả của việc thiếu dinh dưỡng đường ruột kéo dài. Điều này có thể làm giảm sự hấp thụ bằng cách giảm diện tích bề mặt hấp thụ."
+    }
+   ]
+  },
+  {
+   "title": "Thay huyết tương điều trị (PLEX)",
+   "en": "therapeutic plasma exchange (PLEX)",
+   "anchor": "therapeutic_plasma_exchange_(PLEX)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Điều này chuyển sang chương về điểm yếu thần kinh cơ ở đây.",
+     "links": [
+      [
+       "nm",
+       "plasma_exchange"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Người cao tuổi",
+   "en": "older adults",
+   "anchor": "older_adults",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Không rõ chính xác làm thế nào để xác định người cao tuổi, đặc biệt là trong bối cảnh chăm sóc quan trọng (trong đó hầu hết bệnh nhân của chúng tôi đều tương đối già)."
+    },
+    {
+     "kind": "s",
+     "text": "thay đổi dược động học"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trì hoãn làm rỗng dạ dày và nhu động có thể làm chậm khởi phát thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng pH dạ dày."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hàm lượng chất béo có thể tăng, tăng Vd đối với thuốc lipophilic."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổng lượng nước trong cơ thể giảm ~ 10-15%, giảm Vd đối với thuốc ưa nước."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu lượng máu gan giảm, làm giảm độ thanh thải do thuốc YH cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển hóa giai đoạn I có thể giảm (nghĩa là enzyme CYP)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển hóa giai đoạn II nói chung là bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chức năng thận giảm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cảnh giác với các loại thuốc có các chất chuyển hóa hoạt động có thể dễ tích tụ."
+    }
+   ]
+  },
+  {
+   "title": "Các phương trình dược động học cơ bản",
+   "en": "basic pharmacokinetic equations",
+   "anchor": "basic_pharmacokinetic_equations",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Dưới đây là một số phương trình dược động học cơ bản, trích từ trang web của Trường Dược thuộc Đại học Florida (tại đây). Các chữ viết tắt và thuật ngữ trong các phương trình này sẽ được sử dụng trong suốt chương sau."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Liều nạp của thuốc dùng đường uống (PO) theo lịch cố định",
+   "en": "loading dose for PO scheduled medications",
+   "anchor": "loading_dose_for_PO_scheduled_medications",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Đối với thuốc uống, liều nạp có thể được tính theo công thức sau:",
+     "compare": "For oral medications, a loading dose can be calculated with the following formula: 🌊"
+    },
+    {
+     "kind": "p",
+     "text": "Cách tốt nhất để hiểu điều này là nhìn vào biểu đồ dưới đây, trong đó cho thấy làm thế nào liều nạp liên quan đến một tỷ lệ của khoảng thời gian dùng thuốc và chu kỳ bán rã:",
+     "compare": "The best way to understand this is to look at the graph below, which shows how the loading dose relates to a ratio of the dosing interval and the half-life:"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu (khoảng thời gian dùng thuốc)/(chu kỳ bán rã) cao, thì liều cá nhân không trùng lặp nhiều (thay vào đó, mỗi liều thuốc chủ yếu được loại bỏ trước khi dùng liều tiếp theo). Trong tình huống này, liều nạp gần với liều duy trì, do đó không cần phải sử dụng một liều nạp riêng biệt.",
+     "compare": "If (dosing interval)/(half life) is high , then individual doses don’t overlap much (instead, each dose of medication is mostly eliminated before the next dose is given). In this situation, the loading dose is close to the maintenance dose, so there is no need to use a distinct loading dose."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu (khoảng thời gian dùng thuốc)/(chu kỳ bán rã) thấp, cần phải có liều nạp. Nếu thuốc được bắt đầu mà không có một liều nạp, liều sẽ chồng chéo đáng kể, dẫn đến tích lũy theo thời gian. Vì vậy, nó sẽ mất nhiều liều để đạt được trạng thái ổn định.",
+     "compare": "If (dosing interval)/(half life) is low , a loading dose is needed. If the drug is started without a loading dose, doses will overlap considerably, leading to accumulation over time. Thus, it would take many doses to reach a steady state."
+    },
+    {
+     "kind": "p",
+     "text": "Dược động học liều nạp cho các loại kháng sinh khác nhau được hiển thị dưới đây. Điều này giải thích tại sao nên bắt đầu dùng doxycycline với liều 200 mg đối với các trường hợp nhiễm trùng nghiêm trọng. (8225622, 28819873)",
+     "compare": "The loading dose pharmacokinetics for various antibiotics are shown below. This explains why doxycycline should be started with a 200 mg loading dose for serious infections. ( 8225622 , 28819873 ) 🌊"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Quy đổi giữa liều nạp tiêm nhanh và tốc độ truyền liên tục",
+   "en": "conversion between loading bolus and continuous infusion rate",
+   "anchor": "conversion_between_loading_bolus_and_continuous_infusion_rate",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Giả sử bạn đang cho một liều nạp IV của một loại thuốc sau đó là truyền duy trì (giả sử, ví dụ, diltiazem IV). Bạn đã tiêm một vài liều thuốc qua đường tĩnh mạch để xác định liều nạp an toàn và hiệu quả. Làm thế nào nên liều nạp này ước tính một tốc độ truyền liên tục hợp lý?",
+     "compare": "Suppose you are giving an IV loading dose of a drug followed by a maintenance infusion (let’s say, for example, IV diltiazem). You’ve given a few IV doses of the drug to determine a safe and effective loading dose. How should this loading dose estimate a rational continuous infusion rate?"
+    },
+    {
+     "kind": "p",
+     "text": "Phương trình sau đây liên quan đến liều nạp với tốc độ truyền duy trì sẽ đạt được cùng mức thuốc trong huyết thanh:",
+     "compare": "The following equation relates a loading dose with a maintenance infusion rate that will achieve the same serum drug level: 🌊"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Chỉnh liều nhanh khi đáp ứng với thay đổi tốc độ truyền thuốc xuất hiện chậm",
+   "en": "rapid titration of quasi-titratable medication infusions",
+   "anchor": "rapid_titration_of_quasi-titratable_medication_infusions",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Truyền thuốc quasi-titratable là thuốc có thời gian bán hủy trung gian, làm cho việc chuẩn độ trở nên khó khăn (ví dụ, diltiazem, labetalol, milrinone, nicardipine). Mặc dù thuốc được truyền liên tục, nhưng không dễ dàng hoặc đơn giản để điều chỉnh tốc độ truyền và quan sát ngay những gì xảy ra (vì tác dụng thường sẽ được nhìn thấy vài giờ sau đó)."
+    },
+    {
+     "kind": "p",
+     "text": "Một cách tiếp cận là bắt đầu với việc nạp boluses để xác định liều lượng cần thiết. Sau đó, có thể dựa vào liều nạp tiêm nhanh để tính tốc độ truyền liên tục như mô tả ở trên. Tuy nhiên, đối với một số loại thuốc (ví dụ, milrinone), cho nhiều bolus tải có thể nguy hiểm hoặc tốn công.",
+     "compare": "One approach is to start with loading boluses to determine the required dose. The loading bolus dose can then be converted to a continuous infusion rate, as described above ⚡️ . However, for some medications (e.g., milrinone), giving multiple loading boluses may be dangerous or laborious.",
+     "links": [
+      [
+       "pharmacokinetics",
+       "conversion_between_loading_bolus_and_continuous_infusion_rate"
+      ]
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Một cách tiếp cận có giá trị về mặt toán học để điều chỉnh nhanh chóng các loại thuốc này được hiển thị dưới đây."
+    },
+    {
+     "kind": "s",
+     "anchor": "initiation",
+     "text": "Khởi đầu truyền thuốc có đáp ứng chậm khi chỉnh tốc độ truyền"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Truyền dịch được bắt đầu ở đầu trên của phạm vi liều (ví dụ: 0,75 ug/kg/phút đối với milrinone). Điều này sẽ làm cho mức độ thuốc tăng lên một cách ổn định và có kiểm soát (như trong biểu đồ trên). Mặc dù truyền dịch được tiếp tục với tốc độ cố định, mức độ thuốc sẽ tích lũy, khiến thuốc tự động điều chỉnh.",
+     "compare": "[1] The infusion is started at the upper end of the dosing range (e.g., 0.75 ug/kg/min for milrinone). This will cause the drug level to rise in a steady and controlled fashion (as shown in the graph above). Although the infusion is continued at a fixed rate, drug levels will accumulate, causing the drug to auto-titrate itself."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Huyết động học được theo dõi tỉ mỉ để xác định khi nào đạt được hiệu quả điều trị."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Ngay khi thấy hiệu quả thỏa đáng, tốc độ truyền được giảm xuống truyền duy trì. Tốc độ truyền duy trì có thể được tính toán dựa trên thời gian để đạt được hiệu quả điều trị, như sau:"
+    },
+    {
+     "kind": "s",
+     "anchor": "weaningoff",
+     "text": "Giảm dần và ngừng truyền thuốc có đáp ứng chậm khi chỉnh tốc độ truyền"
+    },
+    {
+     "kind": "p",
+     "text": "Đây là cơ bản quá trình trên ngược lại:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Chúng tôi bắt đầu với một bệnh nhân trên một tốc độ truyền cơ bản."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Việc truyền dịch được tắt hoàn toàn."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Huyết động học được theo dõi tỉ mỉ để đánh giá bất kỳ sự suy giảm nào."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Nếu tình trạng xấu đi xảy ra, thuốc có thể được tiếp tục với liều giảm tương ứng với thời điểm gần nhất khi huyết động đủ. Tốc độ truyền giảm này có thể được tính bằng phương trình sau:"
+    }
+   ],
+   "figure": true
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {readFileSync} from 'node:fs';
+import topics from '../src/icu/ibcc/topics.json' with {type:'json'};
+import outlines from '../src/icu/ibcc/outlines.json' with {type:'json'};
+import {chapterCount,findInChapter,groups,locateSection,readChapter,relatedTopic,scanChapters,searchIBCC,sourceUrl,topicCount} from '../src/icu/ibcc/library.js';
+import {Uint8ArrayReader,Uint8ArrayWriter,ZipWriter} from '@zip.js/zip.js/lib/zip-core.js';
+
+const chapters=new Map(Object.keys(outlines).map(key=>[
+  key,JSON.parse(readFileSync(new URL('../docs/icu-lab/ibcc/'+key+'.json',import.meta.url),'utf8'))
+]));
+
+test('IBCC · đủ các chuyên khoa, mỗi chủ đề trỏ tới một phần có thật',()=>{
+  assert.equal(topicCount,427);
+  assert.equal(chapterCount,280);
+  assert.equal(groups.length,14);
+  assert.equal(new Set(topics.map(t=>t.id)).size,topicCount);
+  assert.equal(new Set(topics.map(t=>t.chapter)).size,chapterCount);
+  for(const t of topics){
+    assert.ok(t.title.trim()&&t.en.trim()&&t.points.length===2&&t.points.every(s=>s.trim()));
+    assert.ok(locateSection(chapters.get(t.chapter).sections,t.anchor)>=0,t.title);
+    const url=new URL(sourceUrl(t.chapter,t.anchor));
+    assert.equal(url.origin,'https://emcrit.org');
+    assert.match(url.pathname,/^\/(ibcc\/[A-Za-z0-9-]+|pulmcrit\/app)\/$/);
+    assert.equal(url.search,'');
+    assert.equal(decodeURIComponent(url.hash.slice(1)),t.anchor);
+  }
+});
+
+test('IBCC · chỉ mục khớp nội dung, gồm liên kết giữa các chương',()=>{
+  let count=0,links=0;
+  for(const [key,{date,sections}] of chapters){
+    assert.match(date,/^\d{4}-\d{2}-\d{2}$/);
+    assert.deepEqual(sections.map(s=>[s.title,s.en,s.anchor]),outlines[key]);
+    for(const section of sections){
+      count++;
+      assert.ok(section.title.trim()&&section.en.trim(),key);
+      assert.ok(section.rows.length||section.figure,key+' '+section.title);
+      for(const row of section.rows){
+        assert.ok(['s','p','li'].includes(row.kind));
+        assert.ok(row.text.trim()&&!row.text.includes('\uFFFD'),key);
+        for(const [target,anchor] of row.links??[]){
+          links++;
+          assert.equal(relatedTopic(target,anchor).chapter,target);
+          assert.ok(locateSection(chapters.get(target).sections,anchor)>=0,target+' #'+anchor);
+        }
+      }
+    }
+  }
+  assert.equal(count,3362);
+  assert.ok(links>5000);
+  assert.ok(locateSection(chapters.get('ecg').sections,'rhythm')>=0);
+  assert.ok(locateSection(chapters.get('mi').sections,'pitfalls')>=0);
+});
+
+test('IBCC · tìm theo tên Anh – Việt, chữ viết tắt, đề mục và chuyên khoa',()=>{
+  const first=q=>searchIBCC(q)[0]?.topic.id;
+  for(const query of ['DKA','nhiễm toan ceton','nhiem TOAN ceton','Diabetic ketoacidosis'])assert.equal(first(query),47);
+  assert.equal(first('soc nhiem khuan'),101);
+  assert.equal(first('tang kali'),140);
+  assert.equal(first('an than'),165);
+  assert.equal(first('PE'),355);
+  assert.equal(first('lọc máu liên tục'),130);
+  assert.equal(searchIBCC('IBCC').length,427);
+  assert.equal(searchIBCC('xyzndhs').length,0);
+  assert.ok(searchIBCC('vancomycin').some(x=>x.anchor.includes('vancomycin')));
+  assert.ok(searchIBCC('insulin','Dược lý').some(x=>x.topic.id===233));
+  assert.ok(searchIBCC('insulin','Dược lý').every(x=>x.topic.group==='Dược lý'));
+  const sections=chapters.get('dka').sections;
+  assert.ok(findInChapter(sections,'insulin').length>10);
+  assert.ok(findInChapter(sections,'khoang trong anion').length>0);
+  assert.deepEqual(findInChapter(sections,'  '),[]);
+  assert.equal(locateSection(sections,'missing'),-1);
+});
+
+test('IBCC · ưu tiên đúng chủ đề khi nhiều mục trỏ cùng chương hoặc cùng phần',async()=>{
+  for(const id of [128,129,257,258,400,412,421]){
+    const topic=topics.find(t=>t.id===id);
+    const matches=searchIBCC(topic.title);
+    assert.equal(matches[0].topic.id,id,topic.title);
+    assert.equal(matches.filter(m=>m.topic.chapter===topic.chapter&&m.anchor===topic.anchor).length,1);
+  }
+  assert.equal(searchIBCC('đánh giá tình trạng giảm CO2 máu')[0].topic.id,129);
+  let last;
+  await scanChapters('hypocapnia','Hô hấp',key=>chapters.get(key),new AbortController().signal,value=>{last=value});
+  const hit=last.results.find(r=>r.topic.chapter==='hypercapnia');
+  assert.equal(hit.topic.id,258);
+  assert.match(hit.title,/giảm CO₂ máu/);
+});
+
+test('IBCC · câu cần kiểm tra có nguyên văn và trích đoạn tìm kiếm có cảnh báo',()=>{
+  let warnings=0,comparisons=0;
+  for(const [key,{sections}] of chapters){
+    for(const {rows} of sections)for(const row of rows){
+      assert.ok(!row.original,key);
+      assert.doesNotMatch(row.text,/en_XX|vi_VN|\bxx[a-z_]|____/);
+      if(row.compare)comparisons++;
+      if(!row.caution)continue;
+      warnings++;
+      assert.ok(row.compare?.trim()&&row.caution.trim(),key);
+    }
+  }
+  assert.ok(comparisons>7000&&warnings>=20);
+  const {sections}=chapters.get('aki');
+  const hit=findInChapter(sections,'HRS-AKI giai đoạn IB').find(h=>sections[h.section].rows[h.row]?.caution);
+  assert.match(hit.text,/Không áp dụng ngưỡng/);
+  assert.doesNotMatch(hit.text,/1[.,]5/);
+});
+
+test('IBCC · giải nén ngoại tuyến, từ chối gói hỏng hoặc nhầm chương',async()=>{
+  const zip=new ZipWriter(new Uint8ArrayWriter(),{useWebWorkers:false});
+  const data=chapters.get('dka');
+  await zip.add('dka.json',new Uint8ArrayReader(Buffer.from(JSON.stringify(data))));
+  const encoded=Buffer.from(await zip.close()).toString('base64');
+  assert.deepEqual(await readChapter('dka',encoded),data);
+  await assert.rejects(readChapter('ecg',encoded));
+  await assert.rejects(readChapter('dka',encoded.slice(0,50)));
+  await assert.rejects(readChapter('constructor',encoded));
+});
+
+test('IBCC · tìm toàn văn theo chuyên khoa, báo tệp lỗi và hủy tìm kiếm cũ',async()=>{
+  const controller=new AbortController();
+  const visited=new Set();
+  let state;
+  await scanChapters('insulin','Nội tiết',key=>{
+    assert.ok(!visited.has(key));
+    visited.add(key);
+    if(key==='hhs')throw Error('unavailable');
+    return chapters.get(key);
+  },controller.signal,scan=>{state=scan});
+  assert.equal(state.failed,1);
+  assert.equal(state.done,state.total);
+  assert.ok(state.results.some(r=>r.topic.chapter==='dka'&&r.matches>1));
+  for(const {topic,resume,excerpt} of state.results){
+    assert.equal(topic.group,'Nội tiết');
+    const section=chapters.get(topic.chapter).sections[resume.section];
+    assert.equal(excerpt,resume.row===-1?section.title:section.rows[resume.row].text);
+  }
+  let called=false;
+  await scanChapters('insulin','',key=>{
+    controller.abort();
+    return chapters.get(key);
+  },controller.signal,()=>{called=true});
+  assert.equal(called,false);
+});

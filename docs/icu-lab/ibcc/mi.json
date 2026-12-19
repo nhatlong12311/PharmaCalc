@@ -1,0 +1,4714 @@
+{
+ "title": "Type-1 MI (OMI & NOMI) and related complications",
+ "date": "2025-05-01",
+ "sections": [
+  {
+   "title": "Thuật ngữ và cách phân loại",
+   "en": "nomenclature",
+   "anchor": "nomenclature",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chẩn đoán nhồi máu cơ tim (MI)"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với mục đích lâm sàng chung, NMCT được định nghĩa như sau: (22923432)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Tăng và giảm troponin động (với ít nhất một giá trị trên 99 phần trăm bình thường)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Các triệu chứng thiếu máu <OR> thay đổi điện tâm đồ thiếu máu <OR> bất thường chuyển động thành mới trên siêu âm tim."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết tăng troponin trong ICU không biểu hiện MI.",
+     "links": [
+      [
+       "troponin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ Troponin không nên được đo thường quy ở tất cả các bệnh nhân bị bệnh nặng, vì điều này chủ yếu sẽ tạo ra kết quả dương tính giả.",
+     "compare": "Troponin levels should not routinely be measured in all critically ill patients, as this will primarily generate false-positive results. 📖",
+     "links": [
+      [
+       "troponin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân tăng troponin không phải do NMCT không nên điều trị bằng các liệu pháp NMCT.",
+     "compare": "Patients with elevated troponin that isn’t due to MI should not be treated with therapies for MI."
+    },
+    {
+     "kind": "s",
+     "text": "So sánh nhồi máu cơ tim (MI) típ 1 và típ 2"
+    },
+    {
+     "kind": "li",
+     "text": "Nhồi máu cơ tim (MI) típ 1 là tình trạng mảng xơ vữa trong động mạch vành bị vỡ cấp tính, dẫn đến thiếu máu cục bộ cơ tim. Hầu hết các nghiên cứu và phương pháp điều trị nhồi máu cơ tim (MI) hiện có đều dựa trên những bệnh nhân nhập viện vì MI típ 1."
+    },
+    {
+     "kind": "li",
+     "text": "Nhồi máu cơ tim (MI) type 2 xảy ra ở bệnh nhân hẹp động mạch vành ổn định khi xuất hiện thiếu máu cục bộ cơ tim do giảm tưới máu cơ tim (ví dụ thiếu máu, hạ huyết áp) và/hoặc tăng nhu cầu oxy của cơ tim (ví dụ nhịp tim nhanh, tăng huyết áp). (31815570) Trong nhồi máu cơ tim (MI) típ 2, biện pháp chính là điều trị nguyên nhân nền thay vì áp dụng các biện pháp điều trị nhắm vào động mạch vành (mặc dù dùng aspirin có thể hợp lý).",
+     "links": [
+      [
+       "troponin",
+       "treatment_of_type-2_MI"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Phân biệt nhồi máu cơ tim (MI) týp 1 với MI týp 2 thường đòi hỏi đánh giá chủ quan để so sánh mức độ stress sinh lý với mức độ thiếu máu cục bộ cơ tim (xem bảng dưới đây và phần thảo luận thêm tại đây).",
+     "links": [
+      [
+       "troponin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "STEMI-NSTEMI, OMI-NOMI"
+    },
+    {
+     "kind": "li",
+     "text": "Theo truyền thống, NMCT type I được chia thành bệnh nhân có ST chênh lên (STEMI) so với bệnh nhân không có ST chênh lên (NSTEMI). Số mm ST chênh lên được sử dụng để xác định bệnh nhân nào bị tắc động mạch vành. Tuy nhiên, đây là một sự đơn giản hóa tổng thể về cách ECG nên được giải thích để chẩn đoán tắc mạch vành. Ví dụ, từ lâu người ta đã biết nhiều dạng ECG không có ST chênh lên cũng phản ánh tình trạng tắc động mạch vành. Các dạng này được gọi là “tương đương STEMI”."
+    },
+    {
+     "kind": "li",
+     "text": "Gần đây, một hệ thống danh pháp mới đã được đề xuất khuyến khích các bác sĩ lâm sàng thận trọng hơn về các mẫu ECG khác nhau phản ánh tắc động mạch vành:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MI tắc nghẽn (OMI): STEMI cộng STEMI-tương đương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MI không tắc (NOMI): Các dạng điện tâm đồ khác (thường phản ánh thiếu máu cục bộ dưới nội tâm mạc)."
+    },
+    {
+     "kind": "li",
+     "text": "Các sơ đồ phân loại này hữu ích, nhưng không hoàn hảo. Ví dụ, khi huyết khối động mạch vành lan truyền và sau đó giảm dần theo thời gian, bệnh nhân có thể chuyển đổi giữa các kiểu OMI và NOMI. Tương tự như vậy, sự hiện diện hoặc vắng mặt của căng thẳng sinh lý có thể ảnh hưởng lớn đến ECG (ví dụ, ngừng tim hoặc epinephrine có thể gây ra những thay đổi thiếu máu cục bộ sau đó được giải quyết). Cuối cùng, xử trí bệnh nhân nên dựa trên đánh giá chu đáo của tất cả các dữ liệu lâm sàng."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Chẩn đoán nhồi máu cơ tim (MI)",
+   "en": "diagnosis of MI",
+   "anchor": "diagnosis_of_MI",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "thành phần thông thường của chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Tiền sử lâm sàng. Các tính năng liên quan có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau lan tỏa đến vai, cả hai cánh tay, cánh tay phải/vai, cổ hoặc hàm. (31855327)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau nặng hơn khi gắng sức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nôn hoặc vã mồ hôi liên quan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Biểu hiện bất thường (ví dụ, MI không đau ngực) có nhiều khả năng ở phụ nữ, người già và/hoặc bệnh nhân tiểu đường. Các biểu hiện có thể khác nhau (ví dụ: buồn nôn/nôn, khó thở, ngất, mệt mỏi, đau hàm, đau vùng thượng vị)."
+    },
+    {
+     "kind": "li",
+     "text": "ECG (bao gồm ECG cơ bản, ECG thu được bởi các nhân viên y tế trong lĩnh vực này và ECG nối tiếp bổ sung)."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ Troponin (có thể bình thường ban đầu)."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ kali (tăng kali máu có thể tạo ra các mô hình giả chỉ số khối cơ tim trên ECG)."
+    },
+    {
+     "kind": "s",
+     "text": "Siêu âm tim"
+    },
+    {
+     "kind": "li",
+     "text": "Các bất thường về chuyển động thành khu trú hỗ trợ chẩn đoán NMCT. Một nghiên cứu đầy đủ (ví dụ, siêu âm tim chính thức với thuốc cản quang) có độ nhạy tuyệt vời đối với nhồi máu cơ tim tắc nghẽn. Tuy nhiên, sự hiện diện của các bất thường về chuyển động thành có độ đặc hiệu thấp (vì điều này có thể phản ánh nhồi máu cơ tim từ xa, viêm cơ tim hoặc bệnh cơ tim Takotsubo). Kết hợp siêu âm tim với ECG có thể cải thiện độ đặc hiệu (xem thêm về điều này dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim cũng rất cần thiết để đánh giá các chẩn đoán thay thế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự giãn nở thất phải luôn luôn cần phải xem xét thuyên tắc phổi (mặc dù các khả năng khác bao gồm nhồi máu cơ tim thất phải hoặc tăng áp phổi mạn tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn động mạch chủ và/hoặc hở van động mạch chủ gợi ý bóc tách động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chèn ép tim do dịch màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim cho phép đánh giá huyết động của bệnh nhân và phân tầng nguy cơ.",
+     "links": [
+      [
+       "mi",
+       "risk_stratification_in_acute_MI"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim đôi khi sẽ cho thấy một biến chứng của NMCT (ví dụ, van hai lá bị vỡ, thông liên thất)."
+    },
+    {
+     "kind": "s",
+     "text": "phối hợp đồng vận siêu âm tim cộng với điện tâm đồ"
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim và ECG thường được dạy riêng. Tuy nhiên, sử dụng hiệp đồng của hai phương thức này là mạnh nhất."
+    },
+    {
+     "kind": "li",
+     "text": "Để tối đa hóa hiệu quả, thường sẽ hữu ích khi bắt đầu với việc giải thích ECG và sau đó sử dụng siêu âm tim để phân loại các khả năng khác nhau. Ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Bệnh nhân có ST chênh lên lan tỏa, liên quan đến nhồi máu cơ tim tắc nghẽn rất lớn hoặc viêm màng ngoài tim. Siêu âm tim có thể dễ dàng phân biệt các khả năng này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Bệnh nhân có biểu hiện đảo ngược sóng T trước dây thần kinh phải liên quan đến mô hình Wellens hoặc PE dưới khối lượng. Siêu âm tim có thể đánh giá nhanh tâm thất phải, để đánh giá khả năng xuất hiện PE dưới khối lượng."
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán phân biệt nhồi máu cơ tim (MI)",
+   "en": "differential diagnosis of MI",
+   "anchor": "differential_diagnosis_of_MI",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Chẩn đoán phân biệt khó chịu ngực là khá rộng. Các thực thể sau đây là đáng chú ý nhất, đặc biệt là ở những bệnh nhân bị bệnh nặng."
+    },
+    {
+     "kind": "s",
+     "text": "kiểu-I MI"
+    },
+    {
+     "kind": "li",
+     "text": "Chủ quan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau ngực (thường là do tì đè, có thể lan đến cánh tay/hàm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các mối liên quan bao gồm nôn mửa, vã mồ hôi, khó thở."
+    },
+    {
+     "kind": "li",
+     "text": "ECG: Các dấu hiệu của NMCT tắc hoặc không tắc (xem ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: POCUS có thể cho thấy bất thường về chuyển động thành."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm khác: tăng Troponin, đặt thông tim."
+    },
+    {
+     "kind": "s",
+     "text": "Nhồi máu cơ tim (MI) típ 2",
+     "links": [
+      [
+       "mi",
+       "nomenclature"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chủ quan: Bệnh nhân thường có các vấn đề không liên quan đến tim (ví dụ: viêm phổi, nhiễm trùng huyết, DKA, viêm dạ dày ruột)."
+    },
+    {
+     "kind": "li",
+     "text": "ECG: Thông thường sẽ hiển thị các tính năng của NOMI."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: POCUS có thể làm yên tâm (ví dụ, tim tăng động mà không có bất thường chuyển động thành)."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm khác: Tăng Troponin (nhưng thường ít hơn so với NMCT type I)."
+    },
+    {
+     "kind": "s",
+     "text": "PE gây nhồi máu màng phổi kèm đau ngực"
+    },
+    {
+     "kind": "li",
+     "text": "Chủ quan: Đau ngực dữ dội, màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Điện tâm đồ: Thường không thay đổi."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: POCUS có thể cho thấy tràn dịch màng phổi, diện tích nhỏ của phổi đông đặc, và có thể là huyết khối tĩnh mạch sâu."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm khác: Độ cao D-dimer; độ mờ khu trú có thể được nhìn thấy trên X-quang ngực; chụp CT mạch máu là chẩn đoán."
+    },
+    {
+     "kind": "s",
+     "text": "PE gây căng cơ thất phải với thiếu máu cơ tim cục bộ"
+    },
+    {
+     "kind": "li",
+     "text": "Chủ quan: Có thể gây đau ngực thắt ngực do thiếu máu cục bộ do giảm tưới máu thành tự do thất phải. Bệnh nhân thường có ngất (trước) hoặc khó thở."
+    },
+    {
+     "kind": "li",
+     "text": "ECG có thể cho thấy:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đảo ngược sóng T liên quan đến các dây dẫn bên trong và/hoặc dây dẫn trước bên phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ lệch trục phải (RAD)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khối nhánh bó phải hoàn chỉnh hoặc một phần (RBBB)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mô hình SI-QIII-TIII."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ST tăng hiếm gặp (aVR)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim nhanh."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: POCUS cho thấy có giãn thất phải và rối loạn chức năng tâm thu thất phải, có thể có huyết khối tĩnh mạch sâu."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm khác: Chụp CT mạch máu nên được chẩn đoán."
+    },
+    {
+     "kind": "li",
+     "text": "PE (Sub) gây thiếu máu cục bộ của thành tự do thất phải có thể bắt chước chặt chẽ MI (ví dụ, với đau ngực kiểu angin, troponin dương tính và thay đổi ECG động)."
+    },
+    {
+     "kind": "s",
+     "text": "Bóc tách động mạch chủ"
+    },
+    {
+     "kind": "li",
+     "text": "Chủ quan: Đau ngực (sắc nhọn, rách/rách, tăng tốc nhanh đến đau tối đa, xạ trị vai, di chuyển). Có thể liên quan đến nhiều triệu chứng ngoài ngực (ví dụ, đau thần kinh, đau bụng)."
+    },
+    {
+     "kind": "li",
+     "text": "Điện tâm đồ: Thường không đặc hiệu. Phẫu tích động mạch chủ hiếm khi gây tắc động mạch vành, tạo ra điện tâm đồ mô hình OMI."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: Các phát hiện khác nhau dựa trên vị trí phẫu tích, có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phân biệt Bp giữa các chi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "POCUS: giãn gốc động mạch chủ, hở van động mạch chủ, tràn dịch màng ngoài tim. Siêu âm động mạch chủ bụng, động mạch cảnh hoặc động mạch đùi có thể cho thấy một vạt bóc tách."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm khác: X-quang ngực có thể cho thấy trung thất giãn rộng. Phác đồ phẫu tích CT mạch máu nên được chẩn đoán."
+    },
+    {
+     "kind": "s",
+     "text": "viêm màng ngoài tim"
+    },
+    {
+     "kind": "li",
+     "text": "Chủ quan: Đau ngực thường là đau do tư thế (nằm sấp, đau), viêm màng phổi, và có thể đau nhói. Đau có thể liên quan đến sốt và các triệu chứng giống cúm."
+    },
+    {
+     "kind": "li",
+     "text": "ECG: Có thể thấy ST chênh lên lan tỏa hoặc thay đổi sóng T."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: Có thể nghe thấy tiếng cọ xát màng ngoài tim. Siêu âm có thể cho thấy tràn dịch màng ngoài tim."
+    },
+    {
+     "kind": "s",
+     "text": "Tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Chủ quan: Đau màng phổi sắc, khó thở."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: Khí phế thũng dưới da có thể xảy ra. Siêu âm phổi nên được chẩn đoán."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm khác: X-quang ngực hoặc chụp CT ngực trong các trường hợp phức tạp hơn."
+    },
+    {
+     "kind": "s",
+     "text": "Viêm phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Chủ quan: Đau màng phổi (sắc nét). Liên quan đến khó thở, ho khan và sốt."
+    },
+    {
+     "kind": "li",
+     "text": "Điện tâm đồ: Tương đối không thay đổi."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: POCUS nên cho thấy các đường B khu trú, đông đặc và/hoặc tràn dịch màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm khác: X-quang ngực +/- CT scan cho thấy thâm nhiễm phổi."
+    },
+    {
+     "kind": "s",
+     "text": "Bệnh cơ tim takotsubo"
+    },
+    {
+     "kind": "li",
+     "text": "Chủ quan: Có thể gây đau ngực thắt ngực, khó thở, rối loạn nhịp tim hoặc sốc tim. Thường đi trước bởi căng thẳng về cảm xúc hoặc thể chất."
+    },
+    {
+     "kind": "li",
+     "text": "Điện tâm đồ: STE thường là dấu hiệu đầu tiên (thường là V 3 - V 6). TWI có thể theo sau."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: POCUS thường cho thấy giảm vận động đỉnh. Tuy nhiên, một số bệnh nhân có thể biểu hiện giảm vận động giữa hoặc cơ bản theo chu vi."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng Troponin (mặc dù thấp hơn so với NMCT tắc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông tim thường cần thiết để loại trừ NMCT."
+    }
+   ]
+  },
+  {
+   "title": "Phân tầng nguy cơ trong nhồi máu cơ tim (MI) cấp",
+   "en": "risk stratification in acute MI",
+   "anchor": "risk_stratification_in_acute_MI",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Phân tầng nguy cơ và tình trạng huyết động có thể được xác định nhanh chóng tại giường bệnh, như hình trên. Điều này có thể rất hữu ích trong việc sắp xếp và xử trí. Ví dụ, giảm chức năng tâm thu thất trái nghiêm trọng cho thấy bệnh nhân có thể đáp ứng kém với thuốc chẹn beta."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Các biện pháp hỗ trợ chung",
+   "en": "general supportive measures",
+   "anchor": "general_supportive_measures",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "labpanel",
+     "text": "bảng điều khiển xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải bao gồm Mg và Phos."
+    },
+    {
+     "kind": "li",
+     "text": "Công thức máu."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm chức năng gan."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ Troponin."
+    },
+    {
+     "kind": "li",
+     "text": "BNP."
+    },
+    {
+     "kind": "li",
+     "text": "Lactate (nếu có lo ngại về sốc tim)."
+    },
+    {
+     "kind": "li",
+     "text": "Các nghiên cứu đông máu (phù hợp với bất kỳ thuốc chống đông máu nào mà bệnh nhân có thể đang nhận)."
+    },
+    {
+     "kind": "li",
+     "text": "Nghiên cứu về sắt (nếu nghi ngờ thiếu sắt)."
+    },
+    {
+     "kind": "li",
+     "text": "Hồ sơ lipid (được khuyến cáo càng sớm càng tốt sau khi xuất hiện, vì nồng độ LDL-C giảm khiêm tốn bắt đầu 24 giờ kể từ khi khởi phát triệu chứng). (40014670)"
+    },
+    {
+     "kind": "s",
+     "anchor": "lytes",
+     "text": "chất điện phân"
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu kali > 3,5 mEq/L.",
+     "compare": "Target potassium >3.5 mEq/L. 📖",
+     "links": [
+      [
+       "hypokalemia",
+       "target_potassium_level?"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Magiê mục tiêu > 2 mEq/L. (tránh loạn nhịp tim).",
+     "compare": "Target magnesium >2 mEq/L. 📖 (avoids arrhythmia).",
+     "links": [
+      [
+       "hypomagnesemia",
+       "treatment"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "hemoglobin",
+     "text": "huyết sắc tố & thiếu máu"
+    },
+    {
+     "kind": "s",
+     "text": "[1] mục tiêu truyền hemoglobin"
+    },
+    {
+     "kind": "li",
+     "text": "Tóm tắt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ hemoglobin mục tiêu hợp lý có thể nằm trong khoảng > 8-10 mg/dL. Nồng độ hemoglobin tối ưu nên được điều chỉnh theo từng bệnh nhân cụ thể. Các nghiên cứu so sánh các mục tiêu huyết sắc tố trong phạm vi này đã tìm thấy kết quả trung tính về cơ bản.",
+     "compare": "A reasonable target hemoglobin level may be within the range of >8-10 mg/dL. The optimal hemoglobin level should be tailored to individual patient specifics. Studies comparing hemoglobin targets within this range have found essentially neutral results."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo ACC 2025, có thể cân nhắc truyền máu để đạt nồng độ hemoglobin ≧10 g/dL nhằm giảm các biến cố tim mạch. (Khuyến cáo mức IIb, 40014670)",
+     "compare": "ACC 2025: Transfusion to ≧10 g/dL may be reasonable to reduce cardiovascular events. (Class IIb; 40014670 )"
+    },
+    {
+     "kind": "li",
+     "text": "THỬ NGHIỆM THỰC TẾ (2021) - Không tìm thấy sự khác biệt giữa mục tiêu huyết sắc tố> 7 mg/dL so với> 10 mg/dL. (33560322)",
+     "compare": "REALITY trial (2021) – No difference found between hemoglobin target of >7 mg/dL vs. >10 mg/dL. 🌊 ( 33560322 )"
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm MINT (2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối tượng: 3504 bệnh nhân có OMI hoặc NOMI và hemoglobin < 10 mg/dL. Đa số bệnh nhân bị MI típ 2 (56%), trong khi tỷ lệ MI típ 1 là 42%.",
+     "compare": "Subjects: 3504 patients with OMI or NOMI and hemoglobin <10 mg/dL. Most patients had type-2 MI (56%) rather than type-1 MI (42%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngẫu nhiên: Mục tiêu > 7-8 mg/dL hoặc > 10 mg/dL.",
+     "compare": "Randomization: Target >7-8 mg/dL or >10 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm cuối nghiên cứu trung tính (bao gồm điểm cuối hỗn hợp, tử vong và tái nhồi máu), nhưng có xu hướng tích cực. (37952133)"
+    },
+    {
+     "kind": "s",
+     "text": "[2] Xem xét nguồn gốc gây chảy máu."
+    },
+    {
+     "kind": "li",
+     "text": "[a] Nếu có thể chảy máu đường tiêu hóa, xem xét liệu pháp bơm proton theo kinh nghiệm."
+    },
+    {
+     "kind": "li",
+     "text": "[b] Chảy máu sau phúc mạc có thể xảy ra sau PCI đùi.",
+     "links": [
+      [
+       "mi",
+       "retroperitoneal_hematoma"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[3] xem xét nhu cầu sắt IV"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu sắt cơ tim có thể làm giảm khả năng phục hồi sau NMCT. (37722377)"
+    },
+    {
+     "kind": "li",
+     "text": "Bổ sung sắt qua đường tĩnh mạch nên được xem xét cho bệnh nhân thiếu máu thiếu sắt, đặc biệt là cho bệnh nhân giảm phân suất tống máu."
+    },
+    {
+     "kind": "li",
+     "text": "Thông tin bổ sung:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu thiếu sắt:",
+     "links": [
+      [
+       "transfusion",
+       "iron_deficiency_anemia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sắt truyền tĩnh mạch cho HFrEF:",
+     "links": [
+      [
+       "chf",
+       "irondef"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "analgesia",
+     "text": "Giảm đau"
+    },
+    {
+     "kind": "s",
+     "text": "phương pháp tiếp cận ưa thích để điều trị đau ngực thiếu máu cục bộ"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Nitroglycerin.",
+     "links": [
+      [
+       "mi",
+       "nitroglycerin"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[2] Thuốc chẹn beta (được đưa ra một cách có chọn lọc, nếu an toàn về huyết động).",
+     "links": [
+      [
+       "mi",
+       "beta-blocker"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[3] Acetaminophen là hợp lý. (39450757)"
+    },
+    {
+     "kind": "s",
+     "text": "tuyệt đối tránh dùng NSAIDs vì nhiều lý do",
+     "compare": "absolutely avoid NSAIDs for several reasons"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Xuất huyết tiêu hóa tăng."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Suy giảm chức năng thận."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Suy giảm tái tạo cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Có thể làm giảm tác dụng có lợi của aspirin."
+    },
+    {
+     "kind": "li",
+     "text": "[5] Tăng biến cố tim mạch."
+    },
+    {
+     "kind": "s",
+     "text": "Tránh opioid nếu có thể.",
+     "compare": "avoid opioids if possible"
+    },
+    {
+     "kind": "li",
+     "text": "Lý do để tránh opioid:",
+     "compare": "Reasons to avoid opioids:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Opioid có nguy cơ che giấu tình trạng thiếu máu cục bộ đang diễn ra mà không giải quyết được. Đặt ống thông khẩn cấp được chỉ định cho những bệnh nhân không thể giảm đau bằng liệu pháp y tế (ví dụ: nitroglycerin và beta-blockade).",
+     "compare": "[1] Opioid runs the risk of masking ongoing ischemia without resolving it. Urgent catheterization is indicated for patients who can’t be rendered pain-free with medical therapy (e.g., nitroglycerin and beta-blockade)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Quản lý opioid có thể làm chậm sự hấp thu đường uống của các chất ức chế P2Y12."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với những bệnh nhân đã đặt ống thông, opioid có thể hữu ích (đặc biệt nếu không thể tái thông hoàn toàn, dẫn đến thiếu máu cục bộ liên tục)."
+    },
+    {
+     "kind": "s",
+     "anchor": "oxygen",
+     "text": "Oxy"
+    },
+    {
+     "kind": "s",
+     "text": "Khuyến cáo trong hướng dẫn điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu độ bão hòa oxy <90%, khuyến cáo bổ sung oxy để nâng độ bão hòa lên ≥90%. (ACC 2025, khuyến cáo nhóm I, 40014670)"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu độ bão hòa oxy ≥90%, không khuyến cáo bổ sung oxy thường quy vì không cải thiện kết cục tim mạch. (ACC 2025, nhóm III, 40014670)"
+    },
+    {
+     "kind": "s",
+     "text": "chứng cứ hỗ trợ"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh dùng thử:",
+     "compare": "AVOID trial : 🌊"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiên cứu đánh giá việc cho bệnh nhân STEMI có độ bão hòa oxy ≥94% thở oxy 8 lít qua gọng mũi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc dùng oxy không có tác dụng. Nó có thể làm tăng kích thước nhồi máu. (26002889)"
+    },
+    {
+     "kind": "li",
+     "text": "DETO2X-AMI:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá việc sử dụng cannula mũi 6 lít trong 6629 bệnh nhân nghi ngờ NMCT và độ bão hòa oxy ≧ 90%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bổ sung oxy không ảnh hưởng đến tử vong hoặc nhập viện."
+    }
+   ]
+  },
+  {
+   "title": "Can thiệp động mạch vành qua da (PCI)",
+   "en": "PCI",
+   "anchor": "PCI",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định chung cho PCI"
+    },
+    {
+     "kind": "li",
+     "text": "Đặc điểm điện tâm đồ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "OMI."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi điện tâm đồ động tái phát gợi ý thiếu máu cục bộ (đặc biệt là ST chênh lên không liên tục)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "NOMI có nguy cơ cao biến cố thiếu máu cục bộ (PCI khẩn cấp trong vòng 24 giờ)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "GRACE Điểm nguy cơ 2.0 có thể được ưu tiên hơn (với > 140 gợi ý PCI)."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng cơ tim:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim mới/suy yếu do NMCT cấp (ví dụ: suy bơm, hở van hai lá do thiếu máu cục bộ)."
+    },
+    {
+     "kind": "li",
+     "text": "Bất ổn điện (VT/VF)."
+    },
+    {
+     "kind": "li",
+     "text": "Đau ngực tái phát hoặc dai dẳng không thể chữa khỏi bằng liệu pháp y tế. (ESC 2023, 37622654)"
+    },
+    {
+     "kind": "s",
+     "text": "chống chỉ định tương đối với PCI",
+     "compare": "relative contraindications to PCI"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Suy thận nặng."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Bệnh nhân có nguy cơ chảy máu cao"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau khi đặt stent, bệnh nhân phải tiếp tục điều trị kháng tiểu cầu kép."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ chảy máu với liệu pháp chống tiểu cầu được thảo luận thêm dưới đây:",
+     "links": [
+      [
+       "mi",
+       "P2Y12_inhibitors_for_patients_not_undergoing_catheterization"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[3] Bệnh nhân không tuân thủ liệu pháp chống kết tập tiểu cầu kép."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Tuổi thọ thấp (ví dụ, sa sút trí tuệ nặng, ác tính tiến triển với tiên lượng ung thư kém, cực kỳ cao tuổi)."
+    },
+    {
+     "kind": "li",
+     "text": "[5] Bệnh nhân có tiền sử CABG trước đây có thể ít được hưởng lợi từ PCI."
+    },
+    {
+     "kind": "li",
+     "text": "[6] Giải phẫu mạch vành đã biết không thể can thiệp."
+    },
+    {
+     "kind": "s",
+     "text": "Chiến lược xâm lấn sớm so với chiến lược bảo thủ trong NOMI"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân NOMI không có chỉ định PCI cấp cứu (như được liệt kê ở trên) có thể được điều trị bằng chiến lược xâm lấn sớm (ví dụ, đặt ống thông trong vòng 24 giờ) hoặc bằng chiến lược bảo thủ (bao gồm cả xử trí y tế sau đó là xét nghiệm căng thẳng, PCI chỉ được thực hiện nếu có thiếu máu cục bộ tự phát tái phát hoặc xét nghiệm căng thẳng dương tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Một chiến lược xâm lấn sớm thường làm giảm nguy cơ thiếu máu cơ tim tái phát hoặc tái nhập viện vì hội chứng mạch vành cấp tính. Tuy nhiên, phân tích tổng hợp liên quan đến 10.150 bệnh nhân không tìm thấy sự khác biệt về nguy cơ tử vong sau một năm (4,3% so với 4,4%) hoặc tái nhập viện vì suy tim. (18594042)"
+    },
+    {
+     "kind": "li",
+     "text": "Khi không rõ ràng, quyết định theo đuổi PCI sẽ được thực hiện với tư vấn tim mạch. Điều này cần xem xét nhiều yếu tố (ví dụ: đặc điểm điện tâm đồ và siêu âm tim, chức năng thận, các chỉ số nguy cơ do thiếu máu cơ tim, các vấn đề y tế tích cực khác và sở thích của bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chụp CT mạch vành có thể giúp xác định bệnh nhân nào sẽ được hưởng lợi từ việc đặt ống thông."
+    },
+    {
+     "kind": "s",
+     "text": "chống đông cho bệnh nhân trải qua PCI"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này sẽ được xác định bởi tim mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Phác đồ điển hình bao gồm aspirin và truyền heparin không phân đoạn trước khi đặt ống thông tim. Sau PCI thành công, ticagrelor được bắt đầu và ngưng heparin (để bệnh nhân dùng aspirin và ticagrelor)."
+    }
+   ]
+  },
+  {
+   "title": "Aspirin",
+   "en": "aspirin",
+   "anchor": "aspirin",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định"
+    },
+    {
+     "kind": "li",
+     "text": "Aspirin nên được dùng ngay cho bất kỳ bệnh nhân nào có NMCT loại I rõ ràng hoặc có thể xảy ra (trừ khi có chống chỉ định).",
+     "compare": "Aspirin should be given immediately to any patient with definite or probable Type-I MI (unless contraindicated)."
+    },
+    {
+     "kind": "s",
+     "text": "Cơ sở bằng chứng"
+    },
+    {
+     "kind": "li",
+     "text": "Aspirin đã được chứng minh mạnh mẽ là gây ra lợi ích tử vong sau MI. Ví dụ, ISIS-2 thấy rằng aspirin làm giảm 2,4% tỷ lệ tử vong mạch máu sau 5 tuần. (2899772)"
+    },
+    {
+     "kind": "li",
+     "text": "Aspirin là thuốc chống đông máu quan trọng nhất trong bối cảnh NMCT."
+    },
+    {
+     "kind": "s",
+     "text": "thảo luận thêm về aspirin:",
+     "links": [
+      [
+       "heparin",
+       "aspirin"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Thuốc ức chế P2Y12 khi người bệnh không được thông tim",
+   "en": "P2Y12 inhibitors for patients not undergoing catheterization",
+   "anchor": "P2Y12_inhibitors_for_patients_not_undergoing_catheterization",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Điều trị P2Y12 trước khi đặt ống thông tim thường không được khuyến cáo, vì điều này có thể trì hoãn phẫu thuật CABG. (35367005, 35166796) Quyết định đầy thách thức là có nên sử dụng thuốc ức chế P2Y12 cho những bệnh nhân không trải qua con đường điều trị xâm lấn hay không.",
+     "compare": "P2Y12 treatment before cardiac catheterization is usually not recommended, as this may delay CABG surgery. ( 35367005 , 35166796 ) The challenging decision is whether to utilize P2Y12 inhibitors for patients who aren’t undergoing an invasive treatment pathway."
+    },
+    {
+     "kind": "s",
+     "text": "[1] bắt đầu: xác định nguy cơ chảy máu cao"
+    },
+    {
+     "kind": "p",
+     "text": "Hiệp hội Nghiên cứu Học thuật về Nguy cơ Chảy máu Cao (ACR-HBR) có thể cung cấp một khuôn khổ hữu ích. Nguy cơ chảy máu cao được xác định là ít nhất một hoặc hai yếu tố nguy cơ chính. (31116032)"
+    },
+    {
+     "kind": "s",
+     "text": "yếu tố nguy cơ chính"
+    },
+    {
+     "kind": "li",
+     "text": "Dự kiến sử dụng thuốc chống đông đường uống lâu dài."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh thận mạn tính với GFR < 30 ml/phút.",
+     "compare": "Chronic kidney disease with GFR <30 ml/min."
+    },
+    {
+     "kind": "li",
+     "text": "Hemoglobin <11 mg/dL."
+    },
+    {
+     "kind": "li",
+     "text": "Chảy máu tự phát cần nhập viện hoặc truyền máu trong vòng sáu tháng qua, hoặc nhập viện tái phát."
+    },
+    {
+     "kind": "li",
+     "text": "Số lượng tiểu cầu <100 b/L."
+    },
+    {
+     "kind": "li",
+     "text": "Tảo mạch chảy máu mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Xơ gan với tăng áp lực tĩnh mạch cửa."
+    },
+    {
+     "kind": "li",
+     "text": "Hoạt động ác tính trong năm qua (không bao gồm ung thư da không hắc tố)."
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết nội sọ tự phát bất cứ lúc nào."
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết não do chấn thương trong năm qua."
+    },
+    {
+     "kind": "li",
+     "text": "Dị dạng động tĩnh mạch não."
+    },
+    {
+     "kind": "li",
+     "text": "Đột quỵ thiếu máu cục bộ mức độ vừa đến nặng trong vòng sáu tháng qua (điểm theo thang đột quỵ NIH >5)."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật lớn không thể tránh khỏi trong điều trị kháng tiểu cầu kép."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật lớn hoặc chấn thương lớn trong vòng một tháng."
+    },
+    {
+     "kind": "s",
+     "text": "yếu tố nguy cơ nhỏ"
+    },
+    {
+     "kind": "li",
+     "text": "Tuổi > 75 tuổi."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng thận vừa (GFR 30-60 ml/phút).",
+     "compare": "Moderate renal dysfunction (GFR 30-60 ml/min)."
+    },
+    {
+     "kind": "li",
+     "text": "Hemoglobin 11-13 g/dL (đối với nam giới) hoặc 11-12 g/dL (đối với nữ giới).",
+     "compare": "Hemoglobin 11-13 g/dL (for men) or 11-12 g/dL (for women)."
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết tự phát cần nhập viện hoặc truyền máu trong vòng 6-12 tháng qua."
+    },
+    {
+     "kind": "li",
+     "text": "Dùng NSAIDs đường uống hoặc steroid kéo dài."
+    },
+    {
+     "kind": "li",
+     "text": "Bất kỳ đột quỵ thiếu máu não cục bộ nào tại bất kỳ thời điểm nào không đáp ứng các tiêu chí chính."
+    },
+    {
+     "kind": "s",
+     "text": "[2] chỉ định cho một chất ức chế P2Y12"
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn của ESC khuyến nghị sử dụng thuốc ức chế P2Y12 cho những bệnh nhân không trải qua PCI và những người không có nguy cơ chảy máu cao. (Hướng dẫn của ESC2020 NSTEMI IIB; 32860058)"
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn của ACC khuyến nghị sử dụng thuốc ức chế P2Y12 cho tất cả bệnh nhân có hội chứng mạch vành cấp tính. (Lớp IA, 40014670)"
+    },
+    {
+     "kind": "s",
+     "text": "[3] lựa chọn ticagrelor so với clopidogrel"
+    },
+    {
+     "kind": "s",
+     "text": "khi nào nên chọn ticagrelor"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho ticagrelor:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn ESC và NICE: Ticagrelor nên được xem xét cho bệnh nhân NMCT không dùng thuốc chống đông đường uống và không có nguy cơ chảy máu cao. (32860058, 33301270)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn của ACC: Ticagrelor được khuyến cáo để giảm MACE ở bệnh nhân NSTE-ACS được quản lý mà không cần đánh giá xâm lấn theo kế hoạch. (Lớp IB, 40014670) Tuy nhiên, văn bản hỗ trợ thừa nhận rằng clopidogrel có thể hữu ích cho bệnh nhân có nguy cơ chảy máu cao."
+    },
+    {
+     "kind": "li",
+     "text": "Thêm về chống chỉ định và liều lượng:",
+     "compare": "More on contraindications & dosing : 💉",
+     "links": [
+      [
+       "heparin",
+       "ticagrelor"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "khi nào nên chọn clopidogrel"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho clopidogrel:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn ESC 2023 khuyến cáo nên xem xét clopidogrel ở bệnh nhân > 70 tuổi, đặc biệt nếu có nguy cơ chảy máu tăng lên. (Loại IIb, LOE B) (37622654)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn của ACC: Clopidogrel được khuyến cáo nếu ticagrelor không thể dung nạp hoặc chống chỉ định. (Lớp IB, 40014670)",
+     "compare": "ACC guidelines: Clopidogrel is recommended if ticagrelor can’t be tolerated or is contraindicated. (Class IB, 40014670 )"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định với clopidogrel:",
+     "compare": "Contraindications to clopidogrel :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nguy cơ chảy máu rất cao, thì nên bỏ qua hoàn toàn các chất ức chế P2Y12. Sự khác biệt về nguy cơ chảy máu giữa giả dược so với clopidogrel lớn hơn đáng kể so với sự khác biệt về nguy cơ chảy máu giữa clopidogrel so với ticagrelor. (11519503, 24727884)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ví dụ, clopidogrel không được khuyến cáo ở bệnh nhân ung thư có số lượng tiểu cầu < 30.000/uL. (ESC 2023, 37622654)",
+     "compare": "⚠️ For example, clopidogrel is not recommended in cancer patients with a platelet count <30,000 /uL. (ESC 2023, 37622654 )"
+    },
+    {
+     "kind": "li",
+     "text": "Thêm về chống chỉ định và liều lượng:",
+     "compare": "More on contraindications & dosing : 💉",
+     "links": [
+      [
+       "heparin",
+       "clopidogrel"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Cơ sở bằng chứng"
+    },
+    {
+     "kind": "p",
+     "text": "Các lựa chọn bao gồm clopidogrel hoặc ticagrelor. Về mặt dược lý, ticagrelor hoạt động nhanh hơn và nhất quán hơn clopidogrel (có thể hấp thu chậm và chuyển hóa thất thường, tùy thuộc vào hoạt động CYP 2 C 19 riêng lẻ). Tuy nhiên, ticagrelor có thể làm tăng nguy cơ chảy máu."
+    },
+    {
+     "kind": "s",
+     "text": "Thử nghiệm CURE: aspirin cộng với {clopidogrel-vs-placebo}"
+    },
+    {
+     "kind": "li",
+     "text": "Lợi ích của clopidogrel dựa trên thử nghiệm CURE điều tra việc sử dụng clopidogrel khi thêm vào aspirin trong vòng < 24 giờ sau khi nhập viện ở những bệnh nhân NSTEMI và đau thắt ngực không ổn định. (11519503) Đa số bệnh nhân không được chụp mạch. Nghiên cứu cho thấy lợi ích của clopidogrel, được thúc đẩy chủ yếu bằng cách giảm 1,5% tỷ lệ tái nhồi máu cơ tim. Tuy nhiên, lợi ích này đã được bù đắp bằng sự gia tăng 1% về số lượng tương tự tỷ lệ chảy máu lớn."
+    },
+    {
+     "kind": "li",
+     "text": "Các tiêu chí loại trừ đáng chú ý từ thử nghiệm CURE là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chống chỉ định với liệu pháp chống huyết khối hoặc chống tiểu cầu.",
+     "compare": "Contraindications to antithrombotic or antiplatelet therapy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ chảy máu cao hoặc suy tim nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân dùng thuốc chống đông đường uống."
+    },
+    {
+     "kind": "s",
+     "text": "Thử nghiệm PLATO: aspirin cộng với {ticagrelor-vs-clopidogrel}"
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm PLATO là một RCT so sánh clopidogrel so với ticagrelor trong số 18.000 bệnh nhân mắc hội chứng mạch vành cấp tính. (24727884)"
+    },
+    {
+     "kind": "li",
+     "text": "Ticagrelor có hiệu quả cao hơn clopidogrel, trong đó giảm 1,4% tử vong do mọi nguyên nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Trong số các bệnh nhân NSTEMI, ticagrelor làm tăng 1% chảy máu lớn không liên quan đến CABG. Tuy nhiên, sự gia tăng nguy cơ chảy máu này phần lớn chỉ giới hạn ở những bệnh nhân được PCI. Không có sự gia tăng chảy máu đe dọa tính mạng, ICH hoặc chảy máu gây tử vong.",
+     "compare": "Among patients with NSTEMI, ticagrelor did cause a 1% increase in non-CABG related major bleeding. However, this increase in bleeding risk was largely restricted to patients undergoing PCI. 📄 There was no increase in life-threatening bleeding, ICH, or fatal bleeding."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chí loại trừ đáng chú ý từ thử nghiệm PLATO:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất kỳ chống chỉ định với việc sử dụng clopidogrel.",
+     "compare": "Any contraindication to the use of clopidogrel ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần điều trị chống đông đường uống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng nguy cơ nhịp tim chậm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị đồng thời với chất ức chế hoặc cảm ứng CYP3A mạnh."
+    }
+   ]
+  },
+  {
+   "title": "Chống đông khi chưa can thiệp động mạch vành qua da (PCI) ngay",
+   "en": "anticoagulation for patients not immediately undergoing PCI",
+   "anchor": "anticoagulation_for_patients_not_immediately_undergoing_PCI",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "tổng quan về chống đông máu"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu khẩn cấp cho PCI: truyền Heparin."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu PCI trong tương lai là có thể, nhưng không có kế hoạch xác định cho PCI:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dòng 1: Fondaparinux 2,5 mg/ngày (trừ khi GFR <20 ml/phút).",
+     "compare": "1st line: Fondaparinux 2.5 mg sq daily (unless GFR <20 ml/min)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dòng 2: Enoxaparin 1 mg/kg q12hr (trừ khi GFR <30 ml/phút hoặc tăng nguy cơ chảy máu).",
+     "compare": "2nd line: Enoxaparin 1 mg/kg q12hr (unless GFR <30 ml/min or elevated risk of bleeding)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dòng thứ 3: Truyền Heparin."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu chắc chắn không có kế hoạch theo đuổi PCI, thuốc chống đông máu không được chỉ định."
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc chống đông máu bậc 1 nếu PCI trong tương lai có thể: Fondaparinux 2,5 mg/ngày",
+     "compare": "1st-line anticoagulant if future PCI is possible : Fondaparinux 2.5 mg sq daily 💊"
+    },
+    {
+     "kind": "li",
+     "text": "Bằng chứng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm OASIS-5: so với enoxaparin, fondaparinux gây chảy máu ít hơn và giảm tỷ lệ tử vong. (16537663)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm OASIS-6: Một phân tích phân nhóm được định trước cho thấy fondaparinux vượt trội so với heparin ở bệnh nhân STEMI không được điều trị tái tưới máu. (18084015)"
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn NSTEMI của ESC 2020, hướng dẫn NICE 2020 và hướng dẫn ESC 2023 đều khuyến nghị fondaparinux là thuốc chống đông máu hàng đầu cho bệnh nhân không được đặt ống thông ngay lập tức (nghĩa là bệnh nhân đang được quản lý y tế hoặc nhận PCI trì hoãn). (32860058, 33301270, 37622654)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn ESC 2023 khuyến nghị fondaparinux cho những bệnh nhân không dự đoán được PCI trong vòng 24 giờ (khuyến nghị IB). (37622654)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn ACC 2025 khuyến nghị sử dụng enoxaparin hoặc fondaparinux thay thế cho heparin không phân đoạn. đối với những bệnh nhân không lường trước được phương pháp xâm lấn sớm. (40014670)"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định: Fondaparinux chống chỉ định trong rối loạn chức năng thận với GFR < 20 ml/phút.",
+     "compare": "Contraindications : Fondaparinux is contraindicated in renal dysfunction with GFR <20 ml/min."
+    },
+    {
+     "kind": "li",
+     "text": "Rủi ro: Nếu fondaparinux được sử dụng một mình, điều này sẽ dẫn đến sự gia tăng huyết khối liên quan đến catheter ở những bệnh nhân được PCI. Tuy nhiên, vấn đề này có thể tránh được bằng cách bổ sung heparin bolus trong quá trình PCI."
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng & thời gian:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý rằng fondaparinux 2,5 mg/ngày là liều tương tự được sử dụng để dự phòng huyết khối tĩnh mạch. Điều này giải thích tại sao fondaparinux 2,5 mg/ngày an toàn hơn enoxaparin điều trị trong thử nghiệm OASIS-5. Sức mạnh thực sự của fondaparinux 2,5 mg/ngày là một đơn thuốc an toàn ít có khả năng gây hại hơn so với heparin trọng lượng phân tử thấp điều trị hoặc heparin không phân đoạn điều trị.",
+     "compare": "Note that fondaparinux 2.5 mg sq daily is the same dose that is utilized for venous thromboembolism prophylaxis. This explains why fondaparinux 2.5 mg sq daily was safer than therapeutic enoxaparin in the OASIS-5 trial. The real strength of fondaparinux 2.5 mg sq daily is that it is a safe prescription that is less likely to cause harm than therapeutic low molecular-weight heparin or therapeutic unfractionated heparin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các thử nghiệm OASIS-5 và OASIS-6 sử dụng fondaparinux trong tám ngày hoặc xuất viện (tùy điều kiện nào xảy ra trước)."
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc chống đông máu dòng 2 nếu PCI trong tương lai có thể: Heparin trọng lượng phân tử thấp"
+    },
+    {
+     "kind": "li",
+     "text": "Heparin trọng lượng phân tử thấp rất hữu ích khi cần dùng thuốc chống đông máu hoàn toàn vì một lý do khác (ví dụ: rung nhĩ hoặc thuyên tắc phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Heparin trọng lượng phân tử thấp có dược lý dự đoán được nhiều hơn heparin không phân đoạn, thường làm cho nó an toàn hơn và hiệu quả hơn. Thật vậy, các phân tích tổng hợp đã phát hiện ra rằng heparin trọng lượng phân tử thấp vượt trội hơn heparin không phân đoạn trong nhồi máu cơ tim. (22306479, 15238596)"
+    },
+    {
+     "kind": "li",
+     "text": "Liều thông thường là enoxaparin 1 mg/kg sq q12hr (chống chỉ định nếu GFR < 30 ml/phút).",
+     "compare": "The usual dose is enoxaparin 1 mg/kg sq q12hr (contraindicated if GFR <30 ml/min)."
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc chống đông máu dòng 3 nếu PCI trong tương lai có thể: Truyền heparin không phân đoạn"
+    },
+    {
+     "kind": "li",
+     "text": "Heparin không phân đoạn là lựa chọn duy nhất có sẵn cho bệnh nhân có GFR < 20 ml/phút (những người không thể điều trị bằng fondaparinux hoặc enoxaparin).",
+     "compare": "Unfractionated heparin is the only available option for patients with GFR <20 ml/min (who cannot be treated with fondaparinux or enoxaparin)."
+    },
+    {
+     "kind": "li",
+     "text": "Truyền heparin không phân đoạn có nguy cơ biến chứng chảy máu cao nhất (so với fondaparinux hoặc heparin trọng lượng phân tử thấp)."
+    },
+    {
+     "kind": "s",
+     "text": "nền tảng bằng chứng: ai nên dùng thuốc chống đông máu?",
+     "compare": "evidentiary background: who should receive anticoagulation?"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống đông Heparin làm giảm ngắn hạn tái nhồi máu. Tuy nhiên, sau khi ngừng heparin có sự hồi phục trong các sự kiện. Cuối cùng, không có sự khác biệt ròng trong tổng số lần tái nhồi máu. (1976875) Do đó, việc sử dụng heparin hợp lý là cầu nối tạm thời để ổn định hẹp động mạch vành trước PCI."
+    },
+    {
+     "kind": "li",
+     "text": "Không có bằng chứng hỗ trợ chống đông máu ở những bệnh nhân không có kế hoạch đặt ống thông. (31855327) Tuy nhiên, thuốc chống đông ngắn hạn có thể hợp lý ở những bệnh nhân đang phát triển nhanh chóng và có thể trở thành ứng cử viên cho việc đặt ống thông."
+    },
+    {
+     "kind": "li",
+     "text": "Thực hành truyền thống cung cấp thuốc chống đông heparin trong 48 giờ vì \"xử trí y tế\" mà không cần PCI tiếp theo không dựa trên bằng chứng và cần phải bị từ bỏ. Nó khiến bệnh nhân có nguy cơ xuất huyết liên quan đến truyền heparin, mà không mang lại bất kỳ lợi ích bền vững nào."
+    }
+   ]
+  },
+  {
+   "title": "Thuốc chẹn beta",
+   "en": "beta-blocker",
+   "anchor": "beta-blocker",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chống chỉ định với thuốc chẹn beta",
+     "compare": "contraindications to beta-blockers"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Nhịp tim chậm (HR <60)."
+    },
+    {
+     "kind": "li",
+     "text": "Block khối tim:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khoảng PR > 240 ms."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Block tim thứ hai/thứ ba."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Phù phổi tim."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Sốc tim, hoặc có nguy cơ phát triển sốc: (21570515, 30285644)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim > 110 b/m."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HATT <120 mm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ số sốc (HR/SBP) > ~ 0,8"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm phân suất tống máu hoặc suy thất phải nặng."
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định cho thuốc chẹn beta sớm, IV"
+    },
+    {
+     "kind": "li",
+     "text": "Ai được hưởng lợi từ thuốc chẹn beta đường tĩnh mạch sớm?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] KHÔNG chống chỉ định (được liệt kê ở trên).",
+     "compare": "[1] NO contraindications (listed above)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Nếu EF được bảo tồn tương đối, điều này hỗ trợ việc sử dụng thuốc chẹn beta."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Chỉ định cho thuốc chẹn beta đường tĩnh mạch sớm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Rối loạn nhịp nhanh thất (dấu hiệu mạnh nhất)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng huyết áp (trừ SCAPE, không nên điều trị bằng thuốc chẹn beta).",
+     "compare": "Hypertension (excluding SCAPE, which should not be treated with a beta-blocker)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đau ngực dai dẳng đau thắt ngực."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn của ESC khuyến nghị nên xem xét sử dụng thuốc chẹn beta đường tĩnh mạch cho bệnh nhân PCI nguyên phát và có Bp tâm thu > 120 mm, không có dấu hiệu suy tim cấp và không có chống chỉ định khác. (Khuyến nghị của ESC 2023 IIa, 37622654)",
+     "compare": "ESC guidelines recommend considering IV beta-blockers for patients undergoing primary PCI and with systolic Bp >120 mm, no signs of acute heart failure, and no other contraindications. (ESC 2023 IIa recommendation, 37622654 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn ACC 2025 nêu rõ bằng chứng không hỗ trợ việc sử dụng thuốc chẹn beta đường tĩnh mạch thường quy trước PCI vì kết quả không nhất quán về việc liệu chúng có ảnh hưởng thuận lợi đến kích thước nhồi máu hay kết quả lâm sàng hay không. (40014670)"
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng: liều 5 mg metoprolol tuần tự (lên đến 15 mg, theo dung nạp/yêu cầu).",
+     "compare": "Dosing: sequential 5-mg doses of metoprolol (up to 15 mg, as tolerated/required). 💊"
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định dùng thuốc chẹn beta đường uống trong vòng 24 giờ đầu"
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Ở những bệnh nhân HCVC không có chống chỉ định, nên bắt đầu sớm (< 24 giờ) điều trị bằng thuốc chẹn beta đường uống để giảm nguy cơ tái nhồi máu và rối loạn nhịp thất. (Lớp IA, ACC 2025) Điều này cũng phù hợp với các hướng dẫn khác. (25260718, 23256914)",
+     "compare": "[1] In patients with ACS without contraindications, early (<24 hours) initiation of oral beta-blocker therapy is recommended to reduce the risk of reinfarction and ventricular arrhythmias. (Class IA, ACC 2025) This is consistent with other guidelines as well. ( 25260718 , 23256914 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Thuốc chẹn beta cũng được chỉ định cho bệnh nhân suy tim cấp sau nhồi máu cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng và lựa chọn đại lý:",
+     "compare": "Dosing and agent selection: 📖",
+     "links": [
+      [
+       "htn",
+       "beta-blockers_and_alpha/beta-blockers"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metoprolol tartrate có thể được ưu tiên cho những bệnh nhân mỏng manh hơn, vì nó dễ dàng được chuẩn độ hơn. Về sau, có thể chuyển sang dùng metoprolol succinate một lần mỗi ngày để bệnh nhân dễ tuân thủ điều trị hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carvedilol là một lựa chọn tốt khác. RCT so sánh metoprolol và carvedilol cho kết quả tương tự. (28882337)"
+    },
+    {
+     "kind": "s",
+     "text": "Cơ sở bằng chứng"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chẹn beta làm giảm nguy cơ rối loạn nhịp tim ác tính, nhưng chúng cũng có thể làm tăng nguy cơ sốc tim. Sự cân bằng của các tác dụng này phụ thuộc vào dân số bệnh nhân, liều lượng và thời gian bắt đầu. Ví dụ, thử nghiệm COMMIT cho thấy một chế độ metoprolol tích cực (lên đến 15 mg IV, sau đó là 200 mg/ngày) làm giảm tử vong do rối loạn nhịp tim ác tính, tăng tử vong do sốc tim - và cuối cùng không có tác dụng ròng đối với tỷ lệ tử vong chung. (16271643)",
+     "compare": "Beta-blockers reduce the risk of malignant arrhythmia, but they may also increase the risk of cardiogenic shock. The balance of these effects depends on the patient population, dose, and timing of initiation. For example, the COMMIT trial found that an aggressive regimen of metoprolol (up to 15 mg IV, followed by 200 mg/day) reduced death due to malignant arrhythmia, increased death due to cardiogenic shock – and ultimately had no net effect on the overall mortality. ( 16271643 )"
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ gây hại từ thuốc chẹn beta do sốc tim dường như xảy ra sớm (trong ngày đầu tiên), trong khi lợi ích do giảm tái nhồi máu và rung thất xuất hiện dần dần. (16271643) Điều này ngụ ý rằng một cách tiếp cận thận trọng, dần dần để bắt đầu dùng thuốc chẹn beta có thể là lý tưởng."
+    }
+   ]
+  },
+  {
+   "title": "Nitroglycerin",
+   "en": "nitroglycerin",
+   "anchor": "nitroglycerin",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chỉ định"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Giảm triệu chứng đau ngực thắt ngực (hoặc tương đương đau thắt ngực khác)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Tối ưu hóa huyết động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù phổi tim (đặc biệt SCAPE = chỉ định mạnh cho nitroglycerine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng huyết áp (mặc dù thường được ưu tiên sử dụng các loại thuốc được hỗ trợ bởi bằng chứng mạnh mẽ hơn, chẳng hạn như thuốc chẹn beta hoặc thuốc ức chế men chuyển)."
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Việc sử dụng gần đây các chất ức chế phosphodiesterase:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sildenafil hoặc vardenafil trong vòng 24 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tadalafil trong vòng 48 giờ."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Hạ huyết áp hoặc huyết áp bình thường (cẩn thận nếu HATT <110 mm)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Nhịp tim chậm hoặc nhịp tim nhanh được đánh dấu. (ESC 2023, 37622654)"
+    },
+    {
+     "kind": "li",
+     "text": "[4] Các tình trạng phụ thuộc tiền tải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh cơ tim phì đại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhồi máu cơ tim."
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Viên ngậm dưới lưỡi 0,4 mg q5 phút (tối đa ba liều).",
+     "compare": "[1] Sublingual tablet of 0.4 mg q5 minutes (up to three doses)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Nếu bệnh nhân đáp ứng thuận lợi, có thể chuyển sang truyền nitroglycerin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau ngực do đau ngực: liều truyền có thể bắt đầu từ 10-20 ug/phút.",
+     "compare": "Anginal chest pain: infusion dosing may start at 10-20 ug/min."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù phổi cấp tính do tim: có thể cần liều cao hơn nhiều.",
+     "links": [
+      [
+       "scape",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Cơ sở bằng chứng"
+    },
+    {
+     "kind": "li",
+     "text": "Lý do sinh lý:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[a] Có thể gây giãn mạch vành."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[b] Giảm tiền gánh và hậu gánh có thể làm giảm nhu cầu oxy cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Bằng chứng hỗ trợ việc sử dụng nitroglycerin là không mạnh mẽ. Các thử nghiệm lâm sàng chưa tìm thấy lợi ích từ nitrat (GISSI-3, ISIS-4). (7910229, 7661937) Hơn nữa, giảm đau ngực sau nitroglycerin không phải là một chỉ số chẩn đoán hữu ích của thiếu máu cơ tim. (14678917) Tuy nhiên, nitroglycerine vẫn hữu ích trên lâm sàng cho các chỉ định cụ thể như được liệt kê ở trên."
+    },
+    {
+     "kind": "p",
+     "text": "Thảo luận thêm về nitroglycerin:",
+     "links": [
+      [
+       "htn",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Thuốc ức chế men chuyển (ACE) hoặc chẹn thụ thể angiotensin (ARB)",
+   "en": "ACE-inhibitor or angiotensin receptor blocker (ARB)",
+   "anchor": "ACE-inhibitor_or_angiotensin_receptor_blocker_(ARB)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "ACE-i hoặc ARB thường không cần phải bắt đầu ngay lập tức, nhưng có thể được bắt đầu trong vòng 24 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "chống chỉ định với ACE/ARB",
+     "compare": "contraindication to either ACE/ARB"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng thận (đặc biệt nếu kế hoạch đang được tiến hành để đặt ống thông tim)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ huyết áp."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng kali máu."
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định cho thuốc ức chế men chuyển hoặc ARB"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định loại IA: (Hướng dẫn ACC 2025, 23256914, 31815570)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LVEF ≦40%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiểu đường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhồi máu cơ tim do tắc mạch vành (OMI) thành trước."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng huyết áp dai dẳng (lưu ý rằng đây là một chỉ định cho cả thuốc chẹn beta và thuốc ức chế men chuyển, vì vậy sẽ cần đánh giá lâm sàng về trình tự lựa chọn tác nhân)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với những bệnh nhân ACS không được coi là có nguy cơ cao, ACEi/ARB đường uống là hợp lý để giảm MACE. (Hướng dẫn IIA ACC)"
+    },
+    {
+     "kind": "s",
+     "text": "lựa chọn thuốc ức chế men chuyển so với ARB"
+    },
+    {
+     "kind": "li",
+     "text": "Lợi ích của ACE-i hoặc ARB dường như tương tự nhau."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định sử dụng ARB:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Bệnh nhân không thể dung nạp thuốc ức chế men chuyển do tác dụng phụ không phù mạch (ví dụ: ho)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Đối với bệnh nhân suy tim và phân suất tống máu < 40%, sự kết hợp của sacubitril cộng với valsartan có thể vượt trội hơn thuốc ức chế men chuyển. (25176015) Liệu pháp phối hợp Valsartan-sacubitril chưa được chứng minh là có lợi trong điều trị NMCT cấp. Tuy nhiên, việc bắt đầu dùng valsartan có thể tạo điều kiện thuận lợi cho việc chuyển sang dùng valsartan-sacubitril sau này để điều trị suy tim mạn tính."
+    },
+    {
+     "kind": "s",
+     "text": "liều lượng thuốc ức chế men chuyển",
+     "compare": "dosing of ACE inhibitors 📖",
+     "links": [
+      [
+       "htn",
+       "ACEi_or_ARB"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chuẩn độ captopril đường uống Oral có thể hữu ích khi có nghi ngờ về khả năng dung nạp ACE-i của bệnh nhân. Captopril được hấp thu nhanh và tác dụng ngắn, cho phép độ chuẩn độ cao hơn. Captopril có thể được bắt đầu ở mức 6,25 mg ban đầu, tiếp theo là 12,5 mg q8hr. Thông thường, liều này được tăng lên 25 mg q8hr trong vài ngày tới, với liều tăng lên đến 50 mg q8hr (nếu dung nạp). Captopril có thể được chuẩn độ theo áp lực động mạch trung bình (MAP), với MAP đích trong phạm vi bình thường thấp (ví dụ: ~ 70-80 mm). Khi bệnh nhân ổn định, captopril có thể được chuyển đổi thành liều lisinopril tương đương bằng cách sử dụng chuyển đổi ~ 5: 1, như được thảo luận dưới đây.",
+     "compare": "Oral captopril titration 💊 may be useful when there is doubt about the patient’s ability to tolerate an ACE-i. Captopril is rapidly absorbed and short acting, allowing for greater titratability. Captopril may be started at 6.25 mg initially, followed by 12.5 mg q8hr. Typically this is increased to 25 mg q8hr over the next few days, with eventual up-titration to 50 mg q8hr (if tolerated). Captopril may be titrated against the mean arterial pressure (MAP), with a target MAP in the low-normal range (e.g., ~70-80 mm). Once the patient is stabilized, captopril may be converted to an equivalent dose of lisinopril using a ~5:1 conversion, as discussed below."
+    },
+    {
+     "kind": "li",
+     "text": "Lisinopril Li thường hữu ích cho quản trị lâu dài, với liều dùng một lần mỗi ngày thuận tiện hơn.",
+     "compare": "Lisinopril 💊 is often useful for longer term administration, with more convenient once-daily dosing."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bắt đầu lisinopril de novo, bắt đầu từ 5 mg mỗi ngày, tăng dần lên 10 mg mỗi ngày trong 2-3 ngày (nếu dung nạp).",
+     "compare": "If beginning lisinopril de novo , start at 5 mg daily, gradually increase to 10 mg daily over 2-3 days (if tolerated)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu chuyển từ captopril sang lisinopril: Tổng liều captopril hàng ngày chia cho năm có thể xấp xỉ một liều lisinopril tương đương. Khi nghi ngờ, hãy làm tròn xuống và bắt đầu với liều lisinopril bảo thủ hơn. (8773158)"
+    },
+    {
+     "kind": "s",
+     "text": "liều lượng ARBs",
+     "compare": "dosing of ARBs 📖",
+     "links": [
+      [
+       "htn",
+       "ACEi_or_ARB"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Valsartan Val thường được ưa thích: Bắt đầu từ 20 mg PO BID, có thể tăng lên 40 mg PO BID trong vòng một tuần, với liều lượng cuối cùng lên đến mục tiêu 160 mg BID (nếu dung nạp). (14610160)",
+     "compare": "Valsartan 💊 is often preferred: Start at 20 mg PO BID, may increase to 40 mg PO BID within a week, with eventual up-titration to target 160 mg BID (if tolerated). ( 14610160 )"
+    },
+    {
+     "kind": "s",
+     "text": "Cơ sở bằng chứng"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế men chuyển đã được nghiên cứu chủ yếu ở bệnh nhân OMI, với nhiều nghiên cứu chứng minh lợi ích tử vong trong bối cảnh MI nặng hơn. Một RCT cho thấy lợi ích có thể mở rộng cho bệnh nhân NOMI. (16923416)"
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm Valiant cho thấy valsartan không thua kém captopril ở những bệnh nhân NMCT gần đây cộng với suy tim hoặc phân suất tống máu < 40%. (14610160)"
+    }
+   ]
+  },
+  {
+   "title": "Spironolactone",
+   "en": "spironolactone",
+   "anchor": "spironolactone",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định spironolactone trong MI & suy tim:"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân sau nhồi máu cơ tim có EF < 40% và đái tháo đường hoặc suy tim có triệu chứng (hướng dẫn IB, ACC 2025)."
+    },
+    {
+     "kind": "li",
+     "text": "Ở bệnh nhân suy tim có EF <35% và có triệu chứng suy tim dai dẳng (NYHA II-IV)."
+    },
+    {
+     "kind": "s",
+     "text": "cảnh báo/chống chỉ định",
+     "compare": "cautions/contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng thận (GFR <30 ml/phút).",
+     "compare": "⚠️ Renal dysfunction (GFR <30 ml/min)."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Tăng kali máu (chống chỉ định nếu K > 5 mEq/L).",
+     "compare": "⚠️ Hyperkalemia (contraindicated if K >5 mEq/L)."
+    },
+    {
+     "kind": "li",
+     "text": "Spironolactone có thể gây ra gynecomastia (nhưng điều này không xảy ra với eplerenone)."
+    },
+    {
+     "kind": "s",
+     "text": "liều"
+    },
+    {
+     "kind": "li",
+     "text": "Spironolactone :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều dùng trong suy tim: bắt đầu 25 mg/ngày; nếu dung nạp, có thể tăng lên 50 mg/ngày.",
+     "compare": "Dose in heart failure: start 25 mg/day; if tolerated, may increase to 50 mg/day."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuy nhiên, mối quan hệ liều-phản ứng rõ ràng không được thể hiện trực tiếp. (36229988)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 50 liều mg có thể được sử dụng cho bệnh nhân thỉnh thoảng bị quá tải thể tích liên tục và/hoặc tăng huyết áp. (Thêm thông tin về việc sử dụng spironolactone như một thuốc lợi tiểu:)",
+     "compare": ">50 mg doses may be utilized for occasional patients with persistent volume overload and/or hypertension. (More on the use of spironolactone as a diuretic: 📖 )",
+     "links": [
+      [
+       "diurese",
+       "spironolactone"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Eplerenone: liều tương tự như spironolactone."
+    },
+    {
+     "kind": "s",
+     "text": "Nhận xét"
+    },
+    {
+     "kind": "li",
+     "text": "Nó không làm giảm huyết áp một cách sâu sắc hoặc đáng kể. (Irwin & Rippe, ấn bản lần thứ 9)"
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế chính là tăng kali máu (có thể được giảm bớt bằng cách sử dụng SGLT 2 - i và ARNI)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về các chất ức chế mineralocorticoid:)",
+     "links": [
+      [
+       "diurese",
+       "spironolactone"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kiểm soát lipid máu",
+   "en": "lipid management",
+   "anchor": "lipid_management",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1] statin cường độ cao (thảo luận thêm trong phần dưới đây)"
+    },
+    {
+     "kind": "s",
+     "text": "[2] Tinhy"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định tiềm năng cho ezetimibe:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân đã được điều trị statin dung nạp tối đa và LDL vẫn > 70 mg/dL (Loại IA, ACC 2025) hoặc 55-69 mg/dL (Loại IIA, ACC 2025).",
+     "compare": "The patient is already on maximally tolerated statin therapy and LDL is still >70 mg/dL (Class IA, ACC 2025) or 55-69 mg/dL (Class IIA, ACC 2025)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân không dung nạp Statin (Loại IB, ACC 2025)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bất kỳ bệnh nhân nào bị ACS, sự kết hợp của ezetimibe có thể được xem xét cùng với statin dung nạp tối đa. (Lớp IIb, ACC 2025)."
+    }
+   ]
+  },
+  {
+   "title": "Dược lý học của statin",
+   "en": "statin pharmacology",
+   "anchor": "statin_pharmacology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "chống chỉ định (toàn lớp)",
+     "compare": "contraindications (class-wide)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh gan cấp tính hoặc tăng men gan dai dẳng không giải thích được."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận: tăng nguy cơ bệnh cơ (tương đối)."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ bệnh cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh cơ có từ trước."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giáp không kiểm soát được."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc có nguy cơ cao (xem tương tác thuốc-thuốc dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét tạm thời ngừng nếu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Co giật không kiểm soát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mất cân bằng điện giải nghiêm trọng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng nặng hoặc bệnh tật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thủ thuật phẫu thuật chính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Creatinine kinase tăng rõ rệt."
+    },
+    {
+     "kind": "s",
+     "text": "tương tác thuốc-thuốc với các thuốc thường được sử dụng"
+    },
+    {
+     "kind": "li",
+     "text": "Tương tác lớp học với tất cả statin:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Myotoxins nói chung"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Colchicine."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Daptomycin (được khuyến cáo để giữ statin)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Fibrate (đặc biệt là gemfibrozil)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Niacin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ức chế chất vận chuyển hấp thu gan OATP1B1 (ức chế statin nhắm mục tiêu đến gan, làm tăng tác dụng phụ toàn thân)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Gemfibrozil."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cyclosporine (cũng ức chế CYP3A4 và P-glycoprotein, đặc biệt có vấn đề với atorvastatin)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kháng sinh macrolide (một số cũng ức chế CYP3A4 và P-glycoprotein - tương tác lớn hơn với atorvastatin)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Warfarin: Statin có thể làm tăng tác dụng, gây tăng INR."
+    },
+    {
+     "kind": "li",
+     "text": "Pravastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Không có tương tác CYP - chỉ phụ thuộc vào các tương tác trên toàn lớp được liệt kê ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Atorvastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ức chế P-glycoprotein làm tăng phơi nhiễm atorvastatin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ức chế hoặc cảm ứng của CYP3A4."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các chất ức chế kép của CYP3A4 và P-glycoprotein có thể đặc biệt có vấn đề (ví dụ: amiodarone, diltiazem, ranolazine, ticagrelor, cyclosporine và thuốc chống nấm azole)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ticagrelor có thể làm tăng nồng độ atorvastatin gấp 1,4 lần."
+    },
+    {
+     "kind": "li",
+     "text": "Rosuvastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm hấp thu có thể là kết quả của việc sử dụng các thuốc kháng axit có chứa nhôm và magiê."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Vấn đề cơ bắp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng cơ liên quan đến Statin (SAMS) - Có thể bao gồm chuột rút cơ bắp và đau cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh cơ (các triệu chứng với CK tăng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêu cơ vân (đánh dấu CK tăng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh cơ hoại tử qua trung gian miễn dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm gan (bao gồm cả trường hợp hiếm gặp của suy gan)."
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm soát đường huyết: Tăng glucose huyết thanh; có thể thúc đẩy chẩn đoán bệnh tiểu đường mới."
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng phụ của đường tiêu hóa: Táo bón, buồn nôn, tiêu chảy, đau bụng."
+    },
+    {
+     "kind": "li",
+     "text": "Sự khác biệt giữa các tác nhân khác nhau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pravastatin ít có khả năng gây ra tác dụng phụ ở cơ hoặc gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atorvastatin có thể gây ra rối loạn chức năng gan hoặc bệnh cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rosuvastatin có thể gây ra protein niệu và tiểu máu thoáng qua, liên quan đến liều (dường như không liên quan đến rối loạn chức năng thận và có vẻ lành tính)."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "li",
+     "text": "MI loại I cấp tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị statin cường độ cao được khuyến cáo cho bệnh nhân HCVC để giảm nguy cơ MACE. (Khuyến nghị loại IA ACC 2025)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lợi ích của statin cường độ cao dường như độc lập với nồng độ LDL-C cơ bản. (ACC 2025)"
+    },
+    {
+     "kind": "li",
+     "text": "Đột quỵ thiếu máu não."
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "li",
+     "text": "Cường độ cao (giảm LDL dự kiến > 50%):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atorvastatin 40-80 mg (80 mg/ngày thường được sử dụng). (11277825, 19958964)",
+     "compare": "Atorvastatin 40-80 mg (80 mg/day is often utilized). ( 11277825 , 19958964 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rosuvastatin 20-40 mg."
+    },
+    {
+     "kind": "li",
+     "text": "Cường độ trung bình (giảm LDL dự kiến 30-50%):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atorvastatin 10-20 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rosuvastatin 5-10 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Simvastatin 20-40 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pravastatin 40-80 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lovastatin 40 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fluvastatin XL 80 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fluvastatin 40 mg BID."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pitavastatin 1-4 mg."
+    },
+    {
+     "kind": "li",
+     "text": "Cường độ thấp (giảm LDL dự kiến <30%):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Simvastatin 10 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pravastatin 10-20 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lovastatin 20 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fluvastatin 20-40 mg."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận là một yếu tố nguy cơ của bệnh cơ và tiêu cơ vân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atorvastatin: Không cần điều chỉnh liều (nồng độ thuốc không bị ảnh hưởng).",
+     "compare": "Atorvastatin: No dose adjustment (drug levels unaffected)."
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý"
+    },
+    {
+     "kind": "li",
+     "text": "Tính chất hóa học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pravastatin: Trọng lượng 447 g/mol, LogP 0f 0,6",
+     "compare": "Pravastatin: Weight of 447 g/mol, LogP 0f 0.6"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atorvastatin: Trọng lượng 1209 g/mol, LogP 4.1",
+     "compare": "Atorvastatin: Weight 1209 g/mol, LogP 4.1"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rosuvastatin: Trọng lượng 481 g/mol, LogP 0,1",
+     "compare": "Rosuvastatin: Weight 481 g/mol, LogP 0.1"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pravastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sinh khả dụng đường uống thấp (20-30%). Sự hấp thụ xảy ra thông qua vận chuyển qua trung gian mang kết hợp proton (chứ không phải khuếch tán thụ động). Điều này góp phần vào sinh khả dụng thấp và thay đổi. Thực phẩm làm giảm sinh khả dụng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có chuyển hóa lần đầu tiên lan rộng (tỷ lệ trích xuất 0,66)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atorvastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Atorvastatin được hấp thu cao từ đường tiêu hóa nhưng có sinh khả dụng đường uống thấp (14%) do chuyển hóa lần đầu tiên lan rộng trong thành ruột và gan."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Atorvastatin là chất nền cho nhiều chất vận chuyển, bao gồm OATP-C, P-glycoprotein và chất đồng vận chuyển axit H + -monocarboxylic. Đa hình di truyền OATP-C có thể ảnh hưởng đến nguy cơ bệnh cơ liên quan đến statin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rosuvastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sinh khả dụng tuyệt đối là ~ 20%."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pravastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Protein liên kết là 50%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vd là ~ 0,5 L/kg."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sự xâm nhập mô hạn chế: Bản chất ưa nước của pravastatin giúp nhắm mục tiêu vào gan. Xét nghiệm gan được tăng cường bằng cách hấp thu chọn lọc gan thông qua chất vận chuyển axit mật không phụ thuộc natri (OATP 1 B 1). Nhắm mục tiêu gan có thể giúp giảm các tác dụng phụ ở cơ và hệ thần kinh trung ương so với statin ưa mỡ hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atorvastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liên kết protein là > 98%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vd cao (381 L)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sự hấp thu gan được tạo điều kiện bởi các chất vận chuyển OATP1B1 và OATP1B3, cho phép chọn lọc gan (với sự khuếch tán thụ động tối thiểu vào các mô không phải gan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rosuvastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Protein liên kết là 88%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vd là ~134 lít."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sự xâm nhập mô hạn chế: Tính chất ưa nước giúp duy trì tính gan."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa & loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pravastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Không giống như các statin khác, pravastatin không được chuyển hóa bởi các enzyme CYP."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các chất chuyển hóa chính được hình thành bằng cách hydroxyl hóa vòng enzyme trong gan."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sự bài tiết chủ yếu ở mật (~ 70%) với một số bài tiết qua nước tiểu (~ 20%)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chu kỳ bán rã là ~ 2 giờ, mặc dù các chất chuyển hóa tồn tại trong một thời gian dài hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atorvastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chuyển hóa chủ yếu bởi CYP3A4 thành các dẫn xuất ortho- và parahydroxylated hoạt động và các sản phẩm oxy hóa beta khác nhau. Khoảng 70% hoạt động ức chế men khử HMG-CoA lưu hành là do các chất chuyển hóa này. Ức chế CYP3A4 làm tăng phơi nhiễm atorvastatin và nguy cơ tác dụng phụ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Loại bỏ chủ yếu ở mật."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thời gian bán hủy trong huyết tương là ~ 14 giờ, nhưng hoạt động của HMG-CoA reductase có thời gian bán hủy 20-30 giờ do sự hiện diện của các chất chuyển hóa hoạt động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rosuvastatin :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chuyển hóa tối thiểu, chủ yếu thông qua CYP2C9."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "> 90% hoạt tính ức chế men khử HMG-CoA hoạt động trong huyết tương là thuốc mẹ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Loại bỏ chủ yếu (90%) qua mật. Chu kỳ bán rã là ~ 20 giờ."
+    }
+   ]
+  },
+  {
+   "title": "Nhồi máu cơ tim (MI) ở thất phải (RVMI)",
+   "en": "right ventricular MI (RVMI)",
+   "anchor": "right_ventricular_MI_(RVMI)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Giới thiệu"
+    },
+    {
+     "kind": "li",
+     "text": "NMCT thất phải (RVMI) đề cập đến nhồi máu xuyên thành của thành tự do của tâm thất phải."
+    },
+    {
+     "kind": "li",
+     "text": "RVMI đơn độc là hiếm gặp. Tuy nhiên, RVMI được thấy ở khoảng một phần ba số bệnh nhân có OMI dưới. Trong bối cảnh OMI dưới, RVMI gần như luôn luôn là do tắc động mạch vành phải."
+    },
+    {
+     "kind": "li",
+     "text": "RVMI rất quan trọng để nhận ra, bởi vì:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Nó có ý nghĩa cụ thể trong xử trí huyết động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) RVMI cần phải tái tưới máu ngay lập tức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Bệnh nhân có RVMI có nguy cơ tử vong và biến chứng lớn cao hơn."
+    },
+    {
+     "kind": "s",
+     "text": "lâm sàng ở bệnh nhân suy tim mạn tính giai đoạn cuối"
+    },
+    {
+     "kind": "li",
+     "text": "Các đặc điểm của nhồi máu cơ tim (ví dụ, đau ngực, buồn nôn, nôn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Biểu hiện VAgotonic có thể nổi bật (buồn nôn, nôn, vã mồ hôi). (38692829)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có thể bị hạ huyết áp nặng sau khi dùng nitroglycerin hoặc morphin."
+    },
+    {
+     "kind": "li",
+     "text": "Bộ ba phát hiện truyền thống được thấy trong RVMI được liệt kê dưới đây. Tuy nhiên, trong thực tế, điều này có hiệu suất kém:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[i] Hạ huyết áp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[ii] Làm sạch trường phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[iii] Tụt tĩnh mạch cảnh."
+    },
+    {
+     "kind": "li",
+     "text": "Tình trạng thiếu oxy máu kháng trị có thể xảy ra do sự giảm lượng máu khử oxy qua lỗ bầu dục."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán RVMI bằng điện tâm đồ"
+    },
+    {
+     "kind": "li",
+     "text": "Hai kiểu điện tâm đồ cụ thể có liên quan đến RVMI:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] RVMI trong bối cảnh IMI"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] RVMI đơn độc (MI giả vách ngăn)"
+    },
+    {
+     "kind": "s",
+     "text": "Siêu âm tim trong nhồi máu cơ tim cấp"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Giãn nở và rối loạn chức năng RV, cũng có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu McConnell có thể được nhìn thấy (giảm vận động tiêu điểm của thành tự do thất phải - điều này có liên quan đến PE, nhưng không đặc hiệu cho PE)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hở van ba lá có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm TAPSE (chuyến tham quan tâm thu phẳng hình khuyên ba lá). (34957766)"
+    },
+    {
+     "kind": "li",
+     "text": "[2] Sự giãn nở IVC có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Có thể thấy bất thường chuyển động thành dưới nếu có nhồi máu cơ tim dưới đồng thời."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Theo kinh điển trong RVMI, áp lực đổ đầy bên trái thấp hoặc bình thường, bởi vì RV không bơm đủ máu qua bên trái của tim. Do đó, siêu âm phổi nên cho thấy hình dạng bình thường, đường A (phổi khô)."
+    },
+    {
+     "kind": "s",
+     "text": "chẩn đoán phân biệt của RVMI"
+    },
+    {
+     "kind": "li",
+     "text": "{RVMI cộng với MI dưới} so với MI dưới đơn độc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiều RVMI có thể bị bỏ qua, và bệnh nhân được chẩn đoán với OMI dưới."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây không phải là một sai lầm khủng khiếp, nhưng nó có thể dẫn đến các lỗi huyết động."
+    },
+    {
+     "kind": "li",
+     "text": "RVMI so với PE:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết RVMI có thể được sắp xếp từ PE dựa trên OMI thấp hơn đồng thời. Tuy nhiên, ~2% RVMI xảy ra trong sự cô lập, khó phân biệt hơn nhiều với PE."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí RVMI"
+    },
+    {
+     "kind": "s",
+     "text": "kế hoạch chi tiết để xử trí thất bại RV",
+     "links": [
+      [
+       "rv",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "hỗ trợ cơ khí"
+    },
+    {
+     "kind": "li",
+     "text": "Các lựa chọn bao gồm ECMO với ống thông Protek Duo hoặc Impella RP."
+    }
+   ]
+  },
+  {
+   "title": "Tiếp cận người bệnh diễn biến xấu sau nhồi máu cơ tim (MI)",
+   "en": "approach to deteriorating post-MI patient",
+   "anchor": "approach_to_deteriorating_post-MI_patient",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chẩn đoán phân biệt suy giảm s/p MI"
+    },
+    {
+     "kind": "li",
+     "text": "Nhồi máu lại (ví dụ, huyết khối trong stent).",
+     "links": [
+      [
+       "mi",
+       "re-infarction"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Vỡ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vỡ thành tự do thất.",
+     "links": [
+      [
+       "mi",
+       "ventricular_free_wall_rupture"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông liên thất (VSD).",
+     "links": [
+      [
+       "mi",
+       "ventricular_septal_defect_(VSD)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vỡ dây chằng van hai lá.",
+     "links": [
+      [
+       "mi",
+       "mitral_valve_chordae_tendinae_rupture"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim sau nhồi máu cơ tim (Hội chứng sau chấn thương tim).",
+     "links": [
+      [
+       "mi",
+       "post-MI_pericarditis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết (ví dụ, xuất huyết sau phúc mạc).",
+     "links": [
+      [
+       "mi",
+       "retroperitoneal_hematoma"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng của thuốc (ví dụ, thuốc chẹn beta, thuốc ức chế men chuyển, thuốc lợi tiểu)."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn nhịp tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rung nhĩ/tiếng ồn.",
+     "links": [
+      [
+       "mi",
+       "atrial_fibrillation_&_atrial_flutter"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp nhanh thất (VT)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Block tim.",
+     "links": [
+      [
+       "mi",
+       "heart_block_s/p_MI"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Các biến chứng khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bóc tách động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng (ví dụ, viêm phổi liên quan đến máy thở, nhiễm trùng đường truyền)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tắc nghẽn đường ra thất trái (LVOTO)."
+    },
+    {
+     "kind": "s",
+     "text": "điều tra sự suy giảm chậm"
+    },
+    {
+     "kind": "li",
+     "text": "Xem lại bất kỳ can thiệp gần đây (ví dụ, thuốc, thủ tục)."
+    },
+    {
+     "kind": "li",
+     "text": "ECG (thiếu máu cục bộ mới?)."
+    },
+    {
+     "kind": "li",
+     "text": "Nghe:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Tiếng thổi mới (hở trung thất, VSD)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Cọ xát ma sát màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Tràn dịch màng ngoài tim (viêm màng ngoài tim, vỡ thành thất)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Hở van hai lá mới."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Hở van động mạch chủ mới (có thể gợi ý bóc tách động mạch chủ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Giảm phân suất tống máu hoặc bất thường chuyển động thành mới (nhồi máu cơ tim, thuốc chẹn beta dư thừa)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Bằng chứng của VSD (doppler màu cho thấy dòng chảy qua vách ngăn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Hạ thể tích máu (xuất huyết, lợi tiểu quá mức)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "- Giãn thất phải (nhồi máu thất phải, PE, VSD)."
+    }
+   ]
+  },
+  {
+   "title": "Tụ máu sau phúc mạc",
+   "en": "retroperitoneal hematoma",
+   "anchor": "retroperitoneal_hematoma",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Một trong những biến chứng thường gặp nhất (~ 1/200 thủ thuật)."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ xảy ra khi tiếp cận xương đùi (#RadialFirst)."
+    },
+    {
+     "kind": "li",
+     "text": "Thường xảy ra rất sớm sau khi đặt ống thông."
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện"
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết nặng biểu hiện với hạ huyết áp và/hoặc sốc."
+    },
+    {
+     "kind": "li",
+     "text": "Đau có thể xảy ra ở bụng, lưng hoặc hông. Có thể thấy căng hoặc đầy."
+    },
+    {
+     "kind": "li",
+     "text": "Máu tụ ít nghiêm trọng có thể xuất hiện muộn, với huyết sắc tố giảm và theo dõi khối máu tụ trên bụng/sườn."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể biểu hiện như vàng da và các xét nghiệm chức năng gan bất thường (tăng lactate dehydrogenase, AST và bilirubin không liên hợp)"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "Chảy máu ở nơi khác (ví dụ, chảy máu đường tiêu hóa do thuốc chống đông máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Phản ứng Vasovagal."
+    },
+    {
+     "kind": "li",
+     "text": "Các nguyên nhân khác gây sốc.",
+     "links": [
+      [
+       "shock",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "CT mạch - nghiên cứu nên được lập kế hoạch cụ thể để đánh giá thoát mạch chủ động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chụp CT không khảo sát mạch máu có rất ít hoặc không có giá trị. Chỉ xác định xuất huyết không hữu ích, vì điều này không hướng dẫn bước tiếp theo trong xử trí. (28707444)"
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Các biện pháp hỗ trợ cần được tiến hành không chậm trễ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền hồng cầu (loại & khớp chéo, ở phía trước 2-4 đơn vị).",
+     "compare": "PRBC transfusion (type & cross-match, stay 2-4 units ahead)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gián đoạn thuốc chống đông máu (ví dụ, nếu bệnh nhân được truyền heparin). Đối với sốc xuất huyết, có thể cân nhắc đảo ngược thuốc chống đông máu (mặc dù điều này phải được cân nhắc chống lại nguy cơ huyết khối stent mạch vành).",
+     "compare": "Interruption of anticoagulation (e.g., if patient on a heparin infusion). For hemorrhagic shock, anticoagulation reversal may be considered (although this must be weighed against the risk of coronary stent thrombosis)."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Xử trí can thiệp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm soát dứt điểm thường có thể đạt được bằng chụp X quang can thiệp hoặc tim mạch can thiệp. Kỹ thuật sẽ khác nhau tùy thuộc vào bản chất của chảy máu, nhưng có thể bao gồm thuyên tắc cuộn dây hoặc đặt stent được che phủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có lẽ chỉ định quan trọng nhất để can thiệp là tiếp tục xuất huyết thấy trên CT scan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân không cần điều trị can thiệp. Thay vào đó, với cách xử lý bảo tồn, hầu hết các trường hợp chảy máu cuối cùng sẽ bị chèn ép."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Phẫu thuật mạch máu?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Về mặt lý thuyết, đây là phương pháp điều trị bậc ba, nếu tất cả các phương pháp khác đều thất bại."
+    }
+   ]
+  },
+  {
+   "title": "Tái nhồi máu cơ tim",
+   "en": "re-infarction",
+   "anchor": "re-infarction",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Biểu hiện"
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng thiếu máu cục bộ tái phát (ví dụ, đau ngực thắt ngực)."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối trong stent có thể gây nhồi máu xuyên thành nặng."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "NMCT type II do một yếu tố tăng nặng khác (ví dụ: thiếu máu, xuất huyết)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Điện tâm đồ có thể cho thấy những thay đổi thiếu máu cục bộ mới."
+    },
+    {
+     "kind": "li",
+     "text": "Troponin có thể tăng trở lại, nhưng điều này thường khó phân biệt trong bối cảnh các giá trị troponin đã tăng trước đó."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim có thể cho thấy một bất thường chuyển động thành mới."
+    },
+    {
+     "kind": "li",
+     "text": "Điều quan trọng là so sánh với EKG và siêu âm tim cuối cùng thu được:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số bệnh nhân tái tưới máu kém sau NMCT ban đầu sẽ có ST tăng liên tục (cuối cùng có thể tiến triển thành dạng phình động mạch thất trái trên EKG). Hình thái ST chênh lên dai dẳng này không biểu hiện tái nhồi máu."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "(a) Huyết khối trong stent cần PCI lặp lại ngay lập tức."
+    },
+    {
+     "kind": "li",
+     "text": "(b) NMCT type II có thể được điều trị theo cách thông thường (ví dụ, thuốc chẹn beta để giảm nhu cầu oxy cơ tim, có thể là nitroglycerine)."
+    }
+   ]
+  },
+  {
+   "title": "Viêm màng ngoài tim sau nhồi máu cơ tim (MI)",
+   "en": "post-MI pericarditis",
+   "anchor": "post-MI_pericarditis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "viêm màng ngoài tim liên quan nhồi máu sớm"
+    },
+    {
+     "kind": "s",
+     "text": "Sinh lý bệnh"
+    },
+    {
+     "kind": "li",
+     "text": "Xảy ra trong vòng 4 ngày đầu sau NMCT (do hoại tử xuyên thành trực tiếp gây viêm màng ngoài tim)."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này xảy ra trong vòng ~1-4 ngày sau khi NMCT xuyên thành."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chuẩn chẩn đoán cũng giống như viêm màng ngoài tim muộn (như thảo luận dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này thường tự giới hạn, do đó cường độ điều trị không rõ ràng. Có thể hợp lý khi cá nhân hóa liệu pháp dựa trên mức độ nghiêm trọng của bệnh nhân và nguy cơ của aspirin liều cao."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn ESC 2023 nêu rõ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị bao gồm aspirin 500 mg q8-12 giờ, theo trường hợp lâm sàng.",
+     "compare": "Treatment includes aspirin 500 mg q8-12 hours, according to the clinical case."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị kéo dài hơn 5-7 ngày thường không cần thiết."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn ACC 2025 nêu rõ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetaminophen có thể được dùng để giảm triệu chứng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspirin liều cao có thể được sử dụng nếu các triệu chứng kéo dài theo thời gian. (40014670)"
+    },
+    {
+     "kind": "s",
+     "text": "viêm màng ngoài tim muộn, còn gọi là hội chứng sau chấn thương tim (Dressler)"
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Đây là một phản ứng viêm chậm, có ý nghĩa hơn và đòi hỏi liệu pháp tích cực hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể chỉ bao gồm viêm màng ngoài tim, hoặc nó có thể liên quan đến sự kết hợp của viêm màng ngoài tim cộng với tràn dịch màng phổi (viêm màng phổi)."
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này hiếm gặp trong thời đại hiện đại của liệu pháp tái tưới máu sớm (0,1-0,5%). (40014670)"
+    },
+    {
+     "kind": "li",
+     "text": "Xảy ra từ một tuần đến ba tháng sau NMCT (thường xuyên nhất sau 1-2 tuần). (ESC 2023, 37622654)"
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện"
+    },
+    {
+     "kind": "li",
+     "text": "Đau ngực thường là màng phổi (khác nhau về chất lượng so với đau thiếu máu cục bộ ban đầu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xạ trị vào sống thang hỗ trợ viêm màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể cải thiện với nghiêng về phía trước."
+    },
+    {
+     "kind": "li",
+     "text": "Thường thấy sốt."
+    },
+    {
+     "kind": "li",
+     "text": "Tamponade rất hiếm."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Nghe tim có thể thấy ma sát màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Điện tâm đồ có thể cho thấy ST chênh lên lan tỏa."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim có thể cho thấy tràn dịch màng ngoài tim (mặc dù những điều này cũng có thể xảy ra trong trường hợp không có viêm màng ngoài tim)."
+    },
+    {
+     "kind": "li",
+     "text": "CXR có thể cho thấy tràn dịch màng phổi và viêm phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá xét nghiệm có thể cho thấy tăng bạch cầu (không nhạy cảm cũng không đặc hiệu)."
+    },
+    {
+     "kind": "s",
+     "text": "tiêu chuẩn chẩn đoán viêm màng ngoài tim"
+    },
+    {
+     "kind": "li",
+     "text": "Hai trong số các phương pháp sau đây hỗ trợ chẩn đoán viêm màng ngoài tim: (ESC 2023, 37622654)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau ngực kiểu Pleuritic (> 80%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ma sát màng ngoài tim chà (> 60%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi điện tâm đồ gợi ý."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn dịch màng ngoài tim mới hoặc nặng hơn (> 70%)."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "Tái nhồi máu cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Vỡ thành tự do thất (có thể được gợi ý bởi tràn dịch màng ngoài tim > 1 cm)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp đầu tiên là aspirin liều cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "500-1000 mg mỗi 6-8 giờ, cho đến khi cải thiện triệu chứng.",
+     "compare": "500-1000 mg every 6-8 hours, until symptomatic improvement."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau đó giảm dần 250-500 mg mỗi hai tuần. (ESC 2023, 37622654)",
+     "compare": "Then taper by 250-500 mg every two weeks. (ESC 2023, 37622654 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nên dùng thuốc ức chế bơm proton để ngăn ngừa loét dạ dày."
+    },
+    {
+     "kind": "li",
+     "text": "Colchicine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Colchicine thường được khuyến cáo cho bệnh nhân không có chống chỉ định (ví dụ, suy thận). (30987913)",
+     "compare": "Colchicine is often recommended for patients without contraindications (e.g., renal insufficiency). ( 30987913 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Colchicine bổ trợ có thể được sử dụng trong ba tháng (0,5 mg PO hai lần mỗi ngày). (ESC 2023, 37622654)",
+     "compare": "Adjunctive colchicine may be used for three months (0.5 mg PO twice daily). (ESC 2023, 37622654 )"
+    },
+    {
+     "kind": "li",
+     "text": "Tràn dịch màng ngoài tim không phải là chống chỉ định với việc sử dụng thuốc chống huyết khối và/hoặc thuốc chống đông máu nếu những thuốc này được chỉ định khác. (ESC 2023, 37622654)",
+     "compare": "Pericardial effusion isn’t a contraindication to using antithrombotics and/or anticoagulants if these are otherwise indicated. (ESC 2023, 37622654 )"
+    }
+   ]
+  },
+  {
+   "title": "Đứt dây chằng van hai lá",
+   "en": "mitral valve chordae tendinae rupture",
+   "anchor": "mitral_valve_chordae_tendinae_rupture",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm gặp, thường xảy ra trong vòng một tuần sau NMCT."
+    },
+    {
+     "kind": "li",
+     "text": "Thường xảy ra với nhồi máu cơ tim dưới hoặc sau, ảnh hưởng đến lá van sau trong (hình trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể xảy ra với nhồi máu tương đối nhỏ trong khoảng một nửa số trường hợp."
+    },
+    {
+     "kind": "li",
+     "text": "Vỡ chiếm hơn một nửa số hở van hai lá cấp tính, nặng xảy ra sau NMCT. (33295949)"
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện"
+    },
+    {
+     "kind": "li",
+     "text": "Khó thở, suy hô hấp do phù phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ huyết áp/sốc."
+    },
+    {
+     "kind": "li",
+     "text": "NMCT ban đầu có thể nhẹ, vì vậy bệnh nhân có thể xuất hiện ban đầu với cơ nhú bị vỡ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong bài trình bày này, những phát hiện ban đầu thường là suy tim cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất cứ khi nào một bệnh nhân suy tim gặp phải phân suất tống máu bình thường, hãy chắc chắn điều tra chức năng van tim bằng doppler màu."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm phổi và/hoặc X quang ngực cho thấy phù phổi do tim. Rối loạn chức năng của lá van hai lá sau có thể gây phù phổi không đối xứng, chủ yếu liên quan đến thùy trên bên phải."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung cho thấy hở van hai lá với một lá chét. Tuy nhiên, điều này có thể bị bỏ qua nếu có một phản lực hở hẹp và lệch tâm. Siêu âm tim qua thành ngực chỉ có độ nhạy ~ 80%, vì vậy siêu âm tim qua thực quản có thể cần thiết. (30987913)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phân suất tống máu thường bình thường hoặc tăng (do hiệu ứng dỡ tải của hở van hai lá). (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "ECG có thể tương đối lành tính. Sốc không tương xứng với thay đổi điện tâm đồ gợi ý hở van hai lá cấp tính. (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "(Trên nghe tim, tiếng thổi có thể không ấn tượng hoặc không có, do cân bằng áp suất nhanh giữa tâm thất trái và tâm nhĩ trái.)"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "Thông liên thất có thể xuất hiện theo cách tương tự."
+    },
+    {
+     "kind": "li",
+     "text": "Nguyên nhân hở van hai lá cấp tính sau nhồi máu cơ tim cấp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Vỡ dây chằng gân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Rối loạn chức năng cơ nhú thường gặp sau NMCT (thường là do NMCT dưới)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Giãn van hai lá, do sự giãn nở của tâm thất trái."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(4) MI trước có tắc nghẽn đường ra thất trái động (LVOTO) và chuyển động trước tâm thu của van hai lá."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Ổn định tạm thời:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm hậu gánh làm giảm hở. Tuy nhiên, ở những bệnh nhân hạ huyết áp sâu, norepinephrine có thể được yêu cầu để duy trì huyết áp tối thiểu phù hợp với cuộc sống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể cần dùng Thuốc tăng co bóp cơ tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể cân nhắc bơm bóng trong động mạch chủ (nhưng không nên trì hoãn phẫu thuật)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông khí không xâm lấn hoặc đặt nội khí quản có thể được yêu cầu để kiểm soát phù phổi. (33295949)"
+    },
+    {
+     "kind": "li",
+     "text": "Cần can thiệp phẫu thuật:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Nói chung, điều này bao gồm phẫu thuật cấp cứu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nếu bệnh nhân chưa được tái thông mạch, phẫu thuật này lý tưởng nhất là kết hợp CABG cộng với sửa chữa/thay thế van hai lá."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Sửa van hai lá qua ống thông có thể là một lựa chọn khác. (33295949)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Thông liên thất (VSD)",
+   "en": "ventricular septal defect (VSD)",
+   "anchor": "ventricular_septal_defect_(VSD)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm gặp (~ 0,3%), thường trong tuần đầu sau khi có chỉ số khối cơ tim. Có thể có tỷ lệ mắc bệnh hai phương thức, với đỉnh đầu tiên trong vòng < 24 giờ và lần thứ hai sau 3-5 ngày. (33295949, Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Thường theo sau nhồi máu não trước lớn, nhưng tỷ lệ có thể tương tự giữa MI trước hoặc dưới."
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện"
+    },
+    {
+     "kind": "li",
+     "text": "Khó thở có thể đi kèm với phù phổi do tim."
+    },
+    {
+     "kind": "li",
+     "text": "Đột ngột suy giảm huyết động."
+    },
+    {
+     "kind": "li",
+     "text": "Đau ngực thắt ngực tái phát (do căng cơ tim)."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Nghe tim: Có thể nghe thấy tiếng thổi lớn, toàn tâm thu, mạnh."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá tải thể tích RV (giãn nở)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu âm Doppler có thể cho thấy dòng chảy qua tâm thất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhồi máu cơ tim dưới hoặc bên có thể gây ra các VSD cơ bản có thể bị bỏ qua trên siêu âm tim qua thành ngực thường quy. (33295949)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem tốt nhất:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "VSD cơ bản: trục dài cạnh ức với góc trong; trục dài đỉnh, góc nhìn bốn buồng dưới sườn, trục ngắn cạnh ức."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "VSD đỉnh: đỉnh 4 buồng. (Griffin 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "Biểu hiện tương tự như vỡ cơ nhú."
+    },
+    {
+     "kind": "li",
+     "text": "Suy giảm huyết động với giãn RV có thể giống PE."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Ổn định ban đầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu huyết áp hệ thống đủ cao để bệnh nhân dung nạp được, giảm hậu gánh bằng thuốc giãn mạch toàn thân có thể giúp máu từ thất trái đi vào động mạch chủ thay vì trào ngược vào thất phải. Ngoài ra, đối với bệnh nhân hạ huyết áp sâu, norepinephrine có thể được yêu cầu để đạt được huyết áp tương thích với cuộc sống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hỗ trợ co bóp cơ thường là cần thiết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể cân nhắc bơm bóng trong động mạch chủ, nhưng không nên trì hoãn phẫu thuật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù phổi tim có thể được ổn định tạm thời với thông khí không xâm lấn. Cần thận trọng khi đặt nội khí quản, vì điều này có thể dẫn đến suy tim."
+    },
+    {
+     "kind": "li",
+     "text": "Sửa chữa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngay cả những VSD nhỏ cũng cần được sửa chữa (chúng có thể đột ngột to ra). Các nghiên cứu tiền sử cho thấy tỷ lệ tử vong ~ 95% mà không cần phẫu thuật. (10618300)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật thường được ưu tiên hơn, nhưng đóng ống thông là một lựa chọn khác. Trong một số trường hợp, đóng ống thông có thể được sử dụng để ổn định bệnh nhân như một cầu nối để sửa chữa phẫu thuật dứt điểm. Các biến chứng của đóng thông liên thất qua da có thể bao gồm co giật dai dẳng, rối loạn nhịp tim, chèn ép, chảy máu, thuyên tắc dụng cụ, tan máu và vỡ dây chằng lá ba lá. (33295949)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Vỡ thành tự do tâm thất",
+   "en": "ventricular free wall rupture",
+   "anchor": "ventricular_free_wall_rupture",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm."
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường xảy ra trong bối cảnh MI trước lớn với LAD bị tắc (mặc dù LCX gây ra 40% vỡ và tắc RCA gây ra 18%). (30987913)"
+    },
+    {
+     "kind": "li",
+     "text": "Thường xảy ra trong vòng 1-2 tuần đầu tiên."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhồi máu xuyên thành một thân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tái tưới máu muộn hoặc không đầy đủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giới tính nữ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có tiền sử nhồi máu cơ tim hay đau thắt ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi > 70 tuổi. (Griffin 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện"
+    },
+    {
+     "kind": "li",
+     "text": "Hai loại biểu hiện được mô tả trong các tài liệu phẫu thuật là biểu hiện \"blowout\" hoặc \"oozing\". (33295949) Nhìn chung, biểu hiện có xu hướng giống như chèn ép màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Đột ngột vỡ: Chèn ép tim cấp tính, ngừng tim do hoạt động điện không có mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Vỡ bán cấp: Đau ngực, khó thở, nôn, biến động huyết động bất ổn."
+    },
+    {
+     "kind": "s",
+     "text": "ECG"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể thấy nhiều phát hiện:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường thấy STE dai dẳng (do không bơm lại)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "STE hoặc STD tái phát có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể thấy sóng Q mới."
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, điều này có thể gây hiểu lầm (có khả năng chỉ ra nhồi máu tái phát hoặc viêm màng ngoài tim)."
+    },
+    {
+     "kind": "s",
+     "text": "Siêu âm tim"
+    },
+    {
+     "kind": "li",
+     "text": "Tràn dịch màng ngoài tim:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhạy cảm, nhưng không đặc hiệu trong bối cảnh NMCT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự hiện diện của tiếng vang bên trong hoặc khối đông máu (khối đông) trong tràn dịch màng ngoài tim làm tăng độ đặc hiệu."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim có thuốc cản quang có thể cho thấy sự thoát mạch của chất cản quang vào màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Các đặc điểm chẩn đoán bổ sung tương tự như các nguyên nhân khác của chèn ép.",
+     "links": [
+      [
+       "tamponade",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim sau nhồi máu cơ tim có thể gây tràn dịch màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật bóc tách động mạch chủ có thể gây chèn ép xuất huyết."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Trong chèn ép màng ngoài tim, chọc hút màng ngoài tim có thể được sử dụng làm cầu nối để phẫu thuật. Tuy nhiên, cũng có nguy cơ chọc dịch màng ngoài tim có thể làm tăng huyết áp và chênh áp trên cơ tim, khiến vỡ thành mạch lan rộng hơn. (30987913) Nếu siêu âm tim cho thấy màng ngoài tim chứa máu đông chủ yếu, thì chọc hút màng ngoài tim có thể thất bại. (33295949)"
+    },
+    {
+     "kind": "li",
+     "text": "Tối ưu hóa huyết động (ví dụ, dịch, thuốc tăng co bóp cơ tim). Tuy nhiên, tránh tăng huyết áp vì về mặt lý thuyết có thể làm nặng thêm tình trạng chảy máu từ tâm thất trái.",
+     "compare": "Hemodynamic optimization (e.g., fluid, inotropes). However, avoid hypertension as that could theoretically aggravate bleeding from the left ventricle."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật sửa chữa khẩn cấp thường được yêu cầu. Tỷ lệ tử vong với xử trí y tế được trích dẫn là ~ 90%. (33295949)"
+    }
+   ]
+  },
+  {
+   "title": "Hình thành túi giả phình thất trái (LV)",
+   "en": "LV pseudoaneurysm formation",
+   "anchor": "LV_pseudoaneurysm_formation",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Đây là một trường hợp vỡ có thể kiềm chế được của thất trái (khối máu đông và màng ngoài tim bịt kín chỗ vỡ)."
+    },
+    {
+     "kind": "li",
+     "text": "Biểu hiện lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể bao gồm khó thở hoặc đau ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự hình thành huyết khối với tắc mạch có thể dẫn đến (các) nhồi máu hệ thống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn nhịp thất có thể xảy ra. (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "ECG:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể cho thấy ST tăng cao dai dẳng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể cho thấy viêm màng ngoài tim khu vực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông thường, ECG không đặc hiệu. (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán thường dựa trên siêu âm tim (so với phình mạch thực sự, cổ thường hẹp hơn). Trong một số trường hợp, chụp CT tim hoặc MRI tim có thể giúp làm rõ giải phẫu. (33295949)"
+    },
+    {
+     "kind": "li",
+     "text": "Đừng để bị lừa bởi những lời nói dối \"phình mạch\" - điều này cực kỳ nguy hiểm.",
+     "compare": "Don’t be misled by the “aneurysm” verbiage – this is extremely dangerous."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị: tổng thể, tương tự như điều trị vỡ cơ tim bán cấp. Ổn định bệnh nhân và tham khảo ý kiến phẫu thuật tim lồng ngực."
+    }
+   ]
+  },
+  {
+   "title": "Phình thất trái (LV) và huyết khối",
+   "en": "LV aneurysm & thrombus",
+   "anchor": "LV_aneurysm_&_thrombus",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Hai bệnh lý này có liên quan rất chặt chẽ, với huyết khối thất trái thường làm phức tạp sự hiện diện của phình động mạch thất trái."
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Phình động mạch vành thất trái và huyết khối đều có tỷ lệ mắc khoảng ~ 10%."
+    },
+    {
+     "kind": "li",
+     "text": "Những triệu chứng này có xu hướng xảy ra sau nhồi máu cơ tim thành trước, xuyên thành trước."
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ huyết khối thất trái tăng trong hai tuần đầu sau NMCT. (ESC 2023, 37622654)"
+    },
+    {
+     "kind": "s",
+     "text": "Triệu chứng"
+    },
+    {
+     "kind": "li",
+     "text": "Phình động mạch LV có thể dẫn đến các triệu chứng bổ sung:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim (do hình học thất trái bất thường, ví dụ như hở van hai lá chức năng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn nhịp thất tái phát. (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối LV có thể biểu hiện với tắc mạch đầu xa (ví dụ, đột quỵ)."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Điện tâm đồ trong phình động mạch thất trái thường cho thấy STE dai dẳng với TWI nông."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim là xét nghiệm sàng lọc tiền tuyến. Tuy nhiên, siêu âm tim có thể không rõ ràng cho sự hình thành huyết khối."
+    },
+    {
+     "kind": "li",
+     "text": "MRI tim là xét nghiệm tiêu chuẩn vàng cuối cùng. MRI tim nên được sử dụng nếu siêu âm tim cho kết quả không rõ ràng. (ESC 2023, 37622654)"
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Phình động mạch thất trái:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị bao gồm các liệu pháp sau MI tiêu chuẩn (ví dụ, thuốc ức chế men chuyển hoặc ARB có thể đặc biệt hữu ích để tránh phình mạch).",
+     "compare": "Treatment involves standard post-MI therapies (e.g., ACE-inhibitor or ARB may be especially useful to avoid aneurysm expansion)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có tranh cãi về việc có nên chống đông máu cho bệnh nhân phình động mạch thất trái mà không có huyết khối được xác định hay không, đặc biệt là trong bối cảnh bệnh nhân đã được điều trị bằng thuốc chống tiểu cầu kép. (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối thất trái (LV):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống đông máu được chỉ định (ví dụ, truyền heparin ban đầu, với chuyển sang thuốc chống đông đường uống mãn tính).",
+     "compare": "Anticoagulation is indicated (e.g., heparin infusion initially, with transition to chronic oral anticoagulation)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian điều trị thường có thể dao động từ 3-6 tháng. Lặp lại hình ảnh là rất quan trọng để đảm bảo độ phân giải. (ESC 2023, 37622654)"
+    }
+   ]
+  },
+  {
+   "title": "Rung nhĩ và cuồng nhĩ",
+   "en": "atrial fibrillation & atrial flutter",
+   "anchor": "atrial_fibrillation_&_atrial_flutter",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "AF có thể đại diện cho sự tái phát của AF kịch phát trước đó hoặc AF mới khởi phát."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử rung nhĩ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim sung huyết, rối loạn chức năng thất trái."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Một chiến lược kiểm soát nhịp điệu có thể được ưa thích cho:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] AF gây mất ổn định huyết động hoặc thiếu máu cục bộ (có thể làm nặng thêm NMCT)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] AF mới khởi phát trong bối cảnh MI."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu theo đuổi chiến lược kiểm soát tỷ lệ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chẹn beta được ưu tiên hơn diltiazem (nếu bệnh nhân đủ ổn định về huyết động để dung nạp)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về rung nhĩ nói chung:)",
+     "links": [
+      [
+       "af",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Loạn nhịp thất",
+   "en": "ventricular arrhythmias",
+   "anchor": "ventricular_arrhythmias",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "pvc",
+     "text": "PVC (co thắt thất sớm)"
+    },
+    {
+     "kind": "s",
+     "text": "Thông tin nền"
+    },
+    {
+     "kind": "li",
+     "text": "> 10 PVCs/giờ dự đoán tử vong dài hạn cao hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Các thử nghiệm CAST đã chứng minh rằng ức chế loạn nhịp tim bằng thuốc chống loạn nhịp nhóm IC làm tăng tỷ lệ tử vong (encainide, flecainide và moricizine). Tỷ lệ tử vong cao có thể được giải thích bằng các đặc tính tiền loạn nhịp của các thuốc IC."
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm CAMIAT (Thử nghiệm Nhồi máu cơ tim Canada Amiodarone) đã đánh giá vai trò của amiodarone ở những bệnh nhân bị PVC thường xuyên hoặc một lần chạy VT. Amiodarone làm giảm nguy cơ rung thất hồi sức hoặc tử vong do rối loạn nhịp từ 7% xuống 4,5% (p = 0,016). (9078198) Tuy nhiên, kết quả này đòi hỏi phải điều trị lâu dài với amiodarone.Một phân tích tổng hợp của 13 thử nghiệm amiodarone ở những bệnh nhân suy tim hoặc sau NMCT cho thấy giảm tỷ lệ tử vong. (9371164)"
+    },
+    {
+     "kind": "s",
+     "text": "xử trí PVC thường xuyên và/hoặc NSVT"
+    },
+    {
+     "kind": "li",
+     "text": "Lặp lại điện tâm đồ để đánh giá bất kỳ thay đổi thiếu máu cục bộ cấp tính nào."
+    },
+    {
+     "kind": "li",
+     "text": "Cần theo dõi và bổ sung chất điện giải (mục tiêu Mg > 2 mg/dL, K > 3,5 mEq/L).",
+     "compare": "Electrolytes should be monitored and repleted (target Mg >2 mg/dL, K >3.5 mEq/L)."
+    },
+    {
+     "kind": "li",
+     "text": "Beta-blockade có thể là liệu pháp tối ưu nếu bệnh nhân đủ ổn định về huyết động để dung nạp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận về vai trò của phong tỏa beta s/p MI:.",
+     "links": [
+      [
+       "mi",
+       "beta-blocker"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Amiodarone có thể được xem xét trong các tình huống được chọn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ectopy gây ra các triệu chứng hoặc tổn thương huyết động. (Khát 15e)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu ngoại tâm thu thất tăng dần, nhịp nhanh thất kéo dài gần như đáp ứng tiêu chuẩn của nhịp nhanh thất kéo dài). (37009192)"
+    },
+    {
+     "kind": "s",
+     "anchor": "nsvt",
+     "text": "NSVT (nhịp nhanh thất không bền vững)"
+    },
+    {
+     "kind": "li",
+     "text": "NSVT được định nghĩa là nhịp nhanh phức tạp rộng kéo dài < 30 giây, chấm dứt tự phát và không gây sụp đổ huyết động."
+    },
+    {
+     "kind": "li",
+     "text": "NSVT sớm (< 48 giờ sau NMCT) có thể không liên quan đến nguy cơ đột tử do tim, vì điều này phản ánh sự tự động tăng thoáng qua hoặc hoạt động được kích hoạt trong cơ tim thiếu máu cục bộ. NSVT sau 48 giờ có nhiều khả năng phản ánh sự hình thành sẹo, có thể liên quan đến nguy cơ đột tử do tim cao trong thời gian dài. (37009192)"
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí NSVT tương tự như xử trí PVC như đã thảo luận trong phần trên. ☝"
+    },
+    {
+     "kind": "s",
+     "anchor": "sustainedvt",
+     "text": "VT đơn hình bền vững"
+    },
+    {
+     "kind": "s",
+     "text": "Định nghĩa"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp nhanh thất đơn hình kéo dài được định nghĩa là nhịp nhanh thất kéo dài > 30 giây hoặc gây ra sụp đổ huyết động."
+    },
+    {
+     "kind": "li",
+     "text": "Lưu ý rằng nếu nhịp tim thấp (<~ 110 b/m) thì có thể biểu hiện nhịp thất tự phát tăng tốc (AIVR Note) – thường là rối loạn nhịp lành tính liên quan đến tái tưới máu."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Sau nhồi máu cơ tim, bất kỳ nhịp nhanh đơn hình, phức tạp rộng nào cũng có khả năng là nhịp nhanh thất và thường nên được điều trị như vậy."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về cách tiếp cận nhịp tim nhanh phức tạp rộng:.)"
+    },
+    {
+     "kind": "s",
+     "text": "điều trị: cân nhắc ban đầu"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị ban đầu dựa trên thuật toán ACLS (DC Cardioversion cho bệnh nhân không ổn định so với amiodarone cho bệnh nhân ổn định huyết động). Sau khi chuyển sang nhịp xoang, bệnh nhân thường được điều trị bằng truyền amiodarone để ngăn ngừa tái phát. Lidocaine Li có thể được sử dụng như thuốc chống loạn nhịp bậc hai (với liều thông thường bao gồm một bolus ~ 100 mg sau đó truyền 1-4 mg/phút).",
+     "compare": "Initial management is based on ACLS algorithms (DC Cardioversion for unstable patients versus amiodarone for hemodynamically stable patients). Following conversion to sinus rhythm, patients will often be treated with an amiodarone infusion to prevent recurrence. Lidocaine 💊 may be used as a second-line anti-arrhythmic (with typical dosing including a bolus of ~100 mg followed by 1-4 mg/min infusion)."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu máu cục bộ nên được coi là một nguyên nhân tiềm ẩn và được điều trị nếu thích hợp (ví dụ, can thiệp mạch vành qua da)."
+    },
+    {
+     "kind": "li",
+     "text": "Các bất thường về điện giải cần được điều chỉnh (ví dụ: Mg mục tiêu > 2 mg/dL và K > 3,5 mM).",
+     "compare": "Electrolyte abnormalities should be corrected (e.g. target Mg >2 mg/dL and K >3.5 mM)."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh các chất chủ vận beta bất cứ khi nào có thể (ví dụ dobutamine, epinephrine). Thuốc chẹn beta nên được xem xét nếu huyết động học sẽ dung nạp chúng (lưu ý rằng thuốc chẹn beta được hỗ trợ bởi bằng chứng mạnh mẽ nhất để giảm rối loạn nhịp thất sau MI).",
+     "compare": "Avoid beta-agonists wherever possible (e.g., dobutamine, epinephrine). Beta-blockers should be considered if hemodynamics will tolerate them (noting that beta-blockers are supported by the most robust evidence to reduce post-MI ventricular arrhythmias). 📖",
+     "links": [
+      [
+       "mi",
+       "beta-blocker"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị các tình trạng có thể làm tăng trương lực giao cảm (ví dụ: đau hoặc lo lắng). Đây là một cân nhắc đặc biệt quan trọng ở những bệnh nhân được đặt nội khí quản và có thể không thể báo cáo các triệu chứng này."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với rối loạn nhịp tái phát không thể điều trị, xem phần về cơn bão VT. For",
+     "links": [
+      [
+       "storm",
+       "treatment"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "điều trị: cân nhắc dài hạn"
+    },
+    {
+     "kind": "li",
+     "text": "HKTMS sớm (< 48 giờ sau NMCT) có thể không cần điều trị chống loạn nhịp liên tục, đặc biệt nếu bệnh nhân có thể được tái thông thành công."
+    },
+    {
+     "kind": "li",
+     "text": "VT hoặc VF kéo dài > 48 giờ sau NMCT thường ngụ ý sự hiện diện của sẹo cơ tim với nguy cơ liên tục của rối loạn nhịp tim ác tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Những bệnh nhân này có thể được hưởng lợi từ việc dùng thuốc chẹn beta và/hoặc liệu pháp chống loạn nhịp kéo dài hơn (thường là amiodarone). Nguy cơ đột tử do tim cao nhất trong tháng đầu sau NMCT. (40014670)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Hướng dẫn 2025 của AHA/ACC nêu rõ rằng cấy ICD là hợp lý cho bệnh nhân rối loạn nhịp thất liên quan đến lâm sàng > 48 giờ và trong vòng 40 ngày sau NMCT để cải thiện tỷ lệ sống sót (khuyến nghị Loại IIa). (40014670)"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định bổ sung cho chèn AICD được liệt kê dưới đây. (40014670) Quyết định đặt AICD thường bị trì hoãn ít nhất một tháng sau khi nhồi máu cơ tim, để xác định xem LVEF có cải thiện theo thời gian hay không:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EF ≦ 30% với NYHA loại I, II hoặc III."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EF 31-35% với NYHA độ II hoặc III."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EF ≦ 40% với VT cảm ứng."
+    },
+    {
+     "kind": "s",
+     "anchor": "polyvt",
+     "text": "huyết khối tĩnh mạch sâu đa hình do thiếu máu cục bộ hoạt động"
+    },
+    {
+     "kind": "li",
+     "text": "Cơ bản: Nhịp nhanh thất đa hình thường phản ánh tình trạng thiếu máu cơ tim hoạt động. Nó có thể phổ biến nhất vào đầu quá trình nhồi máu cơ tim (ví dụ, < 48 giờ sau NMCT)."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt: Nếu QTc kéo dài đáng kể, chẩn đoán phân biệt bao gồm xoắn đỉnh. Tuy nhiên, điều này có thể gây nhầm lẫn, bởi vì thiếu máu cơ tim có thể kéo dài khoảng QT một chút. Rách phổi không đặc biệt phổ biến ở những bệnh nhân NMCT cấp, nhưng nó có thể do nhiều loại thuốc kéo dài QT khác nhau (ví dụ sotalol hoặc dofetilide)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị tối ưu có thể là tái tưới máu (không ổn định điện là một chỉ định cho PCI)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các liệu pháp chống loạn nhịp có thể tương tự như nhịp nhanh thất đơn hình (xem ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có một mối quan tâm liên quan đến các điểm xoắn có thể, việc sử dụng magiê đường tĩnh mạch là an toàn và hợp lý. (Xử trí xoắn được thảo luận ở đây:)",
+     "links": [
+      [
+       "storm",
+       "Basic_treatment_to_prevent_recurrent_torsade"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nhịp nhanh xoang",
+   "en": "sinus tachycardia",
+   "anchor": "sinus_tachycardia",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Đặc điểm chính của nhịp nhanh xoang là đánh giá và điều trị nguyên nhân cơ bản của nhịp nhanh xoang. Trong bối cảnh MI, các nguyên nhân phổ biến của nhịp tim nhanh có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lo lắng và/hoặc đau đớn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim tâm thu với nhịp tim nhanh bù trừ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc beta-adrenergic."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu liên quan đến chảy máu sau PCI; giảm thể tích tuần hoàn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chèn ép tim do dịch màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ đường huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Xem thêm thảo luận về nguyên nhân gây nhịp nhanh xoang ở đây:)",
+     "links": [
+      [
+       "svt",
+       "sinus_tachycardia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá nên bao gồm siêu âm tim tại giường."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chẹn beta thường nên được dành riêng cho đến khi đánh giá đầy đủ các nguyên nhân tiềm ẩn của nhịp nhanh xoang đã được thực hiện. Thận trọng beta-blockade có thể được xem xét một khi các yếu tố sau đây đã được thiết lập:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự vắng mặt của bất kỳ nguyên nhân có thể điều trị khác của nhịp tim nhanh xoang, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phân suất tống máu hợp lý."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thiếu giảm thể tích máu hoặc xuất huyết cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp mạnh với chỉ số sốc trấn an (ví dụ: HR/SBP < ~ 0,8)."
+    }
+   ]
+  },
+  {
+   "title": "Nhịp xoang chậm",
+   "en": "sinus bradycardia",
+   "anchor": "sinus_bradycardia",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim chậm xoang thường liên quan đến MI dưới, thường là do tắc nghẽn đầu gần của động mạch vành phải."
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim chậm có thể là kết quả của tổn thương thiếu máu cục bộ ở nút nhĩ thất, hoặc tăng trương lực phế vị do kích thích các dây thần kinh lân cận nút nhĩ thất (hiện tượng Balezold-Jarisch). (34957766)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim chậm thường đáp ứng với các liệu pháp y tế và tự khỏi trong vòng 24 giờ. (34957766)"
+    },
+    {
+     "kind": "s",
+     "text": "Thăm dò"
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét các nguyên nhân khác gây nhịp tim chậm xoang như đã thảo luận ở đây (đặc biệt là thuốc bao gồm ticagrelor): Consider"
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí: cấp tính"
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí nhanh chóng được đảm bảo cho HR <50 b/m, ngay cả khi không bị hạ huyết áp. (38692829) Đặc biệt ở những bệnh nhân có RVMI, nhịp tim chậm có thể bắt đầu một chuỗi các sự kiện dẫn đến suy RV và sốc tim.",
+     "compare": "⚠️ Prompt management is warranted for HR <50 b/m, even without hypotension. ( 38692829 ) Especially in patients with RVMI, bradycardia may initiate a chain of events leading to RV failure and cardiogenic shock."
+    },
+    {
+     "kind": "li",
+     "text": "Truyền một thuốc tăng co bóp cơ tim thường là đủ cho điều trị ban đầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền Epinephrine có thể phù hợp cho bệnh nhân hạ huyết áp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dobutamine có thể hợp lý cho những bệnh nhân có huyết áp được bảo tồn nhưng suy giảm tưới máu."
+    },
+    {
+     "kind": "li",
+     "text": "Atropine hoặc glycopyrrolate có thể có hiệu quả đối với bệnh nhân nhịp tim chậm do trương lực phế vị quá mức (như một thành phần của hiện tượng Bezold-Jarisch do kích thích các dây thần kinh liền kề với nút AV). (34957766)"
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận chung hơn về việc xử trí nhịp tim chậm:).",
+     "links": [
+      [
+       "bradycardia",
+       "rapid_reference"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí: mãn tính"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định đặt máy tạo nhịp vĩnh viễn có thể bao gồm: (40014670)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[i] Bệnh hệ thống dẫn truyền hạ hạch đáng kể:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Block nhĩ thất Mobitz II."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Block nhĩ thất độ cao."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Khối phân nhánh xen kẽ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Khối AV độ 3 hạ hạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[ii] Block nhĩ thất độ 3 kéo dài (ví dụ: có thể > 72 giờ). (37009192)"
+    }
+   ]
+  },
+  {
+   "title": "Block dẫn truyền tim sau nhồi máu cơ tim (MI)",
+   "en": "heart block s/p MI",
+   "anchor": "heart_block_s/p_MI",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "block tim do MI dưới"
+    },
+    {
+     "kind": "li",
+     "text": "Sinh lý bệnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung là do thiếu máu cục bộ liên quan đến nút nhĩ thất và/hoặc trương lực phế vị tăng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nút nhồi máu nhĩ thất có tuần hoàn kép, vì vậy nói chung nó có khả năng chống nhồi máu thực sự và cuối cùng sẽ phục hồi. (Sadhu 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Biểu hiện lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân thường có nhịp thoát vị (phức tạp hẹp, nhịp tim 40-60 b/m)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Block tim thường thoáng qua (giải quyết trong vòng một tuần)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Xử trí tức thời: xem chương về nhịp tim chậm.)",
+     "links": [
+      [
+       "bradycardia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim chậm có thể đáp ứng với atropine, đặc biệt nếu xảy ra sớm trong quá trình MI. Các liệu pháp thay thế hoặc bổ sung có thể bao gồm truyền epinephrine hoặc dobutamine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này thường có thể được quản lý một cách bảo thủ (không cần đặt dây truyền tĩnh mạch). Phục hồi thường xảy ra tương đối nhanh, đặc biệt là sau khi tái tưới máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiếm khi, block tim có thể kéo dài trong 1-2 tuần. Điều này có thể đáp ứng với theophylline hoặc aminophylline. (Sadhu 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "block tim do nhồi máu cơ tim trước"
+    },
+    {
+     "kind": "li",
+     "text": "Sinh lý bệnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung phản ánh hoại tử cơ tim vách do tắc LAD rất gần."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khối nằm bên dưới nút AV."
+    },
+    {
+     "kind": "li",
+     "text": "Biểu hiện lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể phát triển đột ngột, hoặc có thể được đi trước với RBBB với LAFB hoặc LPFB (khối hai lá)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường gây ra sự bất ổn (hoặc liên quan đến sự bất ổn)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Xử trí tức thời: xem chương về nhịp tim chậm.)",
+     "links": [
+      [
+       "bradycardia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Block bên dưới nút AV có thể bị trầm trọng hơn bởi atropine, vì vậy điều này nên tránh. (37009192, Griffin 2022)",
+     "compare": "⚠️ Block below the AV node can be exacerbated by atropine, so this should be avoided. ( 37009192 , Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ định để xem xét nhịp tĩnh mạch có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(a) Khối Mobitz II trở lên."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(b) Khối nhánh mới (đặc biệt là LBBB)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(c) Block hai lá (RBBB cộng với LAHB hoặc LPFB, hoặc RBBB và LBBB xen kẽ)."
+    }
+   ]
+  },
+  {
+   "title": "Huyết khối thất trái (LV)",
+   "en": "LV thrombus",
+   "anchor": "LV_thrombus",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Biểu hiện lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Biến chứng huyết khối tắc mạch."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Hình ảnh không triệu chứng."
+    },
+    {
+     "kind": "s",
+     "text": "Yếu tố nguy cơ"
+    },
+    {
+     "kind": "li",
+     "text": "OMI trước với giảm vận động đỉnh."
+    },
+    {
+     "kind": "li",
+     "text": "EF < 30% (đặc biệt là phình động mạch thất trái)."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim qua thành ngực là nghiên cứu ban đầu."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu TTE không rõ ràng, CMRI là phương pháp chẩn đoán hình ảnh xác định ưu tiên."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống đông thường được bảo đảm (warfarin, heparin hoặc DOAC)."
+    },
+    {
+     "kind": "li",
+     "text": "Sau ba tháng, có thể chụp lại hình ảnh để xác định xem huyết khối có tồn tại dai dẳng hay không."
+    }
+   ]
+  },
+  {
+   "title": "Sai sót cần tránh",
+   "en": "Pitfalls",
+   "anchor": "pitfalls",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Sử dụng truyền heparin để \"xử trí y tế\" ở những bệnh nhân không đi đặt ống thông."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị thiếu hụt NMCT tắc nghẽn, do thiếu ST chênh lên đủ để đáp ứng các định nghĩa truyền thống về STEMI."
+    },
+    {
+     "kind": "li",
+     "text": "Quên cho trẻ uống aspirin (aspirin là liệu pháp ít thú vị nhất, vì vậy nó không thu hút nhiều sự chú ý - nhưng đây là một trong những phương pháp điều trị thiết yếu nhất)."
+    },
+    {
+     "kind": "li",
+     "text": "Không phân biệt chính xác giữa týp 1 và Nhồi máu cơ tim (MI) típ 2 ở bệnh nhân nhập ICU vì nguyên nhân ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Cho thuốc chẹn beta cho bệnh nhân nhịp tim nhanh có huyết áp mềm, do đó đẩy bệnh nhân vào sốc tim thẳng."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán sai PE dưới khối lượng là NOMI (sử dụng echo thường xuyên nên tránh điều này; cũng có các mẫu ECG đặc trưng của PE).",
+     "compare": "Misdiagnosis of submassive PE as NOMI (routine use of echo should avoid this; there are also characteristic ECG patterns of PE). 🌊"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với nghi ngờ xuất huyết sau phúc mạc, lấy chụp CT mạch máu (đảm bảo nghiên cứu được lập thành chụp mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với mất bù sau nhồi máu cơ tim, siêu âm tim là rất quan trọng để đánh giá một loạt các biến chứng."
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh nhân có thể đến bệnh viện với suy tim do vỡ dây chằng gân (sau nhồi máu cơ tim thầm lặng hoặc có triệu chứng nhẹ). Đối với bệnh nhân suy tim và tâm thất xuất hiện bình thường, hãy cẩn thận tìm một tia hở lệch tâm nhỏ từ van hai lá."
+    }
+   ]
+  }
+ ]
+}

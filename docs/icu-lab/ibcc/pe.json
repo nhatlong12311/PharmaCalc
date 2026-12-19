@@ -1,0 +1,3224 @@
+{
+ "title": "Intermediate & high-risk PE",
+ "date": "2026-03-04",
+ "sections": [
+  {
+   "title": "Hướng dẫn hồi sức người bệnh thuyên tắc phổi (PE) nguy cơ cao",
+   "en": "resuscitation guide for high-risk PE",
+   "anchor": "resuscitation_guide_for_high-risk_PE",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "oxygen",
+     "text": "[1/7] Cho thở oxy với FiO2 100%"
+    },
+    {
+     "kind": "li",
+     "text": "Oxy là một thuốc giãn mạch phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Tùy chọn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không tái thở @ 15 L/m + ống thông mũi @ 15 L/phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cannula mũi dòng chảy cao."
+    },
+    {
+     "kind": "s",
+     "anchor": "lysis",
+     "text": "[2/7] Tiêu sợi huyết"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định Lytic thảo luận ở đây.",
+     "compare": "🛑 Lytic contraindications discussed here .",
+     "links": [
+      [
+       "pe",
+       "step_#3/4:_thrombolytic_contraindications"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Alteplase :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều chuẩn: 100 mg alteplase (10-20 mg bolus, sau đó còn lại trong 2 giờ).",
+     "compare": "Standard dose: 100 mg alteplase (10-20 mg bolus, then remainder over 2 hours)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngừng tim: 50 mg bolus.",
+     "compare": "Cardiac arrest: 50 mg bolus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân có chống chỉ định tương đối và đã ổn định nhờ thuốc vận mạch liều thấp, có thể khởi đầu với 50 mg alteplase (tiêm nhanh 10 mg, sau đó truyền 40 mg trong 2 giờ).",
+     "compare": "Relative contraindication & stabilized on low-dose pressor: May start with 50 mg alteplase (10 mg bolus, then 40 mg over 2 hours)."
+    },
+    {
+     "kind": "li",
+     "text": "Tenecteplase: Thay thế nếu có sẵn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "<60 kg: 30 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "60-70 kg: 35 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "70-80 kg: 40 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "80-90 kg: 45 mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 90 kg: 50 mg.",
+     "compare": ">90 kg: 50 mg."
+    },
+    {
+     "kind": "s",
+     "anchor": "epi",
+     "text": "[3/7] Epinephrine là thuốc tăng co bóp và co mạch hàng đầu"
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu dùng epinephrine sớm (hạ huyết áp là một phần của vòng xoáy tử vong RV)."
+    },
+    {
+     "kind": "li",
+     "text": "Chuẩn độ cho MAP >> 65 mm."
+    },
+    {
+     "kind": "s",
+     "text": "Lợi ích của epinephrine trong thuyên tắc phổi (PE)"
+    },
+    {
+     "kind": "li",
+     "text": "Epinephrine có thể là tác nhân tiền tuyến ở đây, vì nhiều lý do: (8325096)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Hoạt động chủ vận beta từ epinephrine có thể gây giãn mạch phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) PE nguy cơ cao gây tử vong do thất phải thất bại (về cơ bản là một dạng sốc tim). Kích thích beta-agonist có thể làm tăng co bóp thất phải, do đó cải thiện cung lượng tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(c) Con đường cuối cùng phổ biến nhất của thuyên tắc phổi thường là ngừng tim chậm-tâm thu. Tác dụng chronotropic tích cực của epinephrine có thể giúp ngăn ngừa sự kiện này."
+    },
+    {
+     "kind": "li",
+     "text": "Thiết lập áp lực động mạch trung bình thích hợp (ví dụ, > 65 mm) sẽ giúp đảm bảo tưới máu đầy đủ cho động mạch vành phải và do đó hỗ trợ chức năng thất phải."
+    },
+    {
+     "kind": "li",
+     "text": "Không có liều epinephrine \"tối đa\" cụ thể để sử dụng ở bệnh nhân bị thuyên tắc phổi có nguy cơ cao. Có thể cần dùng liều cao."
+    },
+    {
+     "kind": "s",
+     "anchor": "vaso",
+     "text": "[4/7] Vasopressin là thuốc vận mạch hàng thứ 2",
+     "links": [
+      [
+       "shock",
+       "vasopressin"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng cho hạ huyết áp chịu lửa với epinephrine."
+    },
+    {
+     "kind": "li",
+     "text": "Periarrest: bolus 1 đơn vị và đánh giá hiệu quả. Có thể lặp lại q2-5 phút.",
+     "compare": "Periarrest: bolus 1 unit and assess effects. May repeat q2-5 minutes."
+    },
+    {
+     "kind": "li",
+     "text": "Tốc độ truyền ~ 0,04-0,08 U/phút.",
+     "compare": "Infusion rate ~0.04-0.08 U/min."
+    },
+    {
+     "kind": "s",
+     "text": "Cơ sở sử dụng vasopressin làm thuốc vận mạch hàng thứ 2"
+    },
+    {
+     "kind": "li",
+     "text": "Vasopressin gây co mạch hệ thống trong khi đồng thời gây giãn mạch phổi. Tác dụng có lợi trên mạch máu phổi làm cho vasopressin trở thành một lựa chọn tốt trong tăng huyết áp phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Phạm vi liều điển hình có thể tương tự như đối với nhiễm trùng huyết (ví dụ: 0-0,06 U/phút). (27483065)",
+     "compare": "The typical dose range might be similar to that for sepsis (e.g., 0-0.06 U/min). ( 27483065 )"
+    },
+    {
+     "kind": "li",
+     "text": "Vasopressin thường được sử dụng như một tác nhân thứ hai vì nó không đặc biệt mạnh và khó chuẩn độ (với thời gian bán hủy ~ 20 phút, khởi phát và bù của nó chậm chạp)."
+    },
+    {
+     "kind": "s",
+     "anchor": "inhale",
+     "text": "[5/7] Thuốc giãn mạch phổi đường hít"
+    },
+    {
+     "kind": "li",
+     "text": "Dùng bất cứ thứ gì có sẵn. Nếu là chất chịu lửa, hãy xem xét kết hợp nitric oxide cộng với epoprostenol."
+    },
+    {
+     "kind": "li",
+     "text": "Nitroglycerine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "5 mg xông khí trong 15 phút, lặp lại PRN (kéo dài ~ 30 phút).",
+     "compare": "5 mg nebulized over 15 minutes, repeat PRN (lasts ~30 min)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một neb liên tục sử dụng dung dịch 200-400 mcg/ml có thể hợp lý cho đến khi có oxit nitric hoặc Epoprostenol (điều này sử dụng dung dịch nitroglycerine để tiêm tĩnh mạch được trộn sẵn trong chai thủy tinh lớn).",
+     "compare": "A continuous neb using a 200-400 mcg/ml solution may be reasonable until nitric oxide or Epoprostenol is available (this utilizes the nitroglycerine solution for IV administration that is pre-mixed in large glass bottles)."
+    },
+    {
+     "kind": "li",
+     "text": "Milrinone :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cùng liều với nitroglycerine (5 mg xông).",
+     "compare": "Same dose as nitroglycerine (5 mg nebulized)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể cho 2,5 mg qua ETT dưới dạng bolus ở bệnh nhân quanh chỗ ngừng tuần hoàn.",
+     "compare": "May give 2.5 mg via ETT as a bolus in a peri-arrest patient."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Milrinone kéo dài hơn nitroglycerine và có thể được lặp lại q3-4 giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Nitric oxide (NO):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặt nội khí quản hoặc thông qua ống thông dòng chảy cao: Bắt đầu từ 20 phần triệu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quản lý thông qua ngạnh mũi: Bắt đầu từ 20-50 phần triệu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể giảm dần khi bệnh nhân cải thiện."
+    },
+    {
+     "kind": "li",
+     "text": "Epoprostenol:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu từ 50 ng/kg/phút (liều tối đa).",
+     "compare": "Start at 50 ng/kg/min (max dose)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể giảm dần khi bệnh nhân cải thiện."
+    },
+    {
+     "kind": "s",
+     "text": "(thông tin cơ bản)"
+    },
+    {
+     "kind": "li",
+     "text": "Cơ sở bằng chứng cho thuốc giãn mạch phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm iNOPE chọn ngẫu nhiên 76 bệnh nhân có nguy cơ trung bình PE với giả dược so với hít nitric oxide ở 50 ppm trong 24 giờ. Hít phải nitric oxide làm tăng khả năng có tâm thất phải có kích thước bình thường. Nó được dung nạp tốt, không có tác dụng phụ (xem thêm thảo luận về nghiên cứu này ở đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Lựa chọn oxit nitric so với epoprostenol:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có bằng chứng mạnh mẽ so sánh một đặc vụ với người khác. Nhìn chung, bằng chứng có sẵn thường không tìm thấy sự khác biệt lớn giữa hai tác nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Trên thực tế, tác nhân tốt nhất là bất cứ thứ gì bạn có thể đến giường bệnh nhân nhanh nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cả hai thuốc có thể được dùng cho bệnh nhân không đặt nội khí quản và đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không có thuốc giãn mạch phổi, bạn nên nhớ ô-xy cũng gây giãn mạch phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "FiO2 oxy cao là thuốc giãn mạch phổi của người nghèo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nitric oxide và epoprostenol hoạt động thông qua các cơ chế khác nhau, vì vậy chúng có thể được sử dụng cùng nhau trong nỗ lực nhắm mục tiêu giãn mạch phổi hiệp đồng."
+    },
+    {
+     "kind": "s",
+     "anchor": "volume",
+     "text": "[6/7] Tối ưu hóa tiền tải – truyền dịch hay lợi tiểu?"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Dịch hiếm khi hữu ích (áp lực tĩnh mạch thường đã quá cao)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá tải có thể làm tăng giãn RV, làm suy giảm chức năng tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phần lớn bệnh nhân tử vong do PE nguy cơ cao sẽ có áp lực làm đầy cao (do máu dự phòng phía sau tâm thất phải thất bại). Nguy cơ tiềm ẩn của dịch nói chung lớn hơn lợi ích tiềm năng ở những bệnh nhân này."
+    },
+    {
+     "kind": "li",
+     "text": "Không cho dịch trừ khi có bằng chứng rõ ràng về áp suất làm đầy thấp (ví dụ: IVC nhỏ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý rằng IVC nhỏ hiếm khi xảy ra, nếu có, trong PE có nguy cơ cao. Điều này có thể xảy ra nếu bệnh nhân bị cạn kiệt thể tích và cũng có nguy cơ cao PE. Vì vậy, nếu bạn thấy một IVC nhỏ, hãy suy nghĩ cẩn thận về việc liệu bệnh nhân có thực sự có PE nguy cơ cao hay không."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân đã nhận được một lượng dịch đáng kể và có bằng chứng về tắc nghẽn hệ thống, hãy xem xét lợi tiểu."
+    },
+    {
+     "kind": "s",
+     "anchor": "other",
+     "text": "[7/7] Các liệu pháp khác nhắm vào PE khi tPA thất bại hoặc có chống chỉ định",
+     "compare": "[#7/7] other PE-directed therapies (tPA failure/contraindication)"
+    },
+    {
+     "kind": "li",
+     "text": "Cắt huyết khối cơ học (ví dụ, FlowTriever)."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật nhổ tim."
+    },
+    {
+     "kind": "li",
+     "text": "VA ECMO."
+    }
+   ]
+  },
+  {
+   "title": "Bước 1/4 – Các xét nghiệm và thăm dò cần thực hiện",
+   "en": "step #1/4: investigation package",
+   "anchor": "step_#1/4:_investigation_package",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Đặt hàng nghiên cứu sớm, chỉ cần đặt hàng tất cả, đừng suy nghĩ quá nhiều về điều này:"
+    },
+    {
+     "kind": "li",
+     "text": "INR, PTT, fibrinogen."
+    },
+    {
+     "kind": "li",
+     "text": "D-dimer."
+    },
+    {
+     "kind": "li",
+     "text": "Troponin."
+    },
+    {
+     "kind": "li",
+     "text": "Lactate."
+    },
+    {
+     "kind": "li",
+     "text": "📦 ECG."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chụp CT mạch phổi nên được yêu cầu ngay lập tức nếu chưa có (nếu bệnh nhân đủ ổn định để đi chụp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gần như không thể thực hiện cuộc gọi PERT mà không có chụp CT mạch. Kích hoạt hệ thống PERT mà không có chụp CT mạch máu thường không hữu ích."
+    }
+   ]
+  },
+  {
+   "title": "Bước 2/4 – Phân tầng nguy cơ",
+   "en": "step #2/4: risk stratification",
+   "anchor": "step_#2/4:_risk_stratification",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "hp",
+     "text": "[i/v] Hỏi bệnh và khám thực thể"
+    },
+    {
+     "kind": "s",
+     "text": "Bệnh sử và tiền sử"
+    },
+    {
+     "kind": "li",
+     "text": "Ngất hoặc gần ngất có liên quan (cho thấy không có dự trữ huyết động)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này được thảo luận thêm dưới đây.",
+     "links": [
+      [
+       "pe",
+       "risk"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian và mô hình triệu chứng rất quan trọng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng > 10-14 ngày gợi ý huyết khối mạn tính hơn (theo thời gian, cục máu đông tổ chức và trở nên ít đáp ứng với tan huyết khối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có các triệu chứng ổn định trong vài ngày làm giảm khả năng suy giảm đột ngột."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng khởi phát hoặc tăng tốc gần đây là đáng lo ngại."
+    },
+    {
+     "kind": "s",
+     "text": "Khám lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Chứng vã mồ hôi rất đáng lo ngại (điều này phản ánh sự tiết epinephrine nội sinh, giúp bệnh nhân sống sót)."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tưới máu là đáng lo ngại nhất:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian nạp mao mạch > 3 giây (tuy nhiên, không có dữ liệu cụ thể liên quan đến điều này với thuyên tắc phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lốm đốm (đặc biệt là lốm đốm lan tỏa)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhầm lẫn, kích động (đây là những phát hiện cực kỳ muộn trong sốc tim)."
+    },
+    {
+     "kind": "s",
+     "anchor": "vitals",
+     "text": "[#ii/v] dấu hiệu sinh tồn"
+    },
+    {
+     "kind": "s",
+     "text": "nhịp tim"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim chậm là đáng lo ngại nhất: Đây có thể là dấu hiệu của ngừng nhịp chậm-tâm thu sắp xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn của AHA 2011 xác định nhịp tim chậm dai dẳng (HR < 40) là một tiêu chí cho PE có nguy cơ cao."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ số sốc (HR/SBP) > 1 gợi ý dự trữ huyết động kém và tiên lượng xấu hơn. (30638984, 27800569, 27742425, 27107684, 25743032, 24973834, 23168283, 19649996, 18308025, 17804446, 12581684)"
+    },
+    {
+     "kind": "s",
+     "text": "huyết áp"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ huyết áp kéo dài: Bất kỳ tiêu chí nào sau đây thường được định nghĩa là PE có nguy cơ cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp tâm thu <90 mm trong 15 phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rơi vào Bp tâm thu > 40 mm trong 15 phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yêu cầu đối với thuốc vận mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ huyết áp thoáng qua: HATT < 90 mm trong < 15 phút được tìm thấy là yếu tố dự báo độc lập mạnh nhất về suy giảm lâm sàng trong năm ngày trong một nghiên cứu (với OR là 6). (35659340)"
+    },
+    {
+     "kind": "li",
+     "text": "SBP < 100 được xác định là một yếu tố nguy cơ của điểm BOVA."
+    },
+    {
+     "kind": "li",
+     "text": "SBP < 110 được xác định trong phân tích sau giờ làm việc của thử nghiệm PEITHO là một tham số dự đoán lợi ích tiềm năng từ tiêu sợi huyết. (38112771)"
+    },
+    {
+     "kind": "li",
+     "text": "MAP < 80 mm có thể làm tăng nguy cơ. Ví dụ, trong sổ đăng ký IPER, MAP < 81,5 là yếu tố dự báo độc lập về suy giảm lâm sàng 48 giờ (tỷ lệ nguy hiểm 3,25). (36580441)"
+    },
+    {
+     "kind": "li",
+     "text": "(Tuy nhiên, tăng huyết áp không nhất thiết chỉ ra rằng bệnh nhân có nguy cơ thấp. Một nhóm nhỏ bệnh nhân bị PE có sự giải phóng epinephrine mạnh, dẫn đến tăng huyết áp (về cơ bản bù đắp quá mức cho PE của họ). Những bệnh nhân này bị tăng huyết áp, nhưng họ trông và cảm thấy khủng khiếp (ví dụ, vã mồ hôi, nhịp tim nhanh, ẩm ướt) và thường có lactate tăng cao. Những bệnh nhân này có thể được phân loại là PE nguy cơ trung bình cao.)"
+    },
+    {
+     "kind": "s",
+     "anchor": "troponin",
+     "text": "[iii/v] Troponin và điện tâm đồ (ECG)"
+    },
+    {
+     "kind": "s",
+     "text": "Troponin"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng troponin có liên quan đến tăng nguy cơ tử vong (tỷ lệ chênh ~ 5). (25976228)"
+    },
+    {
+     "kind": "li",
+     "text": "Các nghiên cứu đã sử dụng một loạt các giá trị cắt troponin. (25976228) Xem xét các tài liệu có sẵn, các giá trị cắt hợp lý có thể là: (16018861, 17606843)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Troponin I > 0,1 ng/ml. (23403884)",
+     "compare": "Troponin I >0.1 ng/ml. ( 23403884 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Troponin T > 0,03 ng/ml.",
+     "compare": "Troponin T >0.03 ng/ml."
+    },
+    {
+     "kind": "li",
+     "text": "Troponin độ nhạy cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong nghiên cứu PROTECT, troponin I độ nhạy cao (cắt 0,029 ng/mL) phát hiện tăng ở 125 bệnh nhân so với troponin I thông thường (cắt 0,05 ng/mL), nhưng không có bệnh nhân nào gặp biến chứng. Điều này chỉ ra rằng các ngưỡng troponin có độ nhạy cao có thể cần phải được lựa chọn cẩn thận để tránh quá nhạy cảm. (37991780)",
+     "compare": "In the PROTECT study, high-sensitivity troponin I (cutoff 0.029 ng/mL) detected elevations in 125 patients compared with conventional troponin I (cutoff 0.05 ng/mL), but none of these patients experienced complications. This indicates that high-sensitivity troponin cutoffs may need to be selected carefully to avoid being over-sensitive. ( 37991780 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Goraya và cộng sự thấy rằng sử dụng xét nghiệm TnT có độ nhạy cao, ngưỡng 87 pg/ml rất hữu ích để dự đoán tử vong 30 ngày ở những bệnh nhân có sPESI > 0 hoặc rối loạn chức năng thất phải (với tỷ lệ cược là 5). (38788767)"
+    },
+    {
+     "kind": "s",
+     "text": "ECG"
+    },
+    {
+     "kind": "li",
+     "text": "Vai trò của điện tâm đồ trong phân tầng rủi ro:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các bất thường ECG thiếu máu cục bộ rõ ràng có thể đóng vai trò thay thế cho việc tăng troponin (nếu troponin không có sẵn ngay lập tức)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điện tâm đồ hoàn toàn bình thường chống lại PE có nguy cơ cao."
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường trên điện tâm đồ có liên quan đến tử vong hoặc mất bù ngắn hạn: (28628222, 38330877)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "OR 5: Qr trong V1."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HOẶC 5: STE trong aVR."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HOẶC 4: ĐỘT QUÁT STE ở V1."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HOẶC 4: Hoàn thành RBBB."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HOẶC 3: S1-Q3-T3."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HOẶC 3: Độ lệch trục phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HOẶC 3: ĐỘT QUYẾT STE ở III."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "OR 2.5: STD ở V 4 - V 6 (thiếu máu cục bộ dưới nội tâm mạc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HOẶC 2: Rung nhĩ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HOẶC 2: TWI trong các dây dẫn trước/dưới."
+    },
+    {
+     "kind": "s",
+     "anchor": "lactate",
+     "text": "[iv/v] Lactat và khoảng trống anion"
+    },
+    {
+     "kind": "s",
+     "text": "Lactat"
+    },
+    {
+     "kind": "li",
+     "text": "Lactate là một yếu tố tiên lượng mạnh về tử vong (tương tự như phát hiện sốc nhiễm khuẩn ẩn)."
+    },
+    {
+     "kind": "li",
+     "text": "Lactate > 2 mM có thể gợi ý PE nguy cơ cao. Vanni và cộng sự. phát hiện ra rằng lactate > 2 mM có liên quan đến nguy cơ tử vong tuyệt đối ~ 10% hoặc sụp đổ huyết động. Lactate > 2 mM có liên quan đến tỷ lệ nguy cơ tử vong do mọi nguyên nhân là 12, làm cho nó trở thành một yếu tố dự báo tử vong rất mạnh. (23306454)"
+    },
+    {
+     "kind": "s",
+     "text": "Khoảng trống anion"
+    },
+    {
+     "kind": "li",
+     "text": "Khoảng trống anion tăng có thể gợi ý tăng lactate máu, đặc biệt nếu điều này thể hiện sự thay đổi cấp tính từ các bảng điện giải trước đó và không có nguyên nhân nào khác gây tăng khoảng trống anion."
+    },
+    {
+     "kind": "li",
+     "text": "Khoảng trống anion là một yếu tố dự báo không hoàn hảo của lactate, vì vậy bất cứ khi nào có thể, nên đo mức lactate."
+    },
+    {
+     "kind": "s",
+     "anchor": "rv",
+     "text": "[#v/v] giãn thất phải"
+    },
+    {
+     "kind": "s",
+     "text": "Nhận xét chung"
+    },
+    {
+     "kind": "li",
+     "text": "Giãn thất phải là điều kiện tiên quyết cho PE có nguy cơ trung bình hoặc cao."
+    },
+    {
+     "kind": "li",
+     "text": "Bất cứ khi nào có thể, nên so sánh với các nghiên cứu trước đó. (Rối loạn chức năng tâm thất phải mạn tính gợi ý tăng áp phổi mạn tính)."
+    },
+    {
+     "kind": "li",
+     "text": "CT scan có nhiều ưu điểm hơn siêu âm tim, vì vậy nó thường được sử dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CT scan có sẵn ngay lập tức và hiển thị điện tử cho tất cả các thành viên trong nhóm PERT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CT scan không phụ thuộc vào người vận hành."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CT scan có thể được thực hiện bất kể thói quen cơ thể hoặc cửa sổ siêu âm tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các thông số siêu âm tim cho rối loạn chức năng thất phải không được chuẩn hóa qua các nghiên cứu hoặc bệnh viện. Một loạt các thông số mà không có tiêu chuẩn hóa có thể gây nhầm lẫn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiều nghiên cứu chỉ ra rằng CT và siêu âm tim có bằng chứng về rối loạn chức năng thất phải là tương đương. (37439090) Không chắc POCUS có bằng chứng tốt hơn so với chụp CT. Với số lượng lớn các điểm dữ liệu liên quan đến phân tầng nguy cơ, POCUS không có khả năng cung cấp thông tin tiên lượng độc lập vượt trội so với thông tin được cung cấp bởi chụp CT và các điểm dữ liệu tiên lượng khác. Trì hoãn các quyết định xử trí để thực hiện POCUS có nhiều khả năng đưa ra thông tin thiên vị, không đáng tin cậy hơn là thêm sự rõ ràng. Công dụng chính của POCUS nằm ở việc đánh giá chẩn đoán thay thế có thể dẫn đến sự bất ổn về lâm sàng (ví dụ, IVC nhỏ gợi ý giảm thể tích máu thay vì PE)."
+    },
+    {
+     "kind": "s",
+     "text": "Phát hiện trên CT scan"
+    },
+    {
+     "kind": "li",
+     "text": "Điều kiện tiên quyết: gánh nặng cục máu đông đáng kể:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gánh nặng huyết khối cao hơn không nhất thiết cho thấy sự phân tầng nguy cơ cao hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu khối máu đông trên CT scan nhỏ, điều này cho thấy PE không gây ra sự bất ổn huyết động của bệnh nhân (để bệnh nhân không có PE trung gian hoặc nguy cơ cao)."
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ RV/LV & cúi vách ngăn: thảo luận ở đây.",
+     "links": [
+      [
+       "cxr",
+       "rvdilation"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Kích thước IVC & trào ngược tương phản: thảo luận ở đây.",
+     "links": [
+      [
+       "cxr",
+       "ivccontrast"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "(siêu âm tim)"
+    },
+    {
+     "kind": "li",
+     "text": "Giãn thất phải (RV > LV)."
+    },
+    {
+     "kind": "li",
+     "text": "TAPSE (chuyển động tâm thu van ba lá) giảm, bằng mắt hoặc < 18 mm. (35855562)"
+    },
+    {
+     "kind": "li",
+     "text": "D-sign: Sự dịch chuyển nghịch lý của vách liên thất (quá tải áp lực thất phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Clot-in-transit: thảo luận thêm dưới đây.",
+     "links": [
+      [
+       "pe",
+       "clot_in_transit"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nếu IVC không giãn, điều này cho thấy sự bất ổn huyết động không chỉ do PE gây ra."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Dày thành thất phải (> 5 mm ở tâm trương) gợi ý tăng áp phổi mạn tính. ⚠",
+     "links": [
+      [
+       "rv",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "bova",
+     "text": "Điểm BOVA"
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Tính điểm BOVA:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "SBP 90-100 = 2 điểm"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Troponin tăng = 2 điểm"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng thất phải (ví dụ: RV/LV > 1 trên CT) = 2 điểm"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim > 110 = 1 điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Diễn giải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "0-2 điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "3% nguy cơ tử vong liên quan đến PE"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lập luận chống lại các liệu pháp tích cực hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "3-4 điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "7% nguy cơ tử vong liên quan đến PE"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vùng xám không có tác dụng điều trị rõ ràng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "5-7 điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "10% nguy cơ tử vong liên quan đến PE"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hỗ trợ việc sử dụng các liệu pháp tích cực hơn."
+    },
+    {
+     "kind": "s",
+     "text": "điểm mạnh"
+    },
+    {
+     "kind": "li",
+     "text": "Hiện nay, đây có vẻ là hệ thống phân tầng nguy cơ dựa trên sinh lý tốt nhất."
+    },
+    {
+     "kind": "li",
+     "text": "Trong số các hệ thống phân tầng rủi ro được xác nhận rộng rãi và được khuyến nghị, BOVA dường như là tốt nhất (ví dụ: nó vượt trội hơn PESI và S-PESI)."
+    },
+    {
+     "kind": "li",
+     "text": "Loại BOVA có nguy cơ cao nhất (5-7 điểm) dường như là một chỉ số khá cụ thể về kết quả kém. (DiBello J et al. 2019)"
+    },
+    {
+     "kind": "s",
+     "text": "điểm yếu"
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, các nghiên cứu xác nhận đã không tìm thấy BOVA là rất mạnh mẽ. Ví dụ, một nghiên cứu xác nhận cho thấy điểm số BOVA có AUC là 0,64 (cao hơn một chút so với tung đồng xu, có AUC là 0,5). (32845326)"
+    },
+    {
+     "kind": "li",
+     "text": "Điểm BOVA có độ nhạy thấp đối với kết cục xấu. Điểm BOVA tương đối thấp không loại trừ khả năng tử vong hoặc các biến chứng liên quan đến PE nghiêm trọng. Hầu hết các bệnh nhân có biến chứng liên quan đến PE sẽ không được đánh dấu là có điểm BOVA cao."
+    },
+    {
+     "kind": "li",
+     "text": "Điểm số BOVA không chỉ định một ngưỡng cho troponin tăng cao. Với các xét nghiệm troponin ngày càng nhạy cảm, điều này có thể dẫn đến phân tầng quá mức của bệnh nhân trong các bệnh viện có xét nghiệm nhạy cảm hơn. Có thể cần đánh giá lâm sàng để điều chỉnh ngưỡng troponin đến một mức hợp lý."
+    },
+    {
+     "kind": "s",
+     "text": "điểm mấu chốt"
+    },
+    {
+     "kind": "li",
+     "text": "Tính điểm BOVA rất dễ. Đây là một điều hợp lý để thúc đẩy việc ra quyết định y tế, miễn là bạn nhận thức được những hạn chế của điểm số."
+    },
+    {
+     "kind": "li",
+     "text": "Điểm 0-2 cho thấy bệnh nhân có nguy cơ mất bù cấp tính thấp hơn. Điều này có thể hỗ trợ quyết định theo đuổi liệu pháp bảo tồn hơn (trong trường hợp không có các chỉ số rủi ro cao khác mà điểm số không tính đến)."
+    },
+    {
+     "kind": "li",
+     "text": "Điểm 5-7 là khá cụ thể để dự đoán nguy cơ tử vong cao hơn. Điều này cho thấy rằng có thể cần phải điều trị tích cực hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Mức điểm 3–4 có ý nghĩa chưa rõ ràng và chưa có cách diễn giải cụ thể để định hướng xử trí. Trong trường hợp này, điểm số BOVA có lẽ chỉ nên bỏ qua. Bằng cách bỏ qua các giá trị trung gian, độ chính xác của công cụ phân tầng rủi ro có thể được tăng cường."
+    },
+    {
+     "kind": "s",
+     "anchor": "risk",
+     "text": "tiếp cận sinh lý để phân tầng nguy cơ"
+    },
+    {
+     "kind": "s",
+     "text": "định nghĩa thuật ngữ"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân PE có sự phân bố nguy cơ liên tục. Để làm phức tạp thêm vấn đề, tình trạng nguy cơ và huyết động của chúng liên tục thay đổi khi chúng cải thiện hoặc xấu đi."
+    },
+    {
+     "kind": "li",
+     "text": "Để giao tiếp hiệu quả với bệnh nhân, bệnh nhân PE thường được phân thành các loại. Bệnh nhân Dichotomizing chắc chắn là không hoàn hảo và nhân tạo. Ở đây không có lựa chọn nào là “đúng” hay “sai”, vì việc chia thành hai nhóm chỉ là quy ước xuất phát từ chỗ chúng ta chưa thể định lượng nguy cơ như một biến liên tục."
+    },
+    {
+     "kind": "li",
+     "text": "Các nhóm nguy cơ thấp, nguy cơ trung bình và nguy cơ cao được xác định theo hướng dẫn của Hiệp hội Tim mạch Châu Âu năm 2019 (hình trên). (31504429) Chúng được sử dụng rộng rãi và được công nhận lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "Nhóm nguy cơ trung bình cao bao gồm một số bệnh nhân có thể được theo dõi an toàn, nhưng nó cũng bao gồm một số bệnh nhân bị sốc bình thường đang ở ranh giới mất bù. Do đó, việc xác định bệnh nhân thuộc nhóm trung bình cao không tương quan với bất kỳ chiến lược xử trí lâm sàng cụ thể nào."
+    },
+    {
+     "kind": "li",
+     "text": "Nhóm nguy cơ có thể hành động trung gian được định nghĩa là những bệnh nhân thuộc nhóm nguy cơ trung bình cao có nguy cơ mất bù đủ cao để có thể hưởng lợi từ một số can thiệp (ví dụ: tiêu huyết khối hoặc cắt huyết khối cơ học). Vẫn chưa rõ chính xác làm thế nào để mô tả nhóm bệnh nhân này, vì vậy cần phải có đánh giá lâm sàng (thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn AHA/ACC đã đề xuất một hệ thống phức tạp gồm mười phân nhóm ký hiệu bằng chữ cái (A–E2). Các phân nhóm này không cồng kềnh, thiếu bằng chứng vững chắc và không được khuyến cáo sử dụng trong thực hành lâm sàng.",
+     "compare": "The AHA/ACC guidelines have recommended a complex set of ten lettered subgroups (A-E2), which are not clunky, not strongly evidence-based, and not recommended for clinical use."
+    },
+    {
+     "kind": "s",
+     "text": "Bước 1/3 – Tiêu chuẩn tối thiểu để xếp PE vào nhóm nguy cơ trung bình hoặc cao"
+    },
+    {
+     "kind": "li",
+     "text": "PE nguy cơ trung bình hoặc nguy cơ cao đòi hỏi TẤT CẢ các tiêu chí sau."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu tất cả các tiêu chí này không được đáp ứng, bệnh nhân có thể có PE nguy cơ thấp (vì vậy bạn không nên tiếp tục thuật toán phân tầng rủi ro). Những tiêu chí này đóng vai trò là điểm vào để xác định xem PE có ít nhất là rủi ro trung gian hay không và do đó xứng đáng kích hoạt PERT."
+    },
+    {
+     "kind": "li",
+     "text": "[i] Giãn/căng thất phải cấp (thường dựa trên tỷ lệ thất phải/thất trái > 1 trên CT scan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có hình ảnh cũ, sự giãn nở RV nên cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không có hình ảnh trước đó, rối loạn chức năng thất phải thường được cho là mới."
+    },
+    {
+     "kind": "li",
+     "text": "[ii] Tăng Troponin (hoặc thay đổi điện tâm đồ thiếu máu cục bộ nếu không có troponin)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một troponin âm tính nên gây nghi ngờ đáng kể về việc chỉ định PE nguy cơ trung bình cao. Tuy nhiên, troponin có thể mất thời gian để tăng lên, vì vậy nó có thể bình thường ngay sau khi phát triển PE nguy cơ trung bình cao. Một troponin âm tính và ECG không ấn tượng phần lớn loại trừ nguy cơ trung bình đến nguy cơ cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Troponin dương tính rất đáng lo ngại và thường gợi ý PE nguy cơ trung bình đến cao. Tuy nhiên, đối với những bệnh nhân có nhiều vấn đề hoạt động (ví dụ, PE cộng AF), troponin có thể là một chỉ số không đặc hiệu của căng thẳng sinh lý."
+    },
+    {
+     "kind": "li",
+     "text": "[iii] Gánh nặng cục máu đông đủ lớn để có thể gây ra rối loạn chức năng thất phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu gánh nặng cục máu đông nhỏ, điều này gợi ý PE ngẫu nhiên trong bối cảnh rối loạn chức năng RV mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "[iv] PE cấp tính dường như là nguyên nhân chính gây mất ổn định huyết động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu IVC nhỏ và có thể thu gọn, thì PE không có khả năng gây ra sự bất ổn của bệnh nhân (ví dụ, bệnh nhân có thể bị PE nhỏ cộng với một vấn đề khác). Cân nhắc điều trị các vấn đề tích cực khác (ví dụ, giảm thể tích máu) và đánh giá lại bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "D-dimer bình thường hoặc tăng nhẹ có thể gợi ý PE mạn tính (chứ không phải PE cấp tính). Bệnh nhân có PE có ý nghĩa huyết động thường có D-dimer tăng rõ rệt. (17581488)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cuối cùng, đánh giá lâm sàng là cần thiết để xác định xem sự bất ổn của bệnh nhân có phải là do thuyên tắc phổi hay không. (Để biết thêm thông tin về điều tra sốc, xem chương sốc.)",
+     "links": [
+      [
+       "shock",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Bước 2/3 – PE nguy cơ cao khi có ít nhất một trong các dấu hiệu sau"
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố chỉ ra phân loại rủi ro cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "SBP <90 mm trong > 15 phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "SBP giảm > 40 mm so với đường cơ sở trong > 15 phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngừng tuần hoàn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim chậm liên tục."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhu cầu dùng thuốc vận mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lactate > 4 mM? Điều này gây tranh cãi. Điều quan trọng là cần loại trừ các nguyên nhân khác gây tăng lactate (ví dụ, sử dụng chất chủ vận beta-2, rối loạn chức năng gan). Trong trường hợp không có một lời giải thích thay thế, một số tác giả xem xét tăng lactate thẳng thắn để đưa ra chẩn đoán PE nguy cơ cao. (38499185)"
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, bạn cũng cần phải đánh giá một số điểm. Ví dụ, ở bệnh nhân hạ huyết áp mạn tính, HATT < 90 mm có thể không bất thường đáng kể. Khi nghi ngờ, hãy xem xét liệu các yếu tố nguy cơ cao được liệt kê dưới đây cũng có mặt hay không."
+    },
+    {
+     "kind": "s",
+     "text": "Bước 3/3 – Phân biệt PE nguy cơ trung bình cần cân nhắc can thiệp với nhóm có thể theo dõi"
+    },
+    {
+     "kind": "li",
+     "text": "Cần phải có phán xét. Nhiều yếu tố rủi ro (được liệt kê dưới đây) làm cho một chỉ định trung gian có thể hành động hợp lý hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố rủi ro hỗ trợ phân loại hành động trung gian:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ lactate >>2 mM là yếu tố dự báo tử vong mạnh. Lactate chỉ cao hơn 2 mM một chút chưa hẳn đáng báo động, nhưng tỷ lệ tử vong tăng nhanh khi lactate tăng. Khi lactate >4 mm, nhìn chung nên có biện pháp can thiệp.",
+     "caution": "Đơn vị lactate trong nguồn không nhất quán giữa mM và mm. Cần kiểm tra tài liệu gốc trước khi diễn giải.",
+     "compare": "Lactate >>2 mM : This is a strong predictor of mortality. A lactate level slightly over 2 mM isn’t necessarily alarming, but mortality rises steeply in parallel with lactate. A lactate level >4 mm should generally prompt some sort of intervention."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất hiện sốc (ví dụ, mồ hôi, nhợt nhạt, làm đầy mao mạch kém)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ số sốc >> 1 (HR/SBP)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp đường biên (ví dụ: SBP <110 mm, MAP <80 mm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp thoáng qua (SBP <90 mm trong <15 phút)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngất hoặc ngất trước. Tuy nhiên, ngất có thể không phải là một yếu tố nguy cơ độc lập khi các biến số huyết động khác được xem xét. (30339253) Sự hiện diện của ngất hoặc tiền ngất có thể ủng hộ phân loại nguy cơ trung bình cao. Tuy nhiên, nếu các chỉ số khác được đảm bảo, ngất/ngất trước đó không nhất thiết chỉ ra một phân loại trung gian cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trào ngược độ tương phản 2-3 trong IVC."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ RV/LV > 1,5 trên CT scan. Bệnh nhân trong thử nghiệm STRATIFY có tỷ lệ RV/LV trung bình ~ 1,5 và dường như không được hưởng lợi từ tiêu sợi huyết. (39732696) Phân tích phân nhóm HI-PEITHO cho thấy lợi ích từ tiêu huyết khối ở những bệnh nhân có tỷ lệ RV/LV > 1,5. Tỷ lệ RV/LV có thể có giá trị tiên lượng thấp hơn trào ngược thuốc cản quang, nhưng tỷ lệ RV/LV > 1,5 có thể ủng hộ can thiệp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "cục máu đông lớn trong quá trình chuyển đổi."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Bước 3/4 – Chống chỉ định tiêu sợi huyết",
+   "en": "step #3/4: thrombolytic contraindications",
+   "anchor": "step_#3/4:_thrombolytic_contraindications",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Chống chỉ định theo truyền thống được chia thành chống chỉ định \"tương đối\" và \"tuyệt đối\", nhưng điều này phải được đưa vào bối cảnh lâm sàng. Ví dụ, tân sinh thần kinh trung ương được liệt kê là chống chỉ định \"tuyệt đối\", nhưng các báo cáo trường hợp tồn tại những bệnh nhân như vậy bị tiêu sợi huyết. Nếu bệnh nhân đang chết dần vì PE và không có lựa chọn tốt, có thể cần phải sử dụng phương pháp tiêu sợi huyết mặc dù có chống chỉ định \"tuyệt đối\".",
+     "compare": "Contraindications are traditionally divided into “relative” and “absolute” contraindications, but this must be taken into clinical context. For example, CNS neoplasm is listed as an “absolute” contraindication, but case reports do exist of such patients receiving thrombolysis. If the patient is actively dying from PE and there aren’t good options, it may be necessary to use thrombolysis despite the presence of an “absolute” contraindication."
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định tiêu sợi huyết trong PE",
+     "compare": "contraindications for thrombolysis of PE"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh lý não/tủy sống/mắt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết CVA (tuyệt đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CVA thiếu máu cục bộ (tuyệt đối nếu trong vòng 3 tháng; nếu không có liên quan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương mạch máu đã biết, ví dụ, dị dạng động tĩnh mạch (tuyệt đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật não hoặc cột sống (tuyệt đối nếu gần đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U thần kinh trung ương (tương đối; phụ thuộc vào loại khối u)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh võng mạc tiểu đường (tương đối)."
+    },
+    {
+     "kind": "li",
+     "text": "Chấn thương/phẫu thuật/thủ thuật:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chấn thương đầu gần đây với gãy xương hoặc chấn thương não trong vòng ba tuần (tuyệt đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chấn thương đầu nhẹ do ngất không nhất thiết là rào cản đối với tiêu sợi huyết (AHA/ACC 2011)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật không CNS chính trong vòng 2-3 tuần (tương đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chọc dò gần đây của một mạch không nén (tương đối)."
+    },
+    {
+     "kind": "li",
+     "text": "Lịch sử chảy máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chảy máu tích cực nghiêm trọng, không bao gồm kinh nguyệt (tuyệt đối)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chảy máu nội bộ gần đây trong vòng 4 tuần (tương đối)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Biết rối loạn đông máu"
+    },
+    {
+     "kind": "li",
+     "text": "Nghiên cứu đông máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiểu cầu < 100.000 (tương đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng warfarin với INR > 1,7 (tương đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fibrinogen <150 mg/dL (chống chỉ định tương đối; thường không trì hoãn điều trị nếu không biết fibrinogen).",
+     "compare": "Fibrinogen <150 mg/dL (relative contraindication; generally don’t delay treatment if fibrinogen is unknown)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống đông máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống đông đường uống (tương đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiều thuốc chống đông máu, ví dụ, thuốc chống tiểu cầu (tương đối)."
+    },
+    {
+     "kind": "li",
+     "text": "HTN:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử HTN mạn tính, nặng, kiểm soát kém (tương đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp khi có biểu hiện > 180 tâm thu hoặc > 110 tâm trương (tương đối)."
+    },
+    {
+     "kind": "li",
+     "text": "Tuổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 65 tuổi (tương đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sa sút trí tuệ (tương đối)."
+    },
+    {
+     "kind": "li",
+     "text": "Tình huống cụ thể:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mang thai hoặc tuần đầu tiên sau sinh (tương đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm nội tâm mạc nhiễm trùng (tương đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan tiến triển (tương đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng cơ thể thấp (chỉ tương đối; giảm liều tan huyết khối cho phù hợp)."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá dữ liệu EMR:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét hình ảnh não trước đó (MRI, CT)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét các xét nghiệm đông máu trước đó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tìm từ khóa EPIC cho \"xuất huyết\"."
+    },
+    {
+     "kind": "s",
+     "text": "Điểm PE-CH"
+    },
+    {
+     "kind": "li",
+     "text": "Thang điểm này dự đoán nguy cơ xuất huyết nội sọ trong quá trình tiêu sợi huyết cho PE. (27882375) Nó được tạo và xác nhận bằng cách sử dụng một bộ dữ liệu lớn từ các bệnh viện cộng đồng ở Hoa Kỳ."
+    },
+    {
+     "kind": "li",
+     "text": "Điểm kiểm đếm cho bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh mạch máu ngoại biên = 1 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi > 65 = 1 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tai biến mạch máu não trước đó có thâm hụt còn lại = 5 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trước nhồi máu cơ tim = 1 điểm."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ xuất huyết nội sọ sau tan huyết khối hệ thống:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "0 điểm = 1,2%"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1 điểm = 2,9%"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "2 điểm = 3,4%"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "5 điểm trở lên = 18%"
+    },
+    {
+     "kind": "li",
+     "text": "Điểm mạnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây có vẻ là công cụ phân tầng nguy cơ tốt nhất để đánh giá nguy cơ ICH ở bệnh nhân thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm mấu chốt là bệnh nhân mắc bệnh mạch máu ở bất cứ đâu (ví dụ: động mạch vành, động mạch ngoại biên) đều có nguy cơ mắc bệnh mạch máu não ẩn, điều này sẽ dẫn đến tăng nguy cơ xuất huyết nội sọ."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá nguy cơ ICH tiềm ẩn: Điểm này dựa trên dữ liệu hồi cứu, trong đó mọi xuất huyết nội sọ đều do tan huyết khối (chứ không phải heparin hoặc các nguyên nhân khác). Như vậy, nó chắc chắn sẽ đánh giá quá cao nguy cơ xuất huyết nội sọ do tan huyết khối."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không xác định được các yếu tố nguy cơ hiếm gặp: Công cụ phân tầng nguy cơ chỉ có thể xác định được các yếu tố nguy cơ phổ biến trong dân số. Công cụ này sẽ bỏ lỡ các yếu tố nguy cơ hiếm gặp chỉ thỉnh thoảng xảy ra (ví dụ: bệnh nhân đã phẫu thuật thần kinh gần đây có thể có điểm bằng không!). Do đó, điểm số nên luôn được sử dụng để bổ sung cho đánh giá lâm sàng, thay vì thay thế nó."
+    }
+   ]
+  },
+  {
+   "title": "Bước 4/4 – Hướng điều trị",
+   "en": "step #4/4: treatment approach",
+   "anchor": "step_#4/4:_treatment_approach",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "PE nguy cơ trung bình có thể theo dõi"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị bằng thuốc chống đông đơn thuần."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét giám sát từ xa cấp cao."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc lặp lại troponin, lactate và ECG."
+    },
+    {
+     "kind": "s",
+     "text": "PE nguy cơ trung bình cần cân nhắc can thiệp"
+    },
+    {
+     "kind": "li",
+     "text": "Quản lý dựa trên thảo luận với nhóm PERT."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc phẫu thuật cắt bỏ tắc mạch bằng ống thông hồng ngoại."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc dùng tPA (ví dụ: 18-50 mg).",
+     "compare": "Consider tPA (e.g., 18-50 mg)."
+    },
+    {
+     "kind": "s",
+     "text": "PE nguy cơ cao"
+    },
+    {
+     "kind": "li",
+     "text": "Không chống chỉ định tiêu sợi huyết:",
+     "compare": "No thrombolytic contraindication :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dùng 100 mg tPA (nếu bệnh nhân đang diễn biến xấu nhanh, có thể tiêm nhanh 20 mg dạng bolus).",
+     "compare": "100 mg tPA (if crashing, may give 20 mg as a bolus). 📖",
+     "links": [
+      [
+       "pe",
+       "fulldose"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "50 mg tPA cũng có thể được xem xét ở những bệnh nhân cao tuổi (Wang et al. cho thấy hiệu quả tương tự). (19741062)",
+     "compare": "50 mg tPA may also be considered in older patients (Wang et al. suggest similar efficacy). ( 19741062 )"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định tiêu sợi huyết tương đối: các lựa chọn bao gồm:",
+     "compare": "Relative thrombolytic contraindication : options include:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm huyết khối hệ thống liều (ví dụ, 25-50 mg tPA trong 2 giờ, có thể lặp lại PRN, tùy thuộc vào huyết động học & xét nghiệm đông máu).",
+     "compare": "Reduced-dose systemic thrombolysis (e.g., 25-50 mg tPA over 2 hours, may repeat PRN, depending on hemodynamics & coagulation labs). 📖"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nếu bệnh nhân đang hấp hối, hãy điều trị như thể không có chống chỉ định lytic (ở trên).",
+     "compare": "If the patient is actively dying , treat as if there is no lytic contraindication (above)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cắt mạch hồng ngoại (thử nghiệm FLAME cho thấy Inari FlowTriever có thể được sử dụng trong PE có nguy cơ cao). (37847768)"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định tiêu sợi huyết \"tuyệt đối\": các lựa chọn có thể bao gồm:",
+     "compare": "“Absolute” thrombolytic contraindication : options may include:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cắt bỏ mạch máu hồng ngoại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật cắt bỏ tắc mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "25-50 mg tPA (nếu bệnh nhân đang hấp hối và các lựa chọn khác không có sẵn). Mặc dù các tài liệu thường nói về chống chỉ định \"tuyệt đối\" lytic, khi đối mặt với cái chết sắp xảy ra, tất cả các chống chỉ định thực sự chỉ là tương đối.",
+     "compare": "25-50 mg tPA (if patient is actively dying and other options aren’t available). Although the literature often talks about “absolute” lytic contraindications, in the face of imminent death, all contraindications are truly only relative."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "VA ECMO."
+    }
+   ]
+  },
+  {
+   "title": "Chống đông bằng heparin",
+   "en": "anticoagulation (heparin)",
+   "anchor": "anticoagulation_(heparin)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Kiến thức cơ bản về heparin"
+    },
+    {
+     "kind": "li",
+     "text": "Heparin ngăn ngừa huyết khối hình thành, nhưng không phá vỡ cục máu đông hiện có."
+    },
+    {
+     "kind": "li",
+     "text": "Heparin bắt đầu được sử dụng trước thời đại y học dựa trên bằng chứng. Do đó, về cơ bản không có bằng chứng chất lượng cao liên quan đến việc sử dụng heparin trong PE."
+    },
+    {
+     "kind": "li",
+     "text": "Các nghiên cứu hồi cứu thời gian can thiệp cho thấy việc sử dụng heparin sớm mang lại lợi ích tử vong đáng kể. Những nghiên cứu này có thể có thiếu sót và, nói chung, cực kỳ đáng ngờ."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với những bệnh nhân đang dùng tPA hoặc sẽ dùng ngay tPA, heparin làm tăng nguy cơ chảy máu mà không mang lại bất kỳ lợi ích nào đã được chứng minh."
+    },
+    {
+     "kind": "s",
+     "text": "Có thể ưu tiên heparin không phân đoạn trong PE nguy cơ trung bình cao và nguy cơ cao"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với hầu hết các tắc nghẽn phổi, heparin trọng lượng phân tử thấp đã được chứng minh là có nguy cơ chảy máu thấp hơn. Do đó, heparin trọng lượng phân tử thấp thường là dạng heparin được ưa thích cho thuyên tắc phổi nguy cơ thấp và nguy cơ trung bình thấp."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với PE nguy cơ trung bình cao hoặc nguy cơ cao, heparin không phân đoạn đôi khi có thể được ưu tiên vì những lý do sau: (31185730)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Heparin không phân đoạn có thể được dừng lại nếu bệnh nhân bắt đầu xuất huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Heparin không phân đoạn có thể được tạm dừng hoặc giảm độ trong dự đoán tiêu sợi huyết hoặc các thủ thuật. (38202264)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(c) Dữ liệu cho thấy sự vượt trội của LMWH không liên quan đến những bệnh nhân có nguy cơ trung bình đến nguy cơ cao PE đang được điều trị bằng phương pháp tiêu sợi huyết hoặc can thiệp cơ học."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(d) Heparin trọng lượng phân tử thấp dưới da có thể không được hấp thu đầy đủ ở bệnh nhân sốc."
+    }
+   ]
+  },
+  {
+   "title": "Tiêu sợi huyết",
+   "en": "thrombolysis",
+   "anchor": "thrombolysis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "tiêu sợi huyết được thảo luận trong các phần sau:"
+    },
+    {
+     "kind": "li",
+     "text": "Phác đồ"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nửa hoặc đầy đủ liều trong 2 giờ",
+     "links": [
+      [
+       "pe",
+       "fulldose"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "18 mg truyền qua 6 giờ",
+     "compare": "18 mg infused over 6 hours",
+     "links": [
+      [
+       "pe",
+       "quarterdose"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Truyền tPA ngoại vi chậm ở mức 2 mg/giờ)",
+     "compare": "(Slow peripheral tPA infusion at 2 mg/hr)",
+     "links": [
+      [
+       "pe",
+       "slowgtt"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "( Cơ sở bằng chứng)",
+     "links": [
+      [
+       "pe",
+       "evidencelysis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Bán lẻ cho các phác đồ giảm liều)",
+     "links": [
+      [
+       "pe",
+       "reduceddose"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "fulldose",
+     "text": "Truyền alteplase nửa liều hoặc đủ liều trong 2 giờ"
+    },
+    {
+     "kind": "s",
+     "text": "Alteplase 100 mg (tiêu sợi huyết đủ liều)",
+     "compare": "100 mg alteplase (full-dose thrombolysis)"
+    },
+    {
+     "kind": "li",
+     "text": "100 mg alteplase đường tĩnh mạch (tPA) trong 2 giờ theo truyền thống được coi là tiêu sợi huyết \"đầy đủ liều\", để sử dụng trong thuyên tắc phổi nguy cơ cao.",
+     "compare": "100 mg IV alteplase (tPA) over 2 hours has traditionally been considered as “full dose” thrombolysis, for use in high-risk pulmonary embolism."
+    },
+    {
+     "kind": "li",
+     "text": "Liều này được lựa chọn tùy ý. Không có bằng chứng hỗ trợ việc sử dụng liều này so với liều thấp hơn. 100 mg có lẽ là một liều quá mức cho hầu hết tất cả các bệnh nhân.",
+     "compare": "This dose was selected arbitrarily. There is no evidence supporting the use of this dose compared with a lower dose. 100 mg is probably an excessive dose for almost all patients."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân bị PE nguy cơ cao, ban đầu ~ 20 mg có thể được tiêm dưới dạng tiêm tĩnh mạch (với lượng thuốc còn lại được truyền trong hai giờ).",
+     "compare": "For patients with crashing high-risk PE, the initial ~20 mg may be given as an IV push (with the remaining medication infused over two hours)."
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu sợi huyết nửa liều"
+    },
+    {
+     "kind": "li",
+     "text": "Phác đồ điển hình dựa trên thử nghiệm MOPETT:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Alteplase liều = 0,5 mg/kg đến liều tối đa 50 mg. (23102885)",
+     "compare": "Alteplase dose = 0.5 mg/kg up to a maximal dose of 50 mg. ( 23102885 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "10 mg đầu tiên được truyền dưới dạng bolus, tiếp theo là phần còn lại trong 2 giờ.",
+     "compare": "First 10 mg infused as a bolus, followed by the remainder over 2 hours."
+    },
+    {
+     "kind": "li",
+     "text": "50 mg alteplase đã được chứng minh là có hiệu quả như 100 mg alteplase, với ít biến chứng chảy máu hơn (hình dưới đây). (19741062) Những kết quả tương tự đã được tìm thấy trong các nghiên cứu khác và phân tích tổng hợp. (30068253)",
+     "compare": "50 mg alteplase has been shown to be as effective as 100 mg alteplase, with fewer bleeding complications (figure below). ( 19741062 ) These same results have been found in other studies and meta-analyses as well. ( 30068253 )"
+    },
+    {
+     "kind": "s",
+     "text": "Phối hợp heparin và tPA trong phác đồ nửa liều hoặc đủ liều"
+    },
+    {
+     "kind": "li",
+     "text": "Cách phối hợp tối ưu giữa tPA và heparin vẫn chưa được biết và còn gây tranh cãi (thảo luận thêm ở đây). Điều này quan trọng hơn với tPA liều đầy đủ, trong đó nguy cơ chồng chéo tPA và liều heparin quá mức có thể làm tăng nguy cơ chảy máu."
+    },
+    {
+     "kind": "li",
+     "text": "Trước khi tiêu sợi huyết: lý tưởng nhất là ngừng heparin và để nó hết tác dụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống đông máu và tiêu sợi huyết heparin có thể được thực hiện đồng thời, nhưng điều này thường không được ưu tiên."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thử nghiệm MOPPETT kết hợp chống đông đủ liều bằng enoxaparin (1 mg/kg mỗi 12 giờ) với tPA nửa liều.",
+     "compare": "The MOPPETT trial combined full-dose anticoagulation with enoxaparin (1 mg/kg q12hr) with half-dose tPA."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thử nghiệm PEITHO kết hợp thuốc chống đông liều đầy đủ với heparin và tiêu sợi huyết (đó có lẽ là lý do tại sao chúng có tỷ lệ xuất huyết nội sọ rất cao)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vì vậy, một bệnh nhân bị chống đông máu (ví dụ, với enoxaparin) và phát triển bất ổn huyết động có thể bị tiêu sợi huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân bị tiêu sợi huyết toàn thân, heparin làm tăng nguy cơ chảy máu mà không cung cấp bất kỳ lợi ích bổ sung nào đã được chứng minh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tốt nhất, heparin sẽ được ngừng và cho phép loại bỏ khỏi bệnh nhân trước khi tiêu sợi huyết toàn thân. Điều này có thể xảy ra đối với bệnh nhân ổn định huyết động với thuyên tắc phổi nguy cơ trung bình, nhưng không xảy ra đối với bệnh nhân bị thuyên tắc phổi nguy cơ cao."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi tiêu sợi huyết: Khi nào nên tiếp tục dùng heparin?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mặc dù tPA có thời gian bán hủy ngắn, nhưng nó gây ra một số bất thường dai dẳng trong hệ thống đông máu, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(1) Giảm nồng độ fibrinogen."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(2) Bệnh đông máu thoái hóa fibrinogen (các bit fibrinogen bị thoái hóa thực sự có tác dụng chống đông máu!)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(3) Giảm chức năng tiểu cầu (do sự phân cắt của thụ thể glycoprotein Ib trên bề mặt tiểu cầu). (30474416)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(4) Sự tồn tại của plasmin hoạt hóa và tPA liên kết với thrombin có thể gây ra tan huyết khối liên tục, ngay cả sau khi tPA đã biến mất khỏi lưu thông. (32473691)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cách tiếp cận truyền thống là tiếp tục dùng heparin (không có bolus) khi PTT dưới 1,5-2 lần bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhìn chung, nếu bệnh nhân có phản ứng thuận lợi với tan huyết khối, thì chờ lâu hơn trước khi tiếp tục dùng heparin có thể làm tăng tính an toàn và giảm khả năng xuất huyết."
+    },
+    {
+     "kind": "s",
+     "anchor": "quarterdose",
+     "text": "Truyền 18 mg alteplase trong ~6 giờ",
+     "compare": "18 mg alteplase infused over ~6 hours"
+    },
+    {
+     "kind": "s",
+     "text": "lợi thế chung của phác đồ này"
+    },
+    {
+     "kind": "li",
+     "text": "18 mg alteplase có thể được sử dụng để cung cấp một cường độ nhẹ của liệu pháp lytic, với mục đích giảm nguy cơ sụp đổ tim mạch trong khi tránh các biến chứng chảy máu.",
+     "compare": "18 mg alteplase may be used to provide a mild intensity of lytic therapy, with the intention of reducing the risk of cardiovascular collapse while avoiding bleeding complications."
+    },
+    {
+     "kind": "li",
+     "text": "Bằng chứng về an toàn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kết hợp các phương pháp STRATIFY, HI-PEITHO, và PRAGUE-26 MC-RCT, 622 bệnh nhân được điều trị với liều 18 mg tPA trong 6-9 giờ, dẫn đến xuất huyết nội sọ (nguy cơ 0,3% ICH).",
+     "compare": "Combining the STRATIFY, HI-PEITHO, and PRAGUE-26 MC-RCTs, 622 patients received ~18 mg tPA over 6-9 hours, resulting in two intracranial hemorrhages ( 0.3% ICH risk )."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Để tối ưu hóa an toàn, chú ý cẩn thận đến chống chỉ định lytic (thảo luận ở đây và được liệt kê dưới đây cho các nghiên cứu cụ thể).",
+     "compare": "⚠️ To optimize safety, pay careful attention to lytic contraindications (discussed here and listed below for specific studies).",
+     "links": [
+      [
+       "pe",
+       "step_#3/4:_thrombolytic_contraindications"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bằng chứng về hiệu quả:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aykan và cộng sự đã chứng minh sự cải thiện rõ rệt về tỷ lệ RV/LV và PASP trong 6 giờ điều trị. (37188358)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HI-PEITHO và PRAGUE-26 cho thấy tỷ lệ suy tim phổi giảm."
+    },
+    {
+     "kind": "li",
+     "text": "Các loại hạt và bu lông của phác đồ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "18 mg alteplase được truyền trong sáu giờ (với tốc độ 3 mg/giờ).",
+     "compare": "18 mg alteplase is infused over six hours (at a rate of 3 mg/hr) ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Enoxaparin (1 mg/kg BID) có thể được tiếp tục mà không bị gián đoạn.",
+     "compare": "Enoxaparin (1 mg/kg BID) may be continued without interruption."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền heparin có thể giảm xuống 300-600 U/giờ trong khi truyền (dựa trên thử nghiệm HI-PEITHO; liều chính xác theo quyết định của bác sĩ lâm sàng và dựa trên trọng lượng bệnh nhân).",
+     "compare": "Heparin infusion can be reduced to 300-600 U/hr during the infusion (based on the HI-PEITHO trial; exact dose at the clinician’s discretion and based on patient weight)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Liều alteplase 18 mg dựa trên các thử nghiệm HI-PEITHO và PRAGUE-26. Để tránh sai sót về liều lượng, chỉ cần truyền 18 mg trong 6 giờ với tốc độ cố định 3 mg/giờ. Phác đồ này bảo thủ hơn một chút so với phác đồ dùng thuốc được Aykan et al. sử dụng và thử nghiệm STRATIFY.) (37188358)",
+     "compare": "(The dose of 18 mg alteplase is based on the HI-PEITHO and PRAGUE-26 trials. To avoid dosing errors, simply infuse 18 mg over 6 hours at a flat rate of 3 mg/hr. This regimen is slightly more conservative than the dosing regimen used by Aykan et al. and the STRATIFY trial.) ( 37188358 )"
+    },
+    {
+     "kind": "s",
+     "text": "Cơ sở bằng chứng"
+    },
+    {
+     "kind": "s",
+     "text": "Thử nghiệm OPTALYSE PE (2018) (30025734)"
+    },
+    {
+     "kind": "li",
+     "text": "Thiết kế: Multi-center RCT"
+    },
+    {
+     "kind": "li",
+     "text": "Đối tượng nghiên cứu: 100 bệnh nhân có PE nguy cơ trung bình với RV: LV > 0,9 trên CT mạch và PE đầu gần."
+    },
+    {
+     "kind": "li",
+     "text": "Phương pháp nghiên cứu: Bệnh nhân được chọn ngẫu nhiên để được điều trị tiêu sợi huyết bằng catheter siêu âm EKOS. Liều tPA khác nhau giữa bốn nhóm (8 mg trong 2 giờ, 8 mg trong 4 giờ, 12 mg trong 6 giờ, 24 mg trong 6 giờ). Trong quá trình truyền alteplase, truyền heparin giảm xuống mức rất thấp (300-500 U/giờ).",
+     "compare": "Protocol : Patients were randomized to receive catheter-directed thrombolysis with an EKOS ultrasonographic catheter. The dose of tPA was varied across four groups (8 mg over 2 hours, 8 mg over 4 hours, 12 mg over 6 hours, 24 mg over 6 hours). During alteplase infusion, the heparin infusion was reduced to a very low rate (300-500 U/hr)."
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu quả: Tất cả các phác đồ đều có hiệu quả như nhau. Tỷ lệ RV/LV ở tất cả các nhóm giảm ~ 0,4"
+    },
+    {
+     "kind": "li",
+     "text": "An toàn: Hai xuất huyết nội sọ xảy ra (một ở bệnh nhân nhận được 50 mg tPA IV sau khi hạ huyết áp).",
+     "compare": "Safety : Two intracranial hemorrhages occurred (one in a patient who received 50 mg IV tPA after becoming hypotensive)."
+    },
+    {
+     "kind": "s",
+     "text": "Aykan và cộng sự 2023 (37188358)"
+    },
+    {
+     "kind": "li",
+     "text": "Thiết kế nghiên cứu: Nghiên cứu đoàn hệ quan sát đơn trung tâm."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân: 37 bệnh nhân có nguy cơ cao PE có chống chỉ định với thuốc tiêu sợi huyết liều cao.",
+     "compare": "Patients : 37 patients with high-risk PE who had contraindications to higher-dose thrombolytic."
+    },
+    {
+     "kind": "li",
+     "text": "Giao thức: 25 mg alteplase truyền trong sáu giờ mà không cần heparin. Sau đó, truyền heparin đã được bắt đầu (với một bolus tải).",
+     "compare": "Protocol : 25 mg alteplase infused over six hours without heparin. Subsequently, a heparin infusion was started (with a loading bolus)."
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu quả: Huyết áp tâm thu động mạch phổi giảm đáng kể (từ 57 mm xuống 34 mm), phần lớn phù hợp với hiệu quả mong đợi với 50-100 mg alteplase.",
+     "compare": "Efficacy : Pulmonary artery systolic pressure decreased dramatically (from 57 mm to 34 mm), which is largely consistent with the effects expected with 50-100 mg alteplase."
+    },
+    {
+     "kind": "li",
+     "text": "An toàn: Không có biến chứng xuất huyết nghiêm trọng xảy ra (mặc dù sử dụng ở những bệnh nhân có nguy cơ chảy máu cao hơn)."
+    },
+    {
+     "kind": "s",
+     "text": "Thử nghiệm Stratify (2026) (39732696)"
+    },
+    {
+     "kind": "li",
+     "text": "Thiết kế: Multicenter RCT."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "210 bệnh nhân có nguy cơ cao trung bình."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim trung bình ~ 100 b/m."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp trung bình: 135/95."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lactate trung bình: 2 mM."
+    },
+    {
+     "kind": "li",
+     "text": "Đề cương nghiên cứu: Bệnh nhân được phân ngẫu nhiên theo tỷ lệ 1:1:1 vào ba nhóm, gồm tiêu huyết khối qua ống thông có hỗ trợ siêu âm bằng 20 mg alteplase trong sáu giờ (71 bệnh nhân), truyền 20 mg alteplase qua tĩnh mạch ngoại vi trong sáu giờ (70 bệnh nhân) hoặc chỉ dùng heparin (69 bệnh nhân). Alteplase được dùng đồng thời với heparin.",
+     "compare": "Protocol : Patients were randomized 1:1:1 to 20 mg alteplase over six hours via ultrasound-assisted catheter-directed thrombolysis (71 patients), 20 mg alteplase over six hours via peripheral vein (70 patients), or heparin alone (69 patients). Alteplase was given simultaneously with heparin."
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu quả: Điểm cuối chính là giảm gánh nặng cục máu đông trên CT scan, được đo bằng Điểm Miller sửa đổi (rmMS) tinh chế, sau 48-96 giờ. Cả hai nhóm alteplase đều tương đương và vượt trội so với nhóm heparin (xem hình ảnh dưới đây). Bệnh nhân điều trị alteplase có độ bão hòa oxy cao hơn một chút và ít khó thở hơn so với những người được điều trị bằng heparin."
+    },
+    {
+     "kind": "li",
+     "text": "An toàn: Không có sự khác biệt có ý nghĩa thống kê về biến chứng chảy máu. Hai bệnh nhân có chảy máu gây chết người ở nhóm tPA (một xuất huyết tiêu hóa và một xuất huyết nội sọ)."
+    },
+    {
+     "kind": "li",
+     "text": "Tin nhắn mang về nhà:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền tPA ngoại vi có hiệu quả tương đương với tiêu huyết khối do ống thông (vì tất cả máu đi đến phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TPA giảm liều khá an toàn, nhưng vẫn có nguy cơ chảy máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Để có lợi cho lâm sàng, bệnh nhân có thể bị bệnh nặng hơn những người tham gia thử nghiệm này."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về thử nghiệm STRATIFY ở đây.)"
+    },
+    {
+     "kind": "s",
+     "text": "Thử nghiệm HI-PEITHO (2026)"
+    },
+    {
+     "kind": "li",
+     "text": "Thiết kế: Multi-center RCT."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổng cộng có 544 bệnh nhân, với các tiêu chuẩn bao gồm sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Tỷ lệ RV:LV > 1 trên CT scan cộng với tăng troponin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] PE ở ít nhất một động mạch phổi thùy chính hoặc gần trên CT scan (điều này giúp loại bỏ bệnh nhân tăng áp phổi mạn tính cộng với PE cấp tính nhỏ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Ít nhất hai trong số các trường hợp sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "HATT < 110 mm trong hơn 15 phút."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "HR > 100 b/m không phải do giảm thể tích tuần hoàn, rối loạn nhịp tim hoặc nhiễm trùng huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thở nhanh với nhịp thở > 20 lần/phút hoặc thiếu oxy máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] PE xảy ra trong vòng < 14 ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[5] Loại trừ các yếu tố làm tăng nguy cơ xuất huyết, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tuổi > 80 tuổi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiền sử chảy máu nội sọ hoặc nội nhãn bất cứ lúc nào."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đột quỵ hoặc TIA trong sáu tháng qua, hoặc đột quỵ trước đó bất cứ lúc nào nếu liên quan đến khuyết tật vĩnh viễn."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "U thần kinh trung ương."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phẫu thuật lớn hoặc chấn thương trong <3 tuần."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Số lượng tiểu cầu < 100."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiếp xúc với DOAC trong vòng <12 giờ, hoặc điều trị DOAC/warfarin mạn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thuốc chống tiểu cầu mạn tính khác với aspirin liều thấp HOẶC clopidogrel."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Rối loạn chức năng gan với INR > 1,5"
+    },
+    {
+     "kind": "li",
+     "text": "Giao thức:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân được dùng 18 mg alteplase dưới dạng 4 mg bolus sau đó là 14 mg truyền trong bảy giờ. Alteplase thường được dùng qua catheter siêu âm nằm trong động mạch phổi hai bên.",
+     "compare": "Most patients received 18 mg alteplase as a 4-mg bolus followed by 14 mg infused over seven hours. Alteplase was generally administered via ultrasonic catheters located in the bilateral pulmonary arteries."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các bác sĩ lâm sàng có thể điều trị bệnh nhân bằng heparin không phân đoạn hoặc heparin trọng lượng phân tử thấp. Khoảng một nửa số bệnh nhân được điều trị đồng thời heparin trọng lượng phân tử thấp hai lần mỗi ngày (ví dụ, enoxaparin 1 mg/kg q12hr). Nửa còn lại của bệnh nhân được truyền heparin đồng thời (trong thời gian truyền alteplase giảm xuống 300-600 U/giờ).",
+     "compare": "Clinicians could treat patients with either unfractionated heparin or low-molecular-weight heparin. About half of the patients received concurrent therapeutic low-molecular-weight heparin twice daily (e.g., enoxaparin 1 mg/kg q12hr). The other half of the patients received a concurrent heparin infusion (transiently reduced to 300-600 U/hr during the alteplase infusion)."
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu quả:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Alteplase làm giảm tỷ lệ suy tim phổi (như được xác định bằng cách sử dụng điểm NEWS)."
+    },
+    {
+     "kind": "li",
+     "text": "An toàn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có xuất huyết nội sọ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ chảy máu không có sự khác biệt có ý nghĩa thống kê giữa hai nhóm."
+    },
+    {
+     "kind": "li",
+     "text": "(Xem thêm thảo luận về HI-PEITHO tại đây.)"
+    },
+    {
+     "kind": "s",
+     "text": "Thử nghiệm ngẫu nhiên có đối chứng (RCT) PRAGUE-26"
+    },
+    {
+     "kind": "li",
+     "text": "Thiết kế: Multi-center RCT."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổng cộng có 558 bệnh nhân, với các tiêu chí bao gồm sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ổn định huyết động."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PESI đơn giản hóa ≧ 1."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Rối loạn chức năng thất phải."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng troponin hoặc BNP."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xác định PE gần trên CT scan."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Triệu chứng khởi phát trong vòng < 14 ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại trừ các yếu tố bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "> 80 tuổi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chảy máu có ý nghĩa lâm sàng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bất kỳ cơn đột quỵ xuất huyết nào trước đó."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đột quỵ thiếu máu não cục bộ hoặc TIA trong vòng < 6 tháng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chấn thương sọ não trong vòng <3 tháng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bất kỳ quá trình nội sọ hoặc nội tủy hoạt động."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phẫu thuật lớn trong vòng < 1 tuần."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ung thư hoạt động hoặc bệnh nặng khác với thời gian sống dự kiến < 2 năm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hemoglobin <8 mg/dL, INR >2, tiểu cầu <100, hoặc creatinine >2,26 mg/dL.",
+     "compare": "Hemoglobin <8 mg/dL, INR >2, platelets <100, or creatinine >2.26 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhìn chung, bệnh nhân không nặng (tỷ lệ RV/LV trung bình là 1,13)."
+    },
+    {
+     "kind": "li",
+     "text": "Can thiệp cho bệnh nhân điều trị tiêu sợi huyết:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TPA được đưa vào cơ thể qua ống thông thông thường (không rung), thường được đặt trong động mạch phổi hai bên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "98% người bệnh bị thuyên tắc phổi (PE) hai bên. Những bệnh nhân này được truyền 2 mg tPA bolus (1 mg mỗi ống thông trong mỗi động mạch phổi), tiếp theo là 18 mg tPA truyền trong 9 giờ (1 mg/giờ trong mỗi ống thông). 2% bệnh nhân có cục máu đông một bên nhận được một nửa liều tPA này.",
+     "compare": "98% of patients had bilateral PE. These patients received a 2 mg tPA bolus (1 mg per catheter in each pulmonary artery), followed by 18 mg of tPA infused over 9 hours (1 mg/hr in each catheter). The 2% of patients with a unilateral clot received half this tPA dose."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Heparin không phân đoạn hoặc heparin trọng lượng phân tử thấp được dùng trước khi chọn ngẫu nhiên. Trong quá trình truyền tPA, bệnh nhân tiếp tục nhận heparin không phân đoạn cường độ giảm, với thời gian aPTT mục tiêu được khuyến nghị là 50-60 giây."
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu quả:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Alteplase làm giảm điểm cuối tổng hợp chính (0,7% so với 7%, p < 0,001), do nguy cơ mất bù hoặc suy tim thấp hơn. Định nghĩa của mất bù tim mạch bao gồm ngừng tim, sốc hoặc điểm NEWS từ 9 trở lên. Không có khác biệt về tỷ lệ cần hồi sinh tim phổi (CPR) giữa hai nhóm (1 bệnh nhân ở nhóm tPA và 0 bệnh nhân ở nhóm chứng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau 30 ngày, tỷ lệ bệnh nhân chức năng loại I của WHO (bệnh nhân không có triệu chứng) là 58% ở nhóm tiêu sợi huyết, so với 45% ở nhóm chăm sóc tiêu chuẩn (p = 0,002, chỉ số mong manh là 14)."
+    },
+    {
+     "kind": "li",
+     "text": "An toàn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có sự khác biệt về chảy máu liên quan đến lâm sàng (4,6% ở nhóm tiêu sợi huyết so với 5% ở nhóm điều trị tiêu chuẩn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có sự khác biệt về tỷ lệ tử vong (1 bệnh nhân ở nhóm tiêu sợi huyết tử vong trong vòng 30 ngày, so với 4 bệnh nhân ở nhóm chăm sóc tiêu chuẩn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hai bệnh nhân trong nhóm tiêu sợi huyết có xuất huyết nội sọ, so với không có bệnh nhân nào trong nhóm chăm sóc tiêu chuẩn. Tuy nhiên, một trong số này xảy ra 5 ngày sau khi tiêu sợi huyết do dùng quá liều heparin trọng lượng phân tử thấp.",
+     "compare": "Two patients in the thrombolysis group developed an intracranial hemorrhage, compared to none in the standard-care group. However, one of these occurred 5 days after thrombolysis due to an overdose of low molecular-weight heparin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chảy máu tử vong chỉ xảy ra ở một bệnh nhân (trong nhóm chăm sóc tiêu chuẩn) sau khi sốc dẫn đến đặt ống ECMO.",
+     "compare": "Fatal bleeding occurred in one patient only (within the standard-care group) after shock led to ECMO cannulation."
+    },
+    {
+     "kind": "s",
+     "anchor": "slowgtt",
+     "text": "Truyền chậm tPA qua tĩnh mạch ngoại vi với tốc độ 2 mg/giờ",
+     "compare": "(slow peripheral tPA infusion at 2 mg/hr)"
+    },
+    {
+     "kind": "p",
+     "text": "⚠ Điều này có thể vẫn hợp lý đối với một số bệnh nhân. Tuy nhiên, dựa trên thử nghiệm HI-PEITHO, truyền 18 mg tPA trong 6 giờ hiện có thể được hỗ trợ bởi bằng chứng mạnh hơn.",
+     "compare": "⚠️ This may remain reasonable for some patients. However, based on the HI-PEITHO trial, infusion of 18 mg tPA over 6 hours may now be supported by stronger evidence."
+    },
+    {
+     "kind": "s",
+     "text": "Cơ sở truyền chậm tPA qua tĩnh mạch ngoại vi"
+    },
+    {
+     "kind": "li",
+     "text": "Truyền tPA chậm qua catheter đã được sử dụng trong nhiều năm như là một cách an toàn và nhẹ nhàng hơn để cung cấp tiêu sợi huyết cho bệnh nhân có nguy cơ chảy máu. Gần đây, rõ ràng là việc cung cấp tPA qua tĩnh mạch ngoại biên có hiệu quả tương đương với việc đưa nó vào động mạch phổi (thảo luận ở đây). Quản trị ngoại vi thực sự vượt trội, bởi vì nó tránh được các rủi ro và khó chịu về thủ tục. Do đó, truyền tPA ngoại vi nên được sử dụng thay vì tiêu huyết khối theo hướng catheter. Các liều lượng và phác đồ thuốc tương tự có thể được sử dụng."
+    },
+    {
+     "kind": "li",
+     "text": "Truyền chậm alteplase cho phép tiêu sợi huyết dần dần, có kiểm soát. Bệnh nhân có thể được theo dõi cẩn thận, và tiêu huyết khối có thể bị gián đoạn nếu các thông số đông máu gợi ý xuất huyết sắp xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Cơ sở bằng chứng cho truyền tPA chậm dựa trên ngoại suy từ các thử nghiệm liên quan đến tiêu huyết khối hướng ống thông (ví dụ, ULTIMA và SEATTLE II)."
+    },
+    {
+     "kind": "s",
+     "text": "Các điểm thực hành cơ bản"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống đông máu heparin hoặc enoxaparin có thể được tiếp tục trong quá trình này (mặc dù sẽ là khôn ngoan để đảm bảo truyền heparin không phải là siêu trị liệu trước khi bắt đầu alteplase). Đối với bệnh nhân có nguy cơ chảy máu cao, có thể xem xét giảm tạm thời liều heparin trong khi alteplase đang được truyền (ví dụ, thử nghiệm SEATTLE II nhắm mục tiêu PTT 40-60 giây trong khi truyền tPA).",
+     "compare": "Heparin or enoxaparin anticoagulation can be continued during this process (although it would be wise to ensure the heparin infusion isn’t supratherapeutic before starting alteplase). For patients at increased risk of bleeding, a temporary reduction in the heparin dosing may be considered while alteplase is being infused (e.g., the SEATTLE II trial targeted a PTT of 40-60 seconds during tPA infusion)."
+    },
+    {
+     "kind": "li",
+     "text": "Alteplase được truyền với tốc độ 2 mg/giờ.",
+     "compare": "Alteplase is infused at a rate of 2 mg/hour."
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi bao gồm đánh giá chảy máu lâm sàng và đo q6hr công thức máu, nồng độ fibrinogen, nồng độ anti-Xa và nồng độ PTT. Nếu có bằng chứng chảy máu hoặc giảm fibrinogen máu (fibrinogen < 150 mg/dL), alteplase có thể được dừng lại.",
+     "compare": "Monitoring includes evaluation for clinical bleeding and q6hr measurements of a complete blood count, fibrinogen level, anti-Xa level, and PTT level. If there is evidence of bleeding or hypofibrinogenemia develops (fibrinogen <150 mg/dL), alteplase may be stopped."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian điều trị thường là 6-12 giờ. Điều này có thể được điều chỉnh theo đặc điểm của bệnh nhân, bao gồm cả quỹ đạo lâm sàng và phòng thí nghiệm. Ví dụ, nồng độ fibrinogen giảm nhanh sẽ tranh luận về thời gian điều trị ngắn hơn. Ngoài ra, nhịp tim nhanh dai dẳng sẽ tranh luận về một liệu trình điều trị dài hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "12 giờ (24 mg alteplase) phù hợp với các thử nghiệm SEATTLE II và ULTIMA. (31185730)",
+     "compare": "12 hours (24 mg alteplase) aligns with the SEATTLE II and ULTIMA trials. ( 31185730 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "6 giờ (12 mg alteplase) đã được chứng minh là có hiệu quả tương đương so với liều cao hơn trong thử nghiệm OPTALYZE. (30025734)",
+     "compare": "6 hours (12 mg alteplase) was shown to have equivalent efficacy as compared to higher doses in the OPTALYZE trial. ( 30025734 )"
+    },
+    {
+     "kind": "s",
+     "anchor": "evidencelysis",
+     "text": "Bằng chứng về điều trị tiêu sợi huyết"
+    },
+    {
+     "kind": "p",
+     "text": "Việc sử dụng tiêu sợi huyết cho PE nguy cơ cao được chấp nhận rộng rãi như là tiêu chuẩn chăm sóc. Điều này đã được chứng minh là làm giảm tỷ lệ tử vong và tái phát PE so với thuốc chống đông đơn thuần. (30325344, 15262836, 22325236) Vấn đề gây tranh cãi là việc sử dụng phương pháp tiêu sợi huyết cho PE nguy cơ trung bình."
+    },
+    {
+     "kind": "p",
+     "text": "Trong một thời gian, người ta tin rằng tiêu sợi huyết sẽ làm giảm nguy cơ tăng áp phổi do huyết khối tắc mạch mạn tính và do đó cải thiện các điểm cuối chức năng lâu dài. Kết quả lâu dài của thử nghiệm PEITHO đã chứng minh một cách thuyết phục điều này. (28335835) Điều này đơn giản hóa vấn đề đáng kể. Hiện nay, lý do chính để sử dụng tiêu sợi huyết là để giảm nguy cơ ngừng tim."
+    },
+    {
+     "kind": "p",
+     "text": "Thật không may, bằng chứng về tiêu sợi huyết vẫn còn mờ ám vì những lý do sau:"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Các nghiên cứu thường bao gồm một nhóm bệnh nhân không đồng nhất với một loạt các mức độ nghiêm trọng và tuổi PE. Điều này có xu hướng khiến các nghiên cứu lớn có kết quả trung lập."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Mức độ tuyệt đối của lợi ích là tương đối nhỏ, khiến nhiều nghiên cứu và phân tích tổng hợp bị thiếu sức mạnh."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Các nghiên cứu thường chồng chéo huyết khối và thuốc chống đông heparin theo cách nguy hiểm, với sự quy kết tiếp theo của các sự kiện chảy máu cho tác nhân tan huyết khối.",
+     "compare": "(3) Studies often overlap thrombolysis and heparin anticoagulation in a dangerous fashion, with subsequent attribution of bleeding events to the thrombolytic agent."
+    },
+    {
+     "kind": "li",
+     "text": "(4) Các nghiên cứu liên quan đến các loại thuốc tiêu sợi huyết khác nhau với liều lượng khác nhau, làm hạn chế tính tổng quát giữa các nghiên cứu."
+    },
+    {
+     "kind": "p",
+     "text": "Vì những lý do trên, không có RCT lớn, đa trung tâm nào chứng minh một cách rõ ràng lợi ích của việc tiêu sợi huyết trong PE nguy cơ trung bình. Một số phân tích tổng hợp đã gợi ý rằng tiêu huyết khối làm giảm tỷ lệ tử vong do mọi nguyên nhân trong PE nguy cơ trung bình, nhưng phát hiện này không mạnh mẽ trên các phân tích khác nhau. (29175415 ; 24938564) Để xây dựng một lập luận logic liên quan đến việc sử dụng tiêu huyết khối trong PE nguy cơ trung bình, chúng ta cần ngoại suy kết quả từ nhiều nghiên cứu như sau."
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên tắc 1 – Tiêu sợi huyết làm giảm nguy cơ trụy tuần hoàn"
+    },
+    {
+     "kind": "li",
+     "text": "Trong một số nghiên cứu, tiêu sợi huyết đã được chứng minh là làm giảm ngay lập tức sức cản mạch máu phổi và do đó cải thiện ngay lập tức chức năng thất phải. Điều này làm giảm căng thẳng RV và giảm nguy cơ suy RV cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hai phương pháp chụp cắt lớp điện toán đa trung tâm đã cho thấy tiêu sợi huyết làm giảm nguy cơ suy giảm huyết động (MAPPET và PEITHO)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, nhiều nghiên cứu ủng hộ khái niệm rằng tiêu huyết khối sẽ làm giảm đáng kể khả năng sụp đổ tim mạch (~ 50%). (30560579)"
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên tắc 2 – Tiêu sợi huyết bằng alteplase an toàn hơn nhận định thường gặp"
+    },
+    {
+     "kind": "li",
+     "text": "Người ta tin rằng alteplase có nguy cơ xuất huyết nội sọ cao. Tuy nhiên, điều này không được hỗ trợ bởi các bằng chứng tiến cứu chất lượng cao."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ xuất huyết nội sọ do alteplase trong RCTs tương lai được thể hiện trong bảng dưới đây. Các nghiên cứu hiện có không đủ sức mạnh để xác định rõ nguy cơ xuất huyết nội sọ, nhưng dường như thấp. Đặc biệt đối với phác đồ alteplase liều giảm (ví dụ, 50 mg), nguy cơ có thể < 1%. Nguy cơ này có thể được giảm thiểu bằng cách tránh tiếp xúc đồng thời với alteplase và heparin liều cao.",
+     "compare": "The risk of intracranial hemorrhage due to alteplase in prospective RCTs is shown in the table below. Available studies are underpowered to clearly define the risk of intracranial hemorrhage, but it seems to be low. Particularly for reduced-dose alteplase regimens (e.g., 50 mg), the risk is likely <1%. This risk may be minimized by avoiding simultaneous exposure to high doses of alteplase and heparin."
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên tắc 3 – Không cần làm tan hoàn toàn huyết khối"
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu của liệu pháp lytic không phải là bình thường hóa áp lực phổi, mà chỉ đơn thuần là cắt giảm áp lực đủ để ngăn ngừa tử vong do tim đột ngột."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm áp lực phổi vừa phải có thể đạt được với liều tiêu sợi huyết thấp hơn so với sử dụng truyền thống (ví dụ, 12-50 mg alteplase). Điều này có thể mang lại nguy cơ xuất huyết thấp hơn, do đó cải thiện tỷ lệ rủi ro/lợi ích chung.",
+     "compare": "A moderate reduction in pulmonary pressure may be achievable with a lower dose of thrombolytic than traditionally used (e.g., 12-50 mg alteplase). This may carry a lower risk of hemorrhage, thereby improving the overall risk/benefit ratio."
+    },
+    {
+     "kind": "s",
+     "anchor": "reduceddose",
+     "text": "Cơ sở sử dụng phác đồ tiêu sợi huyết giảm liều"
+    },
+    {
+     "kind": "p",
+     "text": "Tiêu sợi huyết cho PE được sử dụng ít thường xuyên hơn so với tiêu sợi huyết cho đột quỵ thiếu máu cục bộ hoặc nhồi máu cơ tim. Điều này đã dẫn đến nhiều thực hành của chúng tôi liên quan đến tiêu sợi huyết PE được vay mượn từ tiêu sợi huyết cho đột quỵ hoặc nhồi máu cơ tim. Ví dụ, danh sách các chống chỉ định tuyệt đối và tương đối ở trên dường như được điều chỉnh từ các tài liệu về nhồi máu cơ tim và đột quỵ.",
+     "compare": "Thrombolysis for PE is used far less often than thrombolysis for ischemic stroke or myocardial infarction. This has led many of our practices regarding PE thrombolysis to be borrowed from thrombolysis for stroke or for myocardial infarction. For example, the list of absolute and relative contraindications above seems to be adapted from the literature on myocardial infarction and stroke."
+    },
+    {
+     "kind": "p",
+     "text": "Một khía cạnh của tiêu sợi huyết mượn từ MI và đột quỵ văn học dường như là liều. alteplase liều đầy đủ cho thuyên tắc phổi (100 mg alteplase) rất giống với phác đồ dùng cho nhồi máu cơ tim (liều tối đa 100 mg) và đột quỵ (liều tối đa 90 mg). Đây có thể là một sai lầm.",
+     "compare": "One aspect of thrombolysis borrowed from the MI and stroke literature seems to be the dose . Full-dose alteplase for pulmonary embolism (100 mg alteplase) is very similar to regimens used for myocardial infarction (maximal dose 100 mg) and stroke (maximal dose 90 mg). This was probably a mistake."
+    },
+    {
+     "kind": "s",
+     "text": "Vì sao liều alteplase cho PE có thể thấp hơn liều dùng trong nhồi máu cơ tim hoặc đột quỵ?"
+    },
+    {
+     "kind": "li",
+     "text": "100% liều alteplase truyền sẽ đi đến động mạch phổi (trái ngược với, ví dụ, ~ 5% lưu lượng máu đi đến động mạch vành trong nhồi máu cơ tim)."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian bán hủy của alteplase là ~ 4 phút, có nghĩa là mỗi phân tử alteplase sẽ đi qua phổi khoảng năm lần."
+    },
+    {
+     "kind": "li",
+     "text": "100% tắc nghẽn trong PE là do hình thành cục máu đông. Ví dụ, so sánh điều này với động mạch vành có thể bị tắc nghẽn một phần bởi mảng bám, với sự đóng góp vừa phải từ sự hình thành cục máu đông cấp tính. Tắc mạch càng lớn do cục máu đông, hiệu quả của tiêu sợi huyết càng lớn (và do đó cần liều thấp hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "Chúng ta không cần giải quyết hoàn toàn cục máu đông - tất cả những gì cần thiết để cải thiện kết quả của bệnh nhân là cải thiện một phần. Mở ngay một số động mạch phổi (trong khi các động mạch phổi khác vẫn bị tắc) có thể là đủ để tạo ra một kết quả lâm sàng tuyệt vời."
+    },
+    {
+     "kind": "s",
+     "text": "Bằng chứng về hiệu quả của alteplase ngay cả ở liều rất thấp"
+    },
+    {
+     "kind": "li",
+     "text": "Tài liệu chứa nhiều báo cáo trường hợp và loạt trường hợp mô tả việc sử dụng alteplase liều cực thấp (ví dụ, 4 mg) trong PE được sử dụng cho bệnh nhân chống chỉ định với liều cao hơn. Những báo cáo này không dứt khoát, nhưng cho thấy rằng liều alteplase nhỏ có thể hiệu quả hơn nhiều so với chúng ta tin, đặc biệt là đối với huyết khối mới. (21127275)",
+     "compare": "The literature contains numerous case reports and case series describing the use of extremely low doses of alteplase (e.g., 4 mg) in PE used for patients with contraindication to higher doses. These reports aren’t definitive, but suggest that small doses of alteplase may be much more effective than we believe, particularly for fresh thrombus. ( 21127275 )"
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm OPTALYSE PE là một nghiên cứu tiền cứu so sánh các phác đồ alteplase khác nhau được quản lý thông qua tiêu sợi huyết dưới hướng dẫn của ống thông. Không có sự khác biệt rõ ràng về hiệu quả giữa ~ 8 mg và ~ 24 mg liều. Điều này cho thấy alteplase liều thấp có thể hiệu quả hơn nhiều so với chúng ta nhận ra (xem thảo luận thêm về nghiên cứu này ở đây).",
+     "compare": "The OPTALYSE PE trial was a prospective study comparing different alteplase regimens administered via catheter-directed thrombolysis. There was no apparent difference in efficacy between the ~8 mg and ~24 mg doses. This suggests that low doses of alteplase may be much more effective than we realize (further discussion of this study here )."
+    },
+    {
+     "kind": "s",
+     "text": "sai lầm của việc sử dụng alteplase liều cố định"
+    },
+    {
+     "kind": "li",
+     "text": "Gần như tất cả các nghiên cứu về tiêu sợi huyết trong PE đều dựa trên phác đồ liều cụ thể cho toàn bộ dân số bệnh nhân. Tuy nhiên, chiến lược này còn thiếu sót vì sự cân bằng giữa tiêu sợi huyết và tạo sợi huyết rất phức tạp và thay đổi theo từng bệnh nhân. Do đó, các bệnh nhân khác nhau có thể đáp ứng với cùng một liều thuốc tiêu huyết khối theo những cách khác nhau đáng kể.",
+     "compare": "Nearly all studies of thrombolysis in PE are based on specific dosing regimens for the entire patient population. However, this strategy is flawed because the balance between fibrinolysis and fibrin generation is highly complex and variable across patients. Therefore, different patients may respond to the same dose of thrombolytic in dramatically different ways."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với một bệnh nhân không chết, cách tiếp cận hợp lý nhất có thể là cung cấp liệu pháp tiêu sợi huyết chuẩn độ trong khi theo dõi chặt chẽ các thông số đông máu (đặc biệt là fibrinogen). Có khoảng hai cách để làm điều này:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Sử dụng fibrinolytic như truyền chậm liên tục, với việc theo dõi các thông số đông máu theo thời gian (thường được thực hiện trong X quang can thiệp và cũng được mô tả ngay ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Sử dụng liên tục liều giảm huyết khối (ví dụ, 10-25 mg alteplase) với đánh giá lại các thông số lâm sàng và đông máu trước khi dùng mỗi liều.",
+     "compare": "(b) Intermittent administration of reduced doses of thrombolytic (e.g., 10-25 mg alteplase) with re-evaluation of clinical and coagulation parameters prior to the administration of each dose."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Lấy huyết khối bằng dụng cụ cơ học",
+   "en": "mechanical thrombectomy",
+   "anchor": "mechanical_thrombectomy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Lợi ích thực sự của X quang can thiệp nằm ở việc loại bỏ cục máu đông."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ dẫn tiềm năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có PE nguy cơ trung bình cao hoặc nguy cơ cao có chống chỉ định với tiêu sợi huyết.",
+     "compare": "Patients with intermediate-high or high-risk PE with contraindication to thrombolysis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân mà tiêu sợi huyết không có hiệu quả."
+    },
+    {
+     "kind": "s",
+     "text": "Hệ thống Inari FlowTriever"
+    },
+    {
+     "kind": "li",
+     "text": "Nghiên cứu FLARE (Nghiên cứu lâm sàng tắc mạch phổi FlowTriever):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm một cánh tay trên 106 bệnh nhân có PE nguy cơ trung bình được điều trị bằng FlowTriever."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ RV/LV giảm đáng kể (trung bình 1,56 xuống 1,15 trong 48 giờ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gần như tất cả các bệnh nhân đều không được điều trị tiêu sợi huyết, vì vậy đây là một nghiên cứu thực sự về can thiệp cơ học. Tỷ lệ biến cố bất lợi nặng thấp, 4%. (31072507)"
+    },
+    {
+     "kind": "li",
+     "text": "Nghiên cứu FLAME (FlowTriever cho PE cấp tính):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiên cứu tiến cứu, đa trung tâm, nhóm song song, trên 115 bệnh nhân có nguy cơ cao được phẫu thuật cắt huyết khối cơ học hoặc các phương pháp điều trị hiện đại khác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cắt huyết khối cơ học có tỉ lệ tử vong 2%, so với các phương pháp điều trị khác. (37847768)"
+    },
+    {
+     "kind": "li",
+     "text": "Nghiên cứu FLASH (FlowTriever for Acute Hemodynamic Improvement in PE):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ghi nhận 1000 bệnh nhân được điều trị bằng phương pháp cắt huyết khối cơ học."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cắt huyết khối giúp cải thiện giãn thất phải và tăng áp phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các tác dụng phụ thường gặp là hiếm gặp (1,8%) và tử vong do mọi nguyên nhân 30 ngày là 0,8%. (36349702)"
+    },
+    {
+     "kind": "li",
+     "text": "PEERLESS-I RCT đa trung tâm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiên cứu tiến cứu, cắt lớp vi tính đa trung tâm trên 550 bệnh nhân có nguy cơ trung bình được chọn ngẫu nhiên để cắt huyết khối cơ học so với tiêu sợi huyết bằng catheter."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm cuối chính là tỷ lệ phân cấp tổng hợp (tỷ lệ thắng) dựa trên (1) tử vong do mọi nguyên nhân, (2) xuất huyết nội sọ, (3) chảy máu lớn, (4) suy giảm lâm sàng và/hoặc leo thang để cứu trợ, và (5) nhập viện và thời gian nằm viện tại đơn vị chăm sóc đặc biệt sau thủ thuật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cắt huyết khối cơ học là ưu thế hơn dựa trên điểm cuối chính (tỷ lệ thắng 5; p < 0,001). Bệnh nhân được điều trị bằng phương pháp cắt huyết khối cơ học có ít nhập viện vào đơn vị hồi sức tích cực, thời gian nằm viện ngắn hơn, nhịp thở thấp hơn, ít khó thở hơn, ít rối loạn chức năng thất phải hơn và ít nhập viện hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm yếu của nghiên cứu này là so sánh phương pháp lấy huyết khối bằng máy với phương pháp lấy huyết khối bằng ống thông. Tuy nhiên, với hiệu quả của phương pháp tiêu huyết khối bằng catheter, người ta có thể dự đoán rằng cắt huyết khối cơ học sẽ thực hiện tốt hơn nếu so sánh với chống đông máu đơn thuần. (39470698)"
+    },
+    {
+     "kind": "s",
+     "text": "Hệ thống hút huyết khối Penumbra Indigo"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này được hỗ trợ bởi ít bằng chứng hơn hệ thống FlowTriever."
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm STORM-PE cho thấy cắt bỏ tắc mạch cải thiện giãn RV. Tuy nhiên, với quy mô nghiên cứu nhỏ chỉ 100 bệnh nhân, nghiên cứu không đủ sức mạnh để báo cáo về các điểm cuối lâm sàng. (41183181)"
+    },
+    {
+     "kind": "s",
+     "text": "Angiodynamics AngioVac"
+    },
+    {
+     "kind": "li",
+     "text": "Catheter lớn (22 F) loại bỏ cục nghẽn thông qua bơm ly tâm có máu trở lại (tương tự như tuần hoàn ngoài cơ thể)."
+    },
+    {
+     "kind": "li",
+     "text": "Tốt nhất cho các cục máu đông ở tĩnh mạch chủ dưới hoặc tâm thất phải (truy cập vào động mạch phổi là khó khăn và có thể làm tăng nguy cơ biến chứng). (31185730)"
+    },
+    {
+     "kind": "s",
+     "text": "(AngioJet)"
+    },
+    {
+     "kind": "li",
+     "text": "Một thiết bị được thiết kế để phá vỡ cục máu đông trong mạch máu."
+    },
+    {
+     "kind": "li",
+     "text": "Nó đã nhận được một cảnh báo hộp đen từ FDA bằng cách gây ra nhiều tác dụng phụ (bao gồm nhịp tim chậm, ho ra máu ồ ạt và suy thận). Bằng chứng có sẵn không hỗ trợ việc sử dụng nó."
+    }
+   ]
+  },
+  {
+   "title": "Phẫu thuật lấy huyết khối",
+   "en": "surgical thrombectomy",
+   "anchor": "surgical_thrombectomy",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Trong nhiều năm, phẫu thuật cắt huyết khối được cho là quá nguy hiểm và nói chung là không có ích. Tuy nhiên, thủ tục này đã hồi sinh trong thập kỷ qua. Hiện nay, tỷ lệ tử vong của thủ thuật là khoảng 10%, có thể hợp lý ở những bệnh nhân được lựa chọn có nguy cơ tử vong rất cao do PE. (31185730, 28942971, 27373187)",
+     "compare": "For many years, surgical thrombectomy was believed to be excessively dangerous and generally unhelpful. However, this procedure has made a resurgence over the past decade. Currently, the mortality of the procedure is roughly 10%, which can be reasonable in selected patients at very high risk of death from PE. ( 31185730 , 28942971 , 27373187 )"
+    },
+    {
+     "kind": "s",
+     "text": "Trường hợp có thể cân nhắc phẫu thuật lấy huyết khối"
+    },
+    {
+     "kind": "li",
+     "text": "Clot-in-transit nằm trên lỗ bầu dục (PFO). Tình trạng này có nguy cơ đột quỵ ngay lập tức nếu cục máu đông vỡ ra và các bộ phận của nó đi vào tuần hoàn hệ thống. Do đó, phẫu thuật có thể là một can thiệp tiền tuyến trong tình huống hiếm gặp này."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "ECMO tĩnh mạch – động mạch (VA ECMO)",
+   "en": "VA ECMO",
+   "anchor": "VA_ECMO",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Bệnh nhân có PE nguy cơ cao có thể là ứng cử viên tuyệt vời cho VA-ECMO nếu liệu pháp này có sẵn. Trừ khi bệnh nhân bị chấn thương não thiếu oxy nghiêm trọng (do ngừng tim) hoặc có các vấn đề hoạt động khác, họ thường nên cải thiện nếu có thể được hỗ trợ. Tuy nhiên, VA-ECMO cũng mang một gánh nặng rất lớn về biến chứng. Đối với hầu hết bệnh nhân, nguy cơ thần kinh liên quan đến VA-ECMO thường sẽ vượt quá nguy cơ xuất huyết nội sọ do tan huyết khối hệ thống."
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định tiềm năng cho ECMO có thể bao gồm"
+    },
+    {
+     "kind": "li",
+     "text": "PE nguy cơ cao ở bệnh nhân có chống chỉ định tuyệt đối với tiêu sợi huyết.",
+     "compare": "High-risk PE in a patient with an absolute contraindication to thrombolysis."
+    },
+    {
+     "kind": "li",
+     "text": "Ổn định bệnh nhân có PE nguy cơ cao trước khi đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có PE nguy cơ cao và mất ổn định dai dẳng mặc dù đã tiêu huyết khối (suy tiêu)."
+    },
+    {
+     "kind": "s",
+     "text": "nguy cơ tiềm ẩn của ECMO"
+    },
+    {
+     "kind": "li",
+     "text": "Đột quỵ (~ 10%)."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu máu cục bộ chi (~8%). (37187357)"
+    },
+    {
+     "kind": "s",
+     "text": "Vai trò tiềm năng của VA ECMO có thể bao gồm"
+    },
+    {
+     "kind": "li",
+     "text": "Cầu nối đến hiệu quả chống đông máu: Theo thời gian, bệnh nhân thường tự làm giảm cục máu đông (với thuốc chống đông toàn thân để ngăn ngừa huyết khối bổ sung). Do đó, ECMO đơn thuần có thể đủ để hỗ trợ bệnh nhân trong vài ngày để cho phép tiêu sợi huyết tự nhiên."
+    },
+    {
+     "kind": "li",
+     "text": "Cầu nối đến tiêu sợi huyết có kiểm soát: ECMO có thể được sử dụng để hỗ trợ bệnh nhân trong khi trải qua quá trình tiêu sợi huyết dần dần (ví dụ, truyền tPA 1-2 mg/giờ, theo hệ thống hoặc thông qua quá trình ly giải theo hướng ống thông).",
+     "compare": "Bridge to controlled thrombolysis: ECMO could be used to support a patient while undergoing gradual thrombolysis (e.g., a 1-2 mg/hour tPA infusion, either systemically or via catheter-directed lysis)."
+    },
+    {
+     "kind": "li",
+     "text": "Cầu nối đến can thiệp: ECMO có thể được sử dụng như một cầu nối với các liệu pháp dứt khoát khác (ví dụ, tiêu sợi huyết hoặc phẫu thuật tim)."
+    },
+    {
+     "kind": "p",
+     "text": "Không có bằng chứng cấp cao nào tồn tại liên quan đến VA-ECMO trong PE, cũng như bằng chứng như vậy có khả năng xuất hiện trong tương lai gần (vì tình huống này rất hiếm). Hạn chế chính của ECMO là nó chỉ có sẵn ở một số trung tâm hạn chế."
+    }
+   ]
+  },
+  {
+   "title": "Huyết khối đang di chuyển qua tim phải",
+   "en": "clot in transit",
+   "anchor": "clot_in_transit",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Thận trọng khi chẩn đoán huyết khối đang di chuyển qua tim"
+    },
+    {
+     "kind": "li",
+     "text": "Có rất nhiều thứ có thể bắt chước cục máu đông trong quá trình chuyển đổi trong tâm thất phải (ví dụ: Van vòi nhĩ hoặc các dấu hiệu nổi bật của dải điều tiết tâm thất phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Một cục máu đông trong quá trình chuyển đổi có ý nghĩa lâm sàng thường khá dễ nhầm lẫn (như một cấu trúc lớn, dày, di động cao giống như rắn)."
+    },
+    {
+     "kind": "li",
+     "text": "Do đó, nếu không chắc chắn có cục máu đông đang di chuyển hay không, bạn nên nghi ngờ và tìm lời khuyên của chuyên gia."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh giả định rằng bất kỳ cấu trúc di động nào ở tâm thất phải là cục máu đông chuyển tiếp.",
+     "compare": "Avoid assuming that any mobile structure in the right ventricle is a clot-in-transit."
+    },
+    {
+     "kind": "p",
+     "text": "Quá trình đông máu có thể được chia thành khoảng ba thực thể riêng biệt. Sự nhầm lẫn phát sinh vì chúng thường được gộp lại với nhau trong một nhóm duy nhất."
+    },
+    {
+     "kind": "s",
+     "text": "Huyết khối nhỏ đang di chuyển qua tim"
+    },
+    {
+     "kind": "li",
+     "text": "Một cục máu đông nhỏ trong quá trình vận chuyển đôi khi có thể xuất hiện tương tự như một lớp sùi từ viêm nội tâm mạc, vì một cấu trúc nhỏ bị mắc kẹt vào van ba lá."
+    },
+    {
+     "kind": "li",
+     "text": "Đây thường là một phát hiện ngẫu nhiên ở một bệnh nhân đang ổn."
+    },
+    {
+     "kind": "li",
+     "text": "Tầm quan trọng của cục máu đông nhỏ trong quá trình chuyển đổi là không rõ ràng. Điều này không nhất thiết ảnh hưởng đến việc xử trí."
+    },
+    {
+     "kind": "s",
+     "text": "Huyết khối lớn đang di chuyển qua tim"
+    },
+    {
+     "kind": "li",
+     "text": "Có lẽ thường xuyên hơn, chúng ta gặp phải một cục máu đông lớn, di động, giống như rắn đang di chuyển. Điều này có một sự xuất hiện khá rõ ràng và rõ ràng trên siêu âm tim."
+    },
+    {
+     "kind": "li",
+     "text": "Một cục máu đông lớn trong quá trình di chuyển gây ra mối nguy hiểm rõ ràng và hiện tại đối với tuần hoàn phổi, vì nó có khả năng bị vỡ tại một số điểm."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị tương tự như thuyên tắc phổi nói chung (có tính đến việc phân loại mức độ nghiêm trọng tăng lên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêu sợi huyết toàn thân thường là đủ nếu không có chống chỉ định. Các nghiên cứu hồi cứu cho thấy tỷ lệ sống sót được cải thiện ở những bệnh nhân được điều trị bằng tiêu sợi huyết toàn thân. (31185730)",
+     "compare": "Systemic thrombolysis is often adequate if there are no contraindications. Retrospective studies suggest an improved survival among patients treated with systemic thrombolysis. ( 31185730 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có chống chỉ định với tiêu sợi huyết có thể được hưởng lợi từ việc lấy cục máu đông hồng ngoại.",
+     "compare": "Patients with contraindications to thrombolysis might benefit from IR clot extraction."
+    },
+    {
+     "kind": "s",
+     "text": "cục máu đông nằm trong lỗ bầu dục"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết hiếm khi, cục máu đông được tìm thấy trong lỗ bầu dục (PFO). Đây thực chất là một nghịch lý tắc mạch trong quá trình chuyển đổi (đơn vị máu đông trong quá trình trượt từ hệ thống tĩnh mạch vào tuần hoàn động mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "Đây là một vấn đề rất lớn vì nó gây ra mối đe dọa thuyên tắc động mạch (có thể gây đột quỵ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chống chỉ định trong tình huống này để tránh làm cho cục máu đông vỡ ra trong hệ thống động mạch và gây đột quỵ.",
+     "compare": "Thrombolysis is relatively contraindicated in this situation to avoid causing the clot to break off within the arterial system and precipitate a stroke."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị tối ưu thường sẽ liên quan đến phẫu thuật tim lồng ngực để loại bỏ trực tiếp."
+    }
+   ]
+  },
+  {
+   "title": "Thuyên tắc phổi (PE) kèm giảm oxy máu kháng trị",
+   "en": "PE with refractory hypoxemia",
+   "anchor": "PE_with_refractory_hypoxemia",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt các nguyên nhân gây giảm oxy máu không đáp ứng với FiO2 ~100%"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu oxy máu chịu lửa luôn phản ánh một số loại shunt. Chẩn đoán phân biệt ở đây khá ngắn."
+    },
+    {
+     "kind": "li",
+     "text": "(1) Máu chảy từ phải sang trái qua lỗ bầu dục (PFO) hoặc thông liên nhĩ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PE làm tăng áp lực bên phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này gây ra shunt máu từ phải sang trái của máu khử oxy."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Một quá trình phổi cùng tồn tại khác (ví dụ: viêm phổi, cắm chất nhầy hoặc tràn khí màng phổi)."
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim phổi với nghiên cứu bong bóng tại giường để đánh giá shunting."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêm nước muối sinh lý kích thích trong khi chụp tim là xét nghiệm được lựa chọn để đánh giá shunt phải sang trái."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp ảnh ngực bổ sung (đặc biệt nếu nghiên cứu bong bóng âm tính) - chẳng hạn như chụp X-quang ngực và có thể là CT ngực."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí luồng thông phải – trái do thuyên tắc phổi (PE)"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Ống thông mũi có lưu lượng cao với 100% FiO2 thường là điều đầu tiên cần thử."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Thuốc giãn mạch phổi có thể kích thích máu chảy qua phổi (do đó làm giảm phần máu bị tắt)."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Các liệu pháp PE tiên tiến được chỉ định (ví dụ như thuốc tiêu sợi huyết hoặc nhổ thuyên tắc bằng X quang can thiệp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cuối cùng, bất kỳ phương pháp điều trị hiệu quả nào cho PE sẽ làm giảm áp lực bên phải và giảm phần máu bị tắt."
+    },
+    {
+     "kind": "li",
+     "text": "Lưu ý: Đặt nội khí quản thường không cải thiện oxy hóa do shunt phải sang trái; nó thực sự có thể làm cho vấn đề tồi tệ hơn (bằng cách tăng sức cản mạch phổi, áp lực trong lồng ngực dương tính có thể chỉ làm tăng phần máu bị shunted)."
+    }
+   ]
+  },
+  {
+   "title": "Hồi sinh tim phổi khi ngừng tuần hoàn do thuyên tắc phổi (PE)",
+   "en": "coding a PE patient",
+   "anchor": "coding_a_PE_patient",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Bệnh nhân có thể sống sót và làm tốt mặc dù mã hóa từ PE (với tỷ lệ sống sót > 50%). Một vài thành phần hữu ích cho việc này:"
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu sợi huyết:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất kể chống chỉ định của bệnh nhân, họ nên được tiêu sợi huyết (trừ khi ECMO ngay lập tức là một lựa chọn).",
+     "compare": "Regardless of the patient’s contraindications, they should receive thrombolysis (unless immediate ECMO is an option)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều mã alteplase được hỗ trợ bằng chứng tốt nhất dường như là 50 mg bolus IV. (27422214) Tuy nhiên, nếu có sẵn 100 mg, dùng toàn bộ liều này cũng có thể là hợp lý.",
+     "compare": "The code dose of alteplase that is best evidence-supported seems to be a 50 mg IV bolus. ( 27422214 ) However, if 100 mg is available, administering this entire dose may also be reasonable."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tenecteplase có thể dễ trộn hơn, vì vậy đó là một lựa chọn khác."
+    },
+    {
+     "kind": "li",
+     "text": "Epinephrine: Nếu bệnh nhân lấy lại mạch sau khi tiêm epinephrine, hãy cân nhắc ngay lập tức bắt đầu truyền epinephrine liều cao (ví dụ: 20 mcg/phút, sau đó chuẩn độ dựa trên huyết áp). Những bệnh nhân này thường có vẻ như bị tái phát sau khi viên epinephrine hết tác dụng.",
+     "compare": "Epinephrine : If the patient regains a pulse after an epinephrine bolus, strongly consider immediately starting a high-dose epinephrine infusion (e.g., 20 mcg/min, then titrate based on blood pressure). These patients often seem to re-arrest after the epinephrine bolus wears off."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế áp lực đường thở, như đã thảo luận ở trên (tránh đóng gói quá tích cực).",
+     "compare": "Limit airway pressures , as discussed above (avoid over-aggressive bagging)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc giãn mạch phổi dạng hít – Xem xét sử dụng bất kỳ thuốc giãn mạch phổi nào có sẵn thông qua ống nội khí quản (ví dụ: oxit nitric, epoprostenol hoặc milrinone)."
+    },
+    {
+     "kind": "li",
+     "text": "Cung cấp thời gian cho thuốc tiêu huyết khối lưu thông - Xem xét CPR mở rộng (ví dụ: 60-90 phút) để cho phép thời gian tiêu huyết khối lưu thông."
+    }
+   ]
+  },
+  {
+   "title": "Các dấu hiệu ít có giá trị bổ sung trong tiên lượng",
+   "en": "prognostic features which don’t add much",
+   "anchor": "prognostic_features_which_don’t_add_much",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "khái niệm chung về phân tầng nguy cơ PE"
+    },
+    {
+     "kind": "li",
+     "text": "Việc kiểm tra kỹ lưỡng là tốt, nhưng điều quan trọng là tránh \"tính\" cùng một yếu tố nguy cơ nhiều lần (ví dụ, nếu tâm thất phải giãn nặng trên CT và cũng giãn trên siêu âm tim, thì siêu âm tim không cung cấp bất kỳ thông tin mới nào).",
+     "compare": "Being thorough is good, but it is also important to avoid “counting” the same risk factor multiple times (e.g., if the right ventricle is severely dilated on CT and also dilated on echocardiogram, then the echocardiogram doesn’t provide any new information)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu quá nhiều đặc điểm được xem xét để phân tầng rủi ro, chúng ta có xu hướng bị lạc trong tất cả các dữ liệu."
+    },
+    {
+     "kind": "li",
+     "text": "Không có dữ liệu cho thấy các hệ thống tính điểm (ví dụ: BOVA, PESI) vượt trội hơn đánh giá của bác sĩ chuyên khoa. Hệ thống chấm điểm có những hạn chế đáng kể, như được nêu thêm dưới đây. Đối với các bác sĩ chuyên gia, sẽ hiệu quả hơn khi xem xét trực tiếp dữ liệu thô và đưa ra kết luận dựa trên đó (thay vì thêm hệ thống tính điểm, làm tăng nỗ lực và độ phức tạp mà không thêm rõ ràng bất kỳ giá trị nào)."
+    },
+    {
+     "kind": "s",
+     "anchor": "bnp",
+     "text": "Peptide lợi niệu natri type B (BNP) hoặc NT-BNP"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này được sử dụng trong một số hệ thống tiên lượng, nhưng dường như không còn được ưa chuộng."
+    },
+    {
+     "kind": "li",
+     "text": "BNP không phân biệt thất bại của tâm thất phải hay thất trái. Ngoài ra, NT-BNP tăng cao trong rối loạn chức năng thận. Nhìn chung, điều này làm cho xét nghiệm không đặc hiệu để chẩn đoán suy thất phải cấp tính. Đặc biệt, việc đưa BNP vào các thuật toán có thể dẫn đến bệnh nhân suy tim mạn tính bị phân loại sai."
+    },
+    {
+     "kind": "s",
+     "anchor": "pesi",
+     "text": "Chỉ số mức độ nặng của thuyên tắc phổi (PESI) và phiên bản rút gọn (sPESI)"
+    },
+    {
+     "kind": "li",
+     "text": "Chúng được thiết kế để dự đoán tử vong do mọi nguyên nhân trong 30 ngày. Điều này thẳng thắn không phải là những gì chúng ta cần biết khi phân tầng nguy cơ ở bệnh nhân PE (chúng ta cần biết nguy cơ ngắn hạn của sụp đổ huyết động liên quan đến PE)."
+    },
+    {
+     "kind": "li",
+     "text": "Là một công cụ dự đoán tử vong bán cấp, PESI nhấn mạnh quá mức vào các đặc điểm dịch tễ học cơ bản của bệnh nhân (chứ không phải tình trạng huyết động cấp tính của bệnh nhân). Bệnh nhân cao tuổi có nhiều bệnh đi kèm sẽ được phân loại là \"nguy cơ cao\" ngay cả khi họ bị thuyên tắc phổi nhỏ."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có PE nguy cơ cao trung bình có thể (không chính xác) nhận được điểm PESI nguy cơ thấp. Đây là một vấn đề nổi tiếng với điểm số. Theo hướng dẫn của ESC năm 2019, \"Dấu hiệu rối loạn chức năng RV hoặc nồng độ dấu ấn sinh học tim tăng có thể có, mặc dù PESI tính toán là I-II hoặc sPESi là 0. Cho đến khi những tác động của sự khác biệt như vậy đối với việc xử trí PE được hiểu đầy đủ, những bệnh nhân này nên được phân loại vào loại nguy cơ trung gian."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Lưới lọc tĩnh mạch chủ dưới (IVC) trong thuyên tắc phổi ở mọi kích thước huyết khối",
+   "en": "IVC filter for pulmonary embolism (of any size)",
+   "anchor": "IVC_filter_for_pulmonary_embolism_(of_any_size)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Nguy cơ và lợi ích về mặt lý thuyết của lưới lọc tĩnh mạch chủ dưới (IVC)"
+    },
+    {
+     "kind": "s",
+     "text": "lợi ích"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể ngăn chặn cục máu đông đi đến phổi (do đó tránh thuyên tắc phổi)."
+    },
+    {
+     "kind": "s",
+     "text": "Biến chứng đã biết của lưới lọc tĩnh mạch chủ dưới (IVC)"
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng thường gặp nhất:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ứ máu làm tăng nguy cơ huyết khối tĩnh mạch sâu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lọc huyết khối trong IVC."
+    },
+    {
+     "kind": "li",
+     "text": "Lọc thâm nhập của thành IVC (xảy ra trong 19% các thủ thuật nhưng thường được dung nạp lâm sàng). (26169756)"
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc lọc (tới tâm thất phải hoặc phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lọc gãy xương."
+    },
+    {
+     "kind": "s",
+     "text": "Các thử nghiệm ngẫu nhiên có đối chứng đánh giá lưới lọc tĩnh mạch chủ dưới (IVC)"
+    },
+    {
+     "kind": "s",
+     "text": "PREPIC-1"
+    },
+    {
+     "kind": "li",
+     "text": "Nghiên cứu tiến cứu cắt lớp vi tính đa trung tâm không mù trên 400 bệnh nhân huyết khối tĩnh mạch sâu đoạn gần."
+    },
+    {
+     "kind": "li",
+     "text": "Tất cả bệnh nhân được điều trị chống đông bằng warfarin."
+    },
+    {
+     "kind": "li",
+     "text": "Bộ lọc IVC làm giảm nguy cơ PE có triệu chứng, đặc biệt là khi theo dõi lâu dài (15% so với 6%). Tuy nhiên, lọc IVC làm tăng nguy cơ huyết khối tĩnh mạch sâu có triệu chứng (36% so với 28%). Không có sự khác biệt về tỷ lệ tử vong. (16009794)"
+    },
+    {
+     "kind": "li",
+     "text": "Bản chất không mù của nghiên cứu và công bố tạm thời kết quả tích cực sau hai năm có thể dẫn đến lo lắng nhiều hơn về PE ở những bệnh nhân trong nhóm đối chứng (do hiệu ứng nocebo). Điều này có thể làm tăng tỷ lệ chẩn đoán PE ở nhóm chứng."
+    },
+    {
+     "kind": "s",
+     "text": "PREPIC-2"
+    },
+    {
+     "kind": "li",
+     "text": "Nghiên cứu tiến cứu trên 399 bệnh nhân có PE, DVT có triệu chứng cấp tính và có ít nhất một tiêu chí đánh giá mức độ nặng (tuổi > 75, ung thư hoạt động, suy tim hoặc suy hô hấp mạn tính, đột quỵ thiếu máu cục bộ gần đây kèm liệt chân, DVT liên quan đến đoạn chậu hoặc xảy ra hai bên, giãn thất phải, tăng BNP hoặc tăng troponin)."
+    },
+    {
+     "kind": "li",
+     "text": "Tất cả bệnh nhân đều được điều trị chống đông."
+    },
+    {
+     "kind": "li",
+     "text": "Không giống như PREPIC-1, các bộ lọc IVC có thể lấy lại được đưa vào. 153/193 bộ lọc đã được loại bỏ sau ba tháng, rất ấn tượng và vượt trội so với chăm sóc thông thường (hầu hết các bộ lọc có thể lấy lại bị lãng quên và để lại tại chỗ vô thời hạn)."
+    },
+    {
+     "kind": "li",
+     "text": "Không có khác biệt về kết cục sau sáu tháng. Thực tế có xu hướng tăng tỷ lệ tái phát PE ở nhóm bệnh nhân được lọc (3,5% so với 2%, p= 0,54). (25919526)"
+    },
+    {
+     "kind": "s",
+     "text": "Tóm tắt bằng chứng về lưới lọc tĩnh mạch chủ dưới (IVC)"
+    },
+    {
+     "kind": "li",
+     "text": "Bộ lọc IVC có thể làm giảm nguy cơ PE tái phát, nhưng chúng làm tăng nguy cơ DVT. (28935036)"
+    },
+    {
+     "kind": "li",
+     "text": "Bộ lọc IVC không ảnh hưởng đến tỷ lệ tử vong."
+    },
+    {
+     "kind": "li",
+     "text": "Bộ lọc IVC chưa được nghiên cứu ở những bệnh nhân không thể dùng thuốc chống đông máu (một nhóm có nguy cơ huyết khối lọc cao hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "Bằng chứng về tác hại (ví dụ, huyết khối lọc, thuyên tắc lọc, biến chứng thủ thuật) được cho là được thiết lập rõ ràng hơn là bằng chứng về lợi ích."
+    },
+    {
+     "kind": "li",
+     "text": "(Xem thêm thảo luận về các nghiên cứu này tại đây:)"
+    },
+    {
+     "kind": "s",
+     "text": "Sử dụng lưới lọc tĩnh mạch chủ dưới (IVC) trong lâm sàng"
+    },
+    {
+     "kind": "p",
+     "text": "Nghiên cứu PREPIC-2 không tìm thấy lợi ích từ các bộ lọc IVC ở những bệnh nhân có thể được điều trị chống đông máu (với xu hướng gây hại). Điều này chỉ ra rằng không nên sử dụng các bộ lọc IVC ở những bệnh nhân có thể dùng thuốc chống đông máu (ngay cả khi có lo ngại về PE nguy cơ trung bình hoặc cao, như ở những bệnh nhân trong thử nghiệm PREPIC-2)."
+    },
+    {
+     "kind": "p",
+     "text": "Thách thức phát sinh ở những bệnh nhân không thể dùng thuốc chống đông máu. Bộ lọc IVC chưa được nghiên cứu ở những bệnh nhân này, những người có thể có nguy cơ cao bị tổn hại do đặt bộ lọc IVC (ví dụ, huyết khối bộ lọc IVC). Tuy nhiên, sự lo lắng rất lớn xung quanh những bệnh nhân này thường khiến các bác sĩ phải chèn bộ lọc IVC trong bối cảnh này."
+    },
+    {
+     "kind": "p",
+     "text": "Liệu nên đặt bộ lọc IVC ở những bệnh nhân không thể dùng thuốc chống đông máu hay không vẫn chưa được biết. Việc đặt bộ lọc IVC có thể hợp lý nếu đáp ứng tất cả các tiêu chí sau:"
+    },
+    {
+     "kind": "li",
+     "text": "Không có khả năng nhận thuốc chống đông."
+    },
+    {
+     "kind": "li",
+     "text": "PE trung gian hoặc nguy cơ cao với dự trữ huyết động thấp."
+    },
+    {
+     "kind": "li",
+     "text": "Biết huyết khối tĩnh mạch sâu có gánh nặng cục máu đông lớn (đặc biệt là huyết khối tĩnh mạch sâu lớn, nổi tự do, gần)."
+    },
+    {
+     "kind": "p",
+     "text": "Nếu đặt bộ lọc IVC, nên sử dụng bộ lọc có thể truy xuất. Bạn nên gỡ bỏ nó ngay khi có cơ hội. Thật không may, việc lắp đặt bộ lọc DVT đòi hỏi ít can đảm hơn nhiều so với việc tháo nó ra. Do đó, các nghiên cứu liên tục cho thấy hầu hết các bộ lọc IVC \"có thể truy xuất\" trên thực tế không được lấy ra. (28123984) Cấy lọc kéo dài làm tăng nguy cơ thất bại thu hồi, di chuyển bộ lọc, thủng IVC, thuyên tắc bộ lọc hoặc huyết khối bộ lọc. (31185730)"
+    }
+   ]
+  }
+ ]
+}

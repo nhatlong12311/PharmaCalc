@@ -1,0 +1,1524 @@
+{
+ "title": "Pericardial tamponade",
+ "date": "2024-03-05",
+ "sections": [
+  {
+   "title": "Tra cứu nhanh",
+   "en": "rapid reference",
+   "anchor": "rapid_reference",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Các xét nghiệm chính cần xem xét trong đánh giá chèn ép âm đạo được liệt kê dưới đây:"
+    },
+    {
+     "kind": "s",
+     "text": "Mạch nghịch >10 mm",
+     "links": [
+      [
+       "tamponade",
+       "pulsus_paradoxus"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Độ nhạy tốt (nhưng âm tính giả xảy ra trong giảm thể tích tuần hoàn, suy thất trái, hở van động mạch chủ hoặc thở máy)."
+    },
+    {
+     "kind": "li",
+     "text": "Không đặc hiệu (cũng thấy trong rối loạn chức năng RV, hen suyễn, COPD, giảm thể tích máu nặng, béo phì cực độ)."
+    },
+    {
+     "kind": "s",
+     "text": "Giãn tĩnh mạch chủ dưới (IVC)",
+     "links": [
+      [
+       "tamponade",
+       "echocardiography"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Độ nhạy cao, nhưng có thể không có trong chèn ép áp suất thấp.",
+     "links": [
+      [
+       "tamponade",
+       "low_pressure_tamponade"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Không đặc hiệu (cũng thấy trong suy thất phải, quá tải thể tích)."
+    },
+    {
+     "kind": "s",
+     "text": "Xẹp nhĩ phải",
+     "links": [
+      [
+       "tamponade",
+       "echocardiography"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bất kỳ mức độ xẹp nhĩ nào cũng nhạy cảm một cách hợp lý, nhưng không đặc hiệu."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu tâm nhĩ phải thường xuyên bị xẹp, đây là dấu hiệu đặc trưng cho chèn ép."
+    },
+    {
+     "kind": "s",
+     "text": "Xẹp thất phải trong thì tâm trương",
+     "links": [
+      [
+       "tamponade",
+       "echocardiography"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Rất nhạy cảm, nhưng có thể không có trong rối loạn chức năng RV cùng tồn tại (ví dụ, tăng áp phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Rất đặc hiệu, nhưng cũng có thể do giảm thể tích tuần hoàn hoặc tràn dịch màng phổi lớn."
+    }
+   ]
+  },
+  {
+   "title": "Nguyên nhân chèn ép tim",
+   "en": "causes of tamponade",
+   "anchor": "causes_of_tamponade",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Đau đớn (thường gặp nhất: phổi, khối u ác tính, vú, u lympho, bệnh bạch cầu)."
+    },
+    {
+     "kind": "li",
+     "text": "Hemopericardium:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau thủ thuật (ví dụ, phẫu thuật tim, cắt bỏ rung nhĩ, đặt máy tạo nhịp tim, can thiệp mạch vành qua da với thủng động mạch vành)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chấn thương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bóc tách động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vỡ thành tự do cơ tim (thường gặp nhất sau nhồi máu cơ tim)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống đông trên điều trị cộng với một nguyên nhân khác gây tràn dịch (ví dụ, urê huyết)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng (ví dụ: vi khuẩn, bệnh lao, EBV, CMV, HIV). (28087158, 29137910)"
+    },
+    {
+     "kind": "li",
+     "text": "Uremia (đôi khi có xuất huyết chồng lên nhau)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim tự phát."
+    },
+    {
+     "kind": "li",
+     "text": "Tự miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh lupus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm khớp dạng thấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh mô liên kết hỗn hợp."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim sau nhồi máu cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim do bức xạ."
+    },
+    {
+     "kind": "li",
+     "text": "Suy giáp."
+    }
+   ]
+  },
+  {
+   "title": "Triệu chứng",
+   "en": "symptoms",
+   "anchor": "symptoms",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Các triệu chứng sẽ khác nhau tùy thuộc vào nguyên nhân cơ bản của chèn ép. Một số triệu chứng thường gặp bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Khó thở (66-90%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khó thở là triệu chứng nhạy cảm nhất."
+    },
+    {
+     "kind": "li",
+     "text": "Đau ngực (12-74%)."
+    },
+    {
+     "kind": "li",
+     "text": "Sốt (7-70%)."
+    },
+    {
+     "kind": "li",
+     "text": "Đau bụng (12-61%)."
+    },
+    {
+     "kind": "li",
+     "text": "Đau khớp gối (23-51%)."
+    },
+    {
+     "kind": "li",
+     "text": "Ngất (3-6%)."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh trống ngực (3%). (Số từ 35696801)"
+    }
+   ]
+  },
+  {
+   "title": "Khám thực thể",
+   "en": "physical examination",
+   "anchor": "physical_examination",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "dấu hiệu sinh tồn"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim nhanh thường thấy (nhạy cảm ~ 75%)."
+    },
+    {
+     "kind": "li",
+     "text": "Thở nhanh thường thấy (~ 80% nhạy cảm)"
+    },
+    {
+     "kind": "li",
+     "text": "Huyết áp có thể là bất cứ điều gì:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp xảy ra trong giai đoạn sau của chèn ép âm đạo - và nếu có, đây là một phát hiện rất đáng lo ngại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng huyết áp có thể xảy ra sớm, do đáp ứng giao cảm bù trừ. Dùng thuốc hạ áp để “kiểm soát” tình trạng tăng huyết áp này có thể gây hậu quả thảm khốc."
+    },
+    {
+     "kind": "s",
+     "text": "Các dấu hiệu khác có thể gặp khi khám"
+    },
+    {
+     "kind": "li",
+     "text": "Tĩnh mạch cảnh giãn (JVD)."
+    },
+    {
+     "kind": "li",
+     "text": "Pulsus paradoxus là kết quả hữu ích nhất trong các kết quả khám sức khỏe truyền thống.",
+     "links": [
+      [
+       "tamponade",
+       "pulsus_paradoxus"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Dấu hiệu Kussmaul."
+    },
+    {
+     "kind": "li",
+     "text": "Cuối cùng, chèn ép có thể tiến triển thành sốc tim thẳng (ví dụ, chi lạnh, thiểu niệu, thay đổi trạng thái tinh thần)."
+    }
+   ]
+  },
+  {
+   "title": "Mạch nghịch thường",
+   "en": "pulsus paradoxus",
+   "anchor": "pulsus_paradoxus",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Định nghĩa"
+    },
+    {
+     "kind": "li",
+     "text": "Mạch là sự giảm huyết áp tâm thu khi hít vào (mũi tên đen trong hình dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường mạch dưới ~ 10 mm. Trong quá trình hít vào, dòng chảy tĩnh mạch tăng lên tâm thất phải gây ra sự gia tăng kích thước tâm thất phải kích thích sự nén đối ứng của tâm thất trái (thứ phát sau kiềm chế màng ngoài tim), dẫn đến giảm cung lượng tim."
+    },
+    {
+     "kind": "li",
+     "text": "Trong chèn ép, mạch thường > 10 mm. Tuy nhiên, có một số bất đồng về giá trị cắt tối ưu. Đối với bệnh nhân hạ huyết áp nặng, giá trị ngưỡng thấp hơn sẽ có độ nhạy cao hơn. Ngoài ra, đối với bệnh nhân có huyết áp bình thường, giá trị cắt cao hơn (ví dụ: > 15 mm) sẽ có độ đặc hiệu cao hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Pulsus có thể hữu ích ở bệnh nhân đã biết tràn dịch màng ngoài tim, khi bạn đang cố gắng xác định xem có chèn ép tim hay không. Điều này tương quan với sự thay đổi về vận tốc dòng chảy của siêu âm tim."
+    },
+    {
+     "kind": "s",
+     "text": "Ba phương pháp đo mạch nghịch"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Kiểm tra đường động mạch theo dõi qua một số chu kỳ hô hấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là cách chính xác nhất để đo mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm tốc độ quét trên màn hình cho phép quan sát huyết áp trong một số chu kỳ hô hấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạn chế rõ ràng là điều này đòi hỏi phải đặt một đường động mạch."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Nghe tim bằng tay cầm huyết áp"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thổi phồng áp lực vòng bít lên trên huyết áp tâm thu, sau đó xì hơi vòng bít cực kỳ chậm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi bạn nghe thấy âm thanh Korotkoff đầu tiên, bạn đang ở áp suất tương ứng với đường màu đỏ phía trên trong hình trên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau đó, bạn sẽ nghe thấy Korotkoff âm thanh chỉ không liên tục (trong khi thở ra). Tại điểm này, bạn đang ở giữa hai đường màu đỏ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cuối cùng, bạn sẽ nghe thấy âm thanh Korotkoff trong tất cả các giai đoạn hô hấp. Tại thời điểm đó, bạn đã đến đường màu đỏ thấp hơn."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Sờ nắn bằng tay – Trong trường hợp chèn ép nặng, mạch có thể đạt tới 30 mm, có thể sờ thấy. (29025544) Thật vậy, mô tả ban đầu về pulsus paradoxus vào năm 1873 dựa trên sự biến mất của bất kỳ xung nào có thể sờ thấy trong khi hít vào. (12057571)"
+    },
+    {
+     "kind": "s",
+     "text": "nhạy cảm"
+    },
+    {
+     "kind": "li",
+     "text": "Mạch tăng nhạy cảm, với các nguồn trích dẫn tỷ lệ nhạy cảm 75-98%. (30037442)"
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, có một số nguyên nhân gây ra mạch bình thường giả mặc dù có chèn ép: (29025544)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp nặng (huyết áp quá thấp để tạo ra chênh lệch tuyệt đối > 10 mm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng rõ rệt áp lực đổ đầy thất trái (ví dụ, rối loạn chức năng thất trái nặng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hở van động mạch chủ nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất kỳ nguyên nhân nào làm suy giảm chức năng làm đầy thất phải (ví dụ, phì đại thất phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông liên nhĩ lớn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thở máy (đặc biệt khi thể tích khí lưu thông thấp). (28087158)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chèn ép áp suất thấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn nhịp tim."
+    },
+    {
+     "kind": "s",
+     "text": "Độ đặc hiệu và các nguyên nhân khác gây mạch nghịch"
+    },
+    {
+     "kind": "li",
+     "text": "Giãn thất phải (ví dụ, thuyên tắc phổi, tăng áp phổi mạn tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim co thắt, bệnh cơ tim hạn chế."
+    },
+    {
+     "kind": "li",
+     "text": "Sự thay đổi rộng trong áp lực trong lồng ngực:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh phổi tắc nghẽn (hen suyễn, COPD)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khó thở rõ rệt của bất kỳ nguyên nhân nào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thở máy với thể tích khí lưu thông lớn."
+    },
+    {
+     "kind": "li",
+     "text": "Tràn khí màng phổi áp lực."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ thể tích máu nặng. (23891285)"
+    },
+    {
+     "kind": "li",
+     "text": "Béo phì cực độ. (28087158)"
+    },
+    {
+     "kind": "s",
+     "text": "Cung lượng tim phụ thuộc thì hít vào ở giai đoạn cận tử (PIDCO)"
+    },
+    {
+     "kind": "li",
+     "text": "Trong trường hợp cực đoan nhất của chèn ép tim, cung lượng tim và huyết áp có thể giảm xuống gần bằng không - ngoại trừ khi bệnh nhân hít phải. Lưu lượng máu chỉ xảy ra trong khi hít vào (vì hít vào là cần thiết để giảm áp lực ở tim phải, cho phép trở lại tĩnh mạch). (29025544)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể giống với pulsus paradoxus, nhưng nó không giống nhau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong nghịch lý mạch, lưu lượng máu giảm trong khi hít vào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong cung lượng tim phụ thuộc vào hít vào trước (PIDCO), lưu lượng máu tăng lên trong khi hít vào."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu gặp phải, điều này thể hiện một tình huống cực kỳ bấp bênh, trong đó cung lượng tim được duy trì chỉ bằng cách hít vào áp suất âm. Ngừng tim phổi có thể xảy ra nếu bệnh nhân ngừng thở, hoặc nếu bệnh nhân được đặt nội khí quản. Dẫn lưu màng ngoài tim ngay lập tức là bắt buộc."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Dấu hiệu Kussmaul",
+   "en": "Kussmaul’s sign",
+   "anchor": "Kussmaul’s_sign",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Định nghĩa"
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, áp lực tĩnh mạch cảnh (JVP) giảm trong khi hít vào (do áp lực trong lồng ngực âm gây ra sự gia tăng trở lại tĩnh mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "Dấu hiệu Kussmaul đề cập đến sự gia tăng nghịch lý của JVP trong quá trình hít vào (video dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm Dấu hiệu Kussmaul: Đầu dò siêu âm tuyến tính được đặt rất nhẹ trên tĩnh mạch cảnh theo hướng ngang (không gây áp lực lên tĩnh mạch). Đầu dò lý tưởng nên được đặt gần đỉnh của tĩnh mạch cảnh (ở vị trí có thể sụp đổ đáng kể khi hô hấp). Siêu âm có dấu hiệu Kussmaul nếu thấy diện tích mặt cắt ngang của tĩnh mạch cảnh to lên khi hít vào."
+    },
+    {
+     "kind": "s",
+     "text": "cơ sở sinh lý của dấu hiệu Kussmaul"
+    },
+    {
+     "kind": "li",
+     "text": "Trong khi hít vào, cơ hoành đi xuống sẽ chèn ép các chất trong ổ bụng. Điều này làm tăng sự trở lại của máu tĩnh mạch từ bụng vào ngực."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu tâm thất phải không thể chịu được dòng máu này, thì việc tăng lượng máu vào ngực sẽ gây ra tắc nghẽn tĩnh mạch trong lồng ngực, từ đó làm tăng áp lực tĩnh mạch cảnh. Do đó, cơ sở sinh lý bệnh của dấu hiệu Kussmaul là tâm thất phải không thể giãn ra và chấp nhận tiền gánh tăng lên."
+    },
+    {
+     "kind": "li",
+     "text": "Do đó, dấu hiệu Kussmaul là một phiên bản bên trong của xét nghiệm trào ngược gan (một xét nghiệm trong đó người khám ép gan, để xác định xem liệu tăng trở lại tĩnh mạch từ bụng có làm tăng áp lực tĩnh mạch cảnh hay không)."
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân của dấu hiệu Kussmaul"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim co thắt hoặc bệnh cơ tim hạn chế."
+    },
+    {
+     "kind": "li",
+     "text": "Chèn ép tim do dịch màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thất phải (cấp tính hoặc mãn tính), ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhồi máu cơ tim thất phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Hẹp van ba lá."
+    },
+    {
+     "kind": "s",
+     "text": "ứng dụng lâm sàng dấu hiệu Kussmaul"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Giá trị chẩn đoán: Nếu nhận thấy, dấu hiệu này nên điều tra trực tiếp các nguyên nhân gây rối loạn chức năng thất phải (như được liệt kê ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Giá trị điều trị: Dấu hiệu Kussmaul phản ánh sự bất lực của tâm thất phải để xử lý thêm tiền gánh (tương tự như một thách thức về dịch nội sinh). Điều này về mặt lý thuyết có thể ngụ ý rằng quản lý khối lượng bổ sung sẽ không có lợi. (29137910)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Điện tâm đồ (EKG)",
+   "en": "EKG",
+   "anchor": "EKG",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "EKG không nhạy cảm cũng không đặc hiệu cho chèn ép. Các phát hiện có thể gặp phải bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điện áp thấp - nhìn thấy thường xuyên hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự thay đổi điện (biến đổi biên độ QRS từ nhịp này sang nhịp khác) - hiếm khi gặp phải."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu thấy các đặc điểm này trên điện tâm đồ (EKG), cần tiến hành siêu âm tim tại giường ngay."
+    },
+    {
+     "kind": "li",
+     "text": "Những dấu hiệu điện tâm đồ này là do tràn dịch lớn. Cho rằng bệnh nhân vẫn còn sống, tràn dịch như vậy phải là bán cấp hoặc mạn tính. Trong chèn ép tim cấp tính (ví dụ, do xuất huyết màng tim sau thủ thuật), phát hiện EKG duy nhất có thể xảy ra là nhịp tim nhanh.",
+     "compare": "These EKG findings are caused by large effusions. Given that the patient is still alive, such effusions must be either subacute or chronic. In acute tamponade (e.g., due to post-procedure hemopericardium), the only EKG finding which can possibly occur is tachycardia ."
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán hình ảnh",
+   "en": "radiology",
+   "anchor": "radiology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "X-quang ngực"
+    },
+    {
+     "kind": "li",
+     "text": "Tràn dịch màng ngoài tim lớn có thể được gợi ý bởi tim to và hình cầu."
+    },
+    {
+     "kind": "s",
+     "text": "Chụp CT"
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT ngực có độ nhạy cao đối với tràn dịch màng ngoài tim. Điều này cũng có thể được nhận thấy trên chụp CT bụng bao gồm đỉnh tim."
+    },
+    {
+     "kind": "li",
+     "text": "CT scan không nên được thực hiện với mục đích đánh giá chèn ép tim (nhưng thay vào đó, siêu âm tim được sử dụng cho điều đó). Tuy nhiên, bạn có thể thấy tràn dịch khi chụp CT để đánh giá các bệnh lý khác.",
+     "compare": "CT scan should not be obtained with the intention of evaluating for tamponade (but rather, echocardiography is utilized for that). However, you may find effusions when obtaining a CT scan to evaluate for other pathology."
+    },
+    {
+     "kind": "li",
+     "text": "CT scan có thể cho thấy sự hiện diện của tràn dịch hoặc cục máu đông khu trú sau, có thể không nhìn thấy được qua siêu âm tim qua thành ngực (ví dụ, sau phẫu thuật tim). Tuy nhiên, trong hầu hết các trường hợp, siêu âm tim qua thực quản có thể là xét nghiệm chẩn đoán được lựa chọn để đánh giá tràn dịch khu trú sau phẫu thuật."
+    }
+   ]
+  },
+  {
+   "title": "Siêu âm tim",
+   "en": "echocardiography",
+   "anchor": "echocardiography",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Ba dấu hiệu chủ chốt"
+    },
+    {
+     "kind": "s",
+     "text": "Tràn dịch màng ngoài tim"
+    },
+    {
+     "kind": "li",
+     "text": "Kích thước không nhất thiết phải tương quan với sự hiện diện của chèn ép:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn dịch nhỏ có thể gây chèn ép."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dần dần tràn dịch lớn có thể không gây chèn ép."
+    },
+    {
+     "kind": "li",
+     "text": "Kích thước không liên quan đến sự an toàn và dễ dàng thoát dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Kích thước được ước tính dựa trên độ dày trong tâm trương:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhỏ (<1 cm): <300 ml.",
+     "compare": "Small (<1 cm): <300 ml."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trung bình (1-2 cm, tràn dịch chu vi): ~ 400-600 ml.",
+     "compare": "Moderate (1-2 cm, circumferential effusion): ~400-600 ml."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lớn (> 2 cm): thường > 700 ml. (30471929; 29137910)",
+     "compare": "Large (>2 cm): usually >700 ml. ( 30471929 ; 29137910 )"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân sau phẫu thuật có thể có cục máu đông khu trú trong màng ngoài tim có thể khó chẩn đoán. Đặc biệt ở bệnh nhân sau phẫu thuật tim lồng ngực, siêu âm tim qua thực quản có thể cần thiết để đánh giá tràn dịch/cục máu đông khu trú sau."
+    },
+    {
+     "kind": "s",
+     "text": "tĩnh mạch chủ dưới giãn (IVC)"
+    },
+    {
+     "kind": "li",
+     "text": "Sự giãn nở IVC là ~ 95% nhạy cảm với chèn ép. (30471929) Tuy nhiên, kích thước IVC nhỏ hoặc bình thường có thể xảy ra trong bối cảnh chèn ép áp suất thấp (đại diện cho sự kết hợp giữa giảm thể tích máu và chèn ép nhẹ).",
+     "links": [
+      [
+       "tamponade",
+       "low_pressure_tamponade"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tĩnh mạch chủ dưới giãn không đặc hiệu cho chèn ép, vì điều này thường gặp trong nhiều tình trạng khác nhau (ví dụ: quá tải thể tích, rối loạn chức năng thất phải, thông khí cơ học áp lực dương)."
+    },
+    {
+     "kind": "s",
+     "text": "Xẹp thất phải (RV) trong thì tâm trương"
+    },
+    {
+     "kind": "li",
+     "text": "Sụp tâm trương thất phải là dấu hiệu đặc trưng trên siêu âm tim của chèn ép tim. Quan điểm tốt nhất để thấy điều này là góc nhìn trục dài cạnh ức hoặc bất kỳ góc nhìn bốn buồng nào (đỉnh hoặc dưới sườn)."
+    },
+    {
+     "kind": "li",
+     "text": "Ban đầu, sự sụp đổ tâm trương thất phải có thể được chú ý nhiều nhất ở đường ra thất phải và trong khi thở ra."
+    },
+    {
+     "kind": "li",
+     "text": "Điều quan trọng là phải phân loại được sự sụp đổ tâm trương thất phải (bệnh lý) so với sự sụp đổ tâm thu thất phải (bình thường). Có hai cách để làm điều này:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(#1) Chụp một video và sau đó xem lại nó trong chuyển động chậm. Nếu tâm thất phải sụp đổ khi van hai lá mở ra, có sự sụp đổ tâm trương. Nếu bạn không chắc chắn cách ghi lại các vòng video và xem chúng ở chế độ chậm bằng máy siêu âm, điều này có thể dễ dàng được thực hiện bằng điện thoại thông minh (hình trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(#2) Áp dụng chế độ M trong một trục dài cạnh ức, với chùm tia M-mode cắt qua van hai lá và đường ra thất phải. Trong chèn ép, đường ra thất phải sẽ bị chèn ép khi van hai lá mở ra (trong tâm trương; hình dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Độ nhạy của suy tâm trương thất phải cao (có lẽ ~ 75%), nhưng điều này có thể không có nếu có các bệnh lý khác làm tăng áp lực bên phải (ví dụ, tăng áp lực phổi, nhồi máu cơ tim thất phải, hở van ba lá). Trong tình huống này, sự sụp đổ của tâm nhĩ trái có thể trở thành một dấu hiệu chẩn đoán hữu ích. (28087158)"
+    },
+    {
+     "kind": "li",
+     "text": "Độ đặc hiệu của suy tâm trương thất phải cao, nhưng điều này cũng có thể thấy ở giảm thể tích tuần hoàn (ví dụ, chèn ép áp suất thấp) hoặc ở những bệnh nhân bị tràn dịch màng phổi trái lớn. (28087158) Nếu có một trong hai tình trạng này, cần phải điều trị ngay lập tức (ví dụ, với việc nạp thể tích hoặc dẫn lưu tràn dịch màng phổi). Nếu thất phải vẫn còn xẹp thì đó là dấu hiệu của chèn ép.",
+     "links": [
+      [
+       "tamponade",
+       "low_pressure_tamponade"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "các dấu hiệu siêu âm tim khác"
+    },
+    {
+     "kind": "s",
+     "text": "Xẹp nhĩ phải trong thì tâm trương"
+    },
+    {
+     "kind": "li",
+     "text": "Tâm nhĩ phải là buồng đầu tiên trải qua sụp đổ (phát triển trước khi sụp đổ tâm trương thất phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này được nhìn thấy rõ nhất trong góc nhìn bốn buồng đỉnh hoặc góc nhìn bốn buồng hoặc dưới sườn."
+    },
+    {
+     "kind": "li",
+     "text": "Sụp nhĩ phải rất nhạy cảm, nhưng không đặc hiệu cho chèn ép. Sự vênh thoáng qua của tâm nhĩ phải thường thấy ở những bệnh nhân không có chèn ép. Sự sụp đổ kéo dài hơn một phần ba chu kỳ tim là đặc hiệu hơn đối với chèn ép tim (nhưng nói một cách thực tế, sự khác biệt chính xác này nằm ngoài phạm vi chăm sóc quan trọng POCUS)."
+    },
+    {
+     "kind": "li",
+     "text": "Từ quan điểm thực dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không có bất kỳ sự sụp đổ tâm trương nào của tâm nhĩ phải sẽ tranh luận chống lại sự hiện diện của chèn ép."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu tâm nhĩ phải bị xẹp hầu hết thời gian, điều này hỗ trợ chẩn đoán chèn ép."
+    },
+    {
+     "kind": "s",
+     "text": "Biến thiên dòng máu qua van tim trên Doppler (dấu hiệu mạch nghịch trên siêu âm tim)"
+    },
+    {
+     "kind": "li",
+     "text": "Sự thay đổi quá mức của lưu lượng máu qua van tim trong giai đoạn thở ra hỗ trợ chẩn đoán chèn ép tim. Đây là siêu âm tim tương đương với một xung nghịch lý.",
+     "links": [
+      [
+       "tamponade",
+       "pulsus_paradoxus"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tamponade sẽ làm tăng sự thay đổi về mặt thở qua tất cả các van tim. Giá trị cắt cho mức độ biến đổi dòng chảy bình thường khác nhau giữa các van:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu lượng màng hai lá thường thay đổi < 30%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dòng chảy của ba lá thường thay đổi <60%. (35696801)"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể khó đo lưu lượng Doppler chính xác và lặp lại. Điều này đặc biệt khó khăn ở những bệnh nhân có cửa sổ đỉnh hạn chế, hoặc những bệnh nhân thở nhanh."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim nghịch lý mạch ít nhạy và ít đặc hiệu hơn đối với chèn ép hơn so với sụp buồng tim. (29025544) Nguyên nhân của kết quả dương tính giả hoặc âm tính giả về cơ bản giống như đối với xung nghịch lý.",
+     "links": [
+      [
+       "tamponade",
+       "pulsus_paradoxus"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tiếp cận chẩn đoán chèn ép tim",
+   "en": "approach to the diagnosis of tamponade",
+   "anchor": "approach_to_the_diagnosis_of_tamponade",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Các mức độ chèn ép tim"
+    },
+    {
+     "kind": "li",
+     "text": "Tamponade thường được gọi là sự phân đôi nhị phân (hiện tại/vắng mặt), nhưng trong thực tế có sự liên tục dần dần của mức độ nghiêm trọng. (29025544) Các giai đoạn chèn ép ngày càng trầm trọng hơn có thể được khái niệm như sau:"
+    },
+    {
+     "kind": "li",
+     "text": "(#1) Biến động bất thường trong lưu lượng máu thở ra qua van tim (siêu âm tim nghịch lý mạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là một dấu hiệu rất nhạy cảm, có thể xảy ra trước khi thay đổi cung lượng tim hoặc sụp buồng nhĩ phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu đây được phát hiện là một phát hiện riêng biệt, bệnh nhân thường sẽ không có dấu hiệu lâm sàng của chèn ép. Tuy nhiên, những bệnh nhân này có nguy cơ xấu đi thành chèn ép đáng kể về mặt lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "(#2) Sụp đổ bệnh lý của buồng bên phải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lượng cung cấp cho tim có thể bắt đầu giảm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp ban đầu thường được duy trì do đáp ứng vận mạch nội sinh. Áp lực mạch hẹp (< 25% HATT) có thể là dấu hiệu sớm của giảm cung lượng tim."
+    },
+    {
+     "kind": "li",
+     "text": "(#3) Hạ huyết áp và sốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp thường là một dấu hiệu tương đối muộn trong chèn ép âm đạo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm tưới máu cơ quan là một phát hiện rất muộn (ví dụ, tình trạng tâm thần kém, suy thận)."
+    },
+    {
+     "kind": "s",
+     "text": "Các nghiệm pháp khi chẩn đoán chưa chắc chắn"
+    },
+    {
+     "kind": "li",
+     "text": "Sự hiện diện hay vắng mặt của tamponade thường là chủ đề tranh luận mạnh mẽ. Tùy thuộc vào bối cảnh lâm sàng, một số cách để làm rõ chẩn đoán có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "(#1) Siêu âm tim chính thức STAT"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là một lựa chọn nếu siêu âm tim có sẵn và bệnh nhân ổn định về mặt lâm sàng. Ngoài ra, đối với những bệnh nhân không ổn định về mặt lâm sàng, không nên trì hoãn dẫn lưu màng ngoài tim để có được siêu âm tim chính thức.",
+     "compare": "This is an option if echocardiography is readily available and the patient is clinically stable. Alternatively, for patients who are clinically unstable, drainage of the pericardium should not be delayed to obtain a formal echocardiogram ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hãy cẩn thận rằng bệnh nhân bị chèn ép biên giới có thể xấu đi nhanh chóng. Bệnh nhân có thể không bị chèn ép tại thời điểm siêu âm tim, nhưng sau đó chúng có thể xấu đi và chuyển sang chèn ép sau này. Vì vậy, siêu âm tim \"âm tính\" được thực hiện vài giờ trước đó không đảm bảo rằng bệnh nhân hiện không bị chèn ép."
+    },
+    {
+     "kind": "li",
+     "text": "(#2) Đặt đường động mạch để theo dõi liên tục xung nghịch lý."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là phương pháp an toàn, nhanh chóng và có sẵn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một đường động mạch có thể hữu ích để cho phép theo dõi liên tục bệnh nhân đang bị chèn ép đường biên. Điều này có khả năng cho phép phát hiện sớm sự suy giảm thành tamponade thẳng. Tuy nhiên, những hạn chế của mạch phải được lưu ý (bao gồm một số nguyên nhân của các giá trị âm tính giả).",
+     "compare": "An arterial line may be useful to allow for continuous monitoring of a patient who is in borderline tamponade. This could potentially allow for early detection of a deterioration into frank tamponade. However, limitations of the pulsus must be borne in mind (including several causes of false-negative values). 📖",
+     "links": [
+      [
+       "tamponade",
+       "pulsus_paradoxus"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(#3) Chẩn đoán và chọc hút màng ngoài tim"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là xét nghiệm chẩn đoán tiêu chuẩn vàng: Lọc dịch và xác định xem có cải thiện lâm sàng hay không. Nếu bệnh nhân cải thiện, thì chèn ép âm đạo được chẩn đoán. Nếu bệnh nhân không cải thiện, thì chèn ép được loại trừ và cần đánh giá thêm về nguyên nhân thay thế của sự bất ổn định huyết động. Ngay cả khi dẫn lưu không cải thiện bệnh nhân, thủ thuật này có thể hữu ích bằng cách cho phép các bác sĩ lâm sàng tự tin vượt qua mối quan tâm của họ về việc chèn ép - giải phóng nhận thức cho họ để tìm kiếm các chẩn đoán thay thế."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân bị sốc và xấu đi khi chèn ép âm đạo có thể xảy ra, không nên trì hoãn dẫn lưu trong khi chờ bằng chứng chèn ép âm đạo. Thoát nước là xét nghiệm chẩn đoán được lựa chọn trong kịch bản này.",
+     "compare": "For patients who are shocked and deteriorating with probable tamponade, drainage should not be delayed pending proof of tamponade. Drainage is the diagnostic test of choice in this scenario."
+    }
+   ]
+  },
+  {
+   "title": "Chèn ép tim áp lực thấp",
+   "en": "low pressure tamponade",
+   "anchor": "low_pressure_tamponade",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Dòng chảy tĩnh mạch = (CVP) - (áp suất RA)"
+    },
+    {
+     "kind": "p",
+     "text": "Áp lực RA ~ Áp lực màng ngoài tim"
+    },
+    {
+     "kind": "p",
+     "text": "Dòng chảy tĩnh mạch ~ [ (CVP) - (Áp lực màng ngoài tim) ]"
+    },
+    {
+     "kind": "s",
+     "text": "khái niệm chung"
+    },
+    {
+     "kind": "li",
+     "text": "Chèn ép tim áp suất thấp về cơ bản là một trạng thái sốc do sự kết hợp của giảm thể tích tuần hoàn và tăng áp lực màng ngoài tim. Mấu chốt của suy tim trong chèn ép tim là giảm độ đầy tim do giảm chênh áp giữa áp lực tĩnh mạch trung tâm và áp lực màng ngoài tim (các phương trình trên). Chèn ép tim áp suất thấp phản ánh sự kết hợp của áp lực tĩnh mạch trung tâm thấp (CVP) và áp lực màng ngoài tim tăng cao - cả hai đều góp phần làm suy giảm dòng chảy tĩnh mạch vào tim."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân bị tràn dịch màng ngoài tim dần dần sẽ có xu hướng bù đắp bằng cách giữ lại thể tích - do đó CVP của họ sẽ tăng lên và họ sẽ không bao giờ bị chèn ép áp suất thấp. Chèn ép áp suất thấp có thể xảy ra trong các tình huống sau:",
+     "compare": "Patients who gradually develop a pericardial effusion will tend to compensate by retaining volume – so their CVP will increase and they will never develop low pressure tamponade. Low pressure tamponade may occur in the following situations:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Sự tích tụ nhanh chóng của tràn dịch màng ngoài tim (ví dụ, tràn dịch màng ngoài tim xuất huyết cấp tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Tràn dịch màng ngoài tim bán cấp cộng với mất thể tích cấp tính (ví dụ: xuất huyết, viêm dạ dày ruột hoặc loại bỏ dịch khi lọc máu)."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán chèn ép tim áp lực thấp"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán chèn ép áp suất thấp nói chung tương tự như chèn ép ở những bệnh nhân khác, nhưng có một vài khác biệt nổi bật:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Áp lực tĩnh mạch trung tâm sẽ không tăng (ví dụ, tĩnh mạch chủ dưới sẽ không bị giãn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Nghịch lý xung có thể không có.",
+     "links": [
+      [
+       "tamponade",
+       "pulsus_paradoxus"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Có thể có một nguyên nhân gây mất thể tích lâm sàng (ví dụ: xuất huyết tiêu hóa, viêm dạ dày ruột, lợi tiểu hoặc lọc máu)."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí chèn ép tim áp lực thấp"
+    },
+    {
+     "kind": "li",
+     "text": "Bước đầu tiên là hồi sức thể tích (ví dụ: tinh thể hoặc máu - tùy thuộc vào bối cảnh). Điều này có thể có một trong hai hậu quả chung:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(#1) Bệnh nhân ổn định, và không còn bất kỳ sự chèn ép đáng kể nào. Những bệnh nhân này vẫn có nguy cơ bị chèn ép sau đó, nhưng chúng không phải là trường hợp khẩn cấp ngay lập tức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(#2) Áp lực làm đầy trung tâm tăng lên, nhưng điều này không gây ra cải thiện lâm sàng. Tại thời điểm này, bệnh nhân đã chuyển sang trạng thái chèn ép điển hình (còn gọi là \"chèn ép áp lực cao\")."
+    }
+   ]
+  },
+  {
+   "title": "Các biện pháp ổn định ban đầu",
+   "en": "initial stabilization measures",
+   "anchor": "initial_stabilization_measures",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Việc xử trí chèn ép quan trọng là dẫn lưu dịch tràn – và đó nên là ưu tiên. Tuy nhiên, trong một số trường hợp, có thể không thể dẫn lưu màng ngoài tim ngay lập tức. Trong khi chờ điều trị dứt điểm, các can thiệp sau đây có thể hữu ích:"
+    },
+    {
+     "kind": "s",
+     "text": "Truyền dịch tăng tiền tải"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân bị cạn kiệt thể tích đặc biệt dễ bị chèn ép (\"chèn ép áp suất thấp\"). Những bệnh nhân như vậy có thể được ổn định bằng cách dùng dịch.",
+     "links": [
+      [
+       "tamponade",
+       "low_pressure_tamponade"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các bệnh nhân bị chèn ép âm đạo ban đầu sẽ đáp ứng thuận lợi với việc truyền dịch. Tuy nhiên, lượng dịch dư thừa có thể làm quá tải tim phải, do đó chèn ép tâm thất trái và làm suy giảm cung lượng tim. Do đó, việc quản lý dịch nên được theo dõi cẩn thận và ngưng nếu có vẻ như bổ sung dịch không có tác dụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu Kussmaul phản ánh tâm thất phải không thể chấp nhận thêm dịch, về mặt lý thuyết cho thấy rằng tải dịch bổ sung là không có ích."
+    },
+    {
+     "kind": "s",
+     "text": "Hỗ trợ bằng thuốc vận mạch như norepinephrine"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể dùng thuốc vận mạch để hỗ trợ tạm thời trong khi chờ chọc hút dịch màng ngoài tim."
+    },
+    {
+     "kind": "s",
+     "text": "tăng nhịp tim nếu cần thiết"
+    },
+    {
+     "kind": "li",
+     "text": "Tamponade tạo ra một giới hạn về lượng máu làm đầy tâm trương và thể tích đột quỵ. Điều này làm cho cung lượng tim phụ thuộc mạnh vào nhịp tim (hãy nhớ rằng cung lượng tim bằng nhịp tim nhân với thể tích đột quỵ)."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết bệnh nhân sẽ phát triển nhịp tim nhanh bù trừ một cách tự nhiên. Tuy nhiên, nhịp tim nhanh có thể không có ở những bệnh nhân có nhiễm sắc thể âm tính (ví dụ, thuốc chẹn beta) hoặc ở những bệnh nhân mắc bệnh hệ thống dẫn truyền."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu nhịp tim của bệnh nhân không bình thường hoặc nhịp tim chậm, sử dụng một thuốc tăng co bóp cơ tim để tăng tốc nhịp tim có thể có lợi. (29137910) Epinephrine có thể là một lựa chọn hợp lý để tăng nhịp tim, mà không gây giãn mạch toàn thân."
+    },
+    {
+     "kind": "s",
+     "text": "Giảm áp lực trong khoang màng ngoài tim"
+    },
+    {
+     "kind": "li",
+     "text": "Một số can thiệp bổ trợ có thể gián tiếp làm giảm áp lực màng ngoài tim: (29137910)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dẫn lưu tràn dịch màng phổi lớn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm áp lực trong ổ bụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh PEEP quá cao (ở những bệnh nhân đặt nội khí quản)."
+    },
+    {
+     "kind": "s",
+     "text": "Đảo ngược tác dụng của thuốc chống đông"
+    },
+    {
+     "kind": "li",
+     "text": "Lợi ích tiềm năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Đảo ngược chống đông máu có thể làm tăng độ an toàn của chọc hút màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Đối với bệnh nhân có màng ngoài tim, đảo ngược thuốc chống đông có thể đặc biệt quan trọng."
+    },
+    {
+     "kind": "li",
+     "text": "Thêm về đảo ngược chống đông ở đây.",
+     "links": [
+      [
+       "reverse",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tránh đặt nội khí quản nếu có thể.",
+     "compare": "avoid intubation if possible"
+    },
+    {
+     "kind": "li",
+     "text": "Sự kết hợp của thông khí áp lực dương và an thần có thể gây sụp đổ huyết động trong bối cảnh chèn ép."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân cần đặt nội khí quản vì một số lý do khác, thường tốt hơn là dẫn lưu màng ngoài tim trước khi đặt nội khí quản."
+    }
+   ]
+  },
+  {
+   "title": "Dẫn lưu màng ngoài tim dưới hướng dẫn siêu âm",
+   "en": "ultrasound-guided pericardial drainage",
+   "anchor": "ultrasound-guided_pericardial_drainage",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Lý tưởng nhất, dẫn lưu thường được thực hiện bằng tim mạch (thường là đặt ống dẫn lưu màng ngoài tim) hoặc phẫu thuật tim lồng ngực (với việc tạo cửa sổ màng ngoài tim ở một số bệnh nhân). Tuy nhiên, những bệnh nhân bị sốc không thể thực hiện ngay các thủ thuật này sẽ cần phải dẫn lưu khẩn cấp. Phần này thảo luận về chọc hút dịch màng ngoài tim cấp cứu, với lưu ý rằng đây không phải là thủ thuật lý tưởng cho hầu hết bệnh nhân."
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định chọc hút dịch màng ngoài tim",
+     "compare": "contraindication to pericardiocentesis"
+    },
+    {
+     "kind": "li",
+     "text": "Không có chống chỉ định tuyệt đối đối với chọc dịch màng ngoài tim ở bệnh nhân không có lựa chọn điều trị ngay lập tức nào khác đang bị sốc tiến triển.",
+     "compare": "There are no absolute contraindications to pericardiocentesis in a patient with no other immediate treatment options who is in progressive shock."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu siêu âm chỉ cho thấy máu đông trong màng ngoài tim, thông thường không thể dẫn lưu bằng kim – có thể cần phẫu thuật tim hoặc mở ngực."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn đông máu có thể là một chống chỉ định tương đối. Tuy nhiên, trong một loạt trường hợp lớn từ phòng khám Mayo, INR tăng cao cũng như giảm tiểu cầu không tương quan với tăng nguy cơ chảy máu. (31959530)",
+     "compare": "Coagulopathy may be a relative contraindication. However, in a large case series from the Mayo clinic, neither elevated INR nor thrombocytopenia correlated with increased risk of bleeding. ( 31959530 )"
+    },
+    {
+     "kind": "li",
+     "text": "Chảy máu màng ngoài tim do vỡ thành cơ tim hoặc bóc tách động mạch chủ là một chống chỉ định tương đối, vì điều này được sửa chữa lý tưởng trong phòng phẫu thuật. Tuy nhiên, nếu phẫu thuật ngay lập tức là không thể và bệnh nhân đang hấp hối, nên cố gắng dẫn lưu màng ngoài tim như một cầu nối để can thiệp phẫu thuật.",
+     "compare": "Hemopericardium due to myocardial wall rupture or aortic dissection is a relative contraindication, as this is ideally repaired in the operating room. However, if immediate surgery isn’t possible and the patient is actively dying, a pericardial drain should be attempted as a bridge to surgical intervention."
+    },
+    {
+     "kind": "s",
+     "text": "Bộ dụng cụ"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều tùy chọn khác nhau bao gồm: (30037442, 27826210) Trong tình huống khẩn cấp, tốt hơn hết là bạn nên dùng bộ dụng cụ mà bạn đã quen dùng."
+    },
+    {
+     "kind": "li",
+     "text": "(1) Chèn cống bằng bộ ống thông trung tâm hoặc ống thông đuôi lợn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chọc ống dẫn lưu có thể được ưu tiên hơn trong tình huống có thể tích tụ lại nhanh chóng (ví dụ, xuất huyết màng tim sau thủ thuật, hoặc bệnh nhân bị rối loạn đông máu)."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Chỉ dẫn lưu điều trị (không đặt ống dẫn lưu) bằng cách sử dụng ống thông mạch dài. Ống thông mạch có thể được kết nối với một ống và khóa ba chiều, để cho phép lấy dịch ra khỏi dịch tràn."
+    },
+    {
+     "kind": "s",
+     "text": "Tư thế người bệnh và vị trí chọc kim tối ưu"
+    },
+    {
+     "kind": "li",
+     "text": "Nâng đầu giường có thể khiến dịch chuyển sang phân bố trước nhiều hơn, tạo điều kiện thuận lợi cho việc chọc dịch màng ngoài tim từ đường tiếp cận cạnh xương ức hoặc đỉnh."
+    },
+    {
+     "kind": "li",
+     "text": "Các bệnh nhân khác nhau có thể tích tụ các túi dịch sâu nhất ở các vị trí khác nhau."
+    },
+    {
+     "kind": "li",
+     "text": "Các đường tiếp cận cạnh xương ức hoặc đỉnh (qua thành ngực) có thể cho phép tiếp cận dịch dễ dàng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu tiếp cận cạnh xương ức, tránh động mạch vú bên trong, thường chạy theo chiều dọc vài cm về phía xương ức. Lý tưởng nhất, động mạch vú trong có thể được xác định bằng siêu âm Doppler với đầu dò tuyến tính và đặc biệt tránh.",
+     "compare": "If a parasternal approach is taken, avoid the internal mammary artery, which often runs vertically a few centimeters lateral to the sternum. Ideally, the internal mammary artery may be identified using Doppler ultrasonography with a linear probe and specifically avoided ."
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận dưới mũi có thể ít được mong muốn hơn, vì những lý do sau: (32572594)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Kim cần phải đi qua một khoảng cách dài hơn (đặc biệt là ở những bệnh nhân béo phì). Điều này có thể khiến kim thăm dò trong bộ đặt ống thông tĩnh mạch trung tâm hoặc bộ đặt ống thông đuôi heo (pigtail) không tới được ổ dịch. Có thể cần dùng kim chọc dò thắt lưng (LP) để hút dịch qua đường dưới mũi ức (nhưng thường không thể luồn dây dẫn qua kim này)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Phương pháp tiếp cận dưới oxy có nguy cơ rách gan gây ra chảy máu phúc mạc."
+    },
+    {
+     "kind": "s",
+     "text": "Đưa kim vào và xác nhận vị trí"
+    },
+    {
+     "kind": "li",
+     "text": "Kim nên được đưa vào ngay phía trên xương sườn để tránh bó mạch thần kinh (tương tự như chọc dò lồng ngực).",
+     "compare": "The needle should be inserted just above a rib in order to avoid the neurovascular bundle (similar to a thoracentesis)."
+    },
+    {
+     "kind": "li",
+     "text": "Lý tưởng nhất là nên thực hiện chọc kim trực quan (sử dụng phương pháp tiếp cận trên mặt phẳng). Nên dùng áp lực âm liên tục để hút dịch ngay khi kim đâm vào màng ngoài tim. Đầu kim nên được nhìn thấy vào khoang màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu dịch hổ phách trở lại, sau đó dịch có thể được hút ra để điều trị (hoặc có thể đặt dây và ống thông)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu dịch máu trở lại, có thể có một số nhầm lẫn về việc kim tiêm nằm ở màng ngoài tim hay tâm thất. Điều này có thể được giải quyết nhanh chóng bằng cách tiêm nước muối sinh lý khuấy với hướng dẫn siêu âm. Lý tưởng nhất là các bong bóng sẽ xuất hiện trong màng ngoài tim, xác nhận vị trí trong màng ngoài tim."
+    },
+    {
+     "kind": "p",
+     "text": "Làm thế nào để thực hiện một Pericardiocentesis_Một phương pháp tiếp cận Parasternal từ Cameron Kyle-Sidell"
+    },
+    {
+     "kind": "s",
+     "text": "Các xét nghiệm cơ bản cần cân nhắc khi phân tích dịch màng ngoài tim"
+    },
+    {
+     "kind": "li",
+     "text": "Số lượng tế bào và sự khác biệt."
+    },
+    {
+     "kind": "li",
+     "text": "Glucose."
+    },
+    {
+     "kind": "li",
+     "text": "Protein."
+    },
+    {
+     "kind": "li",
+     "text": "LDH."
+    },
+    {
+     "kind": "li",
+     "text": "Tế bào học."
+    },
+    {
+     "kind": "li",
+     "text": "Nhuộm Gram và nuôi cấy vi khuẩn."
+    },
+    {
+     "kind": "li",
+     "text": "Phết tế bào trực khuẩn kháng axit và nuôi cấy (nếu có thể)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Dẫn lưu bằng điện quang can thiệp (IR) hoặc phẫu thuật",
+   "en": "IR or surgical drainage",
+   "anchor": "IR_or_surgical_drainage",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chọc hút dịch màng ngoài tim dưới hướng dẫn của CT"
+    },
+    {
+     "kind": "li",
+     "text": "Vị trí dịch màng ngoài tim thay đổi. Trong một số trường hợp, dịch có thể tích tụ ở những vị trí bất thường khiến cho việc thoát nước bên giường khó khăn."
+    },
+    {
+     "kind": "li",
+     "text": "Tùy thuộc vào giải phẫu bệnh nhân, dẫn lưu màng ngoài tim có thể đạt được tối ưu bằng X quang can thiệp với hướng dẫn CT."
+    },
+    {
+     "kind": "s",
+     "text": "Phẫu thuật tim lồng ngực"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định phẫu thuật tim phổi có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật bóc tách động mạch chủ loại A."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vỡ thành tự do cơ tim (thường là sau nhồi máu cơ tim)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chấn thương ngực gần đây."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật tim ngực gần đây với cục máu đông màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thất bại hoặc không có khả năng để đạt được dẫn lưu không phẫu thuật."
+    }
+   ]
+  },
+  {
+   "title": "Ngừng tuần hoàn ở người bệnh chèn ép tim",
+   "en": "tamponade patient in cardiac arrest",
+   "anchor": "tamponade_patient_in_cardiac_arrest",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Chỉ ép ngực có thể không có tác dụng trong trường hợp này."
+    },
+    {
+     "kind": "li",
+     "text": "Con đường duy nhất để sống sót bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Chọc hút ngay lập tức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Mở ngực ngay."
+    },
+    {
+     "kind": "li",
+     "text": "Các nguồn lực sẵn có và bối cảnh lâm sàng có thể quyết định cách tiếp cận tối ưu. Mặc dù phản trực giác, dẫn lưu màng ngoài tim có lẽ nên được ưu tiên trước khi ép ngực."
+    }
+   ]
+  },
+  {
+   "title": "Giới hạn của chương này",
+   "en": "limitations of this chapter",
+   "anchor": "limitations_of_this_chapter",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Không có một xét nghiệm tiêu chuẩn vàng hay bộ tiêu chí chẩn đoán duy nhất nào để xác định có hay không có chèn ép tim. Trên thực tế, chèn ép tim có nhiều mức độ liên tục nên khó có thể phân loại đơn thuần thành có hoặc không. Có lẽ điều gần nhất với tiêu chuẩn vàng là cải thiện lâm sàng sau khi dẫn lưu trị liệu. Vì những lý do rõ ràng, tiêu chuẩn vàng này không thể được áp dụng cho hầu hết các nghiên cứu về chèn ép âm đạo."
+    },
+    {
+     "kind": "p",
+     "text": "Do đó, hầu như không thể có được bất kỳ con số chính xác nào về độ nhạy và độ đặc hiệu của bất kỳ xét nghiệm nào để chèn ép âm đạo. Chương này cung cấp một số con số trích dẫn trong tài liệu, nhưng chúng chỉ cung cấp một khái niệm sơ bộ về hiệu suất của các bài kiểm tra khác nhau. Với các quần thể bệnh nhân khác nhau và các định nghĩa lâm sàng khác nhau được sử dụng trong các nghiên cứu khác nhau, có lẽ không hợp lệ khi so sánh trực tiếp các số liệu từ các nghiên cứu khác nhau."
+    }
+   ]
+  },
+  {
+   "title": "Cơ sở sinh lý",
+   "en": "physiology",
+   "anchor": "physiology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "So sánh tràn dịch màng ngoài tim cấp và bán cấp gây chèn ép tim"
+    },
+    {
+     "kind": "li",
+     "text": "Theo thời gian, màng ngoài tim có thể giãn ra để chứa một thể tích lớn hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chèn ép bán cấp (ví dụ, do bệnh ác tính) có thể xảy ra với tràn dịch rất lớn (ví dụ, 1-2 lít)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chèn ép tim cấp tính (ví dụ, do xuất huyết màng ngoài tim do chấn thương) có thể xảy ra với ~ 50 ml máu màng ngoài tim, vì màng ngoài tim không có thời gian để giãn.",
+     "compare": "Acute tamponade (e.g., due to traumatic hemopericardium) may occur with ~50 ml of pericardial blood, because the pericardium doesn’t have time to stretch."
+    },
+    {
+     "kind": "li",
+     "text": "Đừng cho rằng chèn ép sẽ luôn luôn được liên kết với một tràn dịch rất lớn có thể dễ dàng hình dung trên siêu âm."
+    },
+    {
+     "kind": "s",
+     "text": "Tương quan giữa thể tích và áp lực trong khoang màng ngoài tim"
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu quả sinh lý của tràn dịch phụ thuộc vào áp lực của tràn dịch - không phải thể tích."
+    },
+    {
+     "kind": "li",
+     "text": "Khi thể tích tràn dịch màng ngoài tim tăng lên, áp lực ban đầu tăng chậm. Tuy nhiên, tại một thời điểm nhất định, màng ngoài tim không thể giãn nở thêm nữa - vì vậy bất kỳ sự gia tăng thể tích nào cũng gây ra áp lực lớn (phần \"dốc\" của các đường cong ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Ý nghĩa lâm sàng của điều này:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Lấy ra một lượng dịch tương đối nhỏ có thể đủ để ổn định huyết động (ví dụ: loại bỏ 50 ml từ tràn dịch 500 ml, hoặc cách khác, loại bỏ 5 ml từ tràn dịch 50 ml).",
+     "compare": "(1) Removing a relatively small amount of fluid may be sufficient to cause hemodynamic stabilization (e.g., removal of 50 ml from a 500-ml effusion, or alternatively, removal of 5 ml from a 50-ml effusion)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Bệnh nhân có thể nhanh chóng xấu đi sau khi tăng nhỏ dịch màng ngoài tim."
+    },
+    {
+     "kind": "s",
+     "text": "So sánh áp lực tĩnh mạch trung tâm (CVP) với áp lực trong khoang màng ngoài tim"
+    },
+    {
+     "kind": "p",
+     "text": "Dòng chảy tĩnh mạch = (CVP) - (áp suất RA)"
+    },
+    {
+     "kind": "p",
+     "text": "Áp lực RA ~ Áp lực màng ngoài tim"
+    },
+    {
+     "kind": "p",
+     "text": "Dòng chảy tĩnh mạch ~ [ (CVP) - (Áp lực màng ngoài tim) ]"
+    },
+    {
+     "kind": "li",
+     "text": "Mấu chốt của chèn ép màng ngoài tim là tràn dịch làm tăng áp lực ở tâm nhĩ phải (áp lực RA). Điều này làm suy yếu dòng chảy tĩnh mạch vào tim (được điều khiển bởi chênh lệch áp suất giữa áp lực tĩnh mạch trung tâm và áp lực tâm nhĩ phải; công thức trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Ban đầu, tăng áp lực màng ngoài tim có thể được bù đắp bằng tăng áp lực tĩnh mạch trung tâm (ví dụ, sau khi dùng thể tích)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu áp lực màng ngoài tim tăng đủ cao, nó trở nên không thể bù đắp với áp lực tĩnh mạch trung tâm tăng lên, vì một vài lý do:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp lực tĩnh mạch trung tâm quá mức gây ra tắc nghẽn tĩnh mạch, làm suy giảm tưới máu hệ thống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cuối cùng, bệnh nhân bị chèn ép tâm nhĩ phát triển sụp nhĩ trái với dòng máu vào bên trái tim bị suy giảm. Tăng áp lực tĩnh mạch trung tâm có thể bảo tồn dòng chảy tĩnh mạch vào tâm nhĩ phải, nhưng nó không thể phục hồi lưu lượng máu vào tâm nhĩ trái. Thật vậy, về mặt lý thuyết, sự tăng cao quá mức của CVP có thể gây ra sự giãn nở của tâm nhĩ phải và tâm thất phải - làm suy yếu thêm sự lấp đầy của tim trái."
+    },
+    {
+     "kind": "s",
+     "text": "Cơ chế trực tiếp gây tử vong trong chèn ép tim"
+    },
+    {
+     "kind": "li",
+     "text": "Nguyên nhân gây tử vong có thể là giảm áp lực động mạch dưới mức cho phép tưới máu động mạch vành. Điều này gây ra một vòng xoắn ốc nhanh chóng của sự sụp đổ tim mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Sự suy sụp tim mạch cuối cùng có thể được kết tủa bởi một phản ứng lang thang (một hiện tượng được gọi là \"giọt cuối cùng\"). (29025544)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Sai sót cần tránh",
+   "en": "Pitfalls",
+   "anchor": "pitfalls",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Không thực hiện siêu âm tim tại giường trên tất cả các bệnh nhân sốc."
+    },
+    {
+     "kind": "li",
+     "text": "Trì hoãn dẫn lưu màng ngoài tim ở bệnh nhân bị tai nạn để thực hiện siêu âm tim đầy đủ hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Tamponade do chảy máu cấp tính vào màng ngoài tim có thể xảy ra với tràn dịch vừa phải, vì màng ngoài tim không có thời gian để mở rộng. Điều này có thể không rõ ràng trên siêu âm tim ngắn tại giường."
+    },
+    {
+     "kind": "li",
+     "text": "Chèn ép sau CABG có thể xảy ra do cục máu đông khu trú trong màng ngoài tim có thể không thể nhìn thấy với một số quan điểm siêu âm tim."
+    }
+   ],
+   "figure": true
+  }
+ ]
+}

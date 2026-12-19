@@ -1,0 +1,838 @@
+{
+ "title": "Acute exacerbation of COPD (AECOPD)",
+ "date": "2026-10-19",
+ "sections": [
+  {
+   "title": "Đánh giá nhịp chậm",
+   "en": "EVALUATION",
+   "anchor": "EVALUATION",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "keyddx",
+     "text": "[1] Chẩn đoán phân biệt chính"
+    },
+    {
+     "kind": "p",
+     "text": "Bệnh nhân có tiền sử \"COPD\" thường xuyên đến bệnh viện với khó thở. Đa số họ bị AECOPD, nhưng một số thì không. Phần sau đây tập trung vào các chẩn đoán khó phân loại hơn từ AECOPD (ví dụ, nó không bao gồm tràn khí màng phổi hoặc tràn dịch màng phổi - vì những thực thể này dễ dàng được xác định chắc chắn hơn với đánh giá cơ bản)."
+    },
+    {
+     "kind": "s",
+     "text": "[1.1] Viêm phổi"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi có thể là một thách thức rất lớn để phân biệt với AECOPD (cả AECOPD và viêm phổi có thể gây sốt, ớn lạnh, đờm có mủ và tăng bạch cầu)."
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố khác biệt chính là sự hiện diện hay vắng mặt của độ mờ đục trên X quang. Không may là X-quang ngực không nhạy 100% với viêm phổi. Trong trường hợp khó tách rời, các tùy chọn bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "X quang (X quang ngực, CT scan ngực)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Procalcitonin (nếu < 0,5 ng/ml, điều này lập luận mạnh mẽ chống lại viêm phổi do vi khuẩn điển hình).",
+     "compare": "Procalcitonin (if <0.5 ng/ml, this argues strongly against typical bacterial pneumonia)."
+    },
+    {
+     "kind": "li",
+     "text": "AECOPD và viêm phổi thường xảy ra cùng nhau (\"AECOPD phổi\" - viêm phổi gây ra đợt cấp COPD). Điều trị AECOPD do viêm phổi bao gồm điều trị cả viêm phổi và COPD."
+    },
+    {
+     "kind": "li",
+     "text": "Một cách tiếp cận phổ biến cho bệnh nhân COPD và viêm phổi có thể là như sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu dùng kháng sinh điều trị viêm phổi (ví dụ, ceftriaxone cộng azithromycin) và kiểm tra procalcitonin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu procalcitonin < 0,5 ng/ml: Điều này lập luận chống lại viêm phổi do vi khuẩn điển hình. Bạn có thể ngưng dùng ceftriaxone trong khi tiếp tục azithromycin để điều trị COPD.",
+     "compare": "If procalcitonin is <0.5 ng/ml : This argues against typical bacterial pneumonia. You can discontinue ceftriaxone while continuing azithromycin to treat COPD."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu procalcitonin tăng: Tiếp tục điều trị kết hợp kháng sinh cho viêm phổi (cùng với điều trị COPD toàn phần - sự hiện diện của PNA không loại trừ COPD đồng thời)."
+    },
+    {
+     "kind": "s",
+     "text": "[1.2] PE"
+    },
+    {
+     "kind": "li",
+     "text": "Dịch tễ học của PE ở bệnh nhân có thể mắc \"COPD\":"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PE được tìm thấy ở 12% bệnh nhân được chẩn đoán mắc AECOPD. Tỷ lệ tử vong của những bệnh nhân này tăng lên, cho thấy tác hại tiềm tàng do PE (chứ không chỉ đơn giản là phát hiện PE ngẫu nhiên). (34879475)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này đáng chú ý vì, trung bình, bệnh nhân AECOPD có tần suất PE trên ngưỡng xét nghiệm (12% >> 2%). Ngay cả ở những bệnh nhân không nghi ngờ PE, tỷ lệ PE vẫn còn đáng kể (4%). (36701677) Điều này có nghĩa là chúng ta cần phải xem xét và sàng lọc PE ở nhóm bệnh nhân này."
+    },
+    {
+     "kind": "li",
+     "text": "Các tính năng cần tăng sự quan tâm cho PE:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất kỳ đợt cấp COPD không điển hình nào cũng nên làm tăng nghi ngờ PE (ví dụ: thiếu đờm mủ, sốt, ớn lạnh, khác về chất lượng so với các đợt cấp COPD trước đó của bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử hoặc khám lâm sàng gợi ý huyết khối tĩnh mạch sâu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố nguy cơ đối với PE, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh huyết khối tĩnh mạch trước đây (DVT/PE)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phẫu thuật hoặc chấn thương gần đây (đặc biệt là chỉnh hình)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhập viện vì CHF, MI hoặc AF trong vòng ba tháng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đau đớn."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tuổi già."
+    },
+    {
+     "kind": "s",
+     "text": "[1.3] Suy tim"
+    },
+    {
+     "kind": "li",
+     "text": "Những phát hiện chính để hỗ trợ chẩn đoán suy tim có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường B hai bên trên siêu âm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu nghẹt trên X quang ngực."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân COPD nặng thường có một số rối loạn chức năng thất phải và tắc nghẽn hệ thống. Do đó, AECOPD thường liên quan đến phù ngoại biên và tăng nồng độ BNP."
+    },
+    {
+     "kind": "li",
+     "text": "BiPAP có thể nhanh chóng giải quyết các đường B trên POCUS, gây khó khăn cho việc xác định xem có suy tim hay không khi hồi cứu."
+    },
+    {
+     "kind": "s",
+     "text": "[1.4] AE-OHS (đợt cấp của hội chứng giảm thông khí béo phì)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân AEOHS có biểu hiện suy hô hấp cấp tính trên mạn tính, bắt chước COPD và thường bị chẩn đoán nhầm là COPD."
+    },
+    {
+     "kind": "li",
+     "text": "Dấu hiệu để chẩn đoán AEOHS:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng BMI."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bằng chứng xét nghiệm gợi ý tăng CO2 máu mạn tính (ví dụ, nồng độ bicarbonat huyết thanh tăng kéo dài)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có các tính năng khác của AECOPD, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Không thở khò khè."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Không có đờm."
+    },
+    {
+     "kind": "li",
+     "text": "(OHS được thảo luận thêm ở đây:)",
+     "links": [
+      [
+       "sleep",
+       "obesity_hypoventilation_syndrome_(OHS)"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[1.5] Thuốc an thần"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân COPD nặng có thể có khả năng hô hấp tương đối yếu, khiến họ ngày càng nhạy cảm với tác dụng ức chế hô hấp của thuốc an thần và opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Ở bệnh nhân COPD dùng opioid kéo dài, có thể rất khó xác định tăng CO2 máu là tác dụng phụ của thuốc hay do chính bệnh COPD."
+    },
+    {
+     "kind": "s",
+     "text": "[1.6] Hội chứng mạch vành cấp"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể gây khó thở tương đương đau thắt ngực."
+    },
+    {
+     "kind": "li",
+     "text": "Ít có khả năng bắt chước AECOPD, nhưng có thể."
+    },
+    {
+     "kind": "s",
+     "anchor": "hp",
+     "text": "[2] Khai thác bệnh sử và khám lâm sàng"
+    },
+    {
+     "kind": "s",
+     "text": "Lịch sử COPD"
+    },
+    {
+     "kind": "li",
+     "text": "? Số năm hút thuốc lá (< 20 năm hút thuốc lá làm cho COPD ít có khả năng xảy ra hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "? Các đợt cấp COPD trước đó (tần suất, chất lượng)."
+    },
+    {
+     "kind": "li",
+     "text": "? PFT trước đây."
+    },
+    {
+     "kind": "li",
+     "text": "? X quang trước đó (CXR, CT scan)."
+    },
+    {
+     "kind": "s",
+     "text": "Tiền sử bệnh hiện tại"
+    },
+    {
+     "kind": "li",
+     "text": "? Ho."
+    },
+    {
+     "kind": "li",
+     "text": "? Thay đổi thể tích đờm/đầy mủ."
+    },
+    {
+     "kind": "li",
+     "text": "? Khó thở mức độ nặng và quỹ đạo."
+    },
+    {
+     "kind": "li",
+     "text": "? Sốt, đổ mồ hôi đêm, co cứng."
+    },
+    {
+     "kind": "li",
+     "text": "? Ho ra máu."
+    },
+    {
+     "kind": "li",
+     "text": "? Khó chịu ở ngực."
+    },
+    {
+     "kind": "li",
+     "text": "? Tăng cân, phù mắt cá chân."
+    },
+    {
+     "kind": "li",
+     "text": "? Sưng chân không đối xứng và/hoặc đau."
+    },
+    {
+     "kind": "s",
+     "text": "kiểm tra"
+    },
+    {
+     "kind": "li",
+     "text": "Tốc độ hô hấp: RR > 24 với WOB đáng kể là một chỉ định tiềm năng cho hỗ trợ hô hấp không xâm lấn (đặc biệt nếu điều này vẫn tồn tại mặc dù điều trị ban đầu bằng thuốc giãn phế quản). (Hướng dẫn GOLD)"
+    },
+    {
+     "kind": "li",
+     "text": "Nghe phổi và cổ."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá phù ngoại biên hoặc sưng chân không đối xứng."
+    },
+    {
+     "kind": "li",
+     "text": "POCUS của tim và phổi."
+    },
+    {
+     "kind": "s",
+     "anchor": "diagnostictests",
+     "text": "[3] Xét nghiệm chẩn đoán"
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "CBC có sự khác biệt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giải thích tỷ lệ bạch cầu trung tính/bạch cầu lympho (NLR) trong COPD, trước khi dùng steroid:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "NLR <3: Bình thường, căng thẳng hệ thống tối thiểu, có thể đợt cấp COPD nhẹ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "NLR 3 đến ~ 15: Phạm vi phù hợp với AECOPD; tăng song song với mức độ nghiêm trọng của bệnh."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "NLR > ~ 15: Cao bất thường đối với COPD; xem xét nhiễm trùng cơ bản."
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải, bao gồm magiê."
+    },
+    {
+     "kind": "li",
+     "text": "D-dimer nếu PE là một cân nhắc lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "PCR virus (ví dụ: COVID, cúm)."
+    },
+    {
+     "kind": "li",
+     "text": "(ABG/VBG?)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung là không có ích và không cần thiết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "So với khí máu động mạch, khí máu động mạch nói chung là tốt và nhân đạo hơn.",
+     "links": [
+      [
+       "vbg",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ABG/VBG thường không giúp chẩn đoán AECOPD hoặc phân biệt với các chẩn đoán khác. (21663600)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở bệnh nhân rối loạn ý thức, xét nghiệm khí máu động mạch hoặc tĩnh mạch (ABG/VBG) chủ yếu giúp đánh giá khả năng có bệnh não do tăng CO₂ máu."
+    },
+    {
+     "kind": "li",
+     "text": "(Nhuộm Gram đờm và nuôi cấy không hữu ích trừ khi có lo ngại về viêm phổi hoặc giãn phế quản.)"
+    },
+    {
+     "kind": "li",
+     "text": "(BNP hoặc pro-BNP nếu suy tim là một cân nhắc. BNP < 100 pg/mL hoặc pro-BNP < 300 pg/mL có thể loại trừ suy tim; giá trị tăng ít đặc hiệu hơn). (36701677)"
+    },
+    {
+     "kind": "s",
+     "text": "nghiên cứu bức xạ"
+    },
+    {
+     "kind": "li",
+     "text": "X-quang ngực."
+    },
+    {
+     "kind": "li",
+     "text": "ECG."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT mạch máu: đối với những bệnh nhân phức tạp hơn, chủ yếu nếu có mối quan tâm liên tục đối với thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi nghi ngờ, chụp CT mạch máu để loại trừ PE thường là hợp lý:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Nhiều bệnh nhân có thể đủ điều kiện chụp CT ngực để sàng lọc ung thư phổi)",
+     "links": [
+      [
+       "lung-cancer",
+       "lung_cancer_screening"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Xử trí",
+   "en": "MANAGEMENT",
+   "anchor": "MANAGEMENT",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "steroids",
+     "text": "[1] Steroid"
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, bắt đầu bằng methylprednisolone 60-125 mg đường tĩnh mạch (IV) vào ngày thứ 1.",
+     "compare": "Generally start with 60-125 mg IV methylprednisolone on day #1."
+    },
+    {
+     "kind": "li",
+     "text": "Một khi bệnh nhân ổn định/cải thiện:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm steroid xuống 30-60 mg/ngày prednisone trong 5-10 ngày. (Fishman 2023)",
+     "compare": "Reduce steroid to 30-60 mg/day prednisone for 5-10 days. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "40 mg prednisone x5 ngày thường là đủ. (Hướng dẫn GOLD)",
+     "compare": "40 mg prednisone x5 days is usually sufficient. (GOLD guidelines)"
+    },
+    {
+     "kind": "li",
+     "text": "(Nebulized budesonide)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Budesonide khí dung có lẽ không nên được sử dụng cho đợt cấp COPD nặng ở ICU. Tuy nhiên, một số bằng chứng ủng hộ việc sử dụng budesonide khí dung cho các đợt cấp nhẹ của COPD. (11874817, 32161453, 17251232)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Budesonide xông có thể là một liệu pháp hợp lý cho bệnh nhân đợt cấp COPD nhẹ cộng với chống chỉ định với steroid toàn thân (ví dụ, đái tháo đường giòn, tiền sử rối loạn tâm thần nặng do steroid).",
+     "compare": "Nebulized budesonide could be a rational therapy for patients with mild COPD exacerbation plus contraindications to systemic steroids (e.g., brittle diabetes, history of severe steroid-induced psychosis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các thử nghiệm đối chứng ngẫu nhiên (RCT) đã xác nhận hiệu quả của budesonide khí dung liều rất cao (1,5–2 mg mỗi 6 giờ). Những liều này có thể khó phân phối một cách hợp lý ở một số bệnh viện.",
+     "compare": "RCTs have validated using enormous doses of nebulized budesonide (1.5-2 mg q6hr). These doses may be logsitically difficult to deliver in some hospitals."
+    },
+    {
+     "kind": "s",
+     "anchor": "bronchodilators",
+     "text": "[2] Thuốc giãn phế quản"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Giữ tất cả các ống hít nhà. Bệnh nhân bị bệnh cấp tính thường quá khó thở để uống thuốc tại nhà đúng cách (ống hít có liều lượng, v.v.)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Đặt hàng như sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Albuterol cộng với ipratropium phun sương q4hr hoặc q6hr theo lịch trình."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Albuterol phun sương Q2hr PRN."
+    },
+    {
+     "kind": "s",
+     "anchor": "antibiotics",
+     "text": "[3] Kháng sinh"
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định cho kháng sinh"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Bất kỳ bệnh nhân nào đủ bệnh để cần đặt nội khí quản hoặc hỗ trợ hô hấp không xâm lấn (BiPAP hoặc HFNC). (23235687)"
+    },
+    {
+     "kind": "li",
+     "text": "[2] Đối với những bệnh nhân ít bị bệnh hơn, kháng sinh được chỉ định nếu có ít nhất hai trong số những điều sau đây: (Hướng dẫn GOLD)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khó thở tăng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng thể tích đờm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng đờm mủ."
+    },
+    {
+     "kind": "s",
+     "text": "Lựa chọn kháng sinh"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân COPD có đường thở phát triển mãn tính nhiều loại sinh vật. Điều trị kháng sinh nhằm ngăn chặn sự phát triển của vi khuẩn này, không phải để khử trùng hoàn toàn phổi của bệnh nhân (điều này là không thể). Do đó, kháng sinh phổ hẹp là tốt. Tránh nuôi cấy đờm, và bỏ qua chúng nếu bạn có được chúng (những bệnh nhân này sẽ phát triển mãn tính những thứ kỳ lạ trong đờm của họ; không cần phải che phủ mọi sinh vật). (20066545)",
+     "compare": "Patients with COPD have airways that chronically grow a variety of organisms. Antibiotic therapy aims to suppress this bacterial growth, not to completely sterilize the patient’s lungs (which is impossible). Therefore, narrow-spectrum antibiotics are fine . Avoid sputum cultures, and ignore them if you obtain them (these patients will chronically grow weird stuff in their sputum; there is no need to cover every organism). ( 20066545 )"
+    },
+    {
+     "kind": "li",
+     "text": "Lựa chọn ưu tiên:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Azithromycin 🏆 500 mg IV hàng ngày x 3 ngày thường là bước đầu tiên nếu bệnh nhân chưa tiếp xúc với nó gần đây. (Xin lưu ý rằng bằng chứng tốt nhất có sẵn chỉ ra rằng azithromycin không làm tăng QTc đáng kể hoặc gây ra Torsades de Pointes.)",
+     "compare": "🏆 Azithromycin 💉 500 mg IV daily x 3 days is generally first-line if the patient hasn’t been exposed to it recently. (Please note that the best available evidence indicates that azithromycin doesn’t increase QTc significantly or cause Torsades de Pointes. 🌊 )",
+     "links": [
+      [
+       "antibiotics",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Doxycycline D 100 mg BID x 5 ngày cũng là một lựa chọn tuyệt vời (với khả năng dung nạp cao và nguy cơ nhiễm C. thấp. Difficile).",
+     "compare": "Doxycycline 💉 100 mg BID x 5 days is also an excellent choice (given its high tolerability and low risk of C. Difficile).",
+     "links": [
+      [
+       "antibiotics",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "niv",
+     "text": "[4a] Thông khí không xâm lấn"
+    },
+    {
+     "kind": "s",
+     "text": "Hỗ trợ hô hấp không xâm lấn trong COPD được thảo luận ở đây.",
+     "links": [
+      [
+       "support",
+       "copd"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "oxygen",
+     "text": "tránh oxy dư thừa",
+     "compare": "avoid excess oxygen"
+    },
+    {
+     "kind": "li",
+     "text": "Oxy dư thừa có thể gây giãn mạch phổi lan tỏa, làm gián đoạn sự kết hợp thông khí-tưới máu và do đó làm tăng PaCO 2. (23106947)"
+    },
+    {
+     "kind": "li",
+     "text": "Chuẩn độ oxy hít vào để nhắm mục tiêu độ bão hòa oxy 88-92% (với 85-95% là OK)."
+    },
+    {
+     "kind": "s",
+     "anchor": "imv",
+     "text": "[4b] Xử trí đặt nội khí quản và thông khí"
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Chúng được khám phá chi tiết hơn trong chương về hỗ trợ hô hấp không xâm lấn. Tóm tắt:",
+     "links": [
+      [
+       "support",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(a) Chỉ định đặt nội khí quản ngay lập tức"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy đa tạng (ví dụ COPD cộng với sốc tim/nhiễm trùng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân thực sự không bảo vệ đường thở của họ (ví dụ, dịch tiết ùng ục)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngừng hô hấp/ngừng tim."
+    },
+    {
+     "kind": "li",
+     "text": "(b) Chỉ định đặt nội khí quản chậm"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân đang xấu đi về mặt lâm sàng mặc dù đã được hỗ trợ BiPAP/HFNC tối ưu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân ổn định trên BiPAP nhưng hoàn toàn phụ thuộc vào BiPAP trong > 48 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "thủ tục đặt nội khí quản chính nó"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc sử dụng ETT có kích thước tương đối lớn (ví dụ: 8,0 cho người lớn, 7,5 cho người nhỏ hơn). Một ETT nhỏ có thể làm tăng sức cản đường thở, cản trở thông khí."
+    },
+    {
+     "kind": "li",
+     "text": "Chống lại sự thôi thúc tích cực túi bệnh nhân sau khi đặt nội khí quản. Bệnh nhân COPD có thể nhanh chóng bẫy khí trong phổi (do luồng khí bị suy giảm), dẫn đến tràn khí màng phổi hoặc hạ huyết áp. Túi những bệnh nhân này nhẹ nhàng và chậm rãi."
+    },
+    {
+     "kind": "s",
+     "text": "Cài đặt máy thở"
+    },
+    {
+     "kind": "li",
+     "text": "Thông khí cho bệnh nhân COPD nói chung dễ dàng hơn nhiều so với thông khí cho bệnh nhân hen, mặc dù cả hai đều có giới hạn luồng không khí."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân COPD: Suy hô hấp thường do sự kết hợp của mệt mỏi cơ hoành và co thắt phế quản. Một khi họ đã được thở máy, mệt mỏi cơ hoành không phải là vấn đề, vì vậy thông khí tương đối đơn giản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân hen: Suy hô hấp chủ yếu do co thắt phế quản nặng. Co thắt phế quản nặng hơn, có thể tạo ra những thách thức lớn trong xử trí máy thở."
+    },
+    {
+     "kind": "li",
+     "text": "Mối quan tâm chính với thông khí là autoPEEP"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân khó thở. Nếu thể tích thủy triều và/hoặc nhịp thở quá cao, nó gây ra bẫy khí khi thở ra (autoPEEP)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "AutoPEEP có thể có vấn đề vì nó có thể làm suy yếu sự trở lại tĩnh mạch về tim (gây hạ huyết áp) và gây khó khăn cho bệnh nhân kích hoạt máy thở (dẫn đến rối loạn đồng bộ máy thở)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể chẩn đoán AutoPEEP khi vẫn còn dòng khí thở ra ở cuối thì thở ra (lưu lượng khí chưa về 0 khi nhịp thở tiếp theo bắt đầu).",
+     "compare": "AutoPEEP can be diagnosed by persistent expiratory flow at end-exhalation (airflow never goes to zero before the next breath)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị autoPEEP bằng cách giảm tần số hô hấp và/hoặc thể tích thủy triều. Giảm tần số hô hấp nói chung là can thiệp hiệu quả nhất. Nếu bệnh nhân thở quá nhiều máy thở, có thể cần phải ức chế nhịp thở của họ (ví dụ, với propofol hoặc opioid)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng PEEP một chút (ví dụ, từ 5 cm đến 8 cm) có thể làm thông đường thở trong khi thở ra và giúp bệnh nhân có PEEP tự động nhỏ dễ dàng kích hoạt máy thở hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Cài đặt bắt đầu hợp lý:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông hơi theo chu kỳ thể tích: Thể tích thủy triều 8 cc/kg, nhịp thở ~ 14 b/m, PEEP 5-8 cm.",
+     "compare": "Volume-cycled vent: Tidal volume 8 cc/kg, respiratory rate ~14 b/m, 5-8 cm PEEP."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông hơi áp lực: Áp suất 30 cm/8 cm, nhịp thở ~ 14 b/m."
+    },
+    {
+     "kind": "s",
+     "text": "nhắm vào khí máu?"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều bệnh nhân COPD có suy hô hấp mạn tính với kiềm chuyển hóa bù trừ mạn tính. Trong trường hợp này, thông khí đến pCO2 bình thường (40mm) là vấn đề vì hai lý do:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Thông khí đến mức pCO2 bình thường sẽ gây ra kiềm máu (pH > 7.45), điều này có lẽ không tuyệt vời."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Thận sẽ đáp ứng với kiềm máu theo thời gian bằng cách bài tiết bicarbonate cho đến khi nồng độ bicarbonate huyết thanh là ~ 24 mEq/L. Điều này sẽ khiến bệnh nhân khó thở máy hơn. Nếu không có kiềm chuyển hóa bù trừ mạn tính, bệnh nhân phải giảm pCO2 xuống ~ 40 mm Hg để đạt được độ pH bình thường. Điều này sẽ làm tăng công thở của họ, khiến họ khó vượt qua thử nghiệm thở tự nhiên hoặc ngừng thở.",
+     "compare": "(2) The kidney will respond to alkalemia over time by excreting bicarbonate until the serum bicarbonate level is ~24 mEq/L. This will make it harder to get the patient off the ventilator. Without chronic compensatory metabolic alkalosis, the patient must blow down their pCO2 to ~40 mm Hg to achieve a normal pH. This will increase their work of breathing, making it harder to pass a spontaneous breathing trial or come off the ventilator."
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận tốt nhất nói chung là nhắm mục tiêu pCO2 gần với giá trị cơ bản của bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bạn biết đường cơ sở của bệnh nhân, hãy sử dụng nó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong hầu hết các trường hợp, bạn sẽ không biết được cơ sở của bệnh nhân. Trong trường hợp này, bạn nên nhắm đến pH thấp (~ 7,25-7,35) để đạt được nồng độ pCO2 cơ bản của bệnh nhân. Axit máu nhẹ kích thích thận giữ lại bicarbonate, giữ cho bệnh nhân gần mức bicarbonate cơ bản của họ (cuối cùng sẽ tạo điều kiện rút ống nội khí quản)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu khó đạt được mức pH này, mức pH thấp hơn cũng có thể hoàn toàn chấp nhận được (tức là áp dụng chiến lược cho phép tăng CO2 máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Không may, COPD nặng là một tình huống mà CO2 cuối dòng có thể gây hiểu lầm."
+    },
+    {
+     "kind": "s",
+     "text": "Cai máy thở"
+    },
+    {
+     "kind": "li",
+     "text": "Thời điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung, nên giữ bệnh nhân thở máy ít nhất ~ 24 giờ để cho cơ hoành nghỉ ngơi. (Ngay cả khi bệnh nhân trông tuyệt vời sau vài giờ thở máy, nói chung không nên rút ống thở vào thời điểm đó.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau ~ 36-48 giờ, co thắt phế quản và mệt mỏi cơ hoành sẽ cải thiện, vì vậy nỗ lực cai sữa nên khá tích cực trong khung thời gian đó."
+    },
+    {
+     "kind": "li",
+     "text": "Dự phòng rút nội khí quản vào HFNC hoặc BiPAP làm giảm nguy cơ rút nội khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HFNC có thể chịu đựng được nhiều hơn, điều này có thể làm cho nó vượt trội hơn ở đây."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở bệnh nhân tăng CO2 máu mạn tính, cân nhắc chuyển sang thở BiPAP dài hạn vào ban đêm."
+    }
+   ]
+  },
+  {
+   "title": "Các cơ chế sinh lý bệnh quan trọng trong xử trí COPD",
+   "en": "key pathophysiologic concepts for management of COPD",
+   "anchor": "key_pathophysiologic_concepts_for_management_of_COPD",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "#1) khái niệm \"Flash AECOPD\""
+    },
+    {
+     "kind": "p",
+     "text": "Bệnh nhân COPD và lo lắng có thể rơi vào một chu kỳ như trên với lo lắng tiến triển, thở nhanh, khó thở và bẫy khí. Điều này có thể khiến bệnh nhân xấu đi rất nhanh, nhưng cũng cải thiện nhanh chóng.Sự kết hợp của BiPAP và thuốc giải lo âu có thể giúp bệnh nhân thoát khỏi một đợt."
+    },
+    {
+     "kind": "s",
+     "text": "#2) khái niệm về phần còn lại cơ hoành"
+    },
+    {
+     "kind": "p",
+     "text": "Một trong những vấn đề chính trong AECOPD là kiệt sức cơ hoành. Sau khi làm việc kéo dài, cơ hoành trở nên mệt mỏi. Mệt mỏi cơ hoành có thể cần nghỉ ngơi 24-48 giờ để phục hồi. Có lẽ một trong những vai trò quan trọng của BiPAP hoặc đặt nội khí quản là để cơ hoành nghỉ ngơi. Tin nhắn mang về nhà dựa trên khái niệm này:"
+    },
+    {
+     "kind": "li",
+     "text": "Ngay cả khi bệnh nhân hồi phục tốt sau vài giờ dùng BiPAP, vẫn có thể để BiPAP lâu hơn (ví dụ: qua đêm) để cơ hoành nghỉ ngơi."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân được đặt nội khí quản cho COPD, thông thường nên để họ đặt nội khí quản ít nhất ~ 1 ngày trước khi rút nội khí quản (giả sử rằng họ thực sự cần đặt nội khí quản ngay từ đầu)."
+    }
+   ],
+   "figure": true
+  }
+ ]
+}

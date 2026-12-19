@@ -1,0 +1,6839 @@
+{
+ "title": "Approach to pulmonary infection",
+ "date": "2024-01-10",
+ "sections": [
+  {
+   "title": "Khai thác bệnh sử nhiễm trùng và các yếu tố liên quan",
+   "en": "infectious disease history & associations",
+   "anchor": "infectious_disease_history_&_associations",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Thông tin quan trọng trong tiền sử nhiễm trùng (từ gợi nhớ T-TIA)"
+    },
+    {
+     "kind": "li",
+     "text": "Rơi ra ngoài?"
+    },
+    {
+     "kind": "li",
+     "text": "T B?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cư trú tại nước có dịch lao?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiếp xúc gần gũi với người bị lao?"
+    },
+    {
+     "kind": "li",
+     "text": "Tôi mmunosuppressive thuốc?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cấy ghép?"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thời gian từ khi cấy ghép?"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kháng sinh dự phòng?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế miễn dịch (bao gồm cả sinh học)?"
+    },
+    {
+     "kind": "li",
+     "text": "Một phơi nhiễm nimal?"
+    },
+    {
+     "kind": "s",
+     "text": "Tác nhân gây nhiễm trùng phổi liên quan đến tiếp xúc với động vật"
+    },
+    {
+     "kind": "li",
+     "text": "Chó:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pasteurella spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Coxiella burnetii."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bordetella bronchiseptica."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Brucella spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Capnocytophaga canimorsus."
+    },
+    {
+     "kind": "li",
+     "text": "Mèo:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pasteurella spp. (mèo âu yếm ho)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Francisella tularensis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bartonella henselae."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Toxoplasma gondii."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bordetella bronchiseptica."
+    },
+    {
+     "kind": "li",
+     "text": "Chim/Gia cầm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Psittacosis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Histoplasma capsulatum."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cúm gia cầm (gia cầm)."
+    },
+    {
+     "kind": "li",
+     "text": "Ngựa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rhodococcus equi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Coxiella burnetii."
+    },
+    {
+     "kind": "li",
+     "text": "Thỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bordetella bronchiseptica."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Francisella tularensis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pasteurella multocida."
+    },
+    {
+     "kind": "li",
+     "text": "Động vật gặm nhấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Francisella tularensis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hantavirus (chủ yếu là phân chuột)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yersinia pestis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh do xoắn khuẩn Leptospira."
+    },
+    {
+     "kind": "li",
+     "text": "Dơi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Histoplasma capsulatum."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều loại (gia súc, cừu, dê, v.v.) - Coxiella burnetii, Bacillus anthracis, Brucella sp."
+    }
+   ]
+  },
+  {
+   "title": "Tác nhân cần nghĩ tới theo đặc điểm dịch tễ",
+   "en": "organisms to consider based on epidemiology",
+   "anchor": "organisms_to_consider_based_on_epidemiology",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Danh sách các mầm bệnh sau đây rõ ràng không đầy đủ. Khi xem xét một nhiễm trùng phổi phức tạp, nó là một thực tế hợp lý để xem xét ngắn gọn liệu bất kỳ trong số hàng chục mầm bệnh có thể được tham gia. Danh sách này đáng chú ý là bỏ qua các mầm bệnh không điển hình, cần được xem xét ở những bệnh nhân tiếp xúc với động vật, các triệu chứng đường hô hấp trên và/hoặc các biểu hiện ngoài phổi.",
+     "links": [
+      [
+       "bacterial-pneumonia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "mrsa",
+     "text": "[1/12] Yếu tố nguy cơ viêm phổi do MRSA",
+     "links": [
+      [
+       "other-bacteria",
+       "Staph,_MRSA"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi sau cúm."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng thuốc IV."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi hang động."
+    },
+    {
+     "kind": "li",
+     "text": "Lọc máu mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Vận chuyển MRSA:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mụn mủ da gợi ý MRSA."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đã xác định bệnh nhân từng hoặc đang mang MRSA."
+    },
+    {
+     "kind": "li",
+     "text": "Liên hệ y tế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi bệnh viện."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhập viện với kháng sinh đường tĩnh mạch trong vòng ba tháng."
+    },
+    {
+     "kind": "li",
+     "text": "Điểm Shorr để phân tầng nguy cơ viêm phổi do MRSA:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tóm tắt các nội dung sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tuổi < 30 hoặc > 79 = 1 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhập viện > 1 ngày trong 3 tháng gần nhất = 2 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Điều dưỡng trong 3 tháng gần nhất = 1 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kháng sinh đường tĩnh mạch tháng trước = 1 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh đủ nặng để cần ICU = 2 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh mạch máu não = 1 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sa sút trí tuệ = 1 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nữ mắc đái tháo đường = 1 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diễn giải:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "0-1: Nguy cơ thấp"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "2-5: Nguy cơ trung gian (không đặc hiệu)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "6-10: Nguy cơ cao."
+    },
+    {
+     "kind": "s",
+     "anchor": "pseudomonas",
+     "text": "[2/12] Yếu tố nguy cơ viêm phổi do Pseudomonas",
+     "links": [
+      [
+       "other-bacteria",
+       "Pseudomonas_aeruginosa"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh đường hô hấp cấu trúc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn phế quản (đặc biệt là xơ nang)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COPD nặng, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hội chứng chồng chéo phế quản-COPD.",
+     "links": [
+      [
+       "bronchiectasis",
+       "bronchiectasis_and_COPD_overlap_syndrome_(BCOS)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các đợt cấp tái phát cần sử dụng steroid và kháng sinh. (32561442)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tracheostomy."
+    },
+    {
+     "kind": "li",
+     "text": "Trước khi xâm chiếm/nhiễm trùng với Pseudomonas."
+    },
+    {
+     "kind": "li",
+     "text": "Ức chế miễn dịch nặng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm bạch cầu trung tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh ác tính huyết học."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HIV có CD4 < 50/uL."
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh phổ rộng > 7 ngày trong tháng qua (có thể là yếu tố nguy cơ yếu hơn, nhưng điều này phụ thuộc vào tỷ lệ Pseudomonas trong hệ thống chăm sóc sức khỏe của bạn)."
+    },
+    {
+     "kind": "s",
+     "anchor": "pneumocystis",
+     "text": "[3/12] Yếu tố nguy cơ viêm phổi do Pneumocystis",
+     "links": [
+      [
+       "pjp",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Steroid và giảm dần steroid (> 90% PJP không HIV):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ thường xuất hiện khi dùng prednisone ≥20 mg/ngày trong ≥1 tháng. (38948111) Tuy nhiên, liều steroid thấp hơn có thể liên quan đến PJP khi các yếu tố nguy cơ bổ sung làm tăng ức chế miễn dịch ròng.",
+     "compare": "Risk generally occurs with ≧20 mg/day prednisone for ≧1 month. ( 38948111 ) However, lower steroid doses may be associated with PJP when additional risk factors increase net immunosuppression ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ cao hơn:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[i] GBM (glioblastoma đang điều trị)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[ii] Đang điều trị các bệnh thấp khớp có thể ảnh hưởng độc lập đến hệ miễn dịch (ví dụ, lupus, u hạt với viêm đa mạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[iii] Steroids + các thuốc ức chế miễn dịch khác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PJP thường biểu hiện khi bệnh nhân giảm steroid (do phục hồi miễn dịch)."
+    },
+    {
+     "kind": "li",
+     "text": "Các thuốc ức chế miễn dịch khác, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các tác nhân kiềm hóa (cyclophosphamide, temozolomide)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống chuyển hóa (methotrexate, cytarabine, fluorouracil)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất tương tự purine (azathioprine, cladribine, fludarabine, mycophenolate mofetil)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế calcineurin (cyclosporine, tacrolimus)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế mTOR (everolimus, sirolimus, temsirolimus)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế TNF-alpha (ví dụ, adalimumab, certolizumab, etanercept, infliximab, golimumab)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế IL-6 (sarilumab, tocilizumab). (32185915)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng thể đơn dòng chống CD20 (rituximab, obinutuzumab, ofatumumab) (38948111)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Alemtuzumab là kháng thể kháng CD52 làm suy giảm cả tế bào T và tế bào B."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất ức chế kinase:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các chất ức chế tyrosine kinase của Bruton (bao gồm ibrutinib và acalabrutinib)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chất ức chế phosphoinositide 3 - kinase (bao gồm idelalisib, duvelisib, copanlisib). (38948111)"
+    },
+    {
+     "kind": "li",
+     "text": "Đau đớn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ác tính huyết học, với các yếu tố nguy cơ sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh bạch cầu cấp tính, u lympho không Hodgkin và bệnh bạch cầu lymphocytic mãn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Giảm bạch cầu trung tính kéo dài."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sử dụng steroid. (39890283)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hóa trị (đặc biệt là fludarabine, cladribine, cytarabine, gemcitabine và temozolomide)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế điểm kiểm soát miễn dịch: Thuốc này không trực tiếp gây ra PJP, nhưng thường gây viêm, đòi hỏi phải điều trị steroid kéo dài."
+    },
+    {
+     "kind": "li",
+     "text": "Ghép tạng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ghép tế bào gốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PJP hiếm gặp (0,6% alloSCT; 0,3% autoSCT). (26726945)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nguy cơ cao hơn ở giai đoạn hồi phục muộn (> 100 ngày sau ghép). (37086781)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ghép tạng đặc:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PJP thường xảy ra 4-6 tháng sau ghép và trong thời gian tăng ức chế miễn dịch để kiểm soát thải ghép. (36354934)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PJP chủ yếu gặp ở người nhận phổi và thận. (37086781)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Điều trị thải ghép bằng steroid hoặc suy giảm tế bào lympho cũng làm tăng nguy cơ. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nguy cơ PJP cao (~ 10%), nhưng dự phòng làm giảm đáng kể. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phân biệt PJP với viêm phổi do sirolimus gây ra, có thể xuất hiện tương tự trên X quang. Different",
+     "links": [
+      [
+       "drug-induced-lung-disease",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "HIV không kiểm soát"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chủ yếu gặp ở người nhiễm HIV chưa điều trị (có thể là biểu hiện đầu tiên của AIDS)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "90% bệnh nhân có số lượng CD4 < 200/uL. (22623570)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PJP có thể xảy ra như một thành phần của hội chứng viêm phục hồi miễn dịch (IRIS) sau khi bắt đầu điều trị bằng thuốc kháng vi rút đối với HIV."
+    },
+    {
+     "kind": "li",
+     "text": "(Liệu số lượng bạch cầu lympho tuyệt đối mãn tính <800 có phải là chỉ số rủi ro thô không?)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm bạch cầu lympho bán cấp hoặc mạn tính có thể là một chỉ số chung của giảm khả năng miễn dịch chống lại PJP."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lượng tế bào lympho tuyệt đối < 800 có độ nhạy 80% đối với PJP trong một nghiên cứu về bệnh nhân mắc bệnh thấp khớp. (28223177)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh cấp tính làm giảm số lượng tế bào lympho, vì vậy giảm bạch cầu lympho là thông tin nhiều nhất nếu nó xuất hiện mãn tính trên nhiều tế bào hồng cầu theo thời gian (trước khi bị bệnh cấp tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi do pneumocystis lâm sàng thường trùng với giảm ức chế miễn dịch và tăng số lượng tế bào lympho (hoàn nguyên miễn dịch). (15141339)"
+    },
+    {
+     "kind": "s",
+     "anchor": "aspergillosis",
+     "text": "[4/12] Yếu tố nguy cơ nhiễm Aspergillus phổi xâm lấn (IPA)",
+     "links": [
+      [
+       "aspergillosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Dịch tễ học nguy cơ cao"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm bạch cầu > 10 ngày. Điều này thường xảy ra trong quá trình điều trị bệnh bạch cầu cấp dòng tủy hoặc hội chứng loạn sản tủy. (36836246)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng steroid cường độ cao: (steroid liều xung & phác đồ steroid liều cao kéo dài)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ghép tế bào gốc đồng loài. Điều này thường xảy ra như là một biến chứng sớm (liên quan đến giảm bạch cầu trung tính) hoặc là một biến chứng muộn (liên quan đến điều trị bệnh ghép so với vật chủ). (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cúm nặng/COVID: Hồi cứu loạt đã phát hiện ra rằng aspergillosis xâm lấn có thể phức tạp ~ 5-10% bệnh nhân ICU bị cúm. Nhiễm Aspergillus có thể được chẩn đoán tương đối sớm trong quá trình ICU (trung bình 3-5 ngày sau khi nhập viện). (34366041) Các yếu tố nguy cơ bao gồm cúm H1N1, cúm nặng hơn, sử dụng steroid và hen suyễn/COPD tiềm ẩn. (37641513)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giảm miễn dịch nặng di truyền (ví dụ, bệnh u hạt mạn tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Dịch tễ học nguy cơ trung bình"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm bạch cầu trung tính <10 ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng steroid: > 20 mg/ngày prednisone trong > 3 tuần.",
+     "compare": "Steroid use : >20 mg/day prednisone for >3 weeks."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự đau đớn cộng thêm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hóa trị độc tế bào."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Điều trị bằng thuốc ức chế Tyrosine Kinase của Bruton, bao gồm ibrutinib. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị bằng thuốc ức chế miễn dịch tế bào T, ví dụ: (38211628)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thuốc ức chế Calcineurin (xem thảo luận dưới đây về ghép tạng)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thuốc ức chế TNF."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kháng thể đơn dòng đặc hiệu lympho bào."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các chất tương tự nucleoside ức chế miễn dịch (ví dụ azathioprine, mycophenolate, fludarabine, cladribine, cytarabine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ghép phổi (2,4% sau ghép 1 năm) – nhiễm nấm xâm lấn thường gặp nhất sau ghép phổi. (30900275)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COPD. Aspergillus thường xâm chiếm phổi của bệnh nhân COPD, có thể tạo ra một thiết lập cho nhiễm trùng xâm lấn sau steroid. (36210108) Tỷ lệ nhiễm nấm phổi xâm lấn có thể lên tới 2% số bệnh nhân nhập viện vì COPD. (38211628)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan (đặc biệt là xơ gan Child-Pugh loại C)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HIV với CD4 <50 hoặc giảm bạch cầu trung tính. Aspergillosis xâm lấn là một bệnh nhiễm trùng không phổ biến ở bệnh nhân HIV. Các yếu tố nguy cơ bao gồm số lượng CD4 < 50-100/uL, giảm bạch cầu trung tính do điều trị kháng vi-rút, sử dụng steroid và tiếp xúc với kháng sinh phổ rộng. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Dịch tễ học nguy cơ thấp"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng steroid: khóa học ngắn hạn (<7 ngày) hoặc cường độ thấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ghép tạng: thận, tim, gan, hoặc tuyến tụy."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ghép tim (0.8% trong năm thứ 1 sau ghép)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ghép gan (0,3% trong năm đầu sau ghép)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ghép thận (0,1% sau ghép 1 năm). (16110792)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy dinh dưỡng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiện rượu không có xơ gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiểu đường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận, lọc máu chu kỳ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kéo dài thời gian nằm ICU."
+    },
+    {
+     "kind": "s",
+     "anchor": "mucormycosis",
+     "text": "[5/12] Yếu tố nguy cơ nhiễm nấm Mucorales",
+     "links": [
+      [
+       "aspergillosis",
+       "invasive_pulmonary_mucormycosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "ác tính huyết học (~ 70% trường hợp niêm mạc), đặc biệt liên quan đến: (36983475)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh bạch cầu cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm bạch cầu trung tính kéo dài."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Voriconazole hoặc echinocandin dự phòng."
+    },
+    {
+     "kind": "li",
+     "text": "Ghép tạng (~ 15% trường hợp nhầy). (36983475)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mucormycosis có thể gây nhiễm trùng đột phá ở những người nhận ghép tế bào gốc khi điều trị/dự phòng voriconazole."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh ghép so với vật chủ là một yếu tố nguy cơ. (33965160)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh tiểu đường, đặc biệt là nhiễm toan ceton tiểu đường (DKA) (\"lên đến một phần ba\" của niêm mạc):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mucor spp. phát triển tốt nhất trong môi trường có tính axit, có hàm lượng glucose cao. (33678281)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân bị DKA có thể tiến triển nhanh hoặc nhiễm trùng niêm mạc không đau. Bệnh xoang phổ biến hơn trong DKA, nhưng nhiễm trùng phổi cũng có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở tới một phần ba số bệnh nhân nhiễm nấm Mucorales ở phổi, đái tháo đường là yếu tố nguy cơ duy nhất. (31042090)"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng steroid."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp Deferoxamine."
+    },
+    {
+     "kind": "s",
+     "anchor": "cryptococcus",
+     "text": "[6/12] Yếu tố nguy cơ nhiễm Cryptococcus neoformans",
+     "links": [
+      [
+       "cryptococcus",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "HIV :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lượng CD4 thường <100-200/uL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm nấm thường gặp nhất ở bệnh nhân HIV."
+    },
+    {
+     "kind": "li",
+     "text": "Ghép tạng đặc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcosis là mầm bệnh nấm xâm lấn phổ biến thứ ba ở bệnh nhân ghép tạng đặc (sau Candida và Aspergillus). (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus gây 8% nhiễm nấm xâm lấn ở bệnh nhân ghép tạng đặc nhưng chỉ 0,6% ở bệnh nhân ghép tế bào gốc. Điều này có thể là kết quả của việc chuyển nhiễm trùng tiềm ẩn được ẩn giấu trong các cơ quan rắn. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus thường là một biến chứng tương đối muộn của ghép tạng đặc, xảy ra ở trung vị ~ 1,5 năm sau ghép. (26540422)"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng steroid mãn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế TNF."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Azathioprine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế Calcineurin (ví dụ, cyclosporine, tacrolimus)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fingolimod (một bộ điều biến thụ thể S1P được sử dụng cho bệnh đa xơ cứng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế tyrosine kinase chống Bruton (ví dụ, ibrutinib). (33516057, 33896533)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Anti-CD52 (alemtuzumab). (38692293)"
+    },
+    {
+     "kind": "li",
+     "text": "Đau đớn (đặc biệt là huyết học)."
+    },
+    {
+     "kind": "li",
+     "text": "Xơ gan."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh tiểu đường."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh sarcoidosis."
+    },
+    {
+     "kind": "li",
+     "text": "KHÔNG CÓ KHÁNG NGHỊ BỆNH XUẤT XỨ TỪ MÔI TRƯỜNG: Đặc biệt là trong số các bệnh cryptococcosis phổi (~ 15-50%). (30329097)"
+    },
+    {
+     "kind": "s",
+     "anchor": "blastomycosis",
+     "text": "[7/12] Yếu tố nguy cơ nhiễm Blastomyces",
+     "links": [
+      [
+       "blastomycosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết bệnh nhân đều có khả năng miễn dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ cho bệnh nặng hơn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ghép tạng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HIV có số lượng CD4 dưới 200/uL. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ức chế miễn dịch (đặc biệt là sử dụng steroid mãn tính, chất ức chế TNF)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau đớn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiểu đường."
+    },
+    {
+     "kind": "s",
+     "anchor": "histoplasmosis",
+     "text": "[8/12] Yếu tố nguy cơ nhiễm Histoplasma tiến triển nhanh hoặc lan tỏa",
+     "links": [
+      [
+       "histoplasmosis",
+       "progressive_disseminated_histoplasmosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Phơi nhiễm cường độ cao: không gian kín với nồng độ Histoplasma cao (ví dụ: làm sạch chuồng gà hoặc gác mái)."
+    },
+    {
+     "kind": "li",
+     "text": "HIV (đặc biệt với số lượng CD4 < 100-150/uL). (34498137)"
+    },
+    {
+     "kind": "li",
+     "text": "Ghép tạng (đặc biệt là ghép tạng đặc). Sau ghép tạng đặc, nhiễm trùng liên quan đến người hiến và tái hoạt hóa mô bệnh học tiềm ẩn là những cơ chế phổ biến nhất (chứ không phải nhiễm trùng de novo). Khởi phát nhiễm trùng có phân bố hai chiều, thường xảy ra < 6 tháng sau khi ghép hoặc > 2 năm sau đó. (28797485)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh ác tính huyết học."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế miễn dịch, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệu pháp steroid mãn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất ức chế TNF (histoplasmosis là bệnh nấm xâm lấn phổ biến nhất trong bối cảnh này). (32000281)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế tyrosine kinase Bruton (acalabrutinib, ibrutinib, zanubrutinib)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tác nhân làm suy giảm bạch cầu (đặc biệt là alemtuzumab)."
+    },
+    {
+     "kind": "s",
+     "anchor": "tb",
+     "text": "[9/12] Yếu tố nguy cơ mắc lao (TB)",
+     "links": [
+      [
+       "tuberculosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ phơi nhiễm lao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Địa lý:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sinh ra ở một quốc gia có tỷ lệ mắc bệnh lao cao (có thể là yếu tố nguy cơ mạnh nhất)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sống trong một khu vực lưu hành."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Du lịch rộng rãi đến một khu vực đặc hữu cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Tiền sử cá nhân bị lao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Tiếp xúc gần với bệnh lao hoạt động."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ tái kích hoạt/tiến triển:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HIV (tăng nguy cơ ~ 50- 100 lần)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ghép tạng (tăng nguy cơ ~ 50 lần)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận mạn tính (tăng nguy cơ ~ 15 lần)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế TNF (tăng nguy cơ ~ 5 lần, thảo luận thêm bên dưới:). (ERS handbook 3rd ed.)",
+     "links": [
+      [
+       "pulm-id",
+       "lung_disease_related_to_TNF-inhibitor_therapy"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh tiểu đường (tăng nguy cơ ~ 3 lần). (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các thuốc ức chế miễn dịch khác (ví dụ, > 15 mg/ngày prednisone trong > 1 tháng).",
+     "compare": "Other immunosuppressive medications (e.g., >15 mg/day prednisone for >1 month)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau đớn (đặc biệt là huyết học)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiện rượu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi già."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy dinh dưỡng."
+    },
+    {
+     "kind": "s",
+     "anchor": "nocardia",
+     "text": "[10/12] Yếu tố nguy cơ nhiễm Nocardia",
+     "links": [
+      [
+       "nocardia",
+       "epidemiology"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị ung thư: Nguy cơ nhiễm Nocardia dường như là kết quả của các phương pháp điều trị ung thư (ví dụ: hóa trị, steroid, liệu pháp tế bào gốc). Tác dụng của alemtuzumab hoặc purine tương tự có thể tồn tại trong nhiều tháng đến vài năm sau khi dùng. (36314911)"
+    },
+    {
+     "kind": "li",
+     "text": "Ghép tạng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ phụ thuộc vào cơ quan được cấy ghép: (36314911, 33376366)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ghép tim hoặc phổi có nguy cơ 1-3.5%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thận hoặc gan: < 1% nguy cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố nguy cơ bổ sung cho bệnh tiểu đêm ở quần thể này:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nồng độ máng cao của chất ức chế calcineurin."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liều steroid cao."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhiễm CMV trong vòng sáu tháng trước đó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ nhiễm trùng cao nhất ngay sau khi ghép, nhưng ~ 15% nhiễm trùng có thể xảy ra > 5 năm sau khi ghép. (36314911)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý: Trimethoprim-sulfamethoxazole dự phòng không ngăn ngừa nhiễm Nocardia một cách đáng tin cậy. (32629491)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị ức chế miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng steroid mãn tính (thậm chí liều thấp đến 10-15 mg/ngày prednisone làm tăng nguy cơ). (Fishman 2023)",
+     "compare": "Chronic steroid use (even doses as low as 10-15 mg/day prednisone increase risk). (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế TNF."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tocilizumab. (32629491)"
+    },
+    {
+     "kind": "li",
+     "text": "HIV (số CD4 < 100-200/uL). (33418019)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh phổi cấu trúc (đặc biệt là kết hợp với steroid uống/hít): (32629491; 33376366)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn phế quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COPD nâng cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh bụi phổi silic."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân khỏe mạnh rõ ràng (~ 0-20% bệnh nhân)."
+    },
+    {
+     "kind": "s",
+     "anchor": "cmv",
+     "text": "[11/12] Dịch tễ học viêm phổi do CMV",
+     "links": [
+      [
+       "viral-pneumonia",
+       "CMV_pneumonia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ghép tế bào gốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi thường xảy ra trong vòng 1-3 tháng đầu sau ghép. Tuy nhiên, dự phòng CMV có thể chuyển sang các thời điểm sau."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CMV gây ra hầu hết các bệnh nhiễm virus (và, trong một số loạt, hầu hết viêm phổi). Tuy nhiên, dự phòng có thể làm giảm đáng kể tình trạng này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ mắc bệnh là ~ 10-40% tổng thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố nguy cơ bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Huyết thanh của người cho hoặc người nhận (nguy cơ cao nhất với người cho âm tính với CMV và người nhận dương tính với CMV, do thiếu khả năng miễn dịch đặc hiệu CMV được chuyển từ người cho)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ghép tế bào gốc đồng loài."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tuổi cao."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh ghép gan cấp tính so với chủ."
+    },
+    {
+     "kind": "li",
+     "text": "Ghép tạng đặc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau ghép phổi, CMV là nhiễm trùng phổ biến thứ 2 (sau nhiễm trùng phổi do vi khuẩn). (34673023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi thường xảy ra từ 1-6 tháng sau ghép (trong thời gian đó CMV có thể là nguyên nhân phổ biến nhất gây nhiễm virus). Tuy nhiên, dự phòng CMV có thể chuyển sang thời điểm sau này, với nguy cơ tăng lên sau khi ngưng thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ cao nhất với người hiến tặng CMV dương tính và người nhận CMV âm tính (khác với ghép tế bào gốc, như đã thảo luận ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "HIV :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CMV thường được phân lập từ phổi. Tuy nhiên, vai trò của CMV trong việc gây bệnh phổi ở người nhiễm HIV vẫn còn được tranh luận. (Murray 2022) CMV không được coi là mầm bệnh quan trọng trong hầu hết các trường hợp. (Shepard 2019)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi lâm sàng và CMV lan tỏa phổ biến hơn khi số lượng CD4 < 50/uL. Nhiễm CMV ngoài lồng ngực cũng hỗ trợ khả năng viêm phổi CMV liên quan đến lâm sàng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CMV ở bệnh nhân AIDS thường là sự kết hợp của pneumocystis cộng với CMV, với pneumocystis là mầm bệnh chiếm ưu thế (không giống như ở bệnh nhân ghép tạng, biểu hiện bằng viêm phổi CMV thuần túy). Viêm phổi CMV có thể là một cân nhắc trong số những bệnh nhân xấu đi sau khi điều trị bằng pneumocystis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm CMV có liên quan đến vi hạt/macrondules và đục thủy tinh thể loang lổ thường xuyên hơn pneumocystis (thường gây ra đục thủy tinh thể đồng nhất hơn). (35534126)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân suy giảm miễn dịch khác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệu pháp steroid mãn tính."
+    },
+    {
+     "kind": "s",
+     "anchor": "hsv",
+     "text": "[12/12] Dịch tễ học viêm phổi do HSV",
+     "links": [
+      [
+       "viral-pneumonia",
+       "HSV_pneumonia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân ghép gan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông thường trong vài tháng đầu sau ghép."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HSV ít phổ biến hơn CMV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ viêm phổi sau ghép từ 1-10%."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế miễn dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Hóa trị, ác tính."
+    },
+    {
+     "kind": "li",
+     "text": "HIV :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HSV thường được nuôi cấy từ dịch tiết đường hô hấp, nhưng nhìn chung nó là một chất gây ô nhiễm. Có thể có sự tham gia của HSV đường hô hấp dưới vào HIV, nhưng hiếm gặp. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi do HSV có thể liên quan đến số lượng CD4 thấp hơn (ví dụ: < 200/uL)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nặng thở máy? (24394829) Tuy nhiên, HSV có thể chỉ liên quan đến mức độ nghiêm trọng của bệnh, chứ không phải là nguyên nhân gây nhiễm trùng xâm lấn. (25749257)"
+    }
+   ]
+  },
+  {
+   "title": "Tác nhân cần nghĩ tới theo hình ảnh học",
+   "en": "organisms to consider based on radiology",
+   "anchor": "organisms_to_consider_based_on_radiology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Hình ảnh kính mờ (GGO) lan tỏa chiếm ưu thế",
+     "links": [
+      [
+       "ggo",
+       "diffuse_ground-glass_opacities"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Pneumocystis.",
+     "links": [
+      [
+       "pjp",
+       "chest_CT_scan"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi do virus, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Herpesviruses:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "CMV.",
+     "links": [
+      [
+       "viral-pneumonia",
+       "CMV_pneumonia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "HSV.",
+     "links": [
+      [
+       "viral-pneumonia",
+       "HSV_pneumonia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COVID."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "RSV.",
+     "links": [
+      [
+       "viral-pneumonia",
+       "respiratory_syncytial_virus_(RSV)"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tràn dịch màng phổi"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi do vi khuẩn."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh lao."
+    },
+    {
+     "kind": "li",
+     "text": "Cryptococcus neoformans."
+    },
+    {
+     "kind": "li",
+     "text": "(Xem xét chọc dò dịch màng phổi của bất kỳ tràn dịch phức tạp/có tổ hợp lớn hoặc X quang.)"
+    },
+    {
+     "kind": "s",
+     "text": "Nốt dạng chồi cây",
+     "links": [
+      [
+       "nodule",
+       "centrilobular_branching_nodules_(tree-in-bud_pattern)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phế quản phổi do vi khuẩn hoặc virus.",
+     "links": [
+      [
+       "cap",
+       "bronchopneumonia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Mycobacteria (M. tuberculosis hoặc mycobacteria không lao)."
+    },
+    {
+     "kind": "li",
+     "text": "Nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm đặc hữu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspergillus có tổn thương khí phế quản."
+    },
+    {
+     "kind": "s",
+     "text": "Nốt phổi lớn",
+     "links": [
+      [
+       "nodule",
+       "macronodules"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm đặc hữu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm mốc (ví dụ, Aspergillus, Mucorales spp.)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng Nocardia.",
+     "links": [
+      [
+       "nocardia",
+       "chest_imaging"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuyên tắc phổi nhiễm khuẩn.",
+     "links": [
+      [
+       "endo",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi tròn.",
+     "links": [
+      [
+       "cap",
+       "lobar"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi không điển hình: Sốt thỏ, sốt Q."
+    },
+    {
+     "kind": "li",
+     "text": "Mycobacteria (M. tuberculosis hoặc mycobacteria không lao)."
+    },
+    {
+     "kind": "s",
+     "text": "Tạo hang",
+     "links": [
+      [
+       "cavitation",
+       "causes_of_cavitation"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Vi khuẩn thường gặp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi hoại tử.",
+     "links": [
+      [
+       "cap",
+       "cavitary"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc phổi nhiễm khuẩn.",
+     "links": [
+      [
+       "endo",
+       "septic_pulmonary_emboli"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp xe phổi.",
+     "links": [
+      [
+       "lung-abscess",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khuôn mẫu:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh aspergillosis phổi xâm lấn.",
+     "links": [
+      [
+       "aspergillosis",
+       "radiology"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "CCPA (aspergillosis phổi hang động mãn tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Mucormycosis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus.",
+     "links": [
+      [
+       "cryptococcus",
+       "thoracic_radiology_of_cryptococcus"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm lưỡng hình:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nấm Coccidioidomycosis:"
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "Cầu khuẩn phổi cấp tính bay hơi trong ~ 5%.",
+     "links": [
+      [
+       "cocci",
+       "acute_pulmonary_coccidioidomycosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "Khoang mãn tính cũng có thể xảy ra.",
+     "links": [
+      [
+       "cocci",
+       "chronic_pulmonary_coccidioidomycosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Histoplasmosis, phổi mạn tính.",
+     "links": [
+      [
+       "histoplasmosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Blastomycosis, mạn tính.",
+     "links": [
+      [
+       "blastomycosis",
+       "radiology_of_chronic_blastomycosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Vi khuẩn Mycobacteria:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "M. tuberculosis, sau nguyên phát.",
+     "links": [
+      [
+       "tuberculosis",
+       "postprimary_tuberculosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mycobacteria không lao.",
+     "links": [
+      [
+       "ntm",
+       "fibrocavitary_disease"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nocardia.",
+     "links": [
+      [
+       "nocardia",
+       "chest_imaging"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Actinomyces.",
+     "links": [
+      [
+       "actinomycosis",
+       "radiology"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rhodococcus equi.",
+     "links": [
+      [
+       "other-bacteria",
+       "Rhodococcus_equi"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tularemia.",
+     "links": [
+      [
+       "bacterial-pneumonia",
+       "Francisella_tularensis_(tularemia)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U nhú khí phế quản.",
+     "links": [
+      [
+       "airway",
+       "respiratory_papillomatosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Echinococcus.",
+     "links": [
+      [
+       "lung-abscess",
+       "echinococcosis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Hạch to",
+     "links": [
+      [
+       "lymphadenopathy",
+       "causes_of_mediastinal_and/or_hilar_lymphadenopathy"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Vi khuẩn Mycobacteria:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "M. tuberculosis (bệnh lao nguyên phát)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mycobacteria không lao (NTM)."
+    },
+    {
+     "kind": "li",
+     "text": "Nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường xuyên nhất là histoplasmosis hoặc coccidioidomycosis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ít phổ biến hơn là blastomycosis hoặc cryptococcosis. (32433841)"
+    },
+    {
+     "kind": "li",
+     "text": "Vi khuẩn (chủ yếu là sinh vật không điển hình):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tularemia."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yersinia pestis (bệnh dịch hạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh than."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Psittacosis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Coxiella burnetii (sốt Q)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mycoplasma pneumoniae."
+    },
+    {
+     "kind": "li",
+     "text": "Vi rút:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EBV (vi rút Epstein-Barr)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "VZV (virus varicella zoster)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cúm H1N1."
+    }
+   ]
+  },
+  {
+   "title": "Xét nghiệm chẩn đoán cần cân nhắc trong nhiễm trùng phổi phức tạp",
+   "en": "diagnostic tests to consider for complex pulmonary infection",
+   "anchor": "diagnostic_tests_to_consider_for_complex_pulmonary_infection",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "noninvasive",
+     "text": "Các xét nghiệm có thể dùng để đánh giá bệnh phổi do viêm hoặc nhiễm trùng"
+    },
+    {
+     "kind": "s",
+     "text": "[#1] Bộ xét nghiệm cơ bản ban đầu"
+    },
+    {
+     "kind": "li",
+     "text": "Công thức máu toàn phần có sự khác biệt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Tăng bạch cầu ái toan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Tăng lympho bào không điển hình.",
+     "links": [
+      [
+       "pulm-id",
+       "atypical_lymphocytosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? NLR (tỷ lệ bạch cầu trung tính/bạch cầu lympho)."
+    },
+    {
+     "kind": "li",
+     "text": "CRP & procalcitonin (giải thích:).",
+     "links": [
+      [
+       "ams",
+       "procalcitonin_&_CRP_(C-reactive_protein)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Cấy máu x 2."
+    },
+    {
+     "kind": "li",
+     "text": "Kháng nguyên phế cầu khuẩn nước tiểu & Legionella."
+    },
+    {
+     "kind": "li",
+     "text": "MRSA nares PCR (đặt hàng \"ASAP\" hoặc \"preop\" thay vì giao thức sàng lọc, để đẩy nhanh quá trình này)."
+    },
+    {
+     "kind": "li",
+     "text": "PCR mũi họng (COVID, RSV, cúm +/- virus đường hô hấp mở rộng)."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết thanh học HIV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân không biết tình trạng HIV, nên có ngưỡng thấp để đánh giá HIV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trung tâm Kiểm soát Dịch bệnh Hoa Kỳ khuyến cáo nên tầm soát HIV khá rộng rãi, vì vậy điều này là hợp lý bất cứ khi nào có câu hỏi về HIV có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Phân tích đờm (nếu có thể):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhuộm Gram & nuôi cấy vi khuẩn gây bệnh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhuộm Gram và nuôi cấy nấm mốc."
+    },
+    {
+     "kind": "s",
+     "text": "[#2] Các xét nghiệm bổ sung cần cân nhắc theo xác suất mắc bệnh trước xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Quan tâm đến viêm phổi do pneumocystis:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết thanh Beta-D-Glucan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PJP PCR (gây ra đờm)."
+    },
+    {
+     "kind": "li",
+     "text": "Mối quan tâm đối với mycoses đặc hữu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng nguyên cryptococcus huyết thanh (CrAg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng nguyên Histoplasma niệu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng nguyên Blastomyces niệu."
+    },
+    {
+     "kind": "li",
+     "text": "Mối quan tâm đối với bệnh aspergillosis phổi xâm lấn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết thanh beta-D-glucan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Galactomannan huyết thanh (hữu ích hơn trong giảm bạch cầu trung tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Mối quan tâm đối với nocardia:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đờm Nocardia nhuộm & nuôi cấy (yêu cầu một thứ tự riêng biệt)."
+    },
+    {
+     "kind": "li",
+     "text": "Quan tâm đến bệnh lao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đờm (do hoặc tự phát) để phết tế bào AFB và nuôi cấy x 3 (q 8 giờ, bao gồm một mẫu sớm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đờm cho PCR lao x 1."
+    },
+    {
+     "kind": "s",
+     "text": "[#3] CT ngực"
+    },
+    {
+     "kind": "li",
+     "text": "CT scan là phương pháp điều tra cơ bản về viêm phổi, đặc biệt ở những bệnh nhân suy giảm miễn dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Các bất thường trên CT scan có thể thu hẹp chẩn đoán phân biệt và điều tra trực tiếp sau đó. Do đó, chụp CT nên được thực hiện sớm."
+    },
+    {
+     "kind": "s",
+     "text": "[#4] Chọc dò dịch màng phổi"
+    },
+    {
+     "kind": "li",
+     "text": "Kích thước và độ phức tạp của tràn dịch màng phổi có thể giúp đánh giá nguy cơ/lợi ích của việc lấy mẫu màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Năng suất nuôi cấy dịch màng phổi có thể tăng lên 60% khi được tiêm trực tiếp vào chai nuôi cấy máu. (32034433)"
+    },
+    {
+     "kind": "s",
+     "text": "[#5] Sinh thiết tổn thương dễ tiếp cận"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc sinh thiết đấm vào bất kỳ tổn thương da nào."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương dạng nốt: xem xét sinh thiết kim xuyên thành ngực, đặc biệt đối với các tổn thương lớn hơn nằm sát màng phổi."
+    },
+    {
+     "kind": "s",
+     "text": "[#6] Nội soi phế quản"
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm cơ bản cho tất cả bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Nuôi cấy vi khuẩn & nhuộm Gram."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Nuôi cấy nấm & nhuộm Gram."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Nhuộm AFB (Acid-Fast Bacilli) và nuôi cấy vi khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lượng tế bào vi sai."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tế bào học (ví dụ, để đánh giá tác dụng tế bào học của virus, nhiễm nấm)."
+    },
+    {
+     "kind": "li",
+     "text": "Các bài kiểm tra cần xem xét có chọn lọc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pneumocystis:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhuộm tế bào học (nhạy cảm hơn ở HIV so với không nhiễm HIV)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PCR."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspergillus:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Aspergillus PCR.",
+     "links": [
+      [
+       "aspergillosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bal galactomannan.",
+     "links": [
+      [
+       "pulm-id",
+       "galactomannan"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PCR lao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhuộm và nuôi cấy Nocardia (phải được đặt hàng cụ thể).",
+     "compare": "Nocardia stain and culture (must be ordered specifically)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Multiplex PCR cho virus đường hô hấp mắc phải trong cộng đồng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Herpesviruses: Chỉ phát hiện khi nghi ngờ (CMV và HSV tạo ra nhiều dương tính giả)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "CMV PCR.",
+     "links": [
+      [
+       "viral-pneumonia",
+       "CMV_pneumonia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "HSV PCR.",
+     "links": [
+      [
+       "viral-pneumonia",
+       "HSV_pneumonia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "VZV PCR.",
+     "links": [
+      [
+       "viral-pneumonia",
+       "VZV_pneumonia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm PCR cho các mầm bệnh không điển hình:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Legionella."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Mycoplasma."
+    }
+   ]
+  },
+  {
+   "title": "Kháng sinh kinh nghiệm trong nhiễm trùng phổi phức tạp",
+   "en": "empiric antibiotic therapy for complex pulmonary infections",
+   "anchor": "empiric_antibiotic_therapy_for_complex_pulmonary_infections",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Cách tiếp cận sau đây không phải là tối ưu cho mọi trường hợp nhiễm trùng phổi, nhưng thường là một nơi hợp lý để bắt đầu."
+    },
+    {
+     "kind": "s",
+     "text": "[1] Kháng sinh bao phủ tác nhân không điển hình"
+    },
+    {
+     "kind": "li",
+     "text": "Trong hầu hết các trường hợp viêm phổi mắc phải tại cộng đồng, thường nên dùng kháng sinh có tác dụng trên các tác nhân không điển hình."
+    },
+    {
+     "kind": "li",
+     "text": "Doxycycline thường được ưu tiên hơn azithromycin vì có phổ tác dụng rộng hơn (xem thảo luận về cách lựa chọn giữa doxycycline và azithromycin tại đây).",
+     "links": [
+      [
+       "antibiotics",
+       ""
+      ],
+      [
+       "antibiotics",
+       "azithromycin_vs._doxycycline"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[2] Kháng sinh nền bao phủ các tác nhân điển hình"
+    },
+    {
+     "kind": "li",
+     "text": "Ceftriaxone thường được sử dụng cho viêm phổi mắc phải tại cộng đồng."
+    },
+    {
+     "kind": "li",
+     "text": "Cefepime hoặc piperacillin-tazobactam có thể được sử dụng để bao gồm Pseudomonas hoặc các sinh vật kháng thuốc (các yếu tố nguy cơ đối với Pseudomonas được liệt kê ở trên).",
+     "links": [
+      [
+       "pulm-id",
+       "pseudomonas"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Trimethoprim-sulfamethoxazole có thể được sử dụng nếu có nghi ngờ trung gian về một mầm bệnh vi khuẩn điển hình kết hợp với mối quan tâm đối với Pneumocystis. Trimethoprim-sulfamethoxazole cung cấp độ che phủ hợp lý cho các mầm bệnh điển hình (ví dụ, phế cầu khuẩn, MSSA, gram âm), đồng thời bao phủ Pneumocystis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "{ Doxycycline + trimethoprim-sulfamethoxazole 10 mg/kg/ngày chia liều + steroid } cung cấp độ bao phủ cho các mầm bệnh không điển hình, vi khuẩn điển hình, Pneumocystis và một số hoạt động MRSA (cả doxycycline và trimethoprim-sulfamethoxazole thường hoạt động chống lại MRSA).",
+     "compare": "{ Doxycycline + trimethoprim-sulfamethoxazole 10 mg/kg/day in divided doses + steroid } provides coverage for atypical pathogens, typical bacteria, Pneumocystis, and some MRSA activity (both doxycycline and trimethoprim-sulfamethoxazole are often active against MRSA)."
+    },
+    {
+     "kind": "s",
+     "text": "[3] Có cần bao phủ MRSA không?"
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ được liệt kê ở trên."
+    },
+    {
+     "kind": "li",
+     "text": "Các lựa chọn điều trị bao gồm vancomycin, linezolid, hoặc ceftaroline."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về việc lựa chọn kháng sinh chống MRSA là ở đây:)",
+     "links": [
+      [
+       "antibiotics",
+       "therapy_for_resistant_gram_positives:_vancomycin_vs._linezolid_vs._daptomycin_vs._ceftaroline"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[4] Có cần bao phủ Pneumocystis không?"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc điều trị nhắm vào Pneumocystis trong các trường hợp sau."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Chụp CT phù hợp với Pneumocystis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Các yếu tố nguy cơ dịch tễ học đối với Pneumocystis (thảo luận ở trên).",
+     "links": [
+      [
+       "pulm-id",
+       "pneumocystis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Độ che phủ của Pneumocystis thường đạt được với trimethoprim-sulfamethoxazole kết hợp với liệu pháp steroid."
+    },
+    {
+     "kind": "s",
+     "text": "[5] Có cần điều trị theo kinh nghiệm đối với viêm phổi do nấm không?"
+    },
+    {
+     "kind": "li",
+     "text": "Những trường hợp sau đây cần cân nhắc dùng thuốc kháng nấm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ức chế miễn dịch nặng (đặc biệt là giảm bạch cầu trung tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hình ảnh X quang gợi ý mầm bệnh nấm (ví dụ, nốt sần, cavitation, dấu hiệu quầng, dấu hiệu sụn chêm)."
+    },
+    {
+     "kind": "li",
+     "text": "Tùy chọn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Voriconazole hoặc isavuconazole nói chung là những lựa chọn thuận lợi, tương đối không độc hại. Isavuconazole có phổ kháng nấm rộng hơn, bao gồm cả các nấm gây bệnh mucormycosis nếu nghi ngờ bệnh này (ví dụ ở bệnh nhân đái tháo đường hoặc giảm bạch cầu trung tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amphotericin cung cấp độ bao phủ rộng nhưng gây độc cho thận, vì vậy điều này thường nên tránh trừ khi có chỉ số nghi ngờ nhiễm nấm quá cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Các thuốc nhóm echinocandin được dùng để điều trị theo kinh nghiệm khi nghi nhiễm Candida huyết, nhưng thường không phải là lựa chọn ưu tiên cho viêm phổi do nấm."
+    }
+   ]
+  },
+  {
+   "title": "Beta-D-glucan huyết thanh",
+   "en": "serum beta-D glucan",
+   "anchor": "serum_beta-D_glucan",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "nấm nào chứa beta-D-glucan"
+    },
+    {
+     "kind": "li",
+     "text": "Beta-D-glucan là một thành phần thành tế bào có trong hầu hết các loại nấm, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pneumocystis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Candida."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspergillus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Histoplasma, Coccidioides."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các loại nấm khác: Fusarium, Acremonium, Trichosporon, Scedosporium, Saccharomyces."
+    },
+    {
+     "kind": "li",
+     "text": "Một số loại nấm không tạo ra một lượng đáng kể beta-D-glucan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Blastomyces."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus (mặc dù beta-D-glucan có thể được phát hiện ở một số bệnh nhân bị bệnh lan tỏa). (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mucorales spp. (bao gồm Mucor và Rhizopus)."
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên nhân dương tính giả (BDG tăng khi không có nhiễm nấm xâm lấn)"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Can thiệp y tế liên quan đến tiếp xúc với màng cellulose:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quản lý các chế phẩm máu, albumin, hoặc IVIG (globulin miễn dịch tiêm tĩnh mạch). Việc xử lý các sản phẩm này đòi hỏi phải tiếp xúc với cellulose."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lọc máu bằng bộ lọc chứa cellulose."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chăm sóc vết thương bằng cách sử dụng bao bì gạc hoặc bọt biển. (Murray 2022; 33044240)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong những trường hợp này, nồng độ beta-D-glucan thường sẽ giảm nhanh sau khi ngừng tiếp xúc. Do đó, xét nghiệm lặp lại có thể âm tính. (31729203)"
+    },
+    {
+     "kind": "li",
+     "text": "[2] Tiếp xúc với vi khuẩn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thực dân nặng với Candida/nấm mốc, chủ yếu kết hợp với hàng rào biểu mô ruột bị tổn thương (ví dụ, viêm niêm mạc, chuyển vị ruột trong sốc nhiễm khuẩn nặng). (30561560, 31729203)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm một số vi khuẩn hiếm khi có thể gây ra xét nghiệm dương tính: (31729203)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Streptococcus spp. bao gồm S. pneumoniae."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Một số vi khuẩn Gram âm, chẳng hạn như Pseudomonas spp. (18540808)"
+    },
+    {
+     "kind": "li",
+     "text": "(Lưu ý: xét nghiệm không bị ảnh hưởng bởi piperacillin-tazobactam.) (33044240)"
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân của âm tính giả"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng sắc tố huyết thanh (bilirubin, triglyceride)."
+    },
+    {
+     "kind": "li",
+     "text": "Azithromycin hoặc pentamidine tiêm tĩnh mạch. (31729203)"
+    },
+    {
+     "kind": "s",
+     "text": "nhận xét chung về beta-D-glucan"
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu suất tổng thể đối với nhiễm nấm xâm lấn (trừ Pneumocystis):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Beta-D-glucan nhạy ~ 77% và ~ 85% đặc hiệu cho nhiễm nấm xâm lấn. (31729203)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu cần hai kết quả dương tính liên tiếp, điều này làm tăng đáng kể độ đặc hiệu (99% trong một nghiên cứu) nhưng cũng làm giảm độ nhạy xuống 50%. (31729203)"
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm beta-D-glucan dương tính phải được xem xét cẩn thận trong bối cảnh của từng bệnh nhân, tình trạng miễn dịch của họ, nguyên nhân tiềm ẩn của kết quả dương tính giả và X quang của họ (ví dụ: chụp CT ngực). (31585478) Việc sử dụng beta-D-glucan thay đổi tùy thuộc vào loại nghi ngờ nhiễm nấm, như được thảo luận trong các phần dưới đây.",
+     "compare": "A positive beta-D-glucan assay must be considered carefully in the context of the individual patient, their immune status, potential causes of false-positive results, and their radiology (e.g., thoracic CT scan). ( 31585478 ) The use of beta-D-glucan varies depending on the suspected type of fungal infection, as discussed in the sections below."
+    },
+    {
+     "kind": "s",
+     "anchor": "bdgpcp",
+     "text": "Giá trị của beta-D-glucan trong chẩn đoán nhiễm Pneumocystis"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán nhiễm Pneumocystis ở người HIV(-)"
+    },
+    {
+     "kind": "li",
+     "text": "Giá trị ngưỡng chuẩn (> 80 pg/ml) có độ nhạy ~ 86-88% và độ đặc hiệu ~ 83-85%. (30561560, 32479781)"
+    },
+    {
+     "kind": "li",
+     "text": "Giá trị ngưỡng cao (> 200 pg/ml) có độ nhạy 70% và độ đặc hiệu 100%. Với sự hiện diện của PCR dương tính, điều này lập luận mạnh mẽ cho bệnh xâm lấn (chứ không phải là xâm chiếm). (30561560)"
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu suất ở bệnh nhân suy hô hấp nặng tại khoa Hồi sức tích cực: Bệnh nhân bị bệnh nặng có nhiều khả năng có gánh nặng sinh vật cao hơn, có thể cải thiện độ nhạy của xét nghiệm. Một nghiên cứu cho thấy ở những bệnh nhân nặng, với giá trị ngưỡng 150 pg/ml có độ nhạy 94% nhưng độ đặc hiệu tương đối thấp (67%). Độ đặc hiệu thấp hơn có thể phản ánh mức độ phức tạp cao hơn của bệnh nhân bị bệnh nặng (ví dụ, những người có nhiều khả năng bị nhiễm nấm xâm lấn khác). (39304817)"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán nhiễm Pneumocystis ở người HIV(+)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, hiệu suất của beta-D-glucan có phần tốt hơn ở bệnh nhân HIV (+) vì họ thường có gánh nặng sinh vật lớn hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Nghiên cứu lớn nhất liên quan đến việc phân tích 252 bệnh nhân AIDS và nhiễm trùng cơ hội: (21690628)"
+    },
+    {
+     "kind": "li",
+     "text": "Trong số tất cả các bệnh nhân, 173/252 bệnh nhân được chẩn đoán mắc PJP:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có PJP có nồng độ beta-D-glucan với trung vị là 408 pg/ml (IQR 209-500 pg/ml)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân không có PJP có nồng độ beta-D-glucan với trung vị 37 pg/ml (IQR 31-235 pg/ml)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giá trị ngưỡng 80 pg/mL cho độ nhạy 92% và độ đặc hiệu 65%."
+    },
+    {
+     "kind": "li",
+     "text": "Trong số các bệnh nhân có triệu chứng hô hấp, 139/159 bệnh nhân được chẩn đoán mắc PJP. (23698062) Giá trị ngưỡng 80 pg/ml cho độ nhạy 93% và độ đặc hiệu 75%."
+    },
+    {
+     "kind": "s",
+     "anchor": "bdgasp",
+     "text": "Giá trị của beta-D-glucan trong chẩn đoán nhiễm Aspergillus phổi xâm lấn"
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung: beta-D-glucan không nên được sử dụng làm xét nghiệm duy nhất, nhưng nó có thể hữu ích khi kết hợp với galactomannan. (ESCMID 18)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhạy cảm với aspergillosis phổi xâm lấn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ nhạy ~ 75%. (31970725)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ nhạy không giảm khi sử dụng thuốc chống nấm. Beta-D-glucan có độ nhạy tốt hơn galactomannan ở những bệnh nhân không bị bạch cầu trung tính."
+    },
+    {
+     "kind": "li",
+     "text": "Độ đặc hiệu sẽ khác nhau tùy thuộc vào bối cảnh lâm sàng. Beta-D-glucan ít đặc hiệu hơn đối với bệnh aspergillosis. Trong một kịch bản lâm sàng gợi ý nhiễm aspergillosis xâm lấn, kết quả dương tính có thể có độ đặc hiệu hợp lý (có lẽ ~ 80%). (31970725) Các nguyên nhân khác nhau của xét nghiệm beta-D-glucan dương tính được liệt kê ở trên."
+    },
+    {
+     "kind": "s",
+     "anchor": "bdgcan",
+     "text": "Beta-D-glucan trong chẩn đoán nhiễm Candida máu"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân ICU nghi ngờ nhiễm nấm candida xâm lấn, độ nhạy và độ đặc hiệu của beta-D-glucan là ~ 80% (với hiệu suất thấp hơn đối với nhiễm trùng ổ bụng khu trú). Điều này làm cho BDG có khả năng hữu ích ở bệnh nhân ICU nhiễm trùng nghi ngờ nhiễm nấm candida. Tuy nhiên, nếu BDG được áp dụng rộng rãi cho những bệnh nhân có xác suất nhiễm Candida trước khi nhiễm thấp, nó sẽ dẫn đến tỷ lệ kết quả dương tính giả cao. (29376927)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng giá trị cắt> 80 pg/mL có thể cải thiện độ nhạy, có khả năng mang lại hiệu suất thử nghiệm tổng thể tốt nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng giá trị cắt> 200-250 pg/mL sẽ cải thiện độ đặc hiệu."
+    },
+    {
+     "kind": "li",
+     "text": "Trong số các bệnh nhân ICU, chỉ có nhiễm nấm bệnh viện thường liên quan đến BDG dương tính là Candida spp., Pneumocystis spp., và Aspergillus spp. (31585478) Chúng thường có thể được phân biệt dựa trên bối cảnh lâm sàng, đặc biệt là hình ảnh ngực:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "BDG dương tính mà không có suy hô hấp gợi ý nhiễm Candida."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "BDG dương tính với các đục thủy tinh thể lan tỏa trên hình ảnh ngực gợi ý Pneumocystis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "BDG dương tính với các nốt mờ và hang trên hình ảnh ngực gợi ý Aspergillus."
+    },
+    {
+     "kind": "li",
+     "text": "Beta-D-glucan có thể được sử dụng lý tưởng tương tự như procalcitonin, chủ yếu như một công cụ ngăn chặn vi khuẩn. Hướng dẫn ECMM/ISHAM/ASM khuyên không nên sử dụng nó để kích hoạt bắt đầu điều trị. (41117944)"
+    }
+   ]
+  },
+  {
+   "title": "Galactomannan",
+   "en": "galactomannan",
+   "anchor": "galactomannan",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Chất này còn được gọi là \"kháng nguyên aspergillus\"."
+    },
+    {
+     "kind": "li",
+     "text": "Galactomannan là một polysaccharide được tìm thấy trong thành tế bào của một số loài nấm (tương tự như beta-D-glucan)."
+    },
+    {
+     "kind": "li",
+     "text": "Trên lâm sàng, galactomannan được sử dụng để chẩn đoán bệnh aspergillosis xâm lấn."
+    },
+    {
+     "kind": "s",
+     "text": "Độ nhạy trong chẩn đoán nhiễm Aspergillus phổi xâm lấn"
+    },
+    {
+     "kind": "li",
+     "text": "Điểm cắt phổ biến nhất là chỉ số > 0,5. Một số hướng dẫn của châu Âu khuyến nghị mức cắt> 1,0 chỉ số mật độ quang học, nhưng những người thực hành này cũng có quyền truy cập vào một loạt các xét nghiệm aspergillus rộng hơn so với có sẵn ở Hoa Kỳ (bao gồm cả PCR). (33709125)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nặng bạch cầu trung tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm cắt này mang lại độ nhạy ~ 75% và độ đặc hiệu ~ 85%. (Hướng dẫn ATS 2019)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ nhạy là tốt nhất khi số lượng bạch cầu trung tính tuyệt đối < 100 tế bào/uL. (30048345)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân không bạch cầu trung tính: độ nhạy thấp hơn (có lẽ ~ 50%) vì bạch cầu trung tính tuần hoàn sẽ làm sạch kháng nguyên galactomannan. (30299367)"
+    },
+    {
+     "kind": "s",
+     "text": "Độ đặc hiệu"
+    },
+    {
+     "kind": "li",
+     "text": "Độ đặc hiệu chung là tốt (~ 90%) đối với Aspergillus."
+    },
+    {
+     "kind": "li",
+     "text": "Nguyên nhân của mức galactomannan tăng cao bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Nhiễm nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspergillus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Blastomyces, Histoplasma."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Alternaria spp., Acremonium spp., Fusarium spp., Geotrichum, Trichosporon, Paecilomyces, Penicillium spp. (nay đổi tên thành Talaromyces) và Wangiella dermatitidis. (36836246)"
+    },
+    {
+     "kind": "li",
+     "text": "[2] Các nguyên nhân khác của galactomannan tăng cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một vài túi truyền máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IVIG (globulin miễn dịch tiêm tĩnh mạch). (32561442)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kem que."
+    },
+    {
+     "kind": "li",
+     "text": "(Trong lịch sử, piperacillin-tazobactam và playmate đã gây ra kết quả dương tính giả, nhưng hiện tại, đây không phải là vấn đề). (Hướng dẫn ATS 2019, 38228164)"
+    },
+    {
+     "kind": "s",
+     "text": "Galactomannan trong dịch rửa phế quản phế nang (BAL) để chẩn đoán nhiễm Aspergillus phổi xâm lấn"
+    },
+    {
+     "kind": "li",
+     "text": "Điểm cắt được sử dụng phổ biến nhất, theo khuyến nghị của nhà sản xuất, là> 0,5 chỉ số mật độ quang. Điều này mang lại độ nhạy 79% với độ đặc hiệu 84%. (Hướng dẫn ATS 2019) Một số hướng dẫn của châu Âu khuyến nghị cắt chỉ số mật độ quang học> 1,0, nhưng những người hành nghề này cũng có quyền truy cập vào một loạt các xét nghiệm aspergillus rộng hơn so với có sẵn ở Hoa Kỳ (bao gồm cả PCR). (33709125)"
+    },
+    {
+     "kind": "li",
+     "text": "Độ nhạy:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ nhạy của BAL galactomannan vượt trội so với galactomannan huyết thanh. (31729203)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ nhạy có thể đặc biệt cao ở những bệnh nhân không có phế vị, trong đó nhiễm trùng tập trung vào đường hô hấp. (32140409; 31361683) Trong một loạt bệnh nhân bị aspergillosis sau cúm, độ nhạy là 94%. (30299367)"
+    },
+    {
+     "kind": "li",
+     "text": "Tính đặc hiệu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ đặc hiệu vẫn tốt (~ 80-90%). (38228164, 36836246)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "BAL galactomannan có thể tăng lên ở những bệnh nhân nhiễm Aspergillus hoặc Penicillium. (32572532)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong số các bệnh nhân bạch cầu trung tính, các dạng sợi khác có thể cần được xem xét (ví dụ, Fusariosis; xem danh sách ở trên). (38286175)"
+    }
+   ]
+  },
+  {
+   "title": "Tăng lympho bào không điển hình",
+   "en": "atypical lymphocytosis",
+   "anchor": "atypical_lymphocytosis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Tăng tế bào lympho không điển hình trong máu"
+    },
+    {
+     "kind": "p",
+     "text": "Tăng lympho bào không điển hình đôi khi được định nghĩa là > 10% số tế bào lympho xuất hiện dưới dạng tế bào lympho không điển hình. Tuy nhiên, số lượng tế bào lympho không điển hình thấp hơn vẫn có thể cung cấp một đầu mối chẩn đoán hữu ích. Các nguyên nhân phổ biến hơn bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Một loạt các bệnh nhiễm virus, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Herpesviruses, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng bạch cầu đơn nhân (EBV)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "CMV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HIV cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COVID."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi rút Parainfluenza. (27250631)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm gan siêu vi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rubella, rubeola, virus dengue. (34379819)"
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh nhiễm trùng không do virus:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh do xoắn khuẩn Leptospira. (17051497)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh do Toxoplasma."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh do Babesiosis, sốt rét."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ho gà. (34379819)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Histoplasmosis (hiếm). (28070489)"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc, thường là một thành phần của hội chứng DRESS.",
+     "links": [
+      [
+       "eosinophil",
+       "DRESS_syndrome_(drug_reaction_with_eosinophilia_and_systemic_symptoms)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán không chính xác các tế bào lympho không điển hình (ví dụ, các vụ nổ có thể được phân loại không chính xác là tế bào lympho không điển hình bởi một số máy đo huyết áp tự động.)"
+    },
+    {
+     "kind": "s",
+     "text": "tế bào lympho không điển hình trong dịch não tủy"
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân của tế bào lympho không điển hình trong dịch não tủy"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm virus (phổ biến nhất)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EBV, CMV, VZV (HSV ít liên quan đến các tế bào lympho không điển hình)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các enterovirus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Virus Tây sông Nile."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm não Nhật Bản."
+    },
+    {
+     "kind": "li",
+     "text": "Mẫn cảm"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U lympho nguyên phát hệ thần kinh trung ương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương màng não màng phổi do u lympho hệ thống."
+    },
+    {
+     "kind": "s",
+     "text": "điều tra thêm"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Thảo luận với bệnh lý liệu có manh mối hình thái có thể gợi ý chẩn đoán cụ thể hay không."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Đo dòng chảy tế bào để đánh giá u lympho (sự tăng sinh dòng của tế bào lympho)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Nghiên cứu virus PCR."
+    }
+   ]
+  },
+  {
+   "title": "Biến chứng phổi của nhiễm HIV",
+   "en": "pulmonary complications of HIV",
+   "anchor": "pulmonary_complications_of_HIV",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Trong số những bệnh nhân có số lượng CD4 thấp, các mẫu X quang thường không điển hình (so với các mẫu thông thường được quan sát thấy ở những bệnh nhân suy giảm miễn dịch)."
+    },
+    {
+     "kind": "s",
+     "text": "Vi khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Các mầm bệnh vi khuẩn điển hình có thể xảy ra bất kể số lượng CD 4. Trong thời đại hiện đại của liệu pháp kháng retrovirus, đây là nguyên nhân phổ biến nhất gây nhiễm trùng đường hô hấp – đặc biệt là vi khuẩn đóng gói. (Shepard 2019; Walker 2019)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(#1) Streptococcus pneumoniae đặc biệt phổ biến ở những người nhiễm HIV (với tỷ lệ vãng khuẩn huyết tăng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(#2) Haemophilus influenzae."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(#3) Staphylococcus aureus (đặc biệt là trong bối cảnh thuyên tắc phổi nhiễm trùng do sử dụng thuốc tiêm tĩnh mạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Klebsiella pneumoniae."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Legionella phổ biến hơn nhiều so với dân số nói chung."
+    },
+    {
+     "kind": "li",
+     "text": "Pseudomonas có thể xảy ra với CD4 <50-100/uL (đặc biệt là kết hợp với nhập viện gần đây, giảm bạch cầu trung tính hoặc sử dụng kháng sinh phổ rộng). (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Rhodococcus equi (CD4 <100-200/uL).",
+     "links": [
+      [
+       "bacterial-pneumonia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nocardia spp.",
+     "links": [
+      [
+       "nocardia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Vi khuẩn thuộc chi Mycobacterium"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh lao:",
+     "links": [
+      [
+       "tuberculosis",
+       "TB_in_the_context_of_HIV"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lao phổi (bất kỳ số lượng CD4 nào; nhưng tăng với CD4 < 500/uL)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lao lan tỏa/ngoài phổi (ví dụ, lao kê) (CD4 <200/uL)."
+    },
+    {
+     "kind": "li",
+     "text": "Mycobacteria không lao:",
+     "links": [
+      [
+       "ntm",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phức hợp Mycobacterium avium lan tỏa (MAC) có thể xảy ra với số lượng CD4 rất thấp (< 50/uL)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mycobacterium kansasii thường liên quan đến CD4 < 100/uL. (Murray 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "viêm phổi do virus"
+    },
+    {
+     "kind": "li",
+     "text": "Các virus đường hô hấp thông thường do cộng đồng mắc phải (ví dụ, cúm) là phổ biến nhất."
+    },
+    {
+     "kind": "li",
+     "text": "CMV (CD4 <50/uL).",
+     "links": [
+      [
+       "viral-pneumonia",
+       "CMV_pneumonia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "HSV (CD4 <100/uL).",
+     "links": [
+      [
+       "viral-pneumonia",
+       "HSV_pneumonia"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "viêm phổi nấm"
+    },
+    {
+     "kind": "li",
+     "text": "Pneumocystis (CD4 <200/uL).",
+     "links": [
+      [
+       "pjp",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Cryptococcus là nhiễm nấm phổ biến nhất (thường là CD4 <200/uL). Crypto",
+     "links": [
+      [
+       "cryptococcus",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Mycoses đặc hữu: Bệnh khu trú phổ biến hơn khi CD4 > 200/uL, trong khi bệnh lan tỏa có thể phổ biến hơn khi CD4 < 200/uL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh histoplasmosis lan tỏa tiến triển:",
+     "links": [
+      [
+       "histoplasmosis",
+       "progressive_disseminated_histoplasmosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh coccidioidomycosis lan tỏa:",
+     "links": [
+      [
+       "cocci",
+       "disseminated_infection"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm Blastomycosis có độc lực mạnh hơn, do đó ít liên quan đến HIV hơn.",
+     "links": [
+      [
+       "blastomycosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Aspergillosis không phổ biến ở HIV (ví dụ, có thể thấy với CD4 <50-100/uL, và với giảm bạch cầu trung tính do ganciclovir).",
+     "links": [
+      [
+       "aspergillosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "động vật nguyên sinh/ký sinh trùng"
+    },
+    {
+     "kind": "li",
+     "text": "Toxoplasma gondii (hiếm gặp, thường CD4 <50/uL).",
+     "links": [
+      [
+       "parasite",
+       "Toxoplasmosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Giun lươn Strongyloides. (32561442)"
+    },
+    {
+     "kind": "s",
+     "text": "ác tính"
+    },
+    {
+     "kind": "li",
+     "text": "KS (Kaposi sarcoma) (thường là CD4 <50-100/uL). KS",
+     "links": [
+      [
+       "pulm-id",
+       "Kaposi_sarcoma_(KS)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "U lympho không Hodgkin (CD4 <100-200/uL)."
+    },
+    {
+     "kind": "li",
+     "text": "U lympho tràn dịch nguyên phát."
+    },
+    {
+     "kind": "li",
+     "text": "Ung thư phổi (chủ yếu là ung thư biểu mô tuyến):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HIV gây ra sự gia tăng lớn nguy cơ ung thư phổi (ngay cả khi số lượng CD4 được bảo tồn). Tỷ lệ mắc ung thư phổi ở những người nhiễm HIV đang gia tăng, do sự cải thiện trong tuổi thọ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các loại mô học và giai đoạn bệnh khi chẩn đoán tương tự như các quần thể bệnh nhân khác."
+    },
+    {
+     "kind": "s",
+     "text": "bệnh phổi kẽ"
+    },
+    {
+     "kind": "li",
+     "text": "LIP (viêm phổi kẽ bạch cầu lympho; với số lượng CD4 thay đổi)."
+    },
+    {
+     "kind": "li",
+     "text": "NSIP (viêm phổi kẽ không đặc hiệu):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể giống với PJP, nhưng số lượng CD4 thường cao hơn nhiều (> 200/uL)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "NSIP liên quan đến HIV thường ổn định hoặc giải quyết mà không cần điều trị, vì vậy chỉ cần quan sát là cần thiết. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "COP (viêm phổi tổ chức mật mã; với bất kỳ số lượng CD 4)."
+    },
+    {
+     "kind": "li",
+     "text": "HP (viêm phổi quá mẫn; thường CD4 > 350/uL)."
+    },
+    {
+     "kind": "li",
+     "text": "Sarcoidosis (thường CD4 > 200/uL)."
+    },
+    {
+     "kind": "s",
+     "text": "bệnh phổi khác"
+    },
+    {
+     "kind": "li",
+     "text": "PAH (tăng huyết áp động mạch phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh phổi do trung gian."
+    },
+    {
+     "kind": "li",
+     "text": "Khí phế thũng."
+    },
+    {
+     "kind": "li",
+     "text": "Thuyên tắc phổi (~ 2-10 lần tăng nguy cơ huyết khối tĩnh mạch). (Walker 2019)"
+    }
+   ]
+  },
+  {
+   "title": "Sarcoma Kaposi (KS)",
+   "en": "Kaposi sarcoma (KS)",
+   "anchor": "Kaposi_sarcoma_(KS)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Kaposi sarcoma (KS) là một khối u tăng sinh mạch đa trung tâm bao gồm nhiều nốt mạch máu. Nó có liên quan đến herpesvirus 8 ở người (HHV 8)."
+    },
+    {
+     "kind": "li",
+     "text": "KS thường liên quan đến HIV hoặc ghép tạng."
+    },
+    {
+     "kind": "li",
+     "text": "Động lực của KS:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Bệnh nhân bị KS phổi phát triển nhiễm trùng cơ hội có thể trải qua sự tiến triển nhanh chóng của KS, bắt chước nhiễm trùng. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) IRIS (hội chứng tái tạo miễn dịch) có thể làm trầm trọng thêm KS, đôi khi gây tử vong. Điều này có thể là kết quả của các cytokine tiền viêm điều hòa các yếu tố tăng sinh mạch và khối u. (24047065)"
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "KS xảy ra ở ~ 15% bệnh nhân AIDS (mặc dù nó có thể giảm theo thời gian)."
+    },
+    {
+     "kind": "li",
+     "text": "~ 95% trường hợp xảy ra ở nam giới có quan hệ tình dục với nam giới."
+    },
+    {
+     "kind": "li",
+     "text": "Số lượng CD4:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "KS có thể xảy ra ở bất kỳ giai đoạn nhiễm HIV nào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông thường nó xảy ra với số lượng CD4 <50-100/uL."
+    },
+    {
+     "kind": "s",
+     "text": "Triệu chứng"
+    },
+    {
+     "kind": "p",
+     "text": "Da, hạch bạch huyết, đường tiêu hóa và phổi là những hệ cơ quan thường bị ảnh hưởng nhất (nhưng hầu như mọi cơ quan đều có thể bị ảnh hưởng)."
+    },
+    {
+     "kind": "s",
+     "text": "Tổn thương phổi (~33%, có biểu hiện lâm sàng ở 15%)"
+    },
+    {
+     "kind": "li",
+     "text": "Các triệu chứng thường gặp có thể bao gồm khó thở, ho khan và sốt."
+    },
+    {
+     "kind": "li",
+     "text": "~ 85% bệnh nhân mắc bệnh phổi có dấu hiệu da liễu, thường xảy ra trước khi có tổn thương phổi."
+    },
+    {
+     "kind": "li",
+     "text": "KS màng phổi có thể gây tràn dịch màng phổi lớn."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương đường thở thường không có triệu chứng, nhưng có thể gây tắc nghẽn hoặc ho ra máu. (Shepard 2019)"
+    },
+    {
+     "kind": "s",
+     "text": "tổn thương da:"
+    },
+    {
+     "kind": "li",
+     "text": "Có ~60% bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Các tổn thương hồng đến tím/nâu sâu phản ánh sự thoát mạch của hồng cầu vào da."
+    },
+    {
+     "kind": "li",
+     "text": "Các dát ban đầu cuối cùng có thể trở thành các mảng dày và khối u nốt."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương đơn lẻ hoặc cụm tổn thương có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Địa chỉ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường liên quan đến mặt và chân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lòng bàn tay không bị thương."
+    },
+    {
+     "kind": "s",
+     "text": "tổn thương miệng:"
+    },
+    {
+     "kind": "li",
+     "text": "Vòm miệng cứng là vị trí phổ biến nhất, tiếp theo là nướu."
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường các mảng hoặc mảng phẳng, không triệu chứng được ghi nhận, cuối cùng có thể hình thành nốt sần. Cuối cùng, các nốt có thể loét, chảy máu, và cản trở nuốt và nói."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương vòm miệng dự đoán mạnh mẽ sự hiện diện của tổn thương phổi. (ERS handbook 3rd ed.)"
+    },
+    {
+     "kind": "s",
+     "text": "Tổn thương đường tiêu hóa (50% người bệnh)"
+    },
+    {
+     "kind": "li",
+     "text": "Sự tham gia của dạ dày và ruột non có thể gây chảy máu, xuất huyết, tiêu chảy, hoặc thậm chí thủng."
+    },
+    {
+     "kind": "li",
+     "text": "Sự xâm nhập của túi mật và cây mật có thể gây vàng da tắc nghẽn."
+    },
+    {
+     "kind": "li",
+     "text": "Gan KS là u gan phổ biến nhất ở bệnh nhân AIDS (gây ra nhiều tổn thương giảm nhẹ trên CT scan)."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán hình ảnh lồng ngực"
+    },
+    {
+     "kind": "s",
+     "text": "(#1/2) Dày mô kẽ"
+    },
+    {
+     "kind": "li",
+     "text": "Dày vách liên thất phế quản và liên thùy được nhìn thấy trên CT scan."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể xảy ra dày nốt của các bó phế quản."
+    },
+    {
+     "kind": "li",
+     "text": "Thường có một phân bố quanh rốn."
+    },
+    {
+     "kind": "s",
+     "text": "(#2/2) Các nốt mờ lan tỏa"
+    },
+    {
+     "kind": "li",
+     "text": "Nốt sần có xu hướng là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1-2 cm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không đều và không rõ (\"hình ngọn lửa\"). Một vành kính mờ xung quanh có thể xảy ra (dấu hiệu đầu), có thể đại diện cho xuất huyết. (Shepard 2019)"
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Từ giữa đến dưới phổi chiếm ưu thế."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường ở dạng phân bố quanh rốn và quanh cuống phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Với sự tiến triển, điều này có thể bắt chước các đục mờ của viêm phế quản phổi (gây ra các khu vực củng cố trong phân bố quanh mạch máu, đặc biệt là ở vùng giữa và dưới phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Trong giai đoạn sau, khối kết tụ và tràn dịch có thể xuất hiện."
+    },
+    {
+     "kind": "s",
+     "text": "Các đặc điểm khác thường gặp"
+    },
+    {
+     "kind": "li",
+     "text": "Hạch rốn phổ biến, nhưng không cồng kềnh. Sự suy giảm trên CT scan có thể tương đối cao sau khi tiêm thuốc cản quang, do tính chất mạch máu của KS."
+    },
+    {
+     "kind": "li",
+     "text": "Tràn dịch gặp ở hầu hết bệnh nhân và có thể lớn."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nội phế quản có thể gây xẹp phổi hoặc viêm phổi sau tắc nghẽn. (Shepard 2019)"
+    },
+    {
+     "kind": "p",
+     "text": "Kaposi Sarcoma: vô số các nốt hình ngọn lửa không xác định trong sự phân bố của phế quản trong phổi dưới. Tràn dịch hai bên. Có hạch to lan tỏa, chẩn đoán KS dựa trên sinh thiết hạch bẹn. (29209425)"
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm phân tích dịch màng phổi"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết tràn dịch là máu hoặc huyết thanh."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết tràn dịch là dịch tiết (LDH thường là ~ 100-300 IU/L).",
+     "compare": "Most effusions are exudative (LDH is typically ~100-300 IU/L)."
+    },
+    {
+     "kind": "li",
+     "text": "Tràn dịch thường là lympho bào chiếm ưu thế."
+    },
+    {
+     "kind": "li",
+     "text": "Tế bào học không chẩn đoán được. Ngay cả sinh thiết màng phổi cũng có xu hướng không có ích, vì bệnh nằm trên màng phổi nội tạng (trong khi sinh thiết lấy mẫu màng phổi thành)."
+    },
+    {
+     "kind": "s",
+     "text": "Nội soi phế quản"
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương nội phế quản có thể được nhìn thấy ở khoảng một nửa số bệnh nhân KS phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Sự xuất hiện của KS nội phế quản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bạo lực phẳng đến các mảng hơi nâng lên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường được tìm thấy ở đường thở."
+    },
+    {
+     "kind": "li",
+     "text": "Nên tránh sinh thiết nội phế quản, vì tổn thương là mạch máu và có xu hướng chảy máu.",
+     "compare": "⚠️ Endobronchial biopsy should be avoided, since lesions are vascular and tend to bleed."
+    },
+    {
+     "kind": "s",
+     "text": "Các chẩn đoán cần phân biệt:"
+    },
+    {
+     "kind": "li",
+     "text": "KS cộng với nhiễm trùng cơ hội đồng thời (nhìn thấy ở ~ 1/3 bệnh nhân bị KS). (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Lymphoma (đặc biệt là đối với tổn thương miệng)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh Castleman đa trung tâm."
+    },
+    {
+     "kind": "li",
+     "text": "U mạch do vi khuẩn (có thể gây tổn thương da tương tự)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng mycobacterial da."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị bằng thuốc kháng retrovirus là nền tảng của liệu pháp. Trong hầu hết các trường hợp, điều trị HIV sẽ gây ra sự thoái triển của KS. Điều này có liên quan đến nguy cơ IRIS tương đối cao (hội chứng viêm phục hồi miễn dịch) sau khi bắt đầu điều trị bằng thuốc kháng retrovirus."
+    },
+    {
+     "kind": "li",
+     "text": "Trong một số trường hợp, hóa trị hoặc xạ trị cục bộ hoặc toàn thân có thể được sử dụng (ví dụ, KS tiến triển trong bối cảnh IRIS). (24047065)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Hội chứng viêm phục hồi miễn dịch (IRIS)",
+   "en": "immune reconstitution inflammatory syndrome (IRIS)",
+   "anchor": "immune_reconstitution_inflammatory_syndrome_(IRIS)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "IRIS xảy ra khi tăng chức năng miễn dịch dẫn đến tăng cường hoạt động miễn dịch chống lại mầm bệnh. Điều này có thể dẫn đến suy giảm lâm sàng trong các bệnh nhiễm trùng khác nhau, trước khi cải thiện cuối cùng."
+    },
+    {
+     "kind": "li",
+     "text": "Các loại IRIS khác nhau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghịch lý IRIS: sự suy giảm của một nhiễm trùng được công nhận trước đó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IRIS lộ mặt nạ: biểu hiện ban đầu của nhiễm trùng cận lâm sàng trước đó."
+    },
+    {
+     "kind": "li",
+     "text": "IRIS cũng có thể dẫn đến các phản ứng tự miễn dịch khác nhau, trước đây có thể bị tắt tiếng bởi HIV (ví dụ, sarcoidosis)."
+    },
+    {
+     "kind": "li",
+     "text": "Biểu hiện lâm sàng rất khác nhau, tùy thuộc vào nguyên nhân (ví dụ, IRIS do bệnh lao có thể biểu hiện với thâm nhiễm phổi nặng hơn, sốt và hạch to)."
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "IRIS thường xảy ra trong vòng 1-3 tháng sau khi bắt đầu điều trị bằng thuốc kháng retrovirus (nhưng một số trường hợp có thể xuất hiện vài tháng sau khi bắt đầu điều trị)."
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố nguy cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lượng CD4 trước điều trị thấp (<50-100/uL)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tải lượng virus trước điều trị cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị bằng thuốc kháng vi rút được bắt đầu trong bối cảnh nhiễm trùng cơ hội đã biết."
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân của IRIS"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng: hầu như bất kỳ nhiễm trùng nào cũng có thể gây ra IRIS, nhưng nguy cơ lớn nhất là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng do Mycobacterial:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phức hợp Mycobacterium avium (MAC) là nguyên nhân phổ biến nhất của IRIS, ảnh hưởng đến ~ 3% bệnh nhân bắt đầu điều trị bằng thuốc kháng retrovirus. (26149556)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "M. tuberculosis cũng có thể, nhưng đây là tác nhân gây bệnh nhiều hơn nên nó ít có khả năng không có triệu chứng trước khi bắt đầu điều trị bằng thuốc kháng retrovirus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm nấm (ví dụ, PJP, viêm màng não do cryptococcus, nấm đặc hữu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm virus (ví dụ, viêm võng mạc CMV, virus JC gây PML)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều kiện không nhiễm trùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sarcoidosis (IRS liên quan đến sarcoid được báo cáo đến ba năm sau khi bắt đầu điều trị bằng thuốc kháng retrovirus)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mẫn cảm (ví dụ, Kaposi sarcoma)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều kiện tự miễn dịch."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán IRIS nên bao gồm các yếu tố sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lượng CD4 trước điều trị thấp (ví dụ: <100/uL)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đáp ứng mạnh mẽ với liệu pháp kháng retrovirus (ví dụ: tăng số lượng CD4, giảm tải lượng virus)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuân thủ điều trị kháng retrovirus."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán IRIS liên quan đến việc loại trừ các nguyên nhân khác, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau đớn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độc tính của thuốc."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có, nồng độ kháng nguyên có thể hữu ích (ví dụ, kháng nguyên huyết thanh cryptococcus giảm hỗ trợ chẩn đoán IRIS, thay vì nhiễm trùng không kiểm soát được)."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán mô có thể cần thiết trong một số trường hợp."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị bằng thuốc kháng retrovirus thường nên được tiếp tục."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị kháng sinh chống lại mầm bệnh thường được chỉ định."
+    },
+    {
+     "kind": "li",
+     "text": "Chăm sóc hỗ trợ bao gồm thuốc hạ sốt có thể hữu ích."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể cần dùng steroid nếu tình trạng viêm nặng gây tổn thương cơ quan nội tạng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IRIS thường được dung nạp tốt, nhưng một ngoại lệ đáng chú ý là nhiễm trùng thần kinh. Do đó, steroid có thể có vai trò lớn hơn đối với IRIS gây rối loạn chức năng thần kinh hoặc tăng áp lực nội sọ."
+    }
+   ]
+  },
+  {
+   "title": "Ghép tạng",
+   "en": "transplantation",
+   "anchor": "transplantation",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Cấy ghép dẫn đến bệnh nhân có nhiều biến chứng nhiễm trùng và không nhiễm trùng. Điều này có thể phụ thuộc vào bản chất của cấy ghép, phác đồ ức chế miễn dịch và thời gian kể từ khi cấy ghép. Các mô hình điển hình của các biến chứng như sau:"
+    },
+    {
+     "kind": "s",
+     "text": "biến chứng sau ghép tạng đặc"
+    },
+    {
+     "kind": "s",
+     "text": "<1 tháng"
+    },
+    {
+     "kind": "li",
+     "text": "Các loài kháng thuốc, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MRSA."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "VRE."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Candida species (không albicans)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pseudomonas spp."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng bệnh viện:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hít sặc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng catheter."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm khuẩn vết mổ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rò rỉ giải phóng noãn và thiếu máu cục bộ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm đại tràng do C. difficile."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng do người hiến tặng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CMV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HSV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HIV (hiếm gặp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh dại (hiếm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Virus Zika (hiếm)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng có nguồn gốc từ người nhận (thực dân):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspergillus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pseudomonas spp."
+    },
+    {
+     "kind": "s",
+     "text": "1-6 tháng"
+    },
+    {
+     "kind": "li",
+     "text": "Không có dự phòng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi do Pneumocystis jirovecii (PJP)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Herpesvirus (ví dụ: VZV, HSV-1, HSV-2, HSV-6, CMV, EBV)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Listeria monocytogenes."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nocardia spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Toxoplasma gondii."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Strongyloides spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Adenovirus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cúm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm C. difficile."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspergillus spp."
+    },
+    {
+     "kind": "li",
+     "text": "Với dự phòng (antiviral, kháng nấm, PJP):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi rút đường hô hấp (cúm, adenovirus, RSV)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus neoformans."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng do Mycobacterial (ví dụ, lao)."
+    },
+    {
+     "kind": "s",
+     "text": ">6 tháng"
+    },
+    {
+     "kind": "li",
+     "text": "Mắc phải tại cộng đồng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi khuẩn Streptococcus pneumoniae"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nocardia spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rhodococcus spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm nấm mốc (Aspergillus spp., Mucorales spp.)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm đặc hữu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi rút đường hô hấp."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh muộn với ức chế miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Virus BK."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CMV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Herpesvirus (ví dụ: VZV, HSV-1, HSV-2, HSV-6, CMV, EBV)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "JC polyomavirus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PTLD (rối loạn tăng sinh lympho sau ghép)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ung thư biểu mô tế bào vảy của da."
+    },
+    {
+     "kind": "s",
+     "text": "biến chứng sau ghép tế bào gốc tạo máu"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Giảm bạch cầu trung tính",
+   "en": "neutropenia",
+   "anchor": "neutropenia",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "nguy cơ nhiễm trùng cơ hội"
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ liên quan đến sự kết hợp của mức độ nghiêm trọng và thời gian giảm bạch cầu trung tính. (ERS handbook 3rd ed.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ thấp: Số lượng bạch cầu trung tính 500-1.000/uL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Số lượng bạch cầu trung tính <500/uL trong > 7 ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Số lượng bạch cầu trung tính <100/uL trong <7 ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ rất cao: Số lượng bạch cầu trung tính < 100/uL trong > 14 ngày."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ nhiễm nấm xâm lấn, đặc biệt, tăng lên khi giảm bạch cầu trung tính kéo dài (ví dụ > ~ 10 ngày)."
+    },
+    {
+     "kind": "s",
+     "text": "mầm bệnh cần xem xét"
+    },
+    {
+     "kind": "li",
+     "text": "Vi khuẩn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pseudomonas aeruginosa (trực khuẩn mủ xanh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Stenotrophomonas maltophilia."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Enterobacteriaceae."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Streptococcus mitis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Staphylococcus aureus."
+    },
+    {
+     "kind": "li",
+     "text": "Nocardia spp."
+    },
+    {
+     "kind": "li",
+     "text": "Nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspergillus và các nấm mốc hyaline khác (Scedosporium, Fusarium)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mucorales spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm đặc hữu. (32561442)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm giống nấm men (Trichosporon)."
+    }
+   ]
+  },
+  {
+   "title": "Giảm lympho bào",
+   "en": "lymphopenia",
+   "anchor": "lymphopenia",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "định nghĩa và ý nghĩa của giảm bạch cầu lympho"
+    },
+    {
+     "kind": "li",
+     "text": "Số lượng tế bào lympho tuyệt đối bình thường là 1.000 – 4.800/uL (trong đó ~70% là tế bào T). (24591476)"
+    },
+    {
+     "kind": "li",
+     "text": "Trong số những bệnh nhân nhiễm HIV, số lượng tế bào lympho < 800/uL là 100% đặc hiệu cho việc có số lượng CD4 < 200/uL. (24963572)"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm bạch cầu cấp tính thường xảy ra trong bối cảnh bệnh cấp tính. Tuy nhiên, giảm bạch cầu mạn tính có ý nghĩa hơn về mặt chỉ ra ức chế miễn dịch đáng kể trên lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm bạch cầu nặng mạn tính (< 500/uL) có thể dẫn đến nhiễm trùng cơ hội (ví dụ, Pneumocystis, cytomegalovirus toàn thân). (24591476)"
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên nhân giảm bạch cầu lympho"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng hoặc căng thẳng sinh lý cấp tính thường gây ra giảm bạch cầu cấp tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi khuẩn (bao gồm M. tuberculosis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm virus (bao gồm cúm, COVID, virus viêm gan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm (bao gồm Histoplasma)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ký sinh trùng (bao gồm sốt rét)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật."
+    },
+    {
+     "kind": "li",
+     "text": "Suy giảm miễn dịch nguyên phát:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CVID (suy giảm miễn dịch biến đổi phổ biến)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu IgA."
+    },
+    {
+     "kind": "li",
+     "text": "Suy giảm miễn dịch mắc phải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HIV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm bạch cầu lympho CD4 + vô căn."
+    },
+    {
+     "kind": "li",
+     "text": "Iatrogenic:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hóa trị liệu (ví dụ fludarabine, cladribine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bức xạ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Methotrexate, azathioprine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệu pháp kháng thể đơn dòng (ví dụ, rituximab)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh tự miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm khớp dạng thấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh lupus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh viêm ruột."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh sarcoidosis."
+    },
+    {
+     "kind": "li",
+     "text": "Đau đớn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn tăng sinh lympho, bao gồm u lympho."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ung thư cơ quan rắn."
+    },
+    {
+     "kind": "li",
+     "text": "Khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận, suy tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu bất sản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh Cushing."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng rượu bia nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy dinh dưỡng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh lý ruột mất protein. (24963572, 24591476)"
+    }
+   ]
+  },
+  {
+   "title": "Giảm gammaglobulin máu",
+   "en": "hypogammaglobulinemia",
+   "anchor": "hypogammaglobulinemia",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Nguyên nhân giảm gammaglobulin máu"
+    },
+    {
+     "kind": "li",
+     "text": "CVID (suy giảm miễn dịch biến đổi phổ biến)."
+    },
+    {
+     "kind": "li",
+     "text": "Đa u tủy."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh học nhắm mục tiêu CD 19/20 (ví dụ, rituximab)."
+    },
+    {
+     "kind": "s",
+     "text": "tác nhân gây bệnh cần xem xét bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Vi rút đường hô hấp (cúm, RSV, metapneumovirus ở người, parainfluenza, adenovirus, COVID)."
+    },
+    {
+     "kind": "li",
+     "text": "Vi khuẩn đóng gói (Streptococcus pneumoniae, Moraxella catarrhalis, Haemophilus influenzae, Staphylococcus aureus, Capnocytophaga, Pasteurella multocida)."
+    },
+    {
+     "kind": "li",
+     "text": "CMV."
+    },
+    {
+     "kind": "li",
+     "text": "Pneumocystis. (32561442)"
+    }
+   ]
+  },
+  {
+   "title": "Biến chứng phổi liên quan đến một số thuốc ức chế miễn dịch",
+   "en": "pulmonary complications related to selected immunosuppressive medications",
+   "anchor": "pulmonary_complications_related_to_selected_immunosuppressive_medications",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "opportunistic_pneumonia_due_to_corticosteroid",
+     "text": "viêm phổi cơ hội do corticosteroid"
+    },
+    {
+     "kind": "p",
+     "text": "Steroid có thể làm tăng nguy cơ nhiễm trùng. Các bệnh nhiễm trùng sau đây có thể được quan tâm đặc biệt:"
+    },
+    {
+     "kind": "li",
+     "text": "Pneumocystis (thường thấy với > 15-20 mg/ngày prednisone-tương đương trong > 1-2 tháng; nguy cơ thay đổi tùy thuộc vào tình trạng cơ bản).",
+     "compare": "Pneumocystis (usually seen with >15-20 mg/day prednisone-equivalents for >1-2 months; risk varies depending on underlying condition)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mycoses đặc hữu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm Cryptococcus neoformans."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh aspergillosis xâm lấn hoặc mucormycosis (thường thấy sau khi chỉ dùng liều steroid rất cao)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh lao (tái hoạt nhiễm trùng tiềm ẩn)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng Nocardia."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh giun lươn lan tỏa."
+    },
+    {
+     "kind": "li",
+     "text": "Vi rút (CMV, VZV, HSV)."
+    },
+    {
+     "kind": "s",
+     "anchor": "lung_disease_related_to_TNF-inhibitor_therapy",
+     "text": "bệnh phổi liên quan đến liệu pháp ức chế TNF"
+    },
+    {
+     "kind": "s",
+     "text": "nhiễm trùng cơ hội"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm đặc hữu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspergillus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pneumocystis."
+    },
+    {
+     "kind": "li",
+     "text": "Vi khuẩn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh lao."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Infliximab và adalimumab có thể có nguy cơ cao hơn etanercept, có thể do chúng gây ra sự ly giải tế bào qua trung gian bổ sung. (28185620)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tái hoạt lao thường xảy ra tương đối sớm sau khi bắt đầu điều trị (ví dụ, trung vị ba tháng sau khi bắt đầu điều trị). (28185620)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lao ngoài phổi và phổ biến là phổ biến."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "NTM (mycobacteria không lao)."
+    },
+    {
+     "kind": "li",
+     "text": "Virus Varicella zoster."
+    },
+    {
+     "kind": "li",
+     "text": "Nocardia. (32561442)"
+    },
+    {
+     "kind": "s",
+     "text": "Biến cố bất lợi liên quan miễn dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Sự kiện giống Lupus."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh sarcoidosis."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh phổi kẽ (thảo luận dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "Bệnh phổi kẽ do thuốc kháng TNF"
+    },
+    {
+     "kind": "li",
+     "text": "Dịch tễ học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ hiện mắc có thể là ~ 0,5-3 %. (30409366)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Etanercept thường xuyên liên quan nhất, tiếp theo là infliximab vầ adalimumab. (30409366)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường bắt đầu ~ 2-6 tháng sau khi bắt đầu điều trị. (30409366, 36865931)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường xuyên nhất liên quan đến viêm khớp dạng thấp tiềm ẩn. (30409366)"
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khó thở (86%), ho (38%). (30409366)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng cơ thể: sốt (44%), khó chịu."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán hình ảnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể thấy các mô hình khác nhau, bao gồm NSIP, UIP và OP (viêm phổi tổ chức). (30409366)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những phát hiện cụ thể bao gồm: (30409366)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Độ mờ của kính cường lực (83%)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tổ ong (22%)."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "anti-TNF có thể kích thích sự khởi phát của nhiều tự kháng thể không liên quan. Những điều này có thể dẫn đến nhầm lẫn chẩn đoán bằng cách gợi ý ILD liên quan đến mô liên kết. (30409366)"
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngừng thuốc ức chế TNF là nền tảng của xử trí."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid có thể được sử dụng."
+    },
+    {
+     "kind": "s",
+     "anchor": "tcelldepletion",
+     "text": "Suy giảm tế bào T do globulin kháng tế bào tuyến ức hoặc alemtuzumab"
+    },
+    {
+     "kind": "s",
+     "text": "tác nhân gây bệnh bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Pneumocystis."
+    },
+    {
+     "kind": "li",
+     "text": "Streptococcus pneumoniae."
+    },
+    {
+     "kind": "li",
+     "text": "Mycobacteria (bao gồm M. tuberculosis, M. avium intracellulare)."
+    },
+    {
+     "kind": "li",
+     "text": "Nấm mốc (bao gồm Aspergillus và nấm mốc hyaline khác, Mucorales spp.)."
+    },
+    {
+     "kind": "li",
+     "text": "VZV, HSV, CMV."
+    },
+    {
+     "kind": "li",
+     "text": "Histoplasma capsulatum, Coccidioides."
+    },
+    {
+     "kind": "li",
+     "text": "Toxoplasma gondii."
+    },
+    {
+     "kind": "li",
+     "text": "Cryptococcus neoformans."
+    },
+    {
+     "kind": "li",
+     "text": "Nocardia."
+    },
+    {
+     "kind": "li",
+     "text": "Legionella."
+    },
+    {
+     "kind": "li",
+     "text": "Giun lươn Strongyloides."
+    },
+    {
+     "kind": "s",
+     "anchor": "bcelldepletion",
+     "text": "Suy giảm tế bào B, chẳng hạn do rituximab"
+    },
+    {
+     "kind": "s",
+     "text": "nhiễm trùng"
+    },
+    {
+     "kind": "li",
+     "text": "COVID-19."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi do vi khuẩn có thể tăng lên (có thể xảy ra nhiều hơn ở những bệnh nhân có nồng độ IgG thấp hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi do Pneumocystis có thể gấp đôi ở những bệnh nhân được điều trị bằng rituximab. Điều này rất khó hiểu đầy đủ vì bệnh nhân thường bị ức chế miễn dịch vì những lý do khác, và vì không phải lúc nào cũng đạt được chẩn đoán xác định về Pneumocystis xâm lấn. (24590034)"
+    },
+    {
+     "kind": "s",
+     "text": "Bệnh phổi kẽ (ILD) do rituximab"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này hiếm gặp (tỷ lệ ~ 0,02%). Nó phổ biến nhất ở nam giới lớn tuổi, khoảng 30 ngày sau liều cuối cùng. (30131832)"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán hình ảnh có thể cho thấy thâm nhiễm phổi không đặc hiệu."
+    },
+    {
+     "kind": "li",
+     "text": "Nội soi phế quản thường cho thấy tăng bạch cầu lympho, nhưng bệnh lý phổi là khác nhau. (30131832)"
+    },
+    {
+     "kind": "s",
+     "anchor": "antimetabolites",
+     "text": "chất chống chuyển hóa"
+    },
+    {
+     "kind": "s",
+     "text": "Các thuốc kháng chuyển hóa thường dùng"
+    },
+    {
+     "kind": "li",
+     "text": "Mycophenolate mofetil."
+    },
+    {
+     "kind": "li",
+     "text": "Azathioprine."
+    },
+    {
+     "kind": "li",
+     "text": "6-mercaptopurine."
+    },
+    {
+     "kind": "li",
+     "text": "Fludarabine."
+    },
+    {
+     "kind": "s",
+     "text": "mầm bệnh cần xem xét:"
+    },
+    {
+     "kind": "li",
+     "text": "CMV."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh thủy đậu."
+    },
+    {
+     "kind": "li",
+     "text": "Vi rút đường hô hấp (nếu suy giảm tế bào B)."
+    },
+    {
+     "kind": "li",
+     "text": "Legionella."
+    },
+    {
+     "kind": "li",
+     "text": "Nocardia."
+    },
+    {
+     "kind": "li",
+     "text": "Aspergillus và nấm mốc hyaline khác."
+    },
+    {
+     "kind": "li",
+     "text": "Mucorales spp."
+    },
+    {
+     "kind": "li",
+     "text": "Nấm đặc hữu."
+    },
+    {
+     "kind": "li",
+     "text": "Pneumocystis sau fluorabine. (32561442)"
+    },
+    {
+     "kind": "s",
+     "anchor": "januskinase",
+     "text": "Thuốc ức chế tyrosine kinase như ibrutinib và dasatinib"
+    },
+    {
+     "kind": "s",
+     "text": "biến chứng không nhiễm trùng:"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi có thể xảy ra, thường trong vòng 1-4 tháng kể từ khi bắt đầu ibrutinib. (34723761)"
+    },
+    {
+     "kind": "li",
+     "text": "Tràn dịch màng phổi (đặc biệt là dasatinib, có thể gây tràn dịch màng phổi ở ~ 20% bệnh nhân). (ERS handbook 3rd ed.)"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng áp phổi trước mao mạch."
+    },
+    {
+     "kind": "s",
+     "text": "Biến chứng nhiễm trùng"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pneumocystis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khuôn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcosis."
+    },
+    {
+     "kind": "li",
+     "text": "CMV. (32561442)"
+    },
+    {
+     "kind": "li",
+     "text": "Ibrutinib có thể gây giảm liên tục tế bào lympho B và T trong khoảng 1-2 năm sau khi ngừng (mặc dù điều này vẫn chưa được hiểu rõ). (34723761)"
+    },
+    {
+     "kind": "s",
+     "text": "Các mối liên quan khác"
+    },
+    {
+     "kind": "li",
+     "text": "Natalizumab: Cryptococcus."
+    },
+    {
+     "kind": "li",
+     "text": "Vedolizumab: Mycobacterium tuberculosis."
+    },
+    {
+     "kind": "li",
+     "text": "Eculizumab: Pseudomonas, nấm mốc."
+    },
+    {
+     "kind": "li",
+     "text": "Bortezomib: virus varicella-zoster. (32561442)"
+    }
+   ]
+  },
+  {
+   "title": "Suy giảm miễn dịch biến thiên thường gặp (CVID)",
+   "en": "common variable immunodeficiency (CVID)",
+   "anchor": "common_variable_immunodeficiency_(CVID)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "CVID còn được gọi là hạ gammaglobulin máu mắc phải. (Murray 2022) Đây là một rối loạn không đồng nhất đặc trưng chủ yếu bởi thiếu hụt globulin miễn dịch, thường được chẩn đoán ở tuổi trưởng thành."
+    },
+    {
+     "kind": "li",
+     "text": "CVID liên quan đến một khiếm khuyết trong sự biệt hóa cuối cùng của tế bào B thành tế bào plasma. Điều này dẫn đến sự thiếu hụt tế bào huyết tương và globulin miễn dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Ngoài việc gây ra sự thiếu hụt globulin miễn dịch, CVID có thể gây ra các biểu hiện tự miễn dịch."
+    },
+    {
+     "kind": "s",
+     "text": "dịch tễ học của CVID"
+    },
+    {
+     "kind": "li",
+     "text": "CVID là rối loạn suy giảm miễn dịch không mắc phải phổ biến nhất (mặc dù nó vẫn còn hiếm gặp, ảnh hưởng đến khoảng ~ 1/50.000 người)."
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát thường gặp nhất từ 20-40 tuổi (nhưng có thể xảy ra ở mọi lứa tuổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các trường hợp phát sinh de novo, nhưng 5-25% là gia đình. (Teneback 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "biểu hiện của CVID"
+    },
+    {
+     "kind": "s",
+     "text": "nhiễm trùng cơ hội"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có thể phát triển một loạt các nhiễm trùng cơ hội, bao gồm viêm xoang và viêm phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Các mầm bệnh phổ biến bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi khuẩn đóng gói rất phổ biến (ví dụ, Haemophilus influenzae, Streptococcus pneumoniae)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi khuẩn không điển hình (ví dụ, Mycoplasma)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thanh gram âm. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số bệnh nhiễm nấm (ví dụ, Cryptococcus)."
+    },
+    {
+     "kind": "s",
+     "text": "biểu hiện phổi"
+    },
+    {
+     "kind": "li",
+     "text": "Giãn phế quản thường tiến triển theo thời gian."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường tổn thương nặng nhất ở thùy giữa và thùy dưới."
+    },
+    {
+     "kind": "li",
+     "text": "Hen phế quản."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi tổ chức hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh phổi kẽ u hạt và lympho bào (GLILD; thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi kẽ lympho bào (LIP)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm tiểu phế quản nang."
+    },
+    {
+     "kind": "li",
+     "text": "U lympho phổi nguyên phát có thể xảy ra."
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện ngoài phổi"
+    },
+    {
+     "kind": "li",
+     "text": "Đường tiêu hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh viêm ruột."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hấp thu kém (tỷ lệ phát triển quá mức của vi khuẩn cao hơn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau đớn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh Celiac."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng (bao gồm Giardia, Norovirus, H. pylori)."
+    },
+    {
+     "kind": "li",
+     "text": "Gan/lách:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U hạt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ứ mật (có thể liên quan đến tăng sản nốt)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan, tăng áp lực tĩnh mạch cửa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lách to và tăng lách."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ITP (giảm tiểu cầu miễn dịch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu tan máu tự miễn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm bạch cầu trung tính tự miễn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu ác tính."
+    },
+    {
+     "kind": "li",
+     "text": "Điều kiện tự miễn dịch"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm khớp dạng thấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh lupus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nội tiết tự miễn (ví dụ, viêm tuyến giáp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trứng cá, rụng tóc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh celiac, bệnh viêm ruột."
+    },
+    {
+     "kind": "li",
+     "text": "Đau đớn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U lympho không Hodgkin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn BALT và MALT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ung thư dạ dày, cổ tử cung, bàng quang và vú. (31128118)"
+    },
+    {
+     "kind": "s",
+     "text": "chẩn đoán CVID"
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Mức IgG:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ IgG bình thường ở người lớn là 600-1600 mg/dL.",
+     "compare": "The normal adult level of IgG is 600-1600 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân mắc CVID có nồng độ IgG < 250-450 mg/dL.",
+     "compare": "Most patients with CVID have IgG levels <250-450 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong thời gian nhiễm trùng hoạt động, nồng độ IgG toàn phần có thể tăng lên. Điều này có thể khiến một số bệnh nhân có mức IgG toàn phần bình thường, chỉ thiếu một phân lớp IgG."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ IgM, IgA:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có thể tiến triển đến tình trạng thiếu tất cả các loại globulin miễn dịch (bao gồm IgA và IgM)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêu chuẩn chẩn đoán CVID bao gồm giảm IgA hoặc IgM (thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tiểu cầu tự miễn dịch có thể xảy ra (ví dụ, giảm tiểu cầu miễn dịch)."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ ACE có thể tăng (hãy nhớ rằng nồng độ ACE là dấu ấn sinh học của sự hình thành u hạt)."
+    },
+    {
+     "kind": "s",
+     "text": "đặc điểm mô học"
+    },
+    {
+     "kind": "li",
+     "text": "U hạt không có vỏ thường được tìm thấy ở hầu hết các cơ quan (ví dụ: phổi, lá lách, gan, da, tủy xương, hạch bạch huyết). (Murray 2022) Điều này có thể dẫn đến chẩn đoán sai là bệnh sarcoid."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt với các nguyên nhân giảm gammaglobulin máu khác"
+    },
+    {
+     "kind": "li",
+     "text": "Suy giảm miễn dịch nguyên phát khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng tốt (u tuyến ức trong bối cảnh hạ đường huyết)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nhân thường xuất hiện ở độ tuổi 40-50."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhiễm trùng phổi là biểu hiện phổ biến nhất, thường dẫn đến giãn phế quản. (33447285)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Điều trị bao gồm cắt tuyến ức và bổ sung globulin miễn dịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Agammaglobulinemia liên kết X."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh tăng sinh lympho liên kết X."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng tăng IgM."
+    },
+    {
+     "kind": "li",
+     "text": "Mất protein:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh lý ruột mất protein."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng thận hư."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm gammaglobulin máu do thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid (ví dụ: prednisone 20 mg/ngày trong > 2 tuần, hoặc steroid liều thấp dài hạn). (31128118)",
+     "compare": "Steroid (e.g., prednisone 20 mg/day for >2 weeks, or long-term low-dose steroid). ( 31128118 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế miễn dịch: Azathioprine, cyclosporine, mycophenolate, các chất gây độc tế bào (ví dụ, cyclophosphamide), rituximab và các chất ức chế tế bào B khác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các thuốc khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Captopril."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thuốc chống sốt rét."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Carbamazepine."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Levetiracetam."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "NSAIDs."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Oxcarbazepine."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Penicillamine."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sulfasalazine."
+    },
+    {
+     "kind": "li",
+     "text": "Các nguyên nhân khác của hạ đường huyết:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U lympho tế bào B."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Paraprotein máu: u tủy, Waldenstrom macroglobulin máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tủy xương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ gammaglobulin máu thoáng qua thứ phát do nhiễm trùng."
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu chuẩn của Hội Suy giảm miễn dịch châu Âu cho chẩn đoán có khả năng mắc CVID"
+    },
+    {
+     "kind": "li",
+     "text": "Ít nhất một trong các trường hợp sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng nhạy cảm với nhiễm trùng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Biểu hiện tự miễn dịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh u hạt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng sinh lympho đa dòng không rõ nguyên nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thành viên gia đình bị ảnh hưởng với sự thiếu hụt kháng thể."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm IgG rõ rệt (ít nhất hai độ lệch chuẩn dưới mức bình thường, đo hai lần cách nhau ít nhất 3 tuần)."
+    },
+    {
+     "kind": "li",
+     "text": "Liên quan đến mức IgA và/hoặc IgM thấp."
+    },
+    {
+     "kind": "li",
+     "text": "Ít nhất một trong các trường hợp sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đáp ứng kháng thể kém với vắc-xin (nghĩa là không có nồng độ bảo vệ mặc dù đã tiêm phòng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có isohemagglutinin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lượng tế bào B nhớ chuyển đổi thấp (< 70% giá trị bình thường liên quan đến tuổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Các nguyên nhân thứ phát của hạ gammaglobulin máu đã được loại trừ."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán được thiết lập sau năm thứ 4 của cuộc đời."
+    },
+    {
+     "kind": "li",
+     "text": "Không có bằng chứng về sự thiếu hụt tế bào T sâu."
+    },
+    {
+     "kind": "s",
+     "text": "điều trị CVID"
+    },
+    {
+     "kind": "s",
+     "text": "Globulin miễn dịch đường tĩnh mạch (IVIG)"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng IVIG là điều cần thiết để ngăn ngừa và quản lý các biến chứng."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có thể được dùng liều IVIG duy trì hàng tháng."
+    },
+    {
+     "kind": "li",
+     "text": "Mức IVIG máng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ban đầu, mức IgG rãnh > 750 mg/dL có thể là hợp lý.",
+     "compare": "Initially a trough level of IgG >750 mg/dL may be reasonable."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân bị ức chế miễn dịch (ví dụ, đối với GLILD), nên nhắm mục tiêu nồng độ globulin miễn dịch thấp hơn (ví dụ, nồng độ IgG > 1.000 mg/dL). (31128118)",
+     "compare": "For patients receiving immunosuppression (e.g., for GLILD), higher trough levels of immunoglobulin should be targeted (e.g., IgG level >1,000 mg/dL). ( 31128118 )"
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí nhiễm trùng"
+    },
+    {
+     "kind": "li",
+     "text": "Nên sớm cân nhắc điều trị kháng sinh ngay khi nghi ngờ nhiễm trùng, đặc biệt là nhiễm vi khuẩn có vỏ."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian điều trị dài hơn có thể cần thiết cho nhiễm trùng cấp tính. (Teneback 2022)"
+    },
+    {
+     "kind": "s",
+     "anchor": "glild",
+     "text": "Bệnh phổi kẽ dạng u hạt và thâm nhiễm lympho (GLILD)"
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "GLILD xảy ra ở ~ 20% bệnh nhân mắc CVID."
+    },
+    {
+     "kind": "li",
+     "text": "GLILD là một bệnh tăng sinh lympho và u hạt đa hệ thống, với u hạt có khả năng ảnh hưởng đến bất kỳ cơ quan nào (bao gồm tủy xương, gan, lá lách và hạch bạch huyết). (Murray 2022) Trong phổi, GLILD gây ra thâm nhiễm lymphocytic kẽ, viêm u hạt và viêm phổi có tổ chức. (Fishman 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "Các yếu tố dịch tễ liên quan đến GLILD ở người mắc CVID"
+    },
+    {
+     "kind": "li",
+     "text": "Lách to hoặc gan lách to."
+    },
+    {
+     "kind": "li",
+     "text": "Ban xuất huyết giảm tiểu cầu miễn dịch hoặc thiếu máu tan máu tự miễn."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ IgA huyết thanh thấp. (30044751)"
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Khó thở và ho mạn tính là những triệu chứng phổ biến nhất."
+    },
+    {
+     "kind": "li",
+     "text": "Gan lách to."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán hình ảnh"
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu nhu mô có thể bao gồm những điều sau đây, với ưu thế thùy dưới:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các nốt nhỏ và lớn là phát hiện phổ biến nhất. Một mô hình peribronchial có thể xảy ra bắt chước sarcoidosis. (ERS handbook 3rd ed.) Tuy nhiên, các nốt cũng có thể có một mô hình ngẫu nhiên hoặc trung tâm, có thể giúp phân biệt CVID với bệnh sarcoidosis. (33447267)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đục thủy tinh nhiều ổ hoặc củng cố phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dày vách liên thùy trơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Cuối cùng, xơ hóa có thể phát triển.)"
+    },
+    {
+     "kind": "li",
+     "text": "Hạch bạch huyết lồng ngực thường thấy (do viêm u hạt)."
+    },
+    {
+     "kind": "li",
+     "text": "Gan lách to hoặc lách to cũng có thể được nhìn thấy."
+    },
+    {
+     "kind": "li",
+     "text": "Giãn phế quản có thể được nhìn thấy (mặc dù điều này có thể liên quan đến suy giảm miễn dịch kết hợp cơ bản, thay vì GLILD)."
+    },
+    {
+     "kind": "p",
+     "text": "GLILD: dày màng ngoài phế quản, mật độ nốt và đục thủy tinh thể. (30044751)"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Rửa phế quản phế nang thường cho thấy tăng bạch cầu lympho mà không có bằng chứng nhiễm trùng. (30732702)"
+    },
+    {
+     "kind": "li",
+     "text": "Sinh thiết phổi phẫu thuật thường cần thiết:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Để phân biệt với u lympho hoặc các rối loạn tăng sinh lympho khác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Để chẩn đoán xác định (cần thiết để bắt đầu điều trị miễn dịch đa phương thức).",
+     "compare": "(b) To render a definitive diagnosis (which is needed to initiate multimodal immunomodulator therapy)."
+    },
+    {
+     "kind": "li",
+     "text": "Một cách tiếp cận khác để sinh thiết mô đôi khi có thể được xem xét là sinh thiết cắt bỏ hạch bạch huyết (đặc biệt nếu chụp PET-CT cho thấy sự hiện diện của quá trình viêm lan tỏa). (33447267)"
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân cũng phải được điều trị đồng thời cho CVID, như mô tả ở trên. Đặc biệt, IVIG nên được bắt đầu trước khi điều trị ức chế miễn dịch. (33447267)"
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp đơn dòng chống CD20 (ví dụ, rituximab) có thể là một liệu pháp rất hữu ích, vì một vài lý do:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Tăng sản tế bào B là yếu tố chính thúc đẩy GLILD. (33447267)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Chức năng tế bào B đã bị suy giảm, do đó, việc cắt bỏ các tế bào B có thể không có tác dụng ức chế miễn dịch lớn đối với những bệnh nhân này."
+    },
+    {
+     "kind": "li",
+     "text": "Trong trường hợp nặng hơn, liệu pháp phối hợp liên quan đến rituximab cộng với azathioprine hoặc mycophenolate có thể có hiệu quả. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "GLILD thường đáp ứng kém với steroid hoặc sau đó tái phát sau khi cai steroid."
+    },
+    {
+     "kind": "s",
+     "text": "Tiên lượng"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng hô hấp tiến triển ở ~ 25% bệnh nhân. (ERS handbook 3rd ed.)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Bệnh u hạt mạn tính (CGD)",
+   "en": "chronic granulomatous disease (CGD)",
+   "anchor": "chronic_granulomatous_disease_(CGD)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu NADPH oxidase làm giảm sản xuất peroxide. Điều này làm suy yếu khả năng của bạch cầu trung tính tạo ra các loại oxy phản ứng, can thiệp vào chức năng của chúng, cũng như gây ra rối loạn điều hòa viêm (ngay cả khi không có nhiễm trùng). (33036114)"
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "~ 75% bệnh nhân là nam giới (CGD thường xảy ra như một rối loạn liên kết X, lặn)."
+    },
+    {
+     "kind": "li",
+     "text": "CGD thường biểu hiện ở trẻ em, nhưng các trường hợp nhẹ hơn có thể xuất hiện ở tuổi trưởng thành."
+    },
+    {
+     "kind": "s",
+     "text": "Các vi khuẩn và nấm catalase dương tính mà người bệnh đặc biệt dễ mắc"
+    },
+    {
+     "kind": "li",
+     "text": "Các sinh vật liên quan phổ biến nhất trong viêm phổi, theo thứ tự giảm dần: (31259635)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspergillus spp. (41%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tụ cầu vàng (11%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "B. cepacia complex (7%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có nhịp tim (6%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Serratia (4%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Klebsiella (3%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi khuẩn Pseudomonas (3%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi khuẩn Mycobacteria (3%)."
+    },
+    {
+     "kind": "li",
+     "text": "Aspergillus và các khuôn mẫu khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm nấm xâm lấn là nguyên nhân gây tử vong phổ biến nhất. Trong tất cả các suy giảm miễn dịch tiên phát, CGD có tỷ lệ nhiễm nấm xâm lấn cao nhất với khoảng một phần ba số bệnh nhân bị ảnh hưởng. (34872678)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi do nấm có thể biểu hiện như viêm phổi tiến triển không đau, không có hiện tượng xâm thực hoặc sốt (do phản ứng miễn dịch thay đổi). (33036114)"
+    },
+    {
+     "kind": "s",
+     "text": "biểu hiện lâm sàng bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Các vị trí nhiễm trùng phổ biến nhất: (31259635)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi (~ 80% bệnh nhân trong một loạt lớn)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "\" Viêm phổi mùn \" đề cập đến việc tiếp xúc mạnh với bụi hữu cơ gây viêm phổi do nấm tối cấp, thường là Aspergillus fumigatus hoặc Aspergillus nidulans. (Murray 2022) Phơi nhiễm nấm có thể là kết quả của công việc làm vườn hoặc sân vườn (ví dụ: phủ, cào lá, cắt cỏ). (29714104) Thuật ngữ \"viêm phổi\" có thể gây hiểu nhầm, vì những bệnh nhân này bị nhiễm trùng xâm lấn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp xe mô mềm (~ 70%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm tuyến tụy (~50%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm xương tủy (~25%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi khuẩn huyết (~ 20%)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có thể không có dấu hiệu nhiễm trùng thông thường (ví dụ: sốt). (25644916)"
+    },
+    {
+     "kind": "li",
+     "text": "Không làm sạch nhiễm trùng cũng có thể gây ra các biểu hiện tự miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U hạt vô trùng có thể xảy ra ở da, đường tiêu hóa hoặc đường sinh dục."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một bệnh phổi kẽ không nhiễm trùng, u hạt có thể xảy ra (có thể bắt chước bệnh sarcoidosis). (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm đại tràng là phổ biến (giống như bệnh Crohn)."
+    },
+    {
+     "kind": "p",
+     "text": "Viêm phổi mùn gây đồng nhiễm gây chết người với cả Nocardia và Aspergillus. (33036114)"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán hình ảnh"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng cấp tính có thể có nhiều kiểu X quang (tùy thuộc vào mầm bệnh)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạch to có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Cuối cùng, giãn phế quản có thể phát triển."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm ưa thích là thử nghiệm dihydrorhodamine (DHR), sử dụng phương pháp đếm tế bào dòng chảy để phát hiện sự khử dihydrorhodamine thành dạng huỳnh quang của nó, do đó kiểm tra chức năng cho chức năng NADPH oxidase thực bào. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Kết quả dương tính có thể được xác nhận bằng kiểu gen (với những bất thường có khả năng xảy ra ở các gen liên quan đến NADPH oxidase bao gồm: CYBB, NCF1, NCF2, NCF4, CYBA hoặc CYBC 1). (34872678) Các bất thường di truyền khác nhau có thể tương quan với mức độ nghiêm trọng của bệnh khác nhau."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Bất kỳ nhiễm trùng cấp tính nào cũng cần được kiểm soát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở bệnh nhân viêm phổi, có thể hợp lý khi bao gồm liệu pháp kháng nấm theo kinh nghiệm như một thành phần của điều trị ban đầu. (34872678)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân viêm phổi mùn (viêm phổi do nấm xâm lấn do tiếp xúc mạnh), steroid có thể hữu ích cùng với liệu pháp kháng nấm. (29714104)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có thể được hưởng lợi từ kháng sinh dự phòng mạn tính (ví dụ, trimethoprim-sulfamethoxazole và itraconazole)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với nhiễm trùng tái phát, ghép tủy xương đe dọa tính mạng có thể được xem xét."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Hội chứng tăng globulin miễn dịch E (HIES)",
+   "en": "hyper-immunoglobulin E syndrome (HIES)",
+   "anchor": "hyper-immunoglobulin_E_syndrome_(HIES)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này còn được gọi là hội chứng Job."
+    },
+    {
+     "kind": "li",
+     "text": "HIES là do đột biến gen STAT-3, có nhiều hậu quả ở hạ lưu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu IL-10, một cytokine kháng viêm, có thể gây rối loạn điều hòa đáp ứng viêm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự vắng mặt của IL-6 gây ra sự thiếu hụt tế bào CD4 + Th17 - dẫn đến sự phòng thủ không đầy đủ chống lại vi khuẩn ngoại bào và nấm. (Murray 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các trường hợp là lẻ tẻ hoặc trội trên nhiễm sắc thể thường với sự xâm nhập không đầy đủ."
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng gây bệnh tái phát (bao gồm da, viêm xoang, viêm phổi và giãn phế quản)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các mầm bệnh thường gặp bao gồm Staph. aureus, Streptococcus pneumoniae, Haemophilus influenzae."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hình thành túi khí thường làm phức tạp viêm phổi do tụ cầu tái phát. Sa khí quản có thể bị bội nhiễm với Pseudomonas hoặc Aspergillus, gây nhiễm trùng xâm lấn nghiêm trọng. Vỡ túi khí có thể gây tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi có thể có các triệu chứng lâm sàng hạn chế, do mức độ viêm bệnh lý thấp. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn phế quản có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Eczema (phát ban chàm lan tỏa có thể xảy ra)."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các dạng HIES gây ra các bất thường về xương và mô liên kết:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có thể bị vẹo cột sống, gãy xương tái phát do giảm xương và khớp quá duỗi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vẻ ngoài khuôn mặt có thể cho thấy sự lãnh đạo phía trước, mũi rộng và môi dưới nổi bật."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "IgE thường tăng rõ rệt (ví dụ: > 2000 IU/ml). Tuy nhiên, nồng độ IgE có thể giảm theo thời gian, do đó nồng độ IgE bình thường không loại trừ chẩn đoán. (Murray 2022)",
+     "compare": "IgE is usually markedly elevated (e.g., >2000 IU/ml). However, IgE levels may decrease over time, so normal IgE levels don’t exclude the diagnosis. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng bạch cầu ái toan ngoại biên là điển hình."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Cần điều trị tích cực các nhiễm trùng, đặc biệt chú ý dùng thuốc có tác dụng với Staphylococcus."
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh dự phòng để ngăn ngừa nhiễm trùng Staphylococcus có thể hữu ích (ví dụ, trimethoprim-sulfamethoxazole)."
+    },
+    {
+     "kind": "li",
+     "text": "Một số dạng bệnh có thể được hưởng lợi từ ghép tế bào gốc."
+    }
+   ]
+  },
+  {
+   "title": "Hình thái vi khuẩn khi nhuộm Gram",
+   "en": "bacterial gram-stain morphology",
+   "anchor": "bacterial_gram-stain_morphology",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Hình thái nhuộm Gram không thể xác định chính xác các loài vi khuẩn, nhưng nó có thể cung cấp một số manh mối hữu ích. Dưới đây là danh sách các loại vi khuẩn phổ biến nhất gây ra các hình thái khác nhau trên nhuộm Gram."
+    },
+    {
+     "kind": "s",
+     "anchor": "grampos",
+     "text": "Các loài vi khuẩn Gram dương"
+    },
+    {
+     "kind": "s",
+     "text": "cầu khuẩn gram dương (GPC)"
+    },
+    {
+     "kind": "li",
+     "text": "Cụm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Staphylococcus aureus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Staphylococcus âm tính với Coagulase (ví dụ, Staphylococcus epidermidis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Ít có khả năng: Vi khuẩn, Pediococcus, Aerococcus, Stomatococcus.)"
+    },
+    {
+     "kind": "li",
+     "text": "Cặp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Streptococcus pneumoniae (mặc dù điều này cũng có thể gây ra chuỗi ngắn)."
+    },
+    {
+     "kind": "li",
+     "text": "Cặp/chuỗi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Streptococci:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Streptococcus pyogenes (nhóm A Streptococcus)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Streptococcus agalactiae (nhóm B Streptococcus)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhóm C, F, G. streptococci."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Streptococcus viridans."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Streptococcus pneumoniae."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Enterococci."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kỵ khí:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhiều khả năng là: Peptostreptococcus, Peptococcus."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hiếm gặp: Leuconostoc, Abiotrophia, Granulicatella, Gemella, Finegoldia."
+    },
+    {
+     "kind": "s",
+     "text": "Trực khuẩn Gram dương"
+    },
+    {
+     "kind": "li",
+     "text": "Kích thước nhỏ (ví dụ: coccobacilli) hoặc trung bình:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hình thái Listeria có thể thay đổi (nhưng được gợi ý bởi coccobacilli gram dương nhỏ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Coryneform (\"diphtheroid\") - hình dạng đa hình hoặc hình câu lạc bộ và được sắp xếp theo hình dạng song song có thể giống với các chữ cái Trung Quốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Corynebacterium spp. (bao gồm C. jeikeium, C. diphtheriae)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cutibacterium (trước đây là Propionibacterium)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Listeria."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gardnerella."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lactobacillus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bifidobacterium."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Eubacterium."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rhodococcus (yếu axit nhanh)."
+    },
+    {
+     "kind": "li",
+     "text": "Lớn, xe hộp hình:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clostridium spp. (kỵ khí)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bacillus anthrax (hiếu khí)."
+    },
+    {
+     "kind": "li",
+     "text": "Phân nhánh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nocardia spp. (hiếu khí)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Actinomyces spp. (kỵ khí)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Streptomyces và Cutibacterium cũng có thể có."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Xem: Nhịp tim so với Actinomyces (Act)",
+     "links": [
+      [
+       "actinomycosis",
+       "nocardvsactino"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "gramneg",
+     "text": "Các loài vi khuẩn Gram âm"
+    },
+    {
+     "kind": "s",
+     "text": "cầu khuẩn gram âm"
+    },
+    {
+     "kind": "li",
+     "text": "Neisseria spp. thường theo cặp (song cầu):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Neisseria meningitidis (não mô cầu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Neisseria gonorrhoeae."
+    },
+    {
+     "kind": "li",
+     "text": "Moraxella catarrhalis."
+    },
+    {
+     "kind": "li",
+     "text": "Acinetobacter spp. có thể có hình dạng này."
+    },
+    {
+     "kind": "li",
+     "text": "Veillonella spp."
+    },
+    {
+     "kind": "s",
+     "text": "Cầu trực khuẩn Gram âm"
+    },
+    {
+     "kind": "li",
+     "text": "Haemophilus influenzae."
+    },
+    {
+     "kind": "li",
+     "text": "Moraxella catarrhalis."
+    },
+    {
+     "kind": "li",
+     "text": "Bordetella ho gà."
+    },
+    {
+     "kind": "li",
+     "text": "Yersinia pestis."
+    },
+    {
+     "kind": "li",
+     "text": "Tularemia."
+    },
+    {
+     "kind": "li",
+     "text": "Ehrlichiosis."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh Anaplasmosis."
+    },
+    {
+     "kind": "li",
+     "text": "Pasteurella spp."
+    },
+    {
+     "kind": "li",
+     "text": "Brucella spp."
+    },
+    {
+     "kind": "s",
+     "text": "Trực khuẩn Gram âm"
+    },
+    {
+     "kind": "li",
+     "text": "Lên men đường sữa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oxy hóa dương tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Aeromonas."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Pasteurella multocida."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Capnocytophaga canimorsus."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vibrio."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oxy hóa âm tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vi khuẩn E. coli."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Klebsiella."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Enterobacter."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Citrobacter."
+    },
+    {
+     "kind": "li",
+     "text": "Lên men không lactose:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oxy hóa dương tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Pseudomonas."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Moraxella."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oxy hóa âm tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Proteus."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Serratia."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Acinetobacter (mặc dù đôi khi điều này cũng có thể xuất hiện dưới dạng gram dương)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Stenotrophomonas."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Morganella."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Salmonella."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Viet Nam"
+    },
+    {
+     "kind": "li",
+     "text": "Vi khuẩn kỵ khí bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bacteroides."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Prevotella."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Porphyromonas."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fusobacterium."
+    }
+   ]
+  },
+  {
+   "title": "Các dạng hình thái của nấm",
+   "en": "fungal morphologies",
+   "anchor": "fungal_morphologies",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "blasto",
+     "text": "Blastomyces – nấm men nảy chồi đáy rộng (10–15 µm)"
+    },
+    {
+     "kind": "p",
+     "text": "( 21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Gợi ý nhiều nhất về bệnh nấm blastomycosis, với các tính năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kích thước 8-15 uM.",
+     "caution": "Nguồn ghi uM cho kích thước. Cần kiểm tra đơn vị trước khi diễn giải.",
+     "compare": "Size 8-15 uM."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thành tế bào chịu lửa dày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể mọc chồi đơn, rộng."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể bị nhầm lẫn với: nội bào tử của Coccidioides, Candida, Histoplasma, Cryptococcus, Aspergillus conidia."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nội bào tử của Coccidioides có thể giống với blastomycosis, nhưng nội bào tử của Coccidioides không hiển thị chồi rộng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Blastomyces đôi khi có thể nhỏ như Cryptococcus neoformans (4-10 uM). Tuy nhiên, Cryptococcus có thể được phân biệt dựa trên nang nhầy nổi và nang nhầy hẹp."
+    },
+    {
+     "kind": "s",
+     "anchor": "crypto",
+     "text": "Cryptococcus – nấm men nảy chồi đáy hẹp (~4–10 µm)"
+    },
+    {
+     "kind": "p",
+     "text": "Nấm men nảy mầm dựa trên hẹp với viên nang mucicarmine dày dương tính; dương tính với vết bẩn melanin (Fontana Masson) (21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Các tính năng gợi ý của Cryptococcus:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viên nang nhầy nổi bật có vết bẩn dương tính với nhuộm mucicarmine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus sản sinh melanin có thể nhìn thấy trên nhuộm Fontana-Masson. (26540422)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chồi chồi dựa trên hẹp."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể bị nhầm lẫn với: Candida spp., Histoplasma spp."
+    },
+    {
+     "kind": "s",
+     "anchor": "histo",
+     "text": "Histoplasma – nấm men nhỏ (2–4 µm)"
+    },
+    {
+     "kind": "p",
+     "text": "Histoplasma: 2-4 um nấm men với chồi dựa trên hẹp (Gomori methenamine bạc nhuộm). (32433841)"
+    },
+    {
+     "kind": "p",
+     "text": "Nấm men nhỏ với chồi dựa trên hẹp nhóm lại thành cụm; có thể xảy ra bên trong đại thực bào. (21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Histoplasma capsulatum:",
+     "links": [
+      [
+       "histoplasmosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhỏ (2-4 uM), men hình trứng với chồi nhỏ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm men chủ yếu là nội bào. Tìm thấy nấm men trong đại thực bào giúp chỉ ra bệnh histoplasmosis (chứ không phải nhiễm Candida hoặc viêm phổi do Pneumocystis). (28797485)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bởi vì nấm men ban đầu được các đại thực bào ăn vào, chúng dường như được nhóm lại. (21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể bị nhầm lẫn với:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Biến thể nhỏ của Blastomyces dermatitidis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus thiếu viên nang."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nội bào tử của Coccidioides."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pneumocystis jirovecii."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Penicillium marneffei"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Candida glabrata."
+    },
+    {
+     "kind": "s",
+     "anchor": "cocci",
+     "text": "Coccidioides – thể cầu chứa nội bào tử (10–100 µm)"
+    },
+    {
+     "kind": "p",
+     "text": "( 21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Gợi ý nhiều nhất của Coccidioidomycosis."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể bị nhầm lẫn với Blastomyces, Histoplasma, Candida, PJP và các loại nấm men khác khi không có hình cầu."
+    },
+    {
+     "kind": "s",
+     "anchor": "candida",
+     "text": "Candida – nấm men nhỏ (3–5 µm) có sợi giả và sợi thật"
+    },
+    {
+     "kind": "p",
+     "text": "( 21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Phù hợp nhất với nhiễm Candida."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể bị nhầm lẫn với Aspergillus spp. và các loại nấm hyalin khác."
+    },
+    {
+     "kind": "s",
+     "anchor": "asp",
+     "text": "Sợi nấm không sắc tố, có vách ngăn và phân nhánh góc nhọn"
+    },
+    {
+     "kind": "p",
+     "text": "( 21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Không sắc tố (hyaline), sợi nấm vách ngăn có thể được nhìn thấy trong:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspergillus spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fusarium spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Scedosporium spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trichoderma spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Paecilomyces spp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Các chi Mucorales đôi khi có hình thái này.)"
+    },
+    {
+     "kind": "s",
+     "anchor": "mucor",
+     "text": "Sợi nấm không sắc tố, dạng dải, ít vách ngăn và phân nhánh vuông góc"
+    },
+    {
+     "kind": "p",
+     "text": "( 21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Phù hợp nhất với các chi Mucorales."
+    },
+    {
+     "kind": "s",
+     "anchor": "demit",
+     "text": "Sợi nấm có sắc tố, hình dạng không đều và cấu trúc giống nấm men có vách ngăn"
+    },
+    {
+     "kind": "p",
+     "text": "( 21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Phù hợp nhất với nấm gây bệnh bao gồm: Madurella spp., Fonsecaea spp., Cladophialophora spp., Exophiala spp., Curvularia spp., Bipolaris spp."
+    },
+    {
+     "kind": "s",
+     "anchor": "pjppath",
+     "text": "Thể cầu thành mỏng (2–5 µm) có các chấm bên trong nang"
+    },
+    {
+     "kind": "p",
+     "text": "( 21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Phù hợp nhất với Pneumocystis."
+    },
+    {
+     "kind": "li",
+     "text": "Khi xảy ra bên ngoài phổi (hiếm gặp), có thể bị nhầm lẫn với Histoplasma."
+    },
+    {
+     "kind": "s",
+     "anchor": "pen",
+     "text": "Nấm men nhỏ hình bầu dục (2–5 µm) có vách ngăn ngang"
+    },
+    {
+     "kind": "p",
+     "text": "( 21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Penicillium marneffei."
+    },
+    {
+     "kind": "s",
+     "anchor": "brasil",
+     "text": "Nấm men kích thước thay đổi (4–60 µm) có nhiều chồi quanh tế bào mẹ"
+    },
+    {
+     "kind": "p",
+     "text": "( 21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán Paracoccidioides brasiliensis."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể bị nhầm lẫn với: Sporothrix hoặc Cryptococcus (nếu chỉ có một hoặc hai chồi)."
+    },
+    {
+     "kind": "s",
+     "anchor": "asteroid",
+     "text": "Thể hình sao (chất ái toan có dạng ngôi sao bao quanh tế bào nấm men)"
+    },
+    {
+     "kind": "p",
+     "text": "( 21482725)"
+    },
+    {
+     "kind": "li",
+     "text": "Thể tiểu hành tinh (vật liệu bạch cầu ái toan giống như sao xung quanh nấm men) thường được tìm thấy trong bệnh thoa trùng."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể bị nhầm lẫn với: Candida glabrata, Histoplasma, Leishmania, sarcoidosis."
+    },
+    {
+     "kind": "s",
+     "text": "nấm lưỡng hình"
+    },
+    {
+     "kind": "p",
+     "text": "Nấm lưỡng hình đề cập đến các sinh vật phát triển dưới dạng nấm men trong mô, nhưng là nấm mốc bên ngoài cơ thể. Đây là một đặc điểm được thấy trong hầu hết các bệnh nấm đặc hữu (ví dụ, histoplasmosis, blastomycosis). Nếu một sinh vật xuất hiện dưới dạng nấm men trên mô bệnh học và sau đó phát triển thành nấm mốc trong phòng thí nghiệm, điều này cho thấy sự hiện diện của một loại nấm lưỡng hình."
+    },
+    {
+     "kind": "p",
+     "text": "Nấm lưỡng hình bao gồm: (32433841)"
+    },
+    {
+     "kind": "li",
+     "text": "Histoplasma."
+    },
+    {
+     "kind": "li",
+     "text": "Blastomyces."
+    },
+    {
+     "kind": "li",
+     "text": "Sporothrix Schenckii."
+    },
+    {
+     "kind": "li",
+     "text": "Coccidioides spp."
+    },
+    {
+     "kind": "li",
+     "text": "Paracoccidioides brasiliensis."
+    },
+    {
+     "kind": "li",
+     "text": "Penicillium marneffei."
+    }
+   ],
+   "figure": true
+  }
+ ]
+}

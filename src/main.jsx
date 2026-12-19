@@ -60,7 +60,7 @@ function Help({book,onClose}){
     <h3>Sổ tay ICU</h3>
     <p>Chọn Sổ tay ICU ở thanh dưới để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Nhấn <b>Xem thêm</b> trong mỗi nhóm để mở các mục ít dùng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>
     <h3>{language==='en'?'ICU learning toolkit':'Bộ công cụ học ICU'}</h3>
-    <p>{language==='en'?'Open ICU guide → ICU learning toolkit for Vietnamese lessons and simulations. These educational models are not validated for patient care.':'Vào Sổ tay ICU → Bộ công cụ học ICU. Chọn phòng để thử chỉnh thông số hoặc mở Thư viện ca để thực hành có hướng dẫn. Các mô hình chỉ dùng để học, chưa được thẩm định lâm sàng.'}</p>
+    <p>{language==='en'?'Open ICU guide → ICU learning toolkit for Vietnamese lessons, simulations and the IBCC reader. These educational models are not validated for patient care.':'Vào Sổ tay ICU → Bộ công cụ học ICU. Chọn IBCC để đọc các chương hồi sức bằng tiếng Việt. Chọn phòng để thử chỉnh thông số hoặc mở Thư viện ca để thực hành có hướng dẫn. Các mô hình chỉ dùng để học, chưa được thẩm định lâm sàng.'}</p>
     <h3>Thang điểm lâm sàng</h3>
     <p>Trong Sổ tay ICU, mở <b>Thang điểm lâm sàng</b> hoặc tìm trực tiếp tên thang. Chọn đủ từng tiêu chí trước khi tính. Mục có nhãn <b>Tra cứu</b> cung cấp bảng tóm tắt. Với các thang chỉ cộng điểm thành phần, cần chấm từng mục theo phiếu gốc. SOFA gốc và SOFA-2 dùng hai phiếu riêng.</p>
     <h3>Liều thuốc khi CRRT</h3>
@@ -108,12 +108,12 @@ function App(){
   const pins=useToolPins();
   const [page,setPage]=useState(getRoute);
   const [mode,setMode]=useState('v-emp'),[drug,setDrug]=useState('vanco');
-  const [forms,setForms]=useState({}),[modal,setModal]=useState('');
+  const [forms,setForms]=useState({}),[modal,setModal]=useState(()=>location.hash==='#ibcc'?'icu':'');
   const [history,setHistory]=useState([]);
   const [tool,choose]=useState(null);
   const [library,setLibrary]=useState(activation);
   const result=useRef();
-  const [category,setCategory]=useState('');
+  const [category,setCategory]=useState(()=>location.hash==='#ibcc'?'ibcc':'');
   function openTool(id){
     setCategory('');choose(catalogById.get(id)||toolsById.get(id)||null);setModal('icu');
   }
@@ -135,6 +135,9 @@ function App(){
   const save=data=>setForms(all=>({...all,[id]:data}));
   useEffect(()=>{
     const jump=()=>{
+      if(location.hash==='#ibcc'){
+        choose(null);setCategory('ibcc');setModal('icu');return;
+      }
       const next=activation();
       const route=getRoute();
       const render=()=>{
@@ -223,7 +226,10 @@ function App(){
     </main>
     <Dock {...{page,lang,modal}} open={launch}/>
     {(modal==='quick'||modal==='pins')&&<Launcher pins={pins} selecting={modal==='pins'} lang={lang} launch={launch} onClose={()=>setModal('')}/>}
-    {modal==='icu'&&<Drawer pins={pins} category={category} {...shared} tool={tool} choose={choose} onClose={()=>setModal('')}/>}
+    {modal==='icu'&&<Drawer pins={pins} category={category} {...shared} tool={tool} choose={choose} onClose={()=>{
+      if(location.hash==='#ibcc')window.history.replaceState(null,'','#home');
+      setModal('');
+    }}/>}
     {modal==='history'&&<HistoryList entries={history} clear={()=>setHistory([])} restore={restore} onClose={()=>setModal('')}/>}
     {modal==='help'&&<Help book={library?.book} onClose={()=>setModal('')}/>}
   </>;

@@ -1,0 +1,1546 @@
+{
+ "title": "Approach to new fever or rigors",
+ "date": "2025-10-22",
+ "sections": [
+  {
+   "title": "Tiếp cận chung khi người bệnh sốt trong ICU",
+   "en": "general approach to fever in ICU",
+   "anchor": "general_approach_to_fever_in_ICU",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "definition_&_classification_of_fever",
+     "text": "định nghĩa và phân loại sốt"
+    },
+    {
+     "kind": "s",
+     "text": "Diễn giải kết quả đo thân nhiệt"
+    },
+    {
+     "kind": "li",
+     "text": "> 38 ° C (> 100.4 ° F) có thể được coi là sốt đối với một số bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân suy giảm miễn dịch (đặc biệt là sốt bạch cầu trung tính 🚨).",
+     "links": [
+      [
+       "fever",
+       "neutropenic_fever"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân cao tuổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân dùng acetaminophen hoặc NSAIDs theo lịch cố định."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân dùng ECMO hoặc CRRT (liệu pháp thay thế thận liên tục)."
+    },
+    {
+     "kind": "li",
+     "text": "> 38,3 °C (> 101 °F) là định nghĩa chung về sốt của Hiệp hội Bệnh truyền nhiễm Hoa Kỳ. (18379262)"
+    },
+    {
+     "kind": "li",
+     "text": "Một cơn sốt duy nhất tăng đột biến <38,9 °C (<102 °F) ngay lập tức khỏi sẽ ít có khả năng biểu hiện nhiễm trùng. (23878765) Sốt cô lập đôi khi là kết quả của việc thao tác trên bề mặt niêm mạc bị xâm chiếm. (9448975)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiệt độ >39,3 °C (>102,7 °F) được coi là “sốt cao” và nhiều khả năng do nhiễm trùng hơn, đặc biệt nếu sốt kéo dài. (38835635)"
+    },
+    {
+     "kind": "li",
+     "text": "> 41 °C (> 105,8 °F) gợi ý tăng thân nhiệt (sốt do sinh nhiệt quá mức thay vì thay đổi điểm đặt vùng dưới đồi). Tăng thân nhiệt cũng được đề xuất nếu thuốc hạ sốt không hiệu quả trong việc hạ nhiệt độ (bảng dưới đây). Tăng thân nhiệt có chẩn đoán phân biệt riêng và cần điều trị cụ thể; thêm về tăng thân nhiệt là ở đây:",
+     "links": [
+      [
+       "hyperthermia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Một khi bệnh nhân đã ở trong ICU trong vài ngày, đường cong sốt của họ có thể cung cấp nhiều thông tin hơn bất kỳ phép đo đơn lẻ nào. Một xu hướng nhất quán qua nhiều thời điểm có nhiều khả năng phản ánh một sự kiện thực sự."
+    },
+    {
+     "kind": "s",
+     "text": "Các phương pháp đo thân nhiệt theo thứ tự ưu tiên"
+    },
+    {
+     "kind": "li",
+     "text": "Đo nhiệt độ trung tâm là lý tưởng (ví dụ, với ống thông bàng quang hoặc đầu dò thực quản). Tuy nhiên, hầu hết bệnh nhân sẽ không có thiết bị như vậy tại chỗ."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiệt độ trực tràng là phương pháp chính xác thứ hai, nhưng các phép đo lặp lại bị hạn chế bởi sự khó chịu và các ràng buộc hậu cần."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiệt độ miệng là độ chính xác thứ ba. Tuy nhiên, điều này có thể bị hạn chế do thiếu sự hợp tác của bệnh nhân hoặc đặt nội khí quản. (IDSA 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Các phép đo nhiệt độ khác là ít đáng tin cậy nhất (ví dụ: nhiệt độ màng nhĩ, màng nhĩ). (IDSA 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "định nghĩa sốt mắc phải ICU?"
+    },
+    {
+     "kind": "li",
+     "text": "Chương này tập trung vào các cơn sốt mới khởi phát phát triển sau một vài ngày ở ICU, cho thấy các cơn sốt là kết quả của một quá trình mắc phải trong bệnh viện. Đối với những bệnh nhân sốt ngay sau khi nhập ICU, chẩn đoán phân biệt sẽ rộng hơn (tập trung nhiều hơn vào nhiễm trùng mắc phải tại cộng đồng)."
+    },
+    {
+     "kind": "li",
+     "text": "Sốt do ICU nên được xác định tốt hơn. Dựa trên các định nghĩa về viêm phổi liên quan đến thở máy, sốt phát sinh > 48 giờ sau khi nhập viện có thể có nhiều khả năng mắc phải trong bệnh viện."
+    },
+    {
+     "kind": "s",
+     "text": "Xem rét run tự phát là biểu hiện tương đương sốt"
+    },
+    {
+     "kind": "li",
+     "text": "Các giàn khoan đang rung chuyển, có thể rất kịch tính. Chúng đại diện cho một nỗ lực tích cực của vùng dưới đồi để tăng nhanh nhiệt độ cơ thể. Một sự nghiêm ngặt thường sẽ đi trước sự phát triển của một cơn sốt."
+    },
+    {
+     "kind": "li",
+     "text": "Rigors có liên quan chặt chẽ với nhiễm khuẩn huyết. (24298435) Mặc dù không được hỗ trợ bởi bằng chứng cụ thể cho môi trường ICU, nhưng việc điều tra một bệnh nhân bị sốt mới khởi phát cũng hợp lý như một bệnh nhân bị sốt mới khởi phát. Nhìn chung, bằng chứng liên quan đến tình trạng nghiêm trọng với vãng khuẩn huyết thuyết phục hơn bằng chứng liên quan đến sốt với vãng khuẩn huyết."
+    },
+    {
+     "kind": "s",
+     "anchor": "common_causes_of_fever_in_the_ICU_patient",
+     "text": "nguyên nhân thường gặp gây sốt ở bệnh nhân hồi sức tích cực"
+    },
+    {
+     "kind": "s",
+     "text": "nhiễm trùng (~ 50% sốt ở ICU)"
+    },
+    {
+     "kind": "li",
+     "text": "(#1) Viêm phổi (đặc biệt là PNA liên quan đến máy thở).",
+     "links": [
+      [
+       "vap",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "C. difficile.",
+     "links": [
+      [
+       "cdiff",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng đường dây.",
+     "links": [
+      [
+       "line",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm khuẩn vết mổ."
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng di căn hoặc cục bộ từ nhiễm trùng đã biết (ví dụ, mủ màng phổi, áp xe cột sống sau viêm nội tâm mạc)."
+    },
+    {
+     "kind": "li",
+     "text": "SBP (viêm phúc mạc do vi khuẩn tự phát).",
+     "links": [
+      [
+       "sbp",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ít thường xuyên hơn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm túi mật không do sỏi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm mô tế bào, bao gồm loét tỳ đè nhiễm trùng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CAUTI (nhiễm trùng đường tiết niệu liên quan đến ống thông). Lưu ý rằng nhiễm trùng hiếm khi xảy ra và được chẩn đoán quá mức trong bối cảnh đặt ống thông Foley chức năng.",
+     "links": [
+      [
+       "cauti",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm não thất do ống dẫn lưu thất ngoài.",
+     "links": [
+      [
+       "evd",
+       "ventriculitis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "không nhiễm trùng"
+    },
+    {
+     "kind": "li",
+     "text": "Thủ tục liên quan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thẩm tách máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau nội soi phế quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phản ứng truyền sốt (trong vòng 6 giờ sau khi truyền)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt hậu phẫu lành tính (ngày hậu phẫu # 1-3; thường < 39 C/102 F)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc liên quan đến:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt do thuốc.",
+     "links": [
+      [
+       "fever",
+       "drug_fever"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng thân nhiệt do thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hội chứng serotonin."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "NMS (hội chứng ác tính thần kinh)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng thân nhiệt ác tính liên quan gây mê."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dexmedetomidine (gây sốt ở ~ 5% bệnh nhân; tăng nguy cơ khi truyền liên tục). De (29137584)"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi vô trùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ARDS tăng sinh xơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi tổ chức hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi hóa học do hít sặc."
+    },
+    {
+     "kind": "li",
+     "text": "Thuyên tắc phổi (thường là sốt nhẹ, < 39/102). (10631196)"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt thần kinh.",
+     "links": [
+      [
+       "fever",
+       "neurogenic_fever"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Các rối loạn hiếm khi phát sinh trong ICU (nhưng vẫn có thể):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm tụy; ruột thiếu máu cục bộ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bão giáp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thượng thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn thấp khớp (viêm mạch, bùng phát bệnh gút, hoặc bệnh thấp khớp tiềm ẩn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau đớn (đặc biệt là ung thư hạch, ung thư biểu mô tế bào gan, ung thư biểu mô tế bào thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HLH (hemophagocytic lymphohistiocytosis)."
+    },
+    {
+     "kind": "s",
+     "anchor": "evaluation",
+     "text": "đánh giá sốt tại khoa hồi sức tích cực"
+    },
+    {
+     "kind": "s",
+     "text": "đánh giá cơ bản"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh sử và tiền sử:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có triệu chứng cục bộ nào không? Tiêu chảy?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thủ thuật hay truyền máu gần đây?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiết bị ăn uống?"
+    },
+    {
+     "kind": "li",
+     "text": "Khám lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hô hấp (nếu đặt nội khí quản: Đờm? Tăng hỗ trợ máy thở?)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau bụng?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra da:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đánh giá bất kỳ vết mổ phẫu thuật nào."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đánh giá bất kỳ vị trí đường ống/cống."
+    },
+    {
+     "kind": "li",
+     "text": "X quang ngực. (IDSA 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Cấy máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hai bộ nuôi cấy máu ngoại vi tại các vị trí khác nhau (mỗi bộ chứa một chai kỵ khí và một chai hiếu khí)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngoài ra, bất kỳ dòng nào tại chỗ trong> 48-72 giờ nên được nuôi cấy. (18379262)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nếu nuôi cấy catheter tĩnh mạch trung tâm được chỉ định, ít nhất hai lumens nên được nuôi cấy. (IDSA 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Không lấy mẫu nuôi cấy qua đầu nối không kim cũ (có thể làm tăng nguy cơ nhiễm bẩn). Nuôi cấy nên được thực hiện sau khi tháo đầu nối không kim cũ hoặc sau khi đặt đầu nối không kim mới. (IDSA 2023)",
+     "compare": "Do not obtain cultures through an old needleless connector (which may increase the risk of contamination). Cultures should be obtained either after removal of the old needleless connector or after placement of a new needleless connector. (IDSA 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Procalcitonin và/hoặc CRP (protein phản ứng C) được khuyến cáo bởi hướng dẫn IDSA/SCCM cho bệnh nhân có khả năng nhiễm trùng từ thấp đến trung bình. (IDSA 2023) Tuy nhiên, lưu ý rằng nồng độ tăng cao không nhất thiết là dấu hiệu sốc nhiễm khuẩn. Nói chung, nồng độ tăng cao nên nhanh chóng đánh giá thêm về khả năng nhiễm trùng."
+    },
+    {
+     "kind": "s",
+     "text": "Thường nên tránh cấy nước tiểu"
+    },
+    {
+     "kind": "li",
+     "text": "Tại sao nên tránh xét nghiệm nước tiểu và nuôi cấy nước tiểu?",
+     "compare": "Why avoid urinalysis and urine culture?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những dấu hiệu này thường dương tính ở bệnh nhân cao tuổi hoặc bất cứ ai có ống thông Foley kéo dài."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân có ống thông Foley, nhiễm trùng đường tiết niệu là một nguyên nhân gây sốt không phổ biến khi không có thao tác tiết niệu, giảm bạch cầu trung tính hoặc rối loạn chức năng Foley. (23878765, 18379262)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc thường xuyên lấy mẫu nước tiểu và nuôi cấy nước tiểu từ ống thông Foley sẽ dẫn đến chẩn đoán quá mức CAUTI (nhiễm trùng đường tiết niệu liên quan đến ống thông)."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định đánh giá nhiễm trùng đường tiết niệu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Bệnh nhân thiếu ống thông Foley và có triệu chứng nhiễm trùng đường tiết niệu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Sốt giảm bạch cầu trung tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Sốc nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Bất thường cấu trúc tiết niệu, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thủ thuật tiết niệu gần đây."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tình trạng sau ghép thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[5] Sốt dai dẳng ở bệnh nhân có ống thông Foley, không có nguyên nhân thay thế."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân có ống thông Foley, cần thay ống thông trước khi lấy phân tích nước tiểu và nuôi cấy (thu được qua ống thông Foley mới). (IDSA 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận thêm về chẩn đoán nhiễm trùng đường tiết niệu liên quan đến catheter tại đây:",
+     "links": [
+      [
+       "cauti",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "thường nên tránh nuôi cấy dịch hút khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Nuôi cấy dịch hút khí quản thường dương tính ở những bệnh nhân mắc bệnh phổi cấu trúc (ví dụ COPD) hoặc đặt nội khí quản kéo dài (thường là vi khuẩn đáng sợ như Pseudomonas). Tuy nhiên, trong trường hợp không có các đặc điểm nhiễm trùng khác, điều này chỉ phản ánh sự xâm chiếm và không ảnh hưởng đến việc xử trí.",
+     "compare": "Tracheal aspirate cultures will often be positive among patients with structural lung disease (i.e., COPD) or prolonged intubation (often with scary bacteria such as Pseudomonas). However, in the absence of other features of infection, this reflects only colonization and should not affect management."
+    },
+    {
+     "kind": "li",
+     "text": "Nuôi cấy chỉ nên được thực hiện nếu có nghi ngờ lâm sàng về viêm phổi liên quan đến thở máy. Nếu có mối quan tâm về VAP có thể xảy ra (viêm phổi liên quan đến máy thở), điều này nên được tiếp cận như được thảo luận trong chương VAP ở đây:",
+     "links": [
+      [
+       "vap",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Thăm dò khác tùy bệnh cảnh lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT có thể được chỉ định bởi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất thường lâm sàng (ví dụ, đau bụng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dụng cụ/phẫu thuật gần đây, sốt dai dẳng và không có lời giải thích thay thế cho sốt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghi ngờ tắc mạch phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "X quang ngực bất thường cần làm rõ."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm đặc hiệu mầm bệnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COVID, cúm PCR: Tùy thuộc vào mức độ lây truyền của cộng đồng. (IDSA 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PCR mầm bệnh đường hô hấp mở rộng: Xem xét cho bệnh nhân nghi ngờ viêm phổi và/hoặc các triệu chứng đường hô hấp trên mới. (IDSA 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm Clostridioides difficile được chỉ định nếu nghi ngờ nhiễm trùng này (ví dụ, tiêu chảy không rõ nguyên nhân).",
+     "compare": "Clostridioides difficile testing is indicated if this infection is suspected (e.g., otherwise unexplained diarrhea)."
+    },
+    {
+     "kind": "li",
+     "text": "Lấy mẫu theo hướng của một nguồn tiềm năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chọc hút nên được xem xét ở những bệnh nhân bị cổ trướng để loại trừ viêm phúc mạc do vi khuẩn tự phát (SBP).",
+     "links": [
+      [
+       "sbp",
+       "paracentesis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chọc dò tủy sống được chỉ định nếu có lý do nghi ngờ viêm màng não (ví dụ, phẫu thuật mở sọ gần đây hoặc dẫn lưu não thất ngoài). Tuy nhiên, nếu có ống dẫn lưu não thất ngoài, dịch có thể được lấy trực tiếp ra khỏi ống dẫn lưu để tránh nguy cơ chọc dò tủy sống.",
+     "compare": "Lumbar puncture is indicated if there is a reason to suspect meningitis (e.g., recent craniotomy or external ventricular drain). However, if an external ventricular drain is in place, fluid may be removed directly from the drain to avoid the risk of lumbar puncture."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm chân nếu nghi ngờ huyết khối tĩnh mạch sâu."
+    },
+    {
+     "kind": "s",
+     "anchor": "management",
+     "text": "điều trị sốt tại khoa hồi sức tích cực"
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định cho kháng sinh theo kinh nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Bản thân cơn sốt không phải là dấu hiệu của kháng sinh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Chúng là thuốc kháng sinh, không phải thuốc hạ sốt.)"
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh có thể được chỉ định trong các tình huống sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Sốt giảm bạch cầu trung tính"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Sốc nhiễm khuẩn Se (ví dụ, hạ huyết áp, nhịp tim nhanh, thiểu niệu, mê sảng, thở nhanh).",
+     "links": [
+      [
+       "sepsis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Chỉ số nghi ngờ cao đối với nhiễm trùng cụ thể (ví dụ, Clostridioides difficile hoặc viêm phổi liên quan đến máy thở). Trong nhiều trường hợp, việc bắt đầu dùng kháng sinh để tập trung cụ thể vào nhiễm trùng là thích hợp trong khi chờ thông tin chẩn đoán bổ sung."
+    },
+    {
+     "kind": "s",
+     "text": "Rút ống thông tĩnh mạch trung tâm và ống thông động mạch nếu có thể"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt không nhất thiết là dấu hiệu cho thấy cần phải rút ống thông tĩnh mạch trung tâm. Tuy nhiên, nên cân nhắc rút catheter tĩnh mạch trung tâm để đặt đường truyền tại chỗ trong > 72 giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân không ổn định và có dấu hiệu nhiễm trùng huyết (ví dụ, bất ổn huyết động), việc loại bỏ đường có thể được xem xét mạnh mẽ."
+    },
+    {
+     "kind": "s",
+     "text": "điều trị hạ sốt"
+    },
+    {
+     "kind": "li",
+     "text": "Cho dù sốt là một phản ứng có lợi, thích nghi với nhiễm trùng vẫn còn gây tranh cãi."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các cơn sốt không cần điều trị. Theo đường cong sốt mà không cần điều trị hạ sốt có thể cung cấp thông tin chẩn đoán vượt trội."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "♀ ♀ Cơn sốt đơn độc, thoáng qua và tự khỏi, khó có thể là biểu hiện của nhiễm trùng thực sự. Tránh dùng thuốc hạ sốt hoặc kháng sinh sẽ giúp xác định tính lành tính của cơn sốt."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho acetaminophen bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương thần kinh (ví dụ, đột quỵ, chấn thương não thiếu oxy). Sốt có thể làm trầm trọng thêm tổn thương thần kinh thông qua một số cơ chế (bao gồm tăng áp lực nội sọ, giảm ngưỡng động kinh và độc tính kích thích glutamate)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt nặng (ví dụ: > 40 °C/104 °F)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt dường như làm trầm trọng thêm tình trạng lâm sàng của bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thay đổi trạng thái tinh thần (sốt có thể gây mê sảng ở một số bệnh nhân có nguy cơ). Điều này đặc biệt đúng ở những bệnh nhân bị đa xơ cứng, trong đó sốt có thể gây suy giảm thần kinh cấp tính (được gọi là Hiện tượng Uhthoff)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bất ổn huyết động hoặc thiếu máu cơ tim cấp tính (nhịp tim nhanh có thể làm trầm trọng thêm cả hai)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Sốt do thuốc",
+   "en": "drug fever",
+   "anchor": "drug_fever",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "thuốc thường liên quan"
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh (lớp phổ biến nhất):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Penicillin, cephalosporin, piperacillin, carbapenems."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aminoglycosides (hiếm), fluoroquinolones."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vancomycin, daptomycin, linezolid (hiếm gặp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clindamycin (hiếm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tetracycline, macrolides (hiếm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Isoniazid (INH), rifampin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sulfonamid, nitrofurantoin, và pentamidine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc kháng retrovirus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amphotericin B."
+    },
+    {
+     "kind": "li",
+     "text": "Tim/thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc hạ huyết áp: Captopril, hydralazine, nifedipine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin (hiếm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc lợi tiểu chứa sulfa (ví dụ, furosemide)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống loạn nhịp: Procainamide, quinidine."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc thần kinh/chống động kinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Barbiturat."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carbamazepine."
+    },
+    {
+     "kind": "li",
+     "text": "Miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Interferon."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Azathioprine."
+    },
+    {
+     "kind": "li",
+     "text": "Linh tinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Salicylates, NSAIDs."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Allopurinol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Heparin (nhưng không phải heparin trọng lượng phân tử thấp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metoclopramide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid (hiếm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Colace."
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Những con số chính xác rất khó theo dõi, nhưng sốt do thuốc có thể xảy ra ở ~ 10% bệnh nhân nhập viện. (8698996)"
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ sốt do thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhạy cảm với nhiều loại thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa dược."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm HIV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh xơ nang."
+    },
+    {
+     "kind": "s",
+     "text": "Dấu hiệu lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt có thể xảy ra ở bất kỳ mức độ nào; phổ biến nhất, nhiệt độ là ~ 102-104 ° F (~ 38,8-40 ° C)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có thể không có triệu chứng hoặc có thể trông rất ốm yếu (ví dụ, với cơn co cứng, đau cơ và hạ huyết áp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một manh mối gợi ý sốt do thuốc là bệnh nhân có vẻ \"tốt không phù hợp\" với mức độ sốt. (23878765)"
+    },
+    {
+     "kind": "li",
+     "text": "Phát ban chỉ gặp ở ~ 20% bệnh nhân (thường là phát ban trung tâm dạng dát sẩn có thể liên quan đến lòng bàn tay và lòng bàn chân)."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian sốt do thuốc thay đổi. Sốt do thuốc thường bắt đầu 1-2 tuần sau khi bắt đầu dùng thuốc, nhưng chúng có thể xuất hiện sau nhiều tháng hoặc nhiều năm. Khi tái nghiện, sốt có thể phát triển trong vòng vài giờ."
+    },
+    {
+     "kind": "s",
+     "text": "Các bất thường xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng bạch cầu với dịch chuyển trái có thể xảy ra ở 18% bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng bạch cầu ái toan chỉ được quan sát thấy ở ~ 18% bệnh nhân. Nếu có, cũng nên xem xét liệu bệnh nhân có thể có hội chứng DRESS (Phản ứng thuốc với tăng bạch cầu ái toan và các triệu chứng toàn thân)."
+    },
+    {
+     "kind": "s",
+     "text": "chẩn đoán và điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán xác định thường không thể (vì sốt do thuốc phần lớn là chẩn đoán loại trừ)."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi ngưng thuốc, sốt sẽ hết trong vòng 3-4 ngày nếu không có phát ban. Tuy nhiên, đôi khi có thể mất một tuần để thuốc hết tác dụng."
+    }
+   ]
+  },
+  {
+   "title": "Sốt do nguyên nhân thần kinh",
+   "en": "neurogenic fever",
+   "anchor": "neurogenic_fever",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Sinh lý bệnh"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt thần kinh (còn gọi là \"sốt trung tâm\") dường như đại diện cho một rối loạn vùng dưới đồi, dẫn đến tăng nhiệt độ mục tiêu của vùng dưới đồi cho cơ thể (điểm đặt). (26772198)"
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên nhân"
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết dưới nhện:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cực kỳ phổ biến, ảnh hưởng đến hầu hết bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố nguy cơ bao gồm xuất huyết dưới nhện nặng hơn và xuất huyết não thất cùng tồn tại."
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết nội sọ kèm giãn thất."
+    },
+    {
+     "kind": "li",
+     "text": "Chấn thương sọ não."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật hoặc bệnh lý liên quan đến vùng dưới đồi có thể gây rối loạn điều hòa nhiệt độ."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm não thụ thể chống NMDA.",
+     "links": [
+      [
+       "ae",
+       "anti-NMDA_receptor_encephalitis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Dấu hiệu gợi ý sốt do nguyên nhân thần kinh"
+    },
+    {
+     "kind": "li",
+     "text": "Mạn tính: Sốt thường bắt đầu trong vòng 72 giờ sau khi nhập viện và kéo dài trong một thời gian dài."
+    },
+    {
+     "kind": "li",
+     "text": "Đáp ứng kém với thuốc hạ sốt (< 10% sẽ trì hoãn)."
+    },
+    {
+     "kind": "li",
+     "text": "Sự hiện diện của máu dưới nhện hoặc trong não thất."
+    },
+    {
+     "kind": "li",
+     "text": "Sốt thường không liên quan đến vã mồ hôi hoặc nhịp tim nhanh. (Ngoài ra, sốt xảy ra trong bối cảnh nhịp tim nhanh và vã mồ hôi có thể gợi ý tăng động giao cảm kịch phát).",
+     "links": [
+      [
+       "psh",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "chẩn đoán sốt thần kinh"
+    },
+    {
+     "kind": "li",
+     "text": "Cuối cùng, đây phần lớn là một chẩn đoán loại trừ."
+    },
+    {
+     "kind": "li",
+     "text": "Khả năng tăng động giao cảm kịch phát cũng nên được xem xét.",
+     "links": [
+      [
+       "psh",
+       "clinical_findings"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Sốt thần kinh có thể xảy ra nếu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Đánh giá tổng quát hợp lý không xác định được lời giải thích thay thế cho sốt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Các đặc điểm lâm sàng của sốt phù hợp với sốt thần kinh (như trên)."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt thần kinh thường kháng với thuốc hạ sốt."
+    },
+    {
+     "kind": "li",
+     "text": "Việc giảm nhiệt độ thường đòi hỏi phải làm mát vật lý (ví dụ: với chăn làm mát hoặc thiết bị kiểm soát nhiệt độ vật lý)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những bệnh nhân này thường có tổn thương thần kinh, vì vậy điều trị sốt có thể là quan trọng để hạn chế tổn thương thần kinh thứ phát."
+    },
+    {
+     "kind": "li",
+     "text": "Run nên được điều trị tích cực, vì điều này có thể làm tăng áp lực nội sọ. Các phương pháp điều trị tiềm năng bao gồm những điều sau đây (thường cần nhiều hơn một liệu pháp):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bổ sung magiê IV tích cực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nóng lên của bàn tay và bàn chân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền dexmedetomidine, propofol, và/hoặc ketamine liều giảm đau."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ondansetron 4 mg đường tĩnh mạch q8hr.",
+     "compare": "Ondansetron 4 mg IV q8hr."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fentanyl boluses (chúng được ưa thích hơn meperidine, do hồ sơ an toàn vượt trội)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệt chỉ là phương pháp điều trị cuối cùng."
+    },
+    {
+     "kind": "li",
+     "text": "Bromocriptine Brom đã được mô tả là hữu ích trong một số báo cáo trường hợp. (33344618, 28348904)",
+     "links": [
+      [
+       "nms",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sốt giảm bạch cầu trung tính",
+   "en": "neutropenic fever",
+   "anchor": "neutropenic_fever",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "defneutropenic",
+     "text": "Định nghĩa sốt giảm bạch cầu trung tính"
+    },
+    {
+     "kind": "s",
+     "text": "Định nghĩa thường dùng về sốt giảm bạch cầu trung tính"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm bạch cầu trung tính được định nghĩa là số lượng bạch cầu trung tính tuyệt đối < 500, hoặc từ 500-1.000 và giảm xuống < 500 trong vòng hai ngày (số lượng bạch cầu trung tính thường thấp hơn khoảng 12-14 ngày sau ngày đầu tiên hóa trị)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lượng bạch cầu trung tính tuyệt đối = (WBC) (% băng tần +% bạch cầu trung tính). Absolut"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt trong bối cảnh giảm bạch cầu trung tính được định nghĩa là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiệt độ > 38/100.4 duy trì trong > 1 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một nhiệt độ duy nhất > 38,3/101."
+    },
+    {
+     "kind": "li",
+     "text": "Sốt trung tính là rất quan trọng để nhận ra vì những bệnh nhân này cần kháng sinh phổ rộng theo kinh nghiệm."
+    },
+    {
+     "kind": "s",
+     "text": "Các biểu hiện tương đương sốt giảm bạch cầu trung tính"
+    },
+    {
+     "kind": "li",
+     "text": "Một số biểu hiện lâm sàng có thể được coi là sốt bạch cầu trung tính tương đương và được điều trị bằng một con đường tương tự:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khắt khe hung hăng mà không có bất kỳ nguyên nhân rõ ràng nào (ví dụ: không tiếp xúc với lạnh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc phân bố nguyên nhân không rõ ràng (sốc nhiễm khuẩn có thể xảy ra)."
+    },
+    {
+     "kind": "s",
+     "anchor": "evalneutropenic",
+     "text": "đánh giá sốt giảm bạch cầu trung tính"
+    },
+    {
+     "kind": "p",
+     "text": "Bệnh nhân sốt giảm bạch cầu trung tính có thể không có dấu hiệu viêm cục bộ. Do đó, các ổ nhiễm trùng có thể tinh tế bất thường và dễ bị bỏ qua."
+    },
+    {
+     "kind": "s",
+     "text": "Khai thác bệnh sử và khám lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh sử và tiền sử:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất kỳ triệu chứng địa phương? (Các ổ nhiễm trùng phổ biến: Hô hấp, GI, da, tầng sinh môn/sinh dục, hầu họng) (27664247)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêu chảy?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiết bị ngâm? (Nếu có một dòng, gần đây có bất kỳ rối loạn chức năng dòng nào không?)"
+    },
+    {
+     "kind": "li",
+     "text": "Khám lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau bụng?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra da:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đánh giá bất kỳ vết mổ phẫu thuật nào."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đánh giá bất kỳ vị trí đường ống/cống."
+    },
+    {
+     "kind": "s",
+     "text": "Bộ thăm dò cơ bản trong sốt giảm bạch cầu trung tính"
+    },
+    {
+     "kind": "li",
+     "text": "Cấy máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hai bộ ngoại vi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất kỳ dòng indwelling tại chỗ> 48-72 giờ (mỗi lumen)."
+    },
+    {
+     "kind": "li",
+     "text": "X-quang ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuy nhiên, lưu ý rằng X quang thông thường ít nhạy hơn ở bệnh nhân giảm bạch cầu trung tính. (39973942)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân có triệu chứng gợi ý viêm phổi hoặc bất kỳ bất thường trên X quang ngực, hãy cân nhắc chụp CT ngực."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm nước tiểu & nuôi cấy."
+    },
+    {
+     "kind": "li",
+     "text": "Đờm gram nhuộm & nuôi cấy (nếu ho sản xuất)."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm bổ sung theo chỉ định"
+    },
+    {
+     "kind": "li",
+     "text": "COVID/cúm/vi rút hô hấp PCR (nếu mùa thích hợp)."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm Clostridioides difficile để phát hiện tiêu chảy."
+    },
+    {
+     "kind": "li",
+     "text": "MRSA mũi PCR, đặc biệt đối với những bệnh nhân đã được bắt đầu dùng kháng sinh bao gồm MRSA. MRSA PCR có giá trị dự đoán âm tính là 97,5-99%, vì vậy nó có thể giúp ngừng điều trị MRSA nếu âm tính. (36451936)",
+     "compare": "Nasal MRSA PCR, especially for patients who have been initiated on antibiotics covering MRSA. MRSA PCR has a negative predictive value of 97.5-99%, so it may help discontinue MRSA therapy if negative. ( 36451936 )"
+    },
+    {
+     "kind": "li",
+     "text": "Kháng nguyên Beta-D-glucan & aspergillus nếu lo ngại nhiễm nấm xâm lấn."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT có thể được chỉ định bởi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất thường lâm sàng (ví dụ, đau bụng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "X quang ngực bất thường cần làm rõ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CT ngực và xoang để đánh giá nhiễm nấm mốc xâm lấn (ví dụ, trong sốt trung tính dai dẳng kháng trị > 72 giờ mặc dù đã dùng kháng sinh). (27664247)"
+    },
+    {
+     "kind": "li",
+     "text": "Tư vấn da liễu & sinh thiết da: để biết nhiễm trùng có thể xảy ra so với phản ứng của thuốc."
+    },
+    {
+     "kind": "s",
+     "anchor": "mxneutropenicfever",
+     "text": "điều trị sốt giảm bạch cầu trung tính"
+    },
+    {
+     "kind": "s",
+     "text": "[#1] Kháng sinh nền beta-lactam bao phủ phần lớn vi khuẩn Gram dương và Gram âm, kể cả Pseudomonas"
+    },
+    {
+     "kind": "li",
+     "text": "Các lựa chọn: Cefepime, piperacillin-tazobactam, hoặc meropenem."
+    },
+    {
+     "kind": "li",
+     "text": "Truyền dịch kéo dài có thể cải thiện kết quả mà không làm tăng chi phí hoặc kháng kháng sinh. (39973942)"
+    },
+    {
+     "kind": "li",
+     "text": "Chọn beta-lactam có độ che phủ kỵ khí (piperacillin-tazobactam hoặc meropenem) nếu có bằng chứng về:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng trong ổ bụng (bao gồm viêm ruột trung tính, nhiễm trùng vùng chậu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các ổ nhiễm trùng khác gợi ý nhiễm trùng kỵ khí (ví dụ, viêm mô tế bào nha chu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vãng khuẩn huyết kỵ khí."
+    },
+    {
+     "kind": "s",
+     "text": "[#2] Bổ sung kháng sinh bao phủ MRSA ở một số người bệnh phù hợp"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định dùng kháng sinh bao phủ MRSA:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Nhiễm khuẩn liên quan catheter nội mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Nhiễm trùng da/mô mềm liên quan đến MRSA (ví dụ: viêm mô tế bào có mủ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Viêm phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Sốc nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[5] Nhuộm Gram và/hoặc dữ liệu nuôi cấy gợi ý MRSA."
+    },
+    {
+     "kind": "li",
+     "text": "Tùy chọn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vancomycin thường được sử dụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Linezolid tốt hơn vancomycin trong một RCT (với lợi ích chính là giảm tỷ lệ tác dụng phụ liên quan đến thuốc ở bệnh nhân được điều trị bằng linezolid). (16447103)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Daptomycin là hợp lý (nếu không có viêm phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng điều trị nhắm vào MRSA trong vòng 48 giờ nếu không tìm thấy bằng chứng khách quan về sự hiện diện của MRSA (ví dụ PCR dịch mũi hoặc nuôi cấy dương tính).",
+     "compare": "Discontinue MRSA coverage within 48 hours if no objective evidence of MRSA is found (e.g., nasal PCR or culture positivity)."
+    },
+    {
+     "kind": "s",
+     "text": "[#3] Xử trí bổ sung tùy theo ổ nhiễm nghi ngờ hoặc đã xác định"
+    },
+    {
+     "kind": "li",
+     "text": "Nghi ngờ C. difficile: Vancomycin đường uống."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng đường: Loại bỏ đường."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Doxycycline hoặc azithromycin cho vùng phủ sóng không điển hình."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét sự cần thiết phải đánh giá/điều trị cho các mầm bệnh khác (ví dụ, pneumocystis, mầm bệnh nấm). Đối với bệnh nhân giảm bạch cầu trung tính lâu dài, có thể thích hợp để che phủ nhiễm nấm mốc. (Xem chương về các bệnh truyền nhiễm phổi ở đây.)",
+     "links": [
+      [
+       "pulm-id",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#4] Cân nhắc nhu cầu điều trị kháng nấm"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định tiềm năng có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt dai dẳng sau > 4-7 ngày với giảm bạch cầu trung tính dai dẳng. (36451936)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CT ngực và/hoặc CT xoang bất thường gợi ý nhiễm nấm mốc."
+    },
+    {
+     "kind": "li",
+     "text": "Lựa chọn liệu pháp kháng nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân trước đây không được dự phòng bằng azole và không có bằng chứng về nhiễm nấm mốc phổi/xoang: xem xét sử dụng echinocandin để che phủ nấm men."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân có nốt phổi gợi ý nấm mốc: Đánh giá nhiễm nấm mốc xâm lấn và xem xét các azole theo kinh nghiệm (ví dụ: voriconazole, posaconazole hoặc isavuconazonium). Mốc chính gây lo ngại là Aspergillus, vì vậy không nhất thiết phải che phủ cho bệnh nấm niêm mạc."
+    },
+    {
+     "kind": "s",
+     "text": "theo dõi sốt liên tục > ~ 5-7 ngày"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian trung bình để trì hoãn là 3-5 ngày. (39973942)"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt dai dẳng sau ~ 5 ngày có thể làm tăng chỉ số nghi ngờ nhiễm nấm."
+    },
+    {
+     "kind": "li",
+     "text": "Sốt dai dẳng một mình không nhất thiết phải mở rộng vùng phủ kháng sinh nếu bệnh nhân ổn định, nhưng tình trạng xấu đi lâm sàng vẫn cần phải mở rộng kháng sinh. (39973942) Tuy nhiên, đối với sốt kéo dài quá ~ 5-7 ngày, hầu hết các hướng dẫn đều khuyên nên thêm liệu pháp kháng nấm. (36451936)"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá lại chi tiết được chỉ định (ví dụ, nuôi cấy lặp lại, chụp CT, xem xét cẩn thận các hệ thống).",
+     "compare": "Detailed re-evaluation is indicated (e.g., repeat cultures, CT scan, careful review of systems)."
+    },
+    {
+     "kind": "s",
+     "text": "thời gian điều trị kháng khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Phác đồ truyền thống: Tiếp tục dùng kháng sinh cho đến khi hết sốt và cải thiện lâm sàng trong hai ngày, và số lượng bạch cầu trung tính đã tăng lên > 500."
+    },
+    {
+     "kind": "li",
+     "text": "Phác đồ ngắn ngày: Tiếp tục dùng kháng sinh cho đến khi hết sốt (< 38 °C không dùng thuốc hạ sốt) và cải thiện lâm sàng trong 3 ngày (không cần phục hồi bạch cầu trung tính). (29153975, 35691326)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn 2024 AGIHO: kháng sinh có thể ngưng sau 3 ngày trì hoãn và phục hồi lâm sàng, bất kể số lượng bạch cầu trung tính (khuyến nghị A 1). (39973942)"
+    },
+    {
+     "kind": "s",
+     "text": "Thường không có chỉ định dùng G-CSF hoặc GM-CSF"
+    },
+    {
+     "kind": "li",
+     "text": "Các nghiên cứu không cho thấy lợi ích, nên nhìn chung không khuyến cáo áp dụng các biện pháp này."
+    },
+    {
+     "kind": "li",
+     "text": "Đây là những cytokine tiền viêm, theo lý thuyết, có thể làm trầm trọng thêm ARDS hoặc sốc nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "text": "Các chỉ định tiềm năng để xem xét các yếu tố tăng trưởng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm bạch cầu trung tính kéo dài (> 10 ngày) hoặc giảm sâu (< 100 tế bào/uL)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm nấm xâm lấn."
+    }
+   ]
+  }
+ ]
+}

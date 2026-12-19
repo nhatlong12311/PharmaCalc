@@ -1,0 +1,3097 @@
+{
+ "title": "Acute Kidney Injury (including HRS-AKI)",
+ "date": "2025-11-16",
+ "sections": [
+  {
+   "title": "Định nghĩa và phân loại",
+   "en": "definitions & subtyping",
+   "anchor": "definitions_&_subtyping",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Tiêu chuẩn KDIGO cho tổn thương thận cấp (được chỉ định dựa trên đặc điểm nặng nhất)"
+    },
+    {
+     "kind": "li",
+     "text": "AKI giai đoạn I"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có TK 1,5-1,9 lần gốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cr tăng > 0,3 mg/dL.",
+     "compare": "Cr increase >0.3 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sản lượng nước tiểu <0,5 ml/kg/giờ trong 6-12 giờ.",
+     "compare": "Urine output <0.5 ml/kg/hr for 6-12 hours."
+    },
+    {
+     "kind": "li",
+     "text": "TTTC giai đoạn II"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có TK 2-2,9 nhân với đường cơ sở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sản lượng nước tiểu <0,5 ml/kg/giờ trong 12-24 giờ.",
+     "compare": "Urine output <0.5 ml/kg/hr for 12-24 hours."
+    },
+    {
+     "kind": "li",
+     "text": "TTTC giai đoạn III"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có > 3 lần cơ sở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cr > 4 mg/dL.",
+     "compare": "Cr >4 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu chạy thận nhân tạo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sản lượng nước tiểu <0,3 ml/kg/giờ trong > 24 giờ.",
+     "compare": "Urine output <0.3 ml/kg/hr for >24 hours."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vô niệu > 12 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "AKD (bệnh thận cấp tính)"
+    },
+    {
+     "kind": "li",
+     "text": "AKD được định nghĩa là bất kỳ điều nào sau đây trong khoảng thời gian < 3 tháng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "AKI."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GFR <60 ml/phút/1,73 m 2.",
+     "compare": "GFR <60 ml/min/1.73 m 2 ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức lọc cầu thận giảm > 35%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng creatinine huyết thanh > 50%."
+    },
+    {
+     "kind": "li",
+     "text": "AKD bao gồm AKI (dạng nặng nhất) và các dạng ít nghiêm trọng hơn."
+    },
+    {
+     "kind": "s",
+     "text": "CKD (bệnh thận mãn tính)"
+    },
+    {
+     "kind": "li",
+     "text": "CKD được định nghĩa là mức lọc cầu thận < 60 ml/phút/1,73 m2 trong > 3 tháng.",
+     "compare": "CKD is defined as a GFR <60 ml/min/1.73 m 2 for >3 months."
+    },
+    {
+     "kind": "li",
+     "text": "Phân giai đoạn CKD dựa trên loại GFR."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giai đoạn 1: GFR < 90 ml/phút/1,73 m2 nhưng có tổn thương thận (ví dụ: protein niệu).",
+     "compare": "Stage 1: GFR <90 ml/min/1.73 m 2 but kidney damage is present (e.g., proteinuria)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giai đoạn 2: GFR 60-90 ml/phút/1,73 m2 – chức năng thận giảm nhẹ.",
+     "compare": "Stage 2: GFR 60-90 ml/min/1.73 m 2 – mild decrease in kidney function."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giai đoạn 3a: GFR 45-60 ml/phút/1,73 m 2 - giảm chức năng thận từ nhẹ đến trung bình.",
+     "compare": "Stage 3a: GFR 45-60 ml/min/1.73 m 2 – mild-to-moderate decrease in kidney function."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giai đoạn 3b: GFR 30-45 ml/phút/1,73 m2 – giảm chức năng thận từ trung bình đến nặng.",
+     "compare": "Stage 3b: GFR 30-45 ml/min/1.73 m 2 – moderate-to-severe decrease in kidney function."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giai đoạn 4: GFR 15-30 ml/phút/1,73 m 2 - giảm chức năng thận nặng; các triệu chứng có thể xảy ra.",
+     "compare": "Stage 4: GFR 15-30 ml/min/1.73 m 2 – severe decrease in kidney function; symptoms may occur."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giai đoạn 5: GFR <15 ml/phút/1,73 m 2 - thường cần lọc máu hoặc ghép.",
+     "compare": "Stage 5: GFR <15 ml/min/1.73 m 2 – dialysis or transplant is typically required."
+    },
+    {
+     "kind": "s",
+     "text": "AKI phân nhóm"
+    },
+    {
+     "kind": "p",
+     "text": "Tiên lượng phụ thuộc vào sự thay đổi lượng nước tiểu và creatinine: (25568178)"
+    },
+    {
+     "kind": "s",
+     "text": "thiểu niệu đơn độc"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này đề cập đến những bệnh nhân có sản lượng thấp duy trì mức creatinine ổn định."
+    },
+    {
+     "kind": "li",
+     "text": "Những bệnh nhân này hiếm khi cần lọc máu, trừ khi thiểu niệu là nặng (Giai đoạn 3)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này thường có thể biểu hiện suy thận \"trước thận\" - thận đang bù đắp cho tình trạng giảm tưới máu bằng cách giảm lượng nước tiểu, nhưng vẫn tiếp tục hoạt động đầy đủ."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, hãy cẩn thận, bởi vì đôi khi bệnh nhân duy trì creatinine ổn định do tác dụng pha loãng do nhận được nhiều dịch truyền tĩnh mạch. Trong tình huống đó, creatinine có thể đánh giá quá cao chức năng thận."
+    },
+    {
+     "kind": "li",
+     "text": "Tiểu máu nên được thực hiện nghiêm túc và đánh giá đầy đủ. Tuy nhiên, thiểu niệu trong < 12 giờ không nhất thiết là một thảm họa, đặc biệt nếu creatinine vẫn ổn định."
+    },
+    {
+     "kind": "s",
+     "text": "suy thận không niệu"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này đề cập đến những bệnh nhân có creatinine tăng cao, duy trì lượng nước tiểu bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Đa số các bệnh nhân này (99,7% tổng thể) sẽ không cần lọc máu."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận không do niệu không loại trừ suy thận trước thận. Hầu hết các trường hợp đều phản ánh suy thận nội tại, nhưng tắc nghẽn một phần cũng có thể biểu hiện với suy thận không tiết niệu."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Nguyên nhân tổn thương thận cấp (AKI)",
+   "en": "causes of AKI",
+   "anchor": "causes_of_AKI",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "\"trước thận\" (rối loạn tưới máu)"
+    },
+    {
+     "kind": "li",
+     "text": "Sốc của bất kỳ nguyên nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc giảm thể tích."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lợi tiểu quá mức."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lượng uống kém."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc xuất huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tamponade."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PEEP quá mức hoặc áp lực trong lồng ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng chèn ép khoang bụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm về sốc:).",
+     "links": [
+      [
+       "shock",
+       "causes_of_shock"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng gan thận (chỉ chiếm ~ 20% AKI trong xơ gan, do đó, đánh giá đầy đủ là bắt buộc). (32832400)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh thận sung huyết (về cơ bản là sự phản ánh của suy RV)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng huyết áp cấp cứu."
+    },
+    {
+     "kind": "li",
+     "text": "Ban xuất huyết giảm tiểu cầu huyết khối & hội chứng urê huyết tán huyết."
+    },
+    {
+     "kind": "s",
+     "text": "suy thận nội tại"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc độc thận (được liệt kê dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Ly giải tế bào:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêu cơ vân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tan máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng ly giải khối u (TLS)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm cầu thận cấp tính."
+    },
+    {
+     "kind": "li",
+     "text": "ATIN (viêm thận kẽ ống thận cấp tính)."
+    },
+    {
+     "kind": "li",
+     "text": "ATN (hoại tử ống cấp tính)."
+    },
+    {
+     "kind": "s",
+     "text": "hậu thận: tắc nghẽn tiết niệu"
+    },
+    {
+     "kind": "li",
+     "text": "Tắc nghẽn tuyến tiền liệt."
+    },
+    {
+     "kind": "li",
+     "text": "Ống thông Foley bị tắc hoặc sai vị trí."
+    },
+    {
+     "kind": "li",
+     "text": "Sỏi thận."
+    },
+    {
+     "kind": "li",
+     "text": "Xơ hóa sau phúc mạc."
+    },
+    {
+     "kind": "li",
+     "text": "Đau đớn."
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng sau mổ."
+    }
+   ]
+  },
+  {
+   "title": "Các chất độc với thận",
+   "en": "nephrotoxins",
+   "anchor": "nephrotoxins",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "thuốc tim mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Trực tiếp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ACEi & ARBs."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triamterene."
+    },
+    {
+     "kind": "li",
+     "text": "Gián tiếp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân có cung lượng tim biên giới, thuốc làm giảm cung lượng tim có thể gây độc cho thận (ví dụ, thuốc chẹn beta, diltiazem)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân hạ huyết áp ranh giới, thuốc hạ huyết áp có thể gây độc thận."
+    },
+    {
+     "kind": "s",
+     "text": "Kháng sinh"
+    },
+    {
+     "kind": "li",
+     "text": "Nhóm aminoglycoside."
+    },
+    {
+     "kind": "li",
+     "text": "Trimethoprim-Sulfamethoxazole (và các sulfonamid khác)."
+    },
+    {
+     "kind": "li",
+     "text": "Vancomycin."
+    },
+    {
+     "kind": "li",
+     "text": "Beta-lactam hiếm khi gây viêm thận kẽ (đặc biệt là penicillin như nafcillin, piperacillin và ampicillin)."
+    },
+    {
+     "kind": "li",
+     "text": "Colistimethate (Colistin)."
+    },
+    {
+     "kind": "s",
+     "text": "thuốc chống nấm"
+    },
+    {
+     "kind": "li",
+     "text": "Amphotericin."
+    },
+    {
+     "kind": "li",
+     "text": "Pentamidine. (31665764)"
+    },
+    {
+     "kind": "s",
+     "text": "thuốc kháng vi-rút (không đầy đủ)"
+    },
+    {
+     "kind": "li",
+     "text": "Acyclovir, ganciclovir, valacyclovir, valganciclovir (lắng đọng tinh thể)."
+    },
+    {
+     "kind": "li",
+     "text": "Cidofovir."
+    },
+    {
+     "kind": "li",
+     "text": "Foscarnet."
+    },
+    {
+     "kind": "li",
+     "text": "Indinavir."
+    },
+    {
+     "kind": "li",
+     "text": "Tenofovir."
+    },
+    {
+     "kind": "s",
+     "text": "hóa trị (không đầy đủ)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều sinh học mới hơn và các chất ức chế phân tử nhỏ (không được liệt kê riêng lẻ)."
+    },
+    {
+     "kind": "li",
+     "text": "Bevacizumab."
+    },
+    {
+     "kind": "li",
+     "text": "Busulfan."
+    },
+    {
+     "kind": "li",
+     "text": "Carboplatin."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế điểm kiểm tra."
+    },
+    {
+     "kind": "li",
+     "text": "Cisplatin."
+    },
+    {
+     "kind": "li",
+     "text": "Cyclophosphamide"
+    },
+    {
+     "kind": "li",
+     "text": "Ifosfamide."
+    },
+    {
+     "kind": "li",
+     "text": "Melphalan."
+    },
+    {
+     "kind": "li",
+     "text": "Methotrexate."
+    },
+    {
+     "kind": "li",
+     "text": "Mitomycin."
+    },
+    {
+     "kind": "li",
+     "text": "Oxaliplatin."
+    },
+    {
+     "kind": "s",
+     "text": "linh tinh"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống động kinh (topiramate, zonisamide)."
+    },
+    {
+     "kind": "li",
+     "text": "Bisphosphonates (pamidronate, axit zoledronic)."
+    },
+    {
+     "kind": "li",
+     "text": "Ức chế miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế calcineurin (cyclosporine, tacrolimus)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế mTOR (sirolimus, everolimus)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc điều trị bệnh viêm ruột (mesalamine, sulfasalazine)."
+    },
+    {
+     "kind": "li",
+     "text": "Globulin miễn dịch đường tĩnh mạch (IVIG)."
+    },
+    {
+     "kind": "li",
+     "text": "Mannitol."
+    },
+    {
+     "kind": "li",
+     "text": "NSAIDs. (39230007)"
+    }
+   ]
+  },
+  {
+   "title": "Tiếp cận chẩn đoán AKI",
+   "en": "diagnostic approach to AKI",
+   "anchor": "diagnostic_approach_to_AKI",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "akidiag",
+     "text": "[1/4] đặt hàng gói xét nghiệm AKI"
+    },
+    {
+     "kind": "p",
+     "text": "Xét nghiệm thường không cho thấy gì nhiều, nhưng điều quan trọng là phải thật kỹ lưỡng. Vì vậy, thường rất hữu ích khi đặt hàng gói xét nghiệm và sau đó tiếp tục thuật toán (đừng chờ các xét nghiệm quay lại trước khi đánh giá thêm)."
+    },
+    {
+     "kind": "s",
+     "text": "gói chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm cơ bản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất điện giải (bao gồm Ca/Phos/Mg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Creatinine Kinase."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phân tích nước tiểu và trầm tích."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm bổ sung cần xem xét:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ thuốc liên quan (ví dụ: vancomycin, aminoglycoside, cyclosporine, tacrolimus)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Axit uric, nếu có lo ngại về hội chứng ly giải khối u.",
+     "links": [
+      [
+       "tls",
+       "diagnosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết sắc tố không có huyết tương nếu nghi ngờ tan máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ albumin/creatinine trong nước tiểu (có thể chỉ ra suy thận nội tại, được thảo luận dưới đây).",
+     "links": [
+      [
+       "aki",
+       "urine_albumin_to_creatinine_ratio_(uACR)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm bổ sung trong xơ gan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm nhiễm trùng (đặc biệt là chọc hút ; cũng nuôi cấy máu và chụp X quang ngực)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp lực bàng quang (nếu hội chứng khoang trong ổ bụng do cổ trướng là có thể)."
+    },
+    {
+     "kind": "s",
+     "text": "(giải thích phân tích nước tiểu trong AKI)"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm cầu thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm nước tiểu: Tiểu máu; protein niệu (có thể > 2-3 gram/ngày)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kính hiển vi nước tiểu: phôi hồng cầu; hồng cầu biến dạng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các manh mối khác: Các bệnh liên quan (ví dụ, viêm mạch ANCA, SLE, nhiễm trùng)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm thận kẽ cấp tính (AIN):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phân tích nước tiểu: bạch cầu không có vi khuẩn (niệu văn hóa âm tính); tiểu máu; protein niệu (nhẹ, <2-3 g/ngày).",
+     "compare": "Urinalysis : WBCs without bacteria (culture-negative pyuria); hematuria; proteinuria (mild, <2-3 g/d)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kính hiển vi nước tiểu: Phôi bạch cầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các dấu hiệu gợi ý khác gồm sốt, phát ban, tăng bạch cầu ái toan trong máu và tiền sử dùng thuốc gây bệnh (thường là NSAIDs hoặc kháng sinh)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm thận bể thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm nước tiểu: bạch cầu, vi khuẩn, nitrit (\"dương tính với nhiễm trùng\")."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kính hiển vi nước tiểu: bạch cầu (đôi khi có bột); vi khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các dấu hiệu khác: Sốt, đau hông lưng, các triệu chứng đường tiết niệu dưới."
+    },
+    {
+     "kind": "li",
+     "text": "Hoại tử ống thận cấp (ATN):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm nước tiểu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kính hiển vi nước tiểu: Phôi màu nâu bùn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các dấu hiệu khác: Giảm tưới máu/sốc kéo dài."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu cơ vân hoặc tan máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm nước tiểu: \"hemoglobin\" dương tính mà không có hồng cầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kính hiển vi nước tiểu: Không thấy hồng cầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các manh mối khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiêu cơ vân: tăng CK."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tan máu: Thiếu máu; tăng LDH; điện giải tan máu."
+    },
+    {
+     "kind": "s",
+     "anchor": "postrenal",
+     "text": "[2/4] đánh giá suy thận sau ghép thận"
+    },
+    {
+     "kind": "s",
+     "text": "bắt đầu với một/nhiều hơn những điều sau đây"
+    },
+    {
+     "kind": "li",
+     "text": "Xem lại dữ liệu X quang gần đây (chụp CT bụng/xương chậu gần đây có thể loại trừ ứ nước thận)."
+    },
+    {
+     "kind": "li",
+     "text": "POCUS của thận và bàng quang."
+    },
+    {
+     "kind": "li",
+     "text": "Xả hoặc thay đổi ống thông Foley:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này không lý tưởng lắm, nhưng nó có thể được sử dụng nếu cửa sổ POCUS kém."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có mối quan tâm đáng kể về rối loạn chức năng ống thông Foley (ví dụ, tắc nghẽn), có ngưỡng thấp để đặt ống thông mới."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vô niệu hoặc suy thận rõ rệt thường ngụ ý suy thận hai bên, do đó, sự hiện diện của ống thông Foley chức năng sẽ phản đối khả năng này."
+    },
+    {
+     "kind": "s",
+     "text": "hành động tiếp theo"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu phát hiện tắc nghẽn: Đây có thể là nguyên nhân gây suy thận. Điều trị thay đổi tùy thuộc vào nguyên nhân gây tắc nghẽn (ví dụ, đặt Foley cho rối loạn chức năng niệu đạo hoặc tư vấn tiết niệu)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu khả năng tắc nghẽn vẫn chưa rõ ràng: Siêu âm thận chính thức và tiến hành thuật toán (tắc nghẽn là không thể, vì vậy đừng trì hoãn việc kiểm tra thêm trong khi chờ siêu âm)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu không có vật cản: Tiếp tục thuật toán."
+    },
+    {
+     "kind": "s",
+     "anchor": "approach_to_oliguria",
+     "text": "[3/4] Nếu không có sỏi niệu thì đánh giá và điều trị suy giảm tưới máu thận (nếu không có sỏi niệu thì tiến hành #4)"
+    },
+    {
+     "kind": "s",
+     "text": "định nghĩa và ý nghĩa của thiểu niệu"
+    },
+    {
+     "kind": "li",
+     "text": "Tiểu không đều là một tập hợp con của tổn thương thận cấp tính được xác định bởi lượng nước tiểu thấp (< 0,3-0,5 ml/kg/giờ trong vài giờ, hoặc khoảng < 500 ml/ngày). (29156029)",
+     "compare": "Oliguria is a subset of acute kidney injury defined by low urine output (<0.3-0.5 ml/kg/hr for several hours, or roughly <500 ml/day). ( 29156029 )"
+    },
+    {
+     "kind": "li",
+     "text": "Tiểu không phải do bất kỳ loại suy thận nào, nếu đủ nặng (hình trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân không bị thiểu niệu, điều này về cơ bản loại trừ nguyên nhân trước thận (vì vậy bạn không cần phải đánh giá tưới máu thận; bỏ qua bước #4 dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "đánh giá tình trạng giảm tưới máu thận (bao gồm POCUS)"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá lịch sử:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "? Quản lý dịch; cân bằng dịch; nguồn mất dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá tưới máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá hạ huyết áp (hoặc hạ huyết áp tương đối)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét chỉ số sốc (SBP/nhịp tim)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá các dấu hiệu tưới máu mô (ví dụ, bơm đầy mao mạch, chỉ số đo độ bão hòa oxy trong mạch, đốm)."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá đáp ứng với dịch.",
+     "links": [
+      [
+       "sepsis",
+       "fr"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "POCUS :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá chức năng tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá tình trạng thể tích."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "? Bằng chứng của giảm thể tích máu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "? Bằng chứng về tắc nghẽn hệ thống (ví dụ, VEXUS, doppler tĩnh mạch đùi).",
+     "links": [
+      [
+       "rv",
+       "fem"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại trừ các nguyên nhân cụ thể khác của sốc (ví dụ, chèn ép màng ngoài tim)."
+    },
+    {
+     "kind": "s",
+     "text": "thủ thuật chẩn đoán/điều trị để kiểm tra suy thận trước thận"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu đánh giá cho thấy giảm tưới máu do một vấn đề có thể xác định được, thì hãy cố gắng khắc phục nó, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh thận sung huyết và thừa thể tích: lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cạn kiệt thể tích: cho dịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc tim: thử nghiệm một thuốc tăng co bóp hoặc thuốc vận mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp dưới mức cơ bản của bệnh nhân: norepinephrine thử nghiệm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các nguyên nhân khác của sốc được xác định (ví dụ, chèn ép, PE, sốc nhiễm khuẩn): điều trị cụ thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Đánh giá sự hiện diện và nguyên nhân gây sốc được thảo luận ở đây.)",
+     "links": [
+      [
+       "shock",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nếu đánh giá không gợi ý giảm tưới máu (hoặc nếu các thao tác huyết động không cải thiện lượng nước tiểu), thì hãy xem xét xét nghiệm gắng sức furosemide (FST):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sản xuất nước tiểu đầy đủ sau FST: Điều này cho thấy nguyên nhân trước thận (tăng tưới máu). Đánh giá lại huyết động và tìm hiểu thêm về nguyên nhân của giảm tưới máu thận và hệ thống (ví dụ: sốc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sản xuất nước tiểu không đầy đủ sau FST: Điều này cho thấy suy thận nội tại. Trong tình huống này, các thao tác huyết động tiếp theo dường như không hữu ích (điều này có thể hỗ trợ quyết định ngừng truyền dịch cho bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm về thử nghiệm căng thẳng furosemide dưới đây.)",
+     "links": [
+      [
+       "aki",
+       "furosemide_stress_test"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "intrinsic",
+     "text": "[#4/4] sau khi loại trừ các nguyên nhân giảm tưới máu và sau thận: nguyên nhân phải là suy thận nội tại",
+     "compare": "[#4/4] after excluding hypoperfusion & post-renal causes: the etiology must be intrinsic renal failure"
+    },
+    {
+     "kind": "li",
+     "text": "Nguyên nhân gây suy thận nội tại được liệt kê ở trên.",
+     "links": [
+      [
+       "aki",
+       "causes_of_AKI"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá thường tập trung vào phân tích nước tiểu (với đánh giá được thảo luận ở trên).",
+     "links": [
+      [
+       "aki",
+       "akidiag"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Xử trí AKI",
+   "en": "management of AKI",
+   "anchor": "management_of_AKI",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "txcause",
+     "text": "[1/8] điều trị nguyên nhân gây TTTC"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này phụ thuộc vào nguyên nhân gây TTTC (được liệt kê ở trên).",
+     "links": [
+      [
+       "aki",
+       "causes_of_AKI"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Một số ví dụ bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận sau: giảm tắc nghẽn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc: hồi sức, đảo ngược sốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gan thận: norepinephrine, albumin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh thận sung huyết: điều trị suy thất phải, lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm cầu thận, ATIN: steroid, địa chỉ gây kích thích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng ly giải khối u: rasburicase."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tan máu, tiêu cơ vân: ngăn ngừa sự ly giải tế bào thêm."
+    },
+    {
+     "kind": "s",
+     "anchor": "medmanagement",
+     "text": "[#2/8] điều chỉnh thuốc & may đo"
+    },
+    {
+     "kind": "s",
+     "text": "ngừng sử dụng nephrotoxin",
+     "compare": "discontinue nephrotoxins 📖",
+     "links": [
+      [
+       "aki",
+       "nephrotoxins"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "thuốc điều chỉnh liều lượng"
+    },
+    {
+     "kind": "li",
+     "text": "Lưu ý rằng việc tính toán mức lọc cầu thận (GFR) dựa trên mức creatinine sẽ gây hiểu lầm trong tổn thương thận cấp."
+    },
+    {
+     "kind": "li",
+     "text": "Công thức cho GFR chỉ hoạt động trong điều kiện trạng thái ổn định (cân bằng). Điều này thường không xảy ra trong trường hợp tổn thương thận cấp tính."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ, với suy thận hoàn toàn, creatinine thường tăng khoảng 1 mg/dL mỗi ngày. Vì vậy, nếu creatinine của bệnh nhân tăng từ 0,7 mg/dL lên 1,7 mg/dL, mức lọc cầu thận của họ có thể cực kỳ thấp (thấp hơn nhiều so với mức lọc cầu thận tính toán).",
+     "compare": "For example, with complete renal failure, creatinine often increases by roughly 1 mg/dL per day. So, if a patient’s creatinine increases from 0.7 mg/dL to 1.7 mg/dL, their GFR may be extremely low (much lower than the calculated GFR)."
+    },
+    {
+     "kind": "s",
+     "anchor": "hemodynamic_optimization",
+     "text": "[#3/8] tối ưu hóa thuốc huyết động"
+    },
+    {
+     "kind": "s",
+     "text": "ngừng thuốc hạ huyết áp/thuốc tăng co bóp cơ tim âm tính",
+     "compare": "discontinue antihypertensives/negative inotropes"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc hạ huyết áp và thuốc co bóp âm tính nói chung sẽ làm giảm tưới máu thận."
+    },
+    {
+     "kind": "li",
+     "text": "Trong TTTC, thường sẽ có ích nếu cho phép huyết áp và nhịp tim tăng lên đến một mức độ vừa phải."
+    },
+    {
+     "kind": "s",
+     "text": "tối ưu hóa thuốc vận mạch (& hồi sức sốc)"
+    },
+    {
+     "kind": "li",
+     "text": "MAP > 65 mm thường là MAP đích cho bệnh nhân AKI. MAP > 80 mm có thể cải thiện kết cục thận ở một số bệnh nhân, đặc biệt là những người bị tăng huyết áp mạn tính hoặc sinh lý gan thận. (27230984)"
+    },
+    {
+     "kind": "li",
+     "text": "Khi nghi ngờ, hãy xem xét thử thách vận mạch: cho bệnh nhân dùng thuốc vận mạch để tăng MAP và xác định xem liệu điều này có cải thiện lượng nước tiểu hay không."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về các thách thức vận mạch ở đây:.)",
+     "links": [
+      [
+       "sepsis",
+       "nechallenge"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "fluidmx",
+     "text": "[#4/8] xử trí dịch"
+    },
+    {
+     "kind": "s",
+     "text": "thường tránh dịch",
+     "compare": "generally avoid fluids"
+    },
+    {
+     "kind": "li",
+     "text": "Dịch có lợi trong các trường hợp sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TTTC trước thận (không phải TTTC nội tại hoặc sau thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân đáp ứng với dịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân bị giảm thể tích (lý tưởng)."
+    },
+    {
+     "kind": "li",
+     "text": "Cân bằng dịch là chìa khóa. Nếu bệnh nhân đang sản xuất nhiều nước tiểu, bạn có thể cung cấp lượng dịch tương tự (để duy trì cân bằng dịch). Ngoài ra, đối với những bệnh nhân bị thiểu niệu, việc sử dụng dịch liên tục thường xuyên gây nghẹt mũi toàn thân."
+    },
+    {
+     "kind": "s",
+     "text": "nếu sử dụng dịch, hãy chọn loại tốt nhất"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân có giảm thể tích tuần hoàn và nhiễm toan niệu, dịch được lựa chọn là bicarbonat đẳng trương (D5W với 150 mEq/L natri bicarbonate).",
+     "compare": "For patients with hypovolemia and uremic acidosis, the fluid of choice is isotonic bicarbonate (D5W with 150 mEq/L sodium bicarbonate)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân giảm thể tích máu và bicarbonate huyết thanh bình thường, dịch được lựa chọn là một tinh thể cân bằng (ví dụ, Ringer cho con bú hoặc Plasmalyte). Tránh dùng nước muối sinh lý thông thường. (27230984, 29485926, 29485925)",
+     "compare": "For patients with hypovolemia and normal serum bicarbonate, the fluid of choice is a balanced crystalloid (e.g., lactated Ringer’s or Plasmalyte). Avoid normal saline. ( 27230984 , 29485926 , 29485925 )"
+    },
+    {
+     "kind": "s",
+     "text": "tránh quá tải âm lượng",
+     "compare": "avoid volume overload"
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải có thể gây phù nề trong bao thận (sưng trong thận làm suy giảm tưới máu, giống như hội chứng khoang). Hơn nữa, tăng áp lực tĩnh mạch trung tâm làm suy yếu tưới máu thận bằng cách cản trở lưu lượng máu tĩnh mạch từ thận (còn gọi là bệnh thận sung huyết). Trong số những bệnh nhân bị tắc nghẽn tĩnh mạch toàn thân rõ rệt, lợi tiểu thường có thể cải thiện chức năng thận!"
+    },
+    {
+     "kind": "li",
+     "text": "Lợi tiểu (furosemide có hoặc không có thiazide) nên được sử dụng để ngăn ngừa hoặc điều trị tắc nghẽn nội mạch. Bệnh nhân suy thận có thể cần liều lợi tiểu lớn. Nếu phương pháp này không hiệu quả, có thể cần phải lọc máu để kiểm soát tình trạng thể tích."
+    },
+    {
+     "kind": "s",
+     "anchor": "potassiumtx",
+     "text": "[#5/8] xử trí kali"
+    },
+    {
+     "kind": "li",
+     "text": "D/C: Thuốc lợi tiểu tiết kiệm kali, thuốc lợi tiểu bổ sung kali theo lịch."
+    },
+    {
+     "kind": "li",
+     "text": "Bổ sung kali một cách thận trọng (mục tiêu K > 3,5 mM)."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc chế độ ăn kiêng cho thận để giảm lượng kali nạp vào."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị tăng kali máu nếu có.",
+     "links": [
+      [
+       "hyperkalemia",
+       "rapid_reference:_treatment_severe_hyperkalemia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét lịch trình natri zirconium cyclosilicate ở bệnh nhân tăng kali máu (để ngăn ngừa sự gia tăng liên tục của nồng độ kali)."
+    },
+    {
+     "kind": "s",
+     "anchor": "treatment_of_acidosis",
+     "text": "[#6/8] Hỗ trợ pH"
+    },
+    {
+     "kind": "s",
+     "text": "bicarbonate so với lọc máu"
+    },
+    {
+     "kind": "li",
+     "text": "Các bác sĩ thận học đã sử dụng bicarbonate để ngăn chặn lọc máu trong nhiều thập kỷ. Gần đây, các thử nghiệm BICAR-ICU và BICAR-ICU-2 đã chứng minh rằng việc sử dụng bicarbonate trong ICU để điều trị nhiễm toan chuyển hóa khoảng trống anion thực sự tránh được lọc máu. (29910040) Không hoàn toàn rõ ràng liệu bicarbonate thực sự cải thiện chức năng thận hay chỉ làm giảm tình trạng nhiễm toan. Bất kể, tránh lọc máu là một kết quả có ý nghĩa tập trung vào bệnh nhân.",
+     "compare": "Nephrologists have used bicarbonate to stave off dialysis for decades. More recently, the BICAR-ICU and BICAR-ICU-2 trials demonstrated that bicarbonate use in the ICU to treat anion-gap metabolic acidosis does indeed avoid dialysis. ( 29910040 ) It’s not entirely clear whether bicarbonate actually improves renal function or merely alleviates acidosis. Regardless, avoidance of dialysis is a meaningful patient-centered outcome."
+    },
+    {
+     "kind": "li",
+     "text": "Natri bicarbonate thường là liệu pháp đầu tiên cho nhiễm toan niệu. Mức đích chính xác không rõ ràng, nhưng nhằm mục đích pH > 7,2 có thể hợp lý (thường tương đương với mức bicarbonate > 17 mEq/L). (29910040)",
+     "compare": "Sodium bicarbonate is generally the first-line therapy for uremic acidosis. The exact target level isn’t clear, but aiming for a pH >7.2 may be reasonable (often equivalent to a bicarbonate level >17 mEq/L). ( 29910040 )"
+    },
+    {
+     "kind": "li",
+     "text": "Lọc máu là liệu pháp thứ hai cho nhiễm toan trong những tình huống mà bicarbonate không hiệu quả hoặc chống chỉ định.",
+     "compare": "Dialysis is the second-line therapy for acidosis in situations where bicarbonate is ineffective or contraindicated."
+    },
+    {
+     "kind": "s",
+     "text": "công thức & đường bicarbonate"
+    },
+    {
+     "kind": "li",
+     "text": "Bicacbonat đẳng trương rất hữu ích cho bệnh nhân suy giảm thể tích (D 5 W với 150 mEq/L natri bicarbonate). Vấn đề với bicarbonat đẳng trương là đối với những bệnh nhân có thể tích bình thường hoặc tăng thể tích, nó cung cấp một tải trọng thể tích đáng kể.",
+     "compare": "Isotonic bicarbonate is useful for patients with volume depletion (D5W with 150 mEq/L sodium bicarbonate). The problem with isotonic bicarbonate is that for patients who are euvolemic or hypervolemic, it provides a substantial volume load."
+    },
+    {
+     "kind": "li",
+     "text": "Các ống bicarbonate tăng cường (50 ml ống 1 mEq/ml bicarbonate) rất tốt cho bệnh nhân hạ natri máu. Ví dụ, hai ống (100 mEq/L) thường làm tăng bicarbonate và natri ~ 3 mEq/L. Ampules nên được đẩy chậm hơn ~ 10 phút mỗi lần để tránh sự thay đổi nhanh chóng về pH. Vấn đề với chiến lược này là đối với những bệnh nhân có natri cơ bản trên ~ 140 mEq/L, nó có thể gây tăng natri máu.",
+     "compare": "Hypertonic bicarbonate ampules (50 ml ampules of 1 mEq/ml bicarbonate) are great for patients with hyponatremia . For example, two ampules (100 mEq/L) typically increase the bicarbonate and sodium by ~3 mEq/L. Ampules should be pushed slowly over ~10 minutes each to avoid rapid swings in pH. The problem with this strategy is that for patients with baseline sodium over ~140 mEq/L, it may cause hypernatremia."
+    },
+    {
+     "kind": "li",
+     "text": "Viên bicarbonate uống có thể được sử dụng cho bệnh nhân bị nhiễm toan nhẹ để ngăn ngừa tình trạng xấu đi theo thời gian."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mỗi viên nén 650 mg chứa 7,6 mEq natri bicarbonate (mà không phải là nhiều).",
+     "compare": "Each 650 mg tablet contains 7.6 mEq of sodium bicarbonate (which isn’t much)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1300 mg BID hoặc TID cung cấp 30 hoặc 45 mEq bicarb mỗi ngày, tương ứng.",
+     "compare": "1300 mg BID or TID provides 30 or 45 mEq bicarb daily, respectively."
+    },
+    {
+     "kind": "s",
+     "anchor": "phosphate_binder",
+     "text": "[#7/8] chất kết dính phốt phát"
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu chất kết dính phốt phát nếu phốt phát > 6 mg/dL.",
+     "compare": "Initiate phosphate binder if phosphate is >6 mg/dL ."
+    },
+    {
+     "kind": "li",
+     "text": "Canxi axetat (PHOSLO)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "667 mg viên, bắt đầu với hai viên TID với bữa ăn",
+     "compare": "667 mg tablets, start with two tablets TID with meals"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hữu ích ở bệnh nhân hạ canxi máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh tăng canxi máu hoặc nhiễm độc vitamin D.",
+     "compare": "Avoid in hypercalcemia or vitamin D intoxication."
+    },
+    {
+     "kind": "li",
+     "text": "Sevelamer (RENAGEL)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu với 800 mg PO TID trong bữa ăn, tăng gấp đôi liều nếu cần.",
+     "compare": "Start at 800 mg PO TID with meals, double dose if needed."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhựa không hấp thụ tránh được các vấn đề với Mg và Ca (có thể thích hợp hơn cho bệnh nhân lọc máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể làm giảm sự hấp thu của một số loại thuốc từ ruột."
+    },
+    {
+     "kind": "s",
+     "anchor": "dialysis",
+     "text": "[#8/8] chạy thận nhân tạo"
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm toan kháng bicarbonate đường tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường điện giải (thường là tăng kali máu kháng tiểu)."
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải dịch chịu lửa với thuốc lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng urê:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sảng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trật khớp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn dịch màng ngoài tim."
+    },
+    {
+     "kind": "s",
+     "text": "lọc máu sớm và muộn"
+    },
+    {
+     "kind": "li",
+     "text": "Việc bắt đầu lọc máu sớm so với muộn vẫn còn gây tranh cãi. Chỉ định tốt nhất cho lọc máu sớm có thể là bệnh nhân tích tụ dịch dần dần và phát triển quá tải thể tích nghiêm trọng. Như đã thảo luận ở trên, ngay cả khi không có phù phổi, tắc nghẽn hệ thống có thể gây hại trực tiếp cho thận, kéo dài rối loạn chức năng thận."
+    }
+   ]
+  },
+  {
+   "title": "Các biện pháp bổ sung trong xử trí HRS-AKI",
+   "en": "additional management for HRS-AKI",
+   "anchor": "additional_management_for_HRS-AKI",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "hrsalbumin",
+     "text": "[9/12] Albumin trong HRS-AKI"
+    },
+    {
+     "kind": "s",
+     "text": "liều lượng albumin",
+     "compare": "dosing of albumin"
+    },
+    {
+     "kind": "li",
+     "text": "Ngày # 1:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1 gram/kg (tối đa 100 gram)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Albumin đậm đặc (20% hoặc 25%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số tài liệu đề xuất chia nhỏ liều (ví dụ 25 gam mỗi 6 giờ). (31723234)"
+    },
+    {
+     "kind": "li",
+     "text": "Những ngày tiếp theo:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "40 gram/ngày albumin đậm đặc (20% hoặc 25%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian tối ưu của liệu pháp albumin vẫn chưa rõ ràng. (37939273)"
+    },
+    {
+     "kind": "s",
+     "text": "tại sao cho albumin?"
+    },
+    {
+     "kind": "li",
+     "text": "Có bằng chứng ủng hộ việc phối hợp albumin với thuốc co mạch trong điều trị đầu tay tổn thương thận cấp do hội chứng gan thận (HRS-AKI)."
+    },
+    {
+     "kind": "li",
+     "text": "Cơ chế mà chức năng albumin không rõ ràng (các đề xuất bao gồm hấp phụ độc tố lưu hành hoặc có thể cải thiện glycocalyx nội mô)."
+    },
+    {
+     "kind": "li",
+     "text": "Albumin đậm đặc có tải trọng thể tích thấp và không ảnh hưởng đáng kể đến trạng thái thể tích. Do đó, việc tối ưu hóa thể tích nên được thực hiện độc lập với việc sử dụng albumin (bỏ qua tác dụng của albumin)."
+    },
+    {
+     "kind": "s",
+     "anchor": "hrspressor",
+     "text": "[10/12] Thuốc co mạch trong HRS-AKI"
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định cho thuốc vận mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết dữ liệu về tổn thương thận cấp do hội chứng gan thận (HRS-AKI) dựa trên định nghĩa cũ đòi hỏi nồng độ creatinine >2,5 mg/dL. (37939273) Điều này có thể khiến cho nó không rõ ràng khi thuốc vận mạch được chỉ định cho bệnh nhân có nồng độ creatinine < 2,5 mg/dL.",
+     "compare": "Most data on HRS-AKI were based on an outdated definition that required a creatinine value >2.5 mg/dL. ( 37939273 ) This may leave it unclear when vasopressors are indicated for patients with a creatinine level <2.5 mg/dL."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các hướng dẫn của châu Âu khuyến cáo chỉ dùng thuốc co mạch cho bệnh nhân HRS-AKI giai đoạn IB (creatinine huyết thanh >1.5 g/dL) vì các thể nhẹ hơn có khả năng hồi phục chỉ với bù dịch để tăng thể tích tuần hoàn. (29653741)",
+     "compare": "European guidelines recommend reserving vasoconstrictors for patients with HRS-AKI Stage IB (serum creatinine >1.5 g/dL) since milder forms are likely to resolve with fluid expansion alone. ( 29653741 )",
+     "caution": "Nguồn ghi creatinin theo g/dL, một đơn vị bất thường cho xét nghiệm này. Không áp dụng ngưỡng trong câu này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn ACG (2021) và hướng dẫn AASLD (2024) khuyến nghị dùng thuốc co mạch cho giai đoạn 2-3 AKI. (35006099, 37939273)"
+    },
+    {
+     "kind": "li",
+     "text": "Trong thực tế, đối với những bệnh nhân đã được đưa vào ICU, có thể có rất ít lý do để trì hoãn việc bắt đầu dùng thuốc vận mạch."
+    },
+    {
+     "kind": "s",
+     "text": "Norepinephrine là tác nhân tiền tuyến"
+    },
+    {
+     "kind": "li",
+     "text": "RCT thường thấy norepinephrine có hiệu quả tương đương với terlipressin, có thể có hồ sơ an toàn vượt trội (terlipressin có thể gây phù phổi). (25203311)"
+    },
+    {
+     "kind": "li",
+     "text": "Norepinephrine có thể chuẩn độ hơn terlipressin, cho phép đạt được MAP mục tiêu ngay lập tức."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với những bệnh nhân được đưa vào ICU, norepinephrine dễ sử dụng hơn và thường được ưa thích hơn."
+    },
+    {
+     "kind": "s",
+     "text": "Mục tiêu BP"
+    },
+    {
+     "kind": "li",
+     "text": "Đạt được MAP tăng có liên quan đến sự cải thiện chức năng thận. (32928750)"
+    },
+    {
+     "kind": "li",
+     "text": "Một mục tiêu thông thường là MAP > 15 mm trên đường cơ sở. (31723234, 40473434, 38527522)"
+    },
+    {
+     "kind": "s",
+     "text": "thời gian dùng thuốc vận mạch đường tĩnh mạch & chuyển sang midodrine đường uống"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian tối ưu của liệu pháp vận mạch đường tĩnh mạch chưa được biết, với các nghiên cứu lâm sàng dao động từ 5 đến 14 ngày. (31723234)"
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn ADQI/ICA 2024 khuyến cáo ngừng thuốc vận mạch khi đạt được một trong các tiêu chí sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Creatinin huyết thanh trở lại trong vòng 0,3 mg/dL của đường cơ sở.",
+     "compare": "(a) Serum creatinine returns to within 0.3 mg/dL of baseline."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Bệnh nhân không đáp ứng rõ ràng với thuốc vận mạch (ví dụ: suy thận kéo dài > 48 giờ, hoặc chạy thận nhân tạo, hoặc vô niệu khó chữa)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(c) Tối đa 14 ngày điều trị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(d) Phản ứng bất lợi nghiêm trọng phát triển đối với thuốc vận mạch. (38527522)"
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu midodrine đường uống có thể giúp tạo điều kiện cai thuốc vận mạch đường tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một RCT ở bệnh nhân xơ gan và cổ trướng kháng trị cho thấy điều trị mạn tính với midodrine cải thiện kiểm soát cổ trướng và giảm tỷ lệ tử vong. (21749847) Mặc dù đây là một nghiên cứu nhỏ, nhưng nó hỗ trợ khái niệm sử dụng liệu pháp midodrine mãn tính để hỗ trợ bệnh nhân xơ gan và giãn mạch hệ thống mãn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm MIDAS không hỗ trợ sử dụng midodrine đường uống ở một quần thể bệnh nhân ICU nói chung đang cai thuốc vận mạch. (32885276) Tuy nhiên, midodrine có thể có lợi hơn ở những bệnh nhân xơ gan, giãn mạch mạn tính và chức năng thận kém (chức năng thận suy giảm có thể cho phép midodrine tích lũy và có tác dụng mượt mà hơn)."
+    },
+    {
+     "kind": "s",
+     "text": "(các thuốc vận mạch khác có thể lựa chọn)"
+    },
+    {
+     "kind": "li",
+     "text": "Chất lỏng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Terlipressin là một chất chủ vận chọn lọc của thụ thể vasopressin V 1. Đây thường là thuốc vận mạch được khuyến cáo dùng đầu tay trong HRS-AKI. Tuy nhiên, không có bằng chứng rõ ràng rằng terlipressin thực sự vượt trội hơn các thuốc co mạch khác. (28953318)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Terlipressin có liên quan đến phù phổi, vì vậy nó có thể chống chỉ định ở những bệnh nhân có bằng chứng quá tải thể tích trong mạch máu (ví dụ, anasarca, tĩnh mạch cảnh tĩnh mạch, thiếu oxy máu, tắc nghẽn phổi trên X quang ngực, hoặc tăng áp lực tâm thu thất phải trên siêu âm tim). (36812435)",
+     "compare": "Terlipressin has been associated with pulmonary edema , so it may be contraindicated among patients with evidence of intravascular volume overload (e.g., anasarca, jugular venous distension, hypoxemia, pulmonary congestion on chest radiograph, or elevated right ventricular systolic pressure on echocardiography). ( 36812435 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sức mạnh của terlipressin là nó có thể tránh được nhập ICU. Tuy nhiên, tỷ lệ tử vong tại bệnh viện ở bệnh nhân tổn thương thận cấp do hội chứng gan thận (HRS-AKI) là 30-40%, vì vậy có lẽ các bệnh nhân này vẫn nên được điều trị tại ICU. Việc nhập ICU có thể giúp thực hiện các can thiệp như đo áp lực ổ bụng, tối ưu hóa huyết động và điều chỉnh liều thuốc vận mạch để nhanh chóng đạt huyết áp động mạch trung bình (MAP) mục tiêu. Không điều trị tích cực HRS-AKI trước có thể làm tăng chi phí hạ lưu tiếp theo.",
+     "compare": "The strength of terlipressin is that it may avoid ICU admission. However, patients with HRS-AKI have an in-hospital mortality of 30-40% so they probably should be in an ICU anyway. ICU admission may facilitate interventions such as intra-abdominal pressure measurement, hemodynamic optimization, and vasopressor titration (with rapid acquisition of target MAP goals). Failing to treat HRS-AKI aggressively up-front may increase subsequent downstream costs."
+    },
+    {
+     "kind": "li",
+     "text": "Vasopressin:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vasopressin có thể được dự kiến sẽ có hiệu quả tương tự so với terlipressin, vì nó cũng chạm vào thụ thể vasopressin V 1. Tuy nhiên, điều này chưa được điều tra."
+    },
+    {
+     "kind": "li",
+     "text": "Midodrine cộng với octreotide kết hợp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự kết hợp này đã được tìm thấy là ít hiệu quả hơn đáng kể so với terlipressin hoặc norepinephrine. (25644760) Midodrine-octreotide có thể được xem xét trong bối cảnh nguồn lực thấp, nhưng không nên sử dụng cho bệnh nhân nhập khoa Hồi sức tích cực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Midodrine được bắt đầu ở mức 10 mg PO q8hrs và tăng cường tích cực để tăng MAP lên > 10-15 mm (chiến lược này sẽ không hoạt động nếu midodrine không được tăng cường đầy đủ). Octreotide có thể được dùng với liều 200 microgam tiêm dưới da mỗi 8 giờ.",
+     "compare": "Midodrine is started at 10 mg PO q8hrs and aggressively uptitrated to increase the MAP by >10-15 mm (this strategy will not work if midodrine isn’t adequately uptitrated). Octreotide may be given at a dose of 200 micrograms subcutaneously every 8 hours."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xin lưu ý rằng octreotide là không cần thiết cho những bệnh nhân đang được điều trị bằng norepinephrine hoặc vasopressin. Vai trò dựa trên bằng chứng duy nhất của octreotide là một phần của hỗn hợp kết hợp với midodrine. (12830007)"
+    },
+    {
+     "kind": "s",
+     "anchor": "hrspara",
+     "text": "[11/12] chọc hút trong HRS-AKI"
+    },
+    {
+     "kind": "li",
+     "text": "Cổ trướng thể tích vừa phải đến lớn có thể làm tăng áp lực trong ổ bụng, do đó làm suy giảm tưới máu thận (trong những trường hợp này, áp lực tưới máu thận = MAP – IAP)."
+    },
+    {
+     "kind": "li",
+     "text": "Chọc hút điều trị nên được xem xét cho những bệnh nhân có cổ trướng từ trung bình đến lớn và có bằng chứng về áp lực trong ổ bụng tăng cao. Một bụng căng thẳng thẳng thắn khi kiểm tra không nhạy cảm với hội chứng khoang bụng, vì vậy đo áp lực bàng quang có thể chính xác hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Chọc hút khối lượng lớn cộng với albumin đã được chứng minh là cải thiện chức năng thận. (18197961, 18802688)"
+    },
+    {
+     "kind": "li",
+     "text": "Một số thận trọng được đảm bảo, vì chọc hút khối lượng lớn mà không dùng albumin là một yếu tố kích hoạt HRS-AKI. Tuy nhiên, bằng chứng có sẵn cho thấy chọc hút kết hợp với albumin thực sự có thể cải thiện (chứ không phải làm xấu đi) chức năng thận. (32775831)"
+    },
+    {
+     "kind": "li",
+     "text": "Chọc hút dịch thể tích lớn kết hợp với bù albumin tích cực, cùng với hỗ trợ huyết động và theo dõi tích cực, có thể an toàn và hiệu quả."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về hội chứng khoang bụng:)",
+     "links": [
+      [
+       "abdominal-compartment-syndrome",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "hrshd",
+     "text": "[12/12] Thẩm tách máu trong HRS-AKI"
+    },
+    {
+     "kind": "s",
+     "text": "lọc máu có thể có lợi trong một số tình huống"
+    },
+    {
+     "kind": "li",
+     "text": "Cầu nối để ghép gan hoặc phục hồi từ một tổn thương thận có thể đảo ngược."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán HRS không rõ ràng hoặc không rõ ràng (ví dụ, rối loạn chức năng thận nặng không tương xứng so với mức độ rối loạn chức năng gan)."
+    },
+    {
+     "kind": "s",
+     "text": "lọc máu có thể không có lợi trong các tình huống khác:"
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, không khuyến cáo lọc máu đơn thuần để điều trị HRS-AKI, trừ khi bệnh nhân là ứng viên ghép gan. Nếu ghép gan là không thể, sau đó lọc máu là không có khả năng ảnh hưởng đến quá trình tổng thể hoặc tiên lượng của bệnh. (32928750, Hướng dẫn AASLD 37939273)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có hội chứng gan thận thường có hạ huyết áp tương đối và rối loạn chức năng nội mô (gây khó khăn trong việc giữ lại dịch trong mạch máu của họ). Lọc máu ngắt quãng có thể khó khăn hoặc không thể trong bối cảnh này, vì bệnh nhân có thể không chịu được tình trạng hạ huyết áp và dịch chuyển liên quan. Liệu pháp thay thế thận liên tục (CRRT) được dung nạp tốt hơn, nhưng điều này đòi hỏi phải nhập ICU liên tục, điều này không có lợi cho chất lượng cuộc sống cao."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tổng quan, biểu hiện và chẩn đoán hội chứng gan thận có tổn thương thận cấp (HRS-AKI)",
+   "en": "HRS-AKI (background, presentation, diagnosis)",
+   "anchor": "HRS-AKI_(background,_presentation,_diagnosis)",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "clinpresentationhrs",
+     "text": "Biểu hiện lâm sàng của HRS-AKI"
+    },
+    {
+     "kind": "s",
+     "text": "[#1/3] cơ chất: bệnh nhân có nguy cơ"
+    },
+    {
+     "kind": "li",
+     "text": "HRS-AKI thường xảy ra trong bối cảnh xơ gan tiến triển kèm theo cổ trướng (mặc dù nó có thể xảy ra trong suy gan cấp hoặc viêm gan do rượu)."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ lớn nhất là ở những bệnh nhân bị tưới máu biên giới mạn tính do giãn mạch. Trên lâm sàng, điều này có thể được tiết lộ bởi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp mạn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ natri máu mạn tính."
+    },
+    {
+     "kind": "s",
+     "text": "[#2/3] yếu tố kết tủa có thể có mặt"
+    },
+    {
+     "kind": "li",
+     "text": "Bất kỳ căng thẳng huyết động, chẳng hạn như:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng (đặc biệt là viêm phúc mạc do vi khuẩn tự phát)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm thể tích (ví dụ, chọc hút thể tích lớn mà không có albumin, xuất huyết, lợi tiểu quá mức)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá tải thể tích (ví dụ, tăng áp lực cửa phổi kèm theo tắc nghẽn hệ thống)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc giãn mạch (ví dụ, thuốc ức chế men chuyển)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp lực trong ổ bụng do cổ trướng căng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật."
+    },
+    {
+     "kind": "li",
+     "text": "Suy giảm chức năng gan (ví dụ, suy gan cấp tính trên mạn tính)."
+    },
+    {
+     "kind": "s",
+     "text": "[#3/3] Tổn thương thận do giảm tưới máu"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này thể hiện theo cách tương tự như bất kỳ dạng suy thận nào khác do suy tưới máu, điển hình là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiểu ít (mặc dù không có thiểu niệu không loại trừ HRS-AKI). Vô niệu xuất hiện sớm và đột ngột ít gặp trong HRS-AKI và gợi ý chẩn đoán khác, chẳng hạn như tắc nghẽn đường tiết niệu hoặc hoại tử ống thận cấp (ATN) nặng. (40473434)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trầm tích nước tiểu nhạt (không có bằng chứng viêm cầu thận hoặc hoại tử ống thận)."
+    },
+    {
+     "kind": "li",
+     "text": "Creatinin tăng. Khi diễn giải creatinine ở bệnh nhân xơ gan, hãy nhớ rằng những bệnh nhân này thường có khối lượng cơ thấp và tăng tiết creatinine thận, dẫn đến giá trị creatinine thấp giả tạo. Vì vậy:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(#1) Nồng độ creatinine có xu hướng đánh giá quá cao chức năng thận. Ví dụ, một bệnh nhân bị xơ gan và creatinine 1,0 mg/dL có thể có rối loạn chức năng thận đáng kể.",
+     "compare": "(#1) The creatinine level tends to overestimate renal function . For example, a patient with cirrhosis and a creatinine of 1.0 mg/dL may have substantial renal dysfunction."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(#2) Những thay đổi nhỏ về creatinine có thể là đáng kể. Ví dụ, nếu creatinine tăng từ mức 0,3 mg/dL lên 1 mg/dL, điều đó có thể phản ánh sự giảm chức năng thận (và đáp ứng các tiêu chí cho tổn thương thận cấp).",
+     "compare": "(#2) Small changes in creatinine may be significant. For example, if the creatinine rises from a baseline of 0.3 mg/dL to 1 mg/dL, that may reflect a major reduction in renal function (and meet criteria for acute kidney injury)."
+    },
+    {
+     "kind": "s",
+     "anchor": "approachdxhrsaki",
+     "text": "Cách tiếp cận chẩn đoán HRS-AKI"
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu chuẩn chẩn đoán HRS-AKI đã sửa đổi"
+    },
+    {
+     "kind": "li",
+     "text": "Các tiêu chí sau đây được yêu cầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Xơ gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Cổ trướng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] TTTC (dựa trên tiêu chuẩn KDIGO, như mô tả ở trên).",
+     "links": [
+      [
+       "aki",
+       "definitions_&_subtyping"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Tình trạng thể tích nội mạch được coi là đầy đủ. Nếu hồi sức bằng thể tích được coi là cần thiết, nên cung cấp dịch tinh thể và bệnh nhân sẽ không đáp ứng trong vòng 24 giờ sau khi hồi sức. (38527522)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[5] Thiếu bằng chứng mạnh mẽ cho một lời giải thích thay thế là nguyên nhân chính của AKI. Điều này nên bao gồm đánh giá cấu trúc thận (CT/US), phân tích nước tiểu và các xét nghiệm có liên quan (thảo luận thêm về cách tiếp cận AKI ở trên).",
+     "links": [
+      [
+       "aki",
+       "diagnostic_approach_to_AKI"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Trước đây, chỉ chẩn đoán HRS-AKI sau khi thực hiện nghiệm pháp bù dịch trong hai ngày bằng albumin 20–25% với liều 1 g/kg/ngày. Điều này cản trở việc điều trị HRS-AKI kịp thời (suy thận thường nặng thêm trước khi can thiệp, khiến bệnh nhân bỏ lỡ thời điểm can thiệp tối ưu). (32928750) Hơn nữa, một số bệnh nhân HRS-AKI thực tế có thể bị quá tải dịch thay vì giảm thể tích tuần hoàn. Do đó, việc bù một lượng dịch cố định cho mọi bệnh nhân mà không đánh giá tình trạng thể tích là không hợp lý."
+    },
+    {
+     "kind": "li",
+     "text": "Định nghĩa HRS-AKI hiện nay là một bước tiến lớn so với các định nghĩa trước đây. Tuy nhiên, cần lưu ý rằng HRS-AKI có thể xuất hiện đồng thời với các nguyên nhân suy thận khác, đặc biệt ở những bệnh nhân có bệnh cảnh phức tạp. Do đó, sự hiện diện của các tổn thương thận bổ sung không nhất thiết loại trừ một thành phần của HRS-AKI:"
+    },
+    {
+     "kind": "s",
+     "text": "Định nghĩa và cách áp dụng chẩn đoán “nhiều khả năng là HRS-AKI”"
+    },
+    {
+     "kind": "li",
+     "text": "HRS-AKI là một cấp cứu y tế. Nếu được cho phép tiến triển mà không cần can thiệp, nó sẽ trở nên tồi tệ hơn và khó điều trị hơn (cuối cùng, giảm tưới máu sâu có thể gây ra sự chuyển đổi từ HRS-AKI sang ATN). (32928750)"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể có TTTC do HRS đề cập đến những bệnh nhân được cho là có khả năng bị TTTC do HRS sau khi khám bệnh kỹ lưỡng, khám thực thể, xem xét hồ sơ y tế trước đó và đánh giá POCUS. Có thể và nên chẩn đoán sơ bộ HRS-AKI ngay khi chẩn đoán tổn thương thận cấp (AKI), không trì hoãn. Bệnh nhân có AKI có thể có AKI do HRS là nguyên nhân duy nhất gây AKI hoặc là yếu tố góp phần."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chí xác định HRS-AK I có thể xảy ra:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Xơ gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Cổ trướng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] AKI."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Đánh giá ban đầu (bao gồm H & P và POCUS) không tiết lộ một nguyên nhân thay thế rõ ràng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[5] Huyết áp thấp hoặc thấp bình thường mãn tính, đặc biệt nếu kết hợp với hạ natri máu mãn tính (tuy nhiên, lưu ý rằng natri có thể bị thay đổi bởi các yếu tố khác như quản lý lactulose)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "MAP ban đầu <65 mm gợi ý HRS-AKI."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "MAP ban đầu >80-85 mm làm giảm phần nào khả năng chẩn đoán HRS-AKI."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nếu MAP nền >90-95 mm thì rất ít khả năng bệnh nhân mắc HRS-AKI. (40473434)"
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí khi nhiều khả năng là HRS-AKI:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Điều trị theo kinh nghiệm cho HRS-AKI nên được bắt đầu ngay lập tức (ví dụ, albumin, thuốc co mạch). Khi nhiều khả năng bệnh nhân bị HRS-AKI, lợi ích tiềm tàng của các liệu pháp này lớn hơn nguy cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Cần tiếp tục đánh giá kỹ lưỡng bất kỳ nguyên nhân nào gây TTTC. Tập trung quá nhiều vào HRS không nên dẫn đến chẩn đoán đóng sớm. (Một đánh giá kỹ lưỡng về AKI được thảo luận ở trên.)",
+     "links": [
+      [
+       "aki",
+       "diagnostic_approach_to_AKI"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "hepatorenalphys",
+     "text": "sinh lý gan, tiến hóa, phòng ngừa"
+    },
+    {
+     "kind": "s",
+     "text": "sinh lý gan: giãn mạch hệ thống và co mạch thận"
+    },
+    {
+     "kind": "li",
+     "text": "Suy gan gây giãn mạch toàn thân bằng cách giải phóng thuốc giãn mạch (ví dụ, oxit nitric) từ tuần hoàn gan. Nguyên nhân này:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sức cản mạch máu hệ thống thấp (SVR)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp thấp"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng cung lượng tim"
+    },
+    {
+     "kind": "li",
+     "text": "Trong nỗ lực bù đắp cho sự giãn mạch hệ thống này, hệ thống thần kinh giao cảm và hệ thống renin-angiotensin-aldosterone được kích hoạt (phát hành norepinephrine nội sinh và angiotensin-II)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ban đầu, các hệ thống này có thể bù đắp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngoài một điểm nhất định, bệnh nhân phát triển giãn mạch hệ thống chịu lửa. Thật không may, norepinephrine nội sinh và angiotensin II vẫn có hiệu quả trong việc gây co mạch thận. Kết quả cuối cùng là giãn mạch toàn thân và co mạch thận, dẫn đến tưới máu thận không đầy đủ."
+    },
+    {
+     "kind": "s",
+     "text": "Mối liên quan giữa HRS-AKI và hoại tử ống thận cấp (ATN)"
+    },
+    {
+     "kind": "li",
+     "text": "HRS-AKI là do co mạch thận nặng, gây giảm tưới máu thận. Như vậy, nó có thể được khái niệm hóa như là một dạng suy thận \"trước thận\" có thể đảo ngược. Nếu điều chỉnh được các rối loạn huyết động, dự kiến HRS-AKI sẽ hồi phục."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, nếu không điều trị HRS-AKI, tình trạng giảm tưới máu về lâu dài có thể gây rối loạn chức năng ống thận (hoại tử ống thận cấp), dẫn đến suy thận tại thận. Do đó, HRS-AKI cuối cùng có thể chuyển sang trạng thái hoại tử ống thận cấp tính (ATN). (31723234)"
+    },
+    {
+     "kind": "s",
+     "text": "phòng ngừa HRS với quản lý albumin"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với chọc hút thể tích lớn (> ~ 5 lít), dùng ~ 8 gram albumin mỗi lít dịch được loại bỏ có thể làm giảm nguy cơ hội chứng gan thận. (3360270, 38527522)"
+    },
+    {
+     "kind": "li",
+     "text": "Trong viêm phúc mạc do vi khuẩn tự phát, albumin đã được chứng minh là làm giảm đáng kể nguy cơ hội chứng gan thận (thêm về điều này ở đây).",
+     "links": [
+      [
+       "sbp",
+       ""
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Bệnh não do hội chứng urê huyết cao",
+   "en": "uremic encephalopathy",
+   "anchor": "uremic_encephalopathy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Mức độ rối loạn chức năng thận?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức lọc cầu thận thường < 10-15 ml/phút.",
+     "compare": "GFR is usually <10-15 ml/min."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuy nhiên, bệnh não do ure máu có thể tương quan kém với BUN. (39137901)"
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận cấp có nguy cơ cao hơn suy thận mạn."
+    },
+    {
+     "kind": "s",
+     "text": "Dấu hiệu lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn vận động trong ICU:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giật cơ và chứng vẹo cột sống (\"giật cơ âm tính\"). Myoclonus có chẩn đoán phân biệt rộng rãi. Trong trường hợp không có một lời giải thích thay thế cho chứng giật cơ, điều này có thể gợi ý cao về bệnh não do uremic.",
+     "links": [
+      [
+       "move",
+       "myoclonus"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Run."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Co thắt cơ bắp (bao gồm co thắt carpopedal tự phát). (Louis 2021)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể xảy ra tăng phản xạ (Wijdicks 2025a, 39137901)"
+    },
+    {
+     "kind": "li",
+     "text": "Sảng."
+    },
+    {
+     "kind": "li",
+     "text": "Co giật."
+    },
+    {
+     "kind": "s",
+     "text": "Chọc dò thắt lưng"
+    },
+    {
+     "kind": "li",
+     "text": "Không được chỉ định để đánh giá bệnh não do niệu, nhưng có thể cần thiết để loại trừ các chẩn đoán thay thế."
+    },
+    {
+     "kind": "li",
+     "text": "Protein có thể tăng nhẹ (> 100 mg/dL), đôi khi có tăng tế bào phổi nhẹ. (Louis 2021)",
+     "compare": "Protein may be mildly elevated (>100 mg/dL), occasionally with a mild pleocytosis. (Louis 2021)"
+    },
+    {
+     "kind": "s",
+     "text": "EEG"
+    },
+    {
+     "kind": "li",
+     "text": "Bối cảnh chậm lại có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể xuất hiện GPDs (các phóng điện định kỳ toàn thể) có hình thái ba pha.",
+     "links": [
+      [
+       "eeg",
+       "GPDs_–_Generalized_Periodic_Discharges"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "NCSE (động kinh trạng thái không co giật) có thể xảy ra - và điều này rất quan trọng để nhận ra vì điều trị có thể gây ra sự cải thiện đáng kể. (Louis 2021)"
+    },
+    {
+     "kind": "s",
+     "text": "phát hiện hình ảnh thần kinh:"
+    },
+    {
+     "kind": "li",
+     "text": "Ba mô hình có thể được nhìn thấy: (31589567)"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Tổn thương hạch nền có thể là phổ biến nhất:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp lực hạch nền được nhìn thấy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "\"Dấu hiệu ngã ba hình lục giác\" - vành sáng làm nổi bật các cạnh trong và ngoài của putamen (hình bên dưới)."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Hội chứng não đảo ngược sau (PRES): Niệu máu có thể thúc đẩy sự phát triển của PRES, đặc biệt là kết hợp với tăng huyết áp.",
+     "links": [
+      [
+       "pres",
+       "imaging"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(3) Bệnh não chất trắng độc cấp tính."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt khá rộng, bao gồm các nguyên nhân khác gây mê sảng như đã thảo luận ở đây: The",
+     "links": [
+      [
+       "delirium",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tích lũy các loại thuốc đã được làm sạch thận nên được xem xét cẩn thận."
+    },
+    {
+     "kind": "li",
+     "text": "NCSE (động kinh trạng thái không co giật)."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng bệnh não sau có hồi phục (PRES)."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chuyển hóa (ví dụ, bất thường điện giải nghiêm trọng)."
+    },
+    {
+     "kind": "li",
+     "text": "Tụ máu dưới màng cứng (nguy cơ có thể tăng khi BUN > 150 mg/dL). (39137901)",
+     "compare": "Subdural hematoma (risk may increase with BUN >150 mg/dL). ( 39137901 )"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu thiamine (rất phổ biến ở những bệnh nhân chạy thận nhân tạo mạn tính hoặc lọc màng bụng có bệnh não không giải thích được trong ICU). (11684545)"
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng rối loạn cân bằng lọc máu (thảo luận dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá và điều trị cho bất kỳ/tất cả các nguyên nhân gây mê sảng cùng tồn tại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc dùng thiamine theo kinh nghiệm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc điều chỉnh liều thận."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não do urê huyết thường đáp ứng tốt với lọc máu, nhưng phản ứng này có thể bị trì hoãn trong một số ngày (ví dụ, lần chạy lọc máu đầu tiên có thể gây ra tình trạng xấu đi thoáng qua). (Louis 2021)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Hội chứng mất cân bằng khi lọc máu",
+   "en": "dialysis disequilibrium syndrome",
+   "anchor": "dialysis_disequilibrium_syndrome",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng mất cân bằng lọc máu thường xảy ra sau khi bắt đầu lọc máu ở những bệnh nhân có tăng natri máu cơ bản nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh lý bệnh trung tâm dường như là giảm nhanh nồng độ nitơ urê trong máu, gây ra sự thay đổi thẩm thấu dẫn đến phù não."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng lọc máu với nồng độ natri cao hơn có thể tránh được sự thay đổi thẩm thấu.",
+     "compare": "Use of dialysate with higher sodium concentration may avoid osmotic shifts."
+    },
+    {
+     "kind": "s",
+     "text": "sypmtoms"
+    },
+    {
+     "kind": "li",
+     "text": "Các triệu chứng khác nhau từ buồn nôn và đau đầu nhẹ đến mê sảng và co giật."
+    },
+    {
+     "kind": "li",
+     "text": "Trong trường hợp nặng, điều này có thể dẫn đến tăng áp lực nội sọ và thoát vị não"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "Tương tự như bệnh não do uremic (được liệt kê ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "PRES đặc biệt là một xem xét (đặc biệt là nếu có biến động huyết áp)."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Ở những bệnh nhân có triệu chứng dai dẳng và nặng, nước muối ưu trương có thể được coi là đảo ngược phù não. (Louis 2012)"
+    }
+   ]
+  },
+  {
+   "title": "Các phương thức lọc máu",
+   "en": "dialysis modalities",
+   "anchor": "dialysis_modalities",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chạy thận nhân tạo (máy chạy thận nhân tạo)"
+    },
+    {
+     "kind": "s",
+     "text": "IHD (chạy thận nhân tạo không liên tục)"
+    },
+    {
+     "kind": "li",
+     "text": "Khuếch tán thúc đẩy giải phóng chất tan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Urê, creatinine và kali thường để lại máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bicarbonate và thường là canxi đi vào máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Natri có thể đi vào hoặc đi ra (để cân bằng với nước lọc)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối lưu (thông qua siêu lọc) cho phép loại bỏ khối lượng."
+    },
+    {
+     "kind": "li",
+     "text": "Lưu lượng máu cao (~ 350-400 ml/phút) và lưu lượng lọc cao (500-800 ml/phút). (Schmidt 2024)",
+     "compare": "High blood flow rate (~350-400 ml/min) and high dialysate flow rate (500-800 ml/min). (Schmidt 2024)"
+    },
+    {
+     "kind": "s",
+     "text": "SLED (chạy thận hiệu quả thấp bền vững)"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể được sử dụng như một PIRRT (liệu pháp thay thế thận ngắt quãng kéo dài)."
+    },
+    {
+     "kind": "li",
+     "text": "Tốc độ dòng máu thấp hơn so với IHD (150-250 ml/phút), cũng như tốc độ dòng chảy lọc (100-200 ml/phút). (Schmidt 2024)",
+     "compare": "The blood flow rate is lower than with IHD (150-250 ml/min), as is the dialysate flow rate (100-200 ml/min). (Schmidt 2024)"
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, một buổi chạy thận nhân tạo chậm được thực hiện trong 8-12 giờ mỗi ngày. (Vincent 2024)"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm chính của SLED là nó có thể cho phép huy động bệnh nhân trong ngày."
+    },
+    {
+     "kind": "li",
+     "text": "SLED hiếm khi được sử dụng, thường là để đáp ứng với các ràng buộc tài nguyên. (Irwin 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "UF (siêu lọc)"
+    },
+    {
+     "kind": "li",
+     "text": "Siêu lọc đơn độc được thực hiện, chỉ loại bỏ dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Được sử dụng cho bệnh nhân quá tải thể tích cô lập."
+    },
+    {
+     "kind": "s",
+     "text": "thành phần lọc"
+    },
+    {
+     "kind": "li",
+     "text": "Mức kali: 1-4 mM."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1 mEq/L được sử dụng cho tăng kali máu nặng (có nguy cơ loạn nhịp tim do thanh thải kali nhanh). (Irwin 2023)",
+     "compare": "1 mEq/L used for severe hyperkalemia (does carry the risk of arrhythmias due to rapid potassium clearance). (Irwin 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Bicarbonate:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường là 33-35 mm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể dùng nồng độ 40 mEq/L trong trường hợp tăng CO₂ máu mạn tính hoặc nhiễm toan nặng.",
+     "compare": "40 mEq/L may be used for chronic hypercapnia, or severe acidosis."
+    },
+    {
+     "kind": "li",
+     "text": "Calcium:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường là 2,5 mM."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "3-3,5 mM có thể được sử dụng để tránh hạ canxi máu (đặc biệt là điều chỉnh nhiễm toan). (Irwin 2023)",
+     "compare": "3-3.5 mM may be used to avoid hypocalcemia (especially with acidosis correction). (Irwin 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "CRRT (liệu pháp thay thế thận liên tục bằng bộ lọc máu)"
+    },
+    {
+     "kind": "s",
+     "text": "SCUF (siêu lọc liên tục chậm)"
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ dịch với độ thanh thải chất tan tối thiểu."
+    },
+    {
+     "kind": "li",
+     "text": "Tương tự như siêu lọc (được sử dụng để loại bỏ khối lượng)."
+    },
+    {
+     "kind": "s",
+     "text": "CVVH (lọc máu tĩnh mạch liên tục)"
+    },
+    {
+     "kind": "li",
+     "text": "CVVH = SCUF cộng với dịch thay thế. Đối lưu được sử dụng để đạt được độ thanh thải chất tan và loại bỏ dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu lọc được tạo ra ở 1-4 lít/giờ và được thay thế bằng RF (dịch thay thế). Điều này tạo ra khối lượng siêu lọc cao (~ 48-96 lít/ngày). (Irwin 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Độ thanh thải đối lưu loại bỏ các phân tử nhỏ và trung bình (<5000 Da), bao gồm các cytokine. (Schmidt 2024)"
+    },
+    {
+     "kind": "s",
+     "text": "CVVHD (chạy thận nhân tạo tĩnh mạch liên tục)"
+    },
+    {
+     "kind": "li",
+     "text": "Đây là lọc máu hoàn toàn, gây ra sự thanh thải chất tan thông qua khuếch tán."
+    },
+    {
+     "kind": "li",
+     "text": "Tốc độ dòng máu chậm hơn IHD (~ 100-250 ml/phút), nhưng sự khác biệt lớn là tốc độ dòng chảy lọc chậm hơn nhiều (25-30 ml/phút, hoặc ~ 1-2 lít/giờ). Điều này gây ra sự cân bằng hoàn toàn các chất tan với chất lọc. (Irwin 2023)",
+     "compare": "The blood flow rate is slower than IHD (~100-250 ml/min), but the major difference is that the dialysate flow rate is much slower (25-30 ml/min, or ~1-2 liters/hour). This causes complete equilibration of solutes with the dialysate. (Irwin 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu quả làm sạch các phân tử nhỏ (<100 Da)."
+    },
+    {
+     "kind": "s",
+     "text": "CVVHDF (lọc máu tĩnh mạch liên tục)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này kết hợp lọc máu (độ thanh thải khuếch tán) và lọc (độ thanh thải đối lưu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lọc máu được truyền ở 1-2 lít/giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dịch thay thế được thêm vào 1-2 lít/giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể phức tạp không cần thiết (máy CVVHD mới hơn là đầy đủ và đơn giản hơn). (Irwin 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "chống đông máu với CRRT"
+    },
+    {
+     "kind": "li",
+     "text": "Heparin thường là cần thiết (ví dụ, bolus 1000-2000 IU, tiếp theo là 10 IU/kg/giờ để nhắm mục tiêu một aPTT 1,5-2 lần bình thường). (Irwin 2023)",
+     "compare": "Heparin is often necessary (e.g., bolus of 1000-2000 IU, followed by 10 IU/kg/hr to target an aPTT of 1.5-2 times normal). (Irwin 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống đông citrate khu vực giới hạn trong mạch CRRT được khuyến cáo cho bệnh nhân không có chống chỉ định theo Hướng dẫn thực hành lâm sàng KDIGO-AKI. (Irwin 2023)",
+     "compare": "Regional citrate anticoagulation limited to the CRRT circuit is recommended for patients without contraindications by the KDIGO-AKI Clinical Practice Guidelines. (Irwin 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ưu điểm của thuốc chống đông citrate khu vực có thể bao gồm tuổi thọ lọc kéo dài, yêu cầu truyền máu thấp hơn và giảm tỷ lệ biến chứng xuất huyết. (Vincent 2024)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Canxi ion hóa phải được theo dõi cẩn thận, đặc biệt ở những bệnh nhân bị rối loạn chức năng gan (có thể tích tụ citrate, dẫn đến giảm nồng độ canxi ion hóa với toan chuyển hóa khoảng trống anion cao). Các nguy cơ khác bao gồm tăng natri máu và hạ magiê máu.",
+     "compare": "Ionized calcium must be monitored carefully, especially in patients with hepatic dysfunction (who may accumulate citrate, leading to reduced ionized calcium levels with elevated anion gap metabolic acidosis). Other risks include hypernatremia and hypomagnesemia."
+    },
+    {
+     "kind": "s",
+     "text": "giám sát và điều chỉnh điện giải"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ phosphate máu là phổ biến, nhưng điều này có thể được giảm thiểu bằng cách thêm phosphate vào lọc máu."
+    },
+    {
+     "kind": "s",
+     "text": "liều CRRT"
+    },
+    {
+     "kind": "li",
+     "text": "CRRT được định lượng về tốc độ dòng chảy của nước thải, với phạm vi 20-35 ml/kg/giờ.",
+     "compare": "CRRT is dosed in terms of the effluent flow rate, with a range of 20-35 ml/kg/hr."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước thải đạt đến trạng thái cân bằng với máu, do đó tỷ lệ nước thải bằng tỷ lệ thanh thải."
+    },
+    {
+     "kind": "li",
+     "text": "Một liều tối thiểu 20-25 ml/kg/giờ nên được cung cấp. (Schmidt 2024)",
+     "compare": "A minimum dose of 20-25 ml/kg/hr should be delivered. (Schmidt 2024)"
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ dùng thuốc không đủ: kiểm soát chuyển hóa kém của nhiễm toan hoặc urê huyết.",
+     "compare": "Risk of inadequate dosing: poor metabolic control of acidosis or uremia."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ dùng quá liều: thiếu vi chất dinh dưỡng, thanh thải thuốc quá mức.",
+     "compare": "Risk of excessive dosing: micronutrient deficiency, excessive clearance of medications."
+    },
+    {
+     "kind": "s",
+     "text": "lựa chọn IHD so với CRRT"
+    },
+    {
+     "kind": "s",
+     "text": "lợi thế của CRRT"
+    },
+    {
+     "kind": "li",
+     "text": "[1] CRRT thúc đẩy sự ổn định huyết động lớn hơn (tránh hạ huyết áp có thể thúc đẩy phục hồi thận)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] CRRT là vượt trội cho xử trí khối lượng. (CRRT có khả năng loại bỏ khối lượng chậm và liên tục, có thể đạt được lượng dịch cao hơn nhiều khi nhiều trong suốt 24 giờ. Ngoài ra, IHD dẫn đến tích tụ dịch trong đường tiêu hóa.)"
+    },
+    {
+     "kind": "li",
+     "text": "[3] CRRT được ưu tiên cho bệnh nhân tăng ICP:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ít biến động về áp lực tưới máu não và áp lực nội sọ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đề xuất theo hướng dẫn của KDIGO cho bệnh nhân phù não."
+    },
+    {
+     "kind": "li",
+     "text": "[4] CRRT được ưu tiên trong ALF (suy gan cấp tính):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IHD có thể gây ra sự thanh thải nhanh chóng của nước và các chất hòa tan, gây ra áp lực nội sọ cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EASL (Hiệp hội nghiên cứu gan châu Âu) và KDIGO-AKI khuyến cáo CRRT thay vì IHD."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng ammoniac máu có thể là một chỉ định lọc máu trong bối cảnh suy gan cấp tính để tránh các cơn khủng hoảng áp lực nội sọ (thảo luận thêm:).",
+     "compare": "Hyperammonemia may be an indication for dialysis in the context of acute liver failure to avoid intracranial pressure crises (discussed further: 📖 ).",
+     "links": [
+      [
+       "alf",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[5] CRRT có thể được sử dụng an toàn trong hạ natri máu nặng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IHD sẽ ngay lập tức tăng natri lên mức bình thường. Thường không thể giảm nồng độ natri lọc xuống <130 mM."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CRRT có thể tránh sự dịch chuyển natri nhanh chóng bằng cách điều chỉnh dịch lọc (bảng dưới đây). Một chiến lược thay thế là truyền dịch hypotonic riêng biệt độc lập với lọc máu. (34218456)",
+     "compare": "CRRT may avoid rapid sodium shifts by adjusting the dialysate fluid (table below). An alternative strategy is to run a separate infusion of hypotonic fluid independent of the dialysate. ( 34218456 )"
+    },
+    {
+     "kind": "li",
+     "text": "[6] Tiêu cơ vân hoặc hội chứng ly giải khối u."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CRRT có thể hiệu quả hơn IHD trong việc làm sạch tăng phospho máu."
+    },
+    {
+     "kind": "s",
+     "text": "lợi thế của IHD"
+    },
+    {
+     "kind": "li",
+     "text": "Thích hợp cho nhiễm độc do thanh thải độc tố nhanh hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Thích hợp cho tăng kali máu cực độ."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể tạo điều kiện vật lý trị liệu."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể tạo điều kiện cho các xét nghiệm hoặc thủ tục ngoài đơn vị."
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu chuẩn ngừng điều trị thay thế thận liên tục (CRRT) trong tổn thương thận cấp"
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu chí áp dụng trong nghiên cứu ATN:"
+    },
+    {
+     "kind": "li",
+     "text": "Sản lượng nước tiểu > 30 ml/giờ.",
+     "compare": "Urine output >30 ml/hour."
+    },
+    {
+     "kind": "li",
+     "text": "Việc lấy nước tiểu theo thời gian sáu giờ được sử dụng để tính toán độ thanh thải creatinin:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ thanh thải creatinin = (Nước tiểu [Cr]) x (Lượng nước tiểu)/(Plasma [Cr]) (360 phút)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ thanh thải creatinin < 12 ml/phút: tiếp tục CRRT.",
+     "compare": "Creatinine clearance <12 ml/min: continue CRRT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ thanh thải creatinin 12-20 ml/phút: Cá nhân hóa CRRT đang diễn ra.",
+     "compare": "Creatinine clearance 12-20 ml/min: Individualize ongoing CRRT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ thanh thải creatinin > 20 ml/phút: Ngừng CRRT. (18492867)",
+     "compare": "Creatinine clearance >20 ml/min: Discontinue CRRT. ( 18492867 )"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Các xét nghiệm không nên chỉ định",
+   "en": "tests not to order",
+   "anchor": "tests_not_to_order",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "công dụng chung của FeNa & bạch cầu ái toan nước tiểu"
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải nước tiểu và bài tiết phân đoạn natri (FENa):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trước đây, người ta tin rằng bài tiết natri qua nước tiểu và bài tiết natri phân đoạn (FENa) có thể giúp phân biệt giữa suy thận \"trước thận\" và \"thận nội tại\". Tuy nhiên, bằng chứng gần đây cho thấy FENa hoạt động kém. (27236480, 26689284, 27670788)"
+    },
+    {
+     "kind": "li",
+     "text": "Bạch cầu ái toan nước tiểu có giá trị chẩn đoán hạn chế đối với viêm thận kẽ ống thận cấp. (24052222)"
+    },
+    {
+     "kind": "s",
+     "text": "Điện giải đồ nước tiểu trong HRS-AKI chưa được hỗ trợ tốt bằng bằng chứng"
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ natri niệu và phân suất thải natri qua nước tiểu (FeNa) không còn nằm trong tiêu chuẩn chẩn đoán HRS-AKI vì không giúp phân biệt HRS-AKI với hoại tử ống thận cấp. (32928750)"
+    },
+    {
+     "kind": "li",
+     "text": "Bài tiết phân đoạn urê (FeUrea) có thể hữu ích hơn. Nó có thể được tính bằng MDCalc. Một nghiên cứu gần đây đã tìm thấy các giá trị sau: (29315697)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HRS-AKI: FeUrea trung vị ~ 17 (khoảng tứ phân vị ~ 5-30)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng natri máu trước thận: FeUrea trung vị ~ 26 (khoảng tứ phân vị ~ 15-48)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hoại tử ống thận cấp: FeUrea trung vị ~ 44 (khoảng tứ phân vị ~ 33-59)."
+    },
+    {
+     "kind": "li",
+     "text": "Giá trị của FeUrea chồng chéo đáng kể, vì vậy xét nghiệm này nên được giải thích một cách thận trọng. Hơn nữa, nghiên cứu này đòi hỏi phải nhân rộng."
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, hiện chưa có bằng chứng y học đủ vững chắc để ủng hộ việc dùng xét nghiệm điện giải niệu trong chẩn đoán HRS-AKI. Chất điện giải trong nước tiểu có thể trì hoãn điều trị và gây hiểu lầm, thay vì cung cấp thông tin hữu ích."
+    }
+   ]
+  },
+  {
+   "title": "Nghiệm pháp gắng sức với furosemide",
+   "en": "furosemide stress test",
+   "anchor": "furosemide_stress_test",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "định nghĩa của một thử nghiệm ứng suất furosemide"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng một liều furosemide xác định:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1 mg/kg cho bệnh nhân furosemide ngây thơ.",
+     "compare": "1 mg/kg for patients who are furosemide naive."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1,5 mg/kg cho bệnh nhân có tiếp xúc trước với furosemide.",
+     "compare": "1.5 mg/kg for patients with prior exposure to furosemide."
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi lượng nước tiểu"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 200 ml trong vòng hai giờ cho thấy đáp ứng đầy đủ.",
+     "compare": ">200 ml within two hours indicates adequate response."
+    },
+    {
+     "kind": "s",
+     "text": "ý nghĩa"
+    },
+    {
+     "kind": "li",
+     "text": "Thất bại trong việc đáp ứng với xét nghiệm căng thẳng furosemide cho thấy suy thận (với nguy cơ phải chạy thận nhân tạo tăng lên)."
+    },
+    {
+     "kind": "li",
+     "text": "Xin lưu ý rằng không đáp ứng không loại trừ khả năng phục hồi thận - đặc biệt nếu các bước hồi sức khác có sẵn để cải thiện chức năng thận (ví dụ: cải thiện huyết áp và/hoặc tưới máu)."
+    },
+    {
+     "kind": "s",
+     "text": "công dụng lâm sàng của xét nghiệm stress furosemide?"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Bệnh nhân thiểu niệu: Liệu các thao tác huyết động bổ sung có giúp ích không?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm áp lực furosemide có thể hữu ích để có được khái niệm liệu bệnh nhân có bị suy thận nội tại khó chữa hay không."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc không đáp ứng với furosemide ngụ ý rằng thận ít có khả năng đáp ứng với các thao tác huyết động (ví dụ, quản lý thể tích) và có nhiều khả năng tiến triển theo hướng lọc máu. Do đó, một chiến lược bảo toàn dịch có thể có lợi hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phản ứng với xét nghiệm stress furosemide cho thấy thận có chức năng. Do đó, các thao tác huyết động để duy trì lượng nước tiểu (ví dụ, quản lý thể tích, thuốc tăng co bóp cơ tim, thuốc vận mạch) có thể có nhiều khả năng thành công hơn."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Bệnh nhân bị quá tải thể tích và cần lợi tiểu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng liều furosemide được quy định trong xét nghiệm căng thẳng furosemide có thể giúp giải thích phản ứng của bệnh nhân một cách nghiêm ngặt hơn."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tỷ số albumin/creatinin niệu (uACR)",
+   "en": "urine albumin to creatinine ratio (uACR)",
+   "anchor": "urine_albumin_to_creatinine_ratio_(uACR)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Giá trị của uACR trong tổn thương thận cấp còn nhiều tranh cãi. Nhìn chung, hiệu suất của nó vượt trội so với chỉ số FeNa truyền thống (được thảo luận ở trên). Một ưu điểm khác của uACR là nó có thể được sử dụng đồng thời như một chỉ số suy thận nội tại và như một xét nghiệm sàng lọc bệnh cầu thận nặng (sử dụng các giá trị cắt khác nhau)."
+    },
+    {
+     "kind": "s",
+     "text": "hướng dẫn nhanh để tham khảo phạm vi (s)"
+    },
+    {
+     "kind": "li",
+     "text": "Phạm vi tham chiếu chung:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bình thường <30 ug/mg.",
+     "compare": "Normal <30 ug/mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nâng cao vừa phải: 30-300 ug/mg.",
+     "compare": "Moderately elevated: 30-300 ug/mg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nâng cao nghiêm trọng: > 300 ug/mg.",
+     "compare": "Severely elevated: >300 ug/mg."
+    },
+    {
+     "kind": "li",
+     "text": "uACR > 70 có thể phù hợp với tiền sản giật. (38763516)"
+    },
+    {
+     "kind": "li",
+     "text": "uACR > 85-100 ug/mg có thể hỗ trợ suy thận nội tại cấp tính. (26042740, 40473434)",
+     "compare": "uACR >85-100 ug/mg may support acute intrinsic renal failure. ( 26042740 , 40473434 )"
+    },
+    {
+     "kind": "li",
+     "text": "uACR >> 300 ug/mg cụ thể hơn gợi ý bệnh cầu thận.",
+     "compare": "uACR >>300 ug/mg more specifically suggests glomerular disease."
+    },
+    {
+     "kind": "li",
+     "text": "uACR > 2.200 ug/mg phù hợp với protein niệu ở mức thận hư.",
+     "compare": "uACR >2,200 ug/mg is consistent with nephrotic-range proteinuria."
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân của độ cao"
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận nội tại cấp tính (do suy giảm tái hấp thu albumin hoặc bệnh cầu thận):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ATN có thể được gợi ý bởi uACR > 85 ug/mg (nhạy cảm 75% và đặc hiệu 85% trong một nghiên cứu về bệnh nhân xơ gan). (26042740, 24375576, 21147844)",
+     "compare": "ATN may be suggested by uACR >85 ug/mg (75% sensitive and 85% specific in one study of patients with cirrhosis). ( 26042740 , 24375576 , 21147844 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở bệnh nhân mắc bệnh cấp tính, uACR là một chỉ dấu tổn thương tại thận và có thể có giá trị tương đương các dấu ấn sinh học khác của thận (ví dụ, NGAL). (21147844, 26113474)"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ số căng thẳng thận cấp tính (tương tự như \"troponin thận\"):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "uACR có thể tăng trước suy thận, phản ánh tổn thương/căng thẳng sớm trên thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong số những bệnh nhân NMCT tắc, tăng uACR dự đoán sự phát triển của suy thận sau đó. (26113474)"
+    },
+    {
+     "kind": "li",
+     "text": "Microalbumin niệu mãn tính: có thể do bệnh cầu thận mạn tính (ví dụ, thường do tăng huyết áp và/hoặc tiểu đường)."
+    },
+    {
+     "kind": "s",
+     "text": "giải thích uACR trong bối cảnh AKI"
+    },
+    {
+     "kind": "li",
+     "text": "uACR <85-100 ug/mg hỗ trợ giảm tưới máu đơn độc (ví dụ, giảm thể tích máu, HRS-AKI). (40473434)",
+     "compare": "uACR <85-100 ug/mg supports isolated hypoperfusion (e.g., hypovolemia, HRS-AKI). ( 40473434)"
+    },
+    {
+     "kind": "li",
+     "text": "uACR > 85-100 ug/mg hỗ trợ một thành phần của suy thận nội tại hoặc căng thẳng thận. Tuy nhiên, điều này không đặc hiệu. Ví dụ, nó có thể được nhìn thấy mạn tính ở những bệnh nhân bị tăng huyết áp mạn tính hoặc tiểu đường. Hoặc nó có thể chỉ ra tổn thương ống thận rất sớm mà chưa tiến triển thành tổn thương thận trên lâm sàng.",
+     "compare": "uACR >85-100 ug/mg supports a component of intrinsic renal failure or renal stress. However, this is nonspecific. For example, it may be seen chronically among patients with chronic hypertension or diabetes. Or it may indicate very early tubular injury that hasn’t yet progressed to clinically overt renal injury."
+    },
+    {
+     "kind": "li",
+     "text": "uACR >> 300 ug/mg có thể gợi ý cụ thể hơn về bệnh cầu thận.",
+     "compare": "uACR >>300 ug/mg may more specifically suggest glomerular disease."
+    },
+    {
+     "kind": "s",
+     "text": "mối liên quan giữa uACR và tỷ lệ protein/creatinine tổng số"
+    },
+    {
+     "kind": "li",
+     "text": "uACR có thể xấp xỉ khoảng ~ 50-60% tổng tỷ lệ protein/creatinine."
+    },
+    {
+     "kind": "li",
+     "text": "Ở các giá trị thấp hơn, mối tương quan yếu hơn."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Viêm cầu thận",
+   "en": "glomerulonephritis",
+   "anchor": "glomerulonephritis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chẩn đoán viêm cầu thận"
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm nước tiểu thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hồng cầu, bao gồm hồng cầu bất thường và/hoặc phôi hồng cầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bạch cầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "~ 0,5-3 gram/ngày protein."
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân gây viêm cầu thận"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm mạch ANCA (~ 80% viêm cầu thận tiến triển nhanh ở bệnh nhân > 60 tuổi là do viêm mạch ANCA). (42054683)"
+    },
+    {
+     "kind": "li",
+     "text": "Ban xuất huyết Henoch-Schonlein (hệ thống) & Bệnh thận IgA (bệnh thận nguyên phát)."
+    },
+    {
+     "kind": "li",
+     "text": "Cryoglobulin máu."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh lupus."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm cầu thận cấp sau liên cầu khuẩn."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng (ví dụ, viêm nội tâm mạc bán cấp, áp xe nội tạng, phần cứng nội mạch bị nhiễm trùng)."
+    },
+    {
+     "kind": "li",
+     "text": "Chống GBM."
+    },
+    {
+     "kind": "s",
+     "text": "điều tra nguyên nhân gây viêm cầu thận"
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm cần xem xét:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức độ bổ sung (C 3 & C 4)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ANCA, MPO, PR 3."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ANA."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryoglobulin và yếu tố thấp khớp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cấy máu (nếu nghi ngờ viêm nội tâm mạc hoặc nhiễm trùng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HBV, HCV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng thể chống GBM."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc sinh thiết mô (ví dụ: sinh thiết da, sinh thiết thận)."
+    },
+    {
+     "kind": "s",
+     "text": "giải thích mức bổ thể C3 và C4 (nói chung, không chỉ về viêm cầu thận)"
+    },
+    {
+     "kind": "li",
+     "text": "C3 thấp bị cô lập (kích hoạt bổ sung thay thế):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm cầu thận sau nhiễm trùng (đặc biệt là sau liên cầu khuẩn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng toàn thân (ví dụ, viêm nội tâm mạc bán cấp do vi khuẩn, vãng khuẩn huyết)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh cầu thận C3."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu yếu tố H hoặc yếu tố I."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng urê huyết tán huyết không điển hình (aHUS)."
+    },
+    {
+     "kind": "li",
+     "text": "C4 rất thấp, C3 bình thường/giảm nhẹ (kích hoạt hệ thống bổ sung cổ điển):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryoglobulin máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lupus (C 4 có thể rơi đầu tiên trong các đợt bùng phát lupus)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù mạch di truyền hoặc mắc phải (thiếu C1 esterase)."
+    }
+   ]
+  }
+ ]
+}

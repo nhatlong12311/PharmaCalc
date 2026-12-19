@@ -1,0 +1,872 @@
+{
+ "title": "Sodium Channel Blocker Toxicity (including tricyclic antidepressants)",
+ "date": "2025-08-05",
+ "sections": [
+  {
+   "title": "Tổng quan về thuốc chẹn kênh natri và thuốc chống trầm cảm ba vòng",
+   "en": "overview – sodium channel blockers & tricyclic antidepressants",
+   "anchor": "overview_–_sodium_channel_blockers_&_tricyclic_antidepressants",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Thuốc chống trầm cảm ba vòng (TCA) có lẽ là chất gây độc được thảo luận rộng rãi nhất có tác dụng ức chế kênh natri (gây ra mô hình QRS mở rộng đặc trưng với sóng R cao trong aVR). Tuy nhiên, một loạt các xenobiotic khác cũng chặn các kênh natri, gây ra một mô hình phát hiện tương tự."
+    },
+    {
+     "kind": "p",
+     "text": "Với việc tăng cường sử dụng các chất ức chế tái hấp thu serotonin có chọn lọc (SSRI), việc sử dụng thuốc chống trầm cảm ba vòng đã giảm. Do đó, nhiễm độc TCA đã trở nên ít phổ biến hơn. Do đó, hầu hết các bệnh nhân có biểu hiện phong tỏa kênh natri hiện không thực sự bị nhiễm độc TCA (nhưng có thể bị nhiễm độc với các thuốc chẹn natri khác, chẳng hạn như cocaine hoặc diphenhydramine).",
+     "compare": "With the increased use of selective serotonin reuptake inhibitors (SSRIs), the use of tricyclic antidepressants has decreased. Consequently, TCA intoxication has become less common. Consequently, most patients who present with features of sodium channel blockade currently do not actually have TCA intoxication (but rather may have intoxication with other sodium blockers, such as cocaine or diphenhydramine)."
+    },
+    {
+     "kind": "p",
+     "text": "Chương này sẽ khám phá một cách tiếp cận rộng rãi đến độc tính của thuốc chẹn kênh natri. Phần lớn dữ liệu và kinh nghiệm đã thu được từ các nghiên cứu về nhiễm độc TCA, nhưng điều này dường như có thể khái quát hóa cho các dạng phong tỏa kênh natri khác."
+    },
+    {
+     "kind": "p",
+     "text": "Một yếu tố phức tạp ở đây là TCA có nhiều tác dụng ngoài việc phong tỏa kênh natri (ví dụ, tác dụng kháng cholinergic và tác dụng kháng histamine). Do đó, một số khía cạnh của nhiễm độc TCA không thể khái quát hóa thành các chất ức chế kênh natri khác."
+    }
+   ]
+  },
+  {
+   "title": "Sinh lý bệnh và thuật ngữ",
+   "en": "pathophysiology & terminology",
+   "anchor": "pathophysiology_&_terminology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "xác định \"chặn kênh natri\""
+    },
+    {
+     "kind": "li",
+     "text": "Ở đây, thuật ngữ “thuốc chẹn kênh natri” chỉ dùng để chỉ các thuốc có tác dụng chống loạn nhịp nhóm Ia hoặc Ic, làm chậm quá trình khử cực ở pha 0 của tế bào cơ tim (các mũi tên màu tím phía trên). Ở cấp độ tế bào, quá trình khử cực pha 0 chậm lại làm kéo dài phức bộ QRS, dẫn đến những biến đổi điện tâm đồ (EKG) đặc trưng được mô tả chi tiết dưới đây."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuật ngữ “thuốc chẹn kênh natri” thường chỉ thuốc làm chậm quá trình khử cực pha không qua các kênh natri nhanh của cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Thuật ngữ \"chặn kênh natri\" trong chương này không bao gồm thuốc chống loạn nhịp nhóm Ib (ví dụ, lidocaine), mặc dù thực tế là lidocaine ức chế kênh natri."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lidocaine không ảnh hưởng đến quá trình khử cực pha 0 và cũng không làm kéo dài phức bộ QRS."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lidocaine thực sự có thể làm giảm thời gian điện thế hoạt động, làm cho nó hữu ích trong điều trị rối loạn nhịp tim do nhiễm độc lớp Ia hoặc lớp Ic (thêm về điều này dưới đây). Khả năng thắt chặt khoảng QTc của Lidocaine cũng giúp ích trong việc xử trí xoắn đỉnh."
+    },
+    {
+     "kind": "s",
+     "text": "sinh lý học của nhiễm độc TCA"
+    },
+    {
+     "kind": "li",
+     "text": "TCA có một số tác dụng sinh lý:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Phong tỏa kênh natri."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Hoạt động kháng cholinergic thường gây ra hội chứng ngộ độc kháng cholinergic."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Phong tỏa thụ thể adrenergic alpha-1 ngoại vi, gây giãn mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Hoạt tính kháng histamine trung ương, gây buồn ngủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[5] Đối kháng của các thụ thể GABA-A trung tâm, thúc đẩy co giật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[6] Ức chế tái hấp thu trước synap của dopamine, norepinephrine và serotonin (cơ chế tác dụng chống trầm cảm)."
+    },
+    {
+     "kind": "li",
+     "text": "Trong số những tác dụng này, ức chế kênh natri tim thường là mối đe dọa lớn nhất đến tính mạng. Các tác dụng độc hại khác thường sẽ đáp ứng với các biện pháp hỗ trợ thông thường được áp dụng cho bệnh nhân bị bệnh nặng."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Các tác nhân ức chế kênh natri ở tim",
+   "en": "agents that inhibit cardiac sodium channels",
+   "anchor": "agents_that_inhibit_cardiac_sodium_channels",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "các tác nhân có khả năng ức chế kênh natri"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống trầm cảm ba vòng: amitriptyline, clomipramine, desipramine, imipramine, nortriptyline, protriptyline, trimipramine."
+    },
+    {
+     "kind": "li",
+     "text": "Một số thuốc chống trầm cảm khác: bupropion, citalopram, fluoxetine, maprotiline, paroxetine, venlafaxine."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống loạn nhịp type Ia: disopyramide, procainamide, quinidine."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống loạn nhịp type Ic: flecainide, propafenone."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chẹn beta: acebutolol, betaxolol, oxprenolol, propranolol."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống loạn thần: thioridazine, loxapine."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc kháng histamine: chlorpheniramine, diphenhydramine, dimenhydrinate, doxepin."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống động kinh: carbamazepine, oxcarbazepine, lacosamide, lamotrigine, phenytoin."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống sốt rét: chloroquine, hydroxychloroquine, quinine."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc giãn cơ: orphenadrine, cyclobenzaprine."
+    },
+    {
+     "kind": "li",
+     "text": "Linh tinh: Amantadine, cocaine, tramadol, topiramate, một số loại thuốc trừ sâu."
+    },
+    {
+     "kind": "s",
+     "text": "biến thể giữa các tác nhân"
+    },
+    {
+     "kind": "li",
+     "text": "Các xenobiotics trên rõ ràng là khá thay đổi, với độc tính đặc biệt."
+    },
+    {
+     "kind": "li",
+     "text": "Trong một số trường hợp, nhiễm độc thường bị chi phối bởi các tác dụng chặn kênh natri (ví dụ, TCA và thuốc chống loạn nhịp). Trong các trường hợp khác, nhiễm độc lâm sàng thường bị chi phối bởi các tác động lên các thụ thể khác (ví dụ, cocaine hoặc thuốc kháng histamine)."
+    },
+    {
+     "kind": "li",
+     "text": "Sự kết hợp của nhiều xenobiotics khác nhau ngăn chặn các kênh natri có thể làm tăng sự phong tỏa này (ví dụ, kết hợp quá liều với diphenhydramine cộng với cyclobenzaprine).",
+     "compare": "Combinations of multiple different xenobiotics that block sodium channels may potentiate this blockade (e.g., combined overdose with diphenhydramine plus cyclobenzaprine)."
+    }
+   ]
+  },
+  {
+   "title": "Biểu hiện lâm sàng",
+   "en": "clinical manifestations",
+   "anchor": "clinical_manifestations",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "biểu hiện lâm sàng của độc tính tim"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ huyết áp."
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp nhanh xoang."
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp nhanh thất đơn dạng."
+    },
+    {
+     "kind": "s",
+     "text": "Hiệu ứng thần kinh trung ương"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chẹn kênh natri thường cũng có thể xâm nhập vào não, với nhiều tác dụng khác nhau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TCAs có thể ức chế thụ thể GABA trung tâm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các kênh natri CNS cũng có thể bị ảnh hưởng."
+    },
+    {
+     "kind": "li",
+     "text": "Các biểu hiện phổ biến là mê sảng, kích động, an thần, hôn mê, và đặc biệt là co giật."
+    },
+    {
+     "kind": "s",
+     "text": "đồng thời hội chứng độc kháng cholinergic"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều tác nhân chặn kênh natri cũng có tác dụng kháng cholinergic (ví dụ, thuốc kháng histamine, TCA). Chúng có thể đồng thời gây ra một hội chứng độc tính kháng cholinergic, với các tính năng sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự giãn đồng tử."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim nhanh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bí tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mê sảng, hôn mê."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Da thường khô và đỏ bừng (nhưng ức chế norepinephrine ngoại vi do thuốc chống trầm cảm ba vòng có thể gây ra chứng vã mồ hôi). (Murray 2024)"
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm thông tin về hội chứng độc tố kháng cholinergic ở đây.)",
+     "links": [
+      [
+       "anticholinergic",
+       "clinical_presentation"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Bicarbonate",
+   "en": "bicarbonate",
+   "anchor": "bicarbonate",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định cho bicarbonate"
+    },
+    {
+     "kind": "li",
+     "text": "Cơn co giật."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn nhịp thất."
+    },
+    {
+     "kind": "li",
+     "text": "QRS > 100 ms (ở bệnh nhân có QRS cơ bản bình thường hoặc có lẽ bình thường)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ huyết áp không phải do giảm thể tích tuần hoàn."
+    },
+    {
+     "kind": "s",
+     "text": "[#1] tải ban đầu với bicarbonate hypertonic"
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu với 1-2 mEq/kg (~ 100 mEq natri bicarb trong thể tích 100 ml).",
+     "compare": "Start with 1-2 mEq/kg (~100 mEq sodium bicarb in 100 ml volume)."
+    },
+    {
+     "kind": "li",
+     "text": "Lặp lại nếu cần để giảm khoảng thời gian QRS."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu khoảng QRS không thay đổi mặc dù 100-200 mEq (2-4 ampules), điều này đặt ra câu hỏi liệu chẩn đoán có thể không chính xác. Tuy nhiên, các trường hợp nặng đôi khi có thể cần liều bicarbonate hypertonic lớn (ví dụ: 10-30 ống). (28228939)",
+     "compare": "If the QRS interval doesn’t change despite 100-200 mEq (2-4 ampules), this raises the question of whether the diagnosis may be incorrect. However, severe cases may occasionally require massive doses of hypertonic bicarbonate (e.g., 10-30 ampules). ( 28228939 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi định kỳ natri huyết thanh là rất quan trọng vì khối lượng lớn bicarbonate hypertonic có thể gây tăng natri máu nguy hiểm.",
+     "compare": "⚠️ Periodic monitoring of serum sodium is important because large volumes of hypertonic bicarbonate may cause dangerous hypernatremia."
+    },
+    {
+     "kind": "s",
+     "text": "[#2] bảo trì tiếp theo với bicarbonat đẳng trương"
+    },
+    {
+     "kind": "li",
+     "text": "Isotonic bicarbonate dùng để chỉ D5W với ba ống (150 mEq) natri bicarbonate mỗi lít. Thêm về giải pháp này ở đây.",
+     "compare": "Isotonic bicarbonate refers to D5W with three ampules (150 mEq) of sodium bicarbonate per liter. More on this solution here .",
+     "links": [
+      [
+       "fluid",
+       "hypertonic_&_isotonic_bicarbonate"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Isotonic bicarbonate thường được sử dụng như một truyền dịch duy trì (ví dụ, ở mức ~ 150-250 ml/giờ), sau khi ổn định ban đầu với natri bicarbonate hypertonic.",
+     "compare": "Isotonic bicarbonate is most commonly used as a maintenance fluid infusion (e.g., at ~150-250 ml/hr), following initial stabilization with hypertonic sodium bicarbonate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Isotonic bicarbonate có lẽ kém hơn so với hypertonic bicarbonate vì nó thiếu tác dụng của natri hypertonic trên các kênh natri tim. Tuy nhiên, duy trì pH kiềm có thể có lợi trong nhiễm độc TCA để giảm mức độ thuốc tự do."
+    },
+    {
+     "kind": "li",
+     "text": "Cuối cùng, sau khi giải quyết lâm sàng, bicarbonat đẳng trương có thể được cai trong khi theo dõi khoảng QRS."
+    },
+    {
+     "kind": "s",
+     "text": "mục tiêu điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "[a] QRS <100 ms (nếu có thể)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu QRS kéo dài mãn tính hoặc nghiêm trọng, có thể không thể đạt được mục tiêu này."
+    },
+    {
+     "kind": "li",
+     "text": "[b] pH tăng vừa phải (ví dụ: 7,50-7,55):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể đạt được với tăng thông khí (nếu đặt nội khí quản) và/hoặc bicarbonate. Đối với bệnh nhân đặt nội khí quản, tăng thông khí là cách nhanh nhất để đạt được kiềm hóa. Khi nồng độ bicarbonate tăng, bạn sẽ cần giảm thông khí phút để tránh kiềm máu quá mức.",
+     "compare": "This may be achieved with hyperventilation (if intubated) and/or bicarbonate. For intubated patients, hyperventilation is the fastest way to achieve alkalinization. As the bicarbonate level increases , you will need to decrease the minute ventilation in order to avoid excessive alkalemia."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Quá trình kiềm hóa quá mức có thể làm tăng nguy cơ rối loạn nhịp tim hoặc co giật. (Murray 2024)"
+    },
+    {
+     "kind": "li",
+     "text": "[c] Tránh tăng natri máu quá mức: Ống bicarbonate là hypertonic, vì vậy dùng lặp lại có thể làm tăng nồng độ natri.",
+     "compare": "[c] Avoid excessive hypernatremia: Bicarbonate ampules are hypertonic, so repeated administration may increase the sodium level."
+    },
+    {
+     "kind": "li",
+     "text": "[d] Bicarbonate có thể gây hạ kali máu và hạ canxi máu, vì vậy hãy theo dõi những điều này và bổ sung khi cần thiết."
+    },
+    {
+     "kind": "s",
+     "text": "Cơ chế tác dụng"
+    },
+    {
+     "kind": "li",
+     "text": "Hàm lượng natri cao của ống bicarbonate có thể làm tăng chức năng của kênh natri tim."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng pH có thể làm giảm sự liên kết của một số tác nhân với kênh natri. (20548984)"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng pH làm giảm nồng độ thuốc tự do trong một số tình huống (ví dụ, TCA, flecainide). (28491675)"
+    }
+   ]
+  },
+  {
+   "title": "Lidocaine",
+   "en": "lidocaine",
+   "anchor": "lidocaine",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định cho lidocaine"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định xác định:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn nhịp thất tái phát mặc dù có bicarbonate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngừng tim dai dẳng do nhịp nhanh thất hoặc nhịp nhanh thất."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ dẫn có thể:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp kéo dài với khoảng QRS kéo dài, không chịu được bicarbonate và các can thiệp huyết động khác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "QRS rất rộng và không đáp ứng với việc dùng bicarbonate (đặc biệt nếu QRS ngày càng rộng hơn theo thời gian, với nguy cơ ngừng tim sắp xảy ra)."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Sử dụng lidocaine thận trọng ở những bệnh nhân có hoạt động co giật. (29669228)"
+    },
+    {
+     "kind": "s",
+     "text": "liều lidocaine",
+     "compare": "lidocaine dosing"
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận ở đây.",
+     "links": [
+      [
+       "antiarrhythmic",
+       "class_1b:_lidocaine_&_mexiletine"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "lidocaine cơ chế hoạt động"
+    },
+    {
+     "kind": "li",
+     "text": "Lidocaine là thuốc chống loạn nhịp nhóm Ib, liên kết với các kênh natri. Ban đầu, có thể phản trực giác rằng việc cho thuốc chẹn kênh natri (lidocaine) có thể có lợi cho bệnh nhân nhiễm độc thuốc chẹn kênh natri."
+    },
+    {
+     "kind": "li",
+     "text": "Tính năng chính là lidocaine cạnh tranh để liên kết các vị trí với các thuốc chẹn kênh natri khác. Ngoài ra, lidocaine ít độc hơn vì không ảnh hưởng đến dẫn truyền ở pha 0. Do đó, việc bổ sung lidocaine thực sự cải thiện chức năng kênh natri!"
+    },
+    {
+     "kind": "li",
+     "text": "Về mặt lý thuyết, Lidocaine có thể có hiệu quả hơn đối với các tác nhân liên kết với kênh natri trong thời gian dài (ví dụ: amitriptyline và nortriptyline), trái ngược với các tác nhân liên kết với kênh natri trong thời gian ngắn hơn (ví dụ imipramine hoặc desipramine). (20507243)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Đặt nội khí quản khi cần",
+   "en": "intubation if necessary",
+   "anchor": "intubation_if_necessary",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định đặt nội khí quản có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Tình trạng tinh thần kém hoặc xấu đi."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Động kinh, bao gồm cả trạng thái động kinh."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Giảm thông khí với nhiễm toan hô hấp (điều này sẽ làm nặng thêm nhiễm độc TCA, tạo ra một vòng xoắn ốc luẩn quẩn)."
+    },
+    {
+     "kind": "s",
+     "text": "trước khi đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Cố gắng cho bicarbonate nếu có thể (và để bệnh nhân thổi bớt CO2 từ bicarbonate được truyền vào trong vài phút)."
+    },
+    {
+     "kind": "li",
+     "text": "Hỗ trợ huyết động bằng thuốc vận mạch, nếu cần."
+    },
+    {
+     "kind": "s",
+     "text": "mối quan tâm thủ tục"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm thông khí có thể gây nhiễm toan, làm nặng thêm tình trạng quá liều ba vòng.",
+     "compare": "Hypoventilation may cause acidosis, which worsens a tricyclic overdose."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc thở máy bằng máy BiPAP hoặc máy thở."
+    },
+    {
+     "kind": "li",
+     "text": "Đặt nội khí quản nên được thực hiện bởi bác sĩ điều trị giàu kinh nghiệm nhất."
+    },
+    {
+     "kind": "s",
+     "text": "xử trí sau đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Ngay lập tức tăng tần số hô hấp để nhắm mục tiêu tăng thông khí nhẹ (ví dụ, CO2 cuối thủy triều ~ 20 mm), sau đó kiểm tra khí máu."
+    },
+    {
+     "kind": "li",
+     "text": "Cung cấp thuốc an thần với hoạt động chống động kinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ổn định huyết động: truyền propofol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết động không ổn định: benzodiazepine."
+    },
+    {
+     "kind": "li",
+     "text": "Một liều than hoạt tính có thể được xem xét (ví dụ, 1 gram/kg đến 50 gram). Các tác nhân có hoạt tính kháng cholinergic (ví dụ, TCA) có thể làm chậm nhu động ruột, cho phép than hoạt tính ngay cả khi được cho hơn một giờ sau khi uống."
+    }
+   ]
+  },
+  {
+   "title": "Xử trí hạ huyết áp",
+   "en": "management of hypotension",
+   "anchor": "management_of_hypotension",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "⚠ Hạ huyết áp chịu lửa có thể là nguyên nhân gây tử vong phổ biến nhất."
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân sinh lý của hạ huyết áp"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Một số xenobiotic (ví dụ, TCA) chặn thụ thể alpha ngoại vi, gây giãn mạch."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Sự phong tỏa các kênh natri tim làm suy giảm khả năng co bóp của cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Rối loạn nhịp tim."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Một quá trình bệnh bổ sung/chồng lên nhau (ví dụ, chấn thương lách do chấn thương, nhiễm trùng huyết)."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí hạ huyết áp"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Quản lý âm lượng?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân nói chung có xu hướng khó điều trị bằng cách truyền dịch (hầu hết bệnh nhân không bị giảm thể tích)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không trì hoãn việc bắt đầu dùng thuốc vận mạch trong khi chờ xem thể tích có hoạt động không."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu cần thể tích, thì nên dùng tinh thể cân bằng (ví dụ, Ringer cho con bú hoặc Plasmalyte) hoặc bicarbonate đẳng trương để tránh thúc đẩy nhiễm toan.",
+     "compare": "If volume is required, then either balanced crystalloid (e.g., Lactated Ringer’s or Plasmalyte) or isotonic bicarbonate should be given to avoid promoting acidosis."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Bicarbonate:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ định cho hạ huyết áp mà không phải là do giảm thể tích máu (thêm về điều này ở trên).",
+     "links": [
+      [
+       "nacb",
+       "bicarbonate"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[3] Thuốc vận mạch"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chúng có thể được sử dụng như một liệu pháp bổ sung, đặc biệt nếu bệnh nhân ăn phải một chất có tác dụng ngăn chặn alpha (ví dụ, TCA)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenylephrine có thể là một lựa chọn tốt nếu bệnh nhân bị nhịp tim nhanh rõ rệt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Norepinephrine có thể là một lựa chọn tốt nếu nhịp tim bình thường hoặc tăng nhẹ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Epinephrine có thể là một lựa chọn thuận lợi cho bệnh nhân nhịp tim chậm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vasopressin có thể hữu ích trong các trường hợp khó chữa (vì vasopressin bỏ qua hoàn toàn thụ thể alpha-adrenergic)."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Lidocaine có thể được xem xét cho hạ huyết áp kháng trị với các can thiệp khác nếu ECG tiếp tục cho thấy bằng chứng về phong tỏa kênh natri (ví dụ, khoảng QRS rộng)."
+    }
+   ]
+  },
+  {
+   "title": "Xử trí nhịp nhanh thất",
+   "en": "management of ventricular tachycardia",
+   "anchor": "management_of_ventricular_tachycardia",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "cảnh báo"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Nhịp nhanh phức tạp rộng thường biểu thị nhịp nhanh xoang với phức tạp rộng do dẫn truyền chậm, thay vì nhịp nhanh thất thực tế. Các phương pháp điều trị dưới đây chỉ áp dụng cho nhịp nhanh thất thực sự (cũng có thể xảy ra)."
+    },
+    {
+     "kind": "li",
+     "text": "Amiodarone không hữu ích ở đây vì nó có thể kéo dài thêm QTc."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí nhịp nhanh thất"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Cardioversion nếu không ổn định:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển nhịp tim có thể thất bại ban đầu vì nó không giải quyết được nguyên nhân độc tính tiềm ẩn của rối loạn nhịp tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu chuyển nhịp tim không thành công, bạn hãy dùng các loại thuốc được liệt kê dưới đây và thử lại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngay cả khi chuyển nhịp thành công, vẫn nên dùng bicarbonate ưu trương để ngăn ngừa tái phát."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Liệu pháp bicarbonate hypertonic như trên.",
+     "links": [
+      [
+       "nacb",
+       "bicarbonate"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[3] Lidocaine là thuốc chống loạn nhịp được lựa chọn: (29854605)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tải với 1-2 mg/kg.",
+     "compare": "Load with 1-2 mg/kg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền 1-4 mg/phút.",
+     "compare": "Infusion at 1-4 mg/min."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thêm về quản lý lidocaine ở trên.",
+     "links": [
+      [
+       "nacb",
+       "lidocaine"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[4] Magiê có thể thành công đối với rối loạn nhịp tim kháng bicarbonate (ví dụ, 2 gram IV). (22309432)"
+    },
+    {
+     "kind": "li",
+     "text": "[5] Nhũ tương lipid nếu tất cả các phương pháp khác đều thất bại (xem ở trên).",
+     "links": [
+      [
+       "nacb",
+       "lipid_emulsion"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Xử trí co giật",
+   "en": "management of seizure",
+   "anchor": "management_of_seizure",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Co giật cực kỳ nguy hiểm trong bối cảnh nhiễm độc TCA. Chúng có thể gây nhiễm toan, làm tăng mức độ ba vòng tự do và dẫn đến vòng xoáy tử vong. Động kinh phải được điều trị tích cực.",
+     "compare": "🛑 Seizures are extremely dangerous in the context of TCA intoxication . These may cause acidosis, which increases free tricyclic levels and leads to a death spiral. Seizures must be treated aggressively."
+    },
+    {
+     "kind": "s",
+     "text": "điều trị ngay lập tức:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Benzodiazepine, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lorazepam 0,1 mg/kg đường tĩnh mạch.",
+     "compare": "Lorazepam 0.1 mg/kg IV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Midazolam 10 mg tiêm tĩnh mạch/IM.",
+     "compare": "Midazolam 10 mg IV/IM."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Nhiễm độc ba vòng gây co giật do ức chế thụ thể GABA, do đó, việc sử dụng các loại thuốc benzodiazepin có thể đặc biệt có lợi trong kịch bản này.)"
+    },
+    {
+     "kind": "li",
+     "text": "[2] Hypertonic bicarbonate như trên.",
+     "links": [
+      [
+       "nacb",
+       "bicarbonate"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "tình trạng động kinh và/hoặc bệnh nhân đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Đặt nội khí quản được chỉ định cho các cơn co giật đang diễn ra hoặc tình trạng tinh thần kém (thủ tục đặt nội khí quản được thảo luận ở trên).",
+     "compare": "Intubation is indicated for ongoing seizures or poor mental status (the intubation procedure is discussed above ).",
+     "links": [
+      [
+       "nacb",
+       "intubation_if_necessary"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi đặt nội khí quản, propofol hoặc benzodiazepin nên được sử dụng cho mục đích kép là an thần và kiểm soát co giật."
+    },
+    {
+     "kind": "s",
+     "text": "bảo trì đại lý chống động kinh"
+    },
+    {
+     "kind": "li",
+     "text": "Không rõ khi nào cần phải có thuốc chống động kinh duy trì (vì cơn động kinh thường tự giới hạn và thường sẽ đáp ứng thuận lợi với các thuốc benzodiazepin)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với co giật tái phát hoặc động kinh trạng thái, thuốc chống động kinh duy trì có vẻ hợp lý."
+    },
+    {
+     "kind": "li",
+     "text": "Levetiracetam là thuốc chống động kinh duy trì được lựa chọn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Không sử dụng phenytoin – nó có thể làm trầm trọng thêm sự phong tỏa kênh natri."
+    }
+   ]
+  },
+  {
+   "title": "Nhũ tương lipid",
+   "en": "lipid emulsion",
+   "anchor": "lipid_emulsion",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Không có bằng chứng chất lượng cao cho thấy liệu pháp nhũ tương lipid có hiệu quả. Nó có thể gây ra tác dụng phụ đáng kể."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp nhũ tương lipid nên được dành riêng cho độc tính đe dọa tính mạng (ví dụ, ngừng tim) đã không đáp ứng với các phương pháp điều trị khác."
+    },
+    {
+     "kind": "li",
+     "text": "Nhũ tương lipid là một liệu pháp hợp lý hơn cho thuốc chẹn kênh natri lipophilic (ví dụ, thuốc chống trầm cảm ba vòng)."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp nhũ tương lipid lý tưởng chỉ nên được kết hợp với tư vấn độc tính, vì đối với hầu hết bệnh nhân, nó có thể gây hại nhiều hơn lợi ích."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận về liều lượng của liệu pháp nội tiết là ở đây.)",
+     "compare": "(Discussion of the dosing of intralipid therapy is here .)",
+     "links": [
+      [
+       "last",
+       "lipid_emulsion_therapy_for_poisoning"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

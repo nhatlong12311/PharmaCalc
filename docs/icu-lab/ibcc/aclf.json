@@ -1,0 +1,1509 @@
+{
+ "title": "Acute-on-chronic liver failure (ACLF)",
+ "date": "2025-11-20",
+ "sections": [
+  {
+   "title": "Các định nghĩa",
+   "en": "definitions",
+   "anchor": "definitions",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "ACLF đề cập đến xơ gan mất bù gây suy tạng. Có khoảng một chục định nghĩa khác nhau trong tài liệu. Các định nghĩa của châu Âu được liệt kê dưới đây, vì chúng có vẻ hữu ích nhất. Trên thực tế, bất kỳ bệnh nhân xơ gan mất bù nào đủ bệnh để cần nhập ICU đều có khả năng bị ACLF."
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu chuẩn EASL-CLIF cho ACLF"
+    },
+    {
+     "kind": "li",
+     "text": "ACLF được định nghĩa là cả hai điều sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cấp tính mất bù của xơ gan (cổ trướng, bệnh não gan, chảy máu GI, nhiễm khuẩn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một hoặc nhiều cơ quan suy (gan, thận, não, đông máu, hô hấp, tuần hoàn), như được định nghĩa dưới đây:"
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chuẩn suy tạng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Gan: Bilirubin > 12 mg/dL.",
+     "compare": "[1] Liver: Bilirubin >12 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Đông máu: INR > 2,5"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Thận: Cr > 2 mg/dL hoặc chạy thận nhân tạo.",
+     "compare": "[3] Renal: Cr > 2 mg/dL or hemodialysis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Não: Bệnh não gan độ 3-4."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[5] Tim mạch: Cần hỗ trợ vận mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[6] Hô hấp: Tỷ lệ P/F <200 hoặc tỷ lệ SaO2/FiO2 <214 hoặc đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Thang điểm ACLF:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ACLF độ 1 = chỉ có một cơ quan đạt các tiêu chí thất bại trên, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Suy thận đơn độc."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Suy gan đơn độc, đông máu, tuần hoàn hoặc hô hấp cộng với creatinine huyết thanh 1,5-1,9 mg/dL và/hoặc bệnh não gan độ I-II.",
+     "compare": "Isolated failure of liver, coagulation, circulation, or respiration plus serum creatinine 1.5–1.9 mg/dL and/or hepatic encephalopathy grade I–II."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Suy não đơn độc với creatinine huyết thanh 1,5-1,9 mg/dL.",
+     "compare": "Isolated brain failure with serum creatinine 1.5–1.9 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ACLF độ 2 = suy hai cơ quan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ACLF độ 3 = suy ba cơ quan."
+    },
+    {
+     "kind": "s",
+     "text": "⚠ phân biệt giữa ACLF so với ALF (suy gan cấp tính)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh gan mạn tính/trước:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ALF: Không có bệnh gan trước đó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ACLF: Tiền sử bệnh gan trước đó hoặc các biến chứng liên quan (ví dụ, xuất huyết do giãn tĩnh mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố kết tủa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ALF: Tổn thương gan cấp tính nặng (ví dụ: quá liều acetaminophen, viêm gan siêu vi cấp tính, viêm gan thiếu máu cục bộ).",
+     "compare": "ALF: Severe acute liver injury (e.g., acetaminophen overdose, acute viral hepatitis, ischemic hepatitis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ACLF: Các nhiễu loạn nhỏ hơn (ví dụ: chảy máu đường tiêu hóa, nhiễm khuẩn, mất nước, viêm gan do rượu)."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp gan & bằng chứng tăng áp lực tĩnh mạch cửa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ALF: Không có bằng chứng xơ gan hoặc tăng áp lực tĩnh mạch cửa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ACLF: Có thể thấy gan co/nhân, cổ trướng, giãn tĩnh mạch, lách to."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cả hai đều có thể có bilirubin và INR tăng cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Transaminase cực cao có thể có lợi cho ALF."
+    }
+   ]
+  },
+  {
+   "title": "Nguyên nhân thường gặp của suy gan cấp trên nền mạn (ACLF)",
+   "en": "common causes of ACLF",
+   "anchor": "common_causes_of_ACLF",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng: (tần số giảm dần)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#1] SBP (viêm phúc mạc tự phát do vi khuẩn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#2] Urosepsis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#3] Nhiễm trùng da và mô mềm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#4] Viêm phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#5] C. difficile. (37939273)"
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết (ví dụ, chảy máu do giãn tĩnh mạch, bệnh dạ dày cửa, loét dạ dày tá tràng)."
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường huyết động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm thể tích máu (ví dụ, do lượng thuốc lợi tiểu dư thừa hoặc PO kém)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng thể tích máu (ví dụ, do xơ gan với giữ thể tích)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp phổi (thường là tăng áp cửa phổi do xơ gan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc (ví dụ, thuốc hạ huyết áp, thuốc giãn mạch, độc tố thận)."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối (ví dụ, huyết khối tĩnh mạch cửa, huyết khối tĩnh mạch gan hay còn gọi là Hội chứng Budd-Chiari)"
+    },
+    {
+     "kind": "li",
+     "text": "Xúc phạm gan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm gan do rượu (một nguyên nhân rất phổ biến của ACLF)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương gan do thuốc (đặc biệt là độc tính acetaminophen)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm virus:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bùng phát HBV (tự phát hoặc liên quan đến không tuân thủ thuốc)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có được một nhiễm virus mới."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tắc nghẽn đường mật."
+    },
+    {
+     "kind": "li",
+     "text": "Iatrogenic, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cắt gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cắt bỏ ung thư biểu mô tế bào gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu thuật bụng."
+    }
+   ]
+  },
+  {
+   "title": "Đánh giá ACLF",
+   "en": "evaluation of ACLF",
+   "anchor": "evaluation_of_ACLF",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Bệnh sử và tiền sử"
+    },
+    {
+     "kind": "li",
+     "text": "Lịch sử phơi nhiễm, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng rượu?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc gây độc cho gan (đặc biệt là acetaminophen)."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ báo trạng thái khối lượng, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi lượng ăn vào (PO) so với lượng ra (tiêu chảy)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi cân nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi phù nề chi."
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi thuốc, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc huyết áp (ví dụ, tăng beta-blocker)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc thần kinh."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét các sự kiện lâm sàng gần đây, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết tiêu hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chọc dò dịch ổ bụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thủ tục phẫu thuật (ví dụ, thuốc gây mê đường hô hấp có thể làm tổn thương gan)."
+    },
+    {
+     "kind": "s",
+     "text": "thi"
+    },
+    {
+     "kind": "li",
+     "text": "Khám thần kinh, bao gồm đánh giá chứng rối loạn trương lực."
+    },
+    {
+     "kind": "li",
+     "text": "POCUS bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu âm doppler đùi và siêu âm doppler đùi (để đánh giá tắc nghẽn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu âm bụng để đánh giá cổ trướng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu âm thận để loại trừ suy thận sau (ở bệnh nhân AKI)."
+    },
+    {
+     "kind": "s",
+     "text": "xét nghiệm chung"
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải, bao gồm Ca/Mg/Phos."
+    },
+    {
+     "kind": "li",
+     "text": "Công thức máu toàn bộ với sự khác biệt."
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm tra chức năng gan."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm đông máu (INR, PTT, fibrinogen, TEG)."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ Acetaminophen nên được lấy nếu có bất kỳ mối quan tâm nào khi uống."
+    },
+    {
+     "kind": "li",
+     "text": "Lactate nếu được bảo đảm lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "ABG/VBG nếu có bảo đảm lâm sàng."
+    },
+    {
+     "kind": "s",
+     "text": "hình ảnh chung"
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim tại giường để đánh giá huyết động."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm RUQ với Doppler. (Đánh giá huyết khối tĩnh mạch cửa hoặc tĩnh mạch gan, hoặc tắc nghẽn đường mật)."
+    },
+    {
+     "kind": "s",
+     "text": "workup truyền nhiễm"
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm tra nhiễm trùng lõi"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Cấy máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhiễm trùng là nguyên nhân phổ biến của ACLF."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nhân xơ gan có thể ít biểu hiện sốt hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Xét nghiệm nước tiểu và nuôi cấy. (Được khuyến nghị bởi các hướng dẫn, ví dụ, AASLD) (37939273)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Chọc hút, nếu có một lượng đáng kể cổ trướng, để loại trừ viêm phúc mạc do vi khuẩn tự phát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Chọc dò dịch màng phổi để chẩn đoán tràn dịch màng phổi vừa/lớn (có thể cho thấy tràn mủ màng phổi do vi khuẩn tự phát)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[5] X-quang ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[6] Chẩn đoán hình ảnh bổ sung theo chỉ dẫn của các triệu chứng (ví dụ, CT bụng/xương chậu nếu lo ngại nhiễm trùng huyết ổ bụng)."
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu viêm thường tương tự như các quần thể ICU khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giá trị CRP (protein phản ứng C) có thể không khác biệt đáng kể so với những bệnh nhân không có ACLF. (16310518) Hiệu suất kém, nhưng các giá trị trên ~ 20-50 mg/dL có thể hỗ trợ sự hiện diện của nhiễm trùng. (29384797, 32921962, 24733601)",
+     "compare": "CRP (C-reactive protein) Values may not differ substantially from those in patients without ACLF. ( 16310518 ) Performance is poor, but values above ~20-50 mg/dL may support the presence of infection. ( 29384797 , 32921962 , 24733601 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ bạch cầu trung tính/bạch cầu lympho. Ở những bệnh nhân bị bệnh não gan đơn độc, tỷ lệ bạch cầu trung tính/bạch cầu lympho (NLR) thường nằm trong khoảng ~ 2-6 (cao hơn với bệnh gan tiến triển nặng hơn). (23249602) Mặc dù đây là một dụng cụ cùn, NLR >> 6 gợi ý một quá trình viêm chồng lên nhau, chẳng hạn như nhiễm trùng. Như mọi khi, trạng thái tổng thể của căng thẳng sinh lý phải được xem xét khi giải thích NLR.",
+     "compare": "Neutrophil/lymphocyte ratio . In patients with isolated hepatic encephalopathy, the neutrophil/lymphocyte ratio (NLR) is often in the ~2-6 range (higher with more advanced liver disease). ( 23249602 ) Although this is a blunt instrument, an NLR >>6 suggests a superimposed inflammatory process, such as infection. As always, the overall state of physiological stress must be considered when interpreting NLR. 🌊"
+    },
+    {
+     "kind": "li",
+     "text": "Các lưu ý khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lấy mẫu các vị trí bổ sung theo chỉ định lâm sàng, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chọc dò thắt lưng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Khí quản hút nhuộm Gram và nuôi cấy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sàng lọc HBV, HCV và HIV nói chung là hợp lý nếu không được thực hiện gần đây (đặc biệt nếu dự tính điều trị steroid cho bệnh viêm gan do rượu)."
+    },
+    {
+     "kind": "s",
+     "text": "kiểm tra thần kinh bổ sung (đối với tình trạng tâm thần thay đổi)"
+    },
+    {
+     "kind": "li",
+     "text": "Ngay lập tức glucose ngón tay."
+    },
+    {
+     "kind": "li",
+     "text": "Amoniac (hữu ích trong bệnh não nặng, trong đó nồng độ amoniac bình thường gợi ý chẩn đoán thay thế)."
+    },
+    {
+     "kind": "li",
+     "text": "CT đầu nếu xuất huyết nội sọ là có thể."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc chọc dò tủy sống (ví dụ, nếu có dấu hiệu/triệu chứng nhiễm trùng mà không có trọng tâm thay thế)."
+    },
+    {
+     "kind": "s",
+     "text": "kiểm tra thận bổ sung (đối với suy thận liên tục)"
+    },
+    {
+     "kind": "li",
+     "text": "Phân tích nước tiểu và trầm tích."
+    },
+    {
+     "kind": "li",
+     "text": "Creatinine kinase (để loại trừ tiêu cơ vân)"
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ thuốc liên quan (ví dụ: vancomycin, aminoglycoside, cyclosporine, tacrolimus)."
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực bàng quang (nếu hội chứng khoang trong ổ bụng do cổ trướng là có thể)."
+    }
+   ]
+  },
+  {
+   "title": "Điều trị ACLF",
+   "en": "treatment of ACLF",
+   "anchor": "treatment_of_ACLF",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "xác định và điều trị bất kỳ nguyên nhân kích động nào, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm gan do rượu: xem xét liệu pháp steroid."
+    },
+    {
+     "kind": "li",
+     "text": "HBV: Tham khảo ý kiến các bệnh truyền nhiễm và/hoặc gan, xem xét điều trị ngay lập tức."
+    },
+    {
+     "kind": "s",
+     "text": "Tim mạch"
+    },
+    {
+     "kind": "s",
+     "text": "vấn đề sinh lý tiềm năng cần xem xét"
+    },
+    {
+     "kind": "li",
+     "text": "Giãn mạch toàn thân (có thể trầm trọng hơn do các tổn thương cấp tính như nhiễm trùng huyết)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng áp lực động mạch phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh cơ tim do xơ gan (thường gây rối loạn chức năng tâm trương). (37365997)"
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng khoang bụng do cổ trướng thể tích lớn."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm thể tích máu (ví dụ, do chọc hút, xuất huyết tiêu hóa hoặc lợi tiểu)."
+    },
+    {
+     "kind": "s",
+     "text": "xử trí âm lượng & albumin"
+    },
+    {
+     "kind": "li",
+     "text": "20% albumin được chỉ định cho hội chứng gan thận, SBP, hoặc chọc hút thể tích lớn.",
+     "compare": "20% albumin is indicated for hepatorenal syndrome, SBP, or large volume paracentesis ."
+    },
+    {
+     "kind": "li",
+     "text": "Các hướng dẫn khác nhau liên quan đến việc sử dụng albumin cho các chỉ định khác, với nhiều khuyến cáo chống lại albumin cho các bệnh nhiễm trùng không SBP. (ACG 2020 35006099) Lợi ích của albumin trong SBP và HRS cho thấy nó có thể bị hạn chế ở những bệnh nhân có sinh lý gan thận hơn là tất cả bệnh nhân bị xơ gan. Ở những bệnh nhân được chọn bị nhiễm trùng không SBP có sinh lý gan (ví dụ, cổ trướng, hạ huyết áp mạn tính, hạ natri máu mạn tính), việc sử dụng albumin có thể vẫn hợp lý."
+    },
+    {
+     "kind": "s",
+     "text": "Điều chỉnh thuốc vận mạch và mục tiêu huyết áp động mạch trung bình (MAP)"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các hướng dẫn khuyến nghị ban đầu nhắm mục tiêu MAP > 65 mm."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc nhắm mục tiêu MAP cao (ví dụ:> 80-85 mm):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu hội chứng gan thận là có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể xem xét nhắm mục tiêu MAP cao hơn nếu lượng nước tiểu và tưới máu không đủ mặc dù MAP > 65 mm (thách thức norepinephrine).",
+     "links": [
+      [
+       "sepsis",
+       "nechallenge"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Hô hấp"
+    },
+    {
+     "kind": "s",
+     "text": "biến chứng phổi cần xem xét"
+    },
+    {
+     "kind": "li",
+     "text": "Cụ thể đối với xơ gan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn dịch gan",
+     "links": [
+      [
+       "pleural",
+       "hepatic_hydrothorax"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mủ mủ do vi khuẩn tự phát (SBE)",
+     "links": [
+      [
+       "sbp",
+       "spontaneous_bacterial_empyema_(SBE)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp lực động mạch phổi (POPH)",
+     "links": [
+      [
+       "pah",
+       "PAH_associated_with_portal_hypertension_(portopulmonary_hypertension)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng gan phổi",
+     "links": [
+      [
+       "systemic",
+       "hepatopulmonary_syndrome"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh lý hạn chế do cổ trướng căng (hội chứng khoang bụng)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng nguy cơ xơ gan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi hóa học do hít sặc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DVT/PE."
+    },
+    {
+     "kind": "s",
+     "text": "can thiệp cần xem xét"
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh +/- steroid cho viêm phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Phân tích dịch và dịch tràn dịch màng phổi và/hoặc cổ trướng."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc giãn mạch phổi đường hít."
+    },
+    {
+     "kind": "s",
+     "text": "GI"
+    },
+    {
+     "kind": "s",
+     "text": "Xuất huyết tiêu hóa cấp"
+    },
+    {
+     "kind": "li",
+     "text": "Dự phòng loét do căng thẳng bằng PPI ngay cả khi không đặt nội khí quản (hướng dẫn của ACG ủng hộ PPI hơn H 2 RA). (35006099)"
+    },
+    {
+     "kind": "li",
+     "text": "Nên sớm cân nhắc dùng PPI theo kinh nghiệm với liều 40 mg đường tĩnh mạch (IV), ngày hai lần (BID).",
+     "compare": "Low threshold for empiric 40 mg IV BID PPI ."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị bổ sung cho xuất huyết tiêu hóa như được bảo đảm lâm sàng."
+    },
+    {
+     "kind": "s",
+     "text": "xem xét chọc hút điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho cổ trướng căng thẳng, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng chèn ép khoang bụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp lực ổ bụng với AKI."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chảy máu do giãn tĩnh mạch hoặc bệnh lý dạ dày cửa không kiểm soát được (chọc hút làm giảm áp lực tĩnh mạch cửa). (8985265)"
+    },
+    {
+     "kind": "li",
+     "text": "(Thay thế bằng 8 gram albumin mỗi lít dịch được loại bỏ.)"
+    },
+    {
+     "kind": "s",
+     "text": "Có thể chỉ định N-acetylcystein"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ dẫn tiềm năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Có thể uống acetaminophen/quá liều.",
+     "compare": "[1] Possible acetaminophen ingestion/overdose."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Viêm gan do rượu (thảo luận dưới đây).",
+     "links": [
+      [
+       "aclf",
+       "alcoholic_hepatitis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "hỗ trợ dinh dưỡng"
+    },
+    {
+     "kind": "li",
+     "text": "Hỗ trợ dinh dưỡng nói chung nên tuân theo các phác đồ ICU tiêu chuẩn (với việc xem xét rằng bệnh nhân xơ gan thường có suy dinh dưỡng cơ bản)."
+    },
+    {
+     "kind": "li",
+     "text": "Hãy thận trọng với khả năng hội chứng cho ăn lại.",
+     "links": [
+      [
+       "refeeding",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Cần cung cấp đa vitamin (vì bệnh nhân có thể thiếu vitamin A, vitamin D, folate, kẽm và đồng)."
+    },
+    {
+     "kind": "s",
+     "text": "thận"
+    },
+    {
+     "kind": "s",
+     "text": "quản lý bất thường điện giải"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn natri máu có thể làm trầm trọng thêm bệnh não."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu có thể làm nặng thêm tình trạng tăng amoniac máu."
+    },
+    {
+     "kind": "s",
+     "text": "Ngăn ngừa AKI"
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng sử dụng độc tố thận (bao gồm thuốc hạ huyết áp & thuốc lợi tiểu).",
+     "compare": "Discontinue nephrotoxins (including antihypertensives & diuretics)."
+    },
+    {
+     "kind": "li",
+     "text": "Albumin cho bệnh nhân bị SBP hoặc chọc hút dịch thể tích lớn."
+    },
+    {
+     "kind": "li",
+     "text": "Hỗ trợ MAP một cách tích cực."
+    },
+    {
+     "kind": "s",
+     "text": "Điều tra và điều trị tích cực TTTC"
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét điều trị theo kinh nghiệm cho hội chứng gan thận, bao gồm albumin và thuốc vận mạch (đã thảo luận ở trên). Lưu ý rằng AKI được định nghĩa là tăng creatinine 0,3 mg/dL hoặc 1,5 lần so với ban đầu.",
+     "compare": "Consider empiric therapy for hepatorenal syndrome , including albumin and vasopressors (discussed above). Note that AKI is defined as a creatinine rise of 0.3 mg/dL or 1.5 times baseline."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận thêm về cách tiếp cận TTTC tại đây.",
+     "links": [
+      [
+       "aki",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận thêm về chẩn đoán HRS có thể xảy ra ở đây.",
+     "links": [
+      [
+       "aki",
+       "approachdxhrsaki"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "ID"
+    },
+    {
+     "kind": "s",
+     "text": "kháng sinh có thể được chỉ định cho"
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết tiêu hóa cấp."
+    },
+    {
+     "kind": "li",
+     "text": "Nghi ngờ sốc nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "text": "Nắm được/nghi ngờ vị trí nhiễm trùng (ví dụ: viêm phổi)."
+    },
+    {
+     "kind": "s",
+     "text": "Huyết học"
+    },
+    {
+     "kind": "s",
+     "text": "Dự phòng huyết khối tĩnh mạch sâu (DVT)"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng INR không phải là chống chỉ định.",
+     "compare": "INR elevation isn’t a contraindication."
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định bao gồm:",
+     "compare": "Contraindications include:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết tiêu hóa hoạt động/gần đây."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm tiểu cầu nặng."
+    },
+    {
+     "kind": "p",
+     "text": "Cân nhắc 10 mg vitamin K đường tĩnh mạch nếu INR tăng (để loại trừ thiếu vitamin K và thúc đẩy tiên lượng chính xác).",
+     "compare": "Consider 10 mg IV vitamin K if INR is elevated (to exclude vitamin K deficiency and promote accurate prognostication)."
+    },
+    {
+     "kind": "s",
+     "text": "Nội tiết"
+    },
+    {
+     "kind": "s",
+     "text": "tránh hạ đường huyết",
+     "compare": "avoid hypoglycemia"
+    },
+    {
+     "kind": "li",
+     "text": "Sự hình thành glucose ở gan và dự trữ glycogen thường bị suy giảm."
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi nồng độ glucose, đặc biệt là đối với bệnh nhân NPO."
+    },
+    {
+     "kind": "li",
+     "text": "Không kiểm soát tăng đường huyết quá mức."
+    },
+    {
+     "kind": "li",
+     "text": "Cung cấp hỗ trợ dinh dưỡng theo các phác đồ ICU thông thường."
+    },
+    {
+     "kind": "s",
+     "text": "steroid liều căng thẳng"
+    },
+    {
+     "kind": "li",
+     "text": "Có ~ 50% tỷ lệ suy thượng thận tương đối trong xơ gan tiến triển (được gọi là \"hội chứng gan thượng thận\"). (31589973, 31977332, 17058239, 32928750, 37939273, 37593538, 37552333) Steroid nên được sử dụng theo cách tương tự so với các bệnh nhân bị bệnh nặng khác, nhưng có thể có ngưỡng thấp hơn một chút để bắt đầu dùng steroid liều căng thẳng.",
+     "compare": "There is a ~50% prevalence of relative adrenal insufficiency in advanced cirrhosis (termed “hepatoadrenal syndrome”). ( 31589973 , 31977332 , 17058239 , 32928750 , 37939273 , 37593538 , 37552333 ) Steroids should be used in a similar manner as compared to other critically ill patients, but there may be a somewhat lower threshold to initiate stress-dose steroids."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi cộng đồng nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm gan do rượu."
+    },
+    {
+     "kind": "s",
+     "text": "thần kinh"
+    },
+    {
+     "kind": "s",
+     "text": "thiamine"
+    },
+    {
+     "kind": "li",
+     "text": "100 mg tiêm tĩnh mạch hàng ngày là hợp lý cho hầu hết bệnh nhân (hầu hết bệnh nhân bị ACLF bị suy dinh dưỡng).",
+     "compare": "100 mg IV push daily is reasonable for most patients (most patients with ACLF are malnourished)."
+    },
+    {
+     "kind": "li",
+     "text": "Thiamine liều cao (500 mg IV q8hr) nếu bệnh não Wernicke là có thể.",
+     "compare": "High-dose thiamine (500 mg IV q8hr) if Wernicke’s encephalopathy is possible."
+    },
+    {
+     "kind": "s",
+     "text": "tránh thuốc an thần và thuốc gây mê nếu có thể",
+     "compare": "avoid sedatives & deliriogenic medications if possible"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh thuốc an thần tác dụng kéo dài:",
+     "compare": "Avoid long-acting sedatives :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân bị bệnh não gan ranh giới có nguy cơ cao bị sảng giảm hoạt động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng gan và thận có thể khiến thuốc an thần được chuyển hóa kém."
+    },
+    {
+     "kind": "li",
+     "text": "Dexmedetomidine có thể là một tác nhân giảm đau ưa thích. (35006099)"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh chẩn đoán sai bệnh nhân cai rượu.",
+     "compare": "Avoid misdiagnosing patients with alcohol withdrawal."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân mê sảng thường bị bệnh não gan hoặc mê sảng ICU đa yếu tố, thay vì cai rượu (benzodiazepine hoặc barbiturat sẽ chỉ làm trầm trọng thêm các tình trạng này)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Với bệnh gan tiến triển, việc cai rượu trở nên ít có khả năng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận thêm về phân biệt cai rượu so với chẩn đoán bệnh não gan là ở đây.",
+     "links": [
+      [
+       "etoh",
+       "etohvshe"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "ngưỡng thấp để điều trị bệnh não gan"
+    },
+    {
+     "kind": "li",
+     "text": "Cần có một ngưỡng rất thấp để bắt đầu lactulose +/- rifaximin cho bất kỳ mê sảng.",
+     "compare": "There should be a very low threshold to initiate lactulose +/- rifaximin for any delirium ."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh não gan là vấn đề chính, hãy xem xét liệu pháp tích cực hơn (ví dụ, rửa toàn bộ ruột bằng polyethylene glycol). (25243839, 30234645, 28316761)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc xử trí bệnh não gan được thảo luận thêm ở đây:"
+    },
+    {
+     "kind": "s",
+     "text": "(ghép gan)"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân đã được đánh giá/liệt kê để ghép gan, trung tâm ghép của họ nên được liên lạc ngay lập tức."
+    },
+    {
+     "kind": "li",
+     "text": "Việc bắt đầu quá trình ghép trong giai đoạn cấp tính của ACLF là khó khăn nhưng có thể xảy ra trong một số trường hợp."
+    },
+    {
+     "kind": "li",
+     "text": "Ghép gan hoặc trung tâm ghép tạng khu vực có thể được tư vấn."
+    }
+   ]
+  },
+  {
+   "title": "Viêm gan do rượu",
+   "en": "alcoholic hepatitis",
+   "anchor": "alcoholic_hepatitis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "biểu hiện lâm sàng của viêm gan do rượu"
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm gan do rượu xảy ra sau khi nghiện rượu mãn tính (ví dụ: >> 5 năm), nhưng nó có thể xảy ra sau thời gian tiếp xúc mạnh ngắn hơn (ví dụ: > 6 tháng). (32277902) Bệnh nhân có thể ngừng uống vài ngày hoặc vài tuần trước khi nhập viện, vì họ cảm thấy quá ốm không thể uống."
+    },
+    {
+     "kind": "li",
+     "text": "Uống rượu bia đều đặn có nhiều khả năng gây viêm gan do rượu hơn là say sưa uống rượu bia. Viêm gan có thể là kết quả của việc tiêu thụ hàng ngày ~ 40 gram rượu ở phụ nữ (~ 3 ly) hoặc ~ 60 gram rượu (~ 4 ly) ở nam giới."
+    },
+    {
+     "kind": "s",
+     "text": "Dấu hiệu lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng thường gặp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vàng da."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gan to, đau khi ấn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chán ăn; buồn nôn/nôn."
+    },
+    {
+     "kind": "li",
+     "text": "Thường có cổ trướng và phù nề. (36577100)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nặng có thể gây bệnh não."
+    },
+    {
+     "kind": "s",
+     "text": "Các bất thường xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Transaminase tăng nhẹ vừa phải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ AST/ALT thường > 2 và phải ít nhất > 1,5 để đáp ứng các tiêu chuẩn chẩn đoán.",
+     "compare": "AST/ALT ratio is usually >2 and must be at least >1.5 to satisfy diagnostic criteria."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ AST/ALT < 1,5 chỉ gặp ở 2% bệnh nhân viêm gan do rượu, vì vậy điều này có thể gợi ý một chẩn đoán thay thế. (26921783)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "AST > 500 IU/L hoặc ALT > 300 IU/L gợi ý chẩn đoán thay thế. (25901427)",
+     "compare": "AST >500 IU/L or ALT >300 IU/L suggests an alternative diagnosis. ( 25901427 )"
+    },
+    {
+     "kind": "li",
+     "text": "Bilirubin tăng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bilirubin > 3 mg/dL là cần thiết để chẩn đoán.",
+     "compare": "Bilirubin >3 mg/dL is required for the diagnosis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bilirubin thường tăng cao (với giá trị trung bình 13 mg/dL). (31219169)",
+     "compare": "Bilirubin is often extremely elevated (with a median value of 13 mg/dL). ( 31219169 )"
+    },
+    {
+     "kind": "li",
+     "text": "Thường thấy INR tăng."
+    },
+    {
+     "kind": "s",
+     "text": "chẩn đoán viêm gan do rượu"
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu chuẩn chẩn đoán NIAAA cho viêm gan do rượu"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát vàng da trong vòng < 8 tuần trước đó."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu thụ > 3 ly/ngày đối với phụ nữ hoặc > 4 ly/ngày đối với nam giới, trong ít nhất 6 tháng, với < 60 ngày kiêng trước khi bắt đầu vàng da."
+    },
+    {
+     "kind": "li",
+     "text": "Bilirubin toàn phần > 3 mg/dL.",
+     "compare": "Total bilirubin >3 mg/dL."
+    },
+    {
+     "kind": "li",
+     "text": "AST > 50 IU/L.",
+     "compare": "AST >50 IU/L."
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ AST/ALT > 1,5"
+    },
+    {
+     "kind": "li",
+     "text": "Cả ALT và AST đều < 400 IU/L.",
+     "compare": "Both ALT and AST are <400 IU/L."
+    },
+    {
+     "kind": "li",
+     "text": "Loại trừ các chẩn đoán thay thế (ví dụ, tổn thương gan do thuốc, viêm gan thiếu máu cục bộ)."
+    },
+    {
+     "kind": "s",
+     "text": "các tính năng giúp phân loại viêm gan do rượu so với xơ gan"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm gan do rượu và xơ gan do rượu chồng chéo ở mức độ lớn (và có thể cùng tồn tại). Xử trí nói chung là tương tự, nhưng viêm gan do rượu có khả năng là một chỉ định cho steroid. Các khía cạnh sau đây có thể giúp sắp xếp điều này:"
+    },
+    {
+     "kind": "li",
+     "text": "[i] Tiền sử sử dụng rượu, bia:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Để chẩn đoán viêm gan do rượu, bệnh nhân phải còn sử dụng rượu (lần uống gần nhất cách thời điểm nhập viện ≤2 tháng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan: Bệnh nhân có thể sử dụng rượu từ xa hoặc liên tục."
+    },
+    {
+     "kind": "li",
+     "text": "[ii] Thời điểm vàng da:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm gan do rượu: Vàng da mới xuất hiện."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan: Vàng da thường mạn tính, nhưng có thể là cấp tính (xơ gan mất bù)."
+    },
+    {
+     "kind": "li",
+     "text": "[iii] Thuốc chuyển kháng sinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm gan do rượu:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "AST tăng nhưng < 500 IU/L.",
+     "compare": "AST is elevated but <500 IU/L."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tỷ lệ AST/ALT > 1,5"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng men gan có thể không tăng đáng kể."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tỷ lệ AST/ALT có thể <1,5"
+    },
+    {
+     "kind": "li",
+     "text": "[iv] Bilirubin:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm gan do rượu: > 3 mg/dL (và thường cao hơn nhiều).",
+     "compare": "Alcoholic hepatitis : >3 mg/dL (and often much higher)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan: Biến đổi."
+    },
+    {
+     "kind": "li",
+     "text": "[v] Vết bớt của xơ gan (ví dụ: gynecomastia, spider telangiectasia):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm gan do rượu: Có thể thấy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan: Thường gặp hơn. (26921783)"
+    },
+    {
+     "kind": "s",
+     "text": "điều trị viêm gan do rượu"
+    },
+    {
+     "kind": "s",
+     "text": "Chăm sóc hỗ trợ chung"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân viêm gan do rượu nặng có thể biểu hiện rối loạn chức năng đa cơ quan do ACLF, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng đồng thời."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh não gan."
+    },
+    {
+     "kind": "li",
+     "text": "Hỗ trợ tích cực, đa phương thức có thể được yêu cầu để hỗ trợ nhiều cơ quan."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này được thảo luận thêm ở trên.",
+     "links": [
+      [
+       "aclf",
+       "treatment_of_ACLF"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Steroid"
+    },
+    {
+     "kind": "li",
+     "text": "Steroids đang gây tranh cãi, nhưng họ thường được khuyến cáo cho bệnh nặng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "RCT lớn nhất (thử nghiệm STOPAH) cho thấy steroid làm giảm tỷ lệ tử vong 28 ngày nhưng không đạt ý nghĩa thống kê (p = 0,056). Phân tích đa biến, sau giờ làm việc đã đạt ý nghĩa thống kê. (25901427)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phân tích tổng hợp sau đó cho thấy steroid cải thiện tỷ lệ tử vong. (29738698)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một nghiên cứu đoàn hệ hồi cứu lớn, đa trung tâm cho thấy lợi ích tử vong chỉ giới hạn ở những bệnh nhân có điểm MELD > 20. (34166722)"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho steroid?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MELD > 20 được khuyến cáo như là một ngưỡng trong hướng dẫn của Hiệp hội Tiêu hóa Hoa Kỳ (dựa trên MELD ban đầu, không phải MELD-Na). (38174913)"
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng:",
+     "compare": "Dosing:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "40 mg/ngày prednisone hoặc prednisolone PO.",
+     "compare": "40 mg/day prednisone or prednisolone PO."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Methylprednisolone đường tĩnh mạch 32 mg/ngày.",
+     "compare": "32 mg/day IV methylprednisolone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Steroid liều căng thẳng với 50 mg q6hr hydrocortisone là tốt cho điều này; nó tương đương với ~ 50 mg/ngày prednisone.)",
+     "compare": "(Stress dose steroid with 50 mg q6hr hydrocortisone is fine for this; it’s equivalent to ~50 mg/day prednisone.)"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian đáp ứng với liệu pháp steroid:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá điểm Lille sau 4-7 ngày (điểm Lille sau 4 ngày tốt như sau 7 ngày)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm Lin ≧ 0,45 cho thấy phản ứng kém với steroid; xem xét ngừng steroid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm Lille < 0,45 cho thấy đáp ứng thuận lợi với steroid; xem xét tiếp tục dùng steroid trong một liệu trình 4 tuần."
+    },
+    {
+     "kind": "s",
+     "text": "N-acetylcysteine"
+    },
+    {
+     "kind": "li",
+     "text": "Một nghiên cứu RCT cho thấy ở những bệnh nhân được điều trị bằng steroid, việc bổ sung N-acetycysteine gây ra sự cải thiện đáng kể về tỷ lệ tử vong sau 30 ngày (8% so với 24%, P = 0,006). Đáng tiếc là tiêu chí đánh giá chính đã định trước của nghiên cứu này là tỷ lệ tử vong sau sáu tháng. N-acetylcysteine làm giảm tỷ lệ này, nhưng mức giảm không có ý nghĩa thống kê (27% so với 38%, P = 0.07). (22070475)"
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn tiêu hóa Hoa Kỳ khuyến nghị IV NAC như một liệu pháp bổ trợ kết hợp với steroid cho bệnh nhân có điểm MELD > 20 (khuyến nghị mạnh, bằng chứng vừa phải). (38174913)"
+    },
+    {
+     "kind": "s",
+     "text": "Liệu pháp rối loạn sử dụng rượu"
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng uống rượu là điều cần thiết cho sự sống còn lâu dài."
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm ở đây.",
+     "links": [
+      [
+       "etoh",
+       "approach_to_medication_for_alcohol_use_disorder"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

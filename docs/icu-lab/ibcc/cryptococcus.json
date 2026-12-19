@@ -1,0 +1,817 @@
+{
+ "title": "Cryptococcus",
+ "date": "2026-09-10",
+ "sections": [
+  {
+   "title": "Dịch tễ học",
+   "en": "epidemiology",
+   "anchor": "epidemiology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Cryptococcus neoformans: dịch tễ học chung"
+    },
+    {
+     "kind": "li",
+     "text": "Cryptococcus neoformans là một loại nấm cơ hội phổ biến được tìm thấy trong đất và phân chim."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các nhiễm trùng rõ ràng trên lâm sàng thực sự có thể đại diện cho nhiễm trùng tiềm ẩn tái hoạt trong bối cảnh suy giảm miễn dịch. (Murray 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "nhóm có nguy cơ mắc Cryptococcus neoformans"
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận trong phần về cách tiếp cận nhiễm trùng phổi ở đây.",
+     "links": [
+      [
+       "pulm-id",
+       "cryptococcus"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng não do cryptococcus: ~ 20% bệnh nhân viêm màng não do cryptococcus có khả năng miễn dịch. (38692293)"
+    },
+    {
+     "kind": "s",
+     "text": "dịch tễ học của Cryptococcus gattii"
+    },
+    {
+     "kind": "li",
+     "text": "Cryptococcus gattii gây nhiễm trùng ở những bệnh nhân suy giảm miễn dịch nhưng bị hạn chế ở các địa phương địa lý cụ thể (British Columbia và Tây Bắc Thái Bình Dương; hình dưới đây). Biểu hiện lâm sàng tương tự như C. neoformans, nhưng C. gattii có thể gây ra tổn thương khối phổi và não lớn (cryptococcomas). (de Moraes 2024)"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian ủ bệnh của C. gattii có thể dài (thường là 2-12 tháng), vì vậy lịch sử du lịch từ xa có thể có liên quan. (de Moraes 2024)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Viêm phổi do Cryptococcus",
+   "en": "cryptococcal pneumonia",
+   "anchor": "cryptococcal_pneumonia",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "cryptococcal_pneumonia:_clinical_presentation",
+     "text": "Biểu hiện lâm sàng của viêm phổi do Cryptococcus"
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương phổi đơn độc phổ biến hơn ở những người nhận ghép tạng và những bệnh nhân trước đây khỏe mạnh. (38692293)"
+    },
+    {
+     "kind": "li",
+     "text": "Ở hầu hết các bệnh nhân suy giảm miễn dịch, nhiễm trùng có thể tiến triển thành lan tỏa mà không có triệu chứng viêm phổi đáng kể (ví dụ, dẫn đến biểu hiện thần kinh ban đầu)."
+    },
+    {
+     "kind": "s",
+     "text": "Triệu chứng không đặc hiệu và thay đổi."
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng phổ biến nhất là ho (có thể có hiệu quả)."
+    },
+    {
+     "kind": "li",
+     "text": "Đau ngực hoặc khó thở có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng cơ thể ít phổ biến hơn (sốt, giảm cân)."
+    },
+    {
+     "kind": "li",
+     "text": "Ho ra máu hiếm khi xảy ra. (34016288)"
+    },
+    {
+     "kind": "s",
+     "anchor": "thoracic_radiology_of_cryptococcus",
+     "text": "Hình ảnh lồng ngực trong nhiễm Cryptococcus"
+    },
+    {
+     "kind": "s",
+     "text": "những phát hiện thường gặp trên X quang lồng ngực"
+    },
+    {
+     "kind": "li",
+     "text": "Nốt sần là phát hiện phổ biến nhất:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các nốt được xác định rõ thường <1 cm, nhưng có thể dao động từ ~ 0,7 – 3 cm. (29518379)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể đơn độc hoặc đa ổ (có khả năng bắt chước ung thư phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường trong một phân bố dưới màng phổi. (36354923)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu hào quang có thể xảy ra ở ~ 20% số nốt (mặc dù điều này phổ biến hơn ở những bệnh nhân suy giảm miễn dịch). (32000285)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cavitation có thể xảy ra (mặc dù điều này thường xảy ra ở những bệnh nhân bị ức chế miễn dịch rõ rệt)."
+    },
+    {
+     "kind": "li",
+     "text": "Đông đặc phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các khu vực củng cố được xác định là bệnh lý có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Củng cố phân đoạn hoặc thùy có thể xảy ra, thường gặp nhất ở thùy dưới."
+    },
+    {
+     "kind": "li",
+     "text": "Không thường thấy ở những bệnh nhân suy giảm miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạch to."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn dịch màng phổi."
+    },
+    {
+     "kind": "s",
+     "text": "X quang ngực ở bệnh nhân HIV dương tính"
+    },
+    {
+     "kind": "li",
+     "text": "Một loạt các mẫu X quang có thể được nhìn thấy. Ngoài các mẫu được liệt kê ở trên, các phát hiện khác có thể bao gồm: (32000285)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cryptococcus có thể xuất hiện dưới dạng các đục thủy tinh thể có thể bắt chước hình ảnh X quang pneumocystis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạch rốn (~ 1/3 bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mẫu đơn bào: Nốt kê 1-2 mm có thể xảy ra do lan truyền máu."
+    },
+    {
+     "kind": "p",
+     "text": "Quét này cho thấy hai dấu hiệu phổ biến ở Cryptococcus: nốt sần (ở đáy phải) và một khu vực đông đặc (ở đáy trái). (Lịch sự của Aws Hamid MD MS, Radiopaedia)"
+    },
+    {
+     "kind": "p",
+     "text": "Cryptococcus thường tạo ra một nốt thâm nhiễm trên X-quang ngực. Nốt sần có thể là một dấu hiệu cho thấy đây không phải là viêm phổi do vi khuẩn điển hình."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Viêm màng não do Cryptococcus",
+   "en": "cryptococcal meningitis",
+   "anchor": "cryptococcal_meningitis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Cryptococcus có khuynh hướng gây viêm màng não. Việc xác định Cryptococcus ở bất cứ đâu trong cơ thể nên nhắc nhở xem xét khả năng viêm màng não do cryptococcus đồng thời."
+    },
+    {
+     "kind": "s",
+     "text": "Sinh lý bệnh"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi là trọng tâm chính của nhiễm trùng, với sự lan truyền thứ phát đến các vị trí khác (đặc biệt là não). Tuy nhiên, ban đầu bệnh nhân có thể có các bất thường về thần kinh."
+    },
+    {
+     "kind": "li",
+     "text": "Một dấu hiệu đặc trưng của viêm màng não do cryptococcus là não úng thủy, với áp lực nội sọ tăng rõ rệt."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng não có thể ảnh hưởng đến các mạch máu, dẫn đến đột quỵ thiếu máu cục bộ (hình dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "đặc điểm lâm sàng viêm màng não do cryptococcus"
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, bệnh nhân khởi phát bán cấp hoặc mạn tính với các triệu chứng nhẹ, bao gồm đau đầu, khó chịu và sốt. Các triệu chứng có thể âm thầm và có thể dao động theo thời gian."
+    },
+    {
+     "kind": "li",
+     "text": "(1) Các dấu hiệu màng não:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường có đau đầu và sốt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kích ứng màng não Frank là không phổ biến (ví dụ, cứng nắp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm màng não Basilar có thể gây ra các bất thường thần kinh sọ (ví dụ, bắt chước bệnh Meniere). (26633781)"
+    },
+    {
+     "kind": "li",
+     "text": "(2) Áp lực nội sọ tăng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buồn nôn và nôn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mất thị lực và liệt dây thần kinh ngoại biên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khám có thể cho thấy phù gai thị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lẫn lộn, thay đổi hành vi, và cuối cùng là choáng váng/hôn mê có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Tác dụng lâm sàng của cryptococcomas:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự xâm lấn nhu mô não có thể dẫn đến tổn thương khu trú ở hạch nền, đồi thị và chất trắng dưới vỏ. (28466277)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các triệu chứng có thể bao gồm co giật và các dấu hiệu khu trú khác (ví dụ, yếu, bất thường cảm giác)."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm dịch não tủy trong viêm màng não do Cryptococcus"
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực mở thường rất cao, nhưng nó cũng thường xuyên bình thường. Áp lực mở > 25 cm nước chỉ ở một nửa số bệnh nhân viêm màng não do cryptococcus. (32000285) Đo áp lực mở là điều cần thiết vì điều này quyết định việc xử trí áp lực nội sọ, như được thảo luận dưới đây:",
+     "links": [
+      [
+       "cryptococcus",
+       "management"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Cấu hình CSF cơ bản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân HIV âm tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thường thấy tăng lympho bào trung bình. Tuy nhiên, số lượng tế bào có thể tăng lên rất nhiều ở những bệnh nhân có thể đáp ứng miễn dịch (ví dụ: > 1.000/uL). (30273244)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Protein thường tăng cao."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Glucose thường giảm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân HIV có thể có các xét nghiệm cơ bản bình thường (hoặc chỉ tăng nhẹ số lượng bạch cầu hoặc protein). Hóa học dịch não tủy bình thường không loại trừ viêm màng não do cryptococcus trong bối cảnh AIDS. Số lượng tế bào thấp thực sự là một dấu hiệu tiên lượng xấu ở những bệnh nhân viêm màng não do cryptococcus. (26633781)"
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm kháng nguyên Cryptococcus (CrAG) trong CSF:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ đặc hiệu và độ nhạy cao (> 97%). (34623105)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiệu giá > 1: 1024 có liên quan đến tăng tỷ lệ tử vong. (39693546)"
+    },
+    {
+     "kind": "li",
+     "text": "Các vết Fluorochrome (ví dụ, calcofluor) có thể dương tính, nhưng thiếu độ nhạy. (39693546)"
+    },
+    {
+     "kind": "li",
+     "text": "Nuôi cấy nấm có năng suất cao nhưng mất vài ngày (thời gian tăng trưởng trung bình 3-4 ngày; có thể mất đến 11 ngày). (39693546)"
+    },
+    {
+     "kind": "li",
+     "text": "(Nền tảng PCR đa năng như BioFire có độ nhạy hạn chế đối với Cryptococcus spp. Do đó, CrAG nên được kiểm tra để loại trừ Cryptococcus.)",
+     "links": [
+      [
+       "id",
+       "CSF_microarray_(eg,_biofire)"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "hình ảnh: CT scan"
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT thường là bình thường. (33516057)"
+    },
+    {
+     "kind": "li",
+     "text": "Tràn dịch não có thể gặp ở một số bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "U hạt cryptococcus nhu mô có thể được nhìn thấy, thường gặp nhất ở hạch nền."
+    },
+    {
+     "kind": "s",
+     "text": "hình ảnh: MRI"
+    },
+    {
+     "kind": "li",
+     "text": "Tràn dịch não là bất thường X quang thường gặp nhất (giao tiếp hoặc không giao tiếp). (Tang 2015)"
+    },
+    {
+     "kind": "li",
+     "text": "Đôi khi có sự tăng cường màng não mềm dạng nốt, đặc biệt là liên quan đến màng não nền. Viêm não thất cũng có thể được nhìn thấy. Tuy nhiên, điều này có thể ít có khả năng xảy ra ở những bệnh nhân bị suy giảm miễn dịch nặng hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Nhồi máu có thể được nhìn thấy do viêm quanh mạch máu, phổ biến nhất ở hạch nền và ít gặp hơn ở đồi thị, thùy trán, thùy thái dương, thùy đỉnh và thùy chẩm. (33516057)"
+    },
+    {
+     "kind": "li",
+     "text": "Nang giả có thể xảy ra, đặc biệt là trong HIV: (34623100)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các nang giả dạng gel phát triển trong các khoảng Virchow-Robin giãn bao quanh các mạch máu thâm nhập gần hạch nền và ngã ba tủy. Các mô hình tương tự có thể xảy ra trong bệnh cầu trùng hoặc nấm candida. (31964490) Mặc dù hạch nền thường liên quan nhất, nhưng các nang giả có thể được nhìn thấy trong chất trắng não, thân não và tiểu não."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U nang thường không có phù mạch hoặc tăng cường. Điều này có thể tạo hình ảnh “bọt xà phòng” (xem hình dưới cùng bên dưới)."
+    },
+    {
+     "kind": "li",
+     "text": "U mật có thể được nhìn thấy, điển hình là trong hạch nền."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không giống như giả nang, u hạt phản ánh sự xâm lấn nhu mô não gây viêm u hạt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương tăng cường trên T2 và giảm cường độ trên T1, với phù mạch xung quanh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng cường thuốc cản quang có thể xảy ra."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Các vị trí lan tràn khác",
+   "en": "other sites of dissemination",
+   "anchor": "other_sites_of_dissemination",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "phổ biến nhất"
+    },
+    {
+     "kind": "li",
+     "text": "Da và niêm mạc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các tổn thương có thể có hình dạng khác nhau (ví dụ, tổn thương dạng sẩn có thể trở thành cuống, mảng, loét, áp xe, mụn mủ hoặc nốt sần). (34016288)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương da thường phản ánh sự lan tỏa theo đường máu, nhưng đôi khi có thể đại diện cho vị trí nhiễm trùng chính sau khi tiêm da. (32000285)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng ngưỡng thấp để lấy sinh thiết da với nhuộm và nuôi cấy sinh vật nấm."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm tủy xương (tổn thương lytic có thể được nhìn thấy trên X quang)."
+    },
+    {
+     "kind": "s",
+     "text": "Ít gặp hơn, bệnh có thể ảnh hưởng đến bất kỳ cơ quan nào"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm gan."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim, viêm nội tâm mạc."
+    },
+    {
+     "kind": "li",
+     "text": "Áp xe thận, viêm tuyến tiền liệt."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương thượng thận."
+    },
+    {
+     "kind": "li",
+     "text": "Gan, lách, hoặc hạch bạch huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm nội nhãn."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm khớp."
+    }
+   ]
+  },
+  {
+   "title": "Xét nghiệm",
+   "en": "laboratory tests",
+   "anchor": "laboratory_tests",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Tế bào học"
+    },
+    {
+     "kind": "li",
+     "text": "Các dạng nấm men đôi khi có thể được nhìn thấy trong kiểm tra tế bào học của dịch màng phổi hoặc dịch rửa phế quản phế nang. Cryptococcus xuất hiện dưới dạng một loại nấm men mọc chồi hẹp lớn 4-10 uM, với một viên nang nhầy nổi bật."
+    },
+    {
+     "kind": "li",
+     "text": "(Các đặc điểm địa chất học của Cryptococcus được thảo luận ở đây:)",
+     "links": [
+      [
+       "pulm-id",
+       "crypto"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Nuôi cấy"
+    },
+    {
+     "kind": "li",
+     "text": "Cryptococcus phát triển dễ dàng trong hầu hết các môi trường xét nghiệm. Sự phát triển thường xảy ra trong vòng một tuần, nhưng nên ủ bệnh trong tối đa hai tuần. (36354923, 34246386)"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng lồng ngực:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nuôi cấy đờm có độ nhạy ~ 10%. Cryptococcus hiếm khi có thể được phân lập từ đờm của bệnh nhân suy giảm miễn dịch mà không có triệu chứng, trong đó điều trị có thể không cần thiết. (34016288)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rửa phế quản phế nang có thể có độ nhạy ~ 80%. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cấy dịch màng phổi thường dương tính."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng lan tỏa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nuôi cấy nước tiểu thường dương tính ở những bệnh nhân viêm màng não do cryptococcus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cấy máu có thể dương tính ở ~ 20% bệnh nhân nói chung. (Murray 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Kháng nguyên Cryptococcus huyết thanh (CrAg)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng nguyên cryptococcal huyết thanh rất nhạy cảm (~ 90%) ở những bệnh nhân AIDS. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ nhạy giảm (~ 65%) ở những bệnh nhân suy giảm miễn dịch có bệnh phổi. Độ nhạy cao hơn ở những bệnh nhân có gánh nặng bệnh tật cao hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh thần kinh trung ương:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng nguyên cryptococcal huyết thanh có thể hữu ích nếu chọc dò tủy sống bị chống chỉ định, với độ nhạy ~ 90% và độ đặc hiệu ~ 95% ở những bệnh nhân bị viêm màng não do cryptococcus. (30921084 ; 31378872)",
+     "compare": "Serum cryptococcal antigen may be useful if lumbar puncture is contraindicated, with a sensitivity of ~90% and specificity of ~95% among patients with cryptococcal meningitis. ( 30921084 ; 31378872 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng nguyên cryptococcus huyết thanh có thể dương tính ở một nhóm nhỏ bệnh nhân viêm màng não do cryptococcus với kháng nguyên cryptococcus CSF âm tính. (34016288)"
+    },
+    {
+     "kind": "li",
+     "text": "Tính đặc hiệu là tuyệt vời. Tuy nhiên:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kết quả dương tính giả có thể xảy ra do yếu tố thấp khớp, nhiễm Trichosporon beigelii hoặc một số bệnh nhiễm trùng do vi khuẩn (Klebsiella pneumoniae, Stomatococcus mucilaginosus hoặc Capnocytophaga canimorsus). (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CrAg huyết thanh có thể tồn tại trong nhiều tháng sau khi hết nhiễm trùng, vì vậy kết quả dương tính không nhất thiết cho thấy nhiễm trùng hoạt động. (30329097)"
+    },
+    {
+     "kind": "li",
+     "text": "Hiểu về hiệu giá kháng nguyên cryptococcus:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trung vị của hiệu giá CrAg huyết thanh là 1:16 ở những bệnh nhân suy giảm miễn dịch, hoặc 1:32 ở những bệnh nhân suy giảm miễn dịch. (36354923)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ý nghĩa của hiệu giá kháng nguyên cryptococcal huyết thanh cao (≧ 1:64):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Gợi ý bệnh lan tỏa có liên quan đến CNS. (Murray 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có thể làm tăng nguy cơ thất bại điều trị kháng nấm. (26540422)"
+    },
+    {
+     "kind": "s",
+     "text": "Beta-D-glucan"
+    },
+    {
+     "kind": "li",
+     "text": "Cryptococcus tạo ra tương đối ít beta-D-glucan, vì vậy điều này thường sẽ âm tính."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, beta-D-glucan có thể được phát hiện trong bệnh phổ biến. (Fishman 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "Chọc dò thắt lưng"
+    },
+    {
+     "kind": "li",
+     "text": "Xem phần trên về viêm màng não do cryptococcus:"
+    }
+   ]
+  },
+  {
+   "title": "Sinh thiết",
+   "en": "biopsy",
+   "anchor": "biopsy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "nốt phổi"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán mô có thể được yêu cầu tùy thuộc vào bối cảnh và kết quả của các xét nghiệm khác."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh thiết xuyên phế quản hoặc sinh thiết qua da thông qua X quang can thiệp có thể được sử dụng. Các nốt lớn thường nằm ở ngoại vi và có thể thích hợp để sinh thiết kim xuyên thành ngực. (36354923)"
+    }
+   ]
+  },
+  {
+   "title": "Xử trí",
+   "en": "management",
+   "anchor": "management",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Nguyên tắc chung"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị thường được khuyến cáo, ngay cả đối với bệnh nhân suy giảm miễn dịch với bệnh nhẹ (do nguy cơ lây lan). (36354923)"
+    },
+    {
+     "kind": "li",
+     "text": "Tất cả bệnh nhân bị cryptococcus phổi nên được chọc dò tủy sống và chụp não để loại trừ viêm màng não do cryptococcus. (36354923) Xem xét khám nội soi để đánh giá tổn thương mắt."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết bệnh nhân cần một phác đồ khởi phát (với amphotericin), như được nêu dưới đây. Tuy nhiên, bệnh nhân có bệnh nhẹ đến trung bình, khu trú (một cơ quan), không màng não có thể được điều trị bằng fluconazole đơn thuần (400-800 mg/ngày; thời gian phụ thuộc vào bối cảnh lâm sàng).",
+     "compare": "Most patients require an induction regimen (with amphotericin), as outlined below. However, patients with mild-to-moderate, localized (single-organ), nonmeningeal disease may be treated with fluconazole alone (400-800 mg/day; duration depends on clinical context)."
+    },
+    {
+     "kind": "li",
+     "text": "Fluconazole là thuốc được lựa chọn. Kinh nghiệm với các azole khác bị hạn chế. Đối với bệnh nhân không dung nạp fluconazole, itraconazole là thuốc thay thế được khuyến nghị. (32000285)"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Steroid bổ trợ không được khuyến cáo thường xuyên cho bệnh nhân mắc bệnh cryptococcosis CNS, vì một thử nghiệm gần đây cho thấy sự gia tăng tác dụng phụ. (31378870) Tuy nhiên, một nhóm bệnh nhân có thể phát triển hội chứng phục hồi miễn dịch hoặc PIIRS (hội chứng viêm hậu nhiễm độc), có thể được điều trị bằng steroid."
+    },
+    {
+     "kind": "s",
+     "anchor": "icptx",
+     "text": "Kiểm soát áp lực nội sọ (ICP) trong viêm màng não do Cryptococcus"
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực nội sọ tăng do tràn dịch não thông thường đòi hỏi phải xử lý bằng dẫn lưu thắt lưng hoặc chọc dò tủy sống nối tiếp."
+    },
+    {
+     "kind": "li",
+     "text": "Thực hiện chọc dò tủy sống hàng ngày ở những bệnh nhân có áp lực mở liên tục > 25 cm. (33896533) Chọc dò tủy sống có thể nhắm mục tiêu áp lực đóng <20 cm nước hoặc giảm 50% áp lực ở những bệnh nhân có áp lực mở cực cao. (34016288) Thông thường điều này liên quan đến việc loại bỏ ~ 20-30 mL dịch não tủy. (38346436)",
+     "compare": "Perform therapeutic lumbar punctures daily in patients with persistent opening pressures >25 cm. ( 33896533 ) Lumbar punctures may target a closing pressure <20 cm water or a 50% decrease in pressure in patients with extremely high opening pressures. ( 34016288 ) Usually this involves removal of ~20-30 mL of CSF. ( 38346436 )"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị bằng LP điều trị duy nhất trong tuần đầu tiên, bất kể áp lực mở đường cơ sở, có liên quan đến cải thiện tỷ lệ sống sót. (39693546)"
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh nhân có thể cần shunt DNT dài hạn."
+    },
+    {
+     "kind": "s",
+     "anchor": "abxsevere",
+     "text": "Điều trị kháng nấm khi có tổn thương thần kinh trung ương, bệnh lan tỏa hoặc bệnh nặng"
+    },
+    {
+     "kind": "s",
+     "text": "[#1/3] Điều trị tấn công (thường 2 tuần)"
+    },
+    {
+     "kind": "li",
+     "text": "Truyền thống: Liposomal Amphotericin B 3-4 mg/kg/ngày cộng với flucytosine 100 mg/kg/ngày (25 mg/kg bốn lần mỗi ngày). (34016288)",
+     "compare": "Traditional : Liposomal Amphotericin B 3-4 mg/kg/d plus flucytosine 100 mg/kg/day (25 mg/kg four times daily). ( 34016288 )"
+    },
+    {
+     "kind": "li",
+     "text": "Lựa chọn mới hơn và vượt trội hơn: Liposomal Amphotericin B 10 mg/kg một liều, sau đó là 14 ngày điều trị kết hợp với fluconazole liều cao (1200 mg/ngày) cộng với flucytosine (100 mg/kg/ngày chia làm bốn liều). Về mặt sinh lý, giao thức này có ý nghĩa. So với amphotericin, fluconazole có khả năng thâm nhập CNS vượt trội và có tác dụng phụ vượt trội. Giao thức này được hỗ trợ bởi các bằng chứng sau:",
+     "compare": "🔥 Newer & superior option : Liposomal Amphotericin B 10 mg/kg one dose, followed by 14 days of combined therapy with high-dose fluconazole (1200 mg/day) plus flucytosine (100 mg/kg/day in four divided doses). Physiologically, this protocol makes sense. Compared to amphotericin, fluconazole has superior CNS penetration and a superior side-effect profile. This protocol is supported by the following evidence:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm ACTA (2021; Thúc đẩy điều trị viêm màng não do Cryptococcus cho châu Phi) cho thấy hiệu quả tương đương trong 7 ngày amphotericin deoxycholate cộng với flucytosine, 14 ngày amphotericin deoxycholate cộng với flucytosine hoặc 14 ngày fluconazole cộng với flucytosine. (29539274) Nghiên cứu này hỗ trợ khái niệm rằng cảm ứng với fluconazole cộng với flucytosine là đủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm AMBITION (2022) đã chứng minh phác đồ này tương đương với liệu pháp cảm ứng truyền thống với ít tác dụng phụ hơn trong điều trị viêm màng não do cryptococcus ở bệnh nhân HIV. (35320642)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm FLOOR (2025): Thử nghiệm một cánh tay đánh giá Liposomal Amphotericin B 10 mg/kg một liều, sau đó là 14 ngày điều trị kết hợp với fluconazole (1200 mg/ngày) cộng với flucytosine giảm liều (60 mg/kg trong 10 ngày chia làm ba liều). Kết quả thấp hơn so với kết quả trước đây, cho thấy cần phải dùng liều flucytosine đầy đủ (100 mg/kg/ngày trong 4 liều chia trong 14 ngày). Mục tiêu dược lực học dường như là T > MIC, do đó, chia liều q6hr có thể giúp tối đa hóa T> MIC (chứ không phải q8hr). Liều flucytosine giảm không ảnh hưởng đến tỷ lệ độc tính huyết học hoặc suy thận. Thử nghiệm liên quan đến những bệnh nhân dương tính với HIV ở Uganda.",
+     "compare": "FLOOR trial (2025) : Single-arm trial evaluated Liposomal Amphotericin B 10 mg/kg one dose, followed by 14 days of combined therapy with fluconazole (1200 mg/day) plus reduced-dose flucytosine ( 60 mg/kg for 10 days in three divided doses ). Results were inferior to historical outcomes, suggesting that the full flucytosine dose (100 mg/kg/day in 4 divided doses for 14 days) is required. The pharmacodynamic target seems to be T>MIC, so dividing the dose q6hr could help maximize the T>MIC (rather than q8hr). Reduced-dose flucytosine didn’t affect rates of hematological toxicity or renal failure. The trial involved patients positive for HIV in Uganda."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clark et al. (2025): Nghiên cứu tiền đoàn hệ tại Hoa Kỳ đánh giá sự thay đổi giao thức từ cảm ứng truyền thống sang liệu pháp thử nghiệm-giao thức AMBITION cho viêm màng não do cryptococcus. Bệnh nhân được điều trị theo phác đồ AMBITION có ít tác dụng phụ của thuốc và ít xuất viện do bệnh nhân chỉ định. Nghiên cứu này chứng minh rằng giao thức AMBITION có lợi ngay cả ở các nước có nguồn lực tốt. (41563759)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh phổi nặng?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các nghiên cứu trên đều liên quan đến viêm màng não do cryptococcus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có RCT nào đánh giá phác đồ mới hơn trong bệnh phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vì sự xâm nhập của màng não thường khó khăn hơn sự xâm nhập của phổi, có thể hợp lý khi cho rằng một phác đồ điều trị đủ để điều trị viêm màng não cũng sẽ đủ để điều trị viêm phổi."
+    },
+    {
+     "kind": "s",
+     "text": "[#2/3] liệu pháp củng cố (~8 tuần)"
+    },
+    {
+     "kind": "li",
+     "text": "Fluconazole 400-800 mg/ngày.",
+     "compare": "Fluconazole 400-800 mg/day."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với viêm màng não do cryptococcus, có thể cân nhắc fluconazole 800 mg/ngày.",
+     "compare": "For cryptococcal meningitis, may consider fluconazole 800 mg/day."
+    },
+    {
+     "kind": "li",
+     "text": "Fluconazole được làm sạch thận, vì vậy liều có thể cần điều chỉnh dựa trên chức năng thận."
+    },
+    {
+     "kind": "s",
+     "text": "[#3/3] điều trị duy trì (>1 năm)"
+    },
+    {
+     "kind": "li",
+     "text": "Fluconazole 200-400 mg/ngày. (39693546)",
+     "compare": "Fluconazole 200-400 mg/day. ( 39693546 )"
+    }
+   ]
+  }
+ ]
+}

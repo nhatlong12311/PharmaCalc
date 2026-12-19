@@ -1,0 +1,1002 @@
+{
+ "title": "Waveform capnography in the intubated patient",
+ "date": "2026-08-05",
+ "sections": [
+  {
+   "title": "Kiến thức cơ bản về thán đồ và etCO₂",
+   "en": "capnography & etCO2 basics",
+   "anchor": "capnography_&_etCO2_basics",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "introduction_–_an_emerging_standard_of_care",
+     "text": "Giới thiệu: một tiêu chuẩn chăm sóc mới nổi"
+    },
+    {
+     "kind": "p",
+     "text": "Chụp mạch dạng sóng đang nổi lên như một công cụ theo dõi tiêu chuẩn để cải thiện sự an toàn của bệnh nhân đặt nội khí quản. Việc không sử dụng chụp cắt lớp điện toán dạng sóng góp phần > 70% tử vong đường thở liên quan đến ICU trong cuộc kiểm toán NAP4. Chụp mạch máu được tiên phong trong phòng mổ, nhưng ý nghĩa an toàn cho tất cả các bệnh nhân nặng là rõ ràng (tiêu chuẩn theo dõi an toàn trong ICU không nên thấp hơn trong phòng mổ). Chụp mạch ngày càng được khuyến cáo để xác nhận việc đặt ống nội khí quản và theo dõi sự thông thoáng và hiệu quả của thông khí trong suốt quá trình đặt nội khí quản. Trong thập kỷ tới, chụp cắt lớp điện toán dạng sóng liên tục có thể sẽ trở thành một tiêu chuẩn chăm sóc phổ quát trên tất cả các đơn vị chăm sóc đặc biệt có nguồn lực tốt."
+    },
+    {
+     "kind": "p",
+     "text": "Khi việc sử dụng máy chụp hình dạng sóng mở rộng, chúng ta cần phải suy nghĩ kỹ về việc tích hợp nó vào thực tiễn của chúng tôi. Điều này liên quan đến một số thành phần:"
+    },
+    {
+     "kind": "li",
+     "text": "Chú ý đến các giá trị etCO2 (ví dụ, ghi nhận chúng hàng ngày trong các đánh giá của bệnh nhân, cùng với các dấu hiệu quan trọng khác)."
+    },
+    {
+     "kind": "li",
+     "text": "Hiểu được những thay đổi trong etCO2 trong bối cảnh các dữ liệu khác (đặc biệt là xu hướng thông khí phút)."
+    },
+    {
+     "kind": "li",
+     "text": "Hiểu cách diễn giải dạng sóng etCO2."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá cao những hạn chế của etCO2."
+    },
+    {
+     "kind": "s",
+     "anchor": "etCO2,_PaCO2,_and_dead_space",
+     "text": "etCO₂, PaCO₂ và khoảng chết"
+    },
+    {
+     "kind": "s",
+     "text": "CO₂ cuối thì thở ra (etCO₂) là gì?"
+    },
+    {
+     "kind": "li",
+     "text": "etCO2 là phép đo áp suất riêng phần của CO2 trong khí thở ra khi kết thúc thở ra (khi khí thở ra sẽ gần giống nhất với nồng độ CO2 phế nang)."
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi chụp mạch dạng sóng ở tất cả các bệnh nhân được đặt nội khí quản và hiển thị trên màn hình (như trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Cả giá trị số và hình dạng của truy tìm etCO2 đều quan trọng. Nếu đường cong etCO2 không đạt đến một cao nguyên, thì giá trị số ít đáng tin cậy hơn."
+    },
+    {
+     "kind": "s",
+     "text": "Khái niệm khoảng chết"
+    },
+    {
+     "kind": "li",
+     "text": "Không gian chết đề cập đến khí hít vào không tham gia vào quá trình thanh thải carbon dioxide. Ba nguồn không gian chết chung là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không gian chết giải phẫu (ví dụ, khí quản và phế quản lớn) - với mỗi hơi thở, khí đi vào các khu vực này, nhưng không tham gia trao đổi khí."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dụng cụ khoang chết - đối với bệnh nhân đặt nội khí quản, điều này bao gồm bất kỳ ống nào xen kẽ giữa đường thở của bệnh nhân và vị trí bơm khí tươi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không gian chết phế nang - phế nang rối loạn chức năng nhận thông khí nhưng không trao đổi CO2 tốt (hoặc không có)."
+    },
+    {
+     "kind": "li",
+     "text": "Giải phẫu và dụng cụ không gian chết thường được cố định. Tuy nhiên, nếu bệnh nhân được thông khí với thể tích thủy triều nhỏ, một phần lớn hơn của mỗi hơi thở sẽ bị lãng phí khi thông khí không gian chết. Do đó, một chiến lược thở tần số cao, thể tích nước triều thấp sẽ có xu hướng đạt được độ thanh thải CO2 ít hơn cho bất kỳ thông khí toàn bộ phút cụ thể nào."
+    },
+    {
+     "kind": "li",
+     "text": "Không gian chết phế nang có thể tăng lên trong hầu hết các loại bệnh phổi (phản ánh rối loạn chức năng ở mức phế nang, mạch máu hoặc đường thở). Ví dụ, tăng không gian chết được thấy trong thuyên tắc phổi, trong viêm phổi hoặc các bệnh phổi nhu mô khác như hít phải, hoặc trong các bệnh phổi tắc nghẽn như hen suyễn. Không gian chết phế nang có thể thay đổi theo thời gian khi bệnh phổi cải thiện hoặc xấu đi."
+    },
+    {
+     "kind": "s",
+     "text": "Mối liên hệ giữa etCO₂ và phân áp CO₂ động mạch (PaCO₂)"
+    },
+    {
+     "kind": "li",
+     "text": "Cách tốt nhất để khái niệm hóa điều này là tưởng tượng khí chảy từ phế nang hoạt động tốt vào máy thở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "#1) Trong phế nang hoạt động cao, áp suất CO2 sẽ bằng áp suất CO2 động mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "#2) Khi khí chảy từ phế nang này ra khỏi phổi, nó sẽ được pha loãng bởi khí không gian chết sẽ có nồng độ CO2 thấp hơn (vì khí không gian chết này không hấp thụ CO2 từ máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "#3) Khi khí đến ống nội khí quản, nồng độ CO2 cuối triều sẽ thấp hơn áp lực CO2 động mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này dẫn đến hai nguyên tắc cơ bản của etCO2:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) CO2 động mạch phải cao hơn etCO2. Hiếm khi, etCO2 có thể cao hơn một chút so với CO2 động mạch ở những bệnh nhân mang thai có phổi bình thường. Với mục đích thực hành chăm sóc quan trọng hàng ngày, hợp lý khi giả định rằng PaCO2 cao hơn etCO2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Khoảng cách giữa etCO2 và PaCO2 là sự phản ánh của lượng không gian chết. Bất kỳ sự gia tăng khoảng trống chết nào (ví dụ, do phổi bị thương nặng) sẽ mở rộng khoảng cách. Ở những bệnh nhân có phổi bình thường, khoảng cách thường là ~ 3-10 mm. Đối với bệnh nhân bị bệnh phổi nặng, khoảng cách có thể lớn hơn nhiều."
+    },
+    {
+     "kind": "s",
+     "text": "độ chính xác của etCO2 trong dự đoán pCO2"
+    },
+    {
+     "kind": "li",
+     "text": "Độ chính xác của etCO2 trong dự đoán PaCO2 phụ thuộc vào chức năng phổi của bệnh nhân. Do đó, các nghiên cứu khác nhau thường đi đến kết luận ngược lại về tính hữu ích của phép đo etCO 2. Các nghiên cứu liên quan đến bệnh nhân mắc bệnh phổi có xu hướng kết luận rằng etCO2 không đủ để xác định PaCO 2. Ngược lại, các nghiên cứu liên quan đến bệnh nhân có chức năng phổi bình thường có xu hướng kết luận rằng etCO2 là đủ để xác định PaCO2 của bệnh nhân. Nhìn chung, hầu hết nghiên cứu ở bệnh nhân không mắc bệnh phổi cho thấy PaCO2 thường cao hơn etCO2 khoảng 3–5 mm và mức chênh lệch này gần như luôn <10–15 mm. (28993038, 27601718)"
+    },
+    {
+     "kind": "li",
+     "text": "Ngay cả ở những bệnh nhân ổn định thở máy, PaCO2 thường dao động ngẫu nhiên với độ lệch chuẩn +/- 3 mm CO 2. (1583545, 6407807, 8020270, 19091262) Do đó, PaCO2 bản thân nó là một thông số không ổn định. Một bệnh nhân có thể có một PaCO2 nhất định trong một khoảnh khắc, sau đó thức dậy, thở nhiều hơn và giảm PaCO2. Sự biến đổi liên tục của PaCO2 theo thời gian cho thấy rằng việc cực kỳ chính xác về giá trị PaCO2 là vô ích. Một lý do khác để không quá bận tâm đến giá trị PaCO2 chính xác ở hầu hết bệnh nhân là chưa ai biết mức PaCO2 tối ưu cho bệnh nhân đặt nội khí quản. Một số tác giả thậm chí cho rằng tăng CO2 máu có thể bảo vệ phổi và do đó mang lại lợi ích. (27060535)"
+    },
+    {
+     "kind": "li",
+     "text": "etCO2 ít chính xác hơn trong việc theo dõi bệnh nhân mắc bệnh phổi (với sự gia tăng độ chính xác ở những bệnh nhân ốm yếu nhất). Những thay đổi trong cài đặt máy thở có thể làm thay đổi khoảng trống chết và khoảng cách giữa etCO2 và PaCO2 (ví dụ, tăng nhịp thở có thể dẫn đến autoPEEP, khiến một số phế nang không được tưới đủ; các phế nang không được tưới này hoạt động như khoảng trống chết). Do đó, etCO2 không thể được giả định để theo dõi PaCO2 một cách hoàn hảo ở những bệnh nhân bị suy hô hấp nặng nhất. (26447854) etCO2 tuy nhiên có thể có giá trị xu hướng ở những bệnh nhân như vậy, vì những thay đổi thực chất có thể phản ánh sự thay đổi trong tình trạng của bệnh nhân cần được điều tra thêm."
+    },
+    {
+     "kind": "s",
+     "anchor": "etCO2_and_cardiac_output",
+     "text": "etCO2 và cung lượng tim"
+    },
+    {
+     "kind": "p",
+     "text": "Hai nguyên tắc chung có thể hướng dẫn chúng tôi ở đây:"
+    },
+    {
+     "kind": "s",
+     "text": "#1) Ở trạng thái ổn định, cung lượng tim không ảnh hưởng đến etCO₂"
+    },
+    {
+     "kind": "li",
+     "text": "Ở trạng thái ổn định, lượng CO2 được sản xuất bởi các mô cơ thể phải được làm sạch bởi phổi. (26447854) Vì vậy,",
+     "compare": "At steady state, the amount of CO2 produced by body tissues must be cleared by the lungs. ( 26447854 ) Therefore,"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Lượng thanh thải CO2 trong phổi sẽ luôn bằng với sản lượng CO2 của cơ thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Nồng độ CO2 trong khí thở ra chỉ phụ thuộc vào việc sản xuất CO2 của cơ thể và thể tích khí thở ra mỗi phút (thở phút)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(c) Sản lượng tim không ảnh hưởng đến CO2 cuối dòng."
+    },
+    {
+     "kind": "li",
+     "text": "Trên lâm sàng, điều này thực sự hữu ích vì nó đơn giản hóa vấn đề. Đối với bệnh nhân ở trạng thái ổn định, etCO2 chỉ phản ánh các thông số trao đổi chất (tức là sản xuất CO2 của cơ thể) và các thông số hô hấp (tức là không gian chết và thông khí phút). Ở trạng thái ổn định, cung lượng tim không ảnh hưởng đến etCO 2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này thuận tiện, bởi vì nếu etCO2 cân bằng phản ánh các thông số hô hấp, tim và trao đổi chất, thì nó sẽ trở nên vô cùng khó hiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân ổn định trên máy thở, cung lượng tim không nên ảnh hưởng đến etCO2.",
+     "compare": "For stable patients on a ventilator, cardiac output should not affect the etCO2 ."
+    },
+    {
+     "kind": "s",
+     "text": "#2) Thay đổi cung lượng tim có thể làm etCO₂ thay đổi thoáng qua"
+    },
+    {
+     "kind": "li",
+     "text": "Những thay đổi nhanh chóng về cung lượng tim có thể gây ra biến động thoáng qua trong etCO 2."
+    },
+    {
+     "kind": "li",
+     "text": "Để minh họa điều này, hãy tưởng tượng điều gì xảy ra nếu cung lượng tim đột ngột giảm từ 5 lít/phút xuống còn 3 lít/phút:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngay lập tức, lượng CO2 cung cấp cho phổi sẽ giảm. Điều này sẽ làm giảm etCO2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo thời gian, CO2 sẽ tích tụ trong các mô. Điều này sẽ làm tăng sức căng CO2 trong máu tĩnh mạch, cuối cùng làm tăng etCO2 lên mức trước đó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau khi cân bằng lại, sự giảm cung lượng tim sẽ không ảnh hưởng lâu dài đến etCO 2."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ về những thay đổi về cung lượng tim ảnh hưởng đến etCO2 bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hồi sức tim phổi là một ví dụ về trạng thái mất cân bằng trong đó etCO2 được điều khiển mạnh mẽ bởi cung lượng tim. Do đó, CPR chất lượng cao hơn cải thiện cung lượng tim và tăng etCO 2. Sự trở lại của tuần hoàn tự phát sẽ gây ra một bước nhảy đột ngột trong etCO2. (thêm về điều này dưới đây)",
+     "links": [
+      [
+       "co2",
+       "etCO2_to_guide_cardiac_arrest_management"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một động tác nâng chân thụ động có thể gây ra sự gia tăng cung lượng tim thoáng qua ở những bệnh nhân đáp ứng trước tải. Điều này sẽ gây ra sự gia tăng thoáng qua etCO2. (thêm về điều này dưới đây)",
+     "links": [
+      [
+       "co2",
+       "etCO2_to_determine_fluid_responsiveness"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "interpretation_of_etCO2_waveform_morphology",
+     "text": "giải thích hình thái dạng sóng etCO2"
+    },
+    {
+     "kind": "p",
+     "text": "Ngoài việc chỉ chú ý đến giá trị etCO2, điều cần thiết là kiểm tra dạng sóng. Ở mức cơ bản nhất, độ bình thường dạng sóng thông báo độ chính xác của giá trị etCO2 (nếu dạng sóng bất thường hoặc thất thường, giá trị etCO2 ít đáng tin cậy hơn). Ở cấp độ tiếp theo, các dạng sóng bất thường có thể gợi ý các bệnh lý cụ thể."
+    },
+    {
+     "kind": "s",
+     "text": "dạng sóng etCO2 bình thường"
+    },
+    {
+     "kind": "li",
+     "text": "Các khía cạnh chính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Tương đối mạnh mẽ lên, đầu phẳng đạt đến một cao nguyên, và nhanh chóng xuống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) giá trị etCO2 ổn định hợp lý từ hơi thở này sang hơi thở khác (chúng có thể thay đổi vài mm, nhưng chúng không nên ở khắp nơi)."
+    },
+    {
+     "kind": "s",
+     "text": "Dạng sóng etCO₂ hình vây cá khi tắc nghẽn đường thở"
+    },
+    {
+     "kind": "li",
+     "text": "Các khía cạnh chính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Tắc nghẽn nhẹ sẽ làm tăng độ dốc của đỉnh dạng sóng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Tắc nghẽn nghiêm trọng có thể làm cho toàn bộ dạng sóng giống như vây cá mập."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tắc nghẽn đường thở nhỏ (ví dụ COPD hoặc hen suyễn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tắc nghẽn đường thở lớn hơn (tắc nghẽn một phần đường thở)."
+    },
+    {
+     "kind": "li",
+     "text": "Tại sao CO2 thở ra tăng theo thời gian do tắc nghẽn?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi thở ra sớm, phế nang tương đối trống rỗng. Khí đốt tiêu tốn ít thời gian hơn trong các phế nang này, do đó pCO2 thấp hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau đó, các phế nang bị tắc nghẽn hơn bắt đầu làm rỗng. Khí tồn tại lâu hơn trong các phế nang này, do đó pCO2 của chúng cao hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Một máy chụp hình vây cho thấy etCO2 có thể thấp hơn đáng kể so với pCO2 trong máu."
+    },
+    {
+     "kind": "s",
+     "text": "Nỗ lực hô hấp của người bệnh"
+    },
+    {
+     "kind": "li",
+     "text": "Các khía cạnh chính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các vết lở nhỏ được nhìn thấy trong mô hình etCO2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những điều này xảy ra đồng bộ với nỗ lực của bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Tầm quan trọng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Ở mức độ cơ bản nhất, những điều này cho thấy bệnh nhân không bị liệt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Các khía xảy ra trong khi thở ra đại diện cho \"các yếu tố kích hoạt bị bỏ sót\": bệnh nhân đang cố gắng kích hoạt một hơi thở khác, nhưng không làm như vậy. Điều này có thể cho thấy autoPEEP hoặc độ nhạy kích hoạt được đặt không chính xác. Các khía cũng có thể cho thấy tình trạng thiếu dòng chảy nếu máy thở được đặt ở chế độ chu kỳ thể tích."
+    },
+    {
+     "kind": "s",
+     "text": "Đường nền tăng cao"
+    },
+    {
+     "kind": "li",
+     "text": "Các khía cạnh chính: truy tìm etCO2 không bao giờ trở về mức không.",
+     "compare": "Key aspects: etCO2 tracing never returns to zero baseline."
+    },
+    {
+     "kind": "li",
+     "text": "Tầm quan trọng: Bệnh nhân đang thở lại CO2. Điều này có thể là kết quả của van thở ra bị lỗi, hoặc (trong máy gây mê) bão hòa của hệ thống CO 2."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Sử dụng etCO₂ để giảm số lần đo ABG hoặc VBG",
+   "en": "using etCO2 to reduce ABG or VBG measurements",
+   "anchor": "using_etCO2_to_reduce_ABG_or_VBG_measurements",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "what_is_the_pCO2_target_for_an_intubated_patient?",
+     "text": "mục tiêu pCO2 cho bệnh nhân đặt nội khí quản là gì?"
+    },
+    {
+     "kind": "p",
+     "text": "Chúng tôi đã thu thập hàng ngàn phép đo khí máu trên bệnh nhân được đặt nội khí quản để điều chỉnh máy thở của họ. Tại sao chúng ta làm điều này? Chúng tôi được huấn luyện để làm điều đó. Chúng ta được mong đợi làm như vậy. Tuy nhiên, không có bằng chứng chất lượng cao nào hỗ trợ thực hành này. Việc thiếu bằng chứng không có nghĩa là chúng ta không nên kiểm tra các thông số khí máu. Tuy nhiên, việc thiếu bằng chứng sẽ làm dịu nhiệt tình của chúng tôi trong việc theo đuổi giám sát này. Cụ thể, hãy xem xét các điểm sau."
+    },
+    {
+     "kind": "s",
+     "text": "#1) Chưa có bằng chứng ủng hộ theo dõi khí máu thường quy ở người bệnh đã đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Không có RCT chất lượng cao nào so sánh được các thông số khí máu với không theo dõi ở những bệnh nhân đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi giá trị khí máu liên quan đến chi phí, đau và mất máu. Tuy nhiên, thực hành này chưa bao giờ được nghiên cứu nghiêm ngặt để xác định cường độ theo dõi khí máu thích hợp. Điều này có thể tương tự như thực hành chụp X quang ngực thường quy cho bệnh nhân đặt nội khí quản trong ICU - một thực hành được cho là cần thiết trong nhiều thập kỷ, cho đến khi được chứng minh rằng nó thực sự không phải là.",
+     "compare": "Monitoring blood gas values involves expense, pain, and blood loss. However, this practice has never been rigorously investigated to determine the appropriate intensity of blood gas monitoring. This may be analogous to the practice of routine chest radiograph for intubated patients in the ICU – a practice which was assumed to be essential for decades, until it was proven that it actually wasn’t."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần có một nghiên cứu so sánh đo khí máu thường quy so với đo khí máu do bác sĩ lâm sàng kích hoạt (để trả lời một câu hỏi cụ thể)."
+    },
+    {
+     "kind": "s",
+     "text": "#2) Thường chưa xác định được mục tiêu PaCO₂ cho người bệnh đặt nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Ngoài một vài tình huống cụ thể (ví dụ, tăng áp lực nội sọ), rất ít thông tin về PaCO2 đích ở những bệnh nhân đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Người ta cho rằng việc nhắm mục tiêu các giá trị khí máu \"bình thường\" sẽ cải thiện kết quả, nhưng bằng chứng có sẵn cho thấy điều ngược lại. Cụ thể, các nghiên cứu về ARDS cho thấy đa số bệnh nhân dung nạp tốt tình trạng toan hô hấp (chiến lược cho phép tăng CO2 máu). Cố gắng hạ PaCO2 về mức “bình thường” có thể gây hại cho bệnh nhân do can thiệp điều trị."
+    },
+    {
+     "kind": "li",
+     "text": "Một số dữ liệu cho thấy tăng CO₂ máu có thể có tác dụng bảo vệ phổi. Vì vậy, ở một số bệnh nhân, tăng CO₂ máu có thể là điều mong muốn."
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, đối với hầu hết bệnh nhân đặt nội khí quản, có rất ít bằng chứng thuyết phục rằng điều chỉnh máy thở thường quy sẽ cải thiện kết quả tập trung vào bệnh nhân."
+    },
+    {
+     "kind": "p",
+     "text": "Vậy, chúng ta nên nhắm đến giá trị PaCO2 nào? Chúng ta không nên vứt em bé đi cùng với nước tắm - một số lượng kiểm soát PaCO2 có thể là hợp lý. Trong trường hợp không có dữ liệu chất lượng cao, các mục tiêu sau đây có thể là hợp lý."
+    },
+    {
+     "kind": "s",
+     "text": "a) Người bệnh cần kiểm soát chặt chẽ hơn PaCO2"
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh nhân có thể xứng đáng được theo dõi chặt chẽ hơn, có lẽ là các nhóm sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Bệnh nhân bị bệnh thần kinh nghiêm trọng với áp lực nội sọ tăng cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Bệnh nhân suy tim phải do tăng áp phổi (tăng CO₂ máu và nhiễm toan làm tăng sức cản mạch phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Bệnh nhân mang thai."
+    },
+    {
+     "kind": "li",
+     "text": "Nhắm mục tiêu giá trị PaCO2 tương đối \"bình thường\" ở những bệnh nhân này (ví dụ, 35-45 mm) có vẻ hợp lý."
+    },
+    {
+     "kind": "li",
+     "text": "Đôi khi, các bệnh nhân khác có bệnh lý cụ thể có thể yêu cầu các chiến lược xử trí pH cụ thể (ví dụ, bệnh nhân nhiễm độc salicylate nặng trải qua quá trình kiềm hóa)."
+    },
+    {
+     "kind": "s",
+     "text": "b) Bệnh nhân không cần kiểm soát chặt chẽ PaCO2"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với hầu hết các bệnh nhân đặt nội khí quản khác, có lẽ không cần thiết phải nhắm mục tiêu phạm vi PaCO2 chặt chẽ như vậy."
+    },
+    {
+     "kind": "li",
+     "text": "Chiến lược tối ưu để chuẩn độ PaCO2 ở những bệnh nhân này vẫn chưa được biết, vì vậy bất kỳ mục tiêu nào theo định nghĩa sẽ là tùy ý."
+    },
+    {
+     "kind": "li",
+     "text": "Một chiến lược hợp lý có thể là điều chỉnh PaCO2 để nhắm mục tiêu pH khoảng 7,2-7,5. Lý do cho điều này là như sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "pH dường như là một biến sinh lý quan trọng hơn PaCO 2. Sinh lý bình thường dường như được thiết kế để bảo vệ pH mạnh hơn PaCO2 (ví dụ, bù hô hấp cho rối loạn axit/bazơ chuyển hóa cho thấy sự tiến hóa quan tâm nhiều hơn đến pH so với PaCO2). Chức năng enzyme và protein phụ thuộc vào pH, không phải PaCO2, điều này giúp giải thích tại sao pH lại quan trọng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiềm máu thường không được dung nạp tốt, nhưng 7,50 chỉ đại diện cho mức độ kiềm máu rất nhẹ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acidemia thường được dung nạp tốt hơn nhiều so với kiềm máu. Chưa rõ giới hạn dưới của khoảng pH “an toàn”. Giới hạn này có thể khác nhau giữa các bệnh nhân. Tuy nhiên, kinh nghiệm thực hành thường quy với chiến lược cho phép tăng CO2 máu cho thấy mức 7,2 dường như vẫn nằm trong giới hạn an toàn."
+    },
+    {
+     "kind": "li",
+     "text": "Ở bệnh nhân có bệnh phổi (ví dụ, ARDS, hen nặng hoặc rò phế quản – màng phổi), chiến lược cho phép tăng CO2 máu có thể tốt hơn (ví dụ, đặt mục tiêu pH >7.15 hoặc 7.10). Tuy nhiên, pH mục tiêu 7,2-7,5 có thể hợp lý cho hầu hết bệnh nhân đặt nội khí quản."
+    },
+    {
+     "kind": "s",
+     "anchor": "etCO2_to_guide_initial_ventilator_settings",
+     "text": "etCO2 để hướng dẫn cài đặt máy thở ban đầu sau khi đặt nội khí quản"
+    },
+    {
+     "kind": "p",
+     "text": "Ngay sau khi đặt nội khí quản, etCO2 có thể giúp điều chỉnh cài đặt máy thở. Ngay cả khi bạn định kiểm tra khí máu, bạn vẫn nên bắt đầu bằng cách điều chỉnh máy thở dựa trên etCO2 (và sau đó xác nhận công việc của bạn với khí máu). Điều chỉnh máy thở dựa trên etCO2 có thể giúp bạn đạt được độ pH mục tiêu nhanh hơn và tránh đo nhiều khí máu.",
+     "compare": "Immediately after intubation, etCO2 can help adjust the ventilator settings. Even if you plan to check a blood gas, it still makes sense to start by adjusting the ventilator based on etCO2 (and then confirm your work with a blood gas). Adjusting the ventilator based on etCO2 may help you reach a target pH faster and avoid multiple blood gas measurements."
+    },
+    {
+     "kind": "s",
+     "text": "cho một bệnh nhân bị bệnh thần kinh nghiêm trọng"
+    },
+    {
+     "kind": "li",
+     "text": "Trong bối cảnh này, thường mong muốn nhắm mục tiêu PaCO2 bình thường thấp (để tránh giãn mạch não hoặc co mạch).",
+     "compare": "In this context, it’s often desirable to target a low-normal PaCO2 (to avoid cerebral vasodilation or vasoconstriction)."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi đặt nội khí quản, điều chỉnh máy thở để nhắm mục tiêu etCO2 ~ 30 mm. Điều này thường sẽ dẫn đến PaCO2 trong phạm vi bình thường (35-45 mm). Sau đó kiểm tra khí máu để đảm bảo rằng pCO2 thực sự nằm trong phạm vi an toàn."
+    },
+    {
+     "kind": "s",
+     "text": "cho bệnh nhân không có bệnh thần kinh nghiêm trọng"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với hầu hết bệnh nhân, mục tiêu pH 7,2-7,5 có thể là hợp lý (thảo luận thêm ở trên).",
+     "links": [
+      [
+       "co2",
+       "what_is_the_pCO2_target_for_an_intubated_patient?"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nếu biết được giá trị bicarbonate cơ bản của bệnh nhân, chúng ta có thể sử dụng giá trị này để thiết lập mục tiêu etCO2 ban đầu (bảng dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mục tiêu etCO2 được xác định bằng cách tính PaCO2 sẽ cho bệnh nhân độ pH 7,5."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong thực tế, PaCO2 sẽ lớn hơn etCO2. Điều này sẽ đặt độ pH của bệnh nhân vào một phạm vi an toàn (7,2-7,5). Đối với hầu hết bệnh nhân, khoảng cách giữa etCO2 và PaCO2 sẽ là ~ 5-10 mm, khiến chúng ở cuối cao hơn của phạm vi này (ví dụ: pH ~ 7,4). Bệnh nhân bị bệnh phổi và khoảng cách etCO2 - PaCO2 lớn hơn, có thể có PaCO2 cao hơn một chút và do đó pH thấp hơn (ví dụ: pH ~ 7,3) - nhưng pH của họ vẫn có thể nằm trong phạm vi an toàn."
+    },
+    {
+     "kind": "li",
+     "text": "Nhắm mục tiêu etCO2 ngay lập tức, dựa trên bicarbonate cơ bản của bệnh nhân, nên nhanh chóng đưa bệnh nhân đến phạm vi pH an toàn (do đó tránh các sai lầm phổ biến, chẳng hạn như kiềm máu sau đặt nội khí quản ở bệnh nhân giảm thông khí mạn tính và tăng bicarbonate). Nếu cần thiết, có thể điều chỉnh thêm dựa trên kết quả khí máu."
+    },
+    {
+     "kind": "s",
+     "anchor": "etCO2_for_monitoring_of_pCO2_over_time",
+     "text": "etCO2 để theo dõi pCO2 theo thời gian"
+    },
+    {
+     "kind": "s",
+     "text": "Chiến lược chỉ theo dõi etCO₂"
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi độ thanh thải CO2 chỉ dựa trên etCO2 (không bao giờ kiểm tra khí máu) có thể được xem xét nếu đáp ứng các điều kiện sau:"
+    },
+    {
+     "kind": "li",
+     "text": "(#1) etCO2 được kỳ vọng là chính xác hợp lý:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dạng sóng etCO2 tốt (ví dụ, đạt đến một cao nguyên phẳng hợp lý, giá trị etCO2 vẫn ổn định từ hơi thở đến hơi thở)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có bệnh phổi nào được biết đến (ví dụ, chụp X-quang ngực cho thấy phổi bình thường hợp lý)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu oxy máu đáng kể."
+    },
+    {
+     "kind": "li",
+     "text": "(#2) Kiểm soát CO2 chính xác là không cần thiết:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có tăng áp lực nội sọ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có suy thất phải do tăng áp phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có thai."
+    },
+    {
+     "kind": "li",
+     "text": "(#3) Không có bất thường pH chuyển hóa nghiêm trọng."
+    },
+    {
+     "kind": "li",
+     "text": "(#4) Có thể đạt mục tiêu etCO2 với mức thông khí phút tương đối bình thường (ví dụ, khoảng 6-10 lít/phút)."
+    },
+    {
+     "kind": "s",
+     "text": "Ví dụ về việc chỉ theo dõi etCO₂"
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi thông khí chỉ sử dụng etCO2 là thực hành phổ biến giữa các bác sĩ gây mê trong phòng mổ (ví dụ, đối với bệnh nhân được gây mê toàn thân mà không có sự rối loạn sinh lý thực sự). Thật không may, khái niệm này vẫn chưa được dịch đầy đủ thành thực hành chăm sóc quan trọng nói chung."
+    },
+    {
+     "kind": "li",
+     "text": "Một ví dụ khác là bệnh nhân được đặt nội khí quản để bảo vệ đường thở do say xỉn. Không có lý do gì để yêu cầu độ pH của chúng phải chính xác hoàn hảo. Bệnh nhân sẽ tỉnh dậy và được rút ống nội khí quản vào buổi sáng. Không liên quan đến việc pH của bệnh nhân là 7,25, 7,35 hay 7,45 (miễn là bệnh nhân ổn định về huyết động và hoạt động tốt)."
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi xu hướng etCO₂ kết hợp xét nghiệm khí máu từng thời điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết bệnh nhân ICU sẽ không đáp ứng các tiêu chí trên để theo dõi chỉ etCO 2. Đối với những bệnh nhân như vậy, đôi khi có thể đo khí máu để xác định khoảng cách pCO 2 - etCO 2. Ngay cả khi khí máu được đo không liên tục, etCO2 vẫn hữu ích để theo dõi liên tục sinh lý của bệnh nhân."
+    },
+    {
+     "kind": "s",
+     "anchor": "integration_of_etCO2_with_minute_ventilation",
+     "text": "Phân tích đồng thời xu hướng etCO₂ và thông khí phút"
+    },
+    {
+     "kind": "s",
+     "text": "Thông khí phút"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này đề cập đến tổng thể tích khí mà bệnh nhân hít vào mỗi phút. Đây là một thông số cực kỳ quan trọng được hiển thị liên tục trên máy thở."
+    },
+    {
+     "kind": "li",
+     "text": "Thông khí phút bình thường là khoảng 6-8 lít/phút. Thông khí phút có thể bị ảnh hưởng bởi một số yếu tố, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân lớn hơn sẽ cần thông khí nhiều hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân hoạt động trao đổi chất nhiều hơn (ví dụ, sốt, run rẩy) sẽ cần thông khí nhiều hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng khoảng chết bệnh lý (ví dụ, ARDS, hen suyễn) sẽ làm tăng nhu cầu thông khí phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lo lắng hoặc đau có thể khiến bệnh nhân tăng thông khí, tăng thông khí phút của họ nhiều hơn mức cần thiết (có khả năng gây ra chứng hạ huyết áp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thể tích thủy triều rất thấp có thể làm tăng yêu cầu thông khí phút vì một phần lớn hơn của mỗi hơi thở bị lãng phí thông khí không gian chết giải phẫu (tức là khí quản và đường thở lớn)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân tỉnh dậy kích hoạt máy thở thường sẽ tự điều chỉnh thông khí trong phút của họ để duy trì PaCO2 bình thường. Ví dụ, nếu chức năng phổi của họ xấu đi với không gian chết ngày càng xấu đi, họ sẽ tự nhiên tăng thông khí phút để đạt được PaCO2 ổn định. Một ngoại lệ, tất nhiên, là opioid và thuốc an thần (đặc biệt là propofol) làm giảm ổ hô hấp, vì vậy bệnh nhân dùng những thứ này có thể không điều chỉnh chính xác CO2 của chính họ."
+    },
+    {
+     "kind": "li",
+     "text": "Thông khí phút là một thông số cực kỳ quan trọng mà không nhận được sự chú ý mà nó xứng đáng. Ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông khí phút thấp (ví dụ <6 lít/phút) gợi ý giảm thông khí và tăng CO₂ máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự gia tăng cấp tính của thông khí phút có thể cho thấy chức năng phổi suy giảm nghiêm trọng (ví dụ, thuyên tắc phổi hoặc viêm phổi)."
+    },
+    {
+     "kind": "s",
+     "text": "Kết hợp etCO₂ với thông khí phút"
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, thông khí phút và etCO2 nên có liên quan nghịch đảo:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm thông khí (giảm thông khí phút) làm tăng etCO 2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng thông khí (thông khí quá phút) làm giảm etCO 2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Do đó: nếu etCO2 và thông khí phút thay đổi theo hướng ngược lại, điều này gợi ý giảm thông khí hoặc tăng thông khí."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu etCO2 và thông khí phút không thay đổi theo hướng ngược lại, có gì đó khác đang xảy ra. Các nguyên nhân có thể làm cho etCO2 thay đổi độc lập với những thay đổi trong thông khí phút được hiển thị dưới đây:"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Ứng dụng etCO₂ trong các tình huống cụ thể",
+   "en": "etCO2 use in specific situations",
+   "anchor": "etCO2_use_in_specific_situations",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "etCO2_to_confirm_endotracheal_tube_placement",
+     "text": "etCO2 để xác định vị trí ống nội khí quản"
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi dạng sóng CO₂ là tiêu chuẩn vàng để xác nhận vị trí ống nội khí quản ngay sau đặt"
+    },
+    {
+     "kind": "li",
+     "text": "Vị trí thực quản có thể tạo ra một dấu vết etCO2 ngắn, nhưng nó sẽ nhanh chóng dập tắt trong vòng khoảng sáu hơi thở. Tín hiệu etCO2 ban đầu này có thể được gây ra bởi carbon dioxide được bơm vào đường tiêu hóa trong quá trình thông khí bằng mặt nạ túi."
+    },
+    {
+     "kind": "li",
+     "text": "Vấn đề tiềm năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Capnography có thể thất bại nếu ống bị xoắn (đối với chụp ảnh dòng bên) hoặc được kết nối không chính xác với màn hình. Tránh những vấn đề này bằng cách kiểm tra cảm biến etCO2 trước khi đặt nội khí quản (bằng cách đặt nó gần miệng bệnh nhân, nơi nó sẽ đăng ký một số sản xuất CO 2). Ngoài ra, cảm biến etCO2 di động không yêu cầu ống hoặc kết nối với màn hình.",
+     "compare": "(1) Capnography can fail if tubing is kinked (for side-stream capnography) or is connected incorrectly to the monitor. Avoid these problems by testing the etCO2 sensor before intubation (by placing it close to the patient’s mouth, where it should register some CO2 production). Alternatively, portable etCO2 sensors require no tubing or connections to the monitor."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Đặt ống nội khí quản trong phế quản chính phải sẽ cho thấy dấu vết etCO2 bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Đặt ống nội khí quản phía trên dây thanh trong thanh môn có thể cho thấy dấu vết etCO2 gần như bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Khi không thấy dạng sóng etCO₂, phải coi như ống nội khí quản đang nằm trong thực quản và cần đặt lại ống (“Không có sóng, sai vị trí”). Lưu ý rằng đo độ bão hòa oxy trong mạch có thể mất vài phút để giảm, do đó độ bão hòa bình thường không nên được đảm bảo nếu không có etCO2 trở lại. Ngay cả bệnh nhân ngừng tim cũng nên có dạng sóng etCO2 (mặc dù có giá trị etCO2 thấp).",
+     "compare": "Absence of an etCO2 tracing should be interpreted to mean that the endotracheal tube is in the esophagus and requires replacement (“No Trace Wrong Place”). Note that pulse oximetry may take minutes to drop, so a normal saturation should not be reassuring if there is no etCO2 return. Even patients in cardiac arrest should have an etCO2 waveform (albeit with a low etCO2 value)."
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi dạng sóng CO₂ để kiểm tra vị trí ống nội khí quản theo thời gian"
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi dạng sóng CO₂ thở ra có thể giúp bảo đảm an toàn bằng cách cảnh báo nhân viên y tế khi ống bị tuột hoặc lệch vị trí."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, lưu ý rằng dạng sóng etCO2 đầy đủ không đảm bảo rằng ống nội khí quản nằm trong khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu ống nội khí quản nằm phía trên dây thanh, một dạng sóng xuất hiện bình thường vẫn có thể nhìn thấy nếu bệnh nhân đang thở tự nhiên!"
+    },
+    {
+     "kind": "s",
+     "anchor": "etCO2_to_guide_cardiac_arrest_management",
+     "text": "etCO2 trong ngừng tim"
+    },
+    {
+     "kind": "p",
+     "text": "Chụp mạch dạng sóng rất hữu ích cho nhiều khía cạnh của xử trí ngừng tim. Hướng dẫn hiện tại của ACLS khuyến nghị kết hợp chụp etCO2 định lượng. (26472989)"
+    },
+    {
+     "kind": "s",
+     "text": "Xác nhận vị trí ống nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng chụp mạch để xác nhận đặt ống nội khí quản, như ở bất kỳ bệnh nhân nào."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp mạch có thể đặc biệt hữu ích ở bệnh nhân ngừng tim, vì các dấu hiệu thông thường khác của đặt ống nội khí quản có thể ít đáng tin cậy hơn (ví dụ, không thể nghe được trong quá trình hồi sức tim phổi và sản xuất CO2 thấp có thể làm cho các chỉ số CO2 giấy định tính khó giải thích)."
+    },
+    {
+     "kind": "s",
+     "text": "Chất lượng hồi sinh tim phổi (CPR)"
+    },
+    {
+     "kind": "li",
+     "text": "EtCO2 phản ánh lượng CO2 được thải ra khỏi cơ thể, phản ánh chất lượng CPR và sản xuất CO2 của cơ thể."
+    },
+    {
+     "kind": "li",
+     "text": "Giá trị etCO2 có thể được sử dụng để hướng dẫn đội hồi sức về chất lượng hồi sức tim phổi. (28993038)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "etCO2 < 10 mm gợi ý rằng nên thử một kỹ thuật cải tiến hoặc một nhà cung cấp khác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "etCO2 > 20 mm là mong muốn."
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá tiên lượng"
+    },
+    {
+     "kind": "li",
+     "text": "EtCO2 thấp có thể phản ánh kỹ thuật CPR dưới mức tối ưu, nhưng nó cũng có thể phản ánh cái chết (thất bại hô hấp tế bào, dẫn đến thiếu sản xuất CO 2)."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các nghiên cứu đều đánh giá etCO2 sau 20 phút hồi sức tim phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "etCO2 < 10 mm cho thấy khả năng sống sót thấp. (36116809)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "etCO2 10-20 mm có thể đại diện cho một vùng màu xám."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "etCO2 > 20 mm cho thấy khả năng sống sót cao hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Việc có tiếp tục các nỗ lực hồi sức hay không không nên chỉ dựa trên các giá trị etCO 2. Tuy nhiên, điều này có thể cung cấp một số thông tin bổ sung, khách quan để giúp thông báo quyết định này (ví dụ, sự kết hợp giữa ngừng tim và etCO2 < 10 mm cho thấy vô ích).",
+     "compare": "Whether or not to continue resuscitative efforts should not be based solely on etCO2 values. However, this may provide some supplemental, objective information to help inform this decision (e.g., a combination of cardiac standstill and etCO2 < 10 mm suggests futility)."
+    },
+    {
+     "kind": "s",
+     "text": "Phát hiện sớm tái lập tuần hoàn tự nhiên (ROSC)"
+    },
+    {
+     "kind": "li",
+     "text": "Sự trở lại của tuần hoàn thường gây ra sự tăng đột ngột etCO 2."
+    },
+    {
+     "kind": "li",
+     "text": "Sự gia tăng nhanh chóng etCO2 > 10 mm là rất gợi ý của ROSC. (28993038)"
+    },
+    {
+     "kind": "s",
+     "anchor": "etCO2_during_spontaneous_breathing_trial",
+     "text": "etCO₂ trong nghiệm pháp thở tự nhiên"
+    },
+    {
+     "kind": "s",
+     "text": "Tại sao cần phát hiện tăng CO₂ máu trong nghiệm pháp thở tự nhiên?"
+    },
+    {
+     "kind": "li",
+     "text": "Một thử nghiệm thở tự phát liên quan đến việc đặt bệnh nhân hỗ trợ thở máy tối thiểu để đánh giá khả năng hỗ trợ công thở của chính họ. Các thông số được sử dụng phổ biến nhất để xác định thất bại của thử nghiệm thở tự nhiên bao gồm thở nhanh, đói không khí và chỉ số thở nhanh/nông. Tất cả các thông số này giả định rằng ổ hô hấp của bệnh nhân hoạt động bình thường (vì vậy bệnh nhân sẽ cố gắng đạt được PaCO 2) bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Những thông số thường được theo dõi này có thể không phát hiện được bệnh nhân có khả năng hô hấp kém, những người có thể bị giảm thông khí ẩn trong quá trình thử thở tự nhiên (không bị đau hoặc thở nhanh). Tình trạng này có thể xảy ra ở bệnh nhân tăng CO₂ máu mạn tính hoặc đang dùng thuốc ức chế trung tâm hô hấp, do đáp ứng với tăng CO₂ máu ở những bệnh nhân này bị suy giảm."
+    },
+    {
+     "kind": "s",
+     "text": "Phát hiện tăng CO₂ máu tiềm ẩn trong nghiệm pháp thở tự nhiên"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể theo dõi tình trạng tăng CO2 máu xuất hiện trong nghiệm pháp tự thở bằng cách xét nghiệm khí máu nhiều lần liên tiếp. (14585115) Tuy nhiên, cách này tốn nhiều công sức mà nhìn chung ít giúp phát hiện thêm ca bệnh vì tỷ lệ tăng CO2 máu tiềm ẩn thấp. (15507165) Do đó, các phép đo khí máu nối tiếp trong các thử nghiệm thở tự nhiên hiếm khi thu được."
+    },
+    {
+     "kind": "li",
+     "text": "Dù hiếm gặp, tăng CO2 máu kín đáo vẫn có thể xảy ra nên không thể bỏ qua hoàn toàn. Theo dõi etCO2 là cách thuận tiện và hữu ích để đảm bảo bệnh nhân duy trì thông khí đầy đủ trong quá trình làm nghiệm pháp thở tự nhiên. Nếu etCO2 tăng thêm >10 mm trong nghiệm pháp tự thở, cần lưu ý nguy cơ xuất hiện tăng CO₂ máu. (8796386)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuy nhiên, sự gia tăng bệnh lý trong etCO2 phải được phân biệt với sự gia tăng thấy ở những bệnh nhân thở quá nhiều trước khi thử nghiệm thở tự nhiên (trong trường hợp đó, sự gia tăng pCO2 có thể đơn giản là biểu hiện sinh lý bình thường).",
+     "compare": "However, a pathological rise in etCO2 must be differentiated from the rise seen in patients who are over-ventilated before the spontaneous breathing trial (in which case, a rise in pCO2 may simply represent normal physiology)."
+    },
+    {
+     "kind": "s",
+     "anchor": "etCO2_to_determine_fluid_responsiveness",
+     "text": "Dùng etCO₂ để đánh giá đáp ứng bù dịch"
+    },
+    {
+     "kind": "s",
+     "text": "Khái niệm đáp ứng bù dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Đáp ứng với dịch đề cập đến khả năng thể tích bổ sung để tăng cung lượng tim thoáng qua. Thật không may, khái niệm này đầy nguy hiểm, bởi vì hầu hết dịch được quản lý sẽ không còn trong mạch máu. Do đó, việc truyền dịch cho bệnh nhân có đáp ứng với dịch thường không giúp cải thiện cung lượng tim liên tục."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Công dụng chính của đáp ứng với dịch là xác định những bệnh nhân không đáp ứng với dịch, bởi vì điều này lập luận mạnh mẽ rằng họ sẽ không được hưởng lợi từ việc sử dụng thêm thể tích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đáp ứng với dịch không có nghĩa là bệnh nhân sẽ được hưởng lợi từ dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Mọi người thường phải đáp ứng với dịch. Thiếu đáp ứng với dịch là một tình trạng bệnh lý (ví dụ, do quá tải thể tích, rối loạn chức năng tim hoặc cả hai)."
+    },
+    {
+     "kind": "li",
+     "text": "Đáp ứng dịch có thể giúp hướng dẫn hồi sức:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu đáp ứng với dịch là một trạng thái bệnh lý, có thể do tắc nghẽn hệ thống. Trong bối cảnh này, sự vắng mặt của đáp ứng với dịch có thể gợi ý rằng bệnh nhân sẽ được hưởng lợi từ việc lợi tiểu liên tục."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu việc sử dụng dịch không ảnh hưởng đến cung lượng tim, thì việc loại bỏ dịch cũng sẽ không xảy ra. Điều này có thể báo hiệu rằng lợi tiểu là an toàn."
+    },
+    {
+     "kind": "s",
+     "text": "Dùng etCO₂ để đánh giá đáp ứng bù dịch trong nghiệm pháp nâng chân thụ động"
+    },
+    {
+     "kind": "li",
+     "text": "Nâng chân thụ động liên quan đến việc nâng chân thoáng qua để gây ra hiện tượng tự động mất dịch. Điều này có thể được sử dụng để xác định xem bệnh nhân có đáp ứng với thể tích hay không."
+    },
+    {
+     "kind": "li",
+     "text": "Gót chân Achilles của việc nâng chân thụ động là nó đòi hỏi khả năng đo nhanh những thay đổi nhỏ trong cung lượng tim. Siêu âm Doppler tim có thể làm điều này, nhưng việc thu được các phép đo đáng tin cậy một cách nhanh chóng là khó khăn."
+    },
+    {
+     "kind": "li",
+     "text": "CO2 cuối thì có thể hữu ích ở đây, như là một chỉ số dễ dàng và có thể đo lường ngay lập tức về những thay đổi trong cung lượng tim. Sự gia tăng etCO2 > 5% dường như có độ nhạy hợp lý (71% -91%) và độ đặc hiệu (94% -100%) đối với đáp ứng với dịch trong hai nghiên cứu về bệnh nhân thở thụ động trên máy thở. (22990869, 22449292)"
+    },
+    {
+     "kind": "li",
+     "text": "Một nghiên cứu cho thấy chụp mao mạch thể tích thực hiện tốt hơn etCO 2. (23182383) Capnography thể tích tích tích hợp tổng thể tích CO2 được bài tiết theo thời gian (như diện tích dưới đường cong capnograph/thời gian). Capnography thể tích sẽ được dự kiến là kỹ thuật đo lường chính xác nhất, vì nó gắn liền trực tiếp nhất với cung lượng tim. Đặc biệt ở những bệnh nhân thở tự nhiên với thời gian thể tích thay đổi, chụp thể tích sẽ tốt hơn etCO 2. Chụp mạch máu thể tích đã được kết hợp trong nhiều máy thở và có thể sẽ đóng một vai trò ngày càng tăng trong tương lai của chụp mạch ICU."
+    },
+    {
+     "kind": "s",
+     "text": "Dùng biến đổi etCO₂ khi thay đổi PEEP để đánh giá khả năng đáp ứng bù dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Ở bệnh nhân đáp ứng với thể tích, tăng PEEP nói chung sẽ làm giảm trở lại tĩnh mạch, do đó làm giảm etCO 2."
+    },
+    {
+     "kind": "li",
+     "text": "Một nghiên cứu cho thấy sau khi tăng PEEP từ 5 cm lên 10 cm, giảm 11% thể tích chụp mao mạch dự đoán đáp ứng với dịch với độ nhạy 90% và độ đặc hiệu 95%. (26505574)"
+    },
+    {
+     "kind": "li",
+     "text": "Caveats:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể không hiệu quả ở những bệnh nhân mắc bệnh phổi hoạt động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể không hiệu quả ở những bệnh nhân suy thất phải (trong đó PEEP tăng có thể làm tăng PVR)."
+    },
+    {
+     "kind": "s",
+     "anchor": "conscioussedation",
+     "text": "an thần có ý thức"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể giúp phát hiện sớm ngưng thở."
+    },
+    {
+     "kind": "li",
+     "text": "Hữu ích hơn với propofol (gây ra nhiều sự kiện ngưng thở hơn). (36116809)"
+    }
+   ],
+   "figure": true
+  }
+ ]
+}

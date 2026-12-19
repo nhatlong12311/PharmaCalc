@@ -1,0 +1,2151 @@
+{
+ "title": "CAR-T cell therapy recipient in the ICU",
+ "date": "2025-04-28",
+ "sections": [
+  {
+   "title": "Đánh giá ban đầu",
+   "en": "initial evaluation",
+   "anchor": "initial_evaluation",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Bảng xét nghiệm CAR-T (thu được hàng ngày cho bệnh nhân bị CRS và/hoặc ICANS):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚗 Chất điện giải, bao gồm Ca/Mg/Phos và axit uric."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚗 Công thức máu với sự khác biệt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚗 INR, PTT, fibrinogen."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚗 CRP và ferritin."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá nhiễm trùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cấy máu x 2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm nước tiểu và nuôi cấy nước tiểu (nếu phù hợp về mặt lâm sàng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PCR tăm bông mũi cho COVID +/- cúm, virus đường hô hấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Procalcitonin (chỉ dành cho bệnh nhân không tăng bạch cầu trung tính đang được điều trị theo kinh nghiệm bằng kháng sinh khi nghi ngờ nhiễm trùng huyết)."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán hình ảnh"
+    },
+    {
+     "kind": "li",
+     "text": "X-quang ngực (nếu sốt, thiếu oxy hoặc các triệu chứng phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp bổ sung theo yêu cầu lâm sàng (ví dụ, chụp CT đầu nếu có bất thường thần kinh)."
+    }
+   ]
+  },
+  {
+   "title": "Hội chứng giải phóng cytokine (CRS)",
+   "en": "cytokine release syndrome (CRS)",
+   "anchor": "cytokine_release_syndrome_(CRS)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Tổng quan hội chứng giải phóng cytokine (CRS)"
+    },
+    {
+     "kind": "li",
+     "text": "CRS là một hội chứng viêm toàn thân do liệu pháp miễn dịch, đặc trưng bởi sốt và rối loạn chức năng đa cơ quan."
+    },
+    {
+     "kind": "s",
+     "anchor": "epicrs",
+     "text": "dịch tễ học của CRS"
+    },
+    {
+     "kind": "li",
+     "text": "CRS là cực kỳ phổ biến, với hầu hết bệnh nhân trải qua ít nhất một mức độ nào đó của nó. Nhìn chung, khoảng một nửa số bệnh nhân có thể cần điều trị miễn dịch (ví dụ, tocilizumab hoặc steroid)."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ của CRS bao gồm: (34613616)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gánh nặng khối u cao hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại khối u (ví dụ, tỷ lệ cao hơn với bệnh bạch cầu lymphoblastic cấp tính tế bào B). (32705293)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm nền lớn hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ của CRS nặng bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gánh nặng khối u cao hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng đồng thời."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự phát triển của CRS trong vòng <3 ngày sau khi truyền CAR-T."
+    },
+    {
+     "kind": "li",
+     "text": "Khởi đầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó thường xảy ra trong tuần đầu tiên. (37899577)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông thường 2-3 ngày sau khi truyền (khoảng ~ 1-14 ngày). (34461398)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CRS có nhiều khả năng bị trì hoãn khi sử dụng cấu trúc CAR-T với miền có chi phí 4-1BB (lisocabtagene ciloleucel, tisagenleucel, idecabtagene vicleucel và ciltabcabtagene autoleucel) so với sử dụng miền có chi phí CD28 (axicabtagene ciloleucel, brexucabtagene autoleucel). (37899577)"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trung vị khoảng một tuần (với khoảng ~ 2-58 ngày)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu điều trị sớm có thể làm giảm thời gian."
+    },
+    {
+     "kind": "s",
+     "anchor": "clincrs",
+     "text": "Biểu hiện lâm sàng của hội chứng giải phóng cytokine (CRS)"
+    },
+    {
+     "kind": "p",
+     "text": "Nhìn chung, CRS dao động từ bệnh giống cúm đến bệnh giống nhiễm trùng huyết với suy đa tạng. Biểu hiện có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt và các triệu chứng giống cúm là những đặc điểm đầu tiên (ví dụ: ớn lạnh, co cứng, đau đầu, đau cơ, buồn nôn, nôn, tiêu chảy). (34613616, 32705293)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt > 38C là một đặc điểm ban đầu cần thiết của CRS."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt có thể kháng với thuốc hạ sốt. (39172238)"
+    },
+    {
+     "kind": "li",
+     "text": "Độc tính tim mạch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Loạn nhịp tim, bao gồm rung nhĩ và nhịp nhanh thất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Sốc giãn mạch do viêm toàn thân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Suy tim tâm thu (bệnh cơ tim mới khởi phát). (34461398) Cơ chế rối loạn chức năng tim mạch được cho là qua trung gian viêm (đặc biệt là IL-6). CMRI đã nổi lên như một công cụ chẩn đoán. Điều trị có thể bao gồm tocilizumab. (38444031)"
+    },
+    {
+     "kind": "li",
+     "text": "Suy hô hấp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng rò mao mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù phổi tim hoặc không do tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể cần đặt nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương thận cấp."
+    },
+    {
+     "kind": "li",
+     "text": "Phát ban da có thể được nhìn thấy."
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu thần kinh có thể xảy ra ở những bệnh nhân có CRS và ICANS đồng thời. Chúng được mô tả thêm dưới đây.",
+     "links": [
+      [
+       "cart",
+       "immune_effector_cell-associated_neurotoxicity_syndrome_(ICANS)"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "labcrs",
+     "text": "Đặc điểm xét nghiệm trong CRS"
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ phosphate máu rất phổ biến."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu là phổ biến."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng ly giải khối u Tu có thể xảy ra đồng thời với CRS.",
+     "links": [
+      [
+       "tls",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "CRP thường tăng, với một số hạn chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CRP có thể chậm hơn những thay đổi lâm sàng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tocilizumab ức chế IL-6 và trực tiếp làm giảm mức CRP. Sau khi điều trị bằng tocilizumab, CRP sẽ không theo dõi mức độ nghiêm trọng của CRS."
+    },
+    {
+     "kind": "li",
+     "text": "Procalcitonin có giá trị hạn chế trong bối cảnh CRS, đặc biệt là ở những bệnh nhân có bạch cầu trung tính. Tuy nhiên, nếu một bệnh nhân không tăng bạch cầu trung tính có procalcitonin dưới 0,4 ng/mL, điều đó cho thấy không có nhiễm trùng do vi khuẩn. (36752185)",
+     "compare": "Procalcitonin has limited value in the context of CRS, especially among patients who are neutropenic. However, if a non-neutropenic patient has a procalcitonin that is well below 0.4 ng/mL, that suggests the absence of a bacterial infection. ( 36752185 )"
+    },
+    {
+     "kind": "s",
+     "anchor": "ddxcrs",
+     "text": "chẩn đoán phân biệt CRS"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng (bao gồm sốc nhiễm khuẩn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm virus (đặc biệt là COVID)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng cơ hội."
+    },
+    {
+     "kind": "li",
+     "text": "HLH (hemophagocytic lymphohistiocytosis).",
+     "links": [
+      [
+       "cart",
+       "hemophagocytic_lymphohistiocytosis_(HLH)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng ly giải khối u (TLS)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim."
+    },
+    {
+     "kind": "li",
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "s",
+     "anchor": "stagcrs",
+     "text": "Phân độ CRS"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 1:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt > 38C không phải do nguyên nhân khác. (Sốt có thể tiêu tan sau khi điều trị bằng tocilizumab và steroid. Sau đó, sốt không phải là một thành phần bắt buộc của CRS.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có hạ huyết áp hoặc thiếu oxy máu."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 2:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt > 38C không phải do nguyên nhân khác. (Sốt có thể tiêu tan sau khi điều trị bằng tocilizumab và steroid. Sau đó, sốt không phải là một thành phần bắt buộc của CRS.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp (không dùng thuốc vận mạch) và/hoặc giảm oxy máu (cần oxy lưu lượng ≤6 lít/phút)."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 3:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt > 38C không phải do nguyên nhân khác. (Sốt có thể tiêu tan sau khi điều trị bằng tocilizumab và steroid. Sau đó, sốt không phải là một thành phần bắt buộc của CRS.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp (đang dùng một thuốc vận mạch, không tính vasopressin) và/hoặc giảm oxy máu (cần thở oxy lưu lượng cao qua gọng mũi hoặc dùng mặt nạ Venturi)."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 4:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt > 38C không phải do nguyên nhân khác. (Sốt có thể tiêu tan sau khi điều trị bằng tocilizumab và steroid. Sau đó, sốt không phải là một thành phần bắt buộc của CRS.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp (đang dùng nhiều thuốc vận mạch, không tính vasopressin) và/hoặc cần thông khí áp lực dương (CPAP, BiPAP hoặc đặt nội khí quản)."
+    },
+    {
+     "kind": "s",
+     "anchor": "managementcrs",
+     "text": "Xử trí CRS đơn thuần, không kèm ICANS"
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí khi CRS và ICANS cùng xuất hiện"
+    },
+    {
+     "kind": "s",
+     "text": "Chăm sóc hỗ trợ chung"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị kháng sinh theo kinh nghiệm ban đầu là hợp lý nếu có lo ngại về sốc nhiễm khuẩn (đặc biệt là ở những bệnh nhân bị giảm bạch cầu trung tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phân biệt giữa CRS và sốc nhiễm khuẩn có thể gần như không thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "~10% bệnh nhân có thể bị nhiễm trùng huyết. (39172238)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệu pháp kháng khuẩn theo kinh nghiệm thường tương tự như được sử dụng ở bệnh nhân nhiễm trùng huyết do neutropen. (38444031)"
+    },
+    {
+     "kind": "li",
+     "text": "Acetaminophen có thể có lợi."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh sử dụng G-CSF hoặc GM-CSF (yếu tố kích thích khuẩn lạc bạch cầu hạt) cho bệnh nhân giảm bạch cầu trung tính, vì điều này có thể làm trầm trọng thêm CRS. Thật vậy, trung hòa GM-CSF đang được nghiên cứu như một phương pháp điều trị CRS. G-CSF đã được chứng minh là làm tăng nguy cơ CRS cấp cao hơn. (39172238)",
+     "compare": "⚠️ Avoid the use of G-CSF or GM-CSF (granulocyte-macrophage colony-stimulating factor) for patients with neutropenia, since this could exacerbate CRS. Indeed, neutralization of GM-CSF is being investigated as a treatment for CRS. G-CSF has been shown to increase the risk of higher-grade CRS. ( 39172238 )"
+    },
+    {
+     "kind": "s",
+     "text": "Tocilizumab"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho tocilizumab:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CRS độ 1: Xem xét 1 liều tocilizumab nếu:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(i) CRS kéo dài > 72 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(ii) CRS kéo dài > 24 giờ sau khi dùng axicabtagene ciloleucel hoặc brexucabtagene autoleucel."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(iii) Triệu chứng, bệnh lý kèm theo, và/hoặc tuổi > 65 tuổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CRS từ 2 trở lên: liều như mô tả dưới đây."
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng:",
+     "compare": "Dosing :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu với chính quyền của 8 mg/kg (liều tối đa 800 mg) trong một giờ. Nếu không có cải thiện, lặp lại liều này mỗi 8 giờ nếu cần. Giới hạn tối đa 3 liều trong khoảng thời gian 24 giờ và tổng số tối đa 4 liều.",
+     "compare": "Start with administration of 8 mg/kg (max dose 800 mg) over one hour. If there is no improvement, repeat this dose every 8 hours as needed. Limit to a maximum of 3 doses in a 24-hour period and a maximum of 4 doses total."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý rằng tocilizumab nên được chuẩn độ chống lại các triệu chứng của CRS (không phải triệu chứng của ICANS)."
+    },
+    {
+     "kind": "li",
+     "text": "Tocilizumab ức chế sốt và CRP, do đó nhiễm trùng tiếp theo có thể khó chẩn đoán. (34613616)"
+    },
+    {
+     "kind": "s",
+     "text": "Liều corticosteroid trong CRS",
+     "compare": "steroid dosing for CRS"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 1:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid chỉ được chỉ định có chọn lọc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Đối với trường hợp kéo dài > 72 giờ, xem xét xử trí theo cấp 2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Đối với idecabtagene và lisocabtagene, cân nhắc dùng dexamethasone đường tĩnh mạch 10 mg q24 giờ để điều trị CRS khởi phát sớm (< 72 giờ sau khi truyền). (35390769)",
+     "compare": "(b) For idecabtagene and lisocabtagene, consider IV dexamethasone 10 mg q24 hours for early-onset CRS (<72 hours after infusion). ( 35390769 )"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 2:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân hạ huyết áp kéo dài sau khi hồi sức dịch và sau 1-2 liều tocilizumab, xem xét dexamethasone 10 mg đường tĩnh mạch q12-q24 giờ, tùy thuộc vào sản phẩm cho một hoặc hai liều, sau đó đánh giá lại.",
+     "compare": "In patients with hypotension that persists after fluid resuscitation and after 1-2 doses of tocilizumab, consider dexamethasone 10 mg IV q12-q24 hours, depending on the product for one or two doses, then reassess."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Axicabtagene ciloleucel: Xem xét dexamethasone 10 mg đường tĩnh mạch q24 giờ sau khi dùng liều tocilizumab ban đầu, bất kể đáp ứng lâm sàng với tocilizumab.",
+     "compare": "Axicabtagene ciloleucel: Consider dexamethasone 10 mg IV q24 hours after the initial tocilizumab dosing, regardless of clinical response to tocilizumab."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không có cải thiện trong vòng > 24 giờ kể từ khi bắt đầu dùng tocilizumab, hãy quản lý theo độ 3."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 3:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dexamethasone 10 mg IV q6-12hr, tùy thuộc vào sản phẩm (ví dụ, có lẽ q6hr cho axicabtagene hoặc brexucabtagene). Giảm nhanh khi triệu chứng cải thiện.",
+     "compare": "Dexamethasone 10 mg IV q6-12hr, depending on the product (e.g., perhaps q6hr for axicabtagene or brexucabtagene). Rapidly taper once symptoms improve."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu là vật liệu chịu lửa, quản lý theo lớp 4."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 4:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dexamethasone 10 mg đường tĩnh mạch (IV) mỗi 6 giờ.",
+     "compare": "Dexamethasone 10 mg IV q6hrs."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu kháng với dexamethasone, cân nhắc dùng 1.000 mg methylprednisolone mỗi ngày trong ba ngày.",
+     "compare": "If refractory to dexamethasone, consider 1,000 mg methylprednisolone daily for three days."
+    },
+    {
+     "kind": "s",
+     "text": "CRS kháng trị"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu các liệu pháp trên không thành công, các lựa chọn bổ sung có thể bao gồm anakinra (lên đến 12 mg/kg/ngày) (39172238) hoặc ruxolitinib. (34613616)",
+     "compare": "If the above therapies are unsuccessful, additional options may include anakinra (up to 12 mg/kg/day) ( 39172238 ) or ruxolitinib. ( 34613616 )"
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét liệu bệnh nhân có thể bị HLH (xem phần dưới đây). CRS và HLH kháng trị có sự chồng chéo đáng kể và cách xử trí rất giống nhau."
+    },
+    {
+     "kind": "s",
+     "text": "hướng dẫn điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Chú thích:"
+    },
+    {
+     "kind": "li",
+     "text": "b] Xem thông tin kê đơn đối với từng đại lý."
+    },
+    {
+     "kind": "li",
+     "text": "i Nếu nghi ngờ IEC-HS, hãy tham khảo các lựa chọn điều trị trong Hines MR, et al. Ghép tế bào Ther 2023;29:438.e1-438.e16."
+    },
+    {
+     "kind": "li",
+     "text": "j Với sự cho phép của Elsevier: Lee DW, Santomasso BD, Locke FL, et al. ASTCT đồng thuận phân loại cho hội chứng giải phóng cytokine và độc tính thần kinh liên quan đến các tế bào hiệu ứng miễn dịch. Biol cấy ghép tủy máu 2019; 25: 625-638. DOI: https://doi.org/10.1016/j.bbmt.2018.12.758. Bài viết này được xuất bản theo các điều khoản của giấy phép Creative Commons Ghi công – Phi thương mại – Không phái sinh (CC BY NC ND)."
+    },
+    {
+     "kind": "li",
+     "text": "k. Các độc tính của cơ quan cần được theo dõi và xử trí thích hợp.",
+     "compare": "k Organ toxicities should receive a thorough workup and appropriate management."
+    },
+    {
+     "kind": "li",
+     "text": "L CRS được xác định bởi các biến cố nặng hơn: hạ huyết áp hoặc thiếu oxy không do bất kỳ nguyên nhân nào khác. Ví dụ, một bệnh nhân có nhiệt độ 39,5 °C, hạ huyết áp cần 1 thuốc vận mạch và thiếu oxy cần ống thông mũi dòng chảy thấp được phân loại là CRS độ 3."
+    },
+    {
+     "kind": "li",
+     "text": "m Ống thông mũi dòng chảy thấp được định nghĩa là oxy được cung cấp ở ≤6 L/phút. Dòng chảy thấp cũng bao gồm cung cấp oxy thổi, đôi khi được sử dụng trong nhi khoa. Ống thông mũi lưu lượng cao được định nghĩa là oxy được cung cấp ở mức > 6 L/phút."
+    },
+    {
+     "kind": "li",
+     "text": "n Đối với axicabtagene ciloleucel hoặc brexucabtagene autoleucel, có thể cân nhắc dùng tocilizumab nếu các triệu chứng CRS kéo dài > 24 giờ."
+    },
+    {
+     "kind": "li",
+     "text": "o Đối với lisocabtagene maraleucel, cân nhắc dùng tocilizumab cho CRS độ 1 phát triển < 72 giờ sau khi truyền và cân nhắc thêm dexamethasone 10 mg x 1. Đối với CRS phát triển ≥ 72 giờ sau khi truyền, điều trị triệu chứng.",
+     "compare": "o For lisocabtagene maraleucel, consider tocilizumab for grade 1 CRS that develops <72 hours after infusion and consider adding dexamethasone 10 mg x 1. For CRS developing ≥72 hours after infusion, treat symptomatically."
+    },
+    {
+     "kind": "li",
+     "text": "p Do tăng nguy cơ thủng đường tiêu hóa với thuốc ức chế IL-6 (tocilizumab), đánh giá tiền sử bệnh túi thừa hoạt động lâm sàng trước khi bắt đầu điều trị và sử dụng thận trọng ở những bệnh nhân này."
+    },
+    {
+     "kind": "li",
+     "text": "q Sau mỗi liều, đánh giá nhu cầu dùng thuốc tiếp theo.",
+     "compare": "q After each dose, assess need for subsequent dosing."
+    },
+    {
+     "kind": "li",
+     "text": "r Dự phòng kháng nấm và theo dõi chặt chẽ các nhiễm trùng đột phá theo hướng dẫn của cơ sở nên được xem xét mạnh mẽ ở những bệnh nhân dùng steroid để điều trị CRS và/hoặc độc tính thần kinh."
+    },
+    {
+     "kind": "li",
+     "text": "s Theo thông tin kê đơn cho axicabtagene ciloleucel, hãy xem xét việc sử dụng steroid dự phòng ở bệnh nhân sau khi cân nhắc lợi ích và rủi ro tiềm ẩn. Dự phòng steroid cho axicabtagene ciloleucel là dexamethasone 10 mg uống một lần/ngày trong 3 ngày với liều đầu tiên bắt đầu truyền tế bào T trước CAR.",
+     "compare": "s Per the prescribing information for axicabtagene ciloleucel, consider the use of prophylactic steroids in patients after weighing the potential benefits and risks. Steroid prophylaxis for axicabtagene ciloleucel is dexamethasone 10 mg orally once daily for 3 days with the first dose starting pre-CAR T-cell infusion."
+    },
+    {
+     "kind": "li",
+     "text": "t Steroid thay thế ở liều tương đương có thể được xem xét."
+    },
+    {
+     "kind": "li",
+     "text": "u Đối với axicabtagene ciloleucel, xem xét dexamethasone đường tĩnh mạch 10 mg mỗi 24 giờ sau khi dùng liều tocilizumab ban đầu, bất kể đáp ứng lâm sàng với tocilizumab. Với lisocabtagene maraleucel, nếu CRS khởi phát sớm, cân nhắc dùng dexamethasone 10 mg đường tĩnh mạch mỗi 12–24 giờ. Đối với idecabtagene vicleucel, cân nhắc dùng dexamethasone 10 mg đường tĩnh mạch (IV) mỗi 12–24 giờ.",
+     "compare": "u For axicabtagene ciloleucel, consider IV dexamethasone 10 mg every 24 hours after initial tocilizumab dosing, regardless of clinical response to tocilizumab. For lisocabtagene maraleucel, consider IV dexamethasone 10 mg every 12–24 hours if early-onset CRS. For idecabtagene vicleucel, consider IV dexamethasone 10 mg every 12–24 hours."
+    },
+    {
+     "kind": "li",
+     "text": "v Ví dụ, methylprednisolone đường tĩnh mạch 1000 mg/ngày trong 3 ngày, tiếp theo là giảm liều nhanh ở mức 250 mg mỗi 12 giờ trong 2 ngày, 125 mg mỗi 12 giờ trong 2 ngày và 60 mg mỗi 12 giờ trong 2 ngày.",
+     "compare": "v For example, IV methylprednisolone 1000 mg/day for 3 days, followed by rapid taper at 250 mg every 12 hours for 2 days, 125 mg every 12 hours for 2 days, and 60 mg every 12 hours for 2 days."
+    },
+    {
+     "kind": "li",
+     "text": "Anakinra có thể được coi là lựa chọn đầu tiên cho CRS nặng kháng trị liệu chống IL-6 và corticosteroid liều cao. Các thuốc khác như siltuximab, ruxolitinib, cyclophosphamide, IVIG, ATG, hóa trị nội mô, hoặc hấp phụ cytokine ngoài cơ thể với liệu pháp thay thế thận liên tục (CRRT) cũng có thể được xem xét, mặc dù kinh nghiệm với các thuốc này còn hạn chế. Việc sử dụng các liệu pháp này nên được cân bằng với các mối quan tâm về an toàn tiềm ẩn, chẳng hạn như nguy cơ nhiễm trùng."
+    },
+    {
+     "kind": "li",
+     "text": "x GM-CSF không được khuyến cáo trong bối cảnh điều trị tế bào CAR T.",
+     "compare": "x GM-CSF is not recommended in the setting of CAR T-cell therapy."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Hội chứng độc tính thần kinh liên quan tế bào hiệu ứng miễn dịch (ICANS)",
+   "en": "immune effector cell-associated neurotoxicity syndrome (ICANS)",
+   "anchor": "immune_effector_cell-associated_neurotoxicity_syndrome_(ICANS)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "ICANS là một bệnh não do viêm toàn thân (có thể làm tăng tính thấm nội mô). ICANS thường xảy ra trong bối cảnh CRS, nhưng không phải lúc nào cũng vậy."
+    },
+    {
+     "kind": "li",
+     "text": "ICANS có thể tương tự như bệnh não hoại tử cấp tính, một rối loạn khác dường như được kích hoạt bởi viêm hệ thống quá mức. ICANS cũng có một số điểm tương đồng với bệnh não do nhiễm trùng huyết. Tuy nhiên, có khả năng bệnh nhân bị ICANS có thể có sinh lý bệnh cơ bản khác nhau (ví dụ, trong một số trường hợp, đại thực bào thâm nhiễm nhu mô não, trong khi ở những người khác, phù nề nổi bật mà không thâm nhiễm tế bào có thể chiếm ưu thế). (33140239)"
+    },
+    {
+     "kind": "s",
+     "anchor": "epiicans",
+     "text": "dịch tễ học của ICANS"
+    },
+    {
+     "kind": "s",
+     "text": "Tỷ lệ mắc mới"
+    },
+    {
+     "kind": "li",
+     "text": "ICANS là cực kỳ phổ biến, xảy ra ở khoảng ~ 75% bệnh nhân được điều trị bằng axicabtagene ciloleucel hoặc brexucabtagene autoleucel. Tỷ lệ thấp hơn xảy ra với các cấu trúc CAR-T khác."
+    },
+    {
+     "kind": "s",
+     "text": "Các yếu tố nguy cơ ICANS"
+    },
+    {
+     "kind": "li",
+     "text": "Cấu trúc CAR-T khác nhau: (35570737)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các thuốc kháng CD19 (axicabtagene ciloleucel, brexucabtagene autoleucel) có nguy cơ cao nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tisagenlecleucel và idecabtagene vicleucel có nguy cơ trung gian."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lisocabtagene ciloleucel có nguy cơ thấp nhất."
+    },
+    {
+     "kind": "li",
+     "text": "Loại ung thư (ALL > lymphoma >>> đa u tủy). (33040871)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh lý thần kinh đi kèm từ trước (bao gồm cả hình ảnh thần kinh cơ bản bất thường). Liệu pháp CAR-T có thể làm trầm trọng thêm các rối loạn thần kinh mãn tính. (36877916)"
+    },
+    {
+     "kind": "li",
+     "text": "CRS nặng và/hoặc khởi phát sớm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng Tocilizumab. (38085900)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các dấu hiệu viêm tăng cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn đông máu tiêu thụ (tiểu cầu < 50 b/L, fibrinogen thấp, D-dimer tăng)."
+    },
+    {
+     "kind": "li",
+     "text": "(Các nguồn không đồng ý về ảnh hưởng của tuổi tác, có thể có mối quan hệ phức tạp với ICANS.) (36122055)"
+    },
+    {
+     "kind": "s",
+     "text": "Thời điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi đầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ICANS thường bắt đầu 3-10 ngày sau khi điều trị CAR-T (với khởi phát trung bình ~ 4-6 ngày). Tuy nhiên, phạm vi khởi phát rộng (kéo dài đến vài tháng sau khi điều trị CAR-T). Có tới 10% trường hợp ICANS có thể bắt đầu > 3 tuần sau khi truyền (ví dụ: sau khi xuất viện). (32503897) Khởi phát có thể khác nhau tùy thuộc vào khối u ác tính tiềm ẩn và điều trị CAR-T cụ thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ICANS thường bắt đầu 2-4 ngày sau CRS (và không có CRS trước đó có thể tranh luận phần nào chống lại chẩn đoán ICANS). (39172238)"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian trung bình của các triệu chứng là khoảng 2-3 tuần."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh não kéo dài kéo dài nhiều tháng có thể xảy ra."
+    },
+    {
+     "kind": "s",
+     "anchor": "clinicans",
+     "text": "biểu hiện lâm sàng của ICANS"
+    },
+    {
+     "kind": "s",
+     "text": "Các biểu hiện ban đầu thường gặp"
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường ngôn ngữ"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các phát hiện sớm có thể bao gồm chứng khó đọc và/hoặc khó nuốt biểu cảm (ví dụ: khó tìm từ, kiên trì bằng lời nói, nói do dự hoặc lỗi diễn giải). (32503897)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thất ngôn diễn đạt tiến triển thành thất ngôn toàn bộ là dấu hiệu rất gợi ý ICANS. (34613477) Điều này khác với đột quỵ, vốn thường gây mất ngôn ngữ khởi phát nhanh."
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường vận động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Run (được mô tả là run sinh lý tăng cao)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khiếm khuyết vận động tốt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chứng loạn nhịp, giật cơ. (34724386, 33040871)"
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi ý thức. Một bài thuyết trình điển hình thường được mô tả là bệnh não với sự tỉnh táo được bảo tồn. (32503897)"
+    },
+    {
+     "kind": "li",
+     "text": "Các thiếu hụt thường dao động, giải quyết và tái phát theo thời gian. (34724386)"
+    },
+    {
+     "kind": "s",
+     "text": "Các đặc điểm khác"
+    },
+    {
+     "kind": "li",
+     "text": "Yếu khu trú hoặc toàn thể có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Bất ổn định tự động (ví dụ, tăng huyết áp, nhịp tim nhanh). (36525238, 39172238)"
+    },
+    {
+     "kind": "li",
+     "text": "Đau đầu, kích ứng màng não. (36525238)"
+    },
+    {
+     "kind": "li",
+     "text": "Động kinh (bao gồm cả trạng thái động kinh)."
+    },
+    {
+     "kind": "li",
+     "text": "🚨 Đặc điểm lâm sàng của phù não hiếm khi có thể xảy ra: 🚨",
+     "links": [
+      [
+       "icp",
+       "clinical_manifestations"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buồn ngủ, mệt mỏi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau đầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buồn nôn, nôn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi thị giác (mất thị lực, đèn nhấp nháy, song thị)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng huyết áp, nhịp tim chậm (phản ứng Cushing)."
+    },
+    {
+     "kind": "s",
+     "anchor": "radsicans",
+     "text": "Đặc điểm hình ảnh học của ICANS"
+    },
+    {
+     "kind": "s",
+     "text": "Tổng quan"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán hình ảnh thần kinh được khuyến cáo cho bệnh nhân có ICANS từ độ 2 trở lên. (Hướng dẫn của NCCN 35390769) MRI có và không có thuốc cản quang là thích hợp hơn, nếu có thể."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết bệnh nhân có ICANS có hình ảnh thần kinh bình thường (đặc biệt là trên CT scan). (34191544) Tuy nhiên, bệnh nhân có ICANS cũng có thể hiển thị một loạt các bất thường về hình ảnh. Dưới đây là một số phát hiện phổ biến hơn, nhưng các mô hình khác chắc chắn có thể xảy ra. (35570737) Các mẫu dưới đây có thể xảy ra trong sự cô lập, hoặc nhiều mẫu có thể được nhìn thấy cùng một lúc."
+    },
+    {
+     "kind": "s",
+     "text": "Đồi thị hai bên và các cấu trúc chất xám sâu"
+    },
+    {
+     "kind": "li",
+     "text": "Hình ảnh phổ biến nhất có thể là cường độ tăng T2/FLAIR đối xứng liên quan đến thalami (đặc biệt là thalami trong lưng), cũng như pons lưng và tấm kiến tạo. (36525238, 33040871)"
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, không có sự tăng cường độ tương phản hoặc hạn chế khuếch tán."
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết vi mô có thể xảy ra ở những vùng bị ảnh hưởng."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não Wernicke có thể gây ra những bất thường tương tự, vì vậy có thể xem xét sử dụng thiamine theo kinh nghiệm."
+    },
+    {
+     "kind": "li",
+     "text": "Quá trình này có thể có một số điểm tương đồng với bệnh não hoại tử cấp tính (ANE)."
+    },
+    {
+     "kind": "p",
+     "text": "Tăng cường FLAIR liên quan đến vùng thalami, vùng lưng và vùng quanh não thất. (36525238)"
+    },
+    {
+     "kind": "s",
+     "text": "Các ổ tăng tín hiệu chất trắng trên chuỗi FLAIR"
+    },
+    {
+     "kind": "li",
+     "text": "Sự tăng cường T2 có thể đảo ngược, có thể xảy ra trong chất trắng. Chúng có thể tăng cường với độ tương phản."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể có chất trắng trên lều hoặc tiểu não."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các khu vực có xu hướng liên quan có thể bao gồm chất trắng quanh não thất, bao ngoài, bao cực và claustrum."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể xảy ra ở những khu vực có chấn thương trước đó do các nguyên nhân khác."
+    },
+    {
+     "kind": "p",
+     "text": "Tăng cường FLAIR chất trắng (bảng bên trái) tăng cường với độ tương phản gadolinium (bảng bên phải). (29025771)"
+    },
+    {
+     "kind": "s",
+     "text": "phù não lan tỏa"
+    },
+    {
+     "kind": "li",
+     "text": "Phù não lan tỏa có thể khó phát hiện trên hình ảnh thần kinh vì nó có thể không gây ra sự thay đổi mô đáng kể. Những phát hiện tiềm năng có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bỏng sulcal."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm kích thước thất."
+    },
+    {
+     "kind": "li",
+     "text": "Phù não là dấu hiệu đáng lo ngại nhất trên chẩn đoán hình ảnh thần kinh. Điều này có thể tiến triển thành phù ác tính, gây thoát vị và tử vong."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù vỏ não gây độc tế bào khuếch tán có thể xảy ra với hạn chế khuếch tán, có thể đặc biệt đáng lo ngại. (34191544)"
+    },
+    {
+     "kind": "p",
+     "text": "Phù toàn thân với mờ đường nối màu xám trắng và tâm thất bị nén trên FLAIR. (29025771)"
+    },
+    {
+     "kind": "p",
+     "text": "Phù vỏ não gây độc tế bào trên DWI (G) và FLAIR (H). Theo thời gian, điều này tiến triển thành hoại tử lớp vỏ não không hồi phục với tăng cường T1 trong dải ruy băng vỏ não 10 ngày sau đó (I). (29025771)"
+    },
+    {
+     "kind": "s",
+     "text": "Ngấm thuốc màng não mềm"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng cường màng não mềm lan tỏa có thể xảy ra. (33391257) Không may là kiểu này có thể do nhiễm trùng gây ra, vì vậy cần phải chọc dò tủy sống để đánh giá thêm."
+    },
+    {
+     "kind": "p",
+     "text": "ICANS biểu hiện với sự nhầm lẫn và thiếu hụt tiêu điểm bên trái. Tăng cường màng não mềm nhiều ổ được thấy trên các chuỗi T1 sau tương phản (tấm trái và giữa). Các chuỗi GRE cho thấy xuất huyết dưới nhện lồi nhỏ (tấm phải). (34751616)"
+    },
+    {
+     "kind": "s",
+     "text": "Tổn thương lồi thể chai"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng cường T2 với hạn chế khuếch tán có thể liên quan đến lách của thể chai. (33140239) Độ phân giải xảy ra trên hình ảnh theo dõi."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng này có thể giống với bệnh não nhẹ với tổn thương lách có thể hồi phục (MERS).",
+     "links": [
+      [
+       "myelin",
+       "mild_encephalopathy_with_reversible_splenial_lesion_(MERS)"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Các dấu hiệu khác có thể gặp trên hình ảnh thần kinh"
+    },
+    {
+     "kind": "li",
+     "text": "Phát hiện giống PRES. (35570737)"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu máu cục bộ và đột quỵ xuất huyết. (33040871)"
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết dưới nhện lồi không phình mạch. (33040871)"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm tủy. (36877916)"
+    },
+    {
+     "kind": "s",
+     "anchor": "labsicans",
+     "text": "Đặc điểm xét nghiệm trong ICANS"
+    },
+    {
+     "kind": "li",
+     "text": "Các bất thường xét nghiệm trong ICANS là không đặc hiệu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm hệ thống thường có mặt (ví dụ, CRP tăng). Tuy nhiên, CRP có thể bình thường hóa trước khi bắt đầu ICANS. (35390769) Nhìn chung, các dấu ấn viêm tương quan tốt với CRS, nhưng không tương quan với ICANS. (34055373)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể có rối loạn đông máu tiêu thụ (ví dụ, giảm tiểu cầu, giảm fibrinogen máu, tăng D-dimer)."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá xét nghiệm là hữu ích nhất để loại trừ các nguyên nhân thay thế của sảng.",
+     "links": [
+      [
+       "coma",
+       "labs"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "csficans",
+     "text": "Chọc dò thắt lưng trong ICANS"
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định khi nào?"
+    },
+    {
+     "kind": "li",
+     "text": "Lý do chính để chọc dò tủy sống là để loại trừ nhiễm trùng thần kinh trung ương."
+    },
+    {
+     "kind": "li",
+     "text": "Không phải tất cả bệnh nhân bị ICANS nhất thiết phải chọc dò tủy sống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ICANS cấp cao hơn có thể là một dấu hiệu mạnh hơn (ví dụ: ICANS cấp 3-4). (35390769)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ICANS chậm có thể là một dấu hiệu mạnh hơn (so với ICANS xảy ra sau CRS, phù hợp hơn với quỹ đạo dự kiến). (38444031)"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt có thể là một dấu hiệu. (Wijdicks 2025)"
+    },
+    {
+     "kind": "s",
+     "text": "Các yếu tố khiến chọc dò thắt lưng không an toàn"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn đông máu là phổ biến trong quần thể bệnh nhân này (có thể bao gồm giảm tiểu cầu và/hoặc giảm fibrinogenemia)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Đừng quên kiểm tra mức fibrinogen."
+    },
+    {
+     "kind": "li",
+     "text": "Phù não lan tỏa trên hình ảnh thần kinh là chống chỉ định chọc dò tủy sống (vì điều này có thể gây thoát vị).",
+     "compare": "Diffuse cerebral edema on neuroimaging is a contraindication to lumbar puncture (since this may precipitate herniation)."
+    },
+    {
+     "kind": "li",
+     "text": "Kích động, với sự bất lực tiếp theo để hợp tác với các thủ tục, có thể có vấn đề."
+    },
+    {
+     "kind": "s",
+     "text": "Các xét nghiệm dịch não tủy (CSF) cần thực hiện"
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực mở nên được đo (như một chỉ số của áp lực nội sọ).",
+     "links": [
+      [
+       "icp",
+       "single_measurement_of_ICP_with_lumbar_puncture"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ICP tính bằng mm = 0,7 (áp suất mở tính bằng cm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp lực mở tăng đáng kể ngụ ý sự hiện diện của ICANS cấp 4, có thể có ý nghĩa điều trị đáng kể."
+    },
+    {
+     "kind": "li",
+     "text": "Cần phải tiến hành tế bào học (để đánh giá ác tính hoặc thực bào máu). (36122055)"
+    },
+    {
+     "kind": "li",
+     "text": "HHV-6 H nên được xem xét. (Wijdicks 2025a)",
+     "links": [
+      [
+       "virus",
+       "Human_Herpesvirus_6_(HHV6)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "PCR cho virus JC có thể được xem xét nếu bệnh não chất trắng đa ổ tiến triển là một cân nhắc.",
+     "links": [
+      [
+       "virus",
+       "JC_virus_&_progressive_multifocal_leukoencephalopathy_(PML)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm thông tin về các xét nghiệm CSF để đặt hàng tại đây:)",
+     "links": [
+      [
+       "id",
+       "CSF_tests_to_obtain_&_opening_pressure"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm dịch não tủy (CSF) trong ICANS"
+    },
+    {
+     "kind": "li",
+     "text": "Dịch não tủy có thể bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Protein có thể tăng nhẹ hoặc nặng (tương ứng với mức độ nghiêm trọng của ICANS và phản ánh sự gián đoạn hàng rào máu não). (32503897) Protein có trung vị 80-110 mg/dL, nhưng đôi khi có thể >1,000 mg/dL. (33391257)",
+     "compare": "Protein may be mildly or severely elevated (correlating with the severity of ICANS and reflecting blood-brain barrier disruption). ( 32503897 ) Protein has a median of 80-110 mg/dL, but may occasionally be >1,000 mg/dL. ( 33391257 )"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng lympho bào nhẹ thường xảy ra, nhưng số lượng tế bào hiếm khi trên 100 tế bào/uL. (32503897; 33140239)"
+    },
+    {
+     "kind": "li",
+     "text": "Tế bào CAR T có thể được xác định là tế bào lympho không điển hình khi kiểm tra tế bào học. (37899577)"
+    },
+    {
+     "kind": "s",
+     "anchor": "eegicans",
+     "text": "Đặc điểm điện não đồ (EEG) trong ICANS"
+    },
+    {
+     "kind": "li",
+     "text": "EEG trong ICANS được thảo luận ở đây.",
+     "links": [
+      [
+       "eeg",
+       "icans"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "diagicans",
+     "text": "Chẩn đoán và chẩn đoán phân biệt ICANS"
+    },
+    {
+     "kind": "s",
+     "text": "chẩn đoán ICANS"
+    },
+    {
+     "kind": "li",
+     "text": "ICANS thường là một chẩn đoán loại trừ."
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận đánh giá chung sẽ phụ thuộc vào những phát hiện của từng bệnh nhân. Đối với bệnh nhân có bệnh não, cách tiếp cận tương tự như đối với bệnh nhân mê sảng.",
+     "links": [
+      [
+       "delirium",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "Phổ biến hơn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh não liên quan nhiễm khuẩn huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Viêm màng não hoặc viêm não (bao gồm nhiễm trùng cơ hội, chẳng hạn như HHV6, CMV)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đột quỵ (bao gồm xuất huyết, do rối loạn đông máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sảng do thuốc gây ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất thường chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PRES :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Điều này có thể được thúc đẩy bởi các hóa trị liệu khác nhau, chẳng hạn như cyclophosphamide."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PRES do Cyclophosphamide gây ra thường xảy ra trong vòng 24 giờ sau khi truyền CAR-T. (34055373)",
+     "links": [
+      [
+       "pres",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lưu ý rằng ICANS có thể gây ra các bất thường hình ảnh thần kinh giống như PRES."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độc tính thần kinh liên quan đến viêm khối u (TIAN) - nếu khối u có trong hệ thần kinh trung ương, nó có thể bị viêm sau khi điều trị CAR-T. (36877916)"
+    },
+    {
+     "kind": "li",
+     "text": "Ít phổ biến hơn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ung thư biểu mô màng não màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh não chất trắng do Fludarabine gây ra (điều này thường khởi phát chậm hơn ICANS).",
+     "links": [
+      [
+       "onc",
+       "chemotherapy"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh não chất trắng đa ổ tiến triển (PML).",
+     "links": [
+      [
+       "virus",
+       "JC_virus_&_progressive_multifocal_leukoencephalopathy_(PML)"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "stagicans",
+     "text": "Phân độ ICANS"
+    },
+    {
+     "kind": "s",
+     "text": "Điểm ICE (0-10)"
+    },
+    {
+     "kind": "li",
+     "text": "Định hướng (4 điểm) – Năm, tháng, thành phố, bệnh viện."
+    },
+    {
+     "kind": "li",
+     "text": "Đặt tên (3 điểm) – Khả năng đặt tên cho ba đối tượng."
+    },
+    {
+     "kind": "li",
+     "text": "Thực hiện theo lệnh đơn giản (1 điểm)."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể viết một câu (1 điểm)."
+    },
+    {
+     "kind": "li",
+     "text": "Chú ý – khả năng đếm ngược từ 100 trong 10 giây (1 điểm)."
+    },
+    {
+     "kind": "s",
+     "text": "Phân độ ICANS theo biểu hiện nặng nhất"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 1:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm ICE: 7-9."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ý thức: Mức độ ý thức bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 2:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm ICE: 3-6."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ý thức: Buồn ngủ nhẹ (thức dậy bằng giọng nói)."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 3:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm ICE: 0-2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ý thức: Thức tỉnh chỉ để kích thích xúc giác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cơn co giật:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Co giật lâm sàng có thể giải quyết nhanh chóng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Động kinh không co giật trên điện não đồ có thể giải quyết bằng can thiệp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hình ảnh thần kinh: cho thấy phù nề khu trú."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 4:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không thể đánh giá điểm ICE do suy giảm ý thức. (Lưu ý, bệnh nhân tỉnh táo nhưng mất ngôn ngữ toàn bộ được xếp độ 3.) (36122055)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ý thức: Không thể nghe được hoặc đòi hỏi các kích thích xúc giác mạnh mẽ hoặc lặp đi lặp lại để khơi dậy (choáng váng/hôn mê)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Động kinh: đe dọa tính mạng, co giật kéo dài (> 5 phút) hoặc lặp đi lặp lại các cơn động kinh lâm sàng hoặc điện giật mà không trở về đường cơ sở (trạng thái động kinh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hình ảnh thần kinh cho thấy phù não lan tỏa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bằng chứng lâm sàng về tăng áp lực nội sọ:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tư thế khiếm nhã hoặc trang trí."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liệt dây thần kinh sọ VI."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bộ ba Cushing (nhịp tim chậm, tăng huyết áp, hô hấp không đều)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phù gai."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đường kính vỏ bọc thần kinh thị giác."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Phác đồ xử trí ICANS tại ICU khi có hoặc không có CRS",
+   "en": "ICU management protocol for ICANS (with or without CRS)",
+   "anchor": "ICU_management_protocol_for_ICANS_(with_or_without_CRS)",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "diag",
+     "text": "[#1/8] đánh giá chẩn đoán và giám sát"
+    },
+    {
+     "kind": "s",
+     "text": "Các thăm dò cơ bản"
+    },
+    {
+     "kind": "li",
+     "text": "Bảng xét nghiệm CAR-T (thu được hàng ngày cho bệnh nhân bị CRS và/hoặc ICANS):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚗 Chất điện giải, bao gồm Ca/Mg/Phos và axit uric."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚗 Công thức máu với sự khác biệt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚗 INR, PTT, fibrinogen."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚗 CRP và ferritin."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá nhiễm trùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cấy máu x 2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm nước tiểu và nuôi cấy nước tiểu (nếu phù hợp về mặt lâm sàng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "X-quang ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Procalcitonin có thể được xem xét."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LP có thể được xem xét (thảo luận ở trên).",
+     "links": [
+      [
+       "cart",
+       "csficans"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán hình ảnh thần kinh ban đầu để củng cố chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "MRI là lý tưởng (nếu có thể)."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT là một phương pháp thay thế."
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi áp lực nội sọ (ICP) không xâm lấn nhiều lần trong ICANS độ 3-4"
+    },
+    {
+     "kind": "li",
+     "text": "Hình ảnh nối tiếp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chẩn đoán hình ảnh thần kinh nên được xem xét cho độc tính thần kinh dai dẳng/suy yếu sau 24 giờ điều trị, và sau đó cứ sau 2-3 ngày nếu bệnh nhân không cải thiện. (36525238)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét lặp lại CT/MR mỗi 2-3 ngày cho bệnh nhân có ICANS Lớp ≧ 3. (Hướng dẫn NCCN 1.2025)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vai trò của chẩn đoán hình ảnh thần kinh hàng loạt là lớn nhất ở những bệnh nhân bị hôn mê hoặc hôn mê nặng, trong đó không thể kiểm tra thần kinh đáng tin cậy. Mối quan tâm chính là phát hiện phù não."
+    },
+    {
+     "kind": "li",
+     "text": "Đồng tử kỹ thuật số.",
+     "links": [
+      [
+       "icp",
+       "quantitative_pupillometry"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đường kính vỏ bọc thần kinh thị giác.",
+     "links": [
+      [
+       "sono",
+       "onsd"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "TCD (siêu âm song công xuyên sọ)",
+     "links": [
+      [
+       "sono",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "eeg",
+     "text": "[#2/8] Theo dõi điện não đồ (EEG) và dự phòng co giật"
+    },
+    {
+     "kind": "s",
+     "text": "video EEG"
+    },
+    {
+     "kind": "li",
+     "text": "Nên được xem xét (như đã thảo luận ở trên)."
+    },
+    {
+     "kind": "s",
+     "text": "dự phòng co giật"
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét cho:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Axicabtagene ciloleucel với bất kỳ loại độc tính thần kinh nào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Brexucabtagene autoleucel có độc tính thần kinh từ độ 2 trở lên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có nguy cơ co giật cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiền sử co giật."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tổn thương vỏ não."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Về kết quả điện não đồ."
+    },
+    {
+     "kind": "li",
+     "text": "Levetiracetam Le thường là tác nhân được ưa thích, do độc tính vầ dược động học thuận lợi của nó.",
+     "links": [
+      [
+       "sz",
+       "levetiracetam"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "500-750 mg IV/PO BID có thể được sử dụng (tùy thuộc vào trọng lượng và chức năng thận). (36122055, 32503897)",
+     "compare": "500-750 mg IV/PO BID may be utilized (depending on weight and renal function). ( 36122055 , 32503897 )"
+    },
+    {
+     "kind": "s",
+     "text": "xử trí co giật"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể cần điều trị chống động kinh bổ sung cho các cơn co giật hoặc các bất thường về giao thoa-cảm giác được phát hiện trên EEG."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị cón thể bao gồm tăng liều levetiracetam vầ cón thể thêm cáck thuốc chống động kinh khác (ví dụ, axit valproic hoặc lacosamide)."
+    },
+    {
+     "kind": "li",
+     "text": "Các bất thường điện não đồ trong ICANS có thể đáp ứng với dexamethasone nhiều hơn thuốc chống động kinh. (32503897) Do đó, thất bại trong việc kiểm soát nhịp EEG có thể là một chỉ định cho liệu pháp điều hòa miễn dịch toàn thân tích cực hơn."
+    },
+    {
+     "kind": "li",
+     "text": "(Xử trí trạng thái động kinh được thảo luận thêm ở đây.)",
+     "links": [
+      [
+       "sz",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "icp",
+     "text": "[#3/8] Xử trí tăng áp lực nội sọ (ICP) nếu có"
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm soát sốt tích cực (ví dụ, acetaminophen theo lịch trình, xử trí nhiệt độ điều trị với mục tiêu 36 ° C).",
+     "links": [
+      [
+       "icp",
+       "temperature_manipulation"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp thẩm thấu Os có thể được sử dụng tạm thời, như một cầu nối đến hiệu quả của các phương pháp điều trị miễn dịch (ví dụ, steroid).",
+     "links": [
+      [
+       "icp",
+       "osmotherapy"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "An thần vừa phải hoặc sâu có thể làm giảm tốc độ trao đổi chất của não và giảm áp lực nội sọ (ví dụ, với liều propofol cao hơn bình thường).",
+     "links": [
+      [
+       "icp",
+       "sedation"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Acetazolamide có thể được sử dụng (mặc dù có tương đối ít bằng chứng hỗ trợ việc sử dụng nó). (36122055, 32503897)",
+     "links": [
+      [
+       "diurese",
+       "acetazolamide"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về điều trị tăng áp lực nội sọ ở đây:)",
+     "links": [
+      [
+       "icp",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "meds",
+     "text": "[#4/8] Ngừng các thuốc làm tăng nguy cơ sảng hoặc co giật",
+     "compare": "[#4/8] discontinue medications that promote delirium or seizure"
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng các loại thuốc có thể ức chế trạng thái tinh thần (nếu có thể).",
+     "compare": "Discontinue medications that may suppress mental status (if possible)."
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng các loại thuốc có thể làm giảm ngưỡng co giật (nếu có thể). Điều này bao gồm các loại kháng sinh như cefepime. (36877916)",
+     "compare": "Discontinue medications that may lower seizure threshold (if possible). This includes antibiotics such as cefepime . ( 36877916 )"
+    },
+    {
+     "kind": "s",
+     "anchor": "thiamine",
+     "text": "[#5/8] bổ sung thiamine"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu thiamine là phổ biến trong quần thể bệnh nhân này và có thể làm giảm chức năng hàng rào máu não."
+    },
+    {
+     "kind": "li",
+     "text": "Một số chuyên gia khuyến cáo dùng thiamine liều cao đường tĩnh mạch (IV) cho tất cả bệnh nhân có ICANS nặng (độ ≧3) hoặc CRS. (36877916) Các nghiên cứu đã xác định tình trạng thiếu thiamine ở một tỷ lệ đáng kể bệnh nhân ICANS phát triển các thay đổi MRI giống như bệnh não Wernicke. (37899577)"
+    },
+    {
+     "kind": "s",
+     "anchor": "toci",
+     "text": "[#6/8] Ngừng tocilizumab và cân nhắc thay bằng siltuximab",
+     "compare": "[#6/8] discontinue tocilizumab (consider siltuximab instead)"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định dùng tocilizumab",
+     "compare": "tocilizumab is contraindicated"
+    },
+    {
+     "kind": "li",
+     "text": "Tocilizumab thực sự có thể làm ICANS xấu đi, bằng cách chiếm thụ thể IL-6 và do đó gây ra sự gia tăng thoáng qua nồng độ IL-6 huyết thanh (tràn vào CNS). (34724386 ; 34613616, 32705293, 34613477)"
+    },
+    {
+     "kind": "li",
+     "text": "Tocilizumab nên ngưng thuốc ở bệnh nhân mắc ICANS do nguy cơ tích tụ IL-6 trong dịch não tủy. (39172238)"
+    },
+    {
+     "kind": "s",
+     "text": "siltuximab có thể hữu ích"
+    },
+    {
+     "kind": "li",
+     "text": "Siltuximab liên kết với chính IL-6 (không phải thụ thể). Điều này tránh được nguy cơ tăng nồng độ IL-6 trong dịch não tủy, được thấy với tocilizumab."
+    },
+    {
+     "kind": "li",
+     "text": "Dữ liệu liên quan đến siltuximab đang nổi lên. Việc sử dụng nó trong ICANS là không rõ ràng. Tuy nhiên, nếu có áp lực phải sử dụng thuốc chống IL6 ở bệnh nhân mắc ICANS, siltuximab có thể an toàn hơn tocilizumab."
+    },
+    {
+     "kind": "s",
+     "anchor": "steroid",
+     "text": "[#7/8] Corticosteroid là nền tảng điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 1:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid thường không được chỉ định. Tuy nhiên, đối với lisocabtagene maraleucel hoặc idecabtagene vicleucel, nếu ICANS phát triển < 72 giờ sau khi truyền, thì xem xét dexamethasone 10 mg mỗi 12-24 giờ x 2 liều và đánh giá lại.",
+     "compare": "Steroids are generally not indicated. However, for lisocabtagene maraleucel or idecabtagene vicleucel, if ICANS develops <72 hours after infusion, then consider dexamethasone 10 mg every 12-24 hours x2 doses and reassess."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 2:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một liều dexamethasone đường tĩnh mạch 10 mg và đánh giá lại.",
+     "compare": "One dose of IV dexamethasone 10 mg and reassess."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể lặp lại mỗi 6-12 giờ nếu không có cải thiện."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 3:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tất cả bệnh nhân nên dùng dexamethasone 10 mg q6hr cho đến khi có cải thiện.",
+     "compare": "All patients should receive dexamethasone 10 mg q6hr until there is improvement."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 4:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Methylprednisolone liều cao (ví dụ: 1.000 mg mỗi ngày trong ba ngày, sau đó 250 mg q12hr trong 2 ngày, sau đó 125 mg q12hr trong 2 ngày, sau đó 60 mg q12 giờ trong 2 ngày).",
+     "compare": "High-dose methylprednisolone (e.g., 1,000 mg daily for three days, then 250 mg q12hr for 2 days, then 125 mg q12hr for 2 days, then 60 mg q12 hours for 2 days)."
+    },
+    {
+     "kind": "s",
+     "anchor": "anakinra",
+     "text": "[#8/8] Điều hòa miễn dịch trong ICANS kháng corticosteroid"
+    },
+    {
+     "kind": "li",
+     "text": "Steroid thường giúp cải thiện tình trạng trong vòng vài giờ đến vài ngày. Nếu không cải thiện sẽ dẫn đến đánh giá lại các khả năng chẩn đoán thay thế."
+    },
+    {
+     "kind": "li",
+     "text": "Anakinra thường là một xem xét tiền tuyến cho ICANS chịu lửa steroid. Có thể cần liều cao; ví dụ, 8 mg/kg/ngày có hiệu quả trong một nghiên cứu. (Gazeau 2021) Một đánh giá gần đây liệt kê một liều 1 mg/kg q6hr lên đến 400 mg/ngày. (39172238)",
+     "compare": "Anakinra is generally a front-line consideration for steroid-refractory ICANS. High doses may be needed; for example, 8 mg/kg/day was effective in one study. ( Gazeau 2021 ) A recent review lists a dose of 1 mg/kg q6hr up to 400 mg/day. ( 39172238 )"
+    },
+    {
+     "kind": "li",
+     "text": "Ruxolitinib cũng có thể được xem xét."
+    },
+    {
+     "kind": "p",
+     "text": "Chú thích:"
+    },
+    {
+     "kind": "li",
+     "text": "p Do tăng nguy cơ thủng đường tiêu hóa với thuốc ức chế IL-6 (tocilizumab), đánh giá tiền sử bệnh túi thừa hoạt động lâm sàng trước khi bắt đầu điều trị và sử dụng thận trọng ở những bệnh nhân này."
+    },
+    {
+     "kind": "li",
+     "text": "r Dự phòng kháng nấm và theo dõi chặt chẽ các nhiễm trùng đột phá theo hướng dẫn của cơ sở nên được xem xét mạnh mẽ ở những bệnh nhân dùng steroid để điều trị CRS và/hoặc độc tính thần kinh."
+    },
+    {
+     "kind": "li",
+     "text": "cc Park, JH, và cộng sự. Nat Med 2023;29:1710-1717; Nath K và đồng nghiệp. Máu 2023; 142 (Cung cấp): 357."
+    },
+    {
+     "kind": "li",
+     "text": "dd Với lisocabtagene maraleucel hoặc idecabtagene vicleucel, nếu ICANS xuất hiện <72 giờ sau truyền, cân nhắc dùng dexamethasone 10 mg đường tĩnh mạch mỗi 12–24 giờ, dùng 2 liều rồi đánh giá lại.",
+     "compare": "dd For lisocabtagene maraleucel or idecabtagene vicleucel, if ICANS develops <72 hours after infusion, consider IV dexamethasone 10 mg every 12–24 hours x 2 doses and reassess."
+    },
+    {
+     "kind": "li",
+     "text": "ee Bệnh nhân cần được đánh giá phù gai thị hoặc các dấu hiệu khác của tăng áp lực nội sọ (ICP). Nếu loại trừ ICP, chọc dò tủy sống chẩn đoán có thể được xem xét cho bệnh nhân có độc tính thần kinh độ 3-4."
+    },
+    {
+     "kind": "li",
+     "text": "ff Nếu dexamethasone được sử dụng để dự phòng CRS, có thể làm tăng nguy cơ độ 4 và độc tính thần kinh kéo dài."
+    },
+    {
+     "kind": "li",
+     "text": "gg Đối với axicabtagene ciloleucel hoặc brexucabtagene autoleucel, methylprednisolone đường tĩnh mạch 1 g mỗi ngày trong 3-5 ngày có thể thích hợp hơn.",
+     "compare": "gg For axicabtagene ciloleucel or brexucabtagene autoleucel, IV methylprednisolone 1 g daily for 3–5 days may be preferable."
+    },
+    {
+     "kind": "li",
+     "text": "hh Gazeau N, và cộng sự. Cấy ghép tế bào Ther 2023;29:430-437."
+    },
+    {
+     "kind": "li",
+     "text": "ii Ví dụ, methylprednisolone đường tĩnh mạch 1000 mg/ngày (có thể xem xét hai lần một ngày) trong 3 ngày, tiếp theo là giảm liều nhanh ở mức 250 mg mỗi 12 giờ trong 2 ngày, 125 mg mỗi 12 giờ trong 2 ngày và 60 mg mỗi 12 giờ trong 2 ngày.",
+     "compare": "ii For example, IV methylprednisolone 1000 mg/day (may consider twice a day) for 3 days, followed by rapid taper at 250 mg every 12 hours for 2 days, 125 mg every 12 hours for 2 days, and 60 mg every 12 hours for 2 days."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân không đáp ứng với truyền dịch tĩnh mạch (IV) hoặc tăng lượng oxy bổ sung, có thể lặp lại tocilizumab mỗi 8 giờ khi cần. Giới hạn tối đa 3 liều trong khoảng thời gian 24 giờ; tổng số tối đa 4 liều."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Hội chứng thực bào máu (HLH)",
+   "en": "hemophagocytic lymphohistiocytosis (HLH)",
+   "anchor": "hemophagocytic_lymphohistiocytosis_(HLH)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "CRS có nhiều điểm tương đồng với HLH, nhưng chúng không giống nhau. CRS và HLH có thể tồn tại trên một phổ viêm toàn thân, với HLH đại diện cho tình trạng viêm sâu hơn. (33559517)"
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp tế bào CAR-T hiếm khi có thể kết tủa HLH toàn bộ. Điều này sẽ trông rất giống CRS, nhưng nó có thể khó điều trị đối với các phương pháp điều trị CRS thông thường. HLH có thể xảy ra với tỷ lệ ~ 2-4% (nhưng con số rất khó xác định, trong trường hợp không có tiêu chuẩn chẩn đoán rõ ràng). (33559517, 34724386, 35390769)"
+    },
+    {
+     "kind": "li",
+     "text": "HLH do CAR-T gây ra có xu hướng xảy ra trong bối cảnh kích hoạt HLH bổ sung:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HLH thường xảy ra liên quan đến một u lympho tế bào B lớn lan tỏa (DLBCL) hoặc bệnh bạch cầu lymphoblastic cấp tính tế bào B (B-ALL). Quá trình này có thể được coi là HLH do bệnh ác tính tiềm ẩn (tăng lên khi điều trị CAR-T)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HLH có thể xảy ra do tái hoạt nhiễm virus toàn thân (ví dụ, EBV hoặc CMV)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm về nguyên nhân của HLH:)",
+     "links": [
+      [
+       "hlh",
+       "causes_of_HLH"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán HLH do CAR-T"
+    },
+    {
+     "kind": "p",
+     "text": "Chẩn đoán HLH là mờ, vì HLH và CRS có nhiều đặc điểm tương tự nhau. Điểm H dường như không hợp lệ ở đây. (38258680) Các đặc điểm có thể gợi ý chẩn đoán HLH bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "U lympho tế bào B lớn lan tỏa bên dưới (DBCL) hoặc bệnh bạch cầu cấp dòng lympho tế bào B (B-ALL)."
+    },
+    {
+     "kind": "li",
+     "text": "Ferritin tăng cao (ví dụ: > 5.000-10.000 ng/mL). (34724386, 35390769)",
+     "compare": "Profoundly elevated ferritin (e.g., >5,000-10,000 ng/mL). ( 34724386 , 35390769 )"
+    },
+    {
+     "kind": "li",
+     "text": "Gan to và/hoặc lách to."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tế bào không rõ nguyên nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Sốt dai dẳng."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng fibrinolysis nổi bật bất thường (với giảm fibrinogen và tăng D-dimer rõ rệt)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng triglyceride máu."
+    },
+    {
+     "kind": "li",
+     "text": "Không đáp ứng với các liệu pháp tiêu chuẩn cho CRS."
+    },
+    {
+     "kind": "li",
+     "text": "Thực bào máu trên sinh thiết mô (ví dụ, tủy xương)."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí HLH"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị hỗ trợ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể cần thay thế fibrinogen. Hướng dẫn của ASCO đề nghị nhắm mục tiêu mức fibrinogen > 150 mg/dL. (34724386)",
+     "compare": "Fibrinogen replacement may be needed. ASCO guidelines suggest targeting a fibrinogen level >150 mg/dL. ( 34724386 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất kỳ yếu tố kích hoạt bổ sung nào của HLH nên được điều trị (ví dụ: CMV, EBV)."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp bước đầu: (38444031)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Anakinra 1 mg/kg q6hrs. Lưu ý rằng liều anakinra thấp khớp có thể thất bại (ví dụ: 100 mg/ngày). Cần dùng anakinra liều cao hơn (ví dụ: ~ 5-8 mg/kg/ngày). (33559517)",
+     "compare": "Anakinra 1 mg/kg q6hrs . Note that rheumatologic doses of anakinra may fail (e.g., 100 mg/day). Higher doses of anakinra are probably needed (e.g., ~5-8 mg/kg/day). ( 33559517 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có hoặc không có dexamethasone 10-20 mg IV q6hrs vào ngày 1 - ngày 3.",
+     "compare": "With or without dexamethasone 10-20 mg IV q6hrs on day 1 – day 3 ."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp bậc hai: (38444031)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ruxolitinib 10-20 mg q12 giờ. Ruxolitinib ức chế tín hiệu thông qua nhiều con đường cytokine. Nó đã được chứng minh là có hiệu quả đối với HLH với hồ sơ an toàn thuận lợi.",
+     "compare": "Ruxolitinib 10-20 mg q12 hours . Ruxolitinib inhibits signaling via multiple cytokine pathways. It has been shown to be effective for HLH with a favorable safety profile."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có hoặc không có methylprednisolone 1 gram mỗi ngày vào ngày 1-3 (với côn tiếp theo)."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp thứ ba: Etoposide là phương pháp điều trị cuối cùng. Etoposide độc hại đối với tế bào lympho T, vì vậy nó có thể làm tiêu biến các tế bào CAR-T - do đó hoàn toàn làm mất đi lợi ích của liệu pháp CAR-T. (33559517)"
+    }
+   ]
+  },
+  {
+   "title": "Đông máu nội mạch lan tỏa (DIC)",
+   "en": "disseminated intravascular coagulation (DIC)",
+   "anchor": "disseminated_intravascular_coagulation_(DIC)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "DIC thường xảy ra trong bối cảnh CRS hoặc HLH. Tuy nhiên, DIC cũng có thể xảy ra như một biến chứng riêng biệt của liệu pháp CAR-T."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán DIC dựa trên các tiêu chuẩn chuẩn (điểm DIC của Hiệp hội huyết khối và cầm máu quốc tế). Các nguyên nhân thay thế của DIC nên được đánh giá và loại trừ (ví dụ, nhiễm trùng huyết).",
+     "links": [
+      [
+       "dic",
+       "diagnostic_criteria_of_DIC"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "text": "Cần cung cấp chăm sóc hỗ trợ, bao gồm thay thế sản phẩm máu cho bệnh nhân xuất huyết hoạt động. Ngoài ra, cân nhắc duy trì nồng độ fibrinogen > 150 mg/dL. (34724386)",
+     "compare": "Supportive care should be provided, including blood product replacement for patients with active hemorrhage. Additionally, consider maintenance of a fibrinogen level >150 mg/dL. ( 34724386 )"
+    },
+    {
+     "kind": "li",
+     "text": "DIC nặng tự nó là một chỉ định cho tocilizumab và steroid. Để biết thêm chi tiết, xem hướng dẫn ASCO. (34724386)"
+    }
+   ]
+  }
+ ]
+}

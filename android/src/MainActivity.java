@@ -78,6 +78,11 @@ public final class MainActivity extends Activity {
                 if (request.isForMainFrame() && request.hasGesture()) {
                     if (OPEN_EVIDENCE.equals(uri.toString())) openBrowser(OPEN_EVIDENCE);
                     else if (PAPER.equals(uri.toString())) openBrowser(PAPER);
+                    else if (isIbccSource(uri)) {
+                        String source = "https://emcrit.org" + uri.getEncodedPath();
+                        if (uri.getEncodedFragment() != null) source += "#" + uri.getEncodedFragment();
+                        openBrowser(source);
+                    }
                     else if (uri.toString().startsWith(SYNC)) {
                         String payload = uri.toString().substring(SYNC.length());
                         if (validPayload(payload)) openBrowser(SYNC + payload);
@@ -90,6 +95,12 @@ public final class MainActivity extends Activity {
         setContentView(root);
         receive(getIntent());
         page.loadUrl(APP);
+    }
+
+    private static boolean isIbccSource(Uri uri) {
+        return "https".equals(uri.getScheme()) && "emcrit.org".equals(uri.getEncodedAuthority())
+            && uri.getEncodedQuery() == null && uri.getEncodedPath() != null
+            && uri.getEncodedPath().matches("/(ibcc/[a-zA-Z0-9-]+|pulmcrit/app)/");
     }
 
     private static boolean validPayload(String value) {

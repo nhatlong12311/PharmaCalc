@@ -1,0 +1,940 @@
+{
+ "title": "Metabolic alkalosis",
+ "date": "2024-07-04",
+ "sections": [
+  {
+   "title": "Chẩn đoán sốc",
+   "en": "diagnosis",
+   "anchor": "diagnosis",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Kiềm chuyển hóa có thể được chẩn đoán trong hai tình huống (mũi tên màu đỏ ở trên):"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Nếu bicarbonate huyết thanh tăng (> 30 mM), điều này một mình cho thấy nhiễm kiềm chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Nếu khoảng trống anion tăng lên nhưng giảm bicarbonate ít hơn đáng kể so với dự kiến đối với nhiễm toan chuyển hóa khoảng trống anion đơn độc (△ AG >> △bicarb), điều này cho thấy sự hiện diện của sự kết hợp của nhiễm toan chuyển hóa khoảng trống anion cộng với kiềm chuyển hóa."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Triệu chứng",
+   "en": "symptoms",
+   "anchor": "symptoms",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Trong thực hành lâm sàng, kiềm chuyển hóa thường là một phát hiện xét nghiệm không có triệu chứng."
+    },
+    {
+     "kind": "s",
+     "text": "mối quan hệ của xét nghiệm với các triệu chứng?"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này không rõ ràng."
+    },
+    {
+     "kind": "li",
+     "text": "Mức bicarbonate < 40 mM thường không có triệu chứng. Khả năng co giật có thể tăng ở mức > 50 mM. (24766943)"
+    },
+    {
+     "kind": "s",
+     "text": "triệu chứng tiềm năng"
+    },
+    {
+     "kind": "li",
+     "text": "Thần kinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sảng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Co giật."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn nhịp tim."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ canxi máu (pH cao làm thay đổi ion canxi thành albumin, do đó làm giảm nồng độ canxi ion hóa)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gây mê, co thắt bàn chân."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm thông khí (do bù hô hấp cho kiềm chuyển hóa)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây không phải là vấn đề đáng kể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân có hệ hô hấp yếu (ví dụ, hội chứng giảm thông khí béo phì hoặc COPD), nhiễm kiềm chuyển hóa nặng có thể thúc đẩy giảm thông khí."
+    }
+   ]
+  },
+  {
+   "title": "Nguyên nhân kiềm chuyển hóa",
+   "en": "causes of metabolic alkalosis",
+   "anchor": "causes_of_metabolic_alkalosis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1] Kiềm chuyển hóa bù (do nhiễm toan hô hấp)"
+    },
+    {
+     "kind": "li",
+     "text": "Kiềm chuyển hóa có thể xảy ra như một phản ứng sinh lý đối với suy hô hấp mãn tính do bất kỳ nguyên nhân nào, phổ biến nhất là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COPD nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "OHS (hội chứng giảm thông khí béo phì)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yếu cơ hô hấp mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán kiềm chuyển hóa bù dựa trên ABG/VBG cho thấy toan máu."
+    },
+    {
+     "kind": "li",
+     "text": "Xem thêm về đánh giá và xử trí tăng CO₂ máu tại đây",
+     "links": [
+      [
+       "hypercapnia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[2] Nhiễm kiềm chuyển hóa do giảm clorua (nước tiểu clorua <10-30 mM; thường bệnh nhân bị giảm thể tích và điều này đáp ứng với liệu pháp muối)"
+    },
+    {
+     "kind": "li",
+     "text": "Mất axit dạ dày:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nôn (ví dụ, tắc nghẽn đường ra dạ dày)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hút qua ống thông mũi dạ dày hoặc PEG."
+    },
+    {
+     "kind": "li",
+     "text": "Sau lợi tiểu (sau khi tác dụng lợi tiểu đã tiêu tan)."
+    },
+    {
+     "kind": "li",
+     "text": "Trạng thái hypercapnic. (35525634)"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng thận (do giảm thể tích máu, suy tim hoặc xơ gan) PLUS kiềm ngoại sinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TPN với acetate dư thừa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Citrate (truyền khối lượng lớn, plasmapheresis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng bicarbonate (ví dụ hội chứng sữa-kiềm, lượng canxi cacbonat)."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chảy do clorua:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U tuyến nhú."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lạm dụng thuốc nhuận tràng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sản lượng hồi tràng thể tích lớn. (35525634)"
+    },
+    {
+     "kind": "li",
+     "text": "Xơ nang với mồ hôi đáng kể. (Đây là một quá trình đa yếu tố liên quan đến tăng mất natri clorua trong mồ hôi và suy giảm đáp ứng thận với kiềm vì chức năng CFTR bị suy giảm ức chế chức năng tế bào xen kẽ beta trong ống thu thập. CF cũng có thể gây kiềm chuyển hóa với clorua nước tiểu thấp). (35525634)"
+    },
+    {
+     "kind": "s",
+     "text": "[3] Nhiễm kiềm chuyển hóa không cạn kiệt clorua (nước tiểu clorua > 10-30 mM, thường không đáp ứng với liệu pháp muối)"
+    },
+    {
+     "kind": "li",
+     "text": "Lợi tiểu hoạt động với thuốc lợi tiểu thiazide hoặc vòng lặp."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ magnesi máu."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận PLUS kiềm ngoại sinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TPN với acetate dư thừa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Citrate (truyền khối lượng lớn, plasmapheresis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quản lý bicarbonate"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hội chứng sữa-kiềm liên quan đến canxi cacbonat."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Natri bicarbonate."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp penicillin natri liều cao. (Penicillin natri liều cao có chức năng như một anion không thể hủy bỏ giúp thúc đẩy bài tiết kali qua nước tiểu, hạ kali máu và giảm thể tích.)"
+    },
+    {
+     "kind": "li",
+     "text": "Aminoglycoside (có thể gây hạ kali máu và cũng ức chế chất đồng vận chuyển NKCC2 trong vòng lặp tăng dần dày của Henle). (35525634)"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng aldosteron của bất kỳ nguyên nhân nào (có thể được hỗ trợ bởi sự hiện diện của tăng huyết áp ; thường gây ra kiềm chuyển hóa mãn tính ngoại trừ việc sử dụng steroid ngoại sinh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "aldosteron nguyên phát:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "U tuyến tiết aldosterone."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng sản tuyến thượng thận hai bên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chủ nghĩa aldosteron thứ cấp:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "U tiết Renin."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng huyết áp ác tính, hẹp động mạch thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng Cushing nặng (đặc biệt là 2/2 sản xuất ACTH lạc chỗ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khoáng chất ngoại sinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Fludrocortisone."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Glucocorticoid ngoại sinh."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiêu thụ cam thảo đen. (Dư thừa mineralocorticoid rõ ràng do bất hoạt 11-beta hydroxysteroid dehydrogenase gây ra cortisol để kích thích thụ thể mineralocorticoid)"
+    },
+    {
+     "kind": "s",
+     "text": "(Chủ đề liên quan: nguyên nhân hạ kali máu cộng với kiềm chuyển hóa được thảo luận ở đây.)",
+     "links": [
+      [
+       "hypokalemia",
+       "causes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tìm nguyên nhân hạ đường huyết",
+   "en": "investigation",
+   "anchor": "investigation",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[#1] lịch sử, vật lý, và xem xét các dữ liệu lưu trữ"
+    },
+    {
+     "kind": "li",
+     "text": "Việc xem xét các thông tin có sẵn thường sẽ tiết lộ nguyên nhân của nhiễm kiềm chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm thể tích máu (ví dụ, trên siêu âm tim tại giường) gợi ý thiếu clorua."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng huyết áp gợi ý hoạt động aldosterone dư thừa."
+    },
+    {
+     "kind": "li",
+     "text": "Tính chất mạn tính có thể hữu ích (ví dụ, nhiễm kiềm chuyển hóa mạn tính có thể gợi ý bù trừ mạn tính cho COPD)."
+    },
+    {
+     "kind": "s",
+     "text": "[#2] nếu nguyên nhân chưa rõ ràng: đánh giá cơ bản xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải hoàn chỉnh (bao gồm Ca/Mg/Phos)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng canxi máu có thể gợi ý hội chứng sữa-kiềm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu và hạ magiê máu có thể gây kiềm chuyển hóa (vì vậy cần phải điều trị tích cực)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ phosphate máu có thể gợi ý hội chứng cho ăn lại là một nguyên nhân. (32586924)"
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ kali và clorua trong nước tiểu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kali nước tiểu < 20-30 mM gợi ý rằng hạ kali máu có thể là nguyên nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ clorua trong nước tiểu là quan trọng nhất:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Clorua < 10-30 mM gợi ý đáp ứng với nước muối."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Clorua > 10-30 mM gợi ý nước muối không đáp ứng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Clorua giữa 10-30 mM nằm trong một vùng màu xám không cung cấp thông tin chẩn đoán đáng tin cậy. (24766943)"
+    },
+    {
+     "kind": "li",
+     "text": "VBG/ABG đánh giá kiềm chuyển hóa bù trừ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Nếu pCO2 tăng cao (ví dụ: >> 50 mm), điều này có thể gợi ý rằng có toan hô hấp nguyên phát với bù chuyển hóa thứ phát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Đáp ứng bù trừ hô hấp dự kiến trong nhiễm kiềm chuyển hóa nguyên phát là tăng CO₂ máu nhẹ như minh họa dưới đây (ví dụ pCO₂ khoảng 40–50 mm). Tuy nhiên, phản ứng này rất khác nhau. Hạ kali máu có thể gây suy cơ hoành, làm tăng thêm pCO 2. (32586924)"
+    },
+    {
+     "kind": "s",
+     "text": "[#3] Đánh giá hệ renin-angiotensin-aldosterone (RAAS)"
+    },
+    {
+     "kind": "li",
+     "text": "Nói chung, điều này không hữu ích trong chăm sóc quan trọng. Tuy nhiên, điều này có thể được xem xét nếu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có nhiễm kiềm dai dẳng với clorua nước tiểu > 10-30 mM, và/hoặc kháng với truyền nước muối sinh lý bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các đặc điểm lâm sàng khác cho thấy hoạt động quá mức của hệ thống renin-angiotensin-aldosterone (ví dụ, tăng huyết áp, hạ kali máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều tra RAAS liên quan đến việc đo nồng độ renin & aldosterone."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể được hiểu như sau: (30369299)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Renin thấp và aldosterone cao Tăng aldosteron nguyên phát (u tuyến tiết aldosterone, tăng sản thượng thận hai bên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng renin và aldosterone cao Tăng aldosteron thứ phát (khối u tiết renin, hẹp động mạch thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Renin thấp và aldosterone thấp ➡ Trạng thái dư thừa mineralocorticoid rõ ràng (Hội chứng Cushing, mineralocorticoid ngoại sinh, ăn cam thảo)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Khi nào cần điều trị?",
+   "en": "when to treat?",
+   "anchor": "when_to_treat?",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "kiềm chuyển hóa bù trừ (do nhiễm toan hô hấp mạn tính) thường nên được để yên một mình"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân suy hô hấp mạn tính tăng CO2 máu sẽ xuất hiện kiềm chuyển hóa bù trừ mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Đây là một cơ chế bù trừ nói chung là có lợi. Nhiễm kiềm chuyển hóa cho phép bệnh nhân có pH khá bình thường, mặc dù giảm thông khí."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không có bù chuyển hóa, những bệnh nhân này sẽ bị nhiễm toan và tăng ổ hô hấp. Điều này có thể gây khó thở, kiệt sức hô hấp, và cuối cùng là suy hô hấp hoàn toàn."
+    },
+    {
+     "kind": "li",
+     "text": "Một ngoại lệ là nếu nhiễm kiềm bù mạn tính trầm trọng hơn (ví dụ, do lợi tiểu), thì có thể cố gắng đưa bệnh nhân trở lại mức bicarbonate cơ bản mạn tính của họ."
+    },
+    {
+     "kind": "s",
+     "text": "phương pháp điều trị lý tưởng là để giải quyết nguyên nhân"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các trường hợp nhiễm kiềm chuyển hóa không cần điều trị cụ thể nhằm giảm ngay bicarbonate. Thay vào đó, giải quyết nguyên nhân cơ bản nói chung là đủ. Ví dụ, một bệnh nhân bị giảm thể tích máu có thể được điều trị bằng hồi sức thể tích."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, điều trị cụ thể của kiềm có thể được chỉ định trong các tình huống sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm kiềm từ trung bình đến nặng (hoặc gây ra các triệu chứng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá trình gây kiềm không thể dễ dàng đảo ngược (ví dụ, bệnh nhân bị kiềm co thắt do thuốc lợi tiểu, nhưng bạn cần tiếp tục điều trị bằng thuốc lợi tiểu để đạt được kiểm soát thể tích)."
+    }
+   ]
+  },
+  {
+   "title": "Điều trị phối hợp nhiều biện pháp",
+   "en": "multimodal therapy",
+   "anchor": "multimodal_therapy",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Nếu quyết định điều trị nhiễm kiềm được đưa ra, các phương pháp điều trị tiềm năng được liệt kê dưới đây. Tùy thuộc vào mức độ nghiêm trọng của nhiễm kiềm và kịch bản lâm sàng, có thể sử dụng một hoặc nhiều liệu pháp đồng thời."
+    },
+    {
+     "kind": "s",
+     "text": "[1] điều chỉnh tích cực hạ kali máu bằng KCl"
+    },
+    {
+     "kind": "li",
+     "text": "Kali clorua nên được bổ sung mạnh để nhắm mục tiêu kali > 4,5 mM (trừ khi bệnh nhân bị suy thận, khiến họ có nguy cơ tăng kali máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Không dùng các loại muối kali khác (ví dụ như kali citrate hoặc kali axetat), vì các anion citrate hoặc acetate có thể làm nặng thêm tình trạng kiềm."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh lý học cơ bản: Hạ kali máu có chức năng duy trì kiềm thông qua một số cơ chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu làm tăng hấp thu bicarbonate ở ống lượn gần."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu làm tăng sinh amoniac với bài tiết axit tiếp theo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu làm tăng tiết H + bởi các tế bào xen kẽ alpha trong ống thu thập vỏ não."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu làm giảm hoạt động của pendrin, do đó làm giảm sự tái hấp thu bicarbonate bởi các tế bào xen kẽ beta trong ống thu thập vỏ não."
+    },
+    {
+     "kind": "s",
+     "text": "[2] điều chỉnh tích cực hạ magiê máu"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ magiê máu có thể góp phần gây kiềm hóa và gây khó khăn cho việc điều trị hạ kali máu thành công."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về dược lý magiê:)",
+     "links": [
+      [
+       "hypomagnesemia",
+       "treatment"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[3] nếu giảm thể tích, cho nước muối sinh lý bình thường"
+    },
+    {
+     "kind": "li",
+     "text": "Sự suy giảm thể tích sẽ kéo dài tình trạng kiềm chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Hồi sức bằng nước muối sinh lý bình thường có thể hữu ích ở những bệnh nhân bị giảm thể tích máu (\"kiềm đáp ứng với nước muối\")."
+    },
+    {
+     "kind": "li",
+     "text": "Nước tiểu clorua < 10-30 mM dự đoán sự cải thiện sau khi dùng nước muối sinh lý bình thường."
+    },
+    {
+     "kind": "s",
+     "text": "[4] nếu tăng thể tích, cho thuốc lợi tiểu thúc đẩy bài tiết bicarbonate"
+    },
+    {
+     "kind": "li",
+     "text": "(a) Acetazolamide:",
+     "links": [
+      [
+       "diurese",
+       "acetazolamide"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetazolamide đường tĩnh mạch thường được coi là thuốc lợi tiểu tiền tuyến để kiểm soát kiềm chuyển hóa trong chăm sóc quan trọng (có lẽ vì nó là hiệu quả nhất)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân tiếp tục dùng thuốc lợi tiểu, nên dùng acetazolamide mạnh (để tránh làm nặng thêm tình trạng kiềm chuyển hóa).",
+     "compare": "For patients who continue to receive diuretics, the dosing of acetazolamide should be aggressive (to avoid worsening the metabolic alkalosis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi nồng độ kali cẩn thận (acetazolamide có thể gây hạ kali máu, điều này sẽ làm trầm trọng thêm việc điều trị nhiễm kiềm chuyển hóa)."
+    },
+    {
+     "kind": "li",
+     "text": "(b) Amiloride:",
+     "links": [
+      [
+       "diurese",
+       "amiloride"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiloride không thường được sử dụng cho nhiễm kiềm chuyển hóa, nhưng nó có thể hữu ích (đặc biệt là ở những bệnh nhân bị quá tải thể tích cần lợi tiểu liên tục để đạt được thể tích tuần hoàn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lợi ích của amiloride có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(a) Hạn chế mất kali."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(b) Điều trị nhiễm kiềm chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(c) Tăng cường nhẹ hiệu quả lợi tiểu tổng thể (đối với bệnh nhân quá tải thể tích liên tục)."
+    },
+    {
+     "kind": "li",
+     "text": "(Spironolactone)",
+     "links": [
+      [
+       "diurese",
+       "spironolactone"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Hạn chế chính của spironolactone là mất ~ 24-48 giờ để làm việc. Điều này hạn chế việc sử dụng nó trong y học chăm sóc cấp tính, vì tình trạng bệnh nhân thường sẽ thay đổi trong vòng 1-2 ngày trước khi có hiệu lực của spironolactone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng hoạt tính mineralocorticoid thường là nguyên nhân chính hoặc thứ phát của nhiễm kiềm chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Spironolactone có thể hữu ích cho bệnh nhân quá tải thể tích (ví dụ, suy tim sung huyết) hoặc cường aldosteron."
+    },
+    {
+     "kind": "s",
+     "text": "[5] giữ hoặc giảm liều thuốc lợi tiểu gây kiềm (ví dụ, furosemide)"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân gần đạt thể tích bình thường, thì chỉ cần ngừng thuốc lợi tiểu gây kiềm là có ý nghĩa."
+    },
+    {
+     "kind": "li",
+     "text": "Ở những bệnh nhân bị kiềm nhẹ cộng với quá tải thể tích kéo dài, nên tiếp tục lợi tiểu kết hợp với điều trị kiềm. Thảo luận thêm về tình huống này ở đây:",
+     "links": [
+      [
+       "diurese",
+       "metabolic_alkalosis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[6] Thuốc ức chế bơm proton ở bệnh nhân nôn liên tục hoặc hút mũi dạ dày"
+    },
+    {
+     "kind": "li",
+     "text": "Mất hàm lượng axit trong dạ dày sẽ gây ra nhiễm kiềm chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng thuốc ức chế bơm proton trung hòa độ pH của dịch tiết dạ dày, ngăn ngừa mất axit qua dạ dày."
+    },
+    {
+     "kind": "s",
+     "text": "[7] cho bệnh nhân đặt nội khí quản, điều chỉnh máy thở để nhắm mục tiêu pH kiềm nhẹ"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng CO2 máu có xu hướng cản trở việc điều chỉnh tình trạng kiềm chuyển hóa. Cụ thể, nếu pCO2 đủ cao để tạo ra pH bình thường hoặc axit, điều này sẽ làm giảm bài tiết bicarbonate ở thận."
+    },
+    {
+     "kind": "li",
+     "text": "Để tạo điều kiện bài tiết bicarbonate thận, hãy xem xét nhắm mục tiêu pH kiềm nhẹ (ví dụ, 7,45-7,50)."
+    },
+    {
+     "kind": "s",
+     "text": "[8] điều chỉnh dinh dưỡng đường tĩnh mạch toàn phần (TPN)"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân dùng TPN, điều chỉnh công thức để loại bỏ bất kỳ natri axetat nào."
+    },
+    {
+     "kind": "s",
+     "text": "[9] Lọc máu"
+    },
+    {
+     "kind": "li",
+     "text": "Đây là một điều trị tiềm năng của kiềm chuyển hóa ở những bệnh nhân suy thận."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ riêng nhiễm kiềm là một chỉ định cực kỳ hiếm gặp để lọc máu. Tuy nhiên, lọc máu có thể là hợp lý ở một bệnh nhân có chỉ định khác."
+    },
+    {
+     "kind": "li",
+     "text": "Ở một bệnh nhân có nhiều bất thường điện giải sâu (xáo trộn điện giải), lọc máu sẽ khắc phục tất cả các vấn đề cùng một lúc. Đây là một cách tiếp cận vô dụng nhưng hiệu quả."
+    },
+    {
+     "kind": "s",
+     "text": "[10] axit clohydric tiêm tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Axit clohydric có thể được sử dụng nếu các liệu pháp trên thất bại hoặc không đủ nhanh (xem bên dưới)."
+    },
+    {
+     "kind": "li",
+     "text": "Axit clohydric nói chung là an toàn và hiệu quả nhưng cũng thường không đáng để gọi điện thoại nhiều và lo lắng rằng điều này sẽ tạo ra."
+    }
+   ]
+  },
+  {
+   "title": "Acid hydrochloric",
+   "en": "hydrochloric acid",
+   "anchor": "hydrochloric_acid",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định thông thường cho axit clohydric đường tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Kiềm chuyển hóa nặng (pH trên ~ 7,55 hoặc bicarbonate trên ~ 38 mM), cộng với một trong những điều sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Thất bại của các phương thức bảo thủ hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Nhiễm kiềm nặng đến mức cần phải kiểm soát ngay lập tức (không đủ thời gian để sử dụng các phương pháp điều trị bảo tồn hơn). Các biểu hiện lâm sàng như mê sảng, co giật hoặc rối loạn nhịp tim có thể hỗ trợ nhu cầu điều trị ngay lập tức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(c) Bệnh nhân vẫn còn quá tải thể tích, cần điều trị liên tục bằng thuốc lợi tiểu. Trong bối cảnh này, HCl có thể cho phép lợi tiểu liên tục với việc kiểm soát đồng thời tình trạng axit-bazơ. (29359573)"
+    },
+    {
+     "kind": "li",
+     "text": "Axit clohydric có hiệu quả và an toàn (nếu được theo dõi và dùng đúng liều). Tuy nhiên, bạn thường tránh được điều này do không quen với liệu pháp này."
+    },
+    {
+     "kind": "li",
+     "text": "Phải truyền HCl qua catheter tĩnh mạch trung tâm, tốt nhất qua cổng xa nhất của catheter (nếu catheter bị kéo lùi ra một chút, cổng xa nhất vẫn nằm trong lòng mạch).",
+     "compare": "HCl must be given via central line, ideally via the distal port of the line (if line gets pulled back a bit, the distal port will remain intravascular)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần chụp X-quang ngực để xác nhận đầu ống thông tĩnh mạch trung tâm nằm trong tĩnh mạch chủ trên hoặc tâm nhĩ phải."
+    },
+    {
+     "kind": "s",
+     "text": "ước tính liều lượng axit cần thiết"
+    },
+    {
+     "kind": "li",
+     "text": "Lấy một lượng bicarbonate mong muốn cao hơn bình thường (ví dụ: ~ 35 mEq/L).",
+     "compare": "Shoot for a desired bicarbonate above normal (e.g., ~35 mEq/L)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là mức bicarbonate an toàn, nhưng nếu bạn vượt quá mức này thì bệnh nhân sẽ không bị hạ axit máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mục tiêu không phải là bình thường hóa bicarbonate, mà chỉ đơn thuần là loại bỏ bệnh nhân khỏi nguy hiểm ngay lập tức do kiềm máu."
+    },
+    {
+     "kind": "li",
+     "text": "Tính toán bicarbonate dư thừa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Công thức cho bicarb dư thừa = (0,5) (trọng lượng cơ thể gầy) (plasma bicarb - bicarbonate mong muốn)"
+    },
+    {
+     "kind": "li",
+     "text": "Những công thức này chỉ là ước tính rất thô. (29359573)"
+    },
+    {
+     "kind": "li",
+     "text": "Trong một loạt công bố gần đây, lượng HCl trung bình truyền vào là 300 mEq.",
+     "compare": "In a recent published series, the mean amount of HCl infused was 300 mEq."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này chỉ đại diện cho một điểm khởi đầu. Nó không phủ nhận sự cần thiết phải theo dõi chất điện giải và pH trong quá trình truyền."
+    },
+    {
+     "kind": "s",
+     "text": "quản trị"
+    },
+    {
+     "kind": "li",
+     "text": "Axit clohydric được cung cấp dưới dạng 0,1-0,2 Dung dịch HCl thông thường (0,1-0.2 mEq/ml). Lý tưởng nhất là điều này nên được xây dựng trong nước vô trùng, để tránh quá tải thể tích.",
+     "compare": "Hydrochloric acid is supplied as 0.1-0.2 Normal solution of HCl (0.1-0.2 mEq/ml). Ideally this should be formulated in sterile water, to avoid volume overload."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "0,1 Bình thường = 100 mEq/L",
+     "compare": "0.1 Normal = 100 mEq/L"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "0,2 Bình thường = 200 mEq/L",
+     "compare": "0.2 Normal = 200 mEq/L"
+    },
+    {
+     "kind": "li",
+     "text": "Tốc độ truyền an toàn tối đa là 0,2 mEq/kg/giờ.",
+     "compare": "The maximum safe infusion rate is 0.2 mEq/kg/hr."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với 0,1 Bình thường, điều này tương đương với 2 ml/kg/giờ (tức là ~ 150 ml/giờ).",
+     "compare": "For 0.1 Normal, this is equal to 2 ml/kg/hr (i.e. ~150 ml/hr)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với 0,2 Bình thường, điều này tương đương với 1 ml/kg/giờ (tức là ~ 75 ml/giờ).",
+     "compare": "For 0.2 Normal, this is equal to 1 ml/kg/hr (i.e. ~75 ml/hr)."
+    },
+    {
+     "kind": "li",
+     "text": "Trên thực tế, tốc độ truyền trung bình là ~ 10 mEq/giờ. (29359573)",
+     "compare": "In practice, the average infusion rate is ~10 mEq/hour. ( 29359573 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với 0,1 Bình thường, điều này tương đương với 100 ml/giờ.",
+     "compare": "For 0.1 Normal, this is equal to 100 ml/hour."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với 0,2 Bình thường, điều này tương đương với 50 ml/giờ.",
+     "compare": "For 0.2 Normal, this is equal to 50 ml/hour."
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi chất điện giải (bao gồm Ca/Mg/Phos) và ABG/VBG (ví dụ, sau mỗi ~75 mEq quản lý).",
+     "compare": "Monitor electrolytes (including Ca/Mg/Phos) and ABG/VBG (e.g., after every ~75 mEq administered)."
+    },
+    {
+     "kind": "s",
+     "text": "rủi ro"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu catheter tĩnh mạch trung tâm lệch vị trí, có thể xảy ra hoại tử mô."
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường điện giải."
+    },
+    {
+     "kind": "s",
+     "text": "tiếp tục điều trị thông thường cho kiềm chuyển hóa!"
+    },
+    {
+     "kind": "li",
+     "text": "Ngoài axit clohydric, cũng đồng thời theo đuổi các phương pháp điều trị bổ sung để giảm mức bicarbonate của bệnh nhân (xem #1-#9 ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu của axit clohydric là đẩy nhanh quá trình điều trị, nhanh chóng đưa bệnh nhân ra khỏi nguy hiểm do nhiễm kiềm nặng. Tuy nhiên, đây không phải là phương pháp điều trị dứt điểm (hoặc duy nhất)."
+    },
+    {
+     "kind": "s",
+     "text": "Phác đồ"
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận dưới đây không nhất thiết phải tối ưu cho mọi bệnh nhân (nó có thể quá bảo thủ trong một số tình huống, hoặc hơi tích cực đối với những bệnh nhân rất nhỏ). Tuy nhiên, trong hầu hết các trường hợp, đây là cách đơn giản và là điểm khởi đầu tốt."
+    }
+   ],
+   "figure": true
+  }
+ ]
+}

@@ -1,0 +1,806 @@
+{
+ "title": "Diffuse alveolar damage (DAD) & Acute Interstitial Pneumonia (AIP)",
+ "date": "2026-09-16",
+ "sections": [
+  {
+   "title": "Kiến thức cơ bản về chậm làm rỗng dạ dày",
+   "en": "basics",
+   "anchor": "basics",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Sơ đồ minh họa mối liên quan giữa ARDS, DAD (tổn thương phế nang lan tỏa) và AIP (viêm phổi kẽ cấp tính). Lưu ý rằng định nghĩa ARDS đã được sửa đổi để bao gồm những bệnh nhân bị giảm oxy máu ít nghiêm trọng hơn. (23001802)"
+    },
+    {
+     "kind": "s",
+     "text": "(1) tổn thương phế nang lan tỏa (DAD) là gì?"
+    },
+    {
+     "kind": "li",
+     "text": "DAD được định nghĩa về mặt bệnh lý là một dạng tổn thương phế nang lan tỏa cụ thể dẫn đến sự hình thành màng hyaline (hình trên). Nó được gọi là \"khuếch tán\" vì nó liên quan đến tổn thương xuyên thành đối với đơn vị mao mạch phế nang (bao gồm biểu mô phế nang, nội mô mao mạch và kẽ). (37289644)"
+    },
+    {
+     "kind": "li",
+     "text": "Lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DAD có thể là kết quả của một loạt các tổn thương phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân DAD thường có biểu hiện lâm sàng với ARDS (hội chứng suy hô hấp cấp tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Trong lịch sử, ARDS được định nghĩa là một nhóm các tiêu chuẩn lâm sàng được sử dụng để xác định bệnh nhân mắc DAD. Tuy nhiên, các tiêu chuẩn ARDS lâm sàng không hiệu quả lắm trong việc xác định bệnh nhân nào thực sự mắc DAD (ví dụ, một nghiên cứu chỉ tìm thấy DAD ở khoảng một nửa số bệnh nhân đáp ứng định nghĩa ARDS của Berlin). (23370917) Với các tiêu chuẩn mới được xác định và mở rộng gần đây cho ARDS, chỉ có một số ít bệnh nhân ARDS sẽ có DAD."
+    },
+    {
+     "kind": "s",
+     "text": "(2) Viêm phổi kẽ cấp tính (AIP, hội chứng Hamman–Rich) là gì?"
+    },
+    {
+     "kind": "li",
+     "text": "AIP đề cập đến sự phát triển của DAD mà không có bất kỳ nguyên nhân xác định nào. Đây là một quá trình cấp tính, đồng nhất về mặt mô học và ảnh hưởng đến bệnh nhân mà không có bệnh phổi từ trước."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân AIP có thể đã tiếp xúc với một số tác nhân kích hoạt DAD mà chúng tôi không thể phát hiện. (37289644) Ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phơi nhiễm qua đường hô hấp không được ghi nhận và báo cáo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự kiện hít phải không có triệu chứng lâm sàng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm virus mà không thể xác định được."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn thấp khớp chưa biểu hiện đầy đủ."
+    },
+    {
+     "kind": "li",
+     "text": "AIP không phải là một bệnh đơn lẻ, mà nó đề cập đến DAD vô căn do tập hợp các yếu tố kích hoạt khác nhau."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các trường hợp AIP trong lịch sử có thể phản ánh các rối loạn nhiễm trùng hoặc thấp khớp mà bác sĩ lâm sàng không có công cụ để chẩn đoán (ví dụ, bảng huyết thanh học và PCR đa biến không có sẵn). Hamman và Rich lần đầu tiên mô tả AIP vào năm 1935, thời điểm mà các nghiên cứu chẩn đoán phần lớn không tồn tại."
+    },
+    {
+     "kind": "li",
+     "text": "Đôi khi, thuật ngữ \"AIP\" được sử dụng một cách lỏng lẻo để chỉ DAD, gây ra bởi một kích hoạt có thể xác định được. Điều này không đúng về mặt kỹ thuật, nhưng cũng không sai lắm."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Nguyên nhân gây hội chứng suy hô hấp cấp tiến triển (ARDS)",
+   "en": "causes of ARDS",
+   "anchor": "causes_of_ARDS",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Mặc dù chương này nói về DAD và AIP, nhưng có thể hữu ích khi cung cấp một quan điểm rộng hơn về tất cả các bệnh có thể gây ARDS:"
+    },
+    {
+     "kind": "s",
+     "anchor": "ardsdad",
+     "text": "(#1/2) ARDS do DAD"
+    },
+    {
+     "kind": "s",
+     "text": "tổn thương phổi trực tiếp gây ra DAD"
+    },
+    {
+     "kind": "li",
+     "text": "Hít sặc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hút dịch dạ dày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chết đuối."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hút hydrocarbon (ví dụ, sau khi uống độc)."
+    },
+    {
+     "kind": "li",
+     "text": "Phơi nhiễm qua đường hô hấp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EVALI (Thuốc lá điện tử và vaping liên quan đến tổn thương phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hít phải khói."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Heroin, cocaine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khí clo, phosgene, nitơ dioxit."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độc tính oxy."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi. (23001802)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vi-rút:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cúm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "HSV-1."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "CMV."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Adenovirus."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "RSV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nấm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Pneumocystis."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhiễm histoplasmosis lan tỏa."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Viêm phổi do Cryptococcus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các loài Mycobacterium ngoài lao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Viêm phổi nặng do vi khuẩn thường không gây ra DAD)."
+    },
+    {
+     "kind": "li",
+     "text": "PGD (rối loạn chức năng ghép chính) sau ghép phổi."
+    },
+    {
+     "kind": "s",
+     "text": "Tổn thương ngoài phổi gây DAD"
+    },
+    {
+     "kind": "li",
+     "text": "Đợt cấp của ILD (đặc biệt là đợt cấp của IPF)."
+    },
+    {
+     "kind": "li",
+     "text": "ILD liên quan đến bệnh mô liên kết (CTD-ILD), đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ILD liên quan đến viêm cơ (đặc biệt là hội chứng kháng enzyme, bệnh kháng MDA5)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi cấp do lupus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm khớp dạng thấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ cứng bì."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh mô liên kết hỗn hợp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng Sjögren."
+    },
+    {
+     "kind": "li",
+     "text": "Sốc nhiễm khuẩn."
+    },
+    {
+     "kind": "li",
+     "text": "Chấn thương nặng."
+    },
+    {
+     "kind": "li",
+     "text": "TRALI (tổn thương phổi cấp liên quan đến truyền máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc thường được sử dụng nhất (danh sách toàn diện tại PneumoTox.com:)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiodarone, dronedarone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Aspirin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Azathioprine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệu pháp ung thư:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hóa trị (bleomycin, busulfan, carmustine (BCNU), cyclophosphamide, cytarabine, docetaxel, etoposide, FOLFOX, gemcitabine, hydroxyurea, irinotecan, leflunomide, methotrexate, nitrosoureas, phác đồ dựa trên oxaliplatin, teniposide, topotecan, vinblastine)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các liệu pháp nhắm mục tiêu (cetuximab, crizotinib, erlotinib, gefitinib, panitumumab, sorafenib)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thuốc ức chế điểm kiểm soát miễn dịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hydralazine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Infliximab."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Interferon alpha/beta."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nitrofurantoin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Paroxetine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rifampicin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sirolimus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sulfasalazine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trimethoprim-sulfamethoxazole."
+    },
+    {
+     "kind": "s",
+     "anchor": "ardsnotdad",
+     "text": "(#2/2) ARDS không có DAD"
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết phế nang lan tỏa (DAH)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi không gây DAD (có lẽ hầu hết các bệnh viêm phổi, bao gồm cả viêm phổi do vi khuẩn điển hình)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi tổ chức hóa (OP)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi tăng bạch cầu ái toan cấp tính (AEP)."
+    },
+    {
+     "kind": "li",
+     "text": "HP cấp tính (viêm phổi quá mẫn)."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng liềm ngực cấp tính."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng thuyên tắc mỡ (chấn thương hoặc sau phẫu thuật chỉnh hình)."
+    }
+   ]
+  },
+  {
+   "title": "Biểu hiện lâm sàng của tổn thương phế nang lan tỏa (DAD)",
+   "en": "clinical presentation of DAD",
+   "anchor": "clinical_presentation_of_DAD",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Biểu hiện chung của tổn thương phế nang lan tỏa (DAD)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân DAD thường có biểu hiện suy hô hấp do thiếu oxy máu (hội chứng lâm sàng của ARDS)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy hô hấp cấp tính thường phát triển trong vòng <3-7 ngày sau khi bị tổn thương cấp tính."
+    },
+    {
+     "kind": "li",
+     "text": "Suy hô hấp thường nặng và cần đặt nội khí quản. Tuy nhiên, đặt nội khí quản không phải lúc nào cũng cần thiết."
+    },
+    {
+     "kind": "li",
+     "text": "Trong số các bệnh nhân ARDS, một số đặc điểm có thể gợi ý sự hiện diện của DAD: (26972901)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ oxy máu nặng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiên trì trong vài ngày (trái ngược với phục hồi trong vòng 1-2 ngày)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm độ giãn nở phổi trên thở máy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chụp CT phù hợp với ARDS (không chỉ thâm nhiễm hai bên trên X quang ngực)."
+    },
+    {
+     "kind": "s",
+     "text": "Viêm phổi kẽ cấp tính (AIP)"
+    },
+    {
+     "kind": "li",
+     "text": "AIP có thể không thể phân biệt được với các trường hợp DAD khác, như được mô tả ở trên. Tuy nhiên, một số khác biệt thường được báo cáo:"
+    },
+    {
+     "kind": "li",
+     "text": "(#1) AIP có thể bán cấp hơn. Một số bệnh nhân có thể có triệu chứng tiến triển trong vài tuần."
+    },
+    {
+     "kind": "li",
+     "text": "(#2) Một bệnh tiền triệu thường xảy ra trước AIP, với các đặc điểm của nhiễm trùng đường hô hấp trên do virus (ví dụ: sốt, ớn lạnh, đau cơ, đau khớp). Điều này có thể được theo sau bởi ho khan và sau đó, suy hô hấp tiến triển nhanh chóng. (Walker 2019)"
+    }
+   ]
+  },
+  {
+   "title": "Đặc điểm hình ảnh của DAD",
+   "en": "radiology of DAD",
+   "anchor": "radiology_of_DAD",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "giai đoạn xuất tiết cấp tính"
+    },
+    {
+     "kind": "li",
+     "text": "Các đục thủy tinh hai mặt (GGO) luôn được nhìn thấy và thường là đặc điểm chủ yếu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêu điểm của các thùy phổi có thể dẫn đến sự xuất hiện địa lý. (Walker 2019)"
+    },
+    {
+     "kind": "li",
+     "text": "Dày liên thùy thường xuyên, chồng lên GGO, dẫn đến một mô hình lát điên. (Walker 2019)"
+    },
+    {
+     "kind": "li",
+     "text": "Hợp nhất cũng có thể xảy ra:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ban đầu, sự đông đặc thường không đồng nhất, nhưng trong giai đoạn sau, nó có xu hướng trở nên đồng nhất hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự đông đặc thường xảy ra chủ yếu ở các phần phụ thuộc của phổi. Tuy nhiên, nó cũng có thể có một phân phối ngoại vi. (Walker 2019)"
+    },
+    {
+     "kind": "s",
+     "text": "Giai đoạn tăng sinh xơ"
+    },
+    {
+     "kind": "li",
+     "text": "Mờ mắt kính mặt đất có thể cải thiện ở một số khu vực."
+    },
+    {
+     "kind": "li",
+     "text": "Các đặc điểm gợi ý xơ hóa có thể tiến triển:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn phế quản kéo và giãn phế quản kéo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các lớp lưới thô có thể được chồng lên trên các vết mờ trên mặt đất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vùng kín nang có thể phát triển (tổ ong)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Sự co thắt của các vùng củng cố với giãn phế quản kéo không nhất thiết biểu hiện xấu đi, nhưng có thể chỉ đơn giản là biểu hiện của quá trình DAD tự nhiên sau đó là phục hồi cuối cùng. (37289644)"
+    },
+    {
+     "kind": "s",
+     "text": "Tổn thương lan đến các vùng phổi trước đó còn nguyên vẹn"
+    },
+    {
+     "kind": "li",
+     "text": "DAD thường tuân theo một mô hình thống nhất về thời gian, như được mô tả ở trên. Tuy nhiên, một số bệnh nhân có thể bị các đợt chấn thương phế nang cấp tính lặp đi lặp lại. Điều này làm cho các khu vực mới của DAD tiết dịch cấp tính xuất hiện ở các phần trước đó của phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Kết quả từ các cơn chấn thương phế nang liên tiếp có thể là một lần chụp có một số khu vực của DAD tăng sinh xơ hóa và các khu vực khác của DAD tiết dịch cấp tính. (37289644)"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt thâm nhiễm mới bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi bệnh viện."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhồi máu phổi, do hậu quả của thuyên tắc phổi."
+    },
+    {
+     "kind": "s",
+     "text": "bất thường dai dẳng mãn tính"
+    },
+    {
+     "kind": "li",
+     "text": "Các phát hiện khác nhau tùy thuộc vào mức độ bệnh và tổn thương phổi thêm do thở máy. Chúng có thể bao gồm: (37289644)"
+    },
+    {
+     "kind": "li",
+     "text": "Mờ không phận dai dẳng (mờ kính mặt đất thường xuyên hơn củng cố)."
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu hình ảnh gợi ý xơ hóa (dải nhu mô, giãn phế quản kéo, hiếm khi là tổ ong)."
+    },
+    {
+     "kind": "li",
+     "text": "Phá hủy nhu mô (khí phế thũng tiêu điểm)."
+    },
+    {
+     "kind": "li",
+     "text": "Sa khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Đôi khi xơ hóa tồn dư được phân bố trước (ảnh hưởng đến \"phổi em bé\", phải chịu xẹp phổi trong khi thở máy)."
+    },
+    {
+     "kind": "p",
+     "text": "Sự tiến triển điển hình của DAD sau phẫu thuật kéo dài để cắt bỏ sarcoma. (A) DAD tiết dịch cấp tính vào ngày hậu phẫu # 7 cho thấy các vết mờ trên kính, củng cố phụ thuộc, dày vách ngăn và các khu vực của lobular sparing. (B) Ngày hậu phẫu # 19 cho thấy DAD tăng sinh xơ, với sự mất thể tích và giãn phế quản kéo. (C) Ngày hậu phẫu # 47 cho thấy sẹo trước chiếm ưu thế còn sót lại nhẹ. (37289644)"
+    },
+    {
+     "kind": "p",
+     "text": "Tổn thương tái phát do liệu pháp miễn dịch cho ung thư biểu mô tế bào gan: (A) DAD tiết dịch cấp tính (B) 5 tuần sau, các vùng ban đầu của DAD đã chuyển sang DAD tăng sinh xơ hóa (với giãn phế quản kéo, như được chỉ định bằng mũi tên dài). Thật không may, các khu vực được tha trước đây hiện đang bị DAD tiết dịch cấp tính (mũi tên ngắn). Bệnh nhân này không sống sót. (37289644)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Nội soi phế quản",
+   "en": "bronchoscopy",
+   "anchor": "bronchoscopy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Vai trò chẩn đoán của nội soi phế quản"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá nhu cầu nội soi phế quản trên cơ sở từng bệnh nhân. Đối với hầu hết bệnh nhân ARDS, nội soi phế quản có hiệu quả tương đối thấp."
+    },
+    {
+     "kind": "li",
+     "text": "Vai trò chính của nội soi phế quản là loại trừ các chẩn đoán thay thế."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán mà nội soi phế quản đặc biệt hữu ích:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết phế nang lan tỏa (ví dụ, do viêm mạch ANCA)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi tăng bạch cầu ái toan cấp tính (AEP)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giảm miễn dịch với nhiễm trùng cơ hội (ví dụ, PJP, aspergillus)."
+    },
+    {
+     "kind": "li",
+     "text": "Rủi ro của nội soi phế quản bao gồm giảm oxy máu trầm trọng hơn, cũng như nguy cơ chấn thương khí áp."
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm điển hình của dịch rửa phế quản phế nang trong DAD"
+    },
+    {
+     "kind": "li",
+     "text": "Số lượng tế bào khác biệt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bạch cầu trung tính thường là dấu hiệu chủ yếu (một dấu hiệu không đặc hiệu trong tổn thương phổi cấp tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đôi khi, số lượng bạch cầu lympho có thể tăng lên."
+    },
+    {
+     "kind": "li",
+     "text": "Tế bào học hiếm khi có thể cho thấy những dấu hiệu gợi ý của DAD:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể thấy các tế bào phổi tăng sản type II không điển hình."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đôi khi có thể nhìn thấy các mảnh màng hyalin."
+    }
+   ]
+  },
+  {
+   "title": "Tìm nguyên nhân hạ đường huyết",
+   "en": "investigation",
+   "anchor": "investigation",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Cuộc điều tra ban đầu phần lớn giống với cách tiếp cận chẩn đoán đối với bệnh nhân ARDS (thảo luận thêm ở đây:).",
+     "links": [
+      [
+       "ards",
+       "evaluation_of_ARDS"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nếu đánh giá ban đầu cho thấy không có nguyên nhân rõ ràng, thì cần phải điều tra chi tiết hơn về các bệnh mô liên kết tiềm ẩn, bao gồm kiểm tra cẩn thận, xem xét các hệ thống và bảng huyết thanh học (thảo luận thêm ở đây:).",
+     "links": [
+      [
+       "ctd-ild",
+       "history_&_physical:_points_of_interest"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán sốc",
+   "en": "diagnosis",
+   "anchor": "diagnosis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chẩn đoán viêm phổi kẽ cấp tính (AIP)"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán AIP là cực kỳ khó khăn (điều này có thể giải thích tại sao rất ít trường hợp được báo cáo trong tài liệu)."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán xác định AIP đòi hỏi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Khởi phát cấp tính của tình trạng thiếu oxy máu nghiêm trọng với thâm nhiễm hai bên (tức là ARDS lâm sàng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Sinh thiết phổi bằng phẫu thuật cho thấy DAD (sinh thiết xuyên phế quản không cung cấp đủ mô)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Đánh giá toàn diện loại trừ bất kỳ nguyên nhân tiềm ẩn nào của DAD."
+    },
+    {
+     "kind": "li",
+     "text": "Thật không may, hầu hết bệnh nhân AIP thường quá yếu để chịu đựng sinh thiết phẫu thuật."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán AIP có thể được xem xét nếu các đặc điểm lâm sàng và X quang gợi ý DAD, và đánh giá toàn diện cho thấy không có nguyên nhân gây DAD."
+    },
+    {
+     "kind": "p",
+     "text": "Sơ đồ minh họa mối liên quan giữa ARDS, DAD (tổn thương phế nang lan tỏa) và AIP (viêm phổi kẽ cấp tính). Lưu ý rằng định nghĩa ARDS đã được sửa đổi để bao gồm những bệnh nhân bị giảm oxy máu ít nghiêm trọng hơn. (23001802)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Xử trí DAD",
+   "en": "management of DAD",
+   "anchor": "management_of_DAD",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Các bước ban đầu"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Chăm sóc hỗ trợ chất lượng cao là điều cần thiết. Điều này về cơ bản giống như đối với bệnh nhân ARDS:",
+     "links": [
+      [
+       "ards",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(2) Bất kỳ nguyên nhân gây bệnh nào cũng cần được điều trị."
+    },
+    {
+     "kind": "s",
+     "text": "steroid +/- liệu pháp ức chế miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, vai trò của steroid vẫn chưa rõ. Phác đồ ức chế miễn dịch tối ưu có thể thay đổi, tùy thuộc vào nguyên nhân gây DAD. Nhìn chung, mô học DAD thường ít đáp ứng steroid hơn OP (viêm phổi tổ chức) hoặc NSIP tế bào (viêm phổi kẽ không đặc hiệu)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi kẽ cấp tính (AIP):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid thường được sử dụng. (Fishman 2023)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân bị bệnh cấp tính, điều này thường bắt đầu bằng một liều methylprednisolone xung. Liệu pháp steroid có thể giảm dần trong vài tuần đến vài tháng. Thật không may, liều steroid tối ưu là không rõ."
+    },
+    {
+     "kind": "li",
+     "text": "DAD do đợt cấp của ILD:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid thường được sử dụng (thảo luận thêm trong chương về đợt cấp của bệnh phổi kẽ:)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có ILD liên quan đến bệnh mô liên kết có thể được hưởng lợi từ các phác đồ ức chế miễn dịch phức tạp (ví dụ, bệnh nhân ILD liên quan đến viêm cơ:).",
+     "links": [
+      [
+       "ctd-ild",
+       "myositis"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

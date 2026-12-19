@@ -1,0 +1,2418 @@
+{
+ "title": "Impella management",
+ "date": "2024-10-14",
+ "sections": [
+  {
+   "title": "Theo dõi Impella hỗ trợ thất trái (LV)",
+   "en": "LV Impella monitoring",
+   "anchor": "LV_Impella_monitoring",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "lab",
+     "text": "[#1/4] giám sát xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Công thức máu toàn phần (thiếu máu có thể phản ánh tan máu hoặc xuất huyết)."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm tán huyết: thảo luận thêm dưới đây",
+     "links": [
+      [
+       "impella",
+       "hemolysis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá tình trạng đông máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi truyền heparin theo quy trình của cơ sở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi mức tiểu cầu."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ số tưới máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lactat."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chức năng thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức độ transaminase."
+    },
+    {
+     "kind": "s",
+     "anchor": "console",
+     "text": "[#2/4] Cài đặt bảng điều khiển Impella"
+    },
+    {
+     "kind": "s",
+     "text": "Thông số Impella"
+    },
+    {
+     "kind": "li",
+     "text": "Mức công suất (P-level)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý: Không giảm xuống dưới P2 (lưu lượng máu ngược dòng có thể xảy ra). (35248330)"
+    },
+    {
+     "kind": "li",
+     "text": "Lưu lượng (L/phút)."
+    },
+    {
+     "kind": "s",
+     "text": "Dạng sóng Impella"
+    },
+    {
+     "kind": "p",
+     "text": "Thuật toán giải thích dạng sóng Impella. (37607271)"
+    },
+    {
+     "kind": "li",
+     "text": "Dòng động cơ xanh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đo lường sức đề kháng với lưu lượng máu qua Impella theo thời gian."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó phải có xung. Dòng động cơ không có xung cho thấy đầu vào và đầu ra của Impella nằm cùng phía với van động mạch chủ, hoặc tâm thất trái của bệnh nhân không co lại."
+    },
+    {
+     "kind": "li",
+     "text": "Tín hiệu vị trí màu đỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ước tính áp suất gần cửa thoát Impella."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó phải giống với dạng sóng áp lực động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây không phải là huyết áp chính xác. Điều trị huyết áp nên dựa trên một đường động mạch riêng biệt hoặc vòng bít huyết áp. (35248330)"
+    },
+    {
+     "kind": "li",
+     "text": "Dạng sóng áp suất LV trắng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ước tính áp suất gần cửa hút gió Impella."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó phải giống như một dạng sóng áp lực thất trái."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về dạng sóng trong mối quan hệ với báo động hút dưới đây:)",
+     "links": [
+      [
+       "impella",
+       "suction_alarms"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "pocus",
+     "text": "[#3/4] POCUS đánh giá vị trí Impella và chức năng tim"
+    },
+    {
+     "kind": "s",
+     "text": "xác nhận vị trí thiết bị"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Độ sâu lý tưởng từ vòng van động mạch chủ (khoảng cách từ vòng van đến đầu vào Impella ở \"đầu cuối của đường ray\"): (35184086)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Impella CP hoặc 5.0: 3 +/- 0,5 cm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Impella 5,5: 4,5 +/- 0,5 cm."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Ống thông nên uốn cong ra khỏi bộ máy hai lá (nó có độ uốn cong 30 độ nội tại) và tránh các cấu trúc trong tim. (35184086)",
+     "compare": "[2] The catheter should bend away from the mitral apparatus (it has an intrinsic 30-degree bend) and avoid intracardiac structures. ( 35184086 )"
+    },
+    {
+     "kind": "li",
+     "text": "[3] Trên siêu âm Doppler, động cơ sẽ tạo ra một mô hình màu khảm rộng. Kiểu này nên được giới hạn ở phía động mạch chủ của van. (35184086)"
+    },
+    {
+     "kind": "li",
+     "text": "[4] Nếu thấy các vi bong bóng trong tâm thất trái, điều này gợi ý hiện tượng hốc, gây tan máu. (32240102) Chẩn đoán phân biệt vi bong bóng bên trái bao gồm shunt từ phải sang trái gây ra vi bong bóng được tạo ra từ truyền tĩnh mạch để đi vào buồng tim bên trái."
+    },
+    {
+     "kind": "li",
+     "text": "(Vị trí dưới mức tối ưu có thể gây tan máu, tổn thương van tim và rối loạn nhịp thất.)"
+    },
+    {
+     "kind": "p",
+     "text": "Trục dài cạnh ức thể hiện vị trí thích hợp. (33815010)"
+    },
+    {
+     "kind": "p",
+     "text": "A = Độ sâu tối ưu (có thể nhìn thấy \"giọt nước mắt\" ở đầu xa của cửa vào Impella). B = Doppler màu tối ưu cho thấy khảm giả tạo trong động mạch chủ nhưng không phải là tâm thất trái. C = Impella quá nông, làm cho giọt nước mắt nằm trên vòng van động mạch chủ. Luôn đảm bảo rằng đầu đuôi lợn của Impella không bị nhầm lẫn với thành phần đầu vào chức năng. D = Xoay vòng của Impella làm cho nó được nghiêng về phía van hai lá. (37607271)"
+    },
+    {
+     "kind": "s",
+     "text": "Ngoài ra, đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng van tim."
+    },
+    {
+     "kind": "li",
+     "text": "Tình trạng huyết động (ví dụ, tiền gánh, chức năng thất phải, chức năng thất trái)."
+    },
+    {
+     "kind": "s",
+     "anchor": "rhc",
+     "text": "[#4/4] thông số catheter tim phải & huyết động"
+    },
+    {
+     "kind": "s",
+     "text": "điền áp lực"
+    },
+    {
+     "kind": "li",
+     "text": "CVP :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lý tưởng nhất là nó sẽ tương đối thấp (mục tiêu CVP < 15 mm). (37345215)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CVP > 8-12 có thể chỉ ra mất bù thất phải (xem PAPi dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Áp suất nêm & PA tâm trương:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp suất làm đầy bên trái cao hợp lý là cần thiết để tránh báo động hút. Nếu dạng sóng áp lực thất trái (LV) trên bảng điều khiển cho thấy áp lực tâm thu bình thường nhưng áp lực tâm trương thấp, điều này gợi ý tiền gánh của bơm Impella không đủ. Tuy nhiên, bạn cũng nên dùng thuốc thông mũi.",
+     "compare": "Reasonably high left-sided filling pressures are needed to avoid suction alarms. If the LV pressure waveform on the console shows normal systolic pressure but low diastolic pressures, this suggests inadequate Impella preload. However, decongestion is also desirable."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp lực nêm mao mạch phổi của ~ 10-15 mm có thể là hợp lý, có thể tương quan gần với áp lực tâm trương PA ~ 15-20 mm. (35474971)"
+    },
+    {
+     "kind": "li",
+     "text": "Nghiệm pháp thay đổi PEEP (giảm hoặc tăng PEEP) có thể cung cấp thêm thông tin về tiền gánh. (37495347)"
+    },
+    {
+     "kind": "s",
+     "text": "chỉ số tưới máu"
+    },
+    {
+     "kind": "li",
+     "text": "Cung lượng tim (thường có thể đặt mục tiêu chỉ số tim CI >2–2,2 L/phút/m²). (35184086)"
+    },
+    {
+     "kind": "li",
+     "text": "SvO2 nên duy trì > 50-60% nếu đo. (35474971, 37345215)"
+    },
+    {
+     "kind": "s",
+     "text": "PAPi (chỉ số nhịp động mạch phổi)",
+     "links": [
+      [
+       "rhc",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "PAPi = (PA tâm thu – PA tâm trương)/CVP."
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu PAPi > ~ 1. (37345215)"
+    },
+    {
+     "kind": "li",
+     "text": "PAPi < 1 ngụ ý suy thất phải nặng."
+    },
+    {
+     "kind": "li",
+     "text": "(Suy thất phải trong bối cảnh LV Impella được thảo luận thêm dưới đây:)",
+     "links": [
+      [
+       "impella",
+       "RV_failure_in_the_context_of_LV_Impella"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "CPO (chỉ số công suất tim)",
+     "links": [
+      [
+       "rhc",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "CPO = [ (MAP-CVP)(CO) ] /451"
+    },
+    {
+     "kind": "li",
+     "text": "CPO bình thường là 0,8-1,1 Watts."
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu CPO > ~ 0,6 (37345215)"
+    },
+    {
+     "kind": "li",
+     "text": "CPO <0,6 W gợi ý mức hỗ trợ cho bệnh nhân chưa đủ."
+    },
+    {
+     "kind": "s",
+     "text": "Bp & hậu tải"
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu MAP > 60 mm, nhưng không quá cao."
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim có thể phản ánh chức năng thất trái tự nhiên."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng huyết áp sẽ làm giảm tốc độ dòng bơm của Impella (nó nhạy cảm với hậu tải). (35120198)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nên dùng liều thuốc vận mạch thấp nhất cần thiết để duy trì tưới máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần phải giải quyết tình trạng quá tải.",
+     "links": [
+      [
+       "chf",
+       "afterload"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Rối loạn đông máu do Impella",
+   "en": "coagulopathy due to Impella",
+   "anchor": "coagulopathy_due_to_Impella",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "nhiều rối loạn đông máu xảy ra"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị chống đông máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền heparin thường được sử dụng cho Impella (thảo luận ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống kết tập tiểu cầu thường được sử dụng sau khi đặt stent mạch vành."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tiểu cầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Impella có thể gây giảm tiểu cầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này đặc biệt khó giải quyết nếu có nhiều thiết bị (ví dụ: Impella + CRRT)."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng von Willebrand mắc phải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cắt bơm Impella và giảm lưu lượng máu xung có thể làm giảm mức độ đa phân tử von Willebrand trọng lượng phân tử cao và yếu tố VIII."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể trầm trọng hơn do dị vị Impella (ví dụ, xoay vòng về phía van hai lá). (37495347)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng von Willebrand mắc phải xảy ra ở hầu hết bệnh nhân trong vòng một ngày sau khi đặt Impella và giải quyết nhanh chóng sau khi ngưng Impella. (35550692)"
+    },
+    {
+     "kind": "li",
+     "text": "DIC do bệnh hệ thống có thể xảy ra ở một số bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Suy gan với sự suy giảm các yếu tố II, V, VII, IX và X có thể xảy ra ít thường xuyên hơn. (37495347)"
+    },
+    {
+     "kind": "li",
+     "text": "Bề mặt dính nhựa có thể làm suy giảm các yếu tố XI và XII. (35550692) Điều này gây ra PTT kéo dài, mà không gây rối loạn đông máu lâm sàng đáng kể."
+    }
+   ]
+  },
+  {
+   "title": "Chống đông",
+   "en": "anticoagulation",
+   "anchor": "anticoagulation",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định chống đông máu"
+    },
+    {
+     "kind": "li",
+     "text": "Nói chung, thuốc chống đông toàn thân với heparin hoặc thuốc chống đông tương tự được sử dụng (ví dụ, bivalirudin hoặc argatroban cho bệnh nhân bị HIT). Thuốc chống đông bổ sung có thể được cung cấp thông qua dung dịch tẩy (tùy thuộc vào các giao thức cục bộ)."
+    },
+    {
+     "kind": "li",
+     "text": "Trong trường hợp chảy máu nặng hoặc chống chỉ định tuyệt đối với thuốc chống đông, thuốc chống đông có thể được giữ.",
+     "compare": "In severe bleeding or absolute contraindication to anticoagulation, anticoagulation can be held."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tốc độ bơm nên được tối đa hóa khi dùng thuốc chống đông máu để tránh các biến cố thiếu máu cục bộ. (39200728)",
+     "compare": "The pump speed should be maximized when anticoagulation is held to avoid ischemic events. ( 39200728 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc sử dụng Impella kéo dài mà không có thuốc chống đông máu có thể là một thách thức. Trong trường hợp chảy máu nặng, nên đánh giá cai Impella. (39200728)"
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi tình trạng kháng đông heparin ở bệnh nhân hỗ trợ tim cơ học"
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận trong chương về ECMO ở đây:",
+     "links": [
+      [
+       "ecmo",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tan máu",
+   "en": "hemolysis",
+   "anchor": "hemolysis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chẩn đoán tan máu đáng kể"
+    },
+    {
+     "kind": "li",
+     "text": "Huyết sắc tố tự do trong huyết tương:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung, hemoglobin tự do <10 mg/dL.",
+     "compare": "Generally, free hemoglobin is <10 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hemoglobin không có huyết tương > 40 mg/dL đảm bảo can thiệp. (35184086, 37607271)",
+     "compare": "Plasma-free hemoglobin >40 mg/dL warrants intervention . ( 35184086 , 37607271 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "50-100 mg/dL cho thấy tan máu vừa phải, trong khi > 100 mg/dL cho thấy tan máu nặng.",
+     "compare": "50-100 mg/dL indicates moderate hemolysis, whereas >100 mg/dL indicates severe hemolysis."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ số tan máu (HI):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các máy phân tích hóa học thường xuyên đo chỉ số này để đánh giá mẫu phân hủy máu. Nó được tính bằng cách thực hiện phép đo quang phổ trên huyết tương, vì vậy về cơ bản nó là một phép đo huyết sắc tố không có huyết tương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ số tan máu tương quan tuyến tính với huyết sắc tố không có huyết tương, với các giá trị có thể cao hơn ~ 1,5 lần so với huyết sắc tố không có huyết tương (hình dưới đây). Nó có thể được sử dụng như một chất thay thế cho huyết sắc tố không có huyết tương."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các xét nghiệm không thể phân biệt giữa tán huyết in vivo và in vitro (do các hiện vật xét nghiệm). Ví dụ, huyết sắc tố và chỉ số tan máu không có huyết tương là các chỉ số chính xác của tan máu - nhưng không chứng minh được liệu nó xảy ra trong cơ thể hay trong ống máu. Nếu nghi ngờ, hãy lặp lại phép vẽ xét nghiệm."
+    },
+    {
+     "kind": "li",
+     "text": "Khám và đánh giá nước tiểu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước tiểu màu hồng có thể xảy ra trong tan máu nặng (nhưng điều này không đặc hiệu vì nó cũng có thể xảy ra với chấn thương Foley nhỏ). (37607271) Đối với bệnh nhân không lọc máu, nước thải lọc có thể chuyển sang màu hồng. (Taha 2024)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm nước tiểu (phân tích hóa học và trầm tích):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hemoglobin nước tiểu có thể nhạy > 90% đối với tán huyết. (27773451)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hemoglobin nước tiểu dương tính không đặc hiệu, vì điều này có thể phản ánh chấn thương foley. Nếu xét nghiệm nước tiểu dương tính với hemoglobin mà không có hồng cầu trong trầm tích, điều này hỗ trợ tán huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Một số trung tâm kiểm tra xét nghiệm tán huyết q6-12 giờ, trong khi các tác giả khác khuyên bạn nên theo dõi hàng ngày. (35474971, 35184086)"
+    },
+    {
+     "kind": "li",
+     "text": "(Các xét nghiệm khác ít hữu ích hơn: Lactate dehydrogenase, bilirubin và haptoglobin đôi khi cũng được theo dõi. Những phương pháp này ít hữu ích hơn trong đánh giá thời gian thực của tán huyết nội mạch. Haptoglobin phát hiện tan máu nhưng không thể định lượng lượng lượng tan máu thực tế đang xảy ra ngay bây giờ ở bệnh nhân. Bilirubin và lactate dehydrogenase có thể bị ảnh hưởng bởi các yếu tố khác nhau ngoài tan máu.)"
+    },
+    {
+     "kind": "p",
+     "text": "Mối tương quan giữa chỉ số tan máu (HI) và huyết sắc tố tự do trong huyết tương. (Zapletal B et al. PMID 38611592)"
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân tan máu"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Vị trí sai (ví dụ, tắc nghẽn một phần của đầu vào hoặc đầu ra). (35184086)"
+    },
+    {
+     "kind": "li",
+     "text": "[2] Báo động hút tâm trương hoặc áp lực tâm trương LV thấp: thảo luận dưới đây",
+     "links": [
+      [
+       "impella",
+       "diastolicsuction"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[3] Liên quan đến bơm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tắc nghẽn dòng chảy thanh lọc (nếu điều này ngừng chảy, hồng cầu sẽ được tiếp xúc trực tiếp với động cơ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết khối bơm (hình thành huyết khối trong Impella)."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Mức hỗ trợ bơm cao hơn (tan máu tương quan trực tiếp với mức P). (37495347)"
+    },
+    {
+     "kind": "li",
+     "text": "[5] Tan máu không liên quan đến Impella (hiếm):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phân tán máu liên quan ECMO."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu hồng cầu hình liềm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Maha (thiếu máu tán huyết vi mạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu tan máu tự miễn. (37495347)"
+    },
+    {
+     "kind": "s",
+     "text": "hậu quả của tan máu"
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương thận cấp tính (hemoglobin tự do gây độc cho thận)."
+    },
+    {
+     "kind": "li",
+     "text": "Co mạch toàn thân (hemoglobin nhặt oxit nitric)."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối (huyết khối gây ra hoạt hóa tiểu cầu và huyết khối động mạch). (35550692)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đột quỵ thiếu máu não."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhồi máu cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm cung cấp oxy cho các mô."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu có thể làm suy giảm chức năng tiểu cầu và thúc đẩy chảy máu."
+    },
+    {
+     "kind": "s",
+     "text": "xử trí tan máu"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Xác nhận vị trí chính xác bằng POCUS. Nguyên nhân gây tan máu có thể bao gồm:",
+     "links": [
+      [
+       "impella",
+       "pocus"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chụp đầu vào vào cấu trúc tim (bao gồm cả xoay vòng Impella về phía bộ máy hai lá)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Impella được đưa vào quá sâu, do đó van động mạch chủ cản trở lối ra."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Giảm mức hỗ trợ Impella nếu có thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu dung nạp được mức P thấp hơn, hãy cân nhắc cai hoàn toàn Impella."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Cân nhắc tối ưu hóa tiền gánh thất trái (LV)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quản lý dịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị suy thất phải (thảo luận dưới đây:)",
+     "links": [
+      [
+       "impella",
+       "RV_failure_in_the_context_of_LV_Impella"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[4] Xem xét huyết khối bơm (có thể được gợi ý bởi áp lực thanh lọc cao, gián đoạn gần đây trong chống đông máu). Điều trị đòi hỏi phải thay thế Impella."
+    },
+    {
+     "kind": "li",
+     "text": "[5] Xem xét nếu giải phẫu của bệnh nhân không đủ để hỗ trợ Impella:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kích thước buồng thất trái nhỏ làm cho tan máu có nhiều khả năng hơn. Một nghiên cứu nhỏ cho thấy góc < 126 độ giữa vòng van động mạch chủ và vòng van hai lá ở góc nhìn 3 buồng đỉnh trên siêu âm tim qua thành ngực dự đoán tan máu kháng trị (hình dưới đây). (32410011)"
+    },
+    {
+     "kind": "li",
+     "text": "[6] Cân nhắc cai thuốc Impella hoặc chuyển sang dùng VA ECMO."
+    },
+    {
+     "kind": "p",
+     "text": "Góc < 126,5 giữa van động mạch chủ và van hai lá ở góc nhìn ba buồng đỉnh có thể dự đoán tan máu có vấn đề. (32410011)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Báo động hút của Impella",
+   "en": "suction alarms",
+   "anchor": "suction_alarms",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "dạng sóng impella bình thường (để so sánh)"
+    },
+    {
+     "kind": "li",
+     "text": "Đường cong áp lực thất và động mạch chủ khớp với nhau trong tâm thu."
+    },
+    {
+     "kind": "li",
+     "text": "Đường cong áp lực tâm thất phải dốc lên trong tâm trương."
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực “tâm trương” thất trái (LV) có thể thấp đến -10 mm (đây không phải là áp lực thực trong thất mà là áp lực máy bơm cảm nhận được)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Báo động hút xảy ra khi áp lực tâm trương thất tính toán dưới -40 mm. (37607271)"
+    },
+    {
+     "kind": "s",
+     "anchor": "diastolicsuction",
+     "text": "báo động hút tâm trương"
+    },
+    {
+     "kind": "s",
+     "text": "nhận biết các sự kiện hút tâm trương"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Áp lực thất trái thấp về mặt bệnh lý trong thời kỳ tâm trương, nhưng phục hồi vào cuối tâm trương."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Huyết áp tâm thu bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Lưu lượng tâm trương thấp (giảm tỷ lệ lưu lượng tối đa đến lưu lượng tối thiểu). (37495347)"
+    },
+    {
+     "kind": "li",
+     "text": "Tầm quan trọng: Báo động hút tâm trương thường cho thấy giảm độ đầy thất."
+    },
+    {
+     "kind": "p",
+     "text": "Van Edom và cộng sự PMID 37495347"
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân của báo động hút tâm trương"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm trở lại tĩnh mạch hệ thống (ví dụ, CVP thấp & áp lực tâm trương PA thấp):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khoảng cách thứ 3."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệt cơ kèm giãn tĩnh mạch toàn thân."
+    },
+    {
+     "kind": "li",
+     "text": "Không tìm thấy nguyên nhân thất bại ở thất phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PAPi < 1,3 tương quan với tán huyết nhiều hơn. (37495347)"
+    },
+    {
+     "kind": "li",
+     "text": "Tamponade."
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực trong lồng ngực quá mức, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PEEP quá nhiều."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tự động bóc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Loạn nhịp thất."
+    },
+    {
+     "kind": "li",
+     "text": "Mức P cao không cần thiết."
+    },
+    {
+     "kind": "s",
+     "text": "xử trí báo động hút tâm trương"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Giảm lưu lượng thiết bị cho đến khi nguyên nhân của sự kiện hút được xác định và quản lý. (35120198)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm lưu lượng thiết bị có thể làm giảm tán huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc tăng co bóp và/hoặc thuốc vận mạch có thể cần phải được tăng nồng độ để bù đắp cho mức độ hỗ trợ giảm."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Cải thiện làm đầy tâm thất với chiến lược lấy bệnh nhân làm trung tâm, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết: hồi sức bằng PRBC và điều trị nguyên nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm thể tích tuần hoàn: hồi sức tinh thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệt mạch: thuốc co mạch liều thấp (ví dụ norepinephrine 2 mcg/phút) có thể gây co thắt tĩnh mạch và cải thiện trở lại tĩnh mạch.",
+     "compare": "Vasoplegia: low-dose vasoconstrictor (e.g., norepinephrine 2 mcg/min) may cause venoconstriction and improve venous return."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng RV: điều trị (ví dụ, thuốc giãn mạch phổi hít, thuốc tăng co bóp).",
+     "links": [
+      [
+       "rv",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(tự động) PEEP quá mức: quản lý máy thở."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Thử tăng nồng độ P sau khi điều trị đã được thực hiện để cải thiện làm đầy thất trái."
+    },
+    {
+     "kind": "s",
+     "anchor": "continuuoussuction",
+     "text": "báo động hút liên tục"
+    },
+    {
+     "kind": "s",
+     "text": "nhận ra các sự kiện hút liên tục"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Áp lực âm tính ở tâm trương và không hồi phục gần cuối tâm trương."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Huyết áp tâm thu thấp. Áp lực tâm thất luôn thấp hơn áp lực động mạch chủ (ngay cả trong tâm thu). Vậy toàn bộ sóng trắng luôn ở dưới sóng đỏ."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Lưu lượng tâm thu và tâm trương thấp. (37495347)"
+    },
+    {
+     "kind": "p",
+     "text": "Van Edom và cộng sự PMID 37495347"
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân của báo động hút liên tục"
+    },
+    {
+     "kind": "li",
+     "text": "Sự sai lệch của Impella (với khu vực đầu vào bị tắc nghẽn)."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối (liên quan đến thiết bị hoặc hít phải huyết khối). Điều này được đề xuất bởi những điều sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[a] Áp lực thanh lọc tăng (thảo luận trong phần dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[b] Động cơ tăng đột biến và/hoặc không ổn định. (35120198)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[c] Tiền sử gần đây không đủ thuốc chống đông máu (ví dụ: anti-Xa <0,2 IU/L). (37495347)",
+     "compare": "[c] Recent history of insufficient anticoagulation (e.g., anti-Xa <0.2 IU/L). ( 37495347 )"
+    },
+    {
+     "kind": "s",
+     "text": "xử trí báo động hút liên tục"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Giảm lưu lượng thiết bị cho đến khi nguyên nhân của sự kiện hút được xác định và quản lý. (35120198)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm lưu lượng thiết bị có thể làm giảm tán huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc tăng co bóp và/hoặc thuốc vận mạch có thể cần phải được tăng nồng độ để bù đắp cho mức độ hỗ trợ giảm."
+    },
+    {
+     "kind": "li",
+     "text": "[2] ☎ Gọi cho tim mạch can thiệp và/hoặc phẫu thuật CT vì điều này thường đòi hỏi phải định vị lại và/hoặc loại bỏ thiết bị."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Siêu âm tim để đánh giá vị trí thiết bị."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Impella định vị lại, trao đổi, hoặc loại bỏ."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Áp lực dịch rửa bơm",
+   "en": "purge pressure",
+   "anchor": "purge_pressure",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "áp lực thanh lọc cao"
+    },
+    {
+     "kind": "li",
+     "text": "Đầu tiên: loại trừ bất kỳ xoắn trong ống hoặc ống thông."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu không thể giải quyết, theo dõi sự gia tăng dòng động cơ, có thể cho thấy sự cố bơm sắp xảy ra."
+    },
+    {
+     "kind": "s",
+     "text": "áp suất thanh lọc thấp"
+    },
+    {
+     "kind": "li",
+     "text": "Đầu tiên: loại trừ bất kỳ rò rỉ trong ống."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu không thể giải quyết, theo dõi sự gia tăng dòng động cơ, có thể cho thấy sự cố bơm sắp xảy ra."
+    }
+   ]
+  },
+  {
+   "title": "Chảy máu tại vị trí đặt thiết bị",
+   "en": "access site bleeding",
+   "anchor": "access_site_bleeding",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "bằng chứng chảy máu tại chỗ có thể bao gồm"
+    },
+    {
+     "kind": "li",
+     "text": "Máu tụ bẹn và/hoặc chảy máu có thể nhìn thấy từ vị trí này."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm huyết sắc tố."
+    },
+    {
+     "kind": "li",
+     "text": "Sốc xuất huyết (ví dụ, hạ huyết áp, áp lực làm đầy thấp)."
+    },
+    {
+     "kind": "s",
+     "text": "đánh giá nên bao gồm"
+    },
+    {
+     "kind": "li",
+     "text": "Khám lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh dấu và đánh giá bất kỳ khối máu tụ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá mạch xa và tưới máu chi."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CBC."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hồ sơ đông máu (ví dụ, nồng độ anti-Xa, fibrinogen)."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT mạch có thể được xem xét, đặc biệt nếu có lo ngại về thoát mạch tích cực do tổn thương động mạch tương đối sâu hơn."
+    },
+    {
+     "kind": "s",
+     "text": "xử trí có thể bao gồm"
+    },
+    {
+     "kind": "li",
+     "text": "☎ Thông báo và thảo luận với tim mạch can thiệp."
+    },
+    {
+     "kind": "li",
+     "text": "☎ Xem xét tư vấn phẫu thuật mạch máu cho xuất huyết thảm khốc."
+    },
+    {
+     "kind": "li",
+     "text": "🙅♂ Cân nhắc việc cầm hoặc đảo ngược thuốc chống đông."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc tăng tốc độ bơm để tránh huyết khối bơm.",
+     "compare": "Consider increasing pump speed to avoid pump thrombosis."
+    },
+    {
+     "kind": "li",
+     "text": "Cung cấp hồi sức PRBC khi cần thiết."
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực thủ công trực tiếp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể tạo áp lực nhẹ xung quanh ống thông Impella, đồng thời bảo vệ góc và vị trí của ống thông Impella."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "KHÔNG làm phẳng góc của Impella; điều này sẽ làm cho chảy máu tồi tệ hơn.",
+     "compare": "Do NOT flatten the angle of the Impella; this will make bleeding worse ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "KHÔNG đặt bao cát hoặc thiết bị FemStop lên Impella.",
+     "compare": "Do NOT place a sandbag or FemStop device on the Impella."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có sẵn các mũi khâu trước khi đóng hoặc thiết bị đóng mạch, chúng có thể được triển khai bằng Tim mạch can thiệp."
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết dai dẳng hoặc khối lượng lớn có thể cần can thiệp bổ sung bằng tim mạch can thiệp hoặc phẫu thuật mạch máu."
+    }
+   ]
+  },
+  {
+   "title": "Các biến chứng khác",
+   "en": "other complications",
+   "anchor": "other_complications",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "mối quan hệ của các thiết bị khác nhau và tốc độ để biến chứng"
+    },
+    {
+     "kind": "li",
+     "text": "Impella 5 và 5,5 có thể làm giảm nguy cơ tan máu nhưng làm tăng nguy cơ biến chứng mạch máu."
+    },
+    {
+     "kind": "li",
+     "text": "Tốc độ Impella nhanh hơn có thể làm giảm nguy cơ huyết khối trong khi tăng nguy cơ tan máu."
+    },
+    {
+     "kind": "s",
+     "text": "Biến chứng mạch máu"
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng mạch máu xảy ra ở ~ 10% bệnh nhân, khoảng một nửa trong số đó có thể cần phẫu thuật mạch máu. (37926367)"
+    },
+    {
+     "kind": "li",
+     "text": "Các loại:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chảy máu tại chỗ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu chi."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ biến chứng mạch máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi già."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giới tính nữ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Béo phì."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh động mạch ngoại biên. (35550692)"
+    },
+    {
+     "kind": "s",
+     "text": "tan máu và tổn thương thận cấp"
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận trong phần trên về tán huyết:",
+     "links": [
+      [
+       "impella",
+       "hemolysis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Các biến chứng khác"
+    },
+    {
+     "kind": "li",
+     "text": "Thiệt hại van:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương cấu trúc van hai lá hoặc van động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hở van hai lá hoặc van động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn nhịp thất (cao tới 18%). (35184086)"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tiểu cầu và rối loạn đông máu (thảo luận ở trên:).",
+     "links": [
+      [
+       "impella",
+       "coagulopathy_due_to_Impella"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm khuẩn liên quan catheter nội mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Đột quỵ thiếu máu não."
+    }
+   ]
+  },
+  {
+   "title": "Cai Impella hỗ trợ thất trái (LV)",
+   "en": "weaning off LV Impella",
+   "anchor": "weaning_off_LV_Impella",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "điều kiện tối ưu cho cai sữa Impella"
+    },
+    {
+     "kind": "li",
+     "text": "Phục hồi các vấn đề cơ bản cần phải chèn Impella."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân không cần hỗ trợ co bóp liều cao."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ lactate <2-3 mM."
+    },
+    {
+     "kind": "li",
+     "text": "Không có dấu hiệu phù phổi do tim hoạt động."
+    },
+    {
+     "kind": "li",
+     "text": "Các thông số huyết động đầy đủ (thảo luận ở trên:)",
+     "links": [
+      [
+       "impella",
+       "rhc"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Cách tiếp cận chung để cai sữa Impella"
+    },
+    {
+     "kind": "li",
+     "text": "Tốc độ dòng chảy có thể giảm trong vài giờ với sự chú ý lâm sàng liên tục đến các thông số sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi các thông số thông tim phải như đã thảo luận ở trên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ lactate (nên duy trì <3 mM)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MAP."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có nhịp tim nhanh hoặc rối loạn nhịp tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có phù phổi do tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chức năng thất trái đầy đủ trên siêu âm tim."
+    },
+    {
+     "kind": "li",
+     "text": "Thường cần phải điều trị tăng cường liệu pháp tăng cường một phần để tạo điều kiện cho việc loại bỏ Impella. (35474971)"
+    },
+    {
+     "kind": "li",
+     "text": "Một khi bệnh nhân ổn định trên P2, Impella có thể được loại bỏ."
+    },
+    {
+     "kind": "s",
+     "text": "Giao thức thử nghiệm sốc DanGer cho cai sữa Impella"
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chí bắt đầu cai sữa:",
+     "compare": "Criteria to initiate weaning :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Chờ 48 giờ để bắt đầu cai sữa (trừ khi có các biến chứng như thiếu máu cục bộ chi hoặc tan máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Bệnh nhân đang dùng ≤2 thuốc tăng co bóp cơ tim với liều dưới các giới hạn sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Dobutamine: ≦ 10 ug/kg/phút.",
+     "compare": "Dobutamine: ≦10 ug/kg/min."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Milrinone ≦ 0,4 ug/kg/phút.",
+     "compare": "Milrinone ≦0.4 ug/kg/min."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Norepinephrine ≦ 0,15 ug/kg/phút.",
+     "compare": "Norepinephrine ≦0.15 ug/kg/min."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Dopamine ≦ 10 ug/kg/phút.",
+     "compare": "Dopamine ≦10 ug/kg/min."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Có ít nhất ba trong số các tiêu chí sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "CI > 2 L/phút/m2."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "SVO2 >55%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lactate <2,5 mM."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "pH > 7,30"
+    },
+    {
+     "kind": "li",
+     "text": "Giao thức cai sữa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm hỗ trợ Impella mỗi giờ theo các bước 0,5 L/phút (điều này thường tương quan với một mức P)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trước mỗi lần giảm, đảm bảo vẫn đáp ứng các tiêu chí trên:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kiểm tra số Swan, khí máu tĩnh mạch hỗn hợp, và nồng độ lactate."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nhân không nên yêu cầu > 2 thuốc co bóp cơ, hoặc thuốc co bóp cơ ở liều trên ngưỡng được liệt kê ở trên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu dung nạp được 1 L/phút dòng Impella, bệnh nhân đã sẵn sàng để loại bỏ."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu cai sữa thất bại:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tái lập cơ sở hỗ trợ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm lượng thuốc tăng co bóp cơ tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không cố gắng cai sữa lại trong 24 giờ.",
+     "compare": "Do not attempt weaning again for 24 hours."
+    }
+   ]
+  },
+  {
+   "title": "Chỉ định và chống chỉ định Impella hỗ trợ thất trái (LV)",
+   "en": "indications & contraindications for LV Impella",
+   "anchor": "indications_&_contraindications_for_LV_Impella",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định cho LV Impella"
+    },
+    {
+     "kind": "li",
+     "text": "Sốc tim (giai đoạn SCAI CD). (39200728)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "SCAI B: Không đủ bệnh để hưởng lợi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "SCAI E: Impella có thể không cung cấp đủ hỗ trợ; xem xét VA ECMO."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân ECMO có chênh áp thất trái (ECPELLA)."
+    },
+    {
+     "kind": "li",
+     "text": "PCI nguy cơ cao."
+    },
+    {
+     "kind": "s",
+     "text": "chống chỉ định với Impella",
+     "compare": "contraindications to Impella"
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ chảy máu cao bất thường:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn đông máu không kiểm soát được."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có khả năng dung nạp thuốc chống đông heparin."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thất hai thất có thể không được hỗ trợ đầy đủ chỉ bằng một LV Impella."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối thất trái (LV)."
+    },
+    {
+     "kind": "li",
+     "text": "Thông liên thất (chống chỉ định yếu; có lo ngại rằng Impella có thể làm trầm trọng thêm shunt phải sang trái, nhưng đây dường như không phải là một vấn đề lớn). (37926367)",
+     "compare": "Ventricular septal defect (weak contraindication; there were concerns that Impella could worsen right-to-left shunting, but this doesn’t seem to be a huge problem). ( 37926367 )"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh van động mạch chủ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hở van động mạch chủ từ trung bình đến nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hẹp động mạch chủ đáng kể (Impella 5 hoặc 5.5 có thể cung cấp lưu lượng cao hơn cung lượng tim tự nhiên, do đó, việc đặt Impella 5 hoặc 5.5 có thể khả thi ngay cả khi nó về cơ bản gây tắc nghẽn van). (37926367)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Van động mạch chủ cơ học."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh cơ tim tắc nghẽn phì đại."
+    },
+    {
+     "kind": "li",
+     "text": "Bóc tách động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "text": "Tamponade."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh động mạch ngoại vi nặng. (35184086, 35120198, 37926367)"
+    },
+    {
+     "kind": "s",
+     "text": "Thử nghiệm sốc DanGer"
+    },
+    {
+     "kind": "li",
+     "text": "Đây là RCT cho thấy lợi ích của Impella (giảm tỷ lệ tử vong sau 180 ngày)."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chí lựa chọn: (40014670)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "STEMI."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HATT < 100 mm hoặc hỗ trợ vận mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm tưới máu cơ quan cuối (lactate > 2,5 và/hoặc SvO2 < 55%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LVEF <45%."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chí loại trừ đáng chú ý:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân sau ngừng tim vẫn bất tỉnh khi đến phòng thí nghiệm cath."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân suy thất phải (RV lớn hơn LV, TAPSE < 1 cm, hoặc thay đổi vách ngăn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian sốc > 24 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các nguyên nhân gây sốc khác (ví dụ, nhiễm trùng huyết, giảm thể tích tuần hoàn, thuyên tắc phổi, sốc phản vệ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc do biến chứng cơ học của NMCT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh van động mạch chủ nặng (hở hoặc hẹp)."
+    },
+    {
+     "kind": "li",
+     "text": "Số bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa số bệnh nhân có NMCT trước (72%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lactat trung vị 4,5 mM (IQR 3,3-7 mM)."
+    },
+    {
+     "kind": "li",
+     "text": "Các khía cạnh có thể đã góp phần vào sự thành công của thử nghiệm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chọc Impella sớm (82% được chọc vào phòng thí nghiệm trước khi tái tưới máu). Tuy nhiên, cho phép đưa vào tối đa 12 giờ sau khi đặt ống thông tim trái.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kỹ thuật tiếp cận mạch máu và đóng cửa an toàn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các giao thức cai sữa và loại bỏ tiêu chuẩn. (39200728)"
+    },
+    {
+     "kind": "li",
+     "text": "Các tác dụng phụ tăng lên ở những bệnh nhân dùng Impella:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chảy máu vừa hoặc nặng (22% so với 12%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu chi (5,6% so với 1,1%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lọc máu (42% so với 26,7%)."
+    }
+   ]
+  },
+  {
+   "title": "Suy thất phải (RV) khi dùng Impella hỗ trợ thất trái (LV)",
+   "en": "RV failure in the context of LV Impella",
+   "anchor": "RV_failure_in_the_context_of_LV_Impella",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Sinh lý học"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân có suy BiV cơ bản, hỗ trợ thất trái có thể làm tăng tiền gánh thất phải và làm trầm trọng thêm suy thất phải."
+    },
+    {
+     "kind": "s",
+     "text": "biểu hiện lâm sàng của rối loạn chức năng thất phải"
+    },
+    {
+     "kind": "li",
+     "text": "Báo động hút của Impella:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn thất phải có thể chèn ép buồng thất trái."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm cung lượng thất phải (RV) có thể làm giảm tiền tải thất trái (LV)."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm cung lượng tim."
+    },
+    {
+     "kind": "s",
+     "text": "chẩn đoán rối loạn chức năng thất phải"
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giãn thất phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm TAPSE (chuyến tham quan tâm thu phẳng hình khuyên ba lá)."
+    },
+    {
+     "kind": "li",
+     "text": "Tắc nghẽn hệ thống (ví dụ, giãn IVC, quét VEXUS)."
+    },
+    {
+     "kind": "li",
+     "text": "Dữ liệu thông tim phải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PAPi < 1."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CVP > 8-12 mm."
+    },
+    {
+     "kind": "s",
+     "text": "điều trị rối loạn chức năng thất phải có thể liên quan đến"
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ dịch bằng lợi tiểu/lọc máu."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc tăng co bóp cơ tim (ví dụ, epinephrine, milrinone)."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tốc độ Impella (nếu có thể). Trong suy BiV, sự hỗ trợ của thất trái có thể lấn át tâm thất phải và kết thúc suy thất phải (với sự gia tăng CVP)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc giãn mạch phổi đường hít."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh áp lực đường thở trung bình quá cao ở những bệnh nhân được đặt nội khí quản.",
+     "compare": "Avoid excessively high mean airway pressures among patients who are intubated."
+    },
+    {
+     "kind": "li",
+     "text": "Việc bổ sung một Impella RV (phần dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm thông tin về cách xử lý sự cố thất bại thất bại thất bại:)",
+     "links": [
+      [
+       "rv",
+       ""
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Impella RP",
+   "en": "Impella RP",
+   "anchor": "Impella_RP",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "vị trí chính xác"
+    },
+    {
+     "kind": "li",
+     "text": "X quang ngực: Đường ra phải ở trên tĩnh mạch phổi, tại chỗ chia đôi động mạch phổi."
+    },
+    {
+     "kind": "li",
+     "text": "TTE: Nếu có thể nhìn thấy trục ngắn động mạch phổi, Impella nên nằm trong động mạch phổi chính (kết thúc gần phân nhánh động mạch phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "TEE:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần thấy lối ra Impella ở PA gần trên góc nhìn giữa thực quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu vào Impella nên được nhìn thấy ở tâm nhĩ phải trên chế độ xem hai lá. (Tham khảo: Abiomed)"
+    },
+    {
+     "kind": "s",
+     "text": "màn hình vị trí"
+    },
+    {
+     "kind": "li",
+     "text": "Tín hiệu vị trí PA: điều này không chính xác về mặt số học."
+    },
+    {
+     "kind": "li",
+     "text": "Lưu lượng bơm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung duy trì > P-6 trừ khi chủ động cai sữa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm lưu lượng đến P-2 khi thao tác bất kỳ ống thông tĩnh mạch nào. (Tham khảo: Abiomed)"
+    },
+    {
+     "kind": "s",
+     "text": "theo dõi huyết động"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc nhắm mục tiêu CVP > 10 mm và PCWP > 10 mm nếu có các sự kiện hút hoặc lo ngại về tan máu."
+    },
+    {
+     "kind": "li",
+     "text": "Sản lượng tim nên được theo dõi bằng cách sử dụng tính toán Fick (sản lượng tim pha loãng không chính xác). (Tham khảo: Abiomed)"
+    },
+    {
+     "kind": "s",
+     "text": "cai sữa"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Thử cai sữa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu bằng cách giảm lưu lượng Impella xuống ~ 2 L/phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau 15-20 phút, đánh giá CVP, chức năng thất phải trên siêu âm tim và huyết động hệ thống."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Cuối cùng cai sữa chậm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu dung nạp, tiếp tục cai đến 0,5 L/phút Lưu lượng Impella (P-1). Ở mức P này, sẽ không còn bất kỳ dòng chảy về phía trước nào qua tim phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đảm bảo heparin hóa đầy đủ nếu bệnh nhân được duy trì ở tốc độ dòng chảy <1,5 L/phút trong một thời gian dài."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Cấy ghép:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Để ở P-2 cho đến khi thuốc chống đông đã hết tác dụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tháo thiết bị. (Tham khảo: Abiomed)"
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và chống chỉ định",
+     "compare": "indications & contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim phải là một dấu hiệu. Các yếu tố có thể liên quan bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chức năng thất phải trên siêu âm tim."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Áp lực tĩnh mạch trung tâm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PAPi < 0,9 có thể gợi ý lợi ích từ Impella RP. (35474971)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(Xem thêm thảo luận về các thông số của ống thông PA xác định suy thất phải ở đây:)",
+     "links": [
+      [
+       "rhc",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ định phổ biến nhất:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hậu MI."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sau phẫu thuật cắt lớp vi tính."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nhân LVAD."
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định:",
+     "compare": "Contraindications :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp phổi nặng (PASP > 60 mm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết khối RV hoặc PA, hoặc thuyên tắc phổi hiện tại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng hoạt động (đặc biệt là với vãng khuẩn huyết)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đã bị tổn thương cơ quan nội tạng nghiêm trọng. (Tham khảo: Abiomed)"
+    }
+   ]
+  },
+  {
+   "title": "Kết hợp ECMO và Impella (ECpella)",
+   "en": "ECMO plus Impella (ecpella)",
+   "anchor": "ECMO_plus_Impella_(ecpella)",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Impella có thể được sử dụng để giải nén tâm thất trái trong bối cảnh VA-ECMO."
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực thất trái tâm thu có thể liên tục thấp hơn áp lực động mạch chủ do tâm thất trái không có khả năng co bóp. Điều này có thể bắt chước một Impella sai vị trí (tức là báo động hút liên tục). (37607271)"
+    },
+    {
+     "kind": "li",
+     "text": "Trong bối cảnh này, các cài đặt Impella có thể được chuẩn độ chủ yếu để đạt được giải nén LV (chứ không phải chống lại cung lượng tim toàn thân, phần lớn được cung cấp bởi mạch ECMO)."
+    },
+    {
+     "kind": "li",
+     "text": "ECMO thường được cai sữa trước, với Impella sau đó cai sữa. (35184086)"
+    }
+   ]
+  },
+  {
+   "title": "Hỗ trợ hai thất bằng BiPella",
+   "en": "BiPella",
+   "anchor": "BiPella",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Các vòng xuyến thất trái và thất phải có thể được sử dụng để hỗ trợ cơ học cho thất trái và thất phải."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này thường được sử dụng cho sốc tim. Thông thường, Impella LV ban đầu được đưa vào, với sự phát triển tiếp theo của suy thất phải. (BiPella rõ ràng không cung cấp hỗ trợ cho oxy hóa hoặc thông khí.)"
+    },
+    {
+     "kind": "li",
+     "text": "Cho đến nay, đây vẫn là một cách tiếp cận thử nghiệm được hỗ trợ bởi chỉ một số ít các báo cáo trường hợp. (33976516) Trước khi leo thang thành BiPella, nên cố gắng điều trị bằng các liệu pháp y tế để điều trị rối loạn chức năng RV (ví dụ, thuốc giãn mạch phổi hít, có thể bao gồm cả sự kết hợp của cả oxit nitric hít và epoprostenol hít).",
+     "links": [
+      [
+       "rv",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Dòng chảy qua cả hai thiết bị cần được quản lý song song, với những nỗ lực để phù hợp với chức năng RV và LV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dòng RP Impella quá mức có thể thúc đẩy suy thất trái (PCWP tăng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dòng Impella LV quá mức có thể làm tăng CVP và thúc đẩy thất bại RV."
+    },
+    {
+     "kind": "s",
+     "text": "So sánh sơ bộ BiPella vs. VA ECMO"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của BiPella:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh oxy hóa/thông khí khác biệt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh giãn thất trái."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể dễ dàng giảm thang hơn (ví dụ, nếu RV cải thiện tương đối nhanh, RP có thể được loại bỏ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm nguy cơ thiếu máu cục bộ chi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm nguy cơ đột quỵ (có lẽ?)."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của VA ECMO:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cho phép hỗ trợ huyết động mạnh mẽ hơn (cao hơn cho suy hai thất nặng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hỗ trợ một phần cho quá trình oxy hóa máu và thông khí."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tan máu ít gặp vấn đề hơn."
+    }
+   ]
+  },
+  {
+   "title": "Mẫu kiểm tra thiết bị khi đi buồng đa chuyên khoa",
+   "en": "multidisciplinary device rounds template",
+   "anchor": "multidisciplinary_device_rounds_template",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Các bước ban đầu"
+    },
+    {
+     "kind": "li",
+     "text": "Nhóm nghiên cứu: (Tim mạch, hồi sức tim phổi, CT)."
+    },
+    {
+     "kind": "li",
+     "text": "Thiết bị: (Impella 5.5; Impella CP; RP Flex)."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định: (suy thất phải; suy thất trái; suy BiV)."
+    },
+    {
+     "kind": "li",
+     "text": "Phân nhóm sốc tim (NMCT cấp; suy tim mạn mất bù; sốc tim sau mổ tim; nguyên nhân cấp tính không do thiếu máu cục bộ của sốc tim; khác)."
+    },
+    {
+     "kind": "li",
+     "text": "Ngày thiết bị?"
+    },
+    {
+     "kind": "s",
+     "text": "Khám bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "text": "Tưới máu toàn cầu (ví dụ: thời gian nạp mao mạch, nhiệt độ cực đoan, lốm đốm)?"
+    },
+    {
+     "kind": "li",
+     "text": "Tưới máu khu trú xa vị trí chọc kim Impella?"
+    },
+    {
+     "kind": "li",
+     "text": "Khám thần kinh."
+    },
+    {
+     "kind": "li",
+     "text": "Là trang web thiết bị sạch/khô/nguyên vẹn?"
+    },
+    {
+     "kind": "s",
+     "text": "Cài đặt thiết bị:"
+    },
+    {
+     "kind": "li",
+     "text": "P-level?"
+    },
+    {
+     "kind": "li",
+     "text": "Dòng thiết bị?"
+    },
+    {
+     "kind": "li",
+     "text": "Dạng sóng đầy đủ?"
+    },
+    {
+     "kind": "s",
+     "text": "Huyết động học bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "text": "Liều thuốc vận mạch và thuốc tăng co bóp cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim và nhịp tim."
+    },
+    {
+     "kind": "li",
+     "text": "Số huyết động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CVP."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp suất PA."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PAPI (mục tiêu > 1)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CI (mục tiêu > 2)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CPO (mục tiêu > 0,6)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "SVR."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MAP (mục tiêu thông thường 60-80 mm)."
+    },
+    {
+     "kind": "s",
+     "text": "Những phát hiện siêu âm tim mới nhất:"
+    },
+    {
+     "kind": "li",
+     "text": "Định vị thiết bị?"
+    },
+    {
+     "kind": "li",
+     "text": "Chức năng tim tự nhiên?"
+    },
+    {
+     "kind": "s",
+     "text": "Dữ liệu từ máy thở"
+    },
+    {
+     "kind": "li",
+     "text": "PEEP."
+    },
+    {
+     "kind": "li",
+     "text": "FiO2."
+    },
+    {
+     "kind": "li",
+     "text": "Thể tích khí lưu thông."
+    },
+    {
+     "kind": "li",
+     "text": "ABG và/hoặc đo oxy máu."
+    },
+    {
+     "kind": "s",
+     "text": "Huyết học:"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống kết tập tiểu cầu?"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống đông máu? (Bao gồm giá trị UFH mới nhất.)"
+    },
+    {
+     "kind": "li",
+     "text": "Hemoglobin?"
+    },
+    {
+     "kind": "li",
+     "text": "Số lượng tiểu cầu?"
+    },
+    {
+     "kind": "li",
+     "text": "Các thông số đông máu khác có liên quan."
+    },
+    {
+     "kind": "s",
+     "text": "Dữ liệu xét nghiệm:"
+    },
+    {
+     "kind": "li",
+     "text": "Tan máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Màu nước tiểu?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm tán huyết trên chất điện giải huyết thanh?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LDH? (ít hữu ích hơn cho đánh giá thời gian thực; thảo luận thêm ở trên).",
+     "links": [
+      [
+       "impella",
+       "lab"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Axit lactic? (mục tiêu <2,5 mM)"
+    },
+    {
+     "kind": "li",
+     "text": "Độ bão hòa oxy tĩnh mạch hỗn hợp? (mục tiêu > 55%)"
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm chức năng gan?"
+    },
+    {
+     "kind": "li",
+     "text": "BUN và Cr?"
+    },
+    {
+     "kind": "li",
+     "text": "pH? (mục tiêu > 7,3)"
+    },
+    {
+     "kind": "s",
+     "text": "I/O:"
+    },
+    {
+     "kind": "li",
+     "text": "Lượng nước tiểu trong 24 giờ qua?"
+    },
+    {
+     "kind": "li",
+     "text": "Cân bằng dịch trong 24 giờ qua?"
+    },
+    {
+     "kind": "li",
+     "text": "Xu hướng I/O trong vài ngày?"
+    },
+    {
+     "kind": "s",
+     "text": "Biến chứng liên quan đến thiết bị?"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tưới máu đầu xa?"
+    },
+    {
+     "kind": "li",
+     "text": "Chảy máu chỗ đó?"
+    },
+    {
+     "kind": "li",
+     "text": "Bằng chứng tan máu?"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn nhịp tim?"
+    },
+    {
+     "kind": "li",
+     "text": "Sự kiện hút thường xuyên?"
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá toàn cầu:"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp SCAI?",
+     "links": [
+      [
+       "chf",
+       "SCAI_SHOCK_classification"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hỗ trợ thiết bị đầy đủ?"
+    },
+    {
+     "kind": "li",
+     "text": "Quá trình bệnh tiềm ẩn có cải thiện không?"
+    },
+    {
+     "kind": "s",
+     "text": "Kế hoạch:"
+    },
+    {
+     "kind": "li",
+     "text": "Kế hoạch ngắn hạn?"
+    },
+    {
+     "kind": "li",
+     "text": "Kế hoạch tổng thể? (ví dụ: cầu nối phục hồi/VAD/ghép)"
+    },
+    {
+     "kind": "li",
+     "text": "Kế hoạch dự phòng cho các biến chứng có thể lường trước?"
+    }
+   ]
+  }
+ ]
+}

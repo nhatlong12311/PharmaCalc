@@ -1,0 +1,1480 @@
+{
+ "title": "APRV (Airway Pressure Release Ventilation)",
+ "date": "2026-11-01",
+ "sections": [
+  {
+   "title": "Chỉ định và chống chỉ định",
+   "en": "indications & contraindications",
+   "anchor": "indications_&_contraindications",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Sau đây không phải là chỉ định tuyệt đối cũng không phải là chống chỉ định tuyệt đối. Những đặc điểm này cần được xem xét trong bối cảnh lâm sàng lớn hơn của bệnh nhân để xác định đánh giá tổng thể về rủi ro so với lợi ích của APRV.",
+     "compare": "The following are not absolute indications nor absolute contraindications. These features should be considered in the greater clinical context of the patient to determine an overall judgment regarding risks versus benefits of APRV."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định"
+    },
+    {
+     "kind": "li",
+     "text": "Tuyển dụng, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ARDS: tuyển dụng vi mô."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chính xác những bệnh nhân ARDS nào có thể được hưởng lợi từ APRV là không rõ ràng và gây tranh cãi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tỷ lệ P/F <80 thường được sử dụng như một chỉ định cho ECMO, vì vậy đây có thể là một điểm chuẩn thô để xem xét thử nghiệm APRV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xẹp phổi thùy phổi: tuyển dụng vĩ mô."
+    },
+    {
+     "kind": "li",
+     "text": "Đào thải dịch tiết:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khả năng APRV tạo ra sự chênh lệch dòng thở vào/thở ra thúc đẩy sự thanh thải bài tiết là vô song so với bất kỳ phương thức thông khí cơ học xâm lấn nào khác. Khả năng kết hợp để thúc đẩy giải phóng dịch tiết và tuyển dụng mô phổi là nổi bật cho việc cắm chất nhầy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Xem thêm về cơ chế sinh lý làm sạch đường thở tại đây.)",
+     "links": [
+      [
+       "airway-clearance",
+       "aprv"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bất đồng bộ giữa bệnh nhân và máy thở"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây không phải là chỉ định chính của APRV, nhưng có thể là lợi ích phụ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân không đáp ứng thuận lợi với thở máy thông thường, có thể dùng thử APRV trước khi liệt. Trong một số trường hợp, APRV có thể tạo điều kiện cho dung nạp máy thở và do đó tránh được nhu cầu tê liệt và/hoặc an thần sâu (cả hai đều có nguy cơ gây ra các tác dụng phụ đáng kể).",
+     "compare": "For a patient failing to respond favorably to conventional mechanical ventilation, it may be reasonable to trial APRV before paralysis. In some cases, APRV may facilitate ventilator tolerance and thereby avoid the need for paralysis and/or deep sedation (both of which carry significant iatrogenic risks)."
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh phổi tắc nghẽn (COPD, hen suyễn):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có autoPEEP do bệnh phổi tắc nghẽn có thể không đáp ứng tốt với APRV do không đủ thời gian để cho phép thở ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một lợi ích chính của APRV là tuyển dụng phổi. Điều này thường không phải là một vấn đề đối với bệnh nhân bị bệnh phổi tắc nghẽn nghiêm trọng (những người có thể bị autoPEEP và hyperinflation - vấn đề ngược lại)."
+    },
+    {
+     "kind": "li",
+     "text": "Mô phổi không thể tái tạo:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh lý phổi là khu trú và không thể thu nhận (ví dụ, ung thư ngăn chặn vĩnh viễn phế quản), áp dụng áp lực cao sẽ làm quá mức mô phổi tốt mà không giúp mô phổi bị bệnh. Điều này có thể làm trầm trọng thêm tình trạng oxy hóa bằng cách tạo ra lưu lượng máu ưu tiên qua phổi bị bệnh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số bệnh nhân mắc bệnh phổi tiến triển có thể không thể tuyển dụng và không thể đáp ứng thuận lợi với APRV (ví dụ, ARDS tăng sinh xơ hóa sau những ngày thở máy thông thường). Có thể cần thử nghiệm APRV ở những bệnh nhân như vậy, nhưng nếu không có cải thiện trong vòng ~ 6-12 giờ, APRV khó có thể giúp ích."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thất phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ thể tích tuần hoàn."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng khoang bụng (tăng áp lực lồng ngực có thể thúc đẩy hội chứng đa khoang)."
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực nội sọ tăng (ICP):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng áp lực lồng ngực có thể làm giảm dẫn lưu tĩnh mạch, do đó, tăng ICP là chống chỉ định tương đối với APRV.",
+     "compare": "Elevated thoracic pressure may impair venous drainage, so ICP elevation is a relative contraindication to APRV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có máy theo dõi ICP, thử nghiệm APRV sẽ an toàn hơn. (33456934)"
+    },
+    {
+     "kind": "li",
+     "text": "Tràn khí màng phổi và rò phế quản màng phổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn khí màng phổi chưa được điều trị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rò phế quản phổi với rò khí đáng kể liên tục."
+    },
+    {
+     "kind": "s",
+     "text": "APRV và tư thế nằm sấp"
+    },
+    {
+     "kind": "li",
+     "text": "APRV và thở máy sấp không loại trừ lẫn nhau; trên thực tế, chúng có thể hoạt động rất tốt cùng nhau. (12699507) Đặc biệt đối với bệnh nhân ARDS lưng, tư thế nằm sấp có thể giúp thu nhận mô phổi lưng. APRV có thể giúp giữ cho mô phổi này mở sau khi bệnh nhân trở lại vị trí bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Về mặt logic, bệnh nhân thường sấp khi thở máy thông thường. Sau khi bệnh nhân đã được đặt thuốc, APRV có thể được bắt đầu. (33456934)"
+    }
+   ]
+  },
+  {
+   "title": "Các thông số thông khí",
+   "en": "parameters",
+   "anchor": "parameters",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "phigh",
+     "text": "P Cao"
+    },
+    {
+     "kind": "li",
+     "text": "Phạm vi: Thông thường ~ 15-35 cm (cao hơn 35 cm hiếm khi có thể được yêu cầu trong béo phì sâu sắc)."
+    },
+    {
+     "kind": "li",
+     "text": "P ban đầu cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển từ thông khí theo chu kỳ thể tích sang APRV: bắt đầu P Cao ở áp suất cao nguyên. (41709908)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển từ thông khí theo chu trình áp suất sang APRV: bắt đầu P Cao ở áp suất đỉnh. (41709908)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu lại:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bắt đầu từ khoảng 25 cm là hợp lý theo nguyên tắc chung."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cân nhắc bắt đầu điều trị ở mức thấp và sau đó tăng dần P High sau 5-10 phút, một khi đã rõ ràng bệnh nhân có thể dung nạp huyết động APRV."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "P cao có thể ước tính dựa trên BMI và mức độ nghiêm trọng của tình trạng thiếu oxy máu. Trong ARDS, chọn P High dựa trên mức độ nặng của ARDS (20-24 cm đối với ARDS nhẹ, 25-29 cm đối với ARDS vừa hoặc 26-30 cm đối với ARDS nặng). (41709908) Bệnh nhân có BMI cao hơn có thể yêu cầu P cao hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Vấn đề với P cao quá mức (tức là, quá căng thẳng):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá mức P High có thể làm tăng thể tích thủy triều của hơi thở máy (VT) quá mức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "P High quá mức có thể làm quá tải các phế nang chức năng, làm giảm lưu lượng máu qua chúng. Điều này thực sự có thể làm giảm oxy hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "P High quá mức có thể làm suy giảm huyết động do gây ra tổn thương tủy phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(X quang ngực có thể giúp chẩn đoán quá áp phổi; thảo luận dưới đây.)"
+    },
+    {
+     "kind": "li",
+     "text": "Vấn đề với P cao không đầy đủ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "P thấp Cao có thể làm giảm thể tích thủy triều của hơi thở máy (VT) quá mức (ví dụ: < 5 cc/kg).",
+     "compare": "Low P High may decrease the tidal volume of the machine breath (V T ) excessively (e.g., <5 cc/kg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các phế nang đã được huy động bị xẹp trở lại dẫn đến giảm oxy máu, tổn thương do xẹp phế nang (phế nang đóng mở lặp đi lặp lại) và giảm độ giãn nở của phổi."
+    },
+    {
+     "kind": "s",
+     "anchor": "plow",
+     "text": "P Thấp"
+    },
+    {
+     "kind": "li",
+     "text": "Luôn đặt P Low = không. (41709908)"
+    },
+    {
+     "kind": "s",
+     "anchor": "thigh",
+     "text": "T High (tốc độ thở của máy)"
+    },
+    {
+     "kind": "li",
+     "text": "T High chỉ đơn giản là cách bạn đặt tần số thở máy (AKA thở ra, AKA thở máy kích hoạt, AKA thở ra)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tần số hơi thở của máy = 60/[T Cao + T Thấp] 60/T Cao"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "T Cao = [Tần số hơi thở của máy]/60 - T Thấp (Tần số máy)/60"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xấp xỉ T Thấp tới ~ 0,5 giây:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T Cao 2 giây → 24 máy thở/phút."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T Cao 2,5 giây → 20 lần thở máy/phút."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T Cao 3 giây → 17 lần thở máy/phút."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T Cao 4 giây → 13 máy thở/phút."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T Cao 5 giây → 11 máy thở/phút."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T Cao 6 giây → 9 máy thở/phút."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T Cao 8 giây → 7 máy thở/phút."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "T Cao 10 giây → 6 lần thở máy/phút."
+    },
+    {
+     "kind": "li",
+     "text": "T High ban đầu sẽ phụ thuộc vào nhu cầu phút của bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển từ chế độ khác: Cân nhắc sử dụng T High để phù hợp với nhịp thở trước đó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu lại: Xem xét tần số thở của máy, sau đó chọn T High cho phù hợp. Thông thường, T High ban đầu là 2-4 giây là hợp lý để nhắm mục tiêu nhịp thở ~ 24-13 nhịp thở/phút. (35953213)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi phổi được kích thích và hiệu quả thông khí được cải thiện, bạn thường có thể tăng T High (cần ít hơi thở hơn để đạt được độ thanh thải CO2 đầy đủ)."
+    },
+    {
+     "kind": "li",
+     "text": "Vấn đề nếu T High quá ngắn (tốc độ hô hấp của máy quá cao):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá nhiều hơi thở giải phóng có thể dẫn đến giảm hồi phục (bằng cách giảm áp lực đường thở trung bình). T cực thấp Giá trị cao (~ 1,5 giây) có thể khiến luồng khí hít vào không bao giờ đạt đến trạng thái ổn định trước khi thở lần sau, điều này rất không mong muốn. (41709908)",
+     "compare": "Too many release breaths may lead to de-recruitment (by lowering the mean airway pressure). Extremely low T High values (~1.5 seconds) may cause inspiratory airflow to never reach steady state before the next breath, which is very undesirable. ( 41709908 )"
+    },
+    {
+     "kind": "li",
+     "text": "Vấn đề nếu T High quá dài (tốc độ hô hấp của máy quá thấp):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lần xả áp quá ít có thể gây tăng CO₂ máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá ít nhịp thở có thể gây mệt mỏi cho bệnh nhân bằng cách chuyển quá nhiều công việc lên bệnh nhân. (Hít thở sâu là những gì cung cấp hỗ trợ cơ học để hỗ trợ công thở của bệnh nhân. Vì vậy, nếu T High quá dài, máy thở sẽ không hỗ trợ được nhiều cho công thở của bệnh nhân)."
+    },
+    {
+     "kind": "s",
+     "anchor": "tlow",
+     "text": "T Thấp"
+    },
+    {
+     "kind": "li",
+     "text": "Nói chung, bắt đầu từ ~ 0,3-0,5 giây (với giá trị thấp hơn cho ARDS nặng hơn). (41709908)"
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận chung để thiết lập T thấp: Điều chỉnh liên tục T thấp để nhắm mục tiêu tốc độ dòng chảy cuối thở ra bằng 75% tốc độ dòng chảy đỉnh thở ra. (27207149)"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm T thấp (để tốc độ dòng chảy cuối cùng là > 75% tốc độ dòng chảy cao điểm):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm T Low là bảo vệ phổi (nó sẽ không gây ra xẹp phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuy nhiên, giảm quá mức T thấp sẽ làm cho hơi thở ra (V T) quá nhỏ, dẫn đến thông khí không hiệu quả. Máy thở không hỗ trợ nhiều cho việc thải CO2 và do đó làm giảm công thở của bệnh nhân. Trên lâm sàng, tình trạng này có thể biểu hiện bằng tăng CO₂ máu và/hoặc tăng công hô hấp quá mức."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng T thấp (để tốc độ dòng chảy cuối cùng là <75% tốc độ dòng chảy cao điểm):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất cứ khi nào có thể, tránh tăng T thấp, vì điều này có thể gây ra sự thoái hóa, xẹp phổi theo chu kỳ và mất bảo vệ phổi.",
+     "compare": "⚠️ Whenever possible, avoid increasing T Low , as this may cause derecruitment, cyclic atelectasis, and loss of lung protection."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặc biệt nếu tốc độ dòng chảy cuối thở ra là ≦ 50% tốc độ dòng chảy đỉnh, APRV có thể không còn bảo vệ phổi nữa. Nếu T Low quá dài, APRV có thể làm tổn thương phổi."
+    },
+    {
+     "kind": "s",
+     "anchor": "fio2",
+     "text": "FiO2"
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu từ ~ 100% ban đầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này tối ưu hóa oxy hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oxy là một chất giãn mạch phổi, do đó FiO2 cao hơn có thể cải thiện chức năng RV."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng cường giảm FiO2 xuống mức bão hòa ~ 88-94%."
+    },
+    {
+     "kind": "li",
+     "text": "Việc chuẩn độ FiO2 liên tục và tích cực đến giá trị thấp nhất có thể cho phép FiO2 đóng vai trò là \"đồng hồ hủy tuyển dụng\"."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nhu cầu FiO2 tăng, điều này gợi ý sự thoái hóa hoặc suy giảm phổi khác (ví dụ, tràn khí màng phổi)."
+    },
+    {
+     "kind": "s",
+     "anchor": "supportbreathing",
+     "text": "hỗ trợ cho hơi thở bệnh nhân bắt đầu"
+    },
+    {
+     "kind": "li",
+     "text": "Máy thở Drager hoặc Puritan Bennett: đảm bảo bật tính năng Tự động bù ống (ATC). Điều này sẽ cung cấp một áp lực phù hợp để vượt qua sự kháng ống nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Với máy thở không có chức năng tự động bù sức cản của ống nội khí quản, bổ sung áp lực hỗ trợ 2-5 cm. (41709908)"
+    }
+   ]
+  },
+  {
+   "title": "Khởi đầu thông khí APRV",
+   "en": "initiation of APRV",
+   "anchor": "initiation_of_APRV",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1] tối ưu hóa trạng thái axit-bazơ chuyển hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc điều trị NAGMA bằng bicarbonate đường tĩnh mạch để nhắm mục tiêu nồng độ bicarbonate bình thường/cao (~ 24-30 mM)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cho truyền bicarbonate đường tĩnh mạch > 5-10 phút trước khi bắt đầu dùng APRV, để CO2 được cung cấp cùng với bicarbonate đường tĩnh mạch có thể được loại bỏ trước khi chuyển sang APRV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không được điều trị, nhiễm toan chuyển hóa có khoảng trống anion bình thường (NAGMA) sẽ khiến việc đạt mức pH thích hợp trở nên khó khăn hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bicacbonat huyết thanh cao hơn sẽ làm giảm thời gian thông khí cần thiết để đạt được. Điều này làm giảm việc cung cấp năng lượng cơ học cho phổi, do đó bảo vệ phổi."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về pH trong ARDS là đây.)",
+     "links": [
+      [
+       "ards",
+       "ventilation_goal_&_permissive_hypercapnia"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[2] Ổn định huyết động"
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh nhân sẽ giảm huyết áp do tăng áp lực đường thở, giảm trở lại tĩnh mạch và/hoặc tăng sức cản mạch máu phổi (PVR)."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét bắt đầu dùng thuốc giãn mạch phổi dạng hít (có thể cải thiện tình trạng thiếu oxy máu và chức năng thất phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc truyền dịch tĩnh mạch cho những bệnh nhân bị giảm thể tích."
+    },
+    {
+     "kind": "s",
+     "text": "[3] đặt trên APRV"
+    },
+    {
+     "kind": "li",
+     "text": "Cài đặt bắt đầu được thảo luận ở trên:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "P Cao",
+     "links": [
+      [
+       "aprv",
+       "phigh"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "P Thấp",
+     "links": [
+      [
+       "aprv",
+       "plow"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "T cao",
+     "links": [
+      [
+       "aprv",
+       "thigh"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "T Thấp",
+     "links": [
+      [
+       "aprv",
+       "tlow"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FiO2",
+     "links": [
+      [
+       "aprv",
+       "fio2"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[4] đánh giá ngay sau khi bắt đầu điều trị APRV"
+    },
+    {
+     "kind": "li",
+     "text": "a] Ổn định huyết động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thỉnh thoảng, bệnh nhân sẽ ngừng thở ~ 5-15 phút sau khi bắt đầu dùng APRV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi huyết động rất cẩn thận (ví dụ, kiểm tra huyết áp mỗi phút cho bệnh nhân không có đường động mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "b. Khí oxy hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc tuyển dụng cần có thời gian sau khi bắt đầu dùng APRV, vì vậy không nhất thiết phải mong đợi oxy hóa cải thiện ngay lập tức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đôi khi, áp lực đường thở tăng lên ban đầu làm quá mức chức năng phổi, gây ra tình trạng oxy hóa xấu đi. Trong trường hợp này, giảm P High thực sự có thể cải thiện oxy hóa. Theo thời gian, việc tuyển dụng phổi nên xảy ra lý tưởng, cho phép dung nạp P cao hơn."
+    },
+    {
+     "kind": "li",
+     "text": "c] Thông khí phút:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "So sánh thời gian thở máy trước và sau khi chuyển sang APRV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cố gắng đưa bệnh nhân đến gần thời điểm thông khí phút trước (nếu có thể)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đảm bảo rằng bệnh nhân có thông khí hợp lý cao phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra ABG/VBG sau 30-60 phút để xác định độ pH thích hợp."
+    },
+    {
+     "kind": "li",
+     "text": "d. An thần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân hoàn toàn thụ động trên máy thở, hãy xem xét an thần giảm dần để thúc đẩy một số hô hấp tự phát."
+    }
+   ]
+  },
+  {
+   "title": "Theo dõi",
+   "en": "monitoring",
+   "anchor": "monitoring",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "oxygenation",
+     "text": "[#1/5] oxy hóa"
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi độ bão hòa oxy"
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi như bình thường (đo độ bão hòa oxy trong máu nói chung là đủ)."
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu oxy hóa trong ARDS:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ bão hòa oxy 88-95%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PaO2 55-80 mm. (10793162)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Mục tiêu oxy hóa trong ARDS được thảo luận thêm ở đây.)",
+     "links": [
+      [
+       "ards",
+       "oxygenation_goal"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Đánh giá oxy hóa được thảo luận thêm ở đây.)",
+     "links": [
+      [
+       "vbg",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tiếp cận giảm oxy máu"
+    },
+    {
+     "kind": "li",
+     "text": "Các chẩn đoán cần phân biệt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bỏ rơi hoặc quá căng thẳng:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hít thở không đủ P Cao và/hoặc quá nhiều hơi thở ra có thể gây ra sự thất bại."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Quá tải: Quá mức P cao gây ra quá tải phế nang chức năng (làm xấu đi shunt bằng cách thúc đẩy lưu lượng máu qua phế nang bị sụp đổ). Điều này có thể xảy ra sớm sau khi bắt đầu APRV. Nếu phổi được hút thành công, nó sẽ tự hết theo thời gian."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cung lượng tim thấp làm giảm độ bão hòa oxy tĩnh mạch hỗn hợp, do đó máu chảy qua phổi bị bệnh có độ bão hòa thấp hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Shunt trái sang phải trong tim qua lỗ bầu dục (điều này có nhiều khả năng xảy ra ở bệnh nhân tăng áp phổi, do tăng áp lực bên phải)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy hô hấp giảm oxy máu cơ bản (ví dụ, viêm phổi tiến triển)."
+    },
+    {
+     "kind": "li",
+     "text": "Thăm dò:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "X-quang ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phổi POCUS để loại trừ tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "POCUS tim bao gồm một nghiên cứu bong bóng (đánh giá suy thất phải, shunt trong tim, cung lượng tim thấp)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu vấn đề là do tuyển dụng thì điều chỉnh APRV để cải thiện tuyển dụng. Các biện pháp can thiệp tiềm năng có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm T thấp nếu tốc độ dòng thở ra cuối là <75% tốc độ dòng thở ra đỉnh hoặc nếu hơi thở ra > 8-10 cc/kg.",
+     "compare": "Reduce T Low if end-expiratory flow rate is <75% of peak expiratory flow rate or if release breath is >8-10 cc/kg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng P cao 1-2 cm nếu < 30 cm (hoặc <35 cm ở bệnh béo phì). Đây là cách hiệu quả nhất để tăng áp lực đường thở trung bình và thúc đẩy tuyển dụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng T High 0,5-1 giây. Điều này làm tăng áp lực đường thở trung bình (nhưng có thể làm giảm số lần thở ra và do đó làm giảm hỗ trợ máy thở)."
+    },
+    {
+     "kind": "s",
+     "anchor": "volumedump",
+     "text": "[#2/5] Thể tích khí lưu thông và thông khí phút"
+    },
+    {
+     "kind": "s",
+     "text": "thể tích thủy triều của hơi thở giải phóng (VT)"
+    },
+    {
+     "kind": "li",
+     "text": "V T quá nhỏ (<5 cc/kg):",
+     "compare": "V T too small (<5 cc/kg) :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này sẽ không cho phép giải phóng CO2 đầy đủ. Để dễ tính, bạn nên đo thể tích thủy triều ít nhất 5 cc/kg. (41709908)",
+     "compare": "This will not allow for adequate CO2 clearance. As a rough guide, aim for a tidal volume of at least 5 cc/kg. ( 41709908 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#1] Đảm bảo T Low được đặt chính xác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#2] Cân nhắc tăng P High."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#3] Phương án cuối cùng: xem xét tăng T Low. (41709908)"
+    },
+    {
+     "kind": "li",
+     "text": "V T quá cao (> 10 cc/kg): (38085878)",
+     "compare": "V T is too high (>10 cc/kg) : ( 38085878 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng V T có thể phản ánh sự phục hồi và tăng sinh phổi, vì vậy đây thường là một dấu hiệu thuận lợi. Tuy nhiên, thể tích quá mức cũng có thể phản ánh tình trạng quá tải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#1] Đảm bảo cài đặt T Low đúng (lưu lượng cuối thì thở ra phải ≥75% lưu lượng ban đầu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#2] Xem xét giảm P High."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[#3] Xem xét giảm T thấp."
+    },
+    {
+     "kind": "s",
+     "text": "Thông khí phút (MV e)"
+    },
+    {
+     "kind": "li",
+     "text": "Thông khí phút bình thường là khoảng ~ 6-8 lít/phút. Bệnh nhân bị bệnh phổi, tăng chuyển hóa, hoặc trọng lượng lớn hơn cần thông khí nhiều hơn để làm sạch CO2 đầy đủ."
+    },
+    {
+     "kind": "li",
+     "text": "Nên thường xuyên theo dõi diễn biến của thông khí phút vì những thay đổi của thông số này có thể báo hiệu sớm nhiều vấn đề."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu thông khí phút rất thấp (ví dụ, <4 lít/phút), nhiều khả năng bệnh nhân bị tăng CO2 máu. Điều này có thể là kết quả của việc hỗ trợ thông khí không đầy đủ và/hoặc quá nhiều thuốc an thần."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu thông khí phút rất cao (ví dụ,> 12 lít/phút), bệnh nhân có thể lo lắng hoặc tăng thông khí không gian chết (ví dụ, do thuyên tắc phổi)."
+    },
+    {
+     "kind": "s",
+     "anchor": "ph",
+     "text": "[#3/5] Đánh giá thông khí qua pH và pCO2"
+    },
+    {
+     "kind": "s",
+     "text": "giám sát yêu cầu ABG/VGB"
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm tra ABG/VBG ~ 30 phút sau khi bắt đầu APRV. Cân nhắc lặp lại điều này sau ~ 6 giờ, vì việc tuyển dụng trong vài giờ có thể xảy ra và cải thiện thông khí."
+    },
+    {
+     "kind": "li",
+     "text": "Ở bệnh nhân ARDS, áp dụng chiến lược cho phép tăng CO2 máu (xem thêm phần toan máu bên dưới)."
+    },
+    {
+     "kind": "li",
+     "text": "(⚠ Ở bệnh nhân thở máy chế độ APRV, etCO2 không dự đoán chính xác PaCO2. Do pha xả áp bị rút ngắn nên không có đoạn bình nguyên phế nang để đánh giá. Do đó, chỉ sử dụng etCO2 như một công cụ theo dõi xu hướng thô.)"
+    },
+    {
+     "kind": "s",
+     "text": "Toan máu do tăng CO₂ máu"
+    },
+    {
+     "kind": "li",
+     "text": "[Bước #1] Đánh giá và điều trị bất kỳ toan chuyển hóa nào:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cách tốt nhất để cải thiện pH thường là điều chỉnh trạng thái axit chuyển hóa/bazơ (ví dụ, bicarbonate đường tĩnh mạch cho nhiễm toan chuyển hóa không có khoảng trống anion). Đẩy bicarbonate đến ~ 30 mEq/dL giúp đạt được độ pH thích hợp dễ dàng hơn rất nhiều. Điều này làm giảm thông khí cần thiết trong phút, do đó làm giảm cung cấp năng lượng cơ học cho phổi (làm cho thông khí bảo vệ phổi nhiều hơn).",
+     "compare": "The best way to improve pH is often to manipulate the metabolic acid/base status (e.g., IV bicarbonate for non-anion-gap metabolic acidosis). Pushing bicarbonate to ~30 mEq/dL makes achieving an adequate pH vastly easier. This reduces required minute ventilation, thereby reducing mechanical power delivery to the lung (making ventilation more lung-protective)."
+    },
+    {
+     "kind": "li",
+     "text": "[Bước 2] Đặt mục tiêu pH hợp lý (cân nhắc chiến lược cho phép tăng CO₂ máu):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chấp nhận nhiễm toan nhẹ (ví dụ pH >7,2) thường là biện pháp tối ưu để bảo vệ phổi (cho phép tăng CO₂ máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(Xem thêm về chiến lược chấp nhận tăng CO2 máu tại đây.)",
+     "links": [
+      [
+       "ards",
+       "ventilation_goal_&_permissive_hypercapnia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân dung nạp PaCO2 cao và lâm sàng tốt, cách tiếp cận tốt nhất thường là để yên."
+    },
+    {
+     "kind": "li",
+     "text": "[Bước #3] Cố gắng tăng thông khí phút"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân không thở tự nhiên, cai thuốc an thần để khuyến khích thở tự nhiên hơn (xem \"nỗ lực của bệnh nhân\" dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm T High sẽ làm tăng tần suất giải phóng, do đó làm tăng thông khí phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng P High có thể cải thiện việc tuyển dụng và tăng thể tích thủy triều. (33456934)"
+    },
+    {
+     "kind": "s",
+     "text": "Kiềm máu do giảm CO₂ máu"
+    },
+    {
+     "kind": "li",
+     "text": "[Bước #1] Xem xét liệu có nhiễm kiềm chuyển hóa cần được điều trị hay không:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm kiềm chuyển hóa cấp tính (ví dụ, do lợi tiểu) nên được điều trị khi cần thiết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiềm chuyển hóa mạn tính thường do tăng CO2 máu mạn tính. Trong trường hợp này, thường nên lấy nồng độ bicarbonat nền của bệnh nhân làm mục tiêu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm về kiềm chuyển hóa là ở đây).",
+     "links": [
+      [
+       "metabolic-alkalosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[Bước #2] Giảm CO2 máu có thể cho thấy tình trạng bệnh nhân đã cải thiện và bệnh nhân đã sẵn sàng cai máy thở. Cân nhắc cai APRV (thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "[Bước #3] Các biện pháp can thiệp giảm thể tích thủy triều:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm T Low để giảm thể tích thở ra (thông số này có thể có tác dụng mạnh nhất đối với pCO2 ở những bệnh nhân không thở tự nhiên nhiều)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng T High để giảm số lần thở ra."
+    },
+    {
+     "kind": "s",
+     "anchor": "effort",
+     "text": "[#4/5] nỗ lực của bệnh nhân"
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ phần trăm thông khí trong phút được cung cấp bởi hơi thở tự nhiên của bệnh nhân được hiển thị bởi máy thở. Lượng thông khí lý tưởng được cung cấp bởi bệnh nhân phụ thuộc vào bối cảnh lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "~ 10-30% có thể là mục tiêu tốt cho bệnh nhân cực kỳ ốm yếu (ví dụ, bệnh nhân ARDS có P/F < 150 và P Cao > 24 cm). Khi P High > 24 cm, các nỗ lực tự phát quá mức (> 30%) có thể gây ra áp lực qua phổi quá mức. (34593706)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "~ 30-60% có thể là mục tiêu tốt cho bệnh nhân ít bị bệnh hơn (ví dụ: bệnh nhân ARDS có P/F > 150 và P Cao ≦ 24 cm)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân không tự thở:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử làm sáng thuốc an thần để kích thích hô hấp tự nhiên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bạn có thể đang làm cho bệnh nhân thở quá nhiều (giảm pCO2 quá nhiều). Trong trường hợp đó, cân nhắc cai máy thở (ví dụ, tăng T High)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân đang đóng góp quá nhiều vào công thở, họ có thể trở nên mệt mỏi theo thời gian."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc thêm thuốc an thần nếu bệnh nhân lo lắng/kích động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc bổ sung hoặc tăng liều opioid dùng khi cần (PRN) để thực hiện chiến lược cho phép tăng CO₂ máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc điều trị nhiễm toan chuyển hóa (để giảm nhu động hô hấp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc tăng hỗ trợ thông khí (ví dụ, giảm T High để cung cấp hơi thở giải phóng nhiều hơn)."
+    },
+    {
+     "kind": "s",
+     "anchor": "cxr",
+     "text": "[#5/5] X quang ngực"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá các dấu hiệu của siêu lạm phát. Thông thường, vòm của cơ hoành phải đạt tối đa ở đường giữa xương đòn. Chuyển động trong của đỉnh này có thể cho thấy sự tăng lạm phát. (41709908)"
+    },
+    {
+     "kind": "s",
+     "anchor": "flowangle",
+     "text": "(góc giảm tốc dòng chảy ngoài trời)"
+    },
+    {
+     "kind": "li",
+     "text": "Góc hoàn hảo trong phổi bình thường có thể là ~ 45 độ."
+    },
+    {
+     "kind": "li",
+     "text": "Góc thấp (đường cong dòng chảy \"dốc\") có thể phản ánh sự rút lui hoặc hạn chế (ví dụ ARDS, hội chứng khoang bụng - ví dụ ở trên bên phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Đường cong lưu lượng góc cao (đường cong phẳng) có thể phản ánh sự giãn nở quá mức hoặc tắc nghẽn (ví dụ: co thắt phế quản hoặc dịch tiết trong đường thở lớn)."
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi góc có thể hữu ích hơn giá trị tuyệt đối. Ví dụ, góc tăng đột ngột có thể báo hiệu tắc nghẽn đường thở cấp tính."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Cai thông khí APRV",
+   "en": "weaning off APRV",
+   "anchor": "weaning_off_APRV",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "lời mở đầu: cai sữa trong APRV là khó khăn"
+    },
+    {
+     "kind": "li",
+     "text": "Cách lý tưởng để cai thở APRV vẫn chưa được biết."
+    },
+    {
+     "kind": "li",
+     "text": "Các hướng dẫn sử dụng APRV đã công bố thường bỏ qua việc cai thuốc."
+    },
+    {
+     "kind": "li",
+     "text": "Không có phương pháp một kích thước phù hợp với tất cả cho cai APRV. Cai nghiện phụ thuộc rất nhiều vào lý do APRV được khởi xướng. Ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu APRV được sử dụng như một chiến lược tuyển dụng cho xẹp phổi thùy, một khi phổi được bơm lại, thì cai sữa có thể khá tích cực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu APRV được sử dụng cho ARDS nặng, thì nên cai thuốc dần dần."
+    },
+    {
+     "kind": "s",
+     "text": "cai APRV nên tuân theo các nguyên tắc cơ bản giống như các phương thức thông khí khác"
+    },
+    {
+     "kind": "li",
+     "text": "Trong trường hợp không có bằng chứng mạnh mẽ về cai APRV, hãy sử dụng các nguyên tắc chung về cai thở máy (được thảo luận trong chương về cai thuốc ở đây).",
+     "links": [
+      [
+       "extubation",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Vào thập niên 1980, các nhà nghiên cứu đã thử nghiệm phương pháp giảm dần và liên tục mức hỗ trợ của máy thở cho đến khi không còn hỗ trợ. Nó đã thất bại. Dần dần cai máy thở đến không hỗ trợ là một khái niệm thất bại vì hai lý do:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Bệnh nhân đôi khi hồi phục nhanh hơn chúng ta nghĩ. Do đó, cai dần dần có thể trì hoãn rút nội khí quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Giảm dần hỗ trợ thông khí sẽ khiến bệnh nhân phải hỗ trợ thông khí tối thiểu trong một thời gian dài. Điều này có thể dẫn đến kiệt sức cơ hoành. Sau khi kiệt sức cơ hoành, phục hồi cơ bắp có thể mất 1-2 ngày."
+    },
+    {
+     "kind": "li",
+     "text": "Do đó, cách tiếp cận hiện đại để cai thở máy là cung cấp mức hỗ trợ máy thở thoải mái, không gây mê. Chúng tôi ngắt hỗ trợ này bằng các thử nghiệm thở tự phát riêng biệt, trong đó hỗ trợ máy thở đột ngột giảm xuống gần như bằng không. Chúng tôi theo dõi tỉ mỉ các thử nghiệm thở tự nhiên để ngăn ngừa mệt mỏi cơ hoành quá mức, suy giảm hoặc các tác dụng phụ khác do hỗ trợ máy thở không đầy đủ. Một RCT đã chỉ ra rằng các thử nghiệm thở tự phát, tích cực, riêng biệt là an toàn và hiệu quả cho bệnh nhân dùng APRV. (28936695)"
+    },
+    {
+     "kind": "li",
+     "text": "Một số thử nghiệm APRV sớm cho thấy APRV làm tăng thời gian thở máy. Điều này có lẽ phản ánh việc áp dụng các chiến lược cai thở máy APRV đã lỗi thời, trong đó mức hỗ trợ của máy thở được giảm dần liên tục về 0 thay vì thực hiện từng nghiệm pháp thở tự nhiên riêng biệt."
+    },
+    {
+     "kind": "s",
+     "text": "chiến lược tổng thể để cai APRV"
+    },
+    {
+     "kind": "li",
+     "text": "STEP 1 :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bước đầu tiên trong cai thở máy APRV là giảm P cao và tăng T cao cho đến khi máy thở chỉ hỗ trợ vừa phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm dưới đây.)",
+     "links": [
+      [
+       "aprv",
+       "initialreduction"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "BƯỚC 2A: Từ APRV đi thẳng đến SBT:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một cách để cai thuốc APRV là chuyển trực tiếp từ hỗ trợ APRV vừa phải sang thử nghiệm thở tự nhiên. Chiến lược này phù hợp với các nguyên tắc cai máy thở nói chung, như đã thảo luận ở trên. Điều này cũng đã được kiểm chứng trong thử nghiệm của Zhou và cộng sự. (28936695)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuy nhiên, điều này khiến nhiều bác sĩ không thoải mái. Nó có thể gây nhầm lẫn và có thể trì hoãn cai sữa nếu nhân viên không quen thuộc với nó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm dưới đây.)",
+     "links": [
+      [
+       "aprv",
+       "sbtreadiness"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "BƯỚC 2B: Chuyển từ thở APRV sang thở máy thông thường:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với các khoa hồi sức tích cực có ít kinh nghiệm về APRV, có thể dễ dàng chuyển từ APRV sang thông khí thông thường (với PEEP cao). Sau đó, máy thở có thể được cai bằng các quy trình cai sữa tiêu chuẩn của ICU. (33456934)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm dưới đây.)",
+     "links": [
+      [
+       "aprv",
+       "transitionconventional"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "initialreduction",
+     "text": "[STEP #1] giảm ban đầu trong cài đặt APRV"
+    },
+    {
+     "kind": "li",
+     "text": "Mặc dù P High và T High đôi khi được thao tác đồng thời (thả và kéo căng), điều này phụ thuộc vào sinh lý của từng bệnh nhân và nơi bạn bắt đầu."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm P cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "P High được chuẩn độ chủ yếu chống lại oxy hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngừng P cao khi FiO2 là ~ 40-50%. Nếu giảm P High làm tăng yêu cầu FiO2 lên > 50%, điều này gợi ý sự suy giảm. Cân nhắc tăng P High và cố gắng cai sữa sau đó. (33456934)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử cai sữa P High xuống còn ~18 cm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ cai P cao phụ thuộc vào mức độ bệnh và bối cảnh lâm sàng của bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Kéo dài T cao (giảm số lượng hơi thở máy):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kéo dài T High làm giảm hơi thở của máy và hỗ trợ máy thở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng T High càng tốt, dựa trên công thở của bệnh nhân (trong khi tránh thở nhanh, thể tích thủy triều nhỏ hoặc suy hô hấp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cố gắng tăng T High lên ~6 giây (~10 lần thở máy/phút). Để tránh hỗ trợ máy thở không đầy đủ gây mệt mỏi cơ hoành, tránh tăng T High cao hơn ~ 6 giây.",
+     "compare": "Try to increase T High to ~6 seconds (~10 machine breaths/minute). To avoid inadequate ventilator support causing diaphragmatic fatigue, avoid increasing T High much higher than ~6 seconds."
+    },
+    {
+     "kind": "s",
+     "anchor": "sbtreadiness",
+     "text": "[STEP #2a] cai thuốc trực tiếp từ APRV thông qua SBT (thử nghiệm thở tự phát)"
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá mức độ sẵn sàng cho nghiệm pháp thở tự nhiên (SBT)"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Chỉ định đặt nội khí quản đã được giải quyết/cải thiện:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Luôn luôn xem xét lý do tại sao bệnh nhân được đặt nội khí quản ban đầu."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Oxy hóa đầy đủ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FiO2 ≤ ~40-50%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "P Cao là ≤ ~ 18 cm."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Thông khí đầy đủ"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "T High là ≧ 6 giây."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PaCO2 là bình thường (hoặc ở mức cơ bản mạn tính của bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ bicarbonate là bình thường (hoặc ở mức cơ bản mạn tính của bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "pH ≧ 7,25 (38939038)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông khí phút thấp một cách hợp lý (> 10-15 L/phút có thể không bền vững). (39234223)"
+    },
+    {
+     "kind": "li",
+     "text": "[4] Tim mạch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim và nhịp tim là đủ (ví dụ, nhịp tim < 140 b/m)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không dùng thuốc vận mạch mức độ cao (ví dụ: <15 mcg/phút norepinephrine).",
+     "compare": "Not on high-level vasopressors (e.g., <15 mcg/min norepinephrine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có thiếu máu cơ tim cục bộ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Quá tải thể tích không phải là chống chỉ định với SBT, nhưng bệnh nhân nên được chủ động lợi tiểu để duy trì áp lực làm đầy nội mạch thấp trong khi rút ống nội khí quản.)",
+     "compare": "(Volume overload isn’t a contraindication to SBT, but patients should be actively diuresed to maintain low intravascular filling pressures during extubation.)"
+    },
+    {
+     "kind": "li",
+     "text": "[5] Thần kinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có thể kích thích (lý tưởng là làm theo lệnh, nhưng đây không phải là yêu cầu tuyệt đối, đặc biệt ở những bệnh nhân bị chấn thương thần kinh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân nên thở tự nhiên với tốc độ hợp lý (ví dụ: 10-25 nhịp thở/phút). Mục tiêu là một bệnh nhân bình tĩnh nhưng tỉnh táo. Điều này có thể được tạo điều kiện bằng cách giảm đau đầy đủ."
+    },
+    {
+     "kind": "s",
+     "text": "Thông số SBT"
+    },
+    {
+     "kind": "li",
+     "text": "Chế độ ưu tiên: CPAP với ATC (bù ống tự động)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Áp lực CPAP: ~ 8 cm có thể là hợp lý."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong béo phì, có thể hợp lý để thực hiện SBT với áp lực 10-14 cm và sau đó rút nội khí quản trực tiếp vào BiPAP."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Nếu máy thở không cung cấp ATC, thì bạn chỉ có thể sử dụng thử nghiệm hỗ trợ áp suất tiêu chuẩn, được thảo luận ở đây).",
+     "links": [
+      [
+       "extubation",
+       "designingsbt"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "FiO2 được chuẩn độ chống bão hòa oxy (nhưng không lớn hơn ~ 50%)."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian dùng thử: có thể ~ 2 giờ. SBT dài hơn bình thường (~ 2 giờ) có thể là an toàn nhất để đánh giá việc trì hoãn tuyển dụng."
+    },
+    {
+     "kind": "s",
+     "text": "tiếp cận bệnh nhân đi qua hoặc thất bại một SBT"
+    },
+    {
+     "kind": "li",
+     "text": "Các khía cạnh khác của cai máy thở được thảo luận ở đây.",
+     "links": [
+      [
+       "extubation",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "transitionconventional",
+     "text": "[STEP #2b] chuyển từ APRV sang thông khí thông thường"
+    },
+    {
+     "kind": "s",
+     "text": "đối số để chuyển sang thông khí quy ước"
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi cải thiện, APRV có thể không còn cần thiết nữa. Tại thời điểm này, APRV có thể gây nhầm lẫn nhiều hơn giá trị."
+    },
+    {
+     "kind": "li",
+     "text": "Đôi khi, APRV có thể khuyến khích các bác sĩ cai thở máy quá chậm, kéo dài thời gian thở máy."
+    },
+    {
+     "kind": "s",
+     "text": "xem xét chuyển sang thông khí hỗ trợ áp lực (PSV)"
+    },
+    {
+     "kind": "li",
+     "text": "Tại thời điểm này, bệnh nhân nói chung là tỉnh táo và kích hoạt máy thở. Chế độ hỗ trợ áp suất (PSV) có thể là lý tưởng vì nó thúc đẩy đồng bộ máy thở (bằng cách cho phép bệnh nhân điều khiển nhịp thở và thể tích dòng chảy)."
+    },
+    {
+     "kind": "li",
+     "text": "Một thiết lập ban đầu có thể là: (33456934)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PEEP cao (ví dụ: ~ 15 cm PEEP)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặt áp suất lái (△ P) đến ~ 10 cm để cung cấp hỗ trợ đầy đủ và tránh mệt mỏi.",
+     "compare": "Set driving pressure (△P) to ~10 cm to provide adequate support and avoid fatigue."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi bệnh nhân ổn định với PSV, giảm PEEP theo dung nạp dựa trên oxy hóa. Trong thời gian này, duy trì áp suất lái ở mức ~ 10 cm để cung cấp hỗ trợ cơ học thoải mái, không gây khó chịu."
+    },
+    {
+     "kind": "li",
+     "text": "Khi PEEP thấp một cách hợp lý (có lẽ ~ 10 cm), bắt đầu thực hiện SBT (thử nghiệm thở tự phát) theo các quy trình thông thường (được thảo luận thêm ở đây).",
+     "links": [
+      [
+       "extubation",
+       ""
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  }
+ ]
+}

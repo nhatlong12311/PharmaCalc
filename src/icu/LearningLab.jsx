@@ -1,5 +1,5 @@
 import {useEffect, useRef} from 'react';
-import {ArrowLeft, ChevronRight, GraduationCap, X} from 'lucide-react';
+import {ArrowLeft, BookOpenText, ChevronRight, GraduationCap, X} from 'lucide-react';
 import {language} from '../i18n/locale.js';
 import {matchesText} from './catalog.js';
 import labDocument from '../../docs/icu-lab/ICU-Lab-Viet.html';
@@ -26,10 +26,13 @@ function validProgress(data){
   return valid(data?.cases,86,/^[MTEI][0-9]{2}$/)&&
     valid(data?.lessons,369,/^(?:[0-9]{2}\.|[A-ZĐ])[0-9]{2}$/);
 }
-export function LearningLab({frame,onReturn,onClose}){
+export function LearningLab({frame,onReturn,onClose,reading,onRead}){
   const english=language==='en';
   const heading=useRef(null);
-  useEffect(()=>{heading.current?.focus({preventScroll:true})},[]);
+  useEffect(()=>{
+    if(!reading)heading.current?.focus({preventScroll:true});
+    frame.current?.contentWindow?.postMessage({type:'icu:reading',reading},'*');
+  },[frame,reading]);
   useEffect(()=>{
     function receive({source,data}){
       if(!source||source!==frame.current?.contentWindow)return;
@@ -42,6 +45,7 @@ export function LearningLab({frame,onReturn,onClose}){
     return ()=>window.removeEventListener('message',receive);
   },[frame,onReturn]);
   function restore(){
+    frame.current.contentWindow.postMessage({type:'icu:reading',reading},'*');
     let saved={cases:[],lessons:[]}, persistent=false;
     try{
       const stored=JSON.parse(localStorage.getItem(progressKey));
@@ -52,10 +56,11 @@ export function LearningLab({frame,onReturn,onClose}){
       type:'icu:restore',cases:saved.cases,lessons:saved.lessons,persistent
     },'*');
   }
-  return <div className="drawer-in">
+  return <div className={reading?'drawer-in lab-hidden':'drawer-in'}>
     <div className="drawer-top">
       <button type="button" className="icon-btn" aria-label={english?'Back to ICU guide':'Trở lại sổ tay'} onClick={onReturn}><ArrowLeft size={21}/></button>
-      <h2 id="drawer-title" ref={heading} tabIndex="-1">{english?en:vi}</h2>
+      <h2 id={reading?undefined:'drawer-title'} ref={heading} tabIndex="-1">{english?en:vi}</h2>
+      <button type="button" className="ib-open" onClick={onRead}><BookOpenText size={17}/>IBCC</button>
       <button type="button" className="icon-btn" aria-label={english?'Close ICU guide':'Đóng sổ tay'} onClick={onClose}><X size={22}/></button>
     </div>
     <iframe ref={frame} className="icu-learning-frame" title={english?'ICU Lab in Vietnamese':'ICU Lab tiếng Việt'}

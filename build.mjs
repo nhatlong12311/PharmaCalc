@@ -2,6 +2,7 @@ import {build} from 'esbuild';
 import {createHash} from 'node:crypto';
 import {readFile,writeFile,mkdir,copyFile} from 'node:fs/promises';
 import sharp from 'sharp';
+import {packIBCC} from './scripts/ibcc.mjs';
 
 await mkdir('dist',{recursive:true});
 const {outputFiles}=await build({
@@ -40,6 +41,7 @@ const pack=await readFile('public/handbook.pack');
 if(pack.length<=32||pack.toString('ascii',0,4)!=='PDK1')throw Error('Cần có gói OCR đã mã hóa.');
 const sha=createHash('sha256').update(pack).digest('hex');
 await writeFile('dist/handbook.pack',pack);
+const ibcc=await packIBCC();
 const html=hosted=>`<!doctype html>
 <html lang="vi"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -50,6 +52,7 @@ const html=hosted=>`<!doctype html>
 ${hosted?'<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes">':''}
 <style>${css}</style></head><body>
 <div id="app"></div><noscript>Vui lòng bật JavaScript để dùng PharmaDesk.</noscript>
+${ibcc}
 <script id="pharma-database" type="application/octet-stream" data-format="gcm" data-sha256="${sha}">${hosted?'':pack.toString('base64')}</script>
 <script>${hosted?'/*LOCAL_DOWNLOADS*/':''}
 ${js.replace(/<\/script/gi,'<\\/script')}

@@ -1,0 +1,2900 @@
+{
+ "title": "Immune-related adverse events from checkpoint inhibitors",
+ "date": "2025-12-20",
+ "sections": [
+  {
+   "title": "Lưu ý khi đánh giá người bệnh đã dùng thuốc ức chế điểm kiểm soát miễn dịch",
+   "en": "general considerations when evaluating ill patients who received checkpoint inhibitors",
+   "anchor": "general_considerations_when_evaluating_ill_patients_who_received_checkpoint_inhibitors",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Các điểm chính khi đánh giá người bệnh"
+    },
+    {
+     "kind": "s",
+     "text": "[#1/3] Phân loại thuốc ức chế điểm kiểm soát miễn dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế PD-1:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nivolumab."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pembrolizumab."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cemiplimab."
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế PD-Ligand 1 (PD-L1):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atezolizumab."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "- Avelumab."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Durvalumab."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế CTLA-4 (thường gây ra nhiều irAE hơn phong tỏa PD-1): (34724392)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ipilimumab."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tremelimumab."
+    },
+    {
+     "kind": "s",
+     "text": "[#2/3] Các đánh giá cơ bản cần cân nhắc"
+    },
+    {
+     "kind": "li",
+     "text": "Bảng điều khiển xét nghiệm: xem xét, tùy thuộc vào biểu hiện lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất điện giải, bao gồm canxi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm chức năng gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiên cứu đông máu (INR, PTT)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ cortisol (nếu suy thượng thận là có thể)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TSH & T4 tự do."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Creatine kinase +/- troponin (đánh giá viêm cơ tim/viêm cơ tim)."
+    },
+    {
+     "kind": "li",
+     "text": "Khám thực thể có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "POCUS để đánh giá viêm cơ tim hoặc tràn dịch màng ngoài tim."
+    },
+    {
+     "kind": "s",
+     "text": "[#3/3] chẩn đoán phân biệt cần xem xét"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh cấp tính hoàn toàn không liên quan đến ác tính."
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng của chính khối u ác tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiến triển trực tiếp của bệnh (ví dụ, chèn ép tủy sống, hội chứng SVC)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Biến chứng gián tiếp từ bệnh ác tính (ví dụ, bệnh huyết khối tĩnh mạch)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá trình cận ung thư (ví dụ, tăng canxi máu, viêm não)."
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng của hóa trị/xạ trị thông thường ở những bệnh nhân tiếp xúc với điều này:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độc tính của thuốc (ví dụ, viêm phổi do bức xạ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng cơ hội."
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng của liệu pháp miễn dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các tác dụng phụ liên quan đến miễn dịch (IRAE)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bùng phát bất kỳ bệnh thấp khớp tiềm ẩn nào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng viêm phục hồi miễn dịch (IRIS) gây ra bệnh lao tiềm ẩn trước đây biểu hiện lâm sàng. (29427804)"
+    },
+    {
+     "kind": "s",
+     "text": "Tổng quan về các biến cố bất lợi liên quan đến miễn dịch (irAEs)"
+    },
+    {
+     "kind": "s",
+     "text": "Lưu ý chung về các biến cố bất lợi liên quan đến miễn dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Các chất ức chế điểm kiểm soát có thể dẫn đến các phản ứng miễn dịch tăng hoạt, không được điều hòa giống như các bệnh tự miễn (ví dụ, bệnh viêm ruột, bệnh phổi kẽ). Trong một số trường hợp, có thể có mầm bệnh xâm chiếm và phản ứng miễn dịch quá mức đối với các mầm bệnh như vậy cũng có thể gây viêm."
+    },
+    {
+     "kind": "li",
+     "text": "Những sự kiện này thường rời rạc và chỉ liên quan đến một cơ quan. Tuy nhiên, một số có xu hướng xảy ra cùng nhau"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "M 3: Viêm cơ, nhược cơ và viêm cơ tim thường gặp cùng nhau và có thể gây ra tỷ lệ tử vong cao. (34172516)"
+    },
+    {
+     "kind": "li",
+     "text": "Bất kỳ cơ quan nào cũng có thể bị ảnh hưởng, với các vị trí phổ biến nhất là da, đại tràng, thượng thận, phổi và gan."
+    },
+    {
+     "kind": "li",
+     "text": "Các sự kiện thường phát triển trong vài tuần đầu tiên đến vài tháng sau khi bắt đầu điều trị, nhưng có thể xảy ra bất cứ lúc nào. (29320654) Chúng thậm chí có thể xảy ra vài tháng đến nhiều năm sau khi ngừng điều trị. (29162153) Các biến cố liên quan đến miễn dịch chậm trễ (DIRE) có thể khó chẩn đoán. (39837744)"
+    },
+    {
+     "kind": "li",
+     "text": "Các irAE phổ biến nhất dẫn đến nhập ICU:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy hô hấp (~ 50%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thần kinh (~ 20%; đặc biệt là yếu thần kinh cơ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nội tiết (~ 10%; bao gồm DKA, khủng hoảng thượng thận, viêm tuyến yên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tim mạch (~ 10%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm đại tràng (~ 10%)."
+    },
+    {
+     "kind": "s",
+     "text": "(điều trị)"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Điều trị rối loạn do chất ức chế điểm kiểm soát có thể có sự khác biệt đáng kể so với điều trị cùng một rối loạn khi nó xảy ra tự phát."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị khác nhau, tùy thuộc vào cơ quan liên quan."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế điểm kiểm soát miễn dịch nên ngưng thuốc cho bất kỳ bệnh nhân nặng nào có thể có tác dụng phụ liên quan đến miễn dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp bước một thường là corticosteroid (mặc dù điều này có thể khác nhau tùy thuộc vào cơ quan liên quan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này dường như không làm giảm tác dụng chống khối u của các loại thuốc này. (30245744)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu sớm steroid thường mang lại tiên lượng thuận lợi (ví dụ: ~ 1-2 mg/kg/ngày methylprednisolone đường tĩnh mạch hoặc tương đương đường uống). (29250474) Hầu hết bệnh nhân sẽ đáp ứng với steroid trong vòng 48-72 giờ.",
+     "compare": "Early initiation of steroids generally carries a favorable prognosis (e.g., ~1-2 mg/kg/day IV methylprednisolone or oral equivalent). ( 29250474 ) Most patients will respond to steroids within 48-72 hours."
+    },
+    {
+     "kind": "s",
+     "text": "Kết cục"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các tác dụng phụ liên quan đến miễn dịch đều có thể đảo ngược, ngoại trừ tác dụng phụ nội tiết (có thể cần bổ sung hormone mãn tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Steroid thường được yêu cầu trong một thời gian dài (ví dụ, giảm dần trong vài tuần). Điều này làm tăng nguy cơ nhiễm trùng cơ hội, vì vậy hãy xem xét điều trị dự phòng chống lại Pneumocystis jirovecii."
+    },
+    {
+     "kind": "li",
+     "text": "Tái phát có thể xảy ra trong quá trình giảm steroid, ngay cả khi không tiếp xúc lại với các chất ức chế điểm kiểm soát."
+    }
+   ]
+  },
+  {
+   "title": "Viêm phổi do thuốc ức chế điểm kiểm soát miễn dịch",
+   "en": "checkpoint inhibitor pneumonitis",
+   "anchor": "checkpoint_inhibitor_pneumonitis",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "epipulm",
+     "text": "dịch tễ học & đánh giá nguy cơ"
+    },
+    {
+     "kind": "s",
+     "text": "Nguy cơ chung"
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế PD-1 (~ 4%) > Chất ức chế PD-L1 (~ 2%) >> Chất ức chế CTLA-4 (< 1%). (32541313, 31584861, ESMO 2022 36270461)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất ức chế PD-1: nivolumab, pembrolizumab, cemiplimab."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất ức chế PD-L 1: atezolizumab, avelumab, durvalumab."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất ức chế CTLA-4: ipilimumab, tremelimumab. (35332071)"
+    },
+    {
+     "kind": "li",
+     "text": "Các chất ức chế điểm kiểm soát kết hợp làm tăng nguy cơ so với một tác nhân duy nhất (10% so với ~ 3%), ngay cả khi được đưa ra tuần tự thay vì đồng thời. (32187473, 32880733)"
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ILD có từ trước (ban đầu, những bệnh nhân như vậy được loại trừ khỏi RCT). (40145913)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ung thư phổi hoặc ung thư tế bào thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xạ trị lồng ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hóa trị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EGFR-TKI (chất ức chế thụ thể yếu tố tăng trưởng biểu bì-tyrosine kinase)."
+    },
+    {
+     "kind": "s",
+     "text": "Thời điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát dao động từ 1 tuần đến 2 năm sau khi dùng thuốc ức chế điểm kiểm tra. (34724392; 33594904)"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát thường sau ~ 1-8 tháng. (31584861, 32187473, 34724392)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ung thư phổi tiềm ẩn: trung bình ~ 2 tháng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi phối hợp hai thuốc ức chế điểm kiểm soát miễn dịch, thời gian trung vị khoảng 2,5 tháng. (32880733)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U hắc tố ẩn: trung bình ~ 5 tháng. (36322006)"
+    },
+    {
+     "kind": "s",
+     "anchor": "clinpulm",
+     "text": "Biểu hiện lâm sàng"
+    },
+    {
+     "kind": "p",
+     "text": "Mức độ nặng từ cận lâm sàng đến suy hô hấp."
+    },
+    {
+     "kind": "s",
+     "text": "triệu chứng thường gặp"
+    },
+    {
+     "kind": "li",
+     "text": "Khó thở (50%)."
+    },
+    {
+     "kind": "li",
+     "text": "Ho khan (35%). Ho sản xuất thường không xảy ra. (29162153)"
+    },
+    {
+     "kind": "li",
+     "text": "Sốt chỉ xảy ra ở ~ 15-30% bệnh nhân. (33929306) Sốt thường ở mức độ thấp. (40265506)"
+    },
+    {
+     "kind": "li",
+     "text": "Các irAE chồng chéo: bệnh nhân có thể bị viêm phổi, phát ban và viêm đại tràng cùng một lúc. (39837744)"
+    },
+    {
+     "kind": "li",
+     "text": "Đau ngực (7%). (27646942)"
+    },
+    {
+     "kind": "s",
+     "anchor": "radpulm",
+     "text": "Chẩn đoán hình ảnh"
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "X quang ngực có độ nhạy chỉ ~ 75%. (27646942)"
+    },
+    {
+     "kind": "li",
+     "text": "Cần chụp CT. Cân nhắc sử dụng thuốc cản quang để đánh giá thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Cờ đỏ: Một số tính năng không thường thấy và gợi ý chẩn đoán thay thế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚩 khoang."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚩 tràn dịch màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Các mẫu X quang và bệnh lý rất khác nhau, bắt chước một loạt các bệnh kẽ. Các mô hình phổ biến nhất là OP (viêm phổi tổ chức), NSIP (viêm phổi kẽ không đặc hiệu) hoặc DAD (tổn thương phế nang khuếch tán). Trung bình, mô hình DAD có liên quan đến mức độ nghiêm trọng của bệnh cao nhất, mô hình OP với mức độ nghiêm trọng trung bình và mô hình NSIP hoặc HP với bệnh ít nghiêm trọng hơn. (33594904)"
+    },
+    {
+     "kind": "s",
+     "text": "Kiểu viêm phổi tổ chức hóa (OP) thường gặp nhất"
+    },
+    {
+     "kind": "li",
+     "text": "Đặc điểm bức xạ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hai bên màng ngoài tim và dưới màng phổi kính và không gian mờ đục."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường phân bố không đều. (40265506)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ bệnh nhân có tổn thương phổi từ trung phổi đến dưới phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bạn cũng có thể thấy quầng sáng đảo ngược hoặc dấu hiệu đảo san hô, nốt/khối phổi và mờ mắt."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiến triển của bệnh ác tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng, bao gồm cả nấm."
+    },
+    {
+     "kind": "s",
+     "text": "Kiểu viêm phổi kẽ không đặc hiệu (NSIP)"
+    },
+    {
+     "kind": "li",
+     "text": "Đặc điểm bức xạ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kính nền và mờ lưới tương đối đối xứng với ưu thế cơ bản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngay lập tức tiết kiệm dưới màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó có thể liên quan đến mất thể tích và giãn phế quản kéo. (33594904)"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt có thể bao gồm các nguyên nhân khác của NSIP hoặc nhiễm trùng."
+    },
+    {
+     "kind": "s",
+     "text": "Tổn thương phế nang lan tỏa (DAD)."
+    },
+    {
+     "kind": "li",
+     "text": "Phát hiện phóng xạ:",
+     "links": [
+      [
+       "dad",
+       "radiology_of_DAD"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ mờ hoặc thủy tinh nền khuếch tán hoặc đa tiêu điểm. Phần lớn phổi, hoặc thậm chí toàn bộ phổi, có thể bị ảnh hưởng (OP và DAD có thể gây ra đục thủy tinh thể, nhưng trong DAD, các đục thủy tinh thể phổ biến hơn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường liên quan đến giảm thể tích phổi và giãn phế quản kéo. (33594904)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể có sự dày vách liên thùy với một mô hình lát điên."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù phổi do tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ARDS do các nguyên nhân khác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng (bao gồm cả pneumocystis)."
+    },
+    {
+     "kind": "s",
+     "text": "Kiểu viêm phổi quá mẫn (HP)"
+    },
+    {
+     "kind": "li",
+     "text": "Đặc điểm hình ảnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các nốt thủy tinh mặt đất khuếch tán hoặc ly tâm với ưu thế từ giữa đến trên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể xảy ra hiện tượng bẫy không khí."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi quá mẫn liên quan đến phơi nhiễm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm tiểu phế quản nang"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng không điển hình."
+    },
+    {
+     "kind": "s",
+     "text": "Viêm tiểu phế quản"
+    },
+    {
+     "kind": "li",
+     "text": "Nốt ly tâm với nốt cây trong chồi."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể hình dung được các đục và/hoặc kết tụ kính mặt đất liền kề (nhưng đây không phải là phát hiện chủ yếu)."
+    },
+    {
+     "kind": "li",
+     "text": "(Chẩn đoán khác nhau: Hút, nhiễm trùng.)"
+    },
+    {
+     "kind": "s",
+     "text": "Bệnh u hạt dạng sarcoid liên quan đến thuốc ức chế điểm kiểm soát miễn dịch (ICI-SLG)"
+    },
+    {
+     "kind": "li",
+     "text": "Dịch tễ học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này là tương đối hiếm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường xuất hiện khoảng 12 tuần sau khi bắt đầu điều trị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên quan đến u ác tính tiềm ẩn. (39837744)"
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông thường, nó tương đối nhẹ (độc tính độ I hoặc II; bệnh nhân có thể không có triệu chứng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các triệu chứng có thể bao gồm ho khan, triệu chứng toàn thân và thở khò khè."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán hình ảnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường biểu hiện với hạch trung thất và/hoặc hạch rốn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể có nốt phổi đa ổ. (41123622)"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phản ứng giống Sarcoid đối với bệnh ác tính.",
+     "links": [
+      [
+       "sarcoidosis",
+       "sarclikemalig"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiến triển khối u."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng (ví dụ, bệnh lao). (39837744)"
+    },
+    {
+     "kind": "li",
+     "text": "Ngoài tổn thương phổi, điều này có thể liên quan đến các cơ quan khác (mắt, cơ tim, thần kinh, tăng canxi máu). (29162153)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị không nhất thiết phải cần thiết, đặc biệt nếu tình trạng này không có triệu chứng. (35332071)"
+    },
+    {
+     "kind": "s",
+     "anchor": "bronch",
+     "text": "Nội soi phế quản"
+    },
+    {
+     "kind": "s",
+     "text": "vai trò của nội soi phế quản?"
+    },
+    {
+     "kind": "li",
+     "text": "Công dụng của nội soi phế quản trong nghi ngờ viêm phổi ức chế điểm kiểm soát là không rõ ràng. (30189190) Trong khi một số tác giả khuyến khích sử dụng nội soi phế quản, những người khác báo cáo điều trị bệnh nhân theo kinh nghiệm mà không cần nội soi phế quản. (26865455)"
+    },
+    {
+     "kind": "li",
+     "text": "Vai trò chính của nội soi phế quản là loại trừ nhiễm trùng (đặc biệt là các mầm bệnh cần điều trị kháng sinh đặc hiệu, chẳng hạn như nấm, lao hoặc pneumocystis). Do đó, nội soi phế quản là quan trọng nhất ở những bệnh nhân suy giảm miễn dịch hoặc các đặc điểm hình ảnh gợi ý nhiễm nấm/vi khuẩn (ví dụ, thâm nhiễm nốt, xâm lấn)."
+    },
+    {
+     "kind": "s",
+     "text": "Dấu hiệu nội soi phế quản trong viêm phổi do thuốc ức chế điểm kiểm soát miễn dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Không có kết quả trên nội soi phế quản chứng minh chẩn đoán viêm phổi ức chế điểm kiểm soát."
+    },
+    {
+     "kind": "li",
+     "text": "Tụ lympho rửa phế quản phế nang > 20% hỗ trợ chẩn đoán. (33929306)"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng bạch cầu ái toan thường được tìm thấy. (32880733)"
+    },
+    {
+     "kind": "s",
+     "text": "Có nên đặt nội khí quản cho người bệnh không ổn định chỉ để nội soi phế quản?"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều bệnh nhân gặp phải những người đang làm OK nhưng quá không ổn định để nội soi phế quản (ví dụ, trên 60-80% FiO2 qua ống thông mũi dòng chảy cao). Một câu hỏi hóc búa cổ điển là liệu có nên đặt nội khí quản cho những bệnh nhân như vậy để tạo điều kiện cho nội soi phế quản."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với mỗi bệnh nhân, lợi ích của nội soi phế quản phải được cân nhắc với nguy cơ đặt nội khí quản và thở máy. Điều này cần phải bao gồm một cuộc thảo luận với bệnh nhân, bao gồm cả những rủi ro/lợi ích của các chiến lược khác nhau.",
+     "compare": "For each patient, the benefits of bronchoscopy must be weighed against the risks of intubation and mechanical ventilation. This should involve an informed discussion with the patient, including the risks/benefits of various strategies."
+    },
+    {
+     "kind": "li",
+     "text": "Từ quan điểm bằng chứng, nội soi phế quản chưa bao giờ được chứng minh là làm giảm tỷ lệ tử vong (ngay cả ở những bệnh nhân bị ức chế miễn dịch bị viêm phổi). Trong khi đó, đặt nội khí quản ở bệnh nhân nặng đã nhiều lần được chứng minh là mang lại tỷ lệ tử vong nhỏ, nhưng thực tế là ~ 2%. (22174463) Đặt nội khí quản cũng làm tăng nguy cơ mê sảng và viêm phổi liên quan đến máy thở. Điều này làm cho việc đặt nội khí quản chỉ cho nội soi phế quản khó biện minh.",
+     "compare": "From an evidentiary standpoint, bronchoscopy has never been shown to reduce mortality (not even among immunosuppressed patients with pneumonia). Meanwhile, intubation of critically ill patients has repeatedly been demonstrated to carry a small, yet real, mortality of ~2%. ( 22174463 ) Intubation also increases the risk of delirium and ventilator-associated pneumonia. This makes intubation solely for bronchoscopy difficult to justify."
+    },
+    {
+     "kind": "li",
+     "text": "Một thỏa hiệp hợp lý thường là bắt đầu điều trị theo kinh nghiệm và xem xét nội soi phế quản chậm sau 1-2 ngày (khi đó bệnh nhân thường sẽ được cải thiện). Trì hoãn nội soi phế quản sẽ làm giảm khả năng lây nhiễm mầm bệnh vi khuẩn, nhưng các nghiên cứu về Pneumocystis và nấm có thể vẫn dương tính. Đôi khi các xét nghiệm sẽ trở lại trong khoảng thời gian này, làm cho nội soi phế quản không cần thiết (ví dụ, xét nghiệm kháng nguyên phế cầu khuẩn trong nước tiểu dương tính).",
+     "compare": "A reasonable compromise is often to initiate empiric therapy and consider delayed bronchoscopy after 1-2 days (by which point the patient will usually have improved). Delaying bronchoscopy will reduce the yield for bacterial pathogens, but Pneumocystis and fungal studies will likely remain positive. Sometimes lab tests will return within this timeframe, making bronchoscopy unnecessary (e.g., a positive urine pneumococcal antigen test)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân có đục thủy tinh thể lan tỏa, doxycycline cộng với trimethoprim-sulfamethoxazole thường là một phác đồ thực nghiệm hữu ích để điều trị các mầm bệnh do vi khuẩn không điển hình và Pneumocystis jirovecii."
+    },
+    {
+     "kind": "s",
+     "anchor": "ddxpulm",
+     "text": "Chẩn đoán phân biệt thường bao gồm"
+    },
+    {
+     "kind": "s",
+     "text": "Những vấn đề thường cần lưu ý"
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim (ví dụ, viêm cơ tim do ức chế điểm kiểm soát)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng cộng đồng thường gặp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng cơ hội liên quan đến hóa trị và/hoặc steroid."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Viêm phổi do Pneumocystis jirovicii."
+    },
+    {
+     "kind": "li",
+     "text": "Thuyên tắc phổi (cả ác tính và thuốc ức chế điểm kiểm soát đều làm tăng nguy cơ)."
+    },
+    {
+     "kind": "li",
+     "text": "Yếu cơ do bệnh thần kinh cơ"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhược cơ do thuốc ức chế điểm kiểm soát, viêm cơ hoặc Hội chứng Guillain-Barré."
+    },
+    {
+     "kind": "li",
+     "text": "Tiến triển hoặc giả tiến triển của bệnh ác tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thâm nhiễm bạch huyết của phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Di căn phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U phổi tắc nghẽn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giả tiến triển: Viêm có thể làm cho các khối u trong phổi to lên. Điều này có thể bắt chước sự tiến triển của bệnh ác tính, nhưng nó thực sự phản ánh một phản ứng điều trị thuận lợi."
+    },
+    {
+     "kind": "s",
+     "text": "Các thể chồng lấp và các dạng viêm phổi khác"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế điểm kiểm soát miễn dịch có thể làm tăng viêm phổi do các nguyên nhân khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi do tia xạ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi do hóa trị liệu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự bùng phát của bệnh phổi kẽ tiềm ẩn."
+    },
+    {
+     "kind": "li",
+     "text": "Kết hợp một chất ức chế điểm kiểm soát với một trong các quá trình này có thể tạo ra một điều kiện lai kết hợp viêm phổi ức chế điểm kiểm soát với một loại viêm phổi thứ hai. Trên lâm sàng, có thể khó phân biệt quá trình trội."
+    },
+    {
+     "kind": "li",
+     "text": "Hai ví dụ được thảo luận dưới đây:"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi ức chế điểm kiểm tra lai cộng với viêm phổi EGFR-TKI (chất ức chế thụ thể yếu tố tăng trưởng biểu bì-tyrosine kinase)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc EGFR-TKI có thể tự gây viêm phổi. Đồng thời dùng thuốc ức chế điểm kiểm soát cộng với EGFR-TKI có thể dẫn đến tỷ lệ viêm phổi tăng cao về mặt hiệp đồng. Ví dụ, khi osimertinib được kết hợp với durvalumab (một chất ức chế PD-L 1), tỷ lệ mắc bệnh phổi kẽ lên tới 22% - khiến thử nghiệm TATTON bị chấm dứt sớm. (33466795)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi ức chế điểm kiểm tra lai + Viêm phổi EGFR-TKI có thể là kết quả của việc đồng quản trị hoặc dùng EGFR-TKI sau khi dùng thuốc ức chế điểm kiểm tra (lưu ý rằng viêm phổi ức chế điểm kiểm tra có thể bị trì hoãn đáng kể sau khi tiếp xúc với thuốc ức chế điểm kiểm tra). (33594904)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi do EGFR-TKI thường liên quan đến các đặc điểm X quang về cơ bản không thể phân biệt được với viêm phổi do thuốc ức chế điểm kiểm soát (ví dụ, các mô hình giống NSIP, OP hoặc DAD). (33466795)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc điều trị viêm phổi ức chế điểm kiểm soát + viêm phổi EGFR-TKI chưa được xác định rõ. Steroid là liệu pháp tiền tuyến cho cả viêm phổi liên quan đến chất ức chế điểm kiểm soát và EGFR-TKI, vì vậy đây là một nơi hợp lý để bắt đầu. Đối với viêm phổi EGFR-TKI, một số báo cáo trường hợp đã mô tả những bệnh nhân không đáp ứng với steroid liều trung bình nhưng đã đáp ứng với methylprednisolone 500-1000 mg/ngày trong ba ngày, vì vậy đây có thể là một cân nhắc. (33466795) Các liệu pháp tiềm năng khác cho viêm phổi ức chế điểm kiểm soát cũng nên được xem xét (thảo luận dưới đây).",
+     "compare": "The treatment for checkpoint inhibitor pneumonitis + EGFR-TKI pneumonitis is not well defined. Steroids are the front-line therapy for both checkpoint inhibitor- and EGFR-TKI-related pneumonitis, so this is a logical place to start. For EGFR-TKI pneumonitis, some case reports have described patients who failed to respond to moderate-dose steroids but did respond to 500-1000 mg/day methylprednisolone for three days, so this could be a consideration. ( 33466795 ) Other potential therapies for checkpoint inhibitor pneumonitis should be considered as well (discussed below)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi ức chế điểm kiểm tra lai cộng với viêm phổi bức xạ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xạ trị phổi trước hoặc đang diễn ra thường được coi là một yếu tố nguy cơ của viêm phổi ức chế điểm kiểm soát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất ức chế điểm kiểm soát miễn dịch có thể gây ra \"thu hồi bức xạ\", trong đó các vết mờ thủy tinh hoặc hợp nhất xảy ra bị giới hạn trong trường bức xạ trước đó."
+    },
+    {
+     "kind": "s",
+     "anchor": "evalpulm",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "s",
+     "text": "nghiên cứu hình ảnh"
+    },
+    {
+     "kind": "li",
+     "text": "CT ngực:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chụp CT ngực nên được thực hiện."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chụp CT mạch nên được thực hiện nếu có thể thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim để đánh giá viêm cơ tim."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "text": "Không nhiễm trùng workup:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "D-dimer có thể được xem xét."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "BNP (peptide natriuretic não) có thể được xem xét."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CRP (protein phản ứng C)."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm máu để kiểm tra nhiễm trùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cấy máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Procalcitonin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ Beta-D-glucan huyết thanh (nếu PJP hoặc viêm phổi do nấm là một mối quan tâm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng nguyên cryptococcus huyết thanh (CrAg)."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm hô hấp để kiểm tra nhiễm trùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nuôi cấy đờm và nhuộm Gram (nếu ho có đờm - lưu ý rằng đờm đờm sẽ là bất thường đối với viêm phổi ức chế điểm kiểm soát)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm PCR tìm MRSA trong mẫu ngoáy mũi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nares PCR cho mầm bệnh virus (ví dụ: COVID-19, cúm, bảng virus mở rộng)."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm nước tiểu để kiểm tra nhiễm trùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng nguyên phế cầu và Legionella trong nước tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc kháng nguyên nước tiểu cho Histoplasma và Blastomyces."
+    },
+    {
+     "kind": "li",
+     "text": "(Xem thêm thảo luận về đánh giá nhiễm trùng không xâm lấn tại đây:).",
+     "links": [
+      [
+       "pulm-id",
+       "noninvasive"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "các xét nghiệm khác"
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm tra chức năng phổi tại giường: Nếu có lo ngại về yếu thần kinh cơ, kiểm tra lực hít vào âm tính (NIF) và khả năng sống cưỡng bức (FVC)."
+    },
+    {
+     "kind": "s",
+     "anchor": "approachpulm",
+     "text": "Tiếp cận chẩn đoán viêm phổi do thuốc ức chế điểm kiểm soát miễn dịch"
+    },
+    {
+     "kind": "p",
+     "text": "Chẩn đoán viêm phổi tại chốt kiểm soát về cơ bản là một trong những loại trừ. (40265506) Đối với những bệnh nhân phức tạp hơn (ví dụ, những người bị suy giảm miễn dịch nặng hơn), điều này có thể yêu cầu loại trừ một loạt các bệnh nhiễm trùng cơ hội. Trong hầu hết các trường hợp, không thể chẩn đoán chính xác ngay lập tức, vì vậy điều trị thường bao gồm cả việc điều trị viêm phổi theo kinh nghiệm (được thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "Dấu hiệu cảnh báo ít phù hợp với viêm phổi do thuốc ức chế điểm kiểm soát miễn dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Các đặc điểm lâm sàng thường không thấy trong viêm phổi ức chế điểm kiểm soát:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚩 sản xuất đờm Copious."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚩 Sốt cao hoặc các triệu chứng hiến pháp rất nổi bật. (40145913)"
+    },
+    {
+     "kind": "li",
+     "text": "Các tính năng phóng xạ thường không thấy trong viêm phổi điểm kiểm tra:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚩 khoang."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚩 tràn dịch màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Đặc điểm xét nghiệm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức CRP bình thường (nếu CRP xảy ra hoàn toàn bình thường, điều này sẽ rất hiếm, điều này lập luận chống lại viêm phổi điểm kiểm tra và có thể đề xuất chẩn đoán thay thế như suy tim). (31492984)"
+    },
+    {
+     "kind": "s",
+     "anchor": "gradepulm",
+     "text": "Phân độ"
+    },
+    {
+     "kind": "s",
+     "text": "Độ 1"
+    },
+    {
+     "kind": "li",
+     "text": "Định nghĩa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không triệu chứng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giới hạn ở một thùy phổi, hoặc < 25% nhu mô phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ quan sát lâm sàng hoặc chẩn đoán."
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giữ thuốc ức chế điểm kiểm soát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cẩn thận theo dõi bệnh nhân, bao gồm cả hình ảnh nối tiếp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu có cải thiện lâm sàng, thuốc ức chế điểm kiểm soát có thể được tiếp tục."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không có cải thiện, hãy coi đó là Lớp 2 (thảo luận dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "Độ 2"
+    },
+    {
+     "kind": "li",
+     "text": "Định nghĩa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng, với những hạn chế trong các hoạt động công cụ của cuộc sống hàng ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên quan đến nhiều hơn một thùy phổi hoặc 25-50% nhu mô phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí: Thảo luận dưới đây."
+    },
+    {
+     "kind": "s",
+     "text": "Độ 3"
+    },
+    {
+     "kind": "li",
+     "text": "Định nghĩa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng nặng cần nhập viện và hạn chế các hoạt động tự chăm sóc hàng ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên quan đến tất cả các thùy hoặc > 50% nhu mô phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệu pháp oxy là cần thiết."
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí: Thảo luận dưới đây."
+    },
+    {
+     "kind": "s",
+     "text": "Độ 4"
+    },
+    {
+     "kind": "li",
+     "text": "Định nghĩa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy hô hấp đe dọa tính mạng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Can thiệp khẩn cấp được chỉ định (ví dụ, đặt nội khí quản)."
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí: Thảo luận dưới đây."
+    },
+    {
+     "kind": "s",
+     "anchor": "treatpulm",
+     "text": "Điều trị độc tính độ >1"
+    },
+    {
+     "kind": "s",
+     "text": "điều trị kháng khuẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm khi có thể chẩn đoán ngay lập tức hoàn toàn chắc chắn về viêm phổi ức chế điểm kiểm soát, vì vậy bệnh nhân thường sẽ được điều trị bằng kháng sinh. Khi các xét nghiệm trở lại và chẩn đoán trở nên rõ ràng, nên ngừng sử dụng các kháng sinh này."
+    },
+    {
+     "kind": "li",
+     "text": "[1] Điều trị kháng khuẩn"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân sẽ được điều trị ban đầu cho viêm phổi (ví dụ, ceftriaxone cộng với doxycycline hoặc trimethoprim-sulfamethoxazole cộng với doxycycline)."
+    },
+    {
+     "kind": "li",
+     "text": "2) Liệu pháp Pneumocystis"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pneumocystis có thể gây ra các mô hình X quang bắt chước viêm phổi ức chế điểm kiểm soát (ví dụ, mờ đục, lan tỏa, mờ đục kính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị theo kinh nghiệm với trimethoprim-sulfamethoxazole có thể hợp lý nếu bệnh nhân có nguy cơ mắc Pneumocystis và chụp CT, phù hợp với Pneumocystis."
+    },
+    {
+     "kind": "li",
+     "text": "3) Liệu pháp kháng nấm (ví dụ: Histoplasma, Blastomyces, Cryptococcus neoformans)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi ức chế điểm kiểm soát với mô hình viêm phổi có tổ chức (OP) có thể giống với viêm phổi do nấm (với các nốt dày đặc và đông đặc từng mảng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân có nguy cơ bị viêm phổi do nấm (do ức chế miễn dịch hoặc phơi nhiễm) và với chụp CT phù hợp với viêm phổi do nấm, việc che phủ theo kinh nghiệm bằng voriconazole hoặc isavuconazonium có thể hợp lý trong khi chờ dữ liệu vi sinh."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị bước 1 bằng corticosteroid liều trung bình"
+    },
+    {
+     "kind": "li",
+     "text": "Steroid là phương pháp điều trị chính. 85% bệnh nhân sẽ đáp ứng với điều này trong vòng vài ngày. (30189190)"
+    },
+    {
+     "kind": "li",
+     "text": "Liều ban đầu:",
+     "compare": "Initial dose:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lớp 2: Prednisone 1-2 mg/kg/ngày. (ASCO 2021 34724392)",
+     "compare": "Grade 2: Prednisone 1-2 mg/kg/day. (ASCO 2021 34724392 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lớp 3-4: Methylprednisolone IV 1-2 mg/kg/ngày. (ASCO 2021 34724392)",
+     "compare": "Grade 3-4: IV methylprednisolone 1-2 mg/kg/day. (ASCO 2021 34724392 )"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá đáp ứng ban đầu sau 48-72 giờ: (McCrary 2025)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu steroid có hiệu quả, chúng có thể giảm dần trong 4-6 tuần. Tuy nhiên, < 2% bệnh nhân có thể bị viêm phổi mạn tính và cần phải giảm dần. (ASCO 2021 34724392)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu không có cải thiện được quan sát thấy sau 48-72 giờ steroid, hãy xem xét thêm một chất ức chế miễn dịch bổ sung (với việc tiếp tục steroid). (ASCO 2021 34724392; 36270461 ESMO 2022)"
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị bước 2"
+    },
+    {
+     "kind": "li",
+     "text": "Tổng quan về liệu pháp dòng 2:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "~ 15% bệnh nhân đáp ứng kém với steroid. Điều trị lý tưởng cho những bệnh nhân này vẫn chưa được biết. Trong lịch sử, chúng có xu hướng kém (ngay cả khi được điều trị bằng liệu pháp bậc hai, như được nêu dưới đây). (30189190, 40145913)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố nguy cơ của bệnh kháng steroid bao gồm: (McCrary 2025)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiền sử bệnh phổi kẽ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kiểu hình X quang phù hợp với DAD."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh độ cao hơn (3-4)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn của NCCN (phiên bản 2026/1) đề xuất ưu tiên IVIG hoặc tocilizumab."
+    },
+    {
+     "kind": "li",
+     "text": "IVIG :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều: 2 g/kg trong 2-5 ngày chia liều. (ASCO 2021 34724392)",
+     "compare": "Dose: 2 g/kg over 2-5 days in divided doses. (ASCO 2021 34724392 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bằng chứng hỗ trợ rất hạn chế (loạt trường hợp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó mang lợi thế điều chỉnh hệ thống miễn dịch mà không gây ức chế miễn dịch quá mức."
+    },
+    {
+     "kind": "li",
+     "text": "Steroid liều xung:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều: 500-1000 mg methylprednisolone mỗi ngày trong ba ngày.",
+     "compare": "Dose: 500-1000 mg methylprednisolone daily for three days."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bằng chứng cấp trường hợp cho thấy rằng steroid liều xung có thể có hiệu quả trong trường hợp liều steroid tiêu chuẩn không phải là. (McCrary 2025)",
+     "compare": "Case-level evidence suggests that pulse-dose steroids can be effective in cases where standard steroid dosing wasn’t. (McCrary 2025)"
+    },
+    {
+     "kind": "li",
+     "text": "Tocilizumab :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IL-6 dường như đóng vai trò trung tâm trong sinh bệnh học của các tác dụng phụ liên quan đến miễn dịch bằng cách khuếch đại viêm thông qua phân cực Th17, ức chế các tế bào T điều hòa và kích hoạt các bạch cầu đơn nhân và đại thực bào gây viêm. Loạt trường hợp cho thấy lợi ích. (McCrary 2025)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều: 8 mg/kg, một liều mỗi hai tuần nếu cần. (36270461 ESMO 2022)",
+     "compare": "Dose: 8 mg/kg, one dose every two weeks if needed. ( 36270461 ESMO 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Do tăng nguy cơ thủng đường tiêu hóa, đánh giá tiền sử bệnh túi thừa hoạt động lâm sàng trước khi bắt đầu điều trị và sử dụng thận trọng ở những bệnh nhân này. (NCCN 2025)."
+    },
+    {
+     "kind": "li",
+     "text": "(Mycophenolate mofetil):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều: 1-1,5 gram PO q12 giờ. (ASCO 2021 34724392; 36270461 ESMO 2022; NCCN 2026.1)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mycophenolate có lẽ được sử dụng tốt nhất như một chất ức chế miễn dịch tiết kiệm steroid cho viêm phổi phụ thuộc steroid tại thời điểm giảm dần steroid. (NCCN 2026.1)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vì tác dụng của nó bị trì hoãn, mycophenolate ít hữu ích hơn cho bệnh nhân viêm phổi nặng và nguy cơ tử vong cao ngay lập tức."
+    },
+    {
+     "kind": "li",
+     "text": "(Infliximab):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều: 5 mg/kg IV; liều thứ hai có thể được lặp lại 14 ngày sau đó. (ASCO 2021 34724392)",
+     "compare": "Dose: 5 mg/kg IV; a second dose may be repeated 14 days later. (ASCO 2021 34724392 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dữ liệu không ấn tượng, với tỷ lệ thành công tương đối thấp và một nghiên cứu hồi cứu cho thấy khả năng tử vong ngày càng xấu đi so với liệu pháp steroid. (31988197)"
+    },
+    {
+     "kind": "li",
+     "text": "(Cyclophosphamide)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tổn thương cơ tim và cơ vân",
+   "en": "myocardial and muscle involvement",
+   "anchor": "myocardial_and_muscle_involvement",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "myocardial",
+     "text": "tổn thương cơ tim"
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm cơ tim xảy ra ở ~ 1% bệnh nhân được điều trị bằng thuốc ức chế điểm kiểm soát."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian trung vị từ khi tiếp xúc với viêm cơ tim là ~ 4-6 tuần (khoảng tứ phân vị: 18-60 ngày). (37014337)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "80% viêm cơ tim sẽ xuất hiện trong vòng ba tháng kể từ khi bắt đầu điều trị (thường là sau một tháng). Sự phát triển của rối loạn chức năng tim sau >> 3 tháng có thể gợi ý chẩn đoán thay thế. (35410747)"
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố nguy cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chất ức chế PD1: nguy cơ ~ 0,5%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chất ức chế PD-L 1: nguy cơ ~ 2,5%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chất ức chế CTLA4: nguy cơ ~ 3,3%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liệu pháp kết hợp làm tăng nguy cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh tự miễn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "U tuyến ức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ung thư da."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh tiểu đường. (Gaggin 2021)"
+    },
+    {
+     "kind": "li",
+     "text": "M 3: Viêm cơ tim có thể liên quan đến viêm cơ (~ 25%) và/hoặc nhược cơ (~ 20%)."
+    },
+    {
+     "kind": "s",
+     "text": "Các biểu hiện lâm sàng đa dạng"
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim tâm thu mới khởi phát (bao gồm sốc tim)."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn nhịp tim:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tim bị chặn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phân biệt các nhịp nhanh trên thất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp nhanh thất."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim, viêm cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Đau cơ (do viêm cơ liên quan)."
+    },
+    {
+     "kind": "s",
+     "text": "Các chẩn đoán cần phân biệt:"
+    },
+    {
+     "kind": "li",
+     "text": "Khó thở do viêm phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn nhịp tim do cường giáp."
+    },
+    {
+     "kind": "li",
+     "text": "Sốc do rối loạn chức năng tuyến thượng thận hoặc tuyến yên."
+    },
+    {
+     "kind": "li",
+     "text": "Có mối liên quan giữa nhược cơ, viêm cơ và viêm cơ tim (M 3). Sự hiện diện của bất kỳ một trong ba nên nhanh chóng đánh giá cho cả ba rối loạn. (34172516)"
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TSH, T4 tự do và nồng độ cortisol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Troponin (chỉ nhạy ~ 50% đối với bất kỳ tổn thương tim nào, nhưng nhạy 94% đối với viêm cơ tim). (30191849, 34172516)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "BNP."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Creatinine kinase (bệnh cơ tim có thể liên quan đến viêm cơ toàn thân)."
+    },
+    {
+     "kind": "li",
+     "text": "Nghiên cứu hình ảnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ECG (các dấu hiệu thường gặp có thể bao gồm kéo dài PR, mở rộng QRS, thay đổi ST-T hoặc block nhánh khởi phát mới.) (41123622)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "X-quang ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu âm tim:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có thể thấy giảm chức năng thất phải hoặc thất trái, với các bất thường toàn bộ hoặc khu vực."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Siêu âm tim bình thường không loại trừ tổn thương cơ tim (CMRI nhạy hơn). (39837744)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cộng hưởng từ tim (MRI tim)."
+    },
+    {
+     "kind": "s",
+     "text": "Phân độ"
+    },
+    {
+     "kind": "li",
+     "text": "Cấp độ 1: Dấu ấn sinh học tim bất thường không có triệu chứng và không có bất thường điện tâm đồ."
+    },
+    {
+     "kind": "li",
+     "text": "Cấp độ 2: Dấu ấn sinh học tim bất thường với các triệu chứng nhẹ hoặc bất thường điện tâm đồ mới, không có sự chậm trễ dẫn truyền."
+    },
+    {
+     "kind": "li",
+     "text": "Cấp độ 3: Dấu ấn sinh học tim bất thường với các triệu chứng vừa phải hoặc chậm dẫn truyền mới."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 4: Mất bù từ trung bình đến nặng, cần dùng thuốc đường tĩnh mạch hoặc can thiệp, tình trạng đe dọa tính mạng. (34724392)"
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ tử vong cao (~ 25-50%), vì vậy điều này đòi hỏi phải điều trị tích cực. (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm cơ tim có tiên lượng xấu nhất của bất kỳ tác dụng phụ nào do thuốc ức chế điểm kiểm soát gây ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguyên nhân tử vong bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sốc tim."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tim bị tắc gây chậm nhịp tim."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhịp nhanh ác tính."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp steroid có thể được sử dụng cho bệnh nhân bị viêm cơ tim hoặc rối loạn nhịp thất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhẹ có thể được điều trị bằng prednisone 1-2 mg/kg/ngày (với dữ liệu hồi cứu cho thấy kết quả vượt trội với liều 2 mg/kg/ngày). (35410747)",
+     "compare": "Mild illness can be treated with prednisone 1-2 mg/kg/day (with retrospective data suggesting superior outcomes at a dose of 2 mg/kg/day). ( 35410747 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu đáp ứng với prednisone nặng hoặc không đáp ứng nhanh, cân nhắc sớm dùng steroid liều xung (methylprednisolone 1000 mg mỗi ngày trong ba ngày) và mycophenolate mofetil, infliximab hoặc globulin kháng tế bào tuyến giáp.",
+     "compare": "If severe or not rapidly prednisone-responsive, consider early institution of pulse-dose steroid (methylprednisolone 1000 mg daily for three days) and either mycophenolate mofetil, infliximab, or antithymocyte globulin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm cơ tim kháng steroid có thể được điều trị bằng abatacept đường tĩnh mạch (chất chủ vận CTLA-4), globulin chống tế bào thymocyte đường tĩnh mạch, alemtuzumab đường tĩnh mạch hoặc ruxolitinib (10-15 mg uống hai lần mỗi ngày trong 2-4 tuần). (37014337)",
+     "compare": "Steroid-refractory myocarditis may be treated with IV abatacept (a CTLA-4 agonist), IV anti-thymocyte globulin, IV alemtuzumab, or ruxolitinib (10-15 mg by mouth twice daily for 2-4 weeks). ( 37014337 )"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị bổ sung phụ thuộc vào biểu hiện lâm sàng, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị suy tim với các liệu pháp thông thường.",
+     "links": [
+      [
+       "chf",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị bệnh dẫn truyền có thể cần đặt máy tạo nhịp tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chèn ép màng ngoài tim có thể cần dẫn lưu."
+    },
+    {
+     "kind": "s",
+     "anchor": "myositis",
+     "text": "Viêm cơ"
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Có vẻ như liên quan chủ yếu với các chất ức chế PD-1 (ví dụ, pembrolizumab, nivolumab)."
+    },
+    {
+     "kind": "li",
+     "text": "Ít phổ biến hơn với các chất ức chế CTLA-4 (ví dụ, ipilimumab). (Wijdicks 2025a)"
+    },
+    {
+     "kind": "s",
+     "text": "Triệu chứng"
+    },
+    {
+     "kind": "li",
+     "text": "Đau cơ thường là dấu hiệu sớm trước khi yếu."
+    },
+    {
+     "kind": "li",
+     "text": "Yếu cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chi gần thường liên quan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yếu mắt là phổ biến và có thể là biểu hiện duy nhất ở gần một nửa số bệnh nhân, bắt chước bệnh nhược cơ (ví dụ: khó nuốt/nói, yếu mắt, sụp mi). (38085900, 32487905) Tuy nhiên, biến động hoặc mệt mỏi không phải là một phần của biểu hiện lâm sàng, trong đó lập luận chống lại chẩn đoán nhược cơ (mặc dù hai rối loạn cũng có thể xảy ra cùng nhau). (Wijdicks 2025a)"
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu cơ vân có thể xảy ra trong trường hợp nặng."
+    },
+    {
+     "kind": "s",
+     "text": "Các chẩn đoán cần phân biệt"
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng Triple-M: Viêm cơ, viêm cơ tim và nhược cơ thường xảy ra cùng nhau."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh cơ do steroid."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu cơ vân do thuốc (ví dụ, statin)."
+    },
+    {
+     "kind": "li",
+     "text": "Kích hoạt lại viêm đa cơ cận ung thư đã có từ trước, hoặc viêm da cơ. (34724392)"
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Creatinine kinase:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường tăng rõ rệt (nhưng không thường đến mức tiêu cơ vân)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CK có thể tăng nhẹ hoặc bình thường nếu có liên quan đến cơ teo thấp. (41123622)"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm cơ có thể liên quan đến cơ tim. (34724392) Kiểm tra troponin để đánh giá viêm cơ tim (+/- siêu âm tim)."
+    },
+    {
+     "kind": "li",
+     "text": "Bảng kháng thể viêm cơ. (34724392)"
+    },
+    {
+     "kind": "li",
+     "text": "EMG có thể cho thấy rung cơ."
+    },
+    {
+     "kind": "li",
+     "text": "MRI có thể cho thấy phù nề ở các cơ bị ảnh hưởng."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh thiết cơ nên được theo đuổi nếu chẩn đoán vẫn chưa rõ ràng. (Wijdicks 2025a)"
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Steroid là nền tảng của liệu pháp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu creatinine kinase tăng hơn ba lần bình thường, bắt đầu dùng prednisone ở mức 0,5-1 mg/kg.",
+     "compare": "If creatinine kinase is elevated more than three times normal, start prednisone at 0.5-1 mg/kg."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc 1-2 mg/kg methylprednisolone nếu có tổn thương nghiêm trọng (ví dụ, yếu hạn chế khả năng vận động hoặc hô hấp).",
+     "compare": "Consider 1-2 mg/kg of methylprednisolone if there is severe compromise (e.g., weakness limiting mobility or respiration)."
+    },
+    {
+     "kind": "li",
+     "text": "Gạn tách huyết tương hoặc IVIG cũng có thể được xem xét trong các tình huống kháng steroid hoặc đe dọa tính mạng. (34172516)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Viêm đại tràng",
+   "en": "colitis",
+   "anchor": "colitis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát thường là 5-10 tuần sau khi bắt đầu, nhưng điều này có thể xảy ra hoặc tái phát nhiều tháng sau khi ngưng thuốc. (34724392)"
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố nguy cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm đại tràng đặc biệt phổ biến với ipilimumab (với tỷ lệ mắc ~ 20%). (39837744)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử bệnh viêm ruột."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự hiện diện của khối u ác tính. (39837744)"
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện"
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chảy thường là triệu chứng đầu tiên. Mặc dù thường nhẹ, nhưng tình trạng này có thể tiến triển thành viêm đại tràng kèm theo đau, sốt và chất nhầy trong phân. Tiêu chảy ra máu là không phổ biến. (32541313)"
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương đường tiêu hóa trên có thể xảy ra, với buồn nôn và nôn."
+    },
+    {
+     "kind": "li",
+     "text": "Đại tràng độc và thủng xảy ra ở ~ 1% bệnh nhân. (29442540)"
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm máu: CBC, bảng chuyển hóa hoàn chỉnh, TSH."
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm tra phân để xem xét:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clostridioides difficile."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Norovirus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các mầm bệnh do vi khuẩn khác, ví dụ, độc tố Shiga (xem xét E. coli O 157: H 7)."
+    },
+    {
+     "kind": "li",
+     "text": "CT scan bụng"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "a] Không bao gồm thủng hoặc megacolon."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "b] Đánh giá phân bổ. Viêm đại tràng ức chế điểm kiểm soát có xu hướng có một trong ba mô hình: viêm đại tràng, viêm đại tràng phân đoạn có túi thừa hoặc viêm đại tràng trực tràng sigma đơn độc không có túi thừa. (30231401) Sự phân bố phổ biến nhất có thể là sự tham gia của đại tràng xuống. (34724392)"
+    },
+    {
+     "kind": "li",
+     "text": "Nội soi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nội soi đại tràng có sinh thiết có thể được sử dụng để loại trừ các chẩn đoán thay thế (ví dụ, CMV hoặc viêm đại tràng do thiếu máu cục bộ) và hướng dẫn điều trị (nếu thấy loét, điều này dự đoán bệnh kháng steroid cần dùng Infliximab; một số hướng dẫn khuyến cáo nên bắt đầu sớm Infliximab trong tình huống này). (34172516)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong trường hợp tiêu chảy mà không có dấu hiệu viêm đại tràng trên CT, nội soi trên có sinh thiết cũng có thể được xem xét để đánh giá tổn thương dạ dày hoặc tá tràng."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Hồi sức dịch khi cần thiết cho sự suy giảm thể tích."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh các thuốc làm giảm nhu động ruột (ví dụ, opioid, loperamide).",
+     "compare": "Avoid agents that reduce gut motility (e.g., opioids, loperamide)."
+    },
+    {
+     "kind": "li",
+     "text": "Steroid:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ định nếu > 4 phân mỗi ngày, cần phải nhập viện do viêm đại tràng hoặc các biến chứng nghiêm trọng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều tương đương 1-2 mg/kg/ngày prednisone, tùy thuộc vào mức độ nghiêm trọng. Nói chung giảm dần trong 5-6 tuần.",
+     "compare": "Dose equivalent to 1-2 mg/kg/day prednisone, depending on severity. Generally tapered slowly over 5-6 weeks."
+    },
+    {
+     "kind": "li",
+     "text": "Tư vấn phẫu thuật nếu có thủng hoặc megacolon độc."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nặng không đáp ứng với steroid trong vòng 3-5 ngày, có thể thêm Infliximab 5-10 mg/kg hoặc vedolizumab. (34172516) Khả năng viêm đại tràng do CMV cũng ngày càng trở nên có khả năng xảy ra ở những bệnh nhân mắc bệnh kháng trị. (39837744)",
+     "compare": "For severe disease that doesn’t respond to steroids within 3-5 days, infliximab 5-10 mg/kg or vedolizumab may be added. ( 34172516 ) The possibility of CMV colitis also becomes increasingly likely among patients with treatment-refractory disease. ( 39837744 )"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Viêm gan",
+   "en": "hepatitis",
+   "anchor": "hepatitis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát thường trong vòng 6-12 tuần đầu sau khi bắt đầu điều trị. (34724392)"
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố nguy cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ung thư gan nguyên phát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Di căn gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng Statin."
+    },
+    {
+     "kind": "s",
+     "text": "Dấu hiệu lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Thường không có triệu chứng, nhưng có thể gây sốt và vàng da."
+    },
+    {
+     "kind": "li",
+     "text": "Chủ yếu là tăng AST/ALT, nhưng bilirubin có thể tăng lên."
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm khi có thể dẫn đến suy gan tối cấp và tử vong. (30447917)"
+    },
+    {
+     "kind": "s",
+     "text": "Các chẩn đoán cần phân biệt:"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng AST/ALT do viêm cơ."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm gan do các loại thuốc khác (đặc biệt là acetaminophen)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm gan do rượu."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm gan siêu vi (pembrolizumab có liên quan đến tái hoạt HBV). (39837744)"
+    },
+    {
+     "kind": "li",
+     "text": "Kích hoạt lại viêm gan mãn tính (ví dụ, viêm gan tự miễn)."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng Budd-Chiari."
+    },
+    {
+     "kind": "li",
+     "text": "Di căn gan."
+    },
+    {
+     "kind": "li",
+     "text": "Sốc gan do viêm cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Tắc nghẽn đường mật."
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Có tiền sử uống rượu bia."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét tiền sử dùng thuốc để tìm độc tố gan tiềm ẩn (bao gồm các loại thuốc không kê đơn có chứa acetaminophen, chất bổ sung và hóa chất điều trị)."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét các loại thuốc và thực phẩm chức năng khác để tìm độc tố gan tiềm ẩn."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá tưới máu và các dấu hiệu sinh tồn, siêu âm tim nếu cần (không bao gồm gan sốc)."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ creatinine kinase (để đánh giá viêm cơ là nguyên nhân gây tăng AST/ALT đơn độc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PT/INR."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm cho bệnh viêm gan siêu vi (bao gồm HAV, HBV, HCV và HSV)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm cho viêm gan tự miễn (ANA, kháng thể chống cơ trơn, kháng thể microsome gan-thận, kháng thể kháng ty thể)."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm gan, bao gồm Doppler (để loại trừ hội chứng Budd-Chiari, tắc mật)"
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng tất cả các loại thuốc có khả năng gây độc cho gan.",
+     "compare": "Discontinue all potentially hepatotoxic medications."
+    },
+    {
+     "kind": "li",
+     "text": "Infliximab chính thức chống chỉ định trong tình huống này do nguy cơ nhiễm độc gan thêm. (39837744)",
+     "compare": "Infliximab is formally contraindicated in this situation due to its risk of additional hepatotoxicity. ( 39837744 )"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 1:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Định nghĩa"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Không triệu chứng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "AST/ALT dưới 3 lần giới hạn trên của bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bilirubin dưới 1,5 lần giới hạn trên của bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xử trí"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiếp tục đo ICPi với theo dõi chặt chẽ."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 2:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Định nghĩa:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Không triệu chứng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "AST/ALT trong vòng 3-5 lần giới hạn trên của bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bilirubin trong khoảng 1,5-3 lần giới hạn trên của bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xử trí:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Giữ ICPi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có thể sử dụng prednisone 0,5-1 mg/kg/ngày nếu không cải thiện trong vòng 3-5 ngày.",
+     "compare": "May use 0.5-1 mg/kg/day prednisone if no improvement within 3-5 days."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 3:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Định nghĩa:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "AST/ALT 5-20 lần giới hạn trên của bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bilirubin gấp 3-10 lần giới hạn trên của bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Rối loạn chức năng gan có triệu chứng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xử trí:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bắt đầu dùng steroid 1-2 mg/kg methylprednisolone.",
+     "compare": "Start steroid 1-2 mg/kg methylprednisolone."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nếu kháng steroid, hãy xem xét sinh thiết gan."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 4:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Định nghĩa:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "AST/ALT > 20x giới hạn trên của bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bilirubin > 10 lần giới hạn trên của bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Suy gan mất bù (ví dụ, cổ trướng, rối loạn đông máu, bệnh não)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xử trí:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bắt đầu dùng steroid 2 mg/kg methylprednisolone.",
+     "compare": "Start steroid 2 mg/kg methylprednisolone."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nếu kháng steroid, hãy xem xét sinh thiết gan."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Viêm ống thận và mô kẽ thận cấp (ATIN)",
+   "en": "acute tubulointerstitial nephritis (ATIN)",
+   "anchor": "acute_tubulointerstitial_nephritis_(ATIN)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dịch tễ học và thời điểm khởi phát"
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, điều này là tương đối hiếm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "~ 1-2% đối với bệnh nhân được điều trị bằng thuốc ức chế điểm kiểm soát đơn tác nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "~ 5% với liệu pháp phối hợp chống CTLA-4 và chống PD-1. (34724392)"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian khởi phát thông thường là ~ 7-21 tuần sau khi bắt đầu điều trị. (34724392)"
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện suy thận"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng creatinine không triệu chứng."
+    },
+    {
+     "kind": "li",
+     "text": "Tích lũy thuốc đã được làm sạch thận."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não do urê, chán ăn"
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải thể tích, bất thường điện giải"
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Trong hầu hết các trường hợp, suy thận không phải là kết quả của độc tính ức chế điểm kiểm soát. (34172516) Do đó, những bệnh nhân này cần được đánh giá kỹ lưỡng để loại trừ các nguyên nhân khác gây suy thận (ví dụ, tắc nghẽn, các loại thuốc độc thận khác, giảm thể tích)."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá chẩn đoán thay thế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CBC và xét nghiệm máu nên được thực hiện để loại trừ thiếu máu tan máu vi mạch (chất ức chế điểm kiểm tra có thể gây ra ban xuất huyết giảm tiểu cầu huyết khối hoặc hội chứng urê huyết tán huyết)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Creatine kinase nên được đo để loại trừ viêm cơ do thuốc ức chế điểm kiểm soát, có thể gây tiêu cơ vân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rà soát các thuốc khác có thể gây viêm ống thận mô kẽ (ví dụ, NSAIDs, thuốc ức chế bơm proton và một số kháng sinh). (34172516)"
+    },
+    {
+     "kind": "li",
+     "text": "Bằng chứng hỗ trợ ATIN do chất ức chế điểm kiểm tra:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những phát hiện cốt lõi có thể gợi ý nhất:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[1] Vô trùng tiểu (≧ 5 WBC/hpf)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[2] Tăng bạch cầu ái toan đồng thời hoặc gần đây (> 500/uL). (34724392)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm nước tiểu có thể hoàn toàn bình thường. (28105370) Các bất thường có thể được nhìn thấy bao gồm protein niệu nhẹ (< 1 g/ngày), đái mủ vô trùng, tiểu máu vi thể và bột dạng hạt. (27832664) Tỷ lệ protein: creatinine tại chỗ nên được thực hiện để định lượng protein niệu.",
+     "compare": "Urinalysis may be entirely normal. ( 28105370 ) Abnormalities that may be seen include mild proteinuria (<1 g/day), sterile pyuria, microscopic hematuria, and granular casts. ( 27832664 ) A spot protein: creatinine ratio should be performed to quantify proteinuria."
+    },
+    {
+     "kind": "li",
+     "text": "Không cần sinh thiết thận nếu không có nguyên nhân nào khác gây tổn thương thận."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí ban đầu"
+    },
+    {
+     "kind": "li",
+     "text": "Chăm sóc hỗ trợ điều trị suy thận.",
+     "links": [
+      [
+       "aki",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 1 (Cr > 0,3 mg/dL; 1,5-2 lần cơ bản)",
+     "compare": "Grade 1 (Cr >0.3 mg/dL; 1.5-2 times baseline)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc việc giữ thiết bị ức chế điểm kiểm soát."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 2 (Cr 2-3 lần cơ sở)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giữ thuốc ức chế điểm kiểm soát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu các nguyên nhân khác được loại trừ, bắt đầu dùng prednisone 0,5-1 mg/kg/ngày.",
+     "compare": "If other etiologies are excluded, start 0.5-1 mg/kg/d prednisone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu xấu đi hoặc không cải thiện, sau đó tăng lên 1-2 mg/kg/ngày prednisone.",
+     "compare": "If worsening or no improvement, then increase to 1-2 mg/kg/day prednisone."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 3-4 (Cr > 3 lần cơ bản hoặc > 4 mg/dL)",
+     "compare": "Grade 3-4 (Cr >3 times baseline or >4 mg/dL)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều steroid ban đầu là 1-2 mg/kg/ngày prednisone.",
+     "compare": "Initial steroid dose is 1-2 mg/kg/day prednisone."
+    }
+   ]
+  },
+  {
+   "title": "Các bệnh lý nội tiết",
+   "en": "endocrinopathies",
+   "anchor": "endocrinopathies",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Bệnh nội tiết xảy ra ở ~ 10% bệnh nhân dùng thuốc ức chế điểm kiểm soát. (29442540) Khả năng suy trung ương (tuyến yên) hoặc suy ngoại biên (tuyến giáp/thượng thận) làm cho điều này đặc biệt phức tạp. Độc tính nội tiết khác biệt với hầu hết các độc tính cơ quan khác vì một vài lý do:"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị bằng steroid thường không được sử dụng. Điều trị tập trung vào việc quản lý bệnh nhân trên lâm sàng (ví dụ: liệu pháp thay thế hormone), thay vì cố gắng bảo tồn tuyến nội tiết. Vào thời điểm bệnh nhân có biểu hiện suy tuyến nội tiết, tổn thương tuyến nói chung là lan rộng và vượt quá khả năng cứu vãn. (39837744)"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng cơ quan thường dai dẳng, cần thay thế hormone mãn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát có thể rất muộn sau khi bắt đầu dùng thuốc ức chế điểm kiểm soát (hình dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "Viêm tuyến yên"
+    },
+    {
+     "kind": "li",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ mắc là 3% với ipilimumab, hoặc 6% với ipilimumab cộng với một tác nhân khác (đơn trị liệu chống PD 1/PD-L 1 hiếm khi gây viêm tuyến cận lâm sàng). (32487905)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường xảy ra ~ 2 tháng sau khi bắt đầu điều trị, nhưng nó phát sinh muộn nhất là ~ 2 năm sau khi hoàn thành điều trị."
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trình bày nội tiết:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Suy thượng thận là biểu hiện lâm sàng thường gặp."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Suy giáp trung ương cũng có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đái tháo nhạt ít gặp hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(Hypogonadism có thể xảy ra.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù tuyến yên có thể đáng kể:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đau đầu (85%). (29162153)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thiếu hụt thị trường có thể là kết quả của sự nén của chiasm thị giác."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá (rối loạn chức năng tuyến yên làm giảm tất cả các mức hormone)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trục tuyến yên:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nồng độ AM cortisol và ACTH (lưu ý rằng việc sử dụng steroid thường xuyên với hóa trị liệu có thể ảnh hưởng đến những điều này)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xét nghiệm kích thích ACTH nếu kết quả không rõ ràng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "TSH và T4 tự do (lưu ý rằng hormone TSH rối loạn chức năng có thể được sản xuất, dẫn đến mức TSH bình thường nhưng chức năng hormone TSH bị suy giảm và T4 tự do thấp). (34724392)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Luteinizing hormone, hormone kích thích nang trứng, và mức testosterone/estrogen."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MRI não (có và không có tương phản với vết cắt tuyến yên/xương đòn). (34724392) Điều này thường cho thấy tuyến yên sưng và tăng cường (trong khi loại trừ các bất thường khác, chẳng hạn như di căn não). (32487905)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Thay thế Glucocorticoid nếu cần (giống như suy thượng thận nguyên phát dưới đây). Đảm bảo bắt đầu thay thế glucocorticoid trước khi thay thế tuyến giáp, để tránh gây ra khủng hoảng tuyến thượng thận.",
+     "compare": "(1) Glucocorticoid replacement if needed (same as for primary adrenal insufficiency below). Make sure to start glucocorticoid replacement before thyroid replacement, to avoid precipitating adrenal crisis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Thay thế tuyến giáp nếu cần thiết (giống như suy giáp nguyên phát ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Steroid liều cao hơn (ví dụ: ~ 1-2 mg/kg prednisone) không được khuyến cáo trừ khi có các triệu chứng thị trường do sưng tuyến yên rõ rệt. Bất kể liều steroid, chức năng tuyến yên nhanh chóng và không thể đảo ngược bị mất. (32487905) Liệu pháp ức chế điểm kiểm soát có thể được tiếp tục.",
+     "compare": "(3) Higher dose steroids (e.g., ~1-2 mg/kg prednisone) aren’t recommended unless there are visual field symptoms due to marked swelling of the pituitary. Regardless of steroid dosing, pituitary function is rapidly and irreversibly lost. ( 32487905 ) Checkpoint inhibitor therapy may be resumed."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(4) Tư vấn nội tiết, PRN thay thế hormone giới tính."
+    },
+    {
+     "kind": "s",
+     "text": "Suy giáp nguyên phát",
+     "links": [
+      [
+       "myxedema",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng là những người bị suy giáp (ví dụ, mệt mỏi, tăng cân, không dung nạp lạnh, táo bón, trầm cảm)."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán dựa trên TSH tăng cao và T4 tự do thấp."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá cũng nên bao gồm nồng độ cortisol AM và ACTH để xác định suy thượng thận đồng thời hoặc viêm tuyến yên. (34172516)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị: Thay thế hormon tuyến giáp theo chỉ định lâm sàng."
+    },
+    {
+     "kind": "s",
+     "text": "Cường giáp"
+    },
+    {
+     "kind": "li",
+     "text": "Hai hình thức"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm tuyến giáp thường gặp hơn và thường gây cường giáp nhẹ hơn. Trong vài tuần, điều này phá hủy tuyến, dẫn đến suy giáp vĩnh viễn. Do đó, viêm tuyến giáp tự giới hạn (thường tiến triển thành suy giáp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh Graves ít phổ biến hơn nhiều. Kháng thể kích thích hoạt động tuyến giáp, dẫn đến cường giáp dai dẳng và nghiêm trọng hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cường giáp (ví dụ, giảm cân, không dung nạp nhiệt, khó thở, tiêu chảy, run, đánh trống ngực)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh Graves có thể gây ra các triệu chứng khác: bệnh mắt và ngón tay dùi trống."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cường giáp được chẩn đoán dựa trên giảm TSH và tăng T4 tự do."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các tính năng có thể hỗ trợ chẩn đoán bệnh Graves:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng hấp thu iốt phóng xạ tuyến giáp."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiếng thổi tuyến giáp."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kháng thể TSH dương tính."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh mắt Graves."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng nhẹ-vừa phải: Tham khảo ý kiến nội tiết, có thể xem xét thionamide (steroid thường không cần thiết)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng nặng: Prednisone 1-2 mg/kg/ngày cộng với các liệu pháp bổ sung khi cần thiết để điều trị cơn bão tuyến giáp.",
+     "compare": "Severe symptoms: Prednisone 1-2 mg/kg/day plus additional therapies as needed to treat thyroid storm. 📖",
+     "links": [
+      [
+       "tstorm",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "suy thượng thận nguyên phát"
+    },
+    {
+     "kind": "li",
+     "text": "Các triệu chứng bao gồm suy thượng thận mạn tính (ví dụ, mệt mỏi, sụt cân) đến khủng hoảng thượng thận (sốc phân tán)."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức cortisol AM & ACTH (nên xem mức cortisol thấp và mức ACTH tăng). Nếu mức ACTH thấp, điều này gợi ý viêm tuyến yên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm kích thích ACTH (đối với nhầm lẫn chẩn đoán dai dẳng hoặc chẩn đoán khẩn cấp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chụp CT đánh giá di căn/xuất huyết thượng thận."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt: Phải phân loại điều này từ rối loạn chức năng tuyến yên dựa trên mức ACTH (xem bên dưới)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng nhẹ: Bắt đầu thay thế hydrocortisone với liều thông thường (ví dụ, 10-20 mg vào buổi sáng và 5-10 mg vào buổi chiều). Bắt đầu fludrocortisone ở mức 0,05-0,1 mg/ngày. (34724392)",
+     "compare": "Mild symptoms : Start hydrocortisone replacement at usual dose (e.g., 10-20 mg in the morning and 5-10 mg in the afternoon). Start fludrocortisone at 0.05-0.1 mg/day. ( 34724392 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng vừa phải: Bắt đầu hydrocortisone với liều gấp đôi liều thông thường (ví dụ: 20-30 mg vào buổi sáng và 10-20 mg vào buổi chiều, hoặc 20 mg prednisone mỗi ngày). Bắt đầu fludrocortisone ở mức 0,05-0,1 mg/ngày. (34724392)",
+     "compare": "Moderate symptoms : Start hydrocortisone at twice the usual dose (e.g., 20-30 mg in the morning and 10-20 mg in the afternoon, or 20 mg prednisone daily). Start fludrocortisone at 0.05-0.1 mg/day. ( 34724392 )"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng nặng: Bắt đầu steroid không chậm trễ (hoặc hydrocortisone 100 mg q8hr đường tĩnh mạch, hoặc 4 mg dexamethasone nếu chẩn đoán không chắc chắn). Thêm về điều trị khủng hoảng tuyến thượng thận.",
+     "compare": "Severe symptoms : Start steroid without delay (either hydrocortisone 100 mg IV q8hr, or 4 mg dexamethasone if the diagnosis is uncertain). More on the treatment of adrenal crisis. 📖",
+     "links": [
+      [
+       "adrenal-crisis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Đái tháo đường típ 1"
+    },
+    {
+     "kind": "li",
+     "text": "Các chất ức chế điểm kiểm soát có thể gây ra bệnh tiểu đường loại 1 tự miễn mới khởi phát (thường có tự kháng thể kháng GAD dương tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Dịch tễ học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chủ yếu liên quan với các thuốc chống PD1/PD-L 1."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể xuất hiện đến một năm sau khi bắt đầu điều trị."
+    },
+    {
+     "kind": "li",
+     "text": "Biểu hiện lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân có biểu hiện DKA cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ít gặp hơn, bệnh nhân có thể biểu hiện tăng đường huyết nặng, sụt cân, đa niệu và đa niệu."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt ở đây thường tập trung vào bệnh tiểu đường loại 2 so với bệnh tiểu đường loại 1. Huyết thanh học có thể giúp phân loại tình trạng này (kháng axit glutamic decarboxylase, kháng tế bào đảo hoặc kháng insulin tự kháng thể). Tuy nhiên, điều này không quan trọng để điều trị lâm sàng ngay lập tức."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Biến chứng thần kinh",
+   "en": "neurologic",
+   "anchor": "neurologic",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Nhược cơ – Xem chương bệnh nhược cơ",
+     "links": [
+      [
+       "myasthenia",
+       "checkpoint_inhibitor_induced_myasthenia_gravis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Viêm não – Xem chương viêm não tự miễn",
+     "links": [
+      [
+       "ae",
+       "checkpoint_inhibitor_induced_encephalitis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Hội chứng Guillain–Barré – Xem chương GBS",
+     "links": [
+      [
+       "gbs",
+       "GBS_due_to_checkpoint_inhibitor_therapy"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Viêm cơ (đã đề cập ở trên)",
+     "links": [
+      [
+       "checkpoint",
+       "myositis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "biến chứng thần kinh khác:"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh mất myelin (bao gồm đa xơ cứng, viêm tủy ngang, ADEM, viêm dây thần kinh thị giác, NMO)."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng não đảo ngược sau (PRES)."
+    },
+    {
+     "kind": "li",
+     "text": "Động kinh thùy thái dương. (33896532)"
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng thần kinh cận ung thư cổ điển (ví dụ, viêm não limbic ANNA-1)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm dây thần kinh thị giác, bùng phát bệnh đa xơ cứng tiềm ẩn."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng não vô trùng."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh thần kinh ngoại biên, bệnh thần kinh sọ và bệnh thần kinh tự trị."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2341 @@
+{
+ "title": "Fluid selection & pH-guided fluid resuscitation",
+ "date": "2024-10-18",
+ "sections": [
+  {
+   "title": "Dung dịch glucose D5W, D10W hoặc D50W",
+   "en": "D5W, D10W, or D50W",
+   "anchor": "D5W,_D10W,_or_D50W",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng đường huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu thiamine (trong bối cảnh suy dinh dưỡng hoặc thiếu thiamine tiềm ẩn, xem xét thiamine IV theo kinh nghiệm)."
+    },
+    {
+     "kind": "li",
+     "text": "D50W tương đối chống chỉ định ở những bệnh nhân có đường truyền tĩnh mạch rất mong manh:",
+     "compare": "D50W is relatively contraindicated in patients with very tenuous IV access:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ săn chắc cao của D50W gây kích ứng tĩnh mạch và có thể gây tổn thương mô trong quá trình thoát mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây chỉ là một chống chỉ định tương đối. Đối với hạ đường huyết nghiêm trọng, dùng D50W nếu cần thiết. Tuy nhiên, nếu thời gian và nguồn lực là đủ, việc quản lý D10W sẽ được ưu tiên hơn.",
+     "compare": "This is only a relative contraindication. For critical hypoglycemia, administer D50W if necessary. However, if time and resources are sufficient, administration of D10W would be preferable."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng đường huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng cho ăn lại (nếu bệnh nhân trước đây không nhận được carbohydrate)."
+    },
+    {
+     "kind": "li",
+     "text": "Đợt cấp hoặc kích thích bệnh não Wernicke (trong bối cảnh thiếu thiamine)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ đường huyết hồi phục (có thể xảy ra nhiều hơn với D50W nếu điều này gây hạ đường huyết với sự giải phóng insulin tiếp theo)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu (truyền D5W hoặc D10W; không phải D50W)."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "s",
+     "text": "sử dụng D5W"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Nguồn nước (ví dụ, để xử trí tăng natri máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "D5W hữu ích hơn như một nguồn nước, vì nó ít có xu hướng gây tăng đường huyết và thay đổi điện giải."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Nguồn glucose (ví dụ, để điều trị hạ đường huyết). Tuy nhiên, D10W là một nguồn dextrose hiệu quả hơn."
+    },
+    {
+     "kind": "s",
+     "text": "sử dụng D10W: nguồn dextrose hiệu quả hơn"
+    },
+    {
+     "kind": "li",
+     "text": "D10W là chất đậm đặc nhất của dextrose an toàn cho việc quản lý ngoại vi liên tục (không có nguy cơ viêm tắc tĩnh mạch). D50W là hợp lý để quản lý tĩnh mạch ngoại vi trong trường hợp khẩn cấp, nhưng độ thẩm thấu cao của D50W làm tăng khả năng kích thích mạch máu."
+    },
+    {
+     "kind": "li",
+     "text": "So với D5W, D10W có hiệu quả hơn trong việc quản lý dextrose mà không gây hạ natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "Một số đơn vị bệnh viện có thể không thoải mái với việc sử dụng D10W ngoại vi (do không quen thuộc), trong trường hợp đó D5W cũng có thể được sử dụng."
+    },
+    {
+     "kind": "s",
+     "text": "sử dụng D50W"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Được sử dụng cho hạ đường huyết cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ưu điểm là tốc độ quản trị (nhanh chóng và đơn giản để quản lý)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Được sử dụng để điều trị tăng insulin máu-đường huyết trong trường hợp nhiễm độc kênh canxi hoặc nhiễm độc beta-blocker ("
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân đang được điều trị bằng liệu pháp insulin liều cao có thể cần một lượng dextrose rất cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "D50W thường được ưa thích hơn trong tình huống này để tránh quá tải thể tích (nước).",
+     "compare": "D50W is often preferable in this situation to avoid volume (water) overload."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân cần dùng D50W nhiều lần hoặc liên tục, nên truyền qua ống thông tĩnh mạch trung tâm hoặc ống thông midline."
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "li",
+     "text": "D5W"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng natri máu: thể tích được định lượng dựa trên thiếu nước tự do."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ đường huyết: chuẩn độ dựa trên mức glucose."
+    },
+    {
+     "kind": "li",
+     "text": "D10W"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với hạ đường huyết nghiêm trọng, ~ 100-200 ml có thể được sử dụng (thường được đẩy trong một số bolus 50 ml).",
+     "compare": "For critical hypoglycemia, ~100-200 ml may be utilized (often pushed in several 50-ml boluses)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với nhiễm toan ceton do đái tháo đường, ~ 100 ml/giờ thường được sử dụng ban đầu.",
+     "compare": "For diabetic ketoacidosis, ~100 ml/hr is often utilized initially."
+    },
+    {
+     "kind": "li",
+     "text": "D50W"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một ống = 50 ml thể tích với 25 gram dextrose.",
+     "compare": "One ampule = 50 ml volume with 25 grams of dextrose."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Để điều trị hạ đường huyết, thường có thể dùng 0,5-2 ống (25 ml – 100 ml) tùy mức độ nặng.",
+     "compare": "Typically, 0.5-2 ampules (25 ml – 100 ml) may be given for hypoglycemia (depending on severity)."
+    }
+   ]
+  },
+  {
+   "title": "Dung dịch Ringer lactat",
+   "en": "lactated Ringers",
+   "anchor": "lactated_Ringers",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Hai chống chỉ định hợp pháp để LR:",
+     "compare": "Two legitimate contraindications to LR :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Chấn thương sọ não (và có thể là các dạng chấn thương sọ não cấp tính khác). Bằng chứng hỗ trợ nước muối sinh lý bình thường như một dịch được lựa chọn trong số các bệnh nhân bị chấn thương sọ não (như được thảo luận trong phần dưới đây).",
+     "links": [
+      [
+       "fluid",
+       "normal_saline_and_Lactated_Ringers_are_functionally_isotonic"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Toan lactic liên quan đến metformin - Trong kịch bản lâm sàng này, bệnh nhân thực sự có thể gặp khó khăn trong việc chuyển hóa lactate. Tuy nhiên, lưu ý rằng Ringer cho con bú có chứa natri lactate, sẽ làm tăng mức lactate mà không gây nhiễm toan (xem thêm về điều này ở đây).",
+     "links": [
+      [
+       "metformin",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định có thể:",
+     "compare": "Possible contraindication :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng canxi máu nặng - Ringers cho con bú có 1,5 mM canxi, sẽ không làm tăng canxi máu (nếu có, nó có thể làm giảm mức canxi vì đây sẽ là nồng độ canxi thấp hơn máu của bệnh nhân). Tuy nhiên, đây không phải là dịch tối ưu ở đây (thêm vào đây).",
+     "links": [
+      [
+       "hypercalcemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Không chống chỉ định hợp pháp:",
+     "compare": "Not legitimate contraindications :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng kali máu (thêm về điều này ở đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan hoặc tổn thương gan (trừ khi bệnh nhân bị suy gan hoàn toàn, chuyển hóa lactate sẽ vẫn đầy đủ)."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải âm lượng (nếu sử dụng quá mức)."
+    },
+    {
+     "kind": "s",
+     "text": "chỉ dẫn, lợi thế: LR thường là một tinh thể cân bằng ưa thích"
+    },
+    {
+     "kind": "li",
+     "text": "LR thường là một lựa chọn tuyệt vời vì nó không tốn kém, có sẵn rộng rãi và sinh lý tốt. Ngoài khoa hồi sức thần kinh, LR sẽ là một lựa chọn tuyệt vời cho hầu hết bệnh nhân và là lựa chọn an toàn cho tất cả bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Các khía cạnh liên quan của natri lactate:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong lịch sử, việc sử dụng lactate đã bị sợ hãi (do tình trạng \"nhiễm toan lactic\" ngày càng trầm trọng). Điều này là không thể vì natri lactate không phải là axit."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lactate có thể hoạt động như một nhiên liệu trao đổi chất cho tim, vì vậy nếu bất cứ điều gì, lactate có thể là một điều tốt. Truyền natri lactate tăng trương lực đã được chứng minh là cải thiện chức năng tim. (24666826)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "In vivo, gan chuyển hóa lactate nhanh chóng thành bicarbonate (trừ khi bệnh nhân bị suy gan tối cấp)."
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng dựa trên tình trạng thể tích."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Dung dịch Plasma-Lyte",
+   "en": "Plasmalyte",
+   "anchor": "Plasmalyte",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Chấn thương sọ não (và có thể là các dạng chấn thương sọ não cấp tính khác). Bằng chứng hỗ trợ nước muối sinh lý bình thường như một dịch được lựa chọn trong số các bệnh nhân bị chấn thương sọ não (như được thảo luận trong phần dưới đây).",
+     "links": [
+      [
+       "fluid",
+       "normal_saline_and_Lactated_Ringers_are_functionally_isotonic"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải âm lượng (nếu sử dụng quá mức)."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Plasmalyte là một tinh thể cân bằng với thành phần được liệt kê dưới đây. Normosol về cơ bản giống hệt nhau (đây là tên thương mại cho cùng một dịch được sản xuất bởi các công ty khác nhau). Plasmalyte sử dụng natri axetat như một chất kiềm. Giống như natri lactate, natri axetat được chuyển hóa nhanh chóng thành bicarbonate."
+    },
+    {
+     "kind": "li",
+     "text": "Lợi thế tiềm năng của Plasmalyte:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Sự vắng mặt của canxi có thể cho phép Plasmalyte tương thích với một loạt các loại thuốc để đồng truyền trong cùng một đường tiêm tĩnh mạch (tương thích vị trí Y)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Thiếu canxi có thể làm cho Plasmalyte hấp dẫn hơn trong việc xử trí bệnh nhân tăng canxi máu."
+    },
+    {
+     "kind": "li",
+     "text": "Không có dữ liệu lâm sàng rõ ràng rằng Plasmalyte khác biệt đáng kể so với Ringer cho con bú."
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng dựa trên tình trạng thể tích."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "NaCl 0.9% (nước muối sinh lý)",
+   "en": "0.9% NaCl (normal saline)",
+   "anchor": "0.9%_NaCl_(normal_saline)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng kali máu (nước muối sinh lý bình thường sẽ gây ra nhiễm toan loãng, khiến kali dịch chuyển ra khỏi tế bào, do đó làm tăng nồng độ kali huyết thanh)."
+    },
+    {
+     "kind": "li",
+     "text": "Toan chuyển hóa."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Toan chuyển hóa khoảng trống anion bình thường (NAGMA)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng kali máu (thảo luận ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải âm lượng."
+    },
+    {
+     "kind": "li",
+     "text": "Co mạch thận."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Nước muối sinh lý bình thường được ưu tiên cho những bệnh nhân bị kiềm chuyển hóa đáng kể."
+    },
+    {
+     "kind": "li",
+     "text": "Nước muối sinh lý thông thường có thể được ưu tiên cho bệnh nhân hồi sức thần kinh, đặc biệt là bệnh nhân chấn thương sọ não. Phân tích tổng hợp và RCT so sánh nước muối sinh lý bình thường với tinh thể cân bằng đã tìm thấy một tín hiệu đáng lo ngại về tác hại tiềm tàng khi sử dụng tinh thể cân bằng ở bệnh nhân chấn thương sọ não. (38043564)"
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá tổng quát theo các chỉ số lâm sàng về tình trạng thể tích."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "NaCl 3% và NaCl 23.4%",
+   "en": "3% NaCl & 23.4% NaCl",
+   "anchor": "3%_NaCl_&_23.4%_NaCl",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Toan chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải thể tích, suy tim."
+    },
+    {
+     "kind": "s",
+     "text": "an toàn của nước muối sinh lý 3% và 23,4%"
+    },
+    {
+     "kind": "li",
+     "text": "Nước muối 3% có thể được truyền an toàn qua đường tĩnh mạch ngoại vi hoạt động tốt (mặc dù có độ thẩm thấu tính toán là 1027 mOsm). (36371934, 28372499) Một phân tích tổng hợp các nghiên cứu bao gồm 1.200 bệnh nhân được điều trị bằng nước muối 3% ngoại vi cho thấy các tác dụng phụ rất hiếm và nhỏ. (37192695) Tỷ lệ viêm tắc tĩnh mạch do nước muối 3% dường như tương đương với tỷ lệ viêm tắc tĩnh mạch do sử dụng đường truyền tĩnh mạch ngoại vi thường quy. (29472509, 36480317) Truyền thống cho rằng cần phải có đường truyền trung tâm để truyền nước muối 3%. Tuy nhiên, nguy cơ đặt đường truyền trung tâm lớn hơn rõ rệt so với truyền nước muối 3% ngoại vi (nguy cơ biến chứng chính sau khi đặt đường truyền trung tâm là 3%). (38436976) Đối với những bệnh nhân cần sử dụng nước muối sinh lý 3% kéo dài, thể tích lớn hoặc sử dụng nhiều lần, có thể đặt đường PICC; tuy nhiên, vẫn phải thừa nhận rằng nguy cơ đặt PICC có thể lớn hơn nguy cơ sử dụng nước muối sinh lý 3%."
+    },
+    {
+     "kind": "li",
+     "text": "Nước muối sinh lý 23,4% có thể được dùng dưới dạng đẩy tĩnh mạch chậm trong 2-5 phút qua đường tĩnh mạch ngoại vi để điều trị các trường hợp cấp cứu thần kinh. Điều này nên được thực hiện thận trọng thông qua một đường truyền tĩnh mạch hoạt động tốt. Đối với một bệnh nhân bị tăng áp lực nội sọ, nguy cơ trì hoãn điều trị lớn hơn nhiều so với nguy cơ liên quan đến việc sử dụng nước muối sinh lý ngoại vi 23,4% (dựa trên dữ liệu tốt nhất hiện có, dường như là tối thiểu). (34173156, 36171519, 40841787)"
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Toan chuyển hóa khoảng trống anion bình thường (NAGMA). Tăng clo máu có thể làm tăng nguy cơ tổn thương thận cấp tính. Điều này có thể được giảm thiểu bằng cách sử dụng các dịch ưu trương cân bằng (ví dụ, dung dịch chứa natri axetat được pha chế để phù hợp với cùng độ săn chắc như nước muối 3%)."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị hạ natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp thẩm thấu cho áp lực nội sọ cao."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng lợi tiểu (3% lợi tiểu tạo điều kiện thuận lợi); thảo luận ở đây.",
+     "links": [
+      [
+       "diurese",
+       "hyperdiuresis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "dosing3",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "s",
+     "text": "liều 3% nước muối cho hạ natri máu",
+     "compare": "dosing of 3% saline for hyponatremia"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với hạ natri máu có triệu chứng/nặng, liều khởi đầu truyền thống là ~ 2 ml/kg trọng lượng cơ thể (ví dụ: ~ 150 ml). Tuy nhiên, điều này thường không đủ để tăng mức natri đủ.",
+     "compare": "For symptomatic/severe hyponatremia the traditional starting dose has been ~2 ml/kg body weight (e.g., ~150 ml). However, this is often inadequate to increase the sodium level sufficiently."
+    },
+    {
+     "kind": "li",
+     "text": "Một cách tiếp cận tốt hơn có thể là sử dụng phương trình Adrogue-Madias để ước tính thể tích nước muối ưu trương cần thiết để tăng mức natri lên 3 mM (tăng natri ban đầu hợp lý). Phương trình này được trình bày ở trên."
+    },
+    {
+     "kind": "s",
+     "text": "liều 3% nước muối sinh lý cho tăng áp lực nội sọ",
+     "compare": "dosing of 3% saline for elevated intracranial pressure"
+    },
+    {
+     "kind": "li",
+     "text": "Liều thông thường là một bolus 250 ml nước muối 3%, hoặc liều 2,5-5 ml/kg. (33896520, 36480317)",
+     "compare": "A common dose is a bolus of 250 ml of 3% saline, or a dose of 2.5-5 ml/kg. ( 33896520 , 36480317 )"
+    },
+    {
+     "kind": "li",
+     "text": "Một chiến lược chính xác hơn có thể là tính thể tích nước muối 3% cần thiết để tăng natri lên 3-5 mM (sử dụng phương trình Androgue-Madias ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri cấp tính tối ưu?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiên cứu ban đầu cho thấy độ dốc thẩm thấu 5-10 mOsm trên hàng rào máu não là cần thiết để đảm bảo sự di chuyển của nước ra khỏi não. (36480317) Điều này gợi ý rằng để xử trí tình trạng tăng áp lực nội sọ đến mức nguy kịch, có thể cần nâng nhanh nồng độ natri huyết thanh thêm ít nhất 2.5-5 mM. Một nghiên cứu về thoát vị não qua lều tiểu não cho thấy mức tăng natri cấp tính ≧5 mM có tương quan với sự đảo ngược tình trạng thoát vị. (18272864)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng natri hơn ~ 6-8 mM mỗi ngày có thể là điều không mong muốn. Điều này có thể mang nguy cơ mất myelin thẩm thấu, đặc biệt đối với những bệnh nhân ban đầu bị hạ natri máu đáng kể (natri < 120 mM). Trong số những bệnh nhân có nồng độ natri bình thường ban đầu (Na > 135 mM), không có báo cáo về ODS do liệu pháp muối ưu trương để điều trị phù não. (36480317)"
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ natri tối ưu?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này không được xác định rõ ràng. Nó cũng có thể phụ thuộc vào mức natri cơ bản của bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiều hướng dẫn khuyến nghị nhắm mục tiêu nồng độ natri huyết thanh 145-155 mM."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung không nên đẩy mức natri lên > 155 mM. (31659383, 32227294, 31659383) Tuy nhiên, không có giới hạn trên cứng về mức natri, vì vậy điều này có thể được xem xét trên cơ sở từng trường hợp.",
+     "compare": "Pushing the sodium level to >155 mM is generally not recommended. ( 31659383 , 32227294 , 31659383 ) However, there is no hard upper limit on the sodium level, so this could be considered on a case-by-case basis."
+    },
+    {
+     "kind": "li",
+     "text": "Bolus vs. truyền liên tục?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hỗ trợ bằng chứng là mạnh nhất cho việc sử dụng liệu pháp bolus để giảm ICP cấp tính và cầu nối bệnh nhân để điều trị ngay lập tức, dứt khoát (ví dụ, giải nén thần kinh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COBI RCT đã đánh giá việc sử dụng truyền nước muối ưu trương sau chấn thương sọ não. Sử dụng truyền nước muối ưu trương làm giảm nhu cầu cứu hộ của liệu pháp ưu trương trong giai đoạn đầu điều trị. Tuy nhiên, khi ngừng truyền hypertonic, có nguy cơ tăng áp lực nội sọ."
+    },
+    {
+     "kind": "s",
+     "text": "liều 23,4% nước muối sinh lý cho tăng áp lực nội sọ",
+     "compare": "dosing of 23.4% saline for elevated intracranial pressure"
+    },
+    {
+     "kind": "li",
+     "text": "Liều thông thường 23,4% muối sinh lý thường là 30 ml bolus trong 10 phút. (31773291) Tuy nhiên, một bài viết đánh giá về dược lý của liệu pháp hypertonic liệt kê một phạm vi liều 0,7-2 ml/kg. (36480317) Giới hạn trên của khoảng liều này (2 ml/kg) có vẻ không an toàn. Tuy nhiên, khoảng liều rộng như vậy cho thấy chưa có liều nào được xác định cụ thể.",
+     "compare": "Typical dosing of 23.4% saline is often a 30-ml bolus over 10 minutes. ( 31773291 ) However, a review article on the pharmacology of hypertonic therapy listed a dosing range of 0.7-2 ml/kg. (36480317) The upper limit of this dosing range (2 ml/kg) seems unsafe, but this wide range illustrates that there is no specifically defined dose."
+    },
+    {
+     "kind": "li",
+     "text": "30 ml nước muối sinh lý 23,4% tương đương với:",
+     "compare": "30 ml of 23.4% saline is equivalent to:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "233 ml nước muối 3% (23,4% đậm đặc hơn 7,8 lần so với 3%).",
+     "compare": "233 ml of 3% saline (23.4% is 7.8 times more concentrated than 3% )."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "120 ml bicarbonate ưu trương (dung dịch 23,4% có nồng độ cao gấp bốn lần bicarbonate ưu trương).",
+     "compare": "120 ml of hypertonic bicarbonate (23.4% is four times more concentrated than hypertonic bicarbonate)."
+    },
+    {
+     "kind": "li",
+     "text": "Như vậy, 30 ml nước muối sinh lý 23,4% là liều lượng hợp lý của liệu pháp tăng trương lực. Tuy nhiên, đây không phải là liều lượng lớn và cũng không phải là liều lượng chính xác cho mọi tình huống. Đối với thoát vị cấp tính, một liều lớn hơn có thể được mong muốn để tăng natri lên 5 mM.",
+     "compare": "So, 30 ml of 23.4% saline is a reasonable dose of hypertonic therapy. However, it’s not a huge dose, nor is it necessarily the definitive dose for every situation. For acute herniation, a larger dose may be desirable to acutely increase the sodium by 5 mM."
+    },
+    {
+     "kind": "li",
+     "text": "Một chiến lược chính xác hơn sẽ là tính thể tích muối 23,4% cần thiết để tăng natri bằng phương trình Androgue-Madias (hình trên). Các cân nhắc về liều lượng tương tự áp dụng cho 3% NaCl và 23,4% nước muối sinh lý, với sự khác biệt duy nhất là 23,4% nước muối sinh lý đậm đặc hơn 7,8 lần.",
+     "compare": "A more precise strategy would be to calculate the volume of 23.4% saline required to raise the sodium using the Androgue-Madias equation (figure above). The same dosing considerations apply to 3% NaCl and 23.4% saline, with the sole difference that 23.4% saline is 7.8 times more concentrated."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Dung dịch bicarbonat ưu trương và đẳng trương",
+   "en": "hypertonic & isotonic bicarbonate",
+   "anchor": "hypertonic_&_isotonic_bicarbonate",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Kiềm chuyển hóa (ví dụ, bicarbonate huyết thanh > 30 mM)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ canxi máu (thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu là chống chỉ định với bicarbonate hypertonic.",
+     "compare": "Hypernatremia is a contraindication to hypertonic bicarbonate."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ calci máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng pH có xu hướng làm giảm mức canxi ion hóa (về cơ bản, việc loại bỏ các proton bị mắc kẹt với albumin làm cho albumin tích điện âm hơn, dẫn đến tăng liên kết canxi-albumin)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng độ pH đến mức bình thường không gây hạ canxi máu, nhưng có thể làm trầm trọng thêm tình trạng hạ canxi máu từ trước."
+    },
+    {
+     "kind": "li",
+     "text": "Kiềm chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu (chỉ bicarbonat đẳng trương)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu (hypertonic bicarbonate chỉ)."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng pH: Đặc biệt là điều trị NAGMA (nhiễm toan chuyển hóa không có khoảng trống anion) hoặc nhiễm toan chuyển hóa uremic."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "BICAR-ICU-2 đã chứng minh rằng việc sử dụng bicarbonate làm giảm nhu cầu lọc máu và cũng làm giảm nguy cơ nhiễm khuẩn huyết ở bệnh nhân ICU bị tổn thương thận cấp (AKI) và nhiễm toan chuyển hóa. Các chỉ tiêu đánh giá bao gồm: TTTC vừa-nặng, pH ≦ 7,2, bicarbonate huyết thanh ≦ 20 mM, PaCO2 ≦ 45 mm. Mức bicarbonate cơ sở có khoảng tứ phân vị là 10-15 mM. Bệnh nhân được điều trị bằng 4,2% bicarbonate để đạt pH > 7,30. Liều bicarbonate sử dụng có khoảng tứ phân vị 500-1000 ml 4,2% bicarbonate, tương đương với 5-10 ống bicarbonate ở Hoa Kỳ (1 ống = 50 mEq trong 50 ml; 8,4% bicarbonate). Điều thú vị là nồng độ lactate trung bình là 6 mM, cho thấy bicarbonate có thể có lợi ngay cả ở những bệnh nhân bị nhiễm toan lactic mức độ vừa phải.",
+     "compare": "BICAR-ICU-2 demonstrated that bicarbonate administration reduced need for dialysis and also reduced the risk of bacteremia among ICU patients with acute kidney injury (AKI) and metabolic acidosis. Notable inclusion criteria were: moderate-severe AKI, pH ≦7.2, serum bicarbonate ≦20 mM, PaCO2 ≦45 mm. The baseline bicarbonate level had an interquartile range of 10-15 mM. Patients were treated with 4.2% bicarbonate titrated to achieve pH >7.30. The dose of bicarbonate utilized had an interquartile range of 500-1000 ml 4.2% bicarbonate, which is equivalent to 5-10 ampules of bicarbonate in the United States (1 ampule = 50 mEq in 50 ml; 8.4% bicarbonate). Interestingly, the median lactate level was 6 mM, suggesting that bicarbonate may benefit even in patients with moderate-severity lactic acidosis."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị tăng kali máu trong bối cảnh nhiễm toan chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ có bicarbonat đẳng trương là hữu ích cho điều này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận thêm ở đây.",
+     "links": [
+      [
+       "hyperkalemia",
+       "volume_expansion_with_isotonic_bicarbonate"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị tăng trương lực cho hạ natri máu hoặc phù não."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ có bicarbonate ưu trương (1 mEq/ml) là hữu ích cho điều này.",
+     "compare": "Only hypertonic bicarbonate (1 mEq/ml) is useful for this."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bicacbonat hypertonic có độ săn gấp đôi nước muối 3%, vì vậy nó có thể được khái niệm hóa là \"nước muối 6%\"."
+    },
+    {
+     "kind": "li",
+     "text": "Ứng dụng độc học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Kiềm hóa để điều trị ngộ độc salicylate (thảo luận thêm ở đây).",
+     "links": [
+      [
+       "salicylates",
+       "alkalinization"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Ngộ độc thuốc chẹn kênh natri (thảo luận thêm ở đây).",
+     "links": [
+      [
+       "nacb",
+       "bicarbonate"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "liều lượng & công thức",
+     "compare": "dosing & formulation"
+    },
+    {
+     "kind": "s",
+     "text": "liều lượng bicarbonate nói chung",
+     "compare": "dosing of bicarbonate in general"
+    },
+    {
+     "kind": "li",
+     "text": "Để điều trị NAGMA, lượng bicarbonate thiếu hụt được tính toán có thể giúp ước tính lượng bicarbonate cần thiết để điều chỉnh đầy đủ độ pH (máy tính trực tuyến tại đây)."
+    },
+    {
+     "kind": "s",
+     "text": "liều lượng và công thức của bicarbonat đẳng trương",
+     "compare": "dosing & formulation of isotonic bicarbonate"
+    },
+    {
+     "kind": "li",
+     "text": "Công thức:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Isotonic bicarbonate được tạo ra bằng cách thêm 150 mEq natri bicarbonate vào một lít D5W.",
+     "compare": "Isotonic bicarbonate is generated by adding 150 mEq of sodium bicarbonate to a liter of D5W."
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng:",
+     "compare": "Dosing :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đừng ngại cho máy chạy nhanh isotonic bicarbonate nếu được chỉ định. Ví dụ, ở bệnh nhân giảm thể tích nặng cần bù dịch và bicarbonate, bạn có thể cho chạy bicarbonate đẳng trương ở 250-1.000 ml/giờ (để cung cấp cả thể tích và bicarbonate).",
+     "compare": "Don’t be afraid to run isotonic bicarbonate rapidly if indicated. For example, in a severely hypovolemic patient who needs fluid and bicarbonate, you may wish to run the isotonic bicarbonate at 250-1,000 ml/hr (to provide both volume and bicarbonate)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lượng bicarbonat đẳng trương có thể được cung cấp thường bị giới hạn bởi quá tải thể tích."
+    },
+    {
+     "kind": "s",
+     "text": "liều lượng bicarbonate hypertonic (1 mEq/ml ống)",
+     "compare": "dosing of hypertonic bicarbonate (1 mEq/mL ampules)"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với NAGMA:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lượng bicarbonate hypertonic có thể được cung cấp bị giới hạn bởi nồng độ natri. Mỗi ống 50 ml bicarbonate sẽ làm tăng nồng độ natri khoảng ~ 1-1,5 mM. Cần thận trọng khi sử dụng ống tiêm lặp đi lặp lại, vì cuối cùng, điều này sẽ gây tăng natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với phù não hoặc hạ natri máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bicacbonat ưu trương (1 meq/ml) có cùng độ săn chắc với ~ 6% natri clorua (1000 mEq/ml [Na]).",
+     "compare": "Hypertonic bicarbonate (1 meq/ml) has the same tonicity as ~6% sodium chloride (1000 mEq/ml [Na])."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều bicarbonate ưu trương bằng liều 3% NaCl chia cho hai."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "2-3 ống 50 ml bicarbonate tương đương với 200-300 ml NaCl 3% (tương ứng). Vì vậy, đây thường là một liều lượng hợp lý của bicarbonate hypertonic.",
+     "compare": "2-3 50-ml ampules of bicarbonate is equivalent to 200-300 ml of 3% NaCl (respectively). So this is often a reasonable dose of hypertonic bicarbonate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem một cuộc thảo luận về liều lượng 3% NaCl ở trên. Điều này có thể được ngoại suy từ nước muối 3% thành bicarbonate hypertonic bằng cách chia liều cho hai. ✌",
+     "compare": "See a discussion of the dosing of 3% NaCl above . This can be extrapolated from 3% saline to hypertonic bicarbonate by dividing the dose by two. ✌️",
+     "links": [
+      [
+       "fluid",
+       "dosing3"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "cơ sở về dược lý và sinh lý của bicarbonate IV"
+    },
+    {
+     "kind": "s",
+     "text": "bicarbonate đẳng trương là gì?"
+    },
+    {
+     "kind": "li",
+     "text": "Isotonic bicarbonate thường được điều chế bằng cách thêm 150 mEq natri bicarbonate vào một lít D5W.",
+     "compare": "Isotonic bicarbonate is generally formulated by adding 150 mEq of sodium bicarbonate to a liter of D5W."
+    },
+    {
+     "kind": "li",
+     "text": "Mặc dù dịch bên ngoài cơ thể sẽ là hypertonic, glucose không hoạt động như một thẩm thấu hiệu quả (vì nó dễ dàng đi vào tế bào). Do đó, trong cơ thể sống, dung dịch này sẽ hoạt động như một dịch đẳng trương."
+    },
+    {
+     "kind": "li",
+     "text": "D5W là giải pháp cơ bản vì hầu hết các bệnh viện đều thiếu nước vô trùng đường tĩnh mạch. Nếu bệnh viện của bạn có nước vô trùng IV, điều này sẽ tốt hơn D5W để sản xuất dung dịch bicarbonate đẳng trương tinh khiết."
+    },
+    {
+     "kind": "s",
+     "text": "bicarbonate hypertonic là gì?"
+    },
+    {
+     "kind": "li",
+     "text": "Hypertonic bicarbonate được sử dụng ở đây để chỉ các ống bicarbonate có thể được tìm thấy trong xe đẩy. Tại Hoa Kỳ, nồng độ này là 1 mEq/ml (nhưng nồng độ bicarbonate ưu trương khác nhau có thể được sử dụng ở các vị trí khác nhau). Một ống (\"amp\") của bicarb là thể tích 50 ml chứa 50 mEq natri bicarbonate.",
+     "compare": "Hypertonic bicarbonate is used here to refer to ampules of bicarbonate that may be found in crash carts. In the United States, this concentration is 1 mEq/ml (but various concentrations of hypertonic bicarbonate may be used at different locations). An ampule (“amp”) of bicarb is 50 ml volume containing 50 mEq of sodium bicarbonate."
+    },
+    {
+     "kind": "li",
+     "text": "Bicacbonat hypertonic có độ săn chắc gần bằng 6% NaCl, do đó, nó đậm đặc gấp đôi so với 3% NaCl."
+    },
+    {
+     "kind": "li",
+     "text": "Hypertonic bicarbonate có thể được sử dụng để kiềm hóa hoặc điều trị hypertonic (hoặc cả hai cùng một lúc)."
+    },
+    {
+     "kind": "s",
+     "text": "CO2 hòa tan và bicarbonate đẳng trương có thể được đưa ra nhanh như thế nào"
+    },
+    {
+     "kind": "li",
+     "text": "Bicacbonat tiêm tĩnh mạch chứa cả bicarbonate và CO2 hòa tan. Ví dụ, nồng độ pCO2 trong một ống bicacbonat có thể là ~ 100 mm."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi dùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CO2 hòa tan sẽ làm tăng pCO2 của bệnh nhân. Theo thời gian, điều này sẽ được thở ra và bệnh nhân sẽ trở lại mức pCO2 trước đó. Điều này sẽ xảy ra ngay cả khi bệnh nhân thở máy (pCO2 được dùng làm tăng gradient đẩy CO2 ra khỏi cơ thể, tăng độ thanh thải CO2 và cuối cùng đưa bệnh nhân trở lại pCO 2 cơ bản của họ). Tình huống duy nhất mà CO2 không trở lại đường cơ sở là nếu bệnh nhân đã chết (ví dụ, ngừng tim, với tuần hoàn hiệu quả tối thiểu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bicarbonate tồn tại lâu hơn sau khi pCO2 được thở ra, giải thích tác dụng kiềm hóa của bicarbonate đường tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Ampules của natri bicarbonate thường không nên được đẩy nhanh. Làm như vậy có thể gây ra sự thay đổi pH nhanh chóng, bao gồm tăng pCO 2. Do đó, nếu có thể, các ống bicarbonate ưu trương thường nên được đẩy chậm trong ~ 5-10 phút."
+    },
+    {
+     "kind": "li",
+     "text": "Bicacbonat đẳng trương có thể được truyền với tốc độ tương tự như các tinh thể khác (ví dụ: 75-1.000 ml/giờ). Với nồng độ CO2 thấp hơn trong bicarbonat đẳng trương, việc nhanh chóng nạp CO2 cho bệnh nhân không phải là vấn đề ở đây.",
+     "compare": "Isotonic bicarbonate can be infused at rates similar to other crystalloids (e.g., 75-1,000 ml/hr). Given the lower concentration of CO2 in isotonic bicarbonate, rapidly loading the patient with CO2 isn’t an issue here."
+    },
+    {
+     "kind": "s",
+     "text": "Hiệu quả của bicarbonate ưu trương so với bicarbonate đẳng trương lên nồng độ kali"
+    },
+    {
+     "kind": "li",
+     "text": "Ba yếu tố đang diễn ra ở đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Tăng trương lực làm cho kali dịch chuyển ra khỏi tế bào (một quá trình được gọi là kéo chất tan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Bicarbonate làm tăng độ pH, làm thay đổi kali vào các tế bào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Tải trọng thể tích của bicarbonat đẳng trương có thể trực tiếp làm loãng kali, làm giảm nồng độ kali."
+    },
+    {
+     "kind": "li",
+     "text": "Bicarbonate hypertonic:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố #1 & #2 triệt tiêu lẫn nhau."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số RCT đã chỉ ra rằng bicarbonate ưu trương không ảnh hưởng đến nồng độ kali."
+    },
+    {
+     "kind": "li",
+     "text": "Bicacbonat đẳng trương:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố #2 và #3 đều có tác dụng làm giảm nồng độ kali."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dữ liệu hiện có cho thấy bicarbonate đẳng trương làm giảm nồng độ kali ở những bệnh nhân bị toan chuyển hóa. (1552710, 24132, 1668124)"
+    },
+    {
+     "kind": "li",
+     "text": "Ý nghĩa lâm sàng phụ thuộc vào những gì bạn đang cố gắng đạt được:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng kali máu: Nếu bạn đang cố gắng giảm mức kali, hãy sử dụng bicarbonate đẳng trương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu: Nếu bạn đang cố gắng tăng độ pH mà không làm giảm kali, thì hypertonic bicarbonate có thể có lợi thế."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Liệu pháp kiềm hóa đường uống",
+   "en": "oral alkali therapy",
+   "anchor": "oral_alkali_therapy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "viên bicarbonate uống"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể được sử dụng cho bệnh nhân bị kiềm nhẹ để ngăn ngừa xấu đi theo thời gian (đặc biệt là trong bối cảnh suy thận)."
+    },
+    {
+     "kind": "li",
+     "text": "Mỗi viên nén 650 mg chứa 7,6 mEq natri bicarbonate (mà không phải là nhiều).",
+     "compare": "Each 650 mg tablet contains 7.6 mEq of sodium bicarbonate (which isn’t much)."
+    },
+    {
+     "kind": "li",
+     "text": "1300 mg BID-TID cung cấp 30-45 mEq bicarb hàng ngày, tương ứng.",
+     "compare": "1300 mg BID-TID provides 30-45 mEq bicarb daily, respectively."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh khả dụng đường uống về cơ bản là hoàn chỉnh, với sự hấp thu trong vòng ~ 2 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "natri citrat đường uống"
+    },
+    {
+     "kind": "li",
+     "text": "BICITRA (natri citrate/axit citric) chứa tương đương với 1 mEq/ml liệu pháp kiềm (citrate được chuyển hóa thành bicarbonate trong cơ thể).",
+     "compare": "BICITRA (sodium citrate/citric acid) contains the equivalent of 1 mEq/ml of alkali therapy (citrate is metabolized into bicarbonate within the body)."
+    },
+    {
+     "kind": "li",
+     "text": "BICITRA đường ruột có thể cho phép cung cấp liệu pháp kiềm với gánh nặng thuốc thấp hơn so với natri bicarbonate. Ví dụ, 30 ml BICITRA hai lần mỗi ngày cung cấp 60 mEq liệu pháp kiềm mỗi ngày. Bạn cần 8 viên natri bicarbonate.",
+     "compare": "Enteral BICITRA may allow for the delivery of alkali therapy with a lower pill burden as compared to sodium bicarbonate. For example, 30 ml BICITRA twice daily delivers 60 mEq of alkali therapy daily. This would require about 8 tablets of sodium bicarbonate."
+    },
+    {
+     "kind": "li",
+     "text": "Sinh khả dụng đường uống về cơ bản là hoàn chỉnh, với sự hấp thu trong vòng ~ 2 giờ."
+    }
+   ]
+  },
+  {
+   "title": "Albumin",
+   "en": "albumin",
+   "anchor": "albumin",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải thể tích (chống chỉ định cho albumin 5%).",
+     "compare": "Volume overload (a contraindication for 5% albumin)."
+    },
+    {
+     "kind": "li",
+     "text": "Chấn thương sọ não (sử dụng albumin liên quan đến kết quả tồi tệ hơn trong thử nghiệm SAFE). (15163774)"
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Albumin liên kết vô số các loại thuốc nhưng dường như không có tương tác thuốc-thuốc cụ thể."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải âm lượng (5% albumin)."
+    },
+    {
+     "kind": "li",
+     "text": "Khinh miệt trí tuệ."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "s",
+     "text": "Tóm tắt"
+    },
+    {
+     "kind": "li",
+     "text": "Hiện nay, albumin dường như được chỉ định chủ yếu để hỗ trợ chức năng thận ở những bệnh nhân xơ gan, cụ thể:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Xử trí SBP (viêm phúc mạc do vi khuẩn tự phát)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Xử trí HRS (hội chứng gan thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Dự phòng hội chứng gan thận sau chọc hút dịch thể tích lớn."
+    },
+    {
+     "kind": "li",
+     "text": "Albumin cũng được sử dụng để trao đổi huyết tương (để thay thế huyết tương chiết xuất)."
+    },
+    {
+     "kind": "li",
+     "text": "Tinh thể thường được ưa thích cho các ứng dụng khác."
+    },
+    {
+     "kind": "s",
+     "text": "Hướng dẫn sử dụng albumin năm 2024 của Tổ chức Hợp tác Quốc tế về Y học Truyền máu"
+    },
+    {
+     "kind": "li",
+     "text": "Các khuyến nghị sau đây được thực hiện:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Albumin thường không được khuyến cáo để thay thế thể tích dòng đầu tiên hoặc để tăng nồng độ albumin huyết thanh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở người lớn bị bệnh nặng, albumin đường tĩnh mạch cộng với thuốc lợi tiểu không được đề xuất để loại bỏ dịch ngoài mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân đang lọc máu, albumin không được đề xuất để phòng ngừa hoặc điều trị hạ huyết áp nội tiêu hoặc để cải thiện siêu lọc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở người lớn trải qua phẫu thuật tim mạch, albumin không được đề xuất để mồi mạch bắc cầu tim mạch hoặc thay thế thể tích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân xơ gan và cổ trướng được chọc hút khối lượng lớn (> 5 lít), albumin được đề nghị để ngăn ngừa rối loạn chức năng tuần hoàn do chọc hút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở bệnh nhân xơ gan và viêm phúc mạc do vi khuẩn tự phát, albumin tiêm tĩnh mạch được đề xuất để giảm tỷ lệ tử vong."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở bệnh nhân xơ gan và nhiễm trùng trong phúc mạc, albumin tĩnh mạch không được đề xuất để giảm tỷ lệ tử vong hoặc suy thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân nhập viện bị xơ gan mất bù và giảm albumin máu (< 3 g/dL), albumin lặp lại để tăng nồng độ albumin lên > 3 mg/dL không được đề xuất để giảm nhiễm trùng, rối loạn chức năng thận hoặc tử vong.",
+     "compare": "In hospitalized patients with decompensated cirrhosis and hypoalbuminemia (<3 g/dL), repeated albumin to increase albumin levels to >3 mg/dL isn’t suggested to reduce infection, kidney dysfunction, or death."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở bệnh nhân ngoại trú bị xơ gan và cổ trướng không biến chứng, mặc dù đã điều trị bằng thuốc lợi tiểu, albumin tĩnh mạch không được khuyến cáo thường xuyên để giảm các biến chứng liên quan đến xơ gan."
+    },
+    {
+     "kind": "li",
+     "text": "Những khuyến nghị này là hợp lý và dựa trên bằng chứng. (38447639)"
+    },
+    {
+     "kind": "s",
+     "text": "Thử nghiệm an toàn (2004)"
+    },
+    {
+     "kind": "li",
+     "text": "Dân số: RCT đa trung tâm bao gồm 16 ICU ở Úc có người lớn (không bao gồm phẫu thuật tim sau phẫu thuật, ghép gan hoặc gurn)."
+    },
+    {
+     "kind": "li",
+     "text": "Can thiệp: Bệnh nhân được chọn ngẫu nhiên để được truyền albumin 4% so với nước muối sinh lý thông thường."
+    },
+    {
+     "kind": "li",
+     "text": "Kết quả:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có sự khác biệt về tỷ lệ tử vong giữa các bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong phân tích sau mổ của bệnh nhân chấn thương sọ não, có tỷ lệ tử vong cao hơn ở nhóm albumin (24,5% so với 15%; p = 0,009)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thể tích nước muối cần thiết chỉ cao hơn 32% vào ngày đầu tiên, cho thấy albumin ít hiệu quả hơn trong việc thúc đẩy sự giãn nở thể tích nội mạch so với thường thấy."
+    },
+    {
+     "kind": "li",
+     "text": "Kết luận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Albumin 5% có thể tương đương với nước muối sinh lý bình thường cho hầu hết bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân chấn thương sọ não đã cải thiện kết quả với nước muối sinh lý bình thường (như đã thảo luận ở trên, sinh lý học chính xác giải thích điều này không hoàn toàn rõ ràng). (15163774)"
+    },
+    {
+     "kind": "s",
+     "text": "liều lượng & công thức",
+     "compare": "dosing & formulations"
+    },
+    {
+     "kind": "s",
+     "text": "công thức của albumin"
+    },
+    {
+     "kind": "li",
+     "text": "25% albumin 🏆"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "25% albumin là dạng được sử dụng phổ biến nhất, như được thảo luận thêm dưới đây."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "25% albumin có thể kéo dịch từ khoang ngoài mạch vào mạch máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "50 gram albumin 25% bằng thể tích 200 ml.",
+     "compare": "50 grams of 25% albumin is equal to 200 ml volume."
+    },
+    {
+     "kind": "li",
+     "text": "5% bột"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể dùng albumin 5% để hồi sức thể tích tuần hoàn (tuy nhiên, chỉ định này hiện ít được ưa chuộng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "50 gram albumin 5% tương đương với 1 lít thể tích."
+    },
+    {
+     "kind": "s",
+     "text": "liều trong SBP (viêm phúc mạc do vi khuẩn tự phát)",
+     "compare": "dosing in SBP (spontaneous bacterial peritonitis)"
+    },
+    {
+     "kind": "li",
+     "text": "Sắp xếp et al. (1999) (10432325)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là kết quả nghiên cứu về sử dụng albumin trong điều trị suy thận mạn giai đoạn cuối."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều dùng là 1,5 mg/kg vào ngày 1, tiếp theo là 1 mg/kg vào ngày 3.",
+     "compare": "The dose utilized was 1.5 mg/kg on day 1, followed by 1 mg/kg on day 3."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các nhà điều tra sử dụng 20% albumin (tương tự như 25% albumin có sẵn trên thị trường ở Hoa Kỳ)."
+    },
+    {
+     "kind": "li",
+     "text": "Phác đồ này dường như vẫn là một điều trị hiện tại."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về điều trị SBP là ở đây:)",
+     "links": [
+      [
+       "sbp",
+       "treatment"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "liều dùng trong HRS-AKI (hội chứng gan thận)",
+     "compare": "dosing in HRS-AKI (hepatorenal syndrome)"
+    },
+    {
+     "kind": "li",
+     "text": "Chế độ dùng thuốc:",
+     "compare": "Dosing regimen :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vào ngày thứ 1, liều thường dùng là 1 g/kg/ngày (tối đa 100 g)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nó có thể có lợi để cung cấp cho điều này trong chia liều (ví dụ, 25 gram Q6hr). (31723234)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau đó, liều giảm xuống còn ~ 40 gram mỗi ngày."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ: RCT đã sử dụng 20% hoặc 25% albumin."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về điều trị HRS là ở đây:).",
+     "links": [
+      [
+       "aki",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "liều lượng trong chọc hút thể tích lớn (> 5 lít)",
+     "compare": "dosing in large volume paracentesis (>5 liters)"
+    },
+    {
+     "kind": "li",
+     "text": "Công thức: 25% albumin có thể là lựa chọn hợp lý nhất."
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng: Ít nhất 8 gram albumin mỗi lít dịch được loại bỏ. Làm tròn đến đơn vị liều gần nhất được sử dụng để phân phối albumin (ví dụ: 12,5 g, 25 g, 37,5 g hoặc 50 g liều).",
+     "compare": "Dose: At least 8 grams of albumin per liter of fluid removed. Round up to the nearest unit dose that is used to dispense albumin (e.g., 12.5 g, 25 g, 37.5 g, or 50 g dose)."
+    }
+   ]
+  },
+  {
+   "title": "So sánh dịch tinh thể cân bằng và nước muối sinh lý",
+   "en": "balanced crystalloid vs normal saline",
+   "anchor": "balanced_crystalloid_vs_normal_saline",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "lý do chung để chuyển đổi từ nước muối sinh lý bình thường sang tinh thể cân bằng"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Trước hết, không có lý do sinh lý nào để sử dụng nước muối sinh lý thông thường. Hầu hết các lý do được đưa ra để hỗ trợ việc sử dụng nước muối sinh lý không dựa trên sinh lý học hoặc bằng chứng (ví dụ: \"rẻ\" hoặc \"chúng ta đã quen sử dụng\").",
+     "compare": "[1] There was never any physiologic rationale to use normal saline in the first place. Most reasons offered to support the use of saline aren’t based on physiology or evidence (e.g., “it’s cheap” or “it’s what we’re used to using”)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Nước muối sinh lý bình thường làm trầm trọng thêm tình trạng nhiễm toan. Điều này có thể gây ra vấn đề, đặc biệt là ở những bệnh nhân có tính axit nghiêm trọng (điều này không phải là hiếm ở những bệnh nhân bị bệnh nặng)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Nước muối sinh lý bình thường đã được chứng minh là làm trầm trọng thêm tình trạng tăng kali máu (bằng cách gây nhiễm toan, làm dịch chuyển kali ra khỏi tế bào). (15845718, 18569935, 22237237, 29121282)."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Trong mô hình động vật, nước muối sinh lý bình thường gây ra tác hại đáng kể so với tinh thể cân bằng (ví dụ, nhiễm toan lớn hơn, suy chức năng tim, rối loạn đông máu, suy chức năng thận và tử vong). (14718447, 27655180) Ở người, hai RCT đã chỉ ra rằng nước muối sinh lý có thể gây mất ổn định huyết động so với tinh thể cân bằng. (25185593, 29406176)"
+    },
+    {
+     "kind": "li",
+     "text": "[5] Tăng clo máu do nước muối sinh lý bình thường có thể gây co mạch thận, làm tăng nguy cơ tổn thương thận. (29485926)"
+    },
+    {
+     "kind": "li",
+     "text": "[6] Phân tích tổng hợp 34.685 bệnh nhân có kết quả RCT tinh thể cân bằng so với nước muối sinh lý bình thường cho thấy tỷ lệ tử vong thấp hơn 0,5% ở những bệnh nhân được điều trị bằng tinh thể cân bằng. Mặc dù điều này không có ý nghĩa thống kê, nhưng sử dụng thống kê Bayesian, có khả năng cao là tinh thể cân bằng cải thiện tỷ lệ tử vong (xác suất sau 89,5%). (38043564)"
+    },
+    {
+     "kind": "s",
+     "text": "lập luận cho việc sử dụng nước muối và tại sao họ thiếu công đức"
+    },
+    {
+     "kind": "li",
+     "text": "\"Nước muối sinh lý thông thường rẻ hơn.\""
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ringers cho con bú chỉ đắt hơn ~ 25 xu mỗi lít. Sự khác biệt này không liên quan đến hóa đơn bệnh viện của bệnh nhân, sẽ dao động trong hàng ngàn đô la. Ngoài ra, sử dụng dịch cân bằng có thể tránh được nhu cầu bicarbonate đường tĩnh mạch và/hoặc lọc máu - tiết kiệm một số tiền đáng kể.",
+     "compare": "Lactated Ringers is only ~25 cents more expensive per liter. This difference isn’t relevant in the context of a patient’s hospital bill, which will range in the thousands of dollars. Additionally, using a balanced fluid may avoid the need for IV bicarbonate and/or dialysis – saving a considerable amount of money."
+    },
+    {
+     "kind": "li",
+     "text": "\"Tôi sẽ cho hai lít nước muối và chuyển sang một dịch cân bằng.\""
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đầu tiên, không ai làm vậy. Con người không được tổ chức tốt như vậy. Nếu bác sĩ và y tá trong đơn vị đã quen với việc cho bệnh nhân uống nước muối sinh lý và bệnh nhân gặp khó khăn, họ sẽ cho bệnh nhân uống nước muối sinh lý. Họ sẽ không kiểm tra trước để xem bệnh nhân đã nhận được bao nhiêu nước muối."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thứ hai, thử nghiệm SALT-ED cho thấy lợi ích lâm sàng từ tinh thể cân bằng có thể xảy ra ngay cả khi chỉ sử dụng khối lượng nhỏ."
+    },
+    {
+     "kind": "li",
+     "text": "\"Ringer cho con bú không an toàn trong tăng kali máu.\""
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ringers cho con bú là tốt trong tăng kali máu. Trên thực tế, nước muối sinh lý bình thường chống chỉ định trong tăng kali máu (thêm về điều này ở đây).",
+     "compare": "Lactated Ringers is fine in hyperkalemia. In fact, it is actually normal saline that is contraindicated in hyperkalemia (more on this here )."
+    },
+    {
+     "kind": "li",
+     "text": "\"Ringers cho con bú sẽ làm tăng mức lactate.\""
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một liều 30 cc/kg Ringers cho con bú có thể có thể làm tăng mức lactate lên ~ 0,5 mM. (30037514) Những thay đổi về lactate là tối thiểu và sẽ tiêu tan nhanh chóng vì gan đặc biệt giỏi trong việc chuyển hóa lactate. Nếu bạn đưa ra quyết định lâm sàng dựa trên độ lệch nhỏ trong mức lactate, thì bạn đang sử dụng sai giá trị lactate xét nghiệm.",
+     "compare": "A 30 cc/kg bolus of Lactated Ringers might possibly raise the lactate level by ~0.5 mM. ( 30037514 ) Changes in lactate are minimal and will dissipate rapidly because the liver is exceptionally adept at metabolizing lactate. If you’re making clinical decisions based on tiny deviations in lactate level, then you’re using the lactate lab value wrong."
+    },
+    {
+     "kind": "li",
+     "text": "\"Ringer cho con bú không tương thích với một số loại thuốc (ví dụ, ceftriaxone).\""
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này sẽ không thành vấn đề nếu bệnh nhân có đủ đường truyền tĩnh mạch. Hơn nữa, Plasmalyte không chứa canxi, vì vậy nó tương thích với nhiều loại thuốc khác nhau."
+    },
+    {
+     "kind": "li",
+     "text": "\"Ringers cho con bú không tương thích với máu.\""
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có vẻ như đây chỉ là chuyện hoang đường. Ringers cho con bú chứa 1,5 mM canxi. Nếu nồng độ canxi này làm cho máu đông, thì tăng canxi máu nhẹ sẽ dẫn đến các vấn đề đông máu gây chết người (không phải vậy). Một số nghiên cứu đã phát hiện ra rằng Ringers cho con bú có thể tương thích với truyền máu. (9568658, 19340493, 1866680)"
+    }
+   ]
+  },
+  {
+   "title": "Hồi sức theo pH",
+   "en": "pH-guided resuscitation",
+   "anchor": "pH-guided_resuscitation",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "khái niệm chung"
+    },
+    {
+     "kind": "li",
+     "text": "Hồi sức tinh thể có thể được sử dụng để cải thiện tình trạng pH ở những bệnh nhân được chọn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dịch nên được xem như một loại thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cũng như chúng ta không cho bệnh nhân dùng \"bất kỳ loại kháng sinh nào\", chúng ta không nên cho bệnh nhân dùng \"bất kỳ loại dịch nào\". Dịch nên được chọn để tối đa hóa lợi ích."
+    },
+    {
+     "kind": "li",
+     "text": "Hồi sức dịch là một cơ hội hạn chế để điều chỉnh tình trạng pH."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lượng dịch lớn có thể ảnh hưởng đến tình trạng pH của bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau khi bệnh nhân được hồi sức thể tích, cơ hội này sẽ bị mất (vì thể tích dịch lớn không còn có thể được cung cấp mà không gây quá tải thể tích)."
+    },
+    {
+     "kind": "s",
+     "text": "bất thường pH có thể điều trị bằng tinh thể"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Nhiễm toan chuyển hóa không anion-gap (NAGMA)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này thể hiện sự thiếu hụt bicarbonate (cho dù bicarbonate đã bị mất trong phân hoặc nước tiểu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có thận bình thường cuối cùng sẽ tái tạo bicarbonate, nhưng điều này cần có thời gian. Hơn nữa, bệnh nhân nặng thường bị suy thận hoặc nhiễm toan ống thận, kéo dài thời gian phục hồi từ NAGMA."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng bicarbonate ngoại sinh là một điều trị hợp lý về mặt sinh lý và được chấp nhận tốt cho NAGMA."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Toan chuyển hóa urê"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết các dạng nhiễm toan chuyển hóa khoảng trống anion (ví dụ nhiễm toan lactic hoặc nhiễm toan ceton) không đáp ứng thuận lợi với bicarbonate đường tĩnh mạch. Một ngoại lệ cho đánh giá này có thể là nhiễm toan chuyển hóa niệu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các bác sĩ thận từ lâu đã sử dụng bicarbonate ngoại sinh để cải thiện pH và tránh lọc máu. Thực hành này gần đây đã được xác nhận trong thử nghiệm BICAR-ICU, trong đó sử dụng bicarbonate làm giảm yêu cầu lọc máu ở bệnh nhân urê huyết (thêm về điều này ở đây).",
+     "compare": "Nephrologists have long used exogenous bicarbonate to improve pH and avoid dialysis. This practice was recently validated in the BICAR-ICU trial, wherein bicarbonate administration decreased the requirement for dialysis in uremic patients (more on this here )."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Kiềm chuyển hóa cấp tính"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết các dạng kiềm chuyển hóa trong ICU là mạn tính (ví dụ, kiềm chuyển hóa bù trừ mạn tính để đáp ứng với nhiễm toan hô hấp mạn tính). Kiềm bù nên được để yên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiềm chuyển hóa cấp tính có thể hiếm khi xảy ra. Nó có thể được gây ra bởi việc ăn một lượng lớn kiềm, lợi tiểu thể tích lớn (kiềm co thắt), hoặc mất dạ dày (nôn, hút NG liên tục)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước muối sinh lý bình thường là một liệu pháp hợp lý cho nhiễm kiềm chuyển hóa cấp tính vì nó làm giảm nồng độ bicarbonate huyết thanh trở lại bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Lưu ý rằng những bất thường sau đây không thể điều trị được bằng tinh thể:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm kiềm chuyển hóa mạn tính bù đắp cho nhiễm toan hô hấp mạn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm toan chuyển hóa khoảng trống anion ngoài urê huyết (ví dụ nhiễm toan lactic hoặc nhiễm toan ceton)."
+    },
+    {
+     "kind": "s",
+     "text": "Hồi sức theo pH"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này khá đơn giản - phần lớn là xem xét tình trạng pH của bệnh nhân và liệu việc lựa chọn dịch truyền tĩnh mạch có thể cải thiện tình trạng này hay không."
+    },
+    {
+     "kind": "li",
+     "text": "Khi cho bicarbonate, thiếu bicarbonate có thể là một hướng dẫn hữu ích:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu hụt bicarbonate (tính bằng mEq) có thể được ước tính từ máy tính MDCalc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mỗi lít bicarbonat đẳng trương chứa 150 mEq bicarbonate (xem thêm thông tin bên dưới).",
+     "compare": "Each liter of isotonic bicarbonate contains 150 mEq of bicarbonate (more on this below)."
+    },
+    {
+     "kind": "li",
+     "text": "Trong trường hợp thiếu bicarbonate, natri axetat có thể được sử dụng thay thế."
+    },
+    {
+     "kind": "s",
+     "text": "Hồi sức theo hướng dẫn pH là quan trọng nhất trong nhiễm toan chuyển hóa niệu"
+    },
+    {
+     "kind": "li",
+     "text": "Toan chuyển hóa do urê huyết có lẽ là tình huống phổ biến nhất mà hồi sức dưới hướng dẫn pH có lợi."
+    },
+    {
+     "kind": "li",
+     "text": "Isotonic bicarbonate có thể cải thiện độ pH và giúp tránh lọc máu. Ngoài ra, nếu bệnh nhân được hồi sức đến trạng thái thể tích bình thường mà không có bicarbonate đẳng trương, sẽ không thể cung cấp cho họ một lượng bicarbonate thích hợp (những bệnh nhân này thường bị thiểu niệu, do đó, dịch nhiều hơn có thể gây phù phổi).",
+     "compare": "Isotonic bicarbonate may improve the pH and help avoid dialysis. Alternatively, if the patient is resuscitated to a euvolemic state without isotonic bicarbonate, it will become impossible to provide them with an adequate amount of bicarbonate (these patients are often oliguric, so further fluid could provoke pulmonary edema)."
+    },
+    {
+     "kind": "li",
+     "text": "Những bệnh nhân này thường bị tăng kali máu, một quá trình cũng được cải thiện bằng bicarbonate đẳng trương (được thảo luận thêm trong chương về tăng kali máu).",
+     "links": [
+      [
+       "hyperkalemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, có một nhóm bệnh nhân bị tổn thương thận cấp, nhiễm toan chuyển hóa niệu và tăng kali máu sẽ đáp ứng rất thuận lợi với bicarbonate đẳng trương với việc giải quyết các vấn đề điện giải của họ. Điều này có thể giúp họ có thêm thời gian để thận phục hồi, tránh phải lọc máu."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Kiềm hóa hỗ trợ chiến lược cho phép tăng CO₂ máu",
+   "en": "therapeutic alkalization to augment permissive hypercapnia",
+   "anchor": "therapeutic_alkalization_to_augment_permissive_hypercapnia",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "khái niệm cơ bản"
+    },
+    {
+     "kind": "li",
+     "text": "Đôi khi, bệnh nhân đặt nội khí quản gặp phải những người cực kỳ khó thở (thường là do tình trạng hen hoặc ARDS nặng)."
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận an toàn nhất cho những bệnh nhân này có thể là dùng bicarbonate ngoại sinh, để tăng mức bicarbonate lên ~ 30-35 mEq/L",
+     "compare": "The safest approach for these patients may be to administer exogenous bicarbonate, to increase the bicarbonate level to ~30-35 mEq/L"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý rằng mức bicarbonate bình thường trong máu là 22-28 mEq/L. Do đó, nồng độ bicarbonate huyết thanh 30-35 mEq/L không quá cao.",
+     "compare": "Note that the normal level of bicarbonate in blood is 22-28 mEq/L. Thus, a serum bicarbonate level of 30-35 mEq/L isn’t terribly high."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này thường chuyển bệnh nhân từ nhiễm toan chuyển hóa nhẹ (hầu hết bệnh nhân bắt đầu với bicarbonate ~ 20 mEq/L) sang nhiễm kiềm chuyển hóa nhẹ. Bicacbonat huyết thanh cao hơn giúp thông khí bệnh nhân dễ dàng hơn (nhắm mục tiêu pH > 7,15-7,20). Sử dụng bicarbonate có thể an toàn hơn so với tăng nhịp thở hoặc thể tích thủy triều (các thủ thuật sẽ làm tăng lực cơ học đưa vào phổi và cũng có thể làm tăng nguy cơ tràn khí màng phổi).",
+     "compare": "This usually shifts patients from mild metabolic acidosis (most patients start with bicarbonate of ~20 mEq/L) to mild metabolic alkalosis . Higher serum bicarbonate makes it easier to ventilate patients safely (targeting a pH >7.15-7.20). Bicarbonate administration may be safer than increasing the respiratory rate or tidal volume (maneuvers that will increase mechanical force delivered to the lungs and may also increase the risk of pneumothorax)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý rằng sự phát triển của tràn khí màng phổi ở bệnh nhân ARDS hoặc hen suyễn nặng có thể là một biến cố thảm khốc."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu để cơ thể tự điều chỉnh, bệnh nhân ARDS hoặc trong cơn hen ác tính thường sẽ dần bù trừ tình trạng toan hô hấp bằng cách hình thành kiềm chuyển hóa bù trừ. Sử dụng bicarbonate ngoại sinh nhằm đạt được điều tương tự, chỉ đơn thuần là đẩy nhanh quá trình thích ứng bình thường này."
+    },
+    {
+     "kind": "li",
+     "text": "Không có bằng chứng chất lượng cao về chủ đề này. Việc sử dụng bicarbonate ngoại sinh để cân bằng nhiễm toan hô hấp nặng là một thực hành lâu dài trong chăm sóc quan trọng (ví dụ, được sử dụng trong thử nghiệm ARMA cổ điển trên ARDS). (10793162) Đáng tiếc là chưa có dữ liệu đủ chính xác để xác định tốc độ và mức độ kiềm hóa tối ưu."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm ở đây:)"
+    },
+    {
+     "kind": "s",
+     "text": "làm thế nào để đạt được kiềm hóa trị liệu"
+    },
+    {
+     "kind": "li",
+     "text": "Tùy thuộc vào cân nặng và bicarbonate cơ bản của bệnh nhân, điều này thường sẽ liên quan đến việc sử dụng ~ 150-300 mEq natri bicarbonate để nhắm mục tiêu nồng độ bicarbonate huyết thanh ~ 30-35 mEq/L. Điều này thường đạt được dần dần trong vài giờ.",
+     "compare": "Depending on the patient’s weight and baseline bicarbonate, this will generally involve administering ~150-300 mEq sodium bicarbonate to target a serum bicarbonate level of ~30-35 mEq/L. This should generally be achieved gradually over several hours."
+    },
+    {
+     "kind": "li",
+     "text": "Hypertonic bicarbonate: Một số hoặc tất cả bicarbonate ngoại sinh này có thể được dùng dưới dạng natri bicarbonate ưu trương (8,4%, được mô tả ở trên). Bicacbonat tăng trương lực có lợi thế là hạn chế thể tích bổ sung, nhưng cuối cùng nó sẽ gây tăng natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "Isotonic bicarbonate: Điều này có thể hữu ích ở những bệnh nhân bị giảm thể tích tuần hoàn hoặc tăng natri máu. Ở bệnh nhân có thể tích tuần hoàn bình thường và natri bình thường cao, bicarbonate đẳng trương có thể được kết hợp với thuốc lợi tiểu (ví dụ, furosemide và thuốc lợi tiểu thiazide) để đạt được kiềm hóa mà không gây quá tải thể tích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc lợi tiểu thiazide có thể hữu ích ở đây để thúc đẩy bài tiết natri và tránh tăng natri máu (thêm về điều này ở đây). Furosemide đơn độc có xu hướng gây bài tiết nước tiểu loãng, vì vậy sự kết hợp của furosemide cộng với bicarbonate đẳng trương vẫn có thể có xu hướng làm tăng nồng độ natri của bệnh nhân.",
+     "compare": "A thiazide diuretic may be helpful here to promote sodium excretion and avoid hypernatremia (more on this here ). Furosemide alone tends to cause the excretion of dilute urine, so the combination of furosemide plus isotonic bicarbonate may still tend to increase the patient’s sodium level."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng bicarbonate sẽ làm tăng thoáng qua pCO2 trong quá trình sử dụng, điều này sẽ làm giảm pH thoáng qua. Tuy nhiên, pCO2 sẽ giảm xuống mức cơ bản khi dùng bicarbonate hoàn tất. Sau đó, bicarbonate sẽ làm tăng độ pH."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bicarbonate được dùng chậm hơn, pCO2 tăng thoáng qua sẽ nhỏ hơn. Tất nhiên, sẽ mất nhiều thời gian hơn để đạt được độ pH mục tiêu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vấn đề CO2 hòa tan này được thảo luận thêm trong phần trên trong bicarbonate đường tĩnh mạch."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Vì sao NaCl 0.9% và Ringer lactat đều có tác dụng như dịch đẳng trương?",
+   "en": "normal saline and Lactated Ringers are functionally isotonic",
+   "anchor": "normal_saline_and_Lactated_Ringers_are_functionally_isotonic",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "NS hoặc LR không ảnh hưởng có ý nghĩa đến độ săn chắc của bệnh nhân (nghĩa là nồng độ natri)"
+    },
+    {
+     "kind": "li",
+     "text": "Nước muối sinh lý bình thường là ưu trương (308 mOsm), trong khi LR là hạ trương lực (274 mOsm). Tuy nhiên, những khác biệt này quá nhỏ để tạo ra bất kỳ sự khác biệt lâm sàng nào."
+    },
+    {
+     "kind": "li",
+     "text": "Cách dễ nhất để khái niệm hóa điều này có thể như sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một lít LR (274 mOsm) có cùng độ săn chắc như 960 ml dịch đẳng trương (285 mOsm) cộng với 40 ml nước. Vậy một lít LR về cơ bản cung cấp 40 ml nước tự do.",
+     "compare": "One liter of LR (274 mOsm) has the same tonicity as 960 ml of isotonic fluid (285 mOsm) plus 40 ml of water. So a liter of LR is essentially delivering 40 ml of free water."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một lít NS (295 mOsm) cộng với 35 ml nước có cùng độ săn chắc với 1035 ml dịch đẳng trương (285 mOsm). Vậy một lít NS tạo ra 35 ml thiếu nước tự do.",
+     "compare": "One liter of NS (295 mOsm) plus 35 ml of water has the same tonicity as 1035 ml of isotonic fluid (285 mOsm). So a liter of NS generates a 35 ml free water deficit."
+    },
+    {
+     "kind": "li",
+     "text": "Sự khác biệt về nước tự do +/- 40 ml là quá nhỏ để có ý nghĩa lâm sàng. Để so sánh:",
+     "compare": "These differences in free water of +/- 40 ml are too small to matter clinically. For the sake of comparison:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiều loại thuốc được pha chế trong 100-250 ml D5W. Không ai quan tâm. Nó quá nhỏ để có thể trở thành vấn đề.",
+     "compare": "Many drugs are formulated in 100-250 ml of D5W. Nobody cares. It’s too small a volume to matter."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có khoảng một lít nước mất không thể cảm nhận được mỗi ngày."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bạn vẫn chưa bị thuyết phục, hãy làm thêm một số phép toán. Hãy tưởng tượng rằng chúng ta có một bệnh nhân người lớn nặng 80 kg với natri 125 mM. Nếu dùng dung dịch muối sinh lý để điều chỉnh tình trạng hạ natri máu này, sẽ cần 8,5 lít dung dịch để tăng nồng độ natri thêm 5 mM."
+    },
+    {
+     "kind": "li",
+     "text": "Điểm mấu chốt là trừ khi bạn cho bệnh nhân một lượng dịch cực lớn, cả LR và NS sẽ không có tác dụng đáng kể đối với natri huyết thanh hoặc độ săn chắc."
+    },
+    {
+     "kind": "s",
+     "text": "làm thế nào để thực sự thay đổi độ săn chắc của bệnh nhân (tức là nồng độ natri) bằng dịch truyền tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Để thay đổi hiệu quả độ săn chắc của bệnh nhân, bạn cần phải truyền dịch với độ săn chắc khác biệt đáng kể so với bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng độ săn chắc thường liên quan đến việc sử dụng nước muối 3% (1027 mOsm) hoặc 8,4% bicarbonate (2000 mOsm)."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm độ săn chắc đạt được hiệu quả nhất bằng cách sử dụng nước tự do (không mOsm)."
+    },
+    {
+     "kind": "s",
+     "text": "Còn LR gây giảm nồng độ natri và tăng áp lực nội sọ thì sao?"
+    },
+    {
+     "kind": "li",
+     "text": "Các RCT lớn đã gợi ý rằng bệnh nhân bị chấn thương sọ não có thể có kết quả tốt hơn với nước muối sinh lý bình thường so với Ringers cho con bú (phân tích thử nghiệm SMART) hoặc Plasmalyte (thử nghiệm PLUS). (35443809, 35041780)"
+    },
+    {
+     "kind": "li",
+     "text": "Không chắc rằng những khác biệt này là do sự thay đổi sắc thái:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Plasmalyte là đẳng trương, vì vậy nó không gây ra bất kỳ thay đổi nào về natri."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước muối sinh lý bình thường gây ra sự thay đổi không đáng kể về natri (dược lý được giải thích ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, việc sử dụng nước muối sinh lý thông thường để xử trí bệnh nhân chấn thương sọ não dựa trên bằng chứng tốt nhất có sẵn. Tuy nhiên, cơ chế chính xác theo đó nước muối sinh lý bình thường có thể vượt trội hơn là không rõ ràng."
+    },
+    {
+     "kind": "s",
+     "text": "ý nghĩa lâm sàng & cạm bẫy thường gặp"
+    },
+    {
+     "kind": "li",
+     "text": "Lựa chọn LR so với nước muối sinh lý thông thường so với Plasmalyte không nên được xác định bởi nồng độ natri của bệnh nhân. Cách hợp lý nhất để chọn dịch dựa trên tình trạng axit-bazơ của bệnh nhân (hồi sức dưới hướng dẫn của pH, như đã thảo luận ở trên).",
+     "compare": "The choice of LR vs. normal saline vs. Plasmalyte should not be determined by the patient’s sodium concentration . The most rational way to select the fluid is based on the patient’s acid-base status (pH-guided resuscitation, as discussed above ⚡️ ).",
+     "links": [
+      [
+       "fluid",
+       "pH-guided_resuscitation"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Không cố gắng điều chỉnh lượng natri của bệnh nhân bằng cách cho trẻ bú thuốc nhuận tràng hoặc nước muối sinh lý bình thường; cách này sẽ không có tác dụng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm về xử trí hạ natri máu ở đây và tăng natri máu ở đây.)",
+     "links": [
+      [
+       "hyponatremia",
+       ""
+      ],
+      [
+       "hypernatremia",
+       ""
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Khoảng nồng độ thẩm thấu an toàn khi truyền qua tĩnh mạch ngoại vi",
+   "en": "osmolarity range that is safe for peripheral infusion",
+   "anchor": "osmolarity_range_that_is_safe_for_peripheral_infusion",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "lowerlimit",
+     "text": "giới hạn thẩm thấu thấp hơn & D3W"
+    },
+    {
+     "kind": "s",
+     "text": "giới hạn thẩm thấu an toàn thấp hơn"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng dịch hạ bạch cầu có thể có nguy cơ tan máu."
+    },
+    {
+     "kind": "li",
+     "text": "~ 150 mOsm thường được coi là giới hạn thẩm thấu thấp hơn an toàn cho truyền ngoại vi. (Critical Care Pharmacotherapy 2e)"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này tương đương với 0,45% nước muối sinh lý bình thường (154 mOsm/L)."
+    },
+    {
+     "kind": "s",
+     "text": "D3W (3% dextrose trong nước)"
+    },
+    {
+     "kind": "li",
+     "text": "Ở những bệnh nhân tăng natri máu nặng, tiểu đường và thiếu tiếp cận đường ruột, nên dùng nước tiêm tĩnh mạch với càng ít dextrose càng tốt. Tuy nhiên, một số dextrose là cần thiết để tăng độ thẩm thấu đủ để tránh tan máu hồng cầu.",
+     "compare": "In patients with severe hypernatremia, diabetes, and lack of enteral access it becomes desirable to administer intravenous water with as little dextrose as possible. However, some dextrose is required to increase the osmolarity enough to avoid hemolysis of erythrocytes."
+    },
+    {
+     "kind": "li",
+     "text": "D5W chỉ có nhược trương nhẹ (252 mOsm). Lượng này cao hơn mức cần thiết để ngăn tan máu, do đó nó cung cấp một lượng lớn dextrose không cần thiết."
+    },
+    {
+     "kind": "li",
+     "text": "D2.5W là 126 mOsm, có thể thấp hơn một chút so với giới hạn thẩm thấu thấp hơn an toàn cho truyền tĩnh mạch ngoại vi. Một số báo cáo đã mô tả việc sử dụng D2.5W. (35212303, 12456462, 26046415) Tuy nhiên, chưa có bằng chứng vững chắc để khẳng định D2.5W hoàn toàn không có nguy cơ gây tan máu."
+    },
+    {
+     "kind": "li",
+     "text": "D3W có thể là lý tưởng nếu các hiệu thuốc có thể kết hợp nó. Với độ săn chắc 151 mOsm, D3W có độ săn chắc tương đương với nước muối sinh lý bán bình thường."
+    },
+    {
+     "kind": "s",
+     "anchor": "upperlimit",
+     "text": "giới hạn thẩm thấu trên & nước muối ưu trương ngoại vi"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng dịch tăng thẩm thấu có thể có nguy cơ kích ứng tĩnh mạch và viêm tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều yếu tố (bao gồm pH, tốc độ, thể tích và thời gian) xác định khả năng dung nạp của dịch khi dùng ngoại vi."
+    },
+    {
+     "kind": "li",
+     "text": "Không có giới hạn trên được xác định rõ về độ thẩm thấu dung nạp. Hướng dẫn của ASPEN khuyến cáo sử dụng truyền dịch dinh dưỡng ngoại vi lên đến 900 mOsm. (24531708)"
+    },
+    {
+     "kind": "li",
+     "text": "Sự an toàn của nước muối 3% và nước muối 23% được thảo luận thêm ở trên:",
+     "links": [
+      [
+       "fluid",
+       "3%_NaCl_&_23.4%_NaCl"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Các biện pháp tiết kiệm dịch truyền tĩnh mạch (IV) khi thiếu nguồn cung",
+   "en": "fluid shortage: approaches to conserve IV fluid",
+   "anchor": "fluid_shortage:_approaches_to_conserve_IV_fluid",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1] Cho uống thuốc và bù điện giải khi có thể"
+    },
+    {
+     "kind": "li",
+     "text": "Các chất điện giải có thể được bổ sung bằng đường uống bao gồm kali và phốt phát (dù sao thì cách này cũng rẻ hơn và an toàn hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "Các loại thuốc có sinh khả dụng cao nên được sử dụng bằng đường uống. Điều này bao gồm nhưng không giới hạn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng sinh có sinh khả dụng cao được liệt kê ở đây:",
+     "links": [
+      [
+       "antibiotics",
+       "oral_bioavailability"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế bơm proton."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid (hydrocortisone, dexamethasone, prednisone)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Levetiracetam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vitamin (axit folic, thiamine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenobarbital."
+    },
+    {
+     "kind": "s",
+     "text": "[2] Dinh dưỡng đường ruột (thực hành tốt nói chung anyway)"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh các lệnh NPO không cần thiết.",
+     "compare": "Avoid unnecessary NPO orders."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh chế độ ăn hạn chế natri. (Những điều này nên tránh bất kể. Ở bệnh nhân nội trú, chế độ ăn hạn chế natri thúc đẩy suy dinh dưỡng và không ảnh hưởng đến tình trạng thể tích. (Mai et al. 2023)",
+     "compare": "Avoid sodium-restricted diets. (These should be avoided regardless. Among inpatients, sodium-restricted diets promote malnutrition and don’t affect volume status). ( Mai et al. 2023 )"
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét dinh dưỡng đường ruột sớm và tích cực cho bệnh nhân đặt nội khí quản để tránh giảm thể tích.",
+     "compare": "Consider early and aggressive enteral nutrition for intubated patients to avoid volume depletion."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền dịch duy trì thường không có ích, nhưng dinh dưỡng duy trì đường ruột có lợi."
+    },
+    {
+     "kind": "s",
+     "text": "[3] Sử dụng dịch hồi sức đường ruột khi có thể"
+    },
+    {
+     "kind": "li",
+     "text": "Hồi sức dịch tiêu hóa là thích hợp trong trường hợp không có:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "NPO là thực sự cần thiết (ví dụ, cho một thủ tục)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng đường tiêu hóa tắc nghẽn (ví dụ: tắc ruột, tắc nghẽn, xuất huyết tiêu hóa hoạt động, hội chứng khoang bụng, thiếu máu cục bộ mạc treo, thủng, rò đầu ra cao)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu đường tiêu hóa (ví dụ, bệnh nhân không thể uống và thiếu ống NG/OG)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giai đoạn hồi sức cấp tính ban đầu của sốc, hoặc liều vận mạch rất cao."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều hướng dẫn khuyến nghị sử dụng dịch thương mại như Pedialyte. Tuy nhiên, những dịch như vậy thường không phù hợp để hồi sức với thể tích lớn (ví dụ, Pedialyte chứa 45 mM natri - là hạ huyết áp rõ rệt)."
+    },
+    {
+     "kind": "li",
+     "text": "Dịch hồi sức đường ruột đẳng trương có thể được điều chế từ nước tương, như mô tả dưới đây."
+    },
+    {
+     "kind": "s",
+     "text": "[4] Tránh sử dụng dịch truyền tĩnh mạch không cần thiết",
+     "compare": "[4] Avoid unnecessary use of IV fluids"
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét sự cần thiết của tất cả các đơn đặt hàng dịch truyền tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh dùng dịch duy trì trừ những trường hợp đặc biệt (ví dụ, nhiễm toan ceton do tiểu đường, tiêu cơ vân).",
+     "compare": "Avoid maintenance fluid administration except in exceptional situations (e.g., diabetic ketoacidosis, rhabdomyolysis)."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh vứt bỏ các túi dịch truyền tĩnh mạch đã cắm dây truyền (ví dụ khi chuyển từ loại dịch này sang loại dịch khác).",
+     "compare": "Avoid discarding any IV fluid bags that have already been spiked (for example, when transitioning from one fluid to a different fluid)."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá bệnh nhân có POCUS trước khi hồi sức với thể tích lớn và đảm bảo họ thực sự bị cạn kiệt thể tích."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét sử dụng sớm thuốc vận mạch liều thấp cho bệnh nhân sốc giãn mạch (ví dụ, nhiễm trùng huyết)."
+    }
+   ]
+  },
+  {
+   "title": "Bàn về cách pha dịch hồi sức đường tiêu hóa từ nước tương",
+   "en": "formulation of enteral resuscitation fluid using soy sauce",
+   "anchor": "formulation_of_enteral_resuscitation_fluid_using_soy_sauce",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Có vô số cách để tạo ra dịch hồi sức đường ruột. Phần sau đây mô tả một phương pháp để làm rõ."
+    },
+    {
+     "kind": "s",
+     "text": "Tại sao lại dùng gói nước tương?"
+    },
+    {
+     "kind": "li",
+     "text": "Nước tương là một dạng lỏng của NaCl có nồng độ cao (vì vậy không cần phải chờ đợi trong khi muối hòa tan trong nước)."
+    },
+    {
+     "kind": "li",
+     "text": "Nước tương ngon lạ thường. Nước tương pha loãng được mô tả dưới đây có vị ngon đáng ngạc nhiên (ít nhất là với tôi)."
+    },
+    {
+     "kind": "li",
+     "text": "Nước tương có sẵn trong các gói riêng lẻ được đo trước, giúp tránh mọi lo ngại về nhiễm trùng có thể phát sinh từ việc sử dụng thiết bị đo."
+    },
+    {
+     "kind": "li",
+     "text": "Các gói nước tương có sẵn rộng rãi và rẻ tiền. Nhiều bệnh viện đã có sẵn các loại này (nếu họ bán sushi hoặc bánh bao). Nếu không, bạn có thể đặt mua trực tuyến qua Amazon với chi phí rất thấp (~4 xu Mỹ/gói). (Lưu ý, tôi không có xung đột lợi ích.)"
+    },
+    {
+     "kind": "s",
+     "text": "dược lý của nước tương"
+    },
+    {
+     "kind": "li",
+     "text": "Một gói 6 ml nước tương = 17 mEq NaCl.",
+     "compare": "One 6-ml packet of soy sauce = 17 mEq NaCl."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Không dùng nước tương ít natri!"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Tính toán được thực hiện ở đây là cho nước tương Kikkoman (chứa 960 mg Na mỗi 15 ml). Nếu bạn dùng nhãn hiệu khác với nồng độ natri khác, có thể bạn cần điều chỉnh thể tích cho phù hợp.",
+     "compare": "⚠️ Calculations performed here are for Kikkoman soy sauce (which contains 960 mg Na per 15 ml). If you’re using a different brand with a different sodium concentration, volumes might need to be adjusted accordingly."
+    },
+    {
+     "kind": "li",
+     "text": "(Các tính toán được xem xét trong chương hạ natri máu ở đây:)",
+     "links": [
+      [
+       "hyponatremia",
+       "emergency_treatment_of_hyponatremia_with_oral_soy_sauce"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "khái niệm chính: độ săn chắc chính xác không quan trọng nếu nó gần đẳng trương"
+    },
+    {
+     "kind": "li",
+     "text": "Đây thực sự là một khái niệm bị hiểu lầm rộng rãi đã phải chịu nhiều thập kỷ giáo điều."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu dịch hồi sức có nồng độ natri ở đâu đó khoảng 125-155 mEq/L (gần đẳng trương), nó sẽ có tác dụng tối thiểu đối với nồng độ natri của bệnh nhân. Trừ khi bạn cho bệnh nhân một lượng dịch cực kỳ lớn, sự khác biệt nhỏ về nồng độ natri sẽ có ảnh hưởng không đáng kể đến nồng độ natri của bệnh nhân. Nếu bạn cần thuyết phục thêm về điều này:",
+     "compare": "If a resuscitation fluid has a sodium concentration somewhere around 125-155 mEq/L (roughly isotonic), it will have minimal effect on the patient’s sodium concentration. Unless you give the patient an absolutely insane volume of fluid, these small differences in sodium concentration will have a negligible effect on the patient’s sodium level. If you need further convincing of this:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bạn có thể tính toán sự thay đổi của natri trong một lít (nó rất nhỏ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hãy suy nghĩ về cách khó khăn là để điều trị tăng natri máu (lít nước tự do!) Và bao nhiêu 3% natri nó cần để tăng mức độ natri (lặp đi lặp lại boluses!)."
+    },
+    {
+     "kind": "s",
+     "text": "một lời ngắn gọn về vai trò của dịch hồi sức bằng miệng"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này không dành cho điều trị sốc khẩn cấp."
+    },
+    {
+     "kind": "li",
+     "text": "Nó có thể hữu ích cho hồi sức thể tích ở những bệnh nhân có thể uống hoặc có ống cho ăn đường ruột."
+    },
+    {
+     "kind": "s",
+     "text": "ví dụ về các công thức dịch"
+    },
+    {
+     "kind": "s",
+     "text": "500 ml nước muối sinh lý bình thường",
+     "compare": "500 ml normal saline equivalent"
+    },
+    {
+     "kind": "li",
+     "text": "Thành phần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "500 ml nước.",
+     "compare": "500 ml water."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "4 gói nước tương."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này sẽ tạo ra 136 mEq/L NaCl.",
+     "compare": "This will create 136 mEq/L NaCl."
+    },
+    {
+     "kind": "s",
+     "text": "1000 ml nước muối sinh lý bình thường",
+     "compare": "1000 ml normal saline equivalent"
+    },
+    {
+     "kind": "li",
+     "text": "Thành phần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1000 ml nước.",
+     "compare": "1000 ml water."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "9 gói nước tương."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này sẽ tạo ra 153 mEq/L NaCl.",
+     "compare": "This will create 153 mEq/L NaCl."
+    },
+    {
+     "kind": "s",
+     "text": "1000 ml dịch cân bằng với kali",
+     "compare": "1000 ml balanced fluid with potassium"
+    },
+    {
+     "kind": "li",
+     "text": "Thành phần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1000 ml nước.",
+     "compare": "1000 ml water."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "7 gói nước tương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "30 mM kali citrate lỏng (có thể được dùng riêng để tránh vi phạm chính sách bào chế thuốc).",
+     "compare": "30 mM potassium citrate liquid (may be administered separately to avoid violating medication formulation policies)."
+    },
+    {
+     "kind": "li",
+     "text": "Cách này sẽ tạo ra 149 mEq/L Na, với 30 mEq kali và 30 mEq kiềm.",
+     "compare": "This will create 149 mEq/L Na, with 30 mEq potassium and 30 mEq alkali."
+    },
+    {
+     "kind": "s",
+     "text": "1000 ml dịch cân bằng không có kali",
+     "compare": "1000 ml balanced fluid without potassium"
+    },
+    {
+     "kind": "li",
+     "text": "Thành phần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1000 ml nước.",
+     "compare": "1000 ml water."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "7 gói nước tương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "30 mM natri citrate lỏng (còn gọi là BICITRA; có thể được dùng riêng để tránh vi phạm chính sách xây dựng thuốc).",
+     "compare": "30 mM sodium citrate liquid (aka BICITRA; may be administered separately to avoid violating medication formulation policies)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này sẽ tạo ra 149 mEq/L Na với 30 mEq/L kiềm.",
+     "compare": "This will create 149 mEq/L Na with 30 mEq/L alkali."
+    },
+    {
+     "kind": "s",
+     "text": "1000 ml dịch cân bằng với các tab natri bicarbonate",
+     "compare": "1000 ml balanced fluid with sodium bicarbonate tabs"
+    },
+    {
+     "kind": "li",
+     "text": "Thành phần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1000 ml nước.",
+     "compare": "1000 ml water."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "7 gói nước tương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bốn viên 650 mg natri bicarbonate (cung cấp 30 mEq NaHCO3).",
+     "compare": "Four 650-mg tablets of sodium bicarbonate (providing 30 mEq NaHCO3)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này sẽ tạo ra 149 mEq/L Na với 30 mEq kiềm.",
+     "compare": "This will create 149 mEq/L Na with 30 mEq alkali."
+    }
+   ]
+  },
+  {
+   "title": "Sai sót cần tránh",
+   "en": "Pitfalls",
+   "anchor": "pitfalls",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Không dùng nước muối sinh lý thông thường như một loại dịch hồi sức mặc định. Có nhiều lý do cho việc này, nhưng một trong những lý do nổi bật là: cuối cùng bạn sẽ cho bệnh nhân tăng kali máu và axit, do đó đẩy họ ra khỏi vách đá pH."
+    },
+    {
+     "kind": "li",
+     "text": "Đừng ngại sử dụng Ringers cho con bú ở bệnh nhân tăng kali máu hoặc rối loạn chức năng gan. Đừng ngại sử dụng Plasmalyte ở bất kỳ bệnh nhân nào (dường như không có bất kỳ chống chỉ định hợp pháp nào đối với Plasmalyte).",
+     "compare": "Don’t be afraid to use Lactated Ringers in patients with hyperkalemia or liver dysfunction. Don’t be afraid to use Plasmalyte in any patient (there don’t seem to be any legitimate contraindications to Plasmalyte)."
+    },
+    {
+     "kind": "li",
+     "text": "Đừng bỏ lỡ cơ hội để sửa chữa các bất thường pH của bệnh nhân bằng cách sử dụng hồi sức có hướng dẫn pH (đặc biệt là cho bệnh nhân bị nhiễm toan chuyển hóa niệu)."
+    },
+    {
+     "kind": "li",
+     "text": "Không hiểu cách sử dụng các dạng bicarbonate khác nhau."
+    }
+   ]
+  }
+ ]
+}
