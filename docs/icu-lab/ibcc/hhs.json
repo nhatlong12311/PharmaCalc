@@ -1,0 +1,1148 @@
+{
+ "title": "Hyperosmolar hyperglycemic state (HHS)",
+ "date": "2024-06-01",
+ "sections": [
+  {
+   "title": "Tra cứu nhanh",
+   "en": "rapid reference",
+   "anchor": "rapid_reference",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1] Đánh giá chẩn đoán",
+     "links": [
+      [
+       "hhs",
+       "evaluation_for_an_underlying_process"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điện giải đồ (bao gồm Ca/Mg/Phos), công thức máu."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu chẩn đoán HHS không rõ ràng: beta-hydroxybutyrate & lactate."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu nghi ngờ nhiễm trùng: cấy máu, phân tích nước tiểu & cấy, CXR."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có thể mang thai: xét nghiệm thai kỳ nước tiểu hoặc beta-HCG huyết thanh"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá thêm về NMCT, viêm tụy, quá trình bụng hoặc đột quỵ theo yêu cầu của tiền sử và khám thực thể."
+    },
+    {
+     "kind": "s",
+     "text": "[2] Bắt đầu dùng insulin nền ngay",
+     "links": [
+      [
+       "hhs",
+       "insulin"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân đang dùng insulin mạn tính và bỏ lỡ liều: dùng toàn bộ liều insulin nền tại nhà ngay lập tức."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân là insulin ngây thơ: bắt đầu ~ 0,3 U/kg glargine q24hr.",
+     "compare": "If the patient is insulin naive: start ~0.3 U/kg glargine q24hr."
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc truyền tĩnh mạch thiamine 100 mg mỗi ngày để ngăn ngừa bệnh não Wernicke.",
+     "compare": "Consider IV thiamine 100 mg daily to prevent Wernicke encephalopathy."
+    },
+    {
+     "kind": "s",
+     "text": "[3] Bù dịch và điện giải",
+     "links": [
+      [
+       "hhs",
+       "volume_resuscitation_and_electrolyte_repletion"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thường bắt đầu với một bolus LR lít, tiếp theo là ~ 250-500 ml/giờ nước muối sinh lý nửa bình thường.",
+     "compare": "Often start with a liter LR bolus, followed by ~250-500 ml/hr of half-normal saline."
+    },
+    {
+     "kind": "li",
+     "text": "Bổ sung tích cực kali, magiê và phốt phát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mục tiêu K > 5,3 mM."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chu kỳ điện giải bao gồm Ca/Mg/Phos q2-4 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "[4] Insulin tác dụng ngắn",
+     "links": [
+      [
+       "hhs",
+       "insulin"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu truyền insulin ở mức 0,05 U/kg/giờ (một nửa liều thông thường được sử dụng cho DKA).",
+     "compare": "Start an insulin infusion at 0.05 U/kg/hr (half of the usual dose used for DKA)."
+    },
+    {
+     "kind": "li",
+     "text": "Chuẩn độ insulin để giảm glucose khoảng 40-80 mg/dL mỗi giờ.",
+     "compare": "Titrate insulin to drop the glucose by ~40-80 mg/dL per hour."
+    },
+    {
+     "kind": "li",
+     "text": "Khi glucose đang đến gần ~ 300 mg/dL, ngừng truyền insulin. Sau đó gọi insulin dạng ăn kèm và dạng trượt.",
+     "compare": "When glucose is approaching ~300 mg/dL, stop the insulin infusion . Then order meal-associated and sliding-scale insulin."
+    },
+    {
+     "kind": "s",
+     "text": "[5] Xử trí tăng áp lực thẩm thấu hiệu dụng"
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí hypertonicity đòi hỏi một cách tiếp cận cá nhân như được thảo luận thêm dưới đây:",
+     "links": [
+      [
+       "hhs",
+       "hypertonicity_management"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Định nghĩa tình trạng tăng đường huyết tăng áp lực thẩm thấu (HHS)",
+   "en": "definition of HHS",
+   "anchor": "definition_of_HHS",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Định nghĩa HHS đơn thuần (không kèm DKA)"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Tăng đường huyết sâu (thường là >> 600 mg/dL hoặc >> 33 mM).",
+     "compare": "[1] Profound hyperglycemia (usually >>600 mg/dL or >>33 mM)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Hiệu quả thẩm thấu huyết thanh > 320 mOsm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ thẩm thấu hiệu quả được định nghĩa ở đây là 2 [Na] + (glucose tính bằng mg/dL)/18. (37758417)",
+     "pmids": [
+      "37758417"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[3] Sự vắng mặt của nhiễm toan ceton đáng kể, dựa trên một trong những điều sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Beta-hydroxybutyrate <3 mM (đây là cách chính xác nhất để xác định nhiễm toan ceton, nhưng thường không cần thiết)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khoảng trống anion < ~ 15 mM (khoảng trống anion thường đủ để đánh giá nhiễm toan ceton, trong trường hợp không có các yếu tố khác làm tăng khoảng trống anion như tăng ure máu hoặc tăng lactate máu). Điều này có thể được chứng minh bằng phát hiện bổ sung rằng ketone trong nước tiểu là dấu vết/nhỏ."
+    },
+    {
+     "kind": "s",
+     "text": "Thể phối hợp DKA và HHS"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có thể có sự kết hợp của DKA (với beta-hydroxybutyrate > 3 mM) và HHS (với tăng thẩm thấu)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị nói chung có thể dựa trên bất thường nào chiếm ưu thế, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm toan ceton có dấu hiệu với áp lực thẩm thấu huyết thanh tăng nhẹ có thể được kiểm soát bằng thuật toán điều trị DKA.",
+     "links": [
+      [
+       "dka",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng trương lực cơ rõ rệt với nhiễm toan ceton nhẹ có thể được kiểm soát bằng thuật toán dưới đây đối với HHS (với sự sửa đổi rằng truyền insulin nên được bắt đầu ngay lập tức). (36370077)",
+     "pmids": [
+      "36370077"
+     ]
+    }
+   ],
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/07/hhsdefinition.jpg?resize=550%2C408&ssl=1",
+     "number": 1,
+     "width": 550,
+     "height": 408
+    }
+   ]
+  },
+  {
+   "title": "Tìm nguyên nhân nền",
+   "en": "evaluation for an underlying process",
+   "anchor": "evaluation_for_an_underlying_process",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Điều quan trọng nhất khi điều trị DKA hoặc HHS có lẽ là bảo đảm không bỏ sót bệnh lý nền hoặc nguyên nhân tiềm ẩn nào (như nhiễm khuẩn huyết, viêm tụy, nhồi máu cơ tim, tai biến mạch máu não [CVA]). HHS có tỷ lệ tử vong cao (con số thường được trích dẫn là ~15%), nhưng phần lớn là do các bệnh lý đi kèm và yếu tố khởi phát, chứ không phải do bản thân HHS. (31142480)",
+     "pmids": [
+      "31142480"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "nguyên nhân phổ biến của HHS"
+    },
+    {
+     "kind": "li",
+     "text": "[#1] Nhiễm trùng ở khoảng một nửa số bệnh nhân, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng da/mô mềm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng đường tiết niệu."
+    },
+    {
+     "kind": "li",
+     "text": "[#2] Không tuân thủ insulin hoặc dùng không đủ liều.",
+     "compare": "[#2] Insulin nonadherence or inadequate dosing."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc làm tăng kháng insulin:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu dùng steroid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiazid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chẹn beta."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc đối giao cảm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế Calcineurin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế protease HIV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống loạn thần."
+    },
+    {
+     "kind": "li",
+     "text": "Sự kiện tim mạch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đột quỵ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "MI."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm tụy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết tiêu hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Chấn thương."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng chất/rượu."
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp xúc với nhiệt. (25342831)",
+     "pmids": [
+      "25342831"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Bất thường thần kinh trong HHS là nguyên nhân hay hậu quả?"
+    },
+    {
+     "kind": "li",
+     "text": "HHS có thể gây ra một loạt các thay đổi thần kinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lẫn lộn, buồn ngủ, và trong trường hợp cực đoan thậm chí hôn mê."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cơn co giật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lác mắt cấp tính hoặc múa giật thường liên quan đến HHS.",
+     "links": [
+      [
+       "move",
+       "acute_ballismus_or_chorea"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, HHS cũng có thể được gây ra bởi đột quỵ hoặc nhiễm trùng thần kinh trung ương - vì vậy cần thận trọng khi quy cho các bất thường thần kinh cho HHS. Khi nghi ngờ, bệnh nhân nên được điều tra rộng rãi."
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu cảnh báo đặc biệt đáng lo ngại đối với rối loạn thần kinh nguyên phát:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🚩 Dấu hiệu thần kinh/triệu chứng thần kinh khu trú (mặc dù chúng có thể xảy ra trong HHS)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Biểu hiện thần kinh nghiêm trọng chỉ với cường độ trung bình (ví dụ, độ thẩm thấu ~ 320-340 mOsm)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giảm thần kinh mặc dù điều trị HHS."
+    },
+    {
+     "kind": "s",
+     "text": "Các thăm dò có thể cân nhắc"
+    },
+    {
+     "kind": "li",
+     "text": "Workup truyền nhiễm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "X-quang ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cấy máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm nước tiểu."
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT bụng và khung chậu; lipase (lưu ý rằng không giống như bệnh nhân DKA, bệnh nhân HHS thường không nên bị đau bụng do nhiễm toan ceton)."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá thiếu máu cơ tim cục bộ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ECG."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Troponin chỉ được chỉ định nếu có nghi ngờ lâm sàng NMCT type I.",
+     "compare": "Troponin is indicated only if there is clinical suspicion for type-I MI."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá thần kinh (tùy thuộc vào kết quả, như đã thảo luận ở trên)."
+    }
+   ]
+  },
+  {
+   "title": "Các nguyên tắc chính trong điều trị HHS",
+   "en": "treatment: key principles of HHS",
+   "anchor": "treatment:_key_principles_of_HHS",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Cần dùng insulin ít tích cực hơn"
+    },
+    {
+     "kind": "li",
+     "text": "Trong DKA, insulin tích cực là cần thiết để điều trị nhiễm toan ceton. Sau đó, truyền insulin và insulin tác dụng kéo dài phải được chồng chéo cẩn thận để ngăn ngừa nhiễm toan ceton tái phát (\"mở lại khoảng trống\").",
+     "compare": "In DKA , aggressive insulin is required to treat ketoacidosis . Subsequently, the insulin infusion and long-acting insulin must be carefully overlap to prevent recurrent ketoacidosis (“re-opening of the gap”)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngoài ra, trong DKA, nhiễm toan chuyển hóa làm tăng kháng insulin - do đó cần phải dùng liều insulin cao hơn. Bệnh nhân có HHS thường có pH tương đối bình thường, vì vậy họ có thể nhạy cảm với insulin hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Trong HHS, không có nhiễm toan ceton - vì vậy liều insulin chỉ hướng tới điều trị tăng đường huyết. Điều này cho phép chúng ta bảo thủ hơn với liều lượng insulin. Trong một số trường hợp, truyền insulin có thể không cần thiết (insulin tác dụng kéo dài cộng với tác dụng ngắn có thể là đủ). Tất cả những gì bạn thực sự cần làm là cho đủ insulin để giảm glucose vào một phạm vi hợp lý.",
+     "compare": "In HHS, there is no ketoacidosis – so insulin dosing is solely directed towards treating the hyperglycemia. This allows us to be much more conservative with insulin dosing. In some cases, an insulin infusion may not be even needed at all (long-acting insulin plus short-acting may be sufficient). All you really need to do is give enough insulin to drop the glucose into a reasonable range ."
+    },
+    {
+     "kind": "s",
+     "text": "Mục tiêu là tăng đường huyết mức độ vừa (tránh hạ đường huyết)",
+     "compare": "target moderate hyperglycemia (avoid hypoglycemia)"
+    },
+    {
+     "kind": "li",
+     "text": "\"Bình thường hóa\" glucose một cách cấp tính ở bệnh nhân tiểu đường lâu dài có thể gây ra phản ứng căng thẳng, có khả năng gây bất lợi. Hơn nữa, gây hạ đường huyết trong bối cảnh này có lẽ là cực kỳ nguy hiểm. Cuối cùng, hạ glucose quá mức có thể làm tăng nguy cơ phù não.",
+     "compare": "Acutely “normalizing” glucose in a patient with longstanding diabetes may induce a stress response, which is potentially detrimental. Furthermore, inducing hypoglycemia in this context is probably extremely dangerous. Finally, excessive lowering of the glucose may increase the risk of cerebral edema ."
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu glucose ban đầu trong ngày đầu tiên có thể là 180-270 mg/dL (10-15 mM). Trong những ngày tiếp theo, điều này có thể giảm dần.",
+     "compare": "The initial glucose target over the first day may be 🎯 180-270 mg/dL (10-15 mM). Over subsequent days, this may be gradually lowered further."
+    }
+   ]
+  },
+  {
+   "title": "Hồi sức dịch và bù điện giải",
+   "en": "volume resuscitation and electrolyte repletion",
+   "anchor": "volume_resuscitation_and_electrolyte_repletion",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Hồi sức dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân thường bị cạn kiệt thể tích sâu, nhưng cá nhân hóa vẫn quan trọng (đặc biệt là ở những bệnh nhân bị suy tim và/hoặc suy thận)."
+    },
+    {
+     "kind": "li",
+     "text": "[1] Hồi sức thường được bắt đầu bằng một lít dịch đẳng trương (ví dụ, Ringers cho con bú hoặc Plasmalyte)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Sau đó, dịch thường được truyền theo cách có kiểm soát hơn (ví dụ: 250-500 ml/giờ). Tỷ lệ và số lượng thể tích sẽ phụ thuộc vào bối cảnh lâm sàng và đánh giá huyết động.",
+     "compare": "[2] Subsequently, fluids are often infused in a more controlled fashion (e.g., 250-500 ml/hour). The rate and quantity of volume will depend on the clinical context and hemodynamic assessment."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước muối sinh lý (natri clorua 0,45%) thường là một dịch hữu ích để sử dụng ở giai đoạn này, để cung cấp cả hồi sức thể tích và nước tự do. Việc bổ sung kali có thể được xem xét để dự đoán mất kali đang diễn ra (ví dụ, 0,45% natri clorua với 20 mEq KCl).",
+     "compare": "Half-normal saline (0.45% sodium chloride) is often a useful fluid to utilize at this stage, to provide both volume resuscitation and free water. The addition of potassium may be considered in anticipation of ongoing potassium losses (e.g., 0.45% sodium chloride with 20 mEq of KCl)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Điều chỉnh hồi sức liên tục dựa trên:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá huyết động và lượng nước tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá tuần tự các chất điện giải và tình trạng acid/base."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đo lường độ săn chắc theo chuỗi (độ săn chắc được tính toán lý tưởng sẽ giảm theo kiểu có kiểm soát).",
+     "links": [
+      [
+       "hhs",
+       "hypertonicity_management"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "bổ sung điện giải tích cực"
+    },
+    {
+     "kind": "li",
+     "text": "Kali: Kali nên được bổ sung tích cực như trong DKA, với kali mục tiêu > 5,3 mM (ở bệnh nhân có chức năng thận bình thường)."
+    },
+    {
+     "kind": "li",
+     "text": "Magiê: Magiê nên được bổ sung tích cực. Duy trì mức magiê ở mức cao sẽ có xu hướng ngăn ngừa Torsade de Pointes nếu mức kali giảm."
+    },
+    {
+     "kind": "li",
+     "text": "Phốt phát: Phốt phát nên được bổ sung khi cần thiết."
+    }
+   ]
+  },
+  {
+   "title": "Insulin",
+   "en": "insulin",
+   "anchor": "insulin",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dùng ngay insulin nền tác dụng kéo dài"
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng:",
+     "compare": "Dosing:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân trước đây đã dùng insulin nền, nên tiếp tục dùng insulin nền liều tại nhà (tương tự như DKA, chi tiết về liều lượng được thảo luận ở đây:).",
+     "compare": "For patients previously on basal insulin, their home-dose basal insulin should be resumed (similar to DKA, dosing details discussed here: 📖 ).",
+     "links": [
+      [
+       "dka",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/dka/#long-acting_basal_insulin"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân trước đây không dùng insulin nền, bắt đầu dùng insulin tác dụng kéo dài, dựa trên cân nặng (~ 0,3 đơn vị/kg glargine s.c. q24h, liều đầu tiên ngay bây giờ).",
+     "compare": "For patients not previously on basal insulin, initiate weight-based, long-acting insulin (~0.3 units/kg glargine s.c. q24h, first dose now)."
+    },
+    {
+     "kind": "li",
+     "text": "Insulin nền sớm tạo điều kiện chuyển tiếp trơn tru ra khỏi truyền insulin (với tỷ lệ giảm tăng đường huyết hồi phục). Trong một số trường hợp, insulin tác dụng nhanh và kéo dài cộng với một số liều insulin tác dụng ngắn có thể tránh được nhu cầu truyền insulin.",
+     "compare": "Early basal insulin facilitates a smooth transition off the insulin infusion (with reduced incidence of rebound hyperglycemia). In some cases, immediate long-acting insulin plus some doses of short-acting insulin may avoid the need for an insulin infusion."
+    },
+    {
+     "kind": "s",
+     "text": "Người bệnh nào cần truyền insulin?"
+    },
+    {
+     "kind": "li",
+     "text": "Không phải mọi bệnh nhân bị HHS nhất thiết phải truyền insulin. Đối với một số bệnh nhân, hồi sức thể tích cộng với insulin dưới da sẽ là đủ. Trong số những bệnh nhân bị cạn kiệt thể tích sâu, thường nên bắt đầu hồi sức thể tích và sau đó đánh giá xem có cần truyền insulin hay không. (36370077)",
+     "pmids": [
+      "36370077"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định tiêm truyền insulin:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Đối với những bệnh nhân có ranh giới DKA (ví dụ, khoảng trống anion ~ 10-14 mEq/L, hoặc mức beta-hydroxybutyrate ~ 2-3 mM), nên bắt đầu truyền insulin mà không chậm trễ.",
+     "compare": "[1] For patients who are the borderline of having DKA (e.g., anion gap ~10-14 mEq/L, or beta-hydroxybutyrate level ~2-3 mM), an insulin infusion should be started without delay ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Tăng đường huyết rõ rệt, mặc dù hồi sức thể tích. Trong những tình huống không rõ liệu truyền insulin có cần thiết hay không, có thể hợp lý khi thử nghiệm insulin dưới da lần đầu tiên."
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định: Hạ kali máu là chống chỉ định với truyền insulin.",
+     "compare": "Contraindications : Hypokalemia is a contraindication to insulin infusion."
+    },
+    {
+     "kind": "s",
+     "text": "Thận trọng khi định liều insulin truyền tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Liều khởi đầu là 0,05 U/kg/giờ (một nửa liều ban đầu được sử dụng trong DKA).",
+     "compare": "The starting dose is 0.05 U/kg/hr (half of the initial dose used in DKA)."
+    },
+    {
+     "kind": "li",
+     "text": "Mục tiêu nên là giảm glucose khoảng 40-80 mg/dL mỗi giờ (2,2-4,4 mM).",
+     "compare": "The target should be to reduce the glucose by ~40-80 mg/dL per hour (2.2-4.4 mM)."
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng insulin khi glucose đạt đến ~ 300 mg/dL:",
+     "compare": "Stop the insulin when glucose approaches ~300 mg/dL :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm glucose dưới 180-270 mg/dL (10-15 mM) có thể làm tăng nguy cơ phù não.",
+     "compare": "Dropping the glucose below 🎯 180-270 mg/dL (10-15 mM) may increase the risk of cerebral edema."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau khi ngừng truyền insulin, chuyển sang kết hợp cả insulin tác dụng ngắn dưới da và insulin liên quan đến bữa ăn."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu glucose của bệnh nhân giảm < 200 mg/dL (11 mM), ngừng insulin và bắt đầu truyền D5W hoặc D10W. Tránh để glucose giảm xuống dưới 180-270 mg/dL (10-15 mM) trong ngày đầu điều trị. (31142480)",
+     "compare": "If the patient’s glucose falls <200 mg/dL (11 mM), stop insulin and initiate a D5W or D10W infusion. Avoid allowing the glucose to fall below 🎯 180-270 mg/dL (10-15 mM) during the first day of therapy. ( 31142480 )",
+     "pmids": [
+      "31142480"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Xử trí tăng trương lực huyết tương",
+   "en": "hypertonicity management",
+   "anchor": "hypertonicity_management",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đánh giá và diễn giải áp lực thẩm thấu hiệu dụng"
+    },
+    {
+     "kind": "p",
+     "text": "Tonicity ≈ 2 [Na + K] + (Glucose tính bằng mg/dL)/18"
+    },
+    {
+     "kind": "li",
+     "text": "Theo định nghĩa, bệnh nhân bị HHS sẽ bắt đầu với độ săn chắc cao. Một mục tiêu của hồi sức HHS là giảm độ săn chắc một cách an toàn đến mức bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Tính toán độ săn chắc máu có lẽ là thông số quan trọng nhất để đánh giá nguy cơ thay đổi thẩm thấu theo thời gian (sinh lý được khám phá thêm dưới đây:). (36370077)",
+     "links": [
+      [
+       "hhs",
+       "osmvston"
+      ]
+     ],
+     "pmids": [
+      "36370077"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Trong giai đoạn đầu của xử trí HHS, natri thường tăng trong khi glucose giảm và kali giảm. Thông số chính cần tuân theo là độ săn chắc được tính toán (lý tưởng là giảm dần). Sự thất bại của việc giảm độ săn chắc cho thấy cần phải cung cấp thêm nước (ví dụ, chuyển từ dịch đẳng trương sang nước muối nửa bình thường, hoặc thêm truyền D5W)."
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi trạng thái tinh thần là điều quan trọng cần xem xét trong việc xử trí chứng tăng trương lực:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi trạng thái tinh thần ngụ ý sự gia tăng cấp tính/bán cấp tính trong độ săn chắc, có thể tranh luận để giảm nhanh hơn trong độ săn chắc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tình trạng tinh thần bình thường ngụ ý sự gia tăng mãn tính hơn về sự săn chắc, có thể tranh luận về việc giảm dần sự săn chắc."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí tăng áp lực thẩm thấu hiệu dụng ở người trên ~40 tuổi"
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ phù não do giảm nhanh độ săn chắc dường như cực kỳ thấp ở những bệnh nhân này. Do đó, giảm nhanh độ săn chắc có thể an toàn và được cho là mong muốn (thảo luận thêm ở đây:).",
+     "links": [
+      [
+       "hypernatremia",
+       "treatment:_optimal_rate_of_sodium_reduction"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi trạng thái tinh thần cho thấy bệnh nhân đã trải qua sự gia tăng nhanh chóng về độ săn chắc, về mặt lý thuyết có thể làm tăng nguy cơ hội chứng mất myelin thẩm thấu. Trong tình huống này, việc giảm nhanh độ săn chắc là hợp lý."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân có tình trạng tinh thần bình thường, mục tiêu hợp lý có thể là giảm độ săn chắc huyết thanh ít nhất 20/ngày (tương đương với việc giảm natri ít nhất 10 mM/ngày)."
+    },
+    {
+     "kind": "li",
+     "text": "Hậu cần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân khát và có thể uống nước, thì cho phép tiếp cận nước tự do là một cách tiếp cận đơn giản, tử tế và hiệu quả để điều chỉnh chứng tăng trương lực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân không thể uống, thì có thể cung cấp nước qua ống dẫn lưu hoặc dưới dạng D5W tiêm tĩnh mạch hoặc nước muối sinh lý nửa bình thường. Ước tính nhu cầu nước tự do có thể được tính toán:",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/free-water-deficit-hypernatremia"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí tăng áp lực thẩm thấu hiệu dụng ở người dưới ~40 tuổi"
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ phù não cao nhất ở những bệnh nhân sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Tuổi trẻ hơn (đặc biệt là khi tuổi tác tiến gần đến phạm vi trẻ em)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Tăng trương lực ban đầu nghiêm trọng hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(c) Tình trạng tinh thần bình thường (ngụ ý rằng hypertonicity là mãn tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân <40 tuổi với tình trạng tinh thần bình thường, có thể hợp lý để nhắm mục tiêu giảm độ săn chắc huyết thanh ~ 20/ngày:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong thời gian hồi sức ban đầu với tinh thể và insulin, độ săn chắc huyết thanh có thể là mục tiêu tốt nhất (được tính theo công thức trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau khi glucose đã bình thường hóa, thì natri huyết thanh thường sẽ phản ánh chính xác độ săn chắc của huyết thanh. Tại thời điểm này, bạn có thể dễ dàng theo dõi nồng độ natri huyết thanh và giảm 10 mM natri mỗi ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị ở đây rất giống với điều trị tăng natri máu mạn tính:",
+     "links": [
+      [
+       "hypernatremia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hạn chế uống nước tự do."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tính toán và dần dần quản lý lượng nước tự do cần thiết để giảm natri 10 mEq/L mỗi ngày (Calcul sử dụng MDCalc).",
+     "compare": "Calculate and gradually administer the amount of free water required to reduce the sodium by 10 mEq/L each day (🧮 using MDCalc ).",
+     "resources": [
+      [
+       "MDCalc",
+       "https://www.mdcalc.com/free-water-deficit-hypernatremia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thực hiện theo các chất điện giải và điều chỉnh nếu cần."
+    }
+   ]
+  },
+  {
+   "title": "Sinh lý bệnh",
+   "en": "pathophysiology",
+   "anchor": "pathophysiology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "sinh bệnh học của HHS cổ điển",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/07/hhscompare.jpg?resize=575%2C277&ssl=1",
+       "number": 2,
+       "width": 575,
+       "height": 277
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "HHS thường được kích hoạt bởi một yếu tố gây căng thẳng cấp tính, làm tăng nồng độ cortisol và catecholamine (do đó làm giảm độ nhạy insulin)."
+    },
+    {
+     "kind": "li",
+     "text": "HHS xảy ra ở những bệnh nhân có đủ insulin để ngăn ngừa nhiễm toan ceton, nhưng không đủ insulin để kiểm soát tăng đường huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ insulin cao hơn được yêu cầu để kiểm soát tăng đường huyết, so với lượng cần thiết để ngăn ngừa sự hình thành ketogen (như đã thấy trong cách mà nhiều bệnh nhân trong ICU phát triển kháng insulin nhẹ và tăng đường huyết - mà không phát triển nhiễm toan ceton)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng đường huyết không kiểm soát được gây ra lợi tiểu thẩm thấu, mất nước."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân không bù đắp đủ lượng nước mất bằng cách tăng lượng nước uống (ví dụ, do suy nhược cơ bản, tình trạng nằm liệt giường hoặc một ổ trung tâm tương đối không nhạy cảm để duy trì độ săn chắc bình thường)."
+    },
+    {
+     "kind": "li",
+     "text": "Trong một khoảng thời gian vài ngày, mất nước không kiểm soát được dẫn đến trạng thái tăng trương lực. Điều này có thể dẫn đến thay đổi trạng thái tinh thần (làm trầm trọng thêm tình trạng không thể uống đủ nước của bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, thay vì phân đôi rõ ràng giữa HHS và DKA, thực sự có một sự liên tục của bệnh, như hình dưới đây:",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/07/hhsdefinition.jpg?resize=550%2C408&ssl=1",
+       "number": 3,
+       "width": 550,
+       "height": 408
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "osmvston",
+     "text": "Phân biệt độ thẩm thấu toàn phần và độ thẩm thấu hiệu dụng"
+    },
+    {
+     "kind": "s",
+     "text": "Độ thẩm thấu"
+    },
+    {
+     "kind": "li",
+     "text": "Độ thẩm thấu là phép đo số lượng hạt trong dung dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Đây là tính chất hóa học của bất kỳ dung dịch nước nào."
+    },
+    {
+     "kind": "li",
+     "text": "Độ thẩm thấu có thể được đo chính xác trong phòng thí nghiệm (dựa trên điểm đóng băng)."
+    },
+    {
+     "kind": "li",
+     "text": "Độ thẩm thấu có thể được xấp xỉ như sau:"
+    },
+    {
+     "kind": "p",
+     "text": "Osm ≈ 2 [Na+K] + [glucose] + [urê]"
+    },
+    {
+     "kind": "p",
+     "text": "Osm ≈ 2 [Na + K] + (Glucose tính bằng mg/dL)/18 + (urê tính bằng mg/dL)/2,8"
+    },
+    {
+     "kind": "s",
+     "text": "Trương lực thẩm thấu (độ thẩm thấu hiệu dụng)"
+    },
+    {
+     "kind": "li",
+     "text": "Độ tonicity đề cập đến lượng hạt trong dung dịch kéo nước qua màng sinh học bán thấm. Điều này phụ thuộc vào số lượng thẩm thấu hiệu quả trong dung dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Natri là một chất thẩm thấu hiệu quả, bởi vì nó không thể vượt qua màng bán thấm. Do đó, natri sẽ có xu hướng kéo nước qua màng. Nếu bạn tiêm cho bệnh nhân dung dịch natri đậm đặc, điều này ảnh hưởng đến thể tích dịch trong tế bào của họ."
+    },
+    {
+     "kind": "li",
+     "text": "Urê là một thẩm thấu không hiệu quả, bởi vì urê có thể khuếch tán tự do vào các tế bào. Do đó, urê không thể kéo nước qua màng (bản thân urê sẽ tự do khuếch tán vào các tế bào). Vì vậy, nếu bạn bắt một bệnh nhân với urê đậm đặc, điều này sẽ không ảnh hưởng đến thể tích dịch trong tế bào của họ."
+    },
+    {
+     "kind": "li",
+     "text": "Độ săn chắc quan trọng hơn về mặt lâm sàng so với độ thẩm thấu, bởi vì độ săn chắc là những gì thực sự xác định xem các tế bào có sưng hay co lại hay không."
+    },
+    {
+     "kind": "li",
+     "text": "Tonicity có thể được xấp xỉ như sau: (36370077)",
+     "pmids": [
+      "36370077"
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Tonicity ≈ 2 [Na + K] + [glucose]"
+    },
+    {
+     "kind": "p",
+     "text": "Tonicity ≈ 2 [Na + K] + (Glucose tính bằng mg/dL)/18",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/apps.40518.14127333176902609.7be7b901-15fe-4c27-863c-7c0dbfc26c5c.5c278f58-912b-4af9-88f8-a65fff2da477.jpg?resize=80%2C80",
+       "number": 4,
+       "width": 80,
+       "height": 80
+      },
+      {
+       "kind": "audio",
+       "url": "https://traffic.libsyn.com/secure/ibccpodcast/IBCC_EP_94_-_HHS.mp3?_=1",
+       "number": 1
+      },
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/pitfalls2.gif?resize=750%2C182&ssl=1",
+       "number": 5,
+       "width": 750,
+       "height": 182
+      }
+     ],
+     "resources": [
+      [
+       "iTunes",
+       "https://itunes.apple.com/ca/podcast/the-internet-book-of-critical-care-podcast/id1435679111"
+      ],
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/hhs/"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Sai sót cần tránh",
+   "en": "Pitfalls",
+   "anchor": "pitfalls",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Tăng đường huyết hiếm khi gây ra thay đổi trạng thái tinh thần trừ khi áp lực thẩm thấu huyết thanh > 320 mOsm. Do đó, nếu áp lực thẩm thấu huyết thanh < 320 mOsm và tình trạng tinh thần bất thường đáng kể, hãy tìm một lời giải thích thay thế (Anna 2015)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có glucose > 600 mg/dL (> 33 mM) không nhất thiết phải có HHS, cũng không nhất thiết phải truyền insulin. Đừng cho rằng mọi bệnh nhân bị tăng đường huyết nặng đều cần nhập ICU. Như với mọi thứ trong y học, bối cảnh là vua (còn gì nữa không? bệnh nhân có vẻ ốm hay khỏe không?).",
+     "compare": "Patients with glucose >600 mg/dL (>33 mM) don’t necessarily have HHS, nor do they necessarily need an insulin infusion. Don’t assume that every patient with severe hyperglycemia requires ICU admission. As with everything in medicine, the context is king (what else is going on? does the patient appear sick or well?)."
+    },
+    {
+     "kind": "li",
+     "text": "HHS thực sự phát triển chậm và cần được điều chỉnh chậm. Khi nghi ngờ, hãy điều chỉnh một chút."
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ mắc bệnh của HHS phần lớn là do các yếu tố kích hoạt tiềm ẩn, vì vậy hãy tìm kiếm cẩn thận các yếu tố này (ví dụ: nhiễm trùng hoặc nhồi máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Đừng quên chú ý đến nồng độ natri và độ thẩm thấu huyết thanh. Bệnh nhân trẻ tuổi bị HHS có nguy cơ bị phù não nếu độ săn chắc của họ giảm quá nhanh."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "11119020 Liamis G, Gianoutsos C, Elisaf MS. Hyperosmolar nonketotic syndrome with hypernatremia: how can we monitor treatment?. Diabetes Metab. 2000;26(5):403-405. [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11119020/"
+    ]
+   ]
+  },
+  {
+   "text": "11285047 Milionis HJ, Liamis G, Elisaf MS. Appropriate treatment of hypernatraemia in diabetic hyperglycaemic hyperosmolar syndrome. J Intern Med. 2001;249(3):273-276. doi:10.1046/j.1365-2796.2001.0799a.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11285047/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1046/j.1365-2796.2001.0799a.x"
+    ]
+   ]
+  },
+  {
+   "text": "25342831 Pasquel FJ, Umpierrez GE. Hyperosmolar hyperglycemic state: a historic review of the clinical presentation, diagnosis, and treatment. Diabetes Care. 2014;37(11):3124-3131. doi:10.2337/dc14-0984 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25342831/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2337/dc14-0984"
+    ]
+   ]
+  },
+  {
+   "text": "25905210 Milanesi A, Weinreb JE. Hyperglycemic Hyperosmolar State. In: Feingold KR, Anawalt B, Boyce A, et al., eds. Endotext. South Dartmouth (MA): MDText.com, Inc.; August 1, 2018. [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25905210/"
+    ]
+   ]
+  },
+  {
+   "text": "25980647 Scott AR; Joint British Diabetes Societies (JBDS) for Inpatient Care; JBDS hyperosmolar hyperglycaemic guidelines group. Management of hyperosmolar hyperglycaemic state in adults with diabetes. Diabet Med. 2015;32(6):714-724. doi:10.1111/dme.12757 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25980647/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/dme.12757"
+    ]
+   ]
+  },
+  {
+   "text": "28364357 Dhatariya KK, Vellanki P. Treatment of Diabetic Ketoacidosis (DKA)/Hyperglycemic Hyperosmolar State (HHS): Novel Advances in the Management of Hyperglycemic Crises (UK Versus USA). Curr Diab Rep. 2017;17(5):33. doi:10.1007/s11892-017-0857-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28364357/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11892-017-0857-4"
+    ]
+   ]
+  },
+  {
+   "text": "31142480 Karslioglu French E, Donihi AC, Korytkowski MT. Diabetic ketoacidosis and hyperosmolar hyperglycemic syndrome: review of acute decompensated diabetes in adult patients. BMJ. 2019;365:l1114. Published 2019 May 29. doi:10.1136/bmj.l1114 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31142480/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bmj.l1114"
+    ]
+   ]
+  },
+  {
+   "text": "34256953 Long B, Willis GC, Lentz S, Koyfman A, Gottlieb M. Diagnosis and Management of the Critically Ill Adult Patient with Hyperglycemic Hyperosmolar State. J Emerg Med. 2021 Oct;61(4):365-375. doi: 10.1016/j.jemermed.2021.05.008 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34256953/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2021.05.008"
+    ]
+   ]
+  },
+  {
+   "text": "36370077 Mustafa OG, Haq M, Dashora U, Castro E, Dhatariya KK; Joint British Diabetes Societies (JBDS) for Inpatient Care Group. Management of Hyperosmolar Hyperglycaemic State (HHS) in Adults: An updated guideline from the Joint British Diabetes Societies (JBDS) for Inpatient Care Group. Diabet Med. 2023 Mar;40(3):e15005. doi: 10.1111/dme.15005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36370077/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/dme.15005"
+    ]
+   ]
+  },
+  {
+   "text": "37758417 Lovegrove SS, Dubbs SB. Hyperosmolar Hyperglycemic State. Emerg Med Clin North Am. 2023 Nov;41(4):687-696. doi: 10.1016/j.emc.2023.07.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37758417/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.emc.2023.07.001"
+    ]
+   ]
+  }
+ ]
+}

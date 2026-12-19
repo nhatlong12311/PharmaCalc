@@ -1,0 +1,1361 @@
+{
+ "title": "Valproic Acid Intoxication",
+ "date": "2024-06-29",
+ "sections": [
+  {
+   "title": "Tra cứu nhanh",
+   "en": "rapid reference",
+   "anchor": "rapid_reference",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "xét nghiệm để có được"
+    },
+    {
+     "kind": "li",
+     "text": "Glucose ngón tay."
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải bao gồm Ca/Mg/Phos."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm chức năng gan."
+    },
+    {
+     "kind": "li",
+     "text": "Creatinine kinase"
+    },
+    {
+     "kind": "li",
+     "text": "Mức amoniac."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ lactate."
+    },
+    {
+     "kind": "li",
+     "text": "ABG/VBG."
+    },
+    {
+     "kind": "li",
+     "text": "Mức natri valproate:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "50-100 mg/L (350-700 uM/L): Mức độ điều trị",
+     "compare": "50-100 mg/L (350-700 uM/L): Therapeutic level"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": ">180 mg/L (1.260 uM/L): Thường tương ứng với Δ trạng thái tinh thần.",
+     "compare": ">180 mg/L (1,260 uM/L): Usually corresponds to Δ mental status."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 450 mcg/ml (> 3120 uM/L): Chỉ định cho IV L-Carnitine.",
+     "compare": ">450 mcg/ml (>3120 uM/L): Indication for IV L-carnitine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 850 mg/L (> 5900 uM/L): Có thể liên quan đến hôn mê.",
+     "compare": ">850 mg/L (>5900 uM/L): May correlate with coma."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 900 mg/L (>6,250 uM/L): Có thể chỉ định bắt đầu lọc máu.",
+     "compare": ">900 mg/L (>6,250 uM/L): Possible indication to initiate dialysis."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm độc tính có liên quan khác (ví dụ, acetaminophen, nồng độ salicylate)."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Chu kỳ lytes, VPA và nồng độ amoniac q 2-4 ban đầu (NH 3 không phải lúc nào cũng theo dõi với mức axit valproic). (34625331)",
+     "pmids": [
+      "34625331"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "liệu pháp cốt lõi"
+    },
+    {
+     "kind": "li",
+     "text": "Meropenem hoặc ertapenem nên được sử dụng để tăng tốc độ trao đổi chất.",
+     "links": [
+      [
+       "vpa",
+       "carbapenems"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Lọc máu: chỉ định dưới đây.",
+     "links": [
+      [
+       "vpa",
+       "hemodialysis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "L-carnitine",
+     "links": [
+      [
+       "vpa",
+       "carnitine"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đặt nội khí quản nếu cần thiết để bảo vệ đường thở. Nếu đặt nội khí quản được thực hiện:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[i] Chỉ định lọc máu.",
+     "compare": "[i] Dialysis is indicated."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[ii] Cần xem xét rửa ruột toàn bộ cho những bệnh nhân ăn phải chế phẩm XR/SR."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[iii] L-Carnitine được chỉ định.",
+     "compare": "[iii] L-Carnitine is indicated. ⚡️",
+     "links": [
+      [
+       "vpa",
+       "carnitine"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tránh dùng aspirin.",
+     "compare": "Avoid aspirin."
+    }
+   ]
+  },
+  {
+   "title": "Dược lý và sinh lý bệnh",
+   "en": "pharmacology & pathophysiology",
+   "anchor": "pharmacology_&_pathophysiology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "công thức và hấp thụ"
+    },
+    {
+     "kind": "li",
+     "text": "Valproic acid có sẵn trong các dạng phóng thích ngay lập tức, phóng thích chậm (quản lý q12 giờ) hoặc phóng thích kéo dài (quản lý q24 giờ)."
+    },
+    {
+     "kind": "li",
+     "text": "Trong bối cảnh quá liều, sự hấp thu có thể bị trì hoãn đáng kể (với mức đỉnh bị trì hoãn đến khoảng một ngày sau khi uống, đặc biệt là đối với các công thức giải phóng kéo dài).",
+     "compare": "In the context of overdose, absorption may be considerably delayed (with peak levels delayed for up to about a day after ingestion, especially for extended-release formulations)."
+    },
+    {
+     "kind": "s",
+     "text": "liên kết và phân phối protein trong cơ thể"
+    },
+    {
+     "kind": "li",
+     "text": "Axit valproic có thể tích phân bố tương đối nhỏ (gần với thể tích ngoại bào)."
+    },
+    {
+     "kind": "li",
+     "text": "Ở mức độ điều trị, axit valproic > 80% liên kết với albumin."
+    },
+    {
+     "kind": "li",
+     "text": "Ở mức độc hại (ví dụ: > 150 mcg/ml hoặc > 1,050 uM/L), liên kết protein được bão hòa và phần thuốc tự do trong máu tăng đáng kể. Điều này có thể giải thích tại sao các triệu chứng thần kinh bắt đầu xuất hiện xung quanh các mức này.",
+     "compare": "At toxic levels (e.g., >150 mcg/ml or >1,050 uM/L), protein binding is saturated and the fraction of free drug in the blood increases substantially. This may explain why neurologic symptoms start emerging around these levels."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc tự do chịu trách nhiệm về độc tính mô (chứ không phải là tổng mức trong máu)."
+    },
+    {
+     "kind": "s",
+     "text": "chuyển hóa ở gan thông qua bốn con đường"
+    },
+    {
+     "kind": "li",
+     "text": "(a) Liên hợp axit glucuronic (50%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây có lẽ là con đường trao đổi chất mong muốn nhất để theo dõi, mang lại các chất chuyển hóa không độc hại được bài tiết qua mật."
+    },
+    {
+     "kind": "li",
+     "text": "(b) Quá trình oxy hóa beta trong ty thể (40%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể làm cạn kiệt acetyl-CoA nội bào, vì vậy nó không phải là tuyệt vời."
+    },
+    {
+     "kind": "li",
+     "text": "(c) Quá trình oxy hóa Omega trong cytosol (10%)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây thường là một con đường nhỏ, nhưng có thể tăng lên trong bối cảnh quá liều. Ngoài ra, thiếu hụt Carnitine tương đối có thể thúc đẩy quá trình oxy hóa omega.",
+     "compare": "This is generally a minor pathway, but may increase in the context of overdose. Additionally, a relative carnitine deficiency may promote omega oxidation."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá trình oxy hóa Omega tạo ra các chất chuyển hóa độc hại:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Axit 2-propyl-2-pentenoic (2-EN-VPA) có thể gây phù não."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Axit 2-propyl-4-pentenoic (4-EN-VPA) có thể gây độc gan."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các chất chuyển hóa axit propionic có thể kết tủa tăng ammoniac máu."
+    },
+    {
+     "kind": "li",
+     "text": "(d) Một số valproate được liên hợp với carnitine (VPA-Carnitine), có thể được bài tiết qua thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây dường như không phải là một cơ chế quan trọng về mặt lâm sàng của thanh thải axit valproic. Tuy nhiên, con đường này có thể dẫn đến suy giảm Carnitine - có thể có vấn đề lâm sàng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "VPA-Carnitine cũng có thể ức chế sự hấp thu Carnitine vào các tế bào - làm trầm trọng thêm sự thiếu hụt Carnitine nội bào."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian bán hủy bình thường của axit valproic là ~ 15 giờ. Tuy nhiên, trong bối cảnh nhiễm độc, điều này có thể tăng gấp đôi. Chuyển hóa cũng chậm hơn ở những bệnh nhân bị rối loạn chức năng gan."
+    }
+   ]
+  },
+  {
+   "title": "Biểu hiện lâm sàng",
+   "en": "clinical manifestations",
+   "anchor": "clinical_manifestations",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "thần kinh"
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường thần kinh là biểu hiện chính của độc tính. Chúng có thể bao gồm từ an thần đến hôn mê. Có rất nhiều nguyên nhân của những thay đổi này (bao gồm cả tác dụng trực tiếp từ valproate, hậu quả của tăng kali máu và phù não)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não tăng ammonemic: Có thể gây tắc nghẽn và co giật (có khả năng tiến triển đến hôn mê và tử vong)."
+    },
+    {
+     "kind": "li",
+     "text": "Phù não kèm thoát vị có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất hiện liên quan đến nồng độ amoniac và chất chuyển hóa axit valproic 2-propyl-2-pentenoic (chứ không phải là chính axit valproic)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường xảy ra ~ 2-3 ngày sau khi uống, mặc dù có sự cải thiện nồng độ axit valproic."
+    },
+    {
+     "kind": "li",
+     "text": "Các biểu hiện thần kinh khác có thể bao gồm kích động, run, giật cơ, rung giật nhãn cầu và co đồng tử."
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Buồn nôn, nôn mửa và tiêu chảy là những triệu chứng phổ biến."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm gan nhẹ có thể được nhìn thấy."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm tụy hiếm khi xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ transaminase tăng cao có thể được nhìn thấy."
+    },
+    {
+     "kind": "s",
+     "text": "Tim mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ huyết áp, nhịp tim nhanh và sốc có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm khi thấy block tim."
+    },
+    {
+     "kind": "li",
+     "text": "Dạng Brugada do thuốc có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu điện tâm đồ hiếm khi mô phỏng thiếu máu cơ tim."
+    },
+    {
+     "kind": "s",
+     "text": "rối loạn chuyển hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm toan chuyển hóa khoảng trống anion tăng (AGMA) -"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Axit lactic tăng cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Axit valproic."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ketoacid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các axit khác (axit propionic, axit cacboxylic)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu (do hàm lượng natri của axit valproic) hoặc hạ natri máu (do SIADH do axit valproic gây ra)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ calci máu."
+    },
+    {
+     "kind": "s",
+     "text": "huyết học"
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tế bào có thể xuất hiện 3-5 ngày sau khi dùng quá liều lớn, do ức chế tủy xương. Bất kỳ dòng tế bào nào cũng có thể bị ảnh hưởng, nhưng giảm tiểu cầu dường như là một vấn đề cụ thể.",
+     "compare": "Cytopenias may emerge 3-5 days after a massive overdose, due to bone marrow suppression. Any cell line may be affected, but thrombocytopenia seems to be a particular issue."
+    }
+   ]
+  },
+  {
+   "title": "Xét nghiệm và lượng valproate đã uống",
+   "en": "laboratory tests & amount of valproate ingested",
+   "anchor": "laboratory_tests_&_amount_of_valproate_ingested",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "số lượng valproate ăn vào"
+    },
+    {
+     "kind": "li",
+     "text": "Cẩn thận: Liều không phải lúc nào cũng tương quan tốt với độc tính lâm sàng, vì vậy điều này có thể được yên tâm sai:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều báo cáo thường không chính xác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thỉnh thoảng bệnh nhân có thể có rối loạn chu kỳ urê di truyền tiềm ẩn, làm tăng đáng kể nguy cơ bệnh não do tăng ammonemic."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độc tính có thể có nhiều khả năng ở những bệnh nhân dùng axit valproic mạn tính đã có mức độ cơ bản cao."
+    },
+    {
+     "kind": "li",
+     "text": "Liều điều trị hàng ngày của axit valproic lên đến 60 mg/kg/ngày (ví dụ, ~ 4 gram).",
+     "compare": "The therapeutic daily dose of valproic acid is up to 60 mg/kg/day (e.g., ~4 grams)."
+    },
+    {
+     "kind": "li",
+     "text": "<200 mg/kg uống (ví dụ, ~15 gram) thường nhẹ hoặc không có triệu chứng.",
+     "compare": "<200 mg/kg ingestion (e.g., ~15 grams) is usually mild or asymptomatic."
+    },
+    {
+     "kind": "li",
+     "text": "200-400 mg/kg uống (ví dụ, ~ 15-30 gram) có khả năng gây ra một số mức độ giảm ý thức.",
+     "compare": "200-400 mg/kg ingestion (e.g., ~15-30 grams) is likely to cause some degree of reduced consciousness."
+    },
+    {
+     "kind": "li",
+     "text": "> 800 mg/kg uống (ví dụ: > ~ 60 gram) có thể được coi là lớn, với nguy cơ suy đa tạng tăng lên.",
+     "compare": ">800 mg/kg ingestion (e.g., >~60 grams) may be considered massive, with increased risk of multiorgan failure."
+    },
+    {
+     "kind": "s",
+     "text": "nồng độ axit valproic huyết thanh"
+    },
+    {
+     "kind": "li",
+     "text": "50-100 mg/L (350-700 uM/L): Mức độ điều trị.",
+     "compare": "50-100 mg/L (350-700 uM/L): Therapeutic level."
+    },
+    {
+     "kind": "li",
+     "text": "Mức > 180 mg/L (1.260 uM/L): Thường tương ứng với một số suy giảm trạng thái tinh thần.",
+     "compare": "Level >180 mg/L (1,260 uM/L): Usually corresponds to some mental status impairment."
+    },
+    {
+     "kind": "li",
+     "text": "Mức > 450 mcg/ml (> 3120 uM/L): Có thể nhiễm độc nghiêm trọng; chỉ định L-Carnitine đường tĩnh mạch; nhiễm toan chuyển hóa không lactic có thể xảy ra.",
+     "compare": "Level >450 mcg/ml (>3120 uM/L): Serious intoxication is likely; indication for IV L-carnitine; non-lactic metabolic acidosis can occur."
+    },
+    {
+     "kind": "li",
+     "text": "Mức > 850 mg/L (> 5900 uM/L): Có thể liên quan đến ngộ độc nặng (ví dụ, hôn mê).",
+     "compare": "Level >850 mg/L (>5900 uM/L): May correlate with severe intoxication (e.g., coma)."
+    },
+    {
+     "kind": "li",
+     "text": "Mức > 900 mg/L (> 6.250 uM/L): Chỉ định yếu để bắt đầu lọc máu.",
+     "compare": "Level >900 mg/L (>6,250 uM/L): Weaker indication to initiate dialysis."
+    },
+    {
+     "kind": "li",
+     "text": "Mức > 1300 mg/L (> 9.000 uM/L): Chỉ định lọc máu mạnh hơn.",
+     "compare": "Level >1300 mg/L (>9,000 uM/L): Stronger indication to initiate dialysis."
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ có thể bị trì hoãn, vì vậy các mức nên được đạp chu kỳ q2-q4hrs để đạt đỉnh. Mức ban đầu khi nhập viện có thể là bình thường, với sự xuất hiện độc tính chậm."
+    },
+    {
+     "kind": "li",
+     "text": "Bạn có thể yêu cầu phòng thí nghiệm pha loãng mẫu thử để xác định lượng thuốc thực tế."
+    },
+    {
+     "kind": "s",
+     "text": "mức amoniac"
+    },
+    {
+     "kind": "li",
+     "text": "Liệu pháp axit valproic mạn tính có thể liên quan đến tăng ammoniac máu vừa phải."
+    },
+    {
+     "kind": "li",
+     "text": "Ngộ độc axit valproic nặng hầu như luôn liên quan đến sự gia tăng nồng độ amoniac. (25950372)",
+     "pmids": [
+      "25950372"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ tăng rõ rệt có thể tương quan với tăng nguy cơ phù não."
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán hình ảnh",
+   "en": "imaging",
+   "anchor": "imaging",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "siêu âm mắt"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể được sử dụng như một xét nghiệm sàng lọc để phát hiện phù não."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, hiệu suất chính xác trong bối cảnh này là không rõ."
+    },
+    {
+     "kind": "s",
+     "text": "đầu CT scan"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định tiềm năng có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chấn thương đầu có thể có nguy cơ xuất huyết nội sọ"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mối quan tâm lâm sàng về phù não"
+    }
+   ]
+  },
+  {
+   "title": "Các biện pháp hỗ trợ chung",
+   "en": "general supportive measures",
+   "anchor": "general_supportive_measures",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Có thể cần đặt nội khí quản để kiểm soát đường thở."
+    },
+    {
+     "kind": "li",
+     "text": "Động kinh có thể được quản lý theo cách thông thường"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Benzodiazepine là liệu pháp tiền tuyến."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thêm về xử trí động kinh và trạng thái động kinh ở đây.",
+     "links": [
+      [
+       "sz",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí điện giải của tăng natri máu và hạ canxi máu.",
+     "links": [
+      [
+       "hypernatremia",
+       ""
+      ],
+      [
+       "hypocalcemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nên ngừng hoặc tránh dùng aspirin (aspirin có thể làm tăng nồng độ axit valproic tự do, do cạnh tranh liên kết với albumin)."
+    }
+   ]
+  },
+  {
+   "title": "Loại bỏ độc chất trong đường tiêu hóa",
+   "en": "gastrointestinal decontamination",
+   "anchor": "gastrointestinal_decontamination",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "thông tin cơ bản"
+    },
+    {
+     "kind": "li",
+     "text": "Quá liều lớn có thể gây chậm hấp thu axit valproic từ ruột, với mức độ đạt đỉnh trong một thời gian chậm (lên đến 24 giờ sau khi uống). Hiện tượng này đặc biệt đáng chú ý đối với những bệnh nhân dùng các công thức phóng thích kéo dài.",
+     "compare": "Large overdose can cause delayed absorption of valproic acid from the gut, with levels peaking in a delayed fashion (up to 24 hours after the ingestion). This phenomenon is particularly notable for patients taking extended-release formulations."
+    },
+    {
+     "kind": "li",
+     "text": "Sự hấp thu liên tục từ ruột trong một khoảng thời gian kéo dài ngụ ý rằng có thể có ích trong các kỹ thuật để hạn chế sự hấp thu."
+    },
+    {
+     "kind": "li",
+     "text": "Không có bằng chứng chất lượng cao hỗ trợ việc sử dụng khử nhiễm đường tiêu hóa trong độc tính của axit valproic."
+    },
+    {
+     "kind": "li",
+     "text": "Axit valproic có thể được loại bỏ thông qua lọc máu, vì vậy khử nhiễm không bắt buộc trong bối cảnh tiếp cận ngay với lọc máu. Tuy nhiên, ngay cả khi có thể tiếp cận với lọc máu, khử nhiễm vẫn có thể có một số vai trò tiềm năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(i) Khử nhiễm có thể tránh được yêu cầu chạy thận nhân tạo (là phương pháp xâm lấn và tốn kém).",
+     "compare": "(i) Decontamination might avoid the requirement for hemodialysis (which is invasive and expensive)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(ii) Khử nhiễm có thể hạn chế thời gian lọc máu cần thiết. Ngay cả tại một trung tâm lọc máu, việc duy trì bệnh nhân chạy thận nhân tạo cường độ cao liên tục có thể là một thách thức đôi chút (ví dụ, liên quan đến nhân sự và cũng đông máu của bộ lọc lọc máu)."
+    },
+    {
+     "kind": "s",
+     "text": "Than hoạt tính"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc điều này cho những bệnh nhân có mặt trong vòng 2-4 giờ và có thể bảo vệ đường thở của họ."
+    },
+    {
+     "kind": "li",
+     "text": "Không đặt nội khí quản hoặc đặt ống thông mũi dạ dày cho mục đích quản lý than.",
+     "compare": "Do not intubate or place a nasogastric tube for the purpose of administering charcoal."
+    },
+    {
+     "kind": "s",
+     "text": "Rửa toàn bộ ruột"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể cân nhắc rửa ruột cho những bệnh nhân được đặt nội khí quản do tình trạng tâm thần trầm cảm, sau khi uống nhiều công thức giải phóng kéo dài hoặc giải phóng kéo dài."
+    },
+    {
+     "kind": "li",
+     "text": "Bản thân axit valproic sẽ làm chậm nhu động dạ dày, vì vậy rửa toàn bộ ruột có thể thành công nhất nếu bắt đầu ngay sau khi đặt nội khí quản (khi nồng độ thuốc vẫn còn tương đối thấp)."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể thực hiện rửa ruột bằng cách cho dung dịch đẳng trương polyethylene glycol (tức là \"GoLytely\") qua ống dạ dày miệng, bắt đầu với tốc độ 1,5-2 lít/giờ. Nếu nôn, giảm 50%. Tiếp tục cho đến khi nước thải trong suốt (giống như khi bạn chuẩn bị nội soi đại tràng). Nếu bệnh nhân được cho một liều than, việc truyền than qua trực tràng cũng có thể là một dấu hiệu của việc sơ tán đầy đủ."
+    }
+   ]
+  },
+  {
+   "title": "Carnitine",
+   "en": "carnitine",
+   "anchor": "carnitine",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định tiềm năng cho Carnitine"
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định có thể cho IV Carnitine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng ammoniac máu từ trung bình đến nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức valproate > 450 mcg/ml (> 3120 uM/L).",
+     "compare": "Valproate level >450 mcg/ml (>3120 uM/L)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm mức độ ý thức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm độc gan nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định dùng Carnitine đường uống: Bệnh nhân nhiễm độc valproate không đáp ứng các chỉ định trên để điều trị tiêm tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Quản trị Carnitine dường như khá an toàn, vì vậy khi nghi ngờ điều này nên được đưa ra."
+    },
+    {
+     "kind": "s",
+     "text": "liều lượng carnitine IV"
+    },
+    {
+     "kind": "li",
+     "text": "Liều nạp 100 mg/kg IV trong 30 phút (liều tối đa 6 gram).",
+     "compare": "Loading dose 100 mg/kg IV over 30 minutes (maximal dose of 6 grams)."
+    },
+    {
+     "kind": "li",
+     "text": "Liều duy trì 50 mg/kg IV q8hr (liều tối đa 3 gram).",
+     "compare": "Maintenance dose of 50 mg/kg IV q8hr (maximum dose 3 grams)."
+    },
+    {
+     "kind": "li",
+     "text": "Lặp lại liều nạp có thể được xem xét ở những bệnh nhân đang chạy thận nhân tạo.",
+     "compare": "Repeating the loading dose may be considered in patients undergoing hemodialysis."
+    },
+    {
+     "kind": "li",
+     "text": "Khi nào nên ngừng IV Carnitine không hoàn toàn rõ ràng. Có thể hợp lý để tiếp tục Carnitine cho đến khi bệnh nhân cải thiện lâm sàng, nồng độ valproate ở mức điều trị vầ nồng độ amoniac đã bình thường hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ví dụ, một báo cáo trường hợp gần đây đã mô tả nồng độ amoniac hồi phục xảy ra khi L-Carnitine bị dừng trong khi nồng độ axit valproic vẫn còn trên điều trị. (33875509)",
+     "pmids": [
+      "33875509"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "miệng carnitine"
+    },
+    {
+     "kind": "li",
+     "text": "Sinh khả dụng đường uống thấp, vì vậy việc uống Carnitine được dành riêng cho những bệnh nhân không bị bệnh nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Liều là 100 mg/kg mỗi ngày (lên đến 3 gram) trong 3-4 liều chia (ví dụ, thường là 990 mg PO q8hr).",
+     "compare": "The dose is 100 mg/kg per day (up to 3 grams) in 3-4 divided doses (e.g., typically 990 mg PO q8hr)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân xấu đi về mặt lâm sàng có thể đáp ứng các tiêu chí để chuyển sang carnitine đường tĩnh mạch (xem các chỉ định ở trên)."
+    },
+    {
+     "kind": "s",
+     "text": "Sinh lý học carnitine"
+    },
+    {
+     "kind": "li",
+     "text": "Sự trao đổi chất của axit valproic thông qua quá trình oxy hóa beta trong ty thể gây ra sự suy giảm carnitine (được khám phá thêm ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Hậu quả của thiếu hụt Carnitine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "i) Không có khả năng chuyển hóa acid valproic thông qua quá trình oxy hóa beta (làm tăng gián tiếp quá trình oxy hóa omega, tạo ra nhiều chất chuyển hóa độc hại hơn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ii) Carnitine là cần thiết cho sự trao đổi chất của các axit béo. Do đó, thiếu hụt Carnitine có thể gây ra sự tích tụ axit béo nội bào, với sự thiếu hụt các chất nền năng lượng tiếp theo (như các chất chuyển hóa acetyl-CoA). Một hậu quả của điều này là làm suy yếu chu kỳ urê, làm trầm trọng thêm tình trạng tăng ammon máu."
+    }
+   ]
+  },
+  {
+   "title": "Thẩm tách máu",
+   "en": "hemodialysis",
+   "anchor": "hemodialysis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ định lọc máu dựa trên nhóm làm việc EXTRIP"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Mức axit valproic"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 1.300 mg/L (> 9.000 uM/L) - khuyến cáo lọc máu.",
+     "compare": ">1,300 mg/L (>9,000 uM/L) – dialysis recommended."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 900 mg/L (> 6.250 uM/L) - đề nghị lọc máu.",
+     "compare": ">900 mg/L (>6,250 uM/L) – dialysis suggested."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Rối loạn chức năng thần kinh trung ương"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù não - lọc máu được khuyến cáo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hôn mê hoặc suy hô hấp cần đặt nội khí quản - cần lọc máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng ammoniac máu cấp tính - nên lọc máu (điều này hơi mờ và đòi hỏi một số đánh giá lâm sàng, vì tăng ammoniac máu nhẹ có thể xảy ra với nhiễm độc valproate nhẹ vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Sốc & nhiễm toan"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc - nên lọc máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "pH < 7,1 - đề nghị lọc máu. (25950372)",
+     "pmids": [
+      "25950372"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Nhận xét chung về lọc máu"
+    },
+    {
+     "kind": "li",
+     "text": "Thẩm tách máu làm giảm đáng kể thời gian bán hủy để loại bỏ axit valproic (từ 4-8 giờ đến ~ 2 giờ)."
+    },
+    {
+     "kind": "li",
+     "text": "Axit valproic được loại bỏ thông qua chuyển hóa ở gan (không phải thận). Do đó, chức năng thận của bệnh nhân không liên quan đến quyết định có nên lọc máu hay không."
+    },
+    {
+     "kind": "li",
+     "text": "Lọc máu cũng sẽ trực tiếp loại bỏ amoniac, do đó cải thiện bệnh não do tăng ammoniac và tăng áp lực nội sọ do amoniac."
+    },
+    {
+     "kind": "s",
+     "text": "chế độ lọc máu và khi nào nên ngừng",
+     "compare": "mode of dialysis & when to discontinue"
+    },
+    {
+     "kind": "li",
+     "text": "🏆 Thẩm tách máu liên tục được ưu tiên để tối đa hóa việc loại bỏ axit valproic."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngay cả khi bệnh nhân bị sốc, chạy thận nhân tạo vẫn được ưu tiên (không có siêu lọc ròng, tức là bệnh nhân nên được \"chạy đều\"). Sốc có thể là do axit valproic, vì vậy sốc có thể không hết cho đến sau khi bắt đầu chạy thận nhân tạo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệu pháp thay thế thận liên tục không hiệu quả lắm trong việc loại bỏ axit valproic. Hơn nữa, lọc máu ngắt quãng là vượt trội để làm sạch amoniac. (38741923)",
+     "pmids": [
+      "38741923"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Khi nào nên ngừng lọc máu là không rõ ràng. EXTRIP khuyến cáo nên tiếp tục lọc máu cho đến khi có cải thiện lâm sàng và mức valproate nằm trong phạm vi ngừng điều trị (ví dụ: <100 mg/L hoặc <700 uM/L). (25950372)",
+     "compare": "When to discontinue dialysis is unclear. EXTRIP recommends continuing dialysis until there is clinical improvement and the valproate level is within a therapeutic range discontinuation (e.g., <100 mg/L or <700 uM/L). ( 25950372 )",
+     "pmids": [
+      "25950372"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tăng nồng độ valproate có thể xảy ra sau khi ngừng lọc máu, nhưng điều này thường không dẫn đến độc tính đáng kể về mặt lâm sàng. Do đó, nồng độ valproate và amoniac có thể nên được theo dõi sau khi ngừng lọc máu."
+    }
+   ]
+  },
+  {
+   "title": "Kháng sinh nhóm carbapenem",
+   "en": "carbapenems",
+   "anchor": "carbapenems",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Sinh lý học"
+    },
+    {
+     "kind": "li",
+     "text": "Carbapenem làm giảm nồng độ axit valproic ~ 50-80% (khi cả hai được sử dụng ở liều điều trị). Do đó, đồng quản trị các thuốc này thường chống chỉ định, để tránh thất bại điều trị của axit valproic.",
+     "compare": "Carbapenems reduce valproic acid levels by ~50-80% (when both are used at therapeutic doses). Consequently, co-administration of these agents is usually contraindicated, to avoid therapeutic failure of valproic acid."
+    },
+    {
+     "kind": "li",
+     "text": "Giải thích chính cho tương tác thuốc này dường như là giảm tuần hoàn ruột gan của axit valproic."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thông thường, valproate được chuyển hóa phần lớn ở gan thành valproate glucuronide. Valproate glucuronide là một chất chuyển hóa vô hại được tiết vào mật. Trong ruột, valproate glucuronide có thể được chuyển hóa trở lại thành axit valproic bởi acylpeptide hydrolase - sau đó được hấp thụ vào máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carbapenems ức chế không thể đảo ngược acylpeptide hydrolase, do đó làm giảm lưu thông đường ruột của valproate."
+    },
+    {
+     "kind": "li",
+     "text": "Một lời giải thích khác cho sự tương tác này có thể là tăng phân phối valproate vào hồng cầu. (29733112)",
+     "pmids": [
+      "29733112"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "tiện ích lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều báo cáo trường hợp đã mô tả việc sử dụng meropenem thành công để tăng tốc độ thanh thải axit valproic. (34625331)",
+     "pmids": [
+      "34625331"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Cả ertapenem và meropenem đều có hiệu quả như nhau trong việc tăng tốc chuyển hóa valproate. (31980292) Imipenem ít hiệu quả hơn trong việc giảm chuyển hóa valproate, vì vậy nó có thể không hữu ích. (31500925)",
+     "pmids": [
+      "31980292",
+      "31500925"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thêm về liều lượng carbapenems ở đây.",
+     "compare": "More on dosing of carbapenems here .",
+     "links": [
+      [
+       "antibiotics",
+       "carbapenems_(meropenem,_ertapenem)"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Các lựa chọn điều trị tiềm năng khác",
+   "en": "other potential treatments",
+   "anchor": "other_potential_treatments",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "naloxone"
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu quả của naloxone trong việc đảo ngược tình trạng ức chế hệ thần kinh trung ương (CNS) trong trường hợp này còn gây tranh luận. Về mặt cơ học, valproate có thể gây buồn ngủ bằng cách ức chế tái hấp thu GABA (và do đó tăng cường tín hiệu GABA trong não). Naloxone đã được chứng minh là đảo ngược sự phong tỏa này trong ống nghiệm, tạo ra một cơ chế hợp lý trong đó naloxone có thể đối kháng với thuốc an thần do valproate gây ra."
+    },
+    {
+     "kind": "li",
+     "text": "Một số báo cáo trường hợp mô tả hiệu quả từ naloxone trong nhiễm độc nhẹ và trung bình (bảng dưới đây). Tuy nhiên, rất khó để loại trừ khả năng đồng nhiễm độc tiềm ẩn với opioid. Naloxone thất bại trong nhiễm độc nghiêm trọng hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng Naloxone là hợp lý ở những bệnh nhân bị nhiễm độc nhẹ vừa phải. Tuy nhiên, đối với những bệnh nhân rõ ràng bị nhiễm độc nặng, việc sử dụng naloxone không nên trì hoãn các liệu pháp dứt khoát và dựa trên bằng chứng hơn (ví dụ, đặt nội khí quản và chạy thận nhân tạo).",
+     "compare": "Naloxone administration is reasonable in patients with mild-moderate intoxication. However, for patients who clearly have a severe intoxication, naloxone administration should not delay more definitive and evidence-based therapies (e.g., intubation and hemodialysis).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/10/roberge.jpg?resize=625%2C281&ssl=1",
+       "number": 1,
+       "width": 625,
+       "height": 281
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "phương pháp điều trị tiềm năng bổ sung cho tăng ammonemia"
+    },
+    {
+     "kind": "s",
+     "text": "sinh lý tăng amoni máu"
+    },
+    {
+     "kind": "li",
+     "text": "Cơ chế tăng amoniac:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Axit valproic và các chất chuyển hóa (đặc biệt là axit propionic) ức chế hoạt động của N-acetylglutamate synthetase (NAGS). Giảm N-acetylglutamate làm giảm hoạt động của carbamoyl phosphate synthetase I. Carbamoyl phosphate synthetase là một enzyme quan trọng trong chu trình urê, do đó sự suy giảm dẫn đến rối loạn chức năng chu trình urê với sự tích tụ amoniac. (28152637)",
+     "pmids": [
+      "28152637"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Bản thân VPA có thể ức chế carnitine (một đồng yếu tố cần thiết cho chuyển hóa axit béo chuỗi dài). Thiếu Carnitine về mặt lý thuyết có thể gây tăng ammon máu, nhưng trong thực tế, đây dường như là một cơ chế ít quan trọng hơn (đặc biệt là ở những bệnh nhân đang được điều trị bằng Carnitine đường tĩnh mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "Amoniac độc hại cho não, có khả năng gây phù não và thoát vị. Đáng tiếc là chưa có ngưỡng cụ thể để xác định nồng độ amoniac nào là an toàn."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân ngộ độc axit valproic và tăng ammoniac máu, một số liệu pháp bổ sung hướng vào thành phần này của nhiễm độc có thể có lợi."
+    },
+    {
+     "kind": "s",
+     "text": "hỗ trợ dinh dưỡng với dextrose đường tĩnh mạch",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/10/ureacycle.jpg?resize=500%2C700&ssl=1",
+       "number": 2,
+       "width": 500,
+       "height": 700
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Lượng glucose không đủ có thể kích hoạt quá trình tạo glucose, liên quan đến dị hóa protein nội sinh. Quá trình dị hóa protein gây ra căng thẳng trao đổi chất lớn hơn trong chu trình urê, có khả năng làm tăng sản xuất amoniac (hình trên). Do đó, quản lý glucose thường là một thành phần trong việc quản lý bệnh nhân rối loạn chu kỳ urê."
+    },
+    {
+     "kind": "li",
+     "text": "Quản lý ~ 2-3 g/kg glucose mỗi ngày (~ 100-150 gram/ngày) có thể ngăn chặn gluconeogenesis. (20049080) Điều này tương đương với khoảng:",
+     "compare": "Administration of ~2-3 g/kg glucose per day (~100-150 grams/day) might suppress gluconeogenesis. ( 20049080 ) This is equivalent to roughly:",
+     "pmids": [
+      "20049080"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "D10W (10% dextrose) với tốc độ ~ 50 ml/giờ. D10W là nồng độ cao nhất thường được dùng qua đường tĩnh mạch ngoại vi.",
+     "compare": "D10W (10% dextrose) at a rate of ~50 ml/hour. D10W is the highest concentration which is typically administered via a peripheral IV line."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "D20W (20% dextrose) với tốc độ ~ 25 ml/giờ.",
+     "compare": "D20W (20% dextrose) at a rate of ~25 ml/hour."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân tăng natri máu do nhiễm độc axit valproic, nước được cung cấp với dextrose đường tĩnh mạch sẽ có lợi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân phù não, lượng nước lớn là không mong muốn. Trong tình huống đó, D50W có thể thích hợp hơn (ví dụ: một ống 50 ml D50W cứ sau sáu giờ)."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể cân nhắc tạm ngừng cung cấp protein trong giai đoạn cấp sau khi uống acid valproic (ít nhất cho đến khi kiểm soát được nồng độ amoniac).",
+     "compare": "Withholding protein administration in the acute phase of a valproic acid ingestion may be sensible (at least until the ammonia levels are controlled)."
+    },
+    {
+     "kind": "s",
+     "text": "Thẩm tách máu"
+    },
+    {
+     "kind": "li",
+     "text": "Lọc máu có thể là liệu pháp hiệu quả nhất đối với tăng axit valproic gây ra (vì nó loại bỏ amoniac, axit valproic và có lẽ một số chất chuyển hóa valproate)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não tăng ammonemic là một chỉ định cho lọc máu (thêm về điều này ở trên).",
+     "links": [
+      [
+       "vpa",
+       "hemodialysis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "L-arginine tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Arginine có thể kích hoạt N-acetylglutamate synthetase (NAGS), do đó làm đối trọng tác dụng ức chế của các chất chuyển hóa axit valproic."
+    },
+    {
+     "kind": "li",
+     "text": "L-arginine là một axit amin, làm cho nó nói chung là an toàn (mặc dù nó có thể làm giảm độ pH phần nào)."
+    },
+    {
+     "kind": "li",
+     "text": "Không giống như L-carnitine, L-arginine không phải là thành phần tiêu chuẩn của liệu pháp điều trị nhiễm độc axit valproic. Tuy nhiên, một loạt trường hợp đã chứng minh rằng quản lý L-arginine có tương quan với sự cải thiện trong tăng kali máu. (28152637)",
+     "pmids": [
+      "28152637"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "IV L-arginine có thể là một xem xét hợp lý trong các tình huống sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "i) Tăng ammoniac máu từ trung bình đến nặng, không được chạy thận nhân tạo ngay"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ii) Tăng kali máu kéo dài, mặc dù đã lọc máu"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "iii) Tăng ammon máu gây nguy hiểm đến tính mạng ngay lập tức (ví dụ, tăng ammon máu từ trung bình đến nặng có bằng chứng phù não)"
+    },
+    {
+     "kind": "li",
+     "text": "Một liều hợp lý có thể là: (22642880)",
+     "pmids": [
+      "22642880"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tải bolus 250 mg/kg (1,2 mM/kg) trong 2 giờ.",
+     "compare": "Loading bolus of 250 mg/kg (1.2 mM/kg) over 2 hours."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền duy trì 250 mg/kg/ngày (1,2 mM/kg/ngày).",
+     "compare": "Maintenance infusion of 250 mg/kg/day (1.2 mM/kg/day).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2020/10/argininevpa.jpg?resize=750%2C424&ssl=1",
+       "number": 3,
+       "width": 750,
+       "height": 424
+      }
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Lưu ý ở người đang dùng valproate điều trị động kinh",
+   "en": "for patients on valproate to manage epilepsy",
+   "anchor": "for_patients_on_valproate_to_manage_epilepsy",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Giảm nồng độ axit valproic dưới mức điều trị có thể làm tăng nguy cơ co giật."
+    },
+    {
+     "kind": "li",
+     "text": "Khi nồng độ axit valproic bắt đầu giảm xuống dưới mức điều trị, hoặc là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Có thể thêm một chất chống động kinh thay thế và an toàn hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Axit Valproic có thể cần phải được khởi động lại."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "11809558 Roberge RJ, Francis EH 3rd. Use of naloxone in valproic acid overdose: case report and review. J Emerg Med. 2002 Jan;22(1):67-70. doi: 10.1016/s0736-4679(01)00438-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11809558/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0736-4679(01)00438-3"
+    ]
+   ]
+  },
+  {
+   "text": "20049080 Bolder U, Ebener C, Hauner H, Jauch KW, Kreymann G, Ockenga J, Traeger K; Working group for developing the guidelines for parenteral nutrition of The German Association for Nutritional Medicine. Carbohydrates – Guidelines on Parenteral Nutrition, Chapter 5. Ger Med Sci. 2009 Nov 18;7:Doc23. doi: 10.3205/000082 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20049080/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3205/000082"
+    ]
+   ]
+  },
+  {
+   "text": "22642880 Häberle J, Boddaert N, Burlina A, Chakrapani A, Dixon M, Huemer M, Karall D, Martinelli D, Crespo PS, Santer R, Servais A, Valayannopoulos V, Lindner M, Rubio V, Dionisi-Vici C. Suggested guidelines for the diagnosis and management of urea cycle disorders. Orphanet J Rare Dis. 2012 May 29;7:32. doi: 10.1186/1750-1172-7-32 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22642880/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/1750-1172-7-32"
+    ]
+   ]
+  },
+  {
+   "text": "25950372 Ghannoum M, Laliberté M, Nolin TD, MacTier R, Lavergne V, Hoffman RS, Gosselin S; EXTRIP Workgroup. Extracorporeal treatment for valproic acid poisoning: systematic review and recommendations from the EXTRIP workgroup. Clin Toxicol (Phila). 2015 Jun;53(5):454-65. doi: 10.3109/15563650.2015.1035441 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25950372/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3109/15563650.2015.1035441"
+    ]
+   ]
+  },
+  {
+   "text": "28152637 Schrettl V, Felgenhauer N, Rabe C, Fernando M, Eyer F. L-Arginine in the treatment of valproate overdose – five clinical cases. Clin Toxicol (Phila). 2017 Apr;55(4):260-266. doi: 10.1080/15563650.2017.1284333 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28152637/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/15563650.2017.1284333"
+    ]
+   ]
+  },
+  {
+   "text": "29733112 Khobrani MA, Dudley SW, Huckleberry YC, Kopp BJ, Biggs AD, French RNE, Shirazi FM, Erstad BL. Intentional use of carbapenem antibiotics for valproic acid toxicity: A case report. J Clin Pharm Ther. 2018 Oct;43(5):723-725. doi: 10.1111/jcpt.12705 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29733112/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/jcpt.12705"
+    ]
+   ]
+  },
+  {
+   "text": "31500925 Dreucean D, Beres K, McNierney-Moore A, Gravino D. Use of meropenem to treat valproic acid overdose. Am J Emerg Med. 2019 Nov;37(11):2120.e5-2120.e7. doi: 10.1016/j.ajem.2019.158426 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31500925/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2019.158426"
+    ]
+   ]
+  },
+  {
+   "text": "31980292 Thomas C, Priano J, Smith TL. Meropenem as an antidote for intentional valproic acid overdose. Am J Emerg Med. 2020 Mar;38(3):690.e1-690.e2. doi: 10.1016/j.ajem.2019.09.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31980292/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2019.09.011"
+    ]
+   ]
+  },
+  {
+   "text": "33692057 Sanivarapu R, Sharma R, Akella J. Thinking out of the box: management of valproic acid toxicity with carbapenems. BMJ Case Rep. 2021 Mar 10;14(3):e240140. doi: 10.1136/bcr-2020-240140 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33692057/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bcr-2020-240140"
+    ]
+   ]
+  },
+  {
+   "text": "33875509 Pagali S, Edquist C, O’Rourke N. Managing valproic acid toxicity-related hyperammonaemia: an unpredicted course. BMJ Case Rep. 2021 Apr 19;14(4):e241547. doi: 10.1136/bcr-2020-241547 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33875509/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bcr-2020-241547"
+    ]
+   ]
+  },
+  {
+   "text": "34625331 Cunningham D, Clark K, Lord K. Treatment of valproic acid overdose with meropenem in an epileptic patient. Am J Emerg Med. 2022 Mar;53:284.e1-284.e3. doi: 10.1016/j.ajem.2021.09.033 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34625331/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2021.09.033"
+    ]
+   ]
+  },
+  {
+   "text": "37423637 Sharma DS, Gupta S, Sharma P. Valproate overdose leading to hyperammonaemic encephalopathy. BMJ Case Rep. 2023 Jul 9;16(7):e255319. doi: 10.1136/bcr-2023-255319 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37423637/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bcr-2023-255319"
+    ]
+   ]
+  },
+  {
+   "text": "37519503 Doar NW, Adhikari S, Aryal B, Edara S, Schmidt M. A Rare Case of Valproic Acid Toxicity Requiring Hemodialysis. Cureus. 2023 Jun 27;15(6):e41020. doi: 10.7759/cureus.41020 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37519503/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.7759/cureus.41020"
+    ]
+   ]
+  },
+  {
+   "text": "38741923 Hussan A, Hasan I, El-Hayani R, Zahra MS. Simultaneous, Dual Continuous Venovenous Haemodiafiltration as Salvage Therapy for Severe Sodium Valproate Intoxication. Case Rep Crit Care. 2024 May 6;2024:2712480. doi: 10.1155/2024/2712480 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38741923/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1155/2024/2712480"
+    ]
+   ]
+  }
+ ]
+}

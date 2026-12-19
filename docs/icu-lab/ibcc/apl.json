@@ -1,0 +1,1731 @@
+{
+ "title": "Acute Promyelocytic Leukemia (APL)",
+ "date": "2025-12-04",
+ "sections": [
+  {
+   "title": "Tra cứu nhanh",
+   "en": "rapid reference",
+   "anchor": "rapid_reference",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Xử trí bệnh bạch cầu cấp tiền tủy bào (APL)"
+    },
+    {
+     "kind": "s",
+     "text": "Thăm dò và theo dõi cơ bản",
+     "links": [
+      [
+       "apl",
+       "diagnostic_studies"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Cơ sở: Echo, EKG, CXR."
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải, magiê và axit uric hàng ngày."
+    },
+    {
+     "kind": "li",
+     "text": "CBC, PT, PTT, fibrinogen q6-q12hr cho đến khi cải thiện/ổn định."
+    },
+    {
+     "kind": "li",
+     "text": "D-dimer hàng ngày cho toàn bộ thời gian nằm viện."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối (TEG)."
+    },
+    {
+     "kind": "s",
+     "text": "Khởi trị sớm bằng acid retinoic dạng all-trans (ATRA)"
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng và chống chỉ định được thảo luận dưới đây.",
+     "compare": "Dosing & contraindications are discussed below. 📖",
+     "links": [
+      [
+       "apl",
+       "early_initiation_of_ATRA"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Phòng xuất huyết do tăng tiêu sợi huyết và DIC",
+     "compare": "Avoid bleeding due to hyperfibrinolysis & DIC 📖",
+     "links": [
+      [
+       "apl",
+       "coagulopathy_of_APL"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tránh làm thủ thuật khi có thể (ưu tiên ống thông tĩnh mạch trung tâm đặt từ ngoại biên [PICC] hơn ống thông tĩnh mạch trung tâm đặt trực tiếp).",
+     "compare": "Avoid procedures whenever possible (PICC line is preferred to a central line)."
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng thuốc chống đông máu hoặc thuốc chống kết tập tiểu cầu."
+    },
+    {
+     "kind": "li",
+     "text": "Giữ tiểu cầu > 50.000."
+    },
+    {
+     "kind": "li",
+     "text": "Giữ fibrinogen > 150 mg/dL (ví dụ: 10 đơn vị cryoprecipitate PRN).",
+     "compare": "Keep fibrinogen >150 mg/dL (e.g., 10 units cryoprecipitate PRN)."
+    },
+    {
+     "kind": "li",
+     "text": "Nhắm mục tiêu INR < 1,5-2 nếu có thể."
+    },
+    {
+     "kind": "s",
+     "text": "Phòng hội chứng biệt hóa",
+     "compare": "Avoid differentiation syndrome 📖",
+     "links": [
+      [
+       "apl",
+       "differentiation_syndrome"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Duy trì cân bằng dịch (sử dụng lợi tiểu nếu tăng cân hoặc phù)."
+    },
+    {
+     "kind": "li",
+     "text": "Tất cả bệnh nhân được dự phòng steroid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân: 0,5 mg/kg prednisone mỗi ngày.",
+     "compare": "Most patients: 0.5 mg/kg prednisone daily."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bạch cầu > 10.000: Có thể sử dụng dexamethasone 10 mg IV BID.",
+     "compare": "If WBC >10,000: May use dexamethasone 10 mg IV BID."
+    },
+    {
+     "kind": "s",
+     "text": "Phòng nhiễm khuẩn huyết",
+     "compare": "Avoid sepsis 📖",
+     "links": [
+      [
+       "apl",
+       "sepsis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị sốt giảm bạch cầu trung tính nếu xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Ngưỡng thấp để điều tra và điều trị nhiễm trùng."
+    },
+    {
+     "kind": "s",
+     "text": "Phòng hội chứng ly giải khối u",
+     "compare": "Avoid tumor lysis syndrome 📖",
+     "links": [
+      [
+       "tls",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/tls/#top"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Allopurinol 300 mg hai lần mỗi ngày.",
+     "compare": "Allopurinol 300 mg twice daily."
+    },
+    {
+     "kind": "s",
+     "text": "Khi người bệnh đang dùng arsenic trioxide (ATO)",
+     "links": [
+      [
+       "apl",
+       "unique_complications_from_arsenic_trioxide"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Giữ Mg > 2-3 mg/dL để giảm nguy cơ xoắn đỉnh.",
+     "compare": "Keep Mg >2-3 mg/dL to reduce the risk of Torsades de pointes."
+    },
+    {
+     "kind": "li",
+     "text": "Thực hiện các xét nghiệm chức năng gan hàng ngày."
+    },
+    {
+     "kind": "li",
+     "text": "Thực hiện theo khoảng EKG & QT ít nhất hai lần mỗi tuần."
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng thuốc kéo dài QT.",
+     "compare": "Discontinue QT-prolonging medications."
+    }
+   ]
+  },
+  {
+   "title": "Sinh lý bệnh cơ bản của bạch cầu cấp tiền tủy bào (APL)",
+   "en": "basic physiology of APL",
+   "anchor": "basic_physiology_of_APL",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "(1) Gen PML-RARA gây bệnh bạch cầu bằng cách ức chế quá trình biệt hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Biến đổi di truyền gây bệnh bạch cầu cấp tiền tủy bào (APL) là chuyển đoạn giữa nhiễm sắc thể 15 và 17, tạo thành gen dung hợp PML/RARA.",
+     "compare": "The genetic mutation causing APL is a chromosomal translocation between chromosomes 15 and 17, which results in the creation of a fusion gene, PML/RARA."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PML là một protein thường tham gia vào việc điều chỉnh hoạt động của gen."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "RARA là một thụ thể axit retinoic."
+    },
+    {
+     "kind": "li",
+     "text": "Gen tổng hợp PML-RARA ngăn chặn các tế bào tiền tủy biệt hóa thành tế bào tủy (màu đỏ X bên dưới). Điều này làm cho các tế bào tiền tủy bất tử, cho phép chúng tiếp tục phân chia vô thời hạn và gây ra bệnh bạch cầu."
+    },
+    {
+     "kind": "li",
+     "text": "Promyelocytes là các tế bào chưa trưởng thành, tức giận, tàn phá hệ thống đông máu (gây đông máu nội mạch lan tỏa).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/aplphys.jpg?resize=675%2C441&ssl=1",
+       "number": 1,
+       "width": 675,
+       "height": 441
+      },
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/pmlrara.jpg?resize=500%2C409&ssl=1",
+       "number": 2,
+       "width": 500,
+       "height": 409
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "(2) Sử dụng acid retinoic dạng all-trans (ATRA)"
+    },
+    {
+     "kind": "li",
+     "text": "Axit retinoic xuyên suốt (ATRA) liên kết với thành phần axit retinoic của protein tổng hợp PML-RARA. Điều này giúp nâng cao khối biệt hóa, cho phép các tế bào tiền tủy biệt hóa thành bạch cầu trung tính."
+    },
+    {
+     "kind": "li",
+     "text": "ATRA có một số tác dụng lâm sàng đồng thời:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Sự biệt hóa các tế bào tiền tủy thành bạch cầu trung tính chữa khỏi bệnh bạch cầu (tế bào tiền tủy bất tử, ác tính được chuyển thành bạch cầu trung tính tử vong)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Loại bỏ các tế bào tiền tủy giúp loại bỏ đông máu nội mạch lan tỏa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Quá trình chuyển đổi tế bào tiền tủy thành bạch cầu trung tính giải phóng các cytokine tiền viêm. \"Cơn bão cytokine\" này có thể gây ra một hình ảnh lâm sàng tương tự như sốc nhiễm khuẩn, được gọi là hội chứng biệt hóa. Điều này hiếm khi có thể gây suy đa tạng và tử vong."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tầm quan trọng của APL trong hồi sức",
+   "en": "why APL is important in critical care",
+   "anchor": "why_APL_is_important_in_critical_care",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "APL và nguy cơ tử vong sớm"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân thường phát triển các vấn đề độc đáo, đe dọa tính mạng sớm trong quá trình bệnh. Điều này dẫn đến một hiện tượng độc đáo của \"cái chết sớm\", xảy ra trong tháng đầu tiên của bài thuyết trình. Các nghiên cứu khác nhau, nhưng khoảng 20% bệnh nhân có thể chết ngay sau khi xuất hiện. Nguyên nhân phổ biến nhất gây tử vong sớm là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đông máu nội mạch lan tỏa (DIC)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng biệt hóa"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm khuẩn huyết"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân có thể tránh được tử vong sớm, thì APL có khả năng chữa khỏi cao (90%) - vì vậy bệnh nhân thường có kết quả lâu dài tuyệt vời.",
+     "compare": "If patients can avoid early death, then APL is highly curable (90%) – so patients usually have excellent long-term outcomes."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này làm cho APL trở thành một bệnh ICU: Rào cản chính đối với sự sống còn lâu dài trong APL là giữ cho bệnh nhân sống sót trong khóa học ICU ban đầu. (27084953)",
+     "pmids": [
+      "27084953"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tuân thủ các phác đồ điều trị tích cực phù hợp với bệnh này có thể làm giảm tử vong sớm. (29033137)",
+     "pmids": [
+      "29033137"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dịch tễ học",
+   "en": "epidemiology",
+   "anchor": "epidemiology",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "APL chiếm 10% bệnh bạch cầu cấp dòng tủy."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh bạch cầu cấp dòng tủy có xu hướng ảnh hưởng đến bệnh nhân trẻ hơn các loại bệnh bạch cầu cấp dòng tủy khác (tuổi trung vị của APL khởi phát là 40 tuổi)."
+    }
+   ]
+  },
+  {
+   "title": "Biểu hiện lâm sàng",
+   "en": "clinical presentation",
+   "anchor": "clinical_presentation",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "(1) APL có thể xuất hiện tương tự như các bệnh bạch cầu khác"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu máu (mệt mỏi, yếu đuối)."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm bạch cầu (nhiễm trùng)."
+    },
+    {
+     "kind": "s",
+     "text": "(2) APL đặc biệt dễ gây DIC với xuất huyết nổi bật"
+    },
+    {
+     "kind": "li",
+     "text": "Khi xuất hiện, gần 90% bệnh nhân có một số dạng chảy máu lâm sàng. (27913456)",
+     "pmids": [
+      "27913456"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Lâm sàng: xuất huyết, bầm tím, xuất huyết nội sọ, xuất huyết phổi."
+    }
+   ]
+  },
+  {
+   "title": "Xét nghiệm chẩn đoán",
+   "en": "diagnostic studies",
+   "anchor": "diagnostic_studies",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Dấu hiệu chẩn đoán quan trọng là tăng tiêu sợi huyết"
+    },
+    {
+     "kind": "li",
+     "text": "So với các bệnh bạch cầu khác, rối loạn đông máu rõ rệt hơn."
+    },
+    {
+     "kind": "li",
+     "text": "APL thường gây ra mô hình sau: (26760586)",
+     "pmids": [
+      "26760586"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm tiểu cầu thường xuyên được tìm thấy và thường nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "D-dimer rất cao (D-dimer tăng cao gợi ý APL)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PT thường kéo dài rõ rệt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PTT thường bình thường, nhưng có thể kéo dài."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fibrinogen có thể thay đổi, nhưng có thể thấp."
+    },
+    {
+     "kind": "s",
+     "text": "Xét nghiệm giúp xác định chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "PML/RAARA PCR trong máu (điều này phát hiện đột biến axit retinoic trong máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Giải phẫu bệnh máu ngoại vi và tủy xương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các tế bào tiền tủy tuần hoàn với các hạt ưa axit bất thường hoặc các que Auer gợi ý mạnh mẽ đến APL. (34193815)",
+     "pmids": [
+      "34193815"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Khởi trị sớm bằng acid retinoic dạng all-trans (ATRA)",
+   "en": "early initiation of ATRA",
+   "anchor": "early_initiation_of_ATRA",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "lý do để sử dụng ATRA sớm"
+    },
+    {
+     "kind": "li",
+     "text": "ATRA có thể điều trị và giảm thiểu DIC, do đó làm giảm số ca tử vong sớm do rối loạn đông máu."
+    },
+    {
+     "kind": "li",
+     "text": "ATRA có độc tính tối thiểu (nó không phải là một tác nhân hóa trị liệu truyền thống). Vì vậy, nếu bệnh nhân không có APL, nó không có khả năng gây hại. Tuy nhiên, việc sử dụng ATRA kịp thời ở bệnh nhân APL là rất quan trọng để đạt được sự kiểm soát rối loạn đông máu."
+    },
+    {
+     "kind": "li",
+     "text": "Ngay cả một sự chậm trễ ngắn trong việc bắt đầu ATRA cũng khiến bệnh nhân bị xuất huyết nội sọ hoặc xuất huyết phổi có khả năng thảm khốc, trong khi nếu bệnh nhân không bị APL, một vài liều ATRA thường không quan trọng."
+    },
+    {
+     "kind": "s",
+     "text": "Chính xác khi nào nên dùng ATRA?"
+    },
+    {
+     "kind": "li",
+     "text": "ATRA nên được bắt đầu ngay khi nghi ngờ APL lần đầu tiên, ngay cả trước khi chẩn đoán được xác nhận."
+    },
+    {
+     "kind": "li",
+     "text": "Yilmaz et al. từ MD Anderson đã viết rằng \"các bác sĩ lâm sàng nên thiết lập một hệ thống đáng tin cậy để cung cấp ATRA nhanh chóng trong khi bệnh nhân vẫn còn trong phòng cấp cứu của bệnh viện.\" Điều này minh họa khái niệm chung rằng việc bắt đầu ATRA nên được nhanh chóng và xảy ra trước khi có thông tin chẩn đoán xác định."
+    },
+    {
+     "kind": "li",
+     "text": "Điều gì được tính là \"nghi ngờ\" của APL? Điều này phụ thuộc vào bối cảnh lâm sàng, nhưng những điều sau đây đã được đề xuất như là lời nhắc tiềm năng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghi ngờ bệnh bạch cầu cấp tính với DIC/hyperfibrinolysis. ATRA điều trị DIC, vì vậy sự hiện diện của DIC là rất quan trọng. ATRA nên được bắt đầu sớm ở những bệnh nhân không có DIC nếu có nghi ngờ cao về APL, nhưng thanh có lẽ phải cao hơn về những gì cấu thành \"nghi ngờ\"."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bằng chứng hình thái của APL (ví dụ, promyelocytes quá mức, que Auer)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đo đếm tế bào dòng chảy hỗ trợ APL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặc điểm nhân khẩu học của APL (trẻ hơn so với bệnh nhân AML điển hình)."
+    },
+    {
+     "kind": "s",
+     "text": "dược lý của ATRA"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định:",
+     "compare": "Contraindications :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mang thai (ATRA gây quái thai trong ba tháng đầu; một số ít báo cáo mô tả việc sử dụng nó trong tam cá nguyệt thứ 2-3)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng biệt hóa mức độ vừa hoặc nặng (thời điểm tạm ngừng ATRA được trình bày dưới đây).",
+     "compare": "Moderate or severe differentiation syndrome (when to hold ATRA is discussed below)."
+    },
+    {
+     "kind": "li",
+     "text": "Tương tác thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi CYP3A4:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các chất ức chế CYP3A mạnh làm tăng phơi nhiễm ATRA và có thể làm tăng độc tính."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các chất gây cảm ứng CYP3A mạnh làm giảm mức ATRA và nên tránh khi có thể.",
+     "compare": "Strong CYP3A inducers lower ATRA levels and should be avoided when possible."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tương tác dược lực học:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tránh tetracycline (tăng nguy cơ tăng huyết áp nội sọ).",
+     "compare": "Avoid tetracyclines (increased risk of intracranial hypertension)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thực phẩm chức năng bổ sung vitamin A."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Các loại thuốc khác gây tăng triglyceride máu."
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng không mong muốn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng biệt hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giả u tiểu não (chủ yếu ở trẻ em)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng transaminase (nếu nồng độ transaminase vượt quá 5 lần giới hạn trên của mức bình thường thì có thể cần tạm ngừng ATRA).",
+     "compare": "Transaminase elevation (if transaminases exceed 5x the upper limit of normal, this may indicate holding ATRA)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng triglyceride máu."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định/ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thảo luận ở trên."
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng:",
+     "compare": "Dosing :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều chuẩn là 22,5 mg/m² mỗi lần, ngày hai lần (45 mg/m²/ngày chia hai lần). (34193815) Làm tròn liều đến bội số gần nhất của 10 mg tương ứng với số viên nang nguyên.",
+     "compare": "The standard dose is 22.5 mg/m 2 twice daily (45 mg/m 2 /day in two divided doses). ( 34193815 ) Round to the nearest 10-mg capsule.",
+     "pmids": [
+      "34193815"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cân nhắc giảm liều 50% xuống 12,5 mg/m² mỗi lần, ngày hai lần (25 mg/m²/ngày chia hai lần) ở bệnh nhân có tác dụng phụ (ví dụ hội chứng giả u não) và có thể cả ở bệnh nhân suy yếu >70 tuổi. Dùng liều thấp hơn ở người cao tuổi suy yếu có thể giúp tránh hội chứng biệt hóa mà vẫn đủ để hạn chế đông máu nội mạch lan tỏa (DIC).",
+     "compare": "Consider a 50% dose reduction to 12.5 mg/m 2 twice daily (25 mg/m 2 /day in two divided doses) in patients with side effects (e.g., pseudotumor cerebri) and possibly in frail patients >70 years old. Lower dosing in frail elderly patients may help avoid differentiation syndrome while still being sufficient to curb DIC."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận: ATRA chủ yếu được gan làm sạch và suy thận dường như không cần điều chỉnh liều. Một số chất chuyển hóa được làm sạch thận, nhưng chúng không hoạt động, do đó sự tích lũy có thể không liên quan đến lâm sàng.",
+     "compare": "Renal failure: ATRA is primarily cleared by the liver, and renal failure doesn’t seem to require a dose adjustment. Some metabolites are renally cleared, but they are not active, so accumulation may not be clinically relevant."
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ATRA chỉ có sẵn trong viên nang 10 mg. Đối với những bệnh nhân không thể nuốt viên nang (ví dụ, bệnh nhân đặt nội khí quản hoặc bị tắc nghẽn), quản lý ngoài nhãn bao gồm cho nội dung viên nang trong sữa ấm qua ống cho ăn (chỉ báo cáo trường hợp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ đỉnh đạt được trong 1-2 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh khả dụng là ~ 50% nhưng rất khác nhau."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ATRA có tính ưa mỡ cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 95% liên kết với protein, chủ yếu là albumin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vd không được xác định."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không xâm nhập vào CSF (vì vậy nó không hiệu quả chống lại bệnh bạch cầu CNS)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể tái tuần hoàn gan."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển hóa bởi CYP26A1 (chủ yếu), CYP3A4, CYP2C8 và CYP2E, và glucuronidated bởi UGT2B7."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ATRA tự động chuyển hóa của chính nó, với mức giảm xuống 1/3 sau một tuần. CYP26A1 tự nó là một gen mục tiêu axit retinoic, vì vậy ATRA trực tiếp kích thích sự điều hòa của nó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số chất chuyển hóa hoạt động, mặc dù ít hơn cha mẹ."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất chuyển hóa được bài tiết qua nước tiểu (chủ yếu) và phân."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời & thời gian tác dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nửa đời là 0,5-2 giờ. Kể từ khi thuốc hoạt động nội bào như một promoter phiên mã, một chu kỳ bán rã huyết tương ngắn không ngụ ý một tác dụng sinh học ngắn."
+    }
+   ]
+  },
+  {
+   "title": "Rối loạn đông máu trong APL",
+   "en": "coagulopathy of APL",
+   "anchor": "coagulopathy_of_APL",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Cơ chế rối loạn đông máu trong APL"
+    },
+    {
+     "kind": "li",
+     "text": "Giải phóng yếu tố mô gây DIC:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yếu tố mô trên bề mặt của vụ nổ bạch cầu kích hoạt dòng thác đông máu. Sự giải phóng quá mức các yếu tố mô là một kích thích điển hình cho đông máu nội mạch lan tỏa (DIC)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Biểu hiện cytokine bởi các tế bào ung thư (bao gồm IL-1beta, TNF-alpha và IL-6) làm tăng sản xuất yếu tố mô nội sinh và điều chỉnh giảm thrombomodulin, do đó thúc đẩy huyết khối."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng đông máu do yếu tố mô cũng có thể dẫn đến huyết khối."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng tiêu sợi huyết:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Annexin II trên bề mặt bạch cầu ác tính kích hoạt tPA (chất kích hoạt plasminogen mô) và uPA (chất kích hoạt plasminogen loại urokase). Điều này gây ra chứng tăng fibrinolysis, với sự phân hủy quá mức fibrinogen và fibrin đông máu. Điều này có thể khiến bệnh nhân APL hành xử tương tự như bệnh nhân được điều trị bằng tPA ngoại sinh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng tiêu sợi huyết có lẽ là nguyên nhân chính gây chảy máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở thời điểm ban đầu, có sự biểu hiện tăng annexin II trong hệ thống thần kinh trung ương. Điều này có thể giải thích tại sao xuất huyết trong não rất phổ biến trong các tình trạng tăng tiêu sợi huyết như APL. (37444587)",
+     "pmids": [
+      "37444587"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chức năng tiểu cầu bị suy giảm do cả giảm tiểu cầu (do tiêu thụ tiểu cầu) và các khuyết tật tiểu cầu định tính. (34485349)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/aplphys6.jpg?resize=550%2C715&ssl=1",
+       "number": 3,
+       "width": 550,
+       "height": 715
+      }
+     ],
+     "pmids": [
+      "34485349"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "biểu hiện lâm sàng & đánh giá"
+    },
+    {
+     "kind": "s",
+     "text": "yếu tố nguy cơ xuất huyết"
+    },
+    {
+     "kind": "li",
+     "text": "Số lượng bạch cầu > 10 tỷ/L."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yếu tố nguy cơ mạnh nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điểm cắt này được công nhận rộng rãi để xác định bệnh có nguy cơ cao nói chung. (32445941)",
+     "pmids": [
+      "32445941"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Mức độ nguyên bào tủy tuần hoàn > 1-2,6 b/L."
+    },
+    {
+     "kind": "li",
+     "text": "Fibrinogen < 100-160 mg/dL."
+    },
+    {
+     "kind": "li",
+     "text": "Số lượng tiểu cầu <5-30 b/L."
+    },
+    {
+     "kind": "li",
+     "text": "LDH > 700 U/L.",
+     "compare": "LDH >700 U/L."
+    },
+    {
+     "kind": "li",
+     "text": "Creatinine > 1 mg/dL (90 μM/L).",
+     "compare": "Creatinine > 1 mg/dL (90 µM/L)."
+    },
+    {
+     "kind": "li",
+     "text": "Tuổi > 55-60 tuổi. (37444587)",
+     "pmids": [
+      "37444587"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "biểu hiện"
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết là nguyên nhân phổ biến nhất gây tử vong sớm. Nhìn chung, khoảng một trong mười bệnh nhân mắc APL sẽ chết vì xuất huyết. (32445941)",
+     "pmids": [
+      "32445941"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết các trường hợp tử vong là do xuất huyết nội sọ (65%) hoặc xuất huyết phổi (32%). (32445941)",
+     "pmids": [
+      "32445941"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết tiêu hóa và/hoặc chảy máu niêm mạc có thể phổ biến hơn. (37444587)",
+     "pmids": [
+      "37444587"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Biến chứng huyết khối có thể xảy ra, tuy nhiên, ở 5-20% bệnh nhân. (30803991, 34485349)",
+     "pmids": [
+      "30803991",
+      "34485349"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các biến cố thường gặp nhất bao gồm huyết khối tĩnh mạch sâu, nhồi máu cơ tim cấp và nhồi máu não."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí"
+    },
+    {
+     "kind": "s",
+     "text": "[1/3] Truyền tích cực các chế phẩm máu"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân APL có xu hướng xuất huyết đe dọa tính mạng (đặc biệt là xuất huyết nội sọ). Do đó, họ nên được điều trị bằng chiến lược truyền máu tích cực bất thường ngay cả khi họ không bị chảy máu tích cực. Mục tiêu truyền máu bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mục tiêu tiểu cầu > 30.000-50.000/mm³. (32445941, 34193815)",
+     "compare": "Platelet target >30,000-50,000/mm3 . ( 32445941 , 34193815 )",
+     "pmids": [
+      "32445941",
+      "34193815"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fibrinogen mục tiêu > 150 mg/dL (có lẽ là khía cạnh quan trọng nhất: sử dụng 10 đơn vị cryoprecipitate PRN).",
+     "compare": "Fibrinogen target >150 mg/dL (perhaps the most crucial aspect: use 10 units cryoprecipitate PRN)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết tương tươi đông lạnh khi cần thiết để nhắm mục tiêu INR dưới < 1,5-2. (34193815) Các hướng dẫn của LeukemiaNet châu Âu khuyến nghị nhắm mục tiêu INR < 1,5, nhưng đây là mục tiêu tương đối thấp có thể khó đạt được. (30803991)",
+     "pmids": [
+      "34193815",
+      "30803991"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vitamin K: Nếu có bất kỳ khả năng thiếu vitamin K, nên cho dùng vitamin K theo kinh nghiệm. (30423270)",
+     "pmids": [
+      "30423270"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viscoelastic thử nghiệm (ví dụ, TEG) hướng dẫn quản lý sản phẩm? Mặc dù có đủ các yếu tố đông máu thông thường, bệnh nhân APL có thể tiếp tục có kết quả xét nghiệm viscoelastic biến dạng đáng kể. (39130779) Đặc biệt đối với những bệnh nhân bị chảy máu lâm sàng liên tục mặc dù bình thường hóa các xét nghiệm đông máu thông thường, xét nghiệm viscoelastic có thể được xem xét",
+     "pmids": [
+      "39130779"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố đông máu chu kỳ thường xuyên (ví dụ, q8hr ban đầu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dùng thuốc lợi tiểu để duy trì cân bằng nước."
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng thuốc chống tiểu cầu/thuốc chống đông máu không cần thiết.",
+     "compare": "Discontinue unnecessary antiplatelet/anticoagulant medications ."
+    },
+    {
+     "kind": "li",
+     "text": "Các nghiên cứu đông máu nên được lặp lại Q6hr cho đến khi ổn định và cải thiện."
+    },
+    {
+     "kind": "s",
+     "text": "[2/3] Điều trị đặc hiệu cho APL"
+    },
+    {
+     "kind": "li",
+     "text": "ATRA nên được bắt đầu ngay lập tức để ngăn chặn sự phân hủy DIC/fibrin (ATRA làm giảm sự biểu hiện của yếu tố mô và annexin II bởi nguyên bào tiền tủy). Điều này nên được thực hiện ở tất cả các bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "text": "Thêm asen trioxit (ngoài ATRA) có thể đẩy nhanh hơn nữa việc giải quyết rối loạn đông máu. (27913456, 32445941)",
+     "pmids": [
+      "27913456",
+      "32445941"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[3/3] Tránh các thủ thuật xâm lấn nếu có thể",
+     "compare": "[3/3] Avoid invasive procedures if possible"
+    },
+    {
+     "kind": "li",
+     "text": "Đường PICC là phương tiện ưu tiên để có được quyền truy cập trung tâm."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh nội soi phế quản, nội soi, đường động mạch, và đặc biệt là chọc dò thắt lưng.",
+     "compare": "Avoid bronchoscopy, endoscopy, arterial lines, and especially lumbar puncture."
+    },
+    {
+     "kind": "s",
+     "text": "(Cố gắng tránh các liệu pháp khác nếu có thể)",
+     "compare": "(Try to avoid other therapies if possible)"
+    },
+    {
+     "kind": "li",
+     "text": "Tranexamic acid :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các thử nghiệm hiện có không hỗ trợ việc sử dụng axit tranexamic, vì vậy nó không nên được sử dụng thường xuyên. (34485349)",
+     "compare": "Available trials don’t support the use of tranexamic acid, so it should not be used routinely. ( 34485349 )",
+     "pmids": [
+      "34485349"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Axit tranexamic có thể được xem xét cho xuất huyết đe dọa tính mạng, đặc biệt nếu nó không đáp ứng với các liệu pháp thông thường hoặc nếu mức fibrinogen không thể duy trì."
+    },
+    {
+     "kind": "li",
+     "text": "Heparin :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nên tránh dùng heparin trừ khi có biến cố huyết khối nghiêm trọng. (37444587)",
+     "compare": "Heparin should be avoided unless there are severe thrombotic events. ( 37444587 )",
+     "pmids": [
+      "37444587"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng heparin có thể tương quan với tăng các biến cố xuất huyết. (31255938, 34485349)",
+     "pmids": [
+      "31255938",
+      "34485349"
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Hội chứng biệt hóa",
+   "en": "differentiation syndrome",
+   "anchor": "differentiation_syndrome",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "ATRA và/hoặc arsenic trioxide kích thích sự biệt hóa của tế bào tiền tủy thành bạch cầu trung tính. Điều này chữa khỏi khối u ác tính, nhưng cũng giải phóng một cơn bão cytokine. Ngoài ra, sau khi biệt hóa, bạch cầu trung tính có thể xâm nhập vào các mô và gây tổn thương mô trực tiếp."
+    },
+    {
+     "kind": "li",
+     "text": "Khoảng một phần tư bệnh nhân sẽ mắc hội chứng biệt hóa trong tháng đầu điều trị (thường là trong những ngày hoặc tuần đầu điều trị). Nguy cơ cao hơn ở những bệnh nhân có số lượng bạch cầu cơ bản cao hơn (ví dụ: bạch cầu > 5 tỷ/L)."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng biệt hóa chiếm ~ 15% số ca tử vong sớm, nhưng điều này có thể đã giảm khi sử dụng steroid dự phòng thường xuyên."
+    },
+    {
+     "kind": "s",
+     "text": "dự phòng"
+    },
+    {
+     "kind": "li",
+     "text": "Steroid:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dự phòng steroid được nhiều tác giả và các nghiên cứu giao thức ưa chuộng. (29743722,) Dự phòng steroid có thể làm giảm tử vong do khởi phát sớm do hội chứng biệt hóa. (25302032)",
+     "pmids": [
+      "29743722"
+     ],
+     "resources": [
+      [
+       "25302032",
+       "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4189564/"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều steroid dự phòng thường là prednisone 0,5 mg/kg mỗi ngày cho đến khi kết thúc liệu pháp cảm ứng (như được thực hiện trong thử nghiệm APL046). (23841729) Tuy nhiên, nếu số lượng bạch cầu > 10.000, thì có thể sử dụng liều cao hơn (ví dụ: dexamethasone 10 mg BID). (29033137)",
+     "compare": "The prophylactic steroid dose is usually prednisone 0.5 mg/kg daily until the end of induction therapy (as done in the APL046 trial). ( 23841729 ) However, if the WBC count is >10,000, then higher doses may be used (e.g., dexamethasone 10 mg BID). ( 29033137 )",
+     "pmids": [
+      "23841729",
+      "29033137"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Cân đối đầu vào, đầu ra:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Duy trì cân bằng dịch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dùng thuốc lợi tiểu nếu có tình trạng ứ nước hoặc tăng cân."
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian sau khi bắt đầu điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng biệt hóa nặng có thể phổ biến nhất trong tuần đầu tiên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng biệt hóa vừa có thể phổ biến nhất trong tuần thứ ba. (25180749)",
+     "pmids": [
+      "25180749"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Dấu hiệu và triệu chứng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tim mạch:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hạ huyết áp."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phù ngoại biên và tăng cân."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tràn dịch màng ngoài tim, cổ trướng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hô hấp:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phù phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tràn dịch màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiếm khi, thâm nhiễm bạch cầu trung tính có thể gây tổn thương da (Hội chứng Sweet)."
+    },
+    {
+     "kind": "li",
+     "text": "Đặc điểm xét nghiệm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương thận cấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng bilirubin máu có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lượng bạch cầu tăng trên 10 tỷ/L sau khi bắt đầu điều trị có thể là một đặc điểm (điều này thường xảy ra trước hoặc kèm theo hội chứng biệt hóa)."
+    },
+    {
+     "kind": "li",
+     "text": "X quang ngực có thể cho thấy: (25180749)",
+     "pmids": [
+      "25180749"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kính mờ, cố kết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tràn dịch màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường vách ngăn."
+    },
+    {
+     "kind": "s",
+     "text": "chẩn đoán phân biệt và đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Các chẩn đoán phân biệt thường gặp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng huyết (bao gồm viêm phổi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xuất huyết phế nang lan tỏa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận do nguyên nhân khác (ví dụ, hội chứng ly giải khối u)."
+    },
+    {
+     "kind": "li",
+     "text": "Các xét nghiệm có thể được xem xét:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá nhiễm trùng (ví dụ, nuôi cấy máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu âm tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hình ảnh ngực (CXR, siêu âm phổi, có thể là CT scan)."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Chăm sóc hỗ trợ (ví dụ, thuốc vận mạch để hỗ trợ huyết áp)."
+    },
+    {
+     "kind": "li",
+     "text": "Steroid:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nền tảng của điều trị là liều steroid cao hơn (dexamethasone 10 mg IV Q12 giờ). Bắt đầu ngay khi có nghi ngờ lâm sàng về hội chứng biệt hóa giai đoạn đầu. (30803991) Nếu liều này không gây cải thiện lâm sàng trong vòng một ngày, có thể tăng liều lên dexamethasone 10 mg IV q6hr (nhưng cũng xem xét các khả năng chẩn đoán thay thế).",
+     "compare": "The cornerstone of treatment is higher doses of steroids (dexamethasone 10 mg IV Q12 hours). Initiate this immediately upon clinical suspicion of incipient differentiation syndrome. ( 30803991 ) If this dose doesn’t cause clinical improvement within a day, the dose may be increased to dexamethasone 10 mg IV q6hr (but also consider alternative diagnostic possibilities).",
+     "pmids": [
+      "30803991"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Steroid nên được tiếp tục trong ít nhất ba ngày sau khi giải quyết các dấu hiệu và triệu chứng, sau đó thời gian họ có thể được giảm dần. (27084953)",
+     "pmids": [
+      "27084953"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng sinh không được chỉ định cho hội chứng biệt hóa. Tuy nhiên, ban đầu có thể không phân biệt được hội chứng biệt hóa và nhiễm trùng huyết một cách chắc chắn. Nếu nghi ngờ, bạn có thể chọn cả hai phương pháp (steroid và kháng sinh). Kháng sinh nên được ngừng trong vòng < 48 giờ nếu kết quả nuôi cấy và hình ảnh không cho thấy trọng tâm của nhiễm trùng."
+    },
+    {
+     "kind": "li",
+     "text": "Có nên tạm ngừng ATRA và/hoặc arsenic trioxide?",
+     "compare": "Hold ATRA and/or arsenic trioxide?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Với bệnh nhẹ, bạn có thể tiếp tục điều trị và cố gắng vượt qua hội chứng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với hội chứng biệt hóa nặng, ngừng ATRA và/hoặc asen trioxit (ví dụ, suy hô hấp hoặc suy thận). (25180749) Khởi động lại các máy này sau khi hội chứng đã được giải quyết.",
+     "pmids": [
+      "25180749"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí tăng bạch cầu do ATRA hoặc arsenic trioxide:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tùy thuộc vào mức độ tăng bạch cầu, phương pháp điều trị thông thường là hydroxyurea (hoặc, nếu điều này không hiệu quả, idarubicin). Bắt đầu hydroxyurea nếu số lượng bạch cầu tăng lên > 10 tỷ/lít có thể làm giảm nguy cơ hội chứng biệt hóa. (27913456)",
+     "pmids": [
+      "27913456"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh gạn tách bạch cầu do nguy cơ xuất huyết gây tử vong. (29033137, 30803991)",
+     "compare": "Avoid leukapheresis due to the risk of precipitating fatal hemorrhage. ( 29033137 , 30803991 )",
+     "pmids": [
+      "29033137",
+      "30803991"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nhiễm khuẩn huyết",
+   "en": "sepsis",
+   "anchor": "sepsis",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng huyết là một nguyên nhân quan trọng gây tử vong sớm."
+    },
+    {
+     "kind": "li",
+     "text": "(1) Nếu sốt giảm bạch cầu trung tính xảy ra, điều này nên được điều trị thích hợp bằng kháng sinh theo kinh nghiệm."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Có chỉ số nghi ngờ nhiễm trùng cao và điều trị tích cực nếu điều này xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số tác giả khuyến cáo nên dùng kháng sinh theo kinh nghiệm cho tất cả các bệnh nhân bị APL. (29033137) Điều này có thể không cần thiết, nhưng nếu kháng sinh không được sử dụng theo kinh nghiệm, thì nên có ngưỡng thấp để điều tra và điều trị nhiễm trùng tích cực.",
+     "pmids": [
+      "29033137"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Biến chứng đặc thù của arsenic trioxide",
+   "en": "unique complications from arsenic trioxide",
+   "anchor": "unique_complications_from_arsenic_trioxide",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Giống như ATRA, asen trioxit thúc đẩy sự biệt hóa của các tế bào tiền tủy thành bạch cầu trung tính. Điều này ngày càng được sử dụng như một tác nhân tiền tuyến cho APL. Các biến chứng của asen trioxit như sau:"
+    },
+    {
+     "kind": "s",
+     "text": "Xoắn đỉnh"
+    },
+    {
+     "kind": "li",
+     "text": "Dự phòng chống Torsade de Pointes:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngừng các thuốc kéo dài QT khác.",
+     "compare": "Discontinue other QT-prolonging drugs."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Duy trì K> 4 mEq/L và Mg trên 2-3 mg/dL.",
+     "compare": "Maintain K>4 mEq/L and Mg above 2-3 mg/dL."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi khoảng QT ít nhất hai lần mỗi tuần. Nếu khoảng QT kéo dài > 500 ms, thảo luận với huyết học xem có nên tạm ngừng arsenic trioxide hay không. Các hướng dẫn gần đây cho thấy rằng sử dụng QTc được điều chỉnh Bazett có thể dẫn đến gián đoạn điều trị không cần thiết do đánh giá quá cao QTc, do đó có thể ưu tiên điều chỉnh bằng các công thức điều chỉnh tỷ lệ thay thế (ví dụ Fridericia, Hodges hoặc Sangie/Framingham). (30803991)",
+     "compare": "Monitor the QT interval at least twice weekly. If the QT interval extends >500 ms, discuss with hematology whether to hold arsenic trioxide. Recent guidelines suggest that using a Bazett-corrected QTc may result in unnecessary therapy interruptions due to overestimation of the QTc, so correction using alternative rate-corrected formulas (e.g., Fridericia, Hodges, or Sangie/Framingham) may be preferred. ( 30803991 )",
+     "pmids": [
+      "30803991"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị Torsade de Pointes được thảo luận ở đây:",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/tdp/#top"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "vấn đề khác"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng đường huyết có thể xảy ra: theo dõi glucose."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm độc gan có thể xảy ra: cần theo dõi các xét nghiệm chức năng gan."
+    }
+   ]
+  },
+  {
+   "title": "Hội chứng giả u não",
+   "en": "pseudotumor cerebri",
+   "anchor": "pseudotumor_cerebri",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Dịch tễ học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này xảy ra ở 3% bệnh nhân được điều trị bằng ATRA."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phổ biến hơn ở bệnh nhân trẻ tuổi."
+    },
+    {
+     "kind": "li",
+     "text": "Biểu hiện lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhức đầu, thay đổi thị lực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Siêu âm mắt có thể hữu ích trong việc phát hiện áp lực nội sọ tăng cao (thêm về điều này ở đây).",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/pulmcrit-algorithm-diagnosing-icp-elevation-ocular-sonography/"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chẩn đoán hình ảnh thần kinh có thể hữu ích (bao gồm cả MRI nếu có thể)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chọc dò tủy sống thường chống chỉ định ở những bệnh nhân bị APL và rối loạn đông máu.",
+     "compare": "Lumbar puncture is generally contraindicated in patients with APL and coagulopathy."
+    },
+    {
+     "kind": "li",
+     "text": "Phương pháp điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể tạm ngừng ATRA hoặc giảm liều từ 45 mg/m²/ngày xuống 25 mg/m²/ngày. (30423270)",
+     "compare": "May include holding ATRA or reducing the dose from 45 mg/m2/day to 25 mg/m2/day. ( 30423270 )",
+     "pmids": [
+      "30423270"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các liệu pháp khác có thể bao gồm steroid và acetazolamide."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "02567893 Avvisati G, ten Cate JW, Büller HR, Mandelli F. Tranexamic acid for control of haemorrhage in acute promyelocytic leukaemia. Lancet. 1989 Jul 15;2(8655):122-4. doi: 10.1016/s0140-6736(89)90181-5 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2567893/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/s0140-6736(89)90181-5"
+    ]
+   ]
+  },
+  {
+   "text": "23841729 Lo-Coco F, Avvisati G, Vignetti M, et al.; German-Austrian Acute Myeloid Leukemia Study Group; Study Alliance Leukemia. Retinoic acid and arsenic trioxide for acute promyelocytic leukemia. N Engl J Med. 2013 Jul 11;369(2):111-21. doi: 10.1056/NEJMoa1300874 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23841729/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1300874"
+    ]
+   ]
+  },
+  {
+   "text": "25180749 Weir DC, Fung JY, Braman SS. A 56-year-old man with acute promyelocytic leukemia and pulmonary infiltrates. Chest. 2014 Sep;146(3):e88-e91. doi: 10.1378/chest.14-0283 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25180749/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1378/chest.14-0283"
+    ]
+   ]
+  },
+  {
+   "text": "25302032 Seftel MD, Barnett MJ, Couban S, Leber B, Storring J, Assaily W, Fuerth B, Christofides A, Schuh AC. A Canadian consensus on the management of newly diagnosed and relapsed acute promyelocytic leukemia in adults. Curr Oncol. 2014 Oct;21(5):234-50. doi: 10.3747/co.21.2183 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25302032/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3747/co.21.2183"
+    ]
+   ]
+  },
+  {
+   "text": "26760586 Mantha S, Tallman MS, Soff GA. What’s new in the pathogenesis of the coagulopathy in acute promyelocytic leukemia? Curr Opin Hematol. 2016 Mar;23(2):121-6. doi: 10.1097/MOH.0000000000000221 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26760586/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MOH.0000000000000221"
+    ]
+   ]
+  },
+  {
+   "text": "27084953 Cicconi L, Lo-Coco F. Current management of newly diagnosed acute promyelocytic leukemia. Ann Oncol. 2016 Aug;27(8):1474-81. doi: 10.1093/annonc/mdw171 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27084953/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/annonc/mdw171"
+    ]
+   ]
+  },
+  {
+   "text": "27913456 Abedin S, Altman JK. Acute promyelocytic leukemia: preventing early complications and late toxicities. Hematology Am Soc Hematol Educ Program. 2016 Dec 2;2016(1):10-15. doi: 10.1182/asheducation-2016.1.10 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27913456/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1182/asheducation-2016.1.10"
+    ]
+   ]
+  },
+  {
+   "text": "29033137 Jillella AP, Kota VK. The global problem of early deaths in acute promyelocytic leukemia: A strategy to decrease induction mortality in the most curable leukemia. Blood Rev. 2018 Mar;32(2):89-95. doi: 10.1016/j.blre.2017.09.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29033137/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.blre.2017.09.001"
+    ]
+   ]
+  },
+  {
+   "text": "29743722 Kayser S, Schlenk RF, Platzbecker U. Management of patients with acute promyelocytic leukemia. Leukemia. 2018 Jun;32(6):1277-1294. doi: 10.1038/s41375-018-0139-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29743722/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1038/s41375-018-0139-4"
+    ]
+   ]
+  },
+  {
+   "text": "30423270 Osman AEG, Anderson J, Churpek JE, Christ TN, Curran E, Godley LA, Liu H, Thirman MJ, Odenike T, Stock W, Larson RA. Treatment of Acute Promyelocytic Leukemia in Adults. J Oncol Pract. 2018 Nov;14(11):649-657. doi: 10.1200/JOP.18.00328 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30423270/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1200/JOP.18.00328"
+    ]
+   ]
+  },
+  {
+   "text": "30803991 Sanz MA, Fenaux P, Tallman MS, Estey EH, Löwenberg B, Naoe T, Lengfelder E, Döhner H, Burnett AK, Chen SJ, Mathews V, Iland H, Rego E, Kantarjian H, Adès L, Avvisati G, Montesinos P, Platzbecker U, Ravandi F, Russell NH, Lo-Coco F. Management of acute promyelocytic leukemia: updated recommendations from an expert panel of the European LeukemiaNet. Blood. 2019 Apr 11;133(15):1630-1643. doi: 10.1182/blood-2019-01-894980 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30803991/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1182/blood-2019-01-894980"
+    ]
+   ]
+  },
+  {
+   "text": "31255938 Hambley BC, Norsworthy KJ, Jasem J, Zimmerman JW, Shenderov E, Webster JA, Showel MM, Gondek LP, Dalton WB, Prince G, Gladstone DE, Streiff MB, Pratz KW, Gojo I, Ghiaur G, Levis MJ, Smith BD, DeZern AE. Fibrinogen consumption and use of heparin are risk factors for delayed bleeding during acute promyelocytic leukemia induction. Leuk Res. 2019 Aug;83:106174. doi: 10.1016/j.leukres.2019.106174 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31255938/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.leukres.2019.106174"
+    ]
+   ]
+  },
+  {
+   "text": "32445941 Naymagon L, Mascarenhas J. Hemorrhage in acute promyelocytic leukemia: Can it be predicted and prevented? Leuk Res. 2020 Jul;94:106356. doi: 10.1016/j.leukres.2020.106356 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32445941/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.leukres.2020.106356"
+    ]
+   ]
+  },
+  {
+   "text": "34485349 Hambley BC, Tomuleasa C, Ghiaur G. Coagulopathy in Acute Promyelocytic Leukemia: Can We Go Beyond Supportive Care? Front Med (Lausanne). 2021 Aug 17;8:722614. doi: 10.3389/fmed.2021.722614 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34485349/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3389/fmed.2021.722614"
+    ]
+   ]
+  },
+  {
+   "text": "34193815 Yilmaz M, Kantarjian H, Ravandi F. Acute promyelocytic leukemia current treatment algorithms. Blood Cancer J. 2021 Jun 30;11(6):123. doi: 10.1038/s41408-021-00514-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34193815/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1038/s41408-021-00514-3"
+    ]
+   ]
+  },
+  {
+   "text": "37444587 Hermsen J, Hambley B. The Coagulopathy of Acute Promyelocytic Leukemia: An Updated Review of Pathophysiology, Risk Stratification, and Clinical Management. Cancers (Basel). 2023 Jul 3;15(13):3477. doi: 10.3390/cancers15133477 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37444587/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/cancers15133477"
+    ]
+   ]
+  },
+  {
+   "text": "39130779 Sabljic N, Thachil J, Pantic N, Mitrovic M. Hemorrhage in acute promyelocytic leukemia-fibrinolysis in focus. Res Pract Thromb Haemost. 2024 Jul 2;8(5):102499. doi: 10.1016/j.rpth.2024.102499 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39130779/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.rpth.2024.102499"
+    ]
+   ]
+  },
+  {
+   "text": "39890283 McEvoy C, Bjoraj P, Lee JS. Pulmonary Complications in Hematologic Malignancies. Clin Chest Med. 2025 Mar;46(1):115-127. doi: 10.1016/j.ccm.2024.10.009 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39890283/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccm.2024.10.009"
+    ]
+   ]
+  },
+  {
+   "text": "ncbi.nlm.nih.gov · 25302032",
+   "links": [
+    [
+     "PMC",
+     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4189564/"
+    ]
+   ]
+  }
+ ]
+}

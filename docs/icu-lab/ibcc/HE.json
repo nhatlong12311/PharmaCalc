@@ -1,0 +1,1666 @@
+{
+ "title": "Hepatic encephalopathy (HE) in chronic liver disease",
+ "date": "2025-11-18",
+ "sections": [
+  {
+   "title": "Giới thiệu",
+   "en": "introduction",
+   "anchor": "introduction",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "các loại bệnh não gan"
+    },
+    {
+     "kind": "li",
+     "text": "Loại A: Do suy gan cấp tính - đây là một tình huống độc đáo và rất bệnh hoạn. Type",
+     "links": [
+      [
+       "alf",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/alf/#neurology"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Loại B: Do shunt cửa chủ mà không có bệnh gan (hiếm)."
+    },
+    {
+     "kind": "li",
+     "text": "Loại C: Do xơ gan. (36625084)",
+     "pmids": [
+      "36625084"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chương này nói về bệnh não gan loại C nặng"
+    },
+    {
+     "kind": "li",
+     "text": "Chương này chủ yếu nói về bệnh não gan loại C (tức là xảy ra trong bối cảnh xơ gan mạn tính). Điều này không được nhầm lẫn với bệnh não do suy gan cấp tính, một quá trình ác tính hơn đòi hỏi phải điều trị khác nhau.",
+     "compare": "This chapter is primarily about type C hepatic encephalopathy (i.e., occurring in the context of chronic cirrhosis). This must not be confused with encephalopathy due to acute hepatic failure, a more malignant process requiring different treatment. 📖",
+     "links": [
+      [
+       "alf",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/alf/#neurology"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đặc biệt, chương này tập trung vào bệnh não gan loại C nặng (đặc biệt là gây choáng váng/hôn mê cần nhập ICU)."
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu chuẩn West Haven phân loại bệnh não gan"
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 1 = Triệu chứng tinh tế."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu nhận thức tầm thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm khoảng chú ý."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giảm cộng hoặc trừ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi nhịp điệu giấc ngủ."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 2 = Triệu chứng ít tinh tế hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "thờ ơ hoặc thờ ơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mất phương hướng về thời gian."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi rõ ràng tính cách."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hành vi không phù hợp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn vận động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trật khớp."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 3 = Somnolent thông qua đến stuporous, nhưng đáp ứng với kích thích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buồn ngủ đến rò rỉ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đáp ứng với các kích thích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lú lẫn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mất phương hướng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hành vi kỳ lạ."
+    },
+    {
+     "kind": "li",
+     "text": "Lớp 4 = Hôn mê."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không đáp ứng với các kích thích bằng lời nói hoặc độc hại. (Hướng dẫn ACG 37377263)",
+     "pmids": [
+      "37377263"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Đặc điểm lâm sàng của bệnh não gan",
+   "en": "clinical features of hepatic encephalopathy",
+   "anchor": "clinical_features_of_hepatic_encephalopathy",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Sảng"
+    },
+    {
+     "kind": "li",
+     "text": "Phát hiện chính là mê sảng chuyển hóa không tiêu điểm với các triệu chứng khác nhau, từ những thay đổi tinh tế của ý thức đến hôn mê."
+    },
+    {
+     "kind": "li",
+     "text": "Nhìn chung, điều này có thể xuất hiện tương tự như các dạng mê sảng khác. Tuy nhiên, nó có xu hướng gây ra nhiều hơn một dạng sảng giảm hoạt động (chứ không phải là sảng tăng hoạt động)."
+    },
+    {
+     "kind": "li",
+     "text": "Trễ ống dẫn lưu do sụp/hôn là một biểu hiện thường gặp của bệnh não gan ở ICU."
+    },
+    {
+     "kind": "s",
+     "text": "manh mối cho bệnh não gan là nguyên nhân của mê sảng"
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường về trương lực cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Asterixis (\"co giật cơ âm tính\").",
+     "links": [
+      [
+       "exam",
+       "asterixis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đa ổ giật cơ. (38453473)",
+     "pmids": [
+      "38453473"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng phản xạ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ cứng, tăng trương lực và clonus cũng có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể thấy sự đề kháng với các chuyển động thụ động (paratonia hoặc gergenhalten)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tư thế đuôi có thể xảy ra trong bệnh não nặng (chưa có thể hồi phục). (Wijdicks 2025a)"
+    },
+    {
+     "kind": "li",
+     "text": "Kiềm hô hấp thường xảy ra ở bệnh nhân xơ gan do tăng nhu động hô hấp. Đây có thể là một đầu mối hữu ích cho bệnh não gan cho một bệnh nhân đặt nội khí quản do sảng giảm hoạt động."
+    },
+    {
+     "kind": "li",
+     "text": "Tiền sử bệnh não gan (bệnh nhân thường có các đợt tái phát)."
+    }
+   ]
+  },
+  {
+   "title": "Yếu tố khởi phát bệnh não gan và chẩn đoán phân biệt",
+   "en": "triggers of hepatic encephalopathy & differential diagnosis",
+   "anchor": "triggers_of_hepatic_encephalopathy_&_differential_diagnosis",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Kích hoạt là các quá trình làm trầm trọng thêm bệnh não gan."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt là các quá trình bệnh khác nhau, khác biệt gây ra sảng."
+    },
+    {
+     "kind": "li",
+     "text": "Có sự chồng chéo giữa hai thực thể này (ví dụ, nhiễm trùng có thể được coi là một yếu tố kích hoạt hoặc một chẩn đoán thay thế). Bất kể các thực thể này được phân loại như thế nào, điều quan trọng là phải xác định và quản lý chúng. Bệnh nhân thường có sảng đa yếu tố. Để đạt được kết quả tốt có thể yêu cầu một cách tiếp cận nhiều mặt giải quyết nhiều vấn đề cùng một lúc."
+    },
+    {
+     "kind": "s",
+     "anchor": "hetriggers",
+     "text": "kích hoạt bệnh não gan"
+    },
+    {
+     "kind": "s",
+     "text": "chung"
+    },
+    {
+     "kind": "li",
+     "text": "Xuất huyết tiêu hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "SBP (viêm phúc mạc do vi khuẩn tự phát)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng đường tiết niệu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm trùng thần kinh trung ương (viêm màng não, viêm não)."
+    },
+    {
+     "kind": "li",
+     "text": "Không tuân thủ với lactulose hoặc rifaximin."
+    },
+    {
+     "kind": "li",
+     "text": "Táo bón (của bất kỳ nguyên nhân nào)."
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường điện giải, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ natri máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu (tăng tái hấp thu NH3 thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiềm máu (thay đổi trạng thái cân bằng về phía NH3, tăng hấp thu CNS)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận (bao gồm hội chứng gan thận) với 2 cơ quan bị suy."
+    },
+    {
+     "kind": "li",
+     "text": "Bỏ bê chế độ ăn uống với lượng protein quá mức."
+    },
+    {
+     "kind": "li",
+     "text": "Khối lượng cạn kiệt:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lợi tiểu quá mức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lượng uống kém."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não gan xảy ra do ACLF (suy gan cấp tính trên mạn tính) với suy đa tạng."
+    },
+    {
+     "kind": "s",
+     "text": "ít phổ biến hơn"
+    },
+    {
+     "kind": "li",
+     "text": "Shunt cửa chủ trong gan (TIPS)."
+    },
+    {
+     "kind": "li",
+     "text": "Huyết khối gan hoặc tĩnh mạch cửa."
+    },
+    {
+     "kind": "li",
+     "text": "Shunt cửa chủ tự phát."
+    },
+    {
+     "kind": "s",
+     "text": "chẩn đoán phân biệt: các nguyên nhân khác của sảng"
+    },
+    {
+     "kind": "s",
+     "text": "thuốc & độc tính"
+    },
+    {
+     "kind": "li",
+     "text": "Sảng do thuốc (bệnh nhân xơ gan rất nhạy cảm), đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhóm opioid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc an thần."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống loạn thần."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhóm gabapentinoid."
+    },
+    {
+     "kind": "li",
+     "text": "Rượu liên quan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngộ độc rượu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rút rượu (phân biệt giữa cai rượu và bệnh não gan được thảo luận ở đây:)",
+     "links": [
+      [
+       "etoh",
+       "etohvshe"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "trao đổi chất"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ đường huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Urê huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường điện giải (đặc biệt là bất thường natri)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não Wernicke"
+    },
+    {
+     "kind": "s",
+     "text": "quá trình thần kinh chính, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "text": "Máu tụ dưới màng cứng (có thể xuất hiện mà không có dấu hiệu khu trú)."
+    },
+    {
+     "kind": "li",
+     "text": "Động kinh hoặc NCSE (đặc biệt là hội chứng SESA).",
+     "links": [
+      [
+       "etoh",
+       "SESA_syndrome_(subacute_encephalopathy_with_seizures_in_alcoholics)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng thần kinh trung ương (ví dụ, viêm màng não, viêm não)."
+    },
+    {
+     "kind": "p",
+     "text": "(Một chẩn đoán phân biệt hoàn toàn của mê sảng là ở đây)",
+     "links": [
+      [
+       "delirium",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/delirium/#causes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tiếp cận chẩn đoán",
+   "en": "diagnostic approach",
+   "anchor": "diagnostic_approach",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "bệnh não gan là một thách thức"
+    },
+    {
+     "kind": "li",
+     "text": "Không có xét nghiệm nào có thể chứng minh sự hiện diện của bệnh não gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cách gần nhất để chúng ta có một \"thử nghiệm\" dứt khoát về bệnh não gan là cải thiện sau khi điều trị - nhưng ngay cả điều này cũng không cụ thể 100%. Nhiều dạng bệnh não chuyển hóa sẽ cải thiện với sự chăm sóc hỗ trợ."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não gan thường cùng tồn tại với các nguyên nhân khác của sảng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân bị bệnh não gan thường có sảng đa yếu tố."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Do đó, việc phát hiện ra một nguyên nhân gây mê sảng (ví dụ, hạ natri máu) không nhất thiết loại trừ bệnh não gan cùng tồn tại."
+    },
+    {
+     "kind": "s",
+     "text": "cách tiếp cận chung"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nên được tiếp cận với chẩn đoán phân biệt rộng (phần trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não gan phần lớn là một chẩn đoán loại trừ. Cẩn thận với việc chẩn đoán bệnh não gan mà không loại trừ các lựa chọn thay thế khác."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị theo kinh nghiệm: Các phương pháp điều trị bệnh não gan là khá lành tính. Trong các tình huống không chắc chắn về chẩn đoán, một cách tiếp cận hợp lý là điều trị theo kinh nghiệm cho bệnh não gan (trong khi tiếp tục đánh giá các nguyên nhân thay thế của sảng)."
+    }
+   ]
+  },
+  {
+   "title": "Amoniac",
+   "en": "ammonia",
+   "anchor": "ammonia",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "ammonia",
+     "text": "hiệu suất chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Amoniac hữu ích hơn nhiều trong suy gan cấp tính (bệnh não gan loại A) so với xơ gan (bệnh não gan loại C). Bệnh não gan loại C có thể là kết quả của sự tương tác hiệp đồng của các độc tố (ví dụ, amoniac) cộng với viêm toàn thân. Do đó, mối quan hệ giữa amoniac và bệnh não gan không phải là tuyến tính."
+    },
+    {
+     "kind": "li",
+     "text": "Amoniac có hiệu suất kém đối với bệnh não gan loại C nói chung: (25117134, 28786433)",
+     "pmids": [
+      "25117134",
+      "28786433"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ nhạy không hoàn hảo (có lẽ ~ 50-90%, tùy thuộc vào mức độ nghiêm trọng của bệnh). Bệnh nhân có thể bị bệnh não gan mà không có nồng độ amoniac tăng cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ đặc hiệu hạn chế (có lẽ ~ 75%). Bệnh nhân xơ gan có thể có nồng độ amoniac cao, mà không có bệnh não lâm sàng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đáng tiếc là không thể xác định chính xác độ nhạy và độ đặc hiệu vì chưa có xét nghiệm nào được coi là tiêu chuẩn vàng để chẩn đoán bệnh não gan. Chẩn đoán bệnh não gan thường âm ỉ (đặc biệt là bệnh não gan nhẹ/tối thiểu)."
+    },
+    {
+     "kind": "li",
+     "text": "Amoniac có hiệu quả vượt trội trong bệnh não gan nặng ICU:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ amoniac nhạy cảm hơn với bệnh não gan nặng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ amoniac bình thường ở bệnh nhân choáng váng hoặc hôn mê khiến cho chẩn đoán bệnh não gan là đáng nghi ngờ. (38312993, 38180440, 32618647, 38453473, 37939273, 37593538, 37552333, 37365997) Điều này không hoàn toàn loại trừ bệnh não gan, nhưng nó đòi hỏi phải đánh giá chuyên sâu hơn để loại trừ các chẩn đoán thay thế. Bằng cách xác định những bệnh nhân cần đánh giá tích cực hơn, nồng độ amoniac thấp có thể đẩy nhanh chẩn đoán chính xác (thay vì dành nhiều ngày điều trị theo kinh nghiệm cho bệnh nhân \"bệnh não gan\"). Điều này tương tự như việc sử dụng peptide natriuretic não (BNP) trong suy tim - giá trị tăng cao không đặc hiệu, nhưng giá trị bình thường lạnh như đá sẽ khiến bạn nghi ngờ chẩn đoán.",
+     "pmids": [
+      "38312993",
+      "38180440",
+      "32618647",
+      "38453473",
+      "37939273",
+      "37593538",
+      "37552333",
+      "37365997"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "sử dụng lâm sàng của amoniac huyết thanh"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Đối với bệnh nhân xơ gan đã biết và bệnh não nhẹ, amoniac không có khả năng thay đổi chẩn đoán hoặc xử trí. Ví dụ, điều này áp dụng cho hầu hết bệnh nhân xơ gan được đưa vào sàn y tế với chẩn đoán bệnh não."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Amoniac có thể hỗ trợ chẩn đoán bệnh não gan ở bệnh nhân không có bệnh gan đã biết: Ở một số bệnh nhân, bệnh não gan có thể là biểu hiện của xơ gan. Nồng độ amoniac có thể hữu ích ở những bệnh nhân có chẩn đoán xác định xơ gan (ví dụ, xơ gan có thể xảy ra mà không có bất thường rõ ràng trên siêu âm gan hoặc xét nghiệm chức năng gan). Trong bối cảnh này, nồng độ amoniac cao có thể hỗ trợ chẩn đoán xơ gan với bệnh não gan."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Amoniac có thể chống lại bệnh não gan ở bệnh nhân nhầm lẫn công khai (điều này đã được thảo luận ở trên)."
+    },
+    {
+     "kind": "s",
+     "text": "phương pháp tối ưu hóa giá trị đo amoniac"
+    },
+    {
+     "kind": "li",
+     "text": "Lý tưởng nhất, có được một mức độ amoniac ở một bệnh nhân nhịn ăn. (36625084) Nồng độ amoniac có thể dao động đáng kể theo thời gian (ví dụ, tăng sau bữa ăn).",
+     "pmids": [
+      "36625084"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tránh ứ máu tĩnh mạch (ga-rô, nắm tay).",
+     "compare": "Avoid venous stasis (tourniquet, fist clenching)."
+    },
+    {
+     "kind": "li",
+     "text": "(Lưu ý rằng mẫu bệnh phẩm tĩnh mạch hoặc động mạch là tốt.)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/bajajammonia.jpg?resize=650%2C300&ssl=1",
+       "number": 1,
+       "width": 650,
+       "height": 300
+      }
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Điện não đồ (EEG)",
+   "en": "EEG",
+   "anchor": "EEG",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "EEG hiếm khi cần thiết để đánh giá hoặc xử trí bệnh não gan."
+    },
+    {
+     "kind": "s",
+     "text": "loại trừ co giật"
+    },
+    {
+     "kind": "li",
+     "text": "Vai trò chính là loại trừ co giật."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định có thể bao gồm bệnh nhân có tiền sử co giật hoặc các dấu hiệu lâm sàng liên quan đến động kinh không co giật."
+    },
+    {
+     "kind": "li",
+     "text": "(Cơn co giật có thể xảy ra trong bối cảnh bệnh não gan, nhưng đây không phải là một phát hiện phổ biến. Nó sẽ làm tăng mối quan tâm cho một quá trình CNS cơ bản thay thế.)"
+    },
+    {
+     "kind": "s",
+     "text": "sóng ba pha"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não gan thường tạo ra một mô hình sóng ba pha."
+    },
+    {
+     "kind": "li",
+     "text": "Chúng không đặc hiệu cho bệnh não gan (có thể thấy ở các dạng bệnh não chuyển hóa khác hoặc nhiễm độc thuốc)."
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán hình ảnh thần kinh",
+   "en": "neuroimaging",
+   "anchor": "neuroimaging",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Vai trò của hình ảnh thần kinh"
+    },
+    {
+     "kind": "li",
+     "text": "Vai trò chính của chụp CT là loại trừ bệnh lý thay thế (đặc biệt là tụ máu dưới màng cứng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có tiền sử bệnh não gan và/hoặc nghiện rượu dễ bị ngã, vì vậy nên có ngưỡng thấp để chụp CT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân phát triển bệnh não trong bệnh viện (ví dụ, sau xuất huyết tiêu hóa), chẩn đoán hình ảnh thần kinh có hiệu suất thấp hơn."
+    },
+    {
+     "kind": "li",
+     "text": "MRI ít được thực hiện hơn, nhưng có thể hữu ích để loại trừ các bệnh lý thay thế (đặc biệt là ở những bệnh nhân không đáp ứng với điều trị bệnh não gan)."
+    },
+    {
+     "kind": "s",
+     "text": "Kết quả điều trị suy gan mạn"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng cường T1 đối xứng, hai bên ở globus pallidi và substantiae nigrae (hoặc ít phổ biến hơn liên quan đến tuyến yên và vùng dưới đồi). (31589567)",
+     "pmids": [
+      "31589567"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều này thường thấy ở những bệnh nhân suy gan mạn tính. Sự tích tụ mangan trong não dường như là nguyên nhân, do shunt cửa chủ mà bỏ qua sự hấp thu mangan của gan.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/09/hepaticencephalomri.jpg?resize=450%2C222&ssl=1",
+       "number": 2,
+       "width": 450,
+       "height": 222
+      }
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/he/attachment/hepaticencephalomri/"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Các dấu hiệu liên quan đến bệnh não gan cấp"
+    },
+    {
+     "kind": "li",
+     "text": "Mặc dù phù não thường liên quan đến suy gan cấp tính, nhưng điều này thậm chí có thể xảy ra trong bệnh não gan mạn tính. (31589567)",
+     "pmids": [
+      "31589567"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Phù vỏ não/dưới vỏ não khuếch tán có thể xảy ra, gây ra cường độ T2/FLAIR và hạn chế khuếch tán. (Tang 2015)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự liên quan đối xứng của insula (phổ biến nhất), cingulate gyrus và đồi thị có thể đặc biệt gợi ý."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có xu hướng tương đối thưa thớt của các vùng quanh tuyến và chẩm."
+    },
+    {
+     "kind": "li",
+     "text": "Phù mạch cũng có thể liên quan đến chất trắng não (đặc biệt là đường vỏ não và chi sau của bao trong)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh não gan là một nguyên nhân phổ biến của bệnh não chất trắng độc cấp tính."
+    },
+    {
+     "kind": "li",
+     "text": "(Trình tự SWI/GRE có thể cho thấy xuất huyết vi mô ở khoảng một nửa số bệnh nhân, nhưng điều này dường như không ảnh hưởng đến kết quả lâm sàng.)"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Các biện pháp phối hợp trong xử trí bệnh não gan",
+   "en": "management package for hepatic encephalopathy",
+   "anchor": "management_package_for_hepatic_encephalopathy",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "evaluation",
+     "text": "[1] Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Kết quả này được kết hợp với đánh giá chung về ACLF (suy gan cấp trên mạn tính) để tạo ra một gói đánh giá duy nhất ở đây.",
+     "links": [
+      [
+       "aclf",
+       "evaluation_of_ACLF"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Lưu ý rằng bệnh não gan đôi khi có thể xảy ra ở những bệnh nhân có xét nghiệm chức năng gan bình thường.)"
+    },
+    {
+     "kind": "s",
+     "anchor": "cathartic_(lactulose_and/or_polyethylene_glycol)",
+     "text": "[2] cathartic (polyethylene glycol hoặc lactulose)"
+    },
+    {
+     "kind": "p",
+     "text": "Cần phải có lactulose hoặc polyethylene glycol. Đối với bệnh nhân bị bệnh não gan là vấn đề chính của họ, polyethylene glycol được ưa thích. Ngoài ra, đối với bệnh nhân bị bệnh não gan nhẹ, lactulose có thể là đủ."
+    },
+    {
+     "kind": "s",
+     "text": "🏆 dung dịch đẳng trương khối lượng lớn của polyethylene glycol"
+    },
+    {
+     "kind": "li",
+     "text": "Đại cương:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Polyethylene glycol (PEG) là một chất tẩy rửa thẩm thấu trơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một dung dịch đẳng trương của polyethylene glycol gây ra sự thay đổi tối thiểu trong chất điện giải và nước; nó chỉ đơn giản là làm sạch ruột."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Polyethylene glycol được sử dụng rộng rãi để chuẩn bị đại tràng trước khi nội soi đại tràng."
+    },
+    {
+     "kind": "li",
+     "text": "Cơ sở bằng chứng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "An toàn: Polyethylene glycol đã được sử dụng rộng rãi trong nhiều năm trước khi nội soi đại tràng trên các quần thể bệnh nhân khác nhau. Nó thường được coi là an toàn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiệu quả: Gần đây, nhiều nghiên cứu cho thấy polyethylene glycol vượt trội hơn lactulose trong việc đạt được độ phân giải nhanh hơn của bệnh não gan. (25243839, 30234645) Phát hiện này được chứng minh trong một phân tích tổng hợp của bốn RCT. (34006606) Một nghiên cứu sâu hơn cho thấy thêm polyethylene glycol vào lactulose cũng tăng tốc phục hồi. (28316761)",
+     "pmids": [
+      "25243839",
+      "30234645",
+      "34006606",
+      "28316761"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của polyethylene glycol:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "a] Khi pha loãng trong một thể tích nước lớn, polyethylene glycol ít ảnh hưởng đến mức điện giải của trạng thái thể tích. (11246353) Ngược lại, liệu pháp lactulose tích cực loại bỏ nước khỏi cơ thể, có thể dẫn đến tăng natri máu và giảm thể tích.",
+     "pmids": [
+      "11246353"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[b] Loại bỏ hoàn toàn phân ra khỏi ruột dự kiến sẽ là một chiến lược có hiệu quả cao để giảm thiểu sản xuất amoniac trong phân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[c] Sử dụng một giao thức chuẩn bị nội soi đại tràng có thể có hiệu quả nhất quán hơn so với lactulose (có xu hướng bị thiếu liều ban đầu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[d] Polyethylene glycol mang nguy cơ gây chướng bụng khí và giả tắc nghẽn đại tràng thấp hơn so với lactulose."
+    },
+    {
+     "kind": "li",
+     "text": "Liều polyethylene glycol:",
+     "compare": "Dosing of polyethylene glycol :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các nghiên cứu này đã sử dụng phác đồ polyethylene glycol trước khi nội soi (ví dụ: ~ 4 lít trong ~ 4 giờ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý rằng một chế phẩm thương mại của polyethylene glycol lý tưởng nên được sử dụng (bao gồm cả pha chế với một lượng lớn nước) để tránh sự dịch chuyển điện giải.",
+     "compare": "Note that a commercial preparation of polyethylene glycol should ideally be used (including reconstitution with large volumes of water) to avoid electrolyte shifts."
+    },
+    {
+     "kind": "s",
+     "text": "lactulose"
+    },
+    {
+     "kind": "li",
+     "text": "Lactulose hoạt động thông qua nhiều cơ chế tiềm năng (ví dụ, làm giảm pH đại tràng, bẫy amoniac trong ruột, hoạt động như một thuốc nhuận tràng, thúc đẩy vi khuẩn không sản xuất amoniac như lactobacillus). Lactulose được hỗ trợ bởi một số lượng hợp lý các bằng chứng. (27081787)",
+     "pmids": [
+      "27081787"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Cần dùng liều mạnh, với mục tiêu cuối cùng là đạt được> 4 lần đi tiêu mỗi ngày.",
+     "compare": "Aggressive dosing is needed , with an ultimate goal of achieving >4 bowel movements per day."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân không có nhu động ruột đầy đủ, sau đó lactulose sẽ không hoạt động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu với liều cao và sau đó chuẩn độ xuống (ví dụ: 30 ml Q2hr cho đến khi đi tiêu thường xuyên, sau đó giảm xuống 30 ml Q6hr và chuẩn độ).",
+     "compare": "Start at a high dose and then titrate downwards (e.g., 30 ml Q2hr until frequent bowel movements, then decrease to 30 ml Q6hr and titrate)."
+    },
+    {
+     "kind": "li",
+     "text": "Các tình huống mà lactulose đặc biệt hữu ích:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Polyethylene glycol được cho là tác nhân tiên phong cho nhiều bệnh nhân. Tuy nhiên, có một số tình huống mà lactulose đặc biệt hữu ích:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Bệnh nhân có sự kết hợp của bệnh não gan cộng với hạ natri máu. Lactulose sẽ điều trị cả hai vấn đề này (lactulose kéo nước thẩm thấu ra khỏi cơ thể, do đó làm tăng nồng độ natri)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Bệnh não gan nhẹ (không xứng đáng với polyethylene glycol)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Tăng mối quan tâm về khát vọng."
+    },
+    {
+     "kind": "li",
+     "text": "Uống Lactulose?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân không có đường vào ruột do stupor/hôn mê, phương pháp tiếp cận ưa thích là để chèn một ống cho ăn và quản lý dạ dày lactulose."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân bị tắc ruột, có thể sử dụng phương pháp thụt lactulose (như được đề xuất trong hướng dẫn thực hành AASLD). Một thuốc xổ được chuẩn bị bằng cách kết hợp 300 ml lactulose với 700 ml nước để mang lại tổng thể tích 1 lít. (37939273)",
+     "compare": "For patients with ileus , lactulose enemas may be reasonable (as suggested in the AASLD practice guideline). An enema is prepared by combining 300 ml of lactulose with 700 ml of water to yield a total volume of 1 liter. ( 37939273 )",
+     "pmids": [
+      "37939273"
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "rifaximin",
+     "text": "[3] rifaxamin"
+    },
+    {
+     "kind": "li",
+     "text": "Rifaximin là một loại kháng sinh không hấp thu có thể ngăn chặn sự phát triển quá mức của vi khuẩn và sản xuất amoniac. Vì nó không được hấp thụ, nó là cực kỳ an toàn (với cơ bản không có tác dụng phụ toàn thân)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với những bệnh nhân được đặt nội khí quản hoặc choáng váng, rifaximin nên được bắt đầu ngay lập tức (kết hợp với một tác nhân tẩy uế). Liệu pháp kết hợp liên quan đến rifaximin cộng với lactulose đã được chứng minh là làm giảm thời gian lưu trú, so với đơn trị liệu bằng lactulose. (23877348; 24849268)",
+     "pmids": [
+      "23877348",
+      "24849268"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Liều là 550 mg PO BID.",
+     "compare": "The dose is 550 mg PO BID ."
+    },
+    {
+     "kind": "s",
+     "anchor": "manage_triggers_&_coexisting_problems",
+     "text": "[4] quản lý các yếu tố kích hoạt bệnh não gan"
+    },
+    {
+     "kind": "p",
+     "text": "Các yếu tố kích hoạt phổ biến của bệnh não gan được liệt kê ở trên. Những điều này cần được đánh giá và xử trí. Một số vấn đề xử trí thường xuyên bao gồm:",
+     "links": [
+      [
+       "HE",
+       "hetriggers"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Hạ natri máu"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ natri máu nhẹ đến trung bình thường thấy khi nhập viện (đây là một vấn đề phổ biến trong bối cảnh xơ gan). Điều này đôi khi có thể đóng vai trò là yếu tố thúc đẩy trong bệnh não gan."
+    },
+    {
+     "kind": "li",
+     "text": "Lactulose là một chất tẩy rửa thẩm thấu, vì vậy nó loại bỏ nước khỏi cơ thể và làm tăng nồng độ natri. Lactulose đơn độc nói chung là một phương pháp điều trị rất hiệu quả cho cả hạ natri máu và bệnh não gan.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/unconventional-therapies-for-hyponatremia-thinking-outside-the-collecting-duct/"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm thông tin về điều trị hạ natri máu trong xơ gan:.)",
+     "links": [
+      [
+       "hyponatremia",
+       "cirrhosis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tăng natri máu"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này thường phát triển trong quá trình điều trị bệnh não gan, như là một tác dụng phụ của liệu pháp lactulose. Chuyển đổi từ lactulose sang polyethylene glycol có thể làm giảm mất nước tự do và do đó tạo điều kiện điều trị hiệu quả tăng natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu phải được quản lý tích cực (bằng nước đường ruột hoặc D5W đường tĩnh mạch) để tránh làm trầm trọng thêm bệnh não của bệnh nhân.",
+     "compare": "Hypernatremia must be managed aggressively (with enteral water or IV D5W) to avoid exacerbating the patient’s encephalopathy."
+    },
+    {
+     "kind": "s",
+     "text": "Hạ kali máu"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu có thể làm tăng tái hấp thu amoni ở thận, có khả năng làm trầm trọng thêm bệnh não gan.",
+     "links": [
+      [
+       "hypokalemia",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hypokalemia/#top"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "hỗ trợ thận"
+    },
+    {
+     "kind": "li",
+     "text": "Chức năng thận đầy đủ là điều cần thiết để cho phép bệnh nhân làm sạch độc tố và thoát khỏi bệnh não."
+    },
+    {
+     "kind": "li",
+     "text": "Chức năng thận cần được hỗ trợ tích cực (ví dụ, bằng cách tránh độc tố thận hoặc ngăn ngừa sự suy giảm thể tích và điều trị hội chứng gan thận)."
+    },
+    {
+     "kind": "s",
+     "anchor": "avoid_sedating_medications_like_the_plague",
+     "text": "[5] tránh dùng thuốc an thần",
+     "compare": "[5] avoid sedating medications",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/hevortex.jpg?resize=600%2C393&ssl=1",
+       "number": 3,
+       "width": 600,
+       "height": 393
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân bị bệnh não gan thường nhạy cảm với thuốc an thần, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhóm benzodiazepine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhóm opioid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống loạn thần."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với một bệnh nhân đặt nội khí quản bị bệnh não gan, tốt nhất là tránh bất kỳ loại thuốc an thần nào, ngoại trừ các tác nhân có thời gian bán hủy cực ngắn (ví dụ, propofol hoặc dexmedetomidine). (19394004)",
+     "compare": "For an intubated patient with hepatic encephalopathy, it is best to avoid any sedating medications , except agents with extremely short half-lives (e.g., propofol or dexmedetomidine) . ( 19394004 )",
+     "pmids": [
+      "19394004"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một mẹo để rút ống nội khí quản là cho phép tất cả các loại thuốc an thần khác được rửa sạch khỏi bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🏆 Dexmedetomidine có thể là loại thuốc lý tưởng để cho phép ngủ phục hồi và tạo điều kiện rút ống nội khí quản. (35006099)",
+     "pmids": [
+      "35006099"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Nếu bệnh nhân bị bệnh não gan không thể cảm thấy thoải mái với propofol liều thấp hoặc dexmedetomidine, họ thường nên được rút nội khí quản.)"
+    },
+    {
+     "kind": "s",
+     "anchor": "thiamine",
+     "text": "[6] thiamine liều cao"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân xơ gan có thể có nguy cơ mắc bệnh não Wernicke do nghiện rượu liên tục hoặc đơn giản là suy dinh dưỡng (các yếu tố nguy cơ được thảo luận thêm ở đây:).",
+     "links": [
+      [
+       "wernicke",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/wernicke/#risk_factors"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Phân biệt bệnh não Wernicke với bệnh não gan về cơ bản là không thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có xét nghiệm nào có thể thực hiện việc này kịp thời."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khám thực thể để tìm dấu hiệu của bệnh não Wernicke (bệnh rung giật nhãn cầu, mất điều hòa) thường không thể thực hiện được ở một bệnh nhân bị choáng váng."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có mối quan tâm đáng kể đối với bệnh não Wernicke, điều an toàn nhất là điều trị theo kinh nghiệm với thiamine (500 mg IV q8hrs).",
+     "compare": "If there is significant concern for Wernicke’s encephalopathy, the safest thing is to treat empirically with thiamine (500 mg IV q8hrs)."
+    },
+    {
+     "kind": "s",
+     "anchor": "nutrition",
+     "text": "[7] hỗ trợ dinh dưỡng"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân được đặt nội khí quản với bệnh não gan nên được nuôi dưỡng đường ruột giống như bất kỳ bệnh nhân nào được đặt nội khí quản khác.",
+     "compare": "Intubated patients with hepatic encephalopathy should receive enteral nutrition just like any other intubated patient."
+    },
+    {
+     "kind": "li",
+     "text": "Các hướng dẫn gần đây không khuyến cáo hạn chế lượng protein trong số những bệnh nhân này."
+    },
+    {
+     "kind": "s",
+     "anchor": "ko",
+     "text": "[8] ống cho ăn mũi-ruột nhỏ trước khi rút nội khí quản"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân thường không thể uống thuốc ngay sau khi rút nội khí quản do buồn ngủ. Tuy nhiên, điều cần thiết là tiếp tục điều trị bằng lactulose và rifaximin mà không bị gián đoạn. Không có khả năng cho thuốc PO sau khi rút nội khí quản là nguyên nhân tiềm ẩn của tái phát và đặt lại nội khí quản."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể dễ dàng nhất và dung nạp tốt nhất khi đặt ống thông mũi nhỏ vào đầu quá trình điều trị của bệnh nhân, trong khi bệnh nhân được đặt nội khí quản. Trong khi rút nội khí quản, cần thận trọng để tháo ống nội khí quản trong khi để ống thông mũi tại chỗ."
+    },
+    {
+     "kind": "li",
+     "text": "Đặt ống thông cho ăn nói chung là an toàn ở những bệnh nhân bị giãn tĩnh mạch (ngay cả ở những bệnh nhân đã trải qua thắt dây chằng nội soi gần đây). (Thảo luận thêm trong chương về dinh dưỡng đường ruột ở đây.)",
+     "links": [
+      [
+       "food",
+       "enteric_tube_type_&_location"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "extubation",
+     "text": "[9] rút nội khí quản tích cực"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân chỉ được đặt nội khí quản do bệnh não gan thường được hưởng lợi từ việc rút nội khí quản tích cực (trước khi họ đạt được ý thức đầy đủ và khả năng tuân theo các lệnh)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu không có chỉ định đặt nội khí quản khác, bệnh nhân bị bệnh não gan thường có thể được rút nội khí quản khi họ thấy ống nội khí quản bị lệch và bị kích động khi thở máy."
+    },
+    {
+     "kind": "li",
+     "text": "Với việc rút nội khí quản, tránh dùng bất kỳ loại thuốc an thần nào và liệu pháp thanh lọc liên tục (xem #8 ở trên), bệnh nhân thường sẽ cải thiện sự rõ ràng về tinh thần trong một khoảng thời gian."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Lựa chọn điều trị cứu vãn",
+   "en": "treatments of desperation",
+   "anchor": "treatments_of_desperation",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Về cơ bản, có hai nguyên nhân gây bệnh não gan:"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng gan (máu chảy qua gan không được giải độc hoàn toàn)"
+    },
+    {
+     "kind": "li",
+     "text": "Shunting máu xung quanh gan"
+    },
+    {
+     "kind": "p",
+     "text": "Một cách tiếp cận để điều trị bệnh não gan là đóng bất kỳ shunt giải phẫu nào cho phép máu đi qua gan. Điều này có thể được thực hiện theo các cách sau:"
+    },
+    {
+     "kind": "s",
+     "text": "#1: thắt TIPS (shunt xuyên gan)"
+    },
+    {
+     "kind": "li",
+     "text": "TIPS shunting có thể kết tủa hoặc làm trầm trọng thêm bệnh não gan."
+    },
+    {
+     "kind": "li",
+     "text": "Ở bệnh nhân có shunt TIPS bị bệnh não gan kháng trị, bệnh não có thể được điều trị bằng cách đóng hoàn toàn shunt hoặc sửa đổi nó (để giảm kích thước của nó)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này hiếm khi được thực hiện vì nó có khả năng làm trầm trọng thêm các vấn đề khác (ví dụ, chỉ định TIPS ngay từ đầu)."
+    },
+    {
+     "kind": "s",
+     "text": "#2: thắt các shunt giải phẫu"
+    },
+    {
+     "kind": "li",
+     "text": "Shunt tự phát có thể phát triển, cho phép máu cổng thông tin đi qua gan và chảy vào tuần hoàn hệ thống. Một số loạt gợi ý rằng shunt tự phát có mặt ở phần lớn bệnh nhân bị bệnh não gan khó chữa. (29705917)",
+     "pmids": [
+      "29705917"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Shunt có thể được gợi ý bởi bệnh não gan kháng trị, có vẻ không tương xứng với mức độ rối loạn trên các xét nghiệm chức năng gan và xét nghiệm đông máu."
+    },
+    {
+     "kind": "li",
+     "text": "Shunt tự phát có thể được tìm thấy trên CT scan và được thắt thông qua X quang can thiệp. Không may là đóng shunt có thể làm tăng áp lực tĩnh mạch cửa, do đó thúc đẩy cổ trướng và/hoặc chảy máu do giãn tĩnh mạch. Do đó, đóng shunt chỉ được khuyến cáo cho những bệnh nhân có shunt lớn (> 8 mm) có chức năng dự trữ gan đầy đủ (MELD < 11). (38180440)",
+     "pmids": [
+      "38180440"
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "11246353 Sharma VK, Schaberg JW, Chockalingam SK, Vasudeva R, Howden CW. The effect of stimulant laxatives and polyethylene glycol-electrolyte lavage solution for colonoscopy preparation on serum electrolytes and hemodynamics. J Clin Gastroenterol. 2001 Mar;32(3):238-9. doi: 10.1097/00004836-200103000-00013 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11246353/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/00004836-200103000-00013"
+    ]
+   ]
+  },
+  {
+   "text": "19394004 Amorós A, Aparicio JR, Garmendia M, Casellas JA, Martínez J, Jover R. Deep sedation with propofol does not precipitate hepatic encephalopathy during elective upper endoscopy. Gastrointest Endosc. 2009 Aug;70(2):262-8. doi: 10.1016/j.gie.2008.10.038 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19394004/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.gie.2008.10.038"
+    ]
+   ]
+  },
+  {
+   "text": "23877348 Sharma BC, Sharma P, Lunia MK, Srivastava S, Goyal R, Sarin SK. A randomized, double-blind, controlled trial comparing rifaximin plus lactulose with lactulose alone in treatment of overt hepatic encephalopathy. Am J Gastroenterol. 2013 Sep;108(9):1458-63. doi: 10.1038/ajg.2013.219 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23877348/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1038/ajg.2013.219"
+    ]
+   ]
+  },
+  {
+   "text": "24849268 Kimer N, Krag A, Møller S, Bendtsen F, Gluud LL. Systematic review with meta-analysis: the effects of rifaximin in hepatic encephalopathy. Aliment Pharmacol Ther. 2014 Jul;40(2):123-32. doi: 10.1111/apt.12803 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24849268/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/apt.12803"
+    ]
+   ]
+  },
+  {
+   "text": "25117134 Ge PS, Runyon BA. Serum ammonia level for the evaluation of hepatic encephalopathy. JAMA. 2014 Aug 13;312(6):643-4. doi: 10.1001/jama.2014.2398 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25117134/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2014.2398"
+    ]
+   ]
+  },
+  {
+   "text": "25243839 Rahimi RS, Singal AG, Cuthbert JA, Rockey DC. Lactulose vs polyethylene glycol 3350–electrolyte solution for treatment of overt hepatic encephalopathy: the HELP randomized clinical trial. JAMA Intern Med. 2014 Nov;174(11):1727-33. doi: 10.1001/jamainternmed.2014.4746 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25243839/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jamainternmed.2014.4746"
+    ]
+   ]
+  },
+  {
+   "text": "Tang, Y., Mukherjee, S., & Wintermark, M. (2015). Emergency Neuroradiology: A Case-Based Approach (1st ed.). Cambridge University Press.",
+   "links": []
+  },
+  {
+   "text": "27081787 Gluud LL, Vilstrup H, Morgan MY. Nonabsorbable disaccharides for hepatic encephalopathy: A systematic review and meta-analysis. Hepatology. 2016 Sep;64(3):908-22. doi: 10.1002/hep.28598 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27081787/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/hep.28598"
+    ]
+   ]
+  },
+  {
+   "text": "28316761 Naderian M, Akbari H, Saeedi M, Sohrabpour AA. Polyethylene Glycol and Lactulose versus Lactulose Alone in the Treatment of Hepatic Encephalopathy in Patients with Cirrhosis: A Non-Inferiority Randomized Controlled Trial. Middle East J Dig Dis. 2017 Jan;9(1):12-19. doi: 10.15171/mejdd.2016.46 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28316761/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.15171/mejdd.2016.46"
+    ]
+   ]
+  },
+  {
+   "text": "28786433 Ninan J, Feldman L. Ammonia Levels and Hepatic Encephalopathy in Patients with Known Chronic Liver Disease. J Hosp Med. 2017 Aug;12(8):659-661. doi: 10.12788/jhm.2794 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28786433/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.12788/jhm.2794"
+    ]
+   ]
+  },
+  {
+   "text": "29705917 Nardelli S, Ridola L, Gioia S, Riggio O. Management of Hepatic Encephalopathy Not Responsive to First-Line Treatments. Curr Treat Options Gastroenterol. 2018 Jun;16(2):253-259. doi: 10.1007/s11938-018-0183-1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29705917/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11938-018-0183-1"
+    ]
+   ]
+  },
+  {
+   "text": "30234645 Shehata HH, Elfert AA, Abdin AA, Soliman SM, Elkhouly RA, Hawash NI, Soliman HH. Randomized controlled trial of polyethylene glycol versus lactulose for the treatment of overt hepatic encephalopathy. Eur J Gastroenterol Hepatol. 2018 Dec;30(12):1476-1481. doi: 10.1097/MEG.0000000000001267 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30234645/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MEG.0000000000001267"
+    ]
+   ]
+  },
+  {
+   "text": "31527980 Chela HK, Basra N, Naqvi SH. Hepatic Encephalopathy in the Hospitalized Patient: A Review for Hospitalists. Mo Med. 2019 Jul-Aug;116(4):308-312 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31527980/"
+    ]
+   ]
+  },
+  {
+   "text": "31589567 de Oliveira AM, Paulino MV, Vieira APF, McKinney AM, da Rocha AJ, Dos Santos GT, Leite CDC, Godoy LFS, Lucato LT. Imaging Patterns of Toxic and Metabolic Brain Disorders. Radiographics. 2019 Oct;39(6):1672-1695. doi: 10.1148/rg.2019190016 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31589567/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1148/rg.2019190016"
+    ]
+   ]
+  },
+  {
+   "text": "32245527 Karanfilian BV, Cheung M, Dellatore P, Park T, Rustgi VK. Laboratory Abnormalities of Hepatic Encephalopathy. Clin Liver Dis. 2020 May;24(2):197-208. doi: 10.1016/j.cld.2020.01.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32245527/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cld.2020.01.011"
+    ]
+   ]
+  },
+  {
+   "text": "32618647 Bajaj JS, Lauridsen M, Tapper EB, Duarte-Rojo A, Rahimi RS, Tandon P, Shawcross DL, Thabut D, Dhiman RK, Romero-Gomez M, Sharma BC, Montagnese S. Important Unresolved Questions in the Management of Hepatic Encephalopathy: An ISHEN Consensus. Am J Gastroenterol. 2020 Jul;115(7):989-1002. doi: 10.14309/ajg.0000000000000603 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32618647/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.14309/ajg.0000000000000603"
+    ]
+   ]
+  },
+  {
+   "text": "33838857 Rudler M, Weiss N, Bouzbib C, Thabut D. Diagnosis and Management of Hepatic Encephalopathy. Clin Liver Dis. 2021 May;25(2):393-417. doi: 10.1016/j.cld.2021.01.008 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33838857/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cld.2021.01.008"
+    ]
+   ]
+  },
+  {
+   "text": "34006606 Hoilat GJ, Ayas MF, Hoilat JN, Abu-Zaid A, Durer C, Durer S, Adhami T, John S. Polyethylene glycol versus lactulose in the treatment of hepatic encephalopathy: a systematic review and meta-analysis. BMJ Open Gastroenterol. 2021 May;8(1):e000648. doi: 10.1136/bmjgast-2021-000648 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34006606/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bmjgast-2021-000648"
+    ]
+   ]
+  },
+  {
+   "text": "36625084 Thabut D, Bouzbib C, Meunier L, Haas M, Weiss N, Louvet A, Imbert-Bismut F, Mochel F, Nadjar Y, Santiago A, Thevenot T, Duhalde V, Oberti F, Francoz C, Coilly A, Hilleret MN, Lebray P, Liou-Schischmanoff A, Barbier L, Duvoux C, Pageaux GP, Bismuth M, Galanaud D, Broucker T, Cadranel JF, Leroy V, Di Martino V, Larrey D, Camus C, Scatton O, De Ledinghen V, Mallat A, Rudler M, Bureau C; Association Française pour l’Etude du Foie (AFEF) group of experts of HE recommendations. Diagnosis and management of hepatic encephalopathy: The French recommendations. Liver Int. 2023 Apr;43(4):750-762. doi: 10.1111/liv.15510 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36625084/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/liv.15510"
+    ]
+   ]
+  },
+  {
+   "text": "38180440 Kibble H, Shawcross DL. The assessment and management of cirrhotic patients with encephalopathy. United European Gastroenterol J. 2024 Mar;12(2):187-193. doi: 10.1002/ueg2.12530 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38180440/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ueg2.12530"
+    ]
+   ]
+  },
+  {
+   "text": "38312993 Lauridsen MM, Bajaj JS. Inpatient management of hepatic encephalopathy. Clin Liver Dis (Hoboken). 2024 Feb 4;23(1):e0105. doi: 10.1097/CLD.0000000000000105 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38312993/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CLD.0000000000000105"
+    ]
+   ]
+  },
+  {
+   "text": "38453473 Needham E, Webb G. Hepatic encephalopathy: a neurologist’s perspective. Pract Neurol. 2024 May 29;24(3):200-206. doi: 10.1136/pn-2023-003802 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38453473/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/pn-2023-003802"
+    ]
+   ]
+  },
+  {
+   "text": "40902920 Reau N, Bernstein D, Kwo P, Loftus M, Moore A, Saab S. A practical approach to the diagnosis and management of hepatic encephalopathy. Am J Med. 2025 Sep 1:S0002-9343(25)00574-1. doi: 10.1016/j.amjmed.2025.08.041 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40902920/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.amjmed.2025.08.041"
+    ]
+   ]
+  },
+  {
+   "text": "Wijdicks, E. F. M., & Rabinstein, A. A. (2025a) Neurocritical Care, 3rd edition. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "37377263 Shingina A, Mukhtar N, Wakim-Fleming J, Alqahtani S, Wong RJ, Limketkai BN, Larson AM, Grant L. Acute Liver Failure Guidelines. Am J Gastroenterol. 2023 Jul 1;118(7):1128-1153. doi: 10.14309/ajg.0000000000002340 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37377263/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.14309/ajg.0000000000002340"
+    ]
+   ]
+  },
+  {
+   "text": "37939273 Karvellas CJ, Bajaj JS, Kamath PS, Napolitano L, O’Leary JG, Solà E, Subramanian R, Wong F, Asrani SK. AASLD Practice Guidance on Acute-on-chronic liver failure and the management of critically ill patients with cirrhosis. Hepatology. 2024 Jun 1;79(6):1463-1502. doi: 10.1097/HEP.0000000000000671 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37939273/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/HEP.0000000000000671"
+    ]
+   ]
+  },
+  {
+   "text": "37593538 Passi NN, McPhail MJ. The patient with cirrhosis in the intensive care unit and the management of acute-on-chronic liver failure. J Intensive Care Soc. 2022 Feb;23(1):78-86. doi: 10.1177/1751143720978849 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37593538/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/1751143720978849"
+    ]
+   ]
+  },
+  {
+   "text": "37552333 Perricone G, Artzner T, De Martin E, Jalan R, Wendon J, Carbone M. Intensive care management of acute-on-chronic liver failure. Intensive Care Med. 2023 Aug;49(8):903-921. doi: 10.1007/s00134-023-07149-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37552333/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-023-07149-x"
+    ]
+   ]
+  },
+  {
+   "text": "37365997 Karvellas CJ, Gustot T, Fernandez J. Management of the acute on chronic liver failure in the intensive care unit. Liver Int. 2025 Mar;45(3):e15659. doi: 10.1111/liv.15659 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37365997/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/liv.15659"
+    ]
+   ]
+  },
+  {
+   "text": "35006099 Bajaj JS, O’Leary JG, Lai JC, Wong F, Long MD, Wong RJ, Kamath PS. Acute-on-Chronic Liver Failure Clinical Guidelines. Am J Gastroenterol. 2022 Feb 1;117(2):225-252. doi: 10.14309/ajg.0000000000001595 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35006099/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.14309/ajg.0000000000001595"
+    ]
+   ]
+  }
+ ]
+}

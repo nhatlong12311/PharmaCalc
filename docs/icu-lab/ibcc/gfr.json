@@ -1,0 +1,1072 @@
+{
+ "title": "GFR estimation for medication dosing",
+ "date": "2025-04-25",
+ "sections": [
+  {
+   "title": "So sánh GFR chuẩn hóa theo diện tích bề mặt cơ thể và GFR tuyệt đối",
+   "en": "indexed versus nonindexed GFR",
+   "anchor": "indexed_versus_nonindexed_GFR",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chỉ số GFR (ml/phút/1,73 m²)",
+     "compare": "indexed GFR (ml/min/1.73m2)"
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, khối lượng thận tỷ lệ thuận với diện tích bề mặt cơ thể (BSA)."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ số GFR thể hiện GFR theo tỷ lệ diện tích bề mặt cơ thể của bệnh nhân. Đây là phương pháp được ưu tiên để chẩn đoán và phân giai đoạn bệnh thận mạn."
+    },
+    {
+     "kind": "s",
+     "text": "không chỉ số GFR (ml/phút)"
+    },
+    {
+     "kind": "li",
+     "text": "GFR không chỉ số là cách tiếp cận chính xác để dùng thuốc.",
+     "compare": "Nonindexed GFR is the correct approach to medication dosing ."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc thường được định lượng theo các phép đo tuyệt đối (không dựa trên trọng lượng hoặc dựa trên diện tích cơ thể). Chỉ số GFR nên được lập chỉ mục theo cùng một cách để chúng khớp. Lọc thuốc phụ thuộc vào độ thanh thải tuyệt đối, không phải độ thanh thải được lập chỉ mục."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này không gây tranh cãi, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn của KDIGO 2024 khuyến nghị sử dụng GFR không chỉ số: \"Bởi vì độ thanh thải có liên quan chặt chẽ hơn với eGFR không chỉ số (ml/phút) so với eGFR có chỉ số (ml/phút trên 1,73 m²), ở những người rất nhỏ hoặc lớn, điều này có thể dẫn đến quá liều hoặc quá liều, cũng như không bắt đầu một số loại thuốc nhất định.\" (38490803)",
+     "compare": "KDIGO 2024 guidelines recommend using the nonindexed GFR: “Because clearance is more strongly associated with nonindexed eGFR (ml/min) than indexed eGFR (ml/min per 1.73 m2), in very small or large individuals, this can result in over- or underdosing, respectively, as well as noninitiation of certain medications.” ( 38490803 )",
+     "pmids": [
+      "38490803"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "FDA và Cơ quan Dược phẩm châu Âu cũng khuyến cáo xác định liều thuốc dựa trên GFR chưa chuẩn hóa theo diện tích bề mặt cơ thể.",
+     "compare": "The FDA and European Medicines Agency also recommend dosing medications based on the nonindexed GFR."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Bệnh án điện tử thường sẽ hiển thị chỉ số GFR. Điều này sẽ không đủ cho việc dùng thuốc ở những bệnh nhân có diện tích bề mặt cơ thể bất thường (ví dụ, béo phì).",
+     "compare": "⚠️ Electronic medical records will often display the indexed GFR. This will be inadequate for dosing medications in patients with unusual body surface area (e.g., morbid obesity)."
+    }
+   ]
+  },
+  {
+   "title": "Hạn chế khi ước tính GFR dựa trên creatinin",
+   "en": "limitations of creatinine-based GFR estimation",
+   "anchor": "limitations_of_creatinine-based_GFR_estimation",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "[1] Khối lượng cơ bất thường, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy mòn (bao gồm xơ gan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tình trạng sau cắt cụt chi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh thần kinh cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tập thể hình."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Chế độ ăn uống:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chế độ ăn giàu protein có thể làm tăng creatinine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tình trạng NPO có thể làm giảm creatinine."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Các loại thuốc làm giảm bài tiết creatinine ở ống thận sẽ làm tăng creatinine huyết thanh, do đó dường như làm giảm GFR mà không thực sự gây hại cho thận (\"giả độc tố thận\"):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trimethoprim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Piperacillin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Fenofibrate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dronedarone."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc điều trị HIV: dolutegravir, cobicistat, rilpivirine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế PARP: olaparib, rucaparib."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế Tyrosine kinase (bao gồm imatinib, bosutinib và sorafenib)."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Trạng thái không ổn định:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương thận cấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hồi sức dịch cấp tính có thể làm loãng creatinine."
+    },
+    {
+     "kind": "li",
+     "text": "[5] Can thiệp khảo nghiệm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetoacetate có thể làm tăng creatinine nhân tạo (ví dụ, trong DKA)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bilirubin có thể làm tăng creatinine nhân tạo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số loại thuốc có thể làm tăng nồng độ creatinine nhân tạo (ví dụ, cefoxitin, flucytosine)."
+    }
+   ]
+  },
+  {
+   "title": "Công thức Cockcroft-Gault",
+   "en": "Cockcroft-Gault equation",
+   "anchor": "Cockcroft-Gault_equation",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Phương trình Cockcroft-Gault là một trong những công thức lâu đời nhất được sử dụng để ước tính mức lọc cầu thận (GFR)."
+    },
+    {
+     "kind": "s",
+     "text": "lợi thế của phương trình Cockcroft-Gault"
+    },
+    {
+     "kind": "li",
+     "text": "Phương trình Cockcroft-Gault đã được sử dụng trong nhiều thử nghiệm lâm sàng, làm cho nó có thể áp dụng lâm sàng để định lượng một số loại thuốc.",
+     "compare": "The Cockcroft-Gault equation has been historically utilized in many clinical trials, making it clinically applicable for dosing some medications."
+    },
+    {
+     "kind": "li",
+     "text": "Tuy nhiên, các khuyến nghị gần đây đề xuất sử dụng công thức GFR chính xác nhất (chứ không phải phương trình Cockcroft-Gault)."
+    },
+    {
+     "kind": "s",
+     "text": "hạn chế của phương trình Cockcroft-Gault"
+    },
+    {
+     "kind": "li",
+     "text": "Cockcroft-Gault có xu hướng đánh giá thấp mức lọc cầu thận ở bệnh nhân cao tuổi."
+    },
+    {
+     "kind": "li",
+     "text": "Vấn đề liên quan đến trọng lượng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu trọng lượng cơ thể thực tế được sử dụng, phương trình Cockcroft-Gault sẽ đánh giá quá cao GFR ở những người béo phì. Vấn đề này có thể được giải quyết ở một mức độ nào đó bằng cách sử dụng trọng lượng cơ thể được điều chỉnh cho bệnh nhân béo phì (như được thảo luận dưới đây:).",
+     "links": [
+      [
+       "gfr",
+       "GFR_estimation_in_obesity"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cockcroft-Gault sẽ đánh giá quá cao GFR ở trạng thái phù nề, trong đó trọng lượng tuyệt đối có thể đánh giá quá cao khối lượng cơ nội sinh."
+    },
+    {
+     "kind": "li",
+     "text": "Cockcroft-Gault được thiết kế dựa trên 249 người đàn ông nhập viện tại một bệnh viện cựu chiến binh ở Canada. Sau đó, người ta ước tính rằng phụ nữ có khối lượng cơ thấp hơn ~ 15% so với nam giới. Nó không được thiết kế để ước tính mức lọc cầu thận trên một quần thể bệnh nhân đa dạng."
+    },
+    {
+     "kind": "li",
+     "text": "Cockcroft-Gault được phát triển trước khi có xét nghiệm creatinine hiện đại được chuẩn hóa đúng cách. Điều này có thể dẫn đến ước tính quá mức ~ 10% độ thanh thải creatinine thực tế. (39873963)",
+     "pmids": [
+      "39873963"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Cockcroft-Gault được thiết kế sử dụng độ thanh thải creatinin 24 giờ làm tiêu chuẩn vàng, thay vì tốc độ lọc cầu thận (GFR). Do sự tiết creatinine ở thận, độ thanh thải creatinine sẽ đánh giá quá cao mức lọc cầu thận thực sự."
+    }
+   ]
+  },
+  {
+   "title": "Công thức CKD-EPI 2021 dựa trên creatinin",
+   "en": "CKD-EPI 2021 creatinine",
+   "anchor": "CKD-EPI_2021_creatinine",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "CKD-EPI 2021 creatinine là công thức ưu tiên cho lọc cầu thận được lập chỉ mục"
+    },
+    {
+     "kind": "li",
+     "text": "Phương trình CKD-EPI chính xác hơn phương trình Cockcroft-Gault. (20299365, 37664574)",
+     "pmids": [
+      "20299365",
+      "37664574"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Phương trình creatinine CKD-EPI 2021 gần đây đã thay thế các phương trình trước đó làm công cụ ước tính ưu tiên của GFR, một phần vì nó trung tính về chủng tộc. Nó hiện đang được khuyến nghị bởi nhiều tổ chức, bao gồm Hiệp hội Thận học Hoa Kỳ (ASN) và Quỹ Thận Quốc gia (NKF)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với xử trí lâm sàng hàng ngày tại khoa HSCC, sự khác biệt giữa phương trình CKD-EPI 2021 và CKD-EPI 2009 hoặc MDRD là nhỏ và không có khả năng ảnh hưởng đến xử trí."
+    },
+    {
+     "kind": "li",
+     "text": "Phương trình CKD-EPI có thể đánh giá quá cao mức lọc cầu thận ở bệnh nhân trẻ tuổi (18-30 tuổi). (37664574)",
+     "pmids": [
+      "37664574"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "CKD-EPI 2021 creatinine có thể cần phải được chuyển đổi sang GFR không chỉ số cho thuốc dùng thuốc",
+     "compare": "CKD-EPI 2021 creatinine may need to be converted to the nonindexed GFR for dosing medications"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với liều dùng thuốc, GFR được lập chỉ mục cần được nhân với (BSA của bệnh nhân)/(1,73), như đã thảo luận thêm ở trên:",
+     "compare": "For medication dosing, the indexed GFR needs to be multiplied by the (patient’s BSA)/(1.73), as discussed further above: ⚡️",
+     "links": [
+      [
+       "gfr",
+       "indexed_versus_nonindexed_GFR"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ở bệnh nhân có diện tích bề mặt cơ thể gần 1.73 m², điều này sẽ ảnh hưởng rất ít. Tuy nhiên, nhiều bệnh nhân ICU sẽ có diện tích bề mặt cơ thể cực lớn cần được tính toán đầy đủ."
+    }
+   ]
+  },
+  {
+   "title": "Ước tính GFR ở người béo phì",
+   "en": "GFR estimation in obesity",
+   "anchor": "GFR_estimation_in_obesity",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1] CKD-EPI không lập chỉ mục"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể trở thành chiến lược ngày càng được ưa thích. (37947985)",
+     "pmids": [
+      "37947985"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Phương trình CKD-EPI được sử dụng để ước tính GFR được lập chỉ mục. Giá trị này sau đó được chuyển đổi từ GFR được lập chỉ mục sang GFR không lập chỉ mục, như đã thảo luận trong phần trên."
+    },
+    {
+     "kind": "s",
+     "text": "[2] Phương trình Crockcroft-Gault sử dụng trọng lượng cơ thể được điều chỉnh"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng cân nặng thực tế của bệnh nhân sẽ đánh giá quá cao việc sản xuất creatinine, vì hầu hết trọng lượng bổ sung là ở dạng mô mỡ (không phải cơ). Do đó, cách tiếp cận chính xác nhất để tính toán Cockroft-Gault là sử dụng trọng lượng cơ thể đã điều chỉnh. (22576791)",
+     "pmids": [
+      "22576791"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tăng thanh thải qua thận",
+   "en": "augmented renal clearance",
+   "anchor": "augmented_renal_clearance",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng thanh thải thận (ARC) đề cập đến chức năng thận trên bình thường (GFR > 130 ml/phút/1,73 m²). Điều này có thể là kết quả của tuần hoàn tăng động trong bối cảnh căng thẳng sinh lý.ARC cũng có thể được gọi là \"tăng lọc thận\".",
+     "compare": "Augmented Renal Clearance (ARC) refers to supranormal kidney function (GFR >130 ml/min/1.73 m2) . This may result from hyperdynamic circulation in the context of physiological stress. ARC may also be known as “renal hyperfiltration.”"
+    },
+    {
+     "kind": "li",
+     "text": "ARC dẫn đến thiếu liều ẩn của thuốc đã được làm sạch thận (đặc biệt là kháng sinh). Tầm quan trọng của việc dùng kháng sinh dưới liều có thể là thách thức để chứng minh vì ARC cũng tương quan với những bệnh nhân có dự trữ chức năng cơ quan mạnh mẽ có xu hướng hoạt động tốt bất kể. (32055559)",
+     "pmids": [
+      "32055559"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "p",
+     "text": "ARC là tương đối phổ biến nếu điều này được tìm kiếm nghiêm ngặt. Một nghiên cứu tiền cứu cho thấy ARC có thể xảy ra ở hầu hết bệnh nhân trong tuần đầu tiên của bệnh nặng. (24201175)",
+     "pmids": [
+      "24201175"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "yếu tố nguy cơ của ARC"
+    },
+    {
+     "kind": "li",
+     "text": "Tuổi & giới tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi < 50 tuổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giới tính nam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mang thai: GFR tăng ~ 40-50% ngay từ ba tháng đầu và vẫn cao. Creatinine thường giảm ~ 30% so với ban đầu."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh ít sâu sắc hơn (ví dụ, không có suy đa tạng)."
+    },
+    {
+     "kind": "li",
+     "text": "Thông số thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự vắng mặt của suy thận mãn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự vắng mặt của bệnh tiểu đường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu thiểu niệu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Creatinin huyết thanh thấp (< 0,7 mg/dL hoặc < 62 uM).",
+     "compare": "Low serum creatinine (<0.7 mg/dL or <62 uM)."
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh có liên quan đến trạng thái tăng chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm khuẩn huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bỏng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chấn thương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tổn thương thần kinh nghiêm trọng, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chấn thương sọ não."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xuất huyết dưới nhện."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhiễm trùng hệ thần kinh trung ương (CNS). (30723936)",
+     "pmids": [
+      "30723936"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán tăng thanh thải qua thận (ARC)"
+    },
+    {
+     "kind": "s",
+     "text": "Đo trực tiếp GFR"
+    },
+    {
+     "kind": "li",
+     "text": "Lấy nước tiểu trong 8 giờ cho phép đo độ thanh thải creatinin thực tế."
+    },
+    {
+     "kind": "li",
+     "text": "Đây là phương pháp đáng tin cậy nhất để chẩn đoán xác định tình trạng tăng thanh thải qua thận (ARC). (Baptista 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "Đo độ thanh thải thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bạn đang sử dụng một loại thuốc đã được làm sạch thận với phép đo nồng độ (ví dụ vancomycin, aminoglycoside), có thể đo lường định lượng độ thanh thải của thuốc."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: nếu biết hai mức vancomycin, chúng có thể được sử dụng để xác định tốc độ lọc cầu thận hiệu quả bằng các công thức dược động học.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/squirt/vanco/"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "\"Trình bày lâm sàng\" phổ biến nhất của ARC là một bệnh nhân có nồng độ vancomycin cực kỳ thấp."
+    },
+    {
+     "kind": "s",
+     "text": "Ước tính GFR bằng công thức CKD-EPI"
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận nhanh nhất thường là ước tính mức lọc cầu thận bằng công thức CKD-EPI. Điều này không hoàn hảo, nhưng trong nhiều trường hợp, nó có thể giúp loại trừ ARC. Cần chú ý đến các yếu tố có thể gây tăng hoặc giảm creatinine, một số trong đó được liệt kê dưới đây."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng công thức CKD-EPI cho creatinine : (32552817)",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/calc/3939/ckd-epi-equations-glomerular-filtration-rate-gfr"
+      ]
+     ],
+     "pmids": [
+      "32552817"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngưỡng GFR >87 ml/phút/1,73 m² có độ nhạy 96% và độ đặc hiệu 58% trong phát hiện tăng thanh thải qua thận (ARC).",
+     "compare": "GFR >87 ml/min/1.73m2 was 96% sensitive & 58% specific for ARC."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngưỡng GFR >96,5 ml/phút/1,73 m² có độ nhạy 86% và độ đặc hiệu 71% trong phát hiện tăng thanh thải qua thận (ARC).",
+     "compare": "GFR >96.5 ml/min/1.73m2 was 86% sensitive & 71% specific for ARC."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngưỡng GFR >125 ml/phút/1,73 m² có độ nhạy 31% và độ đặc hiệu 95% trong phát hiện tăng thanh thải qua thận (ARC).",
+     "compare": "GFR >125 ml/min/1.73m2 was 31% sensitive & 95% specific for ARC."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vì vậy:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "GFR < 85 ml/phút: ARC là không thể.",
+     "compare": "GFR <85 ml/min: ARC is unlikely ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "GFR > 100-125: ARC ngày càng có khả năng."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét nguyên nhân của creatinine cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêu cơ vân, fenofibrat."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giảm tiết (ví dụ, trimethoprim, dronedarone, pyrimethamine, dapsone)."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét nguyên nhân của creatinine thấp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khối lượng cơ thấp (cachexia, cắt cụt)."
+    },
+    {
+     "kind": "s",
+     "text": "Xử trí tăng thanh thải qua thận (ARC)"
+    },
+    {
+     "kind": "p",
+     "text": "Xem lại danh sách thuốc, và xem xét khả năng bất kỳ loại thuốc đã được làm sạch thận nào có thể bị thiếu liều. Ngoài kháng sinh, ARC có thể gây ra liều điều trị phụ của các loại thuốc khác (đặc biệt là enoxaparin và levetiracetam). (Baptista 2023)",
+     "compare": "Review the medication list, and consider the possibility that any renally-cleared medication may be underdosed. Aside from antibiotics, ARC may cause subtherapeutic dosing of other medications ( especially enoxaparin and levetiracetam ). (Baptista 2023)"
+    },
+    {
+     "kind": "s",
+     "text": "Khi dùng kháng sinh thải trừ qua thận"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Sử dụng liều tối đa được phê duyệt. (32659898)",
+     "pmids": [
+      "32659898"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[2] Theo dõi nồng độ thuốc, nếu có thể (ví dụ, vancomycin)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Dùng liều trong một truyền kéo dài (đối với kháng sinh có dược lực học phụ thuộc thời gian, chẳng hạn như beta-lactam)."
+    },
+    {
+     "kind": "s",
+     "text": "Cân nhắc chuyển sang dùng kháng sinh ít phụ thuộc vào độ thanh thải của thận."
+    },
+    {
+     "kind": "li",
+     "text": "Beta-lactam:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nafcillin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ceftriaxone: thực hiện OK, nhưng có thể cần liều cao hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Phổ tác dụng trên các tác nhân không điển hình"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Doxycycline."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Azithromycin."
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng trên vi khuẩn kỵ khí"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clindamycin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metronidazole."
+    },
+    {
+     "kind": "li",
+     "text": "Linezolid: hiệu suất không rõ ràng; sử dụng liều cao hơn có lẽ là đủ trong ARC nhẹ."
+    },
+    {
+     "kind": "li",
+     "text": "(Các tác nhân ít hữu ích khác: tigecycline, rifampin, moxifloxacin.)"
+    }
+   ]
+  },
+  {
+   "title": "Ước tính GFR dựa trên độ thanh thải vancomycin",
+   "en": "estimating GFR based on vancomycin clearance",
+   "anchor": "estimating_GFR_based_on_vancomycin_clearance",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Có hai phương pháp ước tính mức lọc cầu thận dựa trên độ thanh thải vancomycin."
+    },
+    {
+     "kind": "s",
+     "text": "phương pháp #1: mô hình khoang đơn"
+    },
+    {
+     "kind": "li",
+     "text": "Giả định cơ bản:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ thanh thải vancomycin = 0,82 (độ thanh thải creatinin). (19933799) Nhiều nghiên cứu đã báo cáo tỷ lệ giữa 0,75-0.9, vì vậy 0,82 có vẻ hợp lý.",
+     "pmids": [
+      "19933799"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khối lượng phân phối = 0,7 L/kg. Yếu tố này có thể thay đổi lớn hơn giữa các nghiên cứu, nhưng 0,7 L/kg dường như là một con số hợp lý thường được trích dẫn trong sách giáo khoa dược động học."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vancomycin được mô hình hóa bằng cách sử dụng dược động học một ngăn."
+    },
+    {
+     "kind": "li",
+     "text": "Dựa trên những giả định này, GFR (độ thanh thải creatinin) có thể được ước tính dựa trên nồng độ tại hai thời điểm, thời gian trôi qua giữa các lần đo và cân nặng của bệnh nhân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GFR tính bằng ml/phút = 14 * ln (C2/C1) * (wt tính bằng kg)/(Δ thời gian tính bằng giờ)"
+    },
+    {
+     "kind": "s",
+     "text": "phương pháp #2: Phương trình Creighton"
+    },
+    {
+     "kind": "li",
+     "text": "Hằng số loại bỏ (Kel) của vancomycin có liên quan tuyến tính với phương trình creatinine dựa trên phương trình sau: (6732213)",
+     "pmids": [
+      "6732213"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kel (/ giờ) = 0.00083 (Độ thanh thải creatinin tính bằng ml/phút) + 0,0044"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kel = ln (C2/C1)/(Δ thời gian tính bằng giờ)"
+    },
+    {
+     "kind": "li",
+     "text": "Phương trình này được trích dẫn rộng rãi trong các tài liệu dược động học vầ là cơ sở của một số nghiên cứu về dược động học vancomycin. (32166646) Tuy nhiên, khi nhiều tác giả cố gắng tái tạo phương trình này, kết quả có phần khác nhau.",
+     "pmids": [
+      "32166646"
+     ],
+     "resources": [
+      [
+       "variable",
+       "https://www.rxkinetics.com/vanmodel.html"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "so sánh các phương pháp"
+    },
+    {
+     "kind": "li",
+     "text": "Máy tính trực tuyến dưới đây sẽ ước tính mức lọc cầu thận bằng cả hai phương pháp."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với trọng lượng khoảng 70 kg, kết quả là tương tự. Đối với trọng lượng cao hơn, mô hình 1 ngăn sẽ tạo ra GFR cao hơn (vì nó tính toán độ thanh thải creatinine tuyệt đối). Ngoài ra, phương trình Creighton mang lại cùng một GFR bất kể trọng lượng (tính toán hiệu quả GFR được hiệu chỉnh cho diện tích bề mặt cơ thể).",
+     "media": [
+      {
+       "kind": "sheet",
+       "url": "https://1drv.ms/x/c/1b870fff26d3d4ba/IQRJlkrDBLFCQ7oMcjEzb1CVAYAnFrG_7qrC0mrvczjFuEg?em=2&wdAllowInteractivity=False&AllowTyping=True&Item='Sheet1'!D15%3AE21&wdHideGridlines=True&wdDownloadButton=True&wdInConfigurator=True&wdInConfigurator=True",
+       "number": 1,
+       "width": 254,
+       "height": 240
+      }
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Đo GFR bằng cách thu thập nước tiểu trong khoảng thời gian xác định",
+   "en": "measured GFR using timed urine collection",
+   "anchor": "measured_GFR_using_timed_urine_collection",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Vai trò của việc lấy nước tiểu theo thời gian"
+    },
+    {
+     "kind": "li",
+     "text": "Thu thập nước tiểu theo thời gian có thể hữu ích khi các phương trình ước tính GFR được coi là kém chính xác hơn, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khối lượng cơ rất bất thường (ví dụ, cắt cụt, suy mòn nghiêm trọng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ creatinine động theo thời gian."
+    },
+    {
+     "kind": "s",
+     "text": "các loại hạt và bu lông của bộ sưu tập nước tiểu theo thời gian"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể sử dụng phương pháp lấy nước tiểu theo thời gian."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "24 tiếng là lý tưởng nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "8-12 giờ có thể là đủ cho bệnh nhân có ống thông Foley, cho phép thời gian lấy nước tiểu rất chính xác. (37259709)",
+     "pmids": [
+      "37259709"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ creatinine, urê và albumin trong nước tiểu có thể được kiểm tra."
+    },
+    {
+     "kind": "li",
+     "text": "Đo độ thanh thải creatinin có thể đánh giá quá cao GFR thực tế ~ 25% do bài tiết creatinine ở ống thận gần. (37909162) Trong khi đó, độ thanh thải urê sẽ đánh giá thấp đáng kể mức lọc cầu thận, do tái hấp thu urê. Trong bệnh thận nặng, đôi khi có ích để tính trung bình độ thanh thải creatinin đo được và độ thanh thải urê đo được.",
+     "pmids": [
+      "37909162"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Công thức tính GFR có ở đây.)",
+     "resources": [
+      [
+       "tuftsmedicine.org",
+       "https://www.tuftsmedicine.org/research-clinical-trials/research-institutes-research-department/chronic-kidney-disease-epidemiology-collaboration-ckd-epi/ckd-epi-calculators"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "34518032 Inker LA, Titan S. Measurement and Estimation of GFR for Use in Clinical Practice: Core Curriculum 2021. Am J Kidney Dis. 2021 Nov;78(5):736-749. doi: 10.1053/j.ajkd.2021.04.016 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34518032/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.ajkd.2021.04.016"
+    ]
+   ]
+  },
+  {
+   "text": "36444667 Tio MC, Shafi T, Zhu X, Kalantar-Zadeh K, Chan A, Nguyen L. Traditions and innovations in assessment of glomerular filtration rate using creatinine to cystatin C. Curr Opin Nephrol Hypertens. 2023 Jan 1;32(1):89-97. doi: 10.1097/MNH.0000000000000854 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36444667/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MNH.0000000000000854"
+    ]
+   ]
+  },
+  {
+   "text": "37259709 Kasozi RN, Meeusen JW, Lieske JC. Estimating glomerular filtration rate with new equations: can one size ever fit all? Crit Rev Clin Lab Sci. 2023 Nov;60(7):549-559. doi: 10.1080/10408363.2023.2214812 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37259709/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/10408363.2023.2214812"
+    ]
+   ]
+  },
+  {
+   "text": "37664574 Delanaye P, Cavalier E, Pottel H, Stehlé T. New and old GFR equations: a European perspective. Clin Kidney J. 2023 Mar 15;16(9):1375-1383. doi: 10.1093/ckj/sfad039 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37664574/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/ckj/sfad039"
+    ]
+   ]
+  },
+  {
+   "text": "37909162 Pottel H, Delanaye P, Cavalier E. Exploring Renal Function Assessment: Creatinine, Cystatin C, and Estimated Glomerular Filtration Rate Focused on the European Kidney Function Consortium Equation. Ann Lab Med. 2024 Mar 1;44(2):135-143. doi: 10.3343/alm.2023.0237 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37909162/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3343/alm.2023.0237"
+    ]
+   ]
+  },
+  {
+   "text": "37947985 Schwartz P, Capotondo MM, Quaintenne M, Musso-Enz GM, Aroca-Martinez G, Musso CG. Obesity and glomerular filtration rate. Int Urol Nephrol. 2024 May;56(5):1663-1668. doi: 10.1007/s11255-023-03862-0 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37947985/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11255-023-03862-0"
+    ]
+   ]
+  },
+  {
+   "text": "38219717 Delanaye P, Cavalier E, Stehlé T, Pottel H. Glomerular Filtration Rate Estimation in Adults: Myths and Promises. Nephron. 2024;148(6):408-414. doi: 10.1159/000536243 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38219717/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1159/000536243"
+    ]
+   ]
+  },
+  {
+   "text": "38407240 Miano TA, Barreto EF, McNett M, Martin N, Sakhuja A, Andrews A, Basu RK, Ablordeppey EA. Toward Equitable Kidney Function Estimation in Critical Care Practice: Guidance From the Society of Critical Care Medicine’s Diversity, Equity, and Inclusion in Renal Clinical Practice Task Force. Crit Care Med. 2024 Jun 1;52(6):951-962. doi: 10.1097/CCM.0000000000006237 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38407240/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/CCM.0000000000006237"
+    ]
+   ]
+  },
+  {
+   "text": "39873963 Khader NA, Kamath VG, Kamath SU, Rao IR, Prabhu AR. Kidney function estimation equations: a narrative review. Ir J Med Sci. 2025 Apr;194(2):725-743. doi: 10.1007/s11845-025-03874-y [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39873963/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11845-025-03874-y"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38490803",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38490803/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 20299365",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20299365/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 22576791",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22576791/"
+    ]
+   ]
+  },
+  {
+   "text": "32055559 Atkinson AJ Jr. Augmented renal clearance. Transl Clin Pharmacol. 2018 Sep;26(3):111-114. doi: 10.12793/tcp.2018.26.3.111 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32055559/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.12793/tcp.2018.26.3.111"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 24201175",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24201175/"
+    ]
+   ]
+  },
+  {
+   "text": "30723936 Cook AM, Hatton-Kolpek J. Augmented Renal Clearance. Pharmacotherapy. 2019 Mar;39(3):346-354. doi: 10.1002/phar.2231 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30723936/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/phar.2231"
+    ]
+   ]
+  },
+  {
+   "text": "32552817 Gijsen M, Wilmer A, Meyfroidt G, Wauters J, Spriet I. Can augmented renal clearance be detected using estimators of glomerular filtration rate? Crit Care. 2020 Jun 18;24(1):359. doi: 10.1186/s13054-020-03057-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32552817/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-020-03057-4"
+    ]
+   ]
+  },
+  {
+   "text": "32659898 Chen IH, Nicolau DP. Augmented Renal Clearance and How to Augment Antibiotic Dosing. Antibiotics (Basel). 2020 Jul 9;9(7):393. doi: 10.3390/antibiotics9070393 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32659898/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/antibiotics9070393"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 19933799",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/19933799/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 6732213",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/6732213/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32166646",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32166646/"
+    ]
+   ]
+  },
+  {
+   "text": "tuftsmedicine.org · ckd epi calculators",
+   "links": [
+    [
+     "tuftsmedicine.org",
+     "https://www.tuftsmedicine.org/research-clinical-trials/research-institutes-research-department/chronic-kidney-disease-epidemiology-collaboration-ckd-epi/ckd-epi-calculators"
+    ]
+   ]
+  }
+ ]
+}

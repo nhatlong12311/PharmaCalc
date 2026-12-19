@@ -1,0 +1,829 @@
+{
+ "title": "Gastroparesis in the context of acute illness",
+ "date": "2024-06-24",
+ "sections": [
+  {
+   "title": "Kiến thức cơ bản",
+   "en": "basics",
+   "anchor": "basics",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Chương này sẽ khám phá chứng liệt dạ dày cấp tính trong bối cảnh bệnh hiểm nghèo. Điều này thường xảy ra do một loạt các yếu tố căng thẳng sinh lý, với sự giải quyết tiếp theo theo thời gian. Chứng liệt dạ dày ở ICU có liên quan, nhưng không giống với chứng liệt dạ dày gặp phải trong bối cảnh ngoại trú."
+    }
+   ]
+  },
+  {
+   "title": "Biểu hiện lâm sàng",
+   "en": "clinical presentation",
+   "anchor": "clinical_presentation",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Các triệu chứng có thể thay đổi tùy thuộc vào bối cảnh lâm sàng (ví dụ, đặt nội khí quản), bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Buồn nôn, nôn."
+    },
+    {
+     "kind": "li",
+     "text": "Bực bội sớm."
+    },
+    {
+     "kind": "li",
+     "text": "Đau bụng."
+    },
+    {
+     "kind": "li",
+     "text": "Không có khả năng dung nạp cho ăn bằng ống (ví dụ, nôn với thể tích dư cao)."
+    }
+   ]
+  },
+  {
+   "title": "Dịch tễ học",
+   "en": "epidemiology",
+   "anchor": "epidemiology",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Gastroparesis ảnh hưởng đến ~ 2-3% dân số nói chung. (33336872)",
+     "pmids": [
+      "33336872"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Trong số các bệnh nhân ICU, chứng liệt dạ dày là cực kỳ phổ biến, với tỷ lệ ~ 40% (tùy thuộc vào mức độ nghiêm trọng của bệnh). (33336872)",
+     "pmids": [
+      "33336872"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gastroparesis có thể xảy ra như một thực thể bị cô lập, hoặc nó có thể liên quan đến rối loạn nhu động của toàn bộ đường tiêu hóa. (33336872)",
+     "pmids": [
+      "33336872"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nguyên nhân",
+   "en": "causes",
+   "anchor": "causes",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Nhiễm trùng"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng huyết có thể gây liệt dạ dày."
+    },
+    {
+     "kind": "li",
+     "text": "Chứng liệt dạ dày tự phát thường xảy ra sau khi bị bệnh do virus hoặc vi khuẩn. (33336872)",
+     "pmids": [
+      "33336872"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Các tác nhân kháng cholinergic, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diphenhydramine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống trầm cảm ba vòng.",
+     "compare": "Tricyclic antidepressants."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Atropine, glycopyrrolate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hyoscyamine, scopolamine."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chủ vận beta-adrenergic."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chẹn kênh calci.",
+     "compare": "Calcium channel blockers."
+    },
+    {
+     "kind": "li",
+     "text": "Levodopa."
+    },
+    {
+     "kind": "li",
+     "text": "Nhóm opioid."
+    },
+    {
+     "kind": "li",
+     "text": "Octreotide."
+    },
+    {
+     "kind": "li",
+     "text": "Công thức ống cho ăn siêu thẩm thấu."
+    },
+    {
+     "kind": "li",
+     "text": "Glucagon giống như peptide I agonists."
+    },
+    {
+     "kind": "s",
+     "text": "bất thường chuyển hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Suy thượng thận."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu thiamine."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng đường huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường điện giải (ví dụ, hạ kali máu, hạ magiê máu). (33336872)",
+     "pmids": [
+      "33336872"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Suy tuyến cận giáp hoặc cường tuyến cận giáp."
+    },
+    {
+     "kind": "li",
+     "text": "Suy giáp hoặc cường giáp."
+    },
+    {
+     "kind": "s",
+     "text": "rối loạn thần kinh"
+    },
+    {
+     "kind": "li",
+     "text": "Đa xơ cứng."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh Parkinson."
+    },
+    {
+     "kind": "li",
+     "text": "Đột quỵ."
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực nội sọ tăng."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh thần kinh tự trị, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh thần kinh tiểu đường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh mạch máu collagen."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng cận ung thư."
+    },
+    {
+     "kind": "s",
+     "text": "phẫu thuật/giải phẫu"
+    },
+    {
+     "kind": "li",
+     "text": "Cắt thực quản, thủ thuật chống trào ngược, phẫu thuật dạ dày, hoặc thủ thuật giảm béo. (34816707)",
+     "pmids": [
+      "34816707"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặc biệt là các thủ thuật gây tổn thương cho dây thần kinh phế vị."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu máu mạc treo."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật ngực hoặc bụng với chấn thương dây thần kinh phế vị."
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán phân biệt",
+   "en": "differential diagnosis",
+   "anchor": "differential_diagnosis",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Tắc nghẽn đường ra dạ dày (GOO)."
+    },
+    {
+     "kind": "li",
+     "text": "Liệt ruột."
+    },
+    {
+     "kind": "li",
+     "text": "Tắc ruột non."
+    }
+   ]
+  },
+  {
+   "title": "Đánh giá",
+   "en": "evaluation",
+   "anchor": "evaluation",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Một loạt các xét nghiệm có thể được sử dụng cho bệnh nhân lưu động bao gồm cả hình ảnh tiên tiến (CT hoặc MRI) để loại trừ tắc nghẽn, nội soi trên và các nghiên cứu làm rỗng dạ dày xạ hình. Những loại thuốc này thường không được sử dụng trong môi trường ICU."
+    },
+    {
+     "kind": "s",
+     "anchor": "grv",
+     "text": "GRV (thể tích dạ dày dư)"
+    },
+    {
+     "kind": "li",
+     "text": "Thể tích dịch dạ dày còn lại đo được trong quá trình cho ăn bằng ống có thể được sử dụng để định lượng dịch còn lại trong dạ dày."
+    },
+    {
+     "kind": "li",
+     "text": "Đo lường định kỳ thể tích tồn dư ở tất cả các bệnh nhân dường như không có lợi (về việc giảm viêm phổi liên quan đến máy thở). (23321763)",
+     "pmids": [
+      "23321763"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng thể tích tồn dư dạ dày đơn độc mà không có dấu hiệu lâm sàng của không dung nạp thức ăn (ví dụ, chướng bụng, buồn nôn hoặc nôn) không cần can thiệp. (28828195)",
+     "pmids": [
+      "28828195"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có nghi ngờ lâm sàng về chứng đau dạ dày (ví dụ, do chướng bụng hoặc nôn), thì thể tích dư của dạ dày có thể hữu ích:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thể tích dư lượng dạ dày < 250 ml có ý nghĩa mạnh mẽ chống lại chứng liệt dạ dày.",
+     "compare": "Gastric residual volumes <250 ml argue strongly against gastroparesis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thể tích dư lượng dạ dày trong phạm vi 250-500 ml là không đặc hiệu. Các nghiên cứu khác nhau khác nhau về giới hạn trên của thể tích tồn dư dạ dày \"bình thường\" là gì (với các giá trị từ 150 ml đến 500 ml!). (28828195)",
+     "compare": "Gastric residual volume in the 250-500 ml range is nonspecific . Different studies vary in what the upper limit of a “normal” gastric residual volume is (with values ranging from 150 ml to 500 ml!). ( 28828195 )",
+     "pmids": [
+      "28828195"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thể tích dư thừa dạ dày > 500 ml có thể làm tăng thêm mối quan tâm đối với nhu động dạ dày bị suy giảm và thường cần ngừng cho ăn tạm thời. (33336872) Tuy nhiên, hiện tượng này không đặc hiệu với chứng liệt dạ dày (nó cũng có thể xảy ra với tắc ruột non hoặc tắc nghẽn cơ học).",
+     "compare": "Gastric residual volumes >500 ml may raise more concern for impaired gastric motility and generally requires temporary cessation of feeding. ( 33336872 ) However, this isn’t specific to gastroparesis (it may also occur with small intestinal ileus or mechanical obstruction).",
+     "pmids": [
+      "33336872"
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "axr",
+     "text": "X quang bụng"
+    },
+    {
+     "kind": "li",
+     "text": "Chướng bụng hỗ trợ chẩn đoán liệt dạ dày."
+    },
+    {
+     "kind": "li",
+     "text": "Vai trò chính của chẩn đoán hình ảnh là loại trừ các chẩn đoán thay thế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liệt ruột."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tắc ruột non cơ học."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dạ dày giãn cấp tính: dạ dày to ồ ạt đe dọa tính mạng, có nguy cơ thiếu máu cục bộ dạ dày hoặc thủng. (36227004)",
+     "pmids": [
+      "36227004"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tiêu chuẩn chẩn đoán",
+   "en": "diagnostic criteria",
+   "anchor": "diagnostic_criteria",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Không có tiêu chuẩn chẩn đoán rõ ràng cho chứng liệt dạ dày trong bối cảnh bệnh cấp tính. (34816707) Các tiêu chí sau đây có thể cung cấp hướng dẫn chung:",
+     "pmids": [
+      "34816707"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[1] Một số bằng chứng khách quan về sự giãn nở dạ dày, chẳng hạn như:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng thể tích dư lượng dạ dày (đặc biệt là > 500 ml).",
+     "compare": "Elevated gastric residual volume (especially >500 ml)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự giãn nở dạ dày được thấy trên các nghiên cứu X quang (điều này có thể là then chốt ở những bệnh nhân có ống cho ăn có lỗ nhỏ không cho phép đo thể tích dạ dày còn lại)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Biểu hiện lâm sàng, chẳng hạn như:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buồn nôn, nôn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bụng chướng, đau."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không dung nạp thức ăn."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Loại trừ các chẩn đoán thay thế (điều tra nên bao gồm ít nhất một X quang bụng)."
+    }
+   ]
+  },
+  {
+   "title": "Điều trị",
+   "en": "treatment",
+   "anchor": "treatment",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "#1) can thiệp bảo thủ"
+    },
+    {
+     "kind": "s",
+     "text": "ống cho ăn sau môn vị"
+    },
+    {
+     "kind": "li",
+     "text": "Một ống dẫn lưu nhỏ sau khi hạ môn vị có thể cung cấp một giải pháp dứt khoát trong nhiều tuần."
+    },
+    {
+     "kind": "li",
+     "text": "Đây có thể là một cầu nối tối ưu cho đến khi chức năng dạ dày được giải quyết (như thường xảy ra khi giải quyết bệnh tiềm ẩn)."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu khả thi, điều này có lợi thế là nó tránh được tác dụng phụ của thuốc."
+    },
+    {
+     "kind": "li",
+     "text": "Bảo dưỡng cẩn thận là điều cần thiết để tránh làm tắc nghẽn các ống nòng nhỏ này.",
+     "compare": "Careful maintenance is essential to avoid clogging these small-bore tubes."
+    },
+    {
+     "kind": "s",
+     "text": "loại bỏ các nguyên nhân kích động"
+    },
+    {
+     "kind": "li",
+     "text": "Tránh các loại thuốc có vấn đề (được liệt kê ở trên).",
+     "compare": "Avoid problematic medications (listed above ).",
+     "links": [
+      [
+       "gastroparesis",
+       "causes"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm soát đường huyết (gastroparesis có thể được thúc đẩy bởi mức glucose trên ~ 270 mg/dL). (33336872)",
+     "compare": "Glycemic control (gastroparesis may be promoted by glucose levels above ~270 mg/dL). ( 33336872 )",
+     "pmids": [
+      "33336872"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thiamine tiêm tĩnh mạch 100 mg mỗi ngày, nếu thiếu thiamine là có thể (thảo luận thêm về các biểu hiện đường tiêu hóa của thiếu thiamine ở đây:).",
+     "compare": "IV thiamine 100 mg daily, if thiamine deficiency is possible (further discussion of gastrointestinal manifestations of thiamine deficiency here: 📖 ).",
+     "links": [
+      [
+       "wernicke",
+       "gastrointestinal_beriberi"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "công thức cho ăn ống"
+    },
+    {
+     "kind": "li",
+     "text": "Trực giác có vẻ như cho ăn bằng ống tập trung, khối lượng nhỏ hơn sẽ hữu ích. Tuy nhiên, điều này có thể không đúng. Thức ăn dạng ống cô đặc có xu hướng tăng thẩm thấu và nhiều chất béo - cả hai đều làm chậm quá trình làm rỗng dạ dày."
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm TARGET cho thấy bệnh nhân nhận được nhiều thức ăn giàu năng lượng hơn (1,5 kCal/ml) có dư lượng dạ dày lớn hơn và nôn nhiều hơn. Tuy nhiên, bệnh nhân nhận thức ăn đậm đặc hơn cũng nhận được nhiều calo hơn, điều này cũng có thể ảnh hưởng đến điều này. (30346225)",
+     "pmids": [
+      "30346225"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "#2) liệu pháp y tế"
+    },
+    {
+     "kind": "s",
+     "text": "nguyên tắc cơ bản của điều trị y tế"
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị nội khoa bao gồm erythromycin/azithromycin có hoặc không có metoclopramide."
+    },
+    {
+     "kind": "li",
+     "text": "Erythromycin thường được coi là liệu pháp tiền tuyến. Tuy nhiên, erythromycin có thể phối hợp chức năng với metoclopramide nên liệu pháp phối hợp cho chứng đau dạ dày kéo dài là hợp lý."
+    },
+    {
+     "kind": "li",
+     "text": "Điều quan trọng là phải nhận ra rằng tất cả các liệu pháp này đều có tác dụng lên dạ dày và tá tràng đầu gần, vì vậy chúng sẽ thất bại ở những bệnh nhân cũng bị liệt ruột."
+    },
+    {
+     "kind": "li",
+     "text": "Khi đã thiết lập được dung nạp thức ăn trong 24 giờ, bạn nên cân nhắc uống thuốc kích thích. (34816707)",
+     "pmids": [
+      "34816707"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "erythromycin"
+    },
+    {
+     "kind": "li",
+     "text": "Erythromycin kích thích thụ thể motilin ở ruột trước, thúc đẩy làm rỗng dạ dày. Hướng dẫn ESPEN khuyến nghị erythromycin là tác nhân thúc đẩy tiền tuyến trong ICU. (30348463)",
+     "pmids": [
+      "30348463"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hiện tượng nhanh dung nạp thuốc. Một nhược điểm lớn của erythromycin là tác dụng giảm nhanh khi tiếp tục sử dụng do số lượng thụ thể motilin giảm. Vì vậy, erythromycin thường mất hiệu quả sau khoảng ba ngày.",
+     "compare": "Tachyphylaxis : A major drawback of erythromycin is that, over time, its use leads to tachyphylaxis (diminishing efficacy) due to down-regulation of motilin receptors. Thus, erythromycin often becomes ineffective over roughly three days."
+    },
+    {
+     "kind": "li",
+     "text": "Liều là 250 mg IV ba lần mỗi ngày. Truyền dần dần trong ~ 20 phút có thể làm giảm kết quả bất lợi. (30294835, 34816707)",
+     "compare": "The dose is 250 mg IV three times daily . Gradual infusion over ~20 minutes may reduce adverse outcomes. ( 30294835 , 34816707 )",
+     "pmids": [
+      "30294835",
+      "34816707"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định:",
+     "compare": "Contraindications :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ QT kéo dài hoặc tiền sử của Torsade de Pointes."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gây ra nhiều tương tác thuốc-thuốc (chất ức chế P-glycoprotein, CYP1A2 và CYP3A4)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Bệnh nhược cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Tổn thương gan cấp tính."
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng phụ có thể bao gồm hạ huyết áp, đau bụng, buồn nôn, nôn và tiêu chảy. (30855322)",
+     "pmids": [
+      "30855322"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "azithromycin"
+    },
+    {
+     "kind": "li",
+     "text": "250-500 mg IV có thể được sử dụng một đến ba lần mỗi ngày. (36227004, 33336872)",
+     "compare": "250-500 mg IV may be utilized once to three times daily. ( 36227004 , 33336872 )",
+     "pmids": [
+      "36227004",
+      "33336872"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Azithromycin có thể hữu ích trong những trường hợp chống chỉ định erythromycin. Đáng chú ý, azithromycin có tác dụng phụ thuận lợi hơn (ví dụ, không có tác dụng đáng kể đối với khoảng QTc).",
+     "compare": "Azithromycin may be useful in situations where erythromycin is contraindicated. Of note, azithromycin has a more favorable side-effect profile (e.g., no significant effect on QTc intervals)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận về azithromycin ở đây:)",
+     "links": [
+      [
+       "antibiotics",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/antibiotics/#macrolides_(azithromycin,_clarithromycin)"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "metoclopramide"
+    },
+    {
+     "kind": "li",
+     "text": "Có thể phối hợp metoclopramide với erythromycin để tăng hiệu quả (đây có thể là chiến lược hiệu quả nhất). (29720852) Điều trị phối hợp cũng có thể làm giảm nguy cơ giảm nhanh đáp ứng với thuốc (tachyphylaxis). (33336872)",
+     "compare": "Metoclopramide may be used in combination with erythromycin to increase efficacy (potentially the most effective strategy). ( 29720852 ) Combination therapy may also reduce the likelihood of tachyphylaxis. ( 33336872 )",
+     "pmids": [
+      "29720852",
+      "33336872"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận về metoclopramide ở đây:)",
+     "links": [
+      [
+       "antiemetic",
+       "metoclopramide"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "#3) các liệu pháp tiềm năng khác"
+    },
+    {
+     "kind": "s",
+     "text": "ống gastrojejunostomy"
+    },
+    {
+     "kind": "li",
+     "text": "Đây là một ống nuôi dưỡng hậu môn vị bền, qua da. Nó có thể cung cấp dinh dưỡng lâu dài, bền hơn. Trong trường hợp không phổ biến có thể xem xét nuôi dưỡng tĩnh mạch toàn phần (dưới đây), sử dụng ống thông dạ dày-tá tràng thường được ưu tiên hơn."
+    },
+    {
+     "kind": "li",
+     "text": "X quang can thiệp có thể đặt ống thông dạ dày tá tràng kết hợp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một ống đi vào dạ dày và chuyển vào tá tràng - ống này được sử dụng để cho ăn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một nòng khác vẫn nằm trong dạ dày và có thể dùng để thoát khí, giảm áp dạ dày."
+    },
+    {
+     "kind": "s",
+     "text": "tổng dinh dưỡng đường tiêm (TPN)"
+    },
+    {
+     "kind": "li",
+     "text": "Đây là phương thức cuối cùng, chỉ nên được sử dụng nếu tất cả các phương pháp điều trị trên là không thể."
+    },
+    {
+     "kind": "li",
+     "text": "Dinh dưỡng tĩnh mạch toàn phần là một điều trị không mong muốn đối với chứng liệt dạ dày đơn độc. Nếu phần còn lại của ruột hoạt động (ví dụ: ruột non và đại tràng), thì thường nên tiếp cận qua da hoặc phẫu thuật với ruột non và cung cấp thức ăn đường ruột (ví dụ: ống mở dạ dày-tá tràng ở trên)."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "23321763 Reignier J, Mercier E, Le Gouge A, et al. Effect of not monitoring residual gastric volume on risk of ventilator-associated pneumonia in adults receiving mechanical ventilation and early enteral feeding: a randomized controlled trial. JAMA. 2013;309(3):249-256. doi:10.1001/jama.2012.196377 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23321763/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2012.196377"
+    ]
+   ]
+  },
+  {
+   "text": "28818187 Vilz TO, Stoffels B, Strassburg C, Schild HH, Kalff JC. Ileus in Adults. Dtsch Arztebl Int. 2017;114(29-30):508-518. doi:10.3238/arztebl.2017.0508 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28818187/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3238/arztebl.2017.0508"
+    ]
+   ]
+  },
+  {
+   "text": "28828195 Vazquez-Sandoval A, Ghamande S, Surani S. Critically ill patients and gut motility: Are we addressing it?. World J Gastrointest Pharmacol Ther. 2017;8(3):174-179. doi:10.4292/wjgpt.v8.i3.174 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28828195/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4292/wjgpt.v8.i3.174"
+    ]
+   ]
+  },
+  {
+   "text": "29720852 Ladopoulos T, Giannaki M, Alexopoulou C, Proklou A, Pediaditis E, Kondili E. Gastrointestinal dysmotility in critically ill patients. Ann Gastroenterol. 2018;31(3):273-281. doi:10.20524/aog.2018.0250 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29720852/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.20524/aog.2018.0250"
+    ]
+   ]
+  },
+  {
+   "text": "30294835 Deane AM, Chapman MJ, Reintam Blaser A, McClave SA, Emmanuel A. Pathophysiology and Treatment of Gastrointestinal Motility Disorders in the Acutely Ill. Nutr Clin Pract. 2019;34(1):23-36. doi:10.1002/ncp.10199 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30294835/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ncp.10199"
+    ]
+   ]
+  },
+  {
+   "text": "30346225 TARGET Investigators, for the ANZICS Clinical Trials Group, Chapman M, Peake SL, et al. Energy-Dense versus Routine Enteral Nutrition in the Critically Ill. N Engl J Med. 2018;379(19):1823-1834. doi:10.1056/NEJMoa1811687 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30346225/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1811687"
+    ]
+   ]
+  },
+  {
+   "text": "30855322 Plummer MP, Reintam Blaser A, Deane AM. Gut dysmotility in the ICU: diagnosis and therapeutic options. Curr Opin Crit Care. 2019;25(2):138-144. doi:10.1097/MCC.0000000000000581 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30855322/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCC.0000000000000581"
+    ]
+   ]
+  },
+  {
+   "text": "33336872 Rangan V, Ukleja A. Gastroparesis in the Hospital Setting. Nutr Clin Pract. 2021 Feb;36(1):50-66. doi: 10.1002/ncp.10611 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33336872/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ncp.10611"
+    ]
+   ]
+  },
+  {
+   "text": "33354038 Govil D, Pal D. Gastrointestinal Motility Disorders in Critically Ill. Indian J Crit Care Med. 2020 Sep;24(Suppl 4):S179-S182. doi: 10.5005/jp-journals-10071-23614 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33354038/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.5005/jp-journals-10071-23614"
+    ]
+   ]
+  },
+  {
+   "text": "34816707 Stojek M, Jasiński T. Gastroparesis in the intensive care unit. Anaesthesiol Intensive Ther. 2021;53(5):450-455. doi: 10.5114/ait.2021.110959 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34816707/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.5114/ait.2021.110959"
+    ]
+   ]
+  },
+  {
+   "text": "36227004 Salamone S, Liu R, Staller K. Gastrointestinal Dysmotility in Critically Ill Patients: Bridging the Gap Between Evidence and Common Misconceptions. J Clin Gastroenterol. 2023 May-Jun 01;57(5):440-450. doi: 10.1097/MCG.0000000000001772 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36227004/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MCG.0000000000001772"
+    ]
+   ]
+  },
+  {
+   "text": "30348463 Singer P, Blaser AR, Berger MM, Alhazzani W, Calder PC, Casaer MP, Hiesmayr M, Mayer K, Montejo JC, Pichard C, Preiser JC, van Zanten ARH, Oczkowski S, Szczeklik W, Bischoff SC. ESPEN guideline on clinical nutrition in the intensive care unit. Clin Nutr. 2019 Feb;38(1):48-79. doi: 10.1016/j.clnu.2018.08.037 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30348463/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.clnu.2018.08.037"
+    ]
+   ]
+  }
+ ]
+}

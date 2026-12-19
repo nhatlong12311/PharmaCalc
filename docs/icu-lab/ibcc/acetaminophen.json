@@ -1,0 +1,2272 @@
+{
+ "title": "Acetaminophen toxicity",
+ "date": "2025-08-28",
+ "sections": [
+  {
+   "title": "Phân tầng nguy cơ chung",
+   "en": "general risk stratification",
+   "anchor": "general_risk_stratification",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "liều có khả năng gây độc gan"
+    },
+    {
+     "kind": "li",
+     "text": "Ăn cấp tính có khả năng gây độc cho gan: (31786822)",
+     "pmids": [
+      "31786822"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 10 gram ăn vào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 0,2 gram/kg cho bệnh nhân <50 kg."
+    },
+    {
+     "kind": "li",
+     "text": "Uống lâu dài: Lặp đi lặp lại liều điều trị có thể gây độc tính, ngay cả ở liều lượng không đáng kể trên liều khuyến cáo. (37436926)",
+     "compare": "Chronic ingestion : Repeated supratherapeutic dosing can cause toxicity, even at doses that aren’t substantially above recommended dosing. ( 37436926 )",
+     "pmids": [
+      "37436926"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Liều độc hại khác nhau giữa các bệnh nhân, dựa trên các yếu tố nguy cơ được thảo luận dưới đây. (29605069, 34053705)",
+     "pmids": [
+      "29605069",
+      "34053705"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "ăn phải nguy cơ cao (hay còn gọi là lớn)"
+    },
+    {
+     "kind": "li",
+     "text": "Uống có nguy cơ cao được định nghĩa là một trong những điều sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 30 gram ăn vào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(> 0,5 gram/kg đối với bệnh nhân < 60 kg theo một số tác giả)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức acetaminophen trên 300 dòng trên biểu đồ Rumack-Matthew.",
+     "links": [
+      [
+       "acetaminophen",
+       "Rumack-Matthew_Nomogram"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Việc nhận biết một nguy cơ cao khi ăn là rất cần thiết, vì điều này có thể không đáp ứng với liều acetylcystein tiêu chuẩn. Một phác đồ điều trị cụ thể có thể được yêu cầu (như thảo luận thêm dưới đây).",
+     "links": [
+      [
+       "acetaminophen",
+       "high-risk_(aka_massive)_acetaminophen_poisoning"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "yếu tố làm tăng nguy cơ ngộ độc acetaminophen"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Giảm khả năng gan cho glucuronidation:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh Gilbert."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Zidovudine."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Trimethoprim/sulfamethoxazole."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Cuộn cảm của CYP2E1 (tăng chuyển hóa acetaminophen thành NAPQI độc hại):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Isoniazid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rifampicin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenobarbital."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Carbamazepine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Uống rượu mãn tính."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Sự suy giảm gan của glutathione:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Uống rượu mãn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng acetaminophen mạn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh gan mạn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy dinh dưỡng.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/12/apapmet.jpg?resize=500%2C424&ssl=1",
+       "number": 1,
+       "width": 500,
+       "height": 424
+      }
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Đánh giá người bệnh",
+   "en": "patient evaluation",
+   "anchor": "patient_evaluation",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "yếu tố lịch sử"
+    },
+    {
+     "kind": "li",
+     "text": "Lịch sử uống:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xây dựng (phát hành ngay lập tức hoặc mở rộng)?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian?"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Uống một lần?"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ăn nhiều lần/mãn tính?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc gây ngủ?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Uống acetaminophen mãn tính?"
+    },
+    {
+     "kind": "li",
+     "text": "Tiền sử không đáng tin cậy hoặc không chính xác nếu có bất kỳ điều nào sau đây: (37552484)",
+     "pmids": [
+      "37552484"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có đủ chi tiết để xác định liều lượng và thời gian."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có những phát biểu mâu thuẫn nhau."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có các triệu chứng, dấu hiệu hoặc giá trị xét nghiệm không phù hợp với tiền sử."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nghi ngờ, bệnh sử nên được xem là không đáng tin cậy."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố quan trọng khác của lịch sử:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các loại thuốc khác mà bệnh nhân đang dùng?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử bệnh gan?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng rượu mãn tính?"
+    },
+    {
+     "kind": "s",
+     "text": "xét nghiệm thích hợp"
+    },
+    {
+     "kind": "li",
+     "text": "Lactate có thể tăng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm toan lactic khởi phát sớm sau khi ăn nhiều (trong vòng 24 giờ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm toan lactic khởi phát sau đó do suy gan (> 48 giờ sau khi uống)."
+    },
+    {
+     "kind": "li",
+     "text": "Mức acetaminophen:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng bilirubin máu rõ rệt (> 10 mg/dL) có thể gây ra nồng độ acetaminophen dương tính giả, thường ở mức thấp (0-30 ug/ml). (29605069) Bilirubin tăng trong khoảng này thường không phải do acetaminophen, vì vậy các nguyên nhân khác gây tổn thương gan nên được xem xét.",
+     "compare": "Marked hyperbilirubinemia (>10 mg/dL) may cause a false-positive acetaminophen level, usually in the low range (0-30 ug/ml). ( 29605069 ) Bilirubin elevation in this range usually isn’t due to acetaminophen, so other causes of liver injury should be considered.",
+     "pmids": [
+      "29605069"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "AST, ALT:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian: Nói chung, AST/ALT không tăng cho đến sau khoảng một ngày. Sau khi ăn nhiều, AST/ALT có thể tăng sớm (sau > 8 giờ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tỷ lệ: Tỷ lệ ALT: AST ban đầu thường là 1: 1. Tuy nhiên, ALT giảm chậm hơn AST, do đó tỷ lệ AST: ALT < 0,4 cho thấy aminotransferase đã đạt đỉnh và đang giảm. (37436926)",
+     "pmids": [
+      "37436926"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ lớn: Độc tính gan đáng kể thường được xác định theo AST hoặc ALT > 1.000 IU/L (trong trường hợp nặng, mức độ có thể tăng lên > 10.000). (37436926)",
+     "compare": "Magnitude : Significant hepatotoxicity is often defined in terms of AST or ALT >1,000 IU/L (in severe cases, levels may increase to >10,000). ( 37436926 )",
+     "pmids": [
+      "37436926"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "INR :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng INR phản ánh suy gan tổng hợp. Điều này chậm hơn độ cao AST/ALT."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bản thân Acetylcystein có thể gây ra một số kéo dài INR."
+    },
+    {
+     "kind": "li",
+     "text": "(ALT) (Acetaminophen) sản phẩm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó có thể hữu ích để dự đoán độc tính gan, đặc biệt là sau khi ăn mãn tính hoặc nhập viện muộn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 10.000 mcg/ml x IU/L có liên quan chặt chẽ với độc tính gan.",
+     "compare": ">10,000 mcg/ml x IU/L is strongly associated with hepatotoxicity."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "< 1.500 mcg/ml x IU/L rất có thể liên quan đến độc tính gan. (26175095)",
+     "compare": "<1,500 mcg/ml x IU/L is very likely to be associated with hepatotoxicity. ( 26175095 )",
+     "pmids": [
+      "26175095"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Biểu đồ Rumack–Matthew",
+   "en": "Rumack-Matthew Nomogram",
+   "anchor": "Rumack-Matthew_Nomogram",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "điều kiện tiên quyết để sử dụng Rumack-Matthew Nomogram"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Tiền sử đáng tin cậy (thảo luận ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Ăn cấp tính (được định nghĩa là ăn trong khoảng thời gian <24 giờ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "\"Thời gian kể từ khi uống\" được định nghĩa là thời gian kể từ khi kết thúc thời gian uống."
+    },
+    {
+     "kind": "s",
+     "text": "gây nhiễu nomogram tiềm năng"
+    },
+    {
+     "kind": "li",
+     "text": "Tiền sử không chính xác về thời gian nhiễm độc."
+    },
+    {
+     "kind": "li",
+     "text": "Uống trong khoảng thời gian > 24 giờ (bao gồm cả sử dụng acetaminophen mãn tính). (31786822)",
+     "pmids": [
+      "31786822"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Biểu hiện muộn (> 24 giờ sau khi uống)."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố làm tăng nguy cơ ngộ độc acetaminophen:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiện rượu mãn tính (không nhiễm độc rượu cấp tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy dinh dưỡng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc làm tăng độc tính acetaminophen:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "INH."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Rifampin."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phenobarbital."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Carbamazepine."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Trimethoprim-sulfamethoxazole."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Zidovudine."
+    },
+    {
+     "kind": "li",
+     "text": "Dược động học thay đổi (được thảo luận thêm trong phần dưới đây):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chế phẩm acetaminophen phóng thích kéo dài."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Làm rỗng dạ dày chậm (ví dụ, opioid, gastroparesis).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/10/nomogram3.jpg?resize=600%2C908&ssl=1",
+       "number": 2,
+       "width": 600,
+       "height": 908
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "giải thích của nomogram"
+    },
+    {
+     "kind": "li",
+     "text": "Trên đường điều trị (150 ug/mL trong 4 giờ) cho thấy nguy cơ suy gan, đảm bảo điều trị bằng acetylcystein.",
+     "compare": "Above the treatment line (150 ug/mL at 4 hours) indicates a risk of hepatic failure, warranting acetylcysteine therapy."
+    },
+    {
+     "kind": "li",
+     "text": "Trên mức nguy cơ cao (300 ug/mL trong 4 giờ) cho thấy nguy cơ suy gan cao (\"uống nhiều\"), có thể cần điều trị tích cực hơn (thảo luận dưới đây).",
+     "compare": "Above the high-risk line (300 ug/mL at 4 hours) indicates a high risk of liver failure (“massive ingestion”), which may warrant even more aggressive therapy (discussed below ).",
+     "links": [
+      [
+       "acetaminophen",
+       "high-risk_(aka_massive)_acetaminophen_poisoning"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tiếp cận trường hợp uống quá liều cấp (<24 giờ)",
+   "en": "approach to acute (<24 hour) ingestion",
+   "anchor": "approach_to_acute_(<24_hour)_ingestion",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "xem xét hai tình huống đặc biệt"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Viên nén phóng thích mở rộng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nồng độ acetaminophen cao hơn đường điều trị, điều trị được chỉ định.",
+     "compare": "If the acetaminophen level is above the treatment line, treatment is indicated."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nồng độ acetaminophen được rút ra 4-12 giờ sau khi uống và dưới đường điều trị nhưng trên 10 ug/mL, cần đo lại 4-6 giờ sau lần đo đầu tiên. (37552484)",
+     "compare": "If the acetaminophen level is drawn 4-12 hours after ingestion and is below the treatment line but above 10 ug/mL, it should be measured again 4-6 hours after the first measurement. ( 37552484 )",
+     "pmids": [
+      "37552484"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Viên nén giải phóng biến đổi có lưu hành ở các nước ngoài Hoa Kỳ. Dạng viên này gây nhiều khó khăn hơn và tác dụng khó dự đoán hơn. Tham khảo ý kiến bác sĩ chuyên khoa độc chất."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Đồng hóa với một tác nhân opioid hoặc kháng cholinergic:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nồng độ acetaminophen cao hơn đường điều trị, điều trị được chỉ định.",
+     "compare": "If the acetaminophen level is above the treatment line, treatment is indicated."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nồng độ acetaminophen đầu tiên ở 4-24 giờ <10 ug/mL: Không cần đo thêm, không cần điều trị.",
+     "compare": "If the first acetaminophen level at 4-24 hours is <10 ug/mL : No further measurement is required, no treatment is needed."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nồng độ acetaminophen đầu tiên ở 4-24 giờ là > 10 ug/mL nhưng dưới đường điều trị: Nên đo lại 4-6 giờ sau lần đo đầu tiên. (37552484)",
+     "compare": "If the first acetaminophen level at 4-24 hours is >10 ug/mL but below the treatment line : Another measurement should be taken 4-6 hours after the first measurement. ( 37552484 )",
+     "pmids": [
+      "37552484"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "phương pháp tiêu chuẩn cho ăn cấp tính"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này được thể hiện trong biểu đồ dòng chảy dưới đây."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu nồng độ acetaminophen được rút ra <4 giờ sau khi uống: Nồng độ không thể phát hiện sau >2 giờ thường loại trừ việc uống đáng kể, nhưng nên tham khảo ý kiến của trung tâm độc chất hoặc tư vấn độc chất. (37552484) Nếu nghi ngờ, hãy lặp lại một mức sau hơn 4 giờ sau khi uống.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/10/acej1.jpg?resize=700%2C432&ssl=1",
+       "number": 3,
+       "width": 700,
+       "height": 432
+      }
+     ],
+     "pmids": [
+      "37552484"
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "PI = Sau khi uống. SDAC = Than hoạt tính một liều. ED = Khoa cấp cứu. CMP = Bảng chuyển hóa hoàn chỉnh."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tiếp cận trường hợp uống vượt liều điều trị nhiều lần",
+   "en": "approach to repeated supratherapeutic ingestion",
+   "anchor": "approach_to_repeated_supratherapeutic_ingestion",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Uống nhiều lần trong quá trình điều trị được định nghĩa là uống nhiều lần trong khoảng thời gian > 24 giờ (bao gồm uống acetaminophen cấp tính trên mạn tính)."
+    },
+    {
+     "kind": "li",
+     "text": "Vô tình uống quá liều điều trị nhiều lần có thể đặc biệt nguy hiểm vì làm cạn kiệt dần dự trữ glutathione ở gan trong giai đoạn bán cấp. Trong bối cảnh nghiện rượu, uống acetaminophen mãn tính có thể gây độc tính ở liều an toàn (\"hội chứng rượu-tylenol\").",
+     "compare": "Repeated inadvertent ingestion of supratherapeutic doses may be especially dangerous , due to subacute depletion of hepatic glutathione stores. In the context of alcoholism, chronic acetaminophen ingestion can cause toxicity at doses that are generally safe (“alcohol-tylenol syndrome”)."
+    },
+    {
+     "kind": "li",
+     "text": "Biểu đồ không áp dụng cho mẫu này của việc uống; sử dụng bảng luồng dưới đây:",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/10/acej4.jpg?resize=550%2C610&ssl=1",
+       "number": 4,
+       "width": 550,
+       "height": 610
+      }
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Than hoạt tính",
+   "en": "activated charcoal",
+   "anchor": "activated_charcoal",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Chống chỉ định và liều lượng than hoạt tính được thảo luận ở đây.",
+     "compare": "Contraindications and dosing of activated charcoal is discussed here .",
+     "links": [
+      [
+       "tox",
+       "single_dose_activated_charcoal"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định than hoạt tính trong ngộ độc acetaminophen"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Uống Acetaminophen trong vòng <4 giờ. (Có, một cửa sổ bốn giờ được khuyến cáo trong hướng dẫn 2023.) (37552484)",
+     "pmids": [
+      "37552484"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[2] Ăn phải nguy cơ cao (hay còn gọi là lớn):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Than hoạt tính cung cấp lợi ích lớn nhất cho bệnh nhân ngộ độc acetaminophen, bởi vì điều này có thể không nhất thiết phải được đối phó dễ dàng với acetylcystein. (25133498)",
+     "pmids": [
+      "25133498"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn đề nghị xem xét than hoạt tính cho ăn nhiều > 4 giờ trước đó, do sự hấp thụ kéo dài. (37552484)",
+     "pmids": [
+      "37552484"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[3] Công thức phát hành bền vững:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hướng dẫn nêu rõ rằng than có thể hữu ích ngay cả sau 4 giờ nếu \"có bằng chứng về sự hấp thụ liên tục, ví dụ, nồng độ acetaminophen tăng lên\". (37552484)",
+     "pmids": [
+      "37552484"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với một lần uống vượt quá bốn giờ trước, có thể hợp lý khi cho than hoạt tính theo kinh nghiệm (đặc biệt nếu có thời gian quay vòng chậm trên mức acetaminophen nối tiếp)."
+    }
+   ]
+  },
+  {
+   "title": "Acetylcysteine",
+   "en": "acetylcysteine",
+   "anchor": "acetylcysteine",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "chống chỉ định, tương tác thuốc, tác dụng phụ",
+     "compare": "contraindications, drug interactions, side effects"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Không có chống chỉ định tuyệt đối khi sử dụng acetylcystein trong ngộ độc acetaminophen.",
+     "compare": "There are no absolute contraindications for using acetylcysteine in acetaminophen intoxication."
+    },
+    {
+     "kind": "li",
+     "text": "Mang thai KHÔNG phải là chống chỉ định.",
+     "compare": "Pregnancy is NOT a contraindication."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetaminophen có nguy cơ suy gan cho cả mẹ và thai nhi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetylcysteine an toàn và có lợi trong thai kỳ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetylcysteine đường tĩnh mạch có thể đặc biệt được ưu tiên hơn vì nó đạt được nồng độ thuốc trong huyết thanh cao hơn và tránh nôn (tất nhiên, acetylcysteine đường tĩnh mạch thường là lựa chọn điều trị được lựa chọn bất kể tình trạng thai nghén)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong một nghiên cứu quan sát tiến cứu ở phụ nữ mang thai, việc trì hoãn điều trị bằng acetylcystein có liên quan đến tăng nguy cơ sẩy thai và tử vong thai nhi. (2748061)",
+     "pmids": [
+      "2748061"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Phản ứng quá mẫn trước đây với N-acetylcystein KHÔNG phải là chống chỉ định:",
+     "compare": "Previous hypersensitivity reaction to N-acetylcysteine is NOT a contraindication:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phản ứng với N-acetylcysteine là phản ứng phản vệ (không phải phản vệ qua trung gian IgE). (Bateman et al., 29423816)",
+     "resources": [
+      [
+       "Bateman et al.",
+       "https://journals.sagepub.com/doi/10.1177/096032718400300504"
+      ]
+     ],
+     "pmids": [
+      "29423816"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "N-acetylcystein có thể được sử dụng ở những bệnh nhân có tiền sử phản ứng phản vệ (mặc dù có thể khôn ngoan khi bắt đầu truyền với liều thấp hơn và điều trị trước bằng thuốc kháng histamine). Cách tiếp cận phản ứng phản vệ do N-acetylcystein được thảo luận thêm dưới đây.",
+     "compare": "N-acetylcysteine can be used in patients with a history of anaphylactoid reactions (although it may be wise to initiate the infusion at a lower dose and pre-treat with antihistamines). The approach to anaphylactoid reactions due to N-acetylcysteine is discussed further below."
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Nitroglycerine: có thể làm tăng tác dụng, gây hạ huyết áp."
+    },
+    {
+     "kind": "li",
+     "text": "(Than hoạt tính: làm giảm sự hấp thụ ruột nếu được đưa vào ruột.)"
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Phản ứng phản vệ (thảo luận trong phần ngay dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ huyết áp (có thể gây giãn mạch thông qua điều chế oxit nitric)."
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải dịch (bao gồm hạ natri máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy giảm kết tập tiểu cầu (có thể thúc đẩy chảy máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Tan máu và phù não có thể là kết quả của liều lượng cực cao (thường là do sai sót của thuốc).",
+     "compare": "Hemolysis and cerebral edema may result from extremely high dosing (usually due to medication errors)."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng phụ: phản ứng phản vệ từ acetylcysteine đường tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng nhanh acetylcystein có thể gây phản ứng phản vệ. Điều này liên quan đến việc giải phóng histamine do tác động trực tiếp của thuốc (không phải phản ứng dị ứng qua trung gian IgE)."
+    },
+    {
+     "kind": "li",
+     "text": "Phản ứng phản vệ là không phổ biến (đặc biệt nếu liều ban đầu được truyền chậm hơn, hơn 60 phút). Khi chúng xảy ra, chúng thường nhẹ (chỉ liên quan đến da). Chúng luôn xảy ra trong vòng sáu giờ kể từ khi bắt đầu dùng acetylcystein, thường là trong hai giờ đầu tiên. (29423816)",
+     "compare": "Anaphylactoid reactions are uncommon (especially if the initial dose is infused more slowly, over 60 minutes). When they do occur, they are usually mild (involving the skin only). They invariably occur within six hours of initiation of acetylcysteine, most often within the first two hours. ( 29423816 )",
+     "pmids": [
+      "29423816"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị có thể như sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng duy nhất là đỏ bừng mặt; tiếp tục dùng acetylcystein và theo dõi cẩn thận bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mề đay: Diphenhydramine đường tĩnh mạch 1 mg/kg, xem xét một steroid, tiếp tục acetylcysteine.",
+     "compare": "Urticaria: IV diphenhydramine 1 mg/kg, consider a steroid, continue acetylcysteine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phù mạch: Diphenhydramine tĩnh mạch 1 mg/kg, steroid, tạm ngừng acetylcysteine trong một giờ.",
+     "compare": "Angioedema: IV diphenhydramine 1 mg/kg, steroid, hold acetylcysteine for one hour."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Triệu chứng hô hấp hoặc hạ huyết áp: Diphenhydramine đường tĩnh mạch 1 mg/kg, steroid, tạm ngừng acetylcysteine trong một giờ, epinephrine (tiêm bắp hoặc tiêm truyền).",
+     "compare": "Respiratory symptoms or hypotension: IV diphenhydramine 1 mg/kg, steroid, hold acetylcysteine for one hour, epinephrine (intramuscular bolus or infusion)."
+    },
+    {
+     "kind": "li",
+     "text": "Những phản ứng này không phải là phản ứng dị ứng. Acetylcystein có thể được tiếp tục hoặc tiếp tục (có lẽ với tốc độ thấp hơn ban đầu). Suy gan đã được báo cáo khi ngừng sử dụng acetylcystein không phù hợp do sợ \"dị ứng\" không phù hợp. (17046490) Đừng làm thế.",
+     "pmids": [
+      "17046490"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Sợ phản ứng phản vệ không nên hạn chế việc sử dụng acetylcysteine đường tĩnh mạch. Những phản ứng này không phổ biến, nhẹ và có thể điều trị được. Trong một nghiên cứu liên quan đến 6.455 đợt điều trị acetylcystein, dường như không có bất kỳ tác hại nghiêm trọng nào từ phản ứng phản vệ (ví dụ: tử vong). (29423816)",
+     "pmids": [
+      "29423816"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "chỉ định, lợi thế"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Nghi ngờ/đã biết ngộ độc acetaminophen (thảo luận ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Suy gan (bao gồm suy gan không acetaminophen)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Nó có thể có hiệu quả trong việc ngăn chặn sự phát triển của dung nạp nitrat. (Paw & Shulman 2025)"
+    },
+    {
+     "kind": "s",
+     "anchor": "whentostop",
+     "text": "liều lượng (& khi dừng lại)",
+     "compare": "dosing (& when to stop)"
+    },
+    {
+     "kind": "s",
+     "text": "Acetylcystein đường tĩnh mạch cho độc tính acetaminophen: Liều chuẩn",
+     "compare": "IV acetylcysteine for acetaminophen toxicity: Standard dosing"
+    },
+    {
+     "kind": "li",
+     "text": "Phác đồ IV 24 giờ thường được sử dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cực kỳ an toàn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhanh hơn và dễ dàng hơn về mặt hậu cần so với phác đồ uống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó hiếm khi có thể gây ra phản ứng phản vệ, với sự giải phóng histamine do tác động trực tiếp của thuốc. Tuy nhiên, đây không phải là vấn đề lớn (xem thêm ở phần dưới)."
+    },
+    {
+     "kind": "li",
+     "text": "Phác đồ liều chuẩn:",
+     "compare": "Standard dosing regimen :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể được tính ở đây (mặc dù nhiều bệnh viện cũng có một giao thức trên máy tính cho mục đích này).",
+     "resources": [
+      [
+       "acetadote.com",
+       "https://acetadote.com/dosecalc.php"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Truyền 1st = 150 mg/kg trong 60 phút.",
+     "compare": "1st infusion = 150 mg/kg over 60 minutes."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Truyền lần 2 = 50 mg/kg trong 4 giờ.",
+     "compare": "2nd infusion = 50 mg/kg over 4 hours."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Truyền lần 3 = 100 mg/kg trong 16 giờ.",
+     "compare": "3rd infusion = 100 mg/kg over 16 hours."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiếp tục lặp lại truyền lần thứ 3 cho đến khi đáp ứng các tiêu chí dừng (thảo luận dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng giao thức dùng thuốc tiêu chuẩn tại trung tâm của bạn. Có một số biến thể, ví dụ, hướng dẫn ở Úc và New Zealand khuyến nghị phác đồ hai túi được sắp xếp hợp lý (200 mg/kg trong 4 giờ, tiếp theo là 100 mg/kg trong 16 giờ). (31786822) Để tránh sai sót về liều lượng, chỉ cần sử dụng phác đồ mà hiệu thuốc quen thuộc.",
+     "compare": "Use the standard dosing protocol at your center . There are some variations, for example, guidelines in Australia and New Zealand recommend a streamlined two-bag regimen (200 mg/kg over 4 hours, followed by 100 mg/kg over 16 hours). ( 31786822 ) To avoid dosing errors, simply use the regimen your pharmacy is familiar with.",
+     "pmids": [
+      "31786822"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Béo phì: Tăng liều ở mức 100 kg thể trọng. (37552484)",
+     "pmids": [
+      "37552484"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Liều chuẩn của acetylcysteine có thể thất bại đối với bệnh nhân uống acetaminophen lớn.",
+     "links": [
+      [
+       "acetaminophen",
+       "high-risk_(aka_massive)_acetaminophen_poisoning"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Acetylcystein liều cao cho quá liều acetaminophen nguy cơ cao (lớn)",
+     "compare": "High-dose acetylcysteine for high-risk (massive) acetaminophen overdose"
+    },
+    {
+     "kind": "li",
+     "text": "Lý do sử dụng acetylcystein liều cao:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Bằng chứng cho thấy liều acetylcystein tiêu chuẩn có thể không đủ trong bối cảnh ngộ độc hàng loạt. Xét về mặt khoa học cơ bản, acetylcysteine trung hòa NAPQI theo tỷ lệ mol 1:1, vì vậy nên tăng liều acetylcysteine tỷ lệ thuận với lượng acetaminophen."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Nếu sử dụng lọc máu, điều này sẽ loại bỏ acetylcystein, do đó làm trầm trọng thêm sự không phù hợp giữa liều acetylcystein so với mức NAPQI. Lọc máu ngắt quãng có thể loại bỏ tới 50% acetylcystein. (25133498)",
+     "pmids": [
+      "25133498"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hướng dẫn khuyến cáo liều ít nhất 12,5 mg/kg/giờ trong khi chạy thận nhân tạo. (37552484)",
+     "compare": "Guidelines recommend a dose of at least 12.5 mg/kg/hour during hemodialysis. ( 37552484 )",
+     "pmids": [
+      "37552484"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ của acetylcystein liều cao"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Báo cáo trường hợp mô tả độc tính (bao gồm tan máu và phù não) sau khi dùng sai liều dẫn đến sử dụng quá nhiều acetylcystein (ví dụ: tăng gấp 5 lần liều đầu tiên hoặc tăng gấp 10 lần liều duy trì). (25767408, 21970774)",
+     "compare": "Case reports describe toxicity (including hemolysis and cerebral edema) following dosing errors resulting in excessive administration of acetylcysteine (e.g., 5-fold increase in the first dose, or 10-fold increase in the maintenance doses). ( 25767408 , 21970774 )",
+     "pmids": [
+      "25767408",
+      "21970774"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Do đó, độc tính từ acetylcysteine là rõ ràng có thể. Báo cáo trường hợp mô tả độc tính trong bối cảnh sai sót liều nghiêm trọng. Cho dù độc tính có thể xảy ra ở liều thấp hơn một chút vẫn chưa được biết.",
+     "compare": "Toxicity from acetylcysteine is therefore clearly possible . Case reports describe toxicity in the context of egregious dosing errors. Whether toxicity might occur at somewhat lower doses is unknown."
+    },
+    {
+     "kind": "li",
+     "text": "Một cách tiếp cận với liều acetylcystein gần đây đã được Hendrickson đề xuất năm 2019. (30777470)",
+     "compare": "One approach to acetylcysteine dosing was recently proposed by Hendrickson 2019. ( 30777470 )",
+     "pmids": [
+      "30777470"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều acetylcystein thứ nhất và thứ hai được giữ nguyên, nhưng tốc độ truyền của liều thứ ba tăng tỷ lệ thuận với mức độ nghiêm trọng của nhiễm độc."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ngộ độc trên 600 dòng (dòng màu tím dưới đây): liều thứ ba 25 mg/kg/giờ (bốn lần liều tiêu chuẩn).",
+     "compare": "Intoxications over the 600 line (purple line below): third dose of 25 mg/kg/hr (quadruple the standard dose)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ngộ độc trên dòng 450 (dòng màu xanh lá cây dưới đây): liều thứ ba là 18,75 mg/kg/giờ (gấp ba liều tiêu chuẩn).",
+     "compare": "Intoxications over the 450 line (green line below): third dose of 18.75 mg/kg/hr (triple the standard dose)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Ngộ độc trên 300 dòng (dòng màu đỏ dưới đây): liều thứ ba 12,5 mg/kg/giờ (gấp đôi liều tiêu chuẩn).",
+     "compare": "Intoxications over the 300 line (red line below): third dose of 12.5 mg/kg/hr (double the standard dose)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân chạy thận nhân tạo, cân nhắc tăng gấp đôi liều acetylcystein so với liều bạn sẽ sử dụng (nhưng không tăng liều cao hơn 25 mg/kg/giờ).",
+     "compare": "For patients on hemodialysis, consider doubling the acetylcysteine dose compared to what you would otherwise use (but don’t increase it any higher than 25 mg/kg/hr)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuật toán này chưa được xác nhận trong tương lai, vì vậy hãy xem xét thảo luận về trường hợp này với cơ quan kiểm soát chất độc hoặc bác sĩ chuyên khoa độc chất tại địa phương. Việc thực hành tăng gấp đôi tốc độ truyền dịch ngày càng được chấp nhận, nhưng tăng gấp ba hoặc tăng gấp bốn liều vẫn còn nhiều tranh cãi. (34053705)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/12/hdnac.jpg?resize=750%2C383&ssl=1",
+       "number": 5,
+       "width": 750,
+       "height": 383
+      },
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/12/prescott.jpg?resize=750%2C142&ssl=1",
+       "number": 6,
+       "width": 750,
+       "height": 142
+      }
+     ],
+     "pmids": [
+      "34053705"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "khi nào nên ngừng acetylcysteine"
+    },
+    {
+     "kind": "li",
+     "text": "Tiếp tục truyền acetylcystein cho đến khi đáp ứng các tiêu chí dừng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thất bại điều trị đã được báo cáo nếu ngừng acetylcystein sớm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền acetaminophen được tiếp tục bằng cách lặp lại liều truyền tĩnh mạch cuối cùng trong quy trình (ví dụ: 100 mg/kg truyền trong 16 giờ lặp lại).",
+     "compare": "The acetaminophen infusion is continued by repeating the last IV infusion dose in the protocol (e.g., 100 mg/kg infused over 16 hours on repeat)."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chí dừng yêu cầu phải có đầy đủ các nội dung sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Nồng độ Acetaminophen < 10 mg/L.",
+     "compare": "[1] Acetaminophen level is <10 mg/L."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] INR <2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] AST/ALT đáp ứng một trong các tiêu chí sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[i] Bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[ii] Giá trị cơ bản của người bệnh đó."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[iii] Giá trị đỉnh giảm > 25-50%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(Lưu ý rằng sự biến động nhỏ của ALT (ví dụ: +/- 20 U/L hoặc +/- 10%) là phổ biến và không nhất thiết cho thấy nhu cầu acetylcysteine đang diễn ra, đặc biệt nếu mức ALT thấp). (31786822)",
+     "compare": "(Note that small fluctuations in ALT (e.g., +/- 20 U/L or +/- 10%) are common and don’t necessarily indicate the need for ongoing acetylcysteine, especially if the ALT level is low). ( 31786822 )",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/10/acej3.jpg?resize=550%2C636&ssl=1",
+       "number": 7,
+       "width": 550,
+       "height": 636
+      }
+     ],
+     "pmids": [
+      "31786822"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý"
+    },
+    {
+     "kind": "li",
+     "text": "Tính chất hóa học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng phân tử: 163 g/mol.",
+     "compare": "Molecular weight: 163 g/mol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LogP: -2,8 (đặc biệt ưa nước)."
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PO: Hấp thu nhanh với sinh khả dụng thấp (4-10%) do chuyển hóa lần đầu. Tuy nhiên, nếu mục đích của thuốc là được gan hấp thu, thì chuyển hóa lần đầu có thể không liên quan (thuốc vẫn được chuyển hóa thành glutathione gan, đó là điều quan trọng). Than hoạt tính có thể cản trở sự hấp thụ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "⚠ Tuyến PO không được khuyến khích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IV: 100% sinh khả dụng; ưa thích để tránh nôn, vấn đề hấp thụ, và mùi khủng khiếp.",
+     "compare": "IV: 100% bioavailability; preferred to avoid emesis, absorption issues, and horrible smell."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên kết protein ở mức độ vừa phải."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vd là ~ 0,5 L/kg (khối lượng ngoại bào)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạn chế sự xâm nhập của não và tủy sống."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "N-acetylcystein được khử acetyl thành cysteine trong gan và nội mô mạch máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cysteine là một axit amin có thể được sử dụng theo nhiều cách khác nhau. Một con đường sử dụng cysteine là chuyển đổi thành glutathione."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ 3-22% được bài tiết dưới dạng không đổi qua nước tiểu (~30% độ thanh thải xảy ra ở thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nửa đời là 5-18 giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời & thời gian tác dụng:"
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Ngộ độc acetaminophen nguy cơ cao (quá liều rất lớn)",
+   "en": "high-risk (aka massive) acetaminophen poisoning",
+   "anchor": "high-risk_(aka_massive)_acetaminophen_poisoning",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "định nghĩa ngộ độc nguy cơ cao (lớn)"
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chuẩn cho việc uống acetaminophen lớn hoặc nguy cơ cao được thảo luận ở trên."
+    },
+    {
+     "kind": "s",
+     "text": "biểu hiện lâm sàng của ngộ độc nguy cơ cao (lớn)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân phát triển rối loạn chức năng ty thể rất sớm (thường trong vòng < 12 giờ sau khi ăn), trước khi xảy ra tổn thương gan."
+    },
+    {
+     "kind": "li",
+     "text": "Biểu hiện lâm sàng có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm toan lactic sớm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi trạng thái tâm thần."
+    },
+    {
+     "kind": "s",
+     "text": "xử trí ngộ độc nguy cơ cao (lớn)"
+    },
+    {
+     "kind": "s",
+     "text": "[#1/4] than hoạt tính"
+    },
+    {
+     "kind": "li",
+     "text": "Than hoạt tính nên được xem xét mạnh mẽ, thậm chí sau bốn giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Than hoạt tính trong ngộ độc acetaminophen nguy cơ cao được thảo luận thêm ở trên.",
+     "links": [
+      [
+       "acetaminophen",
+       "activated_charcoal"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#2/4] acetylcystein liều cao"
+    },
+    {
+     "kind": "li",
+     "text": "Nên sử dụng liều cao hơn so với quy trình thông thường."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này sẽ được thảo luận thêm trong phần trên."
+    },
+    {
+     "kind": "s",
+     "text": "[#3/4] fomepizole"
+    },
+    {
+     "kind": "li",
+     "text": "Fomepizole có chức năng ức chế CYP2E1, ngăn ngừa sự hình thành các chất chuyển hóa acetaminophen độc hại (xem hình dưới đây). Fomepizole đã cho thấy lợi ích cơ học trong mô hình động vật và con người (bao gồm một nghiên cứu liên quan đến các tình nguyện viên khỏe mạnh được thử thách với acetaminophen, trong đó nó làm giảm sự tạo ra các chất chuyển hóa độc hại). (31768936, 29739258)",
+     "pmids": [
+      "31768936",
+      "29739258"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Fomepizole thường được coi là an toàn; nhược điểm chính là chi phí của nó."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định chính xác cho fomepizole vẫn chưa được biết. Đối với việc uống acetaminophen có nguy cơ cao, fomepizole có ý nghĩa. Những trường hợp này thường được quản lý kết hợp với bác sĩ chuyên khoa độc chất (ví dụ, kiểm soát độc)."
+    },
+    {
+     "kind": "li",
+     "text": "Khi sử dụng, phác đồ liều lượng giống như trong điều trị rượu độc (15 mg/kg IV trong 30 phút nạp liều, tiếp theo là 10 mg/kg q12 giờ trong 48 giờ hoặc cho đến khi nồng độ acetaminophen giảm).",
+     "compare": "When used, the dosing regimen is the same as in the treatment for toxic alcohols (15 mg/kg IV over 30 minutes loading dose, followed by 10 mg/kg q12 hours for 48 hours or until the acetaminophen level has decreased).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/12/apapmet.jpg?resize=300%2C254&ssl=1",
+       "number": 8,
+       "width": 300,
+       "height": 254
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#4/4] chạy thận nhân tạo"
+    },
+    {
+     "kind": "li",
+     "text": "Lọc máu có thể loại bỏ cả acetaminophen và các chất chuyển hóa độc hại (NAPQI). Điều này có thể có lợi trong trường hợp ngộ độc nặng, trong đó acetylcystein có thể không hiệu quả."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định lọc máu dựa trên hướng dẫn của EXTRIP được hiển thị dưới đây (lưu ý rằng \"ECTR\" = lọc máu). (25133498)",
+     "pmids": [
+      "25133498"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Lọc máu không phải là một thay thế cho acetylcystein. Trên thực tế, bệnh nhân được lọc máu cần liều acetylcysteine cao hơn (ví dụ, tăng gấp đôi liều ở bệnh nhân chạy thận nhân tạo không liên tục). (34053705)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/12/extripapa.jpg?resize=750%2C364&ssl=1",
+       "number": 9,
+       "width": 750,
+       "height": 364
+      }
+     ],
+     "pmids": [
+      "34053705"
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Diễn tiến lâm sàng",
+   "en": "clinical evolution",
+   "anchor": "clinical_evolution",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Độc tính thường được chia thành các giai đoạn, nhưng điều này có thể không hoạt động hoàn hảo ở mọi bệnh nhân (đặc biệt là ở những bệnh nhân uống nhiều liều acetaminophen theo thời gian)."
+    },
+    {
+     "kind": "s",
+     "text": "Giai đoạn I (0-24 giờ) = Ủ bệnh"
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng không triệu chứng hoặc không đặc hiệu (chán ăn, buồn nôn/nôn, vã mồ hôi)."
+    },
+    {
+     "kind": "li",
+     "text": "Các triệu chứng khác trong giai đoạn này thường gợi ý nuốt phải đồng xu hoặc nuốt phải nhiều."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ăn nhiều (> 30 gram) có thể biểu hiện với sự thay đổi trạng thái tinh thần và nhiễm toan lactic trong vòng 12 giờ sau khi ăn. (25873702) Những bệnh nhân này cần được xem xét để điều trị cụ thể.",
+     "pmids": [
+      "25873702"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm thường bình thường trong giai đoạn này. Tuy nhiên, ăn nhiều có thể gây ra sự phát triển sớm của viêm lỗ ngách và nhiễm toan lactic."
+    },
+    {
+     "kind": "s",
+     "text": "Giai đoạn II (24-72 giờ) = Thời gian tiềm ẩn"
+    },
+    {
+     "kind": "li",
+     "text": "Các triệu chứng giai đoạn I giải quyết hoặc cải thiện."
+    },
+    {
+     "kind": "li",
+     "text": "Đau góc phần tư trên bên phải có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng AST/ALT xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể gây độc thận."
+    },
+    {
+     "kind": "s",
+     "text": "Giai đoạn III (72-96 giờ) = Độc tính gan cao nhất"
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng toàn thân xuất hiện trở lại (buồn nôn/nôn, chán ăn, khó chịu)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy gan xuất hiện (bệnh não, vàng da, rối loạn đông máu, hạ đường huyết, nhiễm toan lactic, sốc)."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ tử vong cao nhất xảy ra trong giai đoạn này (thường liên quan đến phù não). (31307590)",
+     "pmids": [
+      "31307590"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Transaminase đạt đỉnh 3-4 ngày sau khi uống. Bệnh nhân có nồng độ transaminase đỉnh < 1000 U/L thường không phát triển rối loạn chức năng gan đáng kể về mặt lâm sàng. (31307590)",
+     "compare": "Transaminases peak 3-4 days after ingestion. Patients with peak transaminase levels <1000 U/L usually don’t develop clinically significant hepatic dysfunction. ( 31307590 )",
+     "pmids": [
+      "31307590"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HRS (hội chứng gan thận) có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ cao INR."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm toan lactic."
+    },
+    {
+     "kind": "s",
+     "text": "Giai đoạn IV (4 ngày-2 tuần) = Độ phân giải"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân không chết sẽ hồi phục hoàn toàn."
+    }
+   ]
+  },
+  {
+   "title": "Xử trí suy gan và suy thận",
+   "en": "management of hepatic and renal failure",
+   "anchor": "management_of_hepatic_and_renal_failure",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "truyền acetylcystein"
+    },
+    {
+     "kind": "li",
+     "text": "Acetylcystein vẫn mang lại lợi ích, ngay cả khi bị trì hoãn cho đến khi suy gan đã xảy ra."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một RCT đã chứng minh lợi ích tử vong 28% ở những bệnh nhân bị suy gan đã được thiết lập. (1954453)",
+     "pmids": [
+      "1954453"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nên bắt đầu truyền Acetylcystein và tiếp tục cho đến khi bệnh nhân chết hoặc hồi phục. Đầu tiên, cho phác đồ 24 giờ tiêu chuẩn và sau đó tiếp tục truyền với tốc độ bằng liều IV thứ ba trong giao thức (100 mg/kg truyền trong 16 giờ - lặp đi lặp lại).",
+     "compare": "Acetylcysteine infusion should be started and continued until the patient dies or recovers. First, give the standard 24-hour regimen and then continue the infusion at a rate equal to the third IV dose in the protocol (100 mg/kg infused over 16 hours – repeatedly )."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không cho phép ngừng truyền acetylcystein cho đến khi gan được cải thiện rõ ràng và mức acetaminophen bằng không."
+    },
+    {
+     "kind": "s",
+     "text": "xem xét chuyển đến trung tâm ghép gan"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân suy gan cấp tính có thể là ứng cử viên cho ghép gan, ngay cả khi gần đây họ đã tự tử."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân bị tổn thương gan nặng (ví dụ, bệnh não, pH < 7,3, INR > 3, suy thận) nên được thảo luận với một trung tâm ghép khu vực hoặc nhóm ghép tại địa phương."
+    },
+    {
+     "kind": "s",
+     "text": "Suy thận trong ngộ độc acetaminophen"
+    },
+    {
+     "kind": "li",
+     "text": "Điều này xảy ra ở 10-25% bệnh nhân và > 50% bệnh nhân bị suy gan cấp. (29605069)",
+     "pmids": [
+      "29605069"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Các cơ chế tiềm năng bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tác động trực tiếp của các chất chuyển hóa độc hại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng gan thận.",
+     "compare": "Hepatorenal syndrome."
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chăm sóc hỗ trợ chung (như đối với bất kỳ bệnh nhân nào bị tổn thương thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lọc máu có thể được yêu cầu tạm thời (phục hồi thận thường xảy ra cuối cùng nếu bệnh nhân sống sót)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị hội chứng gan thận, nếu có."
+    }
+   ]
+  },
+  {
+   "title": "Nhiễm toan do acid pyroglutamic (5-oxoproline)",
+   "en": "pyroglutamic (5-oxoproline) acidosis",
+   "anchor": "pyroglutamic_(5-oxoproline)_acidosis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Sinh lý bệnh"
+    },
+    {
+     "kind": "s",
+     "text": "sinh bệnh học của nhiễm toan pyroglutamic"
+    },
+    {
+     "kind": "li",
+     "text": "Nguyên nhân chính có thể là thiếu cysteine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu cysteine làm cho glutamylcysteine bị chuyển thành 5-oxoproline."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ cysteine ở bệnh nhân có axit pyroglutamic rất thấp. (38431210)",
+     "pmids": [
+      "38431210"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Sự suy giảm glutathione tương đối có thể góp phần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu hụt glutathione điều chỉnh glutamylcysteine synthetase, làm tăng mức độ glutamylcysteine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "NAPQI, do uống acetaminophen, liên kết và ức chế glutathione synthetase, làm giảm sản xuất glutathione. (38431210)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/10/oxoproline.jpg?resize=500%2C423&ssl=1",
+       "number": 10,
+       "width": 500,
+       "height": 423
+      }
+     ],
+     "pmids": [
+      "38431210"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học"
+    },
+    {
+     "kind": "p",
+     "text": "Nhiễm toan pyoglutamic có thể được khái niệm hóa cơ bản là sự mất cân bằng giữa lượng acetaminophen và dinh dưỡng protein-calo."
+    },
+    {
+     "kind": "s",
+     "text": "Yếu tố nguy cơ"
+    },
+    {
+     "kind": "li",
+     "text": "[#1/2] Yếu tố nguy cơ bắt buộc là thuốc gây bệnh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetaminophen mạn tính là nguyên nhân phổ biến nhất."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sử dụng acetaminophen bán cấp hoặc mạn tính (≧ 10 ngày) có mặt trong hầu hết các trường hợp. (38431210)",
+     "pmids": [
+      "38431210"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nhân thường dùng một liều acetaminophen thích hợp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Penicillin kháng beta-lactam (flucoxacillin, dicloxacillin, cloxacillin, nafcillin). (38431210)",
+     "pmids": [
+      "38431210"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vigabatrin (hiếm)."
+    },
+    {
+     "kind": "li",
+     "text": "[#2/2] Suy dinh dưỡng, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cắt ruột."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm tụy."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn ăn uống, lượng protein thấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm cân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ albumin máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn sử dụng chất (đặc biệt là nghiện rượu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thai kỳ."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ khác yếu hơn:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giới tính nữ (75% trường hợp). (39407841)",
+     "pmids": [
+      "39407841"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Dịch tễ học chung"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm toan pyrroglutamic là hiếm, chỉ có ~ 130 trường hợp được báo cáo trong y văn. (39407841)",
+     "pmids": [
+      "39407841"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tình trạng này có thể không được chẩn đoán và báo cáo do hạn chế tiếp cận với xét nghiệm chẩn đoán."
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát từ từ và bán cấp, trong vài ngày."
+    },
+    {
+     "kind": "li",
+     "text": "Báo cáo dấu hiệu và triệu chứng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức độ ý thức giảm (60%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kussmaul thở (56%), đôi khi có khó thở."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buồn nôn hoặc nôn (27%). (39407841)",
+     "pmids": [
+      "39407841"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán"
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán lâm sàng bao gồm hai thành phần:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Tăng khoảng trống anion, vẫn chưa giải thích được mặc dù đánh giá nghiêm ngặt. Các nguyên nhân khác nên được loại trừ, bao gồm cả những nguyên nhân được liệt kê dưới đây. Xin lưu ý rằng nhiễm toan lactic nhẹ hoặc nhiễm toan ceton có thể xảy ra, nhưng nó không đủ nghiêm trọng để giải thích khoảng trống anion:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm toan lactic."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm độc salicylate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm toan ceton."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng phosphat máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rượu độc, hoặc các nhiễm độc ít phổ biến khác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thảo luận thêm về việc đánh giá khoảng trống anion tăng cao là ở đây.)",
+     "links": [
+      [
+       "agma",
+       "causeshagma"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[2] Dịch tễ học phù hợp với nhiễm toan pyoglutamic (ví dụ, sử dụng acetaminophen mạn tính)."
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán xác định là khó khăn"
+    },
+    {
+     "kind": "li",
+     "text": "Thử thách N-Acetylcysteine:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này là lý thuyết và chưa được xác nhận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu điều trị bằng N-acetylcysteine gây ra sự giải quyết tình trạng nhiễm toan, điều này hỗ trợ chẩn đoán."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngoài ra, nếu khoảng trống anion tăng vẫn tồn tại mặc dù đã ngừng acetaminophen và sử dụng N-acetylcystein, nhiễm toan pyroglutamic là không thể, và cần phải tìm chẩn đoán thay thế."
+    },
+    {
+     "kind": "li",
+     "text": "Đo nồng độ axit pyroglutamic:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một màn hình axit hữu cơ có thể được đặt hàng như một thử nghiệm gửi đến Mayo Clinic (OAU).",
+     "resources": [
+      [
+       "OAU",
+       "https://www.mayocliniclabs.com/test-catalog/overview/80619"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xét nghiệm này sẽ không quay lại kịp thời để ảnh hưởng đến việc xử trí lâm sàng."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "s",
+     "text": "[1] Ngừng sử dụng bất kỳ loại thuốc gây khó chịu nào.",
+     "compare": "[1] discontinue any offensive medications"
+    },
+    {
+     "kind": "li",
+     "text": "D/C acetaminophen."
+    },
+    {
+     "kind": "li",
+     "text": "D/C kháng beta-lactam penicillin (flucoxacillin, dicloxacillin, cloxacillin, nafcillin)."
+    },
+    {
+     "kind": "li",
+     "text": "D/C vigabatrin."
+    },
+    {
+     "kind": "s",
+     "text": "[2] acetylcysteine"
+    },
+    {
+     "kind": "li",
+     "text": "Acetylcystein sẽ giải quyết các nguyên nhân sinh lý bệnh cơ bản của nhiễm toan pyroglutamic (thiếu glutathione và cysteine)."
+    },
+    {
+     "kind": "li",
+     "text": "Chưa có bằng chứng từ các thử nghiệm đối chứng ngẫu nhiên (RCT) ủng hộ việc dùng acetylcysteine (bệnh quá hiếm để có thể tiến hành các thử nghiệm này). Một tổng quan quy mô lớn cho thấy tỷ lệ tử vong ở bệnh nhân được điều trị bằng acetylcysteine có thể có xu hướng thấp hơn. (39407841) Một số nghiên cứu trường hợp mô tả những bệnh nhân bị nhiễm toan không đáp ứng với việc rút acetaminophen, nhưng sau đó được cải thiện sau khi dùng acetylcystein.",
+     "pmids": [
+      "39407841"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng acetylcystein có thể phục vụ cả mục đích chẩn đoán và điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Có một số gợi ý rằng việc sử dụng acetylcystein có thể tương quan với xu hướng giảm tỷ lệ tử vong (mức độ bằng chứng thấp). (39407841)",
+     "pmids": [
+      "39407841"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Acetylcystein có thể gây ra tình trạng toan hóa nhanh hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Nếu tình trạng toan cải thiện sau N-acetylcysteine, điều này hỗ trợ chẩn đoán nhiễm toan pyroglutamic. Ngoài ra, nếu nhiễm toan không đáp ứng với N-acetylcysteine, điều này cho thấy cần phải tìm kiếm thêm các chẩn đoán thay thế."
+    },
+    {
+     "kind": "s",
+     "text": "[3] bicarbonate"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu sử dụng acetylcystein, bicarbonate có thể không cần thiết. Ngoài ra, nếu acetylcystein không được sử dụng, thì bicarbonate có thể được sử dụng để hỗ trợ pH cho đến khi axit pyroglutamic có thể được chuyển hóa."
+    }
+   ],
+   "figure": true
+  }
+ ],
+ "references": [
+  {
+   "text": "01954453 Keays R, Harrison PM, Wendon JA, Forbes A, Gove C, Alexander GJ, Williams R. Intravenous acetylcysteine in paracetamol induced fulminant hepatic failure: a prospective controlled trial. BMJ. 1991 Oct 26;303(6809):1026-9. doi: 10.1136/bmj.303.6809.1026 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/1954453/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/bmj.303.6809.1026"
+    ]
+   ]
+  },
+  {
+   "text": "02748061 Riggs BS, Bronstein AC, Kulig K, Archer PG, Rumack BH. Acute acetaminophen overdose during pregnancy. Obstet Gynecol. 1989 Aug;74(2):247-53 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2748061/"
+    ]
+   ]
+  },
+  {
+   "text": "17046490 Pizon AF, Lovecchio F. Adverse reaction from use of intravenous N-acetylcysteine. J Emerg Med. 2006 Nov;31(4):434-5. doi: 10.1016/j.jemermed.2006.08.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/17046490/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2006.08.004"
+    ]
+   ]
+  },
+  {
+   "text": "21970774 Mullins ME, Vitkovitsky IV. Hemolysis and hemolytic uremic syndrome following five-fold N-acetylcysteine overdose. Clin Toxicol (Phila). 2011 Oct;49(8):755-9. doi: 10.3109/15563650.2011.609821 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21970774/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3109/15563650.2011.609821"
+    ]
+   ]
+  },
+  {
+   "text": "22998987 Hodgman MJ, Garrard AR. A review of acetaminophen poisoning. Crit Care Clin. 2012 Oct;28(4):499-516. doi: 10.1016/j.ccc.2012.07.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22998987/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2012.07.006"
+    ]
+   ]
+  },
+  {
+   "text": "25133498 Gosselin S, Juurlink DN, Kielstein JT, Ghannoum M, Lavergne V, Nolin TD, Hoffman RS; Extrip Workgroup. Extracorporeal treatment for acetaminophen poisoning: recommendations from the EXTRIP workgroup. Clin Toxicol (Phila). 2014 Sep-Oct;52(8):856-67. doi: 10.3109/15563650.2014.946994 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25133498/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3109/15563650.2014.946994"
+    ]
+   ]
+  },
+  {
+   "text": "25767408 Mahmoudi GA, Astaraki P, Mohtashami AZ, Ahadi M. N-acetylcysteine overdose after acetaminophen poisoning. Int Med Case Rep J. 2015 Feb 27;8:65-9. doi: 10.2147/IMCRJ.S74563 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25767408/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2147/IMCRJ.S74563"
+    ]
+   ]
+  },
+  {
+   "text": "25873702 Janssen J, Singh-Saluja S. How much did you take? Reviewing acetaminophen toxicity. Can Fam Physician. 2015 Apr;61(4):347-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25873702/"
+    ]
+   ]
+  },
+  {
+   "text": "27257155 Mo L, Liang D, Madden A, Aung AK. A case of delayed onset pyroglutamic acidosis in the sub-acute setting. Intern Med J. 2016 Jun;46(6):747-9. doi: 10.1111/imj.13104 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27257155/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/imj.13104"
+    ]
+   ]
+  },
+  {
+   "text": "28489461 Levine M, Stellpflug S, Pizon AF, Traub S, Vohra R, Wiegand T, Traub N, Tashman D, Desai S, Chang J, Nathwani D, Thomas S. Estimating the impact of adopting the revised United Kingdom acetaminophen treatment nomogram in the U.S. population. Clin Toxicol (Phila). 2017 Jul;55(6):569-572. doi: 10.1080/15563650.2017.1291945 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28489461/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/15563650.2017.1291945"
+    ]
+   ]
+  },
+  {
+   "text": "29423816 Yarema M, Chopra P, Sivilotti MLA, Johnson D, Nettel-Aguirre A, Bailey B, Victorino C, Gosselin S, Purssell R, Thompson M, Spyker D, Rumack B. Anaphylactoid Reactions to Intravenous N-Acetylcysteine during Treatment for Acetaminophen Poisoning. J Med Toxicol. 2018 Jun;14(2):120-127. doi: 10.1007/s13181-018-0653-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29423816/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s13181-018-0653-9"
+    ]
+   ]
+  },
+  {
+   "text": "29605069 Bunchorntavakul C, Reddy KR. Acetaminophen (APAP or N-Acetyl-p-Aminophenol) and Acute Liver Failure. Clin Liver Dis. 2018 May;22(2):325-346. doi: 10.1016/j.cld.2018.01.007 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29605069/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.cld.2018.01.007"
+    ]
+   ]
+  },
+  {
+   "text": "30777470 Hendrickson RG. What is the most appropriate dose of N-acetylcysteine after massive acetaminophen overdose? Clin Toxicol (Phila). 2019 Aug;57(8):686-691. doi: 10.1080/15563650.2019.1579914 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30777470/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/15563650.2019.1579914"
+    ]
+   ]
+  },
+  {
+   "text": "31307590 Fisher ES, Curry SC. Evaluation and treatment of acetaminophen toxicity. Adv Pharmacol. 2019;85:263-272. doi: 10.1016/bs.apha.2018.12.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31307590/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/bs.apha.2018.12.004"
+    ]
+   ]
+  },
+  {
+   "text": "31786822 Chiew AL, Reith D, Pomerleau A, Wong A, Isoardi KZ, Soderstrom J, Buckley NA. Updated guidelines for the management of paracetamol poisoning in Australia and New Zealand. Med J Aust. 2020 Mar;212(4):175-183. doi: 10.5694/mja2.50428 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31786822/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.5694/mja2.50428"
+    ]
+   ]
+  },
+  {
+   "text": "34053705 Chiew AL, Buckley NA. Acetaminophen Poisoning. Crit Care Clin. 2021 Jul;37(3):543-561. doi: 10.1016/j.ccc.2021.03.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34053705/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2021.03.005"
+    ]
+   ]
+  },
+  {
+   "text": "37436926 Chidiac AS, Buckley NA, Noghrehchi F, Cairns R. Paracetamol (acetaminophen) overdose and hepatotoxicity: mechanism, treatment, prevention measures, and estimates of burden of disease. Expert Opin Drug Metab Toxicol. 2023 Jan-Jun;19(5):297-317. doi: 10.1080/17425255.2023.2223959 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37436926/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1080/17425255.2023.2223959"
+    ]
+   ]
+  },
+  {
+   "text": "37552484 Dart RC, Mullins ME, Matoushek T, Ruha AM, Burns MM, Simone K, Beuhler MC, Heard KJ, Mazer-Amirshahi M, Stork CM, Varney SM, Funk AR, Cantrell LF, Cole JB, Banner W, Stolbach AI, Hendrickson RG, Lucyk SN, Sivilotti MLA, Su MK, Nelson LS, Rumack BH. Management of Acetaminophen Poisoning in the US and Canada: A Consensus Statement. JAMA Netw Open. 2023 Aug 1;6(8):e2327739. doi: 10.1001/jamanetworkopen.2023.27739 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37552484/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jamanetworkopen.2023.27739"
+    ]
+   ]
+  },
+  {
+   "text": "38431210 Stewart GW. Pyroglutamate acidosis 2023. A review of 100 cases. Clin Med (Lond). 2024 Mar;24(2):100030. doi: 10.1016/j.clinme.2024.100030 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38431210/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.clinme.2024.100030"
+    ]
+   ]
+  },
+  {
+   "text": "39407841 Scafetta T, Kovacs O, Milani GP, Bronz G, Lava SAG, Betti C, Vanoni F, Bianchetti MG, Faré PB, Camozzi P. Drug-Related Pyroglutamic Acidosis: Systematic Literature Review. J Clin Med. 2024 Sep 27;13(19):5781. doi: 10.3390/jcm13195781 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39407841/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/jcm13195781"
+    ]
+   ]
+  },
+  {
+   "text": "Murray BP and Carpenter J (2024). Medical Toxicology. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "PMID 26175095",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26175095/"
+    ]
+   ]
+  },
+  {
+   "text": "journals.sagepub.com · Bateman et al.",
+   "links": [
+    [
+     "journals.sagepub.com",
+     "https://journals.sagepub.com/doi/10.1177/096032718400300504"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31768936",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31768936/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 29739258",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29739258/"
+    ]
+   ]
+  },
+  {
+   "text": "mayocliniclabs.com · OAU",
+   "links": [
+    [
+     "mayocliniclabs.com",
+     "https://www.mayocliniclabs.com/test-catalog/overview/80619"
+    ]
+   ]
+  }
+ ]
+}

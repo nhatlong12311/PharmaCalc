@@ -1,3 +1,6 @@
+import {IBCCLink, Reader} from './ibcc/Reader.jsx';
+import {searchIBCC} from './ibcc/library.js';
+import {LearningLab, LearningLink, matchesLearning} from './LearningLab.jsx';
 import {PinToggle} from '../Pins.jsx';
 import {t} from '../i18n/translate.js';
 import {useLayoutEffect, useRef, useState} from 'react';
@@ -49,7 +52,14 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
   const studyBack=useRef(null),studyTrigger=useRef(null);
   const [more,setMore]=useState(false);
   const [scores,setScores]=useState(!!tool?.score||category==='scores');
+  const [learning,setLearning]=useState(false);
+  const labFrame=useRef(null),readerBack=useRef(null);
+  const [reading,setReading]=useState(!!category?.startsWith('ibcc'));
   const searching=!!query.trim();
+  const showLab=!scores&&matchesLearning(query);
+  const ibQuery=/^\s*(?:ibcc|emcrit)\s*$/i.test(query)?'':query;
+  const hits=!scores&&searching&&!tool&&!reading&&ibQuery?searchIBCC(ibQuery):[];
+  const showIBCC=!scores&&(!searching||!ibQuery||hits.length>0);
   const filtered=searchGroups(query,scores?scoreGroups:searching?undefined:handbookGroups,t);
   const lastPosition=useRef(0);
   function browseScores(value){
@@ -61,6 +71,11 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
     choose(item);
   }
   function back(){
+    if(reading){readerBack.current?.();return}
+    if(learning){
+      labFrame.current?.contentWindow?.postMessage({type:'icu:back'},'*');
+      return;
+    }
     if(tool)choose(null);
     else if(studying)studyBack.current?.();
     else if(scores)browseScores(false);
@@ -74,11 +89,16 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
   useLayoutEffect(()=>{
     if(body.current)body.current.scrollTop=tool?0:lastPosition.current;
     if(!tool&&category&&current===category)body.current?.querySelector('.cat-head[aria-expanded=true]')?.scrollIntoView({block:'start'});
-    main.current?.focus({preventScroll:true});
-  },[tool,scores]);
-  return <dialog className="icu-drawer" aria-labelledby="drawer-title" ref={ref} onCancel={e=>{e.preventDefault();back()}}
+    if(!reading)main.current?.focus({preventScroll:true});
+  },[tool,scores,learning,reading]);
+  return <dialog className={reading?'icu-drawer with-ibcc':learning?'icu-drawer with-learning':'icu-drawer'} aria-labelledby="drawer-title" ref={ref} onCancel={e=>{e.preventDefault();back()}}
+      onKeyDown={e=>{
+        // Repeated native dialog cancels can become non-cancelable in Chromium.
+        if(e.key==='Escape'&&ref.current?.showModal&&!e.defaultPrevented){e.preventDefault();back()}
+      }}
       onClick={e=>{if(e.target===ref.current)onClose()}}>
-    <div className="drawer-in">
+    {reading&&<Reader initialId={reading&&location.hash.startsWith('#ibcc/')?Number(location.hash.slice(6)):0} backRef={readerBack} initialQuery={learning?'':ibQuery} onExit={()=>setReading(false)} onClose={onClose}/>}
+    {learning?<LearningLab frame={labFrame} reading={reading} onRead={()=>setReading(true)} onReturn={()=>setLearning(false)} onClose={onClose}/>:!reading&&<div className="drawer-in">
       <div className="drawer-top">
         {!studying&&<>
         {tool||scores?<button className="icon-btn" aria-label={tool&&scores?'Trở lại danh sách thang điểm':'Trở lại sổ tay'} onClick={back}><ArrowLeft size={21}/></button>:<span className="tile"><BookOpen size={21}/></span>}
@@ -92,8 +112,16 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
       {tool?(tool.fields?<IcuCalculator key={tool.id} calc={tool} {...props}/>:<Reference key={tool.id} item={tool} query={query}/>):<>
         <div className="drawer-search"><Search size={19}/><input type="search" value={query} placeholder={scores?'Tìm thang điểm, bệnh cảnh…':'Tìm công thức, thuốc, thang điểm…'} aria-label={scores?'Tìm thang điểm':'Tìm trong sổ tay'} onChange={e=>setQuery(e.target.value)}/></div>
         {scores&&!searching&&<p className="drawer-count">Chọn nhóm để chấm điểm hoặc tra cứu. Cần đối chiếu phiếu gốc trước khi dùng tại khoa.</p>}
-        {searching&&<p className="drawer-count" role="status">{filtered.reduce((n,g)=>n+g.items.length,0)} kết quả</p>}
+        {searching&&<p className="drawer-count" role="status">{filtered.reduce((n,g)=>n+g.items.length,Number(showLab)+Number(showIBCC))} kết quả</p>}
         <div className="categories">
+          {showLab&&<LearningLink onOpen={()=>{
+            lastPosition.current=body.current.scrollTop;
+            setLearning(true);
+          }}/>}
+          {showIBCC&&<IBCCLink hits={hits} onOpen={()=>{
+            lastPosition.current=body.current.scrollTop;
+            setReading(true);
+          }}/>}
           {filtered.map(({key,title,items})=>{
             if(key==='academy')return <AcademyLink key={key} query={query} onOpen={event=>{
               studyTrigger.current=event.currentTarget;
@@ -126,10 +154,10 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
             </section>
           })}
         </div>
-        {!filtered.length&&<div className="empty-list"><Search/><p>Không tìm thấy mục phù hợp.</p><button className="link" onClick={()=>setQuery('')}>Xóa tìm kiếm</button></div>}
+        {!showLab&&!showIBCC&&!filtered.length&&<div className="empty-list"><Search/><p>Không tìm thấy mục phù hợp.</p><button className="link" onClick={()=>setQuery('')}>Xóa tìm kiếm</button></div>}
         <p className="clinical-note">Dành cho người lớn tại ICU. Kiểm tra đơn vị, giả định của công thức và hướng dẫn tại cơ sở. Chưa thẩm định lâm sàng.</p>
       </>}
       </div>
-    </div>
+    </div>}
   </dialog>
 }

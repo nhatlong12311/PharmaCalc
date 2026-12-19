@@ -1,0 +1,1009 @@
+{
+ "title": "Approach to chest pain",
+ "date": "2025-01-15",
+ "sections": [
+  {
+   "title": "Mở đầu",
+   "en": "preamble",
+   "anchor": "preamble",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Đau ngực là một triệu chứng phổ biến sẽ gặp phải ở bất kỳ địa điểm lâm sàng nào (ví dụ: thuốc ngoại trú, khoa cấp cứu, đơn vị chăm sóc đặc biệt)."
+    },
+    {
+     "kind": "li",
+     "text": "Cường độ đánh giá phù hợp phụ thuộc vào bối cảnh lâm sàng. Ví dụ, một bệnh nhân trẻ tuổi với cơn đau ngực thoáng qua không cần đánh giá toàn diện. Ngoài ra, một bệnh nhân bị đau ngực liên tục sau can thiệp mạch vành qua da hoặc phẫu thuật tim ngực sẽ cần đánh giá sắc thái hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Chương này trình bày các chẩn đoán phân biệt cơ bản, các đặc điểm lịch sử và các xét nghiệm chẩn đoán có thể được sử dụng để điều tra đau ngực. Những nguyên tắc cơ bản này cần phải được điều chỉnh cho phù hợp với bối cảnh lâm sàng cụ thể của bạn (ví dụ, một phác đồ đau ngực được xác nhận để sử dụng trong khoa cấp cứu có thể cực kỳ hữu ích)."
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán phân biệt",
+   "en": "differential diagnosis",
+   "anchor": "differential_diagnosis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "tim"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu máu cơ tim (bao gồm đau thắt ngực không ổn định)."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu tích động mạch chủ (hoặc các hội chứng động mạch chủ cấp tính khác)."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh cơ tim Takotsubo."
+    },
+    {
+     "kind": "s",
+     "text": "Hô hấp"
+    },
+    {
+     "kind": "li",
+     "text": "PE."
+    },
+    {
+     "kind": "li",
+     "text": "Tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm màng phổi (ví dụ, bệnh mô liên kết, nhiễm virus, urê huyết)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng áp phổi (có thể gây đau thắt ngực khi gắng sức do thiếu máu cục bộ dưới nội tâm mạc của tâm thất phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Ung thư phổi."
+    },
+    {
+     "kind": "s",
+     "text": "Tiêu hóa"
+    },
+    {
+     "kind": "li",
+     "text": "GERD (rối loạn trào ngược dạ dày thực quản)."
+    },
+    {
+     "kind": "li",
+     "text": "Co thắt thực quản."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm thực quản."
+    },
+    {
+     "kind": "li",
+     "text": "Vỡ thực quản kèm viêm trung thất."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm túi mật."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh loét dạ dày tá tràng."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm tụy."
+    },
+    {
+     "kind": "s",
+     "text": "Thần kinh"
+    },
+    {
+     "kind": "li",
+     "text": "Herpes zoster."
+    },
+    {
+     "kind": "li",
+     "text": "Chèn ép rễ cổ tử cung."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng lối ra lồng ngực."
+    },
+    {
+     "kind": "s",
+     "text": "cơ xương khớp & thấp khớp"
+    },
+    {
+     "kind": "li",
+     "text": "Viêm sụn."
+    },
+    {
+     "kind": "li",
+     "text": "Gãy xương sườn hoặc chấn thương khác."
+    },
+    {
+     "kind": "li",
+     "text": "Căng cơ liên sườn."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm khớp đuôi chỏm."
+    },
+    {
+     "kind": "s",
+     "text": "tâm thần"
+    },
+    {
+     "kind": "li",
+     "text": "Lo lắng."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng."
+    }
+   ]
+  },
+  {
+   "title": "1. Khai thác bệnh sử đau ngực",
+   "en": "1: chest pain history",
+   "anchor": "1:_chest_pain_history",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[1] Vị trí và hướng lan của đau"
+    },
+    {
+     "kind": "li",
+     "text": "Địa điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Di chuyển theo thời gian gợi ý bóc tách động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau rất khu trú gợi ý thành ngực hoặc nguồn màng phổi (chứ không phải đau nội tạng). (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phân bố da có thể gợi ý Herpes zoster."
+    },
+    {
+     "kind": "li",
+     "text": "Bức xạ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu cục bộ: có thể lan đến cánh tay, cổ, hàm, răng, mặt dưới hoặc thượng vị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phẫu tích: thường tỏa ra phía sau."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm màng ngoài tim: có thể lan tỏa đến cổ, lưng, sườn núi hình thang."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau cơ xương khớp không nên lan tỏa."
+    },
+    {
+     "kind": "s",
+     "text": "[2] Thời điểm và diễn biến cơn đau"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát đau nhanh chóng?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu cục bộ: thường mất vài phút để đạt mức độ nghiêm trọng tối đa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khởi phát đột ngột/tức thời:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bóc tách động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tràn khí màng phổi và/hoặc tràn khí trung thất."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PE (đau có thể phản ánh sự chướng ngại vật của động mạch phổi). (Braunwald 12e)"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian đau?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau ngực thoáng qua (kéo dài vài giây) hiếm khi là thiếu máu cục bộ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau thắt ngực có thể kéo dài 2-10 phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhồi máu cơ tim cấp tính thường kéo dài > 30 phút."
+    },
+    {
+     "kind": "li",
+     "text": "Các cơn đau ngực tái phát có thể gợi ý:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu cơ tim (giai đoạn mạch máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh trào ngược dạ dày thực quản."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Co thắt thực quản."
+    },
+    {
+     "kind": "s",
+     "text": "[3] Yếu tố nào làm giảm hoặc khởi phát cơn đau?"
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố giảm nhẹ?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngồi và nghiêng người về phía trước có thể làm giảm viêm màng ngoài tim hoặc GERD."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nitroglycerine dường như cải thiện đau:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thận trọng: Hiệu suất chẩn đoán kém."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Có thể gợi ý các khả năng sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "Thiếu máu cơ tim."
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "Co thắt thực quản."
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "Cơ hội ngẫu nhiên; hiệu ứng giả dược."
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố kích động?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cố gắng: gợi ý thiếu máu cục bộ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nuốt gây đau: bệnh lý thực quản (bao gồm thủng thực quản)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hít vào (đau ngực màng phổi nặng hơn khi hít vào, nhưng không phải là chuyển động/sờ nắn nói chung). Nguyên nhân bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PE."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Viêm màng ngoài tim."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Viêm màng phổi, viêm màng phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Viêm trung thất, viêm phổi trung thất."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Viêm phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh thực quản."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Cơ xương khớp (ví dụ, viêm sụn sườn)."
+    },
+    {
+     "kind": "s",
+     "text": "[4] Triệu chứng kèm theo"
+    },
+    {
+     "kind": "li",
+     "text": "Toát mồ hôi? (tệ hại nói chung, bao gồm thiếu máu cục bộ)"
+    },
+    {
+     "kind": "li",
+     "text": "Buồn nôn/nôn?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buồn nôn/nôn đồng thời với đau liên quan đến thiếu máu cục bộ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau dai dẳng sau đó gợi ý vỡ thực quản (hội chứng Boerhaave)."
+    },
+    {
+     "kind": "li",
+     "text": "Khó thở? (MI, PE, bệnh lý phổi, tràn khí màng phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng thần kinh? (có thể gợi ý bóc tách động mạch chủ)."
+    },
+    {
+     "kind": "li",
+     "text": "Đau/sưng chân? (có thể gợi ý thuyên tắc phổi)."
+    },
+    {
+     "kind": "li",
+     "text": "Tiền triệu virus? (viêm màng ngoài tim, viêm cơ tim, viêm phổi, viêm sụn sườn, MI)."
+    }
+   ]
+  },
+  {
+   "title": "2. Xác suất trước xét nghiệm của bốn bệnh lý không thể bỏ sót",
+   "en": "2: pretest probability for four must-diagnose conditions",
+   "anchor": "2:_pretest_probability_for_four_must-diagnose_conditions",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Có nhiều thực thể đe dọa tính mạng trong chẩn đoán phân biệt đau ngực. Tuy nhiên, bốn đặc biệt nên được lưu ý vì đây là những đe dọa tính mạng ngay lập tức và có thể dễ dàng bị bỏ qua khi đánh giá ban đầu (trái ngược với, nói, tràn khí màng phổi - đó là đe dọa tính mạng nhưng không có khả năng bị bỏ qua)."
+    },
+    {
+     "kind": "s",
+     "text": "[1/4] Nhồi máu cơ tim (MI)"
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử cá nhân của bệnh xơ vữa động mạch (ví dụ, MI trước đó, bệnh động mạch ngoại biên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi tác."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hút thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiểu đường, tăng huyết áp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xạ trị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng giao cảm (cocaine/methamphetamine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Tỷ lệ khả năng cho các thuộc tính đau: (16304077)",
+     "pmids": [
+      "16304077"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bức xạ đến cánh tay hoặc vai: LR ~ 4."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tệ hơn với gắng sức: LR ~ 2,5"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên quan đến mồ hôi: LR ~ 2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "sắc nét: LR ~ 0,3"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vị trí: LR ~ 0,3"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tái tạo với sờ nắn: LR ~ 0,3"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Pleuritic: LR ~ 0,2"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Thận trọng: đau ngực có thể không điển hình ở phụ nữ, người già hoặc bệnh nhân tiểu đường."
+    },
+    {
+     "kind": "s",
+     "text": "[2/4] Thuyên tắc phổi (PE)"
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố nguy cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các thủ tục phẫu thuật gần đây (đặc biệt là chỉnh hình)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhập viện vì suy tim hoặc nhồi máu cơ tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh huyết khối tĩnh mạch trước đây."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau đớn (đặc biệt là di căn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau sinh (đặc biệt là sau mổ lấy thai)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc tránh thai có chứa estrogen, liệu pháp thay thế hormone, thụ tinh trong ống nghiệm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi già."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết khối (bao gồm các bệnh tự miễn, bệnh viêm ruột, nhiễm trùng)."
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận chẩn đoán PE:",
+     "links": [
+      [
+       "pulmonary-embolism",
+       "approach_to_PE_diagnosis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[3/4] bóc tách động mạch chủ"
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố nguy cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng huyết áp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuổi già."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn mô liên kết (ví dụ, hội chứng Marfan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Biết bệnh lý động mạch chủ (ví dụ, van hai lá, eo động mạch chủ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng giao cảm (cocaine, methamphetamine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một thủ thuật gần đây liên quan đến động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mang thai (đặc biệt là tam cá nguyệt thứ 3)."
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận lâm sàng để đánh giá phẫu tích (bao gồm điểm nguy cơ phẫu tích):",
+     "links": [
+      [
+       "aortic-dissection",
+       "considerdis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[4/4] vỡ thực quản"
+    },
+    {
+     "kind": "li",
+     "text": "Yếu tố nguy cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nôn khan dữ dội hoặc nôn ói nhiều, sau đó xuất hiện đau ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử bệnh thực quản trước đó."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử các thủ thuật thực quản gần đây (ví dụ: ống thông mũi dạ dày, ống Blakemore, nội soi)."
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm về đánh giá vỡ thực quản tại đây:",
+     "links": [
+      [
+       "pneumomediastinum",
+       "evaluation_for_esophageal_perforation"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "3. Khám tại giường kết hợp siêu âm tại điểm chăm sóc (POCUS)",
+   "en": "3: bedside examination with POCUS",
+   "anchor": "3:_bedside_examination_with_POCUS",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Các nội dung khám thực thể toàn thân"
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường dấu hiệu sinh tồn, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ oxy máu gợi ý bệnh lý màng phổi hoặc phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ số sốc (HR/SBP) > ~ 0,8 là rất đáng lo ngại (ví dụ, tràn khí màng phổi căng thẳng, chèn ép màng ngoài tim, thuyên tắc phổi, sốc tim)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng huyết áp rõ rệt có thể gợi ý bóc tách động mạch chủ hoặc cấp cứu tăng huyết áp nguyên phát với thiếu máu cục bộ thứ phát."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết áp ở cả hai cánh tay (sự khác biệt có thể xảy ra trong phẫu tích động mạch chủ)."
+    },
+    {
+     "kind": "li",
+     "text": "Ma sát màng ngoài tim?"
+    },
+    {
+     "kind": "li",
+     "text": "Sờ nắn bụng (viêm túi mật hoặc loét dạ dày tá tràng có thể lan đến ngực)."
+    },
+    {
+     "kind": "li",
+     "text": "Khám da: tìm mụn rộp."
+    },
+    {
+     "kind": "li",
+     "text": "Bằng chứng của DVT chi dưới (ví dụ, sưng, đau)."
+    },
+    {
+     "kind": "s",
+     "text": "Nội dung siêu âm tim tại giường (POCUS)"
+    },
+    {
+     "kind": "li",
+     "text": "? Giảm EF hoặc bất thường chuyển động thành (thiếu máu cục bộ, viêm cơ tim)."
+    },
+    {
+     "kind": "li",
+     "text": "? Tràn dịch màng ngoài tim (viêm màng ngoài tim, bóc tách động mạch chủ)."
+    },
+    {
+     "kind": "li",
+     "text": "? Giãn thất phải, đông máu trong quá trình chuyển hóa (PE)."
+    },
+    {
+     "kind": "li",
+     "text": "? Các dấu hiệu bóc tách động mạch chủ (hở van động mạch chủ, giãn động mạch chủ, vạt bóc tách ở động mạch chủ lên hoặc xuống)."
+    },
+    {
+     "kind": "s",
+     "text": "Nội dung siêu âm phổi tại giường (POCUS)"
+    },
+    {
+     "kind": "li",
+     "text": "? Tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "? Tràn dịch màng phổi (có thể cho thấy viêm màng phổi; POCUS có độ nhạy cao hơn X quang ngực)."
+    },
+    {
+     "kind": "s",
+     "text": "Siêu âm tại giường (POCUS) tìm huyết khối tĩnh mạch sâu (DVT)"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có lo ngại về PE, thực hiện đánh giá sàng lọc tĩnh mạch đùi và khoeo để tìm DVT. Điều này sẽ chỉ nhạy cảm ~ 30-40% đối với PE, nhưng nó có thể nhanh chóng đưa ra chẩn đoán nếu dương tính."
+    }
+   ]
+  },
+  {
+   "title": "4. Các xét nghiệm cần thực hiện ngay tại giường",
+   "en": "4: immediate bedside tests",
+   "anchor": "4:_immediate_bedside_tests",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "ECG"
+    },
+    {
+     "kind": "li",
+     "text": "ECG nên được thực hiện ngay lập tức cho tất cả các bệnh nhân bị đau ngực."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bất thường hoặc lo lắng về thiếu máu cục bộ: lặp lại sau 15-20 phút."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán thường gây ra bất thường EKG bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu cơ tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuyên tắc phổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Viêm màng ngoài tim, viêm cơ tim, hoặc viêm cơ tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh cơ tim Takotsubo."
+    },
+    {
+     "kind": "s",
+     "text": "X-quang ngực"
+    },
+    {
+     "kind": "li",
+     "text": "? Mở rộng trung thất (xem xét bóc tách động mạch chủ, nhưng hiệu suất hạn chế)."
+    },
+    {
+     "kind": "li",
+     "text": "? Tràn khí màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "? Tràn dịch màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "? Bệnh lý phổi nhu mô (ví dụ, viêm phổi, ác tính)."
+    },
+    {
+     "kind": "li",
+     "text": "? Bất thường về xương (ví dụ, gãy xương sườn, gãy xương cột sống)."
+    }
+   ]
+  },
+  {
+   "title": "5. Xét nghiệm và chẩn đoán hình ảnh chuyên sâu",
+   "en": "5: laboratory testing & advanced imaging",
+   "anchor": "5:_laboratory_testing_&_advanced_imaging",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Lý tưởng nhất là các xét nghiệm và hình ảnh tiên tiến sẽ được lựa chọn một cách tập trung (tùy thuộc vào tiền sử, khám thực thể và các xét nghiệm ngay tại giường)."
+    },
+    {
+     "kind": "s",
+     "text": "xét nghiệm để xem xét"
+    },
+    {
+     "kind": "li",
+     "text": "Chất điện giải."
+    },
+    {
+     "kind": "li",
+     "text": "Công thức máu toàn phần có sự khác biệt."
+    },
+    {
+     "kind": "li",
+     "text": "Troponin (nếu lo ngại thiếu máu cục bộ)."
+    },
+    {
+     "kind": "li",
+     "text": "D-dimer:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vai trò chính trong đánh giá PE:",
+     "links": [
+      [
+       "pulmonary-embolism",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pulmonary-embolism/#top"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vai trò trong việc loại trừ bóc tách động mạch chủ nếu có chỉ số nghi ngờ thấp:",
+     "links": [
+      [
+       "aortic-dissection",
+       "laboratory_studies"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm thai kỳ nếu thích hợp."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm chức năng gan (nếu khám và tiền sử gợi ý bệnh lý đường mật)."
+    },
+    {
+     "kind": "s",
+     "text": "Siêu âm tim toàn diện"
+    },
+    {
+     "kind": "li",
+     "text": "Nó có thể giúp đánh giá thiếu máu cục bộ, viêm cơ tim, viêm màng ngoài tim hoặc bệnh cơ tim Takotsubo."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm STAT có thể có sẵn tại một số bệnh viện (đặc biệt là vào ban ngày)."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim đặc biệt hữu ích trong các tình huống sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EKG là bất thường và liên quan đến nhồi máu cơ tim tắc nghẽn (ví dụ, nhồi máu cơ tim so với viêm màng ngoài tim)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "POCUS gợi ý một bất thường trên siêu âm tim, nhưng kết quả không rõ ràng."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim có thể ít hữu ích hơn trong:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân đã biết nhồi máu cơ tim hoặc bệnh cơ tim trước đó (có thể khó phân biệt cấp tính với bệnh lý mãn tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có điện tâm đồ bình thường."
+    },
+    {
+     "kind": "s",
+     "text": "Các chỉ định có thể cân nhắc chụp CT"
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT mạch máu để đánh giá PE (nếu được chỉ định bởi thuật toán PE dưới đây; thảo luận thêm về chẩn đoán PE ở đây:).",
+     "links": [
+      [
+       "pulmonary-embolism",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pulmonary-embolism/#top"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chụp CT mạch máu đánh giá bóc tách động mạch chủ."
+    },
+    {
+     "kind": "li",
+     "text": "CT đánh giá thủng thực quản.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2022/10/pealgo.jpg?resize=350%2C814&ssl=1",
+       "number": 1,
+       "width": 350,
+       "height": 814
+      }
+     ]
+    }
+   ],
+   "figure": true
+  }
+ ],
+ "references": [
+  {
+   "text": "Gaggin, H. K., & Januzzi, J. L., Jr. (2021). MGH Cardiology Board Review. Springer Science & Business Media.",
+   "links": []
+  },
+  {
+   "text": "Griffin BP, Kapadia SR, and Menon V. The Cleveland Clinic Cardiology Board Review. (2022). Lippincott Williams & Wilkins.",
+   "links": []
+  },
+  {
+   "text": "Libby, P. (2022). Braunwald’s Heart Disease – E-Book: A Textbook of Cardiovascular Medicine. Elsevier Health Sciences.",
+   "links": []
+  },
+  {
+   "text": "Sadhu, J., Husaini, M., & Williams, D. (2023). The Washington Manual Cardiology Subspecialty Consult. Lippincott Williams & Wilkins.",
+   "links": []
+  },
+  {
+   "text": "PMID 16304077",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16304077/"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2010 @@
+{
+ "title": "Digoxin & cardiac glycosides: toxicity & therapeutic use",
+ "date": "2025-04-05",
+ "sections": [
+  {
+   "title": "Sử dụng digoxin trong điều trị",
+   "en": "therapeutic use of digoxin",
+   "anchor": "therapeutic_use_of_digoxin",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Các yếu tố nguy cơ tim chậm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Block tim tiên tiến hoặc hoàn toàn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh hạch xoang có từ trước."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Nhịp tim nhanh nghiêm trọng (digoxin dường như không có hiệu quả)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Nhịp tim nhanh thất (digoxin có thể làm tăng kích thích tim)."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Mong muốn theo đuổi chiến lược kiểm soát nhịp (digoxin sẽ khiến việc chuyển đổi AF thành nhịp xoang khó khăn hơn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhu cầu tiềm năng cho chuyển nhịp tim DC trong thời gian gần (digoxin có thể làm phức tạp điều này; lý tưởng nhất, ngừng digoxin trong > 24 giờ trước khi chuyển nhịp tim). (Paw & Shulman 2025)"
+    },
+    {
+     "kind": "li",
+     "text": "[5] Suy thận (chống chỉ định tương đối; làm cho liều lượng khó khăn hơn).",
+     "compare": "[5] Renal failure ( relative contraindication; makes dosing more challenging)."
+    },
+    {
+     "kind": "li",
+     "text": "[6] Bất thường điện giải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu và/hoặc hạ magiê máu (hạ kali máu nặng là chống chỉ định tuyệt đối). Chúng có thể làm cơ tim nhạy cảm với digoxin, có khả năng gây độc digoxin ngay cả ở mức < 2 ng/mL. (Wellington 3 e)",
+     "compare": "Hypokalemia and/or hypomagnesemia (severe hypokalemia is an absolute contraindication). These may sensitize the myocardium to digoxin, potentially causing digoxin toxicity even at levels <2 ng/mL. (Wellington 3e)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng canxi máu (tăng canxi làm tăng nguy cơ rối loạn nhịp tim do digoxin)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ canxi máu (không có nguy cơ gây độc nhưng digoxin có thể không hiệu quả). (Wellington 3e)"
+    },
+    {
+     "kind": "li",
+     "text": "[7] Thyrotoxicosis (chống chỉ định tương đối). Digoxin thường không hiệu quả vì hai lý do. Đầu tiên, bệnh nhân bị nhiễm độc giáp đã tăng độ thanh thải thận và tăng khối lượng phân phối, điều này có thể gây khó khăn cho việc đạt được nồng độ digoxin đầy đủ. Thứ hai, trương lực giao cảm cao hơn ở những bệnh nhân này làm cho digoxin kém hiệu quả hơn. (28822529)",
+     "compare": "[7] Thyrotoxicosis (relative contraindication). Digoxin is often ineffective for two reasons. First, patients with thyrotoxicosis have increased renal clearance and an increased volume of distribution, which can make it challenging to achieve adequate digoxin levels. Second, the higher s ympathetic tone in these patients renders digoxin less effective . ( 28822529 )",
+     "pmids": [
+      "28822529"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế & cảm ứng P-glycoprotein:",
+     "links": [
+      [
+       "pharmacokinetics",
+       "p-glycoprotein"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc cản trở sự hấp thu GI:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc kháng acid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cholestyramine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metoclopramide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenytoin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sucralfate."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm sự thoái hóa digoxin bởi hệ vi sinh đường ruột làm tăng sự hấp thu thuốc (ví dụ, macrolides, tetracycline). (39089856)",
+     "pmids": [
+      "39089856"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế nút AV (nguy cơ dược động học của loạn nhịp chậm):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chẹn beta."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chẹn kênh canxi nondihydropyridine (diltiazem, verapamil)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc kéo dài QT:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin làm tăng sau khử cực sớm, có thể thúc đẩy xoắn đỉnh."
+    },
+    {
+     "kind": "li",
+     "text": "IV calcium :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng canxi đường tĩnh mạch nhanh có thể thúc đẩy độc tính digoxin."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Biểu hiện lâm sàng của độc tính digoxin được thảo luận dưới đây.",
+     "links": [
+      [
+       "dig",
+       "clinical_manifestations"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "digcandidate",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "s",
+     "text": "Vai trò của digoxin trong điều trị rung nhĩ (AF) tại ICU"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Digoxin có thể có vai trò trong việc kiểm soát tỷ lệ cho các bệnh nhân được chọn (như mô tả dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Digoxin thực sự có thể có xu hướng làm giảm khả năng chuyển đổi thành nhịp xoang, vì vậy nó không có bất kỳ vai trò nào trong chiến lược kiểm soát nhịp điệu.)"
+    },
+    {
+     "kind": "li",
+     "text": "[2a] Điều trị co bóp cơ tim ở bệnh nhân suy tim tâm thu nặng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin dường như làm tăng chỉ số tim ở những bệnh nhân suy tim tâm thu nặng (nhưng không phải ở những bệnh nhân bình thường)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin có thể làm tăng CI trung bình 2,6 L/phút/m² đến 3,3 L/phút/m² ở bệnh nhân suy tim tâm thu. (3558983)",
+     "compare": "Digoxin may increase CI by an average of 2.6 L/min/m2 to 3.3 L/min/m2 in patients with systolic heart failure. ( 3558983 )",
+     "pmids": [
+      "3558983"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngừng Digoxin có tác dụng ngược lại, giảm CI từ 2,4 L/phút/m² xuống 2,1 L/phút/m². (6776403)",
+     "compare": "Digoxin withdrawal has the opposite effect, reducing CI from 2.4 L/min/m2 to 2.1 L/min/m2. ( 6776403 )",
+     "pmids": [
+      "6776403"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ huyết thanh mục tiêu cao hơn có thể cần thiết cho hiệu ứng co bóp (ví dụ: 1-2 ng/mL). Ở nồng độ trong huyết thanh < 0,9 ng/mL, digoxin hoạt động chủ yếu như một chất điều biến nội tiết tố thần kinh chứ không phải là một chất kích thích.",
+     "compare": "Higher target serum levels may be necessary for an inotropic effect (e.g., 1-2 ng/mL). At serum levels <0.9 ng/mL, digoxin acts mainly as an a neurohormonal modulator rather than an inotrope."
+    },
+    {
+     "kind": "li",
+     "text": "[2b] Digoxin có thể được sử dụng để tạo điều kiện cho việc cai thuốc ở những bệnh nhân khó cai thuốc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này được hỗ trợ bởi một loạt các trường hợp từ một trừu tượng chỉ. (Vijayakrishnan, Tang, Mountis et al.)",
+     "resources": [
+      [
+       "Vijayakrishnan, Tang, Mountis et al.",
+       "https://onlinejcf.com/article/S1071-9164(13)00469-7/pdf"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể được thử nghiệm với mục đích giảm nhẹ, cho bệnh nhân không có lựa chọn điều trị tốt hơn (không có liệu pháp khử trùng khác)."
+    },
+    {
+     "kind": "s",
+     "text": "Đặc điểm của người bệnh phù hợp nhất để dùng digoxin"
+    },
+    {
+     "kind": "li",
+     "text": "(1) AF mãn tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin có xu hướng kéo dài AF, thay vì ủng hộ chuyển nhịp tim trở lại nhịp xoang bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin có thể ít hiệu quả hơn trong kiểm soát tốc độ trong AF kịch phát, vì vậy nó không nên được sử dụng như một liệu pháp duy nhất. (Griffin 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "(2) Suy tim có phân suất tống máu giảm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin là tác nhân duy nhất làm giảm nhịp tim trong khi đồng thời hoạt động như một thuốc tăng co bóp cơ tim dương tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin có thể có lợi duy nhất cho bệnh nhân suy tim có huyết động rất mong manh, những người có thể khó dung nạp được thuốc giảm co bóp âm tính."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Nhịp tim nhanh nhẹ hoặc trung bình mà không cần kiểm soát ngay lập tức:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin mất vài giờ để phát huy tác dụng và không mạnh lắm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin ít hiệu quả hơn trong các trạng thái hyperadrenergic vì nó hoạt động chủ yếu như một tác nhân gây mê."
+    },
+    {
+     "kind": "li",
+     "text": "(4) Chức năng thận đầy đủ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chức năng thận được bảo tồn giúp cho việc dùng digoxin dễ dàng và an toàn hơn.",
+     "compare": "Preserved renal function makes digoxin dosing easier and safer."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây không phải là một yêu cầu tuyệt đối, bởi vì liều lượng cẩn thận và theo dõi trong ICU cho phép digoxin được cung cấp an toàn ngay cả khi có rối loạn chức năng thận.",
+     "compare": "This isn’t an absolute requirement, because careful dosing and monitoring in the ICU allow digoxin to be given safely even with renal dysfunction."
+    },
+    {
+     "kind": "s",
+     "text": "Khi digoxin không đạt hiệu quả"
+    },
+    {
+     "kind": "li",
+     "text": "Digoxin không phải là một tác nhân mạnh, vì vậy nó có thể không đạt được kiểm soát nhịp tim tối ưu."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu digoxin không thành công, nó có thể được kết hợp với thuốc chẹn beta. Digoxin có thể làm giảm liều thuốc chẹn beta cần thiết, cải thiện sự ổn định huyết động. (31700500) Do đó, kết hợp digoxin với thuốc chẹn beta có thể có hiệu quả đối với một số bệnh nhân suy tim tâm thu.",
+     "pmids": [
+      "31700500"
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "dosemonitor",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "s",
+     "text": "Liều nạp digoxin đường tĩnh mạch (digitalis hóa)"
+    },
+    {
+     "kind": "li",
+     "text": "Digoxin cần thời gian để phát huy tác dụng. Khi tiêm tĩnh mạch, digoxin có thể có hiệu lực trong vòng ~ 1,5-4 giờ. (39089856) Khi bắt đầu ở ICU, digoxin gần như luôn được bắt đầu với liều truyền tĩnh mạch.",
+     "pmids": [
+      "39089856"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tổng liều nạp IV: (chèn gói, 23616674)",
+     "compare": "Total IV loading dose: ( package insert , 23616674 )",
+     "resources": [
+      [
+       "package insert",
+       "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/009330s026lbl.pdf"
+      ]
+     ],
+     "pmids": [
+      "23616674"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chức năng thận bình thường: 8-12 mcg/kg trọng lượng cơ thể lý tưởng (thường ~ 600-1.000 mcg).",
+     "compare": "Normal renal function: 8-12 mcg/kg ideal body weight (usually ~600-1,000 mcg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận: 6-10 mcg/kg trọng lượng cơ thể lý tưởng.",
+     "compare": "Renal insufficiency: 6-10 mcg/kg ideal body weight."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Err ở đầu dưới ở bệnh nhân rối loạn chức năng thận, suy giáp và/hoặc giảm khối lượng cơ."
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường, ban đầu cho 50% tổng liều nạp, tiếp theo là 25% cho hai lần mỗi 4-6 giờ. Theo dõi hiệu quả:",
+     "compare": "Typically, give 50% of the total loading dose initially, followed by 25% given twice every 4-6 hours. Monitor for effect:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu đạt được nhịp tim đầy đủ, có thể bỏ qua các liều tiếp theo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu nhịp tim chậm xảy ra, nên tiếp tục quản lý."
+    },
+    {
+     "kind": "s",
+     "text": "liều duy trì"
+    },
+    {
+     "kind": "li",
+     "text": "Liều duy trì điển hình:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân < 70 tuổi có chức năng thận bình thường: 250 mcg/ngày.",
+     "compare": "Patients <70 years old with normal renal function: 250 mcg daily."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân trên 70 tuổi, hoặc có rối loạn chức năng thận: 125 mcg mỗi ngày.",
+     "compare": "Patients over 70 years old, or with renal dysfunction: 125 mcg daily."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có cả > 70 YO và có rối loạn chức năng thận: 62,5 mcg/ngày.",
+     "compare": "Patients who are both >70 YO and have renal dysfunction: 62.5 mcg daily."
+    },
+    {
+     "kind": "li",
+     "text": "Bảng dưới đây cung cấp liều duy trì điển hình, dựa trên chức năng thận của bệnh nhân và trọng lượng cơ thể gầy. (Chèn gói)",
+     "resources": [
+      [
+       "Package insert)",
+       "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/009330s026lbl.pdf"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lưu ý rằng sự phân bố tương quan với trọng lượng cơ thể nạc (do phân bố tối thiểu vào mô mỡ)."
+    },
+    {
+     "kind": "li",
+     "text": "Digoxin có thời gian bán hủy dài (~ 36-48 giờ, hoặc lâu hơn trong suy thận). Do đó, trạng thái ổn định có thể không đạt được cho đến khoảng một tuần sau khi điều chỉnh liều.",
+     "compare": "Digoxin has a long half-life (~36-48 hours, or longer in renal insufficiency). Therefore, steady state may not be reached until about a week after a dose adjustment.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/digdosing.gif?resize=455%2C414&ssl=1",
+       "number": 1,
+       "width": 455,
+       "height": 414
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi"
+    },
+    {
+     "kind": "p",
+     "text": "theo dõi việc sử dụng digoxin trong điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ thuốc phải được kiểm tra vài giờ sau liều digoxin cuối cùng để cho phép phân phối (ví dụ: > 8 giờ sau khi uống liều). Lý tưởng nhất, đây nên là một nồng độ đáy.",
+     "compare": "The drug level must be checked several hours after the last digoxin dose to allow for distribution (e.g., >8 hours after an oral dose). Ideally, this should be a trough level ."
+    },
+    {
+     "kind": "li",
+     "text": "Cách tiếp cận an toàn nhất đối với liều digoxin trong ICU ở những bệnh nhân yếu hoặc năng động là theo dõi chặt chẽ nồng độ digoxin:",
+     "compare": "The safest approach to digoxin dosing in the ICU among tenuous or dynamic patients is to monitor the digoxin level closely:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra nồng độ đáy hằng ngày cùng với các xét nghiệm buổi sáng.",
+     "compare": "Check the trough level daily with AM labs."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều chỉnh liều dùng hàng ngày nếu cần, tùy thuộc vào nồng độ đáy.",
+     "compare": "Adjust the daily dose as needed, depending on the trough level."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi bệnh nhân ổn định, nồng độ digoxin có thể được cách nhau."
+    },
+    {
+     "kind": "p",
+     "text": "mức đích"
+    },
+    {
+     "kind": "li",
+     "text": "0,5-2 ng/mL được coi là một phạm vi điều trị.",
+     "compare": "0.5-2 ng/mL is regarded broadly as a therapeutic range."
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ 0,5-1 ng/mL có thể là mức lý tưởng để điều trị suy tim phân suất tống máu giảm (HFrEF) kháng trị.",
+     "compare": "0.5-1 ng/mL might be ideal for the treatment of refractory HFrEF."
+    },
+    {
+     "kind": "li",
+     "text": "0,5-1,2 ng/mL có thể là lý tưởng để điều trị AF. (39089856)",
+     "compare": "0.5-1.2 ng/mL might be ideal for the treatment of AF. ( 39089856 )",
+     "pmids": [
+      "39089856"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "1-2 ng/mL có thể cải thiện khả năng co bóp, vì vậy đây không phải là mức độ bất hợp lý cho bệnh nhân ICU được theo dõi chặt chẽ.",
+     "compare": "1-2 ng/mL levels may improve contractility, so these aren’t unreasonable levels for closely monitored ICU patients."
+    },
+    {
+     "kind": "li",
+     "text": "Mức độ mạn tính gần 2 ng/mL đôi khi có thể gây ra các triệu chứng ngộ độc.",
+     "compare": "Chronic levels close to 2 ng/mL may occasionally cause symptoms of toxicity."
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/04/digstrux.jpg?resize=350%2C146&ssl=1",
+       "number": 2,
+       "width": 350,
+       "height": 146
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tính chất hóa học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng phân tử: 781 g/mol.",
+     "compare": "Molecular weight: 781 g/mol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LogP: ~ 1,3-1,8 (loại mỡ vừa phải)."
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh khả dụng đường uống của viên digoxin là ~ 70% (nhưng có thể dao động từ ~ 40-90%). Thuốc uống có thể có sinh khả dụng cao hơn một chút (~ 80%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển đổi thô từ miệng sang IV là 0,67 (tức là 150 ug PO = 80 ug IV). (Paw và Shulman 2025; Welington 3 e)",
+     "compare": "A rough conversion from oral to IV is 0.67 (i.e., 150 ug PO = 80 ug IV). (Paw and Shulman 2025; Welington 3e)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khoảng 10% bệnh nhân có vi khuẩn đường ruột có khả năng phân hủy digoxin thành các hợp chất ít hoạt động hơn (dẫn đến sinh khả dụng đường uống ~ 40%). Ở những bệnh nhân như vậy, dùng kháng sinh có thể làm tăng phơi nhiễm digoxin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự khởi đầu của hành động xảy ra 2-6 giờ sau khi uống."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Khởi phát hành động là ~ 2 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hiệu ứng đỉnh xảy ra ~ 6 giờ sau khi dùng. (39089856)",
+     "pmids": [
+      "39089856"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các yếu tố có thể làm chậm sự hấp thu digoxin đường uống bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Gastroparesis (bao gồm cả quá trình vận chuyển chậm cấp tính do opioid hoặc thuốc kháng cholinergic)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chất gây cảm ứng P-glycoprotein (chúng có thể gây bài tiết thuốc trở lại lòng ruột)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hội chứng kém hấp thu."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên kết protein là 25% (chủ yếu là albumin)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thể tích phân phối là ~ 6 lít/kg (mô liên kết cao với bơm ATPase Na/K, đặc biệt là ở tim, thận và cơ xương). Ở trạng thái ổn định, nồng độ mô tim cao gấp 15-30 lần huyết thanh. (Scarth & Smith 2025) Vd có thể giảm ở người cao tuổi, khối lượng cơ thấp hơn, suy thận và suy giáp. Vd tăng lên trong cường giáp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin vượt qua hàng rào máu não."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin được định lượng dựa trên trọng lượng cơ thể gầy (vì nó không phân phối đáng kể vào mô mỡ)."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ có ~ 15% được chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có enzyme CYP450."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy gan có tác dụng tối thiểu đối với dược động học digoxin."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "60-80% được bài tiết dưới dạng không đổi qua nước tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Giải phóng thận liên quan đến lọc cầu thận, bài tiết ở ống thận và tái hấp thu ở ống thận."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "P-glycoprotein làm trung gian bài tiết ở ống thận (chất ức chế P-glycoprotein sẽ làm tăng nồng độ digoxin, trong khi chất gây cảm ứng P-glycoprotein sẽ làm giảm nồng độ digoxin)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Digoxin không được loại bỏ hiệu quả bằng cách lọc máu do liên kết mô rộng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "~ 30% độ thanh thải là không phải thận (bao gồm cả bài tiết mật)."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời & thời gian tác dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian bán hủy là ~ 36-48 giờ ở những bệnh nhân có chức năng thận bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong vô niệu, thời gian bán hủy có thể kéo dài đến ~ 3,5-5 ngày."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tác động sinh lý của các glycosid tim",
+   "en": "physiology of cardiac glycosides",
+   "anchor": "physiology_of_cardiac_glycosides",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Cơ chế tác dụng của digoxin"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Digoxin ức chế antiporter Na/K tim. Điều này gây ra sự gia tăng natri nội bào và giảm kali nội bào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chính sự sụt giảm kali nội bào gây tăng kali máu ở bệnh nhân quá liều digoxin.",
+     "compare": "The decrease in intracellular potassium is what causes hyperkalemia in patients with digoxin overdose."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Sự gia tăng natri nội bào gây ra sự gia tăng bài tiết natri thông qua bộ trao đổi Na/Ca, làm tăng nồng độ canxi nội bào."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Tăng canxi nội bào làm tăng teo cơ."
+    },
+    {
+     "kind": "li",
+     "text": "(4) Tăng inotropy thường gây ra sự gia tăng phản xạ trong trương lực phế vị. Đối với bệnh nhân rung nhĩ, tăng trương lực phế vị sẽ làm giảm tốc độ dẫn truyền qua nút nhĩ thất, do đó làm chậm nhịp thất."
+    }
+   ]
+  },
+  {
+   "title": "Dịch tễ học",
+   "en": "epidemiology",
+   "anchor": "epidemiology",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "các yếu tố gây ngộ độc digoxin mạn tính"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các trường hợp ngộ độc digoxin là mạn tính và không chủ ý do sự tích tụ dần dần của digoxin theo thời gian. Các yếu tố kết tủa nhiễm độc mãn tính có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Digoxin được đào thải qua thận, do đó bất kỳ nguyên nhân nào gây tổn thương thận đều có thể gây tích tụ."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Tương tác thuốc có thể làm giảm chuyển hóa digoxin (xem ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Độ nhạy mô với digoxin có thể tăng lên do:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ magiê máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng calci máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thiếu máu cơ tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ oxy máu."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Digoxin có thể tương tác với các thuốc chẹn nút nhĩ thất khác để thúc đẩy nhịp tim chậm hiệp đồng."
+    },
+    {
+     "kind": "s",
+     "text": "glycosid tim khác"
+    },
+    {
+     "kind": "li",
+     "text": "Các glycoside tim khác nhau được tìm thấy trong thực vật (ví dụ: cây có múi, henbane, foxglove, cây sữa, hoa huệ của thung lũng). Ăn phải những cây này không phải là hiếm ở một số địa phương."
+    },
+    {
+     "kind": "li",
+     "text": "Bufadienolide là một steroid hoạt tính tim mạch được tìm thấy trong da của cóc Bufo, được sử dụng như một chất kích thích tình dục."
+    }
+   ]
+  },
+  {
+   "title": "Biểu hiện lâm sàng",
+   "en": "clinical manifestations",
+   "anchor": "clinical_manifestations",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "So sánh độc tính cấp và mạn"
+    },
+    {
+     "kind": "li",
+     "text": "Độc tính cấp tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường bắt đầu với các triệu chứng đường tiêu hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các triệu chứng thần kinh phát triển sau đó (vì thuốc sau đó phân phối đến não)."
+    },
+    {
+     "kind": "li",
+     "text": "Độc tính mãn tính: Khởi phát âm thầm các triệu chứng thần kinh, với ít triệu chứng đường tiêu hóa hơn."
+    },
+    {
+     "kind": "s",
+     "text": "biểu hiện tim có thể bao gồm rối loạn nhịp tim, sốc"
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp tim chậm xoang hoặc block nhĩ thất độ cao."
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp nhanh trên thất với block nhĩ thất là kinh điển đối với độc tính digoxin:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rung nhĩ với nhịp thất chậm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rung nhĩ với nhịp thoát vị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp nhanh nhĩ khu trú có block nhĩ thất."
+    },
+    {
+     "kind": "li",
+     "text": "Nhịp nhanh bộ nối."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn nhịp thất thường thấy hơn trong độc tính mãn tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bigeminy thất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp nhanh thất, rung thất."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp nhanh thất hai chiều gợi ý mạnh mẽ sự hiện diện của digoxin."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ huyết áp và sốc tim có thể xảy ra. (37650725)",
+     "pmids": [
+      "37650725"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "GI"
+    },
+    {
+     "kind": "li",
+     "text": "Chán ăn, buồn nôn/nôn."
+    },
+    {
+     "kind": "li",
+     "text": "Đau bụng."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu chảy."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu máu mạc treo (hiếm)."
+    },
+    {
+     "kind": "s",
+     "text": "Thần kinh"
+    },
+    {
+     "kind": "li",
+     "text": "Sảng."
+    },
+    {
+     "kind": "li",
+     "text": "Mệt mỏi."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn thị giác, có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thay đổi nhận thức về màu sắc."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mờ mắt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Halos."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chứng sợ ánh sáng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhìn đôi, mù."
+    },
+    {
+     "kind": "li",
+     "text": "Động kinh hiếm khi có thể xảy ra."
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán phân biệt",
+   "en": "differential diagnosis",
+   "anchor": "differential_diagnosis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Các chẩn đoán phân biệt thường gặp:"
+    },
+    {
+     "kind": "li",
+     "text": "Ngộ độc kênh canxi hoặc nhiễm độc beta-blocker.",
+     "links": [
+      [
+       "ccb-2",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm độc alpha-agonist (ví dụ, clonidine) - có thể gây buồn ngủ và co đồng tử lớn hơn digoxin."
+    },
+    {
+     "kind": "li",
+     "text": "Suy giáp.",
+     "links": [
+      [
+       "myxedema",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hạ thân nhiệt.",
+     "links": [
+      [
+       "hypothermia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nhồi máu cơ tim."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng kali máu của bất kỳ nguyên nhân.",
+     "links": [
+      [
+       "hyperkalemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng BRASH.",
+     "links": [
+      [
+       "brash",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh hệ thống dẫn truyền tim mạn tính."
+    },
+    {
+     "kind": "s",
+     "text": "chẩn đoán phân biệt liên quan"
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt nhịp tim chậm.",
+     "links": [
+      [
+       "bradycardia",
+       "common_causes"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán phân biệt sảng.",
+     "links": [
+      [
+       "delirium",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "delirium",
+       "https://emcrit.org/ibcc/delirium/#causes"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nồng độ digoxin trong máu",
+   "en": "digoxin levels",
+   "anchor": "digoxin_levels",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Thời điểm lấy mẫu đo nồng độ digoxin"
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi nhiễm độc cấp tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểm tra nồng độ digoxin ban đầu và lặp lại nồng độ khác sáu giờ sau khi uống."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ Digoxin thường đạt đỉnh khoảng 3 giờ sau khi uống. Nồng độ digoxin sớm (< 6 giờ) có thể rất cao và đánh giá quá cao tổng tải trọng cơ thể vì chưa phân bố đầy đủ mô. (37861975)",
+     "pmids": [
+      "37861975"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Digoxin cần ~ 6 giờ để phân phối vào các mô sau khi uống. Mức độ sau phân phối phản ánh chính xác nhất mức độ nặng của nhiễm độc và giúp tính liều DSFab. (27041802)",
+     "pmids": [
+      "27041802"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đối với nhiễm độc mạn tính, một mức digoxin duy nhất là đủ (với điều kiện là nó thu được > 6 giờ sau liều cuối cùng)."
+    },
+    {
+     "kind": "s",
+     "text": "Giải thích nồng độ digoxin trong ngộ độc digoxin"
+    },
+    {
+     "kind": "li",
+     "text": "Mức độ điều trị:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "0,5-2 ng/mL được coi là một phạm vi điều trị.",
+     "compare": "0.5-2 ng/mL is regarded broadly as a therapeutic range."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức độ mạn tính gần 2 ng/mL đôi khi có thể gây ra các triệu chứng ngộ độc.",
+     "compare": "Chronic levels close to 2 ng/mL may occasionally cause symptoms of toxicity."
+    },
+    {
+     "kind": "li",
+     "text": "Có khả năng đáng sợ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm độc cấp tính: > 10 ng/ml (>12,8 nM/L).",
+     "compare": "Acute intoxication: >10 ng/ml (>12.8 nM/L)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiễm độc mạn tính: > 4 ng/ml (> 5,1 nM/L).",
+     "compare": "Chronic intoxication: >4 ng/ml (>5.1 nM/L)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tuy nhiên, nồng độ digoxin huyết thanh không phải lúc nào cũng tương quan tốt với nồng độ mô và độc tính lâm sàng. Bệnh nhân có thể có nồng độ digoxin tăng cao mà không có độc tính lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi nhận được các mảnh kháng thể, mức độ là vô nghĩa (xét nghiệm sẽ đo digoxin tự do và cũng bị ràng buộc)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "digoxin huyết thanh thường tăng nhanh (8-20 lần với chức năng thận bình thường, hoặc lên đến 33 lần với chức năng thận suy giảm). (37861975)",
+     "pmids": [
+      "37861975"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tại thời điểm này, nồng độ digoxin toàn phần không thể được sử dụng để hướng dẫn chiến lược dùng thuốc cho DSFab. (37861975)",
+     "compare": "At this point, total digoxin levels can’t be used to guide the dosing strategy for DSFab. ( 37861975 )",
+     "pmids": [
+      "37861975"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Diễn giải kết quả xét nghiệm nồng độ digoxin khi ngộ độc các glycosid tim khác"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân có glycosid không digoxin, nồng độ digoxin có thể được sử dụng như một xét nghiệm định tính."
+    },
+    {
+     "kind": "li",
+     "text": "Kết quả xét nghiệm “nồng độ digoxin” dương tính có thể gợi ý có glycoside tim, nhưng trị số cụ thể không có ý nghĩa lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "Đặc tính chẩn đoán của xét nghiệm đối với các glycoside khác nhau phần lớn vẫn chưa rõ, nhưng trong bối cảnh phù hợp, xét nghiệm này có thể hỗ trợ chẩn đoán ngộ độc glycoside tim khác ngoài digoxin."
+    }
+   ]
+  },
+  {
+   "title": "Khử độc đường tiêu hóa",
+   "en": "decontamination",
+   "anchor": "decontamination",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Than hoạt tính có thể được cho dùng nếu bệnh nhân xuất hiện trong vòng khoảng một giờ sau khi uống digoxin cấp tính."
+    },
+    {
+     "kind": "li",
+     "text": "Khi bệnh nhân có các triệu chứng ngộ độc digoxin, họ sẽ ở ngoài cửa sổ thời gian khi khử nhiễm có lợi."
+    }
+   ]
+  },
+  {
+   "title": "Mảnh kháng thể đặc hiệu với digoxin (DSFab)",
+   "en": "digoxin-specific antibody fragments (DSFab)",
+   "anchor": "digoxin-specific_antibody_fragments_(DSFab)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Đánh giá sự cần thiết của DSFab sớm và đặt hàng kịp thời vì sự chậm trễ từ việc đặt hàng đến lợi ích lâm sàng thường ít nhất ~ 2 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định dùng DSFab"
+    },
+    {
+     "kind": "s",
+     "text": "Các chỉ định có cơ sở thuyết phục hơn"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn nhịp tim đáng kể hoặc bất ổn huyết động."
+    },
+    {
+     "kind": "li",
+     "text": "Kali ≧ 6,5 mEq/L (nếu tăng kali máu dường như là do ngộ độc digoxin cấp tính). (37650725)",
+     "compare": "Potassium ≧6.5 mEq/L (if hyperkalemia appears to be caused by an acute digoxin intoxication). ( 37650725 )",
+     "pmids": [
+      "37650725"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Các chỉ định có cơ sở ít thuyết phục hơn"
+    },
+    {
+     "kind": "li",
+     "text": "Uống cấp tính > 10 mg (mặc dù ngưỡng điều trị thấp hơn được khuyến nghị ở bệnh nhân > 60, vì họ có nguy cơ cao hơn).",
+     "compare": "Acute ingestion of >10 mg (although a lower treatment threshold is recommended in patients >60, as they are at higher risk)."
+    },
+    {
+     "kind": "li",
+     "text": "Mức độ Digoxin:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 13 nM (10 ng/ml) ngay sau khi uống trong ngộ độc cấp tính.",
+     "compare": ">13 nM (10 ng/ml) soon after ingestion in acute poisoning."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 10 nM (7,8 ng/ml) sáu giờ sau khi uống.",
+     "compare": ">10 nM (7.8 ng/ml) six hours post-ingestion."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 7,7 nM (6 ng/ml) trong ngộ độc mạn tính. (37861975)",
+     "compare": ">7.7 nM (6 ng/ml) in chronic poisoning. ( 37861975 )",
+     "pmids": [
+      "37861975"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận."
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi trạng thái tâm thần."
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng tiêu hóa từ trung bình đến nặng."
+    },
+    {
+     "kind": "s",
+     "text": "Hạ kali máu nặng có thể là chống chỉ định tương đối đối với việc dùng DSFab ngay",
+     "compare": "severe hypokalemia may be a relative contraindication to immediate DSFab administration"
+    },
+    {
+     "kind": "li",
+     "text": "Ban đầu có thể cần trì hoãn dùng DSFab để tránh làm hạ kali máu nặng hơn.",
+     "compare": "DSFab may need to be temporarily withheld initially (to prevent the development of worsening hypokalemia)."
+    },
+    {
+     "kind": "li",
+     "text": "DSFab có thể khiến kali xâm nhập vào tế bào, do đó làm trầm trọng thêm tình trạng hạ kali máu."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này tương tự như cách truyền insulin có thể cần phải trì hoãn trong khi điều trị hạ kali máu."
+    },
+    {
+     "kind": "s",
+     "text": "biến chứng tiềm ẩn từ DSFab"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu (do kali chuyển vào tế bào)."
+    },
+    {
+     "kind": "li",
+     "text": "Đợt cấp của suy tim hoặc rung nhĩ (do rút đột ngột liệu pháp digoxin)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh huyết thanh."
+    },
+    {
+     "kind": "li",
+     "text": "Phản vệ."
+    },
+    {
+     "kind": "s",
+     "text": "Liều mảnh kháng thể Fab đặc hiệu với digoxin (DSFab)",
+     "compare": "dosing of DSFab"
+    },
+    {
+     "kind": "s",
+     "text": "Đại cương và đơn vị liều"
+    },
+    {
+     "kind": "li",
+     "text": "1 lọ = 40 mg mảnh kháng thể = trung hòa 0,5 mg digoxin. Hai thương hiệu có sẵn (Digibind và DigiFab), có vẻ có thể hoán đổi cho nhau.",
+     "compare": "1 Vial = 40 mg antibody fragments = neutralizes 0.5 mg digoxin . Two brands are available (Digibind and DigiFab), which seem interchangeable."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian đáp ứng với DSFab:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số đáp ứng lâm sàng nên được nhìn thấy trong vòng ~ 20 phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn nhịp tim thường cải thiện trong vòng 30-45 phút. (37861975)",
+     "pmids": [
+      "37861975"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đáp ứng hoàn toàn xảy ra trong vòng ~ 1,5-3 giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá đáp ứng với DSFab:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dấu hiệu trên điện tâm đồ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Huyết động học (ví dụ, huyết áp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Mức kali (điều này có thể giảm, vì vậy kali nên được theo dõi cẩn thận). (37861975)",
+     "pmids": [
+      "37861975"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "So sánh cách tính liều DSFab truyền thống và các cách tiếp cận mới",
+     "compare": "traditional vs. newer approaches to dosing DSFab"
+    },
+    {
+     "kind": "li",
+     "text": "DSFab rất đắt và thường có nguồn cung hạn chế."
+    },
+    {
+     "kind": "li",
+     "text": "Liều truyền thống được sử dụng với số lượng tương đối tự do với mục tiêu trung hòa hoàn toàn, ngay lập tức tất cả digoxin. Đây có lẽ là một cách tiếp cận sai lầm vì những lý do sau:",
+     "compare": "Traditional dosing used relatively liberal amounts with a goal of complete , immediate neutralization of all digoxin. This is probably a misguided approach for the following reasons:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Cung cấp trước một liều quá mức có thể khiến DSFab được đào thải qua thận trước khi digoxin có thời gian được hấp thụ ra khỏi các mô. (37861975)",
+     "pmids": [
+      "37861975"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Trung hòa hoàn toàn là không cần thiết để giải quyết lâm sàng độc tính. Trong số những bệnh nhân rung nhĩ hoặc suy tim khi điều trị digoxin mạn tính, trung hòa hoàn toàn có thể gây ra sự kết tập các triệu chứng AF và/hoặc CHF."
+    },
+    {
+     "kind": "li",
+     "text": "Một đánh giá tường thuật và sự đồng thuận của chuyên gia khuyến nghị cho một nửa liều cần thiết để đạt được trung hòa hoàn toàn (nghĩa là một nửa liều truyền thống). (37650725)",
+     "pmids": [
+      "37650725"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn của Hà Lan khuyến nghị một chiến lược tương đối hạn chế với liều lượng được chuẩn độ theo hiệu quả lâm sàng. (37861975)",
+     "compare": "Dutch guidelines recommend a relatively restrictive strategy with dosing titrated to clinical effect. ( 37861975 )",
+     "pmids": [
+      "37861975"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "ngộ độc cấp tính"
+    },
+    {
+     "kind": "li",
+     "text": "Liều truyền thống:",
+     "compare": "Traditional dosing :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đã biết digoxin: Số lọ được ước tính là 1,6 (mg digoxin uống)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dùng theo kinh nghiệm nếu không biết nồng độ: Cho 5 lọ (nếu huyết động ổn định) hoặc 10 lọ (nếu không ổn định), đánh giá lại lâm sàng trong 30 phút."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn của Hà Lan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu ngừng tim sắp xảy ra: Bắt đầu liều 10-20 lọ (400-800 mg), lặp lại liều PRN 10 lọ (400 mg).",
+     "compare": "If cardiac arrest is imminent: Starting dose 10-20 vials (400-800 mg), repeat dose PRN 10 vials (400 mg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân ổn định hơn, liều khởi đầu là 2 lọ (80 mg) và liều lặp lại là PRN 2 lọ (80 mg).",
+     "compare": "If the patient is more stable, the starting dose is 2 vials (80 mg), and the repeat dose is PRN 2 vials (80 mg)."
+    },
+    {
+     "kind": "s",
+     "text": "ngộ độc mãn tính"
+    },
+    {
+     "kind": "li",
+     "text": "Liều truyền thống:",
+     "compare": "Traditional dosing :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lọ ước tính = (nồng độ digoxin tính bằng ng/ml) × (cân nặng tính bằng kg)/100. Tuy nhiên, liều thấp hơn có thể được xem xét ban đầu cho những bệnh nhân bị ngộ độc digoxin mạn tính ổn định về mặt lâm sàng (ví dụ, bắt đầu điều trị bằng ba lọ và theo dõi lâm sàng để xác định xem có cần điều trị bổ sung hay không). (33476509)",
+     "compare": "Number of vials is estimated as (digoxin level in ng/ml)(wt in kg)/100. However, lower doses may be considered initially for patients with chronic digoxin toxicity who are clinically stable (e.g., initiate therapy with three vials and follow clinically to determine whether additional treatment is warranted). ( 33476509 )",
+     "pmids": [
+      "33476509"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quản lý thực nghiệm nếu không biết mức độ: bắt đầu với 3-6 lọ, đánh giá lại lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn của Hà Lan:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu ngừng tim sắp xảy ra: Liều khởi đầu là 6 lọ (240 mg), liều lặp lại PRN 6 lọ (240 mg).",
+     "compare": "If cardiac arrest imminent: Start dose is 6 vials (240 mg), repeat dose PRN 6 vials (240 mg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân ổn định hơn: Liều khởi đầu là 1 lọ (40 mg), liều lặp lại PRN 1 lọ (40 mg).",
+     "compare": "If patient is more stable: Start dose is 1 vial (40 mg), repeat dose PRN 1 vial (40 mg)."
+    },
+    {
+     "kind": "s",
+     "text": "Các glycosid tim ngoài digoxin"
+    },
+    {
+     "kind": "li",
+     "text": "DSFab có thể có hiệu quả trong các trường hợp ngộ độc glycoside tim khác ngoài digoxin (ví dụ, độc tố thực vật hoặc động vật). Nồng độ Digoxin trong những tình huống này không có ý nghĩa về mặt định lượng, vì vậy DSFab phải được định lượng theo kinh nghiệm dựa trên mức độ nghiêm trọng trên lâm sàng.",
+     "compare": "DSFab may be effective in non-digoxin cardiac glycoside intoxication (e.g., plant or animal toxins). Digoxin levels in these situations are not quantitatively meaningful, so DSFab must be dosed empirically based on clinical severity."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân bị rối loạn chức năng tim nghiêm trọng, 10-20 lọ có thể được sử dụng. (26505271) Liều lớn hơn có thể cần thiết hơn so với ngộ độc digoxin, vì DSFab có thể có ái lực thấp hơn với glycosid tim không digoxin.",
+     "pmids": [
+      "26505271"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tái xuất hiện độc tính sau khi dùng DSFab"
+    },
+    {
+     "kind": "li",
+     "text": "DSFab thường được bài tiết qua thận với thời gian bán hủy ~ 15-20 giờ. Digoxin có thời gian bán hủy dài hơn (~ 40 giờ). Do đó, có thể DSFab có thể được bài tiết qua thận, và sau đó, nồng độ digoxin tự do có thể bắt đầu tăng trở lại, dẫn đến độc tính hồi phục."
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian hồi phục:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Với chức năng thận bình thường: có thể xảy ra ~ 12-24 giờ sau khi dùng DSFab."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng thận: có thể xảy ra đến 10 ngày sau khi dùng DSFab. (37861975)",
+     "pmids": [
+      "37861975"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị phục hồi là tái sử dụng DSFab. Quyết định điều trị phải dựa trên các triệu chứng và phát hiện EKG, thay vì nồng độ digoxin (vì nồng độ digoxin sẽ không đáng tin cậy sau khi dùng DSFab).",
+     "compare": "The treatment of rebound is readministration of DSFab. The decision to treat must be based on symptoms and EKG findings, rather than digoxin levels (since digoxin levels will be unreliable after administration of DSFab)."
+    }
+   ]
+  },
+  {
+   "title": "Ổn định huyết động",
+   "en": "hemodynamic stabilization",
+   "anchor": "hemodynamic_stabilization",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Hồi sức dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Dịch thường nên được sử dụng cẩn thận vì nhiều bệnh nhân dùng digoxin có bệnh tim tiềm ẩn nghiêm trọng."
+    },
+    {
+     "kind": "li",
+     "text": "Siêu âm tim tại giường có thể giúp đánh giá lợi ích tiềm năng của hồi sức dịch."
+    },
+    {
+     "kind": "s",
+     "text": "Nhịp tim chậm"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Cách điều trị tốt nhất nói chung là DSFab."
+    },
+    {
+     "kind": "li",
+     "text": "Atropine là một biện pháp tạm thời tốt (vì bệnh nhân bị ngộ độc digoxin có trương lực phế vị dư thừa). Một liều lượng hợp lý có thể bắt đầu với 1 mg và lặp lại khi cần thiết, với tổng liều tích lũy tối đa là 3 mg. (26505271)",
+     "compare": "Atropine is a good temporizing measure (since patients with digoxin toxicity have excess vagal tone). A reasonable dosing scheme might be to start with 1 mg and repeat as needed, to a maximum total cumulative dose of 3 mg. ( 26505271 )",
+     "pmids": [
+      "26505271"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tránh dùng thuốc tạo nhịp hoặc thuốc chủ vận beta nếu có thể, vì chúng có thể gây nhịp nhanh thất.",
+     "compare": "🛑 Avoid pacing or beta-agonists if possible, as these may provoke ventricular tachycardia."
+    },
+    {
+     "kind": "s",
+     "text": "Nhịp tim nhanh"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Cách điều trị tốt nhất nói chung là DSFab."
+    },
+    {
+     "kind": "li",
+     "text": "Tránh chuyển nhịp nếu có thể đối với nhịp nhanh trên thất, vì lo ngại gây nhịp nhanh thất.",
+     "compare": "Avoid cardioversion if possible for supraventricular tachycardias, given concern for inducing ventricular tachycardia."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với nhịp nhanh thất:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lidocaine có thể là tác nhân đầu tiên."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Magiê sulfat có thể hữu ích. (37650725)",
+     "pmids": [
+      "37650725"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiodarone hoặc procainamide có thể ít hữu ích hơn do nguy cơ làm trầm trọng thêm dẫn truyền AV kém."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu hạ magiê máu, điều này cần được điều chỉnh."
+    }
+   ]
+  },
+  {
+   "title": "Xử trí rối loạn điện giải",
+   "en": "electrolyte management",
+   "anchor": "electrolyte_management",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Hạ kali máu, tăng canxi máu và hạ magiê máu có thể làm trầm trọng thêm tác dụng của độc tính digoxin. Ngoài ra, tăng kali máu có thể nguy hiểm và cần điều trị.",
+     "compare": "Hypokalemia, hypercalcemia, and hypomagnesemia can exacerbate the effects of digoxin toxicity. Alternatively, hyperkalemia itself may be dangerous and require treatment."
+    },
+    {
+     "kind": "s",
+     "text": "Hạ magnesi máu"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ magiê máu có thể làm trầm trọng thêm độc tính digoxin (vì magiê là một đồng yếu tố trong kênh trao đổi Na/K)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị hạ magiê máu tích cực, đặc biệt ở những bệnh nhân bị rối loạn nhịp tim (thêm về liệu pháp hạ magiê máu ở đây).",
+     "links": [
+      [
+       "hypomagnesemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Hạ kali máu"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu là một dấu hiệu tiên lượng thuận lợi, nhưng nó không đảm bảo kết quả tốt (ví dụ, bệnh nhân có thể có một quá trình bệnh độc lập gây hạ kali máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu có thể làm trầm trọng thêm độc tính digoxin, vì vậy nó phải được điều trị (thêm về điều trị hạ kali máu ở đây).",
+     "compare": "Hypokalemia may exacerbate digoxin toxicity , so it must be treated (more on treating hypokalemia here ).",
+     "links": [
+      [
+       "hypokalemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nếu bệnh nhân ở giai đoạn sớm trong quá trình nhiễm độc, có thể có nguy cơ nồng độ kali sẽ tăng lên khi nhiễm độc digoxin trở nên tồi tệ hơn (tăng kali máu hồi phục)."
+    },
+    {
+     "kind": "li",
+     "text": "DSFab có thể làm kali đi vào tế bào, khiến hạ kali máu nặng thêm. Khi hạ kali máu nặng, ban đầu có thể trì hoãn dùng DSFab để tránh làm tình trạng này trầm trọng hơn (tương tự việc trì hoãn truyền insulin lúc đầu ở bệnh nhân nhiễm toan ceton do đái tháo đường có hạ kali máu).",
+     "compare": "If DSFab is administered, it may cause potassium to enter the cells, exacerbating hypokalemia. In severe hypokalemia, DSFab may be withheld initially to prevent the development of severe hypokalemia (similar to the way an insulin infusion is initially withheld in a patient with diabetic ketoacidosis who is hypokalemia)."
+    },
+    {
+     "kind": "s",
+     "text": "Tăng kali máu"
+    },
+    {
+     "kind": "s",
+     "text": "Ý nghĩa và cách tiếp cận chung"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng kali máu là một dấu hiệu tiên lượng xấu, đặc biệt là trong bối cảnh ngộ độc digoxin cấp tính. Trong số một loạt bệnh nhân nhiễm độc digoxin cấp tính trước khi có DSFab, tất cả các bệnh nhân có nồng độ kali trên 5,5 mM đều tử vong. (4715199)",
+     "pmids": [
+      "4715199"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tăng kali máu nặng (K > 6,5 mM) là dấu hiệu của ngộ độc digoxin đe dọa tính mạng. (37650725)",
+     "pmids": [
+      "37650725"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Vai trò của DSFab trong điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "DSFab là phương pháp điều trị ưu tiên cho tăng kali máu nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Mức kali chính xác nên là yếu tố kích hoạt để quản lý DSFab là không rõ ràng, với hướng dẫn đồng thuận gần đây cho thấy K ≧ 6,5 mM. (39265879)",
+     "pmids": [
+      "39265879"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm về DSFab ở trên:",
+     "links": [
+      [
+       "dig",
+       "digoxin-specific_antibody_fragments_(DSFab)"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Các biện pháp điều trị tăng kali máu thường quy"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Tránh điều trị tăng kali máu quá mạnh. Trong bối cảnh ngộ độc digoxin, hạ kali máu nguy hiểm hơn tăng kali máu nhẹ. Tăng kali máu nhẹ về mặt lý thuyết có thể giúp đưa kali vào tế bào cơ tim thông qua Na/K-ATPase, về mặt lý thuyết có thể có lợi. DSFab sẽ gây ra sự dịch chuyển kali vào tế bào, vì vậy điều trị tăng kali máu tích cực cộng với DSFab có thể gây ra hạ kali máu quá mức.",
+     "compare": "⚠️ Avoid treating hyperkalemia too aggressively. In the context of digoxin intoxication, hypokalemia is more dangerous than mild hyperkalemia . Mild hyperkalemia could theoretically help drive potassium into cardiomyocytes via Na/K-ATPase, which could theoretically be beneficial. DSFab will cause a potassium shift into cells, so aggressive treatment of hyperkalemia plus DSFab could cause an overshoot hypokalemia ."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định cho các liệu pháp thông thường cho tăng kali máu có thể bao gồm những điều sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[i] Tăng kali máu rõ rệt, đặc biệt nếu tăng kali máu dường như góp phần gây mất ổn định (ví dụ, góp phần gây block nhĩ thất và nhịp tim chậm). (33476509) Ngoài ra, bài báo tổng quan đồng thuận của o ne cho rằng nếu DSFab đang được dùng, DSFab đơn thuần nên đủ để điều trị nồng độ kali 5,5-6,5 mM. (37650725)",
+     "pmids": [
+      "33476509",
+      "37650725"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[ii] Trong nhiễm độc digoxin mạn tính, tăng kali máu có thể do nhiều yếu tố và chỉ một phần do digoxin (đặc biệt là trong bối cảnh rối loạn chức năng thận). Trong bối cảnh này, các liệu pháp thông thường cho tăng kali máu có thể được yêu cầu. (37861975)",
+     "pmids": [
+      "37861975"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Các liệu pháp thông thường có thể bao gồm một số kết hợp sau đây, tùy thuộc vào bối cảnh lâm sàng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Insulin và glucose đường tĩnh mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hồi sức dịch bicarbonat đẳng trương."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc lợi tiểu thải kali cộng với tinh thể (để tạo điều kiện bài tiết kali qua thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất kết dính kali uống (natri zirconium cyclosilicate)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(Thêm về xử trí tăng kali máu ở đây.)",
+     "links": [
+      [
+       "hyperkalemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Canxi chống chỉ định trong điều trị tăng kali máu do nhiễm độc digoxin nặng. Tính an toàn của canxi trong tình huống này còn gây tranh cãi. Vì chưa có bằng chứng thuyết phục về lợi ích, có lẽ tốt nhất nên tránh dùng canxi. Một hướng dẫn đồng thuận khẳng định rõ rằng canxi đường tĩnh mạch không có ích trong trường hợp này. (39265879)",
+     "compare": "⚠️ Calcium is contraindicated for the management of hyperkalemia due to severe digoxin intoxication. It’s debated whether calcium is safe in this context, but there is no compelling evidence of benefit here, so calcium is probably best avoided. A consensus guideline strongly endorsed that IV calcium is unhelpful. ( 39265879 )",
+     "pmids": [
+      "39265879"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tăng calci máu"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng canxi máu ít gặp hơn, nhưng nếu thấy điều này có thể thúc đẩy độc tính digoxin."
+    },
+    {
+     "kind": "li",
+     "text": "Việc xử trí tăng canxi máu được thảo luận ở đây.",
+     "links": [
+      [
+       "hypercalcemia",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hypercalcemia/#top"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "04715199 Bismuth C, Gaultier M, Conso F, Efthymiou ML. Hyperkalemia in acute digitalis poisoning: prognostic significance and therapeutic implications. Clin Toxicol. 1973;6(2):153-62. doi: 10.3109/15563657308990513 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/4715199/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3109/15563657308990513"
+    ]
+   ]
+  },
+  {
+   "text": "22998989 Kanji S, MacLean RD. Cardiac glycoside toxicity: more than 200 years and counting. Crit Care Clin. 2012 Oct;28(4):527-35. doi: 10.1016/j.ccc.2012.07.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22998989/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2012.07.005"
+    ]
+   ]
+  },
+  {
+   "text": "26505271 Roberts DM, Gallapatthy G, Dunuwille A, Chan BS. Pharmacological treatment of cardiac glycoside poisoning. Br J Clin Pharmacol. 2016 Mar;81(3):488-95. doi: 10.1111/bcp.12814 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26505271/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/bcp.12814"
+    ]
+   ]
+  },
+  {
+   "text": "27041802 Pincus M. Management of digoxin toxicity. Aust Prescr. 2016 Feb;39(1):18-20. doi: 10.18773/austprescr.2016.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27041802/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.18773/austprescr.2016.006"
+    ]
+   ]
+  },
+  {
+   "text": "28217235 Bressman M, Repplinger D, Slater W, Patt M. Electrophysiologic similarities of overdose between digoxin and bufadienolides found in a Chinese aphrodisiac. J Arrhythm. 2017 Feb;33(1):76-78. doi: 10.1016/j.joa.2016.05.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28217235/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.joa.2016.05.004"
+    ]
+   ]
+  },
+  {
+   "text": "28572865 Muñoz NL, Buendía AB, Manterola FA. Electrocardiographic Changes After Suicidal Digoxin Intoxication in a Healthy Woman. Open Cardiovasc Med J. 2017 May 16;11:58-60. doi: 10.2174/1874192401711010058 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28572865/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2174/1874192401711010058"
+    ]
+   ]
+  },
+  {
+   "text": "33476509 Lucyk S. Calculated decisions: DigiFab® (Digibind®) Dosing for Digoxin Poisoning. Emerg Med Pract. 2020 Sep 15;22(Suppl 9):CD1-CD3. PMID: 33476509 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33476509/"
+    ]
+   ]
+  },
+  {
+   "text": "37650725 Andrews P, Anseeuw K, Kotecha D, Lapostolle F, Thanacoody R. Diagnosis and practical management of digoxin toxicity: a narrative review and consensus. Eur J Emerg Med. 2023 Dec 1;30(6):395-401. doi: 10.1097/MEJ.0000000000001065 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37650725/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MEJ.0000000000001065"
+    ]
+   ]
+  },
+  {
+   "text": "37861975 Dijkman MA, Gresnigt FMJ, de Lange DW. Digoxin-specific antibodies: a novel dosing strategy. Neth Heart J. 2024 Feb;32(2):70-73. doi: 10.1007/s12471-023-01814-y [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37861975/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12471-023-01814-y"
+    ]
+   ]
+  },
+  {
+   "text": "39089856 Crane AD, Militello M, Faulx MD. Digoxin is still useful, but is still causing toxicity. Cleve Clin J Med. 2024 Aug 1;91(8):489-499. doi: 10.3949/ccjm.91a.23105 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39089856/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3949/ccjm.91a.23105"
+    ]
+   ]
+  },
+  {
+   "text": "39265879 Hack JB, Wingate S, Zolty R, Rich MW, Hauptman PJ. Expert Consensus on the Diagnosis and Management of Digoxin Toxicity. Am J Med. 2025 Jan;138(1):25-33.e14. doi: 10.1016/j.amjmed.2024.08.018 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39265879/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.amjmed.2024.08.018"
+    ]
+   ]
+  },
+  {
+   "text": "28822529 Reddy V, Taha W, Kundumadam S, Khan M. Atrial fibrillation and hyperthyroidism: A literature review. Indian Heart J. 2017 Jul-Aug;69(4):545-550. doi: 10.1016/j.ihj.2017.07.004 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28822529/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ihj.2017.07.004"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 3558983",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/3558983/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 6776403",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/6776403/"
+    ]
+   ]
+  },
+  {
+   "text": "onlinejcf.com · Vijayakrishnan, Tang, Mountis et al.",
+   "links": [
+    [
+     "onlinejcf.com",
+     "https://onlinejcf.com/article/S1071-9164(13)00469-7/pdf"
+    ]
+   ]
+  },
+  {
+   "text": "31700500 Burrage PS, Low YH, Campbell NG, O’Brien B. New-Onset Atrial Fibrillation in Adult Patients After Cardiac Surgery. Curr Anesthesiol Rep. 2019 Jun;9(2):174-193. doi: 10.1007/s40140-019-00321-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31700500/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s40140-019-00321-4"
+    ]
+   ]
+  },
+  {
+   "text": "accessdata.fda.gov · package insert",
+   "links": [
+    [
+     "accessdata.fda.gov",
+     "https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/009330s026lbl.pdf"
+    ]
+   ]
+  },
+  {
+   "text": "23616674 Pawlosky N, Macdonald E, Patel R, Kanji S. Evaluation of digoxin concentration after loading dose in patients with renal dysfunction. Can J Hosp Pharm. 2013 Mar;66(2):104-9. doi: 10.4212/cjhp.v66i2.1232 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23616674/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4212/cjhp.v66i2.1232"
+    ]
+   ]
+  }
+ ]
+}

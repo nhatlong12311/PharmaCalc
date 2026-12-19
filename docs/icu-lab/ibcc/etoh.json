@@ -1,0 +1,4011 @@
+{
+ "title": "Alcohol withdrawal & alcohol use disorder",
+ "date": "2023-03-29",
+ "sections": [
+  {
+   "title": "Tra cứu nhanh",
+   "en": "rapid reference",
+   "anchor": "rapid_reference",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh sử và tiền sử"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mô hình (hàng ngày so với binge)?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời điểm uống rượu cuối cùng?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử cai nghiện rượu với cai rượu?"
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "STAT glucose ngón tay."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất điện giải bao gồm Ca/Mg/Phos."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CBC với các xét nghiệm phân biệt, INR, PTT, chức năng gan."
+    },
+    {
+     "kind": "li",
+     "text": "Chẩn đoán hình ảnh"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "X-quang ngực."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét chụp CT sọ não để loại trừ tụ máu dưới màng cứng."
+    },
+    {
+     "kind": "s",
+     "text": "điều trị điển hình"
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chiến lược định lượng liều cho hầu hết bệnh nhân như dưới đây."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân đã có cơn co giật rút: Nhanh chóng tăng lên liều tích lũy ít nhất 15 mg/kg phenobarbital nếu tình trạng tâm thần cho phép, xem xét thêm pyridoxine 100 mg IV/PO.",
+     "compare": "If patient has had a withdrawal seizure : Rapidly escalate to a cumulative dose of at least 15 mg/kg phenobarbital if mental status allows, consider adding pyridoxine 100 mg IV/PO.",
+     "links": [
+      [
+       "etoh",
+       "alcohol_withdrawal_seizures"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thiamine :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu thay đổi tình trạng tâm thần & bệnh não Wernicke là có thể: 500 mg IV q8hr.",
+     "compare": "If altered mental status & Wernicke encephalopathy is possible: 500 mg IV q8hr."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu tình trạng tinh thần bình thường: 100 mg IV hàng ngày để ngăn ngừa bệnh não Wernicke.",
+     "compare": "If normal mental status: 100 mg IV daily to prevent Wernicke encephalopathy."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu hụt dinh dưỡng và điện giải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét nguy cơ hội chứng cho ăn lại và theo dõi/prophylax cho điều này khi thích hợp.",
+     "links": [
+      [
+       "refeeding",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "refeeding syndrome",
+       "https://emcrit.org/ibcc/refeeding/#rapid_reference"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần bổ sung magiê.",
+     "links": [
+      [
+       "hypomagnesemia",
+       "treatment"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường cần bổ sung phốt phát.",
+     "links": [
+      [
+       "hypophos",
+       ""
+      ]
+     ],
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/etohalgo4.jpg?resize=750%2C558&ssl=1",
+       "number": 1,
+       "width": 750,
+       "height": 558
+      }
+     ],
+     "resources": [
+      [
+       "Phosphate repletion",
+       "https://emcrit.org/ibcc/hypophos/#rapid_reference"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Lời mở đầu và tuyên bố miễn trừ trách nhiệm",
+   "en": "preamble & disclaimer",
+   "anchor": "preamble_&_disclaimer",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Có rất nhiều (có lẽ là vô số) cách hợp lý để điều trị cai rượu. Trước những năm 1970, barbiturat là tác nhân tiền tuyến. Sau một sự thúc đẩy của dược phẩm để tiếp thị các loại thuốc benzodiazepin mới được phát triển, điều này đã chuyển sang các loại thuốc benzodiazepin. Sự chuyển đổi này không dựa trên bất kỳ bằng chứng nào cho thấy các thuốc benzodiazepin xứng đáng là tác nhân tiền tuyến, mà có lẽ là nhận thức rằng các thuốc benzodiazepin mới hơn và do đó phải tốt hơn. Hiện tại, con lắc đang quay trở lại barbiturat. Chương này trình bày một chiến lược đơn trị liệu barbiturat cho hầu hết bệnh nhân, được hỗ trợ bởi một cơ thể ngày càng tăng của bằng chứng. (36788902)",
+     "compare": "There are numerous (perhaps innumerable ) reasonable ways to treat alcohol withdrawal. Prior to the ~1970s, barbiturates were front-line agents. Following a push by pharma to market newly developed benzodiazepines, this shifted to benzodiazepines. This transition wasn’t based upon any evidence that benzodiazepines deserved to be front-line agents, but rather perhaps the perception that benzodiazepines were newer and therefore must be better. Currently, the pendulum is swinging back to barbiturates. This chapter presents a barbiturate-monotherapy strategy for most patients, which is supported by a growing body of evidence. ( 36788902 )",
+     "pmids": [
+      "36788902"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Chẩn đoán",
+   "en": "diagnosis",
+   "anchor": "diagnosis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "lịch sử rượu chính xác"
+    },
+    {
+     "kind": "li",
+     "text": "Tiền sử là thành phần quan trọng nhất của chẩn đoán."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hồ sơ y tế điện tử có thể liệt kê \"nghiện rượu\" nhiều năm sau khi bệnh nhân bỏ rượu. Bất cứ khi nào có thể, tài liệu trong hồ sơ cần được xác minh. Bạn có thể cần phải tìm thông tin bổ sung từ bạn bè hoặc gia đình (ngay cả khi điều này có nghĩa là bạn phải gọi điện cho họ vào lúc nửa đêm)."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố lịch sử chính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân uống bao nhiêu?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiểu uống rượu (hàng ngày so với say sưa)?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có cai rượu khi họ ngừng uống không?"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có tiền sử co giật, mê sảng hoặc đặt nội khí quản không?"
+    },
+    {
+     "kind": "li",
+     "text": "(Nồng độ cồn trong máu)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với những bệnh nhân bị thay đổi và không thể cung cấp tiền sử chính xác, nồng độ cồn trong máu khi nhập viện có thể cung cấp một số bằng chứng khách quan về việc sử dụng rượu hoạt động. Nguy cơ cai nghiện đặc biệt cao ở những bệnh nhân có nồng độ rượu nhập viện > 200 mg/dL. (32794143)",
+     "compare": "For patients who are altered and cannot provide an accurate history, admission blood alcohol level may provide some objective evidence regarding active alcohol use. The risk of withdrawal is especially high among patients with an admission alcohol level >200 mg/dL. ( 32794143 )",
+     "pmids": [
+      "32794143"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "thời gian và các thành phần tiềm năng của việc hội chứng cai"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian là khía cạnh quan trọng thứ hai của chẩn đoán."
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng cai nghiện có thể bắt đầu ngay sau 6 giờ sau khi ngừng uống rượu. (32794143)",
+     "pmids": [
+      "32794143"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các triệu chứng thường gặp bao gồm lo lắng, buồn nôn và run nhẹ."
+    },
+    {
+     "kind": "li",
+     "text": "Hiện tượng ảo giác do rượu thường xảy ra ~ 8-12 giờ sau khi ngừng uống rượu. (32256131)",
+     "pmids": [
+      "32256131"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này liên quan đến ảo giác (thường là thị giác) mà không có sảng thẳng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ngoài ảo giác, bệnh nhân còn có cảm giác rõ ràng."
+    },
+    {
+     "kind": "li",
+     "text": "Động kinh do cai rượu thường xảy ra ~ 12-48 giờ sau khi ngừng uống rượu. Thảo luận thêm dưới đây:",
+     "links": [
+      [
+       "etoh",
+       "alcohol_withdrawal_seizures"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Sảng (còn gọi là sảng do cai rượu) thường xảy ra trong khoảng thời gian ~ 2-4 ngày sau khi ngừng uống rượu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sảng bắt đầu > 4 ngày vào bệnh viện có nhiều khả năng có nguyên nhân không liên quan đến rượu (ví dụ nhiễm trùng huyết, đa dược phẩm, thiếu ngủ)."
+    },
+    {
+     "kind": "s",
+     "text": "đặc điểm lâm sàng của cai rượu thường bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "Kích hoạt tự động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng huyết áp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhịp tim nhanh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chứng vã mồ hôi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốt nhẹ."
+    },
+    {
+     "kind": "li",
+     "text": "Thần kinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lo âu, mất ngủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng phản xạ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Run lan tỏa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rượu ảo giác"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Co giật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mê sảng."
+    },
+    {
+     "kind": "li",
+     "text": "Khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buồn nôn, nôn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau đầu."
+    },
+    {
+     "kind": "s",
+     "text": "Xem xét các khả năng khác."
+    },
+    {
+     "kind": "li",
+     "text": "Sảng là một chẩn đoán loại trừ, vì vậy hãy xem xét các nguyên nhân khác gây sảng kích động (hạ đường huyết, nhiễm trùng, v.v.)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Để chẩn đoán và đánh giá phân biệt, xem chương về mê sảng.",
+     "links": [
+      [
+       "delirium",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Một số manh mối cho thấy bệnh nhân không có sảng run:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🔎 Bệnh nhân trở nên buồn ngủ sau khi dùng liều lượng vừa phải-thấp của benzodiazepine (bệnh nhân có cơn sảng thực sự kháng với benzodiazepine)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🔎 Bệnh nhân vẫn còn kích động mặc dù > 15 mg/kg phenobarbital (điều này thường có hiệu quả cho cai rượu).",
+     "compare": "🔎 Patient remains agitated despite >15 mg/kg phenobarbital (this is usually effective for alcohol withdrawal)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🔎 Sảng xảy ra, không có các đặc điểm khác của sảng run (ví dụ, không có tăng huyết áp hoặc run)."
+    },
+    {
+     "kind": "s",
+     "text": "rối loạn thần kinh khác liên quan đến nghiện rượu"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não gan."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não Wernicke."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng SESA (bệnh não bán cấp với co giật ở người nghiện rượu).",
+     "links": [
+      [
+       "etoh",
+       "SESA_syndrome_(subacute_encephalopathy_with_seizures_in_alcoholics)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh Marchiafava-Bignami (mất myelin của thể chai)."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng mất myelin do thẩm thấu (ODS)."
+    },
+    {
+     "kind": "s",
+     "anchor": "etohvshe",
+     "text": "cai rượu so với bệnh não gan"
+    },
+    {
+     "kind": "p",
+     "text": "Đôi khi, ở bệnh nhân xơ gan do nghiện rượu sẽ có câu hỏi về việc phân loại bệnh não gan so với cai rượu. Đây là những bệnh lý gần như đối lập về cơ bản:",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/heddx.jpg?resize=600%2C247&ssl=1",
+       "number": 2,
+       "width": 600,
+       "height": 247
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "⚠ Hãy cẩn thận về việc chẩn đoán bệnh nhân cai rượu quá mức, bởi vì việc điều trị cai rượu có thể gây thảm họa ở một bệnh nhân thực sự bị bệnh não gan:"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân bị bệnh não gan có kích thích GABA dư thừa, vì vậy họ rất nhạy cảm với thuốc GABAergic (ví dụ, benzodiazepin hoặc barbiturat)."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng các thuốc benzodiazepin hoặc barbiturat cho bệnh nhân bị bệnh não gan có nguy cơ gây ra tình trạng hôn mê kéo dài."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh não gan là một chống chỉ định mạnh mẽ với phenobarbital.",
+     "compare": "⚠️ Hepatic encephalopathy is a strong contraindication to phenobarbital."
+    },
+    {
+     "kind": "s",
+     "text": "một số quy tắc chung của ngón tay cái:"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh gan càng tiến triển, bệnh nhân càng có nhiều khả năng bị bệnh não gan."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân có tiền sử bệnh não gan, hãy rất thận trọng khi chẩn đoán cai rượu."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Mục tiêu điều trị theo CIWA so với RASS",
+   "en": "therapeutic target (CIWA vs. RASS)",
+   "anchor": "therapeutic_target_(CIWA_vs._RASS)",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "CIWA là một điểm số phức tạp có thể được sử dụng để theo dõi và chuẩn độ điều trị cai rượu. Điểm số CIWA có một số nhược điểm, và thường không hữu ích lắm (đặc biệt là trong một lĩnh vực chăm sóc quan trọng, được nhân viên y tá có kinh nghiệm)."
+    },
+    {
+     "kind": "li",
+     "text": "CIWA là cực kỳ nỗ lực."
+    },
+    {
+     "kind": "li",
+     "text": "CIWA có thể bị ảnh hưởng bởi nhiều bất thường có thể bị ảnh hưởng bởi sự rối loạn sinh lý khác (ví dụ, nhịp tim nhanh do rung nhĩ)."
+    },
+    {
+     "kind": "li",
+     "text": "Do có vô số yếu tố tạo nên thang điểm CIWA, có thể khó xác định chính xác điểm CIWA cụ thể có nghĩa là gì (tương tự như tổng thang điểm Glasgow Coma Scale)."
+    },
+    {
+     "kind": "p",
+     "text": "Mục tiêu điều trị ưu tiên để chuẩn độ thuốc trong Thang đo kích động và an thần Richmond (RASS) như hình dưới đây. Điều này đơn giản và dễ lặp lại hơn. Việc sử dụng điểm RASS làm mục tiêu điều trị cho việc dùng phenobarbital đã được Oks et al. xác nhận. (29925291)",
+     "compare": "The preferred therapeutic target for medication titration in the Richmond Agitation and Sedation Scale (RASS) as shown below. This is simpler and more reproducible. The use of a RASS score as the therapeutic target for dosing phenobarbital was validated by Oks et al. ( 29925291 )",
+     "pmids": [
+      "29925291"
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Mặc dù điểm RASS tốt hơn CIWA, không có công cụ nào có thể thay thế đánh giá tại giường bởi một bác sĩ lâm sàng có kinh nghiệm. Khi nghi ngờ về việc liệu bệnh nhân có thực sự có triệu chứng cai rượu hay không, bệnh nhân nên được đánh giá lại một cách thận trọng.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/rassscore.jpg?resize=575%2C274&ssl=1",
+       "number": 3,
+       "width": 575,
+       "height": 274
+      }
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Tìm hiểu dược lý của phenobarbital",
+   "en": "understanding phenobarbital pharmacology",
+   "anchor": "understanding_phenobarbital_pharmacology",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Phenobarbital có một dược lý rất đơn giản, rất phù hợp để điều trị cai rượu."
+    },
+    {
+     "kind": "s",
+     "text": "chu kỳ bán rã"
+    },
+    {
+     "kind": "li",
+     "text": "Có lẽ khía cạnh đáng chú ý nhất của phenobarbital là thời gian bán hủy dài (~ 3-4 ngày)."
+    },
+    {
+     "kind": "li",
+     "text": "Liều dùng trong quá trình 1-2 ngày sẽ tích lũy. Mục tiêu của việc cho liều bổ sung là tăng dần nồng độ phenobarbital trong cơ thể lên nồng độ điều trị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này khác với hầu hết các loại thuốc (ví dụ lorazepam), trong đó cần lặp lại liều để duy trì mức độ thuốc ổn định."
+    },
+    {
+     "kind": "s",
+     "text": "Mối liên quan giữa liều với nồng độ thuốc",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/phenoPK2.jpg?resize=500%2C332&ssl=1",
+       "number": 4,
+       "width": 500,
+       "height": 332
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Mức độ thuốc là một chức năng tuyến tính của lượng phenobarbital được quản lý."
+    },
+    {
+     "kind": "li",
+     "text": "Một mối quan hệ tuyến tính có thể dự đoán được cho phép liều dựa trên cân nặng để đạt được mức độ thuốc điều trị."
+    },
+    {
+     "kind": "li",
+     "text": "Khối lượng phân phối là ~ 0,65 L/kg. (7068937, 3973064) Điều này cho phép ước tính nồng độ huyết thanh từ liều dùng theo công thức dưới đây. Một số hạn chế của công thức này:",
+     "pmids": [
+      "7068937",
+      "3973064"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều tích lũy nên được dùng trong vòng < 48 giờ (nếu dùng trong một thời gian dài hơn, thì sự trao đổi chất đáng kể có thể xảy ra)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tác động của béo phì nghiêm trọng vẫn chưa rõ ràng.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/predPBdose.jpg?resize=400%2C163&ssl=1",
+       "number": 5,
+       "width": 400,
+       "height": 163
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "giải thích về mức độ thuốc",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/trpPBlevels.jpg?resize=400%2C183&ssl=1",
+       "number": 6,
+       "width": 400,
+       "height": 183
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ phenobarbital có thể được hiểu đại khái như hình trên."
+    },
+    {
+     "kind": "li",
+     "text": "Một cảnh báo quan trọng là phenobarbital có tác dụng hiệp đồng với benzodiazepine, do đó độc tính có thể xảy ra ở mức phenobarbital thấp hơn khi có mặt của benzodiazepine."
+    },
+    {
+     "kind": "li",
+     "text": "Những dược động học này chứng minh lý do tại sao không thể dùng liều 10 mg/kg phenobarbital để gây ra mức độ phenobarbital độc hại:",
+     "compare": "These pharmacokinetics demonstrate why it is impossible for a dose of 10 mg/kg phenobarbital to cause a toxic phenobarbital level :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "10 mg/kg sẽ mang lại mức thuốc ~ 15 ug/mL, thấp hơn bốn lần so với mức sẽ gây độc tính nghiêm trọng.",
+     "compare": "10 mg/kg will yield a drug level of ~15 ug/mL, which is more than four times lower than levels which will cause severe toxicity."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xin lưu ý rằng 10 mg/kg phenobarbital có thể vượt qua một bệnh nhân đang ở ranh giới của sự tắc nghẽn do các nguyên nhân khác (ví dụ như benzodiazepin, chấn thương đầu, v.v.). Tuy nhiên, 10 mg/kg phenobarbital đơn thuần cho bệnh nhân cai rượu không biến chứng nên rất an toàn.",
+     "compare": "Please note that 10 mg/kg phenobarbital could tip over a patient who is on the borderline of obtundation due to other causes (e.g. benzodiazepines, head trauma, etc.). However, 10 mg/kg phenobarbital alone given in a patient with uncomplicated alcohol withdrawal should be very safe."
+    },
+    {
+     "kind": "s",
+     "text": "đường dẫn quản trị"
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital có thể được tiêm tĩnh mạch, tiêm bắp hoặc uống. Tất cả các tuyến đường đạt được ~ 100% sinh khả dụng."
+    },
+    {
+     "kind": "li",
+     "text": "Quản lý IV được ưa thích trong lĩnh vực chăm sóc quan trọng, bởi vì điều này cho phép đạt được nhanh hơn mức thuốc cao nhất. Hấp thu nhanh làm giảm nguy cơ xếp chồng liều (dùng nhiều liều trước khi liều đầu tiên có thời gian để hoạt động đầy đủ, dẫn đến dùng quá liều). Khi tiêm tĩnh mạch, thuốc phân phối trong vòng <30 phút. Điều này cho phép liều PRN được cho q30 phút.",
+     "compare": "IV administration is preferred in the critical care arena, because this allows for more rapid achievement of peak drug levels. Rapid absorption decreases the risk of dose stacking (administering multiple doses before the first dose has had time to act fully, leading to excessive dosing). When given intravenously, the drug distributes within <30 minutes. This allows for PRN doses to be given q30 minutes."
+    },
+    {
+     "kind": "li",
+     "text": "Uống thuốc hoạt động tốt, nhưng sự hấp thu chậm hơn. Để tránh xếp chồng liều, liều PRN phải cách nhau nhiều hơn (ít nhất 60 phút giữa các liều).",
+     "compare": "Oral administration works fine, but absorption is slower. In order to avoid dose stacking, PRN doses must be spaced out more (at least 60 minutes between doses)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Về mặt lý thuyết, nguy cơ xếp chồng liều có thể tồn tại ở những bệnh nhân bị liệt dạ dày hoặc các bệnh lý đường tiêu hóa liên quan."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêm bắp là một lựa chọn hiệu quả khác."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Ưu điểm của phenobarbital so với benzodiazepine",
+   "en": "advantages of phenobarbital over benzodiazepines",
+   "anchor": "advantages_of_phenobarbital_over_benzodiazepines",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "1) Barbiturat có hiệu quả thống nhất, trong khi các thuốc benzodiazepin có thể không hoạt động.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/neurochemphenobarb.jpg?resize=400%2C399&ssl=1",
+       "number": 7,
+       "width": 400,
+       "height": 399
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nó được thiết lập tốt rằng một tập hợp con của bệnh nhân sẽ không đáp ứng với các thuốc benzodiazepin, nhưng sau đó sẽ được điều trị thành công bằng barbiturat. Điều này xảy ra vì những lý do sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Các thuốc benzodiazepin phụ thuộc vào sự hiện diện của các phân tử GABA tiền synap nội sinh (vì vậy các thuốc benzodiazepin sẽ không hoạt động một mình). Ngoài ra, phenobarbital có thể mở trực tiếp các thụ thể GABA (mà không cần bất kỳ sự trợ giúp nào từ GABA trước synap)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Benzodiazepine chỉ hoạt động trên các thụ thể GABA, đây chỉ là một phần của vấn đề cai rượu. Ngược lại, barbiturat cũng hoạt động trên hệ thống glutamate (điều chỉnh tín hiệu glutamate kích thích xuống bằng cách tác động lên các thụ thể glutamate loại AMPA và kainate). (30876654)",
+     "pmids": [
+      "30876654"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Dường như không có bệnh nhân nào không đáp ứng với barbiturat được dùng liều thích hợp."
+    },
+    {
+     "kind": "s",
+     "text": "2) Benzodiazepine có thể gây kích động nghịch lý và mê sảng. Barbiturat không gây ra phản ứng nghịch lý và dường như gây ra ít mê sảng hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Nghịch lý kích động"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Benzodiazepine đôi khi có thể gây kích động nghịch lý. Điều này không phổ biến, nhưng nó thường thấy ở những bệnh nhân nghiện rượu. Kích động nghịch lý có thể là vấn đề rất lớn khi điều trị cai rượu, bởi vì điều này sẽ khuếch đại kích động. Nếu tiếp tục dùng benzodiazepin, điều này có thể nhanh chóng dẫn đến một vòng xoắn ốc luẩn quẩn của việc leo thang liều benzodiazepine kết tủa việc đặt nội khí quản.",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/recognizing-and-managing-paradoxical-reactions-from-benzodiazepines-propofol/"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Barbiturat dường như không gây ra kích động nghịch lý. Điều này có thể phản ánh một hành động khuếch tán và cân bằng hơn của barbiturat trên não, mà không để lại một số phần của não bị tước quyền."
+    },
+    {
+     "kind": "li",
+     "text": "Sảng"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Benzodiazepine nổi tiếng là gây mê sảng ở những bệnh nhân bị bệnh nặng. Thực tế là các thuốc benzodiazepin liều cao có thể gây mê sảng ở bệnh nhân uống rượu đã được chứng minh (ví dụ: một nghiên cứu đã sử dụng flumazenil để chống mê sảng do benzodiazepine gây ra!). (24619543)",
+     "pmids": [
+      "24619543"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bất kỳ loại thuốc thần kinh nào cũng có thể gây mê sảng, vì vậy barbiturat cũng có khả năng gây ra điều này. Tuy nhiên, mê sảng dường như ít gặp hơn với barbiturat (điều này cũng có thể liên quan đến liều lượng phenobarbital được sử dụng, với việc tránh liều độc hại một cách thận trọng)."
+    },
+    {
+     "kind": "s",
+     "text": "3) Phenobarbital có dược động học dự đoán được nhiều hơn so với các thuốc benzodiazepin"
+    },
+    {
+     "kind": "li",
+     "text": "Một khi dược động học của phenobarbital được hiểu, thật dễ dàng để ước tính mức độ và hiệu quả của phenobarbital trong một bệnh nhân cụ thể. Ngoài ra, dược động học của benzodiazepine phức tạp hơn nhiều. Điều này có thể gây khó khăn cho việc xác định liệu bệnh nhân đang dùng quá liều hoặc thiếu liều benzodiazepine."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ: Nếu một bệnh nhân nhận được 10 mg lorazepam chia liều trong 12 giờ qua, không thể biết bao nhiêu lorazepam còn lại trong cơ thể của họ. Ngoài ra, nếu một bệnh nhân nhận được 10 mg/kg phenobarbital trong 12 giờ qua, mức độ phenobarbital của họ là cực kỳ có thể dự đoán được (~ 15 ug/ml).",
+     "compare": "For example: If a patient received 10 mg of lorazepam in divided doses over the last 12 hours, it’s impossible to know how much lorazepam remains in their body. Alternatively, if a patient received 10 mg/kg phenobarbital over the last 12 hours, their phenobarbital level is extremely predictable (~15 ug/ml)."
+    },
+    {
+     "kind": "s",
+     "text": "4) Phenobarbital có dược lực học dự đoán được nhiều hơn so với các thuốc benzodiazepin"
+    },
+    {
+     "kind": "li",
+     "text": "Đáp ứng lâm sàng với các thuốc benzodiazepin rất khác nhau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân sẽ đáp ứng tốt với liều tương đối thấp (ví dụ 50-100 mg diazepam).",
+     "compare": "Most patients will respond well to relatively low doses (e.g. 50-100 mg diazepam)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số bệnh nhân sẽ cần liều lượng lớn (ví dụ: 500 mg diazepam).",
+     "compare": "Some patients will require massive doses (e.g. 500 mg diazepam)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số bệnh nhân sẽ hoàn toàn kháng benzodiazepine."
+    },
+    {
+     "kind": "li",
+     "text": "Đáp ứng lâm sàng với phenobarbital dễ dự đoán hơn (với tổng liều khoảng 5-25 mg/kg). Phạm vi liều này hẹp hơn phạm vi liều hiệu quả của các loại thuốc benzodiazepin (có lẽ là 50 mg diazepam vô hạn).",
+     "compare": "The clinical responsiveness to phenobarbital is more predictable (with a total dose range of roughly 5-25 mg/kg). This dose range is narrower than the effective dose range of benzodiazepines (perhaps 50-infinity mg of diazepam)."
+    },
+    {
+     "kind": "li",
+     "text": "Dự đoán dược lực học có thể hữu ích về mặt lâm sàng để xác định khi nào cai rượu đã được điều trị hiệu quả (và do đó khi nào nên ngừng dùng thuốc GABAergic). Thêm về điều này dưới đây."
+    },
+    {
+     "kind": "s",
+     "text": "5) Phenobarbital có chỉ số điều trị lớn hơn so với các thuốc benzodiazepin",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/therapeutic-index1.gif?resize=350%2C312&ssl=1",
+       "number": 8,
+       "width": 350,
+       "height": 312
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Khi dùng đơn trị liệu cho bệnh nhân không dùng benzodiazepine và không có vấn đề thần kinh nào khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều điều trị của phenobarbital là ~ 5-25 mg/kg tổng trọng lượng cơ thể để đạt được mức huyết thanh ~ 10-40 ug/ml.",
+     "compare": "The therapeutic dose of phenobarbital is ~5-25 mg/kg total body weight to achieve a serum level of ~10-40 ug/ml."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều độc của phenobarbital (liều cần thiết để gây sững sờ/hôn mê cần đặt nội khí quản) là > 40 mg/kg để đạt được nồng độ trong huyết thanh > 65 ug/ml.",
+     "compare": "The toxic dose of phenobarbital (the dose required to cause stupor/coma requiring intubation) is >40 mg/kg to achieve a serum level of >65 ug/ml."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Do đó, liều phenobarbital cần thiết để gây hại nghiêm trọng thực sự khá cao (ví dụ > 2,5 gram). Nếu phenobarbital được tăng dần và giới hạn ở mức 30 mg/kg, gần như không thể gây ra stupor/hôn mê từ chính phenobarbital.",
+     "compare": "Thus, the dose of phenobarbital required to cause severe harm is really quite high (e.g. >2.5 grams). If phenobarbital is gradually up-titrated and capped at 30 mg/kg, it should be nearly impossible to cause stupor/coma from the phenobarbital itself."
+    },
+    {
+     "kind": "li",
+     "text": "Ngược lại, benzodiazepine có thể có chỉ số điều trị nhỏ hơn. Phạm vi liều điều trị rất rộng (xem #4), chồng chéo với phạm vi liều độc hại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kinh nghiệm với an thần theo thủ tục dạy chúng ta rằng liều benzodiazepine cần thiết để an thần một người có thể bằng liều sẽ đẩy người khác vào hôn mê."
+    },
+    {
+     "kind": "s",
+     "text": "6) Thời gian bán hủy kéo dài của phenobarbital cho phép điều chỉnh liều chính xác và tự động giảm nhẹ"
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian bán hủy dài của phenobarbital là một trong những thế mạnh lớn nhất của nó ở đây. Nó cho phép hai phương thức điều trị phần lớn là không thể với các thuốc benzodiazepin:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Tổng nồng độ phenobarbital có thể được tăng dần trong khoảng thời gian 24-48 giờ (với liều PRN liên tiếp). Điều này cho phép chuẩn độ chính xác để đạt được liều lượng cụ thể cho bệnh nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Khi đạt được mức phenobarbital điều trị, điều này sẽ tự động giảm dần trong vài ngày (cung cấp sự bảo vệ liên tục chống lại các triệu chứng hồi phục)."
+    },
+    {
+     "kind": "li",
+     "text": "Dược lý này hoàn toàn trái ngược với lorazepam (ví dụ), rất khó duy trì trong một mức độ điều trị ổn định. Ngay cả khi bệnh nhân có thể được kiểm soát hoàn toàn bằng lorazepam, nồng độ có thể giảm trong vài giờ tới, dẫn đến các triệu chứng tái phát. Do đó, bệnh nhân có thể chịu cảnh tác dụng của lorazepam lúc tăng lúc giảm suốt nhiều ngày."
+    },
+    {
+     "kind": "s",
+     "text": "7) Phenobarbital có thể vượt trội trong phòng ngừa co giật"
+    },
+    {
+     "kind": "li",
+     "text": "Cả benzodiazepin và barbiturat đều có hoạt tính chống co giật. Tuy nhiên, barbiturat có thể có một số lợi thế so với các thuốc benzodiazepin:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Barbiturat nói chung có hoạt tính chống động kinh mạnh hơn so với các thuốc benzodiazepin (do phạm vi tác dụng dẫn truyền thần kinh rộng hơn, như đã thảo luận ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "( b) Một số dữ liệu rất yếu cho thấy rằng barbiturat có thể vượt trội trong co giật cai rượu. (18975)",
+     "pmids": [
+      "18975"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(c) Đối với những bệnh nhân đã bị co giật, liều phenobarbital đơn giản hơn so với liều benzodiazepine. Như đã thảo luận thêm dưới đây, phenobarbital thường có thể được nâng lên mức điều trị cho bệnh động kinh (> 15 ug/mL). Ngược lại, liều benzodiazepine thích hợp để ngăn ngừa tái phát cơn co giật do cai rượu phần lớn là phỏng đoán.",
+     "compare": "(c) For patients who have had a seizure, dosing of phenobarbital is more straight-forward than dosing of a benzodiazepine. As discussed further below, phenobarbital can generally be raised to a therapeutic level for epilepsy (>15 ug/mL). 📖 In contrast, the appropriate dose of benzodiazepine to prevent recurrence of an alcohol-withdrawal seizure is largely guesswork.",
+     "links": [
+      [
+       "etoh",
+       "prevention_of_alcohol_withdrawal"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "8) Mức độ Phenobarbital có thể được đo lường và mức độ có ý nghĩa"
+    },
+    {
+     "kind": "li",
+     "text": "Thỉnh thoảng, chúng ta đều gặp một bệnh nhân mà chúng ta có một chút lạc lối. Có thể bệnh nhân đã được chuyển từ nhiều bệnh viện hoặc nhiều đơn vị khác nhau. Không rõ họ nhận được bao nhiêu thuốc. Họ vẫn còn kích động – nhưng họ đang dùng thuốc quá liều hay quá liều?"
+    },
+    {
+     "kind": "li",
+     "text": "Nếu điều này xảy ra với đơn trị liệu phenobarbital, giải pháp rất đơn giản - kiểm tra mức độ phenobarbital."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu điều này xảy ra với các thuốc benzodiazepine, có thể bạn không thể xác định được mình đang ở đâu."
+    },
+    {
+     "kind": "s",
+     "text": "9) Phenobarbital có thể được quản lý thông qua tất cả các tuyến đường"
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital có thể được tiêm tĩnh mạch, uống hoặc tiêm bắp. Điều này tạo điều kiện chuyển tiếp liền mạch giữa các đơn vị khác nhau có thể dùng phenobarbital thông qua các tuyến khác nhau (ví dụ: bệnh nhân có thể dùng phenobarbital đường tĩnh mạch tại khoa cấp cứu và sau đó là phenobarbital đường uống tại khoa)."
+    },
+    {
+     "kind": "li",
+     "text": "Điều này không phải là duy nhất (lorazepam hoặc diazepam cũng có thể được cung cấp theo nhiều tuyến). Tuy nhiên, nó đại diện cho một lợi thế so với một số loại thuốc benzodiazepin chỉ có sẵn bằng đường uống (ví dụ, oxazepam hoặc chlordiazepoxide)."
+    },
+    {
+     "kind": "s",
+     "text": "10) Phenobarbital có ít tác dụng an thần ở liều vừa phải, cho phép nó được dự phòng",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/bpdosetoxiceffectpurple.jpg?resize=400%2C320&ssl=1",
+       "number": 9,
+       "width": 400,
+       "height": 320
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Một liều 10 mg/kg phenobarbital sẽ đạt được mức thuốc ~ 15 ug/ml. Ở nồng độ này, thuốc hầu như không hoặc hoàn toàn không gây an thần nên có thể dùng an toàn cho bệnh nhân không có triệu chứng. Điều này cho phép một liều phenobarbital có ý nghĩa được đưa ra trong một thời trang phòng ngừa, để prophylax chống lại sự phát triển của cai rượu.",
+     "compare": "A dose of 10 mg/kg phenobarbital will achieve a drug level of ~15 ug/ml. This drug level should have little to no sedating effect, allowing it to be given safely to a patient who is asymptomatic . This allows a meaningful dose of phenobarbital to be given in a preventative fashion, to prophylax against the development of alcohol withdrawal. 📖",
+     "links": [
+      [
+       "etoh",
+       "prevention_of_alcohol_withdrawal"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Một chiến lược tương tự là không thể với các thuốc benzodiazepin, bởi vì ở một bệnh nhân không có triệu chứng, các thuốc benzodiazepin có thể có tác dụng an thần (hình trên)."
+    },
+    {
+     "kind": "s",
+     "text": "11) Phenobarbital không có nguy cơ thực sự nhiễm độc propylene glycol"
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital, lorazepam và diazepam đều được điều chế trong propylene glycol. Sử dụng một lượng lớn propylene glycol có thể dẫn đến nhiễm độc (với các triệu chứng bao gồm mê sảng và nhiễm toan chuyển hóa)."
+    },
+    {
+     "kind": "li",
+     "text": "Lorazepam: Điều này có nguy cơ nhiễm độc propylene glycol lớn nhất, bởi vì lorazepam sẽ hết sau nhiều giờ và cần được dùng lại thường xuyên. Đặc biệt, cho lorazepam như một truyền liên tục rất thường dẫn đến tích lũy propylene glycol."
+    },
+    {
+     "kind": "li",
+     "text": "Diazepam: Propylene glycol ít phổ biến hơn với diazepam, vì thời gian bán hủy của diazepam dài hơn và cần ít tái sử dụng hơn.",
+     "compare": "Diazepam : Propylene glycol is less common with diazepam, because diazepam’s half-life is longer and less re-dosing is required."
+    },
+    {
+     "kind": "li",
+     "text": "Với phenobarbital, trên thực tế hầu như không có nguy cơ ngộ độc propylene glycol vì tổng thể tích thuốc cần dùng qua các liều tương đối thấp (do thời gian bán thải dài, phenobarbital tích lũy và không cần dùng liều nhắc lại sớm).",
+     "compare": "Phenobarbital : This carries no real risk of propylene glycol toxicity, because the total cumulative volume of drug required is relatively low (due to its half-life, phenobarbital accumulates and doesn’t require prompt re-dosing)."
+    },
+    {
+     "kind": "s",
+     "text": "12) Phenobarbital có sẵn rộng rãi và có khả năng không tốn kém"
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital là một phần của danh sách các loại thuốc thiết yếu của Tổ chức Y tế Thế giới. Nó nên được phổ biến rộng rãi tại hầu hết các bệnh viện."
+    },
+    {
+     "kind": "li",
+     "text": "phenobarbital tiêm tĩnh mạch được ưa thích cho những bệnh nhân nặng (do khởi phát nhanh hơn và giảm nguy cơ xếp chồng liều). Tuy nhiên, phenobarbital uống sẽ có tác dụng tốt đối với đại đa số bệnh nhân. Phenobarbital uống cực kỳ rẻ tiền (ví dụ: một chai chứa 3,8 gram phenobarbital có giá dưới 20 đô la)."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Hướng dẫn sử dụng phenobarbital",
+   "en": "phenobarbital guideline",
+   "anchor": "phenobarbital_guideline",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "liều nạp phenobarbital",
+     "compare": "phenobarbital loading dose"
+    },
+    {
+     "kind": "li",
+     "text": "Liều 10 mg/kg đường tĩnh mạch đã được chứng minh là an toàn và giảm khả năng nhập ICU. (22999778)",
+     "compare": "A dose of 10 mg/kg IV has been proven to be safe and to reduce the likelihood of ICU admission. ( 22999778 )",
+     "pmids": [
+      "22999778"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "10 mg/kg sẽ đạt được mức phenobarbital huyết thanh ~ 15 ug/ml.",
+     "compare": "10 mg/kg will achieve a serum phenobarbital level of ~15 ug/ml."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này không nên gây buồn ngủ đáng kể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phenobarbital có thể gây an thần hiệp đồng kết hợp với các thuốc khác (đặc biệt là các thuốc benzodiazepin). Do đó, một liều nạp về mặt lý thuyết có thể gây ra an thần quá mức ở một bệnh nhân đã nhận được một liều đáng kể của benzodiazepine.",
+     "compare": "Phenobarbital can cause synergistic sedation in combination with other drugs (especially benzodiazepines). Therefore, a loading dose could theoretically cause excessive sedation in a patient who has received a substantial dose of benzodiazepine."
+    },
+    {
+     "kind": "li",
+     "text": "Bắt đầu điều trị cai rượu với liều nạp phenobarbital làm tăng tốc độ đạt được nồng độ thuốc trong huyết thanh đầy đủ. Bạn có thể đạt được điều tương tự với nhiều liều 130-260 mg phenobarbital đường tĩnh mạch khi cần thiết, nhưng sẽ mất nhiều thời gian hơn.",
+     "compare": "Beginning treatment of alcohol withdrawal with a loading dose of phenobarbital accelerates the achievement of an adequate serum drug level. You can achieve the same thing with numerous doses of 130-260 mg IV phenobarbital as needed, but it will take longer."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân ban đầu được điều trị bằng benzodiazepine có thể được chuyển sang điều trị bằng đơn trị liệu phenobarbital. Tuy nhiên, nếu họ đã nhận được một liều lớn benzodiazepine, thì nên giảm hoặc bỏ qua liều nạp phenobarbital.",
+     "compare": "Patients who were initially treated with a benzodiazepine may be transitioned over to therapy with phenobarbital monotherapy. However, if they have received a large dose of benzodiazepine, then the phenobarbital loading dose should be reduced or omitted."
+    },
+    {
+     "kind": "s",
+     "text": "Chuẩn độ phenobarbital"
+    },
+    {
+     "kind": "li",
+     "text": "Liều bổ sung phenobarbital có thể được dùng theo kiểu PRN."
+    },
+    {
+     "kind": "li",
+     "text": "Chiến lược được xác nhận tốt nhất ở đây là sử dụng 130 mg IV q 30 phút để nhắm mục tiêu điểm RASS là 0-1. (29925291)",
+     "compare": "The best validated strategy here is to use 130 mg IV q30 minutes to target a RASS score of 0-1. ( 29925291 )",
+     "pmids": [
+      "29925291"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "An toàn của chuẩn độ phenobarbital được tạo ra bởi hai yếu tố:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Liều được cung cấp trong một thời trang nhỏ và gia tăng - làm cho nó rất khó có khả năng rằng bệnh nhân sẽ đột nhiên bị đẩy vào trạng thái stuporous/hôn mê."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Tổng liều tích lũy của phenobarbital được giới hạn ở 20-30 mg/kg (mà, bản thân nó, không phải là một liều đủ lớn để gây ra stupor/hôn mê).",
+     "compare": "(2) The total cumulative dose of phenobarbital is limited to 20-30 mg/kg (which, by itself, shouldn’t be a large enough dose to cause stupor/coma)."
+    },
+    {
+     "kind": "s",
+     "text": "giới hạn liều phenobarbital đến 20-30 mg/kg",
+     "compare": "limit phenobarbital dose to 20-30 mg/kg"
+    },
+    {
+     "kind": "li",
+     "text": "Liều tối đa của phenobarbital cần thiết để điều trị rượu là không rõ ràng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số tác giả cho rằng < 20 mg/kg là đủ cho tất cả các bệnh nhân. (1986421, 30876654)",
+     "compare": "Some authors have suggested that <20 mg/kg should be adequate for all patients. ( 1986421 , 30876654 )",
+     "pmids": [
+      "1986421",
+      "30876654"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các nghiên cứu khác đã báo cáo việc sử dụng do ses lớn hơn đáng kể. (ví dụ: 29925291, 20682131)",
+     "pmids": [
+      "29925291",
+      "20682131"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hiện nay, 20-30 mg/kg phenobarbital có vẻ như là một điểm dừng hợp lý, vì những lý do sau:",
+     "compare": "Currently, 20-30 mg/kg phenobarbital seems like a reasonable stopping point, for the following reasons:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một phác đồ phenobarbital tại Bệnh viện Đa khoa Massachusetts có hiệu quả thống nhất mà không cần liều tích lũy > 20 mg/kg. (30876654) Nghiên cứu này đã chứng minh rằng bất kỳ triệu chứng còn lại nào không đáp ứng với liều phenobarbital như vậy có thể được điều trị an toàn bằng các thuốc không phải GABA-ergic (ví dụ haloperidol).",
+     "compare": "A phenobarbital protocol at Massachusetts General Hospital was uniformly effective without requiring cumulative doses >20 mg/kg. ( 30876654 ) This study demonstrated that any residual symptoms unresponsive to such doses of phenobarbital could be safely treated by non-GABA-ergic medications (e.g. haloperidol).",
+     "pmids": [
+      "30876654"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "30 mg/kg phenobarbital tương quan với nồng độ ~ 40 ug/ml huyết thanh, là giới hạn trên của phạm vi điều trị cho bệnh động kinh. Giới hạn 30 mg/kg phenobarbital nên giữ mức trong một phạm vi được thiết lập để nói chung là an toàn.",
+     "compare": "30 mg/kg phenobarbital correlates roughly with ~40 ug/ml serum level, which is the upper limit of the therapeutic range for epilepsy. A limit of 30 mg/kg phenobarbital should keep levels within a range which is established to be generally safe."
+    },
+    {
+     "kind": "li",
+     "text": "20 mg/kg phenobarbital là một điểm dừng mềm:",
+     "compare": "20 mg/kg phenobarbital is a soft stop:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phần lớn bệnh nhân có rượu nên được điều trị bằng phenobarbital 20 mg/kg (cộng với các nhóm thuốc khác như thuốc chống loạn thần để điều trị bất kỳ triệu chứng còn lại nào).",
+     "compare": "The vast majority of patients with alcohol should be treatable with 20 mg/kg phenobarbital (plus other drug classes such as antipsychotics to treat any residual symptoms)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trước khi vượt quá 20 mg/kg, đánh giá lại cẩn thận bệnh nhân và đảm bảo rằng các triệu chứng chắc chắn là do cai rượu.",
+     "compare": "Before exceeding 20 mg/kg, carefully re-evaluate the patient and ensure that symptoms are definitely due to alcohol withdrawal."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với bệnh nhân có tiền sử sảng nặng và co giật kháng trị, liều 20-30 mg/kg có thể hợp lý để tối đa hóa tác dụng chống động kinh của phenobarbital.",
+     "compare": "For patients with a history of severe delirium tremens and refractory seizure, doses of 20-30 mg/kg might be reasonable to maximize the antiepileptic effects of phenobarbital."
+    },
+    {
+     "kind": "li",
+     "text": "30 mg/kg phenobarbital là một điểm dừng cứng:",
+     "compare": "30 mg/kg phenobarbital is a hard stop:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Về cơ bản, tất cả bệnh nhân cai rượu nên được điều trị bằng phenobarbital 30 mg/kg (cộng với các nhóm thuốc khác như thuốc chống loạn thần để điều trị bất kỳ triệu chứng còn lại nào).",
+     "compare": "Essentially all patients with alcohol withdrawal should be treatable with 30 mg/kg phenobarbital (plus other drug classes such as antipsychotics to treat any residual symptoms)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các triệu chứng kéo dài quá 30 mg/kg phenobarbital khó có thể do cai rượu (chúng ngày càng có khả năng là do mê sảng không liên quan đến rượu).",
+     "compare": "Symptoms persisting beyond 30 mg/kg phenobarbital are unlikely due to alcohol withdrawal (they’re increasingly likely to be due to non-alcohol-related delirium)."
+    },
+    {
+     "kind": "s",
+     "text": "nhận ra sự chuyển đổi từ cai rượu sang sảng không liên quan đến rượu (NARD)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/nard.jpg?resize=600%2C332&ssl=1",
+       "number": 11,
+       "width": 600,
+       "height": 332
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh nhân cai rượu có thể tiến triển thành trạng thái mê sảng không liên quan đến rượu (NARD, hình trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này được mô tả rõ ở những bệnh nhân được điều trị bằng benzodiazepine, những người thường sẽ phát triển sảng do benzodiazepine gây ra. Một loạt trường hợp mô tả điều trị tình trạng này với flumazenil! (24619543)",
+     "pmids": [
+      "24619543"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "NARD ít phổ biến hơn ở những bệnh nhân được điều trị bằng phenobarbital, nhưng vẫn có thể xảy ra (đặc biệt là ở những bệnh nhân có nhiều vấn đề về sức khỏe)."
+    },
+    {
+     "kind": "li",
+     "text": "Việc nhận biết kịp thời NARD là rất quan trọng, bởi vì điều trị liên tục bằng thuốc GABAergic (benzodiazepin hoặc barbiturat) sẽ làm trầm trọng thêm tình trạng này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc không chẩn đoán NARD có thể dẫn đến một vòng luẩn quẩn của việc dùng quá nhiều thuốc, cuối cùng dẫn đến sự choáng váng và hôn mê."
+    },
+    {
+     "kind": "li",
+     "text": "Các manh mối cho sự phát triển của NARD là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🔎 Bệnh nhân vẫn còn kích động hoặc hiếu chiến, nhưng không có dấu hiệu cai rượu khác (ví dụ không run, tăng huyết áp hoặc nhịp tim nhanh)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🔎 Các triệu chứng kéo dài hơn so với triệu chứng cai rượu được điều trị bằng phenobarbital (ví dụ > 2-3 ngày). Với thời gian tiếp tục sau khi nhập viện, ngày càng có nhiều khả năng bệnh nhân bị mê sảng không đặc hiệu và ít có khả năng bệnh nhân cai rượu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "🔎 Bệnh nhân đã được điều trị phenobarbital với liều lượng đủ để cai rượu (ví dụ > 20 mg/kg).",
+     "compare": "🔎 Patient has already received a dose of phenobarbital which would be expected to be adequate for alcohol withdrawal (e.g. >20 mg/kg)."
+    },
+    {
+     "kind": "li",
+     "text": "NARD nên được nghiên cứu và điều trị tương tự như các trạng thái mê sảng kích động khác (thêm về điều này trong chương mê sảng):",
+     "links": [
+      [
+       "delirium",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguyên nhân cần được đánh giá (để loại trừ một vấn đề nghiêm trọng tiềm ẩn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần loại bỏ các yếu tố góp phần nếu có thể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các triệu chứng có thể được kiểm soát (ví dụ: sử dụng haloperidol, dexmedetomidine, clonidine hoặc guanfacine)."
+    }
+   ],
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/etohalgo4.jpg?resize=750%2C558&ssl=1",
+     "number": 10,
+     "width": 750,
+     "height": 558
+    }
+   ]
+  },
+  {
+   "title": "Những sai sót cần tránh khi dùng phenobarbital",
+   "en": "pitfalls of phenobarbital",
+   "anchor": "pitfalls_of_phenobarbital",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "1) chẩn đoán sai/đóng chẩn đoán sớm"
+    },
+    {
+     "kind": "li",
+     "text": "Vì phenobarbital có tác dụng kéo dài, bất kỳ tác dụng phụ nào cũng sẽ có tác dụng kéo dài."
+    },
+    {
+     "kind": "li",
+     "text": "Trước khi sử dụng phenobarbital, hãy cố gắng khá chắc chắn về chẩn đoán chính xác."
+    },
+    {
+     "kind": "li",
+     "text": "Trong trường hợp chẩn đoán không chắc chắn, benzodiazepine có thể là một lựa chọn tốt hơn."
+    },
+    {
+     "kind": "s",
+     "text": "2) không theo dõi tổng liều phenobarbital"
+    },
+    {
+     "kind": "li",
+     "text": "Tổng liều phenobarbital tích lũy phải được theo dõi và giới hạn dưới 20-30 mg/kg.",
+     "compare": "The total cumulative phenobarbital dose must be monitored and limited to below 20-30 mg/kg."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu không chắc chắn về tổng liều phenobarbital, thì kiểm tra mức độ có thể hữu ích."
+    },
+    {
+     "kind": "s",
+     "text": "3) sử dụng phenobarbital để ngăn chặn rối loạn nhân cách"
+    },
+    {
+     "kind": "li",
+     "text": "Hãy chắc chắn rằng phenobarbital đang được sử dụng để điều trị các triệu chứng cai rượu thực sự."
+    },
+    {
+     "kind": "li",
+     "text": "Không bao giờ sử dụng phenobarbital để ức chế tính cách hiếu chiến (không có dấu hiệu/triệu chứng cai rượu khác). Các học viên không làm điều này ở mức độ ý thức. Tuy nhiên, những bệnh nhân hung hăng sẽ khuyến khích một cách tiếp cận nặng tay hơn để quản lý thuốc.",
+     "compare": "Never use phenobarbital to suppress a belligerent personality (without other signs/symptoms of alcohol withdrawal). Practitioners aren’t doing this at a conscious level. However, patients who are aggressive will encourage a more heavy-handed approach to medication administration."
+    },
+    {
+     "kind": "s",
+     "text": "4) thận trọng khi kết hợp phenobarbital và benzodiazepin"
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital và các thuốc benzodiazepin có chức năng hiệp đồng. Do đó, một liều phenobarbital an toàn (ví dụ, 18 mg/kg) có thể gây ức chế hô hấp nếu kết hợp với một liều lớn thuốc benzodiazepin.",
+     "compare": "Phenobarbital and benzodiazepines function synergistically. Therefore, a dose of phenobarbital which is safe by itself (say, 18 mg/kg) could cause respiratory suppression if paired with a large dose of benzodiazepines."
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital và benzodiazepin không bao giờ nên được chuẩn độ đồng thời. Lý tưởng nhất là một khi đã quyết định sử dụng phenobarbital, không nên sử dụng thêm các loại thuốc benzodiazepin.",
+     "compare": "Phenobarbital and benzodiazepines should never be titrated up simultaneously. Ideally once a decision has been made to use phenobarbital, no further benzodiazepines should be used."
+    },
+    {
+     "kind": "li",
+     "text": "Khi bệnh nhân đã được chuẩn độ đến một liều tích lũy lớn phenobarbital (ví dụ > 15 mg/kg), nguy cơ sử dụng quá liều với các thuốc benzodiazepin sẽ tăng lên.",
+     "compare": "Once the patient has been titrated to a large cumulative dose of phenobarbital (e.g. >15 mg/kg), the risk of over-sedation with benzodiazepines increases."
+    },
+    {
+     "kind": "s",
+     "text": "5) lưu ý đến chống chỉ định với phenobarbital",
+     "compare": "5) be mindful of the contraindications to phenobarbital"
+    },
+    {
+     "kind": "li",
+     "text": "Chúng được liệt kê ở đây:.",
+     "links": [
+      [
+       "sz",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sz/#phenocontra"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Nhóm benzodiazepine",
+   "en": "benzodiazepines",
+   "anchor": "benzodiazepines",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "các tình huống trong đó các thuốc benzodiazepin là tiền tuyến bao gồm:"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Chẩn đoán cai rượu không rõ ràng (xem phần dưới đây về liều kiểm tra midazolam đường tĩnh mạch)."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Chống chỉ định với phenobarbital (được liệt kê ở đây:).",
+     "compare": "(2) Contraindications to phenobarbital (listed here: 📖 ).",
+     "links": [
+      [
+       "sz",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sz/#phenocontra"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(3) Bệnh nhân phức tạp với nhiều vấn đề thần kinh (những người có thể cần chú ý chặt chẽ với liều lượng liên tục)."
+    },
+    {
+     "kind": "li",
+     "text": "(4) Xơ gan tiến triển."
+    },
+    {
+     "kind": "s",
+     "text": "Liều kiểm tra midazolam đường tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Midazolam tiêm tĩnh mạch có khởi phát nhanh và thời gian tác dụng ngắn."
+    },
+    {
+     "kind": "li",
+     "text": "Midazolam có thể hữu ích trong những tình huống mà chẩn đoán cai rượu không rõ ràng, để cung cấp một liều thử nghiệm theo kinh nghiệm về cách bệnh nhân sẽ đáp ứng với các thuốc benzodiazepin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu đạt được đáp ứng thuận lợi, thì có thể sử dụng tác nhân tác dụng dài hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu một liều midazolam nhỏ khiến bệnh nhân bị an thần, chẩn đoán cai rượu ít có khả năng xảy ra (bệnh nhân cai rượu thường biểu hiện dung nạp benzodiazepine)."
+    },
+    {
+     "kind": "s",
+     "text": "Diazepam đường tĩnh mạch thường được ưa thích hơn lorazepam đường tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của diazepam so với lorazepam:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diazepam có khởi phát nhanh hơn (trong vòng 2-5 phút), ngăn ngừa xếp chồng liều. Ngược lại, lorazepam có thể mất một thời gian để hoạt động, điều này tạo ra nguy cơ cho nhiều liều trước khi liều ban đầu có tác dụng đầy đủ (cuối cùng dẫn đến quá liều thuốc cần đặt nội khí quản)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diazepam có thời gian tác dụng dài hơn (thời gian bán hủy cuối chậm), làm giảm các triệu chứng hồi phục."
+    },
+    {
+     "kind": "li",
+     "text": "Cách sử dụng diazepam IV:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Diazepam thường được dùng với liều leo thang khi cần Q 5-10 phút (ví dụ 10 mg, 10 mg, 20 mg, 20 mg, 20 mg, 40 mg, 40 mg, 40 mg).",
+     "compare": "Diazepam is typically dosed with escalating doses as needed Q5-10 minutes (e.g. 10 mg, 10 mg, 20 mg, 20 mg, 20 mg, 40 mg, 40 mg, 40 mg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một nhóm bệnh nhân có cơn sảng kháng benzodiazepine. Nếu bệnh nhân không đáp ứng tốt với các thuốc benzodiazepin, bạn nên cân nhắc chuyển sang dùng phenobarbital."
+    },
+    {
+     "kind": "s",
+     "text": "Lorazepam đường tĩnh mạch (IV)"
+    },
+    {
+     "kind": "li",
+     "text": "Lorazepam có thể hữu ích trong các tình huống sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Xơ gan nặng, sẽ làm giảm sự trao đổi chất của diazepam. Nếu có nguy cơ bệnh não gan, nên tránh dùng thuốc an thần kéo dài. Liều chuẩn độ của lorazepam có thể an toàn nhất trong bối cảnh này. Các loại thuốc benzodiazepin khác tương đối không bị ảnh hưởng trong bệnh xơ gan là oxazepam và temazepam.",
+     "compare": "(1) Severe cirrhosis , which will impair metabolism of diazepam. If there is a risk of hepatic encephalopathy, prolonged sedation should be avoided. Titrated doses of lorazepam may be safest in this context. Other benzodiazepines which are relatively unaffected in cirrhosis are oxazepam and temazepam."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Bệnh nhân bị bệnh thần kinh - Ở những bệnh nhân phức tạp với mức độ ý thức dao động, một loại thuốc benzodiazepine tác dụng ngắn hơn có thể cung cấp sự linh hoạt hơn về liều lượng. (32794143)",
+     "pmids": [
+      "32794143"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Liều cao lorazepam đường tĩnh mạch cuối cùng sẽ gây độc tính propylene glycol. Đối với những bệnh nhân cần dùng liều lớn lorazepam, hãy cân nhắc bổ sung phenobarbital hoặc chuyển sang diazepam."
+    }
+   ]
+  },
+  {
+   "title": "Acid valproic",
+   "en": "valproic acid",
+   "anchor": "valproic_acid",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "lợi thế của axit valproic trong cai rượu:"
+    },
+    {
+     "kind": "li",
+     "text": "Hoạt động chống co giật."
+    },
+    {
+     "kind": "li",
+     "text": "Đặc tính ổn định tâm trạng có thể hữu ích cho bệnh nhân có rối loạn tâm thần đi kèm."
+    },
+    {
+     "kind": "li",
+     "text": "Valproate có ít tương tác thuốc-thuốc hơn phenobarbital."
+    },
+    {
+     "kind": "li",
+     "text": "Valproate có thể ít gây ngủ hơn so với các thuốc benzodiazepin hoặc barbiturat. (32794143)",
+     "pmids": [
+      "32794143"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Được hỗ trợ bởi một số bằng chứng trong điều trị cai rượu (mặc dù ít hơn nhiều so với các thuốc benzodiazepin hoặc barbiturat). (11916372, 21339186, 34674404, 11584152)",
+     "pmids": [
+      "11916372",
+      "21339186",
+      "34674404",
+      "11584152"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "thông tin bổ sung về axit valproic (bao gồm chống chỉ định, liều lượng):",
+     "compare": "additional information on valproic acid (including contraindications, dosing): 💉",
+     "links": [
+      [
+       "sz",
+       "valproic_acid"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Vai trò của axit valproic trong cai rượu"
+    },
+    {
+     "kind": "li",
+     "text": "Valproic acid không phải là liệu pháp tiền tuyến, nhưng có thể được xem xét cho một số bệnh nhân được chọn."
+    },
+    {
+     "kind": "li",
+     "text": "Valproic acid có thể được sử dụng kết hợp với các thuốc benzodiazepin (valproate có tác dụng tiết kiệm benzodiazepine). (32794143)",
+     "pmids": [
+      "32794143"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Axit Valproic có thể đặc biệt hữu ích trong:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có chống chỉ định với phenobarbital.",
+     "compare": "Patients with contraindications to phenobarbital."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Co giật do cai rượu, hoặc động kinh từ trước."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn tâm thần kèm theo."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kích động dai dẳng không đáp ứng với các phương pháp điều trị khác."
+    }
+   ]
+  },
+  {
+   "title": "Thuốc chống loạn thần và thuốc chủ vận alpha-2",
+   "en": "antipsychotics & alpha-2 agonists",
+   "anchor": "antipsychotics_&_alpha-2_agonists",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "các thuốc này (ví dụ haloperidol, clonidine, dexmedetomidine) thường nên tránh trong quá trình điều trị ban đầu:"
+    },
+    {
+     "kind": "li",
+     "text": "Họ không điều trị các vấn đề cơ bản (tín hiệu GABA không đầy đủ và hoạt động glutamate quá mức)."
+    },
+    {
+     "kind": "li",
+     "text": "Chúng thiếu đặc tính chống co giật."
+    },
+    {
+     "kind": "li",
+     "text": "Họ có thể che giấu các triệu chứng cai rượu mà không giải quyết vấn đề thực sự."
+    },
+    {
+     "kind": "li",
+     "text": "Không bao giờ nên sử dụng chúng như là liệu pháp duy nhất hoặc chính để cai rượu.",
+     "compare": "They should never be used as the sole or primary therapy for alcohol withdrawal."
+    },
+    {
+     "kind": "s",
+     "text": "công dụng tiềm năng của dexmedetomidine"
+    },
+    {
+     "kind": "li",
+     "text": "Dexmedetomidine là một chất chủ vận alpha-2 tiêm tĩnh mạch có thể được sử dụng để cung cấp thuốc an thần có thể điều chỉnh được (không có ức chế hô hấp). Nó là một tác nhân thích hợp, với một số công dụng tiềm năng như sau:"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Đạt được kiểm soát hành vi trong khi bạn đang làm việc trên dần dần lên độ cao của phenobarbital hoặc thực hiện các xét nghiệm khác (ví dụ như thủng thắt lưng). Ở những bệnh nhân phức tạp, điều này có thể giúp bạn có thêm thời gian để phân loại chính xác những gì đang diễn ra."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Sảng không liên quan đến rượu (thêm về điều này dưới đây)."
+    },
+    {
+     "kind": "s",
+     "text": "thuốc chống loạn thần và chất chủ vận alpha-2 có thể hữu ích để điều trị mê sảng không liên quan đến rượu (NARD)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/nard.jpg?resize=400%2C221&ssl=1",
+       "number": 12,
+       "width": 400,
+       "height": 221
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh nhân sẽ phát triển trạng thái mê sảng hỗn hợp, không đặc hiệu sau khi điều trị cai rượu (NARD, xem hình trên). Điều này có thể được điều trị tương tự như các bệnh nhân khác trong ICU với sảng. Thuốc chống loạn thần (ví dụ, liều nhỏ PRN IV haloperidol) và thuốc chủ vận alpha (ví dụ dexmedetomidine) có thể hữu ích."
+    },
+    {
+     "kind": "li",
+     "text": "Ví dụ, tưởng tượng một bệnh nhân đã nhận được một lượng đáng kể phenobarbital (ví dụ > 15 mg/kg) và ngày càng bị kích động qua đêm. Dexmedetomidine là một loại thuốc tuyệt vời cho sảng về đêm, vì vậy điều này có thể giúp bệnh nhân ngủ qua đêm. Ngừng dexmedetomidine vào sáng hôm sau và đánh giá lại xem có cần thêm phenobarbital hay không. Một bệnh nhân bị mê sảng ICU không đặc hiệu (chứ không phải cai rượu) có thể hoàn toàn ổn vào sáng hôm sau khi ngưng dexmedetomidine.",
+     "compare": "For example, imagine a patient who has already received a substantial amount of phenobarbital (e.g. >15 mg/kg) and is getting increasingly agitated overnight. Dexmedetomidine is a great drug for nocturnal delirium, so this can help get the patient some sleep overnight. Stop the dexmedetomidine the next morning and re-assess whether more phenobarbital is required. A patient who is suffering from nonspecific ICU delirium (rather than alcohol withdrawal) may be perfectly fine the next morning when the dexmedetomidine is discontinued."
+    },
+    {
+     "kind": "s",
+     "text": "thảo luận thêm về các tác nhân này:"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống loạn thần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Butyrophenones (haloperidol & droperidol)",
+     "links": [
+      [
+       "delirium",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/delirium/#butyrophenones_(haloperidol_&_droperidol)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Olanzapine",
+     "links": [
+      [
+       "delirium",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/delirium/#olanzapine"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Chất chủ vận Alpha-2:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dexmedetomidine",
+     "links": [
+      [
+       "pain",
+       "dexmedetomidine"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clonidin",
+     "links": [
+      [
+       "pain",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/pain/#clonidine"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Guanfacine",
+     "links": [
+      [
+       "pain",
+       "guanfacine"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Ketamine",
+   "en": "ketamine",
+   "anchor": "ketamine",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Ketamine có nhiều đặc tính mong muốn."
+    },
+    {
+     "kind": "li",
+     "text": "Không ức chế hô hấp."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm đau hiệu quả."
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu quả chống động kinh."
+    },
+    {
+     "kind": "li",
+     "text": "Ngay lập tức có sẵn trong hầu hết các cơ sở chăm sóc quan trọng."
+    },
+    {
+     "kind": "s",
+     "text": "ketamine phân ly",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/ketabarb.jpg?resize=400%2C289&ssl=1",
+       "number": 13,
+       "width": 400,
+       "height": 289
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hiếm khi, một liều ketamine phân ly (ví dụ 1,5-2 mg/kg) có thể hữu ích cho bệnh nhân cai rượu bị kích động nguy hiểm. Trong thực tế, điều này chỉ nên hiếm khi gặp phải.",
+     "compare": "Rarely, a dissociative dose of ketamine (e.g. 1.5-2 mg/kg) may be useful for a patient with alcohol withdrawal who is dangerously agitated. In practice, this should only rarely be encountered."
+    },
+    {
+     "kind": "li",
+     "text": "Ketamine phân ly sẽ đạt được kiểm soát hành vi trong ~ 30 phút. Đây là đủ thời gian để đặt hàng phenobarbital và bắt đầu nó chạy trong (ví dụ, 5-10 mg/kg tùy thuộc vào bối cảnh). Khi bệnh nhân thức dậy từ ketamine, phenobarbital có thể được sử dụng để ngăn ngừa tái xuất hiện. Benzodiazepine cũng có thể được sử dụng theo cách tương tự.",
+     "compare": "Dissociative ketamine will achieve behavioral control for ~30 minutes. This is enough time to order phenobarbital and start it running in (e.g., 5-10 mg/kg depending on the context). As the patient is waking up from the ketamine, phenobarbital may be used to prevent re-emergence. Benzodiazepines may also be used in a similar fashion."
+    },
+    {
+     "kind": "s",
+     "text": "Ketamine liều đau"
+    },
+    {
+     "kind": "li",
+     "text": "Đau không được xử trí có thể gây khó khăn cho bệnh nhân có hội chứng cai rượu. Đau có thể là một động lực kích động, có khả năng dẫn đến việc sử dụng quá nhiều thuốc an thần."
+    },
+    {
+     "kind": "li",
+     "text": "Truyền ketamine liều giảm đau là một lựa chọn tốt cho bệnh nhân cai rượu và đau tích cực. Việc xử trí ở đây tương tự như sử dụng truyền ketamine liều thấp để giảm đau trong các bối cảnh khác.",
+     "links": [
+      [
+       "sz",
+       "ketamine"
+      ]
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Thêm về ketamine:",
+     "links": [
+      [
+       "sz",
+       "ketamine"
+      ]
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Điều trị hỗ trợ",
+   "en": "supportive care",
+   "anchor": "supportive_care",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Repletion điện phân"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân thường thiếu nhiều chất điện giải (đặc biệt là kali, magiê và phốt phát). Cụ thể:"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Nghiện rượu nặng thường gây ra thiếu hụt magiê toàn thân nghiêm trọng, có thể cần nhiều liều magiê tiêm tĩnh mạch để điều chỉnh (hoặc truyền magiê)."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Bệnh nhân nghiện rượu có nguy cơ cao mắc hội chứng cho ăn lại - có thể cần một lượng đáng kể lượng phosphat."
+    },
+    {
+     "kind": "s",
+     "text": "theo dõi glucose"
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi nồng độ glucose không liên tục ở những bệnh nhân NPO. Bệnh nhân nghiện rượu và xơ gan có thể có dự trữ glycogen gan bị suy giảm, khiến họ có nguy cơ bị hạ đường huyết."
+    },
+    {
+     "kind": "s",
+     "text": "vitamin B1 (IV thiamine)"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nghiện rượu thường thiếu thiamine. Những bệnh nhân này có thể phát triển bệnh não Wernicke, có thể bắt chước cai rượu. Thường không thể loại trừ lâm sàng bệnh não Wernicke (vì bệnh nhân cai rượu có thể không hợp tác với khám thần kinh đầy đủ)."
+    },
+    {
+     "kind": "li",
+     "text": "Khi nghi ngờ, điều an toàn nhất là dùng thiamine liều cao (500 mg q8hr IV). Phương pháp này sẽ điều trị bệnh não Wernicke nếu có (và cực kỳ an toàn).",
+     "compare": "When in doubt, the safest thing is to administer high-dose thiamine (500 mg IV q8hr). This will treat Wernicke’s encephalopathy if it is present (and it extremely safe regardless)."
+    },
+    {
+     "kind": "s",
+     "text": "Hội chứng nuôi ăn lại"
+    },
+    {
+     "kind": "li",
+     "text": "Người nghiện rượu nặng với dinh dưỡng kém có thể có nguy cơ mắc hội chứng cho ăn lại."
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm về phòng ngừa và điều trị hội chứng cho ăn lại:",
+     "links": [
+      [
+       "refeeding",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/refeeding/#rapid_reference"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Co giật do cai rượu",
+   "en": "alcohol withdrawal seizures",
+   "anchor": "alcohol_withdrawal_seizures",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Đại cương"
+    },
+    {
+     "kind": "li",
+     "text": "⚠️ Cơn co giật do cai rượu thường tự hết, nhưng có xu hướng tái phát ở đa số bệnh nhân nếu không điều trị. Ngay cả khi bệnh nhân đã hồi phục hoàn toàn, vẫn cần điều trị ngay để ngăn tái phát (có thể dẫn đến trạng thái động kinh ở 3% bệnh nhân). (32256131)",
+     "compare": "⚠️ Alcohol withdrawal seizures are usually self-limiting, but they tend to recur in most patients if untreated . Even if the patient has recovered fully, immediate treatment is needed to prevent recurrence (which can lead to status epilepticus in 3% of patients). ( 32256131 )",
+     "pmids": [
+      "32256131"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Biểu hiện lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Động kinh thường xảy ra 12-24 giờ sau khi uống lần cuối, nhưng nguy cơ co giật kéo dài trong ~ 48 giờ. (32256131) Chúng có thể là một biểu hiện tương đối sớm của cai rượu, xảy ra ở một bệnh nhân đang ổn.",
+     "pmids": [
+      "32256131"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Động kinh thường là cơn co giật tonic-clonic toàn thân ngắn và tự giới hạn. Tuy nhiên, co giật có xu hướng tái phát theo cụm (ví dụ, 2-6 cơn co giật)."
+    },
+    {
+     "kind": "s",
+     "text": "Đánh giá"
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc các nguyên nhân khác gây co giật, đặc biệt nếu bệnh nhân không đáp ứng tốt với liệu pháp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguyên nhân gây co giật:",
+     "links": [
+      [
+       "sz",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sz/#causes"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đánh giá cơn co giật:",
+     "links": [
+      [
+       "sz",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sz/#after_the_dust_has_settled"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân nghiện rượu có tỷ lệ chấn thương cao và có thể xuất huyết nội sọ."
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống động kinh truyền thống có thể không hoạt động (đặc biệt là phenytoin, thiếu hoạt động chống lại loại động kinh này). (2024792)",
+     "pmids": [
+      "2024792"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital thường là một lựa chọn tuyệt vời (với khả năng của phenobarbital để điều trị cai rượu và điều trị co giật)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một liều nạp thông thường của phenobarbital để điều trị co giật là ~ 15-20 mg/kg. Nếu tình trạng tinh thần của bệnh nhân là bình thường hợp lý, thì ban đầu có thể dùng 15 mg/kg phenobarbital. (Thảo luận thêm về dược lý phenobarbital:)",
+     "compare": "A usual loading dose of phenobarbital for the treatment of seizure is ~15-20 mg/kg. If the patient’s mental status is reasonably normal, then 15 mg/kg phenobarbital may be given initially. (Further discussion of phenobarbital pharmacology: 📖 )",
+     "links": [
+      [
+       "sz",
+       "phenobarbital"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Benzodiazepine là một phương pháp điều trị thay thế, nếu phenobarbital bị chống chỉ định. Trong các mô hình động vật, các thuốc benzodiazepin chứng minh hiệu quả chống động kinh thấp, có thể là do dung nạp benzodiazepine. (32794143)",
+     "compare": "Benzodiazepines are an alternative treatment, if phenobarbital is contraindicated. In animal models, benzodiazepines demonstrate low antiseizure efficacy, likely due to benzodiazepine tolerance. ( 32794143 )",
+     "pmids": [
+      "32794143"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Axit valproic có thể hữu ích (với hoạt động chống co giật và cai rượu).",
+     "links": [
+      [
+       "etoh",
+       "valproic_acid"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Về mặt lý thuyết Ketamine sẽ có hiệu quả. (36333039)",
+     "pmids": [
+      "36333039"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "vitamin B6 (pyridoxine) có thể được xem xét cho cơn động kinh"
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu pyridoxine được biết đến để thúc đẩy co giật trong các tình huống lâm sàng khác nhau (ví dụ như sử dụng isoniazid và mang thai)."
+    },
+    {
+     "kind": "li",
+     "text": "Nghiện rượu là một trong những nguyên nhân gây thiếu pyridoxine. Một số tài liệu mới nổi cho thấy rằng bệnh nhân nghiện rượu đôi khi có thể phát triển co giật do thiếu pyridoxine. (25343127, 26157671)",
+     "pmids": [
+      "25343127",
+      "26157671"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Có thể kiểm tra sự thiếu hụt pyridoxine (ví dụ đo nồng độ homocysteine). Tuy nhiên, có thể dễ dàng hơn khi chỉ cần dùng pyridoxine theo kinh nghiệm cho bệnh nhân nghiện rượu bị co giật. Pyridoxine đường uống hoặc tiêm tĩnh mạch có sẵn rộng rãi. (28789699)",
+     "pmids": [
+      "28789699"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Hội chứng bệnh não bán cấp kèm co giật ở người lệ thuộc rượu (SESA)",
+   "en": "SESA syndrome (subacute encephalopathy with seizures in alcoholics)",
+   "anchor": "SESA_syndrome_(subacute_encephalopathy_with_seizures_in_alcoholics)",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Biểu hiện lâm sàng"
+    },
+    {
+     "kind": "li",
+     "text": "Như tên gọi có thể gợi ý, bệnh nhân có bệnh não bán cấp trong bối cảnh nghiện rượu mãn tính. Bệnh não có thể bao gồm các đặc điểm như thờ ơ, lú lẫn, mê sảng, rối loạn, kích động và/hoặc mất phương hướng."
+    },
+    {
+     "kind": "li",
+     "text": "Các thiếu sót thần kinh khu trú thoáng qua thường xuất hiện, bao gồm yếu nửa người, mất ngôn ngữ, hội chứng bỏ quên nửa không gian, mù vỏ não và bán manh. (30955427)",
+     "pmids": [
+      "30955427"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân thường có động kinh vận động khu trú (~ 40% bệnh nhân) hoặc co giật cục bộ phức tạp. Động kinh cục bộ phức tạp có thể xảy ra, có thể giải thích cho sự thay đổi trạng thái tinh thần. (30955427) Động kinh cục bộ có thể tiến triển thành co giật tonic/clonic tổng quát.",
+     "pmids": [
+      "30955427"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Phát hiện điện não đồ"
+    },
+    {
+     "kind": "li",
+     "text": "Các dấu hiệu EEG cơ bản bao gồm chậm tiêu điểm, tăng đột biến và LPD (chảy máu định kỳ được khu trú)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những phát hiện này giúp phân biệt hội chứng SESA với nghiện rượu mạn tính đơn thuần, vì nghiện rượu mạn tính thường không dẫn đến những thay đổi EEG đáng chú ý. (30955427)",
+     "pmids": [
+      "30955427"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "LPD thường biến mất trong cơn động kinh cục bộ hoặc động kinh cục bộ phức tạp. Sau khi giải quyết cơn động kinh, LPD có thể xuất hiện trở lại (phản xạ của một chuỗi liên tục giữa các cơn thực sự). (30955427)",
+     "pmids": [
+      "30955427"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chẩn đoán hình ảnh thần kinh"
+    },
+    {
+     "kind": "li",
+     "text": "MRI thường cho thấy các vùng tăng cường vỏ não-ngoài vỏ não trên các chuỗi T2/FLAIR, có thể đã hạn chế sự khuếch tán. Những bất thường này tương quan về mặt giải phẫu với LPD (xuất tiết định kỳ hai bên). Hình ảnh tiên tiến cho thấy sự tưới máu tăng lên của các khu vực này, phản ánh một sự kiện động kinh khu trú đang diễn ra. (30955427)",
+     "pmids": [
+      "30955427"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "MRI theo dõi thường cho thấy sự giải quyết các bất thường này, nhưng có thể tiến triển thành teo khu trú."
+    },
+    {
+     "kind": "li",
+     "text": "Các bất thường Thalamic cũng có thể được nhìn thấy ở những bệnh nhân động kinh không co giật. (30955427)",
+     "pmids": [
+      "30955427"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Điều trị"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân đáp ứng tốt với thuốc chống co giật, mặc dù sự nhầm lẫn có thể kéo dài."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều loại thuốc chống động kinh đã được sử dụng (bao gồm phenytoin, valproate, levetiracetam và lacosamide). (30955427)",
+     "pmids": [
+      "30955427"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Không giống như cơn co giật do cai rượu thoáng qua, hội chứng SESA đòi hỏi phải điều trị liên tục bằng thuốc chống co giật để ngăn ngừa tái phát. Ngừng uống rượu cũng rất cần thiết."
+    }
+   ],
+   "figure": true,
+   "media": [
+    {
+     "kind": "image",
+     "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2019/07/sesasynd.jpg?resize=500%2C187&ssl=1",
+     "number": 14,
+     "width": 500,
+     "height": 187
+    }
+   ],
+   "resources": [
+    [
+     "emcrit.org",
+     "https://emcrit.org/ibcc/etoh/attachment/sesasynd/"
+    ]
+   ]
+  },
+  {
+   "title": "Dự phòng hội chứng cai rượu",
+   "en": "prevention of alcohol withdrawal",
+   "anchor": "prevention_of_alcohol_withdrawal",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "tiêu chuẩn cho phenobarbital dự phòng:"
+    },
+    {
+     "kind": "li",
+     "text": "(1) Phải có tiền sử rõ ràng về việc uống rượu nghiêm trọng, ổn định cho đến khi nhập viện."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xác minh với bệnh nhân/gia đình rằng có sử dụng rượu liên tục."
+    },
+    {
+     "kind": "li",
+     "text": "(2) Cảm thấy có nguy cơ đáng kể từ việc cai rượu, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Tiền sử cai rượu (đặc biệt là co giật trước đó hoặc run mê sảng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Các vấn đề y tế cùng tồn tại có thể trở nên trầm trọng hơn do cai nghiện (ví dụ: đau thắt ngực không ổn định)."
+    },
+    {
+     "kind": "li",
+     "text": "(3) Tình trạng tinh thần bình thường, không có vấn đề thần kinh hoạt động."
+    },
+    {
+     "kind": "li",
+     "text": "(4) Không có yếu tố nguy cơ cho quá liều do phenobarbital:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không dùng trên các thuốc benzodiazepin, opioid liều cao hoặc nhiều loại thuốc có thể gây ức chế hô hấp"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có tiền sử bệnh não gan."
+    },
+    {
+     "kind": "li",
+     "text": "(5) Không chống chỉ định với phenobarbital (được liệt kê ở đây:).",
+     "compare": "(5) No contraindication to phenobarbital (these are listed here: 📖 ).",
+     "links": [
+      [
+       "sz",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/sz/#phenocontra"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "dự đoán dựa trên bằng chứng về nguy cơ cai rượu",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/pawslrs.jpg?resize=350%2C241&ssl=1",
+       "number": 15,
+       "width": 350,
+       "height": 241
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Trong những tình huống nguy cơ của rượu là không rõ ràng, các yếu tố trên có thể được xem xét."
+    },
+    {
+     "kind": "li",
+     "text": "Điểm PAWSS (công cụ tính toán ở đây: The).",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/prediction-alcohol-withdrawal-severity-scale"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "thủ tục dự phòng phenobarbital"
+    },
+    {
+     "kind": "li",
+     "text": "Cố gắng cung cấp cho bệnh nhân tổng cộng 10-15 mg/kg phenobarbital (liều tích lũy).",
+     "compare": "Try to provide the patient with a total of 10-15 mg/kg phenobarbital (cumulative dose)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "10 mg/kg thường là một mục tiêu hợp lý.",
+     "compare": "10 mg/kg is generally a reasonable target."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "15 mg/kg chia liều có thể thích hợp hơn cho bệnh nhân có nguy cơ cai nghiện phức tạp rất cao (ví dụ: tiền sử co giật trước đó).",
+     "compare": "15 mg/kg in divided doses might be preferable for a patient at very high risk of complicated withdrawal (e.g., prior history of seizures)."
+    },
+    {
+     "kind": "li",
+     "text": "Phenobarbital thường được cung cấp với liều lặp lại ~ 5-7,5 mg/kg. Có thể sử dụng phenobarbital đường tĩnh mạch hoặc đường uống.",
+     "compare": "Phenobarbital is often provided in repeated doses ~5-7.5 mg/kg. Intravenous or oral phenobarbital may be used."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Bàn về việc tiếp tục dùng rượu để phòng hội chứng cai",
+   "en": "alcohol continuation to prevent withdrawal",
+   "anchor": "alcohol_continuation_to_prevent_withdrawal",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Rượu hiếm khi được sử dụng để ngăn ngừa cai nghiện. Điều này có thể hợp lý trong tình huống sau:"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân có khả năng quyết định và rõ ràng có ý định tiếp tục uống rượu."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân không phải NPO."
+    },
+    {
+     "kind": "li",
+     "text": "Rượu có sẵn (có trong danh mục của bệnh viện hoặc gia đình bệnh nhân có thể cung cấp một số loại)."
+    },
+    {
+     "kind": "p",
+     "text": "Có thể không cần uống nhiều rượu để ngăn ngừa cai nghiện; thường 1-2 ly mỗi đêm là đủ. Nếu không thể dùng thuốc, phenobarbital cũng có thể được dùng để ngăn ngừa cai nghiện (như mô tả ở trên)."
+    }
+   ]
+  },
+  {
+   "title": "Tiếp cận điều trị rối loạn sử dụng rượu bằng thuốc",
+   "en": "approach to medication for alcohol use disorder",
+   "anchor": "approach_to_medication_for_alcohol_use_disorder",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "bắt đầu MAUD (thuốc điều trị rối loạn sử dụng rượu) trong bệnh viện"
+    },
+    {
+     "kind": "li",
+     "text": "MAUD được chỉ định cho AUD từ trung bình đến nặng (hoặc cho AUD nhẹ hơn ở những bệnh nhân yêu cầu điều trị nội khoa). MAUD nên được cung cấp cho bệnh nhân nhập viện do nghiện rượu (ví dụ: cai rượu, viêm tụy do rượu, viêm gan do rượu, chấn thương do rượu).",
+     "compare": "MAUD is indicated for moderate to severe AUD (or for milder AUD in patients who request medical therapy). MAUD should be offered to patients admitted to the hospital due to alcoholism (e.g., alcohol withdrawal, alcoholic pancreatitis, alcoholic hepatitis, alcohol-related traumatic injuries)."
+    },
+    {
+     "kind": "li",
+     "text": "Một nghiên cứu quan sát cho thấy ở những bệnh nhân nhập viện có rối loạn liên quan đến rượu, việc bắt đầu dùng thuốc điều trị rối loạn sử dụng rượu trước khi xuất viện có liên quan đến việc giảm số lần đến khoa cấp cứu hoặc tái nhập viện. (38551564)",
+     "pmids": [
+      "38551564"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc dùng cho AUD thường có tác dụng phụ thoáng qua và sẽ hết theo thời gian (ví dụ như buồn nôn, tiêu chảy). Việc bắt đầu điều trị tại bệnh viện có thể giúp bệnh nhân kiểm soát các triệu chứng này và tuân thủ tốt hơn với liệu pháp. Ngoài ra, nếu các triệu chứng không thể chịu đựng được, thì có thể sử dụng các liệu pháp thay thế."
+    },
+    {
+     "kind": "li",
+     "text": "Không nên kéo dài thời gian nằm viện để tạo điều kiện cho việc bắt đầu MAUD. Tuy nhiên, đối với những bệnh nhân nhập viện vì các lý do khác, nhập viện có thể cung cấp một cơ hội hữu ích để bắt đầu và tối ưu hóa liệu pháp MAUD.",
+     "compare": "Hospitalization shouldn’t be extended in order to facilitate the initiation of MAUD. However, for patients who are admitted for other reasons, hospitalization may provide a useful opportunity to initiate and optimize MAUD therapy."
+    },
+    {
+     "kind": "s",
+     "text": "lựa chọn thuốc"
+    },
+    {
+     "kind": "s",
+     "text": "Nguyên tắc chung"
+    },
+    {
+     "kind": "li",
+     "text": "Naltrexone và acamprosate thường được coi là dược liệu bậc một và bậc hai, tương ứng. (37844924, 38747203) Tuy nhiên, cá nhân hóa thường rất quan trọng (ví dụ, dựa trên kinh nghiệm và sở thích trước đây của bệnh nhân).",
+     "pmids": [
+      "37844924",
+      "38747203"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Naltrexone và acamprosate đặc biệt hữu ích nếu không có theo dõi chặt chẽ. (Không giống như, ví dụ, disulfiram, đòi hỏi phải theo dõi chuyên sâu hơn.) Tất nhiên, bệnh nhân nên được giới thiệu theo dõi với các bác sĩ lâm sàng ngoại trú, những người có thể tiếp tục điều trị chuẩn độ."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu một tác nhân thất bại hoặc không thể dung nạp được, hãy dừng nó và thử một tác nhân khác (liệu pháp kết hợp thường không hiệu quả hơn đơn trị liệu). (37526592)",
+     "pmids": [
+      "37526592"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian điều trị tối ưu không rõ ràng, nhưng có thể ít nhất là sáu tháng. (37844924)",
+     "pmids": [
+      "37844924"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều trị y tế lý tưởng nên được kết hợp với các can thiệp tâm lý xã hội."
+    },
+    {
+     "kind": "s",
+     "text": "[#1] naltrexone siêu"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định:",
+     "compare": "Contraindications :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan Child-Pugh loại C (có thể ổn trong xơ gan loại B, nhưng còn gây tranh cãi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LFT > 5 lần bình thường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiện tại đang sử dụng opioid."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần opioid trong thời gian tới (ví dụ, thủ thuật sắp tới)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng thận vừa-nặng (ví dụ, GFR dưới ~ 45 ml/phút).",
+     "compare": "Moderate-severe renal dysfunction (e.g., GFR below ~45 ml/min)."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiệu quả điều trị rối loạn sử dụng rượu bia:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "NNT để ngăn ngừa trở lại uống rượu nặng là 12. (37844924)",
+     "pmids": [
+      "37844924"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "NNT để ngăn chặn việc uống rượu trở lại là 20. (37844924)",
+     "pmids": [
+      "37844924"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Giảm cảm giác thèm uống. (37844924)",
+     "pmids": [
+      "37844924"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thường được coi là đại lý tiền tuyến (bao gồm cả trong hướng dẫn AEM). (38747203)",
+     "pmids": [
+      "38747203"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một lần dùng thuốc hàng ngày thúc đẩy tuân thủ.",
+     "compare": "Once daily dosing promotes adherence."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hữu ích để hỗ trợ mục tiêu điều trị kiêng khem hoặc giảm tiêu thụ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể điều trị rối loạn sử dụng opioid đồng thời nếu bệnh nhân muốn theo đuổi chiến lược kiêng khem."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yêu cầu theo dõi LFT không liên tục, nhưng tần suất thấp (q4-q6 tháng)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thông tin thêm về naltrexone.)",
+     "links": [
+      [
+       "etoh",
+       "naltrexone"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#2] acamprosate"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định:",
+     "compare": "Contraindications :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GFR < 30 ml/phút.",
+     "compare": "GFR <30 ml/min."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiệu quả điều trị rối loạn sử dụng rượu bia:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "NNT để ngăn ngừa trở lại bất kỳ uống rượu là 9-12. (37844924, 38747203)",
+     "pmids": [
+      "37844924",
+      "38747203"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hiệu quả trong việc giảm uống rượu nặng (RR 0,78). (38747203)",
+     "pmids": [
+      "38747203"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nó có thể giúp cải thiện cấu trúc giấc ngủ và giúp đỡ với các cơn thèm ăn do thiếu ngủ. (32446635)",
+     "pmids": [
+      "32446635"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nói chung được coi là tác nhân thứ hai. (38747203)",
+     "pmids": [
+      "38747203"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acamprosate không liên quan gì đến gan (nó không được chuyển hóa ở gan, cũng không phải là độc gan). Đây là một lựa chọn tốt cho bệnh nhân xơ gan tiến triển."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều TID là một thách thức để tuân thủ.",
+     "compare": "TID dosing is challenging to adhere to."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acamprosate chủ yếu hữu ích để hỗ trợ chiến lược kiêng khem (với RR là 0,88 và NNT = 12). (39813644) Tuy nhiên, nếu bệnh nhân không theo đuổi chiến lược kiêng khem, acamprosate có thể kém hiệu quả hơn.",
+     "pmids": [
+      "39813644"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Thông tin thêm về acamprosate.)",
+     "links": [
+      [
+       "etoh",
+       "acamprosate"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[#3] topiramate"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định:",
+     "compare": "Contraindications :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chống chỉ định trong xơ gan vừa đến tiến triển (thanh lọc bởi gan).",
+     "compare": "Contraindicated in moderate to advanced cirrhosis (cleared by the liver)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sỏi thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Glôcôm góc hẹp. (37844924)",
+     "pmids": [
+      "37844924"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiệu quả điều trị rối loạn sử dụng rượu bia:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng tỷ lệ duy trì kiêng khem đến 12 tháng (OR 1,88). (37844924)",
+     "pmids": [
+      "37844924"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Giảm 9% số ngày uống nhiều rượu bia. (37844924)",
+     "pmids": [
+      "37844924"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển hóa ở gan cho phép dùng trong suy thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó có thể giúp điều trị rối loạn co giật kèm theo."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yêu cầu điều chỉnh liều chậm để giảm thiểu tác dụng phụ.",
+     "compare": "Requires slow dose adjustment to minimize side effects."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khó mà chịu đựng được. Tác dụng phụ bao gồm kiềm chuyển hóa, buồn ngủ và dị cảm."
+    },
+    {
+     "kind": "li",
+     "text": "(Thông tin thêm về topiramate.)",
+     "links": [
+      [
+       "sz",
+       "topiramate"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "disulfiram"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định:",
+     "compare": "Contraindications :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn co giật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh động mạch vành."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiểu đường."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giáp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn tâm thần."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tính bốc đồng; không có khả năng hiểu vai trò của disulfiram."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể có hiệu quả, đặc biệt là với sự giám sát."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tác nhân độc hại nhất:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nguy cơ phản ứng disulfiram (có thể nguy hiểm hơn ở những bệnh nhân mắc bệnh tim hoặc thần kinh tiềm ẩn).",
+     "compare": "Risk of disulfiram reaction (may be more dangerous in patients with underlying cardiac or neurologic disease)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hầu hết các tác nhân gây độc gan (nguy cơ nhỏ nhưng thực sự gây suy gan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cảm giác khó chịu do liệu pháp này gây ra có thể khiến bệnh nhân kém tuân thủ điều trị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yêu cầu theo dõi chặt chẽ LFT (ví dụ: trong vòng 2 tuần)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thông tin thêm về disulfiram.)",
+     "links": [
+      [
+       "etoh",
+       "disulfiram"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "gabapentin"
+    },
+    {
+     "kind": "li",
+     "text": "Chống chỉ định:",
+     "compare": "Contraindications :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận (rõ ràng thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh ở những bệnh nhân sử dụng opioid đồng thời. (38747203)",
+     "compare": "Avoid in patients with concurrent opioid use. ( 38747203 )",
+     "pmids": [
+      "38747203"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiệu quả điều trị rối loạn sử dụng rượu bia:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Gabapentin được cho là được hỗ trợ bởi ít bằng chứng nhất của bất kỳ liệu pháp nào trong số này."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phân tích tổng hợp tìm thấy một số bằng chứng cho thấy gabapentin làm giảm tỷ lệ phần trăm ngày uống nhiều với kích thước hiệu ứng vừa phải. (37844924)",
+     "pmids": [
+      "37844924"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Một RCT lớn liên quan đến gabapentin đã không tìm thấy lợi ích. (30403402)",
+     "pmids": [
+      "30403402"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gabapentin không tương tác với gan (an toàn trong xơ gan)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gabapentin có thể được sử dụng như một tác nhân bổ trợ để điều trị các triệu chứng cai rượu còn sót lại và sau đó tiếp tục giúp điều trị cảm giác thèm ăn. (32446635)",
+     "pmids": [
+      "32446635"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể điều trị bệnh thần kinh do rượu kèm theo hoặc đau thần kinh mạn tính khác."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Với nguy cơ lạm dụng gabapentin tiềm ẩn, không rõ ràng rằng lợi ích vượt trội hơn nguy cơ. Người ta ước tính rằng 1% dân số Hoa Kỳ lạm dụng gabapentin cho mục đích giải trí, tự dùng thuốc hoặc cố ý tự làm hại bản thân, vì vậy đây là một vấn đề lớn. (37526592)",
+     "pmids": [
+      "37526592"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Thông tin thêm về gabapentin.)",
+     "links": [
+      [
+       "pain",
+       "gabapentinoids"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Naltrexone",
+   "en": "naltrexone",
+   "anchor": "naltrexone",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng opioid hiện tại (nếu có nghi ngờ về việc sử dụng opioid, hãy xem xét thử thách naloxone với 0,2 mg IV).",
+     "compare": "Current opioid use (if there is doubt about opioid use, consider naloxone challenge with 0.2 mg IV)."
+    },
+    {
+     "kind": "li",
+     "text": "Cần opioid trong thời gian gần (ví dụ, đang chờ phẫu thuật). Naltrexone nên được ngừng 48-72 giờ trước khi phẫu thuật. (32446635)",
+     "pmids": [
+      "32446635"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Viêm gan cấp tính (ví dụ, aminotransferase > 5 lần bình thường)."
+    },
+    {
+     "kind": "li",
+     "text": "Xơ gan Child-Pugh loại C (có thể ổn trong xơ gan loại B, nhưng còn gây tranh cãi)."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng thận vừa-nặng (ví dụ, GFR dưới ~ 45 ml/phút).",
+     "compare": "Moderate-severe renal dysfunction (e.g., GFR below ~45 ml/min)."
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Opioid: Sẽ ngăn chặn hiệu quả điều trị."
+    },
+    {
+     "kind": "li",
+     "text": "Acamprosate: Tăng nồng độ acamprosate trong huyết tương."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc chống loạn thần có thể gây ức chế cộng hợp hệ thần kinh trung ương (CNS)."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Nói chung dung nạp tốt, với tác dụng phụ nhẹ cải thiện theo thời gian, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Buồn nôn (10%), nôn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đau đầu (7%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chán ăn/giảm sự thèm ăn ở những người nghiện rượu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "An thần/ngủ (30%), nhưng cũng mất ngủ (15%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chóng mặt."
+    },
+    {
+     "kind": "li",
+     "text": "Tổn thương gan? (Thảo luận thêm dưới đây về giám sát)"
+    },
+    {
+     "kind": "li",
+     "text": "Trầm cảm và tự tử."
+    },
+    {
+     "kind": "li",
+     "text": "Viêm phổi tăng bạch cầu ái toan."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Lựa chọn một đại lý được thảo luận ở trên.",
+     "links": [
+      [
+       "etoh",
+       "approach_to_medication_for_alcohol_use_disorder"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn sử dụng rượu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể xem xét bắt đầu với liều 25 mg mỗi ngày trong 3-7 ngày (bắt đầu với liều thấp có thể làm giảm tác dụng phụ). (37844924, 32446635)",
+     "compare": "May consider starting at a dose of 25 mg daily for 3-7 days (starting at a low dose may reduce adverse effects). ( 37844924 , 32446635 )",
+     "pmids": [
+      "37844924",
+      "32446635"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều duy trì thông thường là 50 mg mỗi ngày.",
+     "compare": "The usual maintenance dose is 50 mg daily."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Uống naltrexone cùng với thức ăn có thể làm giảm tác dụng phụ. (32446635)",
+     "pmids": [
+      "32446635"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với các triệu chứng dai dẳng, liều đôi khi có thể tăng lên 100 mg mỗi ngày.",
+     "compare": "For persistent symptoms, the dose may occasionally be increased to 100 mg daily."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn sử dụng opioid: 50 mg mỗi ngày (thường trong <4 tháng).",
+     "compare": "Opioid use disorder : 50 mg daily (generally for <4 months)."
+    },
+    {
+     "kind": "li",
+     "text": "Liều thận:",
+     "compare": "Renal dosing :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận nhẹ: Liều chuẩn.",
+     "compare": "Mild renal impairment: Standard dosing."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận vừa và nặng (GFR dưới ~ 45 ml/phút): \"Cẩn thận\" (không có liều thiết lập).",
+     "compare": "Moderate-severe renal impairment (GFR below ~45 ml/min): “Use caution” (no established dose)."
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi"
+    },
+    {
+     "kind": "li",
+     "text": "Thông thường nên xét nghiệm chức năng gan mỗi 6 tháng. (40305713) Tuy nhiên, không rõ liệu naltrexone có thực sự gây độc cho gan hay không (hoặc liệu LFT bất thường có thể chỉ đơn giản phản ánh chứng nghiện rượu tiềm ẩn hay không). Một thử nghiệm lớn cho thấy không có sự khác biệt trong các xét nghiệm chức năng gan do naltrexone. (9400350)",
+     "pmids": [
+      "40305713",
+      "9400350"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý"
+    },
+    {
+     "kind": "li",
+     "text": "Tính chất hóa học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng phân tử: 341 g/mol.",
+     "compare": "Molecular weight: 341 g/mol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LogP: 2"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hấp thu gần như hoàn toàn từ ruột, nhưng sinh khả dụng là 5-40% do chuyển hóa lần đầu."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vd nếu 16 L/kg (thâm nhập mô rộng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên kết protein thấp (20%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sẵn sàng thâm nhập vào hệ thần kinh trung ương."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Naltrexone được chuyển hóa rộng rãi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cytosolic dihydrodiol dehydrogenase tạo ra chất chuyển hóa chính (6-beta-naltrexol), hoạt động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có enzyme CYP450."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất chuyển hóa được bài tiết qua thận."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời & thời gian tác dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xơ gan nhẹ và trung bình (Child-Pugh AB) không ảnh hưởng đến dược động học."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Naltrexone: chu kỳ bán rã 4 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất chuyển hóa hoạt động 6-beta-naltrexol: thời gian bán hủy ~ 13 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiệu quả lâm sàng có thể kéo dài hơn thời gian bán hủy của nó, do liên kết chặt chẽ với các thụ thể opioid. Một liều 50 mg duy nhất có thể đạt được 90-95% sự chiếm dụng của các thụ thể mu opioid và duy trì sự phong tỏa đáng kể trong 48-72 giờ (với thời gian bán hủy thụ thể não là ~ 70-100 giờ)."
+    },
+    {
+     "kind": "li",
+     "text": "Cơ chế tác dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Naltrexone: chất chủ vận opioid một phần yếu (đối với thụ thể mu, kappa và delta opioid)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "6-beta-naltrexol: chất đối kháng tinh khiết."
+    }
+   ]
+  },
+  {
+   "title": "Acamprosate",
+   "en": "acamprosate",
+   "anchor": "acamprosate",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "GFR < 30 ml/phút.",
+     "compare": "GFR <30 ml/min."
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Tóm lại: Không có tương tác thuốc-thuốc được xác nhận lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "Acamprosate được tiết ra trong ống thận thông qua OAT1 (SLC 22 A 6). Các chất ức chế OAT1 mạnh có thể làm tăng phơi nhiễm, nhưng những chất này hiếm khi gặp phải (ví dụ, probenecid, furosemide)."
+    },
+    {
+     "kind": "li",
+     "text": "Naltrexone làm tăng nồng độ acamprosate trong huyết tương (có thể do ảnh hưởng đến quá trình tiêu hóa). Tuy nhiên, nhãn khuyến cáo không điều chỉnh liều.",
+     "compare": "Naltrexone increases the acamprosate plasma level (probably by affecting gastrointestinal transit). However, the label recommends no dose adjustment."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Được dung nạp tốt."
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng phụ duy nhất phổ biến hơn giả dược là tiêu chảy (nhìn thấy ở ~ 25% bệnh nhân; xảy ra sớm và thường hết trong vòng vài ngày). (38747203)",
+     "pmids": [
+      "38747203"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Các tác dụng phụ khác có thể bao gồm lo lắng, mệt mỏi, ngứa và mất ngủ. (32446635)",
+     "pmids": [
+      "32446635"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Trầm cảm và tự tử có thể xảy ra và cần được báo cáo kịp thời."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Lựa chọn một đại lý được thảo luận ở trên.",
+     "links": [
+      [
+       "etoh",
+       "approach_to_medication_for_alcohol_use_disorder"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "li",
+     "text": "Liều khởi đầu: Đôi khi bắt đầu ở liều 333 mg TID để tránh suy tiêu hóa. (32446635)",
+     "compare": "Starting dose: Sometimes started at 333 mg TID to avoid gastrointestinal distress. ( 32446635 )",
+     "pmids": [
+      "32446635"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Liều duy trì: 666 mg TID (1998 mg/ngày) uống (liều được FDA chấp thuận).",
+     "compare": "Maintenance dose: 666 mg TID (1998 mg/day) orally (FDA-approved dose)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân có cân nặng < 60 kg, hãy cân nhắc bắt đầu với liều ban đầu thấp hơn.",
+     "compare": "For patients with a weight <60 kg, consider starting with a lower initial dose."
+    },
+    {
+     "kind": "li",
+     "text": "Điều chỉnh liều thận:",
+     "compare": "Renal dose adjustment :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GFR 30-50 ml/phút: 333 mg TID.",
+     "compare": "GFR 30-50 ml/min: 333 mg TID."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GFR < 30 ml/phút: Chống chỉ định.",
+     "compare": "GFR <30 ml/min: Contraindicated."
+    },
+    {
+     "kind": "li",
+     "text": "Suy gan (Child-Pugh AB): không điều chỉnh liều.",
+     "compare": "Hepatic impairment (Child-Pugh A-B): no dose adjustment."
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi"
+    },
+    {
+     "kind": "li",
+     "text": "Acamprosate thường không yêu cầu theo dõi xét nghiệm."
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi lâm sàng tập trung vào việc thúc đẩy tuân thủ và tìm hiểu về tác dụng phụ tâm thần."
+    },
+    {
+     "kind": "li",
+     "text": "(Nếu có lo ngại về chức năng thận mong manh, thì có thể theo dõi creatinine.)"
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý"
+    },
+    {
+     "kind": "li",
+     "text": "Tính chất hóa học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng phân tử: 400 g/mol.",
+     "compare": "Molecular weight: 400 g/mol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Số lượng: 0"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh khả dụng tuyệt đối thấp (~ 11%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acamprosate có động học đảo ngược (flip-flop). Thời gian bán thải sau khi uống chủ yếu phản ánh tốc độ hấp thu chậm của thuốc hơn là độ thanh thải toàn thân.",
+     "compare": "Acamprosate demonstrates flip-flop kinetics : the half-life after oral dosing primarily reflects its slow absorption rate rather than systemic clearance."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thực phẩm làm giảm sự hấp thụ, vì vậy bệnh nhân thường được khuyên nên dùng acamprosate khi bụng đói."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vd lớn (~ 1 L/kg)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên kết protein là không đáng kể."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không chuyển hóa (không tương tác với hệ thống CYP 450)."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại bỏ không thay đổi trong nước tiểu (bao gồm cả bài tiết ống thận hoạt động)."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời & thời gian tác dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian bán hủy là ~ 20-33 giờ (được điều khiển bởi sự hấp thụ dần dần)."
+    },
+    {
+     "kind": "li",
+     "text": "Cơ chế tác dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nó có thể giúp khôi phục sự cân bằng của dẫn truyền thần kinh GABAergic kích thích và ức chế GABAergic. Cơ chế được thiết lập tốt nhất liên quan đến điều chế dẫn truyền thần kinh glutamatergic, đặc biệt là thông qua các tác động lên thụ thể NMDA."
+    }
+   ]
+  },
+  {
+   "title": "Disulfiram",
+   "en": "disulfiram",
+   "anchor": "disulfiram",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng không mong muốn",
+     "compare": "contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Xơ gan (có thể OK cho Child-Pugh loại A; chống chỉ định trong xơ gan loại BC).",
+     "compare": "Cirrhosis (possibly OK for Child-Pugh class A; contraindicated in Class B-C cirrhosis)."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng thận (có thể dẫn đến tích tụ chất chuyển hóa)."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng rượu hiện tại hoặc gần đây (phải tỉnh táo trong > 2 ngày).",
+     "compare": "Current or recent alcohol use (must be sober for >2 days)."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ gia tăng từ phản ứng disulfram:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn co giật."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh tim mạch (bệnh động mạch vành nặng là chống chỉ định tuyệt đối).",
+     "compare": "Cardiac disease (severe coronary artery disease is an absolute contraindication)."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn tâm thần (chống chỉ định tuyệt đối), trầm cảm.",
+     "compare": "Psychosis (absolute contraindication), depression."
+    },
+    {
+     "kind": "li",
+     "text": "Tính bốc đồng; không có khả năng hiểu vai trò của disulfiram."
+    },
+    {
+     "kind": "s",
+     "text": "tương tác thuốc-thuốc đáng chú ý là:"
+    },
+    {
+     "kind": "li",
+     "text": "Metronidazole (chống chỉ định tuyệt đối).",
+     "compare": "Metronidazole (absolute contraindication)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc có chứa cồn (ví dụ, một số dung dịch uống)."
+    },
+    {
+     "kind": "li",
+     "text": "Disulfiram ức chế các enzyme microsome gan, đặc biệt là CYP2E1, CYP1A2 và CYP2C9."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Nhiễm độc gan là mối quan tâm chính (bao gồm cả các trường hợp cần ghép hoặc gây tử vong)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Tiếp xúc với rượu sẽ kết tủa phản ứng disulfiram:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cẩn thận với các sản phẩm chứa cồn (ví dụ như xi-rô ho, nước súc miệng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cần theo dõi chặt chẽ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các triệu chứng có thể bao gồm: đỏ bừng mặt, nhức đầu, khó thở, buồn nôn/nôn, đau ngực, đánh trống ngực, nhịp tim nhanh, hạ huyết áp, ngất, chóng mặt, mờ mắt và lú lẫn. Các biến chứng tiềm ẩn có thể bao gồm co giật, suy hô hấp, suy tim, rối loạn nhịp tim, nhồi máu cơ tim và suy tim cấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị: Điều trị hỗ trợ nói chung là đủ. Fomepizole 7,5 mg/kg có thể được sử dụng cho các phản ứng disulfiram đe dọa tính mạng. (31878796)",
+     "compare": "Treatment: Supportive treatment is generally sufficient. Fomepizole 7.5 mg/kg may be used for life-threatening disulfiram reactions. ( 31878796 )",
+     "pmids": [
+      "31878796"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Buồn ngủ, mệt mỏi."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh thần kinh, viêm dây thần kinh thị giác."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn tâm thần, rối loạn tâm trạng và trạng thái nhầm lẫn. Disulfiram ngăn chặn dopamine beta-hydroxylase, làm tăng nồng độ dopamine và có thể gây rối loạn tâm thần. (32446635)",
+     "pmids": [
+      "32446635"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm"
+    },
+    {
+     "kind": "li",
+     "text": "Lựa chọn một đại lý được thảo luận ở trên.",
+     "links": [
+      [
+       "etoh",
+       "approach_to_medication_for_alcohol_use_disorder"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng",
+     "compare": "dosing"
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng được FDA chấp thuận: 250-500 mg PO:",
+     "compare": "FDA-approved dosage: 250-500 mg PO:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "250 mg/ngày là đủ. Liều disulfiram thấp hơn có thể làm giảm nguy hiểm nếu xảy ra phản ứng disulfiram. (32446635)",
+     "compare": "250 mg/day is generally sufficient. Lower disulfiram doses may decrease the danger if a disulfiram reaction does occur. ( 32446635 )",
+     "pmids": [
+      "32446635"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "500 mg ba lần mỗi tuần là một lựa chọn khác. (32446635)",
+     "compare": "500 mg three times weekly is another option. ( 32446635 )",
+     "pmids": [
+      "32446635"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số bệnh nhân có thể cần > 1 gram/ngày để đạt được phản ứng disulfiram với rượu. (37526592)",
+     "pmids": [
+      "37526592"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Lý tưởng nhất là nên được giám sát (ví dụ, bởi một người quan trọng khác)."
+    },
+    {
+     "kind": "s",
+     "text": "Theo dõi"
+    },
+    {
+     "kind": "li",
+     "text": "LFT cơ bản, lặp lại sau hai tuần, và sau đó hàng tháng trong sáu tháng, sau đó q 3-6 tháng."
+    },
+    {
+     "kind": "li",
+     "text": "Khả năng sinh sản: xét nghiệm thai kỳ cơ bản và xét nghiệm hàng tháng."
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý"
+    },
+    {
+     "kind": "li",
+     "text": "Tính chất hóa học:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trọng lượng phân tử: 297 g/mol.",
+     "compare": "Molecular weight: 297 g/mol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LogP: 3.7-4"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hấp thu chậm, nhưng sinh khả dụng tốt (80-95%)."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Phân bố rộng rãi (với sự tích tụ chất béo)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sẵn sàng thâm nhập vào hệ thần kinh trung ương."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Disulfiram là một tiền chất được chuyển hóa nhanh chóng thành một loạt các chất chuyển hóa. Nó nhanh chóng bị khử thành DDTC (diethyldithiocarbamate) và sau đó là MeDDC (S-methyl-N, N-diethyldithiocarbamate)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhiều enzyme CYP có liên quan đến hoạt hóa sinh học (bao gồm CYP3A4 chủ yếu liên quan đến quá trình sulfoxid hóa DDTC-Me)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất chuyển hóa khác nhau carbamoylate và ức chế aldehyde dehydrogenase."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chất chuyển hóa hầu hết được làm sạch trong nước tiểu."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời & thời gian tác dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất chuyển hóa hoạt động được tạo ra trong ~ 4 giờ, nhưng hiệu quả ức chế enzyme tối đa cần vài ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loại bỏ chậm, gây ra tác dụng dược lý kéo dài (độ nhạy có thể kéo dài trong 1-2 tuần). Tác dụng ức chế enzyme không thể đảo ngược kéo dài đáng kể sự hiện diện của các chất chuyển hóa hoạt động."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "18975 Smith RF. Relative effectiveness of primidone (Mysoline) and diphenylhydantoin (Dilantin) in the management of sedative withdrawal seizures. Ann N Y Acad Sci. 1976;273:378-8. doi: 10.1111/j.1749-6632.1976.tb52903.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/18975/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/j.1749-6632.1976.tb52903.x"
+    ]
+   ]
+  },
+  {
+   "text": "01587059 Wilkes L, Danziger LH, Rodvold KA. Phenobarbital pharmacokinetics in obesity. A case report. Clin Pharmacokinet. 1992 Jun;22(6):481-4. doi: 10.2165/00003088-199222060-00006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/1587059/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2165/00003088-199222060-00006"
+    ]
+   ]
+  },
+  {
+   "text": "01986421 Ives TJ, Mooney AJ 3rd, Gwyther RE. Pharmacokinetic dosing of phenobarbital in the treatment of alcohol withdrawal syndrome. South Med J. 1991 Jan;84(1):18-21. doi: 10.1097/00007611-199101000-00006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/1986421/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/00007611-199101000-00006"
+    ]
+   ]
+  },
+  {
+   "text": "03973064 Browne TR, Evans JE, Szabo GK, Evans BA, Greenblatt DJ. Studies with stable isotopes II: Phenobarbital pharmacokinetics during monotherapy. J Clin Pharmacol. 1985 Jan-Feb;25(1):51-8. doi: 10.1002/j.1552-4604.1985.tb02800.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/3973064/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/j.1552-4604.1985.tb02800.x"
+    ]
+   ]
+  },
+  {
+   "text": "07068937 Nelson E, Powell JR, Conrad K, Likes K, Byers J, Baker S, Perrier D. Phenobarbital pharmacokinetics and bioavailability in adults. J Clin Pharmacol. 1982 Feb-Mar;22(2-3):141-8. doi: 10.1002/j.1552-4604.1982.tb02662.x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7068937/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/j.1552-4604.1982.tb02662.x"
+    ]
+   ]
+  },
+  {
+   "text": "20682131 Tangmose K, Nielsen MK, Allerup P, Ulrichsen J. Linear correlation between phenobarbital dose and concentration in alcohol withdrawal patients. Dan Med Bull. 2010 Aug;57(8):A4141 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20682131/"
+    ]
+   ]
+  },
+  {
+   "text": "22999778 Rosenson J, Clements C, Simon B, Vieaux J, Graffman S, Vahidnia F, Cisse B, Lam J, Alter H. Phenobarbital for acute alcohol withdrawal: a prospective randomized double-blind placebo-controlled study. J Emerg Med. 2013 Mar;44(3):592-598.e2. doi: 10.1016/j.jemermed.2012.07.056 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22999778/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jemermed.2012.07.056"
+    ]
+   ]
+  },
+  {
+   "text": "24619543 Moore PW, Donovan JW, Burkhart KK, Waskin JA, Hieger MA, Adkins AR, Wert Y, Haggerty DA, Rasimas JJ. Safety and efficacy of flumazenil for reversal of iatrogenic benzodiazepine-associated delirium toxicity during treatment of alcohol withdrawal, a retrospective review at one center. J Med Toxicol. 2014 Jun;10(2):126-32. doi: 10.1007/s13181-014-0391-6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24619543/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s13181-014-0391-6"
+    ]
+   ]
+  },
+  {
+   "text": "25343127 Tong Y. Seizures caused by pyridoxine (vitamin B6) deficiency in adults: A case report and literature review. Intractable Rare Dis Res. 2014 May;3(2):52-6. doi: 10.5582/irdr.2014.01005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/25343127/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.5582/irdr.2014.01005"
+    ]
+   ]
+  },
+  {
+   "text": "26157671 Lee DG, Lee Y, Shin H, Kang K, Park JM, Kim BK, Kwon O, Lee JJ. Seizures Related to Vitamin B6 Deficiency in Adults. J Epilepsy Res. 2015 Jun 30;5(1):23-4. doi: 10.14581/jer.15006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26157671/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.14581/jer.15006"
+    ]
+   ]
+  },
+  {
+   "text": "28789699 Dilrukshi MDSA, Ratnayake CAP, Gnanathasan CA. Oral pyridoxine can substitute for intravenous pyridoxine in managing patients with severe poisoning with isoniazid and rifampicin fixed dose combination tablets: a case report. BMC Res Notes. 2017 Aug 8;10(1):370. doi: 10.1186/s13104-017-2678-6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28789699/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13104-017-2678-6"
+    ]
+   ]
+  },
+  {
+   "text": "29925291 Oks M, Cleven KL, Healy L, Wei M, Narasimhan M, Mayo PH, Kohn N, Koenig S. The Safety and Utility of Phenobarbital Use for the Treatment of Severe Alcohol Withdrawal Syndrome in the Medical Intensive Care Unit. J Intensive Care Med. 2020 Sep;35(9):844-850. doi: 10.1177/0885066618783947 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29925291/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/0885066618783947"
+    ]
+   ]
+  },
+  {
+   "text": "30876654 Nisavic M, Nejad SH, Isenberg BM, Bajwa EK, Currier P, Wallace PM, Velmahos G, Wilens T. Use of Phenobarbital in Alcohol Withdrawal Management – A Retrospective Comparison Study of Phenobarbital and Benzodiazepines for Acute Alcohol Withdrawal Management in General Medical Patients. Psychosomatics. 2019 Sep-Oct;60(5):458-467. doi: 10.1016/j.psym.2019.02.002 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30876654/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.psym.2019.02.002"
+    ]
+   ]
+  },
+  {
+   "text": "30955427 Fernández-Torre JL, Kaplan PW. Subacute Encephalopathy With Seizures in Alcoholics Syndrome: A Subtype of Nonconvulsive Status Epilepticus. Epilepsy Curr. 2019 Mar-Apr;19(2):77-82. doi: 10.1177/1535759719835676 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30955427/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/1535759719835676"
+    ]
+   ]
+  },
+  {
+   "text": "32256131 Wolf C, Curry A, Nacht J, Simpson SA. Management of Alcohol Withdrawal in the Emergency Department: Current Perspectives. Open Access Emerg Med. 2020 Mar 19;12:53-65. doi: 10.2147/OAEM.S235288 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32256131/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2147/OAEM.S235288"
+    ]
+   ]
+  },
+  {
+   "text": "32446635 Fairbanks J, Umbreit A, Kolla BP, Karpyak VM, Schneekloth TD, Loukianova LL, Sinha S. Evidence-Based Pharmacotherapies for Alcohol Use Disorder: Clinical Pearls. Mayo Clin Proc. 2020 Sep;95(9):1964-1977. doi: 10.1016/j.mayocp.2020.01.030 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32446635/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.mayocp.2020.01.030"
+    ]
+   ]
+  },
+  {
+   "text": "32794143 Farrokh S, Roels C, Owusu KA, Nelson SE, Cook AM. Alcohol Withdrawal Syndrome in Neurocritical Care Unit: Assessment and Treatment Challenges. Neurocrit Care. 2021 Apr;34(2):593-607. doi: 10.1007/s12028-020-01061-8 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32794143/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s12028-020-01061-8"
+    ]
+   ]
+  },
+  {
+   "text": "37526592 Kranzler HR, Hartwell EE. Medications for treating alcohol use disorder: A narrative review. Alcohol Clin Exp Res (Hoboken). 2023 Jul;47(7):1224-1237. doi: 10.1111/acer.15118 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37526592/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/acer.15118"
+    ]
+   ]
+  },
+  {
+   "text": "37844924 Wood E, Bright J, Hsu K, Goel N, Ross JWG, Hanson A, Teed R, Poulin G, Denning B, Corace K, Chase C, Halpape K, Lim R, Kealey T, Rehm J; Canadian Alcohol Use Disorder Guideline Committee. Canadian guideline for the clinical management of high-risk drinking and alcohol use disorder. CMAJ. 2023 Oct 16;195(40):E1364-E1379. doi: 10.1503/cmaj.230715 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37844924/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1503/cmaj.230715"
+    ]
+   ]
+  },
+  {
+   "text": "38747203 Borgundvaag B, Bellolio F, Miles I, Schwarz ES, Sharif S, Su MK, Baumgartner K, Liss DB, Sheikh H, Vogel J, Austin EB, Upadhye S, Klaiman M, Vellend R, Munkley A, Carpenter CR. Guidelines for Reasonable and Appropriate Care in the Emergency Department (GRACE-4): Alcohol use disorder and cannabinoid hyperemesis syndrome management in the emergency department. Acad Emerg Med. 2024 May;31(5):425-455. doi: 10.1111/acem.14911 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38747203/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/acem.14911"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36788902",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36788902/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11916372",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11916372/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21339186",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21339186/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34674404",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34674404/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 11584152",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/11584152/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 2024792",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2024792/"
+    ]
+   ]
+  },
+  {
+   "text": "36333039 Coppler PJ, Elmer J. Status Epilepticus: A Neurologic Emergency. Crit Care Clin. 2023 Jan;39(1):87-102. doi: 10.1016/j.ccc.2022.07.006 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36333039/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ccc.2022.07.006"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38551564",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38551564/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39813644",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39813644/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 30403402",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30403402/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 40305713",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40305713/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 9400350",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9400350/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 31878796",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/31878796/"
+    ]
+   ]
+  }
+ ],
+ "related": [
+  [
+   "sz",
+   "phenolevel",
+   "[4d] phenobarbital: theo dõi"
+  ]
+ ]
+}

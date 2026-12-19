@@ -1,0 +1,1752 @@
+{
+ "title": "Rhabdomyolysis",
+ "date": "2024-07-04",
+ "sections": [
+  {
+   "title": "Tra cứu nhanh",
+   "en": "rapid reference",
+   "anchor": "rapid_reference",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chẩn đoán"
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm tra phân tích nước tiểu (hóa học + trầm tích) để đánh giá myoglobin."
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm tra đầy đủ chất điện giải (bao gồm Ca/Mg/Phos)."
+    },
+    {
+     "kind": "li",
+     "text": "Kiểm tra nồng độ creatine kinase (CK).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/06/rhabalgo4.jpg?resize=550%2C385&ssl=1",
+       "number": 1,
+       "width": 550,
+       "height": 385
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Điểm McMahon (≧ 6 cho thấy nguy cơ suy thận)"
+    },
+    {
+     "kind": "li",
+     "text": "Tuổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "<50 = không điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "51-70 = 1,5 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "71-80 = 2,5 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 80 = 3 điểm."
+    },
+    {
+     "kind": "li",
+     "text": "Giới nữ: 1 điểm."
+    },
+    {
+     "kind": "li",
+     "text": "Creatinine ban đầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "<1,4 mg/dL (<124 uM) = 0 điểm.",
+     "compare": "<1.4 mg/dL (<124 uM) = 0 points."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1,4-2,2 mg/dL (124-195 uM) = 1,5 điểm.",
+     "compare": "1.4-2.2 mg/dL (124-195 uM) = 1.5 points."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 2,2 mg/dL (195 uM) = 3 điểm.",
+     "compare": ">2.2 mg/dL (195 uM) = 3 points."
+    },
+    {
+     "kind": "li",
+     "text": "Canxi ban đầu < 7,5 mg/dL (1,88 mM) = 2 điểm.",
+     "compare": "Initial calcium <7.5 mg/dL (1.88 mM) = 2 points."
+    },
+    {
+     "kind": "li",
+     "text": "Phosphate ban đầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "<4 mg/dL (1 mM) = 0 điểm.",
+     "compare": "<4 mg/dL (1 mM) = zero points."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "4-5,4 mg/dL (1-1,4 mM) = 1,5 điểm.",
+     "compare": "4-5.4 mg/dL (1-1.4 mM) = 1.5 points."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": ">5,4 mg/dL (>1,4 mM) = 3 điểm.",
+     "compare": ">5.4 mg/dL (>1.4 mM) = 3 points."
+    },
+    {
+     "kind": "li",
+     "text": "Bicacbonat ban đầu < 19 mM = 2 điểm."
+    },
+    {
+     "kind": "li",
+     "text": "CK ban đầu > 40.000 U/L = 2 điểm.",
+     "compare": "Initial CK >40,000 U/L = 2 points."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu cơ vân KHÔNG do co giật, ngất, tập thể dục, statin hoặc viêm cơ: 3 điểm."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Mở đầu",
+   "en": "preamble",
+   "anchor": "preamble",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Tiêu cơ vân là một câu đố được gói gọn trong một bí ẩn bên trong một bí ẩn. Định nghĩa của tiêu cơ vân còn gây tranh cãi, đặc biệt liên quan đến mức độ creatine kinase (nếu có) dự đoán tổn thương thận. Không có RCT cho thấy lợi ích của bất kỳ điều trị nào đối với tiêu cơ vân. Vì vậy, từ chẩn đoán đến điều trị, không có bằng chứng vững chắc về căn bệnh này. Chương này cố gắng cắt ngang sự nhầm lẫn, nhưng xin hãy cảnh báo – chương này không nói nhiều."
+    }
+   ]
+  },
+  {
+   "title": "Nguyên nhân tiêu cơ vân",
+   "en": "causes of rhabdomyolysis",
+   "anchor": "causes_of_rhabdomyolysis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "[#1/7] hoạt động cơ bắp quá mức"
+    },
+    {
+     "kind": "li",
+     "text": "Trạng thái động kinh."
+    },
+    {
+     "kind": "li",
+     "text": "Tình trạng hen."
+    },
+    {
+     "kind": "li",
+     "text": "Kích động tâm thần."
+    },
+    {
+     "kind": "li",
+     "text": "Tập thể dục:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chạy marathon."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tập thể dục lập dị chống lại sức đề kháng cao (co cơ kéo dài trong khi cơ kéo dài)."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn trương lực cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng serotonin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng an thần kinh ác tính (NMS)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loạn trương lực cơ nặng."
+    },
+    {
+     "kind": "s",
+     "text": "[#2/7] chấn thương thể chất"
+    },
+    {
+     "kind": "li",
+     "text": "Loạn/hôn mê với bất động kéo dài."
+    },
+    {
+     "kind": "li",
+     "text": "Chấn thương (đặc biệt là chấn thương đè bẹp)."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng chèn ép khoang."
+    },
+    {
+     "kind": "li",
+     "text": "Phẫu thuật (đặc biệt là mạch máu hoặc chỉnh hình)."
+    },
+    {
+     "kind": "li",
+     "text": "Thiếu máu cục bộ chi."
+    },
+    {
+     "kind": "li",
+     "text": "Chấn thương do điện."
+    },
+    {
+     "kind": "li",
+     "text": "Bỏng."
+    },
+    {
+     "kind": "s",
+     "text": "[#3/7] chứng loạn thân nhiệt"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng thân nhiệt của bất kỳ nguyên nhân, đặc biệt là:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hội chứng an thần kinh ác tính (NMS)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng thân nhiệt ác tính liên quan gây mê."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ thân nhiệt."
+    },
+    {
+     "kind": "s",
+     "text": "[#4/7] Thuốc và độc tố"
+    },
+    {
+     "kind": "li",
+     "text": "Statin & fibrate:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đặc biệt là với các chất ức chế P450 làm tăng nồng độ statin (ví dụ, amiodarone, thuốc chống nấm azole, thuốc chẹn kênh canxi). (Koyner 2021)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Statin thường gây tiêu cơ vân và sẽ hết sau khi ngừng thuốc. Tuy nhiên, statin cũng có thể gây ra bệnh cơ tự miễn hoại tử liên quan đến statin, vẫn tồn tại sau khi ngừng statin; xem bệnh cơ hoại tử qua trung gian miễn dịch dưới đây.",
+     "resources": [
+      [
+       "📄",
+       "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7266943/pdf/tcrm-16-483.pdf"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Propofol (đôi khi thông qua hội chứng truyền propofol)."
+    },
+    {
+     "kind": "li",
+     "text": "Kháng sinh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kháng sinh: daptomycin, quinolone, trimethoprim-sulfamethoxazole."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống nấm: amphotericin B."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc kháng retrovirus: tenofovir/abacavir, raltegravir, zidovudine. (32532456)",
+     "pmids": [
+      "32532456"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Colchicine."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc tâm thần:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống trầm cảm: ba vòng, venlafaxine, sertraline, escitalopram."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống loạn thần: aripiprazole, clozapine, haloperidol, risperidone, quetiapine."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc kháng histamine."
+    },
+    {
+     "kind": "li",
+     "text": "Interferon alpha."
+    },
+    {
+     "kind": "li",
+     "text": "Độc tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Sympathomimetics (đặc biệt là kết hợp với hiếu động thái quá)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Rượu (cấp tính hoặc mãn tính, đặc biệt là gây ra tổn thương tắc nghẽn và áp lực)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Bất kỳ loại thuốc gây hôn mê nào có thể gây tổn thương do tì đè (ví dụ, opioid)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Nọc độc (ví dụ, rắn, ong, ong bắp cày, ong vò vẽ, kiến, nhện nâu ẩn dật). (Wijdicks, 2019; Koyner 2021)"
+    },
+    {
+     "kind": "s",
+     "text": "[#5/7] bất thường chuyển hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường điện giải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ phosphat máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ calci máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ natri máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng thẩm thấu (bao gồm tăng natri máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Các bệnh lý nội tiết:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thượng thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy giáp hoặc cường giáp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng aldosteron."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "DKA (nhiễm toan ceton đái tháo đường)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HHS (trạng thái tăng đường huyết hyperglycemic)."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chuyển hóa di truyền:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chu kỳ glycogen."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng chuyển hóa lipid (ví dụ, thiếu Carnitine, carnitine palmotransferase loại I hoặc II)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Loạn dưỡng cơ."
+    },
+    {
+     "kind": "s",
+     "text": "[#6/7] nhiễm trùng"
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm virus, bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cúm A và B."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "COVID."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Adenovirus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Herpesvirus (HSV, EBV, CMV, VZV)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HIV."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Coxsackievirus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Enterovirus."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Virus Tây sông Nile."
+    },
+    {
+     "kind": "li",
+     "text": "Legionella."
+    },
+    {
+     "kind": "li",
+     "text": "Mycoplasma pneumoniae."
+    },
+    {
+     "kind": "li",
+     "text": "Clostridium spp."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng sốc nhiễm độc (TSS)."
+    },
+    {
+     "kind": "li",
+     "text": "Salmonella."
+    },
+    {
+     "kind": "s",
+     "text": "[#7/7] bệnh cơ hoại tử qua trung gian miễn dịch"
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn mô liên kết (ví dụ, lupus, hội chứng Sjogren, xơ cứng bì hệ thống)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh cơ cận ung thư."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế điểm kiểm soát miễn dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Kháng thể đặc hiệu cơ bắp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạt nhận dạng chống tín hiệu (chống SRP)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Anti-3-hydroxy-3-methylglutaryl-coenzyme A reductase (anti-HMGCoAR), có thể xảy ra mà không cần tiếp xúc với statin. (38830072)",
+     "pmids": [
+      "38830072"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dấu hiệu và triệu chứng của tiêu cơ vân",
+   "en": "signs & symptoms of rhabdomyolysis",
+   "anchor": "signs_&_symptoms_of_rhabdomyolysis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Triệu chứng không phổ biến"
+    },
+    {
+     "kind": "li",
+     "text": "Đau cơ (23% bệnh nhân), sưng hoặc chuột rút."
+    },
+    {
+     "kind": "li",
+     "text": "Yếu cơ (12% bệnh nhân)."
+    },
+    {
+     "kind": "li",
+     "text": "Sưng cơ. (30617905)",
+     "pmids": [
+      "30617905"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Triệu chứng thường không có ở những bệnh nhân bị bệnh nặng (ví dụ, do an thần hoặc thay đổi cảm giác)."
+    },
+    {
+     "kind": "s",
+     "text": "dấu hiệu tiêu cơ vân hoặc chấn thương cơ có thể xảy ra",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/800px-RhabdoUrine.jpg?resize=100%2C102&ssl=1",
+       "number": 2,
+       "width": 100,
+       "height": 102
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[1] Nước tiểu màu nâu (\"màu trà\") thường được mô tả là được báo cáo trong 5-10% trường hợp. (30630682) Tuy nhiên, phát hiện này có thể được chú ý nhiều hơn ở những bệnh nhân có ống thông foley, trong đó màu nước tiểu rõ ràng trên lâm sàng.",
+     "pmids": [
+      "30630682"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước tiểu màu nâu phản ánh sự hiện diện của myoglobin độc hại trong nước tiểu, vì vậy đây là một dấu hiệu đáng lo ngại cho tổn thương thận liên quan đến lâm sàng."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nước tiểu màu nâu thường tương quan với nồng độ myoglobin trong nước tiểu > 57.000 nM (> 100 mg/dL). (34276082)",
+     "compare": "Brown urine usually correlates with a urine myoglobin level >57,000 nM (>100 mg/dL). ( 34276082 )",
+     "pmids": [
+      "34276082"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[2] Loét áp lực hoặc phồng rộp da phụ thuộc có thể xảy ra sau hôn mê kéo dài trước khi nhập viện. Điều này sẽ nâng cao sự tỉnh táo cho khả năng tổn thương cơ bắp tiềm ẩn."
+    },
+    {
+     "kind": "li",
+     "text": "[3] Hội chứng chèn ép khoang."
+    },
+    {
+     "kind": "li",
+     "text": "[4] Thiếu máu cục bộ chi.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/06/rhabskin.jpg?resize=300%2C572&ssl=1",
+       "number": 3,
+       "width": 300,
+       "height": 572
+      }
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Xét nghiệm nước tiểu trong chẩn đoán tiêu cơ vân",
+   "en": "urinalysis for the diagnosis of rhabdomyolysis",
+   "anchor": "urinalysis_for_the_diagnosis_of_rhabdomyolysis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Xét nghiệm nước tiểu như một xét nghiệm sàng lọc tiêu cơ vân"
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm nước tiểu không có tính đặc hiệu nhưng được cho là xét nghiệm sàng lọc tốt nhất cho tiêu cơ vân."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của phân tích nước tiểu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Xét nghiệm nước tiểu phát hiện myoglobin, sẽ tăng sớm hơn nhiều so với creatine kinase."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Xét nghiệm nước tiểu có sẵn trên toàn cầu với thời gian quay vòng nhanh."
+    },
+    {
+     "kind": "li",
+     "text": "Hạn chế của phân tích nước tiểu: kết quả dương tính là kém cụ thể, vì vậy điều này đòi hỏi phải xem xét cẩn thận trong bối cảnh xử trí bệnh nhân tổng thể."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có chỉ số lo ngại cao về tiêu cơ vân, cần theo dõi cả xét nghiệm nước tiểu và nồng độ creatinine kinase hàng loạt.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/cktimecourse.jpg?resize=400%2C300&ssl=1",
+       "number": 4,
+       "width": 400,
+       "height": 300
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "urinalysis",
+     "text": "Kết quả phân tích nước tiểu trong tiêu cơ vân"
+    },
+    {
+     "kind": "s",
+     "text": "phân tích nước tiểu với \"heme\" dương tính"
+    },
+    {
+     "kind": "li",
+     "text": "Myoglobin phản ứng chéo với xét nghiệm bằng que thử đối với các sắc tố heme. Điều này sẽ khiến xét nghiệm nước tiểu hóa học dương tính với \"heme\" hoặc \"máu\"."
+    },
+    {
+     "kind": "li",
+     "text": "Nhạy cảm với tiêu cơ vân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Độ nhạy của nước tiểu dương tính với heme là tốt (> 90%). (22082877, 24332910)",
+     "pmids": [
+      "22082877",
+      "24332910"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kết quả âm tính giả có thể xảy ra do:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nước tiểu đậm đặc."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nồng độ nitrit cao."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thời gian lấy nước tiểu (nồng độ myoglobin tăng 1-3 giờ sau chấn thương, đỉnh ~ 8-12 giờ và thường bình thường hóa trong vòng 24 giờ). (34276082)",
+     "pmids": [
+      "34276082"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Axit ascorbic. (28235546)",
+     "pmids": [
+      "28235546"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Độ đặc hiệu kém (có thể do đái máu, hoặc tan máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Độ nhạy có thể tăng lên khi xét nghiệm nước tiểu lại sau 6 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "heme dương tính, hồng cầu âm tính"
+    },
+    {
+     "kind": "li",
+     "text": "Độ đặc hiệu của kết quả \"heme\" dương tính được tăng lên nếu không có hồng cầu nhìn thấy trong trầm tích nước tiểu (tức là 0-5 hồng cầu trên mỗi trường công suất cao)."
+    },
+    {
+     "kind": "li",
+     "text": "Sự kết hợp của xét nghiệm nước tiểu dương tính với hồng cầu âm tính chỉ thấy ở ~ 35% bệnh nhân bị tiêu cơ vân. (22082877, 24332910)",
+     "pmids": [
+      "22082877",
+      "24332910"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "các phát hiện khác trên phân tích nước tiểu"
+    },
+    {
+     "kind": "li",
+     "text": "Protein niệu có thể xảy ra (do myoglobin và các protein tế bào cơ khác)."
+    },
+    {
+     "kind": "li",
+     "text": "Đôi khi có thể thấy bột myoglobin nâu đỏ dạng hạt thô. (34276082)",
+     "pmids": [
+      "34276082"
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Creatine kinase",
+   "en": "creatine kinase",
+   "anchor": "creatine_kinase",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "phân loại sơ bộ tiêu cơ vân dựa trên mức độ CK"
+    },
+    {
+     "kind": "li",
+     "text": "CK bình thường (CK ~ 40-200 U/L).",
+     "compare": "Normal CK (CK ~40-200 U/L)."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu cơ vân nhẹ (CK 1.000-5.000 U/L)",
+     "compare": "Mild rhabdomyolysis (CK 1,000-5,000 U/L)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ tổn thương thận thấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nhu cầu điều trị phụ thuộc vào bối cảnh."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu cơ vân vừa (CK 5.000-15.000 U/L).",
+     "compare": "Moderate rhabdomyolysis (CK 5,000-15,000 U/L)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng nguy cơ tổn thương thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị được chỉ định.",
+     "compare": "Treatment is indicated."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu cơ vân nặng (CK > 15.000 U/L)",
+     "compare": "Severe rhabdomyolysis (CK >15,000 U/L)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng nguy cơ lọc máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị được chỉ định. (30617905)",
+     "compare": "Treatment is indicated. ( 30617905 )",
+     "pmids": [
+      "30617905"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "creatine kinase có vấn đề lớn:"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Sử dụng nồng độ CK có thể làm chậm chẩn đoán tiêu cơ vân:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CK bắt đầu tăng 2-12 giờ sau khi bị chấn thương cơ. (34276082)",
+     "pmids": [
+      "34276082"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ CK thường đạt đỉnh ~ 1-3 ngày sau chấn thương ban đầu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Myoglobin (là độc tố thận thực sự) đạt đỉnh sớm hơn và có thể bình thường hóa trước khi nồng độ creatine kinase tăng đáng kể."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Do đó, chờ đợi để điều trị tiêu cơ vân cho đến khi nồng độ creatine kinase tăng cao có thể trì hoãn điều trị cho đến khi độc tố thận thực sự (myoglobin) đã biến mất!"
+    },
+    {
+     "kind": "li",
+     "text": "[2] Nồng độ CK tương quan kém với nguy cơ tổn thương thận cấp và lọc máu."
+    },
+    {
+     "kind": "s",
+     "text": "Chúng ta có cần xét nghiệm creatine kinase lặp lại không?",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/cktimecourse.jpg?resize=400%2C300&ssl=1",
+       "number": 5,
+       "width": 400,
+       "height": 300
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Động học bình thường:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức CK thường đạt đỉnh trong vòng ~ 24-48 giờ và sau đó giảm dần."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CK có chu kỳ bán rã ~ 36 giờ, trong khi myoglobin có chu kỳ bán rã ~ 2-4 giờ. (28235546)",
+     "pmids": [
+      "28235546"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Giá trị CK nối tiếp có thể hữu ích trong một số tình huống:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức CK ban đầu < 1.000 U/L và có chỉ số nghi ngờ cao về tiêu cơ vân.",
+     "compare": "Initial CK level is <1,000 U/L and there is a high index of suspicion for rhabdomyolysis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức CK ban đầu là 1.000-5.000 U/L. Tăng thêm có thể cho thấy sự cần thiết phải hồi sức bằng dịch (nhiều hơn về điều này dưới đây).",
+     "compare": "The initial CK level is 1,000-5,000 U/L. Further increase could indicate the need for fluid resuscitation (more on this below)."
+    },
+    {
+     "kind": "li",
+     "text": "Thất bại trong việc ngã có thể cho thấy tổn thương cơ liên tục hoặc sự phát triển của hội chứng khoang. (34276082)",
+     "pmids": [
+      "34276082"
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Thang điểm McMahon",
+   "en": "McMahon Score",
+   "anchor": "McMahon_Score",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Đây là thang điểm tiên lượng được tạo ra từ các xét nghiệm có sẵn khi nhập viện. Nó đã được xác nhận trong hai nghiên cứu tại các tổ chức khác nhau. (24000014, 27259093) Nó vượt trội hơn so với chỉ đơn giản là nhìn vào mức CK.",
+     "pmids": [
+      "24000014",
+      "27259093"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "tính toán điểm McMahon",
+     "resources": [
+      [
+       "mdcalc.com",
+       "https://www.mdcalc.com/mcmahon-score-rhabdomyolysis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tuổi:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "<50 = không điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "51-70 = 1,5 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "71-80 = 2,5 điểm."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 80 = 3 điểm."
+    },
+    {
+     "kind": "li",
+     "text": "Giới nữ: 1 điểm."
+    },
+    {
+     "kind": "li",
+     "text": "Creatinine ban đầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "<1,4 mg/dL (<124 uM) = 0 điểm.",
+     "compare": "<1.4 mg/dL (<124 uM) = 0 points."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "1,4-2,2 mg/dL (124-195 uM) = 1,5 điểm.",
+     "compare": "1.4-2.2 mg/dL (124-195 uM) = 1.5 points."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "> 2,2 mg/dL (195 uM) = 3 điểm.",
+     "compare": ">2.2 mg/dL (195 uM) = 3 points."
+    },
+    {
+     "kind": "li",
+     "text": "Canxi ban đầu < 7,5 mg/dL (1,88 mM) = 2 điểm.",
+     "compare": "Initial calcium <7.5 mg/dL (1.88 mM) = 2 points."
+    },
+    {
+     "kind": "li",
+     "text": "Phosphate ban đầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "<4 mg/dL (1 mM) = 0 điểm.",
+     "compare": "<4 mg/dL (1 mM) = zero points."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "4-5,4 mg/dL (1-1,4 mM) = 1,5 điểm.",
+     "compare": "4-5.4 mg/dL (1-1.4 mM) = 1.5 points."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": ">5,4 mg/dL (>1,4 mM) = 3 điểm.",
+     "compare": ">5.4 mg/dL (>1.4 mM) = 3 points."
+    },
+    {
+     "kind": "li",
+     "text": "Bicacbonat ban đầu < 19 mM = 2 điểm."
+    },
+    {
+     "kind": "li",
+     "text": "CK ban đầu > 40.000 U/L = 2 điểm.",
+     "compare": "Initial CK >40,000 U/L = 2 points."
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu cơ vân KHÔNG do co giật, ngất, tập thể dục, statin hoặc viêm cơ = 3 điểm."
+    },
+    {
+     "kind": "s",
+     "text": "giải thích về điểm McMahon",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/mcmahonscore.jpg?resize=550%2C287&ssl=1",
+       "number": 6,
+       "width": 550,
+       "height": 287
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "<6 cho thấy nguy cơ tổn thương thận cấp tính hoặc lọc máu thấp."
+    },
+    {
+     "kind": "li",
+     "text": "≧ 6 cho thấy nguy cơ tổn thương thận cấp tính hoặc lọc máu"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trong một nghiên cứu xác nhận, điểm ≧ 6 có hiệu suất vượt trội so với CK > 5.000 U/L để dự đoán lọc máu (McMahon có độ nhạy và độ đặc hiệu lần lượt là 86% và 68%, trong khi CK > 5.000 U/L chỉ có độ nhạy và độ đặc hiệu là 83% và 55%). (27259093)",
+     "compare": "In one validation study, a score ≧6 had performance superior to CK > 5,000 U/L for the prediction of dialysis (McMahon had sensitivity and specificity of 86% and 68% respectively, whereas CK >5,000 U/L had sensitivity and specificity of only 83% and 55%). ( 27259093 )",
+     "pmids": [
+      "27259093"
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Khó khăn khi định nghĩa tiêu cơ vân",
+   "en": "difficulty in defining rhabdomyolysis",
+   "anchor": "difficulty_in_defining_rhabdomyolysis",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "tại sao tiêu cơ vân bất chấp bất kỳ định nghĩa đơn giản nào",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/ckcutofiif.jpg?resize=550%2C365&ssl=1",
+       "number": 7,
+       "width": 550,
+       "height": 365
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu cơ vân là một bệnh rất khó xác định chính xác. Mặc dù đã có nhiều thập kỷ nghiên cứu về căn bệnh này, nhưng vẫn chưa có một định nghĩa thống nhất nào!"
+    },
+    {
+     "kind": "li",
+     "text": "Tiêu cơ vân hiếm khi xảy ra đơn độc (ví dụ, nó thường đi kèm với chấn thương, sốc hoặc giảm tưới máu). Điều này khiến cho việc phân loại sự đóng góp độc lập của tiêu cơ vân đối với suy thận trở nên cực kỳ khó khăn."
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các nghiên cứu về tiêu cơ vân đã sử dụng nồng độ creatinine để xác định xem có \"suy thận\" hay không. Tuy nhiên, tiêu cơ vân có thể tự nó gây ra sự giải phóng creatinine từ tế bào cơ và do đó trực tiếp làm tăng nồng độ creatinine! Điều này có thể tạo ra một vòng logic tròn, trong đó creatinine kinase tăng và creatinine tăng đều đo lường cùng một thứ (chấn thương cơ)."
+    },
+    {
+     "kind": "s",
+     "text": "một cách tiếp cận hợp lý để xác định tiêu cơ vân?"
+    },
+    {
+     "kind": "li",
+     "text": "Trong trường hợp không có bất kỳ định nghĩa đồng thuận duy nhất nào, cách tiếp cận dưới đây có thể hợp lý."
+    },
+    {
+     "kind": "li",
+     "text": "Phương pháp này sử dụng thang điểm McMahon để phân loại bệnh nhân có nồng độ creatine kinase đường biên. Cho rằng điểm McMahon dựa trên bằng chứng và được xác nhận, đây là một cách tiếp cận khoa học hơn so với việc xác định tùy ý tiêu cơ vân dựa trên một giá trị cắt đơn lẻ.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2021/06/rhabalgo4.jpg?resize=550%2C385&ssl=1",
+       "number": 8,
+       "width": 550,
+       "height": 385
+      }
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Các dấu hiệu xét nghiệm khác gợi ý tiêu cơ vân",
+   "en": "other laboratory clues that may support rhabdomyolysis",
+   "anchor": "other_laboratory_clues_that_may_support_rhabdomyolysis",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Các bất thường sau đây không nhạy cảm cũng như không đáp ứng nhanh với chẩn đoán tiêu cơ vân. Do đó, chúng không được khuyến cáo để chẩn đoán tiêu cơ vân. Tuy nhiên, bạn nên nhận thức rõ về chúng.",
+     "compare": "The following abnormalities are neither sensitive nor rapidly responsive for the diagnosis of rhabdomyolysis. Therefore, they are not recommended for diagnosis of rhabdomyolysis. However, it may be worth having some awareness of them."
+    },
+    {
+     "kind": "s",
+     "anchor": "celllysis",
+     "text": "mô hình điện giải ly giải tế bào"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng kali máu."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng magnesi máu."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng phosphat máu."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ canxi máu (canxi đi vào các tế bào cơ bị tổn thương, và cũng hình thành phức hợp với phốt phát)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng acid uric máu."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng LDH (lactate dehydrogenase)."
+    },
+    {
+     "kind": "li",
+     "text": "Khoảng trống anion tăng (do axit lactic, phốt phát và các anion hữu cơ khác). (Koyner 2021)",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/lytechanges.jpg?resize=500%2C176&ssl=1",
+       "number": 9,
+       "width": 500,
+       "height": 176
+      }
+     ]
+    },
+    {
+     "kind": "p",
+     "text": "Chẩn đoán phân biệt: mô hoại tử của bất kỳ nguyên nhân nào cũng có thể gây ra các dấu hiệu này (ví dụ, hội chứng ly giải khối u)."
+    },
+    {
+     "kind": "s",
+     "anchor": "lonealt",
+     "text": "AST đơn độc (aspartate aminotransferase)"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết sự tăng men gan (AST) phản ánh tổn thương gan, và chúng thường đi kèm với sự tăng men ALT (alanine aminotransferase)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng AST đơn thuần (hoặc AST tăng đáng kể với ALT tăng tối thiểu) đặt ra câu hỏi về sự giải phóng AST từ cơ do tiêu cơ vân."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Điều trị toàn diện tiêu cơ vân ngoài biện pháp truyền dịch",
+   "en": "complete treatment of rhabdomyolysis: more than just fluid",
+   "anchor": "complete_treatment_of_rhabdomyolysis:_more_than_just_fluid",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "underlying",
+     "text": "[1] đánh giá và điều trị bất kỳ rối loạn cơ bản nào"
+    },
+    {
+     "kind": "li",
+     "text": "Khám thực thể tập trung để đánh giá nguyên nhân (ví dụ: hội chứng khoang, chi thiếu máu cục bộ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠ Ngưỡng thấp để tham khảo ý kiến phẫu thuật nếu có bất kỳ mối quan tâm nào đối với hội chứng khoang. Một số hội chứng khoang có thể khó chẩn đoán."
+    },
+    {
+     "kind": "s",
+     "anchor": "dcmyo",
+     "text": "[2] Ngừng sử dụng bất kỳ loại thuốc nào có khả năng gây độc cho cơ.",
+     "compare": "[2] discontinue any potentially myotoxic medications"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc để ngưng:",
+     "compare": "Medications to discontinue:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Statins."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rung."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Colchicine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Daptomycin."
+    },
+    {
+     "kind": "li",
+     "text": "Các loại thuốc có khả năng gây độc cơ khác được liệt kê ở trên.",
+     "links": [
+      [
+       "rhabdo",
+       "causes_of_rhabdomyolysis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "dcneph",
+     "text": "[3] Ngừng dùng thuốc độc thận.",
+     "compare": "[3] discontinue nephrotoxic medications"
+    },
+    {
+     "kind": "li",
+     "text": "Ngừng bất kỳ loại thuốc độc thận nào (được liệt kê ở đây).",
+     "links": [
+      [
+       "aki",
+       "nephrotoxins"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Cân nhắc việc tạm ngừng hoặc giảm liều thuốc có thể làm giảm tưới máu thận (ví dụ: thuốc chẹn beta).",
+     "compare": "Consider holding or dose-reducing medications that may decrease renal perfusion (e.g. beta-blockers)."
+    },
+    {
+     "kind": "s",
+     "anchor": "lytetx",
+     "text": "[4] Xử trí rối loạn điện giải"
+    },
+    {
+     "kind": "li",
+     "text": "🚨 Tăng kali máu:",
+     "links": [
+      [
+       "hyperkalemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng kali máu có thể là một mối đe dọa tính mạng cấp tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lọc máu sớm nên được xem xét nếu có hoại tử cơ đang diễn ra tiếp tục giải phóng kali vào máu."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ canxi máu:",
+     "links": [
+      [
+       "hypocalcemia",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/hypocalcemia/#top"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tránh điều trị nếu có thể.",
+     "compare": "Avoid treatment if at all possible."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cho canxi về mặt lý thuyết có thể làm trầm trọng thêm tổn thương cơ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau đó trong giai đoạn bệnh canxi được giải phóng từ mô cơ, do đó có nguy cơ tăng canxi máu hồi phục."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu & hạ phosphate máu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu nặng và/hoặc hạ phospho máu có thể gây tiêu cơ vân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi tiêu cơ vân đã phát triển, những bất thường này thường biến mất (do kali và phosphat giải phóng từ mô cơ)."
+    },
+    {
+     "kind": "s",
+     "anchor": "volume_&_pH_management",
+     "text": "[5] xử trí khối lượng và pH"
+    },
+    {
+     "kind": "s",
+     "text": "khi nào dịch có khả năng được chỉ định?",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/whototxrhabdo.jpg?resize=575%2C186&ssl=1",
+       "number": 10,
+       "width": 575,
+       "height": 186
+      }
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Điều này có thể được phân loại đại khái như trên."
+    },
+    {
+     "kind": "li",
+     "text": "Hộp khó hiểu nhất là bệnh nhân có CK > 5.000 U/L, nhưng điểm McMahon < 6.",
+     "compare": "The most confusing box are patients with CK >5,000 U/L, yet a McMahon score <6."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Những bệnh nhân này có nguy cơ tổn thương thận thấp, nhưng có giới hạn (nghiên cứu xác nhận của Simpson cho thấy điểm McMahon chỉ nhạy cảm với lọc máu 86%). (27259093)",
+     "pmids": [
+      "27259093"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số liệu pháp truyền dịch nên được xem xét cho những bệnh nhân này, nhưng lợi ích có thể tương đối thấp hơn."
+    },
+    {
+     "kind": "li",
+     "text": "Một số bệnh nhân có thể có CK từ 1.000-5000 IU/L với điểm McMahon từ 6 trở lên:",
+     "compare": "Some patients may have a CK of 1,000-5000 IU/L with a McMahon score of 6 or greater:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều này có thể xảy ra sớm trong quá trình tiêu cơ vân, trước khi mức CK đạt đỉnh."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Việc bắt đầu truyền dịch nhanh chóng ở những bệnh nhân này là hợp lý, đặc biệt nếu phát hiện myoglobin (ví dụ, dựa trên phân tích nước tiểu). Liều lượng dịch vừa phải có thể hợp lý (ví dụ, chuông cho con bú ở 150 ml/giờ).",
+     "compare": "Prompt initiation of fluid in these patients is reasonable, especially if myoglobin is detected (e.g., based on urinalysis). Moderate fluid doses may be reasonable (e.g., lactated ringers at 150 ml/hr)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu CK không tăng lên > 5.000 U/L trong vòng 24-48 giờ, có thể ngừng điều trị bằng dịch (lợi ích của việc điều trị bằng dịch liên tục sau 1-2 ngày là không rõ ràng).",
+     "compare": "If the CK doesn’t elevate to >5,000 U/L within 24-48 hours, the fluid therapy may be discontinued (the benefit of ongoing fluid therapy beyond 1-2 days is dubious anyway)."
+    },
+    {
+     "kind": "s",
+     "text": "thể tích dịch?"
+    },
+    {
+     "kind": "li",
+     "text": "Người ta thường tin rằng việc sử dụng dịch để rửa myoglobin ra khỏi ống thận là điều trị có lợi trong tiêu cơ vân. Có lẽ có một số sự thật về điều này, nhưng tiếc là khái niệm này chưa được nghiên cứu trong tương lai. Hầu hết các văn bản và bài viết đánh giá đều chứa các khuyến nghị mạnh mẽ về khối lượng dịch chính xác, hoàn toàn tùy ý."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ba nghiên cứu quan sát tồn tại trên thể tích của dịch: hai nghiên cứu cho thấy dịch tự do có lợi trong khi nghiên cứu kia cho thấy nó có hại! (30644084)",
+     "pmids": [
+      "30644084"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Việc quản lý mù khối lượng lớn dịch có thể gây ra quá tải thể tích, có hại."
+    },
+    {
+     "kind": "li",
+     "text": "Thuật toán dưới đây có vẻ hợp lý, nhưng nó không thể thực sự biết.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/rhabdoalgo3.jpg?resize=575%2C421&ssl=1",
+       "number": 11,
+       "width": 575,
+       "height": 421
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "loại dịch?"
+    },
+    {
+     "kind": "li",
+     "text": "Về mặt lý thuyết, có thể có một số lợi ích khi dùng bicarbonate để kiềm hóa nước tiểu. Tuy nhiên, các nghiên cứu chưa cho thấy bất kỳ lợi ích nào của bicarbonat đẳng trương so với các dịch khác trong số tất cả những người bị tiêu cơ vân."
+    },
+    {
+     "kind": "li",
+     "text": "Ở bệnh nhân có nồng độ các chất điện giải tương đối bình thường, dùng dung dịch Ringer lactate hoặc Plasma-Lyte có vẻ hợp lý."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với bệnh nhân bị NAGMA (nhiễm toan chuyển hóa không có khoảng trống anion) hoặc nhiễm toan uremic, việc sử dụng bicarbonat đẳng trương là hợp lý:",
+     "links": [
+      [
+       "fluid",
+       "hypertonic_&_isotonic_bicarbonate"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng bicarbonat đẳng trương cho bệnh nhân NAGMA có ý nghĩa sinh lý nói chung và thường được chấp nhận là liệu pháp cho NAGMA này."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều trị nhiễm toan niệu với bicarbonate đã chứng minh lợi ích trong thử nghiệm BICAR-ICU.",
+     "resources": [
+      [
+       "BICAR-ICU trial",
+       "https://emcrit.org/pulmcrit/bicar-icu/"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Isotonic bicarbonate có thể được dùng với mục tiêu tăng bicarbonate huyết thanh lên mức bình thường cao (ví dụ: ~ 24-28 mEq/L).",
+     "compare": "Isotonic bicarbonate may be administered with a goal of increasing the serum bicarbonate to a high-normal level (e.g., ~24-28 mEq/L)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bicacbonat đẳng trương có thể làm trầm trọng thêm tình trạng hạ canxi máu, do đó cần thận trọng và theo dõi."
+    },
+    {
+     "kind": "s",
+     "text": "khi nào ngừng dịch?"
+    },
+    {
+     "kind": "li",
+     "text": "Hầu hết các hướng dẫn và văn bản khuyến cáo tiếp tục dịch cho đến khi CK dưới 5.000 U/L. Tuy nhiên, điều này không thực sự có ý nghĩa, bởi vì CK vẫn tồn tại trong nhiều ngày sau khi myoglobin biến mất (và đó là myoglobin gây độc cho thận; hình dưới đây).",
+     "compare": "Most guidelines and texts recommend continuing fluid until the CK is below 5,000 U/L. This doesn’t really make sense, though, because the CK persists for days after myoglobin is gone (and it is the myoglobin which is nephrotoxic; figure below)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiếp tục truyền dịch miễn là CK > 5.000 U/L để điều trị bất thường xét nghiệm, thay vì bệnh thực sự.",
+     "compare": "Continuing fluid as long as the CK is >5,000 U/L amounts to treating a lab abnormality, rather than a true disease."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CK có chu kỳ bán rã 36 giờ. Do đó, nếu CK tăng cao rõ rệt, nó sẽ duy trì trên 5.000 U/L lâu sau khi myoglobin biến mất. (28235546)",
+     "compare": "CK has a half-life of 36 hours. Thus, if the CK is markedly elevated, it will remain above 5,000 U/L long after myoglobin is gone. ( 28235546 )",
+     "pmids": [
+      "28235546"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng phán đoán của bạn về thời điểm ngừng dịch:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân đang cân bằng dịch (tức là bài tiết tất cả dịch bạn cung cấp cho họ), thì dịch được truyền không gây hại. Tiếp tục truyền dịch trong trường hợp này là tốt."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân có cân bằng dịch dương tính liên tục, thì dịch tích tụ và có khả năng nguy hiểm. Cân nhắc chấm dứt việc truyền dịch sớm hơn.",
+     "compare": "If the patient is running a persistently positive fluid balance, then fluid is accumulating and potentially dangerous. Consider earlier termination of fluid administration."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tắc nghẽn hệ thống là độc thận. Nếu bệnh nhân đang giữ lại dịch được tiêm và phát triển quá tải thể tích, thì việc tiếp tục tiêm dịch sẽ gây hại.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/myoglobsched.jpg?resize=500%2C451&ssl=1",
+       "number": 12,
+       "width": 500,
+       "height": 451
+      }
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Lọc máu",
+   "en": "dialysis",
+   "anchor": "dialysis",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Trong lịch sử, đã có sự quan tâm đến việc sử dụng lọc máu để loại bỏ myoglobin khỏi máu, nhưng điều này chưa được chứng minh là có hiệu quả."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lọc máu không nên được sử dụng \"dự phòng\" để ngăn ngừa TTTC.",
+     "compare": "Dialysis should not be used “prophylactically” to prevent AKI."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định lọc máu ở những bệnh nhân này giống như chỉ định lọc máu ở bất kỳ bệnh nhân nào."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Để biết thêm về việc sử dụng lọc máu trong AKI, xem chương AKI.",
+     "links": [
+      [
+       "aki",
+       ""
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "22082877 Alavi-Moghaddam M, Safari S, Najafi I, Hosseini M. Accuracy of urine dipstick in the detection of patients at risk for crush-induced rhabdomyolysis and acute kidney injury. Eur J Emerg Med. 2012 Oct;19(5):329-32. doi: 10.1097/MEJ.0b013e32834dd2ef [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/22082877/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MEJ.0b013e32834dd2ef"
+    ]
+   ]
+  },
+  {
+   "text": "24000014 McMahon GM, Zeng X, Waikar SS. A risk prediction score for kidney failure or mortality in rhabdomyolysis. JAMA Intern Med. 2013 Oct 28;173(19):1821-8. doi: 10.1001/jamainternmed.2013.9774 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24000014/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jamainternmed.2013.9774"
+    ]
+   ]
+  },
+  {
+   "text": "24332910 Alhadi SA, Ruegner R, Snowden B, Hendey GW. Urinalysis is an inadequate screen for rhabdomyolysis. Am J Emerg Med. 2014 Mar;32(3):260-2. doi: 10.1016/j.ajem.2013.10.045 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24332910/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2013.10.045"
+    ]
+   ]
+  },
+  {
+   "text": "27259093 Simpson JP, Taylor A, Sudhan N, Menon DK, Lavinio A. Rhabdomyolysis and acute kidney injury: creatine kinase as a prognostic marker and validation of the McMahon Score in a 10-year cohort: A retrospective observational evaluation. Eur J Anaesthesiol. 2016 Dec;33(12):906-912. doi: 10.1097/EJA.0000000000000490 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27259093/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/EJA.0000000000000490"
+    ]
+   ]
+  },
+  {
+   "text": "28235546 Cervellin G, Comelli I, Benatti M, Sanchis-Gomar F, Bassi A, Lippi G. Non-traumatic rhabdomyolysis: Background, laboratory features, and acute clinical management. Clin Biochem. 2017 Aug;50(12):656-662. doi: 10.1016/j.clinbiochem.2017.02.016 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28235546/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.clinbiochem.2017.02.016"
+    ]
+   ]
+  },
+  {
+   "text": "Wijdicks E.F.M., Findlay, J. Y., Freeman, W. D., Sen A. (2019). Mayo Clinic critical and Neurocritical Care Board Review. Oxford University Press.",
+   "links": []
+  },
+  {
+   "text": "30617905 Stahl K, Rastelli E, Schoser B. A systematic review on the definition of rhabdomyolysis. J Neurol. 2020 Apr;267(4):877-882. doi: 10.1007/s00415-019-09185-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30617905/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00415-019-09185-4"
+    ]
+   ]
+  },
+  {
+   "text": "30630682 Long B, Koyfman A, Gottlieb M. An evidence-based narrative review of the emergency department evaluation and management of rhabdomyolysis. Am J Emerg Med. 2019 Mar;37(3):518-523. doi: 10.1016/j.ajem.2018.12.061 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30630682/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ajem.2018.12.061"
+    ]
+   ]
+  },
+  {
+   "text": "30644084 Michelsen J, Cordtz J, Liboriussen L, Behzadi MT, Ibsen M, Damholt MB, Møller MH, Wiis J. Prevention of rhabdomyolysis-induced acute kidney injury – A DASAIM/DSIT clinical practice guideline. Acta Anaesthesiol Scand. 2019 May;63(5):576-586. doi: 10.1111/aas.13308 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30644084/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/aas.13308"
+    ]
+   ]
+  },
+  {
+   "text": "32532456 Cabral BMI, Edding SN, Portocarrero JP, Lerma EV. Rhabdomyolysis. Dis Mon. 2020 Aug;66(8):101015. doi: 10.1016/j.disamonth.2020.101015 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32532456/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.disamonth.2020.101015"
+    ]
+   ]
+  },
+  {
+   "text": "33211443 Lee GX, Duong DK. Rhabdomyolysis: evidence-based management in the emergency department. Emerg Med Pract. 2020 Dec;22(12):1-20. Epub 2020 Dec 1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33211443/"
+    ]
+   ]
+  },
+  {
+   "text": "34276082 Gupta A, Thorson P, Penmatsa KR, Gupta P. Rhabdomyolysis: Revisited. Ulster Med J. 2021 May;90(2):61-69 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34276082/"
+    ]
+   ]
+  },
+  {
+   "text": "Koyner, J. L., Topf, J., & Lerma, E. (2021). Handbook of Critical Care Nephrology. Lippincott Williams & Wilkins.",
+   "links": []
+  },
+  {
+   "text": "38830072 Albin CSW. Neuromuscular Emergencies. Continuum (Minneap Minn). 2024 Jun 1;30(3):818-844. doi: 10.1212/CON.0000000000001424 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38830072/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1212/CON.0000000000001424"
+    ]
+   ]
+  },
+  {
+   "text": "https://pubmed.ncbi.nlm.nih.gov/39961685/",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39961685/"
+    ]
+   ]
+  },
+  {
+   "text": "ncbi.nlm.nih.gov · PMC7266943",
+   "links": [
+    [
+     "PMC",
+     "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7266943/pdf/tcrm-16-483.pdf"
+    ]
+   ]
+  }
+ ]
+}

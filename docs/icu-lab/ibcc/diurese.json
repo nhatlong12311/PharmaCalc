@@ -1,0 +1,5127 @@
+{
+ "title": "Diuretics & Deresuscitation",
+ "date": "2025-05-24",
+ "sections": [
+  {
+   "title": "Acetazolamide",
+   "en": "acetazolamide",
+   "anchor": "acetazolamide",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng phụ của acetazolamide",
+     "compare": "acetazolamide: contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Bất thường điện giải sẽ trầm trọng hơn khi dùng acetazolamide:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Toan chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Ổn định, kiềm chuyển hóa mạn tính bù đắp cho suy hô hấp mạn tính (tránh giảm bicarbonate xuống dưới mức cơ bản mạn tính của bệnh nhân).",
+     "compare": "Stable, chronic metabolic alkalosis compensatory for chronic respiratory failure (avoid reduction of bicarbonate to below the patient’s chronic baseline level)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận (GFR <10 ml/phút; thảo luận dưới đây dưới phần liều lượng).",
+     "compare": "Renal failure (GFR <10 ml/min; discussed below under the dosing section)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh gan tiến triển (có thể làm tăng nguy cơ bệnh não). (37675009)",
+     "pmids": [
+      "37675009"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác giữa các thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Lithium (acetazolamide làm tăng bài tiết nước tiểu)."
+    },
+    {
+     "kind": "li",
+     "text": "Barbiturat (acetazolamide thúc đẩy bài tiết barbiturat)."
+    },
+    {
+     "kind": "li",
+     "text": "Topiramate (tăng nguy cơ nhiễm toan chuyển hóa và sỏi thận)."
+    },
+    {
+     "kind": "li",
+     "text": "Phenytoin (tăng nồng độ phenytoin huyết thanh). (Wellington 3e)"
+    },
+    {
+     "kind": "li",
+     "text": "Cyclosporine, sirolimus và tacrolimus (acetazolamide làm tăng nồng độ thuốc ức chế miễn dịch)."
+    },
+    {
+     "kind": "li",
+     "text": "Acetaminophen: uống acetazolamide cùng với acetaminophen đường uống có thể tạo thành phức hợp làm giảm hấp thu."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng mong đợi đối với mức điện giải:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm mức bicarbonate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Làm giảm mạnh mức kali."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể làm giảm nồng độ natri."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm mức canxi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm mức magiê."
+    },
+    {
+     "kind": "li",
+     "text": "Glucose có thể tăng hoặc giảm."
+    },
+    {
+     "kind": "li",
+     "text": "Sỏi thận (tăng nguy cơ sỏi canxi oxalat và canxi photphat thận)."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tế bào (ví dụ, mất bạch cầu hạt, thiếu máu bất sản)."
+    },
+    {
+     "kind": "li",
+     "text": "Thần kinh: Ù tai hoặc rối loạn chức năng thính giác, dị cảm, mất điều hòa, lú lẫn, co giật."
+    },
+    {
+     "kind": "li",
+     "text": "Hội chứng Stevens-Johnson, hoại tử thượng bì nhiễm độc."
+    },
+    {
+     "kind": "li",
+     "text": "Vàng da ứ mật, suy gan."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm của acetazolamide"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng kali máu (acetazolamide thúc đẩy mất kali ở thận, kết hợp với thuốc lợi tiểu quai và thiazide)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đây là một thành phần của bom nephron để điều trị tăng kali máu.",
+     "links": [
+      [
+       "hyperkalemia",
+       "Rx_severe_hyperkalemia:_Potassium_elimination"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Kiềm chuyển hóa (ví dụ, kiềm co thắt, thường phát sinh trong lợi tiểu thể tích lớn)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim (khử nghẹt thở đa tác nhân; thử nghiệm ADVOR; thảo luận thêm dưới đây)."
+    },
+    {
+     "kind": "li",
+     "text": "Kích thích hô hấp? Có thể hữu ích trong hội chứng giảm thông khí béo phì (thảo luận thêm ở đây).",
+     "links": [
+      [
+       "sleep",
+       "txaeohs"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Áp lực nội sọ tăng: Acetazolamide làm giảm bài tiết dịch não tủy. Điều này có thể hữu ích như một liệu pháp cho não úng thủy giao tiếp (không tắc nghẽn)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh tăng nhãn áp."
+    },
+    {
+     "kind": "s",
+     "text": "Liều acetazolamide",
+     "compare": "acetazolamide: dosing"
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng lợi tiểu, chẳng hạn khi điều trị hỗ trợ suy tim"
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm ADVOR: (36027559)",
+     "pmids": [
+      "36027559"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân suy tim nhập viện được chọn ngẫu nhiên để bổ sung 500 mg acetazolamide đường tĩnh mạch hàng ngày trong tối đa ba ngày (với tất cả bệnh nhân dùng furosemide).",
+     "compare": "Patients admitted with heart failure were randomized to adjunctive 500 mg IV acetazolamide daily for up to three days (with all patients receiving furosemide)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân trước đây đã được điều trị bằng furosemide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetazolamide cải thiện nghẹt mũi và đặc biệt là natriuresis."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetazolamide dường như không có lợi cho bệnh nhân khi dùng > 60 mg/ngày furosemide trước khi nhập viện, cho thấy rằng nó có thể không hữu ích ở những bệnh nhân kháng thuốc lợi tiểu mãn tính (những bệnh nhân này thường bị phì đại nephron xa để họ có thể được hưởng lợi nhiều hơn từ thiazide hoặc amiloride). (38589570)",
+     "compare": "Acetazolamide didn’t appear to benefit patients on >60 mg/day of furosemide before admission , suggesting that it may not be helpful among patients with chronic diuretic resistance (such patients often develop hypertrophy of the distal nephron so that they might benefit more from thiazides or amiloride). ( 38589570 )",
+     "pmids": [
+      "38589570"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetazolamide làm tăng khả năng tăng creatinine > 0,3 mg/dL (40% so với 20%).",
+     "compare": "Acetazolamide did increase the likelihood of a creatinine increase by >0.3 mg/dL (40% vs. 20%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có sử dụng thuốc ức chế SGLT2 được loại trừ. Vì acetazolamide và thuốc ức chế SGLT2 đều làm tăng bài tiết natri ở ống lượn gần, nên không rõ acetazolamide có lợi như thế nào ở những bệnh nhân dùng thuốc ức chế SGLT2. (38300391)",
+     "pmids": [
+      "38300391"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân trong thử nghiệm này đã được truyền magiê hàng ngày - vì vậy nếu sử dụng acetazolamide, cần chú ý theo dõi và bổ sung magiê."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Dung nạp lợi tiểu thường phát sinh khi acetazolamide được sử dụng trong > 48 giờ. (37675009) Đối với lợi tiểu kéo dài, xem xét dùng acetazolamide vào những ngày thay thế. (Wellington 3e)",
+     "pmids": [
+      "37675009"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Kiềm chuyển hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Liều điển hình:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "500-1000 mg IV, q12-q24."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều phụ thuộc vào mức độ nghiêm trọng của nhiễm kiềm và mức độ lợi tiểu nhanh của bệnh nhân (vì lợi tiểu liên tục thường sẽ làm trầm trọng thêm tình trạng nhiễm kiềm)."
+    },
+    {
+     "kind": "li",
+     "text": "Để kiểm soát nhiễm kiềm chuyển hóa đã được thiết lập, phác đồ sau đây rất tích cực, nhưng được chứng minh là an toàn ở những bệnh nhân ICU trong thử nghiệm DIABOLO: (26836730)",
+     "pmids": [
+      "26836730"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân dùng thuốc lợi tiểu quai đồng thời: 1.000 mg acetazolamide q12hr đường tĩnh mạch.",
+     "compare": "In patients receiving simultaneous loop diuretics: 1,000 mg IV acetazolamide q12hr."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở những bệnh nhân không dùng thuốc lợi tiểu quai đồng thời: 500 mg acetazolamide q12hr đường tĩnh mạch.",
+     "compare": "In patients not receiving simultaneous loop diuretics: 500 mg IV acetazolamide q12hr."
+    },
+    {
+     "kind": "li",
+     "text": "Để ngăn ngừa nhiễm kiềm chuyển hóa trong quá trình lợi tiểu liên tục, liều thấp hơn có thể thích hợp."
+    },
+    {
+     "kind": "s",
+     "text": "Tăng kali máu"
+    },
+    {
+     "kind": "li",
+     "text": "500-1.000 mg IV x1 có thể hợp lý đối với tăng kali máu đe dọa tính mạng.",
+     "compare": "500-1,000 mg IV x1 may be reasonable for life-threatening hyperkalemia. 📖",
+     "links": [
+      [
+       "hyperkalemia",
+       "Rx_severe_hyperkalemia:_Potassium_elimination"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tăng áp lực nội sọ (ICP)"
+    },
+    {
+     "kind": "li",
+     "text": "Đối với tăng ICP cấp tính trong bối cảnh bệnh nặng, 1000 mg đường tĩnh mạch có thể được theo sau bởi 250-1000 mg đường tĩnh mạch q12 giờ. (36122055, 32503897) Acetazolamide có thể gây NAGMA (nhiễm toan chuyển hóa không có khoảng trống anion) và hạ kali máu, vì vậy cần theo dõi và điều chỉnh chất điện giải (ví dụ, bổ sung bicarbonate và kali ngoại sinh).",
+     "compare": "For acute ICP elevation in the context of critical illness, 1000 mg IV may be followed by 250-1000 mg IV q12 hours. ( 36122055 , 32503897 ) Acetazolamide may cause NAGMA (non-anion gap metabolic acidosis) and hypokalemia, so electrolytes should be followed and corrected (e.g., with exogenous bicarbonate and potassium supplementation).",
+     "pmids": [
+      "36122055",
+      "32503897"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng khi suy giảm chức năng cơ quan",
+     "compare": "dosing in organ dysfunction"
+    },
+    {
+     "kind": "li",
+     "text": "GFR 30-50 ml/phút: Đối với bệnh nhân dùng liều lặp lại, hãy xem xét giảm 50% liều so với liều thông thường.",
+     "compare": "GFR 30-50 ml/min : For patients receiving repeated doses, consider a 50% dose reduction compared to usual doses."
+    },
+    {
+     "kind": "li",
+     "text": "GFR <10 ml/phút:",
+     "compare": "GFR <10 ml/min :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chống chỉ định và không có hiệu quả.",
+     "compare": "Contraindicated and unlikely to be effective."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều lặp đi lặp lại có thể gây tích tụ với nguy cơ nhiễm độc thần kinh.",
+     "compare": "Repeated dosing may cause accumulation with a risk of neurotoxicity."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu dùng một liều acetazolamide, không nên lặp lại.",
+     "compare": "If a dose of acetazolamide is given, it should not be repeated."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng gan: không điều chỉnh (nhưng tương đối chống chỉ định do nguy cơ gây bệnh não gan).",
+     "compare": "Hepatic dysfunction : no adjustment (but relatively contraindicated due to a risk of causing hepatic encephalopathy)."
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý của acetazolamide"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh khả dụng đường uống là ~ 90% (nhưng có thể giảm với liều cao hơn). Lưu ý rằng sinh khả dụng đường uống có thể giảm do dùng đồng thời với acetaminophen đường uống (mặc dù ý nghĩa lâm sàng của tương tác này không rõ ràng)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ đỉnh trong huyết tương 1-4 giờ sau khi uống viên acetazolamide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian khởi phát sau khi tiêm tĩnh mạch: 15-60 phút."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên kết protein là 90% (chủ yếu là albumin)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vd là 0,2 L/kg."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không chuyển hóa đáng kể."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bài tiết không thay đổi trong nước tiểu (hoặc loại bỏ qua chạy thận nhân tạo)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bài tiết qua thận có thể được tạo điều kiện bằng cách bài tiết tích cực."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian bán hủy là ~ 3-6 giờ nhưng có thể kéo dài đến 20 giờ trong suy thận. Các nguồn không đồng ý về chu kỳ bán rã."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian có hiệu lực có thể là ~ 8-12 giờ. (37675009, 40221314)",
+     "pmids": [
+      "37675009",
+      "40221314"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Sinh lý học"
+    },
+    {
+     "kind": "li",
+     "text": "Acetazolamide là một chất ức chế anhydrase carbonic ngăn ngừa tái hấp thu natri bicarbonate ở ống lượn gần. Hậu quả bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Kích thích bài tiết natri bicarbonate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Gây lãng phí kali và hạ kali máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Tăng cung cấp natri cho mật độ hoàng điểm, có thể gây ra phản hồi ống thận, do đó làm giảm lưu lượng máu thận và tốc độ lọc cầu thận (GFR)."
+    },
+    {
+     "kind": "li",
+     "text": "Acetazolamide có tác dụng giãn mạch thận nội tại, có thể bảo vệ nephron chống lại tổn thương thiếu máu cục bộ-tái tưới máu. (37675009)",
+     "pmids": [
+      "37675009"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Thuốc ức chế SGLT2",
+   "en": "SGLT2 inhibitors",
+   "anchor": "SGLT2_inhibitors",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng phụ của thuốc ức chế SGLT2",
+     "compare": "SGLT2i: contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ GFR <20-30 ml/phút.",
+     "compare": "⚠️ GFR <20-30 ml/min."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đái tháo đường: Empagliflozin chống chỉ định cho GFR < 30 ml/phút.",
+     "compare": "Diabetes: Empagliflozin is contraindicated for GFR <30 ml/min."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim hoặc CKD: Empagliflozin chống chỉ định với GFR < 20 ml/phút (EMPEROR-Reduced và EMPEROR-Preserved sử dụng ngưỡng GFR> 20 ml/phút được tính theo công thức CKD-EPI). (37125324)",
+     "compare": "Heart failure or CKD: Empagliflozin is contraindicated for GFR <20 ml/min (EMPEROR-Reduced and EMPEROR-Preserved used a cutoff of GFR>20 ml/min as calculated using CKD-EPI formula). ( 37125324 )",
+     "pmids": [
+      "37125324"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bất kỳ tiền sử DKA (nhiễm toan ceton đái tháo đường)."
+    },
+    {
+     "kind": "li",
+     "text": "⚠️ Khi bệnh nhân không được cung cấp carbohydrate (ví dụ phải nhịn ăn uống, NPO), nên tạm ngừng thuốc ức chế SGLT2.",
+     "compare": "⚠️ No carbohydrate intake (e.g., NPO): SGLT2 inhibitors should be held temporarily ."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Đái tháo đường típ 1."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Đái tháo đường típ 2 đang điều trị bằng sulfonylurea, insulin và/hoặc meglitinide (ví dụ repaglinide) là một chống chỉ định tương đối.",
+     "compare": "⚠️ Type-2 diabetes being treated with a sulfonylurea, insulin, and/or meglitinide (e.g., repaglinide) is a relative contraindication."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bổ sung chất ức chế SGLT2 có thể làm tăng nguy cơ hạ đường huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ nồng độ của các thuốc này nên được xem xét, tùy thuộc vào mức độ kiểm soát đường huyết (thảo luận thêm dưới đây). (37125324)",
+     "pmids": [
+      "37125324"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Tăng natri máu không kiểm soát được. (37194077)",
+     "pmids": [
+      "37194077"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Hạ thể tích máu."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Tiền sử nhiễm trùng đường sinh dục hoặc tiết niệu tái phát (đặc biệt ở những bệnh nhân đái tháo đường)."
+    },
+    {
+     "kind": "li",
+     "text": "Mang thai."
+    },
+    {
+     "kind": "s",
+     "text": "Nguy cơ nhiễm toan ceton do đái tháo đường ở người bệnh nội trú"
+    },
+    {
+     "kind": "li",
+     "text": "Các khái niệm chính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Nên tránh dùng thuốc ức chế SGLT2 ở bệnh nhân đái tháo đường týp 1, từng bị nhiễm toan ceton do đái tháo đường (DKA) hoặc không nạp carbohydrate.",
+     "compare": "[1] SGLT2 inhibitors should be avoided in patients with type-1 diabetes, any history of DKA, or no carbohydrate intake."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Trong số những bệnh nhân không bị đái tháo đường, nguy cơ nhiễm toan ceton do đái tháo đường là cực kỳ thấp. (36455120, 35678922, 35801339)",
+     "pmids": [
+      "36455120",
+      "35678922",
+      "35801339"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Ở bệnh nhân đái tháo đường típ 2, thuốc ức chế SGLT2 thường an toàn miễn là bệnh nhân vẫn ăn được."
+    },
+    {
+     "kind": "li",
+     "text": "Cơ sở chứng cứ bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm EMPULSE: trong số 265 bệnh nhân nội trú bị suy tim, không có đợt nhiễm toan ceton. Bệnh nhân được điều trị SGLT2i có tỷ lệ tổn thương thận hoặc nhiễm trùng đường tiết niệu thấp hơn về số lượng. (35228754)",
+     "pmids": [
+      "35228754"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khunti và cộng sự: trong số bệnh nhân COVID điều trị nội trú, điều trị SGLTi có liên quan đến xu hướng giảm khả năng phát triển nhiễm toan ceton đái tháo đường. (36074663)",
+     "pmids": [
+      "36074663"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm DARE-19: RCT đánh giá dapagliflozin ở bệnh nhân COVID-19 nhập viện. 2/613 bệnh nhân được điều trị bằng dapagliflozin đã phát triển DKA, không nặng. (34302745)",
+     "pmids": [
+      "34302745"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "RECOVERY RCT gồm 2113 bệnh nhân COVID được điều trị bằng empagliflozin. Nguy cơ nhiễm toan ceton là 0,2% ở nhóm bệnh nhân được điều trị bằng empagliflozin so với 0,1% ở nhóm chứng (không có sự khác biệt có ý nghĩa thống kê)."
+    },
+    {
+     "kind": "s",
+     "text": "Lo ngại về nhiễm trùng đường tiết niệu và sinh dục"
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ nhiễm trùng chủ yếu là vấn đề ở những bệnh nhân tiểu đường (những người sẽ làm đổ glucose nhiều nhất trong nước tiểu của họ). (34979145)",
+     "pmids": [
+      "34979145"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế SGLT2 làm tăng nguy cơ nhiễm nấm candida âm hộ hoặc viêm balan khoảng 2-4 lần."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế SGLT2 có thể làm tăng nguy cơ nhiễm trùng đường tiết niệu do vi khuẩn."
+    },
+    {
+     "kind": "s",
+     "text": "Lo ngại về tổn thương thận cấp"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế SGLT2 đôi khi có thể làm giảm GFR do giảm áp lực lọc cầu thận. Điều này phản ánh sự giảm GFR mà không gây hại thực sự cho thận. Nếu GFR giảm > 30%, thì có thể cần giảm liều hoặc can thiệp khác. (34979145)",
+     "pmids": [
+      "34979145"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế SGLT2 được thiết lập tốt để cải thiện kết cục thận lâu dài. Hơn nữa, phân tích tổng hợp các RCT liên quan đến bệnh nhân ngoại trú cho thấy thuốc ức chế SGLT2 làm giảm nguy cơ tổn thương thận cấp tính 37%. (36351458)",
+     "pmids": [
+      "36351458"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Một số RCT liên quan đến việc bắt đầu sử dụng thuốc ức chế SGLT2 ở những bệnh nhân nhập viện đã cho thấy tỷ lệ tổn thương thận cấp tính giảm và giảm nhu cầu lọc máu ở những bệnh nhân bắt đầu sử dụng thuốc ức chế SGLT2 (ví dụ: DARE-19, DEFENDER, EMPAG-HF)."
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "SGLT2-i có thể làm giảm nồng độ lithium."
+    },
+    {
+     "kind": "li",
+     "text": "Về cơ bản, không có tương tác dược động học có ý nghĩa lâm sàng."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi điện giải đồ dự kiến:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể làm tăng nồng độ natri huyết thanh."
+    },
+    {
+     "kind": "li",
+     "text": "DKA với đường huyết bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiễm trùng đường tiết niệu, nhiễm trùng nấm men sinh dục và hoại thư Fournier."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ đường huyết (không phải do chính nó, nhưng nguy cơ có thể là kết hợp với insulin hoặc sulfonylureas)."
+    },
+    {
+     "kind": "li",
+     "text": "Khối lượng cạn kiệt."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm của thuốc ức chế SGLT2"
+    },
+    {
+     "kind": "s",
+     "text": "suy tim (bao gồm cả HFrEF & HFpEF)"
+    },
+    {
+     "kind": "li",
+     "text": "Đại cương:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ định cho bất kỳ bệnh nhân nào có triệu chứng suy tim (hiệu quả không liên quan đến phân suất tống máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế SGLT2 có thể thúc đẩy natri niệu hiệp đồng khi kết hợp với thuốc lợi tiểu quai."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế SGLT2 cũng bảo tồn chức năng thận, một lợi ích có liên quan vì nhiều bệnh nhân suy thận cấp cũng có bệnh thận mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Cơ sở chứng cứ bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm DAPA-HF: Dapagliflozin ở bệnh nhân có triệu chứng EF < 40%. SGLT2i làm giảm tổng hợp suy tim nặng hơn hoặc tử vong do tim mạch."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm Emperor-Reduced: Empagliflozin ở bệnh nhân có triệu chứng với EF < 40%. SGLT2i làm giảm kết cục tổng hợp của suy tim, nhập viện hoặc tử vong."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm EMPEROR-Bảo tồn: Empagliflozin làm giảm tổng hợp tỷ lệ tử vong và suy tim nhập viện ở bệnh nhân suy tim và EF > 40%, bất kể tình trạng đái tháo đường (chủ yếu là giảm 29% suy tim). Lợi ích xuất hiện phù hợp giữa các nhóm khác nhau (tiểu đường, tuổi, EF và liệu pháp nền với chất ức chế mineralocorticoid). (37140514)",
+     "pmids": [
+      "37140514"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm dự trữ-HF: Dapagliflozin cải thiện các triệu chứng suy tim, tình trạng chức năng và khả năng tập thể dục (bất kể tình trạng tiểu đường)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm EMPULSE: Bệnh nhân suy tim cấp ngẫu nhiên dùng giả dược so với empagliflozin. Empagliflozin cải thiện các điểm cuối tim mạch. Tỷ lệ suy thận cấp thấp hơn ở nhóm empagliflozin.",
+     "resources": [
+      [
+       "📄",
+       "https://www.nature.com/articles/s41591-021-01659-1"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "EMPAG-HF: Bệnh nhân suy tim cấp có quá tải thể tích được chọn ngẫu nhiên thành giả dược so với 25 mg/ngày empagliflozin ngay sau khi nhập viện (< 12 giờ). Empagliflozin làm tăng lượng nước tiểu trong năm ngày lên 25% (2 lít). Bệnh nhân trong nhóm empagliflozin nhận được ít furosemide hơn, cho thấy độ nhạy cao hơn furosemide. Chức năng thận xấu đi (creatinine tăng 0,3 mg/dL) thường xuyên gấp ba lần ở nhóm giả dược (32% so với 12%).",
+     "compare": "EMPAG-HF : Acute heart failure patients with volume overload were randomized to placebo vs. 25 mg/day empagliflozin shortly after admission (<12 hours). Empagliflozin increased the urine output over five days by 25% (2 liters). Patients in the empagliflozin group received less furosemide, indicating greater furosemide sensitivity. Worsening renal function (creatinine increase by 0.3 mg/dL) was three times as frequent in the placebo group (32% vs. 12%). 📄",
+     "resources": [
+      [
+       "📄",
+       "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059038"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thử nghiệm DELIVER (Đánh giá Dapagliflozin để cải thiện cuộc sống của bệnh nhân mắc EF HF được bảo tồn). Đánh giá 6,263 bệnh nhân có EF > 40%. Dapagliflozin làm giảm 18% kết quả tổng hợp, được thúc đẩy phần lớn bởi giảm 21% các biến cố suy tim. Tất cả các nhóm nhỏ đều thấy lợi ích (bao gồm cả có và không có bệnh tiểu đường, EF < 60% hoặc > 60%, giảm EF trước đó và bệnh nhân bắt đầu trong hoặc sớm sau khi nhập viện vì suy tim)."
+    },
+    {
+     "kind": "li",
+     "text": "Lợi ích được tiết lộ trong phân tích tổng hợp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm nguy cơ tử vong do tim mạch (HR 0,87)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm nguy cơ nhập viện vì suy tim (HR 0,72)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm tỷ lệ tử vong do mọi nguyên nhân (HR 0,92; CI 0,86-0,99). (37125324)",
+     "pmids": [
+      "37125324"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "bệnh thận mạn tính"
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh thận mạn tính (đặc biệt là albumin niệu)."
+    },
+    {
+     "kind": "li",
+     "text": "EMPA-KIDNEY tìm thấy lợi ích, với các tiêu chí bao gồm sau đây:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Mức lọc cầu thận 20-45 ml/phút/1,73 m² bất kể albumin niệu.",
+     "compare": "GFR 20-45 ml/min/1.73m2 regardless of albuminuria."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GFR 45-90 ml/phút/1,73 m² với nồng độ albumin: creatinine niệu > 200 mg/g trên bệnh nhân phong bế RAAS dung nạp tối đa.",
+     "compare": "GFR 45-90 ml/min/1.73m2 with urine albumin: creatinine ratio >200 mg/g on maximally tolerated RAAS blockade."
+    },
+    {
+     "kind": "s",
+     "text": "Đái tháo đường týp II"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế SGLT2 không phải là liệu pháp tiền tuyến cho bệnh tiểu đường đơn độc, nhưng chúng có thể hữu ích cho bệnh nhân có bệnh lý thận và/hoặc tim mạch."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ định bao gồm những bệnh nhân không đạt mục tiêu đường huyết với:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh mạch vành xơ vữa động mạch công khai (ví dụ, nhồi máu cơ tim trước đó)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy tim."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận mạn tính."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nguy cơ tim mạch cao (ví dụ, tăng huyết áp, ngưng thở khi ngủ tắc nghẽn). (34654997)",
+     "pmids": [
+      "34654997"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Hội chứng chống bài niệu không thích hợp (SIAD)"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế SGLT2 đã chứng minh tính an toàn và hiệu quả trong RCT liên quan đến bệnh nhân SIAD. (32019783, 36396331, 36656532)",
+     "pmids": [
+      "32019783",
+      "36396331",
+      "36656532"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Lưu ý rằng liều tối ưu dường như là 25 mg/ngày empagliflozin (chứ không phải là liều thông thường là 10 mg/ngày).",
+     "compare": "Note that the optimal dose seems to be 25 mg/day empagliflozin (rather than the usual dose of 10 mg/day)."
+    },
+    {
+     "kind": "s",
+     "text": "Liều thuốc ức chế SGLT2",
+     "compare": "SGLT2i: dosing"
+    },
+    {
+     "kind": "s",
+     "text": "🛑 Giảm dần liều các thuốc hạ đường huyết khác",
+     "compare": "🛑 down-titration of other antihyperglycemic therapies"
+    },
+    {
+     "kind": "li",
+     "text": "Hạ đường huyết có thể là kết quả của việc bổ sung chất ức chế SGLT2 vào insulin, sulfonylureas hoặc glinide (ví dụ, repaglinide)."
+    },
+    {
+     "kind": "li",
+     "text": "Các yếu tố nguy cơ hạ đường huyết bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GFR > 45 ml/phút (những bệnh nhân này sẽ bài tiết nhiều glucose hơn).",
+     "compare": "GFR >45 ml/min (such patients will excrete more glucose)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HgA1c <7,5%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiền sử các đợt hạ đường huyết."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bệnh nhân có nồng độ glucose cơ bản ở mức thấp/bình thường."
+    },
+    {
+     "kind": "li",
+     "text": "Các biện pháp để tránh hạ đường huyết:",
+     "compare": "Measures to avoid hypoglycemia:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xem xét giảm liều các thuốc khác khi thêm chất ức chế SGLT2."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo dõi nồng độ glucose cẩn thận hơn. (34979145)",
+     "pmids": [
+      "34979145"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "empagliflozin"
+    },
+    {
+     "kind": "li",
+     "text": "10 mg/ngày là liều thông thường cho suy tim hoặc bệnh thận mạn tính.",
+     "compare": "10 mg/day is the usual dose for heart failure or chronic kidney disease."
+    },
+    {
+     "kind": "li",
+     "text": "25 mg/ngày:",
+     "compare": "25 mg/day:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Suy tim cấp tính: Thử nghiệm EMPAG-HF đã sử dụng 25 mg/ngày trong năm ngày ở những bệnh nhân suy tim cấp tính và quá tải thể tích, để tăng lợi tiểu.",
+     "compare": "[1] Acute heart failure : The EMPAG-HF trial used 25 mg/day for five days among patients with acute heart failure and volume overload, to augment diuresis. 📄",
+     "resources": [
+      [
+       "📄",
+       "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059038"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] SIAD (hội chứng lợi tiểu không thích hợp): 25 mg/ngày dường như là một liều thích hợp. (36974717) Liều này đã được xác nhận trong RCT liên quan đến cả bệnh nhân nội trú và ngoại trú. (32019783, 36396331)",
+     "compare": "[2] SIAD (syndrome of inappropriate diuresis) : 25 mg/day seems to be an appropriate dose. ( 36974717 ) This dose has been validated in RCTs involving both inpatients and outpatients. ( 32019783 , 36396331 )",
+     "pmids": [
+      "36974717",
+      "32019783",
+      "36396331"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Đái tháo đường: 25 mg/ngày có thể được sử dụng ở những bệnh nhân không đáp ứng đủ với 10 mg/ngày. Tuy nhiên, không nên dùng liều này ở những bệnh nhân có GFR < 45 ml/phút.",
+     "compare": "[3] Diabetes : 25 mg/day may be used in patients with insufficient response to 10 mg/day. However, this dose shouldn’t be used in patients with GFR <45 ml/min."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng gan: không điều chỉnh liều.",
+     "compare": "Hepatic dysfunction: no dose adjustment."
+    },
+    {
+     "kind": "li",
+     "text": "Rối loạn chức năng thận: không điều chỉnh liều (nhưng chống chỉ định dưới 20-30 ml/phút; xem phần chống chỉ định ở trên).",
+     "compare": "Renal dysfunction: no dose adjustment (but contraindicated below 20-30 ml/min; see contraindications section above)."
+    },
+    {
+     "kind": "s",
+     "text": "dapagliflozin"
+    },
+    {
+     "kind": "li",
+     "text": "Dapagliflozin: 10 mg/ngày.",
+     "compare": "Dapagliflozin: 10 mg/day."
+    },
+    {
+     "kind": "li",
+     "text": "Suy gan nặng: 5 mg/ngày liều ban đầu.",
+     "compare": "Severe hepatic impairment: 5 mg/day initial dose."
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý của thuốc ức chế SGLT2"
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý empagliflozin"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự hấp thụ nhanh chóng và gần như hoàn toàn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian huyết tương đỉnh: 1,5 giờ sau khi dùng."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vd là ~ 73 lít."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên kết protein là ~ 86%."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chuyển hóa tối thiểu xảy ra. Ba liên hợp glucuronide được tạo ra, mỗi liên hợp chiếm <10% liều hấp thụ."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Empagliflozin chủ yếu được bài tiết dưới dạng thuốc không đổi, chủ yếu qua nước tiểu (54%) mà còn qua phân (40%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dược động học dường như tương đối ổn định ở những bệnh nhân bị rối loạn chức năng gan hoặc thận do con đường loại bỏ kép (nếu một cơ quan bị rối loạn chức năng, cơ quan khác có thể loại bỏ nhiều thuốc hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nửa đời là ~ 12 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "cơ chế hoạt động & tác dụng sinh lý"
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng trao đổi chất:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm nồng độ insulin."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm hemoglobin A1C ~ 0,5-1%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sụt cân có thể xảy ra."
+    },
+    {
+     "kind": "li",
+     "text": "Chất ức chế SGLT2 thúc đẩy bài tiết natri và glucose:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ở ống lượn gần, SGLT2 nằm gần bộ trao đổi Na/H 3 (NHE 3). Hai chất vận chuyển hoạt động cùng nhau, do đó ức chế SGLT2 có thể thúc đẩy natriuresis. (34654997) Tuy nhiên, tác dụng chủ yếu dường như là lợi tiểu thẩm thấu, vì thuốc ức chế SGLT2 làm tăng nồng độ natri. (37194077)",
+     "pmids": [
+      "34654997",
+      "37194077"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế SGLT2 mang lại nhiều natri hơn cho hoàng điểm, làm giảm sự giãn mạch và áp lực trong cầu thận. Điều này làm giảm albumin niệu và tổn thương thận theo thời gian. (34654997)",
+     "pmids": [
+      "34654997"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Ảnh hưởng đến các chất điện giải khác:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế SGLT2 làm giảm nồng độ axit uric khoảng 10-15%. (34654997)",
+     "pmids": [
+      "34654997"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc ức chế SGLT2 làm tăng mức magiê. (34654997)",
+     "pmids": [
+      "34654997"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Thuốc lợi tiểu quai",
+   "en": "loop diuretics",
+   "anchor": "loop_diuretics",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng phụ của thuốc lợi tiểu quai",
+     "compare": "loop diuretics: contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Tất cả chống chỉ định đều là tương đối",
+     "compare": "contraindications are all relative"
+    },
+    {
+     "kind": "li",
+     "text": "🙅♂ Hạ kali máu (tương đối)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận có thể kéo dài thời gian bán hủy của furosemide, có khả năng làm tăng độc tính trên tai."
+    },
+    {
+     "kind": "li",
+     "text": "🙅♂ Dị ứng sulfa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hầu hết bệnh nhân dị ứng sulfa với kháng sinh có thể dùng thuốc lợi tiểu quai một cách an toàn. (14573734)",
+     "pmids": [
+      "14573734"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân có tiền sử dị ứng với bumetanide hoặc furosemide (cực kỳ hiếm), thì có thể sử dụng axit ethacrynic thay thế. Thật không may, axit ethacrynic có nguy cơ gây độc tai. (38204501)",
+     "pmids": [
+      "38204501"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Các thuốc gây độc cho tai (ví dụ, aminoglycosides, cisplatin và một số NSAIDs). Thảo luận thêm dưới đây dưới \"tác dụng phụ\"."
+    },
+    {
+     "kind": "li",
+     "text": "Lithium (giảm độ thanh thải lithium có thể gây độc tính lithium)."
+    },
+    {
+     "kind": "li",
+     "text": "Probenecid (làm suy giảm bài tiết thuốc lợi tiểu quai, làm giảm hiệu quả của chúng)."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi điện giải đồ dự kiến:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiềm chuyển hóa với hạ clo máu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hạ clo máu có thể góp phần vào kháng lợi tiểu quai. (38240883)",
+     "pmids": [
+      "38240883"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng natri máu (gây mất nước, mất nước quá mức)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ magnesi máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ calci máu."
+    },
+    {
+     "kind": "li",
+     "text": "Độc tính:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Yếu tố nguy cơ:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Furosemide > bumetanide. (7338572)",
+     "pmids": [
+      "7338572"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tiêm nhanh (> 4 mg/phút furosemide).",
+     "compare": "Rapid injection (>4 mg/min furosemide)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Suy thận nặng (dẫn đến tích tụ thuốc, đặc biệt là với furosemide)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liều cao."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Đồng thời ototoxins (ví dụ, aminoglycosides)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chiến lược giảm thiểu rủi ro:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thuốc lợi tiểu kết hợp (để giảm liều thuốc lợi tiểu quai cần thiết)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lựa chọn bumetanide."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Truyền chậm thuốc lợi tiểu đường tĩnh mạch (4 mg/phút đối với furosemide).",
+     "compare": "Slow infusion of IV diuretic (4 mg/min for furosemide)."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng axit uric máu, tăng đường huyết (thường xuyên hơn với furosemide)."
+    },
+    {
+     "kind": "li",
+     "text": "Đau cơ (chỉ được báo cáo với bumetanide)."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tiểu cầu (thường xuyên hơn với bumetanide)."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm của thuốc lợi tiểu quai"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc lợi tiểu quai là nhóm thuốc lợi tiểu mạnh nhất."
+    },
+    {
+     "kind": "li",
+     "text": "Liều PRN của thuốc lợi tiểu quai bolus thường là nền tảng của bất kỳ chế độ lợi tiểu nào.",
+     "compare": "PRN dosing of bolus loop diuretics is usually the cornerstone of any diuretic regimen."
+    },
+    {
+     "kind": "s",
+     "text": "Liều và cách lựa chọn giữa furosemide và bumetanide",
+     "compare": "loop diuretics: dosing & selection of furosemide vs. bumetanide"
+    },
+    {
+     "kind": "s",
+     "text": "Lựa chọn giữa furosemide và bumetanide"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của furosemide:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Chức năng thận bình thường: Thời gian bán hủy của Furosemide dài hơn một chút có thể là thuận lợi (có thể cần ít liều hơn; mỗi liều kéo dài lâu hơn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Suy gan: Chuyển hóa Furosemide không bị ảnh hưởng."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của bumetanide:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Có thể có ít nguy cơ nhiễm độc tai."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Trong suy thận, dược động học có thể dự đoán được nhiều hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Bumetanide đòi hỏi lượng truyền ít hơn và có thể thuận tiện hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Bumetanide có thể có ái lực lớn hơn đối với mô thận."
+    },
+    {
+     "kind": "li",
+     "text": "Cơ sở bằng chứng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không có bằng chứng cho thấy bumetanide vượt trội hoặc kém hơn furosemide. Điều này phần lớn là do không có RCT chất lượng cao về chủ đề này."
+    },
+    {
+     "kind": "s",
+     "text": "Cách tính liều furosemide đường tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "a) Xác định liều hiệu dụng (20-240 mg tiêm tĩnh mạch):",
+     "compare": "[a] Determine an effective dose (20-240 mg IV) :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều IV ban đầu:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nhân dùng furosemide đường uống mạn tính: sử dụng 2,5 lần liều furosemide ngoại trú của bệnh nhân (ví dụ: 40 mg PO furosemide -> 100 mg furosemide IV). (Thử nghiệm DOSE 21366472, 35190215) Đối với torsemide PO tại nhà nhân với 10; đối với PO bumetanide tại nhà nhân với ~ 200.",
+     "compare": "Patients on chronic oral furosemide: use 2.5 times the patient’s outpatient furosemide dose (e.g., 40 mg PO furosemide –> 100 mg IV furosemide). ( DOSE trial 21366472 , 35190215 ) For home PO torsemide multiply by 10; for home PO bumetanide multiply by ~200.",
+     "pmids": [
+      "21366472",
+      "35190215"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nếu không: ~ 40-80 mg IV (tùy thuộc vào chức năng thận và mức độ nghiêm trọng của bệnh). Liều cao hơn thường được yêu cầu trong suy thận.",
+     "compare": "Otherwise: ~40-80 mg IV (depending on renal function and disease severity). Higher doses are generally required in renal failure."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Xét nghiệm căng thẳng furosemide: nếu sử dụng liều furosemide 1 mg/kg (đối với bệnh nhân ngây thơ dùng thuốc lợi tiểu quai) hoặc 1,5 mg/kg (đối với bệnh nhân trước đây tiếp xúc với thuốc lợi tiểu quai), thì lượng nước tiểu được tạo ra trong vòng hai giờ cung cấp thông tin tiên lượng về khả năng phát triển suy thận:",
+     "compare": "Furosemide stress test: if a furosemide dose of 1 mg/kg is used (for patients naive to loop diuretics) or 1.5 mg/kg (for patients previously exposed to loop diuretics), then the volume of urine produced within two hours provides prognostic information about the likelihood of developing renal failure: 📖",
+     "links": [
+      [
+       "aki",
+       "furosemide_stress_test"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Điều quan trọng là chuẩn độ liều theo kinh nghiệm. Nếu không có kết quả trong một giờ, tiếp tục tăng gấp đôi liều cho đến khi bệnh nhân đáp ứng (hoặc cho đến khi bạn đạt đến liều tối đa, như thảo luận dưới đây). Liều lượng nhanh chóng này nên xác định theo kinh nghiệm một liều furosemide hiệu quả."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sản lượng nước tiểu mục tiêu cho thấy một liều hiệu quả:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "> 150 ml/giờ trong hai giờ đầu tiên. (30600580, 40221314)",
+     "compare": ">150 ml/hour in the first two hours . ( 30600580 , 40221314 )",
+     "pmids": [
+      "30600580",
+      "40221314"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "> 250-500 ml mất dịch trong vòng 4 giờ. (Erstad 2022)",
+     "compare": ">250-500 ml of fluid loss within 4 hours. (Erstad 2022)"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(Để so sánh, xét nghiệm căng thẳng furosemide được xác định dựa trên việc bệnh nhân có thể sản xuất > 200 ml nước tiểu trong vòng 2 giờ hay không.)",
+     "compare": "(For comparison, a furosemide stress test is determined based on whether the patient can produce >200 ml urine within 2 hours. 📖 )",
+     "links": [
+      [
+       "aki",
+       "furosemide_stress_test"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "(Natri nước tiểu nên lý tưởng là > 50 mM/L sau hai giờ. Tuy nhiên, về mặt hậu cần, đo natri nước tiểu thường là một thách thức.) (38204501)",
+     "pmids": [
+      "38204501"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "b. Xác định khoảng thời gian dùng thuốc phù hợp:",
+     "compare": "[b] Determine the proper dosing interval :"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide thường sẽ gây lợi tiểu trong <6 giờ (\" LASIX \" được đặt tên như vậy vì nó LA sts SIX giờ - nhưng điều này dựa trên dược động học đường uống; tiêm tĩnh mạch có thể gây lợi tiểu chỉ trong ~ 2 giờ!). (37675009) Sau khi furosemide hết tác dụng, thận thường giữ lại natri. Vì vậy, cho furosemide đường tĩnh mạch một lần mỗi ngày thường sẽ đạt được tương đối ít (2 giờ lợi tiểu, sau đó là 22 giờ giữ natri).",
+     "pmids": [
+      "37675009"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lợi tiểu hiệu quả hơn thường phụ thuộc vào việc cho furosemide thường xuyên hơn (chứ không nhất thiết phải ở liều cao hơn). Tùy thuộc vào kịch bản lâm sàng, điều này có thể liên quan đến việc dùng furosemide q6hr, q8hr hoặc q12hr."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Dùng đồng thời một thiazide tác dụng kéo dài (ví dụ, indapamide hoặc metolazone) có thể giúp ngăn ngừa giữ natri khi furosemide hết tác dụng, do đó tạo điều kiện lợi tiểu hiệu quả."
+    },
+    {
+     "kind": "li",
+     "text": "Liều furosemide tối đa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều tối đa cho một bolus furosemide đường tĩnh mạch thường được trích dẫn là 250 hoặc 300 mg. (29141174, 32164892)",
+     "compare": "The maximal dose for a single IV furosemide bolus is usually quoted as being 250 or 300 mg. ( 29141174 , 32164892 )",
+     "pmids": [
+      "29141174",
+      "32164892"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều furosemide tích lũy tối đa hàng ngày có thể nằm trong khoảng 600-1.500 mg. (35614905, 32164892)",
+     "compare": "The maximal cumulative daily furosemide dose might be between 600-1,500 mg. ( 35614905 , 32164892 )",
+     "pmids": [
+      "35614905",
+      "32164892"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều cao furosemide có thể làm tăng nguy cơ độc tính trên tai, hỗ trợ việc sử dụng các chế độ lợi tiểu kết hợp."
+    },
+    {
+     "kind": "li",
+     "text": "Tốc độ truyền an toàn: Yếu tố nguy cơ chính gây độc tai là nồng độ đỉnh cao trong huyết thanh do truyền nhanh. Để giảm nguy cơ độc tính với tai, có thể tốt hơn là dùng liều lớn từ từ (ví dụ, 4 mg/phút). (Wellington 3e) Ví dụ, truyền 160 mg furosemide trong 32 phút.",
+     "compare": "🦻 Safe infusion rate : The primary risk factor for ototoxicity is a high serum peak level resulting from rapid infusion. To reduce the risk of ototoxicity, it may be preferable to administer large doses slowly (e.g., 4 mg/min ). (Wellington 3e) For example, infuse 160 mg furosemide over 32 minutes.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2019/12/looppharm.jpg?resize=400%2C346&ssl=1",
+       "number": 1,
+       "width": 400,
+       "height": 346
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Bumetanide tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "1 mg bumetanide đường tĩnh mạch tương đương với 40 mg furosemide đường tĩnh mạch.",
+     "compare": "1 mg IV bumetanide is roughly equivalent to 40 mg IV furosemide."
+    },
+    {
+     "kind": "li",
+     "text": "Chiến lược dùng thuốc tương tự như furosemide đường tĩnh mạch, như mô tả ở trên.",
+     "compare": "The dosing strategy is similar to that of IV furosemide, as described above."
+    },
+    {
+     "kind": "li",
+     "text": "Liều bumetanide IV:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bolus 0,5-4 mg IV q6hr-q12hr.",
+     "compare": "Bolus 0.5-4 mg IV q6hr-q12hr."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền liên tục ~ 0,5-1 mg/giờ.",
+     "compare": "Continuous infusion ~0.5-1 mg/hr."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều an toàn tối đa hàng ngày: 12 mg (Con đường quyết định đồng thuận chuyên gia ACC 2024). (39127954)",
+     "compare": "Maximal safe daily dose: 12 mg (ACC 2024 Expert Consensus Decision Pathway). ( 39127954 )",
+     "pmids": [
+      "39127954"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Liều tương đương ước tính giữa các thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "1 mg bumetanide PO/IV."
+    },
+    {
+     "kind": "li",
+     "text": "20 mg torsemide PO (T orsemide mạnh gấp đôi furosemide đường tĩnh mạch).",
+     "compare": "20 mg torsemide PO ( T orsemide is twice as potent as IV furosemide)."
+    },
+    {
+     "kind": "li",
+     "text": "40 mg furosemide đường tĩnh mạch.",
+     "compare": "40 mg IV furosemide."
+    },
+    {
+     "kind": "li",
+     "text": "80 mg furosemide uống (gần như; sinh khả dụng đường uống là khác nhau)",
+     "compare": "80 mg oral furosemide ( roughly ; oral bioavailability is variable)"
+    },
+    {
+     "kind": "s",
+     "text": "Truyền liên tục thuốc lợi tiểu quai, xem phần dưới",
+     "links": [
+      [
+       "diurese",
+       "ciloop"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý của thuốc lợi tiểu quai"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tiêm tĩnh mạch (bumetanide/furosemide): hiệu quả cao nhất sau ~ 30 phút."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PO sẵn có:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Furosemide: Sinh khả dụng đường uống là 10-100%. Chuyển đổi IV: PO xấp xỉ 1:2, nhưng sinh khả dụng đường uống thay đổi, vì vậy đây là một chuyển đổi rất thô."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bumetanide: sinh khả dụng đường uống 80-100%. Có chuyển đổi 1:1 PO:IV. Lợi tiểu đạt đỉnh 1-2 giờ sau khi uống."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Torsemide: sinh khả dụng đường uống 70-100%. (35190215)",
+     "pmids": [
+      "35190215"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối và nhập vào lumen ống:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc lợi tiểu quai có liên kết albumin cao (> 90%), vì vậy chúng không được lọc tự do vào ống thận. Để vào lòng thận, chúng phải được tiết ra tích cực trong ống lượn gần:",
+     "compare": "Loop diuretics have high albumin binding (>90%), so they aren’t freely filtered into the tubule. In order to enter the nephron lumen, they must be actively secreted in the proximal tubule:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhập qua màng đáy bên thông qua các chất vận chuyển anion hữu cơ 1 và 3 (OAT 1 và 3)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhập qua màng đỉnh qua protein liên quan đến đa kháng thuốc 4 (MRAP 4). (38240883)",
+     "pmids": [
+      "38240883"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sự bài tiết bị suy giảm trong bệnh urê huyết do cạnh tranh giữa các chất vận chuyển anion hữu cơ với các anion hữu cơ khác, tích lũy trong suy thận. Ngoài ra, nhiễm toan chuyển hóa làm suy yếu bài tiết ở ống thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "91-99% liên kết protein, với 2-4% không liên kết."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vd là 4-8 L."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bumetanide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "94-96% liên kết protein."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vd ~ 20 lít (thâm nhập mô hạn chế)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Torsemide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "> 99% liên kết protein."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vd 12-15 L (~ 0,2 L/kg) nhưng tăng gấp đôi trong xơ gan do thay đổi động lực học protein huyết tương."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide: Có một số chuyển hóa ở gan (~ 10%) và thận (~ 30%) thành furosemide glucuronide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bumetanide: Chuyển hóa ở gan (~ 50%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Torsemide: 80% được chuyển hóa qua CYP2C9 (với sự đóng góp nhỏ từ CYP2C8 và CYP2C18)."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "~ 50% được bài tiết dưới dạng không đổi qua nước tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bài tiết liên quan đến lọc cầu thận và bài tiết ở ống thận hoạt động."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bumetanide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "~ 50% được bài tiết dưới dạng thuốc không đổi qua nước tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Torsemide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "~ 20% được bài tiết dưới dạng thuốc không đổi."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nửa đời là ~ 1-2 giờ. (40221314; Scarth 2025)",
+     "pmids": [
+      "40221314"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Suy thận: Thời gian bán hủy có thể kéo dài đến 14 giờ. Rối loạn chức năng thận làm giảm độ thanh thải của thuốc không thay đổi và chuyển hóa thận thành furosemide glucuronide."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bumetanide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nửa đời ở người lớn khỏe mạnh là ~ 1-1,5 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thời gian bán hủy trong suy thận: ~ 2-4 giờ (do chuyển hóa ở gan, thời gian bán hủy tương đối ổn định, không giống như furosemide). (35190215)",
+     "pmids": [
+      "35190215"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thời gian bán hủy ở bệnh gan giai đoạn cuối: 2,3 giờ. (35190215)",
+     "pmids": [
+      "35190215"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Torsemide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nửa đời là 3-4 giờ. (38240883)",
+     "pmids": [
+      "38240883"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nửa đời trong bệnh thận mạn tính: 4-5 giờ. (35190215)",
+     "pmids": [
+      "35190215"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nửa đời trong suy tim sung huyết: 6 giờ. (35190215)",
+     "pmids": [
+      "35190215"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thời gian bán hủy trong bệnh gan giai đoạn cuối: 8 giờ. (35190215)",
+     "pmids": [
+      "35190215"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "sinh lý học của thuốc lợi tiểu quai"
+    },
+    {
+     "kind": "li",
+     "text": "Hiệu ứng chính là sự phong tỏa kênh Na/K/Cl, nằm chủ yếu trên vòng lặp tăng dần dày của Henle. Hậu quả bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Tăng magiê và canxi lãng phí. Mg và Ca được tái hấp thu giữa các tế bào trong vòng lặp tăng dần dày của Henle, được điều khiển bởi gradient điện hóa dương tính. Thuốc lợi tiểu quai làm giảm gradient điện hóa này. Furosemide từng được dùng để điều trị tăng canxi máu, nhưng hiện nay ít được dùng với mục đích này.",
+     "links": [
+      [
+       "hypercalcemia",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "fallen out of favor",
+       "https://emcrit.org/ibcc/hypercalcemia/#treatment"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Kiềm co."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Phong tỏa sự xâm nhập của NaCl vào hoàng điểm (thường xảy ra thông qua kênh NKCC2). Hậu quả của việc này là:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[i] Tắc nghẽn phản hồi ống cầu thận. Điều này cuối cùng dẫn đến giãn mạch thận, có khả năng có lợi (thông qua sự gia tăng prostaglandin E 2)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[ii] Tăng sản lượng renin:"
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "Điều này làm tăng nồng độ Angiotensin II (có thể làm tăng huyết áp và có khả năng bảo vệ tưới máu cầu thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 3,
+     "text": "Điều này cũng làm tăng nồng độ aldosterone (có thể làm tăng sự giữ natri của nephron xa, có khả năng làm suy yếu lợi tiểu hơn nữa)."
+    },
+    {
+     "kind": "li",
+     "text": "Giãn tĩnh mạch và giãn mạch động mạch có thể xảy ra (điều này về mặt lý thuyết có thể có lợi trong bối cảnh suy tim cấp tính). (Peck 2021)"
+    },
+    {
+     "kind": "s",
+     "anchor": "ciloop",
+     "text": "Truyền liên tục thuốc lợi tiểu quai"
+    },
+    {
+     "kind": "s",
+     "text": "khái niệm chung"
+    },
+    {
+     "kind": "li",
+     "text": "Một cạm bẫy của thuốc lợi tiểu quai là chúng kéo dài trong một khoảng thời gian hữu hạn (< 6 giờ đối với furosemide, ít hơn đối với bumetanide). Giữa các liều thuốc lợi tiểu, thận sẽ giữ lại natri. Nếu liều thuốc lợi tiểu cách nhau quá xa, điều này có thể làm giảm hiệu quả của lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "text": "Nhiều RCT đã so sánh hiệu quả của bolus ngắt quãng so với truyền liên tục của lợi tiểu quai. Không có bằng chứng chắc chắn rằng một trong hai chiến lược là vượt trội."
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm chính của truyền thuốc lợi tiểu là nó có thể được điều chỉnh liên tục bởi y tá tại giường. Điều này có thể dẫn đến sự chú ý nhiều hơn đến lượng nước tiểu ra (đảm bảo rằng bệnh nhân thực sự đáp ứng mục tiêu lợi tiểu của họ)."
+    },
+    {
+     "kind": "li",
+     "text": "Truyền liên tục thuốc lợi tiểu chỉ hữu ích ở bệnh nhân đã đáp ứng với liều bolus tĩnh mạch (IV) khoảng ≤2 mg bumetanide hoặc ≤100 mg furosemide (nếu không đáp ứng với liều bolus, bệnh nhân cũng sẽ không đáp ứng với truyền liên tục). Xem thêm phần dược động học dưới đây.",
+     "compare": "Diuretic infusions are useful only in patients who have responded to a bolus of roughly ≦2 mg IV bumetanide or ≦100 mg IV furosemide (if the patient is refractory to bolus doses, they will similarly be refractory to an infusion; further discussion of pharmacokinetics below)."
+    },
+    {
+     "kind": "s",
+     "text": "Lựa chọn giữa furosemide và bumetanide"
+    },
+    {
+     "kind": "li",
+     "text": "Furosemide có thời gian bán hủy 1,5-3 giờ, trong khi bumetanide có thời gian bán hủy 1-1,5 giờ (với thời gian bán hủy dài hơn trong bối cảnh rối loạn chức năng thận hoặc suy tim)."
+    },
+    {
+     "kind": "li",
+     "text": "Dược lý, nó có ý nghĩa hơn để sử dụng truyền liên tục cho các loại thuốc có thời gian bán hủy ngắn. Do đó, có thể có ý nghĩa khi chọn truyền bumetanide thay vì truyền furosemide (nếu cả hai đều có sẵn)."
+    },
+    {
+     "kind": "s",
+     "text": "Thực hành truyền thuốc lợi tiểu liên tục"
+    },
+    {
+     "kind": "s",
+     "text": "[1] xem xét bổ sung thuốc lợi tiểu bổ trợ"
+    },
+    {
+     "kind": "li",
+     "text": "Truyền lợi tiểu liên tục thường được giới hạn ở liều vừa phải (ví dụ, tốc độ truyền tối đa là 1 mg/giờ bumetanide hoặc 40 mg/giờ furosemide).",
+     "compare": "Continuous diuretic infusions are generally capped at moderate doses (e.g., maximal infusion rate of 1 mg/hour bumetanide or 40 mg/hour furosemide)."
+    },
+    {
+     "kind": "li",
+     "text": "Để đạt được đáp ứng đầy đủ ở liều lợi tiểu quai thấp đến trung bình, nên xem xét các thuốc lợi tiểu bổ sung (đặc biệt là metolazone; thảo luận thêm dưới đây:).",
+     "links": [
+      [
+       "diurese",
+       "overall_strategy_for_large-volume_diuresis"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[2] Bắt đầu bằng một liều nạp tiêm nhanh",
+     "compare": "[2] dosing: start with a loading bolus"
+    },
+    {
+     "kind": "li",
+     "text": "Một bolus tải đạt được hai mục tiêu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Nhanh chóng thiết lập một mức độ thuốc điều trị."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Xác định liều hiệu quả theo kinh nghiệm (ví dụ: nếu bolus ban đầu không hiệu quả, thì có thể cần một bolus tải cao hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với những bệnh nhân cần một bolus tải > 2 mg bumetanide hoặc > 100 mg furosemide, có thể không thể đạt được mức thuốc mục tiêu về mặt dược lý với truyền liên tục được giới hạn ở mức 1 mg/giờ bumetanide hoặc 40 mg/giờ furosemide (tương ứng). Những bệnh nhân này có thể được điều trị tốt nhất bằng chiến lược lợi tiểu đa tác nhân bao gồm các thuốc lợi tiểu quai ngắt quãng. Liều bolus ngắt quãng sẽ đạt được nồng độ đỉnh trong huyết thanh cao hơn, có thể cần thiết để vượt qua ngưỡng tối thiểu của hiệu quả lợi tiểu ở những bệnh nhân có kháng lợi tiểu quai mức độ cao. Ví dụ, một bolus furosemide 250 mg đường tĩnh mạch đạt được mức độ điều trị của furosemide mà không thể đạt được về mặt dược lý với truyền liên tục.",
+     "compare": "⚠️ For patients who require a loading bolus of >2 mg bumetanide or >100 mg furosemide, it may be pharmacokinetically impossible to achieve target drug levels with a continuous infusion that is capped at 1 mg/hour bumetanide or 40 mg/hour furosemide (respectively). Such patients may be best treated with a multi-agent diuretic strategy including intermittent boluses of loop diuretic. Intermittent boluses dosing will achieve higher peak serum levels, which may be required to pierce the minimum threshold of diuretic efficacy in patients with high-level loop diuretic resistance. For example, a 250-mg furosemide IV bolus achieves a therapeutic level of furosemide that is impossible to pharmacokinetically achieve with a continuous infusion."
+    },
+    {
+     "kind": "s",
+     "text": "[3] liều lượng: truyền liên tục",
+     "compare": "[3] dosing: continuous infusion"
+    },
+    {
+     "kind": "li",
+     "text": "Phạm vi liều:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Furosemide 5-40 mg/giờ truyền liên tục.",
+     "compare": "Furosemide 5-40 mg/hour continuous infusion."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bumetanide 0,25-1 mg/giờ truyền liên tục.",
+     "compare": "Bumetanide 0.25-1 mg/hour continuous infusion."
+    },
+    {
+     "kind": "li",
+     "text": "Chuẩn độ cho một sản lượng nước tiểu > 150 ml/giờ.",
+     "compare": "Titrate for a urine output of >150 ml/hour."
+    },
+    {
+     "kind": "li",
+     "text": "Tốc độ truyền ban đầu có thể được tính theo phương trình sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tốc độ truyền = (0,7 x liều nạp)/(chu kỳ bán rã).",
+     "compare": "Infusion rate = (0.7 x loading dose)/(half-life)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu chúng ta ước tính thời gian bán hủy của bumetanide là ~ 1,25 giờ và furosemide là ~ 2 giờ, thì tốc độ truyền có thể được xấp xỉ như sau:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bumetanide: tốc độ truyền ~ 0,5 lần liều nạp.",
+     "compare": "Bumetanide: infusion rate ~ 0.5 times loading dose."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Furosemide: tốc độ truyền ~ 0,35 lần liều nạp.",
+     "compare": "Furosemide: infusion rate ~ 0.35 times loading dose."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Thuốc lợi tiểu thiazide và các thuốc tương tự thiazide",
+   "en": "thiazides & thiazide-like diuretics",
+   "anchor": "thiazides_&_thiazide-like_diuretics",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng phụ của thiazide",
+     "compare": "thiazides: contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Hạ kali máu."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Kiềm chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Gút/tăng acid uric máu (tương đối)."
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Lithium (thiazides làm giảm độ thanh thải lithium)."
+    },
+    {
+     "kind": "li",
+     "text": "Cholestyramine làm giảm sinh khả dụng đường uống."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi điện giải đồ dự kiến:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng bicarbonate (kiềm co)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm natri (do tăng bài tiết natri và giảm bài tiết nước)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm kali (do kích thích aldosterone và tăng lưu lượng ống lượn xa)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ảnh hưởng đến magiê:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sử dụng cấp tính làm tăng magiê."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sử dụng lâu dài làm giảm magiê."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ảnh hưởng đến canxi:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tác dụng cấp tính rất khác nhau."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Sử dụng mãn tính có thể thúc đẩy tăng canxi máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng acid uric máu (thiazide và axit uric được tiết ra bởi cùng một cơ chế trong ống thận, vì vậy thiazide cạnh tranh trực tiếp với axit uric để bài tiết). (Peck 2021) Tuy nhiên, tác dụng này là nhẹ (ví dụ, indapamide chỉ làm tăng nồng độ axit uric ~ 1 mg/dL).",
+     "compare": "Hyperuricemia (thiazides and uric acid are secreted by the same mechanism within renal tubules, so thiazides directly compete with uric acid for excretion). (Peck 2021) However ,this effect is mild (e.g., indapamide only increases uric acid levels by ~1 mg/dL)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy giảm dung nạp glucose:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Xảy ra với hydroCHLOROThiazide, CHLOROThiazide và metolazone,"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không xảy ra với indapamide."
+    },
+    {
+     "kind": "li",
+     "text": "Indapamide có thể trực tiếp làm tăng khoảng QT do liên kết với các kênh kali, nhưng hiệu ứng này dường như có ý nghĩa lâm sàng tối thiểu. Điều khiển chính của kéo dài QT do thuốc lợi tiểu thiazide là bất thường điện giải, chứ không phải là tính chất nội tại của chính thuốc lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tiểu cầu (có thể bao gồm thiếu máu bất sản, thiếu máu tán huyết, giảm bạch cầu, giảm tiểu cầu). (Peck 2021)"
+    },
+    {
+     "kind": "li",
+     "text": "Hydrochlorothiazid: tăng nhãn áp, tăng canxi máu thường xuyên hơn."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định, ưu điểm và lựa chọn thuốc nhóm thiazide"
+    },
+    {
+     "kind": "s",
+     "text": "Lựa chọn thuốc nhóm thiazide"
+    },
+    {
+     "kind": "s",
+     "text": "CHLOROthiazide tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chỉ có tác nhân IV; cần thiết ở những bệnh nhân không thể dùng PO."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường tĩnh mạch cung cấp một hiệu ứng rất nhanh."
+    },
+    {
+     "kind": "li",
+     "text": "Nhược điểm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đắt hơn (với hiệu quả tương đương so với 5 mg metolazone BID trong thử nghiệm 3 T).",
+     "compare": "More expensive (with equivalent efficacy as compared to 5 mg metolazone BID in the 3T trial)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian bán hủy tương đối ngắn (~ 2 giờ)."
+    },
+    {
+     "kind": "s",
+     "text": "metolazone"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của metolazone:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Thời gian bán hủy dài hơn của Metolazone (~ 12 giờ) có thể thúc đẩy hành động lợi tiểu liên tục, ngăn ngừa giữ natri."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Rất mạnh, với hiệu quả giữ lại ngay cả ở những bệnh nhân có GFR <20 ml/phút",
+     "compare": "[2] Very powerful, with retained efficacy even in patients with GFR <20 ml/min"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Điều này có thể liên quan đến tác dụng bổ sung của metolazone trong việc ngăn chặn anhydrase carbonic ống lượn gần và do đó làm giảm tái hấp thu natri và clorua trong các ống lượn gần. (36630939, 35190215)",
+     "pmids": [
+      "36630939",
+      "35190215"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tuy nhiên, cũng đáng chú ý là khái niệm rằng thiazide không hoạt động trong suy thận có lẽ là một huyền thoại nói chung. Ví dụ, hydroCHLOROthiazide và chlorthalidone đã được chứng minh là có hiệu quả ở bệnh nhân CKD giai đoạn 4-5. (38204501)",
+     "pmids": [
+      "38204501"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Metolazone trong suy tim:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có nhiều bằng chứng hơn ủng hộ việc sử dụng metolazone trong suy tim mất bù cấp (liều kinh điển được dùng trong các thử nghiệm AVOID-HF, CARESS-HF và 3T là 5 mg đường uống (PO) mỗi ngày một hoặc hai lần (BID)). (26519995, 23131078, 23131078)",
+     "compare": "Metolazone is supported by more evidence in acute decompensated heart failure (5 mg PO daily or BID is a classic dose used in the AVOID-HF trial, CARESS-HF, and the 3T trial). ( 26519995 , 23131078 , 23131078 )",
+     "pmids": [
+      "26519995",
+      "23131078"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metolazone là thiazide được sử dụng thường xuyên nhất để điều trị suy tim khi thuốc lợi tiểu quai không đạt được sự thông mũi đầy đủ. (38204501)",
+     "pmids": [
+      "38204501"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "indapamide"
+    },
+    {
+     "kind": "li",
+     "text": "Ưu điểm của indapamide:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Thời gian bán hủy dài hơn (~ 24 giờ) có thể thúc đẩy hành động lợi tiểu liên tục, ngăn ngừa giữ natri."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Indapamide có đặc tính renoprotective. (28460782, 23488823, 28703124)",
+     "pmids": [
+      "28460782",
+      "23488823",
+      "28703124"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Sinh khả dụng đường uống tuyệt vời (cao hơn metolazone)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Indapamide không làm tăng mức glucose (không giống như các thuốc lợi tiểu giống thiazide và thiazide khác)."
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng Indapamide cho hồi sức ở bệnh nhân ICU nói chung: Indapamide 5 mg/ngày đã được chứng minh là có hiệu quả trong một RCT đánh giá bệnh nhân ICU quá tải dịch. (26948252)",
+     "compare": "Indapamide use for deresuscitation in general ICU patients : Indapamide 5 mg/day was shown to be effective in one RCT evaluating fluid overloaded ICU patients. ( 26948252 )",
+     "pmids": [
+      "26948252"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "HydroCHLOROthiazide"
+    },
+    {
+     "kind": "li",
+     "text": "Không phải là thuốc lợi tiểu hàng đầu. Nó không nhất thiết là một loại thuốc xấu, nhưng hiện tại nó có ít hỗ trợ bằng chứng để sử dụng trong ICU so với metolazone hoặc indapamide (tham khảo ở trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Đối với những bệnh nhân đang sử dụng hydroCHLOROthiazide mạn tính trước khi nhập viện, việc tiếp tục điều này có thể có ý nghĩa."
+    },
+    {
+     "kind": "s",
+     "text": "Lợi ích của thiazide khi phối hợp với thuốc lợi tiểu quai"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Tránh tăng natri máu: Liệu pháp lợi tiểu quai có xu hướng thúc đẩy bài tiết nước tiểu loãng, hạ huyết áp. Điều này thường dẫn đến tăng natri máu, cuối cùng phải được điều trị bằng cách cho uống nước tự do (phần lớn loại bỏ sự mất thể tích). Bổ sung thuốc lợi tiểu thiazide vào thuốc lợi tiểu quai thúc đẩy bài tiết natri (natriuresis), dẫn đến giảm thể tích hiệu quả hơn.",
+     "compare": "[1] Avoiding hypernatremia : Loop diuretic therapy by itself tends to promote excretion of dilute, hypotonic urine. This frequently leads to hypernatremia, which eventually must be treated by administering free water (which largely eliminates the volume loss). Addition of a thiazide diuretic to a loop diuretic promotes excretion of sodium (natriuresis), leading to more effective volume loss. 🌊",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/occult-diuretic-resistance/"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "[2] Cải thiện đáp ứng với furosemide: Bổ sung thuốc lợi tiểu thiazide có thể ngăn ngừa hoặc đảo ngược tình trạng kháng thuốc lợi tiểu quai."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sử dụng furosemide mãn tính dẫn đến điều hòa tái hấp thu natri ở ống lượn xa - làm giảm hiệu quả của furosemide. Sử dụng thiazide có thể phục hồi đáp ứng với furosemide.",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2019/12/diur1.jpg?resize=400%2C348&ssl=1",
+       "number": 2,
+       "width": 400,
+       "height": 348
+      }
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Liều thiazide",
+     "compare": "thiazides: dosing"
+    },
+    {
+     "kind": "s",
+     "text": "Liều tương đương ước tính"
+    },
+    {
+     "kind": "li",
+     "text": "2,5 mg indapamide.",
+     "compare": "2.5 mg indapamide."
+    },
+    {
+     "kind": "li",
+     "text": "5 mg metolazone."
+    },
+    {
+     "kind": "li",
+     "text": "500 mg CHLOROthiazide."
+    },
+    {
+     "kind": "li",
+     "text": "50 mg hydroCHLOROthiazide."
+    },
+    {
+     "kind": "li",
+     "text": "25 mg chlorthalidone. (35190215)",
+     "compare": "25 mg of chlorthalidone. ( 35190215 )",
+     "pmids": [
+      "35190215"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "CHLOROthiazide tĩnh mạch"
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng: 500-1.000 mg đường tĩnh mạch mỗi ngày hoặc tối đa bốn lần mỗi ngày.",
+     "compare": "Dose range: 500-1,000 mg IV daily or up to four times daily."
+    },
+    {
+     "kind": "li",
+     "text": "Chlorothiazide đường tĩnh mạch có tác dụng ngắn (chỉ kéo dài hai giờ; lâu hơn trong rối loạn chức năng thận), vì vậy nó đòi hỏi liều lượng thường xuyên hơn các thiazide khác.",
+     "compare": "IV CHLOROthiazide is short-acting (lasts only two hours; longer in renal dysfunction), so it requires more frequent dosing than other thiazides."
+    },
+    {
+     "kind": "s",
+     "text": "indapamide"
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng: 2,5-10 mg PO mỗi ngày.",
+     "compare": "Dose range: 2.5-10 mg PO daily."
+    },
+    {
+     "kind": "s",
+     "text": "metolazone"
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng: 5 mg PO hàng ngày đến 10 mg PO BID.",
+     "compare": "Dose range: 5 mg PO daily to 10 mg PO BID."
+    },
+    {
+     "kind": "li",
+     "text": "Liều 5 mg đường uống (PO) mỗi ngày một lần hoặc hai lần (BID) là liều kinh điển đã dùng trong các thử nghiệm AVOID-HF, CARESS-HF và 3T. (26519995, 23131078, 23131078)",
+     "compare": "5 mg PO daily or BID is a classic dose used in the AVOID-HF trial, CARESS-HF, and the 3T trial). ( 26519995 , 23131078 , 23131078 )",
+     "pmids": [
+      "26519995",
+      "23131078"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thời gian là 8-14 giờ. Dựa trên dược động học, điều này nên được dùng mỗi 12 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "HydroCHLOROthiazide"
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng: 25 mg mỗi ngày đến 100 mg PO BID.",
+     "compare": "Dose range: 25 mg daily to 100 mg PO BID."
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim mất bù cấp tính: 25-50 mg mỗi ngày hoặc BID. (Erstad 2022)",
+     "compare": "Acute decompensated heart failure: 25-50 mg daily or BID. (Erstad 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "HydroCHLOROthiazide ức chế cả protein đồng vận chuyển natri/clorua (NCC) ở ống lượn xa và protein trao đổi Na/H ở ống lượn gần. (35190215)",
+     "pmids": [
+      "35190215"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm khí tượng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nghiên cứu kết quả điều trị bổ trợ hydroCHLOROthiazide trên bệnh nhân suy tim cấp trước đó dùng furosemide 80-240 mg/ngày. HydroCHLOROthiazide làm tăng lượng dịch thải ra, nhưng cũng làm tăng tỷ lệ bệnh nhân có mức creatinine tăng thêm 0,3 mg/dL (46% so với 17%).",
+     "compare": "RCT investigating adjunctive hydroCHLOROthiazide among patients with acute heart failure who previously were on 80-240 mg/day furosemide. HydroCHLOROthiazide improved fluid output, but did increase the number of patients who experienced a 0.3 mg/dL rise in creatinine (46% vs. 17%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều hydroCHLOROthiazide được xác định dựa trên mức lọc cầu thận (GFR):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Mức lọc cầu thận > 50 ml/phút: 25 mg/ngày.",
+     "compare": "GFR >50 ml/min: 25 mg/day."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "GFR 20-50 ml/phút: 50 mg/ngày.",
+     "compare": "GFR 20-50 ml/min: 50 mg/day."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "GFR <20 ml/phút: 100 mg/ngày.",
+     "compare": "GFR <20 ml/min: 100 mg/day."
+    },
+    {
+     "kind": "li",
+     "text": "Một thử nghiệm đối chứng ngẫu nhiên (RCT) nhỏ cho thấy hydroCHLOROthiazide 25 mg/ngày không có tác dụng đối với tình trạng tăng natri máu mắc phải tại ICU. (27984823) Liều này có thể quá thấp để có tác dụng.",
+     "compare": "One small RCT found that 25 mg/day hydroCHLOROthiazide had no effect on ICU-acquired hypernatremia. ( 27984823 ) This may simply be too low of a dose to have any effect.",
+     "pmids": [
+      "27984823"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý của thiazide"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian khởi phát:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "IV: ~ 30 phút."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "PO: ~ 1-2,5 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IV CHLOROthiazide:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "100% sinh học."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Indapamide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "~ 93% sinh khả dụng."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Mức đỉnh ~ 2 giờ sau khi dùng thuốc (công thức giải phóng ngay lập tức)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metolazone :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "~ 40-65% sinh khả dụng, với sự khác biệt giữa các công thức."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HydroCHLOROthiazide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "~ 60-80% sinh học."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Mức đỉnh ~ 2 giờ sau khi dùng thuốc."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IV CHLOROthiazide:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Protein liên kết là ~ 40%."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Indapamide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Protein liên kết là ~ 75% (chủ yếu là glycoprotein axit alpha-1 và hồng cầu)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Inapamide được ưu tiên hấp thu bởi hồng cầu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vd là ~ 60 lít."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metolazone :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liên kết protein là ~ 95% (~ 20% với protein huyết tương, ~ 60% với hồng cầu)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Vd 113 L/kg (phản ánh sự tích tụ mô và cơ trơn mạch máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HydroCHLOROthiazide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Liên kết protein là 40-70%."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Lấy bởi hồng cầu."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IV CHLOROthiazide:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Không chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Indapamide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chuyển hóa gan lan rộng, chủ yếu là CYP 3 A 4 và CYP 2 C 19."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chỉ 7% thuốc được dùng cuối cùng được bài tiết dưới dạng không đổi qua nước tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metolazone :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Chuyển hóa tối thiểu (<10%)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HydroCHLOROthiazide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Không chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giống như thuốc lợi tiểu quai, thiazide liên kết với albumin và được tiết vào ống thông qua các chất vận chuyển anion hữu cơ. Sự bài tiết vào ống thận bị trì hoãn trong suy thận, làm giảm hiệu quả lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IV CHLOROthiazide:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Nhanh chóng loại bỏ không thay đổi bởi thận."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bài tiết xảy ra thông qua cả lọc cầu thận và bài tiết ở ống thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Indapamide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "~ 70% được loại bỏ trong nước tiểu (chủ yếu là các chất chuyển hóa)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "~ 20% được đào thải qua đường tiêu hóa (có thể bao gồm bài tiết đường mật)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metolazone :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "80-95% đào thải thận dưới dạng thuốc không thay đổi (còn lại qua bài tiết mật)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bài tiết xảy ra thông qua cả lọc cầu thận và bài tiết ở ống thận."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Metolazone duy trì hiệu quả ở mức GFR <30 ml/phút do con đường bài tiết kép.",
+     "compare": "Metolazone maintains efficacy at GFR <30 ml/min due to dual excretion pathways."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HydroCHLOROthiazide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Loại bỏ không thay đổi bởi thận."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bài tiết xảy ra thông qua lọc cầu thận và bài tiết ở ống thận (liên quan đến các chất vận chuyển OAT1 và OAT3)."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "IV CHLOROthiazide:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thời gian bán hủy là ~ 1-2 giờ; lâu hơn trong chức năng thận suy giảm."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Thời gian tác dụng là ~ 2-4 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Indapamide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "14-24 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Metolazone :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "8-14 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "HydroCHLOROthiazide :"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "6-15 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "Cơ chế tác dụng"
+    },
+    {
+     "kind": "li",
+     "text": "Thiazide ức chế tái hấp thu natri ở ống lượn xa."
+    },
+    {
+     "kind": "li",
+     "text": "Đơn trị liệu thiazide có tác dụng lợi tiểu tương đối yếu (vì không có nhiều natri thường được tái hấp thu ở ống lượn xa)."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh nhân đang được điều trị bằng thuốc lợi tiểu quai sẽ có xu hướng tái hấp thu nhiều natri hơn ở ống lượn xa. Do đó, thêm thiazide kết hợp với thuốc lợi tiểu quai có thể làm tăng đáng kể hiệu quả của thuốc lợi tiểu quai."
+    },
+    {
+     "kind": "li",
+     "text": "Indapamide cũng có thể gây giãn mạch ở một mức độ nhất định. Tác dụng hạ huyết áp này độc lập với hiệu quả lợi tiểu của thuốc.",
+     "compare": "Indapamide may also cause some vasodilation; this antihypertensive effect is independent of its diuretic efficacy."
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Amiloride",
+   "en": "amiloride",
+   "anchor": "amiloride",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Amiloride và triamterene có cùng cơ chế hoạt động (ức chế dòng kali thụ động ra khỏi nephron xa qua kênh ENaC). Tuy nhiên, triamterene có một số đặc tính độc thận. Triamterene có thể gây sỏi thận, viêm thận kẽ và suy thận cấp (do tác dụng trên hệ thống tuyến tiền liệt). (2662034, 6589647) Do đó, amiloride là chất ức chế ENaC được lựa chọn.",
+     "pmids": [
+      "2662034",
+      "6589647"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng phụ của amiloride",
+     "compare": "amiloride: contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Tăng kali máu."
+    },
+    {
+     "kind": "li",
+     "text": "Toan chuyển hóa (không phải là chống chỉ định tuyệt đối, nhưng có thể xấu đi).",
+     "compare": "⚠️ Metabolic acidosis (not an absolute contraindication, but may worsen)."
+    },
+    {
+     "kind": "li",
+     "text": "⚠ GFR <10 ml/phút.",
+     "compare": "⚠️ GFR <10 ml/min."
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc thúc đẩy tăng kali máu (ví dụ, ACEi/ARB, spironolactone)."
+    },
+    {
+     "kind": "li",
+     "text": "Lithium (amiloride có thể làm giảm bài tiết liti)."
+    },
+    {
+     "kind": "li",
+     "text": "Digoxin (ức chế bài tiết digoxin). (Scarth 2025)"
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Thay đổi dự kiến trong chất điện giải huyết thanh (điều này phần lớn trái ngược với những thay đổi do thuốc lợi tiểu quai):"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm bicarbonate."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng kali (\"thuốc lợi tiểu tiết kiệm kali\") - tác dụng chính, thường thuận lợi trong bối cảnh lợi tiểu đa tác nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm natri (thúc đẩy natriuresis)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng magiê (giảm bài tiết magiê tăng cường do thuốc lợi tiểu quai hoặc thiazide). (Scarth 2025)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng canxi."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng axit uric máu (do sử dụng mãn tính và tăng tái hấp thu ống lượn gần)."
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng phụ đường tiêu hóa: buồn nôn, chán ăn, nôn, tiêu chảy, đau bụng. (33234024)",
+     "pmids": [
+      "33234024"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm của amiloride"
+    },
+    {
+     "kind": "li",
+     "text": "Khởi phát hành động nhanh chóng làm cho amiloride vượt trội so với spironolactone để xử trí cấp tính."
+    },
+    {
+     "kind": "li",
+     "text": "🏆 chiến lược lợi tiểu cân bằng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiloride có thể được sử dụng như một tác nhân bổ trợ để ngăn ngừa sự rối loạn điện giải gây ra bởi thuốc lợi tiểu quai. Amiloride chống lại các biến chứng chuyển hóa của thuốc lợi tiểu quai (ví dụ, hạ kali máu, kiềm co thắt, tăng natri máu và hạ magiê máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ưu điểm của chiến lược lợi tiểu cân bằng (ví dụ furosemide cộng với amiloride) bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[1] Giảm nguy cơ rối loạn điện giải do điều trị (đặc biệt là hạ kali máu)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "[2] Giảm nhu cầu điều trị tiếp theo để điều chỉnh các bất thường về điện giải (ví dụ, bổ sung kali và magiê)."
+    },
+    {
+     "kind": "s",
+     "text": "Liều amiloride",
+     "compare": "amiloride: dosing"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc lợi tiểu ở bệnh nhân nặng: ~ 5-20 mg mỗi ngày (lý tưởng là vào buổi sáng). (37675009, 35614905)",
+     "compare": "Diuretic in critically ill patients: ~5-20 mg daily (ideally in the morning) . ( 37675009 , 35614905 )",
+     "pmids": [
+      "37675009",
+      "35614905"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "10 mg amiloride có thể tương đương với 40 mg furosemide uống. (35190215) Amiloride mạnh bằng khoảng một phần mười so với triamterene. (35190215) Nhìn chung, amiloride không phải là thuốc lợi tiểu mạnh.",
+     "compare": "10 mg of amiloride might be roughly equivalent to 40 mg of oral furosemide. ( 35190215 ) Amiloride is about one-tenth as potent as triamterene. ( 35190215 ) Overall, amiloride is not a potent diuretic.",
+     "pmids": [
+      "35190215"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Tăng huyết áp mãn tính: 5-10 mg mỗi ngày.",
+     "compare": "Chronic hypertension: 5-10 mg daily."
+    },
+    {
+     "kind": "li",
+     "text": "Cổ trướng: 15-30 mg mỗi ngày (nếu không có đáp ứng, có thể tăng lên liều tối đa 40 mg/ngày).",
+     "compare": "Ascites: 15-30 mg daily (if no response, may increase to maximum dose of 40 mg/day)."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ kali máu do mất kali mạn tính, ổn định: bắt đầu từ 10 mg/ngày, có thể tăng dần đến 40 mg/ngày.",
+     "compare": "Hypokalemia due to chronic, stable potassium wasting: start at 10 mg/day, may gradually up-titrate to 40 mg/day."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Với sự hiện diện của nồng độ aldosterone cao, 20-40 mg/ngày aldosterone có thể được yêu cầu để ức chế bài tiết kali. (Irwin 2023)",
+     "compare": "💡 In the presence of high levels of aldosterone, 20-40 mg/day of aldosterone may be required to suppress potassium secretion. (Irwin 2023)"
+    },
+    {
+     "kind": "li",
+     "text": "Đường cong đáp ứng liều chung: hiệu quả tăng từ 5-40 mg, sau đó nó ổn định. (33234024)",
+     "compare": "General dose-response curve: efficacy increases from 5-40 mg, after which it plateaus. ( 33234024 )",
+     "pmids": [
+      "33234024"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Điều chỉnh thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GFR 10-50 ml/phút: giảm 50% liều.",
+     "compare": "GFR 10-50 ml/min: 50% dose reduction."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "GFR < 10 ml/phút: chống chỉ định.",
+     "compare": "GFR < 10 ml/min: contraindicated."
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý của amiloride"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh khả dụng đường uống: ~ 50% (thực phẩm có thể giảm xuống ~ 30%). (33234024) Dùng amiloride với thức ăn được khuyến cáo để giảm tác dụng phụ đường tiêu hóa.",
+     "pmids": [
+      "33234024"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian khởi phát: 2 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hiệu ứng đỉnh: ~ 4-8 giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ít liên kết protein."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Vd là 5 L/kg. (Scarth 2025)"
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Không trải qua quá trình trao đổi chất."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiloride được loại bỏ trong nước tiểu dưới dạng thuốc không đổi."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(~40% liều amiloride đường uống được thải qua phân, nhưng đây là phần thuốc chưa được hấp thu.)"
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời & thời gian tác dụng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian hành động ~ 24 giờ. (33234024)",
+     "pmids": [
+      "33234024"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nửa đời:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Mức lọc cầu thận bình thường: 6-9 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "GFR < 50 ml/phút: kéo dài đến 21-144 giờ.",
+     "compare": "GFR <50 ml/min: extends to 21-144 hours."
+    },
+    {
+     "kind": "s",
+     "text": "Sinh lý học"
+    },
+    {
+     "kind": "li",
+     "text": "Amiloride đến nephron thông qua lọc cầu thận. (33234024)",
+     "pmids": [
+      "33234024"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Amiloride hoạt động chủ yếu bằng cách chặn kênh ENaC ở nephron xa. Ở nồng độ cao hơn, nó cũng có thể ảnh hưởng đến các chất trao đổi Na/H và Na/Ca2+."
+    }
+   ]
+  },
+  {
+   "title": "Spironolactone",
+   "en": "spironolactone",
+   "anchor": "spironolactone",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Tác dụng lợi tiểu của spironolactone bắt đầu trong vòng ~ 2 ngày, vì vậy nó thường không hữu ích trong y học chăm sóc quan trọng. Khởi phát chậm chạp có thể giải thích sự thất bại của spironolactone trong thử nghiệm ATHENA-HF."
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định, tương tác và tác dụng phụ của spironolactone",
+     "compare": "spironolactone: contraindications, drug interactions, side effects 👎"
+    },
+    {
+     "kind": "s",
+     "text": "Chống chỉ định",
+     "compare": "contraindications"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng kali máu."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ natri máu."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận nặng (ví dụ, GFR <30 ml/phút): Nguy cơ tăng kali máu; các chất chuyển hóa hoạt động có thể tích lũy.",
+     "compare": "Severe renal failure (i.e., GFR<30 ml/min): Risk of hyperkalemia; active metabolites may accumulate."
+    },
+    {
+     "kind": "s",
+     "text": "Tương tác thuốc"
+    },
+    {
+     "kind": "li",
+     "text": "Cholestyramine làm giảm hấp thu spironolactone."
+    },
+    {
+     "kind": "li",
+     "text": "Lithium (spironolactone làm suy giảm bài tiết lithium)."
+    },
+    {
+     "kind": "li",
+     "text": "Digoxin (tăng nồng độ digoxin trong huyết tương; có thể can thiệp vào một số xét nghiệm digoxin). (Paw and Shulman 2025; Scarth 2025)"
+    },
+    {
+     "kind": "li",
+     "text": "Các loại thuốc khác thúc đẩy tăng kali máu như:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bổ sung kali."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "ACEi/ARB."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Heparin và heparin trọng lượng phân tử thấp."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Trimethoprim-sulfamethoxazole."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cyclosporine."
+    },
+    {
+     "kind": "s",
+     "text": "Tác dụng không mong muốn"
+    },
+    {
+     "kind": "li",
+     "text": "Tác dụng dự kiến trên chất điện giải huyết thanh:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng kali."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm bicarbonate (gây NAGMA)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm natri (thúc đẩy natri niệu, với việc sản xuất nồng độ natri trong nước tiểu cao hơn)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng magiê."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm canxi."
+    },
+    {
+     "kind": "li",
+     "text": "Gynecomastia."
+    },
+    {
+     "kind": "li",
+     "text": "Buồn nôn, nôn, tiêu chảy."
+    },
+    {
+     "kind": "li",
+     "text": "Bệnh não gan (liều spironolactone cao trong xơ gan có thể gây hạ natri máu và giảm thể tích máu, thúc đẩy bệnh não gan)."
+    },
+    {
+     "kind": "s",
+     "text": "Chỉ định và ưu điểm của spironolactone"
+    },
+    {
+     "kind": "li",
+     "text": "Xơ gan."
+    },
+    {
+     "kind": "li",
+     "text": "Suy tim mạn tính."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng huyết áp kháng trị."
+    },
+    {
+     "kind": "li",
+     "text": "Quá tải âm lượng."
+    },
+    {
+     "kind": "s",
+     "text": "Liều spironolactone",
+     "compare": "spironolactone: dosing"
+    },
+    {
+     "kind": "s",
+     "text": "liều dùng cho xơ gan là 100-400 mg/ngày",
+     "compare": "dosing for cirrhosis is 100-400 mg/day"
+    },
+    {
+     "kind": "li",
+     "text": "Hướng dẫn hiện tại về xơ gan đề nghị sử dụng với furosemide theo tỷ lệ 100 mg spironolactone: 40 mg furosemide.",
+     "compare": "Current guidelines for cirrhosis suggest use with furosemide in a ratio of 100 mg spironolactone: 40 mg furosemide ."
+    },
+    {
+     "kind": "li",
+     "text": "Liều khởi đầu của spironolactone thường là 100 mg mỗi ngày một lần. (37675009) Điều này có thể được tăng cường lên liều spironolactone tối đa được khuyến nghị là 400 mg mỗi ngày (spironolactone mất vài ngày để hoạt động, do đó tăng dần). (23463403) Các hướng dẫn khuyến cáo dùng lợi tiểu với mục tiêu -0,5 lít/ngày ở bệnh nhân không phù ngoại biên hoặc 1 lít/ngày ở bệnh nhân có phù ngoại biên. (35190215)",
+     "compare": "The starting dose of spironolactone is usually 100 mg once daily. ( 37675009 ) This may be up-titrated to a maximal recommended spironolactone dose of 400 mg daily (spironolactone takes a few days to work, so up-titrate slowly). ( 23463403 ) Guidelines recommend targeting -0.5 liter/day diuresis in patients without peripheral edema, or 1 liter/day in patients with peripheral edema. ( 35190215 )",
+     "caution": "Dấu trước hai mục tiêu lợi tiểu trong bản gốc không nhất quán. Không dùng các trị số ở đây làm mục tiêu cân bằng dịch.",
+     "pmids": [
+      "37675009",
+      "23463403",
+      "35190215"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "liều dùng cho suy tim là 25-50 mg/ngày",
+     "compare": "dosing for heart failure is 25-50 mg/day"
+    },
+    {
+     "kind": "li",
+     "text": "Liều cơ bản:",
+     "compare": "Basic dosing:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Bắt đầu với liều 25 mg mỗi ngày.",
+     "compare": "Start at 25 mg daily."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng liều lên 50 mg mỗi ngày nếu dung nạp. Liều thường được giới hạn ở mức 50 mg/ngày khi chỉ được sử dụng cho suy tim.",
+     "compare": "Uptitrate to 50 mg daily if tolerated. The dose is usually limited to 50 mg/day when used solely for heart failure."
+    },
+    {
+     "kind": "li",
+     "text": "Thử nghiệm ATHENA-HF: (29141174)",
+     "pmids": [
+      "29141174"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "360 bệnh nhân suy tim cấp được chọn ngẫu nhiên để dùng lợi tiểu quai +/- 100 mg/ngày spironolactone trong 96 giờ.",
+     "compare": "360 patients with acute heart failure randomized to loop diuretic +/- 100 mg/day spironolactone for 96 hours."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Spironolactone không ảnh hưởng đến kết quả (ví dụ: nồng độ BNP, khó thở, lượng nước tiểu, cân nặng, kali)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một lời giải thích cho những kết quả này là spironolactone mất rất nhiều thời gian để hoạt động (2-3 ngày) đến nỗi nó không hữu ích trong suy tim cấp tính hoặc lợi tiểu cấp tính. Cũng có thể cần liều spironolactone lớn hơn. Bất kể, dường như không có bằng chứng sử dụng spironolactone trong lợi tiểu cấp tính hiện nay."
+    },
+    {
+     "kind": "s",
+     "text": "Liều dùng khi suy thận",
+     "compare": "dosing in renal failure"
+    },
+    {
+     "kind": "li",
+     "text": "GFR < 30 ml/phút: chống chỉ định.",
+     "compare": "GFR <30 ml/min: contraindicated."
+    },
+    {
+     "kind": "li",
+     "text": "GFR 30-50 ml/phút: 25 mg/ngày. (Wellington 3e)",
+     "compare": "GFR 30-50 ml/min: 25 mg/day. (Wellington 3e)"
+    },
+    {
+     "kind": "p",
+     "text": "(Eplerenone mạnh bằng một nửa so với spironolactone.)"
+    },
+    {
+     "kind": "s",
+     "text": "Dược lý của spironolactone"
+    },
+    {
+     "kind": "li",
+     "text": "Hấp thụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sinh khả dụng đường uống là ~ 60-90% (uống với thức ăn có thể hấp thụ gần gấp đôi)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nồng độ đỉnh trong huyết tương của spironolactone xảy ra sau 2,6 giờ và canrenone (chất chuyển hóa chính) sau 4,3 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thời gian khởi phát sinh lý là ~ 48-72 giờ."
+    },
+    {
+     "kind": "li",
+     "text": "Phân phối:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liên kết protein là > 90% (chủ yếu là albumin và glycoprotein axit alpha-1)."
+    },
+    {
+     "kind": "li",
+     "text": "Chuyển hóa:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Gan chuyển hóa nhanh chóng và rộng rãi spironolactone. Một số chất chuyển hóa có hoạt tính sinh học (đặc biệt là canrenone và TMS). Mặc dù các chất chuyển hóa này chỉ mạnh bằng một phần tư so với spironolactone, nhưng chúng có thời gian bán hủy dài hơn nhiều, vì vậy chúng có thể chiếm hầu hết hiệu quả điều trị."
+    },
+    {
+     "kind": "li",
+     "text": "Loại bỏ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất chuyển hóa hoạt động được bài tiết chủ yếu qua nước tiểu và thứ hai qua mật."
+    },
+    {
+     "kind": "li",
+     "text": "Nửa đời: Thời gian bán hủy sinh học có thể là ~ 20 giờ (do các chất chuyển hóa hoạt động)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Spironolactone có thời gian bán hủy ngắn (1,4 giờ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các chất chuyển hóa hoạt động có thời gian bán hủy dài hơn:"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Canrenone: 16,5 giờ"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "TMS (alpha-thiomethyl spironolactone): 14 giờ."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "HTMS (6-beta-hydroxyl-7-alpha-thiomethyl spironolactone): 15 giờ."
+    },
+    {
+     "kind": "s",
+     "text": "cơ chế hoạt động & tác dụng sinh lý"
+    },
+    {
+     "kind": "li",
+     "text": "Spironolactone là một chất ức chế mineralocorticoid, sẽ làm giảm tác dụng của aldosterone trên ống lượn xa trong điều kiện hoạt động aldosterone tăng cao. Điều này sẽ có xu hướng thúc đẩy bài tiết natri, giữ kali và gây ra nhiễm toan chuyển hóa không có khoảng trống anion."
+    },
+    {
+     "kind": "s",
+     "text": "tính chất chung của spironolactone"
+    },
+    {
+     "kind": "li",
+     "text": "Spironolactone sẽ có hiệu quả lớn nhất trong bối cảnh hệ thống renin-angiotensin-aldosterone được kích hoạt cao (ví dụ xơ gan và suy tim). Ngoài ra, trong những tình huống mà trương lực aldosterone cơ bản thấp, spironolactone có thể có ít tác dụng lâm sàng."
+    },
+    {
+     "kind": "li",
+     "text": "Spironolactone mất 1-2 ngày để có hiệu quả tối đa, điều này hạn chế công dụng của nó trong các tình huống khẩn cấp. Điều này cũng gây khó khăn cho việc thực hiện bất kỳ liều lượng nhanh chóng."
+    },
+    {
+     "kind": "li",
+     "text": "Spironolactone là thuốc lợi tiểu \"tiết kiệm kali\". Ở những bệnh nhân trải qua lợi tiểu thể tích lớn, bổ sung spironolactone có thể làm giảm hạ kali máu và kiềm co thắt."
+    }
+   ]
+  },
+  {
+   "title": "Tổng quan về lợi tiểu để loại bỏ lượng dịch lớn",
+   "en": "introduction to large volume diuresis",
+   "anchor": "introduction_to_large_volume_diuresis",
+   "rows": [
+    {
+     "kind": "li",
+     "text": "Ngày càng có nhiều bằng chứng cho thấy quá tải thể tích gây bất lợi cho bệnh nhân bị bệnh nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Thường gặp phải những bệnh nhân trong ICU bị quá tải thể tích ồ ạt. Ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá tải thể tích điều trị sau 1-2 tuần chăm sóc ICU mà không chú ý đến kiểm soát thể tích."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Quá tải thể tích do tổn thương tủy phổi kèm theo tắc nghẽn hệ thống."
+    },
+    {
+     "kind": "li",
+     "text": "Chỉ cần cho furosemide nói chung là tốt để loại bỏ một vài lít ở những bệnh nhân có chất điện giải bình thường. Tuy nhiên, loại bỏ lượng dịch lớn hơn mà không gây ra bất thường điện giải thường đòi hỏi một chiến lược lợi tiểu phức tạp hơn."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Các bất thường điện giải gây ra bởi lợi tiểu có thể tự củng cố, theo một đường xoắn ốc luẩn quẩn (hình dưới đây).",
+     "media": [
+      {
+       "kind": "image",
+       "url": "https://i0.wp.com/emcrit.org/wp-content/uploads/2019/12/diur5.jpg?resize=500%2C296&ssl=1",
+       "number": 3,
+       "width": 500,
+       "height": 296
+      }
+     ]
+    }
+   ],
+   "figure": true
+  },
+  {
+   "title": "Chiến lược lợi tiểu để loại bỏ lượng dịch lớn",
+   "en": "overall strategy for large-volume diuresis",
+   "anchor": "overall_strategy_for_large-volume_diuresis",
+   "rows": [
+    {
+     "kind": "p",
+     "text": "Phần này nói về một bệnh nhân bị quá tải thể tích tổng thể (ví dụ, lượng dịch dư thừa ước tính vài lít). Bệnh nhân có phản ứng lợi tiểu, vì vậy bạn có thể sử dụng bất kỳ loại thuốc lợi tiểu nào để loại bỏ dịch. Thách thức ở đây là loại bỏ dịch mà không gây ra bất thường điện giải hoặc rối loạn chức năng thận."
+    },
+    {
+     "kind": "s",
+     "text": "[1] trước khi bắt đầu"
+    },
+    {
+     "kind": "li",
+     "text": "[i] Giảm nguồn natri tiếp tục dùng nếu có thể (ví dụ, truyền thuốc trong nước muối sinh lý bình thường)."
+    },
+    {
+     "kind": "li",
+     "text": "[ii] Ngừng sử dụng thuốc có khả năng gây độc cho thận.",
+     "compare": "[ii] Discontinue potentially nephrotoxic medications."
+    },
+    {
+     "kind": "li",
+     "text": "[iii] Cân nhắc ngừng hoặc giảm liều thuốc hạ huyết áp nếu huyết áp ở mức sát ngưỡng thấp.",
+     "compare": "[iii] Consider discontinuing or dose-reducing antihypertensive medications (if blood pressure is borderline)."
+    },
+    {
+     "kind": "s",
+     "text": "[2] Khởi trị bằng thuốc ức chế SGLT2 khi có suy tim"
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc ức chế SGLT2 nên được bắt đầu cho bệnh nhân suy tim nếu không chống chỉ định.",
+     "compare": "SGLT2 inhibitors should be initiated for patients with heart failure if not contraindicated. ⚡️",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/ibcc/diurese/#SGLT2-inhibitors"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Lý do để bắt đầu sớm SGLT2-i bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Khởi đầu sớm làm tăng khả năng điều trị sẽ được tiếp tục trong thời gian dài."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Một số nghiên cứu cho thấy rằng việc bắt đầu sử dụng thuốc ức chế SGLT2 có thể làm giảm khả năng tổn thương thận cấp tính. (38864970, 35766022)",
+     "pmids": [
+      "38864970",
+      "35766022"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(c) Thuốc ức chế SGLT2 làm tăng độ nhạy cảm với thuốc lợi tiểu quai. Bắt đầu sớm tạo điều kiện chuyển tiếp liền mạch sang liệu pháp duy trì mãn tính (tránh cần phải điều chỉnh lại liều lợi tiểu quai sau này, khi bắt đầu dùng thuốc ức chế SGLT 2)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(d) RCT chứng minh rằng lợi ích từ các chất ức chế SGLT2 tích lũy sớm (trong vòng vài tuần), tranh luận để bắt đầu nhanh chóng."
+    },
+    {
+     "kind": "s",
+     "text": "[3] xem xét 1-2 thuốc lợi tiểu bổ trợ"
+    },
+    {
+     "kind": "li",
+     "text": "Lợi ích của thuốc lợi tiểu bổ trợ có thể bao gồm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Vượt qua tình trạng đề kháng lợi tiểu ở bệnh nhân dùng furosemide mạn tính (chủ yếu là thiazide, amiloride)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Cải thiện natriuresis và tránh tăng natri máu/mất nước."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Ngăn ngừa sự dịch chuyển điện giải (với một số tác nhân bổ trợ)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Giảm nguy cơ độc tính trên tai do thuốc lợi tiểu quai (vì cần liều thấp hơn)."
+    },
+    {
+     "kind": "li",
+     "text": "Amiloride:",
+     "links": [
+      [
+       "diurese",
+       "amiloride"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PRO (hữu ích hơn nếu):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hạ kali máu (đặc biệt nặng hoặc dai dẳng)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kiềm chuyển hóa (không bao gồm kiềm chuyển hóa bù trừ mạn tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng natri máu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phơi nhiễm furosemide mãn tính (gây phì đại ống dẫn). (38589570)",
+     "pmids": [
+      "38589570"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CON (ít hữu ích hơn nếu):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng kali máu là chống chỉ định với việc sử dụng amiloride.",
+     "compare": "Hyperkalemia is a contraindication to amiloride use."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hạ natri máu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Toan chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "GFR < 10 ml/phút.",
+     "compare": "GFR <10 ml/min."
+    },
+    {
+     "kind": "li",
+     "text": "Thiazide:",
+     "links": [
+      [
+       "diurese",
+       "thiazides_&_thiazide-like_diuretics"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PRO (hữu ích hơn nếu):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng natri máu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Phơi nhiễm furosemide mãn tính (gây phì đại ống lượn xa). (38589570) Metolazone ảnh hưởng đến cả ống lượn gần và xa, có thể làm cho nó trở thành tác nhân bổ trợ mạnh nhất để kiểm soát tình trạng kháng furosemide.",
+     "pmids": [
+      "38589570"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CON (ít hữu ích hơn nếu):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hạ kali máu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hạ natri máu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kiềm chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "text": "Acetazolamide:",
+     "links": [
+      [
+       "diurese",
+       "acetazolamide"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "PRO (hữu ích hơn nếu):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Kiềm chuyển hóa (không bao gồm kiềm chuyển hóa bù trừ mạn tính)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Tăng kali máu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hạ clo máu. (37102974)",
+     "pmids": [
+      "37102974"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "CON (ít hữu ích hơn nếu):"
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Hạ kali máu."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Toan chuyển hóa."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh gan tiến triển (chống chỉ định).",
+     "compare": "Advanced liver disease (contraindicated)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nhân dùng > 60 mg/ngày furosemide trước khi nhập viện (trong thử nghiệm ADVOR, bệnh nhân dùng furosemide liều cao hơn dường như không được hưởng lợi từ acetazolamide).",
+     "compare": "Patients on >60 mg/day furosemide prior to admission (in the ADVOR trial, patients on higher doses of furosemide didn’t appear to benefit from acetazolamide)."
+    },
+    {
+     "kind": "li",
+     "depth": 2,
+     "text": "Bệnh nhân đang dùng thuốc ức chế SGLT2. (Acetazolamide và thuốc ức chế SGLT2 đều hoạt động trong ống lượn gần. Không rõ liệu acetazolamide có thêm lợi ích trong tình huống này hay không.) (38300391)",
+     "pmids": [
+      "38300391"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "[4] Dùng thuốc lợi tiểu quai đường tĩnh mạch làm nền tảng"
+    },
+    {
+     "kind": "li",
+     "text": "Sử dụng thuốc lợi tiểu quai khi cần thiết để đạt được lượng nước tiểu mục tiêu."
+    },
+    {
+     "kind": "li",
+     "text": "Liều điển hình: furosemide 40-160 mg IV, thường xuyên như q6hr.",
+     "compare": "Typical dosing: furosemide 40-160 mg IV, as frequently as q6hr."
+    },
+    {
+     "kind": "li",
+     "text": "Thảo luận thêm về liều lợi tiểu quai ở trên:",
+     "compare": "Further discussion of loop diuretic dosing above: ⚡️",
+     "links": [
+      [
+       "diurese",
+       "loop_diuretics"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Nếu không hiệu quả, hãy xem xét các thuốc bổ trợ bổ sung (xem #3 ở trên)."
+    },
+    {
+     "kind": "s",
+     "text": "[5] theo dõi chất điện giải (bao gồm magiê) và quản lý mọi biến chứng"
+    },
+    {
+     "kind": "li",
+     "text": "⚠ Lợi tiểu thể tích lớn thường gây ra bất thường về điện giải (ví dụ, tăng natri máu, hạ kali máu, kiềm co thắt). Những điều này đòi hỏi phải xử trí tích cực. Bất thường điện giải không phải là một dấu hiệu để ngừng lợi tiểu, miễn là bệnh nhân vẫn bị quá tải dịch."
+    },
+    {
+     "kind": "li",
+     "text": "Dùng KCl trước khi điều trị có thể được xem xét cho những bệnh nhân có chức năng thận được bảo tồn (với dự đoán mất kali tiếp theo). Tuy nhiên, điều này không cần thiết đối với bệnh nhân được điều trị bằng amiloride (gây ứ kali)."
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí một số vấn đề thường gặp:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng natri máu",
+     "links": [
+      [
+       "diurese",
+       "hypernatremia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Kiềm chuyển hóa",
+     "links": [
+      [
+       "diurese",
+       "metabolic_alkalosis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hạ kali máu",
+     "links": [
+      [
+       "diurese",
+       "hypokalemia"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng creatinine",
+     "links": [
+      [
+       "diurese",
+       "rising_creatinine"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Kháng thuốc lợi tiểu",
+   "en": "diuretic resistance",
+   "anchor": "diuretic_resistance",
+   "rows": [
+    {
+     "kind": "s",
+     "text": "Các nguyên nhân kháng lợi tiểu có thể xử trí tại ICU"
+    },
+    {
+     "kind": "li",
+     "text": "Lượng dịch và natri quá mức (ví dụ, truyền liên tục và các loại thuốc tiêm tĩnh mạch khác nhau)."
+    },
+    {
+     "kind": "li",
+     "text": "Liều lượng/lịch trình thuốc lợi tiểu không đầy đủ:",
+     "compare": "Inadequate dosing/schedule of diuretics:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều dưới ngưỡng lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khoảng thời gian dùng thuốc quá dài.",
+     "compare": "The dosing interval is too long."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đường uống được sử dụng ở những bệnh nhân bị phù ruột hoặc rối loạn chức năng (đặc biệt là với furosemide)."
+    },
+    {
+     "kind": "li",
+     "text": "Thuốc hoặc các chất can thiệp vào thuốc lợi tiểu:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Thuốc chống viêm không steroid (NSAID) làm giảm đáp ứng với thuốc lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số loại thuốc có thể cạnh tranh với thuốc lợi tiểu để xâm nhập vào ống thận (ví dụ, probenecid, beta-lactam, methotrexate, urate, urê). (38695931)",
+     "pmids": [
+      "38695931"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Huyết động học trước thận với tưới máu thận suy giảm:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sốc của bất kỳ nguyên nhân."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tắc nghẽn hệ thống (làm giảm áp lực tưới máu thận)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Giảm thể tích máu (ví dụ, một bệnh nhân bị phù bạch huyết ngoại biên đã được lợi tiểu quá mức)."
+    },
+    {
+     "kind": "li",
+     "text": "Suy thận:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Sau thận (ví dụ, tắc nghẽn niệu quản hoặc bàng quang)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Suy thận nội sinh (ví dụ, hoại tử ống thận cấp)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ống thông Foley bị tắc nghẽn hoặc sai vị trí."
+    },
+    {
+     "kind": "li",
+     "text": "Hạ clo máu. (37675009)",
+     "pmids": [
+      "37675009"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "đánh giá tình trạng kháng thuốc lợi tiểu"
+    },
+    {
+     "kind": "li",
+     "text": "Xem danh sách thuốc để biết các thuốc có thể cản trở lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "text": "Xem xét cân bằng đầu vào/đầu ra (có nguồn dịch và natri có thể được cắt giảm không?)."
+    },
+    {
+     "kind": "li",
+     "text": "POCUS bao gồm siêu âm tim và đánh giá bàng quang:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[a] Bệnh nhân có thực sự quá tải thể tích và cần phải lợi tiểu thêm không? Lưu ý rằng bản thân phù ngoại biên không phải là dấu hiệu của lợi tiểu. Một số bệnh nhân suy tim bù trừ sẽ cần áp lực làm đầy hơi cao (và một số phù ngoại biên) để duy trì tưới máu đầy đủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[b] Đánh giá bàng quang và loại trừ bàng quang giãn (nghĩa là có sự cố ống thông Foley)."
+    },
+    {
+     "kind": "s",
+     "text": "Tiếp cận chung khi có kháng lợi tiểu"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá và điều trị các nguyên nhân có thể đảo ngược của kháng thuốc lợi tiểu (như trên)."
+    },
+    {
+     "kind": "li",
+     "text": "Tối ưu hóa huyết động:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với tắc nghẽn hệ thống với hạ huyết áp: có thể xem xét chiến lược norepinephrine (\"ép và lợi tiểu\")."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Đối với huyết áp bình thường với cung lượng tim thấp (ví dụ, suy tim mất bù), có thể xem xét dobutamine."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Khi thở máy, tránh để xuất hiện autoPEEP hoặc để áp lực đường thở tăng quá cao.",
+     "compare": "Avoid autoPEEP or excessive airway pressures on mechanical ventilation."
+    },
+    {
+     "kind": "li",
+     "text": "Tối đa hóa liều lợi tiểu & thêm các chất bổ trợ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[1] Vòng lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[2] Thuốc lợi tiểu thiazide (đặc biệt là: metolazone liều cao)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[3] Thuốc ức chế SGLT2 cho suy tim (có thể tăng 25 mg/ngày empagliflozin).",
+     "compare": "[3] SGLT2 inhibitor for heart failure (may escalate 25 mg/day empagliflozin)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[4] Amiloride."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "[5] Acetazolamide."
+    },
+    {
+     "kind": "li",
+     "text": "Phương pháp điều trị cuối cùng:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Tăng tiết niệu (xem phần dưới đây)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Chọc tháo dịch ổ bụng và/hoặc chọc hút dịch màng phổi (nếu cổ trướng hoặc tràn dịch màng phổi gây triệu chứng).",
+     "compare": "Paracentesis and/or thoracentesis (if symptomatic ascites or pleural effusion)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lọc máu."
+    },
+    {
+     "kind": "s",
+     "anchor": "hyperdiuresis",
+     "text": "Lợi tiểu phối hợp nước muối ưu trương"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng lợi tiểu bao gồm sự kết hợp của nước muối ưu trương cộng với thuốc lợi tiểu quai."
+    },
+    {
+     "kind": "li",
+     "text": "Tăng bài niệu là một kỹ thuật gây tranh cãi, có thể được xem xét ở những bệnh nhân không có lựa chọn điều trị khác (ví dụ, những bệnh nhân cần lọc máu)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thảo luận thêm về hyperdiuresis ở đây.)",
+     "resources": [
+      [
+       "emcrit.org",
+       "https://emcrit.org/pulmcrit/pulmcrit-hyperdiuresis-using-hypertonic-saline-to-facilitate-diuresis/"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Người bệnh có thể cân nhắc lợi tiểu phối hợp nước muối ưu trương"
+    },
+    {
+     "kind": "li",
+     "text": "Xác định quá tải thể tích không đáp ứng với liệu pháp lợi tiểu tiêu chuẩn (nghĩa là tắc nghẽn dai dẳng và đáp ứng nước tiểu không đầy đủ với thuốc lợi tiểu)."
+    },
+    {
+     "kind": "li",
+     "text": "Không có tăng huyết áp cấp."
+    },
+    {
+     "kind": "li",
+     "text": "Không có tăng natri máu hoặc tăng clo máu."
+    },
+    {
+     "kind": "s",
+     "text": "Phác đồ lợi tiểu phối hợp nước muối ưu trương"
+    },
+    {
+     "kind": "li",
+     "text": "Truyền kết hợp 150 ml NaCl 3% cộng với một liều lớn furosemide đường tĩnh mạch (ví dụ: ~ 160-250 mg) trong một giờ. Lưu ý rằng dung dịch muối 3% an toàn cho việc truyền dịch ngoại vi.",
+     "compare": "Infuse a combination of 150 ml 3% NaCl plus a large dose of IV furosemide (e.g., ~160-250 mg) over an hour. Note that 3% saline is safe for peripheral infusion."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu có hiệu quả, có thể lặp lại điều này hai lần mỗi ngày cho đến khi đạt được mục tiêu khối lượng. (Ngoài ra, nếu bệnh nhân không đáp ứng, không cho thêm liều.)",
+     "compare": "If effective, may repeat this twice daily until volume goals are reached. (Alternatively, if the patient fails to respond, do not give additional doses.)"
+    },
+    {
+     "kind": "li",
+     "text": "Theo dõi điện giải và chức năng thận. Nếu xuất hiện tăng natri máu, nên ngừng dùng các liều tiếp theo. (28932357)",
+     "compare": "Follow electrolytes and renal function. (If hypernatremia occurs, further doses should be withheld). ( 28932357 )",
+     "pmids": [
+      "28932357"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Xử trí biến chứng trong quá trình dùng thuốc lợi tiểu",
+   "en": "management of complications arising during diuresis",
+   "anchor": "management_of_complications_arising_during_diuresis",
+   "rows": [
+    {
+     "kind": "s",
+     "anchor": "hypernatremia",
+     "text": "Tăng natri máu"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng natri máu do điều trị là phổ biến ở bệnh nhân ICU, đặc biệt là bệnh nhân trải qua bài niệu thể tích lớn (thuốc lợi tiểu vòng gây tăng natri máu)."
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí tình trạng này được mô tả thêm ở đây:",
+     "links": [
+      [
+       "hypernatremia",
+       "management_of_the_hypernatremic_patient_with_volume_overload"
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "metabolic_alkalosis",
+     "text": "Kiềm chuyển hóa"
+    },
+    {
+     "kind": "li",
+     "text": "Kiềm co thắt là phổ biến với lợi tiểu thể tích lớn. Điều này có thể là vấn đề, bởi vì kiềm chuyển hóa sẽ làm giảm hiệu quả của thuốc lợi tiểu quai. (9616263)",
+     "pmids": [
+      "9616263"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Kiềm co có thể phát triển trước khi bệnh nhân đạt đến thể tích tuần hoàn bình thường. Do đó, sự phát triển của kiềm co thắt không nên bị hiểu sai có nghĩa là bệnh nhân \"không thể chịu đựng\" lợi tiểu thêm."
+    },
+    {
+     "kind": "li",
+     "text": "Kiềm co kéo đòi hỏi phải điều trị tích cực, đặc biệt ở những bệnh nhân đang tiếp tục được lợi tiểu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Cố gắng tiếp tục lợi tiểu mà không chủ động kiểm soát kiềm thường sẽ làm nặng thêm tình trạng kiềm."
+    },
+    {
+     "kind": "s",
+     "text": "xử trí kiềm chuyển hóa"
+    },
+    {
+     "kind": "li",
+     "text": "[1] Hạ kali máu và hạ magiê máu có thể góp phần gây kiềm chuyển hóa, vì vậy những điều này nên được điều trị tích cực nếu có (tất nhiên, chúng cần được điều trị bất kể)."
+    },
+    {
+     "kind": "li",
+     "text": "[2] Đối với bệnh nhân quá tải thể tích liên tục, thêm thuốc lợi tiểu lãng phí bicarbonate:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Acetazolamide thường được coi là đại lý tiền tuyến.",
+     "links": [
+      [
+       "diurese",
+       "acetazolamide"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Amiloride cũng có thể giúp thúc đẩy lợi tiểu trong khi giảm mức bicarbonate.",
+     "links": [
+      [
+       "diurese",
+       "amiloride"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Liều lợi tiểu quai nên được giảm dần khi thích hợp (để tránh lợi tiểu quá mức).",
+     "compare": "Loop diuretic dosing should be down-titrated as appropriate (to avoid over-diuresis)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm về kiềm chuyển hóa:)",
+     "links": [
+      [
+       "metabolic-alkalosis",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "hypokalemia",
+     "text": "Hạ kali máu"
+    },
+    {
+     "kind": "li",
+     "text": "Lãng phí kali là do thuốc lợi tiểu quai, thiazide và acetazolamide. Do đó, bệnh nhân dùng phác đồ lợi tiểu kết hợp có thể dễ dàng bị hạ kali máu nặng."
+    },
+    {
+     "kind": "li",
+     "text": "Xử trí:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(a) Kali nên được nạp đầy tích cực. Điều này nên được thực hiện bằng đường uống nếu có thể, dựa trên mức thiếu hụt kali ước tính cũng như tổn thất kali dự đoán (do lợi tiểu liên tục). Nếu chức năng thận còn nguyên vẹn, lập kế hoạch nhiều liều kali đường ruột có thể là một chiến lược hữu ích để duy trì mức kali đầy đủ."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(b) Kiểm tra mức magiê và nạp đầy tích cực (thảo luận ở trên)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(c) Đối với hạ kali máu liên tục, có vấn đề, có thể xem xét sử dụng thuốc lợi tiểu tiết kiệm kali (ví dụ, amiloride)."
+    },
+    {
+     "kind": "li",
+     "text": "(Thêm về hạ kali máu ở đây.)",
+     "links": [
+      [
+       "hypokalemia",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "s",
+     "anchor": "rising_creatinine",
+     "text": "tăng creatinine"
+    },
+    {
+     "kind": "li",
+     "text": "Tăng creatinine sau khi bắt đầu lợi tiểu là một thách thức. Như với bất kỳ sự gia tăng creatinine nào trong ICU, điều này có chẩn đoán phân biệt rộng, ví dụ:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(1) Sốc giảm thể tích do lợi tiểu gây giảm tưới máu thận."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(2) Biến động creatinine ngẫu nhiên hàng ngày."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "(3) Tổn thương thận cấp tính do các loại thuốc khác hoặc nhiễm trùng huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Nếu tăng creatinine là đáng kể, thì nó nên được đánh giá tương tự như bất kỳ bệnh nhân nào khác bị tổn thương thận cấp tính (thêm về điều này ở đây).",
+     "links": [
+      [
+       "aki",
+       ""
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ít nhất, nên đánh giá lại huyết động (ví dụ: siêu âm để hình ảnh tim và đánh giá tắc nghẽn tĩnh mạch hệ thống)."
+    },
+    {
+     "kind": "li",
+     "text": "Quyết định có tạm ngừng thuốc lợi tiểu hay không cuối cùng phụ thuộc vào đánh giá lâm sàng. Sau đây là một số ví dụ.",
+     "compare": "Whether or not diuretics should be held is ultimately a clinical decision, for example:"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Nếu bệnh nhân vẫn còn nghẹt mạch, thì việc tiếp tục lợi tiểu có thể có lợi. Giảm nghẹt hệ thống cuối cùng sẽ giúp cải thiện chức năng thận. Một số bệnh nhân bị bệnh thận sung huyết sẽ có creatinine tăng nhẹ khi lợi tiểu, nhưng tình trạng này sẽ hồi phục khi tình trạng nghẹt mũi vẫn tiếp diễn. Tương tự như vậy, một số nghiên cứu về suy tim có tương quan với sự tăng creatinine nhỏ với kết quả tốt hơn (có lẽ vì điều này phản ánh những bệnh nhân đang được lợi tiểu hiệu quả). (20606118)",
+     "pmids": [
+      "20606118"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hãy nhớ rằng thuốc lợi tiểu không độc hại thận (với một số ngoại lệ đáng chú ý: triamterene, mannitol). Thuốc lợi tiểu thường sẽ gây suy thận chỉ khi chúng gây ra giảm thể tích máu dẫn đến giảm tưới máu."
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "text": "02662034 Sica DA, Gehr TW. Triamterene and the kidney. Nephron. 1989;51(4):454-61. doi: 10.1159/000185375 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/2662034/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1159/000185375"
+    ]
+   ]
+  },
+  {
+   "text": "04910836 Shear L, Ching S, Gabuzda GJ. Compartmentalization of ascites and edema in patients with hepatic cirrhosis. N Engl J Med. 1970 Jun 18;282(25):1391-6. doi: 10.1056/NEJM197006182822502 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/4910836/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJM197006182822502"
+    ]
+   ]
+  },
+  {
+   "text": "06589647 Favre L, Vallotton MB. Relationship of renal prostaglandins to three diuretics. Prostaglandins Leukot Med. 1984 Jun;14(3):313-9. doi: 10.1016/0262-1746(84)90115-x [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/6589647/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/0262-1746(84)90115-x"
+    ]
+   ]
+  },
+  {
+   "text": "08800113 Dormans TP, van Meyel JJ, Gerlag PG, Tan Y, Russel FG, Smits P. Diuretic efficacy of high dose furosemide in severe heart failure: bolus injection versus continuous infusion. J Am Coll Cardiol. 1996 Aug;28(2):376-82. doi: 10.1016/0735-1097(96)00161-1. [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/8800113/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/0735-1097(96)00161-1"
+    ]
+   ]
+  },
+  {
+   "text": "09616263 Loon NR, Wilcox CS. Mild metabolic alkalosis impairs the natriuretic response to bumetanide in normal human subjects. Clin Sci (Lond). 1998 Mar;94(3):287-92. doi: 10.1042/cs0940287 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/9616263/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1042/cs0940287"
+    ]
+   ]
+  },
+  {
+   "text": "14573734 Strom BL, Schinnar R, Apter AJ, Margolis DJ, Lautenbach E, Hennessy S, Bilker WB, Pettitt D. Absence of cross-reactivity between sulfonamide antibiotics and sulfonamide nonantibiotics. N Engl J Med. 2003 Oct 23;349(17):1628-35. doi: 10.1056/NEJMoa022963 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/14573734/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa022963"
+    ]
+   ]
+  },
+  {
+   "text": "16714767 National Heart, Lung, and Blood Institute Acute Respiratory Distress Syndrome (ARDS) Clinical Trials Network, Wiedemann HP, Wheeler AP, Bernard GR, Thompson BT, Hayden D, deBoisblanc B, Connors AF Jr, Hite RD, Harabin AL. Comparison of two fluid-management strategies in acute lung injury. N Engl J Med. 2006 Jun 15;354(24):2564-75. doi: 10.1056/NEJMoa062200 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/16714767/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa062200"
+    ]
+   ]
+  },
+  {
+   "text": "20606118 Testani JM, Chen J, McCauley BD, Kimmel SE, Shannon RP. Potential effects of aggressive decongestion during the treatment of decompensated heart failure on renal function and survival. Circulation. 2010 Jul 20;122(3):265-72. doi: 10.1161/CIRCULATIONAHA.109.933275 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/20606118/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1161/CIRCULATIONAHA.109.933275"
+    ]
+   ]
+  },
+  {
+   "text": "21393482 Grams ME, Estrella MM, Coresh J, Brower RG, Liu KD; National Heart, Lung, and Blood Institute Acute Respiratory Distress Syndrome Network. Fluid balance, diuretic use, and mortality in acute kidney injury. Clin J Am Soc Nephrol. 2011 May;6(5):966-73. doi: 10.2215/CJN.08781010 [PubMed]",
+   "links": [
+    [
+     "DOI",
+     "https://doi.org/10.2215/CJN.08781010"
+    ],
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21393482/"
+    ]
+   ]
+  },
+  {
+   "text": "23131078 Bart BA, Goldsmith SR, Lee KL, Givertz MM, O’Connor CM, Bull DA, Redfield MM, Deswal A, Rouleau JL, LeWinter MM, Ofili EO, Stevenson LW, Semigran MJ, Felker GM, Chen HH, Hernandez AF, Anstrom KJ, McNulty SE, Velazquez EJ, Ibarra JC, Mascette AM, Braunwald E; Heart Failure Clinical Research Network. Ultrafiltration in decompensated heart failure with cardiorenal syndrome. N Engl J Med. 2012 Dec 13;367(24):2296-304. doi: 10.1056/NEJMoa1210357. [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23131078/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMoa1210357"
+    ]
+   ]
+  },
+  {
+   "text": "23463403 Runyon BA; AASLD. Introduction to the revised American Association for the Study of Liver Diseases Practice Guideline management of adult patients with ascites due to cirrhosis 2012. Hepatology. 2013 Apr;57(4):1651-3. doi: 10.1002/hep.26359 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23463403/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/hep.26359"
+    ]
+   ]
+  },
+  {
+   "text": "23488823 Carta F, Supuran CT. Diuretics with carbonic anhydrase inhibitory action: a patent and literature review (2005 – 2013). Expert Opin Ther Pat. 2013;23(6):681-91. doi: 10.1517/13543776.2013.780598 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/23488823/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1517/13543776.2013.780598"
+    ]
+   ]
+  },
+  {
+   "text": "26519995 Costanzo MR, Negoianu D, Jaski BE, Bart BA, Heywood JT, Anand IS, Smelser JM, Kaneshige AM, Chomsky DB, Adler ED, Haas GJ, Watts JA, Nabut JL, Schollmeyer MP, Fonarow GC. Aquapheresis Versus Intravenous Diuretics and Hospitalizations for Heart Failure. JACC Heart Fail. 2016 Feb;4(2):95-105. doi: 10.1016/j.jchf.2015.08.005 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26519995/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jchf.2015.08.005"
+    ]
+   ]
+  },
+  {
+   "text": "26836730 Faisy C, Meziani F, Planquette B, Clavel M, Gacouin A, Bornstain C, Schneider F, Duguet A, Gibot S, Lerolle N, Ricard JD, Sanchez O, Djibre M, Ricome JL, Rabbat A, Heming N, Urien S, Esvan M, Katsahian S; DIABOLO Investigators. Effect of Acetazolamide vs Placebo on Duration of Invasive Mechanical Ventilation Among Patients With Chronic Obstructive Pulmonary Disease: A Randomized Clinical Trial. JAMA. 2016 Feb 2;315(5):480-8. doi: 10.1001/jama.2016.0019 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26836730/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1001/jama.2016.0019"
+    ]
+   ]
+  },
+  {
+   "text": "26948252 Bihari S, Holt AW, Prakash S, Bersten AD. Addition of indapamide to frusemide increases natriuresis and creatinine clearance, but not diuresis, in fluid overloaded ICU patients. J Crit Care. 2016 Jun;33:200-6. doi: 10.1016/j.jcrc.2016.01.017 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/26948252/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jcrc.2016.01.017"
+    ]
+   ]
+  },
+  {
+   "text": "28460782 Pande A. Renoprotection with indapamide, additional feature to look for. Indian Heart J. 2017 Mar-Apr;69(2):284-285. doi: 10.1016/j.ihj.2017.01.018 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28460782/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ihj.2017.01.018"
+    ]
+   ]
+  },
+  {
+   "text": "28703124 Wang S, Li J, Zhou X, Liu K, Zhang X, Meng Q, Shi R, Shi D, Chen X. Comparison between the effects of hydrochlorothiazide and indapamide on the kidney in hypertensive patients inadequately controlled with losartan. J Hum Hypertens. 2017 Dec;31(12):848-854. doi: 10.1038/jhh.2017.51 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28703124/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1038/jhh.2017.51"
+    ]
+   ]
+  },
+  {
+   "text": "29141174 Ellison DH, Felker GM. Diuretic Treatment in Heart Failure. N Engl J Med. 2017 Nov 16;377(20):1964-1975. doi: 10.1056/NEJMra1703100 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/29141174/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1056/NEJMra1703100"
+    ]
+   ]
+  },
+  {
+   "text": "30600580 Mullens W, Damman K, Harjola VP, Mebazaa A, Brunner-La Rocca HP, Martens P, Testani JM, Tang WHW, Orso F, Rossignol P, Metra M, Filippatos G, Seferovic PM, Ruschitzka F, Coats AJ. The use of diuretics in heart failure with congestion – a position statement from the Heart Failure Association of the European Society of Cardiology. Eur J Heart Fail. 2019 Feb;21(2):137-155. doi: 10.1002/ejhf.1369. [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30600580/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ejhf.1369"
+    ]
+   ]
+  },
+  {
+   "text": "30936153 Ellison DH. Clinical Pharmacology in Diuretic Use. Clin J Am Soc Nephrol. 2019 Aug 7;14(8):1248-1257. doi: 10.2215/CJN.09630818 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/30936153/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2215/CJN.09630818"
+    ]
+   ]
+  },
+  {
+   "text": "32164892 Felker GM, Ellison DH, Mullens W, Cox ZL, Testani JM. Diuretic Therapy for Patients With Heart Failure: JACC State-of-the-Art Review. J Am Coll Cardiol. 2020 Mar 17;75(10):1178-1195. doi: 10.1016/j.jacc.2019.12.059 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32164892/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jacc.2019.12.059"
+    ]
+   ]
+  },
+  {
+   "text": "33234024 Sun Q, Sever P. Amiloride: A review. J Renin Angiotensin Aldosterone Syst. 2020 Oct-Dec;21(4):1470320320975893. doi: 10.1177/1470320320975893 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/33234024/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1177/1470320320975893"
+    ]
+   ]
+  },
+  {
+   "text": "34654997 Severino P, D’Amato A, Prosperi S, Costi B, Angotti D, Birtolo LI, Chimenti C, Lavalle C, Maestrini V, Mancone M, Fedele F. Sodium-glucose cotransporter 2 inhibitors and heart failure: the best timing for the right patient. Heart Fail Rev. 2023 May;28(3):709-721. doi: 10.1007/s10741-021-10170-1 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34654997/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s10741-021-10170-1"
+    ]
+   ]
+  },
+  {
+   "text": "34979145 Giaccari A, Pontremoli R, Perrone Filardi P. SGLT2 inhibitors for treatment of heart failure in patients with and without type 2 diabetes: A practical approach for routine clinical practice. Int J Cardiol. 2022 Mar 15;351:66-70. doi: 10.1016/j.ijcard.2021.12.050 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34979145/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.ijcard.2021.12.050"
+    ]
+   ]
+  },
+  {
+   "text": "35190215 Novak JE, Ellison DH. Diuretics in States of Volume Overload: Core Curriculum 2022. Am J Kidney Dis. 2022 Aug;80(2):264-276. doi: 10.1053/j.ajkd.2021.09.029 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35190215/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1053/j.ajkd.2021.09.029"
+    ]
+   ]
+  },
+  {
+   "text": "35614905 Bell R, Mandalia R. Diuretics and the kidney. BJA Educ. 2022 Jun;22(6):216-223. doi: 10.1016/j.bjae.2022.02.003. Epub 2022 Apr 20. Erratum in: BJA Educ. 2022 Nov;22(11):449. doi: 10.1016/j.bjae.2022.06.001 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35614905/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.bjae.2022.02.003"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.bjae.2022.06.001"
+    ]
+   ]
+  },
+  {
+   "text": "35678922 Koufakis T, Mustafa OG, Ajjan RA, Garcia-Moll X, Zebekakis P, Dimitriadis G, Kotsa K. From Skepticism to Hope: The Evolving Concept of the Initiation and Use of Sodium-Glucose Cotransporter 2 Inhibitors in Hospitalized Patients. Drugs. 2022 Jun;82(9):949-955. doi: 10.1007/s40265-022-01730-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35678922/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s40265-022-01730-2"
+    ]
+   ]
+  },
+  {
+   "text": "35801339 Khunti K, Aroda VR, Bhatt DL, Bozkurt B, Buse JB, Heerspink HL, Inzucchi SE, Lam CSP, Marx N, McMurray JJV, Solomon SD, Kosiborod MN. Re-examining the widespread policy of stopping sodium-glucose cotransporter-2 inhibitors during acute illness: A perspective based on the updated evidence. Diabetes Obes Metab. 2022 Nov;24(11):2071-2080. doi: 10.1111/dom.14805 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35801339/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1111/dom.14805"
+    ]
+   ]
+  },
+  {
+   "text": "36004699 Ferreira JP, Pimenta J, Moura B, Aguiar C, Franco F. Use of sodium glucose co-transporter 2 inhibitors in acute heart failure: a practical guidance. ESC Heart Fail. 2022 Dec;9(6):4344-4347. doi: 10.1002/ehf2.14090 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36004699/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1002/ehf2.14090"
+    ]
+   ]
+  },
+  {
+   "text": "36455120 Dhatariya K. Initiation and Continuation of Sodium-Glucose Cotransporter 2 Inhibitors in Hospital Inpatients: Ready for Prime Time? Diabetes Care. 2022 Dec 1;45(12):2806-2807. doi: 10.2337/dci22-0039 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36455120/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2337/dci22-0039"
+    ]
+   ]
+  },
+  {
+   "text": "Irwin, R. S., & Lilly, C. M. (2023). Irwin and Rippe’s intensive care medicine. LWW.",
+   "links": []
+  },
+  {
+   "text": "36630939 Reis T, Ronco F, Ostermann M. Diuretics and Ultrafiltration in Heart Failure. Cardiorenal Med. 2023;13(1):56-65. doi: 10.1159/000529068 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36630939/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1159/000529068"
+    ]
+   ]
+  },
+  {
+   "text": "37074565 Khan J, Graham FJ, Masini G, Iaconelli A, Friday JM, Lang CC, Pellicori P. Congestion and Use of Diuretics in Heart Failure and Cardiomyopathies: a Practical Guide. Curr Cardiol Rep. 2023 May;25(5):411-420. doi: 10.1007/s11886-023-01865-y. Epub 2023 Apr 19. Erratum in: Curr Cardiol Rep. 2023 May;25(5):421. doi: 10.1007/s11886-023-01887-6 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37074565/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11886-023-01865-y"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11886-023-01887-6"
+    ]
+   ]
+  },
+  {
+   "text": "37102974 Kazory A. Combination Diuretic Therapy to Counter Renal Sodium Avidity in Acute Heart Failure: Trials and Tribulations. Clin J Am Soc Nephrol. 2023 Oct 1;18(10):1372-1381. doi: 10.2215/CJN.0000000000000188 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37102974/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.2215/CJN.0000000000000188"
+    ]
+   ]
+  },
+  {
+   "text": "37125324 Monzo L, Ferrari I, Cicogna F, Tota C, Cice G, Girerd N, Calò L. Sodium-glucose co-transporter 2 inhibitors in heart failure: an updated evidence-based practical guidance for clinicians. Eur Heart J Suppl. 2023 Apr 26;25(Suppl C):C309-C315. doi: 10.1093/eurheartjsupp/suad055 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37125324/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1093/eurheartjsupp/suad055"
+    ]
+   ]
+  },
+  {
+   "text": "37194077 Mårtensson J, Cutuli SL, Osawa EA, Yanase F, Toh L, Cioccari L, Luethi N, Maeda A, Bellomo R. Sodium glucose co-transporter-2 inhibitors in intensive care unit patients with type 2 diabetes: a pilot case control study. Crit Care. 2023 May 16;27(1):189. doi: 10.1186/s13054-023-04481-y [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37194077/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1186/s13054-023-04481-y"
+    ]
+   ]
+  },
+  {
+   "text": "37675009 Escudero VJ, Mercadal J, Molina-Andújar A, Piñeiro GJ, Cucchiari D, Jacas A, Carramiñana A, Poch E. New Insights Into Diuretic Use to Treat Congestion in the ICU: Beyond Furosemide. Front Nephrol. 2022 Jul 8;2:879766. doi: 10.3389/fneph.2022.879766 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37675009/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3389/fneph.2022.879766"
+    ]
+   ]
+  },
+  {
+   "text": "38204501 Wilson BJ, Bates D. Diuretic Strategies in Acute Decompensated Heart Failure: A Narrative Review. Can J Hosp Pharm. 2024 Jan 10;77(1):e3323. doi: 10.4212/cjhp.3323 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38204501/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.4212/cjhp.3323"
+    ]
+   ]
+  },
+  {
+   "text": "38240883 Cuthbert JJ, Clark AL. Diuretic Treatment in Patients with Heart Failure: Current Evidence and Future Directions – Part I: Loop Diuretics. Curr Heart Fail Rep. 2024 Apr;21(2):101-114. doi: 10.1007/s11897-024-00643-3 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38240883/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11897-024-00643-3"
+    ]
+   ]
+  },
+  {
+   "text": "38300391 J J C, J G F C, A L C. Diuretic Treatment in Patients with Heart Failure: Current Evidence and Future Directions-Part II: Combination Therapy. Curr Heart Fail Rep. 2024 Apr;21(2):115-130. doi: 10.1007/s11897-024-00644-2 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38300391/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11897-024-00644-2"
+    ]
+   ]
+  },
+  {
+   "text": "38542096 Stachteas P, Nasoufidou A, Patoulias D, Karakasis P, Karagiannidis E, Mourtzos MA, Samaras A, Apostolidou X, Fragakis N. The Role of Sodium-Glucose Co-Transporter-2 Inhibitors on Diuretic Resistance in Heart Failure. Int J Mol Sci. 2024 Mar 8;25(6):3122. doi: 10.3390/ijms25063122 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38542096/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.3390/ijms25063122"
+    ]
+   ]
+  },
+  {
+   "text": "38589570 Trullàs JC, Casado J, Cobo-Marcos M, Formiga F, Morales-Rull JL, Núñez J, Manzano L. Combinational Diuretics in Heart Failure. Curr Heart Fail Rep. 2024 Apr 9. doi: 10.1007/s11897-024-00659-9 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38589570/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s11897-024-00659-9"
+    ]
+   ]
+  },
+  {
+   "text": "38695931 Ostermann M, Awdishu L, Legrand M. Using diuretic therapy in the critically ill patient. Intensive Care Med. 2024 May 2. doi: 10.1007/s00134-024-07441-4 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38695931/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1007/s00134-024-07441-4"
+    ]
+   ]
+  },
+  {
+   "text": "40221314 Coppola S, Chiumello D, Adnan A, Pozzi T, Forni LG, Gattinoni L. Diuretics in critically ill patients: a narrative review of their mechanisms and applications. Br J Anaesth. 2025 Jun;134(6):1638-1647. doi: 10.1016/j.bja.2025.02.032 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/40221314/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.bja.2025.02.032"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36027559",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36027559/"
+    ]
+   ]
+  },
+  {
+   "text": "36122055 Rees JH. Management of Immune Effector Cell-Associated Neurotoxicity Syndrome (ICANS). 2022 Feb 7. In: Kröger N, Gribben J, Chabannon C, Yakoub-Agha I, Einsele H, editors. The EBMT/EHA CAR-T Cell Handbook [Internet]. Cham (CH): Springer; 2022. Chapter 27 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36122055/"
+    ]
+   ]
+  },
+  {
+   "text": "32503897 Neill L, Rees J, Roddie C. Neurotoxicity-CAR T-cell therapy: what the neurologist needs to know. Pract Neurol. 2020 Aug;20(4):285-293. doi: 10.1136/practneurol-2020-002550 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32503897/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1136/practneurol-2020-002550"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35228754",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35228754/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36074663",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36074663/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 34302745",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/34302745/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36351458",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36351458/"
+    ]
+   ]
+  },
+  {
+   "text": "37140514 Desai AS, Lam CSP, McMurray JJV, Redfield MM. How to Manage Heart Failure With Preserved Ejection Fraction: Practical Guidance for Clinicians. JACC Heart Fail. 2023 Jun;11(6):619-636. doi: 10.1016/j.jchf.2023.03.011 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/37140514/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1016/j.jchf.2023.03.011"
+    ]
+   ]
+  },
+  {
+   "text": "nature.com · s41591 021 01659 1",
+   "links": [
+    [
+     "nature.com",
+     "https://www.nature.com/articles/s41591-021-01659-1"
+    ]
+   ]
+  },
+  {
+   "text": "ahajournals.org · CIRCULATIONAHA.122.059038",
+   "links": [
+    [
+     "ahajournals.org",
+     "https://www.ahajournals.org/doi/10.1161/CIRCULATIONAHA.122.059038"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 32019783",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/32019783/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36396331",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36396331/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 36656532",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36656532/"
+    ]
+   ]
+  },
+  {
+   "text": "36974717 Warren AM, Grossmann M, Christ-Crain M, Russell N. Syndrome of Inappropriate Antidiuresis: From Pathophysiology to Management. Endocr Rev. 2023 Sep 15;44(5):819-861. doi: 10.1210/endrev/bnad010 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/36974717/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1210/endrev/bnad010"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 7338572",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/7338572/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 21366472",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/21366472/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 39127954",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/39127954/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 27984823",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/27984823/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 38864970",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/38864970/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 35766022",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35766022/"
+    ]
+   ]
+  },
+  {
+   "text": "PMID 28932357",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28932357/"
+    ]
+   ]
+  }
+ ]
+}

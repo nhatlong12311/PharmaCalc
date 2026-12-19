@@ -18,13 +18,37 @@ APK chạy ngoại tuyến. Chọn **Đồng bộ qua trình duyệt** rồi ch�
 
 [Xem báo cáo đối chiếu công thức với 5 sổ tay](KIEM-TRA-CONG-THUC.md) để kiểm tra từng ví dụ, các điểm chưa rõ và danh sách biểu mẫu đã thử.
 
+## Bộ công cụ học ICU
+
+Chọn **Sổ tay ICU → Bộ công cụ học ICU** để mở ICU Lab tiếng Việt. Thử thay đổi một thông số trong ca làm quen hoặc vào **Thư viện ca** để chọn một trong 86 tình huống. Mục **Sổ tay ICU** bên trong phòng mô phỏng có 30 chương học và liên kết tới các ca ở chương 26–29.
+
+- [Hướng dẫn và cách kiểm tra bản tích hợp](docs/icu-lab/README.md)
+- [ICU Lab tiếng Việt chạy độc lập](docs/icu-lab/ICU-Lab-Viet.html) · Tải tệp rồi mở trong trình duyệt.
+- [Giáo trình ICU](docs/icu-lab/ICU-tieng-Viet.pdf) · [86 ca và phân tích](docs/icu-lab/86-ca-mo-phong-ICU.pdf)
+
+Các ca và mô hình sinh lý được giản lược để tự học, chưa được thẩm định lâm sàng. Không dùng các giá trị mô phỏng để đặt máy, kê đơn hoặc điều trị.
+
+### Tra cứu IBCC bằng tiếng Việt
+
+[Đọc 427 mục IBCC trên GitHub](docs/icu-lab/ibcc-doc/README.md) · [Nhiễm toan ceton](docs/icu-lab/ibcc-doc/dka.md) · [Sốc và thuốc vận mạch](docs/icu-lab/ibcc-doc/shock.md) · [Đánh giá nhịp tim chậm](docs/icu-lab/ibcc-doc/bradycardia.md)
+
+Vào **Sổ tay ICU → Bộ công cụ học ICU → IBCC**. Trong lúc đọc, đồng hồ mô phỏng tạm dừng. Để tra nhanh từ ngoài phòng mô phỏng, chọn **Sổ tay ICU → Tra cứu IBCC**, hoặc mở bản PharmaCalc đã cập nhật với đuôi `#ibcc`.
+
+- Chọn chuyên khoa hoặc gõ tên bệnh, thuốc hay chữ viết tắt. Ví dụ, thử `soc nhiem khuan`, `DKA` hay `vancomycin`.
+- Chọn **Tìm toàn văn** để rà các đoạn trong sách. Mở kết quả để đến đoạn khớp đầu tiên. **Tìm trong chương** liệt kê các đoạn còn lại. Mỗi chương hiển thị liên tục. Chọn tiêu đề phần để chuyển nhanh hoặc chọn **Đầu chương** để đọc từ đầu. Ghi nhớ nhanh nằm cuối chương.
+- Bản web và [tệp PharmaDesk.html](dist/PharmaDesk.html) nhúng nội dung đọc ngoại tuyến. Tải tệp HTML về máy rồi mở bằng trình duyệt. Nội dung tiếng Việt và danh mục tài liệu tham khảo có sẵn ngoại tuyến. Hình gốc, video, âm thanh, bảng tính và liên kết đến các bài báo cần mạng.
+
+Nguồn [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/), Josh Farkas, EMCrit, © Farkas Medical LLC. Thư viện gồm 427 mục tra cứu, tương ứng 280 trang nguồn. Một chương có thể xuất hiện ở nhiều chuyên khoa. Ghi nhớ nhanh do PharmaCalc biên soạn. Phần dịch máy chưa được thẩm định lâm sàng và có thể sai thuật ngữ hoặc đảo nghĩa. Luôn đối chiếu bản gốc và quy trình tại cơ sở, đặc biệt trước khi dùng thông tin về thuốc.
+
+[Phạm vi bản dịch và gói cập nhật web IBCC](docs/icu-lab/ibcc-kiem-tra.md) · Tệp cập nhật dành cho trang PharmaCalc chính thức. Việc gộp mã vào GitHub không tự thay đổi trang đang chạy.
+
 ## Mở ứng dụng
 
 [Mở PharmaDesk trên web](https://pharmacalc.bountifulhornbill2.chatgpt.site/) để tra cứu Anh – Việt và dùng tất cả công cụ trên cùng một trang công khai. Không cần tài khoản hay mã kích hoạt. Đường dẫn thư viện cũ tự chuyển về trang này.
 
 Nếu chỉ thấy 8 thuốc DailyMed hoặc thông báo chưa mở được thư viện, hãy mở [PharmaCalc trên portfolio](https://long-pharmadesk.vercel.app/pharmacalc/) hoặc [bản đầy đủ kèm các chuyên luận](https://long-pharmadesk.vercel.app/pharmacalc/day-du.html). Bản đầy đủ tải khoảng 22 MB trong lần mở đầu. Không cần xóa dữ liệu trình duyệt.
 
-- **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Tra thuốc cục bộ và các công cụ tính vẫn dùng được ngoại tuyến từ lần mở đầu. APK không yêu cầu quyền Internet. OpenEvidence và PubMed mở bằng trình duyệt ngoài.
+- **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Tra thuốc cục bộ và các công cụ tính vẫn dùng được ngoại tuyến từ lần mở đầu. APK không yêu cầu quyền Internet. OpenEvidence, PubMed và liên kết nguồn IBCC mở bằng trình duyệt ngoài.
 - **Web** · Giải nén `PharmaDesk-web.zip` và đặt các tệp cùng thư mục trên máy chủ HTTPS. `index.html` nằm ngay ở thư mục gốc của gói.
 - Có thể mở `dist/PharmaDesk.html` trong trình duyệt cho phép chạy JavaScript từ tệp cục bộ. Tất cả mã, phông chữ, hình minh họa đều được nhúng sẵn.
 - Trong Safari trên iPhone, chọn Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn ⋮ → Thêm vào màn hình chính.
