@@ -6,6 +6,8 @@ Muốn dùng riêng, tải [ICU-Lab-Viet.html](ICU-Lab-Viet.html) rồi mở tro
 
 ## Tự học
 
+30 chương có 369 mục. Trong đó, 283 mục học và đọc có thêm câu hỏi **Thử áp dụng** kèm lời giải. 86 ca mô phỏng có 258 câu hỏi hướng dẫn, tổng cộng 541 câu trắc nghiệm. Các bài còn có bảng, ví dụ tính toán, liên kết học tiếp và nguồn đối chiếu. Trong chương 24 và 25, mở đáp án hoặc gợi ý thảo luận để xem phần phân tích. Ở chương 26–29, mở **Xem phân tích ca** để đọc diễn biến mẫu.
+
 | Phòng | Mã ca | Nội dung thực hành |
 | --- | --- | --- |
 | Máy thở | M01–M20 | Thể tích, áp lực, PEEP, nhịp tự thở, dạng sóng và vòng lặp |
@@ -13,10 +15,23 @@ Muốn dùng riêng, tải [ICU-Lab-Viet.html](ICU-Lab-Viet.html) rồi mở tro
 | ECMO | E01–E30 | VV, VA, cấu hình lai, khí quét, tốc độ bơm và phân bố dòng |
 | Impella | I01–I16 | CP, 5.5, RP, ECMELLA, mức hỗ trợ và báo hút |
 
-1. Chọn **Thư viện ca**, tìm E03 rồi chọn **Có hướng dẫn** để trả lời ba câu hỏi hoặc **Tự thực hành** để mở bảng điều chỉnh ngay.
+1. Chọn **Thư viện ca**, tìm E03 rồi chọn **Có hướng dẫn** để trả lời ba câu hỏi trước khi vào ca. Với **Làm theo mẫu**, chọn **Áp dụng bước này** để thực hiện lần lượt từng thao tác. Chọn **Tự thao tác** để rời hướng dẫn mà vẫn giữ diễn biến. Chọn **Tự thực hành** ở đầu ca để tự điều chỉnh ngay.
 2. Thay đổi lưu lượng khí quét trong mô hình. Quan sát PaCO₂, pH và SpO₂ trong phần **Đáp ứng mô phỏng**. Chọn **Xem đồ thị** để xem xu hướng.
 3. Dùng **Bàn giao**, **Can thiệp**, **Nhật ký** và **Tổng kết** để đối chiếu mục tiêu với diễn biến. Trình duyệt hỗ trợ tải tệp có thể xuất CSV.
 4. Đọc thêm trong **Sổ tay ICU** của phòng mô phỏng. Sổ tay có 369 mục thuộc 30 chương. Ở chương 26–29, chọn **Thực hành tiếng Việt** để chuyển tới ca tương ứng.
+
+## Theo dõi tại giường
+
+**Bedside Monitor** mở sẵn dưới dạng sóng. Trên điện thoại, nhấn **Tại giường** để đến bảng. Bấm từng ô để xem ý nghĩa, đơn vị và mức thay đổi từ đầu ca. Ba biểu đồ nhỏ dùng thang tự điều chỉnh và hiển thị tối đa 60 giây gần nhất. Chạm biểu đồ để mở màn hình xu hướng. Chuông tắt mặc định, chọn **Bật âm** nếu cần. Cảnh báo trên màn hình luôn hoạt động.
+
+| Phòng | Số ô | Nội dung |
+| --- | ---: | --- |
+| Máy thở | 28 | Sinh hiệu, khí máu, Crs, Raw, Vₜ/kg, rò khí, áp lực, thể tích, nhịp thở và thông khí phút |
+| Thông tim phải | 19 | Áp lực, lưu lượng, oxy, PAPi, CPO, SVR và PVR. Có thể xem riêng RA, RV, PA, PCWP hoặc cả bốn sóng |
+| ECMO | 30 | Người bệnh, khí máu, huyết học, áp lực trước và sau màng, dòng trả động mạch và tĩnh mạch |
+| Impella | 20 | Huyết động, huyết học, tưới máu chi, dòng điện động cơ, áp lực và lưu lượng dịch bảo vệ |
+
+Khi tạm dừng, thay đổi cài đặt có thể làm đổi ngay các đại lượng tính trực tiếp. Những chỉ số có thời gian đáp ứng như khí máu sẽ tiếp tục thay đổi khi đồng hồ chạy lại. Điểm mục tiêu là tỷ lệ tiêu chí của ca đang đạt. **Tổng kết** có bảng mẫu khi bắt đầu và sau thao tác cuối 10 giây, 60 giây. Dữ liệu của lượt bạn thực hiện nằm trong **Thay đổi của người bệnh** và **Nhật ký thao tác**.
 
 ## Đọc IBCC trong PharmaCalc
 
@@ -46,7 +61,7 @@ Dữ liệu tiếng Việt được dịch máy cục bộ bằng [VinAI Transla
 
 - Khi ra khỏi bộ công cụ, phiên đang chạy và nhật ký sẽ kết thúc. Chỉ mã bài đã học và mã ca đã xem tổng kết được lưu trên thiết bị nếu trình duyệt cho phép. Tiến độ này độc lập với đồng bộ ghim và lịch sử tính của PharmaCalc.
 - Bản web và bản HTML nhúng toàn bộ bộ công cụ. Các PDF dùng để đọc riêng. Android lấy nội dung từ bản HTML trong quy trình đóng gói hiện có. Việc mở liên kết ngoài và tải CSV phụ thuộc trình duyệt hoặc WebView.
-- Bản biên soạn độc lập theo tài liệu học tập và [các phòng mô phỏng của PulmCritCare](https://www.pulmcritcare.com/topics/simulators). Phần tiếng Việt tóm lược bài học. Các mô hình, dạng sóng và thời gian đáp ứng là minh họa và có thể khác trang gốc.
+- Bản biên soạn độc lập theo tài liệu học tập và [các phòng mô phỏng của PulmCritCare](https://www.pulmcritcare.com/topics/simulators). Nội dung tiếng Việt gồm phần tổng quan, phân tích và bài tập biên soạn theo các trang công khai. Hình ảnh, video, câu hỏi gốc và toàn văn các bài báo bên ngoài có thể cần mở qua liên kết nguồn. Các thao tác khả dụng phụ thuộc từng ca. Các mô hình, dạng sóng và thời gian đáp ứng là minh họa và có thể khác trang gốc.
 - Công cụ chưa được thẩm định lâm sàng. Chỉ dùng tình huống giả lập. Không dựa vào kết quả để cài thiết bị, kê đơn hoặc điều trị người bệnh thật.
 
 ## Kiểm tra khi cập nhật
@@ -60,4 +75,4 @@ npm run build:sync
 npm test
 ```
 
-`src/icu/LearningLab.jsx` nạp trực tiếp tệp HTML ở đây vào khung cách ly khi mở bộ công cụ. Tệp HTML là nguồn dùng chung cho các bản đóng gói. Kiểm tra lại cả `dist/index.html` và `dist/PharmaDesk.html`, gồm việc tìm ca E03, mở M01 từ sổ tay, lưu dấu đã học rồi quay lại công cụ tính. Bài kiểm thử `tests/icu-learning.test.js` kiểm tra liên kết giữa ca và bài đọc, các câu hỏi, dữ liệu của bốn mô hình và đáp ứng sau chỉnh khí quét.
+`src/icu/LearningLab.jsx` nạp trực tiếp tệp HTML ở đây vào khung cách ly khi mở bộ công cụ. Tệp HTML là nguồn dùng chung cho các bản đóng gói. Kiểm tra lại cả `dist/index.html` và `dist/PharmaDesk.html`, gồm việc tìm ca E03, mở M01 từ sổ tay, lưu dấu đã học rồi quay lại công cụ tính. Bài kiểm thử `tests/icu-learning.test.js` kiểm tra liên kết giữa ca và bài đọc, các câu hỏi, các chỉ số tại giường, đáp ứng tức thời và theo thời gian, cùng diễn biến mẫu của cả 86 ca.
