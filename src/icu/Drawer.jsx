@@ -2,15 +2,23 @@ import {PinToggle} from '../Pins.jsx';
 import {t} from '../i18n/translate.js';
 import {useLayoutEffect, useRef, useState} from 'react';
 import {Activity,ArrowLeft,BookOpen,Brain,ClipboardList,ListChecks,ShieldCheck,Stethoscope,ChevronDown,ChevronRight,ClipboardCheck,Droplets,FlaskConical,HeartPulse,Pill,Search,SquareFunction,Syringe,Weight,X} from 'lucide-react';
-import {handbookGroups,matchesText,searchGroups} from './catalog.js';
+import {handbookGroups,matchesText,searchGroups as searchTools} from './catalog.js';
 import {scoreGroups} from './scores/index.js';
 import {useModal} from '../parts.jsx';
 import {IcuCalculator,Source} from './Calculator.jsx';
+import {Academy,AcademyLink} from './academy/Academy.jsx';
+import {showStudyLink} from './academy/model.js';
 
 const icons={
   renal:Weight,infusion:Syringe,pk:Pill,crrt:Droplets,electro:FlaskConical,cardio:HeartPulse,nutrition:SquareFunction,rounds:ClipboardCheck,
   daily:ListChecks,neuro:Brain,organs:Activity,vascular:HeartPulse,prevention:ShieldCheck,situations:Stethoscope,review:BookOpen
 };
+// The course counts as one drawer shortcut, independent of the pin and score registries.
+function searchGroups(query,scope,translate){
+  const groups=searchTools(query,scope,translate);
+  if(scope===scoreGroups||!showStudyLink(query))return groups;
+  return [{key:'academy',items:[{id:'academy'}]},...groups];
+}
 function Reference({item,query}){
   const [checked,setChecked]=useState([]);
   const rows=item.table?.slice(1)??[];
@@ -37,6 +45,8 @@ function Reference({item,query}){
 export function Drawer({onClose,tool,choose,category,pins,...props}){
   const ref=useRef(null),body=useRef(null),main=useRef(null);
   const [query,setQuery]=useState(''),[current,setCurrent]=useState(category||null);
+  const [studying,setStudying]=useState(false);
+  const studyBack=useRef(null),studyTrigger=useRef(null);
   const [more,setMore]=useState(false);
   const [scores,setScores]=useState(!!tool?.score||category==='scores');
   const searching=!!query.trim();
@@ -52,10 +62,14 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
   }
   function back(){
     if(tool)choose(null);
+    else if(studying)studyBack.current?.();
     else if(scores)browseScores(false);
     else onClose();
   }
   useModal(ref);
+  useLayoutEffect(()=>{
+    if(!studying&&studyTrigger.current)studyTrigger.current.focus({preventScroll:true});
+  },[studying]);
 
   useLayoutEffect(()=>{
     if(body.current)body.current.scrollTop=tool?0:lastPosition.current;
@@ -66,18 +80,26 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
       onClick={e=>{if(e.target===ref.current)onClose()}}>
     <div className="drawer-in">
       <div className="drawer-top">
+        {!studying&&<>
         {tool||scores?<button className="icon-btn" aria-label={tool&&scores?'Trở lại danh sách thang điểm':'Trở lại sổ tay'} onClick={back}><ArrowLeft size={21}/></button>:<span className="tile"><BookOpen size={21}/></span>}
         <h2 id="drawer-title" ref={main} tabIndex="-1">{scores?'Thang điểm lâm sàng':'Sổ tay ICU'}</h2>
         {tool&&<PinToggle id={tool.id} pins={pins}/>}
         <button className="icon-btn" aria-label="Đóng sổ tay" onClick={onClose}><X size={22}/></button>
+        </>}
       </div>
-      <div className="drawer-content" ref={body}>
+      {studying&&<Academy backRef={studyBack} onReturn={()=>setStudying(false)} onClose={onClose} initial={query}/>}
+      <div className="drawer-content" ref={body} hidden={studying}>
       {tool?(tool.fields?<IcuCalculator key={tool.id} calc={tool} {...props}/>:<Reference key={tool.id} item={tool} query={query}/>):<>
         <div className="drawer-search"><Search size={19}/><input type="search" value={query} placeholder={scores?'Tìm thang điểm, bệnh cảnh…':'Tìm công thức, thuốc, thang điểm…'} aria-label={scores?'Tìm thang điểm':'Tìm trong sổ tay'} onChange={e=>setQuery(e.target.value)}/></div>
         {scores&&!searching&&<p className="drawer-count">Chọn nhóm để chấm điểm hoặc tra cứu. Cần đối chiếu phiếu gốc trước khi dùng tại khoa.</p>}
         {searching&&<p className="drawer-count" role="status">{filtered.reduce((n,g)=>n+g.items.length,0)} kết quả</p>}
         <div className="categories">
           {filtered.map(({key,title,items})=>{
+            if(key==='academy')return <AcademyLink key={key} query={query} onOpen={event=>{
+              studyTrigger.current=event.currentTarget;
+              lastPosition.current=body.current.scrollTop;
+              setStudying(true);
+            }}/>;
             const Icon=icons[key], expanded=searching||current===key;
             if(key==='crrt'||key==='rounds'||key==='daily')return <div className="shortcuts" key={key}>
               <button data-tool={items[0].id} className={'shortcut shortcut-'+key} onClick={()=>open(items[0])}>

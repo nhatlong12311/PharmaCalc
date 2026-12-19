@@ -1,0 +1,442 @@
+{
+  "1": {
+    "title": "Đọc ba cột cạnh nhau khi đổi bơm",
+    "scenario": [
+      "Ca độc lập. Người lớn 60 kg, nhịp đều. Dữ liệu lúc 07 giờ và 07 giờ 30 được đo bằng cùng phương pháp.",
+      {
+        "table": [
+          [
+            "Dữ kiện",
+            "07 giờ",
+            "07 giờ 30"
+          ],
+          [
+            "HA / CVP (mmHg)",
+            "90/45 và 6",
+            "108/54 và 15"
+          ],
+          [
+            "Norepinephrine tính theo base",
+            "4 mg trong 250 mL",
+            "8 mg trong 250 mL"
+          ],
+          [
+            "Tốc độ hiển thị",
+            "18 mL/giờ",
+            "18 mL/giờ"
+          ],
+          [
+            "CRT / nhịp",
+            "3 giây / 90",
+            "5 giây / 110"
+          ]
+        ]
+      }
+    ],
+    "tasks": [
+      [
+        "Chênh áp toàn thân tăng được bao nhiêu?",
+        "Hai MAP ước tính là 60 và 72 mmHg. Trừ CVP được 54 và 57 mmHg. MAP tăng 12 nhưng chênh chỉ tăng 3. Chưa biết dòng máu nếu thiếu CO. Xác minh tình trạng tưới máu và chất lượng tín hiệu ngay."
+      ],
+      [
+        "Cùng tốc độ bơm có đồng nghĩa với cùng liều?",
+        "16 rồi 32 µg/mL. Lượng danh nghĩa bằng nồng độ × mL/giờ ÷ 60, tương ứng 4,8 rồi 9,6 µg/phút. Chia cho 60 kg được 0,08 rồi 0,16 µg/kg/phút. Đây là phép kiểm ngược cho ca giả định. Xác nhận đơn vị base hay muối, thể tích cuối, cài đặt, dây và y lệnh trước khi giải thích thay đổi."
+      ],
+      [
+        "Nói một câu giao ban khi chưa có CO.",
+        "“MAP ước tính đã lên 72, nhưng CRT dài thêm hai giây khi liều tính từ túi và bơm tăng gấp đôi. Xin đánh giá ngay tưới máu và dòng máu. Tôi sẽ kiểm độc lập lần đổi túi với điều dưỡng và xác nhận đích đã thống nhất.”"
+      ]
+    ],
+    "discussion": "Phân biệt đích huyết áp ban đầu trong hướng dẫn với lý do duy trì một đích cao hơn sau hồi sức. Xem nghiên cứu về hai chiến lược ở mục Y văn của bài.",
+    "refs": [
+      "ne",
+      "ssc",
+      "sp",
+      "opt"
+    ]
+  },
+  "2": {
+    "title": "Phân suất tống máu và lưu lượng máu đi ra trước",
+    "scenario": [
+      "Hai kết quả mô phỏng, BSA 1,75 m², nhịp 120 lần/phút. Giả định chưa có luồng thông hoặc hở van đáng kể.",
+      {
+        "table": [
+          [
+            "Đại lượng",
+            "A",
+            "B"
+          ],
+          [
+            "Thể tích cuối tâm trương",
+            "70 mL",
+            "140 mL"
+          ],
+          [
+            "Thể tích cuối tâm thu",
+            "35 mL",
+            "70 mL"
+          ],
+          [
+            "MAP / CVP",
+            "70 / 10 mmHg",
+            "70 / 10 mmHg"
+          ]
+        ]
+      }
+    ],
+    "tasks": [
+      [
+        "Nếu cùng EF 50%, CI có giống nhau?",
+        "SV là 35 và 70 mL. CO bằng 4,2 và 8,4 L/phút. Chia cho BSA được CI 2,4 và 4,8 L/phút/m². EF chỉ cho biết tỷ lệ tống đi. Cần biết thể tích trước co và lượng máu qua van động mạch chủ."
+      ],
+      [
+        "Thử lại với CO 3 và 6 L/phút, cùng MAP 70 và CVP 10.",
+        "SVR tương ứng 1.600 và 800 dyn·s·cm⁻⁵. Sự giống nhau về áp lực có thể che giấu khác biệt lớn về dòng và trương lực. Kiểm tra CO đo bằng kỹ thuật nào."
+      ],
+      [
+        "Nếu sau dùng thuốc, HR từ 120 lên 150 và SV từ 35 xuống 28 mL thì sao?",
+        "CO vẫn 4,2 L/phút. Tăng nhịp có thể làm ngắn thời gian đổ đầy. Đánh giá nhịp, tưới máu và dấu bất lợi trước khi gọi đây là đáp ứng. Khi hở hai lá nhiều, phần máu phụt ngược càng làm EF khó diễn giải."
+      ]
+    ],
+    "discussion": "Một can thiệp phải có tiêu chí đánh giá. Trong ví dụ này cần ghi thay đổi SV và dấu tưới máu, đồng thời kiểm tra ngoại tâm thu hay tăng nhịp quá mức.",
+    "refs": [
+      "phys",
+      "func",
+      "echo",
+      "dob"
+    ]
+  },
+  "3": {
+    "title": "Một nghiệm pháp dương tính có đủ để bàn thêm dịch?",
+    "scenario": [
+      "Dữ kiện mô phỏng. Sau đổi hỗ trợ hô hấp, CVP từ 8 lên 15 mmHg. Đầu chi lạnh, nhu cầu oxy tăng. Khi ê-kíp nâng chân thụ động, CO từ 3,8 lên 4,4 rồi trở về 3,9 L/phút."
+    ],
+    "tasks": [
+      [
+        "Tách ba câu hỏi về nhu cầu, đáp ứng và dung nạp.",
+        "Dấu tưới máu gợi ý cần đánh giá khẩn. Lưu lượng tăng 15,8% khi nâng chân và gần về nền, phù hợp đáp ứng tiền tải nếu đo đạt yêu cầu. Nhu cầu oxy tăng đặt ra lo ngại dung nạp. Cần đánh giá hai thất, sung huyết và nguyên nhân hô hấp."
+      ],
+      [
+        "Nếu số nền 3,8 và số đỉnh 4,4 đo bằng hai phương pháp khác nhau?",
+        "Tạm rút kết luận về mức tăng. Hỏi thời điểm bắt đầu, khả năng ghi đỉnh nhanh, cùng kỹ thuật, tư thế, ho và nhịp. Xác minh kết quả khi trở lại tư thế ban đầu."
+      ],
+      [
+        "Có thể xem CVP tăng là bằng chứng đã bù đủ thể tích?",
+        "CVP trong lòng mạch có thể tăng khi áp lực xung quanh tăng. Nếu thất phải bị tăng hậu tải, máu dồn phía trước tim phải trong khi dòng sang trái giảm. Đặt thời điểm thay đổi an thần, áp lực dương và thuốc vận mạch cạnh kết quả siêu âm."
+      ]
+    ],
+    "discussion": "Một nghiên cứu quan sát ghi nhận thay đổi tiền tải và CO sau norepinephrine trong sốc nhiễm khuẩn tụt áp nặng. Không quy mọi thay đổi SV sau thuốc cho tác dụng tăng co bóp.",
+    "refs": [
+      "pre",
+      "plr",
+      "plrm",
+      "rv"
+    ]
+  },
+  "4": {
+    "title": "Phân tích từng thành phần của mức giảm DO₂",
+    "scenario": [
+      "Dùng lại ca 08–09 giờ của bài. MAP 60 → 72 mmHg, CVP 8 → 12 mmHg, CO 5,0 → 3,5 L/phút, Hb 10 → 8 g/dL. SaO₂ 98%, PaO₂ 100 mmHg cả hai lần."
+    ],
+    "tasks": [
+      [
+        "Giữ Hb cũ, riêng CO giảm làm mất bao nhiêu DO₂?",
+        "CaO₂ ban đầu 13,432 mL/dL. DO₂ từ 671,6 xuống 470,1 mL/phút nếu chỉ thay CO. Sau khi thay cả Hb, DO₂ còn 378,2 mL/phút. Phần giảm lần lượt khoảng 201,5 và 91,9. Tổng giảm 43,7%. Nếu thay Hb trước thì phần quy cho từng yếu tố sẽ khác vì chúng nhân với nhau."
+      ],
+      [
+        "Có thể tính VO₂ nếu chỉ có mẫu từ catheter tĩnh mạch trung tâm?",
+        "Định luật Fick dùng máu tĩnh mạch trộn. Giả sử có mẫu trộn thật với CvO₂ 9,0 mL/dL ở mốc đầu. VO₂ = 10 × 5 × (13,432 − 9) = 221,6 mL/phút. O₂ER = VO₂/DO₂ ≈ 33%. Chưa có mẫu trộn ở mốc sau nên chưa tính được xu hướng VO₂."
+      ],
+      [
+        "Nếu chỉ tăng phần oxy hòa tan, PaO₂ từ 100 lên 150 khi SaO₂ giả định giữ nguyên?",
+        "CaO₂ tăng 0,15 mL/dL. Với CO 3,5, DO₂ chỉ tăng 5,25 mL/phút. Đây là phân tích độ nhạy. Dữ kiện ưu tiên vẫn là giảm dòng, Hb và khả năng mất máu. Không suy ra y lệnh truyền máu hay thay đổi máy thở."
+      ]
+    ],
+    "discussion": "Tổng quan năm 2026 ở người bệnh ngoại khoa cho thấy trong dữ liệu gộp quanh mổ, chênh trung bình ScvO₂ và SvO₂ nhỏ nhưng giới hạn đồng thuận rộng, khoảng −12,15 đến +11,17 điểm phần trăm. Phải ghi vị trí lấy mẫu. Không ngoại suy trực tiếp sang mọi kiểu sốc.",
+    "refs": [
+      "oxy",
+      "scvo",
+      "goal",
+      "aabb"
+    ]
+  },
+  "5": {
+    "title": "Lactate tăng sau epinephrine dù CRT cải thiện",
+    "scenario": [
+      "Ca độc lập. Người 65 tuổi, 60 kg, viêm phổi và sốc nhiễm khuẩn. Hb 10 g/dL. Vasopressin 0,03 đơn vị/phút. Epinephrine bắt đầu sau lấy mẫu 10 giờ. Liều catecholamine trong bảng là µg/kg/phút.",
+      {
+        "table": [
+          [
+            "Dữ kiện",
+            "08 giờ",
+            "10 giờ",
+            "12 giờ"
+          ],
+          [
+            "Norepinephrine",
+            "0,25",
+            "0,35",
+            "0,35"
+          ],
+          [
+            "Epinephrine",
+            "Chưa dùng",
+            "Sau mẫu 0,05",
+            "0,08"
+          ],
+          [
+            "MAP (mmHg) / HR",
+            "55 / 125",
+            "62 / 118",
+            "73 / 122"
+          ],
+          [
+            "CO (L/phút)",
+            "4,0",
+            "4,3",
+            "6,2"
+          ],
+          [
+            "CRT (giây) / ScvO₂",
+            "5,5 / 56%",
+            "4 / 63%",
+            "2 / 79%"
+          ],
+          [
+            "Lactate (mmol/L)",
+            "5,2",
+            "4,8",
+            "6,8"
+          ],
+          [
+            "Nước tiểu (mL/kg/giờ)",
+            "0,2",
+            "0,3",
+            "0,6"
+          ]
+        ]
+      },
+      "Từ 08 đến 12 giờ, SaO₂ từ 96 lên 97%, PaO₂ từ 86 lên 95 mmHg, K từ 4,1 xuống 3,2 mmol/L, glucose từ 9,5 lên 15,2 mmol/L. Cân bằng dịch tích lũy +3,2 L."
+    ],
+    "tasks": [
+      [
+        "Tính phần trăm giảm lactate cho ba khoảng và so với DO₂.",
+        "Lấy (đầu − cuối)/đầu × 100 được +7,7% trong hai giờ đầu, −41,7% trong hai giờ sau và −30,8% trong bốn giờ. DO₂ xấp xỉ 525 → 824 mL/phút, tăng khoảng 57%. Các chỉ số toàn thân cải thiện vẫn có thể đi kèm thiếu máu cục bộ vùng."
+      ],
+      [
+        "Giải thích thay đổi kali, glucose và lactate. Điều gì chưa loại trừ được?",
+        "Kích thích β₂ có thể tăng đường phân hiếu khí và đưa kali vào tế bào. Rà nhịp, ECG, insulin, thuốc giãn phế quản, đường huyết, gan và vị trí lấy mẫu. Báo diễn biến, tìm thiếu tưới máu khu trú, nhiễm khuẩn chưa kiểm soát hoặc xấu đi mới. Không bù thêm dịch chỉ để đuổi theo lactate."
+      ],
+      [
+        "Kiểm ngược epinephrine 4 mg trong thể tích cuối 250 mL.",
+        "Nồng độ 16 µg/mL. Lượng danh nghĩa 0,08 × 60 = 4,8 µg/phút. 4,8 × 60/16 = 18 mL/giờ. Kiểm lại 16 × 18/60/60 = 0,08. Không áp dụng đơn vị này cho vasopressin."
+      ]
+    ],
+    "discussion": "ANDROMEDA-SHOCK 2019 chưa chứng minh giảm tử vong 28 ngày (34,9% so với 43,4%, p = 0,06). ANDROMEDA-SHOCK-2 năm 2025 cho win ratio 1,16 (KTC 95% 1,02–1,33) trên kết cục phân cấp, chủ yếu nhờ thời gian hỗ trợ cơ quan. Phân tích gộp năm 2026 gồm 7 RCT với 2.408 người có RR tử vong 28 ngày 0,87 (0,76–1,01), độ chắc chắn trung bình. Tránh diễn giải win ratio thành giảm tử vong 16%.",
+    "refs": [
+      "epn",
+      "epi",
+      "an1",
+      "an2",
+      "crtmeta"
+    ]
+  },
+  "6": {
+    "title": "Hai lần tụt MAP có cùng cơ chế không?",
+    "scenario": [
+      "Người 62 tuổi viêm phổi, BSA 1,70 m², cân nặng tính thuốc 60 kg. Đường kính LVOT 2,0 cm. Đầu dò ở mốc B cao hơn vị trí chuẩn 15 cm. Ở C, ê-kíp đã kiểm lại mức đầu dò.",
+      {
+        "table": [
+          [
+            "Dữ kiện mô phỏng",
+            "A",
+            "B",
+            "C"
+          ],
+          [
+            "MAP động mạch (mmHg)",
+            "72",
+            "60",
+            "58"
+          ],
+          [
+            "MAP băng quấn (mmHg)",
+            "Chưa ghi",
+            "71",
+            "60"
+          ],
+          [
+            "HR / VTI (cm)",
+            "100 / 16",
+            "94 / 17",
+            "115 / 11"
+          ],
+          [
+            "CRT (giây)",
+            "2",
+            "2",
+            "5"
+          ],
+          [
+            "CVP (mmHg)",
+            "9",
+            "Chưa rõ",
+            "17"
+          ]
+        ]
+      },
+      "Từ A đến C, ScvO₂ 73 → 54%, lactate 2,3 → 4,9 mmol/L. Mốc C có EF 65%, thất phải giãn và vách liên thất dẹt."
+    ],
+    "tasks": [
+      [
+        "Lỗi ở B có thể giải thích bao nhiêu mmHg?",
+        "15 × 0,75 ≈ 11 mmHg thấp giả. Sau khi đặt lại đúng mức, giả định MAP đọc được 71. Không cộng cố định 11 cho các mốc khác. Xác nhận sóng, mốc quy chiếu và số đo độc lập. Ở C các nguồn cùng xấu, cần đánh giá khẩn."
+      ],
+      [
+        "Tính CO, CI tại C và sai số nếu đo D thành 2,2 cm.",
+        "Diện tích LVOT ≈ 3,14 cm². CO lần lượt 5,03, 5,02 và 3,97 L/phút. Ở C, CI xấp xỉ 2,34 L/phút/m², SVR khoảng 825 dyn·s·cm⁻⁵. Sai số đường kính +10% làm diện tích và SV tăng 21%. EF bảo tồn vẫn có thể đi cùng giảm dòng."
+      ],
+      [
+        "Rà bơm 32 µg/mL chạy 16,9 mL/giờ.",
+        "Lượng danh nghĩa 32 × 16,9/60 ≈ 9,01 µg/phút, tương ứng 0,15 µg/kg/phút. Báo giảm dòng kèm ứ phía phải, hỏi diễn tiến hô hấp, thông khí và đánh giá tắc nghẽn. Không trì hoãn báo để hoàn tất phép tính."
+      ]
+    ],
+    "discussion": "Jozwiak 2019 ghi nhận mức thay đổi VTI nhỏ nhất có thể phân biệt với sai số có trung vị 11% khi cùng người đo và 14% khi đổi người đo. Đây là kết quả theo điều kiện nghiên cứu. EVERDAC 2025 cho thấy chiến lược trì hoãn đặt catheter đáp ứng tiêu chí không thua kém về tử vong 28 ngày (34,3% và 36,9%). Có tiêu chí chuyển sang xâm lấn, 14,7% nhóm trì hoãn vẫn đặt catheter.",
+    "refs": [
+      "aline",
+      "echo",
+      "lvot",
+      "everdac",
+      "rv"
+    ]
+  },
+  "7": {
+    "title": "Bàn giao cuối tuần khi bơm thay đổi và Hb giảm",
+    "scenario": [
+      "Bổ sung hai mốc 06 giờ và 06 giờ 30 của ca chính, cân nặng tính thuốc 60 kg. Fentanyl 50 µg/giờ không đổi. Không dùng các số dưới đây như liều khởi đầu.",
+      {
+        "table": [
+          [
+            "Dữ kiện",
+            "06 giờ",
+            "06 giờ 30"
+          ],
+          [
+            "ScvO₂ / lactate (mmol/L)",
+            "69% / 2,8",
+            "52% / 4,2"
+          ],
+          [
+            "Norepinephrine 32 µg/mL",
+            "9 mL/giờ",
+            "20,25 mL/giờ"
+          ],
+          [
+            "Propofol 10 mg/mL",
+            "5,4 mL/giờ",
+            "12,6 mL/giờ"
+          ],
+          [
+            "RASS",
+            "−2",
+            "−4"
+          ]
+        ]
+      }
+    ],
+    "tasks": [
+      [
+        "Kiểm ngược cả hai bơm, ghi đủ đơn vị.",
+        "Norepinephrine từ 0,08 lên 0,18 µg/kg/phút. Propofol từ 15 lên 35 µg/kg/phút. Với propofol phải nhân 1.000 để đổi mg sang µg trước khi chia 60 phút và 60 kg. Liều hỗ trợ tăng đáng kể. Đối chiếu y lệnh, lý do an thần sâu, giờ thay bơm và tính liên tục của dây."
+      ],
+      [
+        "Thay Hb 8 bằng Hb 10 trong tính toán lúc 06 giờ 30 có xóa được báo động?",
+        "Với khí máu giữ nguyên và CO 3,96, DO₂ giả định là 532 mL/phút, vẫn thấp hơn khoảng 34% so với 806. Nếu Hb 8 đúng, DO₂ là 428. Báo dấu nghi mất máu, giảm dòng và tưới máu xấu ngay, đồng thời đối chiếu đường lấy mẫu, dịch, dẫn lưu, đông máu và thuốc."
+      ],
+      [
+        "Giao ban 30 giây sao cho tách dữ kiện khỏi suy luận.",
+        "“Sau mổ, MAP tăng nhưng liều vận mạch tăng hơn gấp đôi, CRT 6 giây và ScvO₂ giảm. Dẫn lưu đỏ, Hb giảm có thể do mất máu hoặc một phần pha loãng. Xin đánh giá nguồn chảy máu và dòng máu ngay. Tôi kiểm hai bơm và thuốc chống đông, rồi đối chiếu Hb và tưới máu cùng ê-kíp.”"
+      ]
+    ],
+    "discussion": "Phân tích gộp năm 2022 ghi nhận Hb sau truyền dịch nhanh giảm trung bình 0,84 g/dL ở người bệnh cấp, với dị biệt lớn. Không lấy trung bình này cộng lại cho một người. Hướng dẫn CHEST 2025 về truyền hồng cầu loại trừ bất ổn huyết động do xuất huyết cấp khỏi phạm vi khuyến cáo.",
+    "refs": [
+      "chestRbc",
+      "dilution",
+      "ne",
+      "prop"
+    ]
+  },
+  "8": {
+    "title": "Đổi giả thuyết sau đặt nội khí quản",
+    "scenario": [
+      "Bài khởi động độc lập. Ba người cùng MAP 62 mmHg, HR 115, lactate 4,5 mmol/L. A viêm phổi, ấm chi, CVP 6 và CO 7. B xuất huyết tiêu hóa, lạnh chi, CVP 2 và CO 2,8. C sau mổ đột ngột khó thở, CVP 18 và CO 2,8. Đơn vị CVP là mmHg, CO là L/phút.",
+      "Quay lại ca chính 08–09 giờ. Người 64 kg, BSA 1,75 m². Đặt nội khí quản 08 giờ 35, PEEP 10 cmH₂O. Fentanyl 50 µg/giờ và propofol 10 mg/mL chạy 11,52 mL/giờ sau đặt ống.",
+      {
+        "table": [
+          [
+            "Dữ kiện",
+            "08 giờ",
+            "09 giờ",
+            "09 giờ 15"
+          ],
+          [
+            "MAP / CVP (mmHg)",
+            "56 / 6",
+            "68 / 12",
+            "65 / 16"
+          ],
+          [
+            "HR / SV (mL)",
+            "110 / 60",
+            "115 / 34",
+            "120 / 30"
+          ],
+          [
+            "CRT / ScvO₂",
+            "3 giây / 76%",
+            "5 giây / 58%",
+            "6 giây / 54%"
+          ],
+          [
+            "SpO₂",
+            "93%",
+            "96%",
+            "89%"
+          ],
+          [
+            "Norepinephrine 32 µg/mL",
+            "9,6 mL/giờ",
+            "19,2 mL/giờ",
+            "19,2 mL/giờ"
+          ]
+        ]
+      },
+      "09 giờ 15, siêu âm ghi nhận thất phải giãn và vách liên thất dẹt. Hãy báo động trước khi làm tiếp phép tính."
+    ],
+    "tasks": [
+      [
+        "Tách ba tình huống khởi động.",
+        "SVR của A, B, C lần lượt khoảng 640, 1.714 và 1.257 dyn·s·cm⁻⁵. A gợi giãn mạch, B gợi mất thể tích. C có thể suy thất phải hoặc cản trở dòng máu, cần đánh giá khẩn. Tính SVR chưa đủ để xác định căn nguyên."
+      ],
+      [
+        "Tính lại dòng và kiểm bơm ở ca chính.",
+        "CO 6,60 → 3,91 → 3,60 L/phút, giảm 45,5% từ đầu. CI cuối 2,06 L/phút/m². SVR 606 → 1.146 → 1.089 dyn·s·cm⁻⁵. Norepinephrine 0,08 → 0,16 → 0,16 µg/kg/phút. Propofol 11,52 × 10 × 1.000/60/64 = 30 µg/kg/phút. MAP đạt 65 trong khi tưới máu và oxy hóa xấu đi."
+      ],
+      [
+        "Dữ kiện nào làm thay đổi ưu tiên ở mốc cuối?",
+        "Giảm oxy mới cùng áp lực tĩnh mạch tăng và thay đổi thất phải sau đặt ống. Báo khẩn để ê-kíp đánh giá tràn khí áp lực, bẫy khí hoặc auto-PEEP, thuyên tắc phổi, ảnh hưởng áp lực dương và suy thất phải. Kiểm ống, thông khí và siêu âm theo phân công. Dược sĩ rà an thần, truyền vận mạch và nguy cơ chảy máu song song. Không tự chỉnh máy, kết luận thuyên tắc hay đề xuất dịch chỉ dựa vào CO."
+      ]
+    ],
+    "discussion": "Phân tích gộp năm 2025 về siêu âm tại giường gồm 18 nghiên cứu với 2.088 người. Độ nhạy gộp nhận diện sốc phân bố khoảng 78%, độ đặc hiệu 97%. Kết quả âm tính không loại trừ mọi cơ chế. Tổng quan sốc hỗn hợp năm 2026 hỗ trợ cách lập luận. SSC 2026 chỉ gợi ý thêm dobutamine vào norepinephrine hoặc dùng epinephrine đơn độc ở sốc nhiễm khuẩn có rối loạn chức năng tim và giảm tưới máu kéo dài dù thể tích, áp lực đã thích hợp. Đây là khuyến cáo có điều kiện.",
+    "refs": [
+      "es",
+      "ssc",
+      "pocus",
+      "mixed",
+      "rv",
+      "obs",
+      "ne",
+      "prop"
+    ]
+  }
+}

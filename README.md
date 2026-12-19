@@ -2,6 +2,8 @@
 
 Bản thử nghiệm tiếng Việt và tiếng Anh cho nhân viên y tế, dùng dữ liệu mô phỏng của người lớn. Chưa được thẩm định lâm sàng. Không dùng kết quả làm căn cứ duy nhất để kê đơn, chỉnh liều hay đánh giá chức năng thận.
 
+[Đọc 84 bài Sổ tay ICU ngay trên GitHub](docs/icu-academy/README.md) · [33 chuyên đề](docs/icu-academy/chuyen-de.md) · [Bản tin y văn](docs/icu-academy/y-van.md)
+
 ## PharmaCalc 0.4.0 · Đồng bộ công cụ nhanh
 
 Trang chủ có ô tra thuốc, hai thẻ CrCl và TDM, cùng danh sách công cụ nhanh. Nút **+** tìm công thức và mở thẳng công cụ. Chọn **Sổ tay ICU** trên thanh dưới để tra theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
@@ -198,7 +200,21 @@ Dựa trên mục 6.1 của *Sổ tay công thức dược lâm sàng ICU ngư�
 
 ## Sổ tay ICU
 
-Mở **Sổ tay ICU** để vào sổ tay. **Liều thuốc khi CRRT** và **Thang điểm lâm sàng** nằm đầu danh sách, tiếp đến là sáu nhóm thực hành và bảng kiểm đi buồng. Ngoài phần thang điểm, có 22 công cụ tính trong danh sách thường dùng. Chọn **Xem thêm** trong từng nhóm hoặc tìm kiếm để truy cập 16 công cụ còn lại. Những phép tính dược động học cơ bản như hằng số thải trừ, liều nạp theo thể tích phân bố và ngoại suy nồng độ đã được ẩn khỏi giao diện. Liều nạp theo phác đồ cụ thể và các cảnh báo an toàn vẫn hiển thị.
+[Mở mục lục và đọc trực tiếp trên GitHub](docs/icu-academy/README.md). Sau khi dựng ứng dụng từ mã nguồn mới, chọn **Sổ tay ICU → Học dược lâm sàng ICU** trên thanh dưới. Tìm không dấu bằng `bai 08`, `tuan 3`, `ho so k`, `Bayesian` hoặc `tho may`. Chọn tên tuần để xem cả bảy bài. Nút quay lại giữ từ khóa và vị trí tra cứu.
+
+- **12 tuần** gồm 84 bài, 121 chặng ca mô phỏng, 84 câu phản biện và 252 câu tự kiểm tra có lời giải. Mỗi bài có kế hoạch dành 45 phút cho đọc, tính toán, giải ca, ôn cách quãng và tự chấm. Nền bài từ ICU Workspace v2.2. Bài 01–08 có thêm phần luyện chuyên sâu đã biên tập.
+- **Đọc kèm ACCP 2023** tích hợp câu vận dụng trong từng bài. Có 33 chuyên đề và chỉ mục 20 chương liên kết hai chiều. Các tình huống được biên soạn để tự học. Tách riêng các hướng dẫn, nhãn thuốc và nghiên cứu cập nhật. Không kèm sách gốc.
+- **Hồ sơ K** nối 21 quyết định của một ca giả định trong ba tuần đầu. Điểm tính theo lần trả lời đầu tiên trong lần mở mục học.
+- **Y văn** lưu bản tin 01 ngày 14/12/2026 gồm năm nghiên cứu, liên kết với bài và chuyên đề tương ứng. **Rà soát cuối ngày** cung cấp bảng kiểm trống, không lưu ca bệnh.
+- Chỉ các mã bài tự đánh dấu được lưu cục bộ khi trình duyệt cho phép. Tiến độ tách khỏi lịch gửi, Workspace và đồng bộ ghim. Nội dung học được nhúng khi dựng bản web và HTML ngoại tuyến. Liên kết tài liệu bên ngoài cần mạng.
+
+[Học liệu và giao diện](src/icu/academy/) dùng chung cho các bản dựng. Kiểm tra cấu trúc và liên kết với `node --test tests/icu-academy.test.js`. Các ca và phép tính minh họa dành cho người lớn, chưa được thẩm định lâm sàng. Cần đối chiếu nguồn, quy trình bệnh viện và quyết định của ê-kíp trước khi áp dụng.
+
+Bản có sẵn trong `dist/` chưa bao gồm mục học này. Sau `npm ci`, chạy `npm run build:web` để dựng lại toàn bộ hoặc `node scripts/build-icu-course.mjs` để tạo riêng `build/So-tay-ICU.html` mà không cần thư viện thuốc. Khi sửa học liệu, chạy `node scripts/export-icu-notes.mjs` để cập nhật bản đọc trên GitHub.
+
+### Tra cứu và công cụ tính
+
+Sau mục học có **Liều thuốc khi CRRT**, **Thang điểm lâm sàng**, sáu nhóm thực hành và bảng kiểm đi buồng. Ngoài phần thang điểm, có 22 công cụ tính trong danh sách thường dùng. Chọn **Xem thêm** trong từng nhóm hoặc tìm kiếm để truy cập 16 công cụ còn lại. Những phép tính dược động học cơ bản như hằng số thải trừ, liều nạp theo thể tích phân bố và ngoại suy nồng độ đã được ẩn khỏi giao diện. Liều nạp theo phác đồ cụ thể và các cảnh báo an toàn vẫn hiển thị.
 
 Sau khi tính, các biểu mẫu trong sổ tay có ít nhất năm trường sẽ thu gọn. Nhấn **Xem và sửa thông số** hoặc **Xem và sửa tiêu chí** để kiểm tra lại. Thay đổi đầu vào sẽ xóa kết quả cũ. Cảnh báo nằm ngoài phần thông số chi tiết.
 
