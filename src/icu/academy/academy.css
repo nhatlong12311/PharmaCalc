@@ -1,0 +1,113 @@
+.icu-drawer .shortcut-course{background:#eff9e7;border-color:#cde5ba}
+.shortcut-course .tile{background:#d6edbf;color:var(--dark)}
+.icu-drawer:has(.study){width:min(760px,100%)}
+.icu-drawer .drawer-top:empty,.icu-drawer .drawer-content[hidden]{display:none}
+.study .drawer-content{scroll-padding-block:16px;padding:20px clamp(12px,4vw,32px) calc(32px + env(safe-area-inset-bottom))}
+.study .drawer-top h2{line-height:1.24;font-size:clamp(16px,4vw,20px)}
+.study-body{max-width:680px;margin-inline:auto;line-height:1.65;overflow-wrap:anywhere;color:var(--text)}
+.study-body :is(h2,h3,h4,b,strong){color:var(--ink)}
+.study-body h2{font-size:clamp(23px,5vw,31px);letter-spacing:-.035em;line-height:1.19;margin:7px 0 12px;text-wrap:balance}
+.study-body h3{font-size:19px;line-height:1.34;margin:25px 0 12px;letter-spacing:-.02em}
+.study-body h4{font-size:16px;margin-top:14px}
+.study-body p{margin-block:11px}
+.study-body :is(ul,ol){margin:12px 0;padding-inline-start:23px}
+.study-body li+li{margin-top:9px}
+.study-body li::marker{color:var(--teal);font-weight:660}
+.study-body [tabindex="-1"]{outline:0}
+.study-body .st-kicker,.study-body .st-muted,.study-body small{color:var(--muted);font-size:13px;line-height:1.55}
+.study-body .st-kicker{color:var(--teal);font-weight:720;text-transform:uppercase;letter-spacing:.045em;font-size:12px}
+.study-body .st-between{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.study .study-welcome{padding:18px;background:linear-gradient(110deg,#ecf8df,#d6efc4);border:1px solid #d3e5be;border-radius:20px;margin-bottom:14px}
+.study-welcome .st-between>b,.study-welcome .st-muted{font-size:13px;color:var(--dark)}
+.study progress{appearance:none;display:block;width:100%;height:7px;overflow:hidden;border:0;border-radius:8px;margin:12px 0 16px;background:#fff;color:var(--teal)}
+.study progress::-webkit-progress-bar{background:#fff}
+.study progress::-webkit-progress-value{background:var(--teal);border-radius:8px}
+.study progress::-moz-progress-bar{background:var(--teal)}
+.study .st-primary,.study .st-outline,.study-tabs button,.study-jumps button{
+  color:var(--dark);background:white;min-height:42px;font-weight:620;line-height:1.34;
+  border:1px solid var(--edge);border-radius:13px;font-size:14px;padding:8px 13px}
+.study .st-primary,.study-tabs button[aria-pressed=true]{background:var(--dark);color:white;border-color:var(--dark)}
+.study-body .drawer-search{margin-bottom:14px}
+.study .st-clear{min-width:30px;min-height:40px}
+.study input[type=search]::-webkit-search-cancel-button{display:none}
+.study-tabs,.study-jumps,.study-chapters{display:flex;flex-wrap:wrap;gap:6px;margin-block:14px}
+.study-tabs button,.study-jumps button{font-size:13px;padding:7px 11px;min-height:38px}
+.study-tabs button{flex:auto}
+.study-card,.study-answer{background:white;border:1px solid var(--edge);border-radius:17px}
+.study-card:empty{display:none}
+.study-weeks{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.study-body>.study-card,.study-links{margin-block:14px}
+.study .study-row,.study .study-week,.study-choice{
+  width:100%;justify-content:flex-start;text-align:left;line-height:1.38;gap:12px;color:var(--ink);
+  font-size:15px;font-weight:570;min-height:50px;padding:13px 15px}
+.study .study-row>span,.study .study-week>span:nth-child(2){flex:1;min-width:0}
+.study-row svg,.study-week svg{color:var(--teal)}
+.study-row small,.study-week small{display:block;font-weight:470;margin-top:3px}
+.study-row small{font-size:12px;margin:0 0 4px}
+.study-card>button:first-child{border-radius:16px 16px 0 0}
+.study-card>button:last-child{border-radius:0 0 16px 16px}
+.study-card>button:only-child{border-radius:16px}
+.study-card>button+button{border-top:1px solid var(--line)}
+.study .study-week{font-weight:680;font-size:16px}
+.study-week[aria-expanded=true]{background:#f0f8ee}
+.study-week[aria-expanded=true] svg{transform:rotate(180deg)}
+.study-num,.study-choice>b{display:grid;place-items:center;flex:none;font-variant-numeric:tabular-nums;
+  background:#e8f4df;color:var(--dark);border-radius:12px;width:39px;height:39px;font-size:14px}
+.study-weeks .study-card:nth-child(3n+2) .study-num{background:#e3effd;color:#234c75}
+.study-weeks .study-card:nth-child(3n+3) .study-num{background:#ffebdd;color:#853f17}
+.study-body .st-goal{font-weight:530;border-left:4px solid #8ccf68;padding:2px 0 2px 15px;margin:19px 0;color:var(--dark)}
+.study-answer{border-radius:13px;margin:9px 0}
+.study-answer summary{padding:13px 15px;line-height:1.5;font-size:15px;font-weight:620;color:var(--dark)}
+.study-answer[open]>summary{border-bottom:1px solid var(--line)}
+.study-answer>div{padding:3px 15px;line-height:1.6}
+.study-answer p{font-size:15px}
+.study-body .st-formula,.study-body .st-warning,.st-template{padding:14px 16px;background:#e5f2fc;color:#183d5e;border-radius:13px;font-variant-numeric:tabular-nums}
+.study-body .st-warning{background:#ffeddb;color:#773a11}
+.study-bridge,.study-case{border:1px solid #d6e3ed;background:#ecf5ff;border-radius:18px;padding:17px clamp(12px,3vw,20px);margin:20px 0}
+.study-bridge{background:#e7f5e3;border-color:#c7e3bf}
+.study-bridge h3,.study-case h3{margin:4px 0 10px}
+.study-case .st-formula,.study-case .study-table th[scope=col]{background:#d8ebfa}
+.study-bridge> :last-child,.study-case> :last-child{margin-bottom:0}
+.study-chapters{margin:9px 0 0}
+.study-chapters button{font-size:14px;font-weight:600;text-align:left;color:var(--dark);min-height:38px}
+.study-choice{align-items:flex-start;border-radius:13px;background:white;margin-top:7px;border:1px solid var(--edge);font-weight:480}
+.study-choice>b{width:28px;height:28px;border-radius:9px}
+.study-choice[aria-pressed=true]{border:2px solid var(--teal);padding:12px 14px}
+.st-check{display:flex;align-items:flex-start;gap:10px;font-size:15px;line-height:1.5;cursor:pointer;padding:10px 0}
+.st-check+.st-check{border-top:1px solid #173a301a}
+.st-check input{width:19px;height:19px;margin:2px 0;accent-color:var(--teal);flex-shrink:0}
+.study-table{overflow-x:auto;max-width:100%;margin:16px 0;scrollbar-width:thin;border-radius:12px;background:white;border:1px solid var(--edge)}
+.study-table table{width:100%;border-spacing:0;border-collapse:separate;font-size:14px;line-height:1.52;letter-spacing:normal}
+.study-table th,.study-table td{padding:11px 12px;text-align:left;vertical-align:top;white-space:normal;min-width:110px;overflow-wrap:normal;word-break:normal}
+.study-table th{font-weight:640;background:#f0f6ef;color:var(--ink)}
+.study-table th[scope=row]{font-weight:580;background:#f8faf9;position:sticky;left:0;min-width:96px}
+.study-table thead th:first-child{position:sticky;left:0}
+.study-table tbody :is(td,th){border-top:1px solid var(--line)}
+.study-table tr>:not(:first-child){border-left:1px solid var(--line)}
+.study-body .st-plot{font-size:13px;margin:14px 0}
+.st-plot>div{display:grid;grid-template-columns:minmax(74px,28%) 1fr 48px;align-items:center;gap:10px;margin:7px 0}
+.st-plot>div>b{text-align:right}
+.st-plot i{display:block;border-radius:5px;background:var(--teal);height:11px}
+.st-plot div:nth-child(odd) i{background:#507bb1}
+.study-body .study-refs{padding:0;margin-block:12px;list-style:none}
+.study-refs a,.st-doi{display:inline-block;font-size:14px;text-decoration:underline;text-underline-offset:3px;padding:4px 0}
+.study-end{display:grid;gap:12px;margin:22px 0;text-align:center;border-top:1px solid var(--edge);padding-top:20px}
+.study .st-page-back{margin-top:10px;width:100%}
+@media(hover:hover){
+  .study-card button:hover,.study-tabs button[aria-pressed=false]:hover,.study-answer summary:hover,.study-jumps button:hover,.study .st-outline:hover,.study-choice:hover{background:#f1f8ec;color:var(--dark)}
+  .study .st-primary:hover{background:#0f392c}
+}
+.study .st-pan{display:none}
+@media(max-width:520px){
+  .study .st-pan{display:block;margin-bottom:-10px;color:#375f78}
+  .study .study-welcome{padding:15px}
+  .study .st-primary,.study .st-outline{font-size:13px;padding:9px 10px}
+  .study .st-between{gap:5px}
+  .study-tabs,.study-jumps{gap:5px}
+  .study .study-week,.study .study-row{padding:12px;gap:10px}
+  .study .study-week{font-size:15px}
+  .study-tabs button,.study-jumps button{padding:6px 8px;font-size:12px}
+  .study-body{font-size:15.5px}
+  .study-table th,.study-table td{padding:9px;font-size:13.5px;min-width:108px}
+  .study-table th[scope=row]{min-width:88px;max-width:120px;overflow-wrap:anywhere}
+}

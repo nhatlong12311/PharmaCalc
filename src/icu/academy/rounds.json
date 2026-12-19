@@ -1,0 +1,485 @@
+[
+  {
+    "id": 1,
+    "when": "Ngày 1 · 06 giờ 00",
+    "stem": "Một người 68 tuổi, 64 kg, sau mổ ổ bụng, sốt và lạnh đầu chi. Huyết áp 90/45 mmHg, nhịp đều 90 lần/phút. CRT 5 giây. Điều gì cần báo ngay?",
+    "key": "B",
+    "choices": [
+      {
+        "key": "A",
+        "label": "MAP khoảng 67,5 nên có thể theo dõi như cũ.",
+        "why": "Đây là trung bình cộng. Nó bỏ qua thời gian ở từng pha. CRT kéo dài cũng là dấu hiệu đáng lo."
+      },
+      {
+        "key": "B",
+        "label": "MAP ước tính 60 đi kèm tưới máu ngoại vi kém.",
+        "why": "45 + 45/3 = 60 mmHg. Dù người bệnh lớn tuổi, cần báo ngay diễn biến tưới máu và xác minh đích cá thể."
+      },
+      {
+        "key": "C",
+        "label": "Chỉ báo khi xác nhận lactate trên 2.",
+        "why": "Đó là một phần tiêu chuẩn nhận diện sốc nhiễm khuẩn. Đánh giá khẩn bắt đầu từ biểu hiện lâm sàng."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "when": "Ngày 1 · 06 giờ 05",
+    "stem": "Nhịp 90, SV 64 mL. Mười phút sau nhịp 120, SV 40 mL. BSA 1,6 m². Chọn cách mô tả chính xác.",
+    "key": "C",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Nhịp cao hơn nên dòng đã tăng một phần ba.",
+        "why": "Nhịp chỉ là một thừa số. Thể tích đi ra mỗi nhát đã giảm từ 64 xuống 40 mL."
+      },
+      {
+        "key": "B",
+        "label": "CI lúc sau bằng 4,8 L/phút/m².",
+        "why": "4,8 là CO tính bằng L/phút. Muốn tính CI cần chia cho 1,6 m²."
+      },
+      {
+        "key": "C",
+        "label": "CI từ 3,6 xuống 3,0 L/phút/m² dù nhịp tăng.",
+        "why": "CO từ 5,76 còn 4,8 L/phút. Cần báo giảm dòng và rà nguyên nhân nhịp nhanh."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "when": "Ngày 1 · 06 giờ 18",
+    "stem": "Trong lúc thở máy, CVP tăng từ 7 lên 14 mmHg. Siêu âm cho thấy thất phải giãn, thất trái nhỏ. Cần xem xét cơ chế nào trước?",
+    "key": "A",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Thất phải tống máu kém làm giảm dòng sang thất trái.",
+        "why": "Hỏi thêm mốc thay đổi áp lực đường thở và đánh giá thất phải. Có thể sung huyết hệ thống trong khi tiền tải trái thấp."
+      },
+      {
+        "key": "B",
+        "label": "Thất trái nhỏ đủ để kết luận thiếu dịch toàn thân.",
+        "why": "Phải xem cả hai thất. Một trở ngại phía phải cũng làm thất trái nhận ít máu."
+      },
+      {
+        "key": "C",
+        "label": "CVP gấp đôi nghĩa là thể tích máu đã gấp đôi.",
+        "why": "Quan hệ áp lực và thể tích phụ thuộc độ giãn nở và áp lực ngoài buồng tim."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "when": "Ngày 1 · 06 giờ 20",
+    "stem": "CO 4,8 L/phút, Hb 9 g/dL, SaO₂ 98%, PaO₂ 100 mmHg. DO₂ gần giá trị nào nhất?",
+    "key": "B",
+    "choices": [
+      {
+        "key": "A",
+        "label": "58 mL/phút.",
+        "why": "Bạn đã tính theo dL nhưng CO lại tính theo L. Hãy rà hệ số 10."
+      },
+      {
+        "key": "B",
+        "label": "582 mL/phút.",
+        "why": "CaO₂ = 1,34 × 9 × 0,98 + 0,3 = 12,1188 mL/dL. Nhân 48 cho khoảng 582."
+      },
+      {
+        "key": "C",
+        "label": "1.000 mL/phút vì SaO₂ gần tối đa.",
+        "why": "Bão hòa tốt không bù được lượng Hb thấp. Chưa thể suy lượng vận chuyển khi chưa xét cả Hb và CO."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "when": "Ngày 1 · 06 giờ 24",
+    "stem": "ScvO₂ 82%, lactate 4,5 mmol/L, da nổi bông, CRT 5 giây. Bạn chọn cách giải thích nào?",
+    "key": "A",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Có thể giảm chiết xuất hoặc phân bố dòng không đều.",
+        "why": "ScvO₂ tương đối cao vẫn có thể đi kèm thiếu oxy vùng. Xác nhận mẫu và rà cung cấp, tiêu thụ oxy, thuốc và tưới máu."
+      },
+      {
+        "key": "B",
+        "label": "Mọi cơ quan đều đã được cấp đủ oxy.",
+        "why": "Máu tĩnh mạch lấy ở một vị trí không mô tả trực tiếp tất cả các cơ quan."
+      },
+      {
+        "key": "C",
+        "label": "Chắc chắn lactate tăng do epinephrine.",
+        "why": "Hồ sơ chưa cung cấp phơi nhiễm epinephrine. Cần xác minh giờ thuốc và các nguyên nhân khác."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "when": "Ngày 1 · 06 giờ 30",
+    "stem": "Sau nâng giường, đầu dò ở cao hơn mốc chuẩn 10 cm. MAP hiển thị 54 mmHg. Phản hồi phù hợp nhất là gì?",
+    "key": "C",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Ghi thay 54 bằng 61,5 vào hồ sơ.",
+        "why": "Sai lệch dự kiến giúp nhận ra vấn đề. Phải đo lại mới xác nhận con số thực."
+      },
+      {
+        "key": "B",
+        "label": "Đầu dò cao làm số cao hơn thực tế.",
+        "why": "Cột dịch gây lệch theo chiều ngược lại. Đầu dò cao có thể cho số thấp giả."
+      },
+      {
+        "key": "C",
+        "label": "Báo MAP thấp và đề nghị kiểm mốc song song với đánh giá tưới máu.",
+        "why": "Có thể lệch thấp khoảng 7,5 mmHg. Cần xác nhận ngay ở người có dấu giảm tưới máu."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "when": "Ngày 1 · 06 giờ 35",
+    "stem": "Sau kiểm lại đầu dò, MAP 62, CVP 12, CO 4,0 L/phút. CRT vẫn 5 giây, Hb lần mới chưa trả. Đâu là câu bàn giao tốt nhất?",
+    "key": "B",
+    "choices": [
+      {
+        "key": "A",
+        "label": "DO₂ hiện tại chắc chắn bằng 582 mL/phút.",
+        "why": "Số 582 dùng ở mốc 06 giờ 20 với CO khác. Thiếu Hb và khí máu cùng mốc mới."
+      },
+      {
+        "key": "B",
+        "label": "Dòng đang giảm, CRT kéo dài. Đề nghị đánh giá nguyên nhân ngay và kiểm lại Hb, thuốc, hai thất.",
+        "why": "SVR hiện tính được là 1.000 dyn·s·cm⁻⁵. Trình bày diễn biến và phần còn thiếu giúp phân công kiểm tra có trọng tâm."
+      },
+      {
+        "key": "C",
+        "label": "SVR bằng 1.240 nên đã xác nhận sốc tim.",
+        "why": "1.240 là kết quả bỏ CVP. Một sức cản suy ra từ CO cũng chưa xác định cơ chế sốc."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "when": "Ngày 1 · 06 giờ 45",
+    "stem": "Sau thay đổi thông khí và hỗ trợ, MAP 58, CVP 8, CO 6,4. Người bệnh vẫn sốt, đầu chi ấm hơn. Giả thuyết nào tăng trọng lượng?",
+    "key": "A",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Thành phần giãn mạch nổi bật hơn.",
+        "why": "SVR = 80 × 50/6,4 = 625 dyn·s·cm⁻⁵. Đối chiếu nhiễm khuẩn, thuốc và cơ chế phối hợp."
+      },
+      {
+        "key": "B",
+        "label": "Đã hết sốc vì đầu chi ấm.",
+        "why": "Chi ấm có thể do giãn mạch. Cần đánh giá cơ quan, dòng, CRT và mức hỗ trợ."
+      },
+      {
+        "key": "C",
+        "label": "Đã có đủ bằng chứng chỉ còn sốc giảm thể tích.",
+        "why": "CO hiện khá cao và sức cản tính được thấp. Vẫn rà mất máu nhưng cần xem cả thành phần phân bố."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "when": "Ngày 1 · 07 giờ 05",
+    "stem": "Ghi nhận nghi sốc do nhiễm từ 06 giờ 45, kê kháng sinh 07 giờ 05, thực truyền 07 giờ 32. Khoảng nào phù hợp để kiểm tra mốc điều trị sớm?",
+    "key": "C",
+    "choices": [
+      {
+        "key": "A",
+        "label": "27 phút.",
+        "why": "Đây là thời gian từ kê tới thực dùng, hữu ích khi tìm khâu chậm nhưng chưa tính giai đoạn nhận diện."
+      },
+      {
+        "key": "B",
+        "label": "20 phút.",
+        "why": "Đây là thời gian từ nhận diện đến kê đơn. Thuốc chưa đến người bệnh ở mốc kê."
+      },
+      {
+        "key": "C",
+        "label": "47 phút.",
+        "why": "Tính từ 06 giờ 45 đến 07 giờ 32. Cần đối chiếu liều đầu, ổ nhiễm, đường truyền và kế hoạch duy trì."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "when": "Ngày 1 · 07 giờ 40",
+    "stem": "Dẫn lưu đỏ thêm, Hb từ 9 còn 7,8 g/dL sau truyền dịch. Có thông tin dùng apixaban trước mổ, INR 1,1. Làm gì trước?",
+    "key": "B",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Loại trừ còn apixaban vì INR gần bình thường.",
+        "why": "INR thông thường không đủ nhạy để loại trừ phơi nhiễm apixaban."
+      },
+      {
+        "key": "B",
+        "label": "Báo nguy cơ chảy máu và truy thời điểm liều cuối, thận, xét nghiệm thích hợp.",
+        "why": "Mất máu và pha loãng có thể đồng thời. Xác minh nguồn và tác dụng thuốc song song với xử trí của ê-kíp."
+      },
+      {
+        "key": "C",
+        "label": "Suy ra toàn bộ mức giảm Hb do dịch đã truyền.",
+        "why": "Chưa có lượng dịch, diễn biến chảy máu và mẫu kiểm tra. Dẫn lưu đỏ thêm cần được đánh giá."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "when": "Ngày 1 · 08 giờ 00",
+    "stem": "Nhịp từ 100 lên 125 sau hỗ trợ co bóp. SV giảm từ 40 xuống 32 mL, ngoại tâm thu mới. Bạn báo gì?",
+    "key": "A",
+    "choices": [
+      {
+        "key": "A",
+        "label": "CO vẫn 4 L/phút và xuất hiện tín hiệu bất lợi.",
+        "why": "Hai tích đều là 4.000 mL/phút. Báo ngay, rà ECG, điện giải, bơm và đánh giá lại mục tiêu."
+      },
+      {
+        "key": "B",
+        "label": "CO tăng 25% nên có đáp ứng rõ.",
+        "why": "Tỷ lệ này chỉ phản ánh thay đổi nhịp. SV giảm 20% đã bù hết phần tăng."
+      },
+      {
+        "key": "C",
+        "label": "Cần đổi ngay sang milrinone vì DOREMI chứng minh ưu thế.",
+        "why": "Thử nghiệm chưa xác lập ưu thế cho kết cục chính. Cần đánh giá huyết áp, thận, nhịp và cơ chế."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "when": "Ngày 1 · 08 giờ 12",
+    "stem": "Ngay sau thủ thuật vùng ngực, SpO₂ giảm, áp lực đường thở và CVP tăng, MAP tụt. Bơm cũng vừa được chuyển. Ưu tiên nào đúng?",
+    "key": "C",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Chỉ kiểm bơm rồi chờ oxy tự cải thiện.",
+        "why": "Gián đoạn thuốc có thể góp phần hạ áp nhưng chưa giải thích trọn bộ thay đổi hô hấp."
+      },
+      {
+        "key": "B",
+        "label": "Kết luận thuyên tắc phổi từ CVP cao.",
+        "why": "CVP không đặc hiệu. Cần loại trừ khẩn các biến cố cơ học khác sau thủ thuật."
+      },
+      {
+        "key": "C",
+        "label": "Báo cấp cứu nguyên nhân tim phổi, đồng thời kiểm thuốc và bơm.",
+        "why": "Ưu tiên loại trừ biến cố đe dọa tính mạng như tràn khí màng phổi áp lực. Một vấn đề không loại trừ vấn đề khác."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "when": "Ngày 1 · 09 giờ 00",
+    "stem": "Sau xử trí biến cố cấp, PLR cho CO từ 4,0 lên 4,6 rồi về 4,0 L/phút. Phổi còn dấu sung huyết. Kết luận nào phù hợp?",
+    "key": "B",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Nghiệm pháp chứng minh có thể truyền dịch an toàn.",
+        "why": "Tăng dòng và dung nạp thể tích là hai câu hỏi khác nhau."
+      },
+      {
+        "key": "B",
+        "label": "Có khả năng đáp ứng tiền tải, cần đánh giá nhu cầu và dung nạp.",
+        "why": "CO tăng 15% rồi về nền. Rà chất lượng đo, dấu tưới máu và nguy cơ sung huyết."
+      },
+      {
+        "key": "C",
+        "label": "Nghiệm pháp âm tính vì CO trở về nền.",
+        "why": "Tính đảo ngược giúp kiểm tra mối liên hệ giữa thay đổi tư thế và kết quả."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "when": "Ngày 1 · 09 giờ 15",
+    "stem": "Ê-kíp yêu cầu bạn báo một việc đã xác minh và một việc chưa rõ. Hồ sơ ghi đã kê kháng sinh lúc 07 giờ 05, xác nhận thực dùng 07 giờ 32. Chưa biết lần uống apixaban cuối.",
+    "key": "C",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Thực dùng kháng sinh 07 giờ 05, đã ngừng apixaban.",
+        "why": "Đang lẫn giờ kê và giờ dùng. Không có bằng chứng xác nhận lần uống cuối."
+      },
+      {
+        "key": "B",
+        "label": "Đã kiểm soát hoàn toàn nguồn nhiễm vì dùng thuốc trong giờ đầu.",
+        "why": "Dùng kháng sinh và kiểm soát nguồn là hai nhiệm vụ khác nhau."
+      },
+      {
+        "key": "C",
+        "label": "Kháng sinh dùng sau 47 phút, tác dụng chống đông còn lại chưa xác định.",
+        "why": "Nêu tiếp người chịu trách nhiệm kiểm tra, cận lâm sàng phù hợp và thời điểm báo lại khi còn dấu chảy máu."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "when": "Ngày 1 · 10 giờ 00",
+    "stem": "Sau thay đổi hỗ trợ co mạch, MAP từ 55 lên 69, HR từ 110 về 88. SV giữ 45 mL. Câu nào mô tả hợp lý?",
+    "key": "A",
+    "choices": [
+      {
+        "key": "A",
+        "label": "CO giảm 20%, có thể có phản xạ làm chậm nhịp.",
+        "why": "Từ 4,95 xuống 3,96 L/phút. Tăng áp có thể kích hoạt phản xạ qua áp thụ thể. Rà dấu tưới máu và thuốc đi kèm."
+      },
+      {
+        "key": "B",
+        "label": "Tác động β₁ buộc HR luôn phải tăng.",
+        "why": "Tác dụng trực tiếp lên thụ thể cùng tồn tại với phản xạ và thay đổi tải."
+      },
+      {
+        "key": "C",
+        "label": "MAP tăng 14 mmHg nên CO chắc chắn tăng.",
+        "why": "Trương lực mạch thay đổi có thể làm áp lực tăng dù dòng giảm."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "when": "Ngày 1 · 10 giờ 15",
+    "stem": "Trên nhãn ghi 32 µg muối tương ứng 16 µg norepinephrine base mỗi mL. Lưu lượng ghi nhận 24 mL/giờ, cân nặng kê 64 kg. Phiếu ghi 0,10 µg/kg/phút. Có khớp không?",
+    "key": "C",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Không, lượng danh nghĩa là 0,20 µg/kg/phút.",
+        "why": "Bạn đang dùng lượng muối thay cho lượng base đã được nhãn quy đổi."
+      },
+      {
+        "key": "B",
+        "label": "Không, lượng danh nghĩa là 6,4 µg/kg/phút.",
+        "why": "6,4 là số µg/phút trước khi chia cho 64 kg."
+      },
+      {
+        "key": "C",
+        "label": "Khớp về số học. Vẫn cần xác nhận túi thực tế và đường dùng.",
+        "why": "16 × 24/60 = 6,4 µg/phút, chia 64 được 0,10. Khớp số không tự bảo đảm thuốc đã tới người bệnh."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "when": "Ngày 1 · 11 giờ 00",
+    "stem": "Thêm vasopressin, phiếu ghi 0,03 đơn vị/phút. Nhãn 0,1 đơn vị/mL. Màn hình ghi 18 mL/giờ. Bạn kiểm tra ra sao?",
+    "key": "B",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Báo sai vì mức đúng phải là 1,8 mL/giờ.",
+        "why": "1,8 là số đơn vị mỗi giờ. Lưu lượng 1,8 mL/giờ chỉ cho cùng lượng nếu nồng độ là 1 đơn vị/mL."
+      },
+      {
+        "key": "B",
+        "label": "0,1 × 18 = 1,8 đơn vị/giờ, tức 0,03 đơn vị/phút.",
+        "why": "Xác minh đúng nồng độ trên túi và bơm. Ghi thêm MAP, CO và dấu tưới máu sau phối hợp."
+      },
+      {
+        "key": "C",
+        "label": "Quy đổi sang µg/kg/phút để cộng với norepinephrine.",
+        "why": "Đơn vị hoạt tính của vasopressin không cộng trực tiếp với đơn vị khối lượng của thuốc khác."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "when": "Ngày 1 · 13 giờ 00",
+    "stem": "Sau khi bổ sung epinephrine vì MAP vẫn thấp, lactate từ 3,5 lên 5,0, glucose tăng, CRT từ 5 còn 2 giây. Lập luận nào chắc nhất?",
+    "key": "A",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Có thể có hiệu ứng β₂, vẫn phải loại trừ thiếu tưới máu.",
+        "why": "Kiểm mốc thuốc, nhịp, CO, Hb và chức năng gan. Tưới máu ngoại vi cải thiện không loại hết giảm tưới máu vùng."
+      },
+      {
+        "key": "B",
+        "label": "Chắc chắn hồi sức thất bại vì lactate tăng.",
+        "why": "Kích thích adrenergic có thể làm lactate tăng dù dòng cải thiện."
+      },
+      {
+        "key": "C",
+        "label": "Lactate chắc chắn chỉ do thuốc vì CRT cải thiện.",
+        "why": "Đây cũng là quy kết quá mức. Cần kiểm tra độc lập các nguyên nhân nguy hiểm."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "when": "Ngày 1 · 14 giờ 00",
+    "stem": "MAP đã trong đích, CO 3,2, CRT lại 5 giây, thất trái giảm co bóp, creatinin tăng nhanh. Có đề nghị dùng milrinone. Bạn ưu tiên phản hồi gì?",
+    "key": "C",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Chọn ngay vì thải trừ không phụ thuộc thận.",
+        "why": "Milrinone có thể tích lũy khi thận suy. Phải đánh giá phơi nhiễm và nguy cơ tụt áp."
+      },
+      {
+        "key": "B",
+        "label": "Không cần quan tâm CO vì MAP đã đạt.",
+        "why": "Áp lực có thể đạt nhờ tăng sức cản trong khi dòng vẫn thấp."
+      },
+      {
+        "key": "C",
+        "label": "Xác minh thể tích, cơ chế giảm dòng và các thuốc đang chạy, rà thận, nhịp và nguy cơ giãn mạch.",
+        "why": "Nếu còn giảm tưới máu do tim, trao đổi lợi ích và bất lợi của các lựa chọn cùng đích đo lại, tránh cộng thuốc theo phản xạ."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "when": "Ngày 1 · 16 giờ 00",
+    "stem": "Hồ sơ thay từ 16 sang 32 µg norepinephrine base/mL. Cả hai mốc đều ghi 24 mL/giờ. Phiếu giao ca ghi “liều giữ nguyên”. Việc đầu tiên là gì?",
+    "key": "B",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Sửa hồ sơ thành 12 mL/giờ vì đó là giá trị hợp lý.",
+        "why": "Tính toán chỉ phát hiện bất nhất. Chưa biết tốc độ thực, không được tự thay số."
+      },
+      {
+        "key": "B",
+        "label": "Báo lượng danh nghĩa tăng gấp đôi, so đồng thời nhãn, y lệnh, lịch sử bơm và đường truyền.",
+        "why": "Hai lượng là 6,4 và 12,8 µg/phút. Xác minh ngay để phân biệt sai ghi chép và sai phơi nhiễm."
+      },
+      {
+        "key": "C",
+        "label": "Bỏ qua vì MAP ít thay đổi.",
+        "why": "Có thể có độ trễ, thay đổi dòng dịch nền hoặc giảm đáp ứng. MAP không xác nhận được cài đặt."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "when": "Ngày 2 · 08 giờ 00",
+    "stem": "Đã xác minh sai ghi chép ở mốc hôm qua. Huyết động cải thiện, ê-kíp giảm và ngừng vasopressin. Nay tiểu nhiều, natri từ 141 lên 149 mmol/L và nước tiểu loãng. Bạn bàn giao thế nào?",
+    "key": "A",
+    "choices": [
+      {
+        "key": "A",
+        "label": "Báo mất nước tự do, rà liên quan ngừng vasopressin cùng các nguyên nhân khác.",
+        "why": "Xem glucose, lợi tiểu, thận, dịch vào ra và áp lực thẩm thấu. Thống nhất theo dõi điện giải, lượng tiểu và huyết động. Chưa đủ để tự khởi lại thuốc."
+      },
+      {
+        "key": "B",
+        "label": "Kết luận chức năng thận đã hồi phục nên không cần rà thêm.",
+        "why": "Lượng tiểu lớn có thể phản ánh mất nước và rối loạn cô đặc, nhất là khi natri tăng."
+      },
+      {
+        "key": "C",
+        "label": "Quy hết cho lợi tiểu vì vasopressin chỉ tác động mạch máu.",
+        "why": "Tác động qua V₂ tại thận cũng quan trọng. Cần rà mốc ngừng và phân biệt tác nhân khác."
+      }
+    ]
+  }
+]

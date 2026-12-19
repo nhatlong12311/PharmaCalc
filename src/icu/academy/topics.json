@@ -1,0 +1,680 @@
+[
+  {
+    "id": 1,
+    "group": "Nghề dược và chất lượng",
+    "title": "Đi buồng và theo dõi đến khi can thiệp hoàn tất",
+    "chapters": [
+      1,
+      4
+    ],
+    "intro": "Dược sĩ cần phân biệt phát hiện vấn đề, đề xuất thay đổi, đồng thuận của nhóm và kết quả thực hiện. Mỗi bước có thể dừng ở một người khác. Trước đi buồng, chọn vấn đề có hậu quả gần nhất. Sau đi buồng, kiểm chứng thay đổi ở đơn và hồ sơ thực hiện.",
+    "question": "Trong 12 đề nghị điều chỉnh theo thận, bác sĩ đồng ý 10, có 8 đơn được sửa và 7 trường hợp đã dùng theo đơn mới. Báo cáo tỷ lệ nào?",
+    "answer": "Tách ba tỷ lệ theo cùng 12 đề nghị. Đồng ý 83,3%, sửa đơn 66,7%, thực hiện 58,3%. Một ca đã sửa đơn nhưng chưa dùng có thể chưa đến giờ, cần xác minh trước khi kết luận sai sót.",
+    "handover": "Ghi một dòng gồm nguy cơ, thay đổi mong đợi, người xác nhận và giờ xem lại. Đánh giá kết quả lâm sàng ở bước riêng.",
+    "related": [
+      83,
+      84
+    ],
+    "refs": [
+      "btot"
+    ]
+  },
+  {
+    "id": 2,
+    "group": "Nghề dược và chất lượng",
+    "title": "Đọc nguy cơ tuyệt đối trước khi tính NNT",
+    "chapters": [
+      2
+    ],
+    "intro": "Kết quả tương đối trả lời biến cố giảm theo tỷ lệ nào. Kết quả tuyệt đối cho biết trong một nhóm có nguy cơ nền nhất định, có thể tránh được bao nhiêu biến cố trong thời gian nghiên cứu. NNT cần cùng kết cục, thời gian và quần thể.",
+    "question": "Thử nghiệm giả định theo dõi 28 ngày, nhóm chứng có 30/150 biến cố và nhóm can thiệp 24/150. Tính RR, mức giảm nguy cơ tuyệt đối và NNT.",
+    "answer": "Nguy cơ lần lượt 20% và 16%. RR = 0,80, giảm tương đối 20%, giảm tuyệt đối 4 điểm phần trăm. NNT ước tính = 1/0,04 = 25 trong 28 ngày. Chưa có khoảng tin cậy nên không khẳng định lợi ích chắc chắn.",
+    "handover": "Nếu nguy cơ nền chỉ 5% và giả định RR giữ nguyên, nguy cơ sau can thiệp là 4%, NNT thành 100. Nêu rõ đây là ngoại suy.",
+    "related": [
+      17,
+      19,
+      41
+    ],
+    "refs": [
+      "bbs"
+    ]
+  },
+  {
+    "id": 3,
+    "group": "Nghề dược và chất lượng",
+    "title": "Thiết kế đánh giá sử dụng thuốc tại khoa",
+    "chapters": [
+      4
+    ],
+    "intro": "Định nghĩa tiêu chí, đối tượng đủ điều kiện, ngoại lệ và đơn vị đếm trước khi lấy dữ liệu. Với quy trình truyền thuốc, một lượt đổi túi và một người bệnh trả lời hai câu hỏi khác nhau. Chọn thêm một chỉ số để phát hiện hậu quả ngoài dự kiến.",
+    "question": "Trong 50 lần đổi túi, 5 lần thuộc ngoại lệ hợp lệ. Có 36 lần đạt đủ tiêu chí trong số còn lại. Báo tỷ lệ tuân thủ và nêu hạn chế.",
+    "answer": "36/45 = 80%. Nếu một người có nhiều lần thay túi, kết quả mô tả lượt thao tác. Để mô tả tỷ lệ người bệnh cần tập dữ liệu và quy tắc gộp khác. Kiểm riêng các trường hợp thiếu thông tin.",
+    "handover": "Thử nhãn mới ở một khu vực, đo lại với cùng định nghĩa và theo dõi thời gian chuẩn bị để phát hiện chậm trễ.",
+    "related": [
+      20,
+      34,
+      83
+    ],
+    "refs": [
+      "bmue"
+    ]
+  },
+  {
+    "id": 4,
+    "group": "Nghề dược và chất lượng",
+    "title": "Chi phí một đợt điều trị và tác động ngân sách",
+    "chapters": [
+      5
+    ],
+    "intro": "So sánh chi phí cần nêu góc nhìn và kỳ tính. Giá mua một lọ chưa phản ánh số lọ bỏ dư, công chuẩn bị, theo dõi hoặc chi phí xử trí biến cố. Chỉ tối thiểu hóa chi phí khi đã có căn cứ về hiệu quả và an toàn tương đương.",
+    "question": "Hai lựa chọn giả định có chi phí thuốc mỗi đợt 300.000 và 360.000 đồng. Vật tư và theo dõi lần lượt 110.000 và 20.000 đồng. Nếu thực hiện 100 đợt thì chênh lệch ra sao?",
+    "answer": "Mỗi đợt lần lượt 410.000 và 380.000 đồng. Lựa chọn thứ hai giảm 3 triệu đồng cho 100 đợt theo các khoản đã tính. Nếu phải thêm 40.000 đồng vật tư mỗi đợt, chiều so sánh đảo lại.",
+    "handover": "Trình bày khoản chi chưa đo, bằng chứng tương đương còn thiếu và phân tích nhạy cảm trước khi đề xuất đổi danh mục.",
+    "related": [
+      23,
+      55
+    ],
+    "refs": [
+      "bmue"
+    ]
+  },
+  {
+    "id": 5,
+    "group": "Nghề dược và chất lượng",
+    "title": "Sự cố suýt xảy ra và thiết kế hàng rào an toàn",
+    "chapters": [
+      5
+    ],
+    "intro": "Một sai sót có thể được phát hiện trước khi tới người bệnh. Ngược lại, biến cố bất lợi có thể xảy ra khi dùng thuốc đúng. Tách hai trục gồm có sai sót hay không và người bệnh có bị tổn hại hay không. Tìm điểm trong quy trình có thể chặn lỗi.",
+    "question": "Hai túi vận mạch trông gần giống, khác nồng độ. Điều dưỡng phát hiện nhầm túi trước kết nối. Không có thay đổi huyết áp. Có đáng phân tích không?",
+    "answer": "Có. Đây là sự cố được chặn trước khi thuốc tới người bệnh. Soát bày trí, nhãn, quy tắc chọn nồng độ, thư viện bơm và bước kiểm tra. Bảo toàn thông tin sự cố theo quy trình bệnh viện.",
+    "handover": "Đề xuất tách vị trí và chuẩn hóa hiển thị nồng độ. Theo dõi số lần chọn sai trên tổng lượt cấp, đồng thời xem tỷ lệ báo cáo có thay đổi.",
+    "related": [
+      20,
+      34,
+      74
+    ],
+    "refs": [
+      "bismp",
+      "brca"
+    ]
+  },
+  {
+    "id": 6,
+    "group": "Dinh dưỡng, PK/PD và thận",
+    "title": "Dinh dưỡng ICU và nguy cơ nuôi ăn lại",
+    "chapters": [
+      3
+    ],
+    "intro": "Đánh giá lượng ăn trước đó, sụt cân, chức năng tiêu hóa và giai đoạn huyết động. Khi tái cung cấp năng lượng sau thiếu dinh dưỡng kéo dài, chuyển hóa đồng hóa có thể làm giảm phosphat, kali và magnesi. Năng lượng ngoài công thức nuôi ăn cũng cần tính.",
+    "question": "Kế hoạch ghi 1.500 kcal/ngày. Lượng nuôi thực đạt 70% kế hoạch, thêm 200 mL propofol ghi 1,1 kcal/mL. Người bệnh yếu hơn và phosphat đang giảm. Giao ban thế nào?",
+    "answer": "Nuôi ăn cung cấp 1.050 kcal, propofol thêm 220 kcal, tổng hai nguồn 1.270 kcal. Chưa biết lượng protein và các nguồn khác. Báo nguy cơ nuôi ăn lại, rà điện giải, thiamin và thời gian tăng năng lượng với nhóm dinh dưỡng.",
+    "handover": "Lập bảng kế hoạch và thực nhận riêng cho năng lượng, protein, nước và điện giải. Không tự tăng tốc độ để bù phần thiếu.",
+    "related": [
+      33,
+      35,
+      65
+    ],
+    "refs": [
+      "bnut",
+      "asp"
+    ]
+  },
+  {
+    "id": 7,
+    "group": "Dinh dưỡng, PK/PD và thận",
+    "title": "Thuốc qua ống nuôi ăn và nồng độ bất thường",
+    "chapters": [
+      3,
+      8
+    ],
+    "intro": "Vị trí đầu ống, dạng thuốc, tương tác với công thức nuôi và thời gian ngừng nuôi có thể làm thay đổi lượng thuốc hấp thu. Khi đổi từ đường tiêm sang ống, kiểm từng chế phẩm, khả năng phân tán, nước tráng và lịch thực hiện.",
+    "question": "Sau chuyển phenytoin qua ống, nồng độ toàn phần giảm, albumin cũng giảm. Có đủ căn cứ tăng liều ngay không?",
+    "answer": "Chưa đủ. Tái dựng thời điểm cho thuốc, công thức nuôi, vị trí ống, giờ lấy mẫu và mức kiểm soát co giật. Albumin giảm có thể làm nồng độ toàn phần thấp dù phần tự do chưa thấp. Xin định lượng tự do nếu có và phù hợp.",
+    "handover": "Tra hướng dẫn đúng chế phẩm với dược sĩ phụ trách. Nếu cần tách giờ, thống nhất cùng nhóm dinh dưỡng để tính lượng nuôi mất đi.",
+    "related": [
+      25,
+      67
+    ],
+    "refs": [
+      "bent",
+      "bnut",
+      "bfree"
+    ]
+  },
+  {
+    "id": 8,
+    "group": "Dinh dưỡng, PK/PD và thận",
+    "title": "Tách liều nạp khỏi tốc độ duy trì",
+    "chapters": [
+      8
+    ],
+    "intro": "Trong mô hình tuyến tính đơn giản với đường tĩnh mạch, lượng nạp lý thuyết bằng nồng độ mong muốn nhân thể tích phân bố. Tốc độ duy trì trung bình bằng nồng độ trung bình mục tiêu nhân thanh thải. Sốc có thể làm hai tham số đổi theo hai hướng.",
+    "question": "Thuốc X giả định, đích 10 mg/L. Vd từ 20 lên 30 L trong khi CL từ 4 xuống 2 L/giờ. Tính hai đại lượng trước và sau.",
+    "answer": "Lượng nạp lý thuyết từ 200 lên 300 mg. Tốc độ duy trì từ 40 xuống 20 mg/giờ. Đơn vị giúp phát hiện nhầm giữa lượng và tốc độ. Kết quả chỉ minh họa mô hình giả định, chưa xét phân bố nhiều ngăn, độc tính hoặc mục tiêu riêng của thuốc.",
+    "handover": "Khi trình bày liều ICU, nêu căn cứ ước tính Vd, CL, mục tiêu PK/PD và dữ liệu nào sẽ khiến bạn tính lại.",
+    "related": [
+      22,
+      59,
+      78
+    ],
+    "refs": [
+      "bkrt"
+    ]
+  },
+  {
+    "id": 9,
+    "group": "Dinh dưỡng, PK/PD và thận",
+    "title": "TDM vancomycin và chất lượng dữ liệu AUC",
+    "chapters": [
+      8
+    ],
+    "intro": "Trong nhiễm MRSA nặng, đồng thuận 2020 dùng AUC₂₄ 400–600 mg·giờ/L khi giả định MIC bằng 1 mg/L theo vi pha loãng trong canh thang. Mục tiêu cần đạt sớm trong 24–48 giờ. Chỉ áp dụng khi đúng quần thể và phương pháp.",
+    "question": "Mô hình báo AUC₂₄ bằng 530. Hồ sơ ghi truyền lúc 08 giờ, điều dưỡng xác nhận thực tế 10 giờ, mẫu máu lấy 10 giờ 20 trong khi đang truyền. Có chấp nhận kết quả không?",
+    "answer": "Chưa. Sửa thời điểm bắt đầu và kết thúc, xác minh vị trí lấy mẫu, khả năng lẫn thuốc và tính phù hợp của thời điểm với mô hình. Kiểm liều trước đó, chức năng thận, lọc máu và mô hình sử dụng trước khi ước tính lại.",
+    "handover": "Một kết quả nằm trong khoảng mục tiêu vẫn có thể không đáng tin. Ghi rõ nguồn giờ dùng thuốc, giờ lấy mẫu và mức bất định.",
+    "related": [
+      59,
+      78,
+      81
+    ],
+    "refs": [
+      "bvanco"
+    ]
+  },
+  {
+    "id": 10,
+    "group": "Dinh dưỡng, PK/PD và thận",
+    "title": "AKI, thời gian ngừng CRRT và đánh giá lại liều",
+    "chapters": [
+      9
+    ],
+    "intro": "Bắt đầu bằng creatinin nền, lượng tiểu theo thời gian và các thay đổi huyết động, sau đó dựng diễn biến phơi nhiễm thuốc độc thận. Với CRRT, phân biệt cường độ kê đơn, thực nhận và thanh thải thuốc. Thận còn hoạt động vẫn góp phần thải trừ.",
+    "question": "Dịch thải 2.100 mL/giờ cho bệnh nhân 70 kg. Có 6 giờ máy ngừng trong ngày. Cường độ trung bình là bao nhiêu nếu máy chạy đúng mức trong số giờ còn lại?",
+    "answer": "Khi chạy là 30 mL/kg/giờ. Trung bình cả ngày bằng 30 × 18/24 = 22,5 mL/kg/giờ. Mức này chưa phản ánh hệ số qua màng, tiền pha loãng, thời điểm ngừng so với liều hoặc thanh thải ngoài thận.",
+    "handover": "Khi máy chạy lại, bàn giao giờ ngừng, giờ liều gần nhất, lượng tiểu, loại màng và kế hoạch TDM. Không tự suy ra phần trăm giảm liều từ phần trăm máy ngừng.",
+    "related": [
+      27,
+      78,
+      81
+    ],
+    "refs": [
+      "bkrt",
+      "kd"
+    ]
+  },
+  {
+    "id": 11,
+    "group": "Nhiễm khuẩn và vi sinh",
+    "title": "Nghi viêm phổi liên quan thở máy",
+    "chapters": [
+      6,
+      7
+    ],
+    "intro": "Tách ba câu hỏi khi nhận kết quả cấy hô hấp. Có hội chứng viêm phổi không, mẫu có đại diện ổ bệnh không và kháng sinh đang dùng có phù hợp với dữ liệu vi sinh tại chỗ không? Khả năng vi khuẩn cư trú tăng theo thời gian đặt ống.",
+    "question": "Dịch hút nội khí quản mọc Pseudomonas. Oxy hóa ổn định, chưa có thâm nhiễm mới, bệnh nhân sốt sau một thủ thuật. Cần làm rõ gì?",
+    "answer": "Chỉ riêng cấy dương chưa xác lập VAP. Xem diễn biến hình ảnh, mủ, bạch cầu, oxy hóa, chất lượng mẫu, thuốc trước cấy và ổ khác. Nếu huyết động xấu, cần đánh giá sepsis khẩn song song.",
+    "handover": "Hẹn rà lại phổ, đường dùng và thời gian điều trị khi có kháng sinh đồ cùng diễn biến lâm sàng.",
+    "related": [
+      43,
+      49,
+      78
+    ],
+    "refs": [
+      "bvap"
+    ]
+  },
+  {
+    "id": 12,
+    "group": "Nhiễm khuẩn và vi sinh",
+    "title": "Cấy máu dương và nguồn từ catheter",
+    "chapters": [
+      6,
+      7
+    ],
+    "intro": "Một chai, một bộ và hai vị trí lấy máu mang thông tin khác nhau. Ghi số bộ, số chai dương, thời điểm, vị trí, thể tích và kháng sinh trước lấy. Kết quả phải đặt cạnh biểu hiện toàn thân và vật liệu cấy ghép.",
+    "question": "Một trong bốn chai mọc tụ cầu coagulase âm. Người bệnh có catheter trung tâm và đang rét run. Có thể loại là nhiễm bẩn ngay không?",
+    "answer": "Không. Vi khuẩn thường trú da có thể làm nhiễm bẩn, nhưng cũng có thể gây nhiễm thật ở người có thiết bị. Báo diễn tiến, đối chiếu các bộ cấy, vị trí và thời gian dương tính, bàn với nhóm về lấy mẫu xác nhận và kiểm soát nguồn.",
+    "handover": "Tách tiêu chuẩn giám sát nhiễm khuẩn bệnh viện khỏi quyết định điều trị từng ca. Không để việc hoàn thiện bộ cấy trì hoãn cấp cứu sốc.",
+    "related": [
+      9,
+      20,
+      78
+    ],
+    "refs": [
+      "bcl",
+      "ssc"
+    ]
+  },
+  {
+    "id": 13,
+    "group": "Nhiễm khuẩn và vi sinh",
+    "title": "Vi khuẩn niệu ở người đang đặt sonde",
+    "chapters": [
+      6,
+      7
+    ],
+    "intro": "Sonde tiểu dễ hình thành màng sinh học. Cấy dương hoặc bạch cầu niệu có thể tồn tại khi chưa có nhiễm trùng có triệu chứng. Tìm dấu phù hợp, nhu cầu giữ sonde và nguyên nhân khác trước khi gán ổ bệnh.",
+    "question": "Nam giới ổn định, nước tiểu đục, cấy dương, không có triệu chứng khu trú hay dấu nhiễm khuẩn toàn thân, không dự kiến thủ thuật tiết niệu. Đề xuất gì?",
+    "answer": "Chưa có đủ bằng chứng để khởi kháng sinh chỉ từ màu nước tiểu và cấy. Rà khả năng khai triệu chứng, nguồn mẫu và chỉ định sonde. Nếu diễn tiến bất ổn cần đánh giá lại ngay. Lưu ý ngoại lệ của vi khuẩn niệu không triệu chứng như thai kỳ và một số thủ thuật tiết niệu.",
+    "handover": "Khi nhận kết quả, hỏi lại lý do gửi cấy và ghi rõ tiêu chí khiến đề xuất thay đổi.",
+    "related": [
+      9,
+      78
+    ],
+    "refs": [
+      "bcd",
+      "basb"
+    ]
+  },
+  {
+    "id": 14,
+    "group": "Nhiễm khuẩn và vi sinh",
+    "title": "Tiêu chảy và xét nghiệm C. difficile",
+    "chapters": [
+      6
+    ],
+    "intro": "Xét nghiệm khuếch đại acid nucleic có thể phát hiện chủng mang gen sinh độc tố ở người mang khuẩn. Đánh giá loại phân, số lần, thuốc nhuận tràng, kháng sinh, triệu chứng toàn thân và thuật toán xét nghiệm tại chỗ.",
+    "question": "Bệnh nhân dùng thuốc nhuận tràng, đi phân lỏng, PCR dương nhưng xét nghiệm độc tố âm. Có thể chốt nhiễm hay loại trừ ngay không?",
+    "answer": "Hai kết quả đo hai đặc tính khác nhau. Rà khả năng tiêu chảy do thuốc, diễn tiến và mức độ nặng, trao đổi với vi sinh và kiểm soát nhiễm khuẩn. Không dùng kết quả đơn độc để khẳng định hoặc loại trừ bệnh.",
+    "handover": "Báo khẩn nếu có bất ổn, đau hoặc chướng bụng tăng. Nếu nghi bệnh, thực hiện biện pháp kiểm soát lây truyền của khoa ngay trong lúc đánh giá.",
+    "related": [
+      61,
+      78
+    ],
+    "refs": [
+      "bcdif",
+      "brpt"
+    ]
+  },
+  {
+    "id": 15,
+    "group": "Nhiễm khuẩn và vi sinh",
+    "title": "Xét nghiệm nhanh và kháng sinh đồ không đồng nhất",
+    "chapters": [
+      7
+    ],
+    "intro": "Xét nghiệm phân tử chỉ tìm những đích có trong bộ thử. Kháng sinh đồ kiểu hình đánh giá tăng trưởng trong điều kiện chuẩn. Mỗi phương pháp có giới hạn về mẫu, tác nhân và cơ chế đề kháng.",
+    "question": "Cấy máu xác định trực khuẩn Gram âm. Bảng nhanh âm tính với các gen carbapenemase được khảo sát, nhưng kết quả sơ bộ gợi giảm nhạy carbapenem. Có thể xuống thang ngay không?",
+    "answer": "Âm tính chỉ loại bớt đích đã tìm. Cơ chế khác hoặc chủng phối hợp vẫn có thể hiện diện. Xác minh định danh, đích của xét nghiệm, MIC, tiêu chuẩn diễn giải và kháng sinh đồ xác nhận với labo. Cân nhắc mức nặng và ổ nhiễm.",
+    "handover": "Ghi ai sẽ nhận kết quả cuối, thời hạn và tiêu chí đổi phổ. Khi tham khảo IDSA, đối chiếu dịch tễ, danh mục và chuẩn labo tại bệnh viện.",
+    "related": [
+      9,
+      78,
+      84
+    ],
+    "refs": [
+      "binci",
+      "bamr"
+    ]
+  },
+  {
+    "id": 16,
+    "group": "Nhiễm khuẩn và vi sinh",
+    "title": "Candida trong dịch hô hấp",
+    "chapters": [
+      7,
+      6
+    ],
+    "intro": "Vị trí phân lập quyết định ý nghĩa của kết quả. Candida từ dịch hô hấp ở người đặt ống thường phản ánh cư trú. Nguy cơ xâm lấn cần được đánh giá riêng theo miễn dịch, ổ bụng, đường truyền và vị trí vô khuẩn.",
+    "question": "Bệnh nhân thở máy lâu ngày, cấy dịch hút mọc Candida, chưa có bằng chứng nhiễm xâm lấn. Có chỉ định kháng nấm chỉ vì kết quả này không?",
+    "answer": "Thường không. Làm rõ diễn tiến, nguy cơ và các mẫu khác. Nếu suy giảm miễn dịch nặng hoặc đang sốc chưa rõ nguồn, cần đánh giá xâm lấn khẩn. Nếu Candida được phát hiện trong máu, phải báo ngay và chuyển sang quy trình đánh giá nhiễm nấm huyết.",
+    "handover": "Đọc to loại mẫu khi báo kết quả và ghi lý do dùng hoặc chưa dùng thuốc kháng nấm.",
+    "related": [
+      43,
+      78
+    ],
+    "refs": [
+      "bfungi"
+    ]
+  },
+  {
+    "id": 17,
+    "group": "Thần kinh, tim mạch, gan và nội tiết",
+    "title": "Mất co giật vận động và vai trò của EEG",
+    "chapters": [
+      10
+    ],
+    "intro": "Ngừng cử động co giật chưa cho biết hoạt động điện não đã bình thường. Tình trạng sau cơn, thuốc an thần và trạng thái động kinh không co giật có thể biểu hiện giống nhau. Phong bế cơ càng làm mất dấu hiệu vận động.",
+    "question": "Người bệnh đã hết co giật nhìn thấy sau xử trí và đặt ống nhưng tri giác không cải thiện như mong đợi. Điều gì cần báo trước khi quy cho an thần?",
+    "answer": "Báo ngay nguy cơ cơn còn tiếp diễn, xin đánh giá thần kinh và khả năng theo dõi điện não đồ (EEG) liên tục. Gửi giờ bắt đầu, kết thúc vận động, thuốc đã dùng, đường máu, điện giải và diễn tiến ý thức.",
+    "handover": "Dựng trục thời gian riêng cho điều trị cắt cơn và kế hoạch duy trì. Xác minh y lệnh duy trì đã đến đúng thời điểm.",
+    "related": [
+      64,
+      67,
+      74
+    ],
+    "refs": [
+      "bepi"
+    ]
+  },
+  {
+    "id": 18,
+    "group": "Thần kinh, tim mạch, gan và nội tiết",
+    "title": "Theo dõi liệu pháp ưu trương trong phù não",
+    "chapters": [
+      10
+    ],
+    "intro": "Mục đích của liệu pháp thẩm thấu là kiểm soát phù não hoặc tăng áp lực nội sọ theo bệnh cảnh. Chỉ số natri có giá trị theo dõi an toàn, nhưng không đại diện toàn bộ đáp ứng thần kinh. Mỗi tác nhân có nguy cơ khác nhau về dịch, điện giải và thận.",
+    "question": "Sau nhiều lần dùng NaCl ưu trương, áp lực nội sọ có giảm, clorid và creatinin tăng, lượng tiểu thay đổi. Hãy nêu hai nhóm thông tin khi giao ban.",
+    "answer": "Hiệu quả gồm diễn tiến thần kinh và áp lực nội sọ nếu có đo. An toàn gồm Na, Cl, toan kiềm, thận, cân bằng dịch, tổng nguồn natri và tốc độ thay đổi. Báo diễn tiến bất lợi để đánh giá lại chỉ định và theo dõi.",
+    "handover": "Xác minh nồng độ thực tế của từng túi ưu trương. Tách mục tiêu điều trị tăng áp lực nội sọ khỏi mục tiêu hiệu chỉnh hạ natri mạn.",
+    "related": [
+      23,
+      30,
+      81
+    ],
+    "refs": [
+      "bbrain"
+    ]
+  },
+  {
+    "id": 19,
+    "group": "Thần kinh, tim mạch, gan và nội tiết",
+    "title": "Hội chứng vành cấp và thuốc chống huyết khối",
+    "chapters": [
+      11,
+      16
+    ],
+    "intro": "Sau can thiệp mạch vành, thuốc kháng tiểu cầu bảo vệ khỏi biến cố huyết khối, nhưng phối hợp thêm chống đông làm tăng nguy cơ chảy máu. Mỗi thuốc cần có chỉ định riêng, thời điểm bắt đầu, thời hạn dự kiến và kế hoạch chuyển tiếp.",
+    "question": "Người bệnh vừa đặt stent, có rung nhĩ. Khi chuyển khoa, hồ sơ khác nhau về aspirin, thuốc ức chế P2Y₁₂ và thuốc chống đông uống. Không có ghi chú thời hạn. Làm gì trước?",
+    "answer": "Liên hệ nhóm tim mạch để đối chiếu ngày can thiệp, chỉ định chống đông, liều cuối, chức năng thận và nguy cơ xuất huyết. Làm rõ thuốc nào phối hợp tạm thời và mốc thay đổi trước khi xác nhận đơn.",
+    "handover": "Không tự ngừng thuốc bảo vệ stent hoặc mặc định duy trì tất cả dài hạn. Ghi kế hoạch bằng tên từng hoạt chất và ngày xem lại.",
+    "related": [
+      10,
+      79,
+      83
+    ],
+    "refs": [
+      "bam",
+      "bbleed"
+    ]
+  },
+  {
+    "id": 20,
+    "group": "Thần kinh, tim mạch, gan và nội tiết",
+    "title": "QT kéo dài khi phối hợp nhiều thuốc",
+    "chapters": [
+      11,
+      5
+    ],
+    "intro": "Nguy cơ xoắn đỉnh tích lũy khi thuốc kéo dài QT gặp nhịp chậm, hạ kali, hạ magnesi hoặc giảm thải trừ. QTc còn phụ thuộc cách hiệu chỉnh theo tần số tim. Ưu tiên so sánh với ECG nền và diễn biến sau từng thay đổi.",
+    "question": "Người bệnh dùng thuốc chống loạn thần, thuốc chống nôn và lợi tiểu, nay QTc báo tăng rõ và có ngoại tâm thu. Cần báo gì ngay?",
+    "answer": "Báo ngay thay đổi điện tim và nguy cơ loạn nhịp. Đề nghị xác nhận ECG, nhịp, K, Mg, chức năng thận, thời điểm liều và thuốc trùng tác dụng. Thảo luận loại bỏ thuốc thiếu chỉ định và giám sát theo quy trình.",
+    "handover": "Lập bảng ba cột gồm thuốc nghi ngờ, lý do còn cần và cách theo dõi sau quyết định của ê-kíp.",
+    "related": [
+      31,
+      32,
+      68
+    ],
+    "refs": [
+      "bqt"
+    ]
+  },
+  {
+    "id": 21,
+    "group": "Thần kinh, tim mạch, gan và nội tiết",
+    "title": "Tăng huyết áp trong bệnh viện và tổn thương cơ quan",
+    "chapters": [
+      12
+    ],
+    "intro": "Cơn tăng huyết áp cấp cứu được đánh giá dựa trên tổn thương cơ quan đích cấp. Một trị số cao cần được đặt trong bối cảnh cách đo, huyết áp nền, triệu chứng, đau, lo âu, bí tiểu và thuốc đang dùng.",
+    "question": "Hai bệnh nhân có huyết áp tương tự. Một người đau sau mổ, người kia xuất hiện yếu nửa người mới. Hướng ưu tiên có giống nhau không?",
+    "answer": "Yếu nửa người mới đòi hỏi kích hoạt đánh giá thần kinh cấp ngay, xác định thời điểm cuối còn bình thường và thuốc chống huyết khối. Ở ca đau, xác minh phép đo và tìm dấu tổn thương cơ quan cùng nguyên nhân thúc đẩy.",
+    "handover": "Không áp một mục tiêu giảm áp chung cho mọi bệnh cảnh. Chuẩn bị danh sách thuốc nền bỏ sót và chất có thể làm tăng áp.",
+    "related": [
+      1,
+      6,
+      64
+    ],
+    "refs": [
+      "bhypert"
+    ]
+  },
+  {
+    "id": 22,
+    "group": "Thần kinh, tim mạch, gan và nội tiết",
+    "title": "Đối chiếu thuốc sau tái lập tuần hoàn",
+    "chapters": [
+      12
+    ],
+    "intro": "Khi tuần hoàn trở lại, chuyển trọng tâm từ nhật ký hồi sinh sang hỗ trợ tưới máu, oxy hóa, thông khí và tìm nguyên nhân. Tổn thương gan thận và thay đổi thân nhiệt có thể kéo dài tác dụng thuốc, làm nhiễu đánh giá tri giác.",
+    "question": "Sau hồi sinh, y lệnh thuốc cấp cứu còn hiển thị cùng thuốc truyền duy trì. Người bệnh chưa tỉnh. Dược sĩ phải xác minh những gì?",
+    "answer": "Tái dựng liều, giờ và đường dùng trong hồi sinh. Đối chiếu thuốc nào thực sự đang truyền, chỉ định hiện tại, nhịp, huyết áp, khí máu và các chất ảnh hưởng đánh giá thần kinh. Báo nguy cơ trùng hoặc gián đoạn hỗ trợ.",
+    "handover": "Dùng quy trình sau ngừng tuần hoàn hiện hành tại khoa và đối chiếu AHA 2025. Không suy tiên lượng thần kinh sớm từ tình trạng còn tác dụng an thần.",
+    "related": [
+      1,
+      5,
+      67
+    ],
+    "refs": [
+      "bcardiac"
+    ]
+  },
+  {
+    "id": 23,
+    "group": "Thần kinh, tim mạch, gan và nội tiết",
+    "title": "Suy gan cấp và tiền sử thuốc bị bỏ sót",
+    "chapters": [
+      13,
+      20
+    ],
+    "intro": "Rối loạn đông máu và thay đổi tri giác mới trong tổn thương gan cấp ở người không có xơ gan từ trước là dấu báo động. Đánh giá căn nguyên và trao đổi khẩn với nhóm gan mật, hồi sức hoặc trung tâm ghép cần tiến hành song song.",
+    "question": "Người nhà nói bệnh nhân không uống paracetamol, nhưng có thuốc cảm phối hợp và nhiều sản phẩm giảm đau. Cần lấy lại thông tin nào?",
+    "answer": "Xin vỏ thuốc hoặc ảnh nhãn, tách từng hoạt chất và hàm lượng, số lượng, thời điểm, đường dùng, dùng lặp lại, thuốc thảo dược và rượu. Đối chiếu nồng độ, men gan, INR, glucose, thận và tri giác theo chỉ định.",
+    "handover": "Báo nghi ngờ ngay cả khi bệnh sử thiếu. Ghi rõ phần đã xác minh và phần còn mâu thuẫn để nhóm chống độc đánh giá kịp thời.",
+    "related": [
+      59,
+      60,
+      67
+    ],
+    "refs": [
+      "bhep",
+      "bapap"
+    ]
+  },
+  {
+    "id": 24,
+    "group": "Thần kinh, tim mạch, gan và nội tiết",
+    "title": "Viêm tụy cấp và hoại tử vô khuẩn",
+    "chapters": [
+      13,
+      6
+    ],
+    "intro": "Viêm tụy cấp có thể gây phản ứng viêm toàn thân giống nhiễm khuẩn. Phát hiện hoại tử trên hình ảnh không tự xác nhận nhiễm trùng. Kháng sinh dự phòng cho hoại tử vô khuẩn không được khuyến cáo thường quy.",
+    "question": "Ngày thứ hai có sốt và tăng bạch cầu. CT ghi hoại tử, huyết động ổn định, chưa tìm thấy ổ nhiễm. Có duy trì kháng sinh chỉ vì hình ảnh này không?",
+    "answer": "Chưa có lý do chỉ từ hoại tử. Tìm viêm đường mật, ổ khác hoặc bằng chứng nhiễm tại vùng hoại tử, xem diễn tiến và mẫu vi sinh. Nếu tình trạng xấu đi hoặc có sốc, báo khẩn và đánh giá lại ngay.",
+    "handover": "Ghi rõ mục đích kháng sinh là điều trị ổ nào, dữ liệu còn chờ và mốc dừng hoặc thu hẹp khi không còn căn cứ.",
+    "related": [
+      9,
+      24,
+      78
+    ],
+    "refs": [
+      "bpan"
+    ]
+  },
+  {
+    "id": 25,
+    "group": "Thần kinh, tim mạch, gan và nội tiết",
+    "title": "Xuất huyết tiêu hóa trên hay dự phòng loét do stress?",
+    "chapters": [
+      13,
+      14
+    ],
+    "intro": "Một PPI có thể xuất hiện trong hai tình huống có mức ưu tiên rất khác nhau. Dự phòng hướng tới người nguy cơ chưa chảy máu. Xuất huyết thật cần đánh giá huyết động, nguồn chảy, thuốc thúc đẩy và kế hoạch can thiệp.",
+    "question": "Người đang dùng PPI dự phòng xuất hiện nôn máu và tụt áp. Có thể chỉ chuyển mục trên y lệnh từ dự phòng sang điều trị không?",
+    "answer": "Không. Báo cấp cứu xuất huyết, phối hợp hồi sức và đánh giá nội soi. Chuẩn bị giờ dùng chống đông, kháng tiểu cầu, NSAID, tiền sử gan và loét, Hb cùng diễn tiến. Căn nguyên do giãn tĩnh mạch cần hướng xử trí riêng.",
+    "handover": "Sau khi kiểm soát chảy máu, đối chiếu kết quả nội soi, chỉ định, đường dùng và ngày đánh giá lại thuốc.",
+    "related": [
+      10,
+      83
+    ],
+    "refs": [
+      "bug",
+      "bsup"
+    ]
+  },
+  {
+    "id": 26,
+    "group": "Thần kinh, tim mạch, gan và nội tiết",
+    "title": "DKA khi đường huyết không tăng nhiều",
+    "chapters": [
+      13
+    ],
+    "intro": "Nhiễm toan ceton có thể xuất hiện ở người dùng thuốc ức chế SGLT2 dù glucose chưa tăng rõ. Đọc đồng thời bệnh sử đái tháo đường, ceton máu và toan chuyển hóa. Với tình trạng tăng áp lực thẩm thấu còn phải theo dõi trương lực và tri giác.",
+    "question": "Người đái tháo đường dùng dapagliflozin, ăn kém, nôn, thở nhanh. Glucose 175 mg/dL, pH 7,24 và bicarbonat 14 mmol/L. Dữ kiện nào còn thiếu?",
+    "answer": "Báo khẩn nghi DKA với glucose không cao, xin β-hydroxybutyrat máu và đánh giá song song nguyên nhân toan khác. Rà liều cuối SGLT2, insulin bị bỏ, nhiễm khuẩn, kali, thận và dịch. Chưa khẳng định DKA khi thiếu bằng chứng ceton.",
+    "handover": "Theo dõi tiêu chí hết DKA theo đồng thuận 2024. Không lấy glucose bình thường làm lý do duy nhất để kết thúc theo dõi.",
+    "related": [
+      29,
+      31,
+      42
+    ],
+    "refs": [
+      "osm"
+    ]
+  },
+  {
+    "id": 27,
+    "group": "Chăm sóc, hô hấp và độc chất",
+    "title": "Dự phòng huyết khối và nguy cơ chảy máu",
+    "chapters": [
+      14,
+      16
+    ],
+    "intro": "Trước hết tách dự phòng khỏi điều trị huyết khối đã xác định. Đánh giá bất động, chảy máu, thủ thuật sắp tới, tiểu cầu, chức năng thận và thuốc đã có. Khi dự phòng bằng thuốc chưa phù hợp, xem xét phương tiện cơ học nếu an toàn.",
+    "question": "Bệnh nhân bất động, vừa xuất huyết, chống đông tạm ngừng. Sau chuyển ca, không có mốc đánh giá lại. Câu hỏi nào cần đưa vào giao ban?",
+    "answer": "Xác định chảy máu đã kiểm soát chưa, có chỉ định điều trị chống đông nền nào, có thể dùng phương tiện cơ học hay không và ai sẽ đánh giá lại. Không để ghi chú tạm hoãn trở thành bỏ sót dài ngày.",
+    "handover": "Ghi riêng lý do hoãn, biện pháp hiện tại và thời điểm rà lại. Nếu đang chống đông điều trị đầy đủ, kiểm nguy cơ trùng dự phòng.",
+    "related": [
+      10,
+      77,
+      83
+    ],
+    "refs": [
+      "bvte",
+      "bbleed"
+    ]
+  },
+  {
+    "id": 28,
+    "group": "Chăm sóc, hô hấp và độc chất",
+    "title": "Mục tiêu chăm sóc và thuốc cuối đời",
+    "chapters": [
+      14
+    ],
+    "intro": "Khi mục tiêu điều trị thay đổi, đánh giá mỗi thuốc theo lợi ích người bệnh còn có thể nhận, thời gian tới lợi ích, triệu chứng khi ngừng và gánh nặng thực hiện. Quyết định cần bám nguyện vọng, người đại diện hợp lệ và kế hoạch thống nhất của ê-kíp.",
+    "question": "Gia đình hỏi liệu chuyển sang chăm sóc thoải mái có nghĩa ngừng toàn bộ thuốc. Dược sĩ giải thích thế nào?",
+    "answer": "Giải thích thuốc giảm đau và giảm triệu chứng có thể vẫn rất quan trọng. Thuốc dự phòng dài hạn, thuốc có nguy cơ cai và thuốc giữ ổn định triệu chứng cần đánh giá riêng. Đề nghị cuộc trao đổi với nhóm chăm sóc giảm nhẹ khi phù hợp.",
+    "handover": "Bàn giao bằng ngôn ngữ dễ hiểu, nêu mục tiêu từng thuốc, dấu khó chịu cần báo và người liên hệ. Xem cả khả năng tiếp cận thuốc khi chuyển nơi chăm sóc.",
+    "related": [
+      57,
+      63,
+      84
+    ],
+    "refs": [
+      "bcare"
+    ]
+  },
+  {
+    "id": 29,
+    "group": "Chăm sóc, hô hấp và độc chất",
+    "title": "Tăng áp động mạch phổi và gián đoạn epoprostenol",
+    "chapters": [
+      19
+    ],
+    "intro": "Ở người đang truyền epoprostenol liên tục điều trị tăng áp động mạch phổi, gián đoạn đột ngột có thể gây tăng áp phổi bật lại và suy sụp nhanh. Tên hoạt chất, dạng chế phẩm, nồng độ, đơn vị và hệ thống truyền phải theo sát người bệnh khi chuyển khoa.",
+    "question": "Người bệnh đến cấp cứu với bơm cá nhân báo lỗi, khó thở tăng, hồ sơ điện tử chưa ghi thuốc. Có thể đợi người nhà đem đơn không?",
+    "answer": "Báo cấp cứu và liên hệ nhóm tăng áp phổi ngay. Xác minh thuốc và bơm từ nguồn tin cậy, thời gian gián đoạn, phương án duy trì theo quy trình chuyên khoa. Tránh tự xả đường hoặc đổi nồng độ vì có thể gây bolus ngoài ý muốn.",
+    "handover": "Khi bàn giao, xác nhận người chịu trách nhiệm, thiết bị dự phòng, thuốc còn đủ và đường truyền đã được kiểm tra.",
+    "related": [
+      11,
+      20,
+      51
+    ],
+    "refs": [
+      "bpah"
+    ]
+  },
+  {
+    "id": 30,
+    "group": "Chăm sóc, hô hấp và độc chất",
+    "title": "Đợt cấp hô hấp ở người xơ nang",
+    "chapters": [
+      19
+    ],
+    "intro": "Bệnh phổi do xơ nang thường đi kèm nhiễm khuẩn đường thở mạn và nhiều lần dùng kháng sinh. Cần đối chiếu tình trạng hô hấp nền, vi sinh dài hạn, thuốc khí dung, kỹ thuật làm sạch đường thở và độc tính tích lũy.",
+    "question": "Cấy đờm lại có cùng vi khuẩn từng phân lập nhiều lần. Người bệnh ho đờm tăng và giảm chức năng hô hấp. Điểm nào quan trọng hơn một kết quả đơn lẻ?",
+    "answer": "So với mức nền và đáp ứng các đợt trước, xem mẫu hiện tại, thuốc gần đây, dị ứng, thận và tiền sử độc tai. Hội chẩn nhóm xơ nang để đánh giá điều trị đợt cấp, duy trì làm sạch đường thở và tránh trùng độc tính.",
+    "handover": "Ghi kế hoạch theo dõi hô hấp, khả năng thực hiện thuốc hít và TDM nếu dùng thuốc cần giám sát nồng độ.",
+    "related": [
+      43,
+      48,
+      78
+    ],
+    "refs": [
+      "bcf"
+    ]
+  },
+  {
+    "id": 31,
+    "group": "Chăm sóc, hô hấp và độc chất",
+    "title": "Đợt cấp hen và COPD dưới góc nhìn thuốc",
+    "chapters": [
+      19
+    ],
+    "intro": "Thuốc giãn phế quản có thể đã được kê đủ nhưng lượng tới phổi còn phụ thuộc thiết bị và cách đưa thuốc. Thuốc chủ vận β₂ cũng có thể gây tim nhanh và giảm kali. Đánh giá đáp ứng bằng công thở, trao đổi khí và cơ học hô hấp.",
+    "question": "Sau nhiều lần khí dung, người bệnh còn thở nhanh, nhịp tim tăng, kali giảm và nghe phổi ít tiếng hơn. Có thể kết luận đã cải thiện vì hết ran rít không?",
+    "answer": "Không. Giảm âm phổi có thể phản ánh luồng khí rất kém. Báo ngay dấu kiệt sức, giảm tri giác hoặc tăng CO₂. Kiểm khả năng phân phối thuốc, liều thực nhận, nhịp và điện giải, phân biệt tác dụng thuốc với tắc nghẽn đang xấu.",
+    "handover": "Nêu rõ nền hen hay COPD, hỗ trợ hô hấp, giờ khí dung gần nhất và tiêu chí đánh giá lại. Không suy chỉ định kháng sinh chỉ từ tiếng ran.",
+    "related": [
+      43,
+      48,
+      52
+    ],
+    "refs": [
+      "basthma"
+    ]
+  },
+  {
+    "id": 32,
+    "group": "Chăm sóc, hô hấp và độc chất",
+    "title": "Ngộ độc paracetamol và giới hạn của biểu đồ",
+    "chapters": [
+      20
+    ],
+    "intro": "Biểu đồ Rumack–Matthew dùng trong tình huống phơi nhiễm cấp có mốc thời gian đáng tin và mẫu lấy trong khoảng áp dụng. Uống lặp lại kéo dài hoặc không rõ giờ đòi hỏi nhánh đánh giá khác. Thuốc phối hợp có thể làm bệnh sử khó xác định.",
+    "question": "Người bệnh dùng nhiều thuốc cảm trong ba ngày, không nhớ lần đầu. Có một nồng độ máu và người nhà đề nghị đặt điểm theo giờ uống cuối. Có phù hợp không?",
+    "answer": "Không thể gán toàn bộ phơi nhiễm nhiều ngày cho mốc cuối. Liên hệ chống độc khẩn, dựng tổng lượng từng ngày, lấy thông tin dạng thuốc, nồng độ, AST, ALT, INR và biểu hiện lâm sàng để quyết định xử trí theo phác đồ.",
+    "handover": "Nêu rõ mốc đáng tin, mốc ước chừng và điều chưa biết. Không trì hoãn đánh giá thuốc giải độc chỉ để hoàn thiện bệnh sử.",
+    "related": [
+      60,
+      82
+    ],
+    "refs": [
+      "bapap"
+    ]
+  },
+  {
+    "id": 33,
+    "group": "Chăm sóc, hô hấp và độc chất",
+    "title": "Digoxin và thời điểm lấy nồng độ",
+    "chapters": [
+      20,
+      8
+    ],
+    "intro": "Digoxin cần thời gian phân bố từ máu vào mô. Mẫu lấy quá sớm sau liều có thể cao và khó so với nồng độ sau phân bố. Suy thận, tương tác và rối loạn điện giải có thể làm tăng nguy cơ độc tính.",
+    "question": "Người cao tuổi có AKI, buồn nôn và nhịp chậm. Mẫu digoxin lấy một giờ sau uống báo cao. Có nên chờ xét nghiệm lại rồi mới báo không?",
+    "answer": "Báo ngay biểu hiện nghi độc, theo dõi ECG, kali, magnesi, chức năng thận, thuốc tương tác và thời điểm liều cuối. Mẫu sớm hạn chế diễn giải định lượng. Việc đánh giá và xử trí ca nguy kịch không chờ mẫu sau phân bố.",
+    "handover": "Phân biệt uống cấp với tích lũy mạn. Khi báo kết quả, luôn kèm giờ lấy mẫu so với liều và thông tin đã dùng kháng thể đặc hiệu hay chưa.",
+    "related": [
+      31,
+      66,
+      81
+    ],
+    "refs": [
+      "bdig"
+    ]
+  }
+]
