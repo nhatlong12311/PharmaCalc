@@ -67,6 +67,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Tổn thương thận cấp](#phan-53)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [\[0\] Phân tầng nguy cơ và dịch tễ học của HIT](thrombocytopenia.md#phan-6-muc-5)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Chăm sóc chung sau phẫu thuật
@@ -361,13 +368,17 @@ Hình thức bàn giao sau phẫu thuật CT:
 - Sốc thượng thận (steroid trước phẫu thuật ngưng).
 - Phản vệ (truyền hồng cầu, thuốc).
 
-### Suy thất trái (LV)
+### Suy thất trái
+
+**Đối chiếu tiếng Anh** · LV failure
 
 - Cơ tim choáng váng sau ngừng tim (còn gọi là hội chứng cung lượng tim thấp).
   - Chức năng cơ tim thường xấu đi trong \~ 6-8 giờ sau phẫu thuật, sau đó dần dần cải thiện trong khoảng một ngày. (Bojar 2021) Đối với bệnh nhân có EF ban đầu thấp hơn và/hoặc quá trình phẫu thuật phức tạp hơn, phục hồi cơ tim có thể xảy ra chậm hơn. (Bagchi 2025)
 - MI chu phẫu (bao gồm cả thất bại ghép).
 
-### Suy thất phải (RV)
+### Suy thất phải
+
+**Đối chiếu tiếng Anh** · RV failure
 
 - Tăng áp phổi mất bù.
 - Nhồi máu cơ tim thất phải.
@@ -894,7 +905,7 @@ Khởi phát có thể đột ngột hoặc âm thầm.
   - \[2\] Bất kỳ độ lệch chồng lên nhau phản ánh hoạt động của tâm nhĩ. Đôi khi, những độ lệch này có thể rất lớn.
 - Một số mẹo:
   - AF có thể xuất hiện có tổ chức và thường xuyên hơn trên AEG so với mong đợi (ví dụ: 📸).<br>[📸](https://pmc.ncbi.nlm.nih.gov/articles/PMC8545439/figure/fg015/)
-  - Nhịp nhanh thất có thể xảy ra với dẫn truyền ngược 1: 1, hoặc có thể có nhiều khử cực thất hơn khử cực tâm nhĩ (ví dụ: 📸). Nếu có nhiều khử cực tâm thất hơn khử cực tâm nhĩ, điều này chứng minh đó là VT (không SVT với quang sai).<br>[📸](https://pmc.ncbi.nlm.nih.gov/articles/PMC8545439/figure/fg026/)
+  - Trong nhịp nhanh thất có thể có dẫn truyền ngược 1:1 hoặc số lần khử cực thất nhiều hơn số lần khử cực nhĩ (xem hình minh họa). Nếu số lần khử cực thất nhiều hơn số lần khử cực nhĩ thì có thể khẳng định đây là nhịp nhanh thất (VT), loại trừ nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · Ventricular tachycardia may occur with 1:1 retrograde conduction, or there may be more ventricular depolarizations than atrial depolarizations (example: 📸 ). If there are more ventricular depolarizations than atrial depolarizations, this proves it is VT (not SVT with aberrancy).<br>[📸](https://pmc.ncbi.nlm.nih.gov/articles/PMC8545439/figure/fg026/)
 
 <a name="phan-16"></a>
 
@@ -1230,7 +1241,7 @@ Khởi phát có thể đột ngột hoặc âm thầm.
 ### Không liên quan đến cầu nối mạch vành
 
 - Tái tưới máu không hoàn toàn (\~ 5%).
-- Liên quan đến liệt tim không đặc hiệu (nhồi máu cơ tim-tái tưới máu) (\~ 30%; đặt ống thông không đáng kể).
+- Tổn thương không đặc hiệu liên quan đến gây liệt tim (thiếu máu cục bộ – tái tưới máu) (\~30%, thông tim không phát hiện bất thường đáng kể).<br>**Đối chiếu tiếng Anh** · Nonspecific cardioplegia-related (ischemia-reperfusion)(\~30%; catheterization unremarkable).
 - Tắc mạch vi mô xa của các mảnh vụn hoặc không khí (ví dụ, tắc mạch không khí có thể làm tắc nghẽn RCA).
 - Tổn thương động mạch vành mới (\~ 4%). (37345559)<br>[PMID 37345559](https://pubmed.ncbi.nlm.nih.gov/37345559/)
 - Tổn thương động mạch vành.
@@ -1407,7 +1418,7 @@ Khởi phát có thể đột ngột hoặc âm thầm.
 - Cân nhắc dùng thuốc đối kháng opioid (ví dụ, naloxone uống).
 - Huy động sớm
 - Điều trị bất thường điện giải
-- Giữ cho ăn tạm thời
+- Tạm ngừng nuôi dưỡng<br>**Đối chiếu tiếng Anh** · Hold feeding temporarily
 - NG hút chỉ khi cần thiết để xử trí các triệu chứng
 - Prokinetics nói chung không hiệu quả, nhưng neostigmine có thể được xem xét nếu có sự liên quan đồng thời của đại tràng.
 - Thuốc đạn và thụt có thể được sử dụng.
@@ -1797,7 +1808,7 @@ Phác đồ chống đông máu sẽ khác nhau tùy thuộc vào bệnh nhân v
 - Aspirin :
   - Các khuyến nghị cho thấy aspirin nên được dùng cho bệnh nhân sau CABG để cải thiện kết quả. Aspirin thường được bắt đầu 6-24 giờ sau phẫu thuật. (Bojar 2021)
   - Sau tuần hoàn ngoài cơ thể, tiểu cầu có thể kém đáp ứng với aspirin nên có thể cân nhắc dùng liều cao hơn (ví dụ 325 mg mỗi ngày một lần).<br>**Đối chiếu tiếng Anh** · Platelets may be less responsive to aspirin after cardiopulmonary bypass, so higher doses might be reasonable (e.g., 325 mg QD).
-  - Aspirin nên được giữ ở những bệnh nhân bị giảm tiểu cầu.
+  - Nên tạm ngừng aspirin ở bệnh nhân giảm tiểu cầu.<br>**Đối chiếu tiếng Anh** · Aspirin should be held among patients with thrombocytopenia.
   - Đối với bệnh nhân nhạy cảm với aspirin, clopidogrel có thể được sử dụng thay thế (liều nạp 300 mg sau đó là 75 mg mỗi ngày). (Bojar 2021)<br>**Đối chiếu tiếng Anh** · For patients with aspirin sensitivity, clopidogrel may be utilized instead (300 mg loading dose followed by 75 mg daily). (Bojar 2021)
 - DAPT có thể được xem xét cho:
   - CABG không bơm (khuyến cáo cấp I).

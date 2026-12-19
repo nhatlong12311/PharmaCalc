@@ -453,7 +453,7 @@
     },
     {
      "kind": "li",
-     "text": "Nồng độ thuốc phải được kiểm tra vài giờ sau liều digoxin cuối cùng để cho phép phân phối (ví dụ: > 8 giờ sau khi uống liều). Lý tưởng nhất, đây nên là một mức máng.",
+     "text": "Nồng độ thuốc phải được kiểm tra vài giờ sau liều digoxin cuối cùng để cho phép phân phối (ví dụ: > 8 giờ sau khi uống liều). Lý tưởng nhất, đây nên là một nồng độ đáy.",
      "compare": "The drug level must be checked several hours after the last digoxin dose to allow for distribution (e.g., >8 hours after an oral dose). Ideally, this should be a trough level ."
     },
     {
@@ -464,12 +464,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Kiểm tra mức máng hàng ngày với AM Labs."
+     "text": "Kiểm tra nồng độ đáy hằng ngày cùng với các xét nghiệm buổi sáng.",
+     "compare": "Check the trough level daily with AM labs."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Điều chỉnh liều dùng hàng ngày nếu cần, tùy thuộc vào mức độ máng."
+     "text": "Điều chỉnh liều dùng hàng ngày nếu cần, tùy thuộc vào nồng độ đáy.",
+     "compare": "Adjust the daily dose as needed, depending on the trough level."
     },
     {
      "kind": "li",
@@ -1254,7 +1256,8 @@
     },
     {
      "kind": "li",
-     "text": "DSFab có thể cần phải tạm thời được giữ lại ban đầu (để ngăn chặn sự phát triển của hạ kali máu xấu đi)."
+     "text": "Ban đầu có thể cần trì hoãn dùng DSFab để tránh làm hạ kali máu nặng hơn.",
+     "compare": "DSFab may need to be temporarily withheld initially (to prevent the development of worsening hypokalemia)."
     },
     {
      "kind": "li",
@@ -1638,7 +1641,8 @@
     },
     {
      "kind": "li",
-     "text": "Nếu DSFab được dùng, nó có thể khiến kali xâm nhập vào các tế bào, làm trầm trọng thêm tình trạng hạ kali máu. Trong hạ kali máu nặng, DSFab có thể được giữ lại ban đầu để ngăn ngừa sự phát triển của hạ kali máu nặng (tương tự như cách truyền insulin ban đầu được giữ lại ở bệnh nhân nhiễm toan ceton đái tháo đường bị hạ kali máu)."
+     "text": "DSFab có thể làm kali đi vào tế bào, khiến hạ kali máu nặng thêm. Khi hạ kali máu nặng, ban đầu có thể trì hoãn dùng DSFab để tránh làm tình trạng này trầm trọng hơn (tương tự việc trì hoãn truyền insulin lúc đầu ở bệnh nhân nhiễm toan ceton do đái tháo đường có hạ kali máu).",
+     "compare": "If DSFab is administered, it may cause potassium to enter the cells, exacerbating hypokalemia. In severe hypokalemia, DSFab may be withheld initially to prevent the development of severe hypokalemia (similar to the way an insulin infusion is initially withheld in a patient with diabetic ketoacidosis who is hypokalemia)."
     },
     {
      "kind": "s",

@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Triệu chứng giãn phế quản](#phan-2)
 - [Đặc điểm hình ảnh của giãn phế quản](#phan-3)
 - [Nút nhầy gây tắc phế quản (MIB)](#phan-4)
@@ -27,9 +27,16 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Hội chứng chồng lấp giãn phế quản và COPD (BCOS)](#phan-13)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Ho ra máu trong giãn phế quản do xơ nang (CF) và không do xơ nang](cystic-fibrosis.md#phan-3)
+
+</details>
+
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/bronchiectasis/#basics) · [↑ Đầu chương](#dau-chuong)
 

@@ -916,7 +916,7 @@ Suy thất phải thường là một phần hoặc toàn bộ do hậu gánh qu
   - 1.5 Đáp ứng lâu dài với thuốc chẹn kênh canxi.
   - 1.6 Bệnh tắc tĩnh mạch phổi/u máu mao mạch phổi.
 - Nhóm 2: Bệnh tim trái (ví dụ: suy tâm thu, suy tâm trương, bệnh van tim).
-- Nhóm 3: Bệnh ung thư L và/hoặc giảm oxy máu (ví dụ, COPD, bệnh phổi kẽ, hội chứng giảm thông khí béo phì).
+- Nhóm 3 gồm bệnh phổi và/hoặc giảm oxy máu (ví dụ COPD, bệnh phổi kẽ, hội chứng giảm thông khí do béo phì).<br>**Đối chiếu tiếng Anh** · Group 3: L ung disease and/or hypoxemia (e.g., COPD, interstitial lung disease, obesity hypoventilation syndrome).
 - Nhóm 4: Tắc động mạch phổi.
   - 4.1 Tăng huyết áp động mạch phổi do huyết khối mạn tính (CTEPH).
   - 4.2. Các tắc nghẽn động mạch phổi khác.

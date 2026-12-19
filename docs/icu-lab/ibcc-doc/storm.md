@@ -50,7 +50,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - Nguyên nhân của sự thất bại thuật toán:
   - \[1\] Đường dẫn truyền phụ. Tùy thuộc vào vị trí của đường dẫn truyền phụ, chúng có thể tạo ra sự bắt chước rất gần của nhịp nhanh thất.
   - \[2\] Thuốc:
-    - Theo dõi an toàn khi dùng thuốc chống loạn nhịp.
+    - Thuốc chống loạn nhịp.<br>**Đối chiếu tiếng Anh** · Antiarrhythmic medications.
     - Thuốc chặn kênh natri.
   - \[3\] Bất thường điện giải (đặc biệt là tăng kali máu).
   - \[4\] Sẹo cơ tim (MI trước sóng Q).
@@ -135,7 +135,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### \[c\] Phân ly sóng P rõ ràng (sóng P xuất hiện đều, độc lập với QRS)
 
 - Đây là cơ bản chẩn đoán của VT (độ đặc hiệu 99%). (Griffin 2022)
-- Về mặt lý thuyết, sóng P phân ly cũng có thể được nhìn thấy trong nhịp nhanh liên hợp với sự bất thường (với sự phân ly giữa tâm nhĩ và nút AV).
+- Về lý thuyết, cũng có thể thấy sóng P phân ly trong nhịp nhanh bộ nối dẫn truyền lệch hướng do có sự phân ly giữa tâm nhĩ và nút nhĩ thất.<br>**Đối chiếu tiếng Anh** · Theoretically, dissociated P-waves could also be seen in junctional tachycardia with aberrancy (with dissociation between atria and AV node).
 - Trong thực tế, phân ly sóng P rõ ràng là chẩn đoán hiệu quả của huyết khối tĩnh mạch sâu.
 
 ### \[d\] ECG chuyển đạo Lewis
@@ -154,7 +154,9 @@ Hình thái cụ thể có thể gợi ý VT hoặc SVT: (18180024)
 
 <a name="phan-1-muc-68"></a>
 
-### \[#7a/7\] Hình thái học kiểu RBBB: VT so với quang sai
+### \[#7a/7\] Dạng RBBB, phân biệt nhịp nhanh thất với dẫn truyền lệch hướng
+
+**Đối chiếu tiếng Anh** · \[#7a/7\] RBBB-type morphology: VT vs. aberrancy
 
 ### V1
 
@@ -188,7 +190,9 @@ Hình thái cụ thể có thể gợi ý VT hoặc SVT: (18180024)
 
 ### \[#7b/7\] Dạng LBBB, phân biệt nhịp nhanh thất với dẫn truyền lệch hướng
 
-⚠ Chỉ 20% trường hợp sai lệch liên quan đến tỷ lệ có dạng LBBB, vì vậy hãy thận trọng khi chẩn đoán sai lệch LBBB liên quan đến tỷ lệ. (Griffin 2022)
+⚠ Chỉ 20% trường hợp dẫn truyền lệch hướng phụ thuộc tần số có dạng block nhánh trái (LBBB). Vì vậy, cần thận trọng khi chẩn đoán dẫn truyền lệch hướng dạng LBBB phụ thuộc tần số. (Griffin 2022)
+
+**Đối chiếu tiếng Anh** · ⚠️ Only 20% of rate-related aberrancy has a LBBB pattern, so be cautious about diagnosing rate-related LBBB aberrancy. (Griffin 2022)
 
 ### V1
 
@@ -332,7 +336,7 @@ Các nghiệm pháp âm đạo và adenosine có thể được xem xét cho nh�
 
 ### Dấu hiệu trên điện tâm đồ
 
-- Mẫu RBBB (tổng thể trông giống SVT với quang sai hơn VT).
+- Hình thái block nhánh phải (RBBB), nhìn chung giống nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng hơn là nhịp nhanh thất (VT).<br>**Đối chiếu tiếng Anh** · RBBB pattern (which overall looks more like SVT with aberrancy than VT).
 - Phức hợp tương đối hẹp:
   - Thời gian QRS 100-140 ms (hẹp hơn hầu hết các VT).
   - Khoảng RS ngắn (khởi động R đến nadir S) 60-80 ms (thường &gt; 100 ms ở các loại VT khác).
@@ -368,7 +372,7 @@ Các vị trí nguồn gốc khác đã được mô tả, nhưng chúng ít ph�
 
 - Định nghĩa:
   - Nói chung được định nghĩa là ba hoặc nhiều đợt VF hoặc nhịp nhanh thất kéo dài cần can thiệp (ví dụ: khử rung tim hoặc sốc ICD) trong vòng 24 giờ.
-  - Bệnh nhân có thể bị sốc ra khỏi VT/VF một cách dễ dàng, nhưng sau đó họ tiếp tục lật trở lại vào VT/VF. Điều này phân biệt cơn nhồi máu cơ tim cấp với nhồi máu cơ tim cấp dai dẳng - trong đó bệnh nhân liên tục bị nhồi máu cơ tim cấp/thất trái và không bao giờ trở lại nhịp xoang.<br>**Đối chiếu tiếng Anh** · Patients can be shocked out of VT/VF reasonably easily, but then they keep flipping back into to VT/VF. This differentiates VT storm from refractory VT – wherein the patient is continually in VT/VF and never goes back to sinus rhythm.
+  - Có thể sốc điện để cắt cơn nhịp nhanh thất hoặc rung thất (VT/VF) tương đối dễ dàng, nhưng sau đó VT/VF liên tục tái phát. Đặc điểm này giúp phân biệt bão nhịp nhanh thất với nhịp nhanh thất kháng trị, khi bệnh nhân liên tục ở trong tình trạng VT/VF và không bao giờ trở về nhịp xoang.<br>**Đối chiếu tiếng Anh** · Patients can be shocked out of VT/VF reasonably easily, but then they keep flipping back into to VT/VF. This differentiates VT storm from refractory VT – wherein the patient is continually in VT/VF and never goes back to sinus rhythm.
 - Biểu hiện lâm sàng thường là ấn tượng:
   - (a) Nếu bệnh nhân có ICD (máy khử rung tim cấy ghép), điều này có thể xuất hiện với việc đốt ICD tái phát.
   - (b) Nếu bệnh nhân không có ICD, điều này có thể gây ra các triệu chứng tái phát. Tùy thuộc vào nhịp tim và chức năng tim, các triệu chứng có thể từ đánh trống ngực đến ngừng tim tái phát.
@@ -424,7 +428,7 @@ Gọi giúp đỡ sớm và cố gắng suy nghĩ một vài bước trước (v
 
 - Propranolol có lẽ vượt trội hơn metoprolol và esmolol vì nó đối kháng cả thụ thể beta-1 và beta-2. Bệnh nhân thường bị suy tim mạn tính, có thể dẫn đến điều hòa giảm thụ thể beta-1 và điều hòa tăng thụ thể beta-2. (36837606) Propranolol cũng có thể có thâm nhập CNS vượt trội, làm giảm dòng chảy giao cảm. (37257955)<br>[PMID 36837606](https://pubmed.ncbi.nlm.nih.gov/36837606/) · [PMID 37257955](https://pubmed.ncbi.nlm.nih.gov/37257955/)
 - Phác đồ IV: (10942741, 25745472, 32345562)<br>[PMID 10942741](https://pubmed.ncbi.nlm.nih.gov/10942741/) · [PMID 25745472](https://pubmed.ncbi.nlm.nih.gov/25745472/) · [PMID 32345562](https://pubmed.ncbi.nlm.nih.gov/32345562/)
-  - Tải truyền 0,15 mg/kg IV trong 10 phút (\~ 10 mg). Theo dõi nhịp tim và giữ truyền nếu nhịp tim giảm &lt; 45 b/m.<br>**Đối chiếu tiếng Anh** · Loading infusion 0.15 mg/kg IV over 10 minutes (\~10 mg). Follow heart rate and hold the infusion if the heart rate falls &lt;45 b/m.
+  - Truyền tĩnh mạch liều nạp 0,15 mg/kg trong 10 phút (\~10 mg). Theo dõi nhịp tim và tạm ngừng truyền nếu nhịp tim giảm xuống &lt;45 lần/phút.<br>**Đối chiếu tiếng Anh** · Loading infusion 0.15 mg/kg IV over 10 minutes (\~10 mg). Follow heart rate and hold the infusion if the heart rate falls &lt;45 b/m.
   - Bảo trì: 3-5 mg IV Q6hr.<br>**Đối chiếu tiếng Anh** · Maintenance: 3-5 mg IV Q6hr.
 - Phác đồ uống:
   - Propranolol 40 mg PO q6hrs đã được chứng minh là vượt trội so với metoprolol (50 mg q6hr), với việc giảm 2,7 lần rối loạn nhịp tim. (29699616)<br>**Đối chiếu tiếng Anh** · Propranolol 40 mg PO q6hrs has been proven superior to metoprolol (50 mg q6hr), with a 2.7-fold reduction in arrhythmia. ( 29699616 )<br>[PMID 29699616](https://pubmed.ncbi.nlm.nih.gov/29699616/)
@@ -606,7 +610,7 @@ Một minh họa chi tiết hơn về giải phẫu Sono ở mức C6 được h
 [PMID 24760493](https://pubmed.ncbi.nlm.nih.gov/24760493/)
 
 - Các điểm đánh dấu chính là động mạch cảnh và củ Chassaignac (được đánh dấu "tại" trong hình dưới đây).
-- Coli longus (có hạch trước) được kẹp giữa động mạch cảnh và củ trước.
+- Cơ dài cổ nằm giữa động mạch cảnh và củ trước, còn hạch nằm phía trước cơ này.<br>**Đối chiếu tiếng Anh** · The longus coli (with the ganglion anterior to it) are sandwiched between the carotid artery and the anterior tubercle.
 - Sử dụng một số áp lực nhẹ nhàng sau trong với đầu dò siêu âm có thể thay thế động mạch cảnh vào trong, mở ra khoảng trống này giữa động mạch cảnh và củ Chassaignac. (28455598)<br>[PMID 28455598](https://pubmed.ncbi.nlm.nih.gov/28455598/)
 
 Video trình diễn kỹ thuật này:
@@ -899,7 +903,7 @@ AF với WPW được giả mạo là VT đa hình. (ECG Wave Maven trường h�
 ### khía cạnh lâm sàng
 
 - Huyết khối tĩnh mạch đa hình Catecholaminergic là một bệnh lý kênh dẫn đến huyết khối tĩnh mạch (mặc dù tim có cấu trúc bình thường). Nó là kết quả của các đột biến làm tăng nồng độ canxi nội bào, dẫn đến trì hoãn quá trình khử cực và kích hoạt hoạt động.
-- Sự lây truyền có thể là gen trội trên nhiễm sắc thể thường hoặc gen lặn trên nhiễm sắc thể thường.
+- Bệnh có thể di truyền trội hoặc lặn trên nhiễm sắc thể thường.<br>**Đối chiếu tiếng Anh** · Transmission may be autosomal dominant or autosomal recessive.
 - Khởi phát thường trước \~ 40 tuổi, nhưng bệnh nhân có thể xuất hiện ở mọi lứa tuổi. (Griffin 2022)
 - VT là do kích thích catecholamine (ví dụ, căng thẳng về cảm xúc hoặc thể chất, bao gồm cả tập thể dục).
 - Bệnh nhân có nguy cơ cao bị cơn bão VT (vì khử rung tim giải phóng nhiều catecholamine hơn, dẫn đến một chu kỳ luẩn quẩn.)
@@ -956,7 +960,7 @@ Nếu ECG cho thấy khoảng QT kéo dài và ECG trước đó cho thấy kho�
 - Tâm thần:
   - Haloperidol, droperidol, chlorpromazine, pimozide.
   - Citalopram, escitalopram.
-  - Ngộ độc thuốc chống trầm cảm ba vòng.
+  - Thuốc chống trầm cảm ba vòng.<br>**Đối chiếu tiếng Anh** · Tricyclic antidepressants.
 - Kháng sinh:
   - Clarithromycin, erythromycin.
   - Nhóm fluoroquinolone.
@@ -1034,7 +1038,7 @@ Nếu ECG cho thấy khoảng QT kéo dài và ECG trước đó cho thấy kho�
 
 ### Chẩn đoán phân biệt điện tâm đồ
 
-- SVT với quang sai hai chiều:
+- Nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng hai chiều<br>**Đối chiếu tiếng Anh** · SVT with bidirectional aberrancy:
   - RBBB với luân phiên LAFB và LPFB.
   - Luân phiên RBBB và LBBB.
 - Bigeminy thất (lưu ý rằng trong nhịp nhanh thất hai chiều, nhịp đập cách đều nhau).<br>[Hình 17](https://i0.wp.com/emcrit.org/wp-content/uploads/2020/08/birect.jpg?resize=550%2C356&amp;ssl=1)
@@ -1089,9 +1093,11 @@ Nếu ECG cho thấy khoảng QT kéo dài và ECG trước đó cho thấy kho�
   - AIVR thường khởi phát dần với hiện tượng khởi động. Tâm thất tăng tốc và dần vượt qua nút xoang.
   - Thoát thất thường bắt đầu đột ngột, sau nhịp tim chậm (do thất bại của máy tạo nhịp tim cao hơn).
 
-### Chênh lệch điện tâm đồ: AIVR so với nhịp liên hợp có sai lệch
+### Phân biệt trên điện tâm đồ giữa nhịp tự thất gia tốc (AIVR) và nhịp bộ nối dẫn truyền lệch hướng
 
-- Điều này có thể dựa trên các nguyên tắc hình thái tương tự được sử dụng để phân biệt nhịp nhanh thất với nhịp nhanh trên thất với sự bất thường (ví dụ, nhịp bắt hoặc hợp nhất có thể giúp xác nhận sự hiện diện của nhịp thất).<br>[Tiếp cận nhịp nhanh QRS rộng](storm.md#phan-1)
+**Đối chiếu tiếng Anh** · ECG differential: AIVR vs. junctional rhythm with aberrancy
+
+- Có thể dựa vào những nguyên tắc về hình thái tương tự như khi phân biệt nhịp nhanh thất với nhịp nhanh trên thất dẫn truyền lệch hướng. Ví dụ, nhát bắt được thất hoặc nhát hỗn hợp có thể giúp xác nhận nhịp có nguồn gốc từ thất.<br>**Đối chiếu tiếng Anh** · This may be based on similar morphological principles that are utilized to differentiate ventricular tachycardia versus supraventricular tachycardia with aberrancy (e.g., capture or fusion beats may help confirm the presence of a ventricular rhythm). 📖<br>[Tiếp cận nhịp nhanh QRS rộng](storm.md#phan-1)
 
 ### triệu chứng lâm sàng
 

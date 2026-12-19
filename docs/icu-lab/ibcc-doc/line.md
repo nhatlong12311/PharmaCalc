@@ -15,7 +15,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Tra cứu nhanh](#phan-1)
 - [Yếu tố nguy cơ và dự phòng](#phan-2)
 - [Đặc điểm lâm sàng](#phan-3)
-- [Chẩn đoán sốc](#phan-4)
+- [Chẩn đoán](#phan-4)
 - [Tiêu chuẩn chẩn đoán](#phan-5)
 - [Chiến lược xử trí chung](#phan-6)
 - [Lựa chọn kháng sinh theo kinh nghiệm](#phan-7)
@@ -163,7 +163,7 @@ Nguồn hình — The Internet Book of Critical Care, emcrit.org/IBCC/line.
 
 <a name="phan-4"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/line/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

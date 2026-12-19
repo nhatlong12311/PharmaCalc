@@ -17,7 +17,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [3\) Chẩn đoán và điều trị khi có nhiều khả năng mắc HAP](#phan-3)
 - [4\) Đánh giá lại kết quả và diễn tiến trong 24–72 giờ](#phan-4)
 - [5\) Tiếp tục xử trí HAP](#phan-5)
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-6)
+- [Kiến thức cơ bản](#phan-6)
 - [Dịch tễ học và yếu tố nguy cơ](#phan-7)
 - [Nội soi phế quản trong HAP](#phan-8)
 - [Tài liệu tham khảo](#tai-lieu)
@@ -244,7 +244,7 @@ Nếu HAP vẫn là chẩn đoán hàng đầu, tiếp tục dùng kháng sinh �
 
 <a name="phan-6"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/hap/#basics) · [↑ Đầu chương](#dau-chuong)
 

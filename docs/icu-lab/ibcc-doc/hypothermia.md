@@ -141,7 +141,7 @@ Bệnh nhân không có mạch, hạ thân nhiệt tạo ra một tình huống 
     - Kali cao (&gt; 12 mm là một dấu hiệu tiên lượng cực kỳ kém, nhưng hãy cẩn thận với tan máu).
     - Ngạt (ví dụ, nạn nhân bị tuyết lở hoặc chết đuối, những người bình thường trước khi ngạt).
   - Điểm HOPE có thể giúp xác định đủ điều kiện cho ECMO.<br>[HOPE score](https://www.mdcalc.com/calc/10482/hypothermia-outcome-prediction-after-ecls-hope-score)
-  - Bệnh nhân cũng không nên có bất kỳ chống chỉ định nào với VA ECMO (được liệt kê ở đây).<br>**Đối chiếu tiếng Anh** · The patient should also not have any contraindications to VA ECMO (listed here ).<br>[lựa chọn bệnh nhân cho VA ECMO](ecmo.md#phan-43-muc-43)
+  - Bệnh nhân cũng không nên có bất kỳ chống chỉ định nào với VA ECMO (được liệt kê ở đây).<br>**Đối chiếu tiếng Anh** · The patient should also not have any contraindications to VA ECMO (listed here ).<br>[lựa chọn bệnh nhân cho VA ECMO](ecmo.md#phan-42-muc-43)
 - Nếu ECMO hoặc tuần hoàn ngoài cơ thể không có sẵn, các lựa chọn khác có thể bao gồm bất kỳ mạch máu ngoài cơ thể nào có liên quan đến chất làm ấm dịch trong dòng (ví dụ: chạy thận nhân tạo).
 
 ### rửa ngực

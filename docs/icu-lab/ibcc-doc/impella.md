@@ -182,7 +182,7 @@ A = Độ sâu tối ưu (có thể nhìn thấy "giọt nước mắt" ở đ�
 ### chỉ định chống đông máu
 
 - Nói chung, thuốc chống đông toàn thân với heparin hoặc thuốc chống đông tương tự được sử dụng (ví dụ, bivalirudin hoặc argatroban cho bệnh nhân bị HIT). Thuốc chống đông bổ sung có thể được cung cấp thông qua dung dịch tẩy (tùy thuộc vào các giao thức cục bộ).
-- Trong trường hợp chảy máu nặng hoặc chống chỉ định tuyệt đối với thuốc chống đông, thuốc chống đông có thể được giữ.<br>**Đối chiếu tiếng Anh** · In severe bleeding or absolute contraindication to anticoagulation, anticoagulation can be held.
+- Trong trường hợp chảy máu nặng hoặc chống chỉ định tuyệt đối với thuốc chống đông, thuốc chống đông có thể tạm ngừng.<br>**Đối chiếu tiếng Anh** · In severe bleeding or absolute contraindication to anticoagulation, anticoagulation can be held.
   - Tốc độ bơm nên được tối đa hóa khi dùng thuốc chống đông máu để tránh các biến cố thiếu máu cục bộ. (39200728)<br>**Đối chiếu tiếng Anh** · The pump speed should be maximized when anticoagulation is held to avoid ischemic events. ( 39200728 )<br>[PMID 39200728](https://pubmed.ncbi.nlm.nih.gov/39200728/)
   - Việc sử dụng Impella kéo dài mà không có thuốc chống đông máu có thể là một thách thức. Trong trường hợp chảy máu nặng, nên đánh giá cai Impella. (39200728)<br>[PMID 39200728](https://pubmed.ncbi.nlm.nih.gov/39200728/)
 

@@ -18,7 +18,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Nguyên nhân](#phan-4)
 - [Chẩn đoán phân biệt](#phan-5)
 - [Hội chứng hoạt hóa dưỡng bào (MCAS)](#phan-6)
-- [Tìm nguyên nhân hạ đường huyết](#phan-7)
+- [Thăm dò tìm nguyên nhân](#phan-7)
 - [(1/7) Kiểm soát nguồn gây phản vệ](#phan-8)
 - [(2/7) Epinephrine (adrenalin)](#phan-9)
 - [(3/7) Hồi sức dịch](#phan-10)
@@ -227,7 +227,7 @@ MCAS liên quan đến các đợt phản vệ lặp đi lặp lại (nghĩa là
 - \[2/3\] Ghi nhận sự tăng cao của dấu ấn thay thế hoạt hóa tế bào mast đã được xác nhận trong hoặc ngay sau đợt bệnh:
   - Phải được đo trong vòng 4 giờ kể từ khi khởi phát triệu chứng và so sánh với giá trị cơ bản.<br>**Đối chiếu tiếng Anh** · Must be measured within 4 hours of symptom onset and compared with a baseline value.
   - Lý tưởng nhất, tryptase huyết thanh Tăng 20% và 2 ng/mL so với giá trị cơ bản, hoặc giá trị sau sự kiện &gt; 1,685 lần so với giá trị cơ bản.<br>**Đối chiếu tiếng Anh** · Ideally, serum tryptase A rise of 20% and 2 ng/mL from baseline value, or a post-event value of &gt;1.685 times baseline.
-  - (Thảo luận thêm về tryptase dưới đây.)<br>[Tìm nguyên nhân hạ đường huyết](anaphylaxis.md#phan-7)
+  - (Thảo luận thêm về tryptase dưới đây.)<br>[Thăm dò tìm nguyên nhân](anaphylaxis.md#phan-7)
 - \[3/3\] Đáp ứng triệu chứng với liệu pháp nhắm đích tế bào mast:
   - Các loại thuốc thường được sử dụng bao gồm thuốc kháng histamine H1 và H2, thuốc chẹn leukotriene, chất ổn định tế bào mast.
   - Phản ứng là chủ quan và có thể là một phần hoặc hoàn toàn.
@@ -275,7 +275,7 @@ MCAS liên quan đến các đợt phản vệ lặp đi lặp lại (nghĩa là
 
 <a name="phan-7"></a>
 
-## Tìm nguyên nhân hạ đường huyết
+## Thăm dò tìm nguyên nhân
 
 [investigation](https://emcrit.org/ibcc/anaphylaxis/#investigation) · [↑ Đầu chương](#dau-chuong)
 

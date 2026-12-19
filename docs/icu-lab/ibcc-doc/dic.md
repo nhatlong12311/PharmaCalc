@@ -28,6 +28,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Điều trị tăng tiêu sợi huyết](#phan-14)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Hội chứng sốc nhiễm độc (TSS)](tss.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Sinh lý bệnh
@@ -554,7 +561,7 @@ Chẩn đoán thường rõ ràng dựa trên quan sát những thay đổi da �
 - Điều trị chống đông máu với heparin hơi phức tạp vì những lý do sau:
   - PTT thường sẽ tăng lên ở mức cơ bản (làm cho các xét nghiệm này không đáng tin cậy trong việc xác định hiệu ứng heparin). Lưu ý rằng PTT tăng cao không nhất thiết là chống chỉ định với heparin, vì điều này có thể không tương quan với xu hướng đông máu thực sự trong bối cảnh DIC.<br>**Đối chiếu tiếng Anh** · PTT will usually be elevated at baseline (making these labs unreliable in determining the heparin effect). Note that an elevated PTT is not necessarily a contraindication to heparin, as this may not correlate with true coagulation tendency within the context of DIC.
   - Bệnh nhân thường kháng heparin do thiếu antithrombin III, cũng như sự điều hòa tăng protein liên kết heparin.
-- ⚠ Liều lượng dựa trên trọng lượng của heparin trọng lượng phân tử thấp có khả năng thất bại ở bệnh nhân bị ban xuất huyết fulminans do kháng heparin. Tốt nhất, heparin nên được cung cấp dưới dạng truyền liên tục heparin không phân đoạn, được chuẩn độ dựa trên nồng độ chống Xa.<br>**Đối chiếu tiếng Anh** · ⚠️ Weight-based dosing of low molecular weight heparin is likely to fail in patients with purpura fulminans due to heparin resistance. Ideally, heparin should be provided as a continuous infusion of unfractionated heparin, titrated based on anti-Xa levels .
+- ⚠ Liều lượng dựa trên trọng lượng của heparin trọng lượng phân tử thấp có khả năng thất bại ở bệnh nhân bị ban xuất huyết fulminans do kháng heparin. Tốt nhất, heparin nên được cung cấp dưới dạng truyền liên tục heparin không phân đoạn, được chuẩn độ dựa trên hoạt tính anti-Xa.<br>**Đối chiếu tiếng Anh** · ⚠️ Weight-based dosing of low molecular weight heparin is likely to fail in patients with purpura fulminans due to heparin resistance. Ideally, heparin should be provided as a continuous infusion of unfractionated heparin, titrated based on anti-Xa levels .
 - Xử trí kháng heparin có thể bao gồm các chiến lược sau:
   - \[1\] Sử dụng liều heparin cao hơn (lưu ý rằng không có "liều tối đa" heparin được xác định rõ). (29157918)<br>[PMID 29157918](https://pubmed.ncbi.nlm.nih.gov/29157918/)
   - \[2\] Lặp lại antithrombin III bằng cách sử dụng antithrombin-III cô đặc. Một số trung tâm sẽ thường xuyên quản lý antithrombin-III với mục tiêu duy trì mức &gt; 80% bình thường. (36485139)<br>[PMID 36485139](https://pubmed.ncbi.nlm.nih.gov/36485139/)

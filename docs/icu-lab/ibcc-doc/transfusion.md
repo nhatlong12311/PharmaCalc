@@ -86,7 +86,7 @@ Hemoglobin giảm cấp tính cho thấy tan máu hoặc xuất huyết. Hồng 
 
 ### xử trí chung
 
-- Xem xét thuốc chống đông máu; cân nhắc giữ chúng nếu có thể.
+- Xem xét thuốc chống đông máu; cân nhắc tạm ngừng chúng nếu có thể.<br>**Đối chiếu tiếng Anh** · Review anticoagulants ; consider holding them if possible.
 - Nếu loét/xói mòn do căng thẳng là có thể xảy ra, hãy xem xét một chất ức chế bơm proton theo kinh nghiệm.
 
 ### truyền máu
@@ -155,7 +155,7 @@ Hemoglobin giảm cấp tính cho thấy tan máu hoặc xuất huyết. Hồng 
   - Ở những bệnh nhân bị ban xuất huyết giảm tiểu cầu huyết khối (TTP), truyền máu có thể làm tăng tán huyết.
   - Tăng thể tích máu không kiểm soát được (đặc biệt là ở bệnh nhân lọc máu).
   - Tăng kali máu (kali rò rỉ ra khỏi hồng cầu trong lưu trữ, có khả năng làm tăng nồng độ kali huyết thanh).
-- Trong những bối cảnh này, có thể hợp lý khi giữ truyền máu ở những bệnh nhân có huyết sắc tố &lt; 7 mg/dL mà không có dấu hiệu giảm tưới máu cơ quan.<br>**Đối chiếu tiếng Anh** · In these contexts, it may be reasonable to hold transfusion in patients with hemoglobin &lt;7 mg/dL without signs of organ hypoperfusion.
+- Trong các bối cảnh này, có thể cân nhắc chưa truyền máu cho bệnh nhân có hemoglobin &lt;7 mg/dL mà không có dấu hiệu giảm tưới máu cơ quan.<br>**Đối chiếu tiếng Anh** · In these contexts, it may be reasonable to hold transfusion in patients with hemoglobin &lt;7 mg/dL without signs of organ hypoperfusion.
   - Thông thường nên truyền máu cho bệnh nhân lọc máu trong khi chạy thận nhân tạo để tránh quá tải thể tích hoặc tăng kali máu.<br>**Đối chiếu tiếng Anh** · It is often wise to transfuse dialysis patients during hemodialysis to avoid volume overload or hyperkalemia.
 
 ### mục tiêu truyền máu cho bệnh nhân không xuất huyết cấp tính
@@ -831,7 +831,7 @@ MCV và MCH nói chung là các chỉ số quan trọng nhất vì chúng cho ph
 
 - \[1\] Hemoglobin không có huyết tương là một chỉ số của tán huyết nội mạch hoạt động. Đo hemoglobin tự do có thể đạt được theo nhiều cách khác nhau:
   - \[1\] Đo trực tiếp huyết sắc tố không có huyết tương (có sẵn trong một số xét nghiệm).
-  - \[2\] Máy phân tích hóa học thường sẽ tự động đánh giá hemoglobin tự do (để loại trừ tan máu là nguyên nhân gây tăng kali máu). Do đó, chỉ cần đặt một bộ chất điện giải có thể là một màn hình cho tan máu nội mạch.<br>[Tan máu](ecmo.md#phan-33)
+  - \[2\] Máy phân tích hóa học thường sẽ tự động đánh giá hemoglobin tự do (để loại trừ tan máu là nguyên nhân gây tăng kali máu). Do đó, chỉ cần đặt một bộ chất điện giải có thể là một màn hình cho tan máu nội mạch.<br>[Tan máu](ecmo.md#phan-32)
 - \[2\] Hemoglobin niệu:
   - Hemoglobin niệu sâu có thể làm cho nước tiểu có màu hồng hoặc nâu (oxy hóa heme tạo ra methemoglobin nâu).
   - Phân tích nước tiểu có thể cho thấy hemoglobin dương tính mà không có, nhưng cặn nước tiểu không cho thấy hồng cầu.

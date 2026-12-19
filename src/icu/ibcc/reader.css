@@ -84,6 +84,9 @@
 .ib-compare{background:#f5f7f5;border-radius:11px;margin:4px 0 12px;padding:6px 11px}
 .ib-compare summary{font-size:13px;color:var(--dark);font-weight:580}
 .ib-compare p{font-size:15px}
+.ib-also summary{padding:5px 0}
+.ib-also[open] summary{margin-bottom:6px}
+.ib-also .ib-related{max-width:100%;overflow-wrap:anywhere}
 .ib-chapter-top .ib-credit{margin:7px 0}
 .ib-count,.ib-section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;color:var(--dark);font-size:14px}
 .ib-count{margin-top:10px}

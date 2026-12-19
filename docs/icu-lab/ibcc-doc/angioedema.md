@@ -308,7 +308,7 @@ Các loại phù mạch qua trung gian bradykinin được liệt kê dưới đ
   - Phù mạch vô căn: Bình thường.
 - Mức tryptase:
   - Nồng độ tryptase có thể được sử dụng để đánh giá sốc phản vệ nếu đây là một mối quan tâm.
-  - (Thảo luận thêm về mức tryptase là ở đây.)<br>[Tìm nguyên nhân hạ đường huyết](anaphylaxis.md#phan-7)
+  - (Thảo luận thêm về mức tryptase là ở đây.)<br>[Thăm dò tìm nguyên nhân](anaphylaxis.md#phan-7)
 
 <a name="phan-8"></a>
 

@@ -1359,7 +1359,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thuốc chẹn beta nên được giữ ở những bệnh nhân bị sốc tim."
+     "text": "Nên tạm ngừng thuốc chẹn beta ở bệnh nhân sốc tim.",
+     "compare": "Beta-blockers should be held in patients with cardiogenic shock."
     },
     {
      "kind": "li",
@@ -1406,7 +1407,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Không ăn carbohydrate (ví dụ: NPO): nên tạm thời giữ thuốc ức chế SGLT2."
+     "text": "⚠️ Khi bệnh nhân không được cung cấp carbohydrate (ví dụ phải nhịn ăn uống, NPO), nên tạm ngừng thuốc ức chế SGLT2.",
+     "compare": "⚠️ No carbohydrate intake (e.g., NPO): SGLT2 inhibitors should be held temporarily ."
     },
     {
      "kind": "li",
@@ -2773,7 +2775,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Không ăn carbohydrate (ví dụ: NPO): nên tạm thời giữ thuốc ức chế SGLT2."
+     "text": "⚠️ Khi bệnh nhân không được cung cấp carbohydrate (ví dụ phải nhịn ăn uống, NPO), nên tạm ngừng thuốc ức chế SGLT2.",
+     "compare": "⚠️ No carbohydrate intake (e.g., NPO): SGLT2 inhibitors should be held temporarily ."
     },
     {
      "kind": "li",
@@ -4474,5 +4477,22 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "shock",
+   "general_approach_to_hemodynamic_optimization",
+   "Tiếp cận chung để tối ưu hóa huyết động"
+  ],
+  [
+   "myocarditis",
+   "",
+   "Viêm cơ tim"
+  ],
+  [
+   "rhc",
+   "",
+   "Thông tim phải và diễn giải huyết động"
+  ]
  ]
 }

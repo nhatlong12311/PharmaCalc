@@ -30,6 +30,18 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Ứ trệ tuần hoàn do tăng bạch cầu](#phan-16)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 6</summary>
+
+- [Bệnh nhược cơ do thuốc ức chế điểm kiểm soát miễn dịch](myasthenia.md#phan-9)
+- [Hội chứng Guillain–Barré (GBS) do thuốc ức chế điểm kiểm soát miễn dịch](gbs.md#phan-14)
+- [Viêm não do thuốc ức chế điểm kiểm soát miễn dịch](ae.md#phan-13)
+- [Viêm cơ do thuốc ức chế điểm kiểm soát miễn dịch](checkpoint.md#phan-3-muc-63)
+- [Bệnh não Wernicke do thiếu thiamin](wernicke.md)
+- [Hội chứng nuôi ăn lại](refeeding.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Các thăm dò cần cân nhắc khi biểu hiện không đặc hiệu
@@ -904,7 +916,7 @@ Mức độ nặng và hóa trị liệu có thể làm tăng nguy cơ nhiễm t
 ### Dịch tễ học
 
 - Hội chứng tăng độ nhớt xảy ra ở \~ 20% bệnh nhân bị bệnh macroglobulinemia Waldenstrom, và cũng ở bệnh đa u tủy xương (IgA &gt; IgG). Hội chứng tăng độ nhớt dường như đặc biệt liên quan đến các paraprotein IgM, có kích thước lớn và do đó có tác động lớn hơn đến độ nhớt.
-  - Kháng thể kháng CD20 (rituximab, ofatumumab, obinutuzumab) có thể làm tăng nồng độ IgM thoáng qua, do đó gây ra hội chứng tăng độ nhớt. Những tác nhân này nên được giữ ở những bệnh nhân có độ nhớt &gt; 3,5 centipoise, hoặc nếu nồng độ IgM &gt; 4 g/dL. (31483060)<br>**Đối chiếu tiếng Anh** · Anti-CD20 antibodies (rituximab, ofatumumab, obinutuzumab) can transiently increase IgM levels, thereby precipitating hyperviscosity syndrome. These agents should be held in patients whose viscosity is &gt;3.5 centipoise, or if the IgM level is &gt;4 g/dL. ( 31483060 )<br>[PMID 31483060](https://pubmed.ncbi.nlm.nih.gov/31483060/)
+  - Kháng thể kháng CD20 (rituximab, ofatumumab, obinutuzumab) có thể làm tăng nồng độ IgM thoáng qua, do đó gây ra hội chứng tăng độ nhớt. Những tác nhân này nên tạm ngừng ở những bệnh nhân có độ nhớt &gt; 3,5 centipoise, hoặc nếu nồng độ IgM &gt; 4 g/dL. (31483060)<br>**Đối chiếu tiếng Anh** · Anti-CD20 antibodies (rituximab, ofatumumab, obinutuzumab) can transiently increase IgM levels, thereby precipitating hyperviscosity syndrome. These agents should be held in patients whose viscosity is &gt;3.5 centipoise, or if the IgM level is &gt;4 g/dL. ( 31483060 )<br>[PMID 31483060](https://pubmed.ncbi.nlm.nih.gov/31483060/)
 - Các bệnh khác được báo cáo là gây tăng độ nhớt bao gồm cryoglobulin máu loại 1 và 2, hội chứng Sjogren, HIV không kiểm soát được và yếu tố thấp khớp độ nhạy cao. (30104220)<br>[PMID 30104220](https://pubmed.ncbi.nlm.nih.gov/30104220/)
 
 ### Biểu hiện

@@ -110,7 +110,7 @@ Các tác nhân kích thích kết tủa một giai đoạn cấp tính của h�
 
 - Trước khi cho ăn:
   - Sốc của bất kỳ nguyên nhân (đặc biệt là giảm thể tích máu, mà còn nhiễm trùng huyết).
-  - Hội chứng gan thận gây tổn thương thận cấp (HRS-AKI).
+  - Hội chứng gan thận.<br>**Đối chiếu tiếng Anh** · Hepatorenal syndrome.
   - Hội chứng chèn ép khoang bụng.
   - Ban xuất huyết giảm tiểu cầu huyết khối &amp; hội chứng urê huyết tán huyết.
 - Suy thận nội sinh:

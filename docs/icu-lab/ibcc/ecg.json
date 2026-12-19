@@ -90,7 +90,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Lưu ý rằng nhịp tim đơn thuần > 220 có thể tạo ra quang sai liên quan đến nhịp tim, do đó QRS phức tạp rộng ít đặc hiệu hơn đối với nhịp nhanh thất trong bối cảnh này."
+     "text": "Lưu ý rằng chỉ riêng tần số tim >220 lần/phút cũng có thể gây dẫn truyền lệch hướng phụ thuộc tần số. Vì vậy, trong bối cảnh này, phức bộ QRS rộng ít đặc hiệu hơn cho nhịp nhanh thất (VT).",
+     "compare": "Note that a heart rate >220 alone may produce a rate-related aberrancy, so wide-complex QRS is less specific for VT in this context."
     },
     {
      "kind": "li",
@@ -3010,7 +3011,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đôi khi có thể xảy ra block dẫn truyền không liên tục. Ngay cả khi những điều này xảy ra với thời gian đều đặn trong các cụm (ví dụ, nhánh bó phải Wenckebach), bất kỳ khối hạ hạch nào cũng hỗ trợ chẩn đoán Mobitz II."
+     "text": "Đôi khi xuất hiện block dẫn truyền từng lúc. Ngay cả khi các lần block xuất hiện đều đặn trong từng nhóm nhịp (ví dụ hiện tượng Wenckebach ở nhánh phải), bất kỳ block nào nằm dưới nút nhĩ thất cũng ủng hộ chẩn đoán Mobitz II.",
+     "compare": "Intermittent conduction blocks may sometimes occur. Even if these occur with regular timing within clumps (e.g., right bundle branch Wenckebach), any infranodal block supports a Mobitz II diagnosis ."
     },
     {
      "kind": "li",
@@ -3282,7 +3284,7 @@
     },
     {
      "kind": "li",
-     "text": "Cuồng 1: 1 có thể xảy ra và cực kỳ nguy hiểm (có xu hướng thoái hóa thành VF). Nó thường được thực hiện bất thường, bắt chước nhịp nhanh thất. Cuồng động 1: 1 có thể được gây ra bởi:",
+     "text": "Cuồng nhĩ dẫn truyền 1:1 có thể xảy ra và cực kỳ nguy hiểm vì có xu hướng chuyển thành rung thất (VF). Dẫn truyền thường lệch hướng nên có thể giống nhịp nhanh thất (VT). Các nguyên nhân có thể gây cuồng nhĩ dẫn truyền 1:1 gồm",
      "compare": "1:1 flutter can occur and is extremely dangerous (with a tendency to degenerate into VF). It is often conducted aberrantly , mimicking VT. 1:1 flutter may be caused by:"
     },
     {
@@ -4892,7 +4894,8 @@
     },
     {
      "kind": "li",
-     "text": "BBB hoặc IVCD (sai lệch mạn tính hoặc phụ thuộc vào tốc độ)."
+     "text": "Block nhánh (BBB) hoặc chậm dẫn truyền trong thất (IVCD), với dẫn truyền lệch hướng mạn tính hoặc phụ thuộc tần số.",
+     "compare": "BBB or IVCD (chronic or rate-dependent aberrancy)."
     },
     {
      "kind": "li",
@@ -4948,7 +4951,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Thoát vị trí giao nhau thường là ~ 40-55 b/m; nó có thể rộng do quang sai.)"
+     "text": "Nhịp thoát bộ nối thường có tần số khoảng 40–55 lần/phút. Phức bộ QRS có thể rộng do dẫn truyền lệch hướng.",
+     "compare": "(Junctional escape is usually ~40-55 b/m; it may be wide due to aberrancy.)"
     },
     {
      "kind": "li",
@@ -5189,7 +5193,8 @@
     },
     {
      "kind": "li",
-     "text": "Về mặt lý thuyết, sóng P phân ly cũng có thể được nhìn thấy trong nhịp nhanh liên hợp với sự bất thường (nghĩa là sự phân ly giữa tâm nhĩ và nút nhĩ thất)."
+     "text": "Về lý thuyết, cũng có thể thấy sóng P phân ly trong nhịp nhanh bộ nối dẫn truyền lệch hướng do có sự phân ly giữa tâm nhĩ và nút nhĩ thất.",
+     "compare": "Theoretically, dissociated P-waves could also be seen in junctional tachycardia with aberrancy (i.e., dissociation between the atria and the AV node)."
     },
     {
      "kind": "li",
@@ -5366,7 +5371,8 @@
     },
     {
      "kind": "p",
-     "text": "Chỉ 20% trường hợp bất thường liên quan đến tỷ lệ có kiểu hình LBBB, vì vậy hãy thận trọng khi chẩn đoán bất thường LBBB liên quan đến tỷ lệ. (Griffin 2022)"
+     "text": "⚠ Chỉ 20% trường hợp dẫn truyền lệch hướng phụ thuộc tần số có dạng block nhánh trái (LBBB). Vì vậy, cần thận trọng khi chẩn đoán dẫn truyền lệch hướng dạng LBBB phụ thuộc tần số. (Griffin 2022)",
+     "compare": "⚠️ Only 20% of rate-related aberrancy has an LBBB pattern, so be cautious about diagnosing rate-related LBBB aberrancy. (Griffin 2022)"
     },
     {
      "kind": "s",
@@ -5526,11 +5532,13 @@
     },
     {
      "kind": "li",
-     "text": "Thời gian nhịp chậm hơn -> Nhanh hơn nhịp đập (s) -> Aberrancy."
+     "text": "Một giai đoạn tim đập chậm hơn → một hoặc nhiều nhịp nhanh hơn → dẫn truyền lệch hướng.",
+     "compare": "Period of slower beats –> Faster beat(s) —> Aberrancy."
     },
     {
      "kind": "li",
-     "text": "Sai lệch thường là hình thái RBBB."
+     "text": "Dẫn truyền lệch hướng thường có hình thái block nhánh phải (RBBB).",
+     "compare": "Aberrancy is usually RBBB morphology."
     },
     {
      "kind": "li",
@@ -5542,11 +5550,13 @@
     },
     {
      "kind": "li",
-     "text": "Nhịp đơn: Nhịp nhĩ trái so với nhịp nhĩ có sai lệch (không quan trọng về mặt lâm sàng)."
+     "text": "Nếu chỉ có một nhịp, phân biệt ngoại tâm thu thất (PVC) với nhịp nhĩ dẫn truyền lệch hướng. Phân biệt này ít có ý nghĩa lâm sàng.",
+     "compare": "Single beat : PVC vs. atrial beat with aberrancy (not important clinically)."
     },
     {
      "kind": "li",
-     "text": "Chạy nhịp: NSVT so với nhịp nhĩ với sự bất thường."
+     "text": "Nếu có một chuỗi nhịp, phân biệt nhịp nhanh thất không bền bỉ (NSVT) với chuỗi nhịp nhĩ dẫn truyền lệch hướng.",
+     "compare": "Run of beats : NSVT vs. atrial beats with aberrancy."
     },
     {
      "kind": "li",
@@ -5894,7 +5904,8 @@
     },
     {
      "kind": "li",
-     "text": "SVT với quang sai hai chiều:"
+     "text": "Nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng hai chiều",
+     "compare": "SVT with bidirectional aberrancy:"
     },
     {
      "kind": "li",
@@ -6502,7 +6513,8 @@
     },
     {
      "kind": "li",
-     "text": "Sự lây truyền có thể là gen trội trên nhiễm sắc thể thường hoặc gen lặn trên nhiễm sắc thể thường."
+     "text": "Bệnh có thể di truyền trội hoặc lặn trên nhiễm sắc thể thường.",
+     "compare": "Transmission may be autosomal dominant or autosomal recessive."
     },
     {
      "kind": "li",
@@ -8130,7 +8142,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Khối nhánh bó mới."
+     "text": "Block nhánh mới xuất hiện.",
+     "compare": "New bundle branch block."
     },
     {
      "kind": "li",
@@ -8742,7 +8755,8 @@
     },
     {
      "kind": "li",
-     "text": "Mẫu RBBB (tổng thể trông giống SVT với quang sai hơn VT)."
+     "text": "Hình thái block nhánh phải (RBBB), nhìn chung giống nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng hơn là nhịp nhanh thất (VT).",
+     "compare": "RBBB pattern (which overall looks more like SVT with aberrancy than VT)."
     },
     {
      "kind": "li",
@@ -10334,7 +10348,8 @@
     },
     {
      "kind": "li",
-     "text": "Thiếu máu não sau cấp tính có thể gây mất/đảo ngược sóng T ở V 2 - V 4."
+     "text": "Thiếu máu cục bộ cơ tim thành sau ở giai đoạn tối cấp có thể gây mất hoặc đảo sóng T ở các chuyển đạo V2–V4.",
+     "compare": "Hyperacute posterior ischemia may cause loss/inversion of T-waves in V2-V4."
     },
     {
      "kind": "li",
@@ -14474,7 +14489,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sai lệch liên quan đến tỷ lệ (cơ chế kiểu Ashman, do chu kỳ dài theo sau là chu kỳ ngắn)."
+     "text": "Dẫn truyền lệch hướng phụ thuộc tần số theo cơ chế kiểu Ashman, do một chu kỳ dài theo sau bởi một chu kỳ ngắn.",
+     "compare": "Rate-related aberrancy (Ashman-type mechanism, due to a long cycle followed by a short cycle)."
     },
     {
      "kind": "li",
@@ -14501,13 +14517,14 @@
     },
     {
      "kind": "li",
-     "text": "WAP WA (máy tạo nhịp nhĩ lang thang) xảy ra với tốc độ chậm hơn.",
+     "text": "Chủ nhịp nhĩ di chuyển (WAP) xảy ra ở tần số chậm hơn.",
      "links": [
       [
        "ecg",
        "WAP"
       ]
-     ]
+     ],
+     "compare": "WAP ⏈ (wandering atrial pacemaker) occurs at a slower rate."
     },
     {
      "kind": "li",
@@ -14680,7 +14697,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sai lệch liên quan đến tỷ lệ."
+     "text": "Dẫn truyền lệch hướng phụ thuộc tần số.",
+     "compare": "Rate-related aberrancy."
     },
     {
      "kind": "li",
@@ -17531,7 +17549,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng P dương trước QRS ủng hộ PAC với quang sai."
+     "text": "Sóng P dương trước phức bộ QRS gợi ý ngoại tâm thu nhĩ (PAC) dẫn truyền lệch hướng.",
+     "compare": "Positive P-wave before QRS favors PAC with aberrancy."
     },
     {
      "kind": "li",
@@ -17577,7 +17596,8 @@
     },
     {
      "kind": "li",
-     "text": "Hình thái QRS thường bình thường, nhưng có thể xảy ra bất thường liên quan đến tốc độ (RBBB > LBBB)."
+     "text": "Hình thái QRS thường bình thường, nhưng có thể xảy ra dẫn truyền lệch hướng phụ thuộc tần số (dạng block nhánh phải thường gặp hơn dạng block nhánh trái, RBBB > LBBB).",
+     "compare": "QRS morphology is usually normal, but rate-related aberrancy may occur (RBBB > LBBB)."
     },
     {
      "kind": "li",
@@ -17710,7 +17730,8 @@
     },
     {
      "kind": "li",
-     "text": "Dẫn truyền sai lệch có thể xảy ra (có thể bắt chước PVC)."
+     "text": "Có thể xảy ra dẫn truyền lệch hướng, tạo hình ảnh giống ngoại tâm thu thất (PVC).",
+     "compare": "Aberrant conduction can occur (which may mimic PVCs)."
     },
     {
      "kind": "li",
@@ -17775,17 +17796,20 @@
     },
     {
      "kind": "li",
-     "text": "PJC (phức hợp đường nối sớm) với quang sai. Các đặc điểm sau đây gợi ý chẩn đoán này:"
+     "text": "Ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng. Các đặc điểm sau gợi ý chẩn đoán này",
+     "compare": "PJC (premature junctional complex) with aberrancy . The following features suggest this diagnosis:"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "PJC có quang sai có thể có phức hợp QRS hẹp hơn PVC (quy tắc dự đoán tương tự so với VT so với SVT có quang sai)."
+     "text": "Ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng có thể có phức bộ QRS hẹp hơn ngoại tâm thu thất (PVC). Có thể dùng các quy tắc dự đoán tương tự như khi phân biệt nhịp nhanh thất (VT) với nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng.",
+     "compare": "PJC with aberrancy may have a QRS complex that is narrower than a PVC (similar prediction rules compared to VT vs. SVT with aberrancy)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng P ngược dòng với tạm dừng không bù có thể hỗ trợ chẩn đoán PJC có quang sai."
+     "text": "Sóng P ngược dòng kèm khoảng nghỉ bù không hoàn toàn có thể ủng hộ chẩn đoán ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng.",
+     "compare": "Retrograde P-waves with a non-compensatory pause may support the diagnosis of PJCs with aberrancy."
     },
     {
      "kind": "li",
@@ -18568,7 +18592,8 @@
     },
     {
      "kind": "li",
-     "text": "[4] Sai lệch liên quan đến tốc độ: Gói bên phải dài hơn bên trái, làm cho nó có nhiều khả năng bị block dẫn truyền liên quan đến tốc độ."
+     "text": "[4] Dẫn truyền lệch hướng phụ thuộc tần số. Nhánh phải bó His dài hơn nhánh trái nên dễ xảy ra block dẫn truyền phụ thuộc tần số hơn.",
+     "compare": "[4] Rate-related aberrancy : The right bundle is longer than the left, making it more likely to experience rate-related conduction block."
     },
     {
      "kind": "li",
@@ -19235,7 +19260,8 @@
     },
     {
      "kind": "li",
-     "text": "Mối tương quan lâm sàng: Những bệnh nhân này có nhồi máu não LAD đầu gần mức độ nặng. Họ có nguy cơ cao bị sốc tim hoặc block tim."
+     "text": "Trên lâm sàng, những bệnh nhân này đang bị nhồi máu cơ tim diện rộng do tổn thương đoạn gần động mạch liên thất trước (LAD). Họ có nguy cơ cao bị sốc tim hoặc block tim.",
+     "compare": "Clinical correlation: These patients are having a massive proximal LAD infarction. They are at high risk of cardiogenic shock or heart block."
     },
     {
      "kind": "li",
@@ -23055,7 +23081,8 @@
     },
     {
      "kind": "li",
-     "text": "[1] AF với quang sai (ví dụ, khối nhánh bó):"
+     "text": "[1] Rung nhĩ (AF) với dẫn truyền lệch hướng, ví dụ do block nhánh",
+     "compare": "[1] AF with aberrancy (e.g., a bundle branch block):"
     },
     {
      "kind": "li",
@@ -23084,7 +23111,8 @@
     },
     {
      "kind": "li",
-     "text": "[3] Thường xuyên bị nhồi máu cơ tim hoặc AVRT."
+     "text": "[3] Thường xuyên xuất hiện các cơn ngắn nhịp nhanh thất (VT) hoặc nhịp nhanh vào lại nhĩ thất (AVRT).",
+     "compare": "[3] Frequent bursts of VT or AVRT."
     },
     {
      "kind": "s",
@@ -24094,5 +24122,147 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "svt",
+   "AF_diagnosis",
+   "Chẩn đoán rung nhĩ (AF)"
+  ],
+  [
+   "svt",
+   "AFlutter_diagnosis",
+   "Chẩn đoán cuồng nhĩ (AFlutter)"
+  ],
+  [
+   "storm",
+   "AIVR_(accelerated_idioventricular_rhythm)",
+   "Nhịp tự thất gia tốc (AIVR)"
+  ],
+  [
+   "svt",
+   "Ashmann's_phenomenon",
+   "Hiện tượng Ashman (dẫn truyền lệch hướng khi tần số tim tăng)"
+  ],
+  [
+   "svt",
+   "AVNRT",
+   "Nhịp nhanh vào lại nút nhĩ thất (AVNRT)"
+  ],
+  [
+   "storm",
+   "bidirectional_ventricular_tachycardia",
+   "Nhịp nhanh thất hai chiều"
+  ],
+  [
+   "bradycardia",
+   "junctional_escape",
+   "Nhịp thoát bộ nối"
+  ],
+  [
+   "bradycardia",
+   "ventricular_escape",
+   "Nhịp thoát thất"
+  ],
+  [
+   "svt",
+   "Focal_Atrial_Tachycardia_(FAT)",
+   "Nhịp nhanh nhĩ khu trú (FAT)"
+  ],
+  [
+   "svt",
+   "1)_if_irregular",
+   "Nhịp nhanh không đều"
+  ],
+  [
+   "svt",
+   "Junctional_Tachycardia",
+   "Nhịp nhanh bộ nối"
+  ],
+  [
+   "svt",
+   "multifocal_atrial_tachycardia_(MAT)",
+   "Nhịp nhanh nhĩ đa ổ (MAT)"
+  ],
+  [
+   "bradycardia",
+   "Mobitz_I",
+   "Block nhĩ thất Mobitz I"
+  ],
+  [
+   "svt",
+   "pac",
+   "Ngoại tâm thu nhĩ (PAC)"
+  ],
+  [
+   "bradycardia",
+   "ECG_interpretation_with_a_pacemaker",
+   "Đọc ECG ở người có máy tạo nhịp tim"
+  ],
+  [
+   "svt",
+   "pjc",
+   "Ngoại tâm thu bộ nối (PJC)"
+  ],
+  [
+   "storm",
+   "definition_&_causes_of_polymorphic_ventricular_tachycardia",
+   "Định nghĩa và nguyên nhân nhịp nhanh thất đa hình"
+  ],
+  [
+   "svt",
+   "manifest",
+   "Hội chứng WPW với đường dẫn truyền phụ biểu hiện khi nhịp xoang bình thường (NSR)"
+  ],
+  [
+   "svt",
+   "pvc",
+   "Ngoại tâm thu thất (PVC)"
+  ],
+  [
+   "storm",
+   "QT_prolongation",
+   "Kéo dài khoảng QT"
+  ],
+  [
+   "bradycardia",
+   "sinus_node_dysfunction",
+   "Rối loạn chức năng nút xoang"
+  ],
+  [
+   "svt",
+   "SNRT_(sinus_node_reentrant_tachycardia)",
+   "Nhịp nhanh vào lại nút xoang (SNRT)"
+  ],
+  [
+   "svt",
+   "sinus_tachycardia",
+   "Nhịp nhanh xoang"
+  ],
+  [
+   "svt",
+   "speedlimit",
+   "Đánh giá tần số tim và các giới hạn tần số khi có nhịp nhanh"
+  ],
+  [
+   "takotsubo",
+   "",
+   "Hội chứng Takotsubo"
+  ],
+  [
+   "storm",
+   "ventricular_parasystole",
+   "Phó tâm thu thất"
+  ],
+  [
+   "svt",
+   "wap",
+   "Chủ nhịp nhĩ di chuyển (WAP)"
+  ],
+  [
+   "storm",
+   "approach_to_wide_complex_tachycardia",
+   "Tiếp cận nhịp nhanh QRS rộng"
+  ]
  ]
 }

@@ -24,6 +24,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Hội chứng thuyên tắc silicone](#phan-10)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 2</summary>
+
+- [Tràn dịch màng phổi lành tính do amiăng (BAPE)](pleural.md#phan-39)
+- [U trung biểu mô](pleural.md#phan-20)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Amiăng
@@ -311,7 +319,7 @@ Có khoảng ba dạng bệnh bụi phổi silic: bụi phổi silic cấp tính
 
 - Bất kỳ tiếp xúc bổ sung nên tránh.<br>**Đối chiếu tiếng Anh** · Any additional exposure should be avoided.
 - Các biện pháp hỗ trợ cơ bản cho bệnh phổi:
-  - Cai thuốc lá ở người mắc bệnh hô hấp.
+  - Cai thuốc lá.<br>**Đối chiếu tiếng Anh** · Smoking cessation .
   - Đề nghị tiêm phòng.
 - Cần thận trọng khi bội nhiễm:
   - Tỷ lệ lao tăng \~ 30 lần trong bối cảnh bệnh bụi phổi silic. (28961033)<br>[PMID 28961033](https://pubmed.ncbi.nlm.nih.gov/28961033/)

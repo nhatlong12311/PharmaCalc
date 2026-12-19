@@ -52,7 +52,8 @@
     {
      "kind": "s",
      "anchor": "speedlimit",
-     "text": "cân nhắc tỷ lệ cho nhịp tim nhanh và giới hạn tốc độ"
+     "text": "Đánh giá tần số tim và các giới hạn tần số khi có nhịp nhanh",
+     "compare": "rate considerations for tachycardia & speed limits"
     },
     {
      "kind": "s",
@@ -232,7 +233,8 @@
     {
      "kind": "s",
      "anchor": "1)_if_irregular",
-     "text": "1) nếu không đều"
+     "text": "1) Nếu nhịp không đều",
+     "compare": "1) if irregular"
     },
     {
      "kind": "s",
@@ -1174,7 +1176,8 @@
     {
      "kind": "s",
      "anchor": "Ashmann's_phenomenon",
-     "text": "Hiện tượng Ashman (còn gọi là quang sai phụ thuộc gia tốc)"
+     "text": "Hiện tượng Ashman (dẫn truyền lệch hướng khi tần số tim tăng)",
+     "compare": "Ashman phenomenon (aka acceleration-dependent aberrancy)"
     },
     {
      "kind": "s",
@@ -1187,7 +1190,8 @@
     },
     {
      "kind": "li",
-     "text": "Sự sai lệch thường gặp nhất trong hình thái RBBB."
+     "text": "Dẫn truyền lệch hướng thường có hình thái block nhánh phải (RBBB).",
+     "compare": "Aberrancy is most often in an RBBB morphology."
     },
     {
      "kind": "li",
@@ -1223,7 +1227,8 @@
     {
      "kind": "s",
      "anchor": "AFlutter_diagnosis",
-     "text": "chẩn đoán AFlutter"
+     "text": "Chẩn đoán cuồng nhĩ (AFlutter)",
+     "compare": "diagnosis of AFlutter"
     },
     {
      "kind": "s",
@@ -1280,7 +1285,7 @@
     },
     {
      "kind": "li",
-     "text": "Cuồng 1: 1 có thể xảy ra và cực kỳ nguy hiểm (có xu hướng thoái hóa thành VF). Nếu thường được thực hiện bất thường, bắt chước nhịp nhanh thất. Cuồng động 1: 1 có thể được gây ra bởi:",
+     "text": "Cuồng nhĩ dẫn truyền 1:1 có thể xảy ra và cực kỳ nguy hiểm vì có xu hướng chuyển thành rung thất (VF). Dẫn truyền thường lệch hướng nên có thể giống nhịp nhanh thất (VT). Các nguyên nhân có thể gây cuồng nhĩ dẫn truyền 1:1 gồm",
      "compare": "1:1 flutter can occur and is extremely dangerous (with a tendency to degenerate into VF). If is often conducted aberrantly , mimicking VT. 1:1 flutter may be caused by:"
     },
     {
@@ -1884,7 +1889,8 @@
     {
      "kind": "s",
      "anchor": "manifest",
-     "text": "WPW có đường dẫn truyền phụ hiện khi nhịp xoang bình thường (NSR)"
+     "text": "Hội chứng WPW với đường dẫn truyền phụ biểu hiện khi nhịp xoang bình thường (NSR)",
+     "compare": "WPW with non-concealed bypass tract in NSR"
     },
     {
      "kind": "s",
@@ -2265,7 +2271,8 @@
     },
     {
      "kind": "li",
-     "text": "[1] AF với quang sai (ví dụ, khối nhánh bó):"
+     "text": "[1] Rung nhĩ (AF) với dẫn truyền lệch hướng, ví dụ do block nhánh",
+     "compare": "[1] AF with aberrancy (e.g., a bundle branch block):"
     },
     {
      "kind": "li",
@@ -2294,7 +2301,8 @@
     },
     {
      "kind": "li",
-     "text": "[3] Thường xuyên bị nhồi máu cơ tim hoặc AVRT."
+     "text": "[3] Thường xuyên xuất hiện các cơn ngắn nhịp nhanh thất (VT) hoặc nhịp nhanh vào lại nhĩ thất (AVRT).",
+     "compare": "[3] Frequent bursts of VT or AVRT."
     },
     {
      "kind": "s",
@@ -2722,7 +2730,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sai lệch liên quan đến tỷ lệ (cơ chế kiểu Ashman, do chu kỳ dài theo sau là chu kỳ ngắn)."
+     "text": "Dẫn truyền lệch hướng phụ thuộc tần số theo cơ chế kiểu Ashman, do một chu kỳ dài theo sau bởi một chu kỳ ngắn.",
+     "compare": "Rate-related aberrancy (Ashman-type mechanism, due to a long cycle followed by a short cycle)."
     },
     {
      "kind": "li",
@@ -2767,7 +2776,8 @@
     },
     {
      "kind": "li",
-     "text": "WAP (máy tạo nhịp nhĩ lang thang) xảy ra với tốc độ chậm hơn (được thảo luận trong phần dưới đây)."
+     "text": "Chủ nhịp nhĩ di chuyển (WAP) xảy ra ở tần số chậm hơn (xem phần dưới).",
+     "compare": "WAP (wandering atrial pacemaker) occurs at a slower rate (discussed in the section below)."
     },
     {
      "kind": "s",
@@ -2891,7 +2901,8 @@
     {
      "kind": "s",
      "anchor": "wap",
-     "text": "WAP (máy tạo nhịp nhĩ lang thang)"
+     "text": "Chủ nhịp nhĩ di chuyển (WAP)",
+     "compare": "WAP (wandering atrial pacemaker)"
     },
     {
      "kind": "s",
@@ -3671,7 +3682,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng P dương trước QRS ủng hộ PAC với quang sai."
+     "text": "Sóng P dương trước phức bộ QRS gợi ý ngoại tâm thu nhĩ (PAC) dẫn truyền lệch hướng.",
+     "compare": "Positive P-wave before QRS favors PAC with aberrancy."
     },
     {
      "kind": "li",
@@ -3717,7 +3729,8 @@
     },
     {
      "kind": "li",
-     "text": "Hình thái QRS thường bình thường, nhưng có thể xảy ra bất thường liên quan đến tốc độ (RBBB > LBBB)."
+     "text": "Hình thái QRS thường bình thường, nhưng có thể xảy ra dẫn truyền lệch hướng phụ thuộc tần số (dạng block nhánh phải thường gặp hơn dạng block nhánh trái, RBBB > LBBB).",
+     "compare": "QRS morphology is usually normal, but rate-related aberrancy may occur (RBBB > LBBB)."
     },
     {
      "kind": "li",
@@ -3850,7 +3863,8 @@
     },
     {
      "kind": "li",
-     "text": "Dẫn truyền sai lệch có thể xảy ra (có thể bắt chước PVC)."
+     "text": "Có thể xảy ra dẫn truyền lệch hướng, tạo hình ảnh giống ngoại tâm thu thất (PVC).",
+     "compare": "Aberrant conduction can occur (which may mimic PVCs)."
     },
     {
      "kind": "li",
@@ -3915,17 +3929,20 @@
     },
     {
      "kind": "li",
-     "text": "PJC (phức hợp đường nối sớm) với quang sai. Các đặc điểm sau đây gợi ý chẩn đoán này:"
+     "text": "Ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng. Các đặc điểm sau gợi ý chẩn đoán này",
+     "compare": "PJC (premature junctional complex) with aberrancy . The following features suggest this diagnosis:"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "PJC có quang sai có thể có phức hợp QRS hẹp hơn PVC (quy tắc dự đoán tương tự so với VT so với SVT có quang sai)."
+     "text": "Ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng có thể có phức bộ QRS hẹp hơn ngoại tâm thu thất (PVC). Có thể dùng các quy tắc dự đoán tương tự như khi phân biệt nhịp nhanh thất (VT) với nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng.",
+     "compare": "PJC with aberrancy may have a QRS complex that is narrower than a PVC (similar prediction rules compared to VT vs. SVT with aberrancy)."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sóng P ngược dòng với tạm dừng không bù có thể hỗ trợ chẩn đoán PJC có quang sai."
+     "text": "Sóng P ngược dòng kèm khoảng nghỉ bù không hoàn toàn có thể ủng hộ chẩn đoán ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng.",
+     "compare": "Retrograde P-waves with a non-compensatory pause may support the diagnosis of PJCs with aberrancy."
     },
     {
      "kind": "li",

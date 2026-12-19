@@ -46,6 +46,15 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Sai sót cần tránh](#phan-32)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 3</summary>
+
+- [Đọc điện tâm đồ 12 chuyển đạo](ecg.md)
+- [Chỉ định và chống chỉ định Impella hỗ trợ thất trái (LV)](impella.md#phan-10)
+- [Tắc nghẽn đường ra thất trái kiểu động (LVOTO)](lvoto.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Thuật ngữ và cách phân loại
@@ -151,7 +160,7 @@ Chẩn đoán phân biệt khó chịu ngực là khá rộng. Các thực thể
 - ECG có thể cho thấy:
   - Đảo ngược sóng T liên quan đến các dây dẫn bên trong và/hoặc dây dẫn trước bên phải.
   - Độ lệch trục phải (RAD).
-  - Khối nhánh bó phải hoàn chỉnh hoặc một phần (RBBB).
+  - Block nhánh phải hoàn toàn hoặc không hoàn toàn (RBBB).<br>**Đối chiếu tiếng Anh** · Complete or partial right bundle branch block (RBBB).
   - Mô hình SI-QIII-TIII.
   - ST tăng hiếm gặp (aVR).
   - Nhịp tim nhanh.
@@ -584,7 +593,7 @@ Các lựa chọn bao gồm clopidogrel hoặc ticagrelor. Về mặt dược l�
 - \[3\] Nhịp tim chậm hoặc nhịp tim nhanh được đánh dấu. (ESC 2023, 37622654)<br>[PMID 37622654](https://pubmed.ncbi.nlm.nih.gov/37622654/)
 - \[4\] Các tình trạng phụ thuộc tiền tải:
   - Bệnh cơ tim phì đại.
-  - Nhồi máu cơ tim.
+  - Nhồi máu thất phải.<br>**Đối chiếu tiếng Anh** · RV infarction.
 
 ### Liều dùng
 
@@ -739,7 +748,7 @@ ACE-i hoặc ARB thường không cần phải bắt đầu ngay lập tức, nh
 - Tương tác lớp học với tất cả statin:
   - Myotoxins nói chung
     - Colchicine.
-    - Daptomycin (được khuyến cáo để giữ statin).
+    - Daptomycin (được khuyến cáo để tạm ngừng statin).<br>**Đối chiếu tiếng Anh** · Daptomycin (recommended to hold statins).
     - Fibrate (đặc biệt là gemfibrozil).
     - Niacin.
   - Ức chế chất vận chuyển hấp thu gan OATP1B1 (ức chế statin nhắm mục tiêu đến gan, làm tăng tác dụng phụ toàn thân).
@@ -945,7 +954,7 @@ ACE-i hoặc ARB thường không cần phải bắt đầu ngay lập tức, nh
   - ? Tràn dịch màng ngoài tim (viêm màng ngoài tim, vỡ thành thất).
   - ? Hở van hai lá mới.
   - ? Hở van động mạch chủ mới (có thể gợi ý bóc tách động mạch chủ).
-  - ? Giảm phân suất tống máu hoặc bất thường chuyển động thành mới (nhồi máu cơ tim, thuốc chẹn beta dư thừa).
+  - ? Giảm phân suất tống máu hoặc xuất hiện bất thường vận động vùng mới (tái nhồi máu cơ tim, dùng quá nhiều thuốc chẹn beta).<br>**Đối chiếu tiếng Anh** · ? Fall in ejection fraction or new wall motion abnormality (reinfarction, excess beta-blockers).
   - ? Bằng chứng của VSD (doppler màu cho thấy dòng chảy qua vách ngăn).
   - ? Hạ thể tích máu (xuất huyết, lợi tiểu quá mức).
   - \- Giãn thất phải (nhồi máu thất phải, PE, VSD).
@@ -1166,7 +1175,7 @@ ACE-i hoặc ARB thường không cần phải bắt đầu ngay lập tức, nh
 ### Dịch tễ học
 
 - Hiếm gặp (\~ 0,3%), thường trong tuần đầu sau khi có chỉ số khối cơ tim. Có thể có tỷ lệ mắc bệnh hai phương thức, với đỉnh đầu tiên trong vòng &lt; 24 giờ và lần thứ hai sau 3-5 ngày. (33295949, Griffin 2022)<br>[PMID 33295949](https://pubmed.ncbi.nlm.nih.gov/33295949/)
-- Thường theo sau nhồi máu não trước lớn, nhưng tỷ lệ có thể tương tự giữa MI trước hoặc dưới.
+- Thường xảy ra sau nhồi máu cơ tim thành trước diện rộng, nhưng tỷ lệ có thể tương tự nhau giữa nhồi máu cơ tim thành trước và thành dưới.<br>**Đối chiếu tiếng Anh** · Often follows a large anterior infarct, but the rate may be similar among either anterior or inferior MIs.
 
 ### Biểu hiện
 
@@ -1180,7 +1189,7 @@ ACE-i hoặc ARB thường không cần phải bắt đầu ngay lập tức, nh
 - Siêu âm tim:
   - Quá tải thể tích RV (giãn nở).
   - Siêu âm Doppler có thể cho thấy dòng chảy qua tâm thất.
-  - Nhồi máu cơ tim dưới hoặc bên có thể gây ra các VSD cơ bản có thể bị bỏ qua trên siêu âm tim qua thành ngực thường quy. (33295949)<br>[PMID 33295949](https://pubmed.ncbi.nlm.nih.gov/33295949/)
+  - Nhồi máu cơ tim thành dưới hoặc thành bên có thể gây thông liên thất (VSD) ở phần đáy vách liên thất, dễ bị bỏ sót trên siêu âm tim qua thành ngực thường quy. (33295949)<br>**Đối chiếu tiếng Anh** · Inferior or lateral infarction may cause basal VSDs that can be missed on routine transthoracic echocardiography. ( 33295949 )<br>[PMID 33295949](https://pubmed.ncbi.nlm.nih.gov/33295949/)
   - Xem tốt nhất:
     - VSD cơ bản: trục dài cạnh ức với góc trong; trục dài đỉnh, góc nhìn bốn buồng dưới sườn, trục ngắn cạnh ức.
     - VSD đỉnh: đỉnh 4 buồng. (Griffin 2022)

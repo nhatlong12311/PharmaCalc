@@ -1404,7 +1404,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nồng độ máng cao của chất ức chế calcineurin."
+     "text": "Nồng độ đáy cao của chất ức chế calcineurin.",
+     "compare": "High trough levels of calcineurin inhibitor."
     },
     {
      "kind": "li",
@@ -6081,7 +6082,8 @@
     },
     {
      "kind": "li",
-     "text": "Mức IVIG máng:"
+     "text": "Nồng độ đáy IVIG:",
+     "compare": "Trough IVIG levels:"
     },
     {
      "kind": "li",
@@ -6597,7 +6599,8 @@
     },
     {
      "kind": "li",
-     "text": "Hầu hết các trường hợp là lẻ tẻ hoặc trội trên nhiễm sắc thể thường với sự xâm nhập không đầy đủ."
+     "text": "Phần lớn các trường hợp xuất hiện lẻ tẻ hoặc di truyền trội trên nhiễm sắc thể thường với độ thâm nhập không hoàn toàn.",
+     "compare": "Most cases are sporadic or autosomal dominant with incomplete penetrance."
     },
     {
      "kind": "s",
@@ -8747,5 +8750,22 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "pah",
+   "Group_I_PH_(PAH)_associated_with_HIV",
+   "Tăng áp phổi (PH) nhóm I (PAH) liên quan HIV"
+  ],
+  [
+   "immunosuppression",
+   "calcineurin_inhibitors_(tacrolimus,_cyclosporine)",
+   "Thuốc ức chế calcineurin (tacrolimus, cyclosporine)"
+  ],
+  [
+   "immunosuppression",
+   "sirolimus",
+   "Sirolimus"
+  ]
  ]
 }

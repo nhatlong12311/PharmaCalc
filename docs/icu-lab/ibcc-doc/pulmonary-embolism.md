@@ -33,6 +33,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Lưới lọc tĩnh mạch chủ dưới (IVC)](#phan-19)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Thuyên tắc khí](preg.md#phan-14)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Tra cứu nhanh

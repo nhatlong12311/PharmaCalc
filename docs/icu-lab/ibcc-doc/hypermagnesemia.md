@@ -12,16 +12,16 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Chẩn đoán sốc](#phan-1)
+- [Chẩn đoán](#phan-1)
 - [Nguyên nhân](#phan-2)
-- [Đánh giá nhịp chậm](#phan-3)
+- [Đánh giá](#phan-3)
 - [Điều trị](#phan-4)
 - [Sai sót cần tránh](#phan-5)
 - [Tài liệu tham khảo](#tai-lieu)
 
 <a name="phan-1"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/hypermagnesemia/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 
@@ -77,7 +77,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-3"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/hypermagnesemia/#evaluation) · [↑ Đầu chương](#dau-chuong)
 

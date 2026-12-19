@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Dịch tễ học](#phan-2)
 - [Thể xơ hang](#phan-3)
 - [Thể nốt kèm giãn phế quản (hội chứng Lady Windermere)](#phan-4)
@@ -33,7 +33,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/ntm/#basics) · [↑ Đầu chương](#dau-chuong)
 
@@ -331,7 +331,7 @@ Câu hỏi luôn là: bệnh xâm lấn so với xâm chiếm so với ô nhiễ
 ### Những điểm cần lưu ý về các tiêu chuẩn chẩn đoán
 
 - Tiêu chuẩn chẩn đoán, nói chung, không bao giờ dành cho ứng dụng cứng nhắc, mà là một hướng dẫn chung.<br>**Đối chiếu tiếng Anh** · ⚠️ Diagnostic criteria, in general, are never intended for rigid application, but rather as a general guide.
-- ⚠ Tiêu chuẩn chẩn đoán chưa được xác nhận theo tiến trình. (Việc không có tiêu chuẩn vàng để xác định nhiễm trùng khiến việc xác nhận là không thể. Cách lý tưởng để xác nhận nghiêm ngặt các tiêu chí sẽ là áp dụng chúng cho hàng trăm bệnh nhân trong tương lai, giữ lại liệu pháp từ tất cả các bệnh nhân và xác định bệnh nhân nào xấu đi trong thập kỷ tới - điều này rõ ràng là không thể về mặt đạo đức và hậu cần).<br>**Đối chiếu tiếng Anh** · ⚠️ Diagnostic criteria have not been prospectively validated. (The absence of a gold standard to define infection renders validation impossible. The ideal way to rigorously validate the criteria would be to apply them to hundreds of patients prospectively, withhold therapy from all patients, and determine which patients deteriorated over the next decade – which is clearly unethical and logistically impossible).
+- ⚠️ Các tiêu chuẩn chẩn đoán chưa được xác nhận trong nghiên cứu tiến cứu. (Không có tiêu chuẩn vàng để xác định nhiễm trùng nên không thể kiểm chứng các tiêu chuẩn này. Cách lý tưởng để kiểm định chặt chẽ là áp dụng tiêu chuẩn một cách tiến cứu cho hàng trăm bệnh nhân, không điều trị cho bất kỳ người nào và xác định ai diễn tiến xấu trong mười năm tiếp theo. Điều này rõ ràng trái đạo đức và không khả thi về mặt tổ chức.)<br>**Đối chiếu tiếng Anh** · ⚠️ Diagnostic criteria have not been prospectively validated. (The absence of a gold standard to define infection renders validation impossible. The ideal way to rigorously validate the criteria would be to apply them to hundreds of patients prospectively, withhold therapy from all patients, and determine which patients deteriorated over the next decade – which is clearly unethical and logistically impossible).
 - Tiêu chuẩn được dựa trên dữ liệu từ các loài NTM phổ biến, gây bệnh hơn. Không rõ các tiêu chí này có thể áp dụng cho tất cả các loài NTM. (37890914)<br>[PMID 37890914](https://pubmed.ncbi.nlm.nih.gov/37890914/)
 - ⚠ Đáp ứng tiêu chuẩn chẩn đoán không chỉ ra rằng điều trị nhất thiết phải được chỉ định.
 - Nếu chẩn đoán không rõ ràng, bệnh nhân nên trải qua theo dõi dọc liên tục để đảm bảo rằng bệnh liên quan đến lâm sàng không bị bỏ qua. NTM thường là một quá trình bệnh mãn tính, vì vậy thường có đủ thời gian để làm rõ chẩn đoán.

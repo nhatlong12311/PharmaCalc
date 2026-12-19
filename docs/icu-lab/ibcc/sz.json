@@ -710,7 +710,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Thuốc chống động kinh và nồng độ thuốc tự do."
+     "text": "Thuốc chống động kinh.",
+     "compare": "Antiseizure medications."
     },
     {
      "kind": "li",
@@ -2285,7 +2286,8 @@
     },
     {
      "kind": "li",
-     "text": "Rối loạn vận động trong ICU:"
+     "text": "Rối loạn vận động:",
+     "compare": "Movement disorders :"
     },
     {
      "kind": "li",
@@ -3639,7 +3641,7 @@
     },
     {
      "kind": "li",
-     "text": "[#2] Liều duy trì: Liều duy trì ban đầu là 20-30 mg/kg mỗi ngày chia liều (q6hr hoặc q8hr). Liều Q6hr có thể tối ưu hóa hiệu quả (mức máng) và giảm thiểu độc tính (mức đỉnh cao). (28833346, 27693975) Dựa trên hướng dẫn liều lượng cho rối loạn lưỡng cực, văn bản Dược lý Chăm sóc Quan trọng khuyến cáo liều duy trì 30 mg/kg/ngày. (11958165)",
+     "text": "[#2] Liều duy trì ban đầu là 20–30 mg/kg mỗi ngày, chia liều mỗi 6 hoặc 8 giờ. Dùng mỗi 6 giờ có thể giúp tối ưu hóa hiệu quả (qua nồng độ đáy) và giảm độc tính do nồng độ đỉnh cao. (28833346, 27693975) Dựa trên hướng dẫn liều dùng cho rối loạn lưỡng cực, sách Critical Care Pharmacotherapy khuyến nghị dùng liều duy trì 30 mg/kg/ngày. (11958165)",
      "compare": "[#2] Maintenance dose: The initial maintenance dose is 20-30 mg/kg daily in divided doses (q6hr or q8hr). Q6hr dosing may optimize efficacy (trough levels) and minimize toxicity (high peak levels). ( 28833346 , 27693975 ) Based on dosing guidelines for bipolar disorder, the Critical Care Pharmacotherapy text recommends 30 mg/kg/day as a maintenance dose . ( 11958165 )",
      "pmids": [
       "28833346",
@@ -3733,7 +3735,8 @@
     },
     {
      "kind": "li",
-     "text": "Valproate phải luôn được đo như một mức máng ngay trước khi dùng liều."
+     "text": "Valproate phải luôn được đo như một nồng độ đáy ngay trước khi dùng liều.",
+     "compare": "Valproate should always be measured as a trough level immediately before a dose ."
     },
     {
      "kind": "s",
@@ -4209,7 +4212,7 @@
     },
     {
      "kind": "li",
-     "text": "Mức máng có thể được theo dõi để đảm bảo liều lượng thích hợp (xem bên dưới).",
+     "text": "Nồng độ đáy có thể được theo dõi để đảm bảo liều lượng thích hợp (xem bên dưới).",
      "compare": "Trough levels may be monitored to ensure appropriate dosing (see below)."
     },
     {
@@ -4259,12 +4262,13 @@
     },
     {
      "kind": "li",
-     "text": "Liều phenobarbital chính xác có thể đạt được bằng cách theo dõi tuần tự mức độ máng phenobarbital (ví dụ: q12hr hoặc q24hr). Sau mỗi cấp máng, một bolus tải lại tùy chỉnh được tính toán và quản lý ngay lập tức.",
+     "text": "Có thể định liều phenobarbital chính xác bằng cách theo dõi liên tiếp nồng độ đáy của thuốc (ví dụ mỗi 12 hoặc 24 giờ). Sau mỗi lần đo nồng độ đáy, tính liều nạp bổ sung riêng cho từng bệnh nhân và dùng ngay dưới dạng bolus.",
      "compare": "Precise phenobarbital dosing can be achieved by serially monitoring phenobarbital trough levels (e.g., q12hr or q24hr). Following each trough level, a customized re-loading bolus is calculated and immediately administered."
     },
     {
      "kind": "li",
-     "text": "Công thức dưới đây có thể được sử dụng để tính toán liều bolus tải lại cần thiết, dựa trên từng mức máng:"
+     "text": "Có thể dùng công thức dưới đây để tính liều bolus nạp bổ sung cần thiết dựa trên từng kết quả đo nồng độ đáy.",
+     "compare": "The formula below can be used to calculate the required re-loading bolus dose, based on each trough level:"
     },
     {
      "kind": "li",
@@ -4889,7 +4893,8 @@
     },
     {
      "kind": "s",
-     "text": "[5d] Mức độ máng fosphenytoin: theo dõi"
+     "text": "[5d] Nồng độ đáy fosphenytoin: theo dõi",
+     "compare": "[5d] fosphenytoin trough levels: monitoring"
     },
     {
      "kind": "s",
@@ -5351,7 +5356,8 @@
     },
     {
      "kind": "li",
-     "text": "Rối loạn vận động trong ICU:"
+     "text": "Rối loạn vận động:",
+     "compare": "Movement disorders :"
     },
     {
      "kind": "li",
@@ -6123,12 +6129,23 @@
     },
     {
      "kind": "li",
-     "text": "Ketamine được truyền với tốc độ 1-5 mg/kg/giờ.",
-     "compare": "Ketamine is infused at a rate of 1-5 mg/kg/hour."
+     "text": "Truyền ketamine với tốc độ khoảng 0,5–5 mg/kg/giờ.",
+     "compare": "Ketamine is infused at a rate of ~0.5-5 mg/kg/hour."
     },
     {
      "kind": "li",
      "text": "Mục tiêu là hoàn toàn phân ly."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể dò liều ketamine theo đáp ứng bằng cách dùng lần lượt từng liều 50 mg. Sau khi xác định liều nạp có hiệu quả, có thể ước tính tốc độ truyền mỗi giờ bằng khoảng 0,3–0,4 lần liều nạp. Ví dụ, nếu tiêm nhanh 100 mg ketamine tĩnh mạch đạt trạng thái phân ly thì dự kiến truyền 30–40 mg/giờ sẽ có hiệu quả. Xem phần liên kết về cách tính tốc độ truyền duy trì liên tục từ liều nạp tĩnh mạch.",
+     "compare": "Empiric ketamine titration may be used by giving sequential 50 mg doses of ketamine. After determining the effective loading dose of ketamine, the infusion rate may be estimated as ~0.3-0.4 times the loading dose (e.g., if a 100 mg IV bolus of ketamine achieved dissociation, then an infusion of 30-40 mg/hour would be expected to be effective). (Mathematical conversion of an IV loading dose to a continuous maintenance infusion is discussed here .)",
+     "links": [
+      [
+       "pharmacokinetics",
+       "conversion_between_loading_bolus_and_continuous_infusion_rate"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -6301,7 +6318,8 @@
     },
     {
      "kind": "li",
-     "text": "Viêm phổi"
+     "text": "Bệnh rối loạn chuyển hóa porphyrin (porphyria)",
+     "compare": "Porphyria"
     },
     {
      "kind": "li",
@@ -6411,7 +6429,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu bệnh nhân có dấu hiệu điện não đồ hoàn toàn bằng phẳng, hãy cân nhắc giảm liều hoặc giữ hoàn toàn truyền dịch."
+     "text": "Nếu điện não đồ (EEG) trở nên hoàn toàn đẳng điện, cân nhắc giảm liều hoặc ngừng hẳn truyền thuốc.",
+     "compare": "If the patient develops a completely flat EEG tracing, consider reducing the dose or holding the infusion entirely."
     },
     {
      "kind": "li",
@@ -7543,7 +7562,8 @@
     },
     {
      "kind": "li",
-     "text": "Phạm vi máng điều trị có thể là:"
+     "text": "Khoảng nồng độ đáy có thể đạt hiệu quả điều trị",
+     "compare": "Therapeutic trough range may be:"
     },
     {
      "kind": "li",
@@ -7904,7 +7924,7 @@
     },
     {
      "kind": "li",
-     "text": "Mức độ máng điều trị có thể là 10-40 mcg/ml. Tuy nhiên, không có mối liên quan rõ ràng giữa nồng độ huyết thanh và hiệu quả lâm sàng. (Riederer 2022)",
+     "text": "Nồng độ đáy điều trị có thể là 10-40 mcg/ml. Tuy nhiên, không có mối liên quan rõ ràng giữa nồng độ huyết thanh và hiệu quả lâm sàng. (Riederer 2022)",
      "compare": "Therapeutic trough levels may be 10-40 mcg/ml. However, there is no clear relationship between serum levels and clinical efficacy. (Riederer 2022)"
     },
     {
@@ -8404,7 +8424,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mức độ điều trị (máng) là 4-12 ug/mL.",
+     "text": "Nồng độ điều trị (đo ở thời điểm đáy) là 4–12 ug/mL.",
      "compare": "Therapeutic level (trough) is 4-12 ug/mL."
     },
     {
@@ -10039,5 +10059,17 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "ob",
+   "seizures_in_pregnancy",
+   "Co giật trong thai kỳ"
+  ],
+  [
+   "tox",
+   "tox_seizure_management",
+   "Xử trí co giật do ngộ độc"
+  ]
  ]
 }

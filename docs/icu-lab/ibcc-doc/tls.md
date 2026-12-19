@@ -15,7 +15,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Phân tầng nguy cơ xuất hiện hội chứng ly giải khối u (TLS)](#phan-1)
 - [Theo dõi và dự phòng TLS](#phan-2)
 - [Dấu hiệu và triệu chứng lâm sàng](#phan-3)
-- [Chẩn đoán sốc](#phan-4)
+- [Chẩn đoán](#phan-4)
 - [Điều trị](#phan-5)
 - [Cơ chế sinh lý liên quan đến biểu hiện lâm sàng](#phan-6)
 - [Allopurinol](#phan-7)
@@ -118,7 +118,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-4"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/tls/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 
@@ -180,7 +180,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### tránh tăng kali máu và tăng phosphate máu
 
 - Chuyển sang chế độ ăn kiêng thận (giới hạn K, lượng Phos).
-- Ngừng đơn đặt hàng kali PRN (giữ kali trừ khi K &lt;3,0 mM).<br>**Đối chiếu tiếng Anh** · Discontinue PRN potassium orders (hold potassium unless K&lt;3.0 mM).
+- Hủy y lệnh bổ sung kali khi cần (tạm ngừng bổ sung kali trừ khi K &lt;3,0 mM).<br>**Đối chiếu tiếng Anh** · Discontinue PRN potassium orders (hold potassium unless K&lt;3.0 mM).
 - Cân nhắc sử dụng chất kết dính phốt phát đường uống trong thời gian ngắn. Sevelamer Se 800-1600 mg TID với bữa ăn có thể là lựa chọn tốt nhất ở đây (sử dụng liều cao hơn nếu mức phosphate đã tăng &gt; 7,5 mg/dL hoặc &gt; 2,4 mM)<br>**Đối chiếu tiếng Anh** · Consider short-term use of an oral phosphate binder. Sevelamer 💊 800-1600 mg TID with meals may be best choice here (using a higher dose if the phosphate level is already elevated &gt;7.5 mg/dL or &gt;2.4 mM)<br>[💊](https://reference.medscape.com/drug/renagel-renvela-sevelamer-343208)
 
 ### Kiểm soát acid uric bằng rasburicase

@@ -20,6 +20,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Rửa phế quản phế nang (BAL)](#phan-6)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Tăng bạch cầu ái toan trong dịch rửa phế quản phế nang](eosinophil.md#phan-3)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Tần số thở

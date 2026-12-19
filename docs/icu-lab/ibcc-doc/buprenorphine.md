@@ -473,7 +473,7 @@ Hiệu ứng trần đối với suy hô hấp có thể là khía cạnh quan t
   - Sau đó, lên đến 10 mg mỗi 4-6 giờ khi cần thiết để hội chứng cai hoặc thèm ăn.<br>**Đối chiếu tiếng Anh** · Then up to 10 mg every 4-6 hours as needed for withdrawal or cravings.
   - Thông thường lên đến 70 mg tổng số.<br>**Đối chiếu tiếng Anh** · Typically up to 70 mg total.
 - Ngày #4 và hơn thế nữa:
-  - Cho tổng liều ngày thứ 3 vào buổi sáng (thường là 50-70 mg). Giữ liều này trong 3 ngày. Sau đó, nó có thể tăng 10-20 mg mỗi 3-4 ngày dựa trên sự cai nghiện và thèm ăn. (38683591)<br>**Đối chiếu tiếng Anh** · Give a total day #3 dose in the AM (usually 50-70 mg). Hold at this dose for 3 days. Subsequently, it may be increased by 10-20 mg every 3-4 days based on withdrawal and cravings. ( 38683591 )<br>[PMID 38683591](https://pubmed.ncbi.nlm.nih.gov/38683591/)
+  - Cho dùng toàn bộ liều ngày thứ 3 vào buổi sáng (thường là 50-70 mg). Duy trì mức liều này trong 3 ngày. Sau đó có thể tăng 10-20 mg mỗi 3-4 ngày tùy theo triệu chứng cai và mức độ thèm thuốc. (38683591)<br>**Đối chiếu tiếng Anh** · Give a total day #3 dose in the AM (usually 50-70 mg). Hold at this dose for 3 days. Subsequently, it may be increased by 10-20 mg every 3-4 days based on withdrawal and cravings. ( 38683591 )<br>[PMID 38683591](https://pubmed.ncbi.nlm.nih.gov/38683591/)
 
 ### Liều duy trì dài hạn
 

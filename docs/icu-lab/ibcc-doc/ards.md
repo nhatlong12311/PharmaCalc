@@ -95,7 +95,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - Chỉ dẫn tiềm năng:
   - Hạ oxy máu kháng trị.
-  - Suy thất phải cấp.
+  - Suy thất phải.<br>**Đối chiếu tiếng Anh** · RV failure.
 
 ### \[8/9\] Tư thế nằm sấp
 
@@ -492,7 +492,7 @@ Mức độ đánh giá nên được điều chỉnh phù hợp với bối c�
 
 - Bệnh nhân dễ bị nên được an thần sâu hoặc tê liệt, để giảm nguy cơ ống nội khí quản bị đẩy ra. (Thảo luận thêm về vai trò của tê liệt dưới đây.)<br>[Phong bế thần kinh cơ](ards.md#phan-16)
 - Trước khi cho bệnh nhân nằm sấp, cần thiết lập đường truyền tĩnh mạch (IV) chắc chắn (nếu cần, có thể đặt ống thông tĩnh mạch trung tâm hoặc PICC).
-- Dinh dưỡng đường ruột nên được tiếp tục trong khi thở máy (mặc dù một số phác đồ có thể liên quan đến việc giữ dinh dưỡng trước khi lật bệnh nhân).
+- Nên tiếp tục nuôi dưỡng qua đường tiêu hóa khi thở máy ở tư thế nằm sấp (một số phác đồ có thể yêu cầu tạm ngừng nuôi dưỡng trước khi lật bệnh nhân).<br>**Đối chiếu tiếng Anh** · Enteral nutrition should be continued during prone ventilation (although some protocols may involve holding nutrition prior to turning the patient over).
 - Các đơn vị chăm sóc đặc biệt nên duy trì và tuân theo một quy trình cảnh báo cục bộ chỉ định các chi tiết thủ tục bổ sung.
 
 ### Khi nào nên ngừng cho người bệnh nằm sấp?

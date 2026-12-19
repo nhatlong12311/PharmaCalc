@@ -82,7 +82,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### Bất thường chức năng hemoglobin trong máu
 
 - Đo độ bão hòa oxy trong máu sẽ thất bại khi có rối loạn sắc tố (ví dụ, methemoglobinemia, sulfhemoglobinemia).
-- Thảo luận thêm về methemoglobinemia ở đây:<br>[Chẩn đoán sốc](methemoglobinemia.md#phan-3)
+- Thảo luận thêm về methemoglobinemia ở đây:<br>[Chẩn đoán](methemoglobinemia.md#phan-3)
 
 <a name="phan-2-muc-7"></a>
 

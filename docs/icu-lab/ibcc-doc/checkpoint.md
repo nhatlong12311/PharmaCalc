@@ -352,7 +352,7 @@ Chẩn đoán viêm phổi tại chốt kiểm soát về cơ bản là một tr
   - Giới hạn ở một thùy phổi, hoặc &lt; 25% nhu mô phổi.
   - Chỉ quan sát lâm sàng hoặc chẩn đoán.
 - Xử trí:
-  - Giữ thuốc ức chế điểm kiểm soát.
+  - Tạm ngừng thuốc ức chế điểm kiểm soát miễn dịch.<br>**Đối chiếu tiếng Anh** · Hold checkpoint inhibitor.
   - Cẩn thận theo dõi bệnh nhân, bao gồm cả hình ảnh nối tiếp.
   - Nếu có cải thiện lâm sàng, thuốc ức chế điểm kiểm soát có thể được tiếp tục.
   - Nếu không có cải thiện, hãy coi đó là Lớp 2 (thảo luận dưới đây).
@@ -665,7 +665,7 @@ Chẩn đoán viêm phổi tại chốt kiểm soát về cơ bản là một tr
     - AST/ALT trong vòng 3-5 lần giới hạn trên của bình thường.
     - Bilirubin trong khoảng 1,5-3 lần giới hạn trên của bình thường.
   - Xử trí:
-    - Giữ ICPi.
+    - Tạm ngừng ICPi.<br>**Đối chiếu tiếng Anh** · Hold ICPi.
     - Có thể sử dụng prednisone 0,5-1 mg/kg/ngày nếu không cải thiện trong vòng 3-5 ngày.<br>**Đối chiếu tiếng Anh** · May use 0.5-1 mg/kg/day prednisone if no improvement within 3-5 days.
 - Lớp 3:
   - Định nghĩa:
@@ -722,9 +722,9 @@ Chẩn đoán viêm phổi tại chốt kiểm soát về cơ bản là một tr
 
 - Chăm sóc hỗ trợ điều trị suy thận.<br>[Tổn thương thận cấp (AKI) và thiểu niệu](aki.md) · [emcrit.org](https://emcrit.org/ibcc/aki/#top)
 - Lớp 1 (Cr &gt; 0,3 mg/dL; 1,5-2 lần cơ bản)<br>**Đối chiếu tiếng Anh** · Grade 1 (Cr &gt;0.3 mg/dL; 1.5-2 times baseline)
-  - Cân nhắc việc giữ thiết bị ức chế điểm kiểm soát.
+  - Cân nhắc tạm ngừng thuốc ức chế điểm kiểm soát miễn dịch.<br>**Đối chiếu tiếng Anh** · Consider holding the checkpoint inhibitor.
 - Lớp 2 (Cr 2-3 lần cơ sở)
-  - Giữ thuốc ức chế điểm kiểm soát.
+  - Tạm ngừng thuốc ức chế điểm kiểm soát miễn dịch.<br>**Đối chiếu tiếng Anh** · Hold checkpoint inhibitor.
   - Nếu các nguyên nhân khác được loại trừ, bắt đầu dùng prednisone 0,5-1 mg/kg/ngày.<br>**Đối chiếu tiếng Anh** · If other etiologies are excluded, start 0.5-1 mg/kg/d prednisone.
   - Nếu xấu đi hoặc không cải thiện, sau đó tăng lên 1-2 mg/kg/ngày prednisone.<br>**Đối chiếu tiếng Anh** · If worsening or no improvement, then increase to 1-2 mg/kg/day prednisone.
 - Lớp 3-4 (Cr &gt; 3 lần cơ bản hoặc &gt; 4 mg/dL)<br>**Đối chiếu tiếng Anh** · Grade 3-4 (Cr &gt;3 times baseline or &gt;4 mg/dL)

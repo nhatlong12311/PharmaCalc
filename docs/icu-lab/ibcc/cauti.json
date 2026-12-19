@@ -315,7 +315,7 @@
     },
     {
      "kind": "li",
-     "text": "Đối với những bệnh nhân có nghi ngờ lâm sàng thấp về nhiễm trùng đường tiết niệu (ví dụ: không có giảm bạch cầu trung tính, tắc nghẽn hoặc phẫu thuật tiết niệu), procalcitonin < 0,5 ng/ml có thể hỗ trợ quyết định giữ kháng sinh.",
+     "text": "Ở bệnh nhân ít có khả năng nhiễm khuẩn tiết niệu liên quan đến ống thông (CAUTI) trên lâm sàng (ví dụ không giảm bạch cầu trung tính, không tắc nghẽn và không phẫu thuật tiết niệu), procalcitonin <0,5 ng/ml có thể củng cố quyết định chưa dùng kháng sinh.",
      "compare": "For patients in whom the clinical suspicion is low for CAUTI (e.g., no neutropenia, obstruction, or urologic surgery), a procalcitonin <0.5 ng/ml may support the decision to withhold antibiotics."
     }
    ],
@@ -344,7 +344,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối với bệnh nhân bị sốt đơn độc, kháng sinh thường nên được giữ lại trong khi chờ điều tra bổ sung (sốt không phải là dấu hiệu cho kháng sinh!)."
+     "text": "Ở bệnh nhân chỉ có sốt đơn thuần, thường nên trì hoãn dùng kháng sinh trong khi chờ đánh giá thêm (sốt đơn thuần không phải là chỉ định dùng kháng sinh).",
+     "compare": "For patients with an isolated fever, antibiotics should generally be withheld pending additional investigation (fever isn’t an indication for antibiotics!)."
     },
     {
      "kind": "s",
@@ -726,5 +727,12 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "candida",
+   "candiduria",
+   "Candida trong nước tiểu"
+  ]
  ]
 }

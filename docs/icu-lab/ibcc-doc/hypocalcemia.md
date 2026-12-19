@@ -413,7 +413,7 @@ Hầu hết bệnh nhân nặng có hạ canxi máu nhẹ-vừa phải. Điều 
 - Hội chứng đói xương là chỉ định chính để bắt đầu calcitriol trong ICU.
 - Cường cận giáp thứ phát ở bệnh nhân bệnh thận mạn.
 - Hạ canxi máu do suy tuyến cận giáp.
-- ⚠ Quản trị calcitriol mãn tính thường bị giữ lại trong khi bệnh nhân bị bệnh nặng. Bất động có thể có xu hướng làm tăng giải phóng canxi từ xương, làm tăng nguy cơ tăng canxi máu. (Wellington 3e)
+- ⚠ Việc dùng calcitriol kéo dài thường bị tạm ngừng trong khi bệnh nhân bị bệnh nặng. Bất động có thể có xu hướng làm tăng giải phóng canxi từ xương, làm tăng nguy cơ tăng canxi máu. (Wellington 3e)<br>**Đối chiếu tiếng Anh** · ⚠️ Chronic calcitriol administration is often withheld while patients are critically ill. Immobilization may tend to increase calcium release from the bones, increasing the risk of hypercalcemia. (Wellington 3e)
 
 ### Liều dùng
 

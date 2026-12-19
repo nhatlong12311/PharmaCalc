@@ -28,6 +28,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các kiểu sốc chủ yếu do suy thất phải (RV) hoặc thất trái (LV)](#phan-14)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Phình và giả phình động mạch phổi](pavm.md#phan-8)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Tra cứu nhanh
@@ -558,7 +565,7 @@ Quá nêm xảy ra nếu RHC quá xa trong động mạch phổi. Điều này n
 
 - Hở van động mạch chủ (với trám thất hở).
 - Hở van động mạch phổi.
-- Khối nhánh bó phải. (33564995)<br>[PMID 33564995](https://pubmed.ncbi.nlm.nih.gov/33564995/)
+- Block nhánh phải. (33564995)<br>**Đối chiếu tiếng Anh** · Right bundle branch block. ( 33564995 )<br>[PMID 33564995](https://pubmed.ncbi.nlm.nih.gov/33564995/)
 
 ### sử dụng lâm sàng áp lực nêm
 

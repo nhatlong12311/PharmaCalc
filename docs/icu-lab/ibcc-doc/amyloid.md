@@ -19,6 +19,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các biểu hiện khác tại phổi](#phan-5)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Tràn dịch màng phổi do lắng đọng amyloid](pleural.md#phan-22)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Bệnh lắng đọng amyloid

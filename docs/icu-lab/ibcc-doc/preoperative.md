@@ -266,7 +266,7 @@ Việc đánh giá kỹ lưỡng trước phẫu thuật sẽ phụ thuộc vào
 ### ACE-i/ARB
 
 - Không bắt đầu quá trình này trước khi phẫu thuật.<br>**Đối chiếu tiếng Anh** · Do not initiate this before surgery.
-- Cân nhắc giữ ACE-i/ARB trong các tình huống sau:
+- Cân nhắc tạm ngừng ACE-i/ARB trong các tình huống sau:<br>**Đối chiếu tiếng Anh** · Consider holding ACE-i/ARB in the following situations:
   - \[1\] Tăng nguy cơ tổn thương thận cấp.
   - \[2\] Hạ huyết áp hiện tại hoặc tăng nguy cơ gặp phải hạ huyết áp (ví dụ, gây tê ngoài màng cứng). (Gaggin 2021)
 - Nếu ACE-i/ARB là một thành phần của liệu pháp điều trị theo hướng dẫn cho HFrEF, nói chung là hợp lý để tiếp tục điều này trong giai đoạn chu phẫu để giảm nguy cơ suy tim nặng hơn. (Lớp IIa, AHA 2024)
@@ -314,13 +314,15 @@ Việc đánh giá kỹ lưỡng trước phẫu thuật sẽ phụ thuộc vào
 
 ### \[2\] Xây dựng kế hoạch gián đoạn điều trị chống đông máu.
 
-- Bảng dưới đây cho thấy khoảng thời gian hợp lý để giữ thuốc chống đông máu.
+- Bảng dưới đây cho thấy khoảng thời gian hợp lý để tạm ngừng thuốc chống đông máu.<br>**Đối chiếu tiếng Anh** · The table below shows reasonable time intervals for holding anticoagulation.
 - Bắt cầu heparin: Ở những bệnh nhân có nguy cơ huyết khối cao (như đã định nghĩa ở trên) đang trải qua phẫu thuật cần phải ngắt warfarin, việc bắc cầu trước phẫu thuật với heparin của cha mẹ có thể có hiệu quả trong việc giảm nguy cơ huyết khối tắc mạch. (Loại IIa, AHA/ACC 2024)
 - Cá nhân hóa và theo dõi liều điều trị:
   - Cân nhắc theo dõi nồng độ anti-Xa hoặc INR vì dược động học cá nhân có thể khác nhau.
   - Các khuyến nghị tiêu chuẩn có thể yêu cầu sửa đổi trong một số tình huống do chức năng gan và thận bất thường, giảm tiểu cầu, urê huyết và thuốc chống tiểu cầu.<br>[Hình 4](https://i0.wp.com/emcrit.org/wp-content/uploads/2024/03/doacstrategyaha.jpg?resize=550%2C437&amp;ssl=1)
 
-\* = Dùng thuốc chống đông đường uống. = Giữ thuốc chống đông đường uống. = Trong khi giữ warfarin ở những bệnh nhân có nguy cơ huyết khối rất cao, bắc cầu chu phẫu bằng heparin tiêm khi INR dưới phạm vi điều trị. # = Khôi phục cầu LMWH sau phẫu thuật ở liều đầy đủ hoặc liều dự phòng cho đến khi INR nằm trong phạm vi điều trị là quyết định dựa trên nhóm.
+\* = Dùng thuốc chống đông đường uống. ✝ = Tạm ngừng thuốc chống đông đường uống. ☦️ = Trong thời gian ngừng warfarin ở một số bệnh nhân có nguy cơ huyết khối rất cao, dùng heparin đường tiêm làm cầu nối quanh phẫu thuật khi INR giảm dưới khoảng điều trị. # = Sau mổ, cả nhóm điều trị cùng quyết định việc dùng lại heparin trọng lượng phân tử thấp (LMWH) làm cầu nối ở liều đầy đủ hoặc liều dự phòng cho đến khi INR nằm trong khoảng điều trị.
+
+**Đối chiếu tiếng Anh** · \* = Administer oral anticoagulant. ✝ = hold oral anticoagulant. ☦️ = While holding warfarin in select very high thrombotic risk patients, perioperative bridging with parenteral heparin once INR is below the therapeutic range. # = Resuming postoperative LMWH bridge at either full dose or prophylactic dose until INR is within therapeutic range is a team-based decision.
 
 <a name="phan-6"></a>
 
@@ -333,7 +335,7 @@ Việc đánh giá kỹ lưỡng trước phẫu thuật sẽ phụ thuộc vào
 ### Xử trí suy tim
 
 - Tình trạng thể tích nên được tối ưu hóa trước khi phẫu thuật (đặc biệt là đối với bệnh nhân mất bù nhẹ).
-- SGLT2-i nên được giữ trước khi phẫu thuật để giảm nguy cơ DKA đường huyết. (Lớp I, AHA/ACC 2024)
+- SGLT2-i nên tạm ngừng trước khi phẫu thuật để giảm nguy cơ nhiễm toan ceton do đái tháo đường với đường huyết bình thường. (Lớp I, AHA/ACC 2024)<br>**Đối chiếu tiếng Anh** · SGLT2-i should be held before surgery to reduce the risk of euglycemic DKA. (Class I, AHA/ACC 2024)
 - Ở những bệnh nhân suy tim bù trừ, việc tiếp tục GDMT (trừ SGLT2i) trong giai đoạn chu phẫu, trừ khi có chống chỉ định, để giảm nguy cơ suy tim nặng hơn. (Loại IIa, AHA/ACC 2024) Việc có nên tiếp tục ACEi/ARB hay không được thảo luận thêm dưới đây.<br>**Đối chiếu tiếng Anh** · In patients with compensated heart failure, it is reasonable to continue GDMT (excluding SGLT2i) in the perioperative period, unless contraindicated, to reduce the risk of worsening HF. (Class IIa, AHA/ACC 2024) Whether to continue ACEi/ARB is discussed further below.
 
 <a name="phan-6-muc-5"></a>
@@ -357,7 +359,7 @@ Việc đánh giá kỹ lưỡng trước phẫu thuật sẽ phụ thuộc vào
   - Điện giật có thể gây quá mức (với sự ức chế sản lượng máy tạo nhịp tim) hoặc sốc ICD không phù hợp. Điều này đặc biệt có vấn đề nếu trường phẫu thuật gần với thiết bị.
   - Đốt điện đơn cực có nhiều vấn đề hơn so với đốt điện lưỡng cực. Với máy điện một cực, điện cực phân tán nên được đặt cách xa máy tạo nhịp tim để hướng dòng điện ra khỏi thiết bị.
 - Sử dụng nam châm:
-  - Nam châm thường sẽ khiến máy tạo nhịp tim hoạt động không đồng bộ (chế độ VVO). Nam châm sẽ làm cho ICD giữ lại khử rung tim (nhưng, quan trọng là nam châm sẽ không buộc nhịp không đồng bộ của ICD). (AHA/ACC 2024)<br>**Đối chiếu tiếng Anh** · Magnets will usually cause a pacemaker to pace asynchronously (VVO mode). Magnets will cause ICDs to withhold defibrillation (but, importantly, magnets will not force the asynchronous pacing of an ICD). (AHA/ACC 2024)
+  - Nam châm thường khiến máy tạo nhịp phát xung không đồng bộ (chế độ VVO). Nam châm sẽ làm máy phá rung cấy trong cơ thể (ICD) tạm ngừng chức năng khử rung. Điều quan trọng là nam châm không buộc ICD tạo nhịp không đồng bộ. (AHA/ACC 2024)<br>**Đối chiếu tiếng Anh** · Magnets will usually cause a pacemaker to pace asynchronously (VVO mode). Magnets will cause ICDs to withhold defibrillation (but, importantly, magnets will not force the asynchronous pacing of an ICD). (AHA/ACC 2024)
   - Đối với máy tạo nhịp qua tĩnh mạch, không nên dựa vào nam châm mà không có xác nhận trước về tác dụng của chúng trên thiết bị. Một số thiết bị có thể lập trình phản ứng nam châm với các hiệu ứng khác ngoài việc buộc tạo nhịp không đồng bộ kéo dài (ví dụ: tạo nhịp không đồng bộ chỉ trong mười giây). (AHA/ACC 2024)
 - Các thuật toán dựa trên hướng dẫn để xử trí thiết bị dưới đây:<br>[Hình 5](https://i0.wp.com/emcrit.org/wp-content/uploads/2024/03/tvpsurg.jpg?resize=450%2C330&amp;ssl=1) · [Hình 6](https://i0.wp.com/emcrit.org/wp-content/uploads/2024/03/leadlesssurg.jpg?resize=450%2C325&amp;ssl=1)
 
@@ -494,9 +496,9 @@ Việc đánh giá kỹ lưỡng trước phẫu thuật sẽ phụ thuộc vào
 
 ### Đái tháo đường týp 2
 
-- Thuốc ức chế SGLT2 nên được giữ 3-4 ngày trước khi phẫu thuật để tránh DKA đường huyết. Điều trị nên được tiếp tục khi bệnh nhân ổn định về mặt lâm sàng và ăn uống bình thường.<br>**Đối chiếu tiếng Anh** · SGLT2 inhibitors should be held 3-4 days before surgery to avoid euglycemic DKA. Therapy should be resumed once patients are clinically stable and eating normally.
+- Thuốc ức chế SGLT2 nên tạm ngừng 3-4 ngày trước khi phẫu thuật để tránh nhiễm toan ceton do đái tháo đường với đường huyết bình thường. Điều trị nên được tiếp tục khi bệnh nhân ổn định về mặt lâm sàng và ăn uống bình thường.<br>**Đối chiếu tiếng Anh** · SGLT2 inhibitors should be held 3-4 days before surgery to avoid euglycemic DKA. Therapy should be resumed once patients are clinically stable and eating normally.
 - Tiếp tục dùng Metformin trong thời gian chu phẫu là hợp lý để duy trì kiểm soát đường huyết. (Loại IIa, AHA/ACC 2024) Nguy cơ nhiễm toan lactic do Metformin gây ra là tối thiểu ở những bệnh nhân có chức năng thận ổn định (GFR &gt; 30 ml/phút) và tưới máu toàn thân đầy đủ. (34424186)<br>**Đối chiếu tiếng Anh** · Metformin continuation during the perioperative period is reasonable for maintaining glycemic control. (Class IIa, AHA/ACC 2024) Metformin-induced lactic acidosis risk is minimal among patients with stable renal function (GFR &gt;30 ml/min) and adequate systemic perfusion. ( 34424186 )<br>[PMID 34424186](https://pubmed.ncbi.nlm.nih.gov/34424186/)
-- Thuốc chủ vận GLP-1 gây liệt dạ dày, vì vậy Hiệp hội Gây mê Hoa Kỳ khuyến cáo nên giữ chúng trước khi phẫu thuật (trong &gt; 1 tuần đối với các thuốc được dùng hàng tuần hoặc trong ngày phẫu thuật đối với các thuốc được dùng hàng ngày).
+- Thuốc chủ vận GLP-1 gây liệt dạ dày, vì vậy Hiệp hội Gây mê Hoa Kỳ khuyến cáo nên tạm ngừng chúng trước khi phẫu thuật (trong &gt; 1 tuần đối với các thuốc được dùng hàng tuần hoặc trong ngày phẫu thuật đối với các thuốc được dùng hàng ngày).<br>**Đối chiếu tiếng Anh** · GLP-1 agonists cause gastroparesis, so the American Society of Anesthesiology recommends holding them before surgery (either for &gt;1 week for agents dosed weekly, or for the day of surgery for agents dosed daily).
 - Nếu dùng insulin tác dụng kéo dài, tiếp tục ở mức 50-66% liều mạn tính. (Cecils 27th ed.)
 - Thực hiện theo glucose cẩn thận và điều chỉnh bằng insulin tác dụng ngắn.
 

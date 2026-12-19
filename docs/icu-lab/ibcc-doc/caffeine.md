@@ -325,7 +325,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - (Theophylline giải phóng kéo dài bằng miệng)
   - Viên nén SR chỉ có sẵn trong liều cố định (ví dụ, 400 mg).<br>**Đối chiếu tiếng Anh** · SR tablets are only available in fixed dosing (e.g., 400 mg).
   - Có thể dùng liều BID hoặc TID
-  - ⚠ Không thường được khuyến cáo cho xử trí nội trú cấp tính. Vì theophylline có thời gian bán thải ≥8 giờ nên có thể không cần dùng dạng giải phóng kéo dài. Hấp thu chậm có thể làm phức tạp việc xác định mức độ máng. Liều cố định của viên nén có thể làm phức tạp việc điều chỉnh liều lượng.
+  - ⚠ Không thường được khuyến cáo cho xử trí nội trú cấp tính. Vì theophylline có thời gian bán thải ≥8 giờ nên có thể không cần dùng dạng giải phóng kéo dài. Hấp thu chậm có thể làm phức tạp việc xác định nồng độ đáy. Liều cố định của viên nén có thể làm phức tạp việc điều chỉnh liều lượng.<br>**Đối chiếu tiếng Anh** · ⚠️ Not generally recommended for acute inpatient management . Because theophylline has a half-life of ≧8 hours, a sustained-release formulation may be unnecessary. Delayed absorption may complicate trough-level determination. Fixed tablet doses may complicate fine-tuning of the dosage.
 
 <a name="phan-3-muc-66"></a>
 
@@ -334,14 +334,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### khi nào nên kiểm tra mức theophylline
 
 - Điều trị sử dụng theophylline:
-  - Đối với bệnh nhân dùng PO theophylline, đo mức máng.
+  - Đối với bệnh nhân dùng PO theophylline, đo nồng độ đáy.<br>**Đối chiếu tiếng Anh** · For patients taking PO theophylline, measure the trough level.
   - Đối với bệnh nhân truyền tĩnh mạch liên tục, kiểm tra mức độ sau 4-6 giờ (và định kỳ sau đó). (Peck 2022)
   - Ngoài ra, xem xét kiểm tra nồng độ theophylline nếu có bất kỳ bằng chứng nào về loạn nhịp tim (đây có thể là biểu hiện sớm của độc tính theophylline). (Wellington 3e)
 - Ngộ độc theophylline: Kiểm tra hàng loạt (ví dụ: q2hr) cho đến khi mức giảm. (Goldfrank 11e)
 
 ### nồng độ theophylline điều trị
 
-- 10-20 ug/mL thường được coi là mức máng trị liệu, mặc dù một số nguồn liệt kê 5-15 ug/mL. (Murray 2024)<br>**Đối chiếu tiếng Anh** · 10-20 ug/mL is generally regarded as a therapeutic trough level , although some sources list 5-15 ug/mL. (Murray 2024)
+- 10-20 ug/mL thường được coi là nồng độ đáy trị liệu, mặc dù một số nguồn liệt kê 5-15 ug/mL. (Murray 2024)<br>**Đối chiếu tiếng Anh** · 10-20 ug/mL is generally regarded as a therapeutic trough level , although some sources list 5-15 ug/mL. (Murray 2024)
 - Đối với liệu pháp nhịp tim chậm, có thể đạt được sự chuyển hóa theo thời gian ở mức theophylline thấp (5 ug/ml). (37235971) Nếu đạt được hiệu quả lâm sàng thỏa đáng ở mức thấp, không cần tăng liều. Tuy nhiên, i t cũng có thể hợp lý để nhắm mục tiêu mức theophylline \~ 10-20 ug/ml (tương tự như sử dụng nó trong bệnh đường thở tắc nghẽn). (18154483, 34316890)<br>**Đối chiếu tiếng Anh** · For bradycardia therapy, chronotropy may be achieved at low theophylline levels (5 ug/ml). ( 37235971 ) If a satisfactory clinical effect is obtained at low levels, there is no need to increase dosing. However, i t may also be reasonable to target a theophylline level of \~10-20 ug/ml (similar to its use in obstructive airway disease). 📄 ( 18154483 , 34316890 )<br>[📄](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8288761/pdf/main.pdf) · [PMID 37235971](https://pubmed.ncbi.nlm.nih.gov/37235971/) · [PMID 18154483](https://pubmed.ncbi.nlm.nih.gov/18154483/) · [PMID 34316890](https://pubmed.ncbi.nlm.nih.gov/34316890/)
 
 ### giải thích nồng độ theophylline độc hại

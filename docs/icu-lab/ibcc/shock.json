@@ -36,7 +36,7 @@
    "figure": true
   },
   {
-   "title": "Chẩn đoán sốc",
+   "title": "Chẩn đoán",
    "en": "diagnosis",
    "anchor": "diagnosis",
    "rows": [
@@ -372,7 +372,8 @@
     },
     {
      "kind": "s",
-     "text": "Suy thất phải (RV)"
+     "text": "Suy thất phải",
+     "compare": "RV failure"
     },
     {
      "kind": "li",
@@ -7421,5 +7422,12 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "caffeine",
+   "aminophylline_&_theophylline_pharmacology",
+   "Dược lý aminophylline và theophylline"
+  ]
  ]
 }

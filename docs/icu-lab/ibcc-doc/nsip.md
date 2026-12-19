@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Dịch tễ học](#phan-2)
 - [Nguyên nhân gây viêm phổi kẽ không đặc hiệu (NSIP)](#phan-3)
 - [Biểu hiện lâm sàng](#phan-4)
@@ -28,7 +28,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/nsip/#basics) · [↑ Đầu chương](#dau-chuong)
 

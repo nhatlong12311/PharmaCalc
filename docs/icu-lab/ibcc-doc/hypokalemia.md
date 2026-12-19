@@ -13,7 +13,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ## Trong chương này
 
 - [Tra cứu nhanh](#phan-1)
-- [Chẩn đoán sốc](#phan-2)
+- [Chẩn đoán](#phan-2)
 - [Diễn giải kết quả kali máu thấp và phân tầng nguy cơ](#phan-3)
 - [Nguyên nhân](#phan-4)
 - [Thăm dò chẩn đoán](#phan-5)
@@ -86,12 +86,12 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Kali clorua thường được sử dụng.
   - Kali axetat có thể hữu ích cho bệnh nhân nhiễm toan chuyển hóa.
 - Tỷ lệ điển hình:
-  - Tỷ lệ 10 mEq/giờ để bổ sung thường xuyên.<br>**Đối chiếu tiếng Anh** · Rate of 10 mEq/hr for routine repletion.
+  - Tốc độ truyền để bù kali thường quy là 10 mEq/giờ.<br>**Đối chiếu tiếng Anh** · Rate of 10 mEq/hr for routine repletion.
   - Nếu hạ kali máu nặng hoặc DKA, truyền với tốc độ 20 mEq/giờ qua đường tĩnh mạch trung tâm hoặc chia thành hai đường truyền tĩnh mạch ngoại vi đồng thời, mỗi đường 10 mEq/giờ.<br>**Đối chiếu tiếng Anh** · Rate of 20 mEq/hr for severe hypokalemia or DKA (either via a central line, or split into two simultaneous infusions of 10 mEq/hr in two peripheral lines).
 
 <a name="phan-2"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/hypokalemia/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

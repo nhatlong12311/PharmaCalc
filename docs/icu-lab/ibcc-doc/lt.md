@@ -24,6 +24,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các chữ viết tắt trong phần hô hấp](#phan-10)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 2</summary>
+
+- [Rối loạn tăng sinh lympho sau ghép (PTLD)](lymphoproliferative.md#phan-5)
+- [Ghép tạng](pulm-id.md#phan-12)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Khái niệm chung về khoảng thời gian thích hợp để ghép phổi

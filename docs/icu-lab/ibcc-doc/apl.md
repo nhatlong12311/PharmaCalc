@@ -97,7 +97,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ### (1) Gen PML-RARA gây bệnh bạch cầu bằng cách ức chế quá trình biệt hóa
 
-- Đột biến gen gây ra APL là sự chuyển vị nhiễm sắc thể giữa nhiễm sắc thể 15 và 17, dẫn đến việc tạo ra một gen hợp nhất, PML/RAARA.
+- Biến đổi di truyền gây bệnh bạch cầu cấp tiền tủy bào (APL) là chuyển đoạn giữa nhiễm sắc thể 15 và 17, tạo thành gen dung hợp PML/RARA.<br>**Đối chiếu tiếng Anh** · The genetic mutation causing APL is a chromosomal translocation between chromosomes 15 and 17, which results in the creation of a fusion gene, PML/RARA.
   - PML là một protein thường tham gia vào việc điều chỉnh hoạt động của gen.
   - RARA là một thụ thể axit retinoic.
 - Gen tổng hợp PML-RARA ngăn chặn các tế bào tiền tủy biệt hóa thành tế bào tủy (màu đỏ X bên dưới). Điều này làm cho các tế bào tiền tủy bất tử, cho phép chúng tiếp tục phân chia vô thời hạn và gây ra bệnh bạch cầu.
@@ -200,7 +200,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - Chống chỉ định:<br>**Đối chiếu tiếng Anh** · Contraindications :
   - Mang thai (ATRA gây quái thai trong ba tháng đầu; một số ít báo cáo mô tả việc sử dụng nó trong tam cá nguyệt thứ 2-3).
-  - Hội chứng biệt hóa vừa hoặc nặng (khi giữ ATRA được thảo luận dưới đây).
+  - Hội chứng biệt hóa mức độ vừa hoặc nặng (thời điểm tạm ngừng ATRA được trình bày dưới đây).<br>**Đối chiếu tiếng Anh** · Moderate or severe differentiation syndrome (when to hold ATRA is discussed below).
 - Tương tác thuốc:
   - Thay đổi CYP3A4:
     - Các chất ức chế CYP3A mạnh làm tăng phơi nhiễm ATRA và có thể làm tăng độc tính.
@@ -212,7 +212,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - Tác dụng không mong muốn:
   - Hội chứng biệt hóa.
   - Giả u tiểu não (chủ yếu ở trẻ em).
-  - Tăng transaminase (nếu transaminase vượt quá 5 lần giới hạn trên của bình thường, điều này có thể cho thấy giữ ATRA).
+  - Tăng transaminase (nếu nồng độ transaminase vượt quá 5 lần giới hạn trên của mức bình thường thì có thể cần tạm ngừng ATRA).<br>**Đối chiếu tiếng Anh** · Transaminase elevation (if transaminases exceed 5x the upper limit of normal, this may indicate holding ATRA).
   - Tăng triglyceride máu.
 - Chỉ định/ưu điểm:
   - Thảo luận ở trên.
@@ -383,7 +383,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Steroid nên được tiếp tục trong ít nhất ba ngày sau khi giải quyết các dấu hiệu và triệu chứng, sau đó thời gian họ có thể được giảm dần. (27084953)<br>[PMID 27084953](https://pubmed.ncbi.nlm.nih.gov/27084953/)
 - Kháng sinh:
   - Kháng sinh không được chỉ định cho hội chứng biệt hóa. Tuy nhiên, ban đầu có thể không phân biệt được hội chứng biệt hóa và nhiễm trùng huyết một cách chắc chắn. Nếu nghi ngờ, bạn có thể chọn cả hai phương pháp (steroid và kháng sinh). Kháng sinh nên được ngừng trong vòng &lt; 48 giờ nếu kết quả nuôi cấy và hình ảnh không cho thấy trọng tâm của nhiễm trùng.
-- Giữ ATRA và/hoặc arsenic trioxide?
+- Có nên tạm ngừng ATRA và/hoặc arsenic trioxide?<br>**Đối chiếu tiếng Anh** · Hold ATRA and/or arsenic trioxide?
   - Với bệnh nhẹ, bạn có thể tiếp tục điều trị và cố gắng vượt qua hội chứng.
   - Đối với hội chứng biệt hóa nặng, ngừng ATRA và/hoặc asen trioxit (ví dụ, suy hô hấp hoặc suy thận). (25180749) Khởi động lại các máy này sau khi hội chứng đã được giải quyết.<br>[PMID 25180749](https://pubmed.ncbi.nlm.nih.gov/25180749/)
 - Xử trí tăng bạch cầu do ATRA hoặc arsenic trioxide:
@@ -414,7 +414,7 @@ Giống như ATRA, asen trioxit thúc đẩy sự biệt hóa của các tế b�
 - Dự phòng chống Torsade de Pointes:
   - Ngừng các thuốc kéo dài QT khác.<br>**Đối chiếu tiếng Anh** · Discontinue other QT-prolonging drugs.
   - Duy trì K&gt; 4 mEq/L và Mg trên 2-3 mg/dL.<br>**Đối chiếu tiếng Anh** · Maintain K&gt;4 mEq/L and Mg above 2-3 mg/dL.
-  - Theo dõi khoảng QT ít nhất hai lần mỗi tuần. Nếu khoảng QT kéo dài &gt; 500 ms, thảo luận với huyết học xem có nên giữ arsenic trioxide hay không. Các hướng dẫn gần đây cho thấy rằng sử dụng QTc được điều chỉnh Bazett có thể dẫn đến gián đoạn điều trị không cần thiết do đánh giá quá cao QTc, do đó có thể ưu tiên điều chỉnh bằng các công thức điều chỉnh tỷ lệ thay thế (ví dụ Fridericia, Hodges hoặc Sangie/Framingham). (30803991)<br>[PMID 30803991](https://pubmed.ncbi.nlm.nih.gov/30803991/)
+  - Theo dõi khoảng QT ít nhất hai lần mỗi tuần. Nếu khoảng QT kéo dài &gt; 500 ms, thảo luận với huyết học xem có nên tạm ngừng arsenic trioxide hay không. Các hướng dẫn gần đây cho thấy rằng sử dụng QTc được điều chỉnh Bazett có thể dẫn đến gián đoạn điều trị không cần thiết do đánh giá quá cao QTc, do đó có thể ưu tiên điều chỉnh bằng các công thức điều chỉnh tỷ lệ thay thế (ví dụ Fridericia, Hodges hoặc Sangie/Framingham). (30803991)<br>**Đối chiếu tiếng Anh** · Monitor the QT interval at least twice weekly. If the QT interval extends &gt;500 ms, discuss with hematology whether to hold arsenic trioxide. Recent guidelines suggest that using a Bazett-corrected QTc may result in unnecessary therapy interruptions due to overestimation of the QTc, so correction using alternative rate-corrected formulas (e.g., Fridericia, Hodges, or Sangie/Framingham) may be preferred. ( 30803991 )<br>[PMID 30803991](https://pubmed.ncbi.nlm.nih.gov/30803991/)
 - Điều trị Torsade de Pointes được thảo luận ở đây:<br>[emcrit.org](https://emcrit.org/ibcc/tdp/#top)
 
 ### vấn đề khác
@@ -438,7 +438,7 @@ Giống như ATRA, asen trioxit thúc đẩy sự biệt hóa của các tế b�
   - Chẩn đoán hình ảnh thần kinh có thể hữu ích (bao gồm cả MRI nếu có thể).
   - Chọc dò tủy sống thường chống chỉ định ở những bệnh nhân bị APL và rối loạn đông máu.<br>**Đối chiếu tiếng Anh** · Lumbar puncture is generally contraindicated in patients with APL and coagulopathy.
 - Phương pháp điều trị:
-  - Có thể bao gồm giữ ATRA hoặc giảm liều từ 45 mg/m²/ngày đến 25 mg/m²/ngày. (30423270)<br>**Đối chiếu tiếng Anh** · May include holding ATRA or reducing the dose from 45 mg/m2/day to 25 mg/m2/day. ( 30423270 )<br>[PMID 30423270](https://pubmed.ncbi.nlm.nih.gov/30423270/)
+  - Có thể tạm ngừng ATRA hoặc giảm liều từ 45 mg/m²/ngày xuống 25 mg/m²/ngày. (30423270)<br>**Đối chiếu tiếng Anh** · May include holding ATRA or reducing the dose from 45 mg/m2/day to 25 mg/m2/day. ( 30423270 )<br>[PMID 30423270](https://pubmed.ncbi.nlm.nih.gov/30423270/)
   - Các liệu pháp khác có thể bao gồm steroid và acetazolamide.
 
 <a name="tai-lieu"></a>

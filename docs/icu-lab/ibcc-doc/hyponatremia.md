@@ -508,7 +508,7 @@ Gói xét nghiệm hạ natri máu được liệt kê ở trên.
   - Một số nghiên cứu đã mô tả việc sử dụng urê ở nhóm nhỏ bệnh nhân xơ gan mà không gây bệnh não. (3796773)<br>[PMID 3796773](https://pubmed.ncbi.nlm.nih.gov/3796773/)
 - Rối loạn chu kỳ ure hoặc tăng ammonemia từ trước.
 - Suy thận nặng (BUN &gt; \~ 50 mg/dL khi bắt đầu điều trị, hoặc BUN &gt; \~ 140 mg/dL trong khi điều trị). (40527974)<br>**Đối chiếu tiếng Anh** · Severe renal failure (BUN &gt;\~50 mg/dL at treatment initiation, or BUN &gt;\~140 mg/dL during treatment). ( 40527974 )<br>[PMID 40527974](https://pubmed.ncbi.nlm.nih.gov/40527974/)
-- Xuất huyết tiêu hóa cấp.
+- Xuất huyết tiêu hóa.<br>**Đối chiếu tiếng Anh** · GI hemorrhage.
 - Giảm thể tích máu (chỉ chống chỉ định tương đối; không phải là liệu pháp ưa thích; có thể làm giảm thể tích).<br>**Đối chiếu tiếng Anh** · Hypovolemia (relative contraindication only; not preferred therapy; may worsen volume depletion).
 
 ### Tương tác thuốc
@@ -612,14 +612,14 @@ SIAD (hội chứng bài tiết hormone chống bài niệu không phù hợp) l
   - Vasopressin.
 - Thuốc chống trầm cảm.
   - SSRI và SNRI.
-  - Ngộ độc thuốc chống trầm cảm ba vòng.
+  - Thuốc chống trầm cảm ba vòng.<br>**Đối chiếu tiếng Anh** · Tricyclic antidepressants.
   - Thuốc ức chế MAO.
   - Venlafaxine.
 - Thuốc chống loạn thần.
   - Butyrophenones (ví dụ, haloperidol)
   - Clozapine.
   - Phenothiazines (ví dụ, chlorpromazine).
-- Thuốc chống động kinh và nồng độ thuốc tự do.
+- Thuốc chống động kinh.<br>**Đối chiếu tiếng Anh** · Antiseizure medications .
   - Carbamazepine.
   - Lamotrigine.
   - Levetiracetam. (hiếm nhưng có thể xảy ra)

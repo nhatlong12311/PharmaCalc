@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Biểu hiện lâm sàng](#phan-2)
 - [Chẩn đoán phân biệt](#phan-3)
 - [Thăm dò chẩn đoán](#phan-4)
@@ -25,7 +25,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/ileus/#basics) · [↑ Đầu chương](#dau-chuong)
 
@@ -89,7 +89,7 @@ Ileus được sử dụng trong chương này để chỉ tình trạng giảm 
   - Thuốc kháng histamine.
   - Thuốc giãn cơ (ví dụ, baclofen, cyclobenzaprine, tizanidine).
   - Thuốc Parkinson.
-- Ngộ độc thuốc chẹn kênh calci.
+- Thuốc chẹn kênh calci.<br>**Đối chiếu tiếng Anh** · Calcium channel blockers.
 - Thuốc alpha-adrenergic (bao gồm cả thuốc vận mạch).
 - Thuốc an thần:
   - Clonidine.
@@ -188,7 +188,7 @@ Ileus được sử dụng trong chương này để chỉ tình trạng giảm 
 [Pitfalls](https://emcrit.org/ibcc/ileus/#pitfalls) · [↑ Đầu chương](#dau-chuong)
 
 - Đừng cho rằng nên đặt ống thông mũi dạ dày cho bất kỳ bệnh nhân nào bị tắc ruột. Nếu có thể, tốt hơn hết là tránh dẫn lưu mũi dạ dày.<br>**Đối chiếu tiếng Anh** · Don’t assume that a nasogastric tube should be placed for any patient with ileus. If possible, it may be preferable to avoid nasogastric drainage.
-- Tránh giữ dinh dưỡng trong thời gian dài không cần thiết, vì điều này có thể thúc đẩy sự phát triển của hồi tràng.<br>**Đối chiếu tiếng Anh** · Avoid holding nutrition for long periods of time unnecessarily, as this may promote ileus development.
+- Tránh tạm ngừng dinh dưỡng trong thời gian dài không cần thiết, vì điều này có thể thúc đẩy tình trạng liệt ruột.<br>**Đối chiếu tiếng Anh** · Avoid holding nutrition for long periods of time unnecessarily, as this may promote ileus development.
 
 <a name="tai-lieu"></a>
 

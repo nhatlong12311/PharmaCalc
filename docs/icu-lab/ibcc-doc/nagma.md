@@ -12,9 +12,9 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Chẩn đoán sốc](#phan-1)
+- [Chẩn đoán](#phan-1)
 - [Nguyên nhân toan chuyển hóa khoảng trống anion bình thường (NAGMA)](#phan-2)
-- [Tìm nguyên nhân hạ đường huyết](#phan-3)
+- [Thăm dò tìm nguyên nhân](#phan-3)
 - [Toan hóa ống thận (RTA) týp IV](#phan-4)
 - [Điều trị](#phan-5)
 - [Khoảng trống anion niệu](#phan-6)
@@ -23,7 +23,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/nagma/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 
@@ -69,7 +69,7 @@ Căn nguyên có thể được chia thành nhiễm toan ống thận (RTA) so v
 
 <a name="phan-3"></a>
 
-## Tìm nguyên nhân hạ đường huyết
+## Thăm dò tìm nguyên nhân
 
 [investigation](https://emcrit.org/ibcc/nagma/#investigation) · [↑ Đầu chương](#dau-chuong)
 

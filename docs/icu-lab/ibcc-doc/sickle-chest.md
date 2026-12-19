@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Đánh giá nhịp chậm](#phan-1)
+- [Đánh giá](#phan-1)
 - [Xử trí](#phan-2)
 - [Truyền thay máu](#phan-3)
 - [Sinh lý bệnh](#phan-4)
@@ -26,7 +26,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [EVALUATION](https://emcrit.org/ibcc/sickle-chest/#EVALUATION) · [↑ Đầu chương](#dau-chuong)
 
@@ -288,7 +288,7 @@ Sử dụng biện pháp so sánh lâm sàng. Một số khái niệm chung như
 
 ### thiếu máu hồng cầu hình liềm &amp; bệnh hồng cầu hình liềm
 
-- Thiếu máu hồng cầu hình liềm là một rối loạn di truyền lặn trên nhiễm sắc thể thường gây ra đột biến huyết sắc tố khiến nó trùng hợp, gây biến dạng hồng cầu (theo cấu hình "liềm"). Hồng cầu ốm yếu dễ bị tan máu hoặc tắc mao mạch. Các huyết sắc tố bất thường được gọi là "Hemoglobin S", trong khi huyết sắc tố bình thường được gọi là Hemoglobin A.
+- Thiếu máu hồng cầu hình liềm là bệnh di truyền lặn trên nhiễm sắc thể thường. Đột biến khiến hemoglobin trùng hợp, làm hồng cầu biến dạng thành hình liềm. Các hồng cầu hình liềm dễ bị tan hoặc gây tắc mao mạch. Hemoglobin bất thường được gọi là hemoglobin S, còn hemoglobin bình thường là hemoglobin A.<br>**Đối chiếu tiếng Anh** · Sickle cell anemia is an autosomal recessive genetic disorder causing a mutation in hemoglobin that causes it to polymerize, causing erythrocyte deformity (in a “sickle” configuration). Sickled erythrocytes are prone to hemolysis or capillary occlusion. The abnormal hemoglobin is termed “Hemoglobin S,” whereas normal hemoglobin is termed Hemoglobin A.
 - Một số bệnh nhân là dị hợp tử phức hợp có một gen Hemoglobin S và một gen hemoglobin bất thường khác (ví dụ: Hemoglobin C hoặc beta-thalassemia). Những bệnh nhân này cũng bị hồng cầu hình liềm và được điều trị tổng thể tương tự như bệnh nhân thiếu máu hồng cầu hình liềm. Thuật ngữ "bệnh hồng cầu hình liềm" được sử dụng như một thuật ngữ chung để chỉ những bệnh nhân gặp phải hồng cầu hình liềm (cho dù là do kiểu gen SS hoặc các dị hợp tử hợp chất khác nhau).
 
 ### khủng hoảng mạch máu

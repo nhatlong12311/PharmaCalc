@@ -16,7 +16,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Đặc điểm lâm sàng](#phan-2)
 - [Các bất thường xét nghiệm](#phan-3)
 - [Chẩn đoán phân biệt](#phan-4)
-- [Đánh giá nhịp chậm](#phan-5)
+- [Đánh giá](#phan-5)
 - [Tiêu chuẩn chẩn đoán](#phan-6)
 - [Tổng quan xử trí hội chứng an thần kinh ác tính (NMS)](#phan-7)
 - [Bromocriptine](#phan-8)
@@ -62,7 +62,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - Ngừng thuốc dopaminergic, giảm liều hoặc không tuân thủ. Ví dụ:
   - Do chứng khó nuốt.
-  - Giữ thuốc không đúng cách trước khi làm thủ thuật.
+  - Tạm ngừng thuốc không phù hợp trước thủ thuật.<br>**Đối chiếu tiếng Anh** · Inappropriately holding medications before a procedure.
   - Sau khi bị giam giữ.
 - Thay đổi từ công thức phóng thích tức thì sang công thức phóng thích kéo dài.
 - Giảm hấp thu levodopa do dùng chung với thức ăn ống có hàm lượng protein cao. (Frucht 2022)
@@ -194,7 +194,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-5"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/nms/#evaluation) · [↑ Đầu chương](#dau-chuong)
 
@@ -599,7 +599,7 @@ Có thể xem xét 1 tuần trong các trường hợp không biến chứng, tr
   - DANTRIUM ®/REVONTO ® - Pha lại mỗi lọ 20 mg với 60 ml nước vô trùng và lắc cho đến khi dung dịch trong suốt. Ban đầu có thể cần hoàn nguyên khoảng 12 lọ thuốc! Tìm một người trợ giúp trong việc này.<br>**Đối chiếu tiếng Anh** · DANTRIUM ® /REVONTO ® – Reconstitute each 20 mg vial with 60 ml of sterile water and shake until the solution is clear. About a dozen vials may need to be reconstituted initially! Seek an assistant to help with this.
   - RYANODEX ® - Mỗi lọ 250 mg được pha lại với 5 ml nước vô trùng và lắc để đảm bảo huyền phù màu cam, đồng đều, đục.<br>**Đối chiếu tiếng Anh** · RYANODEX ® – Each 250 mg vial is reconstituted with 5 ml of sterile water and shaken to ensure an orange-colored, uniform, opaque suspension.
 - Sau khi ổn định, tiếp tục liều duy trì 1 mg/kg dantrolene IV q4-6hr (trường hợp tối cấp có thể cần truyền liên tục ở 0,25 mg/kg/giờ, về cơ bản là điều tương tự). Tiếp tục điều trị duy trì cho đến khi bệnh nhân ổn định và cải thiện trong 24 giờ.<br>**Đối chiếu tiếng Anh** · Once stabilized, continue a maintenance dose of 1 mg/kg dantrolene IV q4-6hr (fulminant cases may require a continuous infusion at 0.25 mg/kg/hour, which is essentially the same thing). Continue maintenance therapy until the patient has been stable and improving for 24 hours.
-- Tránh các thuốc chẹn kênh canxi, có thể tương tác với dantrolene. Tuy nhiên, không nên giữ dantrolene khỏi những bệnh nhân đã dùng thuốc chẹn kênh canxi.<br>**Đối chiếu tiếng Anh** · ⚠️ Avoid calcium channel blockers, which may interact with dantrolene. However, dantrolene shouldn’t be withheld from patients who have already received calcium channel blockers.
+- ⚠️ Tránh dùng các thuốc chẹn kênh canxi vì có thể tương tác với dantrolene. Tuy nhiên, không nên vì bệnh nhân đã dùng thuốc chẹn kênh canxi mà bỏ qua điều trị bằng dantrolene.<br>**Đối chiếu tiếng Anh** · ⚠️ Avoid calcium channel blockers, which may interact with dantrolene. However, dantrolene shouldn’t be withheld from patients who have already received calcium channel blockers.
 
 ### liều trong hội chứng ác tính thần kinh
 

@@ -493,7 +493,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 **Đối chiếu tiếng Anh** · dosing in SBP (spontaneous bacterial peritonitis)
 
 - Sắp xếp et al. (1999) (10432325)<br>[PMID 10432325](https://pubmed.ncbi.nlm.nih.gov/10432325/)
-  - Đây là kết quả nghiên cứu về sử dụng albumin trong điều trị suy thận mạn giai đoạn cuối.
+  - Đây là thử nghiệm ngẫu nhiên có đối chứng (RCT) mang tính nền tảng về việc sử dụng albumin trong viêm phúc mạc nhiễm khuẩn tự phát (SBP).<br>**Đối chiếu tiếng Anh** · This was the seminal RCT on the use of albumin in SBP.
   - Liều dùng là 1,5 mg/kg vào ngày 1, tiếp theo là 1 mg/kg vào ngày 3.<br>**Đối chiếu tiếng Anh** · The dose utilized was 1.5 mg/kg on day 1, followed by 1 mg/kg on day 3.
   - Các nhà điều tra sử dụng 20% albumin (tương tự như 25% albumin có sẵn trên thị trường ở Hoa Kỳ).
 - Phác đồ này dường như vẫn là một điều trị hiện tại.

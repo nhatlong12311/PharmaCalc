@@ -26,6 +26,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Mô hình đông máu dựa trên tế bào](#phan-12)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Theo dõi nồng độ apixaban](heparin.md#phan-10-muc-85)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Diễn giải kết quả TEG 6S
@@ -51,7 +58,7 @@ Nếu có bất kỳ khả năng nào mà bệnh nhân đang chịu ảnh hưở
   - CRT MA 53-69 mm (40016048)<br>[PMID 40016048](https://pubmed.ncbi.nlm.nih.gov/40016048/)
 - Biên độ tối đa, Fibrinogen chức năng với Heparinase (FFH-MA):
   - FFH-MA 15-34 mm (40016048)<br>[PMID 40016048](https://pubmed.ncbi.nlm.nih.gov/40016048/)
-  - (Hộp mực cầm máu toàn cầu cũ hơn không bao gồm heparinase trong xét nghiệm fibrinogen chức năng. Do đó, nếu có heparin, nó có thể dẫn đến kết quả fibrinogen bất thường. (41177689)<br>[PMID 41177689](https://pubmed.ncbi.nlm.nih.gov/41177689/)
+  - Bộ xét nghiệm Global Hemostasis phiên bản cũ không có heparinase trong xét nghiệm chức năng fibrinogen. Do đó, sự hiện diện của heparin có thể làm sai lệch kết quả fibrinogen. (41177689)<br>**Đối chiếu tiếng Anh** · (The older Global Hemostasis cartridge doesn’t include heparinase in the functional fibrinogen assay. Consequently, if heparin is present, it may lead to aberrant fibrinogen results. ( 41177689 )<br>[PMID 41177689](https://pubmed.ncbi.nlm.nih.gov/41177689/)
 
 <a name="phan-1-muc-16"></a>
 
@@ -315,7 +322,7 @@ Các thác đông máu được hiển thị ở trên, cùng với các thử n
 ### sinh lý học và nhận xét chung
 
 - Sự kéo dài của cả INR và PTT cho thấy sự thiếu hụt các yếu tố được chia sẻ bởi cả hai con đường (yếu tố X, V, II và fibrinogen).
-- Quang sai toàn cầu trong hệ thống đông máu sẽ có xu hướng ảnh hưởng đến cả INR và PTT (ví dụ, DIC).
+- Các rối loạn ảnh hưởng đến toàn bộ hệ thống đông máu thường làm thay đổi cả INR và PTT, ví dụ như trong đông máu nội mạch lan tỏa (DIC).<br>**Đối chiếu tiếng Anh** · Global aberrations in the coagulation system will tend to affect both INR and PTT (e.g., DIC).
 
 ### chẩn đoán phân biệt tăng INR và PTT
 

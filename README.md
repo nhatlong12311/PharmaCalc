@@ -40,6 +40,8 @@ Vào **Sổ tay ICU → Bộ công cụ học ICU → IBCC**. Trong lúc đọc,
 
 Nguồn [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/), Josh Farkas, EMCrit, © Farkas Medical LLC. Thư viện gồm 427 mục tra cứu, tương ứng 280 trang nguồn. Một chương có thể xuất hiện ở nhiều chuyên khoa. Ghi nhớ nhanh do PharmaCalc biên soạn. Phần dịch máy chưa được thẩm định lâm sàng và có thể sai thuật ngữ hoặc đảo nghĩa. Luôn đối chiếu bản gốc và quy trình tại cơ sở, đặc biệt trước khi dùng thông tin về thuốc.
 
+[Phạm vi bản dịch và gói cập nhật web IBCC](docs/icu-lab/ibcc-kiem-tra.md) · Tệp cập nhật dành cho trang PharmaCalc chính thức. Việc gộp mã vào GitHub không tự thay đổi trang đang chạy.
+
 ## Mở ứng dụng
 
 [Mở PharmaDesk trên web](https://pharmacalc.bountifulhornbill2.chatgpt.site/) để tra cứu Anh – Việt và dùng tất cả công cụ trên cùng một trang công khai. Không cần tài khoản hay mã kích hoạt. Đường dẫn thư viện cũ tự chuyển về trang này.

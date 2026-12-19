@@ -163,9 +163,9 @@ Bước đầu tiên để chẩn đoán và điều trị là nhận biết b�
 
 <a name="phan-3-muc-27"></a>
 
-### Hội chứng tủy trong
+### Hội chứng tủy trung tâm
 
-[Hình 8](https://i0.wp.com/emcrit.org/wp-content/uploads/2022/03/spinalcordanat9.jpg?resize=650%2C448&amp;ssl=1)
+**Đối chiếu tiếng Anh** · c entral cord syndrome<br>[Hình 8](https://i0.wp.com/emcrit.org/wp-content/uploads/2022/03/spinalcordanat9.jpg?resize=650%2C448&amp;ssl=1)
 
 ### Dấu hiệu lâm sàng
 
@@ -406,9 +406,9 @@ Bệnh tủy cấp tính được định nghĩa là đạt mức độ nghiêm 
 
 <a name="phan-8-muc-4"></a>
 
-### \[#1/3\] Các hình ảnh cộng hưởng từ liên quan đến trục
+### \[#1/3\] Các kiểu tổn thương trên lát cắt ngang MRI tủy sống
 
-[Hình 11](https://i0.wp.com/emcrit.org/wp-content/uploads/2022/03/axialpatternsspcord.jpg?resize=550%2C833&amp;ssl=1)
+**Đối chiếu tiếng Anh** · \[#1/3\] MRI patterns of axial involvement<br>[Hình 11](https://i0.wp.com/emcrit.org/wp-content/uploads/2022/03/axialpatternsspcord.jpg?resize=550%2C833&amp;ssl=1)
 
 ### Phân bố trung tâm
 

@@ -14,7 +14,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - [Dịch tễ học](#phan-1)
 - [Biểu hiện lâm sàng](#phan-2)
-- [Đánh giá nhịp chậm](#phan-3)
+- [Đánh giá](#phan-3)
 - [Chẩn đoán hình ảnh thần kinh](#phan-4)
 - [Xử trí áp xe não](#phan-5)
 - [Tụ mủ dưới màng cứng](#phan-6)
@@ -106,7 +106,7 @@ Biểu hiện tổng thể tương tự như khối u não, nhưng tiến triể
 
 <a name="phan-3"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/ba/#evaluation) · [↑ Đầu chương](#dau-chuong)
 
@@ -127,7 +127,7 @@ Biểu hiện tổng thể tương tự như khối u não, nhưng tiến triể
 
 ### Viêm nhu mô não khu trú
 
-- Viêm da là giai đoạn đầu của viêm mủ có thể tiến triển thành áp xe. Không giống như áp xe trưởng thành, viêm não thiếu lõi có mủ hoặc nang xơ. Viêm màng não có thể liên quan đến phù mạch và xuất huyết xuất huyết.
+- Viêm nhu mô não là giai đoạn sớm của quá trình viêm sinh mủ có thể tiến triển thành áp xe. Ở giai đoạn này, tổn thương chưa có lõi mủ hay vỏ xơ như ổ áp xe đã hình thành đầy đủ. Viêm nhu mô não có thể kèm theo phù não do tăng tính thấm thành mạch và xuất huyết dạng chấm.<br>**Đối chiếu tiếng Anh** · Cerebritis is an early stage of pyogenic inflammation that may progress to an abscess. Unlike a mature abscess, cerebritis lacks a purulent core or a fibrous capsule. Cerebritis may involve vasogenic edema and petechial hemorrhages.
 - Chụp CT có thể cho thấy tổn thương mật độ thấp có hoặc không có tăng cường vòng một phần.
 
 ### áp xe não trên CT scan
@@ -162,7 +162,7 @@ MRI là tiêu chuẩn vàng để chẩn đoán hình ảnh áp xe não. So vớ
 - T1 + tương phản
   - Các tính năng trong áp xe não gây bệnh:
     - MRI tương phản thường cho thấy một vành tăng cường mịn, mỏng.
-    - Viên nang thường dày hơn ở nơi áp xe phải đối mặt với chất xám và mỏng hơn ở nơi áp xe phải đối mặt với chất trắng. Điều này có thể làm suy yếu bao áp xe, khiến nó vỡ vào tâm thất (dẫn đến viêm tâm thất thảm khốc). (33741796) Mô hình này có thể giúp phân biệt áp xe với khối u hoặc mất myelin. (Louis 2021)<br>[PMID 33741796](https://pubmed.ncbi.nlm.nih.gov/33741796/)
+    - Vỏ ổ áp xe thường dày hơn ở phía giáp chất xám và mỏng hơn ở phía giáp chất trắng. Điều này có thể làm yếu vỏ ổ áp xe, khiến ổ áp xe dễ vỡ vào não thất (dẫn đến viêm não thất rất nặng). (33741796) Đặc điểm này có thể giúp phân biệt áp xe với khối u hoặc tổn thương mất myelin. (Louis 2021)<br>**Đối chiếu tiếng Anh** · The capsule is often thicker where the abscess faces grey matter and thinner where the abscess faces white matter. This may weaken the abscess capsule, predisposing it to rupture into the ventricles (leading to catastrophic ventriculitis ). ( 33741796 ) This pattern may help differentiate abscess from tumors or demyelination. (Louis 2021)<br>[PMID 33741796](https://pubmed.ncbi.nlm.nih.gov/33741796/)
   - Sự xuất hiện thay thế trong các quá trình bệnh khác:
     - Nếu vành tăng cường dày, không đều hoặc nốt, có thể gợi ý bệnh ác tính hoặc áp xe nấm. (31378868)<br>[PMID 31378868](https://pubmed.ncbi.nlm.nih.gov/31378868/)
     - Áp xe lao: thành có thể mỏng hoặc dày, nhẵn hoặc có nhiều thùy. (35665718)<br>[PMID 35665718](https://pubmed.ncbi.nlm.nih.gov/35665718/)
@@ -195,7 +195,7 @@ MRI là tiêu chuẩn vàng để chẩn đoán hình ảnh áp xe não. So vớ
 
 - Hiệu ứng khối lượng (có thể gây tràn dịch não, thoát vị, vv).
 - Co giật.
-- Vỡ vào tâm thất (gây viêm tâm thất và não úng thủy tắc nghẽn).
+- Vỡ vào não thất (gây viêm não thất và não úng thủy tắc nghẽn).<br>**Đối chiếu tiếng Anh** · Rupture into the ventricles (causing ventriculitis and obstructive hydrocephalus).
 - Xuất huyết nội sọ.
 
 <a name="phan-5-muc-6"></a>
@@ -204,13 +204,13 @@ MRI là tiêu chuẩn vàng để chẩn đoán hình ảnh áp xe não. So vớ
 
 ### Có nên tạm hoãn dùng kháng sinh?
 
-- Giữ kháng sinh, nếu an toàn để làm như vậy, có thể được ưu tiên để cải thiện năng suất nuôi cấy trong phẫu thuật. (32845766)<br>[PMID 32845766](https://pubmed.ncbi.nlm.nih.gov/32845766/)
-- Các yếu tố hỗ trợ giữ kháng sinh cho đến khi phẫu thuật:
+- Nếu an toàn, có thể ưu tiên trì hoãn dùng kháng sinh để tăng khả năng phân lập được tác nhân khi nuôi cấy bệnh phẩm lấy trong mổ. (32845766)<br>**Đối chiếu tiếng Anh** · Holding antibiotics, if safe to do so, may be preferable to improve the yield of intraoperative cultures. ( 32845766 )<br>[PMID 32845766](https://pubmed.ncbi.nlm.nih.gov/32845766/)
+- Các yếu tố ủng hộ việc trì hoãn dùng kháng sinh đến khi phẫu thuật<br>**Đối chiếu tiếng Anh** · Factors that support holding antibiotics until surgery :
   - Bệnh nhân ổn định về mặt lâm sàng.
   - Phẫu thuật dẫn lưu sắp xảy ra (ví dụ, &lt; 24 giờ).
   - Không có sinh vật nào được phân lập.
 - Các yếu tố hỗ trợ cho việc bắt đầu dùng kháng sinh trước phẫu thuật:
-  - Một sinh vật đã được phân lập (điều này sẽ loại bỏ toàn bộ lý do để giữ kháng sinh).
+  - Đã phân lập được tác nhân gây bệnh (khi đó không còn lý do trì hoãn dùng kháng sinh).<br>**Đối chiếu tiếng Anh** · An organism has already been isolated (this would eliminate the whole rationale for holding off on antibiotics).
   - Nhiễm khuẩn huyết.
   - Vỡ áp xe sắp xảy ra.
   - Thoát vị sắp xảy ra.
@@ -474,7 +474,7 @@ MRI là tiêu chuẩn vàng để chẩn đoán hình ảnh áp xe não. So vớ
 ### Xử trí
 
 - Phẫu thuật dẫn lưu và cắt lọc (có thể bao gồm loại bỏ xương bị nhiễm trùng).
-- Phác đồ kháng sinh tương tự như phác đồ áp xe não (ở trên). Đối với bệnh nhân ổn định, kháng sinh có thể được giữ trước khi phẫu thuật dẫn lưu.
+- Phác đồ kháng sinh tương tự phác đồ điều trị áp xe não đã nêu trên. Ở bệnh nhân ổn định, có thể trì hoãn dùng kháng sinh cho đến khi phẫu thuật dẫn lưu.<br>**Đối chiếu tiếng Anh** · Antibiotic regimens are similar to those for brain abscess (above). For stable patients, antibiotics may be held prior to surgical drainage.
 
 <a name="tai-lieu"></a>
 

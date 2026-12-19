@@ -30,6 +30,17 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Có nên tạm ngừng thuốc an thần hằng ngày?](#phan-16)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 5</summary>
+
+- [Nhóm 1b · Lidocaine và mexiletine](antiarrhythmic.md#phan-3)
+- [Propranolol](htn.md#phan-16)
+- [Lurasidone](delirium.md#phan-3)
+- [Dược lý naloxone](opioid.md#phan-11)
+- [Cai opioid và khởi trị buprenorphin](buprenorphine.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Sơ đồ xử trí chung cho người bệnh đặt nội khí quản
@@ -561,7 +572,7 @@ Việc lựa chọn opioid phụ thuộc phần lớn vào bệnh viện và th�
 - Nguyên tắc chung của lựa chọn opioid trên máy thở:
   - Ức chế hô hấp không phải là vấn đề (và có thể giúp cải thiện đồng bộ máy thở).
   - Một số thuốc an thần có thể có lợi. Tuy nhiên, hiệu ứng hưng phấn mạnh mẽ của hydromorphone có thể khiến nó bị sử dụng sai như một loại thuốc an thần (chứ không phải là mục tiêu để điều trị đau).
-  - Thời gian hoạt động ngắn sẽ giúp rút ống nhanh hơn (cho phép bạn giữ opioid và nhanh chóng hết tác dụng).
+  - Thời gian tác dụng ngắn giúp thuận lợi cho việc rút ống nội khí quản vì thuốc nhanh hết tác dụng khi tạm ngừng opioid.<br>**Đối chiếu tiếng Anh** · Short duration of activity is helpful to facilitate extubation (allows you to hold opioid and have it wear off quickly).
 - Tác nhân tiền tuyến: PRN IV fentanyl:
   - Khởi phát nhanh (cho phép chuẩn độ liều mà không cần xếp chồng liều).
   - Thiếu giải phóng histamine thúc đẩy sự ổn định huyết động.
@@ -778,7 +789,7 @@ Việc lựa chọn opioid phụ thuộc phần lớn vào bệnh viện và th�
 - Liều dùng:<br>**Đối chiếu tiếng Anh** · Dosing :
   - IV: Liều điển hình cho liều PRN do y tá điều khiển<br>**Đối chiếu tiếng Anh** · IV: Typical dose for nurse-driven PRN dosing
     - Liều bolus khoảng 0.4–1 mg mỗi 1-2 giờ.<br>**Đối chiếu tiếng Anh** · Bolus: \~0.4–1 mg q1-2 hours.
-    - Truyền: \~ 0,4-3 mg/giờ.<br>**Đối chiếu tiếng Anh** · Infusion: \~0.4–3 mg/hour.
+    - Truyền tĩnh mạch khoảng 0,4–3 mg/giờ. Với người bệnh đang chạy ECMO, cân nhắc khởi đầu ở mức 1 mg/giờ. (35593878)<br>**Đối chiếu tiếng Anh** · Infusion: \~0.4–3 mg/hour. For ECMO patients, consider starting at 1 mg/hour. ( 35593878 )<br>[PMID 35593878](https://pubmed.ncbi.nlm.nih.gov/35593878/)
   - IV: Liều PCA ban đầu<br>**Đối chiếu tiếng Anh** · IV: Initial PCA dosing
     - Nhu cầu 0,2-0,5 mg.<br>**Đối chiếu tiếng Anh** · Demand 0.2–0.5 mg.
     - Khóa cửa 10-15 phút.
@@ -1585,7 +1596,7 @@ gabapentin
 - Liều dùng:<br>**Đối chiếu tiếng Anh** · Dosing :
   - Bắt đầu: 4 mg q6hr-q8hr (12-16 mg/ngày).<br>**Đối chiếu tiếng Anh** · Start: 4 mg q6hr-q8hr (12-16 mg/day).
   - Liều tối đa là 36 mg/ngày (12 mg q8).<br>**Đối chiếu tiếng Anh** · Max dose is 36 mg/day (12 mg q8).
-  - Giữ nếu HATT &lt; 100 mm hoặc có thuốc an thần.
+  - Tạm ngừng nếu huyết áp tâm thu &lt;100 mmHg hoặc bệnh nhân đã an thần.<br>**Đối chiếu tiếng Anh** · Hold if SBP &lt;100 mm or sedated.
 - Tăng huyết áp hồi phục có thể xảy ra nếu dùng liều &gt; 20 mg/ngày trong thời gian dài. (30137790) Điều này có thể tránh được bằng cách sử dụng tizanidine chỉ cho các khóa học ngắn hạn và với liều thấp hơn.<br>**Đối chiếu tiếng Anh** · Rebound hypertension may occur if doses &gt;20 mg/day are used for extended periods. ( 30137790 ) This may be avoided by using tizanidine for short courses only and at lower doses.<br>[PMID 30137790](https://pubmed.ncbi.nlm.nih.gov/30137790/)
 
 ### Dược lý
@@ -1743,7 +1754,6 @@ gabapentin
   - Với liều lặp đi lặp lại hoặc truyền liên tục, nó tích tụ trong mô mỡ, do đó kéo dài thời gian bán hủy của nó.
 - Lorazepam :
   - Thời gian khởi phát chậm có thể có vấn đề, có khả năng dẫn đến xếp chồng liều.
-  - Độc tính của Propylene glycol có thể là kết quả của liều cao lorazepam đường tĩnh mạch. Tránh sử dụng &gt; 1 mg/kg/ngày lorazepam. (18657015)<br>**Đối chiếu tiếng Anh** · Propylene glycol toxicity may result from high doses of IV lorazepam. Avoid using &gt;1 mg/kg/day lorazepam. ( 18657015 )<br>[PMID 18657015](https://pubmed.ncbi.nlm.nih.gov/18657015/)
 - Diazepam :
   - Nordazepam (chu kỳ bán rã 50-100 giờ) và temazepam kéo dài an thần, đặc biệt là trong bối cảnh rối loạn chức năng gan hoặc thận. Tuy nhiên, một số tích lũy rất hữu ích khi điều trị cai rượu.
   - Liều cực cao có thể gây ngộ độc propylene glycol.
@@ -1851,14 +1861,16 @@ gabapentin
 
 - Đại cương:
   - Lorazepam mạnh gấp đôi midazolam.
-  - IV đã khởi phát trong 15-20 phút.
-  - PO: IV: IM có chuyển đổi 1: 1: 1 (mặc dù thời gian trễ khác nhau thành Tmax).
+  - Khi dùng đường tĩnh mạch, thuốc bắt đầu có tác dụng sau 15–20 phút.<br>**Đối chiếu tiếng Anh** · IV has an onset in 15-20 minutes.
+  - Tỷ lệ quy đổi liều giữa ba đường uống, tiêm tĩnh mạch và tiêm bắp (PO, IV, IM) là 1:1:1, dù thời gian để đạt nồng độ đỉnh (Tmax) khác nhau.<br>**Đối chiếu tiếng Anh** · PO:IV:IM has a 1:1:1 conversion (despite differing lag time to Tmax).
+  - ⚠️ Lorazepam tĩnh mạch liều cao có thể gây ngộ độc propylene glycol. Tránh dùng lorazepam &gt;1 mg/kg/ngày hoặc truyền ở mức khoảng 2–3 mg/giờ khi dùng chế phẩm 1 mg/mL. (18657015) Theo tác giả, nếu có chế phẩm 2 mg/mL thì các giới hạn này có thể tăng lên khoảng gấp đôi.<br>**Đối chiếu tiếng Anh** · ⚠️ Propylene glycol toxicity may result from high doses of IV lorazepam. Avoid using &gt;1 mg/kg/day lorazepam or \~2-3 mg/hr infusion (with a 1 mg/ml formulation). ( 18657015 ) If you have access to a 2 mg/ml formulation, these limits may be roughly doubled.<br>[PMID 18657015](https://pubmed.ncbi.nlm.nih.gov/18657015/)
 - Trạng thái động kinh:
   - 0,1 mg/kg lorazepam IV được hỗ trợ bởi bằng chứng tốt nhất. (9738086, 33664203)<br>**Đối chiếu tiếng Anh** · 0.1 mg/kg lorazepam IV is supported by the best evidence. ( 9738086 , 33664203 )<br>[PMID 9738086](https://pubmed.ncbi.nlm.nih.gov/9738086/) · [PMID 33664203](https://pubmed.ncbi.nlm.nih.gov/33664203/)
   - Tuy nhiên, nhiều hướng dẫn khuyến cáo ban đầu nên tiêm tĩnh mạch 4 mg, lặp lại nếu không hiệu quả. Điều đó cũng có thể là hợp lý. (Thêm về điều trị động kinh trạng thái:)<br>**Đối chiếu tiếng Anh** · However, many guidelines recommend giving 4 mg IV initially, with a repeat dose if this isn’t effective. That may also be reasonable. (More on status epilepticus therapy: 📖 )<br>[Trạng thái động kinh co giật](sz.md) · [emcrit.org](https://emcrit.org/ibcc/sz/#initial_treatment)
 - An thần của bệnh nhân đặt nội khí quản:
   - 1-4 mg IV q30-60 phút PRN.<br>**Đối chiếu tiếng Anh** · 1-4 mg IV q30-60 min PRN.
   - 1-4 mg PO q6hr được xác nhận trong một RCT của thuốc an thần đường uống tại ICU. (23551983, 30616675)<br>**Đối chiếu tiếng Anh** · 1-4 mg PO q6hr was validated in one RCT of oral sedation in the ICU. ( 23551983 , 30616675 )<br>[PMID 23551983](https://pubmed.ncbi.nlm.nih.gov/23551983/) · [PMID 30616675](https://pubmed.ncbi.nlm.nih.gov/30616675/)
+  - Truyền liên tục thường không phải lựa chọn ưu tiên. Một số tài liệu nêu liều tới 0,1 mg/kg/giờ, nhưng ở mức này nguy cơ ngộ độc propylene glycol cao. Nếu dùng &gt;1 mg/kg/ngày, nên sàng lọc ngộ độc propylene glycol bằng khoảng trống áp lực thẩm thấu. Bản gốc ghi mức giới hạn lý tưởng là ≤0,04 mg/giờ (khoảng ≤3 mg/giờ). Khi cần liều cao hơn, có thể dùng lorazepam đường uống để giảm liều tĩnh mạch cần thiết, qua đó tránh ngộ độc propylene glycol.<br>**⚠ Cần đối chiếu nguồn. Hai tốc độ truyền lorazepam trong ngoặc và ngoài ngoặc không khớp nhau dù cùng ghi đơn vị mg/giờ. Không dùng các con số này để tính liều hoặc cài đặt bơm truyền. Cần kiểm tra lại với tài liệu dược và phác đồ đã duyệt.**<br>**Đối chiếu tiếng Anh** · Continuous infusion: Not generally preferred. References list doses up to 0.1 mg/kg/hour, but this will push into a range where propylene glycol toxicity is likely. If using &gt;1 mg/kg/day, screening for propylene glycol toxicity with osmolal gap is warranted. Ideally, limit the infusion to ≦0.04 mg/hour (\~≦3 mg/hour). When higher doses are needed, oral lorazepam could be used to reduce the required IV doses (thereby avoiding propylene glycol toxicity).
 
 ### Liều diazepam
 
@@ -2323,6 +2335,7 @@ Trong thực tế, có thể không phân biệt chính xác giữa đau, lo l�
 1. PMID 340643 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/340643/)
 1. PMID 38496295 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/38496295/)
 1. PMID 15107384 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/15107384/)
+1. 35593878 Crow J, Lindsley J, Cho SM, Wang J, Lantry JH 3rd, Kim BS, Tahsili-Fahadan P. Analgosedation in Critically Ill Adults Receiving Extracorporeal Membrane Oxygenation Support. ASAIO J. 2022 Dec 1;68(12):1419-1427. doi: 10.1097/MAT.0000000000001758 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35593878/) · [DOI](https://doi.org/10.1097/MAT.0000000000001758)
 1. pmc.ncbi.nlm.nih.gov · Huddard et al. · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6602093/)
 1. PMID 36344690 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36344690/)
 1. 32892818 Barr LF, Boss MJ, Mazzeffi MA, Taylor BS, Salenger R. Postoperative Multimodal Analgesia in Cardiac Surgery. Crit Care Clin. 2020 Oct;36(4):631-651. doi: 10.1016/j.ccc.2020.06.003 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/32892818/) · [DOI](https://doi.org/10.1016/j.ccc.2020.06.003)

@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Dịch tễ học](#phan-2)
 - [Triệu chứng](#phan-3)
 - [Đặc điểm hình ảnh của viêm tiểu phế quản dạng nang lympho (FB)](#phan-4)
@@ -25,7 +25,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/fb-lip/#basics) · [↑ Đầu chương](#dau-chuong)
 

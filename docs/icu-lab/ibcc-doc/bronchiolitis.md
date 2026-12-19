@@ -19,6 +19,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các chữ viết tắt trong phần hô hấp](#phan-5)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 2</summary>
+
+- [Nốt trung tâm tiểu thùy phân nhánh (hình cây nảy chồi)](nodule.md#phan-4)
+- [Viêm phổi kẽ lympho bào (LIP)](fb-lip.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Viêm tiểu phế quản tắc nghẽn

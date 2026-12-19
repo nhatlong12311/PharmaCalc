@@ -3291,7 +3291,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Kháng thể kháng CD20 (rituximab, ofatumumab, obinutuzumab) có thể làm tăng nồng độ IgM thoáng qua, do đó gây ra hội chứng tăng độ nhớt. Những tác nhân này nên được giữ ở những bệnh nhân có độ nhớt > 3,5 centipoise, hoặc nếu nồng độ IgM > 4 g/dL. (31483060)",
+     "text": "Kháng thể kháng CD20 (rituximab, ofatumumab, obinutuzumab) có thể làm tăng nồng độ IgM thoáng qua, do đó gây ra hội chứng tăng độ nhớt. Những tác nhân này nên tạm ngừng ở những bệnh nhân có độ nhớt > 3,5 centipoise, hoặc nếu nồng độ IgM > 4 g/dL. (31483060)",
      "compare": "Anti-CD20 antibodies (rituximab, ofatumumab, obinutuzumab) can transiently increase IgM levels, thereby precipitating hyperviscosity syndrome. These agents should be held in patients whose viscosity is >3.5 centipoise, or if the IgM level is >4 g/dL. ( 31483060 )",
      "pmids": [
       "31483060"
@@ -4137,5 +4137,37 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "myasthenia",
+   "checkpoint_inhibitor_induced_myasthenia_gravis",
+   "Bệnh nhược cơ do thuốc ức chế điểm kiểm soát miễn dịch"
+  ],
+  [
+   "gbs",
+   "GBS_due_to_checkpoint_inhibitor_therapy",
+   "Hội chứng Guillain–Barré (GBS) do thuốc ức chế điểm kiểm soát miễn dịch"
+  ],
+  [
+   "ae",
+   "checkpoint_inhibitor_induced_encephalitis",
+   "Viêm não do thuốc ức chế điểm kiểm soát miễn dịch"
+  ],
+  [
+   "checkpoint",
+   "myositis",
+   "Viêm cơ do thuốc ức chế điểm kiểm soát miễn dịch"
+  ],
+  [
+   "wernicke",
+   "",
+   "Bệnh não Wernicke do thiếu thiamin"
+  ],
+  [
+   "refeeding",
+   "",
+   "Hội chứng nuôi ăn lại"
+  ]
  ]
 }

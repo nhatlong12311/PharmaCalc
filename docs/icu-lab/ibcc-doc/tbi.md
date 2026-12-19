@@ -116,7 +116,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - Nguy cơ thấp: Bắt đầu dự phòng huyết khối tĩnh mạch sâu trong vòng &lt;24 giờ nếu chụp CT lặp lại cho thấy sự ổn định và không có rối loạn đông máu bổ sung. (Hướng dẫn ACS TBI 2024)
 - Nguy cơ trung bình cao: Bắt đầu dự phòng huyết khối tĩnh mạch sâu trong vòng &lt; 48 giờ nếu chụp CT lặp lại cho thấy sự ổn định và không có rối loạn đông máu bổ sung. (Hướng dẫn ACS TBI 2024)
 - Tình trạng sau mổ mở sọ hoặc cắt sọ: xem xét bắt đầu dự phòng huyết khối tĩnh mạch sâu trong vòng 24-48 giờ sau phẫu thuật nếu ICH ổn định trên CT scan sau phẫu thuật và không có rối loạn đông máu bổ sung. (Hướng dẫn ACS TBI 2024)
-- Theo dõi ICP không phải là một yếu tố: Không nên giữ dự phòng huyết khối tĩnh mạch sâu trước khi đặt máy theo dõi ICP hoặc trong khi theo dõi tại chỗ. (Hướng dẫn ACS TBI 2024)<br>**Đối chiếu tiếng Anh** · ICP monitor isn’t a factor : Withholding pharmacologic DVT prophylaxis before ICP monitor insertion or while the monitor is in place is not recommended. (ACS TBI 2024 guidelines)
+- Việc đặt thiết bị theo dõi áp lực nội sọ (ICP) không phải là yếu tố quyết định. Không khuyến cáo tạm ngừng dự phòng huyết khối tĩnh mạch sâu bằng thuốc trước khi đặt hoặc trong thời gian lưu thiết bị theo dõi ICP. (Hướng dẫn ACS TBI 2024)<br>**Đối chiếu tiếng Anh** · ICP monitor isn’t a factor : Withholding pharmacologic DVT prophylaxis before ICP monitor insertion or while the monitor is in place is not recommended. (ACS TBI 2024 guidelines)
 - LMWH được ưa thích. Bằng chứng cho thấy LMWH có liên quan đến tỷ lệ DVT thấp hơn và tiến triển ICH tương đương so với heparin không phân đoạn. Những hướng dẫn này đề nghị dùng liều 30 mg enoxaparin BID, nhưng liều cần được cá nhân hóa dựa trên trọng lượng bệnh nhân và GFR. (Hướng dẫn ACS TBI 2024)<br>**Đối chiếu tiếng Anh** · LMWH is preferred . Evidence suggests that LMWH is associated with lower DVT rates and comparable ICH progression as compared to unfractionated heparin. These guidelines suggest a dosing of 30 mg enoxaparin BID, but the dose needs to be individualized based on patient weight and GFR. (ACS TBI 2024 guidelines)
 - (Nên sử dụng phương pháp nén khí liên tục cho tất cả bệnh nhân không thể điều trị dự phòng huyết khối tĩnh mạch sâu bằng hóa chất.)
 
@@ -369,7 +369,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - Biểu hiện có thể khác nhau đáng kể (tùy thuộc vào mức độ, các chấn thương liên quan như chấn thương sọ não đồng thời và vị trí của khối máu tụ).
 - Máu tụ dưới màng cứng có thể gây áp lực lan tỏa lên não mà không gây ra các dấu hiệu thần kinh khu trú. Điều này có thể gây ra các biểu hiện không đặc hiệu, bao gồm đau đầu, buồn nôn/nôn và nhầm lẫn. Tất nhiên cũng có thể gặp dấu hiệu thần kinh khu trú (như yếu nhẹ nửa người hoặc mất ngôn ngữ).
-  - Bất thường về nửa người và đồng tử là những dấu hiệu thần kinh khu trú phổ biến nhất (có thể phản ánh thoát vị không do ung thư). (Louis 2021)
+  - Yếu nửa người và bất thường đồng tử là những dấu hiệu thần kinh khu trú thường gặp nhất (có thể phản ánh tình trạng thoát vị móc hồi hải mã). (Louis 2021)<br>**Đối chiếu tiếng Anh** · Hemiparesis and pupillary abnormalities are the most common focal neurologic signs (which may reflect uncal herniation). (Louis 2021)
 - Máu tụ dưới màng cứng hố sau có thể gây nôn, thiếu hụt thần kinh sọ, triệu chứng tiểu não và đau đầu. (Naidech 2022)
 
 ### Chẩn đoán hình ảnh

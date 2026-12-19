@@ -19,6 +19,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Điều trị hội chứng HELLP](#phan-5)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Đau đầu trong thai kỳ hoặc sau sinh](headache.md#phan-1-muc-146)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Biểu hiện lâm sàng và chẩn đoán
@@ -291,7 +298,9 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - Lưu ý rằng thai nhi là cơ quan cuối của mẹ, vì vậy suy thai có thể là dấu hiệu sớm của giảm tưới máu hệ thống (sốc).
   - Nếu căng thẳng thai nhi là triệu chứng của sốc của mẹ, thì có thể cần phải đồng thời cả sinh và hồi sức cho mẹ.
 
-### Chấm dứt thai kỳ
+### Cho sản phụ sinh
+
+**Đối chiếu tiếng Anh** · delivery
 
 - Điều trị dứt điểm tiền sản giật/HELLP là sinh thai.
 - Steroid cho sự trưởng thành phổi của thai nhi:

@@ -74,7 +74,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Viêm túi mật không do sỏi.<br>[emcrit.org](https://emcrit.org/ibcc/acalculous-cholecystitis/#top)
   - Viêm mô tế bào, bao gồm loét tỳ đè nhiễm trùng.
   - CAUTI (nhiễm trùng đường tiết niệu liên quan đến ống thông). Lưu ý rằng nhiễm trùng hiếm khi xảy ra và được chẩn đoán quá mức trong bối cảnh đặt ống thông Foley chức năng.<br>[Nhiễm trùng tiết niệu liên quan ống thông (CAUTI)](cauti.md) · [emcrit.org](https://emcrit.org/ibcc/cauti/#top)
-  - Viêm não thất do ống dẫn lưu thất ngoài.<br>[Viêm não thất](evd.md#phan-7)
+  - Viêm não thất do ống dẫn lưu não thất ra ngoài. 📖<br>**Đối chiếu tiếng Anh** · Ventriculitis due to an external ventricular drain. 📖<br>[Viêm não thất](evd.md#phan-7)
 
 ### không nhiễm trùng
 
@@ -419,7 +419,7 @@ Bệnh nhân sốt giảm bạch cầu trung tính có thể không có dấu hi
   - CT ngực và/hoặc CT xoang bất thường gợi ý nhiễm nấm mốc.
 - Lựa chọn liệu pháp kháng nấm:
   - Đối với những bệnh nhân trước đây không được dự phòng bằng azole và không có bằng chứng về nhiễm nấm mốc phổi/xoang: xem xét sử dụng echinocandin để che phủ nấm men.
-  - Đối với bệnh nhân có nốt phổi gợi ý nấm mốc: Đánh giá nhiễm nấm mốc xâm lấn và xem xét các azole theo kinh nghiệm (ví dụ: voriconazole, posaconazole hoặc isavuconazonium). Mốc chính gây lo ngại là Aspergillus, vì vậy không nhất thiết phải che phủ cho bệnh nấm niêm mạc.
+  - Ở bệnh nhân có nốt phổi gợi ý nhiễm nấm mốc, cần đánh giá khả năng nhiễm nấm mốc xâm lấn và cân nhắc dùng thuốc nhóm azole theo kinh nghiệm (ví dụ voriconazole, posaconazole hoặc isavuconazonium). Nấm mốc đáng lo ngại nhất là Aspergillus nên không nhất thiết phải dùng thuốc có tác dụng trên cả nấm Mucorales.<br>**Đối chiếu tiếng Anh** · For patients with lung nodules suggestive of mold: Evaluate for invasive mold infection and consider empiric azoles (e.g., voriconazole, posaconazole, or isavuconazonium). The primary mold of concern is Aspergillus, so it’s not necessarily required to cover for mucormycosis.
 
 ### theo dõi sốt liên tục &gt; \~ 5-7 ngày
 

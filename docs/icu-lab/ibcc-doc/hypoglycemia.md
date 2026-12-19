@@ -14,9 +14,9 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - [Vì sao hạ đường huyết nguy hiểm?](#phan-1)
 - [Triệu chứng](#phan-2)
-- [Chẩn đoán sốc](#phan-3)
+- [Chẩn đoán](#phan-3)
 - [Các nguyên nhân thường gặp](#phan-4)
-- [Tìm nguyên nhân hạ đường huyết](#phan-5)
+- [Thăm dò tìm nguyên nhân](#phan-5)
 - [Điều trị hạ đường huyết nặng](#phan-6)
 - [Điều trị hạ đường huyết nhẹ khi người bệnh có thể ăn uống (PO)](#phan-7)
 - [Vì sao glucagon thường ít hữu ích?](#phan-8)
@@ -62,7 +62,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-3"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/hypoglycemia/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 
@@ -195,7 +195,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-5"></a>
 
-## Tìm nguyên nhân hạ đường huyết
+## Thăm dò tìm nguyên nhân
 
 [investigation](https://emcrit.org/ibcc/hypoglycemia/#investigation) · [↑ Đầu chương](#dau-chuong)
 

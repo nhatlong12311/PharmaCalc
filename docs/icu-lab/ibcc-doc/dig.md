@@ -142,10 +142,10 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 theo dõi việc sử dụng digoxin trong điều trị
 
-- Nồng độ thuốc phải được kiểm tra vài giờ sau liều digoxin cuối cùng để cho phép phân phối (ví dụ: &gt; 8 giờ sau khi uống liều). Lý tưởng nhất, đây nên là một mức máng.<br>**Đối chiếu tiếng Anh** · The drug level must be checked several hours after the last digoxin dose to allow for distribution (e.g., &gt;8 hours after an oral dose). Ideally, this should be a trough level .
+- Nồng độ thuốc phải được kiểm tra vài giờ sau liều digoxin cuối cùng để cho phép phân phối (ví dụ: &gt; 8 giờ sau khi uống liều). Lý tưởng nhất, đây nên là một nồng độ đáy.<br>**Đối chiếu tiếng Anh** · The drug level must be checked several hours after the last digoxin dose to allow for distribution (e.g., &gt;8 hours after an oral dose). Ideally, this should be a trough level .
 - Cách tiếp cận an toàn nhất đối với liều digoxin trong ICU ở những bệnh nhân yếu hoặc năng động là theo dõi chặt chẽ nồng độ digoxin:<br>**Đối chiếu tiếng Anh** · The safest approach to digoxin dosing in the ICU among tenuous or dynamic patients is to monitor the digoxin level closely:
-  - Kiểm tra mức máng hàng ngày với AM Labs.
-  - Điều chỉnh liều dùng hàng ngày nếu cần, tùy thuộc vào mức độ máng.
+  - Kiểm tra nồng độ đáy hằng ngày cùng với các xét nghiệm buổi sáng.<br>**Đối chiếu tiếng Anh** · Check the trough level daily with AM labs.
+  - Điều chỉnh liều dùng hàng ngày nếu cần, tùy thuộc vào nồng độ đáy.<br>**Đối chiếu tiếng Anh** · Adjust the daily dose as needed, depending on the trough level.
   - Khi bệnh nhân ổn định, nồng độ digoxin có thể được cách nhau.
 
 mức đích
@@ -371,7 +371,7 @@ mức đích
 
 **Đối chiếu tiếng Anh** · severe hypokalemia may be a relative contraindication to immediate DSFab administration
 
-- DSFab có thể cần phải tạm thời được giữ lại ban đầu (để ngăn chặn sự phát triển của hạ kali máu xấu đi).
+- Ban đầu có thể cần trì hoãn dùng DSFab để tránh làm hạ kali máu nặng hơn.<br>**Đối chiếu tiếng Anh** · DSFab may need to be temporarily withheld initially (to prevent the development of worsening hypokalemia).
 - DSFab có thể khiến kali xâm nhập vào tế bào, do đó làm trầm trọng thêm tình trạng hạ kali máu.
 - Điều này tương tự như cách truyền insulin có thể cần phải trì hoãn trong khi điều trị hạ kali máu.
 
@@ -487,7 +487,7 @@ Hạ kali máu, tăng canxi máu và hạ magiê máu có thể làm trầm tr�
 - Hạ kali máu là một dấu hiệu tiên lượng thuận lợi, nhưng nó không đảm bảo kết quả tốt (ví dụ, bệnh nhân có thể có một quá trình bệnh độc lập gây hạ kali máu).
 - Hạ kali máu có thể làm trầm trọng thêm độc tính digoxin, vì vậy nó phải được điều trị (thêm về điều trị hạ kali máu ở đây).<br>**Đối chiếu tiếng Anh** · Hypokalemia may exacerbate digoxin toxicity , so it must be treated (more on treating hypokalemia here ).<br>[Hạ kali máu](hypokalemia.md)
 - Nếu bệnh nhân ở giai đoạn sớm trong quá trình nhiễm độc, có thể có nguy cơ nồng độ kali sẽ tăng lên khi nhiễm độc digoxin trở nên tồi tệ hơn (tăng kali máu hồi phục).
-- Nếu DSFab được dùng, nó có thể khiến kali xâm nhập vào các tế bào, làm trầm trọng thêm tình trạng hạ kali máu. Trong hạ kali máu nặng, DSFab có thể được giữ lại ban đầu để ngăn ngừa sự phát triển của hạ kali máu nặng (tương tự như cách truyền insulin ban đầu được giữ lại ở bệnh nhân nhiễm toan ceton đái tháo đường bị hạ kali máu).
+- DSFab có thể làm kali đi vào tế bào, khiến hạ kali máu nặng thêm. Khi hạ kali máu nặng, ban đầu có thể trì hoãn dùng DSFab để tránh làm tình trạng này trầm trọng hơn (tương tự việc trì hoãn truyền insulin lúc đầu ở bệnh nhân nhiễm toan ceton do đái tháo đường có hạ kali máu).<br>**Đối chiếu tiếng Anh** · If DSFab is administered, it may cause potassium to enter the cells, exacerbating hypokalemia. In severe hypokalemia, DSFab may be withheld initially to prevent the development of severe hypokalemia (similar to the way an insulin infusion is initially withheld in a patient with diabetic ketoacidosis who is hypokalemia).
 
 ### Tăng kali máu
 

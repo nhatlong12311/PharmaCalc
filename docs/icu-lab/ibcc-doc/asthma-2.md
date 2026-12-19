@@ -40,6 +40,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các chữ viết tắt trong chương này](#phan-26)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Phân biệt hen và COPD](copd.md#phan-10)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Triệu chứng và đánh giá hen phế quản
@@ -228,7 +235,7 @@ Bệnh nhân thường có thể được phân loại thành các nhóm có đ�
   - Phòng ngừa phản ứng với NSAIDs.
 - Kỹ thuật giải mẫn cảm:
   - Tối ưu hóa hen trước khi giải mẫn cảm.
-  - Bắt đầu với liều thấp aspirin (40 mg/ngày) và tăng dần liều trong 1-3 ngày. Nhắm mục tiêu liều \~ 325-650 mg aspirin BID. Nếu các triệu chứng xảy ra, hãy điều trị chúng và giữ một liều nhưng tiếp tục giải mẫn cảm vào ngày hôm sau với cùng liều.<br>**Đối chiếu tiếng Anh** · Start at low doses of aspirin (40 mg/day) and gradually escalate the dose over 1-3 days. Target a dose of \~325-650 mg BID aspirin. If symptoms occur, treat them and hold a dose but continue desensitization the following day at the same dose.
+  - Khởi đầu bằng aspirin liều thấp (40 mg/ngày) rồi tăng dần liều trong 1-3 ngày. Liều aspirin đích khoảng 325-650 mg mỗi lần, hai lần mỗi ngày. Nếu xuất hiện triệu chứng, điều trị triệu chứng và bỏ qua một liều, sau đó tiếp tục giải mẫn cảm vào ngày hôm sau với cùng mức liều.<br>**Đối chiếu tiếng Anh** · Start at low doses of aspirin (40 mg/day) and gradually escalate the dose over 1-3 days. Target a dose of \~325-650 mg BID aspirin. If symptoms occur, treat them and hold a dose but continue desensitization the following day at the same dose.
 - Duy trì giải mẫn cảm:
   - Aspirin hàng ngày phải được tiếp tục, với liều 325-650 mg BID. (30207919)<br>**Đối chiếu tiếng Anh** · Daily aspirin must be continued, at a dose of 325-650 mg BID. ( 30207919 )<br>[PMID 30207919](https://pubmed.ncbi.nlm.nih.gov/30207919/)
   - Sử dụng đồng thời thuốc ức chế bơm proton có thể làm giảm nguy cơ loét đường tiêu hóa.

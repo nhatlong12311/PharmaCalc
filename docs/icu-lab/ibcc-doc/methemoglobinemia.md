@@ -14,7 +14,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - [Dịch tễ học](#phan-1)
 - [Biểu hiện lâm sàng](#phan-2)
-- [Chẩn đoán sốc](#phan-3)
+- [Chẩn đoán](#phan-3)
 - [Những lưu ý chung khi điều trị](#phan-4)
 - [Điều trị ở người thiếu G6PD](#phan-5)
 - [Điều trị trong thai kỳ](#phan-6)
@@ -112,7 +112,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-3"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/methemoglobinemia/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

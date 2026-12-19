@@ -384,7 +384,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khối nhánh bó phải hoàn chỉnh hoặc một phần (RBBB)."
+     "text": "Block nhánh phải hoàn toàn hoặc không hoàn toàn (RBBB).",
+     "compare": "Complete or partial right bundle branch block (RBBB)."
     },
     {
      "kind": "li",
@@ -1884,7 +1885,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhồi máu cơ tim."
+     "text": "Nhồi máu thất phải.",
+     "compare": "RV infarction."
     },
     {
      "kind": "s",
@@ -2383,7 +2385,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Daptomycin (được khuyến cáo để giữ statin)."
+     "text": "Daptomycin (được khuyến cáo để tạm ngừng statin).",
+     "compare": "Daptomycin (recommended to hold statins)."
     },
     {
      "kind": "li",
@@ -3253,7 +3256,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "? Giảm phân suất tống máu hoặc bất thường chuyển động thành mới (nhồi máu cơ tim, thuốc chẹn beta dư thừa)."
+     "text": "? Giảm phân suất tống máu hoặc xuất hiện bất thường vận động vùng mới (tái nhồi máu cơ tim, dùng quá nhiều thuốc chẹn beta).",
+     "compare": "? Fall in ejection fraction or new wall motion abnormality (reinfarction, excess beta-blockers)."
     },
     {
      "kind": "li",
@@ -3935,7 +3939,8 @@
     },
     {
      "kind": "li",
-     "text": "Thường theo sau nhồi máu não trước lớn, nhưng tỷ lệ có thể tương tự giữa MI trước hoặc dưới."
+     "text": "Thường xảy ra sau nhồi máu cơ tim thành trước diện rộng, nhưng tỷ lệ có thể tương tự nhau giữa nhồi máu cơ tim thành trước và thành dưới.",
+     "compare": "Often follows a large anterior infarct, but the rate may be similar among either anterior or inferior MIs."
     },
     {
      "kind": "s",
@@ -3978,7 +3983,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhồi máu cơ tim dưới hoặc bên có thể gây ra các VSD cơ bản có thể bị bỏ qua trên siêu âm tim qua thành ngực thường quy. (33295949)",
+     "text": "Nhồi máu cơ tim thành dưới hoặc thành bên có thể gây thông liên thất (VSD) ở phần đáy vách liên thất, dễ bị bỏ sót trên siêu âm tim qua thành ngực thường quy. (33295949)",
+     "compare": "Inferior or lateral infarction may cause basal VSDs that can be missed on routine transthoracic echocardiography. ( 33295949 )",
      "pmids": [
       "33295949"
      ]
@@ -6176,5 +6182,22 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "ecg",
+   "",
+   "Đọc điện tâm đồ 12 chuyển đạo"
+  ],
+  [
+   "impella",
+   "indications_&_contraindications_for_LV_Impella",
+   "Chỉ định và chống chỉ định Impella hỗ trợ thất trái (LV)"
+  ],
+  [
+   "lvoto",
+   "",
+   "Tắc nghẽn đường ra thất trái kiểu động (LVOTO)"
+  ]
  ]
 }

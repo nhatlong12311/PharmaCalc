@@ -1151,13 +1151,14 @@
     },
     {
      "kind": "li",
-     "text": "Tăng cường màng não thất & viêm tâm thất",
+     "text": "Ngấm thuốc quanh não thất và viêm não thất",
      "links": [
       [
        "evd",
        "ventriculitis"
       ]
-     ]
+     ],
+     "compare": "Periventricular enhancement & ventriculitis"
     },
     {
      "kind": "li",
@@ -2200,7 +2201,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "CADASIL (Bệnh động mạch trội trên nhiễm sắc thể thường não với nhồi máu dưới vỏ và bệnh não chất trắng)."
+     "text": "CADASIL (bệnh động mạch não di truyền trội trên nhiễm sắc thể thường, kèm nhồi máu dưới vỏ và bệnh chất trắng não).",
+     "compare": "CADASIL (Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy)."
     }
    ],
    "figure": true,
@@ -2850,5 +2852,102 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "icp",
+   "hydrocephalus",
+   "Não úng thủy"
+  ],
+  [
+   "cord",
+   "patterns_of_axial_involvement",
+   "[#1/3] Các kiểu tổn thương trên lát cắt ngang MRI tủy sống"
+  ],
+  [
+   "myelin",
+   "Acute_Demyelinating_EncephaloMyelitis_(ADEM)_&_MOGAD",
+   "Viêm não tủy rải rác cấp tính (ADEM) và bệnh liên quan kháng thể kháng MOG (MOGAD)"
+  ],
+  [
+   "myelin",
+   "NeuroMyelitis_Optica_Spectrum_Disorders_(NMOSD)",
+   "Các rối loạn phổ viêm tủy thị thần kinh (NMOSD)"
+  ],
+  [
+   "co",
+   "neuroimaging",
+   "Ngộ độc khí carbon monoxide · Chẩn đoán hình ảnh thần kinh"
+  ],
+  [
+   "alf",
+   "diagnosis",
+   "Suy gan cấp (ALF) · Chẩn đoán"
+  ],
+  [
+   "hypoglycemia",
+   "persistent_hypoglycemic_encephalopathy",
+   "Bệnh não kéo dài do hạ đường huyết"
+  ],
+  [
+   "alcohols",
+   "neuroimaging",
+   "Ngộ độc methanol và ethylene glycol · Chẩn đoán hình ảnh thần kinh"
+  ],
+  [
+   "aki",
+   "uremic_encephalopathy",
+   "Bệnh não do hội chứng urê huyết cao"
+  ],
+  [
+   "wernicke",
+   "imaging",
+   "Bệnh não Wernicke do thiếu thiamin · Hình ảnh hệ thần kinh trung ương"
+  ],
+  [
+   "tbi",
+   "diffuse_axonal_injury_(DAI)",
+   "Tổn thương sợi trục lan tỏa (DAI)"
+  ],
+  [
+   "tbi",
+   "epidural_hematoma",
+   "Máu tụ ngoài màng cứng"
+  ],
+  [
+   "tbi",
+   "subdural_hematoma",
+   "Máu tụ dưới màng cứng"
+  ],
+  [
+   "ais",
+   "stroke_imaging_–_overview",
+   "Tổng quan chẩn đoán hình ảnh đột quỵ"
+  ],
+  [
+   "cvt",
+   "imaging",
+   "Huyết khối tĩnh mạch não (CVT) · Chẩn đoán hình ảnh"
+  ],
+  [
+   "ICH",
+   "noncontrast_CT_scan",
+   "Xuất huyết trong nhu mô não (ICH) · Chụp CT không tiêm thuốc cản quang"
+  ],
+  [
+   "sah",
+   "noncontrast_CT",
+   "Xuất huyết dưới nhện (SAH) · CT không tiêm thuốc cản quang"
+  ],
+  [
+   "pres",
+   "imaging",
+   "Hội chứng bệnh não sau có hồi phục (PRES) · Chẩn đoán hình ảnh"
+  ],
+  [
+   "rcvs",
+   "",
+   "Hội chứng co mạch não có hồi phục (RCVS)"
+  ]
  ]
 }

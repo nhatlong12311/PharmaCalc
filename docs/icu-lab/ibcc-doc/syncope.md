@@ -353,7 +353,7 @@ Các đặc điểm nguy cơ cao là các chỉ số của ngất tim. Điều n
 - Kéo dài QRS:
   - LBBB.\*
   - Block hai lá.\*
-  - Luân phiên các khối nhánh bó trái và phải.
+  - Block nhánh trái và block nhánh phải xuất hiện luân phiên.<br>**Đối chiếu tiếng Anh** · Alternating left and right bundle branch blocks.
   - Trì hoãn dẫn truyền trong não thất.\*
 - Khoảng PR ngắn: Con đường phụ kiện (hội chứng Wolff Parkinson White). \*
 
@@ -444,7 +444,7 @@ Không cần xét nghiệm nâng cao cho tất cả bệnh nhân ngất. Thay v�
   - Xét nghiệm EP chống chỉ định cho những bệnh nhân có ECG bình thường và không có bệnh tim hoặc đánh trống ngực liên quan đến ngất.<br>**Đối chiếu tiếng Anh** · EP testing is contraindicated for patients with a normal ECG and no heart disease or palpitations associated with syncope.
 - Các yếu tố dự báo kết quả tích cực từ nghiên cứu EP:
   - Phân suất tống máu &lt; 40%.
-  - ECG gợi ý bệnh hệ thống dẫn truyền (ví dụ, block nhánh bó).
+  - Điện tâm đồ gợi ý bệnh lý hệ dẫn truyền, ví dụ block nhánh.<br>**Đối chiếu tiếng Anh** · ECG suggests conduction system disease (e.g., bundle branch block).
   - Tiền sử nhồi máu cơ tim.
   - Tiền sử huyết khối tĩnh mạch sâu không bền vững. (Griffin 2022)
 - Kết quả dương tính có thể bao gồm:

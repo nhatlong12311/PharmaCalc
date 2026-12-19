@@ -176,7 +176,7 @@ Mẫu dưới đây mô tả một đánh giá toàn diện cho tình trạng t�
     - Nhóm benzodiazepine.
     - Zolpidem và cộng sự.
   - Thuốc kháng cholinergic:
-    - Ngộ độc thuốc chống trầm cảm ba vòng.
+    - Thuốc chống trầm cảm ba vòng.<br>**Đối chiếu tiếng Anh** · Tricyclic antidepressants.
     - Atropine.
   - Thuốc kháng histamine:
     - Chủ yếu là thế hệ 1 (ví dụ, diphenhydramine, promethazine, hydroxyzine).
@@ -189,7 +189,7 @@ Mẫu dưới đây mô tả một đánh giá toàn diện cho tình trạng t�
     - Acyclovir
     - Fluconazole
   - Thuốc chống loạn thần.
-  - Thuốc chống động kinh và nồng độ thuốc tự do:
+  - Thuốc chống động kinh:<br>**Đối chiếu tiếng Anh** · Antiseizure medications:
     - Thuốc an thần
     - Carbamazepine
     - Gabapentin
@@ -523,7 +523,9 @@ Các tài liệu chứa nhiều thuật ngữ chồng chéo, khó hiểu và dư
 
 <a name="phan-2-muc-40"></a>
 
-### độc hại/bệnh não chuyển hóa
+### Bệnh não do độc chất hoặc rối loạn chuyển hóa
+
+**Đối chiếu tiếng Anh** · toxic/metabolic encephalopathy
 
 ### Định nghĩa
 

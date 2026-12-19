@@ -722,7 +722,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Theo dõi liều điều trị được khuyến cáo với một máng mục tiêu là 1 mg/L. (36836246)",
+     "text": "Theo dõi liều điều trị được khuyến cáo với một nồng độ đáy mục tiêu là 1 mg/L. (36836246)",
      "compare": "Therapeutic dose monitoring is recommended with a target trough of 1 mg/L. ( 36836246 )",
      "pmids": [
       "36836246"
@@ -953,7 +953,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chuyển sang liposomal amphotericin 5 mg/kg/ngày (điều này có thể bao gồm đồng nhiễm trùng với nhiễm trùng niêm mạc hoặc nhiễm trùng thay thế như fusariois). (38286175)",
+     "text": "Chuyển sang amphotericin dạng liposome 5 mg/kg/ngày (thuốc có thể tác dụng trên cả nấm Mucorales nếu có đồng nhiễm hoặc trên các tác nhân gây bệnh khác như nấm Fusarium). (38286175)",
      "compare": "Transition to liposomal amphotericin 5 mg/kg/day (this may cover coinfection with mucormycosis or alternative infections such as fusariosis). ( 38286175 )",
      "pmids": [
       "38286175"
@@ -1959,13 +1959,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Những đặc điểm này có thể giống với bệnh nấm niêm mạc mũi não; thảo luận dưới đây).",
+     "text": "(Những đặc điểm này có thể giống với nhiễm nấm Mucorales thể mũi – não được trình bày bên dưới).",
      "links": [
       [
        "aspergillosis",
        "rhinocerebral_mucormycosis"
       ]
-     ]
+     ],
+     "compare": "(These features may resemble rhinocerebral mucormycosis; discussed below )."
     },
     {
      "kind": "li",
@@ -2197,7 +2198,8 @@
     },
     {
      "kind": "li",
-     "text": "Nhiễm trùng niêm mạc phổi xâm lấn thường tương tự như nhiễm trùng phổi xâm lấn aspergillosis."
+     "text": "Nhiễm nấm Mucorales xâm lấn ở phổi thường tương tự nhiễm nấm Aspergillus xâm lấn ở phổi.",
+     "compare": "Invasive pulmonary mucormycosis is generally similar to invasive pulmonary aspergillosis."
     },
     {
      "kind": "li",
@@ -2423,11 +2425,13 @@
     },
     {
      "kind": "li",
-     "text": "> 10 tổn thương nốt gợi ý chẩn đoán bệnh niêm mạc (tỷ lệ chênh là 20). (Murray 2022)"
+     "text": "Có >10 tổn thương dạng nốt gợi ý chẩn đoán nhiễm nấm Mucorales (tỷ số chênh là 20). (Murray 2022)",
+     "compare": ">10 nodular lesions suggest a diagnosis of mucormycosis (odds ratio of 20). (Murray 2022)"
     },
     {
      "kind": "li",
-     "text": "Dấu hiệu sừng ngược phổ biến hơn trong bệnh nấm niêm mạc (đặc biệt nếu có vành hợp nhất bên ngoài > 1 cm). Re (Fishman 2023)",
+     "text": "Dấu hiệu quầng sáng đảo ngược thường gặp hơn trong nhiễm nấm Mucorales (đặc biệt nếu vành đông đặc bên ngoài dày >1 cm). 📖 (Fishman 2023)",
+     "compare": "Reverse-halo sign is more common in mucormycosis (especially if there is a >1 cm outer consolidation rim). 📖 (Fishman 2023)",
      "resources": [
       [
        "emcrit.org",
@@ -2584,7 +2588,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tăng đường huyết nên được quản lý thích hợp (tăng đường huyết đặc biệt liên quan đến bệnh nấm niêm mạc)."
+     "text": "Cần kiểm soát tăng đường huyết thích hợp (tăng đường huyết có liên quan đặc biệt đến nhiễm nấm Mucorales).",
+     "compare": "Hyperglycemia should be managed appropriately (hyperglycemia has been especially associated with mucormycosis)."
     },
     {
      "kind": "li",
@@ -2597,17 +2602,19 @@
     },
     {
      "kind": "li",
-     "text": "Liposomal amphotericin thường được coi là liệu pháp tiền tuyến. Bệnh nhân bị nhiễm trùng niêm mạc có thể được hưởng lợi từ liều amphotericin cao hơn bình thường (thảo luận thêm ở đây:)",
+     "text": "Amphotericin dạng liposome thường được coi là liệu pháp đầu tay. Bệnh nhân nhiễm nấm Mucorales có thể hưởng lợi từ liều amphotericin cao hơn thông thường (xem thêm tại đây 📖).",
      "links": [
       [
        "antifungal",
        "liposomal_amphotericin"
       ]
-     ]
+     ],
+     "compare": "Liposomal amphotericin is generally regarded as front-line therapy. Patients with mucormycosis might benefit from higher doses of amphotericin than usual (discussed further here: 📖 )"
     },
     {
      "kind": "li",
-     "text": "Isavuconazole dường như có hiệu quả trong một thử nghiệm đơn tay so với các biện pháp kiểm soát trong lịch sử. (26969258) Do đó, isavuconazole đã được FDA chấp thuận cho liệu pháp điều trị đầu tay của bệnh nấm niêm mạc và đã được xác nhận bởi các hướng dẫn gần đây. (Fishman 2023) Hướng dẫn của châu Âu khuyến cáo isavuconazole tiêm tĩnh mạch là liệu pháp tiền tuyến ở những bệnh nhân bị rối loạn chức năng thận. (36983475)",
+     "text": "Isavuconazole cho thấy hiệu quả trong một thử nghiệm đơn nhóm so với nhóm chứng lịch sử. (26969258) Trên cơ sở đó, FDA đã phê duyệt isavuconazole để điều trị đầu tay nhiễm nấm Mucorales và các hướng dẫn gần đây cũng ủng hộ việc này. (Fishman 2023) Hướng dẫn châu Âu khuyến cáo dùng isavuconazole đường tĩnh mạch làm liệu pháp đầu tay ở bệnh nhân suy giảm chức năng thận. (36983475)",
+     "compare": "Isavuconazole appeared to be effective in a single-arm trial compared to historic controls. ( 26969258 ) Consequently, isavuconazole was FDA-approved for first-line therapy of mucormycosis and has been endorsed by recent guidelines. (Fishman 2023) European guidelines recommend intravenous isavuconazole as front-line therapy among patients with renal dysfunction. ( 36983475 )",
      "pmids": [
       "26969258",
       "36983475"
@@ -2628,7 +2635,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Echinocandin (ví dụ, caspofungin) có thể có hiệu quả hiệp đồng khi kết hợp với amphotericin, nhưng điều này vẫn chưa rõ ràng. Hướng dẫn gần đây của Liên đoàn Châu Âu về Ung thư Y khoa khuyến cáo chống lại việc sử dụng echinocandin để điều trị bệnh nấm niêm mạc. (31699664)",
+     "text": "Các echinocandin (ví dụ caspofungin) có thể có tác dụng hiệp đồng khi phối hợp với amphotericin, nhưng điều này vẫn chưa rõ. Hướng dẫn gần đây của Liên đoàn Nấm học Y khoa châu Âu khuyến cáo không sử dụng echinocandin để điều trị nhiễm nấm Mucorales (mucormycosis). (31699664)",
+     "compare": "Echinocandins (e.g., caspofungin) might exert synergistic efficacy when combined with amphotericin, but this remains unclear. Recent guidelines by the European Confederation for Medical Mycology recommended against the use of echinocandins for the treatment of mucormycosis. ( 31699664 )",
      "pmids": [
       "31699664"
      ]
@@ -2720,7 +2728,8 @@
     },
     {
      "kind": "li",
-     "text": "Nhiễm trùng niêm mạc mũi não xâm lấn chỉ giới hạn ở những bệnh nhân bị ức chế miễn dịch. Các yếu tố nguy cơ bao gồm:"
+     "text": "Nhiễm nấm Mucorales xâm lấn thể mũi – não chỉ xảy ra ở bệnh nhân bị ức chế miễn dịch. Các yếu tố nguy cơ bao gồm những yếu tố sau.",
+     "compare": "Invasive rhinocerebral mucormycosis is restricted to patients with immunosuppression. Risk factors include the following:"
     },
     {
      "kind": "li",

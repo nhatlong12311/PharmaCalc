@@ -16,7 +16,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Triệu chứng](#phan-2)
 - [Cấy máu](#phan-3)
 - [Chẩn đoán hình ảnh](#phan-4)
-- [Chẩn đoán sốc](#phan-5)
+- [Chẩn đoán](#phan-5)
 - [Hồi sức](#phan-6)
 - [Giải áp đường tiết niệu](#phan-7)
 - [Nguyên tắc chung khi sử dụng kháng sinh](#phan-8)
@@ -142,7 +142,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-5"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/urosepsis/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

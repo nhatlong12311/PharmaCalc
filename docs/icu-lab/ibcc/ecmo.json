@@ -3,13 +3,13 @@
  "date": "2025-12-08",
  "sections": [
   {
-   "title": "Bảng tra nhanh ECMO",
-   "en": "cheat sheet",
-   "anchor": "cheat_sheet",
+   "title": "Bảng tra nhanh CardioHelp và theo dõi hằng ngày",
+   "en": "CardioHelp cheat sheet & daily monitoring",
+   "anchor": "CardioHelp_cheat_sheet_&_daily_monitoring",
    "rows": [
     {
      "kind": "p",
-     "text": "V",
+     "text": "V̇ (lưu lượng máu qua ECMO)",
      "links": [
       [
        "ecmo",
@@ -19,19 +19,22 @@
     },
     {
      "kind": "p",
-     "text": "<2-3 L có thể làm tăng huyết khối"
+     "text": "⁍ <2–3 L/phút có thể gây hình thành huyết khối",
+     "compare": "⁍ <2-3 may clot"
     },
     {
      "kind": "p",
-     "text": "~ 3-6 thường trong VV"
+     "text": "⁍ VV thường khoảng 3–6 L/phút",
+     "compare": "⁍ VV often ~3-6"
     },
     {
      "kind": "p",
-     "text": "~ 4-5 thường trong VA"
+     "text": "⁍ VA thường khoảng 4–5 L/phút",
+     "compare": "⁍ VA often ~4-5"
     },
     {
      "kind": "p",
-     "text": "RPM",
+     "text": "Tốc độ bơm (RPM, số vòng/phút)",
      "links": [
       [
        "ecmo",
@@ -41,72 +44,57 @@
     },
     {
      "kind": "p",
-     "text": "P_ven",
+     "text": "Pven (áp lực đường dẫn máu ra khỏi bệnh nhân) >−100 mmHg",
+     "compare": "P ven >-100",
      "links": [
       [
        "ecmo",
        "pven"
       ]
-     ],
-     "compare": "P ven"
+     ]
     },
     {
      "kind": "p",
-     "text": "Mục tiêu >-100"
+     "text": "⁍ Áp lực thấp cho thấy lượng máu dẫn về bơm không đủ"
     },
     {
      "kind": "p",
-     "text": "<−100: Dẫn lưu máu không đủ",
-     "compare": "⁍ <-100: drainage insuff"
-    },
-    {
-     "kind": "p",
-     "text": "P_art",
+     "text": "Part (áp lực đường trả máu) <300 mmHg",
+     "compare": "P art <300",
      "links": [
       [
        "ecmo",
        "part"
       ]
-     ],
-     "compare": "P art"
+     ]
     },
     {
      "kind": "p",
-     "text": "Mục tiêu <~ 300"
+     "text": "⁍ Áp lực cao cho thấy tắc nghẽn đường trả máu"
     },
     {
      "kind": "p",
-     "text": "P_art cao: Tắc nghẽn đường trả máu",
-     "compare": "⁍ High P art : Return obstruction"
-    },
-    {
-     "kind": "p",
-     "text": "P_int",
+     "text": "Pint (áp lực trước màng trao đổi khí) <~300 mmHg",
+     "compare": "P int <~300",
      "links": [
       [
        "ecmo",
        "pint"
       ]
-     ],
-     "compare": "P int"
+     ]
     },
     {
      "kind": "p",
-     "text": "Mục tiêu <~ 300"
+     "text": "⁍ Pint = Part + △P"
     },
     {
      "kind": "p",
-     "text": "P_int = P_art + ΔP",
-     "compare": "⁍ P int = (P art + △P)"
+     "text": "Tart (nhiệt độ máu đường trả về bệnh nhân)"
     },
     {
      "kind": "p",
-     "text": "T_art",
-     "compare": "T art"
-    },
-    {
-     "kind": "p",
-     "text": "△P",
+     "text": "△P (chênh áp qua màng) <50 mmHg",
+     "compare": "△P <50",
      "links": [
       [
        "ecmo",
@@ -116,53 +104,56 @@
     },
     {
      "kind": "p",
-     "text": "Thường <40-50"
+     "text": "⁍ Thường <40–50 mmHg",
+     "compare": "⁍ Usually <40-50"
     },
     {
      "kind": "p",
-     "text": ">60 gợi ý rối loạn chức năng màng trao đổi khí",
+     "text": "⁍ >60 mmHg gợi ý rối loạn chức năng màng trao đổi khí",
      "compare": "⁍ >60 suggests membr dysfunx"
     },
     {
      "kind": "p",
-     "text": ">100 rất gợi ý tình trạng này",
+     "text": "⁍ >100 mmHg rất gợi ý rối loạn chức năng màng trao đổi khí",
      "compare": "⁍ >100 strongly suggests this"
     },
     {
      "kind": "p",
-     "text": "SvO₂",
+     "text": "SvO₂ khoảng 60–80%",
+     "compare": "S v O 2 ~60-80%",
      "links": [
       [
        "ecmo",
        "svdo"
       ]
-     ],
-     "compare": "S v O 2"
+     ]
     },
     {
      "kind": "p",
-     "text": "VV"
+     "text": "ECMO tĩnh mạch – tĩnh mạch (VV)"
     },
     {
      "kind": "p",
-     "text": "Thường ~ 60-80%"
+     "text": "⁍ Thường khoảng 60–80%",
+     "compare": "⁍ Often ~60-80%"
     },
     {
      "kind": "p",
-     "text": "SvO₂ > (SaO₂ − 10): Tái tuần hoàn",
-     "compare": "⁍ S v O 2 >(S a O 2 -10): Recirc"
+     "text": "⁍ SvO₂ > (SaO₂ − 10) cho thấy có tái tuần hoàn",
+     "compare": "⁍ S v O 2 >(S a O 2 -10): Recirculation"
     },
     {
      "kind": "p",
-     "text": "VA"
+     "text": "ECMO tĩnh mạch – động mạch (VA)"
     },
     {
      "kind": "p",
-     "text": "Thường ~ 65% -80%"
+     "text": "⁍ Thường khoảng 65%–80%",
+     "compare": "⁍ Often ~65%-80%"
     },
     {
      "kind": "p",
-     "text": "SvO₂ >80%: Nghĩ đến hội chứng Bắc–Nam",
+     "text": "⁍ Nếu SvO₂ >80%, nghĩ đến hội chứng Bắc – Nam (North-South)",
      "compare": "⁍ S v O 2 >80%: ?North-South"
     },
     {
@@ -172,20 +163,132 @@
     },
     {
      "kind": "p",
-     "text": "SaO₂ thấp",
+     "text": "⁍ SaO₂ thấp",
      "compare": "⁍ Low S a O 2"
     },
     {
      "kind": "p",
-     "text": "Cung lượng tim thấp"
+     "text": "⁍ Cung lượng tim thấp"
     },
     {
      "kind": "p",
-     "text": "Thiếu máu"
+     "text": "⁍ Thiếu máu"
     },
     {
      "kind": "p",
-     "text": "Nhu cầu trao đổi chất (sốt, run rẩy)"
+     "text": "⁍ Nhu cầu chuyển hóa tăng (sốt, run cơ)"
+    },
+    {
+     "kind": "s",
+     "text": "Các xét nghiệm và thăm dò cơ bản hằng ngày"
+    },
+    {
+     "kind": "li",
+     "text": "Công thức máu toàn bộ (CBC), bao gồm công thức bạch cầu."
+    },
+    {
+     "kind": "li",
+     "text": "Điện giải đồ, magnesi và phosphat (Mg/Phos), xét nghiệm chức năng gan."
+    },
+    {
+     "kind": "li",
+     "text": "Lactat."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm đông máu"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "INR, PTT, fibrinogen, D-dimer."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hoạt tính anti-Xa (ở bệnh nhân dùng heparin)."
+    },
+    {
+     "kind": "li",
+     "text": "Xét nghiệm đánh giá tan máu"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Hemoglobin tự do trong huyết tương hoặc chỉ số tan máu."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "LDH."
+    },
+    {
+     "kind": "li",
+     "text": "Khí máu động mạch (ABG)."
+    },
+    {
+     "kind": "li",
+     "text": "Triglycerid (ít nhất mỗi 48 giờ một lần khi dùng propofol).",
+     "compare": "Triglycerides (at least q-48 hours on propofol)."
+    },
+    {
+     "kind": "li",
+     "text": "X-quang ngực (nếu cần đánh giá bệnh lý phổi hoặc kiểm tra vị trí các thiết bị)."
+    },
+    {
+     "kind": "s",
+     "text": "Các vấn đề cần lưu ý cụ thể"
+    },
+    {
+     "kind": "li",
+     "text": "Đánh giá tình trạng tan máu",
+     "links": [
+      [
+       "ecmo",
+       "hemolysis"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đông máu nội mạch lan tỏa (DIC)",
+     "links": [
+      [
+       "ecmo",
+       "DIC"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Rối loạn chức năng màng trao đổi khí",
+     "links": [
+      [
+       "ecmo",
+       "membrane_lung_dysfunction"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Giảm tiểu cầu do heparin (HIT)",
+     "links": [
+      [
+       "ecmo",
+       "HIT_(heparin_induced_thrombocytopenia)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Bằng chứng nhiễm trùng",
+     "links": [
+      [
+       "ecmo",
+       "approach_to_infection_in_an_ECMO_patient"
+      ]
+     ]
     }
    ]
   },
@@ -294,7 +397,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Sách đỏ (6e) tuyên bố rằng thuốc chống đông máu có thể được giữ trong thời gian dài trong VV-ECMO nếu cần thiết, với tốc độ dòng chảy được duy trì ở mức > 2,5-3 L/phút. (Sách đỏ 6e)"
+     "text": "Theo Red Book (6e), khi cần thiết có thể tạm ngừng chống đông trong thời gian dài khi chạy VV-ECMO nếu duy trì lưu lượng >2,5-3 L/phút. (Red Book 6e)",
+     "compare": "The Red Book (6e) states that anticoagulation can be held for prolonged periods in VV-ECMO if necessary, with a flow rate maintained at >2.5-3 L/min. (Red Book 6e)"
     },
     {
      "kind": "li",
@@ -2328,7 +2432,8 @@
     },
     {
      "kind": "s",
-     "text": "[1] nâng cao P và (P/V̇)"
+     "text": "[1/3] ▵P và tỷ số ▵P/V̇ tăng giúp phát hiện huyết khối ở giai đoạn tiến triển",
+     "compare": "[1/3] elevated ▵P and ( ▵P/V̇) detects advanced clot"
     },
     {
      "kind": "li",
@@ -2363,7 +2468,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "P/V̇ được cho là chỉ số tốt nhất cho sức đề kháng của màng phổi."
+     "text": "Có thể xem ▵P/V̇ là chỉ số tốt nhất để đánh giá sức cản của màng trao đổi khí."
     },
     {
      "kind": "li",
@@ -2382,21 +2487,17 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "P_int tăng trong khi P_art ổn định.",
-     "compare": "Rising P Int with stable P Art ."
-    },
-    {
-     "kind": "li",
-     "depth": 1,
      "text": "Giảm V̇."
     },
     {
      "kind": "s",
-     "text": "[2] tan máu và/hoặc DIC (thảo luận dưới đây)"
+     "text": "[2/3] Tan máu và/hoặc DIC (xem phần xét nghiệm bên dưới)",
+     "compare": "[2/3] hemolysis and/or DIC (discussed below in the section on labs)"
     },
     {
      "kind": "s",
-     "text": "[3] trao đổi khí bị suy giảm"
+     "text": "[3/3] Suy giảm trao đổi khí",
+     "compare": "[3/3] impaired gas exchange"
     },
     {
      "kind": "li",
@@ -2525,7 +2626,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Rising D - dimer."
+     "text": "D-dimer tăng dần (nếu tăng trong ba ngày mà không giải thích được nguyên nhân, đây thường là dấu hiệu báo trước rối loạn chức năng màng trao đổi khí). (24508200)",
+     "compare": "Rising D-dimer (an unexplained rise over three days often heralds membrane lung dysfunction). ( 24508200 )",
+     "pmids": [
+      "24508200"
+     ]
     },
     {
      "kind": "li",
@@ -3558,7 +3663,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giữ heparin trước khi khử canxi (hướng dẫn khuyến cáo ít nhất 30-60 phút)."
+     "text": "Tạm ngừng heparin trước khi rút ống thông ECMO (hướng dẫn khuyến cáo ít nhất 30-60 phút).",
+     "compare": "Hold heparin before decannulation (guidelines recommend at least 30-60 minutes)."
     },
     {
      "kind": "li",
@@ -5366,7 +5472,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giữ nguyên tư thế."
+     "text": "Tạm ngừng ép tim ngoài lồng ngực.",
+     "compare": "Hold compressions."
     },
     {
      "kind": "li",
@@ -5594,12 +5701,9 @@
    "anchor": "determining_optimal_anticoagulation_intensity",
    "rows": [
     {
-     "kind": "p",
-     "text": "Cường độ chống đông có thể được cá nhân hóa dựa trên các yếu tố sau."
-    },
-    {
      "kind": "s",
-     "text": "xuất huyết & thách thức cầm máu?"
+     "text": "[1] Có xuất huyết hoặc khó khăn trong việc cầm máu không?",
+     "compare": "[1] hemorrhage & hemostatic challenges?"
     },
     {
      "kind": "li",
@@ -5611,7 +5715,8 @@
     },
     {
      "kind": "s",
-     "text": "bằng chứng huyết khối bệnh lý?"
+     "text": "[2] Có bằng chứng hình thành huyết khối bệnh lý không?",
+     "compare": "[2] evidence of pathological thrombosis?"
     },
     {
      "kind": "li",
@@ -5631,7 +5736,8 @@
     },
     {
      "kind": "s",
-     "text": "trạng thái chống đông ròng: xem xét tất cả các rối loạn đông máu, bao gồm"
+     "text": "[3] Đánh giá mức độ chống đông tổng thể, có tính đến tất cả các rối loạn đông máu sau đây",
+     "compare": "[3] the net state of anticoagulation: consider all coagulopathies, including"
     },
     {
      "kind": "li",
@@ -5655,7 +5761,8 @@
     },
     {
      "kind": "s",
-     "text": "VV ECMO và VA ECMO"
+     "text": "[4] So sánh ECMO VV và ECMO VA",
+     "compare": "[4] VV versus VA"
     },
     {
      "kind": "li",
@@ -5680,7 +5787,8 @@
     },
     {
      "kind": "s",
-     "text": "tốc độ dòng chảy và thời gian cư trú"
+     "text": "[5] Lưu lượng máu và thời gian máu lưu lại trong hệ thống ECMO",
+     "compare": "[5] flow rate & residence time"
     },
     {
      "kind": "li",
@@ -5712,7 +5820,8 @@
     },
     {
      "kind": "s",
-     "text": "thời gian ECMO & thời gian"
+     "text": "[6] Thời gian chạy ECMO và giai đoạn hiện tại của quá trình hỗ trợ",
+     "compare": "[6] duration of ECMO & timing"
     },
     {
      "kind": "li",
@@ -5791,11 +5900,11 @@
     },
     {
      "kind": "li",
-     "text": "Tích hợp anti-Xa & PTT để theo dõi heparin gtts.",
+     "text": "Nồng độ hemoglobin. ⚡️",
      "links": [
       [
        "ecmo",
-       "hepmonitor"
+       "optimal_hemoglobin"
       ]
      ]
     },
@@ -5810,11 +5919,16 @@
     },
     {
      "kind": "li",
-     "text": "Số lượng tiểu cầu thường giảm xuống <40% bình thường trong vòng vài giờ sau khi bắt đầu ECMO."
+     "text": "Chỉ trong vài giờ sau khi bắt đầu ECMO, số lượng tiểu cầu thường giảm xuống còn <40% mức bình thường.",
+     "compare": "Platelet count often falls to <40% of normal within a few hours of ECMO initiation."
     },
     {
      "kind": "li",
-     "text": "~ 25% bệnh nhân có số lượng tiểu cầu < 50.000. (Sách đỏ 6e)"
+     "text": "Khoảng 25% bệnh nhân có số lượng tiểu cầu <50 000/µL. (Red Book 6e) Ở bệnh nhân chạy ECMO VA, số lượng tiểu cầu thường xuống mức thấp nhất vào khoảng ngày thứ 5. (41384770)",
+     "compare": "~25% of patients experience a platelet count <50,000. (Red Book 6e) Platelet count often nadirs around day 5 among VA ECMO patients. ( 41384770 )",
+     "pmids": [
+      "41384770"
+     ]
     },
     {
      "kind": "li",
@@ -5901,10 +6015,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "> 150 mg/dL nếu xuất huyết hoạt động. (35080509)",
-     "compare": ">150 mg/dL if active hemorrhage is present. ( 35080509 )",
+     "text": ">150 mg/dL khi đang xuất huyết hoặc trước phẫu thuật. (35080509, 41384770)",
+     "compare": ">150 mg/dL in active hemorrhage, or before a surgical procedure. ( 35080509 , 41384770 )",
      "pmids": [
-      "35080509"
+      "35080509",
+      "41384770"
      ]
     },
     {
@@ -5914,6 +6029,14 @@
      "compare": ">200 mg/dL may be targeted in severe hemorrhage, especially in the context of other coagulopathies that are difficult to correct (e.g., thrombocytopenia or antiplatelet agents). ( 38337414 )",
      "pmids": [
       "38337414"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Sau khi bắt đầu chạy ECMO, nồng độ fibrinogen giảm do fibrinogen bị hấp phụ lên bề mặt hệ thống tuần hoàn ngoài cơ thể (hiệu ứng Vroman). (41384770)",
+     "compare": "Fibrinogen levels fall after going on circuit because fibrinogen adsorbs to the circuit (Vroman effect). ( 41384770 )",
+     "pmids": [
+      "41384770"
      ]
     },
     {
@@ -5935,13 +6058,6 @@
     },
     {
      "kind": "li",
-     "text": "Một số nguồn khuyến cáo sử dụng FFP để \"điều chỉnh\" INR tăng cao, nhưng không có bằng chứng nào ủng hộ điều này. (38457000)",
-     "pmids": [
-      "38457000"
-     ]
-    },
-    {
-     "kind": "li",
      "text": "Các thuật toán thông thường để truyền FFP ở những bệnh nhân nặng mà không có ECMO có thể được áp dụng. (38457000)",
      "pmids": [
       "38457000"
@@ -5951,6 +6067,15 @@
      "kind": "li",
      "depth": 1,
      "text": "TEG có thể giúp xác định liệu đông máu enzyme thực sự bị tổn thương hay đã được cân bằng lại."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Một số tài liệu khuyến cáo dùng huyết tương tươi đông lạnh (FFP) để “điều chỉnh” INR tăng, nhưng chưa có bằng chứng ủng hộ cách làm này. (38457000)",
+     "compare": "Some sources recommend using FFP to “correct” an elevated INR, but no evidence supports this. ( 38457000 )",
+     "pmids": [
+      "38457000"
+     ]
     },
     {
      "kind": "li",
@@ -6098,11 +6223,15 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Anti-Xa so với PTT để theo dõi heparin được thảo luận thêm trong phần dưới đây.)",
+     "text": "Xem thêm phần so sánh anti-Xa và PTT trong theo dõi điều trị bằng heparin.",
      "links": [
       [
        "ecmo",
-       "hepmonitor"
+       "ptt"
+      ],
+      [
+       "ecmo",
+       "xa"
       ]
      ]
     },
@@ -6161,29 +6290,33 @@
     {
      "kind": "s",
      "anchor": "xa",
-     "text": "[6/7] mức chống Xa"
+     "text": "[6/7] Hoạt tính anti-Xa",
+     "compare": "[6/7] anti-Xa level"
     },
     {
      "kind": "li",
-     "text": "Nồng độ Anti-Xa trực tiếp đo lường tác dụng của heparin đối với đông máu. Nó chỉ được sử dụng để chuẩn độ heparin không phân đoạn."
+     "text": "Hoạt tính anti-Xa đo trực tiếp tác dụng của heparin lên quá trình đông máu. Xét nghiệm này chỉ được dùng để điều chỉnh liều heparin không phân đoạn."
     },
     {
      "kind": "li",
-     "text": "Nồng độ Anti-Xa không thể hiện cân bằng cầm máu tổng thể của bệnh nhân. (38671589)",
+     "text": "Hoạt tính anti-Xa không phản ánh cân bằng cầm máu tổng thể của bệnh nhân. (38671589)",
+     "compare": "Anti-Xa level does not represent the patient’s overall hemostatic balance. ( 38671589 )",
      "pmids": [
       "38671589"
      ]
     },
     {
      "kind": "li",
-     "text": "Nồng độ anti-Xa có thể là chỉ số tốt nhất về hiệu quả của heparin. Nồng độ anti-Xa dưới điều trị tương quan với huyết khối lâm sàng. (31045921)",
+     "text": "Hoạt tính anti-Xa có thể là chỉ số tốt nhất phản ánh hiệu quả của heparin. Hoạt tính anti-Xa dưới ngưỡng điều trị có tương quan với sự xuất hiện huyết khối trên lâm sàng. (31045921)",
+     "compare": "Anti-Xa level may be the best indicator of heparin efficacy . Subtherapeutic anti-Xa levels correlate with clinical thrombosis . ( 31045921 )",
      "pmids": [
       "31045921"
      ]
     },
     {
      "kind": "li",
-     "text": "Sai thấp chống Xa xảy ra với: (35080509)",
+     "text": "Kết quả hoạt tính anti-Xa có thể thấp giả trong các trường hợp sau. (35080509)",
+     "compare": "Falsely low anti-Xa occurs with: ( 35080509 )",
      "pmids": [
       "35080509"
      ]
@@ -6191,7 +6324,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hemoglobin không có huyết tương > 50 mg/dL.",
+     "text": "Hemoglobin tự do trong huyết tương >50 mg/dL.",
      "compare": "Plasma-free hemoglobin >50 mg/dL. ⚡️",
      "links": [
       [
@@ -6218,11 +6351,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liệu pháp Methylene xanh."
+     "text": "Điều trị bằng xanh methylen.",
+     "compare": "Methylene blue therapy."
     },
     {
      "kind": "li",
-     "text": "Mục tiêu chống Xa cấp:"
+     "text": "Hoạt tính anti-Xa mục tiêu",
+     "compare": "Target anti-Xa level:"
     },
     {
      "kind": "li",
@@ -6258,19 +6393,87 @@
      ]
     },
     {
-     "kind": "s",
-     "anchor": "hepmonitor",
-     "text": "[7/7] Tích hợp anti-Xa & PTT để theo dõi tình trạng kháng đông heparin ở bệnh nhân hỗ trợ cơ học (bao gồm ECMO & Impella)"
-    },
-    {
      "kind": "li",
-     "text": "Thảo luận thêm ở đây:",
+     "text": "(Xem thêm tại đây về cách phối hợp anti-Xa và PTT để theo dõi chống đông bằng heparin ở bệnh nhân được hỗ trợ tuần hoàn cơ học, bao gồm ECMO và Impella.)",
      "links": [
       [
        "heparin",
        "heparinmonitor"
       ]
      ]
+    },
+    {
+     "kind": "s",
+     "anchor": "optimal_hemoglobin",
+     "text": "[7/7] Nồng độ hemoglobin",
+     "compare": "[7/7] hemoglobin level"
+    },
+    {
+     "kind": "s",
+     "text": "Nhận định chung về mục tiêu truyền máu"
+    },
+    {
+     "kind": "li",
+     "text": "Nồng độ hemoglobin >7 g/dL là đủ cho hầu hết bệnh nhân. (38999360)",
+     "compare": "Hemoglobin >7 g/dL is adequate for most patients. ( 38999360 )",
+     "pmids": [
+      "38999360"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Hemoglobin >8 g/dL là mục tiêu hợp lý khi bệnh nhân đang có thiếu máu cục bộ cơ tim.",
+     "compare": "Hemoglobin >8 g/dL is a reasonable target in active myocardial ischemia."
+    },
+    {
+     "kind": "li",
+     "text": "Có thể cân nhắc mục tiêu hemoglobin >9 g/dL khi xuất huyết khó kiểm soát được cho là có liên quan đến rối loạn chức năng tiểu cầu. Lợi ích này mới chỉ có trên lý thuyết và chưa được chứng minh. Bổ sung fibrinogen có nhiều khả năng mang lại hiệu quả hơn.",
+     "compare": "Hemoglobin >9 g/dL might potentially be considered for refractory bleeding felt to relate to platelet dysfunction (theoretical rather than proven benefit; fibrinogen supplementation is more likely to be effective)."
+    },
+    {
+     "kind": "li",
+     "text": "Đôi khi có thể truyền máu để đạt nồng độ hemoglobin 10 g/dL nhằm cải thiện cung cấp oxy (DO₂). Tuy nhiên, tốt nhất nên tránh cách này vì có bằng chứng cho thấy chiến lược truyền máu hạn chế có thể cải thiện kết cục. (28704244)",
+     "compare": "Blood transfusion to target a hemoglobin of 10 g/dL may occasionally be used to improve oxygen delivery (DO2). However, this should ideally be avoided, given evidence that a restrictive transfusion strategy may improve outcomes. ( 28704244 )",
+     "pmids": [
+      "28704244"
+     ]
+    },
+    {
+     "kind": "s",
+     "text": "Nguy cơ và hạn chế của truyền hồng cầu"
+    },
+    {
+     "kind": "li",
+     "text": "Độ nhớt của máu tăng khi nồng độ hemoglobin cao hơn, có thể cản trở dòng máu qua hệ thống ECMO và trong cơ thể."
+    },
+    {
+     "kind": "li",
+     "text": "Tan máu nội mạch có thể tăng khi nồng độ hemoglobin cao hơn, kéo theo các biến chứng như suy thận và tăng đông."
+    },
+    {
+     "kind": "li",
+     "text": "Về đông máu, hematocrit cao hơn làm tăng xu hướng đông máu. Điều này thường bất lợi, nhưng có thể có lợi khi bệnh nhân đang xuất huyết."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ mắc hội chứng suy hô hấp cấp tiến triển (ARDS)."
+    },
+    {
+     "kind": "li",
+     "text": "Nguy cơ quá tải tuần hoàn liên quan đến truyền máu (TACO)."
+    },
+    {
+     "kind": "li",
+     "text": "Hình thành kháng thể đồng loài (có thể đặc biệt đáng lo ngại ở bệnh nhân cần ghép tạng)."
+    },
+    {
+     "kind": "li",
+     "text": "Khả năng cung cấp O₂ của hồng cầu được truyền có thể hạn chế. Chưa rõ truyền máu có thực sự cải thiện việc cung cấp oxy cho mô hay không. (Schmidt 2022)",
+     "compare": "Limited O2 delivery from transfused erythrocytes : It’s unclear whether transfused blood truly improves oxygen delivery to the tissues. (Schmidt 2022)"
+    },
+    {
+     "kind": "li",
+     "text": "Ức chế miễn dịch."
     }
    ]
   },
@@ -6328,12 +6531,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Độ cao của D-dimer không đặc hiệu, nhưng các giá trị tăng rõ rệt có ý nghĩa lớn hơn."
+     "text": "D-dimer tăng là dấu hiệu không đặc hiệu, nhưng mức tăng rất cao có ý nghĩa hơn."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nồng độ D-dimer tăng có thể phản ánh DIC hoặc sự hình thành cục máu đông trong máy bơm hoặc máy tạo oxy (đề xuất bằng cách tăng D-dimer ổn định). (36703184)",
+     "text": "D-dimer tăng có thể phản ánh DIC hoặc sự hình thành huyết khối trong bơm hay bộ trao đổi oxy. D-dimer tăng đều đặn gợi ý có huyết khối trong các bộ phận này. (36703184)",
+     "compare": "Elevated D-dimer may reflect DIC or clot formation in the pump or oxygenator (suggested by steady increases in D-dimer). ( 36703184 )",
      "pmids": [
       "36703184"
      ]
@@ -6349,7 +6553,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu huyết khối màng là nguyên nhân, thay thế màng hoặc toàn bộ mạch. Trong trường hợp không có nguyên nhân thay thế, tăng D-dimer dự đoán nhu cầu trao đổi mạch. (Maybauer 2022)"
+     "text": "Nếu nguyên nhân là huyết khối ở màng trao đổi khí, hãy thay màng hoặc toàn bộ hệ thống ECMO. Khi không tìm thấy nguyên nhân nào khác, D-dimer tăng dần dự báo sẽ cần thay hệ thống ECMO. (Maybauer 2022)",
+     "compare": "If membrane thrombosis is causative, replace the membrane or the entire circuit. If no alternative cause is identified, rising D-dimer predicts the need for circuit exchange. (Maybauer 2022)"
     },
     {
      "kind": "li",
@@ -6476,7 +6681,7 @@
     },
     {
      "kind": "li",
-     "text": "Điều trị có thể được xem xét khi đối mặt với chảy máu dai dẳng hoặc đe dọa tính mạng (dựa trên giả định rằng AVWS có thể góp phần vào tình trạng chống đông máu thực sự). Tuy nhiên, không có bằng chứng chất lượng cao để hỗ trợ điều này. Thật không may, bất kỳ chiến lược để cung cấp vWF sẽ bị hạn chế bởi tiêu thụ vWF liên tục."
+     "text": "Có thể cân nhắc điều trị khi xuất huyết kéo dài hoặc đe dọa tính mạng, dựa trên giả định rằng hội chứng von Willebrand mắc phải (AVWS) có thể góp phần vào tình trạng chống đông tổng thể. Tuy nhiên, chưa có bằng chứng chất lượng cao ủng hộ cách điều trị này. Đáng tiếc là hiệu quả của mọi biện pháp bổ sung vWF đều bị hạn chế vì vWF liên tục bị tiêu thụ."
     },
     {
      "kind": "li",
@@ -6487,7 +6692,7 @@
     },
     {
      "kind": "li",
-     "text": "Cryoprecipitate có thể được sử dụng để hoàn thành mức vWF và VIII. Điều này chưa được nghiên cứu như một liệu pháp đặc hiệu cho AVWD ở bệnh nhân ECMO. Tuy nhiên, về lý thuyết, đây có thể là lý do để ưu tiên tủa lạnh hơn fibrinogen cô đặc khi điều trị giảm fibrinogen máu ở bệnh nhân đang chạy ECMO có xuất huyết."
+     "text": "Tủa lạnh có thể khôi phục nồng độ vWF và yếu tố VIII. Chưa có nghiên cứu đánh giá tủa lạnh như một liệu pháp đặc hiệu cho bệnh von Willebrand mắc phải (AVWD) ở bệnh nhân chạy ECMO. Tuy vậy, về lý thuyết, đây có thể là lý do để ưu tiên tủa lạnh hơn chế phẩm fibrinogen cô đặc khi điều trị giảm fibrinogen máu ở bệnh nhân chạy ECMO đang xuất huyết."
     },
     {
      "kind": "li",
@@ -6499,7 +6704,8 @@
     },
     {
      "kind": "li",
-     "text": "Mức vWF phục hồi nhanh chóng sau khi ngưng ECMO. (Sách đỏ 6e)"
+     "text": "Nồng độ vWF phục hồi nhanh sau khi ngừng ECMO. (Red Book 6e)",
+     "compare": "vWF levels recover quickly after ECMO is discontinued. (Red Book 6e)"
     }
    ]
   },
@@ -6602,7 +6808,7 @@
     },
     {
      "kind": "li",
-     "text": "Vị trí phẫu thuật/thủ thuật khác (ví dụ: sau phẫu thuật tim)."
+     "text": "Các vị trí can thiệp thủ thuật hoặc phẫu thuật khác (ví dụ sau phẫu thuật tim lồng ngực)."
     },
     {
      "kind": "li",
@@ -6610,14 +6816,17 @@
     },
     {
      "kind": "li",
-     "text": "Xuất huyết tiêu hóa (~ 5%). (36703184)",
+     "text": "Xuất huyết tiêu hóa (khoảng 5–8%). (36703184, 41384770)",
+     "compare": "Gastrointestinal bleeding (~5-8%). ( 36703184 ; 41384770 )",
      "pmids": [
-      "36703184"
+      "36703184",
+      "41384770"
      ]
     },
     {
      "kind": "li",
-     "text": "Xuất huyết nội sọ (~ 3%)."
+     "text": "Xuất huyết nội sọ (khoảng 3–5%).",
+     "compare": "Intracranial hemorrhage (~3-5%)."
     },
     {
      "kind": "li",
@@ -6626,6 +6835,10 @@
     {
      "kind": "li",
      "text": "Tràn máu màng phổi."
+    },
+    {
+     "kind": "li",
+     "text": "Chèn ép tim do dịch màng ngoài tim."
     },
     {
      "kind": "s",
@@ -6736,7 +6949,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thuốc cầm máu tại chỗ có thể hữu ích cho chảy máu nông."
+     "text": "Các thuốc hoặc vật liệu cầm máu tại chỗ có thể giúp kiểm soát chảy máu nông."
     },
     {
      "kind": "li",
@@ -6749,7 +6962,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể cần phải tạm thời giữ thuốc chống đông máu cho xuất huyết nặng (ví dụ, xuất huyết nội sọ)."
+     "text": "Có thể cần tạm ngừng thuốc chống đông khi xuất huyết nặng (ví dụ xuất huyết nội sọ).",
+     "compare": "Temporarily holding anticoagulation may be required for severe hemorrhage (e.g., intracranial hemorrhage)."
     },
     {
      "kind": "li",
@@ -6785,7 +6999,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Truyền tiểu cầu cho mục tiêu > 50 b/L."
+     "text": "Truyền tiểu cầu để đạt mục tiêu >50–100 tỷ/L.",
+     "compare": "Platelet transfusion to target >50-100 b/L."
     },
     {
      "kind": "li",
@@ -6800,80 +7015,12 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Desmopressin (DDAVP) có thể là một liệu pháp hợp lý để cải thiện chức năng tiểu cầu và làm giảm hội chứng von Willebrand mắc phải, nhưng không có bằng chứng hỗ trợ việc sử dụng nó."
+     "text": "Desmopressin (DDAVP) có thể là lựa chọn hợp lý để cải thiện chức năng tiểu cầu và giảm mức độ nặng của hội chứng von Willebrand mắc phải, nhưng chưa có bằng chứng ủng hộ việc sử dụng thuốc này."
     },
     {
      "kind": "li",
      "depth": 1,
      "text": "Chảy máu không kiểm soát được, đe dọa tính mạng đã được điều trị thành công bằng thuốc chống tiêu sợi huyết (axit aminocaproic hoặc axit tranexamic). Tuy nhiên, do nguy cơ huyết khối mạch, điều này chỉ nên được sử dụng cho xuất huyết kháng trị. (Schmidt 2022)"
-    }
-   ]
-  },
-  {
-   "title": "Nồng độ hemoglobin tối ưu",
-   "en": "optimal hemoglobin",
-   "anchor": "optimal_hemoglobin",
-   "rows": [
-    {
-     "kind": "s",
-     "text": "Nhận xét chung về các mục tiêu truyền máu"
-    },
-    {
-     "kind": "li",
-     "text": "Hemoglobin > 7 g/dL là đủ cho hầu hết bệnh nhân. (38999360)",
-     "compare": "Hemoglobin >7 g/dL is adequate for most patients. ( 38999360 )",
-     "pmids": [
-      "38999360"
-     ]
-    },
-    {
-     "kind": "li",
-     "text": "Hemoglobin > 8 g/dL là chỉ tiêu hợp lý trong điều trị thiếu máu cơ tim cục bộ.",
-     "compare": "Hemoglobin >8 g/dL is a reasonable target in the setting of active myocardial ischemia."
-    },
-    {
-     "kind": "li",
-     "text": "Truyền máu để nhắm mục tiêu hemoglobin 10 g/dL đôi khi có thể được sử dụng để cải thiện việc cung cấp oxy (DO 2). Tuy nhiên, điều này lý tưởng nên tránh, với bằng chứng cho thấy chiến lược truyền máu hạn chế có thể cải thiện kết quả. (28704244)",
-     "compare": "Blood transfusion to target a hemoglobin of 10 g/dL may occasionally be used to improve oxygen delivery (DO2). However, this should ideally be avoided, given evidence that a restrictive transfusion strategy may improve outcomes. ( 28704244 )",
-     "pmids": [
-      "28704244"
-     ]
-    },
-    {
-     "kind": "s",
-     "text": "nguy cơ và hạn chế liên quan đến truyền hồng cầu"
-    },
-    {
-     "kind": "li",
-     "text": "Độ nhớt: Nồng độ hemoglobin cao hơn làm tăng độ nhớt của máu, có thể làm giảm lưu lượng qua mạch và cơ thể."
-    },
-    {
-     "kind": "li",
-     "text": "Tan máu nội mạch: Nồng độ hemoglobin cao hơn có thể làm tăng tan máu nội mạch, với các biến chứng ở hạ lưu từ quá trình đó (ví dụ, suy thận, tăng đông máu)."
-    },
-    {
-     "kind": "li",
-     "text": "Đông máu: Hematocrit cao hơn sẽ làm tăng xu hướng đông máu (thường không mong muốn, nhưng điều này có thể được mong muốn cho bệnh nhân xuất huyết liên tục)."
-    },
-    {
-     "kind": "li",
-     "text": "Nguy cơ ARDS."
-    },
-    {
-     "kind": "li",
-     "text": "Rủi ro quá tải khối lượng (TACO)."
-    },
-    {
-     "kind": "li",
-     "text": "Miễn dịch đồng loài (có thể đặc biệt có vấn đề đối với những bệnh nhân cần ghép tạng)."
-    },
-    {
-     "kind": "li",
-     "text": "Cung cấp O2 hạn chế từ hồng cầu truyền: Không rõ liệu truyền máu có thực sự cải thiện việc cung cấp oxy cho các mô hay không. (Schmidt 2022)"
-    },
-    {
-     "kind": "li",
-     "text": "Ức chế miễn dịch."
     }
    ]
   },
@@ -7188,21 +7335,32 @@
     },
     {
      "kind": "li",
-     "text": "[2] Huyết khối (kích hoạt tiểu cầu)."
+     "text": "[2] Hemoglobin tự do thúc đẩy tình trạng viêm và tăng xu hướng hình thành huyết khối thông qua việc hoạt hóa các mẫu phân tử liên quan đến tổn thương. Các phân tử này kích hoạt tế bào nội mô, tiểu cầu và dòng thác đông máu.",
+     "compare": "[2] Free hemoglobin promotes an inflammatory prothrombotic state (by activating damage-associated molecular patterns that activate endothelial cells, platelets, and the coagulation cascade)."
     },
     {
      "kind": "li",
-     "text": "[3] Sự suy giảm oxit nitơ làm tăng trương lực mạch máu."
+     "text": "[3] Tan máu kích thích hoạt hóa nội mô và giải phóng tPA, làm tăng tiêu sợi huyết và nguy cơ chảy máu. (41384770)",
+     "compare": "[3] Hemolysis stimulates endothelial activation with tPA release, increasing fibrinolysis and bleeding risk. ( 41384770 )",
+     "pmids": [
+      "41384770"
+     ]
     },
     {
      "kind": "li",
-     "text": "(Nó cũng can thiệp vào xét nghiệm chống Xa đo màu.)",
+     "text": "[4] Sự suy giảm oxit nitric (NO) làm tăng trương lực mạch máu.",
+     "compare": "[4] Nitrogen oxide depletion increases vascular tone."
+    },
+    {
+     "kind": "li",
+     "text": "(Tình trạng này cũng gây nhiễu xét nghiệm anti-Xa bằng phương pháp đo màu.)",
      "links": [
       [
        "ecmo",
        "coagulation_monitoring_&_targets"
       ]
-     ]
+     ],
+     "compare": "(It also interferes with the colorimetric anti-Xa assay. ⚡️ )"
     },
     {
      "kind": "s",
@@ -7996,7 +8154,7 @@
     },
     {
      "kind": "li",
-     "text": "Thuốc chống đông phải được giữ và có khả năng đảo ngược (mặc dù đảo ngược có thể mang nguy cơ cao bị huyết khối màng phổi). Lưu lượng mạch ECMO có thể được tăng lên để giảm nguy cơ huyết khối mạch. Thời gian giữ thuốc chống đông tùy thuộc vào từng bệnh nhân cụ thể. Theo dõi chặt chẽ bằng chứng huyết khối cũng có thể hướng dẫn xử trí (ví dụ, kiểm tra trực quan huyết khối và áp lực mạch). (33814895)",
+     "text": "Phải tạm ngừng thuốc chống đông và có thể cần đảo ngược tác dụng chống đông (mặc dù việc đảo ngược có thể làm tăng đáng kể nguy cơ huyết khối trong bộ trao đổi oxy qua màng). Có thể tăng lưu lượng qua hệ thống ECMO để giảm nguy cơ huyết khối trong hệ thống. Thời gian tạm ngừng chống đông tùy thuộc vào từng bệnh nhân. Theo dõi sát dấu hiệu huyết khối cũng có thể giúp định hướng xử trí (ví dụ quan sát trực tiếp để tìm huyết khối và theo dõi áp lực trong hệ thống). (33814895)",
      "compare": "Anticoagulation must be held and potentially reversed (although reversal may carry high risks of membrane lung thrombosis). ECMO circuit flow may be increased to reduce the risk of circuit thrombosis. How long to hold anticoagulation depends on patient specifics. Close monitoring for evidence of thrombosis may also guide management (e.g., visual inspection for thrombi and circuit pressures). ( 33814895 )",
      "pmids": [
       "33814895"
@@ -8411,7 +8569,11 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "LogP > 2 ✌ gợi ý cô lập hơn."
+     "text": "LogP > 2 ✌️ gợi ý thuốc bị giữ lại nhiều hơn trong hệ thống ECMO. (35593878)",
+     "compare": "LogP > 2 ✌️ suggests more sequestration. ( 35593878 )",
+     "pmids": [
+      "35593878"
+     ]
     },
     {
      "kind": "li",
@@ -8520,7 +8682,8 @@
     },
     {
      "kind": "p",
-     "text": "Hầu hết các loại thuốc thần kinh là lipophilic (vì điều này là cần thiết để thâm nhập vào não). Điều này khiến nhiều thuốc an thần và thuốc giảm đau hấp thụ tương đối mạnh vào mạch ECMO. Tuy nhiên, vì nhiều loại thuốc này được chuẩn độ để có hiệu lực, chúng vẫn có thể được sử dụng hiệu quả - mặc dù có lẽ với liều cao hơn và chú ý hơn đến việc chuẩn độ liều. Hiệu quả chính xác của mạch ECMO đối với nhu cầu về liều an thần và giảm đau không hoàn toàn rõ ràng; nó có thể không có tác dụng to lớn, đặc biệt là vào cuối quá trình chạy ECMO, sau khi mạch đã trở nên hơi bão hòa với thuốc. (36470736)",
+     "text": "Phần lớn các thuốc tác động lên hệ thần kinh đều ưa lipid vì đặc tính này cần thiết để thuốc đi vào não. Do đó, nhiều thuốc an thần và giảm đau bị hấp phụ tương đối mạnh lên bề mặt hệ thống ECMO. Tuy nhiên, nhiều thuốc trong số này được chỉnh liều theo đáp ứng nên vẫn có thể sử dụng hiệu quả, dù có thể cần liều cao hơn và phải theo dõi sát hơn khi chỉnh liều. Chưa rõ chính xác hệ thống ECMO ảnh hưởng đến nhu cầu liều thuốc an thần và giảm đau ở mức nào. Ảnh hưởng có thể không lớn, đặc biệt về cuối đợt hỗ trợ ECMO, khi hệ thống đã bão hòa thuốc một phần. (36470736) Bệnh nhân chạy ECMO có thể hưởng lợi từ chiến lược giảm đau và an thần đa mô thức, nhất là khi phối hợp các thuốc hỗ trợ có đặc tính dược lý thuận lợi.",
+     "compare": "Most neuroactive medications are lipophilic (since this is required to penetrate the brain). This causes many sedatives and analgesics to adsorb relatively strongly to the ECMO circuit. However, because many of these drugs are titrated to effect, they may still be used effectively , albeit perhaps at higher doses and with closer attention to titration. The exact effect of the ECMO circuit on the need for sedative and analgesic doses is not entirely clear; it may not have a tremendous effect (especially toward the end of the ECMO run, after the circuit has become somewhat saturated with medication). ( 36470736 ) ECMO patients may benefit from a multimodal analgosedation strategy (especially utilizing adjunctive agents with favorable pharmacology).",
      "pmids": [
       "36470736"
      ]
@@ -8561,7 +8724,13 @@
     },
     {
      "kind": "li",
-     "text": "Acetaminophen"
+     "text": "Acetaminophen 🟢 ↗️",
+     "links": [
+      [
+       "pain",
+       "acetaminophen"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -8570,21 +8739,56 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Hydromorphone"
+     "text": "Hydromorphone 🟢 ↗️",
+     "links": [
+      [
+       "pain",
+       "hydromorphone"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Morphine"
+     "text": "Morphine 🟢 ↗️",
+     "links": [
+      [
+       "pain",
+       "morphine"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Fentanyl"
+     "text": "Fentanyl 🔴 ↗️",
+     "links": [
+      [
+       "pain",
+       "fentanyl"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Propofol"
+     "depth": 1,
+     "text": "Oxycodone 🟢 ↗️",
+     "links": [
+      [
+       "pain",
+       "oxycodone"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Propofol 🔴 ↗️",
+     "links": [
+      [
+       "sz",
+       "propofol"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -8593,16 +8797,34 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Dexmedetomidine"
+     "text": "Dexmedetomidine 🔴 ↗️",
+     "links": [
+      [
+       "pain",
+       "dexmedetomidine"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Guanfacine"
+     "text": "Guanfacine 🟡 ↗️",
+     "links": [
+      [
+       "pain",
+       "guanfacine"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Ketamine"
+     "text": "Ketamine 🟡 ↗️",
+     "links": [
+      [
+       "sz",
+       "ketamine"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -8611,12 +8833,36 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lorazepam"
+     "text": "Lorazepam 🟡 ↗️",
+     "links": [
+      [
+       "pain",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "↗",
+       "https://emcrit.org/ibcc/pain/#lorazepam"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Midazolam"
+     "text": "Midazolam 🔴 ↗️",
+     "links": [
+      [
+       "pain",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "↗",
+       "https://emcrit.org/ibcc/pain/#midazolam"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -8625,38 +8871,69 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Quetiapine:"
+     "text": "Quetiapine 🟡 ↗️",
+     "links": [
+      [
+       "delirium",
+       "quetiapine"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Droperidol"
+     "text": "Olanzapine 🔴 ↗️",
+     "links": [
+      [
+       "delirium",
+       "commonly_used_IV_antipsychotics_(haloperidol,_droperidol,_olanzapine)"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Olanzapine"
+     "text": "Haloperidol 🔴 ↗️",
+     "links": [
+      [
+       "delirium",
+       "commonly_used_IV_antipsychotics_(haloperidol,_droperidol,_olanzapine)"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "depth": 1,
-     "text": "Haloperidol"
+     "text": "Phenobarbital 🟢 ↗️ (có thể định lượng nồng độ thuốc)",
+     "links": [
+      [
+       "sz",
+       "phenobarbital"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Phenobarbital Phen (có thể kiểm tra mức độ)"
+     "text": "Acid valproic 🟡 ↗️ (có thể định lượng nồng độ thuốc)",
+     "links": [
+      [
+       "sz",
+       "valproic_acid"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Valproic acid Val (có thể kiểm tra mức độ)"
-    },
-    {
-     "kind": "li",
-     "text": "Methocarbamol"
+     "text": "Methocarbamol 🟢 ↗️",
+     "links": [
+      [
+       "pain",
+       "methocarbamol"
+      ]
+     ]
     },
     {
      "kind": "s",
-     "text": "acetaminophen",
+     "text": "Acetaminophen 🟢 ↗️",
      "links": [
       [
        "pain",
@@ -8678,7 +8955,14 @@
     },
     {
      "kind": "li",
-     "text": "Hydromorphone Hydro (LogP 0,9; Liên kết protein 10%): (Taha 2024)"
+     "text": "🏆 Hydromorphone 🟢 ↗️ (LogP 0.9, gắn protein 10%) (Taha 2024)",
+     "compare": "🏆 Hydromorphone 🟢 ↗️ (LogP 0.9; 10% protein binding): (Taha 2024)",
+     "links": [
+      [
+       "pain",
+       "hydromorphone"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -8688,7 +8972,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Sự di cư nên thấp."
+     "text": "Dự kiến tỷ lệ thuốc bị giữ lại trong hệ thống thấp (<25%).",
+     "compare": "Sequestration should be low (<25%)."
     },
     {
      "kind": "li",
@@ -8700,7 +8985,14 @@
     },
     {
      "kind": "li",
-     "text": "Morphine Mor (LogP 0,9; 30-40% liên kết protein):"
+     "text": "Morphine 🟢 ↗️ (LogP 0.9, gắn protein 30–40%)",
+     "compare": "Morphine 🟢 ↗️ (LogP 0.9; 30-40% protein binding):",
+     "links": [
+      [
+       "pain",
+       "morphine"
+      ]
+     ]
     },
     {
      "kind": "li",
@@ -8717,20 +9009,61 @@
     },
     {
      "kind": "li",
-     "text": "Fentanyl (LogP 4.1; 80-85% liên kết protein)"
+     "text": "Fentanyl 🔴 ↗️ (LogP 4.1, gắn protein 80–85%)",
+     "compare": "Fentanyl 🔴 ↗️ (LogP 4.1; 80-85% protein binding)",
+     "links": [
+      [
+       "pain",
+       "fentanyl"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể hữu ích cho giảm đau rất ngắn (ví dụ, cho các thủ tục). Đây là loại thuốc phiện được sử dụng phổ biến nhất trong cả ba loại opioid được sử dụng phổ biến. (Taha 2024)"
-    },
-    {
-     "kind": "s",
-     "text": "propofol"
+     "text": "Có thể hữu ích khi cần giảm đau trong thời gian rất ngắn, chẳng hạn khi làm thủ thuật."
     },
     {
      "kind": "li",
-     "text": "Dược động học:"
+     "depth": 1,
+     "text": "Thuốc bị giữ lại nhiều trong hệ thống ECMO. (Taha 2024)",
+     "compare": "Highly sequestered. (Taha 2024)"
+    },
+    {
+     "kind": "li",
+     "text": "Oxycodone 🟢 ↗️ (LogP 0.7, gắn protein 45%).",
+     "compare": "Oxycodone 🟢 ↗️ (LogP 0.7; protein binding 45%).",
+     "links": [
+      [
+       "pain",
+       "oxycodone"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Ít khả năng thuốc bị giữ lại trong hệ thống ECMO."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể hữu ích khi chức năng thận suy giảm (chống chỉ định hydromorphone nếu mức lọc cầu thận GFR <<30 mL/phút).",
+     "compare": "May be useful in renal dysfunction (hydromorphone contraindicated if GFR <<30 ml/min)."
+    },
+    {
+     "kind": "s",
+     "text": "Propofol 🔴 ↗️",
+     "links": [
+      [
+       "sz",
+       "propofol"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Đặc điểm dược động học cho thấy thuốc bị giữ lại nhiều trong hệ thống ECMO"
     },
     {
      "kind": "li",
@@ -8759,7 +9092,7 @@
     },
     {
      "kind": "li",
-     "text": "Truyền Dexmedetomidine:",
+     "text": "Truyền dexmedetomidine 🔴 ↗️",
      "links": [
       [
        "pain",
@@ -8775,14 +9108,29 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mạch sẽ hấp thụ đáng kể dexmedetomidine (30-90% mất trong 24 giờ). (36470736) Liều cao hơn có thể được yêu cầu, đặc biệt là nếu mạch thay đổi. (Sách đỏ 6e)",
+     "text": "Hệ thống ECMO hấp phụ một lượng lớn dexmedetomidine (mất 30–90% lượng thuốc trong 24 giờ). (36470736)",
+     "compare": "The circuit will substantially adsorb dexmedetomidine (30-90% loss in 24 hours). ( 36470736 )",
      "pmids": [
       "36470736"
      ]
     },
     {
      "kind": "li",
-     "text": "guanfacine đường ruột:",
+     "depth": 1,
+     "text": "Liều tối đa được khuyến cáo vẫn là 1.5 mcg/kg/giờ do nguy cơ nhịp tim chậm và hạ huyết áp. (35593878)",
+     "compare": "Max dose of 1.5 mcg/kg/hr still recommended due to risk of bradycardia and hypotension. ( 35593878 )",
+     "pmids": [
+      "35593878"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể sử dụng thuốc này, nhưng hiệu quả có thể hạn chế."
+    },
+    {
+     "kind": "li",
+     "text": "🏆 Guanfacine đường tiêu hóa 🟡 ↗️",
      "links": [
       [
        "pain",
@@ -8804,21 +9152,71 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Guanfacine có khả năng bị cô lập trong mạch ECMO, nhưng liều cao có thể được thử nghiệm."
+     "text": "Guanfacine có khả năng bị giữ lại trong hệ thống ECMO, nhưng có thể sử dụng liều cao."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Guanfacine có thể giúp duy trì huyết động ổn định hơn so với dexmedetomidine."
     },
     {
      "kind": "s",
-     "text": "ketamine"
+     "text": "Ketamine 🟡 ↗️",
+     "links": [
+      [
+       "sz",
+       "ketamine"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Dược động học: Log P ~ 3; ~ 35-47% liên kết protein."
+     "text": "Dược động học"
     },
     {
      "kind": "li",
+     "depth": 1,
+     "text": "Về dược động học, LogP khoảng 2.2 và tỷ lệ gắn protein khoảng 35–54%. (35593878)",
+     "compare": "Pharmacokinetics: Log P ~2.2; ~35-54% protein binding. ( 35593878 )",
+     "pmids": [
+      "35593878"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
      "text": "Sự di căn có thể ở mức độ trung bình. (36470736) Tuy nhiên, nhiều nghiên cứu mô tả việc sử dụng ketamine thành công ở bệnh nhân ECMO.",
      "pmids": [
       "36470736"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "🏆 Truyền ketamine ở liều giảm đau có thể giúp hạn chế nhu cầu dùng opioid."
+    },
+    {
+     "kind": "li",
+     "text": "🏆 Ketamine ở liều an thần"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể bắt đầu ở mức 0.5 mg/kg/giờ. (35593878) Phối hợp với thuốc chủ vận alpha-2, propofol và/hoặc benzodiazepin có thể giúp tránh trạng thái phân ly không hoàn toàn.",
+     "compare": "Can be started at 0.5 mg/kg/hour. ( 35593878 ) Co-administration with alpha-2 agonists, propofol, and/or benzodiazepines may avoid partial dissociation.",
+     "pmids": [
+      "35593878"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể chỉnh liều ketamine theo đáp ứng thực tế bằng cách dùng lần lượt các liều 50 mg. Sau khi xác định được liều nạp có hiệu quả, có thể ước tính lượng thuốc truyền mỗi giờ bằng khoảng 0.4 lần liều nạp. Ví dụ, nếu tiêm bolus tĩnh mạch 100 mg ketamine đạt được trạng thái phân ly, dự kiến truyền 40 mg/giờ sẽ có hiệu quả. (Xem tại đây cách tính để chuyển từ liều nạp tĩnh mạch sang truyền duy trì liên tục.)",
+     "compare": "Empiric ketamine titration may be used by giving sequential 50 mg doses of ketamine. After determining the effective loading dose of ketamine, the infusion rate may be estimated as ~0.4 times the loading dose (e.g., if a 100 mg IV bolus of ketamine achieved dissociation, then an infusion of 40 mg/hour would be expected to be effective). (Mathematical conversion of an IV loading dose to a continuous maintenance infusion is discussed here .)",
+     "links": [
+      [
+       "pharmacokinetics",
+       "conversion_between_loading_bolus_and_continuous_infusion_rate"
+      ]
      ]
     },
     {
@@ -8827,17 +9225,64 @@
     },
     {
      "kind": "li",
-     "text": "Dược động học:"
+     "text": "🏆 Lorazepam 🟡 ↗️ LogP 2.2–2.4, gắn protein 85%.",
+     "compare": "🏆 Lorazepam : 🟡 ↗️ LogP 2.2-2.4; 85% protein binding.",
+     "links": [
+      [
+       "pain",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "↗",
+       "https://emcrit.org/ibcc/pain/#lorazepam"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Lorazepam: Lo LogP 2.2; 85% liên kết protein."
+     "text": "Thuốc bị giữ lại trong hệ thống ở mức vừa phải (60%). (35593878)",
+     "compare": "Moderately sequestered (60%). ( 35593878 )",
+     "pmids": [
+      "35593878"
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Midazolam: LogP 3.9; 97% liên kết protein. Mất mạch có thể lên tới 50% trong một giờ và ~ 85% trong một giờ. (36470736)",
+     "text": "Cần cảnh giác với độc tính của propylene glycol."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Có thể chọn đường uống vì sinh khả dụng đường uống khoảng 90%. Dùng dạng viên nén giúp tránh phơi nhiễm với propylene glycol.",
+     "compare": "Oral bioavailability is ~90% , so this is an option (use of tablet formulation avoids propylene glycol exposure)."
+    },
+    {
+     "kind": "li",
+     "text": "Midazolam 🔴 ↗️ LogP 3.9, gắn protein 97%.",
+     "compare": "Midazolam : 🔴 ↗️ LogP 3.9; 97% protein binding.",
+     "links": [
+      [
+       "pain",
+       ""
+      ]
+     ],
+     "resources": [
+      [
+       "↗",
+       "https://emcrit.org/ibcc/pain/#midazolam"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Lượng thuốc bị mất trong hệ thống ECMO có thể lên đến 50% trong một giờ và khoảng 85% trong khoảng thời gian một giờ. (36470736)",
+     "caution": "Nguồn ghi hai tỷ lệ thất thoát midazolam khác nhau cho cùng khoảng thời gian một giờ. Không suy ra tốc độ thất thoát hoặc liều bù từ các tỷ lệ này.",
+     "compare": "Circuit loss may be up to 50% in one hour, and ~85% over one hour. ( 36470736 )",
      "pmids": [
       "36470736"
      ]
@@ -8845,19 +9290,62 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Diazepam: LogP 2,8; 98% liên kết protein."
+     "text": "Có thể hữu ích để an thần khi làm thủ thuật."
     },
     {
      "kind": "li",
-     "text": "Thời gian tác dụng của benzodiazepine sẽ ngắn hơn vì thuốc bị hệ thống ECMO loại bỏ."
+     "text": "Clonazepam 🟡 LogP 2.2–2.4, gắn protein 85%.",
+     "compare": "Clonazepam : 🟡 LogP 2.2-2.4; 85% protein binding."
     },
     {
      "kind": "li",
-     "text": "Midazolam có thể hữu ích cho việc an thần theo thủ thuật."
+     "depth": 1,
+     "text": "Thuốc có lẽ bị giữ lại trong hệ thống ở mức vừa phải, nhưng hiện chưa có dữ liệu."
     },
     {
      "kind": "li",
-     "text": "Benzodiazepine thường không được ưa thích trong ICU do tăng nguy cơ mê sảng ICU."
+     "depth": 1,
+     "text": "Có thể cần dùng liều cao hơn đôi chút. (35593878)",
+     "compare": "Slightly higher doses may be required. ( 35593878 )",
+     "pmids": [
+      "35593878"
+     ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Theo Crow và cộng sự, clonazepam 3 mg uống hai lần mỗi ngày (PO BID) tương đương khoảng 1 mg lorazepam mỗi giờ. (35593878) Khác biệt chính là clonazepam có thời gian bán thải dài hơn (30–40 giờ so với khoảng 12 giờ của lorazepam). Tuy nhiên, clonazepam có một số bất lợi, gồm tương tác qua CYP3A4, chịu ảnh hưởng của rối loạn chức năng gan nhiều hơn, mất nhiều thời gian hơn để đạt trạng thái ổn định và thải trừ chậm hơn nếu an thần quá mức. Nhìn chung, cách đơn giản hơn có thể là dùng tổng liều lorazepam tương đương và chia thành nhiều lần hơn, chẳng hạn mỗi 4–6 giờ.",
+     "compare": "Crow et al. suggest 3 mg PO BID clonazepam as roughly equivalent to lorazepam 1 mg/hr. ( 35593878 ) The primary difference between clonazepam and lorazepam is that clonazepam has a longer half-life (30-40 hours, compared with ~12 hours for lorazepam). However, clonazepam has several disadvantages (CYP3A4 interactions, greater sensitivity to hepatic dysfunction, slower time to steady-state, slower clearance if there is sedative overshoot). Overall, it may be easier just to give an equivalent amount of lorazepam with more frequent dosing intervals (e.g., q4-6 hours).",
+     "pmids": [
+      "35593878"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "(Diazepam có LogP 2.8 và tỷ lệ gắn protein 98%. Không khuyến cáo dùng vì thời gian bán thải dài và thuốc bị giữ lại nhiều trong hệ thống ECMO.)",
+     "compare": "(Diazepam: LogP 2.8; 98% protein binding. Not recommended because of its long half-life and high sequestration.)"
+    },
+    {
+     "kind": "li",
+     "text": "(Dưới đây là một số benzodiazepin khác. Không thuốc nào có đặc tính dược lý vượt trội rõ rệt so với lorazepam.)"
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Alprazolam 🟡 LogP 2.1, gắn protein 80%.",
+     "compare": "Alprazolam: 🟡 LogP 2.1, 80% protein binding."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Clobazam 🟡 LogP 2.1, gắn protein 85%.",
+     "compare": "Clobazam: 🟡 LogP 2.1, 85% protein binding."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Oxazepam 🟡 LogP 2.2, gắn protein 97%.",
+     "compare": "Oxazepam: 🟡 LogP 2.2, 97% protein binding."
     },
     {
      "kind": "s",
@@ -8865,49 +9353,84 @@
     },
     {
      "kind": "li",
-     "text": "Dược động học:"
+     "text": "Quetiapine 🟡 ↗️ LogP 2.8, gắn protein 80%.",
+     "compare": "Quetiapine : 🟡 ↗️ LogP 2.8; 80% protein binding;",
+     "links": [
+      [
+       "delirium",
+       "quetiapine"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Quetiapine: Que LogP 2,8; 80% liên kết protein."
+     "text": "Thuốc có khả năng bị giữ lại trong hệ thống ở mức vừa phải. (35593878)",
+     "compare": "Likely moderate sequestration. ( 35593878 )",
+     "pmids": [
+      "35593878"
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Droperidol 🔴 ↗️ LogP 3.5, gắn protein 85%.",
+     "compare": "Droperidol: 🔴 ↗️ LogP 3.5; 85% protein binding.",
+     "links": [
+      [
+       "delirium",
+       "commonly_used_IV_antipsychotics_(haloperidol,_droperidol,_olanzapine)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Olanzapine 🔴 ↗️ LogP 4, gắn protein 93%.",
+     "compare": "Olanzapine: 🔴 ↗️ LogP 4; 93% protein binding.",
+     "links": [
+      [
+       "delirium",
+       "commonly_used_IV_antipsychotics_(haloperidol,_droperidol,_olanzapine)"
+      ]
+     ]
+    },
+    {
+     "kind": "li",
+     "text": "Haloperidol 🔴 ↗️ LogP 4.3, gắn protein 90%.",
+     "compare": "Haloperidol: 🔴 ↗️ LogP 4.3; 90% protein binding.",
+     "links": [
+      [
+       "delirium",
+       "commonly_used_IV_antipsychotics_(haloperidol,_droperidol,_olanzapine)"
+      ]
+     ]
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Droperidol: LogP 3,5; 85% liên kết protein."
+     "text": "Có thể dùng haloperidol đường tĩnh mạch trong các tình huống cấp cứu do rối loạn hành vi. Tuy nhiên, khi dùng kéo dài các thuốc chống loạn thần không điển hình để hỗ trợ điều trị, có vẻ khó đạt được các mục tiêu dược động học."
     },
     {
      "kind": "li",
-     "depth": 1,
-     "text": "Olanzapine: LogP 4; 93% liên kết protein."
-    },
-    {
-     "kind": "li",
-     "depth": 1,
-     "text": "Haloperidol: LogP 4.3; 90% liên kết protein."
-    },
-    {
-     "kind": "li",
-     "depth": 1,
      "text": "Chlorpromazine: LogP 5.4; > 90% liên kết protein."
     },
     {
      "kind": "li",
-     "depth": 1,
      "text": "Lurasidone: LogP 5,6; 99% liên kết protein."
     },
     {
-     "kind": "li",
-     "text": "Nhìn chung, thuốc chống loạn thần có khả năng bị cô lập đáng kể bởi mạch ECMO. Haloperidol IV có thể được sử dụng cho các trường hợp khẩn cấp về hành vi. Tuy nhiên, việc sử dụng liên tục các thuốc chống loạn thần không điển hình bổ trợ dường như không đạt được các mục tiêu dược động học."
-    },
-    {
      "kind": "s",
-     "text": "phenobarbital"
+     "text": "Phenobarbital 🟢 ↗️",
+     "links": [
+      [
+       "sz",
+       "phenobarbital"
+      ]
+     ]
     },
     {
      "kind": "li",
-     "text": "Dược động học: Pharma LogP 1,5; 50% liên kết protein."
+     "text": "Về dược động học, LogP là 1.5 và tỷ lệ gắn protein là 50%.",
+     "compare": "Pharmacokinetics: LogP 1.5; 50% protein binding."
     },
     {
      "kind": "li",
@@ -8929,7 +9452,7 @@
     },
     {
      "kind": "s",
-     "text": "axit valproic",
+     "text": "Acid valproic 🟡 ↗️",
      "links": [
       [
        "sz",
@@ -8939,7 +9462,8 @@
     },
     {
      "kind": "li",
-     "text": "Dược động học: LogP 2,8; Liên kết protein 90-95%."
+     "text": "Về dược động học, LogP là 2.8 và tỷ lệ gắn protein là 90–95%.",
+     "compare": "Pharmacokinetics: LogP 2.8; 90-95% protein binding."
     },
     {
      "kind": "li",
@@ -8959,7 +9483,14 @@
     },
     {
      "kind": "li",
-     "text": "Methocarbamol: Met LogP 0f 0,6; Liên kết protein 50%."
+     "text": "Methocarbamol 🟢 ↗️ LogP 0.6, gắn protein 50%.",
+     "compare": "Methocarbamol: 🟢 ↗️ LogP 0f 0.6; Protein binding of 50%.",
+     "links": [
+      [
+       "pain",
+       "methocarbamol"
+      ]
+     ]
     },
     {
      "kind": "s",
@@ -10216,6 +10747,19 @@
    ]
   },
   {
+   "text": "35593878 Crow J, Lindsley J, Cho SM, Wang J, Lantry JH 3rd, Kim BS, Tahsili-Fahadan P. Analgosedation in Critically Ill Adults Receiving Extracorporeal Membrane Oxygenation Support. ASAIO J. 2022 Dec 1;68(12):1419-1427. doi: 10.1097/MAT.0000000000001758 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35593878/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MAT.0000000000001758"
+    ]
+   ]
+  },
+  {
    "text": "35689697 Levy JH, Staudinger T, Steiner ME. How to manage anticoagulation during extracorporeal membrane oxygenation. Intensive Care Med. 2022 Aug;48(8):1076-1079. doi: 10.1007/s00134-022-06723-z [PubMed]",
    "links": [
     [
@@ -10671,6 +11215,19 @@
    ]
   },
   {
+   "text": "41384770 Saura O, Levy D, Schmidt M. Anticoagulation and hemostasis in the extracorporeal membrane oxygenation patient. Curr Opin Anaesthesiol. 2026 Feb 1;39(1):39-45. doi: 10.1097/ACO.0000000000001603 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/41384770/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/ACO.0000000000001603"
+    ]
+   ]
+  },
+  {
    "text": "42087610 Supady A. Improving outcomes of patients with venovenous extracorporeal membrane oxygenation. Perfusion. 2026 May;41(1_suppl):83S-94S. doi: 10.1177/02676591261424665 [PubMed]",
    "links": [
     [
@@ -10680,6 +11237,19 @@
     [
      "DOI",
      "https://doi.org/10.1177/02676591261424665"
+    ]
+   ]
+  },
+  {
+   "text": "43063236 Giani M, Frazzei M, Martucci G, Buchtele N. Anticoagulation strategies for extracorporeal membrane oxygenation: agents, intensity, and monitoring. Curr Opin Anaesthesiol. 2026 Dec 2. doi: 10.1097/ACO.0000000000001727 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/43063236/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/ACO.0000000000001727"
     ]
    ]
   },
@@ -10781,6 +11351,15 @@
    ]
   },
   {
+   "text": "PMID 24508200",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/24508200/"
+    ]
+   ]
+  },
+  {
    "text": "academic.oup.com · 8671584",
    "links": [
     [
@@ -10853,6 +11432,15 @@
    ]
   },
   {
+   "text": "PMID 28704244",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/28704244/"
+    ]
+   ]
+  },
+  {
    "text": "PMID 15982339",
    "links": [
     [
@@ -10867,15 +11455,6 @@
     [
      "PubMed",
      "https://pubmed.ncbi.nlm.nih.gov/32232501/"
-    ]
-   ]
-  },
-  {
-   "text": "PMID 28704244",
-   "links": [
-    [
-     "PubMed",
-     "https://pubmed.ncbi.nlm.nih.gov/28704244/"
     ]
    ]
   },
@@ -11077,5 +11656,17 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "heparin",
+   "UFH_(unfractionated_heparin)",
+   "Heparin không phân đoạn (UFH)"
+  ],
+  [
+   "heparin",
+   "heparin_resistance",
+   "Kháng heparin"
+  ]
  ]
 }

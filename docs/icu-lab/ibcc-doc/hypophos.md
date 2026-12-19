@@ -19,6 +19,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Điều trị](#phan-5)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Sinh lý thận và các đoạn của nephron](nephron.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Triệu chứng

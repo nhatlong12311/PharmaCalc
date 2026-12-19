@@ -303,7 +303,7 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
   - \[1\] Suy thận:
     - Enoxaparin điều trị chống chỉ định cho GFR &lt; 30 ml/phút.<br>**Đối chiếu tiếng Anh** · Therapeutic enoxaparin is contraindicated for GFR &lt;30 ml/min.
     - Enoxaparin dự phòng chống chỉ định cho GFR &lt;20 ml/phút.<br>**Đối chiếu tiếng Anh** · Prophylactic enoxaparin is contraindicated for GFR &lt;20 ml/min.
-  - \[2\] Cần nhanh chóng dừng/giữ thuốc chống đông:
+  - \[2\] Cần nhanh chóng ngừng hẳn hoặc tạm ngừng điều trị chống đông<br>**Đối chiếu tiếng Anh** · \[2\] Need to rapidly stop/hold anticoagulation :
     - Nguy cơ chảy máu cao.
     - Bệnh nhân đang chờ làm thủ thuật.
   - \[3\] Kháng heparin:
@@ -354,7 +354,7 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
 - Hạt và bu lông:
   - Cách thực hiện khá đơn giản (khác với khi tiêm heparin dưới da \[SQ\], ở đây không cần phân biệt hoạt tính anti-Xa đỉnh và đáy).
   - Bắt đầu truyền heparin không phân đoạn ở mức 6 đơn vị/kg/giờ mà không cần bolus (đây là một phần ba liều lượng điển hình cho truyền heparin điều trị).<br>**Đối chiếu tiếng Anh** · Start an infusion of unfractionated heparin at 6 units/kg/hour without a bolus (this is one-third the typical dosing for a therapeutic heparin infusion).
-  - Kiểm tra mức chống Xa:
+  - Kiểm tra hoạt tính anti-Xa:<br>**Đối chiếu tiếng Anh** · Check an anti-Xa level:
     - 8 giờ sau khi điều chỉnh tỷ lệ heparin (bao gồm 8 giờ sau khi bắt đầu truyền).
     - Hàng ngày vào buổi sáng.
   - Điều chỉnh truyền dịch để nhắm mục tiêu mức anit-Xa 0,15-0,20. (15186625)<br>[PMID 15186625](https://pubmed.ncbi.nlm.nih.gov/15186625/)
@@ -369,10 +369,10 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
   - Đây là một xét nghiệm đặc hiệu về hoạt tính heparin. Hầu hết các xét nghiệm kháng Xa chỉ phụ thuộc vào nồng độ heparin và nồng độ antithrombin-III. Nồng độ Anti-Xa không thể hiện chính xác tình trạng cầm máu chung của bệnh nhân. (38671589)<br>[PMID 38671589](https://pubmed.ncbi.nlm.nih.gov/38671589/)
   - Nồng độ anti-Xa có thể là chỉ số tốt nhất về hiệu quả của heparin. Nồng độ anti-Xa dưới điều trị tương quan với huyết khối lâm sàng. (31045921)<br>[PMID 31045921](https://pubmed.ncbi.nlm.nih.gov/31045921/)
 - Ưu điểm của việc sử dụng nồng độ anti-Xa:
-  - \[1\] Nồng độ chống Xa có thể cung cấp một phép đo chính xác hơn về tác dụng sinh lý của heparin.
+  - \[1\] Hoạt tính anti-Xa có thể cung cấp một phép đo chính xác hơn về tác dụng sinh lý của heparin.<br>**Đối chiếu tiếng Anh** · \[1\] Anti-Xa levels may provide a more accurate measurement of the physiologic effect of heparin .
   - \[2\] Nồng độ Anti-Xa có xu hướng ổn định hơn theo thời gian, dẫn đến điều chỉnh liều ít hơn.
   - \[3\] Nồng độ anti-Xa không bị ảnh hưởng bởi thuốc chống đông lupus (có thể gây ra giá trị PTT tăng bất thường).
-  - \[4\] Bệnh nhân bị viêm cấp tính hoặc mang thai có thể có nồng độ yếu tố VIII tăng cao, có xu hướng làm giảm PTT. Theo dõi chống Xa có thể được ưu tiên trong tình huống này.
+  - \[4\] Bệnh nhân bị viêm cấp tính hoặc mang thai có thể có nồng độ yếu tố VIII tăng cao, có xu hướng làm giảm PTT. Theo dõi anti-Xa có thể được ưu tiên trong tình huống này.<br>**Đối chiếu tiếng Anh** · \[4\] Patients with acute inflammation or pregnancy may have elevated factor VIII levels, which may tend to decrease the PTT. Anti-Xa monitoring may be preferred in this situation.
 - Nguyên nhân của anti-Xa thấp giả: (35080509)<br>[PMID 35080509](https://pubmed.ncbi.nlm.nih.gov/35080509/)
   - Tan máu (huyết sắc tố không có huyết tương &gt; 50 mg/dL).<br>**Đối chiếu tiếng Anh** · Hemolysis (plasma-free hemoglobin &gt;50 mg/dL).
   - Triglyceride &gt; 400 mg/dL. (36703184)<br>**Đối chiếu tiếng Anh** · Triglycerides &gt;400 mg/dL. ( 36703184 )<br>[PMID 36703184](https://pubmed.ncbi.nlm.nih.gov/36703184/)
@@ -410,14 +410,14 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
 
 - Ý nghĩa lâm sàng: Nồng độ PTT tăng cao thường tương quan với tăng nguy cơ chảy máu lâm sàng.
 - Nguyên nhân tiềm ẩn:
-  - Mức chống Xa thấp giả:
+  - Hoạt tính anti-Xa thấp giả:<br>**Đối chiếu tiếng Anh** · Falsely low anti-Xa levels :
     - \[1\] Tan máu.
     - \[2\] Tăng bilirubin máu.
     - \[3\] Tăng triglyceride máu.
   - Nguyên nhân gây PTT kéo dài:
     - \[1\] Nồng độ fibrinogen thấp (ví dụ: &lt;100 mg/dL).<br>**Đối chiếu tiếng Anh** · \[1\] Low fibrinogen level (e.g., &lt;100 mg/dL).
-    - \[2\] DIC. Nồng độ PTT tăng không tương xứng có liên quan đến giảm tiểu cầu đồng thời và INR &gt; \~ 1,5. (37954899, 36167522)<br>[PMID 37954899](https://pubmed.ncbi.nlm.nih.gov/37954899/) · [PMID 36167522](https://pubmed.ncbi.nlm.nih.gov/36167522/)
-    - \[3\] Thiếu hụt FXI-FXII do hỗ trợ cơ học. Điều này dẫn đến mức PTT tăng cao mà không làm tăng nguy cơ chảy máu. Trong tình huống này, PTT có thể bị bỏ qua, với việc chuẩn độ heparin liên tục dựa trên mức độ chống Xa. (35550692)<br>[PMID 35550692](https://pubmed.ncbi.nlm.nih.gov/35550692/)
+    - \[2\] DIC. PTT kéo dài không tương xứng có liên quan đến tình trạng đồng thời giảm tiểu cầu và INR &gt; khoảng 1,5. (37954899, 36167522)<br>**Đối chiếu tiếng Anh** · \[2\] DIC. Disproportionately elevated PTT levels are associated with concomitant thrombocytopenia and INR &gt;\~1.5. ( 37954899 , 36167522 )<br>[PMID 37954899](https://pubmed.ncbi.nlm.nih.gov/37954899/) · [PMID 36167522](https://pubmed.ncbi.nlm.nih.gov/36167522/)
+    - \[3\] Thiếu các yếu tố XI và XII do hỗ trợ cơ học, khiến PTT kéo dài nhưng không tăng nguy cơ xuất huyết. Trong tình huống này có thể bỏ qua PTT và tiếp tục chỉnh liều heparin theo hoạt tính anti-Xa. (35550692)<br>**Đối chiếu tiếng Anh** · \[3\] FXI-FXII deficiency due to mechanical support. This results in an elevated PTT level without an increased risk of bleeding. In this situation, the PTT may be ignored , with ongoing heparin titration based on anti-Xa level. ( 35550692 )<br>[PMID 35550692](https://pubmed.ncbi.nlm.nih.gov/35550692/)
     - \[4\] Thiếu hụt FVIII-FIX: Nguyên nhân bao gồm nhiễm trùng huyết và xơ gan. Trong trường hợp này, có thể cân nhắc việc chuẩn độ heparin dựa trên APTT. (35550692)<br>[PMID 35550692](https://pubmed.ncbi.nlm.nih.gov/35550692/)
     - \[5\] Hoạt tính chống đông Lupus (hiếm).
 - Điều tra thêm:
@@ -428,7 +428,7 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
   - Xử trí lý tưởng nên được điều chỉnh theo các bất thường về đông máu cụ thể (ví dụ: nếu nồng độ fibrinogen &lt; 100 mg/dL, thì cryoprecipitate có thể làm giảm nồng độ PTT và cho phép heparin được cho an toàn hơn).<br>**Đối chiếu tiếng Anh** · Management should ideally be tailored to specific coagulation abnormalities (e.g. if fibrinogen levels are &lt;100 mg/dL, then cryoprecipitate may reduce PTT levels and allow heparin to be given more safely).
   - Một số lựa chọn chung có thể được xem xét bao gồm:
     - \[1\] Có thể hợp lý để chuẩn độ nồng độ heparin dựa trên nồng độ PTT. Nồng độ anti-Xa có thể được theo dõi và lý tưởng là duy trì trên \~ 0,2-0,3 IU/ml, tùy thuộc vào cường độ chống đông máu cần thiết. (31045921)<br>**Đối chiếu tiếng Anh** · \[1\] It might be reasonable to titrate heparin levels based on PTT levels. Anti-Xa levels may be monitored and ideally remain above \~0.2-0.3 IU/ml, depending on the required anticoagulation intensity. ( 31045921 )<br>[PMID 31045921](https://pubmed.ncbi.nlm.nih.gov/31045921/)
-    - \[2\] Cá nhân hóa các mục tiêu chống đông máu có thể là hợp lý (ví dụ: nhắm mục tiêu mức chống Xa 0,3-0,5 IU/ml thay vì 0,3-0,7 IU/ml).<br>**Đối chiếu tiếng Anh** · \[2\] Personalizing anticoagulation targets might be reasonable (e.g., targeting an anti-Xa level of 0.3-0.5 IU/ml rather than 0.3-0.7 IU/ml).
+    - \[2\] Cá nhân hóa các mục tiêu chống đông máu có thể là hợp lý (ví dụ: nhắm mục tiêu hoạt tính anti-Xa 0,3-0,5 IU/ml thay vì 0,3-0,7 IU/ml).<br>**Đối chiếu tiếng Anh** · \[2\] Personalizing anticoagulation targets might be reasonable (e.g., targeting an anti-Xa level of 0.3-0.5 IU/ml rather than 0.3-0.7 IU/ml).
 
 ### mức PTT thấp không tương xứng (hộp tan ở trên)
 
@@ -509,7 +509,7 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
   - PTT làm cho nó xuất hiện rằng bệnh nhân không phải là điều trị chống đông máu, nhưng trong thực tế bệnh nhân đang gặp phải chống đông máu lâm sàng. Điều này có khả năng nguy hiểm, bởi vì heparin tăng nồng độ liên tục trong nỗ lực tăng PTT thực sự có thể dẫn đến xuất huyết do điều trị do nồng độ heparin quá cao.<br>**Đối chiếu tiếng Anh** · The PTT makes it appear that the patient isn’t therapeutically anticoagulated, but in fact the patient is experiencing clinical anticoagulation . This is potentially dangerous, because persistent up-titration of heparin in attempts to increase the PTT could actually lead to iatrogenic hemorrhage due to excessively high heparin concentration.
   - Khi nhiều bệnh viện đang chuyển sang sử dụng nồng độ anti-Xa thường quy cho tất cả các theo dõi truyền heparin, thực thể kháng giả heparin có thể biến mất. Thật không may, một hiện tượng giống hệt nhau có thể xảy ra với các chất ức chế thrombin trực tiếp, có thể còn khó chẩn đoán hơn.
 - Chẩn đoán:
-  - Chìa khóa để chẩn đoán là đo hoạt tính chống Xa, đo lường chính xác hơn hoạt động của heparin (không bị ảnh hưởng bởi yếu tố VIII và/hoặc fibrinogen).
+  - Chìa khóa chẩn đoán là đo hoạt tính anti-Xa. Xét nghiệm này phản ánh hoạt tính của heparin chính xác hơn và không bị ảnh hưởng bởi yếu tố VIII hoặc fibrinogen.<br>**Đối chiếu tiếng Anh** · The key to diagnosis is measuring the anti-Xa activity, a more accurate measurement of heparin’s activity (which is not affected by factor VIII and/or fibrinogen).
   - Yếu tố VIII và nồng độ fibrinogen cũng có thể được đo để cung cấp một số hỗ trợ gián tiếp cho chẩn đoán.
 - Xử trí:
   - Kháng giả heparin về cơ bản là một thất bại theo dõi. Điều trị bao gồm tránh sử dụng PTT để chuẩn độ truyền heparin.
@@ -517,7 +517,7 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
 
 ### Khảo sát tình hình đề kháng heparin
 
-- ✓ Mức chống Xa.
+- ✓ Hoạt tính anti-Xa.<br>**Đối chiếu tiếng Anh** · ✓ Anti-Xa level .
 - ✓ Mức độ PTT.
 - ✓ PTT với heparinase ngoại sinh: Điều này loại bỏ tác dụng của heparin, do đó tiết lộ giá trị PTT cơ bản.
   - PTT cơ sở thấp có thể hỗ trợ khả năng kháng pseudo-heparin. Biết giá trị PTT cơ bản cũng có thể hữu ích nếu xem xét chuyển sang thuốc ức chế thrombin trực tiếp.
@@ -545,7 +545,7 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
   - Sử dụng chất ức chế thrombin trực tiếp tránh được các vấn đề liên quan đến kháng heparin do hấp phụ heparin vào protein hoặc thiếu hụt antithrombin-III.
   - Đây là một chiến lược dựa trên bằng chứng (nhiều nghiên cứu mô tả việc sử dụng truyền argatroban ở bệnh nhân ICU, bao gồm cả bệnh nhân đặc biệt kháng heparin). (32244368)<br>[PMID 32244368](https://pubmed.ncbi.nlm.nih.gov/32244368/)
   - Hướng dẫn ISTH về ECMO khuyến nghị chuyển từ heparin sang DTI ở những bệnh nhân thất bại điều trị bằng heparin. (36700496)<br>[PMID 36700496](https://pubmed.ncbi.nlm.nih.gov/36700496/)
-- ⚠ Thận trọng: DTI có thể bị kháng giả với theo dõi PTT (giống hệt với heparin). Mức PTT thấp bất ngờ có thể báo trước các vấn đề ở đây (đặc biệt nếu có nồng độ fibrinogen và/hoặc yếu tố VIII tăng cao rõ rệt). Đáng tiếc là chưa có cách đơn giản để theo dõi các thuốc ức chế thrombin trực tiếp trong trường hợp giả kháng thuốc, trừ khi bệnh viện có xét nghiệm đo hoạt tính kháng yếu tố IIa bằng phương pháp tạo màu.
+- ⚠️ Khi theo dõi bằng PTT, thuốc ức chế thrombin trực tiếp (DTI) cũng có thể biểu hiện tình trạng giả kháng thuốc như heparin. PTT ngắn bất ngờ có thể báo trước vấn đề này, nhất là khi nồng độ fibrinogen hoặc yếu tố VIII tăng rõ rệt. Hiện chưa có cách đơn giản để theo dõi thuốc ức chế thrombin trực tiếp khi có giả kháng thuốc, trừ khi bệnh viện có xét nghiệm đo hoạt tính kháng yếu tố IIa bằng phương pháp tạo màu.<br>**Đối chiếu tiếng Anh** · ⚠️ Caution: DTIs may be subject to pseudo-resistance with PTT monitoring (identical to heparin). An unexpectedly low PTT level may foreshadow problems here (especially if there are markedly elevated fibrinogen and/or Factor VIII levels). Unfortunately, there is no simple solution to monitoring direct thrombin inhibitors in pseudo-resistance (unless your hospital has a chromogenic anti-factor IIa assay).
 
 ### các tùy chọn khác
 
@@ -609,7 +609,7 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
 **Đối chiếu tiếng Anh** · conventional dosing
 
 - Mức lọc cầu thận &gt; 30 ml/phút:<br>**Đối chiếu tiếng Anh** · GFR &gt;30 ml/min :
-  - Cân nặng &lt;45 kg (♀) hoặc &lt;57 kg (♂): 0,75 mg/kg trọng lượng cơ thể thực tế hàng ngày QHS; kiểm tra nồng độ chống Xa.<br>**Đối chiếu tiếng Anh** · Weight &lt;45 kg (♀) or &lt;57 kg (♂): 0.75 mg/kg actual body weight daily QHS; check anti-Xa levels.
+  - Cân nặng &lt;45 kg (nữ) hoặc &lt;57 kg (nam) dùng 0,75 mg/kg cân nặng thực tế mỗi ngày trước khi đi ngủ (QHS). Kiểm tra hoạt tính anti-Xa.<br>**Đối chiếu tiếng Anh** · Weight &lt;45 kg (♀) or &lt;57 kg (♂): 0.75 mg/kg actual body weight daily QHS; check anti-Xa levels.
   - Trọng lượng trung bình: 40 mg enoxaparin mỗi ngày. Đặt hàng enoxaparin hàng ngày vào ban đêm có thể làm giảm xung đột với các thủ tục cạnh giường ngủ (rất có thể xảy ra vào ban ngày). (Wellington 3e)<br>**Đối chiếu tiếng Anh** · Intermediate weight: 40 mg enoxaparin daily. Ordering daily enoxaparin at night might reduce conflicts with bedside procedures (which are most likely to occur during the day). (Wellington 3e)
   - Cân nặng &gt; 120 kg: Xem xét 0,25 mg/kg enoxaparin SQ mỗi 12 giờ. (Rodina 2010; Hướng dẫn của Canada)<br>**Đối chiếu tiếng Anh** · Weight &gt;120 kg: Consider 0.25 mg/kg enoxaparin SQ every 12 hours. ( Rondina 2010 ; Canadian guidelines )<br>[Canadian guidelines](https://thrombosiscanada.ca/hcp/practice/clinical_guides?language=en-ca&amp;guideID=THROMBOPROPHYLAXISINHOSPITALIZ) · [PMID 19272635](https://pubmed.ncbi.nlm.nih.gov/19272635/)
 - GFR 20-30 ml/phút:<br>**Đối chiếu tiếng Anh** · GFR 20-30 ml/min :
@@ -621,7 +621,7 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
 **Đối chiếu tiếng Anh** · “trauma dosing:” for trauma patients &amp; selected critically ill medical patients
 
 - Bệnh nhân chấn thương có nguy cơ huyết khối tĩnh mạch sâu tương đối cao, do đó liều dự phòng huyết khối tĩnh mạch sâu tiêu chuẩn là không đủ. Do đó, Đại học Phẫu thuật Hoa Kỳ (ACS) đã phát triển các hướng dẫn dự phòng huyết khối tĩnh mạch sâu ở bệnh nhân chấn thương. (34797813) Chúng đã được thông qua như chăm sóc tiêu chuẩn. Như minh họa dưới đây, liều lượng chấn thương cho enoxaparin có ý nghĩa rất nhiều:<br>**Đối chiếu tiếng Anh** · Trauma patients are at a relatively elevated risk of DVT, so standard dosing of DVT prophylaxis is inadequate. Consequently, the American College of Surgeons (ACS) developed guidelines for DVT prophylaxis in trauma patients. ( 34797813 ) These have been adopted as standard care. As illustrated below, trauma dosing for enoxaparin makes a lot of sense:<br>[PMID 34797813](https://pubmed.ncbi.nlm.nih.gov/34797813/)
-  - Liều dùng hai lần mỗi ngày tránh được mức độ máng điều trị phụ (mức độ máng có thể là yếu tố quyết định chính về hiệu quả).<br>**Đối chiếu tiếng Anh** · Twice-daily dosing avoids sub-therapeutic trough levels (trough levels are likely the primary determinant of efficacy).
+  - Dùng thuốc hai lần mỗi ngày giúp tránh tình trạng nồng độ đáy thấp hơn ngưỡng điều trị. Nồng độ đáy nhiều khả năng là yếu tố chính quyết định hiệu quả.<br>**Đối chiếu tiếng Anh** · Twice-daily dosing avoids sub-therapeutic trough levels (trough levels are likely the primary determinant of efficacy).
   - Cân nặng bất thường là yếu tố tiên lượng chính của việc dùng thuốc không phù hợp. Sửa liều cho trọng lượng làm tăng khả năng đạt được mức thuốc mục tiêu.<br>**Đối chiếu tiếng Anh** · Unusual weight is a primary predictor of inappropriate dosing. Correcting the dose for weight increases the likelihood of obtaining target drug levels.
 - Bệnh nhân ICU y tế cũng có nguy cơ cao bị huyết khối tĩnh mạch sâu, so với hầu hết bệnh nhân nội trú. Liều chuẩn dự phòng DVT (ví dụ, 40 mg/ngày enoxaparin) thường không đủ cho bệnh nhân bị bệnh nặng, đặc biệt là bệnh nhân béo phì, tăng độ thanh thải thận và/hoặc viêm toàn thân đáng kể gây ra kháng heparin.<br>**Đối chiếu tiếng Anh** · Medical ICU patients are also at elevated risk of DVT, as compared to most hospitalized medical patients. Standard dosing of DVT prophylaxis (e.g., 40 mg/day enoxaparin) is often inadequate for critically ill patients, especially patients with obesity, augmented renal clearance 📖 , and/or substantial systemic inflammation causing heparin resistance. 🌊<br>[Tăng thanh thải qua thận](antibiotics.md#phan-33) · [emcrit.org](https://emcrit.org/pulmcrit/40-enoxaparin/)
 - Thật không may, dữ liệu chất lượng cao về liều lượng tối ưu của dự phòng huyết khối tĩnh mạch sâu ở bệnh nhân ICU y tế còn thiếu. Trong trường hợp không có dữ liệu như vậy, có thể hợp lý khi sử dụng các giao thức được thiết kế cho bệnh nhân chấn thương để xử trí bệnh nhân ICU y tế cảm thấy có nguy cơ cao mắc DVT. Ưu điểm của việc sử dụng phác đồ chấn thương là nó là một phác đồ được xác định rõ ràng đã được xác nhận lâm sàng ở những bệnh nhân bị bệnh nặng có nguy cơ chảy máu. Để hỗ trợ thêm cho tính hợp lệ của việc khái quát hóa phác đồ này ngoài bệnh nhân chấn thương, liều enoxaparin 0,5 mg/kg BID đã được đề xuất bởi các nghiên cứu liên quan đến cả bệnh nhân chấn thương và không chấn thương. (5990203, 30954541, 28228055, 29649055, 32915054, 34340862)<br>**Đối chiếu tiếng Anh** · Unfortunately, high-quality data regarding the optimal dosing of DVT prophylaxis in medical ICU patients is lacking. In the absence of such data, it may be reasonable to utilize protocols designed for trauma patients for the management of medical ICU patients felt to be at high risk for DVT. The advantage of using a trauma protocol is that it is a well-defined protocol that has been clinically validated in critically ill patients at risk of bleeding. To further support the validity of generalizing this protocol beyond trauma patients, the enoxaparin dose of 0.5 mg/kg BID has been suggested by studies involving both trauma and non-trauma patients. ( 5990203 , 30954541 , 28228055 , 29649055 , 32915054 , 34340862 )<br>[Hình 3](https://i0.wp.com/emcrit.org/wp-content/uploads/2016/11/traumadose2.jpg?resize=450%2C456&amp;ssl=1) · [5990203](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5990203/) · [PMID 30954541](https://pubmed.ncbi.nlm.nih.gov/30954541/) · [PMID 28228055](https://pubmed.ncbi.nlm.nih.gov/28228055/) · [PMID 29649055](https://pubmed.ncbi.nlm.nih.gov/29649055/) · [PMID 32915054](https://pubmed.ncbi.nlm.nih.gov/32915054/) · [PMID 34340862](https://pubmed.ncbi.nlm.nih.gov/34340862/)
@@ -633,14 +633,14 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
 **Đối chiếu tiếng Anh** · enoxaparin dosing for full therapeutic anticoagulation
 
 - Liều thông thường cho GFR&gt; 30 ml/phút: 1 mg/kg mỗi 12 giờ.<br>**Đối chiếu tiếng Anh** · Conventional dosing for GFR&gt;30 ml/min : 1 mg/kg every 12 hours.
-- Phân loại liều cho suy thận? Một số tác giả đã đề nghị dùng enoxaparin theo cách phân loại tinh tế hơn, như hình dưới đây, cho bệnh nhân có chức năng thận biên giới. (28381917) Liều dùng này vẫn chưa được chấp nhận rộng rãi, nhưng nó có thể là một sự cân nhắc trong các tình huống được chọn (với sự theo dõi chặt chẽ về mức độ chống Xa).<br>**Đối chiếu tiếng Anh** · Graded dosing for renal insufficiency? Some authors have suggested dosing enoxaparin in a more finely graded fashion, as shown below, for patients with borderline renal function. 📄 ( 28381917 ) This dosing scheme has yet to gain widespread acceptance, but it may be a consideration in select situations (with close monitoring of anti-Xa levels).<br>[📄](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358682/pdf/ptj4204245.pdf) · [PMID 28381917](https://pubmed.ncbi.nlm.nih.gov/28381917/)
+- Có nên chia liều theo nhiều mức suy thận? Một số tác giả đề xuất chia liều enoxaparin thành nhiều mức chi tiết hơn, như hình dưới, cho bệnh nhân có chức năng thận ở mức ranh giới. (28381917) Cách chia liều này chưa được chấp nhận rộng rãi nhưng có thể cân nhắc trong một số tình huống chọn lọc, kèm theo dõi sát hoạt tính anti-Xa.<br>**Đối chiếu tiếng Anh** · Graded dosing for renal insufficiency? Some authors have suggested dosing enoxaparin in a more finely graded fashion, as shown below, for patients with borderline renal function. 📄 ( 28381917 ) This dosing scheme has yet to gain widespread acceptance, but it may be a consideration in select situations (with close monitoring of anti-Xa levels).<br>[📄](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358682/pdf/ptj4204245.pdf) · [PMID 28381917](https://pubmed.ncbi.nlm.nih.gov/28381917/)
   - GFR &gt; 50 ml/phút: 1 mg/kg q12hr.<br>**Đối chiếu tiếng Anh** · GFR &gt;50 ml/min: 1 mg/kg q12hr.
   - GFR 40-50 ml/phút: 0,6 mg/kg q12hr.<br>**Đối chiếu tiếng Anh** · GFR 40-50 ml/min: 0.6 mg/kg q12hr.
   - GFR 30-40 ml/phút: 0,5 mg/kg q12hr.<br>**Đối chiếu tiếng Anh** · GFR 30-40 ml/min: 0.5 mg/kg q12hr.
   - GFR 20-30 ml/phút: Có thể xem xét 0,4 mg/kg q12hr với theo dõi Xa.<br>**Đối chiếu tiếng Anh** · GFR 20-30 ml/min: May consider 0.4 mg/kg q12hr with Xa monitoring.
 - Bệnh béo phì:
-  - BMI 40-50: Bắt đầu từ 0,8 mg/kg q12 giờ, theo mức chống Xa. (30574790)<br>**Đối chiếu tiếng Anh** · BMI 40-50: Start at 0.8 mg/kg q12 hours, follow anti-Xa levels. ( 30574790 )<br>[PMID 30574790](https://pubmed.ncbi.nlm.nih.gov/30574790/)
-  - BMI &gt; 50: Bắt đầu từ 0,7 mg/kg q12 giờ, theo mức chống Xa. (Erstad 2022)<br>**Đối chiếu tiếng Anh** · BMI &gt;50: Start at 0.7 mg/kg q12 hours, follow anti-Xa levels. (Erstad 2022)
+  - BMI 40-50: Bắt đầu từ 0,8 mg/kg q12 giờ, theo hoạt tính anti-Xa. (30574790)<br>**Đối chiếu tiếng Anh** · BMI 40-50: Start at 0.8 mg/kg q12 hours, follow anti-Xa levels. ( 30574790 )<br>[PMID 30574790](https://pubmed.ncbi.nlm.nih.gov/30574790/)
+  - BMI &gt; 50: Bắt đầu từ 0,7 mg/kg q12 giờ, theo hoạt tính anti-Xa. (Erstad 2022)<br>**Đối chiếu tiếng Anh** · BMI &gt;50: Start at 0.7 mg/kg q12 hours, follow anti-Xa levels. (Erstad 2022)
 
 ### Theo dõi
 
@@ -671,14 +671,14 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
   - Huyết khối tái phát mặc dù đã điều trị.
   - Tăng nguy cơ chảy máu (dấu hiệu yếu để theo dõi).
 - Đo nồng độ anti-Xa cao nhất 4 giờ sau liều thứ 3 hoặc thứ 4.
-- Chuẩn độ dựa trên mức đỉnh chống Xa:
+- Điều chỉnh liều theo hoạt tính anti-Xa đỉnh<br>**Đối chiếu tiếng Anh** · Titration based on anti-Xa peak level :
   - &lt; 0,4: Tăng liều 25%, lặp lại.
   - 0,4-0,6: Tăng liều 10%, lặp lại.
   - 0,6-1: Không thay đổi.
   - 1.1-1.5: Giảm 20%, lặp lại.
-  - 1.6-2: Giữ liều tiếp theo 3 giờ, giảm 30%.
+  - 1,6–2: Hoãn liều tiếp theo 3 giờ, giảm liều 30%.<br>**Đối chiếu tiếng Anh** · 1.6-2: Hold next dose 3 hours, decrease 30%.
   - &gt;2:
-    - Giữ enoxaparin.
+    - Tạm ngừng enoxaparin.<br>**Đối chiếu tiếng Anh** · Hold enoxaparin.
     - Kiểm tra nồng độ anti-Xa q12 giờ.
     - Khi anti-Xa &lt; 0,6, cân nhắc khởi động lại với liều giảm 40%.
     - Theo dõi chức năng thận và gan cẩn thận.
@@ -802,7 +802,7 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
 
 **Đối chiếu tiếng Anh** · contraindications
 
-- Chống chỉ định chung cho bất kỳ thuốc chống Xa uống nào:<br>**Đối chiếu tiếng Anh** · General contraindications for any oral anti-Xa :
+- Chống chỉ định chung của các thuốc ức chế yếu tố Xa đường uống<br>**Đối chiếu tiếng Anh** · General contraindications for any oral anti-Xa :
   - Chảy máu tích cực.
   - Tăng nguy cơ chảy máu (thảo luận ở trên).<br>[Đánh giá nguy cơ chảy máu khi dùng thuốc chống đông liều điều trị](heparin.md#phan-5)
   - Giảm tiểu cầu.
@@ -900,55 +900,67 @@ Nguy cơ huyết khối tĩnh mạch sâu thấp hơn ở bệnh nhân nội tr�
   - Suy thận cấp:
     - Ngừng chỉ định VTE và dự phòng.<br>**Đối chiếu tiếng Anh** · Discontinue VTE and prophylaxis indications.
     - AF: cân nhắc điều chỉnh liều hoặc ngừng thuốc.<br>**Đối chiếu tiếng Anh** · AF: consider dose adjustment or discontinuation.
-- Suy gan: Tránh ở Child-Pugh lớp BC.<br>**Đối chiếu tiếng Anh** · Hepatic failure : Avoid in Child-Pugh class B-C.
-- Béo phì: Không điều chỉnh, nhưng tránh sớm sau phẫu thuật giảm béo do sự hấp thu không rõ ràng.<br>**Đối chiếu tiếng Anh** · Obesity : No adjustment, but avoid early after bariatric surgery due to unclear absorption.
+- Suy gan. Tránh dùng ở bệnh nhân Child-Pugh nhóm B hoặc C.<br>**Đối chiếu tiếng Anh** · Hepatic failure : Avoid in Child-Pugh class B-C.
+- Béo phì. Không cần chỉnh liều, nhưng tránh dùng trong giai đoạn sớm sau phẫu thuật giảm cân vì chưa rõ mức độ hấp thu.<br>**Đối chiếu tiếng Anh** · Obesity : No adjustment, but avoid early after bariatric surgery due to unclear absorption.
 
 <a name="phan-10-muc-85"></a>
 
-### Theo dõi
+### Theo dõi nồng độ apixaban
 
-Mức apixaban là mức chống Xa nhiễm sắc thể được hiệu chỉnh để đo apixaban. Cơ chế của xét nghiệm giống hệt với nồng độ kháng Xa được sử dụng để điều chỉnh liều truyền heparin. Như vậy, mức apixaban chỉ là một thước đo hợp lệ về phơi nhiễm apixaban khi không có các loại thuốc khác ức chế yếu tố X.
+**Đối chiếu tiếng Anh** · monitoring
 
-### chỉ dẫn tiềm năng để kiểm tra mức apixaban
+Định lượng apixaban bằng xét nghiệm hoạt tính anti-Xa theo phương pháp tạo màu, được hiệu chuẩn riêng cho apixaban. Nguyên lý xét nghiệm giống hệt xét nghiệm anti-Xa dùng để chỉnh liều heparin truyền tĩnh mạch. Vì vậy, kết quả đo chỉ phản ánh đúng mức độ phơi nhiễm apixaban khi không có thuốc khác ức chế yếu tố X.
 
-- \[1\] Xuất huyết hoạt động.
-- \[2\] Cần một thủ tục khẩn cấp/khẩn cấp.
-- \[3\] Dược động học bất thường dự kiến, ví dụ:
-  - Cực trọng lượng.
-  - Người già.
+**Đối chiếu tiếng Anh** · Apixaban level is a chromogenic anti-Xa level calibrated to measure apixaban. The assay’s mechanics are identical to an anti-Xa level used to dose-adjust a heparin infusion. As such, an apixaban level is only a valid measure of apixaban exposure in the absence of other medications that inhibit factor X.
+
+### Các tình huống có thể cần định lượng apixaban
+
+**Đối chiếu tiếng Anh** · potential indications for checking an apixaban level
+
+- \[1\] Đang xuất huyết.<br>**Đối chiếu tiếng Anh** · \[1\] Active hemorrhage.
+- \[2\] Cần thực hiện thủ thuật cấp cứu hoặc khẩn cấp.<br>**Đối chiếu tiếng Anh** · \[2\] Need for an emergent/urgent procedure.
+- \[3\] Dự kiến dược động học bất thường trong các trường hợp sau.<br>**Đối chiếu tiếng Anh** · \[3\] Expected abnormal pharmacokinetics, e.g.:
+  - Cân nặng rất thấp hoặc rất cao.<br>**Đối chiếu tiếng Anh** · Extremes of weight.
+  - Người cao tuổi.<br>**Đối chiếu tiếng Anh** · Elderly.
   - Suy thận.
-  - Tương tác thuốc-thuốc dự kiến sẽ ảnh hưởng đến nồng độ apixaban.
-- \[4\] Thất bại lâm sàng với huyết khối đột phá.
-- \[5\] Đánh giá tuân thủ điều trị.
+  - Dự kiến có tương tác giữa các thuốc ảnh hưởng đến nồng độ apixaban.<br>**Đối chiếu tiếng Anh** · Drug-drug interactions are expected to affect apixaban levels.
+- \[4\] Điều trị thất bại trên lâm sàng với huyết khối xuất hiện dù đang dùng thuốc.<br>**Đối chiếu tiếng Anh** · \[4\] Clinical failure with breakthrough thrombosis.
+- \[5\] Đánh giá mức độ tuân thủ dùng thuốc.<br>**Đối chiếu tiếng Anh** · \[5\] Evaluation of medication adherence.
 
-### giới hạn kiểm tra cho mức apixaban
+### Hạn chế của xét nghiệm định lượng apixaban
 
-- Các loại thuốc khác sẽ làm tăng mức apixaban đo được:
+**Đối chiếu tiếng Anh** · test limitations for apixaban level
+
+- Những thuốc khác làm tăng kết quả đo nồng độ apixaban<br>**Đối chiếu tiếng Anh** · Other medications that will elevate the measured apixaban level:
   - Heparin (không phân đoạn hoặc LMWH).
   - Fondaparinux.
-  - Bất kỳ chất ức chế Xa nào khác (ví dụ, rivaroxaban, edoxaban).
+  - Các thuốc ức chế yếu tố Xa khác (ví dụ rivaroxaban, edoxaban).<br>**Đối chiếu tiếng Anh** · Any other Xa inhibitors (e.g., rivaroxaban, edoxaban).
 - Các trường hợp sau có thể cho kết quả hoạt tính kháng Xa hoặc nồng độ apixaban thấp giả tạo. (35080509)<br>[PMID 35080509](https://pubmed.ncbi.nlm.nih.gov/35080509/)
-  - \[1\] Tan máu (huyết sắc tố không có huyết tương&gt; 50 mg/dL).<br>**Đối chiếu tiếng Anh** · \[1\] Hemolysis (plasma-free hemoglobin &gt;50 mg/dL). ⚡️<br>[Tan máu](ecmo.md#phan-33)
+  - \[1\] Tan máu (hemoglobin tự do trong huyết tương &gt;50 mg/dL).<br>**Đối chiếu tiếng Anh** · \[1\] Hemolysis (plasma-free hemoglobin &gt;50 mg/dL). ⚡️<br>[Tan máu](ecmo.md#phan-32)
   - \[2\] Tăng triglyceride máu (triglycerides &gt; 360-500 mg/dL). (36703184)<br>**Đối chiếu tiếng Anh** · \[2\] Hypertriglyceridemia (triglycerides &gt;360-500 mg/dL). ( 36703184 )<br>[PMID 36703184](https://pubmed.ncbi.nlm.nih.gov/36703184/)
   - \[3\] Bilirubin &gt; 6 mg/dL.<br>**Đối chiếu tiếng Anh** · \[3\] Bilirubin &gt;6 mg/dL.
 
-### giá trị quy chuẩn cho mức apixaban
+### Giá trị tham chiếu của nồng độ apixaban
 
-- Mức độ phụ thuộc vào chỉ định, liều lượng và thời gian sau khi dùng (cao điểm so với máng).
-- Biến thể theo chỉ định có thể liên quan đến quần thể bệnh nhân đang được nghiên cứu.<br>[Hình 5](https://i0.wp.com/emcrit.org/wp-content/uploads/2025/04/apixlevels.jpg?resize=550%2C238&amp;ssl=1)
+**Đối chiếu tiếng Anh** · normative values for apixaban level
 
-Bảng tiêu chuẩn cho các mức apixaban quy định. Hoạt động chống Xa dường như được thể hiện trong các đơn vị LMWH. (31089975)
+- Nồng độ phụ thuộc vào chỉ định, liều và thời gian từ lúc dùng thuốc đến khi lấy mẫu (nồng độ đỉnh hay nồng độ đáy).<br>**Đối chiếu tiếng Anh** · Levels depend on the indication, dose, and time after administration (peak vs. trough).
+- Sự khác biệt theo chỉ định có thể liên quan đến quần thể bệnh nhân được nghiên cứu.<br>**Đối chiếu tiếng Anh** · Variation by indication may relate to the patient population being studied.<br>[Hình 5](https://i0.wp.com/emcrit.org/wp-content/uploads/2025/04/apixlevels.jpg?resize=550%2C238&amp;ssl=1)
 
-[PMID 31089975](https://pubmed.ncbi.nlm.nih.gov/31089975/)
+Bảng giá trị tham chiếu của nồng độ apixaban. Hoạt tính anti-Xa dường như được biểu thị bằng đơn vị của heparin trọng lượng phân tử thấp (LMWH). (31089975)
 
-### giá trị cắt rất thô cho mức apixaban
+**Đối chiếu tiếng Anh** · Standard table for normative apixaban levels. Anti-Xa activity appears to be expressed in LMWH units. ( 31089975 )<br>[PMID 31089975](https://pubmed.ncbi.nlm.nih.gov/31089975/)
 
-- &gt; 50 ng/mL: tương quan gần với mức độ điều trị.<br>**Đối chiếu tiếng Anh** · &gt;50 ng/mL: roughly correlates with a therapeutic level.
-  - Trong chảy máu nặng, mức &gt; 50 ng/mL cho thấy DOAC nên được đảo ngược (ví dụ: với PCC). (26637710)<br>**Đối chiếu tiếng Anh** · In major bleeding, a level &gt;50 ng/mL indicates that the DOAC should be reversed (e.g., with PCC). ( 26637710 )<br>[PMID 26637710](https://pubmed.ncbi.nlm.nih.gov/26637710/)
-  - Trong đột quỵ thiếu máu não cục bộ cấp tính, mức &lt; 50 ng/mL thường được coi là điểm chuẩn dưới mức có thể an toàn để điều trị tiêu sợi huyết. (31484174)<br>**Đối chiếu tiếng Anh** · In acute ischemic stroke, a level &lt;50 ng/mL is often regarded as a benchmark below which it may be safe to administer thrombolysis. ( 31484174 )<br>[PMID 31484174](https://pubmed.ncbi.nlm.nih.gov/31484174/)
-- 30-50 ng/mL: tương quan gần với một số hoạt động đáng kể của thuốc. (39089758)<br>**Đối chiếu tiếng Anh** · 30-50 ng/mL: roughly correlates with some significant drug activity. ( 39089758 )<br>[PMID 39089758](https://pubmed.ncbi.nlm.nih.gov/39089758/)
-  - Nếu cần phải làm thủ thuật xâm lấn có nguy cơ chảy máu cao, DOAC nên được đảo ngược trước khi làm thủ thuật. (26637710)<br>[PMID 26637710](https://pubmed.ncbi.nlm.nih.gov/26637710/)
-  - Trong chảy máu đe dọa tính mạng, đảo ngược có thể được xem xét ở mức 30-50 ng/mL. (39029742)<br>**Đối chiếu tiếng Anh** · In life-threatening bleeding, reversal can be considered at levels of 30-50 ng/mL. ( 39029742 )<br>[PMID 39029742](https://pubmed.ncbi.nlm.nih.gov/39029742/)
+### Các ngưỡng nồng độ apixaban chỉ mang tính ước lượng rất sơ bộ
+
+**Đối chiếu tiếng Anh** · very rough cutoff values for apixaban level
+
+- &gt;50 ng/mL tương ứng gần đúng với nồng độ điều trị.<br>**Đối chiếu tiếng Anh** · &gt;50 ng/mL: roughly correlates with a therapeutic level.
+  - Trong trường hợp xuất huyết nặng, nồng độ &gt;50 ng/mL cho thấy cần đảo ngược tác dụng của thuốc chống đông đường uống trực tiếp (DOAC), ví dụ bằng PCC. (26637710)<br>**Đối chiếu tiếng Anh** · In major bleeding, a level &gt;50 ng/mL indicates that the DOAC should be reversed (e.g., with PCC). ( 26637710 )<br>[PMID 26637710](https://pubmed.ncbi.nlm.nih.gov/26637710/)
+  - Trong đột quỵ thiếu máu não cấp, &lt;50 ng/mL thường được coi là ngưỡng mà dưới đó việc dùng thuốc tiêu sợi huyết có thể an toàn. (31484174)<br>**Đối chiếu tiếng Anh** · In acute ischemic stroke, a level &lt;50 ng/mL is often regarded as a benchmark below which it may be safe to administer thrombolysis. ( 31484174 )<br>[PMID 31484174](https://pubmed.ncbi.nlm.nih.gov/31484174/)
+- 30–50 ng/mL tương ứng gần đúng với mức hoạt tính của thuốc còn đáng kể. (39089758)<br>**Đối chiếu tiếng Anh** · 30-50 ng/mL: roughly correlates with some significant drug activity. ( 39089758 )<br>[PMID 39089758](https://pubmed.ncbi.nlm.nih.gov/39089758/)
+  - Nếu cần thực hiện ngay thủ thuật xâm lấn có nguy cơ chảy máu cao, nên đảo ngược tác dụng của DOAC trước thủ thuật. (26637710)<br>**Đối chiếu tiếng Anh** · If an invasive procedure with high bleeding risk is immediately required, DOAC should be reversed before the procedure. ( 26637710 )<br>[PMID 26637710](https://pubmed.ncbi.nlm.nih.gov/26637710/)
+  - Trong trường hợp xuất huyết đe dọa tính mạng, có thể cân nhắc đảo ngược tác dụng của thuốc ở nồng độ 30–50 ng/mL. (39029742)<br>**Đối chiếu tiếng Anh** · In life-threatening bleeding, reversal can be considered at levels of 30-50 ng/mL. ( 39029742 )<br>[PMID 39029742](https://pubmed.ncbi.nlm.nih.gov/39029742/)
 - &lt;30 ng/mL: không có hoạt tính thuốc đáng kể<br>**Đối chiếu tiếng Anh** · &lt;30 ng/mL: no significant drug activity
   - Chọc dò tủy sống có thể an toàn với mức apixaban &lt;30 ng/mL. (31396920)<br>**Đối chiếu tiếng Anh** · Lumbar puncture may be safe with an apixaban level &lt;30 ng/mL. ( 31396920 )<br>[PMID 31396920](https://pubmed.ncbi.nlm.nih.gov/31396920/)
 
@@ -1097,8 +1109,8 @@ Bảng tiêu chuẩn cho các mức apixaban quy định. Hoạt động chống
   - PTT 1-10 giây thấp: Tăng 0.1 mcg/kg/phút, lặp lại trong 3 giờ.<br>**Đối chiếu tiếng Anh** · PTT 1-10 seconds low : Increase by 0.1 mcg/kg/min, repeat in 3 hours.
   - PTT tại mục tiêu: Lặp lại trong 3 giờ, sau đó 6 giờ, sau đó q12 giờ.
   - PTT cao 1-10 giây: Giảm 0,1 mcg/kg/phút, lặp lại trong 3 giờ.<br>**Đối chiếu tiếng Anh** · PTT 1-10 seconds high : Decrease by 0.1 mcg/kg/min, repeat in 3 hours.
-  - PTT cao 11-20 giây: Giữ truyền trong 1 giờ và giảm 0,15 mcg/kg/phút; lặp lại trong 3 giờ.<br>**Đối chiếu tiếng Anh** · PTT 11-20 seconds high : Hold infusion for 1 hour and decrease by 0.15 mcg/kg/min; repeat in 3 hours.
-  - PTT &gt; 20 giây cao: Giữ truyền trong 1 giờ và giảm 0,2 mcg/kg/phút; lặp lại trong 3 giờ. (dựa trên Maybauer 2022)<br>**Đối chiếu tiếng Anh** · PTT &gt;20 seconds high : Hold infusion for 1 hour and decrease by 0.2 mcg/kg/min; repeat in 3 hours. (based on Maybauer 2022)
+  - PTT cao hơn mục tiêu 11–20 giây: Tạm ngừng truyền 1 giờ rồi giảm tốc độ 0,15 mcg/kg/phút, kiểm tra lại sau 3 giờ.<br>**Đối chiếu tiếng Anh** · PTT 11-20 seconds high : Hold infusion for 1 hour and decrease by 0.15 mcg/kg/min; repeat in 3 hours.
+  - PTT cao hơn mục tiêu &gt;20 giây: Tạm ngừng truyền 1 giờ rồi giảm tốc độ 0,2 mcg/kg/phút, kiểm tra lại sau 3 giờ. (Theo Maybauer 2022)<br>**Đối chiếu tiếng Anh** · PTT &gt;20 seconds high : Hold infusion for 1 hour and decrease by 0.2 mcg/kg/min; repeat in 3 hours. (based on Maybauer 2022)
 
 ### liều lượng của bivalirudin
 
@@ -1121,7 +1133,7 @@ Bảng tiêu chuẩn cho các mức apixaban quy định. Hoạt động chống
 - Điều chỉnh dựa trên mức PTT (mức PTT mục tiêu thông thường là 20 giây rộng, thường là 60-80 cho HITT. Mục tiêu PTT được thảo luận trong phần theo dõi dưới đây.):<br>[Theo dõi](heparin.md#phan-11-muc-77)
   - PTT dưới đây phạm vi: Tăng 20%. Lặp lại PTT trong 2 giờ.
   - PTT trong phạm vi: Lặp lại trong 2 giờ (hoặc hàng ngày sau hai mức điều trị liên tiếp).
-  - PTT trên phạm vi: Giữ trong một giờ, sau đó giảm 50% tỷ lệ và lặp lại PTT hai giờ sau khi khởi động lại. (28057952, giao thức UWMedicine)<br>[UWMedicine protocol](https://sites.uw.edu/anticoag/drugs/bivalirudin/) · [PMID 28057952](https://pubmed.ncbi.nlm.nih.gov/28057952/)
+  - PTT vượt khoảng mục tiêu: Tạm ngừng truyền 1 giờ, sau đó giảm tốc độ truyền 50% và kiểm tra PTT 2 giờ sau khi truyền lại. (28057952, phác đồ UWMedicine)<br>**Đối chiếu tiếng Anh** · PTT above range : Hold for one hour, then decrease the rate by 50% and repeat PTT two hours after restarting. ( 28057952 , UWMedicine protocol )<br>[UWMedicine protocol](https://sites.uw.edu/anticoag/drugs/bivalirudin/) · [PMID 28057952](https://pubmed.ncbi.nlm.nih.gov/28057952/)
 
 ### giao thức bivalirudin cho ECMO
 
@@ -1133,8 +1145,8 @@ Bảng tiêu chuẩn cho các mức apixaban quy định. Hoạt động chống
   - PTT dưới đây phạm vi: Tăng 20%. Lặp lại PTT trong 2 giờ.
   - PTT trong mục tiêu: Lặp lại trong 2 giờ (hoặc q12 giờ sau hai mức điều trị liên tiếp).
   - PTT 1-9 giây trên phạm vi: Giảm 20%. Lặp lại trong 2 giờ.
-  - PTT 10-19 giây trên phạm vi: Giữ 1 giờ. Giảm 30%. Lặp lại PTT 2 giờ sau khi khởi động lại.
-  - PTT ≧ 20 giây trên phạm vi: Giữ 1 giờ. Giảm 50%. Lặp lại PTT 2 giờ sau khi khởi động lại. (37671395)<br>[PMID 37671395](https://pubmed.ncbi.nlm.nih.gov/37671395/)
+  - PTT cao hơn khoảng mục tiêu 10–19 giây: Tạm ngừng truyền 1 giờ. Giảm 30%. Kiểm tra PTT 2 giờ sau khi truyền lại.<br>**Đối chiếu tiếng Anh** · PTT 10-19 seconds above range : Hold 1 hour. Decrease by 30%. Repeat PTT 2 hours after restarting.
+  - PTT cao hơn khoảng mục tiêu ≥20 giây: Tạm ngừng truyền 1 giờ. Giảm 50%. Kiểm tra PTT 2 giờ sau khi truyền lại. (37671395)<br>**Đối chiếu tiếng Anh** · PTT ≧20 seconds above range : Hold 1 hour. Decrease by 50%. Repeat PTT 2 hours after restarting. ( 37671395 )<br>[PMID 37671395](https://pubmed.ncbi.nlm.nih.gov/37671395/)
 
 <a name="phan-11-muc-77"></a>
 
@@ -1147,7 +1159,7 @@ Bảng tiêu chuẩn cho các mức apixaban quy định. Hoạt động chống
 - Đảm bảo lấy PTT cơ bản trước khi bắt đầu truyền argatroban (và có thể là thời gian thrombin). (29426286)<br>[PMID 29426286](https://pubmed.ncbi.nlm.nih.gov/29426286/)
   - Nếu không nhận ra PTT đã kéo dài từ trước, có thể dùng argatroban dưới liều điều trị (hiện tượng “nhiễu do PTT”). (25590528)<br>**Đối chiếu tiếng Anh** · If the PTT is elevated at baseline and this is unrecognized, it may lead to sub-therapeutic argatroban dosing (“PTT confounding”). ( 25590528 )<br>[PMID 25590528](https://pubmed.ncbi.nlm.nih.gov/25590528/)
   - Nếu PTT giảm ở mức cơ bản, điều này có thể dẫn đến các vấn đề với kháng giả argatroban (đạt được PTT trong phạm vi điều trị tiêu chuẩn có thể là không thể hoặc nguy hiểm).<br>**Đối chiếu tiếng Anh** · If the PTT is reduced at baseline, this could lead to problems with argatroban pseudo-resistance (achieving a PTT within a standard therapeutic range may be impossible or dangerous).
-- (Thảo luận về các mục tiêu PTT trong ECMO là đây.)<br>[\[5/7\] PTT](ecmo.md#phan-27-muc-47)
+- (Thảo luận về các mục tiêu PTT trong ECMO là đây.)<br>[\[5/7\] PTT](ecmo.md#phan-27-muc-48)
 
 ### thuốc ức chế thrombin trực tiếp giả kháng
 
@@ -1717,7 +1729,7 @@ Bảng tiêu chuẩn cho các mức apixaban quy định. Hoạt động chống
 
 ### Theo dõi
 
-- Số lượng tiểu cầu (xem xét giữ cho giảm tiểu cầu nặng).
+- Số lượng tiểu cầu (xem xét tạm ngừng nếu giảm tiểu cầu nặng).<br>**Đối chiếu tiếng Anh** · Platelet count (consider holding for severe thrombocytopenia).
 - Hemoglobin (đánh giá bằng chứng chảy máu).
 - Chức năng thận (có thể cần điều chỉnh liều).<br>**Đối chiếu tiếng Anh** · Renal function (may require dose adjustment).
 
@@ -1803,7 +1815,7 @@ Bảng tiêu chuẩn cho các mức apixaban quy định. Hoạt động chống
 
 ### Theo dõi
 
-- Số lượng tiểu cầu (xem xét giữ cho giảm tiểu cầu nặng).
+- Số lượng tiểu cầu (xem xét tạm ngừng nếu giảm tiểu cầu nặng).<br>**Đối chiếu tiếng Anh** · Platelet count (consider holding for severe thrombocytopenia).
 - Hemoglobin (đánh giá bằng chứng chảy máu).
 - Chức năng thận (có thể cần điều chỉnh liều).<br>**Đối chiếu tiếng Anh** · Renal function (may require dose adjustment).
 

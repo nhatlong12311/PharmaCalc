@@ -168,7 +168,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Đái tháo đường: Empagliflozin chống chỉ định cho GFR &lt; 30 ml/phút.<br>**Đối chiếu tiếng Anh** · Diabetes: Empagliflozin is contraindicated for GFR &lt;30 ml/min.
   - Suy tim hoặc CKD: Empagliflozin chống chỉ định với GFR &lt; 20 ml/phút (EMPEROR-Reduced và EMPEROR-Preserved sử dụng ngưỡng GFR&gt; 20 ml/phút được tính theo công thức CKD-EPI). (37125324)<br>**Đối chiếu tiếng Anh** · Heart failure or CKD: Empagliflozin is contraindicated for GFR &lt;20 ml/min (EMPEROR-Reduced and EMPEROR-Preserved used a cutoff of GFR&gt;20 ml/min as calculated using CKD-EPI formula). ( 37125324 )<br>[PMID 37125324](https://pubmed.ncbi.nlm.nih.gov/37125324/)
 - Bất kỳ tiền sử DKA (nhiễm toan ceton đái tháo đường).
-- Không ăn carbohydrate (ví dụ: NPO): nên tạm thời giữ thuốc ức chế SGLT2.
+- ⚠️ Khi bệnh nhân không được cung cấp carbohydrate (ví dụ phải nhịn ăn uống, NPO), nên tạm ngừng thuốc ức chế SGLT2.<br>**Đối chiếu tiếng Anh** · ⚠️ No carbohydrate intake (e.g., NPO): SGLT2 inhibitors should be held temporarily .
 - ⚠ Đái tháo đường típ 1.
 - ⚠ Đái tháo đường típ 2 đang điều trị bằng sulfonylurea, insulin và/hoặc meglitinide (ví dụ repaglinide) là một chống chỉ định tương đối.<br>**Đối chiếu tiếng Anh** · ⚠️ Type-2 diabetes being treated with a sulfonylurea, insulin, and/or meglitinide (e.g., repaglinide) is a relative contraindication.
   - Bổ sung chất ức chế SGLT2 có thể làm tăng nguy cơ hạ đường huyết.
@@ -1104,7 +1104,7 @@ Phần này nói về một bệnh nhân bị quá tải thể tích tổng th�
 
 - Truyền kết hợp 150 ml NaCl 3% cộng với một liều lớn furosemide đường tĩnh mạch (ví dụ: \~ 160-250 mg) trong một giờ. Lưu ý rằng dung dịch muối 3% an toàn cho việc truyền dịch ngoại vi.<br>**Đối chiếu tiếng Anh** · Infuse a combination of 150 ml 3% NaCl plus a large dose of IV furosemide (e.g., \~160-250 mg) over an hour. Note that 3% saline is safe for peripheral infusion.
 - Nếu có hiệu quả, có thể lặp lại điều này hai lần mỗi ngày cho đến khi đạt được mục tiêu khối lượng. (Ngoài ra, nếu bệnh nhân không đáp ứng, không cho thêm liều.)<br>**Đối chiếu tiếng Anh** · If effective, may repeat this twice daily until volume goals are reached. (Alternatively, if the patient fails to respond, do not give additional doses.)
-- Theo dõi điện giải và chức năng thận. (Nếu tăng natri máu xảy ra, nên giữ liều thêm). (28932357)<br>[PMID 28932357](https://pubmed.ncbi.nlm.nih.gov/28932357/)
+- Theo dõi điện giải và chức năng thận. Nếu xuất hiện tăng natri máu, nên ngừng dùng các liều tiếp theo. (28932357)<br>**Đối chiếu tiếng Anh** · Follow electrolytes and renal function. (If hypernatremia occurs, further doses should be withheld). ( 28932357 )<br>[PMID 28932357](https://pubmed.ncbi.nlm.nih.gov/28932357/)
 
 <a name="phan-10"></a>
 
@@ -1158,7 +1158,7 @@ Phần này nói về một bệnh nhân bị quá tải thể tích tổng th�
   - (3) Tổn thương thận cấp tính do các loại thuốc khác hoặc nhiễm trùng huyết.
 - Nếu tăng creatinine là đáng kể, thì nó nên được đánh giá tương tự như bất kỳ bệnh nhân nào khác bị tổn thương thận cấp tính (thêm về điều này ở đây).<br>[Tổn thương thận cấp (AKI) và thiểu niệu](aki.md)
   - Ít nhất, nên đánh giá lại huyết động (ví dụ: siêu âm để hình ảnh tim và đánh giá tắc nghẽn tĩnh mạch hệ thống).
-- Có nên giữ thuốc lợi tiểu hay không cuối cùng là một quyết định lâm sàng, ví dụ:
+- Quyết định có tạm ngừng thuốc lợi tiểu hay không cuối cùng phụ thuộc vào đánh giá lâm sàng. Sau đây là một số ví dụ.<br>**Đối chiếu tiếng Anh** · Whether or not diuretics should be held is ultimately a clinical decision, for example:
   - Nếu bệnh nhân vẫn còn nghẹt mạch, thì việc tiếp tục lợi tiểu có thể có lợi. Giảm nghẹt hệ thống cuối cùng sẽ giúp cải thiện chức năng thận. Một số bệnh nhân bị bệnh thận sung huyết sẽ có creatinine tăng nhẹ khi lợi tiểu, nhưng tình trạng này sẽ hồi phục khi tình trạng nghẹt mũi vẫn tiếp diễn. Tương tự như vậy, một số nghiên cứu về suy tim có tương quan với sự tăng creatinine nhỏ với kết quả tốt hơn (có lẽ vì điều này phản ánh những bệnh nhân đang được lợi tiểu hiệu quả). (20606118)<br>[PMID 20606118](https://pubmed.ncbi.nlm.nih.gov/20606118/)
 - Hãy nhớ rằng thuốc lợi tiểu không độc hại thận (với một số ngoại lệ đáng chú ý: triamterene, mannitol). Thuốc lợi tiểu thường sẽ gây suy thận chỉ khi chúng gây ra giảm thể tích máu dẫn đến giảm tưới máu.
 

@@ -24,6 +24,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Nốt tăng giảm kích thước theo thời gian](#phan-10)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Tổn thương dạng hang ở phổi](cavitation.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Phân loại kiểu phân bố vi nốt

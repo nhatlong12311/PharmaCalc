@@ -158,7 +158,7 @@ Nếu một bệnh nhân thất bại trong việc thực hiện SBT do "ngưng 
 
 ### tiếp cận bệnh nhân bị suy hô hấp
 
-- (a) Nếu bệnh nhân có vẻ quá an thần, giữ tất cả các thuốc an thần và lặp lại SBT trong vài giờ khi họ tỉnh táo hơn.
+- (a) Nếu bệnh nhân có vẻ được an thần quá mức, tạm ngừng tất cả thuốc an thần và lặp lại nghiệm pháp thở tự nhiên (SBT) sau vài giờ khi bệnh nhân tỉnh hơn.<br>**Đối chiếu tiếng Anh** · (a) If the patient looks over-sedated, hold all sedation and repeat the SBT in a few hours when they are more awake.
 - (b) Nếu bệnh nhân có vẻ tỉnh táo, lặp lại SBT trong khi quan sát cẩn thận kiểu thở và CO2 cuối dòng.
 
 <a name="phan-3"></a>
@@ -264,7 +264,7 @@ Bước đầu tiên để xác định vấn đề là hiểu chính xác bện
 ### khi nào nên lặp lại SBT khác?
 
 - Sau khi thất bại, đưa bệnh nhân trở lại hỗ trợ máy thở đầy đủ (không gây mê).
-- SBT có thể được lặp lại sau đó trong ngày nếu có thể dễ dàng điều chỉnh để cải thiện khả năng thành công (ví dụ: giữ an thần để cho phép bệnh nhân thức dậy thêm, dẫn lưu tràn dịch màng phổi).
+- SBT có thể được lặp lại sau đó trong ngày nếu có thể dễ dàng điều chỉnh để cải thiện khả năng thành công (ví dụ: tạm ngừng thuốc an thần để bệnh nhân tỉnh hơn, dẫn lưu tràn dịch màng phổi).<br>**Đối chiếu tiếng Anh** · The SBT may be repeated later in the day if something can be easily adjusted to improve the likelihood of success (e.g., holding sedation to allow the patient to wake up further, drainage of a pleural effusion).
 - Nếu không có nguyên nhân nào có thể khắc phục được, tốt nhất là bạn nên thực hiện lại liệu pháp SBT vào sáng hôm sau. Một RCT cho thấy rằng SBT một lần mỗi ngày có hiệu quả như SBT thường xuyên hơn. (Burns et al. 2024; 39382222)<br>[PMID 39382222](https://pubmed.ncbi.nlm.nih.gov/39382222/)
 
 <a name="phan-4"></a>
@@ -329,7 +329,7 @@ Nếu bệnh nhân vượt qua được SBT, điều này cho thấy họ đủ 
 
 ### \[#4.2/4.7\] Tối ưu hóa an thần
 
-- Mục tiêu lý tưởng: làm theo lệnh, đau nhẹ bởi ETT khi giữ thuốc an thần.
+- Mục tiêu lý tưởng là bệnh nhân làm theo y lệnh và chỉ hơi khó chịu do ống nội khí quản khi tạm ngừng thuốc an thần.<br>**Đối chiếu tiếng Anh** · Ideal target: following commands, mildly distressed by ETT when sedation is held.
 - Dexmedetomidine là một thuốc tuyệt vời để tạo điều kiện rút nội khí quản, vì vậy hãy cân nhắc chuyển sang dexmedetomidine.
 - An thần quá mức có thể là vấn đề. Nếu bệnh nhân rất thoải mái với ống nội khí quản, họ có thể có nguy cơ trở nên quá buồn ngủ sau khi rút nội khí quản (khi họ tiếp xúc với ít kích thích hơn).
 
@@ -353,7 +353,7 @@ Nếu bệnh nhân vượt qua được SBT, điều này cho thấy họ đủ 
 
 - Việc rút nội khí quản thường liên quan đến việc ngừng nuôi dưỡng đường ruột (đối với bệnh nhân có ống Salem Sump; đã thảo luận ở trên).<br>[\[#3.3\] cân nhắc đặt ống thông mũi ruột nhỏ](extubation.md#phan-4-muc-12)
 - Đối với bệnh nhân dùng liều insulin đáng kể, hãy cân nhắc thực hiện các bước để tránh hạ đường huyết:<br>**Đối chiếu tiếng Anh** · For patients on substantial doses of insulin, consider taking steps to avoid hypoglycemia:
-  - Giảm hoặc giữ insulin.
+  - Giảm liều hoặc tạm ngừng insulin.<br>**Đối chiếu tiếng Anh** · Reduce or hold insulin.
   - Đo đường huyết bằng ngón tay thường xuyên.
 
 ### \[#4.7/4.7\] Các mục vào phút chót

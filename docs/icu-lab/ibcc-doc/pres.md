@@ -17,7 +17,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Sự chồng lấp giữa PRES và RCVS](#phan-3)
 - [Chẩn đoán hình ảnh](#phan-4)
 - [Chọc dò thắt lưng](#phan-5)
-- [Chẩn đoán sốc](#phan-6)
+- [Chẩn đoán](#phan-6)
 - [Điều trị](#phan-7)
 - [Cơ chế bệnh sinh](#phan-8)
 - [Tiên lượng](#phan-9)
@@ -235,7 +235,7 @@ PRES và RCVS chia sẻ các tính năng sau. Chúng có thể phản ánh co th
 
 <a name="phan-6"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/pres/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

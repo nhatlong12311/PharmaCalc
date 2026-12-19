@@ -41,6 +41,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Thiết bị kích thích thần kinh](#phan-27)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Chẩn đoán hình ảnh trong ECMO](ecmo.md#phan-41)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Trình tự đọc phim X-quang ngực thẳng

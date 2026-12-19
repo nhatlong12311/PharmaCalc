@@ -12,10 +12,10 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Chẩn đoán sốc](#phan-1)
+- [Chẩn đoán](#phan-1)
 - [Triệu chứng](#phan-2)
 - [Nguyên nhân kiềm chuyển hóa](#phan-3)
-- [Tìm nguyên nhân hạ đường huyết](#phan-4)
+- [Thăm dò tìm nguyên nhân](#phan-4)
 - [Khi nào cần điều trị?](#phan-5)
 - [Điều trị phối hợp nhiều biện pháp](#phan-6)
 - [Acid hydrochloric](#phan-7)
@@ -23,7 +23,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/metabolic-alkalosis/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 
@@ -123,7 +123,7 @@ Trong thực hành lâm sàng, kiềm chuyển hóa thường là một phát hi
 
 <a name="phan-4"></a>
 
-## Tìm nguyên nhân hạ đường huyết
+## Thăm dò tìm nguyên nhân
 
 [investigation](https://emcrit.org/ibcc/metabolic-alkalosis/#investigation) · [↑ Đầu chương](#dau-chuong)
 
@@ -227,7 +227,9 @@ Nếu quyết định điều trị nhiễm kiềm được đưa ra, các phư�
   - Tăng hoạt tính mineralocorticoid thường là nguyên nhân chính hoặc thứ phát của nhiễm kiềm chuyển hóa.
   - Spironolactone có thể hữu ích cho bệnh nhân quá tải thể tích (ví dụ, suy tim sung huyết) hoặc cường aldosteron.
 
-### \[5\] giữ hoặc giảm liều thuốc lợi tiểu gây kiềm (ví dụ, furosemide)
+### \[5\] tạm ngừng hoặc giảm liều thuốc lợi tiểu gây kiềm (ví dụ, furosemide)
+
+**Đối chiếu tiếng Anh** · \[5\] hold or decrease the dose of alkalosis-inducing diuretics (e.g., furosemide)
 
 - Nếu bệnh nhân gần đạt thể tích bình thường, thì chỉ cần ngừng thuốc lợi tiểu gây kiềm là có ý nghĩa.
 - Ở những bệnh nhân bị kiềm nhẹ cộng với quá tải thể tích kéo dài, nên tiếp tục lợi tiểu kết hợp với điều trị kiềm. Thảo luận thêm về tình huống này ở đây:<br>[Kiềm chuyển hóa](diurese.md#phan-10-muc-4)

@@ -46,7 +46,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### bất lợi của EVD
 
 - EVD là phương pháp xâm lấn nhất để đo ICP. Điều này có thể mang nguy cơ nhiễm trùng cao hơn so với các máy theo dõi ít xâm lấn.
-- Giao tiếp với hệ thống tâm thất dẫn đến nguy cơ đáng kể của viêm tâm thất bệnh viện.<br>[Viêm não thất](evd.md#phan-7)
+- Việc thông với hệ thống não thất làm tăng đáng kể nguy cơ viêm não thất mắc phải tại bệnh viện. 📖<br>**Đối chiếu tiếng Anh** · Communication with the ventricular system leads to a substantial risk of nosocomial ventriculitis. 📖<br>[Viêm não thất](evd.md#phan-7)
 - (Xem thêm thông tin về các loại thiết bị khác nhau để theo dõi ICP tại đây:)<br>[Tăng áp lực nội sọ (ICP)](icp.md) · [emcrit.org](https://emcrit.org/ibcc/icp/#continuous_invasive_ICP_monitoring)
 
 <a name="phan-1-muc-13"></a>
@@ -224,14 +224,20 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 [ventriculitis](https://emcrit.org/ibcc/evd/#ventriculitis) · [↑ Đầu chương](#dau-chuong)
 
-Viêm não thất thường gặp phải như là một biến chứng của EVD, nhưng nó cũng có thể xảy ra trong các bối cảnh khác. Các thảo luận sau đây bao gồm viêm tâm thất nói chung (với các phần khác nhau thảo luận về các loại viêm tâm thất cụ thể).
+Viêm não thất thường là biến chứng của việc đặt dẫn lưu não thất ra ngoài (EVD), nhưng cũng có thể xảy ra trong các bối cảnh khác. Phần dưới đây trình bày tổng quan về viêm não thất, với các mục riêng cho từng thể bệnh.
 
-### dịch tễ học &amp; nguyên nhân của viêm tâm thất
+**Đối chiếu tiếng Anh** · Ventriculitis is generally encountered as a complication of EVD insertion, but it can also occur in other contexts. The following discussion covers ventriculitis in general (with different sections discussing specific types of ventriculitis).
 
-### \[#1/2\] Viêm tâm thất do EVD
+### Dịch tễ học và nguyên nhân viêm não thất
+
+**Đối chiếu tiếng Anh** · epidemiology &amp; causes of ventriculitis
+
+### \[#1/2\] Viêm não thất do EVD
+
+**Đối chiếu tiếng Anh** · \[#1/2\] ventriculitis due to EVD
 
 - Viêm não thất xảy ra ở \~ 10% bệnh nhân được điều trị bằng EVD. (Torbey, 2019)
-- Các yếu tố nguy cơ của viêm tâm thất bao gồm:
+- Các yếu tố nguy cơ viêm não thất<br>**Đối chiếu tiếng Anh** · Risk factors for ventriculitis include :
   - Thời gian: Yếu tố nguy cơ chính là thời gian đặt ống thông (với nguy cơ nhiễm trùng ước tính khoảng 1 trên 100 ngày đặt ống thông, mặc dù nguy cơ gia tăng hàng ngày này giảm theo thời gian). (28203777)<br>[PMID 28203777](https://pubmed.ncbi.nlm.nih.gov/28203777/)
   - Máu: Xuất huyết não thất hoặc dưới nhện. (30241709)<br>[PMID 30241709](https://pubmed.ncbi.nlm.nih.gov/30241709/)
   - Thao tác:
@@ -239,7 +245,7 @@ Viêm não thất thường gặp phải như là một biến chứng của EVD
     - Nhiều lần thử chèn.
   - Nhiễm trùng toàn thân.
   - Tiểu đường.
-- Phòng ngừa viêm tâm thất do EVD:
+- Phòng ngừa viêm não thất do EVD<br>**Đối chiếu tiếng Anh** · Prevention of ventriculitis due to an EVD :
   - Một liều kháng sinh duy nhất được khuyến cáo trước khi chọc EVD. (26738503) Tuy nhiên, không nên tiếp tục điều trị dự phòng bằng kháng sinh trong thời gian đặt EVD. (Demetriades 2018; 28203777)<br>**Đối chiếu tiếng Anh** · A single dose of antibiotic is recommended prior to EVD insertion. ( 26738503 ) However, antibiotic prophylaxis should not be continued for the duration of EVD placement. (Demetriades 2018; 28203777 )<br>[PMID 26738503](https://pubmed.ncbi.nlm.nih.gov/26738503/) · [PMID 28203777](https://pubmed.ncbi.nlm.nih.gov/28203777/)
   - Bạn nên lấy EVD ra ngay khi thấy an toàn.
   - Kỹ thuật vô trùng tỉ mỉ trong quá trình đặt đã được chứng minh là làm giảm tỷ lệ nhiễm trùng.
@@ -251,9 +257,9 @@ Viêm não thất thường gặp phải như là một biến chứng của EVD
   - Nhiễm trùng shunt thất (ví dụ, shunt thất-phổi).
   - Vỡ áp xe vào hệ thống thất.
   - Sự lây lan ngược của viêm màng não vào hệ thống thất (viêm não thất xảy ra ở khoảng một phần ba số bệnh nhân viêm màng não).
-- Các sinh vật có thể gây viêm tâm thất bao gồm:
+- Các tác nhân có thể gây viêm não thất<br>**Đối chiếu tiếng Anh** · Organisms that can cause ventriculitis include:
   - Vi khuẩn:
-    - Gram dương, gram âm hoặc kỵ khí (tùy thuộc vào bối cảnh; ví dụ, Staph. spp thường liên quan đến viêm tâm thất bệnh viện).
+    - Vi khuẩn Gram dương, Gram âm hoặc kỵ khí (tùy bối cảnh, chẳng hạn các loài tụ cầu thường gây viêm não thất mắc phải tại bệnh viện).<br>**Đối chiếu tiếng Anh** · Gram-positives, gram-negatives, or anaerobes (depending on the context; for example, Staph. spp are commonly involved in nosocomial ventriculitis).
     - Listeria monocytogenes.
     - Nocardia spp.
   - Virus: CMV, VZV.
@@ -265,7 +271,7 @@ Viêm não thất thường gặp phải như là một biến chứng của EVD
 
 ### viêm não thất do EVD
 
-- Không giống như viêm màng não mắc phải tại cộng đồng, viêm tâm thất có thể là do các sinh vật không gây đau với khả năng gây bệnh tương đối thấp. Những sinh vật này chỉ có thể gây bệnh khi có vật liệu nhân tạo (ví dụ, tụ cầu coagulase âm tính hoặc Propionibacterium acnes). Những mầm bệnh này có thể gây ra các triệu chứng tinh tế. (28203777)<br>[PMID 28203777](https://pubmed.ncbi.nlm.nih.gov/28203777/)
+- Khác với viêm màng não mắc phải ở cộng đồng, viêm não thất có thể do các vi sinh vật gây bệnh diễn tiến âm ỉ với độc lực tương đối thấp. Chúng có thể chỉ gây bệnh khi có vật liệu nhân tạo (ví dụ tụ cầu coagulase âm tính hoặc Propionibacterium acnes). Triệu chứng do các tác nhân này gây ra có thể khó nhận biết. (28203777)<br>**Đối chiếu tiếng Anh** · Unlike community-acquired meningitis, ventriculitis may be due to indolent organisms with relatively low pathogenicity. These organisms may only be pathogenic in the presence of prosthetic material (e.g., coagulase-negative staphylococci or Propionibacterium acnes). These pathogens may cause subtle symptoms. ( 28203777 )<br>[PMID 28203777](https://pubmed.ncbi.nlm.nih.gov/28203777/)
 - Biểu hiện có thể bao gồm:
   - Sốt có thể là chỉ số đáng tin cậy nhất của nhiễm trùng (mặc dù nó vẫn không đặc hiệu).
   - Thay đổi trạng thái tâm thần.
@@ -287,16 +293,18 @@ Viêm não thất thường gặp phải như là một biến chứng của EVD
   - Dịch não tủy thường bất thường ở thời điểm ban đầu (do bệnh lý não tiềm ẩn hoặc đơn giản là kích thích từ ống dẫn lưu).
   - Số lượng tế bào CSF bình thường, glucose và protein có thể không loại trừ nhiễm trùng một cách đáng tin cậy. (28203777)<br>[PMID 28203777](https://pubmed.ncbi.nlm.nih.gov/28203777/)
 - THU THẬP KẾT QUẢ DỊCH BỆNH THOÁT NƯỚC THẢI:
-  - Nuôi cấy dịch não tủy là xét nghiệm quan trọng nhất. (28203777) Lưu ý rằng Candida hoặc các sinh vật da (như tụ cầu coagulase âm tính) có thể gây viêm tâm thất, vì vậy cần phải nuôi cấy dương tính với các sinh vật này. Nuôi cấy dịch não tủy có thể yêu cầu thời gian ủ bệnh kéo dài. (Smith 2025)<br>[PMID 28203777](https://pubmed.ncbi.nlm.nih.gov/28203777/)
+  - Cấy dịch não tủy là xét nghiệm quan trọng nhất. (28203777) Candida hoặc các vi sinh vật thường trú trên da (như tụ cầu coagulase âm tính) có thể gây viêm não thất, do đó cần lưu ý đặc biệt khi kết quả cấy dương tính với các tác nhân này. Có thể cần kéo dài thời gian ủ khi cấy dịch não tủy. (Smith 2025)<br>**Đối chiếu tiếng Anh** · CSF cultures are the most important test. ( 28203777 ) Note that Candida or skin organisms (such as coagulase-negative staphylococcus) may cause ventriculitis, so a positive culture with these organisms should be taken seriously. CSF cultures may require prolonged incubation times. (Smith 2025)<br>[PMID 28203777](https://pubmed.ncbi.nlm.nih.gov/28203777/)
   - Glucose: Nếu nhìn thấy, hạ đường huyết DNT báo hiệu nhiễm trùng mạnh (&lt;50 mg/dL hoặc &lt;40-50% glucose huyết thanh). (Torbey, 2019)<br>**Đối chiếu tiếng Anh** · Glucose : If seen, CSF hypoglycemia strongly signals infection (&lt;50 mg/dL or &lt;40-50% of serum glucose). (Torbey, 2019)
   - Số lượng tế bào: Tăng tế bào máu không phải là một tham số đáng tin cậy. Tuy nhiên, sự gia tăng đáng kể từ đường cơ sở có thể báo hiệu nhiễm trùng (xu hướng trong các thông số CSF theo thời gian có thể hữu ích hơn các giá trị tuyệt đối).
   - Lactate: Lactate CSF tăng có thể hữu ích. (28203777) Giá trị lactate &gt; 4,15 mM dường như có hiệu suất tốt, mặc dù lactate cũng có thể tăng lên do xuất huyết não thất. (34680826)<br>[Lactat dịch não tủy (CSF)](id.md#phan-13) · [PMID 28203777](https://pubmed.ncbi.nlm.nih.gov/28203777/) · [PMID 34680826](https://pubmed.ncbi.nlm.nih.gov/34680826/)
 
-### X quang viêm não thất
+### Chẩn đoán hình ảnh trong viêm não thất
+
+**Đối chiếu tiếng Anh** · radiology of ventriculitis
 
 ### hình ảnh học trong viêm não thất do vi khuẩn
 
-- Chẩn đoán hình ảnh thần kinh được khuyến cáo ở những bệnh nhân nghi ngờ viêm tâm thất, lý tưởng là chụp MRI có tiêm thuốc cản quang. (28203777)<br>[PMID 28203777](https://pubmed.ncbi.nlm.nih.gov/28203777/)
+- Khuyến cáo thực hiện chẩn đoán hình ảnh thần kinh cho bệnh nhân nghi ngờ viêm não thất, lý tưởng nhất là chụp MRI có tiêm thuốc đối quang từ. (28203777)<br>**Đối chiếu tiếng Anh** · Neuroimaging is recommended in patients with suspected ventriculitis, ideally a contrast-enhanced MRI. ( 28203777 )<br>[PMID 28203777](https://pubmed.ncbi.nlm.nih.gov/28203777/)
 - Các dấu hiệu CT có thể bao gồm: (31964490)<br>[PMID 31964490](https://pubmed.ncbi.nlm.nih.gov/31964490/)
   - Các mảnh vụn phân lớp có thể được nhìn thấy trong tâm thất, đó là phát hiện cụ thể nhất. (Torbey, 2019)
   - Phù gai có thể tăng lên khi có thuốc cản quang.
@@ -317,7 +325,7 @@ Viêm não thất thường gặp phải như là một biến chứng của EVD
   - Ependymoma
 - Nhiễm trùng (tăng cường thường mỏng, &lt;2 mm): (17374867)<br>[PMID 17374867](https://pubmed.ncbi.nlm.nih.gov/17374867/)
   - Nhiễm virus (ví dụ, CMV, VZV).
-  - Viêm tâm thất do vi khuẩn:
+  - Viêm não thất do vi khuẩn<br>**Đối chiếu tiếng Anh** · Bacterial ventriculitis:
     - (1) Nhiễm trùng ống dẫn lưu thất ngoài (EVD).
     - (2) Vỡ áp xe não vào hệ thống tâm thất.
     - (3) Viêm màng não với sự mở rộng của nhiễm trùng theo cách ngược dòng vào hệ thống tâm thất (chống lại hướng bình thường của dòng chảy CSF).
@@ -325,7 +333,9 @@ Viêm não thất thường gặp phải như là một biến chứng của EVD
 - Viêm (ví dụ, sarcoidosis, histiocytosis, viêm tủy thần kinh optica).
 - AVM (dị dạng động tĩnh mạch).
 
-### điều trị viêm tâm thất phức tạp EVD
+### Xử trí viêm não thất là biến chứng của EVD
+
+**Đối chiếu tiếng Anh** · management of ventriculitis complicating an EVD
 
 ### điều trị kháng sinh
 
@@ -352,15 +362,15 @@ Viêm não thất thường gặp phải như là một biến chứng của EVD
 
 - MRI não có thể giúp hướng dẫn điều trị bằng cách xác định nhiễm trùng khu trú hoặc hình thành áp xe. (Siddique 2022)
 
-(Để biết thêm thông tin, xem hướng dẫn IDSA 2017 về viêm tâm thất và viêm màng não liên quan đến chăm sóc sức khỏe.)
+(Để biết thêm chi tiết, xem hướng dẫn IDSA 2017 về viêm não thất và viêm màng não liên quan đến chăm sóc y tế. 📄)
 
-[📄](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5848239/pdf/ciw861.pdf)
+**Đối chiếu tiếng Anh** · (For more information, see the IDSA 2017 guidelines for healthcare-associated ventriculitis and meningitis. 📄 )<br>[📄](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5848239/pdf/ciw861.pdf)
 
 ### điều trị viêm não thất có biến chứng viêm màng não mắc phải cộng đồng
 
-- Viêm não thất có thể gây ra mức độ nghiêm trọng của bệnh, nhưng không nhất thiết phải có các liệu pháp khác nhau.
+- Viêm não thất cho thấy bệnh nặng hơn, nhưng không nhất thiết phải thay đổi phương pháp điều trị.<br>**Đối chiếu tiếng Anh** · Ventriculitis implies a higher severity of illness, but doesn’t necessarily warrant different therapies.
 - EVD (dẫn lưu não thất ngoài) có thể được xem xét đối với các mầm bệnh khó điều trị (để cho phép sử dụng kháng sinh trong não thất) hoặc để có bằng chứng về áp lực nội sọ tăng (ví dụ, não úng thủy).
-- Một số nguồn có thể đề xuất thời gian điều trị lâu hơn đối với viêm tâm thất, có thể được hướng dẫn bằng chụp MRI nối tiếp (nhưng điều này có thể được theo dõi sau khi xuất viện ICU).
+- Một số tài liệu đề xuất kéo dài thời gian điều trị viêm não thất và có thể dựa vào kết quả chụp MRI nhiều lần để quyết định thời gian điều trị (có thể tiếp tục theo dõi sau khi bệnh nhân rời ICU).<br>**Đối chiếu tiếng Anh** · Some sources may suggest a longer treatment duration for ventriculitis, possibly guided by serial MRI scans (but this can be followed up after ICU discharge).
 
 <a name="phan-8"></a>
 
@@ -403,7 +413,7 @@ Dự phòng huyết khối tĩnh mạch sâu (DVT) có thể phức tạp, vì b
 ### Chèn hoặc loại bỏ EVD
 
 - Cả hai phương pháp đặt và rút EVD đều có nguy cơ chảy máu đáng kể. (28169966)<br>[PMID 28169966](https://pubmed.ncbi.nlm.nih.gov/28169966/)
-- Dự phòng huyết khối tĩnh mạch sâu bằng hóa chất (ví dụ, heparin) nên được giữ trước khi chọc hoặc lấy ra. Bệnh nhân nên được điều trị bằng các thiết bị nén khí nén ngắt quãng khi không thể dự phòng huyết khối tĩnh mạch sâu bằng hóa chất.
+- Nên tạm ngừng dự phòng huyết khối tĩnh mạch sâu bằng thuốc (cụ thể là heparin tiêm dưới da) trước khi đặt hoặc rút ống dẫn lưu. Khi không thể dự phòng bằng thuốc, nên sử dụng thiết bị ép hơi ngắt quãng.<br>**Đối chiếu tiếng Anh** · Chemical DVT prophylaxis (i.e., s.q. heparin) should be held prior to insertion or removal. Patients should be managed with intermittent pneumatic compression devices when chemical DVT prophylaxis isn’t possible.
 - Dự phòng hóa học DVT thường có thể được tiếp tục &gt; 24 giờ sau khi đặt hoặc loại bỏ (trừ khi đặt hoặc loại bỏ bị biến chứng do chảy máu). (Kumar 2018, 23991846)<br>[PMID 23991846](https://pubmed.ncbi.nlm.nih.gov/23991846/)
   - Theo hướng dẫn năm 2017 của Hiệp hội Khoa học thần kinh về Gây mê và Chăm sóc quan trọng, "Ngược lại với mối quan tâm phổ biến, dự phòng hóa học chống huyết khối tĩnh mạch bắt đầu trong vòng 24 giờ kể từ khi nhập viện và điều trị bằng heparin bắt đầu trong vòng 24 giờ sau khi đặt EVD không làm tăng nguy cơ chảy máu." (28169966)<br>[PMID 28169966](https://pubmed.ncbi.nlm.nih.gov/28169966/)
 

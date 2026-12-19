@@ -28,6 +28,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Bệnh não Hashimoto](#phan-14)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Sarcoidosis hệ thần kinh](sarcoidosis.md#phan-20)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Tiếp cận chung với viêm não

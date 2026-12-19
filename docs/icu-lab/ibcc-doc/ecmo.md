@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Bảng tra nhanh ECMO](#phan-1)
+- [Bảng tra nhanh CardioHelp và theo dõi hằng ngày](#phan-1)
 - [Tốc độ quay của bơm (RPM) và lưu lượng](#phan-2)
 - [Áp lực trong lòng mạch](#phan-3)
 - [Oxy hóa máu](#phan-4)
@@ -43,105 +43,110 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Hội chứng von Willebrand mắc phải (AVWS)](#phan-29)
 - [Giảm tiểu cầu do heparin (HIT)](#phan-30)
 - [Chảy máu](#phan-31)
-- [Nồng độ hemoglobin tối ưu](#phan-32)
-- [Tan máu](#phan-33)
-- [Chèn ép tim do dịch màng ngoài tim](#phan-34)
-- [Biến chứng ở phổi](#phan-35)
-- [Các vấn đề tiêu hóa](#phan-36)
-- [Tổn thương thận cấp (AKI)](#phan-37)
-- [Biến chứng thần kinh](#phan-38)
-- [Thiếu máu chi](#phan-39)
-- [Tiếp cận nhiễm trùng ở người bệnh đang chạy ECMO](#phan-40)
-- [Dược lý học trong ECMO](#phan-41)
-- [Chẩn đoán hình ảnh trong ECMO](#phan-42)
-- [Lựa chọn người bệnh phù hợp với ECMO](#phan-43)
+- [Tan máu](#phan-32)
+- [Chèn ép tim do dịch màng ngoài tim](#phan-33)
+- [Biến chứng ở phổi](#phan-34)
+- [Các vấn đề tiêu hóa](#phan-35)
+- [Tổn thương thận cấp (AKI)](#phan-36)
+- [Biến chứng thần kinh](#phan-37)
+- [Thiếu máu chi](#phan-38)
+- [Tiếp cận nhiễm trùng ở người bệnh đang chạy ECMO](#phan-39)
+- [Dược lý học trong ECMO](#phan-40)
+- [Chẩn đoán hình ảnh trong ECMO](#phan-41)
+- [Lựa chọn người bệnh phù hợp với ECMO](#phan-42)
 - [Tài liệu tham khảo](#tai-lieu)
+
+<details>
+<summary>Đọc thêm từ mục lục gốc · 2</summary>
+
+- [Heparin không phân đoạn (UFH)](heparin.md#phan-6)
+- [Kháng heparin](heparin.md#phan-7)
+
+</details>
 
 <a name="phan-1"></a>
 
-## Bảng tra nhanh ECMO
+## Bảng tra nhanh CardioHelp và theo dõi hằng ngày
 
-[cheat sheet](https://emcrit.org/ibcc/ecmo/#cheat_sheet) · [↑ Đầu chương](#dau-chuong)
+[CardioHelp cheat sheet &amp; daily monitoring](https://emcrit.org/ibcc/ecmo/#CardioHelp_cheat_sheet_%26_daily_monitoring) · [↑ Đầu chương](#dau-chuong)
 
-V
+V̇ (lưu lượng máu qua ECMO)
 
 [V̇ (lưu lượng máu ECMO)](ecmo.md#phan-2-muc-13)
 
-&lt;2-3 L có thể làm tăng huyết khối
+⁍ &lt;2–3 L/phút có thể gây hình thành huyết khối
 
-\~ 3-6 thường trong VV
+**Đối chiếu tiếng Anh** · ⁍ &lt;2-3 may clot
 
-\~ 4-5 thường trong VA
+⁍ VV thường khoảng 3–6 L/phút
 
-RPM
+**Đối chiếu tiếng Anh** · ⁍ VV often \~3-6
+
+⁍ VA thường khoảng 4–5 L/phút
+
+**Đối chiếu tiếng Anh** · ⁍ VA often \~4-5
+
+Tốc độ bơm (RPM, số vòng/phút)
 
 [tốc độ bơm (RPM)](ecmo.md#phan-2-muc-1)
 
-P\_ven
+Pven (áp lực đường dẫn máu ra khỏi bệnh nhân) &gt;−100 mmHg
 
-**Đối chiếu tiếng Anh** · P ven<br>[P\_ven (áp lực tĩnh mạch) và tình trạng dẫn lưu máu không đủ](ecmo.md#phan-3-muc-38)
+**Đối chiếu tiếng Anh** · P ven &gt;-100<br>[P\_ven (áp lực tĩnh mạch) và tình trạng dẫn lưu máu không đủ](ecmo.md#phan-3-muc-38)
 
-Mục tiêu &gt;-100
+⁍ Áp lực thấp cho thấy lượng máu dẫn về bơm không đủ
 
-&lt;−100: Dẫn lưu máu không đủ
+Part (áp lực đường trả máu) &lt;300 mmHg
 
-**Đối chiếu tiếng Anh** · ⁍ &lt;-100: drainage insuff
+**Đối chiếu tiếng Anh** · P art &lt;300<br>[P\_art (áp lực động mạch)](ecmo.md#phan-3-muc-97)
 
-P\_art
+⁍ Áp lực cao cho thấy tắc nghẽn đường trả máu
 
-**Đối chiếu tiếng Anh** · P art<br>[P\_art (áp lực động mạch)](ecmo.md#phan-3-muc-97)
+Pint (áp lực trước màng trao đổi khí) &lt;\~300 mmHg
 
-Mục tiêu &lt;\~ 300
+**Đối chiếu tiếng Anh** · P int &lt;\~300<br>[P\_int (áp lực bên trong)](ecmo.md#phan-3-muc-91)
 
-P\_art cao: Tắc nghẽn đường trả máu
+⁍ Pint = Part + △P
 
-**Đối chiếu tiếng Anh** · ⁍ High P art : Return obstruction
+Tart (nhiệt độ máu đường trả về bệnh nhân)
 
-P\_int
+△P (chênh áp qua màng) &lt;50 mmHg
 
-**Đối chiếu tiếng Anh** · P int<br>[P\_int (áp lực bên trong)](ecmo.md#phan-3-muc-91)
+**Đối chiếu tiếng Anh** · △P &lt;50<br>[Rối loạn chức năng màng trao đổi khí](ecmo.md#phan-7)
 
-Mục tiêu &lt;\~ 300
+⁍ Thường &lt;40–50 mmHg
 
-P\_int = P\_art + ΔP
+**Đối chiếu tiếng Anh** · ⁍ Usually &lt;40-50
 
-**Đối chiếu tiếng Anh** · ⁍ P int = (P art + △P)
-
-T\_art
-
-**Đối chiếu tiếng Anh** · T art
-
-△P
-
-[Rối loạn chức năng màng trao đổi khí](ecmo.md#phan-7)
-
-Thường &lt;40-50
-
-&gt;60 gợi ý rối loạn chức năng màng trao đổi khí
+⁍ &gt;60 mmHg gợi ý rối loạn chức năng màng trao đổi khí
 
 **Đối chiếu tiếng Anh** · ⁍ &gt;60 suggests membr dysfunx
 
-&gt;100 rất gợi ý tình trạng này
+⁍ &gt;100 mmHg rất gợi ý rối loạn chức năng màng trao đổi khí
 
 **Đối chiếu tiếng Anh** · ⁍ &gt;100 strongly suggests this
 
-SvO₂
+SvO₂ khoảng 60–80%
 
-**Đối chiếu tiếng Anh** · S v O 2<br>[SvO₂ (độ bão hòa oxy của máu tĩnh mạch dẫn lưu)](ecmo.md#phan-4-muc-1)
+**Đối chiếu tiếng Anh** · S v O 2 \~60-80%<br>[SvO₂ (độ bão hòa oxy của máu tĩnh mạch dẫn lưu)](ecmo.md#phan-4-muc-1)
 
-VV
+ECMO tĩnh mạch – tĩnh mạch (VV)
 
-Thường \~ 60-80%
+⁍ Thường khoảng 60–80%
 
-SvO₂ &gt; (SaO₂ − 10): Tái tuần hoàn
+**Đối chiếu tiếng Anh** · ⁍ Often \~60-80%
 
-**Đối chiếu tiếng Anh** · ⁍ S v O 2 &gt;(S a O 2 -10): Recirc
+⁍ SvO₂ &gt; (SaO₂ − 10) cho thấy có tái tuần hoàn
 
-VA
+**Đối chiếu tiếng Anh** · ⁍ S v O 2 &gt;(S a O 2 -10): Recirculation
 
-Thường \~ 65% -80%
+ECMO tĩnh mạch – động mạch (VA)
 
-SvO₂ &gt;80%: Nghĩ đến hội chứng Bắc–Nam
+⁍ Thường khoảng 65%–80%
+
+**Đối chiếu tiếng Anh** · ⁍ Often \~65%-80%
+
+⁍ Nếu SvO₂ &gt;80%, nghĩ đến hội chứng Bắc – Nam (North-South)
 
 **Đối chiếu tiếng Anh** · ⁍ S v O 2 &gt;80%: ?North-South
 
@@ -149,15 +154,38 @@ SvO₂ thấp (VV hoặc VA)
 
 **Đối chiếu tiếng Anh** · Low S v O 2 (VV or VA)
 
-SaO₂ thấp
+⁍ SaO₂ thấp
 
 **Đối chiếu tiếng Anh** · ⁍ Low S a O 2
 
-Cung lượng tim thấp
+⁍ Cung lượng tim thấp
 
-Thiếu máu
+⁍ Thiếu máu
 
-Nhu cầu trao đổi chất (sốt, run rẩy)
+⁍ Nhu cầu chuyển hóa tăng (sốt, run cơ)
+
+### Các xét nghiệm và thăm dò cơ bản hằng ngày
+
+- Công thức máu toàn bộ (CBC), bao gồm công thức bạch cầu.
+- Điện giải đồ, magnesi và phosphat (Mg/Phos), xét nghiệm chức năng gan.
+- Lactat.
+- Xét nghiệm đông máu
+  - INR, PTT, fibrinogen, D-dimer.
+  - Hoạt tính anti-Xa (ở bệnh nhân dùng heparin).
+- Xét nghiệm đánh giá tan máu
+  - Hemoglobin tự do trong huyết tương hoặc chỉ số tan máu.
+  - LDH.
+- Khí máu động mạch (ABG).
+- Triglycerid (ít nhất mỗi 48 giờ một lần khi dùng propofol).<br>**Đối chiếu tiếng Anh** · Triglycerides (at least q-48 hours on propofol).
+- X-quang ngực (nếu cần đánh giá bệnh lý phổi hoặc kiểm tra vị trí các thiết bị).
+
+### Các vấn đề cần lưu ý cụ thể
+
+- Đánh giá tình trạng tan máu<br>[Tan máu](ecmo.md#phan-32)
+- Đông máu nội mạch lan tỏa (DIC)<br>[Đông máu nội mạch lan tỏa (DIC)](ecmo.md#phan-28)
+  - Rối loạn chức năng màng trao đổi khí<br>[Rối loạn chức năng màng trao đổi khí](ecmo.md#phan-7)
+- Giảm tiểu cầu do heparin (HIT)<br>[Giảm tiểu cầu do heparin (HIT)](ecmo.md#phan-30)
+- Bằng chứng nhiễm trùng<br>[Tiếp cận nhiễm trùng ở người bệnh đang chạy ECMO](ecmo.md#phan-39)
 
 <a name="phan-2"></a>
 
@@ -194,7 +222,7 @@ Nhu cầu trao đổi chất (sốt, run rẩy)
 - Lưu lượng thấp (&lt;2-3 L/phút) có thể làm tăng nguy cơ huyết khối:
   - Nếu thuốc chống đông máu không an toàn, thì dòng chảy cao (ví dụ: 4-5 L/phút) nên giảm thiểu sự hình thành cục máu đông trong mạch. (31632747)<br>[PMID 31632747](https://pubmed.ncbi.nlm.nih.gov/31632747/)
     - Một tuyên bố đồng thuận của chuyên gia khuyến cáo nên giữ dòng chảy &gt; 3,5 L/phút nếu không dùng thuốc chống đông trong VA hoặc VV ECMO. (34559091)<br>[PMID 34559091](https://pubmed.ncbi.nlm.nih.gov/34559091/)
-    - Sách đỏ (6e) tuyên bố rằng thuốc chống đông máu có thể được giữ trong thời gian dài trong VV-ECMO nếu cần thiết, với tốc độ dòng chảy được duy trì ở mức &gt; 2,5-3 L/phút. (Sách đỏ 6e)
+    - Theo Red Book (6e), khi cần thiết có thể tạm ngừng chống đông trong thời gian dài khi chạy VV-ECMO nếu duy trì lưu lượng &gt;2,5-3 L/phút. (Red Book 6e)<br>**Đối chiếu tiếng Anh** · The Red Book (6e) states that anticoagulation can be held for prolonged periods in VV-ECMO if necessary, with a flow rate maintained at &gt;2.5-3 L/min. (Red Book 6e)
 - Dòng chảy cao sẽ làm tăng một loạt các tác dụng phụ huyết học:
   - Tan máu.
   - Cắt giảm thụ thể tiểu cầu bề mặt gây ra.
@@ -301,7 +329,7 @@ VV ECMO tương tự như theo dõi bệnh nhân ICU thông thường.
   - Áp lực ổ bụng quá mức:
     - Hội chứng chèn ép khoang bụng.
     - Bệnh nhân đang suy sụp.
-  - Tamponade có thể chèn ép tâm nhĩ phải và cản trở dẫn lưu tĩnh mạch.<br>[Chèn ép tim do dịch màng ngoài tim](ecmo.md#phan-34)
+  - Tamponade có thể chèn ép tâm nhĩ phải và cản trở dẫn lưu tĩnh mạch.<br>[Chèn ép tim do dịch màng ngoài tim](ecmo.md#phan-33)
   - Chức năng tim tự thân hồi phục (chỉ gặp khi chạy VA ECMO, vì tim và hệ thống ECMO cùng cạnh tranh nguồn máu tĩnh mạch trở về tạo tiền tải).
 - \[2\] Vấn đề ống thông tĩnh mạch hoặc ống:
   - Ống thông tĩnh mạch bị xoắn.
@@ -330,7 +358,7 @@ VV ECMO tương tự như theo dõi bệnh nhân ICU thông thường.
     - ? Giãn mạch.
     - ? Kích động hoặc ho.
     - ? Tràn khí màng phổi áp lực.
-    - ? Tamponade.<br>[Chèn ép tim do dịch màng ngoài tim](ecmo.md#phan-34)
+    - ? Tamponade.<br>[Chèn ép tim do dịch màng ngoài tim](ecmo.md#phan-33)
     - ? Tăng áp lực ổ bụng. (32295631, 40106084)<br>[PMID 32295631](https://pubmed.ncbi.nlm.nih.gov/32295631/) · [PMID 40106084](https://pubmed.ncbi.nlm.nih.gov/40106084/)
   - Các xét nghiệm cần xem xét có thể bao gồm:
     - CBC nếu có chảy máu.
@@ -377,7 +405,7 @@ VV ECMO tương tự như theo dõi bệnh nhân ICU thông thường.
   - Ống thông trở lại được đông máu.
   - Kích thước ống thông trở lại quá nhỏ (xem xét việc tăng kích thước).
 - Tăng áp lực trong lòng mạch:
-  - VV ECMO: Huyết áp tĩnh mạch trung tâm tăng do tràn khí màng phổi căng hoặc chèn ép màng ngoài tim.<br>[Chèn ép tim do dịch màng ngoài tim](ecmo.md#phan-34)
+  - VV ECMO: Huyết áp tĩnh mạch trung tâm tăng do tràn khí màng phổi căng hoặc chèn ép màng ngoài tim.<br>[Chèn ép tim do dịch màng ngoài tim](ecmo.md#phan-33)
   - VA ECMO: Tăng áp động mạch hệ thống (MAP &gt;&gt; 65 mm).
 
 ### xử trí tắc nghẽn trở lại
@@ -483,7 +511,7 @@ MAP = \[Sản lượng tim tự nhiên + V̇\] (SVR)
     - Tăng tốc độ quét có thể làm giảm PaCO2 và do đó làm giảm ổ hô hấp. (Sách đỏ 6e)
     - Tăng cường an thần (và thậm chí có thể sử dụng tê liệt nếu cần thiết).
   - Cưỡng bức nhiệt độ bình thường hoặc thậm chí hạ thân nhiệt nhẹ có thể được xem xét (ví dụ, 36 °C đối với nhiệt độ bình thường). Điều này có thể đạt được bằng cách thay đổi bộ làm ấm máu ECMO. (33965970)<br>[PMID 33965970](https://pubmed.ncbi.nlm.nih.gov/33965970/)
-- Truyền hồng cầu có thể được xem xét (mặc dù hiệu quả không rõ ràng; thảo luận thêm ở đây:).<br>[Nồng độ hemoglobin tối ưu](ecmo.md#phan-32)
+- Truyền hồng cầu có thể được xem xét (mặc dù hiệu quả không rõ ràng; thảo luận thêm ở đây:).<br>[\[7/7\] Nồng độ hemoglobin](ecmo.md#phan-27-muc-85)
 
 <a name="phan-4-muc-40"></a>
 
@@ -777,23 +805,28 @@ NIRS có thể giúp đánh giá tình trạng thiếu oxy máu mô ngay cả kh
 
 ### biểu hiện rối loạn chức năng phổi màng có thể bao gồm:
 
-### \[1\] nâng cao P và (P/V̇)
+### \[1/3\] ▵P và tỷ số ▵P/V̇ tăng giúp phát hiện huyết khối ở giai đoạn tiến triển
+
+**Đối chiếu tiếng Anh** · \[1/3\] elevated ▵P and ( ▵P/V̇) detects advanced clot
 
 - Phiên dịch P:
   - P thường dưới \~ 40-50 mm. (31632747, 24977195, Schmidt 2022)<br>[PMID 31632747](https://pubmed.ncbi.nlm.nih.gov/31632747/) · [PMID 24977195](https://pubmed.ncbi.nlm.nih.gov/24977195/)
   - P &gt; 60 mm và/hoặc tăng liên tục P mà không tăng lưu lượng mạch gợi ý rối loạn chức năng phổi màng.
   - P &gt; 100 mm gợi ý mạnh mẽ rối loạn chức năng màng phổi. (31632747)<br>[PMID 31632747](https://pubmed.ncbi.nlm.nih.gov/31632747/)
 - Giải thích P/V̇:
-  - P/V̇ được cho là chỉ số tốt nhất cho sức đề kháng của màng phổi.
+  - Có thể xem ▵P/V̇ là chỉ số tốt nhất để đánh giá sức cản của màng trao đổi khí.
   - Nếu IfP tăng với V̇ tăng song song, thì điều này có thể không nhất thiết cho thấy rối loạn chức năng phổi màng xấu đi.
   - Dường như không có giá trị cắt cụ thể cho P/V̇ cho thấy rối loạn chức năng phổi màng; thay vào đó, sự gia tăng tiến triển theo thời gian là đáng lo ngại.
 - Các phát hiện khác có thể bao gồm:
-  - P\_int tăng trong khi P\_art ổn định.<br>**Đối chiếu tiếng Anh** · Rising P Int with stable P Art .
   - Giảm V̇.
 
-### \[2\] tan máu và/hoặc DIC (thảo luận dưới đây)
+### \[2/3\] Tan máu và/hoặc DIC (xem phần xét nghiệm bên dưới)
 
-### \[3\] trao đổi khí bị suy giảm
+**Đối chiếu tiếng Anh** · \[2/3\] hemolysis and/or DIC (discussed below in the section on labs)
+
+### \[3/3\] Suy giảm trao đổi khí
+
+**Đối chiếu tiếng Anh** · \[3/3\] impaired gas exchange
 
 - SarO2 thấp &amp; ParO2 thấp:
   - Điều này gợi ý rối loạn chức năng màng, nếu có (thảo luận thêm:).<br>[SarO₂ (độ bão hòa oxy của máu ở đường trả) và ParO₂ (pO₂ của máu ở đường trả)](ecmo.md#phan-4-muc-48)
@@ -834,11 +867,11 @@ Ví dụ: 13,4 (4L/phút)(10 mg/dL)(0,30) = 161 ml/phút
 ### bất thường huyết học:
 
 - DIC :<br>[Đông máu nội mạch lan tỏa (DIC)](ecmo.md#phan-28)
-  - Rising D - dimer.
+  - D-dimer tăng dần (nếu tăng trong ba ngày mà không giải thích được nguyên nhân, đây thường là dấu hiệu báo trước rối loạn chức năng màng trao đổi khí). (24508200)<br>**Đối chiếu tiếng Anh** · Rising D-dimer (an unexplained rise over three days often heralds membrane lung dysfunction). ( 24508200 )<br>[PMID 24508200](https://pubmed.ncbi.nlm.nih.gov/24508200/)
   - Giảm nồng độ fibrinogen.
   - PT và PTT kéo dài.
   - Xu hướng có thể quan trọng hơn giá trị cá nhân. (Maybauer 2022)
-- Tan máu:<br>[Tan máu](ecmo.md#phan-33)
+- Tan máu:<br>[Tan máu](ecmo.md#phan-32)
 
 ### điều trị rối loạn chức năng màng phổi
 
@@ -937,7 +970,7 @@ Cách tiếp cận để khử bão hòa hệ thống như sau:
 - Luôn có một phần máu tĩnh mạch không đi qua hệ thống ECMO. Vì vậy, tăng độ bão hòa oxy máu tĩnh mạch (SvO₂) giúp tăng độ bão hòa oxy máu động mạch hệ thống.<br>**Đối chiếu tiếng Anh** · Some venous blood will always bypass the ECMO circuit. Consequently, increasing the venous blood saturation (S v O 2 ) increases the systemic arterial blood saturation.
 - Các biện pháp can thiệp tiềm năng bao gồm:
   - Giảm tiêu thụ oxy toàn thân (VO2): Thảo luận thêm ở trên.<br>[SvO₂ (độ bão hòa oxy của máu tĩnh mạch dẫn lưu)](ecmo.md#phan-4-muc-1)
-  - Truyền PRBC: Thảo luận thêm ở đây.<br>[Nồng độ hemoglobin tối ưu](ecmo.md#phan-32)
+  - Truyền PRBC: Thảo luận thêm ở đây.<br>[\[7/7\] Nồng độ hemoglobin](ecmo.md#phan-27-muc-85)
 
 ### (#6) xem xét suy giảm phổi bản địa
 
@@ -1081,7 +1114,7 @@ Cách tiếp cận để khử bão hòa hệ thống như sau:
 - Bệnh nhân nên được NPO (hoặc, nếu một ống dạ dày được đặt tại chỗ, đặt nó vào hút).
 - Đông máu &amp; huyết học:
   - Xem xét tình trạng đông máu (ví dụ, số lượng tiểu cầu, nghiên cứu đông máu).
-  - Giữ heparin trước khi khử canxi (hướng dẫn khuyến cáo ít nhất 30-60 phút).
+  - Tạm ngừng heparin trước khi rút ống thông ECMO (hướng dẫn khuyến cáo ít nhất 30-60 phút).<br>**Đối chiếu tiếng Anh** · Hold heparin before decannulation (guidelines recommend at least 30-60 minutes).
   - Bệnh nhân nên có một loại hoạt động và sàng lọc trong trường hợp có xuất huyết.
 - Thu hồi:
   - Sử dụng hết sức cẩn thận để tránh tắc mạch không khí (có thể xảy ra nếu không khí bị cuốn qua các lỗ bên của ống thông trong khi lấy ra). Liệt ngắn hạn trên máy thở có thể được sử dụng để đảm bảo áp lực trong lồng ngực dương tính trong khi rút ống thông. (Maybauer 2022)<br>**Đối chiếu tiếng Anh** · Use extreme care to avoid air embolism (which may occur if air is entrained through the cannula’s side holes during removal). Short-term paralysis on the ventilator may be used to ensure positive intrathoracic pressure while cannulas are removed. (Maybauer 2022)
@@ -1627,7 +1660,7 @@ VA ECMO làm tăng hậu gánh LV (có thể làm suy giảm chức năng LV) v�
   - Xem xét tăng RPM để tăng lưu lượng ECMO&gt; 4 L/phút.
   - Cài đặt máy thở để giải cứu cài đặt máy thở (ví dụ: 100% FiO 2).
 - ƯU TIÊN: Nếu lưu lượng ECMO &gt; 2 L/phút và MAP &gt; 55:
-  - Giữ nguyên tư thế.
+  - Tạm ngừng ép tim ngoài lồng ngực.<br>**Đối chiếu tiếng Anh** · Hold compressions.
   - Điều chỉnh thuốc vận mạch nếu cần thiết để hỗ trợ MAP.
   - Cân nhắc tăng cường quét để bù đắp cho việc mất thông khí phổi tự nhiên.
   - Đánh giá và điều trị nguyên nhân, ví dụ:
@@ -1703,21 +1736,25 @@ VA ECMO làm tăng hậu gánh LV (có thể làm suy giảm chức năng LV) v�
 
 [determining optimal anticoagulation intensity](https://emcrit.org/ibcc/ecmo/#determining_optimal_anticoagulation_intensity) · [↑ Đầu chương](#dau-chuong)
 
-Cường độ chống đông có thể được cá nhân hóa dựa trên các yếu tố sau.
+### \[1\] Có xuất huyết hoặc khó khăn trong việc cầm máu không?
 
-### xuất huyết &amp; thách thức cầm máu?
+**Đối chiếu tiếng Anh** · \[1\] hemorrhage &amp; hemostatic challenges?
 
 - Xuất huyết: Mức độ nghiêm trọng? Đủ thuốc cầm máu cục bộ?
 - Phẫu thuật/thủ thuật gần đây hoặc đang chờ giải quyết?
 
-### bằng chứng huyết khối bệnh lý?
+### \[2\] Có bằng chứng hình thành huyết khối bệnh lý không?
+
+**Đối chiếu tiếng Anh** · \[2\] evidence of pathological thrombosis?
 
 - Tiền sử của DVT/PE?
 - Bằng chứng của huyết khối trong tim?
 - Fibrin hay sự hình thành cục máu đông trong mạch máu?
 - Nâng cao P?
 
-### trạng thái chống đông ròng: xem xét tất cả các rối loạn đông máu, bao gồm
+### \[3\] Đánh giá mức độ chống đông tổng thể, có tính đến tất cả các rối loạn đông máu sau đây
+
+**Đối chiếu tiếng Anh** · \[3\] the net state of anticoagulation: consider all coagulopathies, including
 
 - Thuốc (ví dụ, aspirin, chất ức chế P2Y12).
 - Rối loạn đông máu do urê.
@@ -1725,20 +1762,26 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 - Tình trạng tăng đông máu (ví dụ, COVID-19, các bệnh nhiễm trùng khác).
 - Trạng thái hạ đông máu (ví dụ, sốc sau phẫu thuật cắt tim).
 
-### VV ECMO và VA ECMO
+### \[4\] So sánh ECMO VV và ECMO VA
+
+**Đối chiếu tiếng Anh** · \[4\] VV versus VA
 
 - VV ECMO không có nguy cơ đột quỵ thiếu máu cục bộ hoặc huyết khối trong tim, do đó có thể sử dụng cường độ chống đông thấp hơn. Tuy nhiên, nguy cơ huyết khối tĩnh mạch sâu và huyết khối tĩnh mạch phổi tại chỗ vẫn còn cao (ngay cả khi đã có thuốc chống đông).
 - Bệnh nhân VA ECMO có thể cần dùng thuốc chống đông mạnh hơn:
   - \[1\] Có nguy cơ thuyên tắc hệ thống cao hơn, chẳng hạn như đột quỵ thiếu máu cục bộ (đặc biệt nếu có ứ máu trong tim).
   - \[2\] Trong thời gian cai VA ECMO, lưu lượng mạch giảm, làm tăng nguy cơ huyết khối. (37763010)<br>[PMID 37763010](https://pubmed.ncbi.nlm.nih.gov/37763010/)
 
-### tốc độ dòng chảy và thời gian cư trú
+### \[5\] Lưu lượng máu và thời gian máu lưu lại trong hệ thống ECMO
+
+**Đối chiếu tiếng Anh** · \[5\] flow rate &amp; residence time
 
 - Tốc độ dòng chảy cao hơn đòi hỏi ít thuốc chống đông máu hơn (được thảo luận ở trên trong phần về dòng ECMO).<br>[V̇ (lưu lượng máu ECMO)](ecmo.md#phan-2-muc-13)
 - Thời gian lưu trú là thời gian trung bình máu tiêu thụ trong mạch. Một nghiên cứu ECMO ở trẻ em cho thấy tuổi thọ mạch có thể cải thiện khi tỷ lệ PTT/RT &gt; 2,5. (31977350) Do đó, một mạch đơn giản hơn với tốc độ dòng chảy nhanh hơn có thể yêu cầu chống đông ít hơn. (38671589)<br>[PMID 31977350](https://pubmed.ncbi.nlm.nih.gov/31977350/) · [PMID 38671589](https://pubmed.ncbi.nlm.nih.gov/38671589/)
 - (Thảo luận thêm về luồng mạch:)<br>[V̇ (lưu lượng máu ECMO)](ecmo.md#phan-2-muc-13)
 
-### thời gian ECMO &amp; thời gian
+### \[6\] Thời gian chạy ECMO và giai đoạn hiện tại của quá trình hỗ trợ
+
+**Đối chiếu tiếng Anh** · \[6\] duration of ECMO &amp; timing
 
 - Trong quá trình chạy ECMO, mạch có thể được phủ các protein có xu hướng ngăn ngừa huyết khối. Sau đó, có thể cần ít thuốc chống đông máu hơn.
 
@@ -1752,11 +1795,11 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 
 - Số lượng tiểu cầu (&amp; giảm tiểu cầu):<br>[\[1/7\] số lượng tiểu cầu](ecmo.md#phan-27-muc-9)
 - Fibrinogen.<br>[\[2/7\] fibrinogen](ecmo.md#phan-27-muc-26)
-- INR.<br>[\[3/7\] INR](ecmo.md#phan-27-muc-32)
-- TEG.<br>[\[4/7\] Điện não đồ (huyết khối)](ecmo.md#phan-27-muc-38)
-- PTT.<br>[\[5/7\] PTT](ecmo.md#phan-27-muc-47)
-- Nồng độ Anti-Xa (chỉ bệnh nhân dùng heparin).<br>[\[6/7\] mức chống Xa](ecmo.md#phan-27-muc-69)
-- Tích hợp anti-Xa &amp; PTT để theo dõi heparin gtts.<br>[Theo dõi đông máu và các mục tiêu](ecmo.md#phan-27-muc-83)
+- INR.<br>[\[3/7\] INR](ecmo.md#phan-27-muc-33)
+- TEG.<br>[\[4/7\] Điện não đồ (huyết khối)](ecmo.md#phan-27-muc-39)
+- PTT.<br>[\[5/7\] PTT](ecmo.md#phan-27-muc-48)
+- Nồng độ Anti-Xa (chỉ bệnh nhân dùng heparin).<br>[\[6/7\] Hoạt tính anti-Xa](ecmo.md#phan-27-muc-70)
+- Nồng độ hemoglobin. ⚡️<br>[\[7/7\] Nồng độ hemoglobin](ecmo.md#phan-27-muc-85)
 
 <a name="phan-27-muc-9"></a>
 
@@ -1764,8 +1807,8 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 
 ### Giảm tiểu cầu và rối loạn chức năng tiểu cầu trong ECMO
 
-- Số lượng tiểu cầu thường giảm xuống &lt;40% bình thường trong vòng vài giờ sau khi bắt đầu ECMO.
-- \~ 25% bệnh nhân có số lượng tiểu cầu &lt; 50.000. (Sách đỏ 6e)
+- Chỉ trong vài giờ sau khi bắt đầu ECMO, số lượng tiểu cầu thường giảm xuống còn &lt;40% mức bình thường.<br>**Đối chiếu tiếng Anh** · Platelet count often falls to &lt;40% of normal within a few hours of ECMO initiation.
+- Khoảng 25% bệnh nhân có số lượng tiểu cầu &lt;50 000/µL. (Red Book 6e) Ở bệnh nhân chạy ECMO VA, số lượng tiểu cầu thường xuống mức thấp nhất vào khoảng ngày thứ 5. (41384770)<br>**Đối chiếu tiếng Anh** · \~25% of patients experience a platelet count &lt;50,000. (Red Book 6e) Platelet count often nadirs around day 5 among VA ECMO patients. ( 41384770 )<br>[PMID 41384770](https://pubmed.ncbi.nlm.nih.gov/41384770/)
 - Ngoài việc giảm số lượng tiểu cầu, rối loạn chức năng tiểu cầu cũng có thể xảy ra do giảm nồng độ GP-Ib A và GP-VI (thụ thể cho vWF và collagen, tương ứng).
 - Giảm tiểu cầu là một yếu tố nguy cơ quan trọng đối với xuất huyết nội sọ. (Sách đỏ 6e)
 
@@ -1790,21 +1833,22 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 
 - Mục tiêu tiêu biểu:
   - &gt; \~ 100 mg/dL nếu không có chảy máu. (35080509)<br>**Đối chiếu tiếng Anh** · &gt;\~100 mg/dL if there is no bleeding. ( 35080509 )<br>[PMID 35080509](https://pubmed.ncbi.nlm.nih.gov/35080509/)
-  - &gt; 150 mg/dL nếu xuất huyết hoạt động. (35080509)<br>**Đối chiếu tiếng Anh** · &gt;150 mg/dL if active hemorrhage is present. ( 35080509 )<br>[PMID 35080509](https://pubmed.ncbi.nlm.nih.gov/35080509/)
+  - &gt;150 mg/dL khi đang xuất huyết hoặc trước phẫu thuật. (35080509, 41384770)<br>**Đối chiếu tiếng Anh** · &gt;150 mg/dL in active hemorrhage, or before a surgical procedure. ( 35080509 , 41384770 )<br>[PMID 35080509](https://pubmed.ncbi.nlm.nih.gov/35080509/) · [PMID 41384770](https://pubmed.ncbi.nlm.nih.gov/41384770/)
   - &gt;200 mg/dL có thể được nhắm mục tiêu trong xuất huyết nặng, đặc biệt là trong bối cảnh rối loạn đông máu khác khó điều chỉnh (ví dụ, giảm tiểu cầu hoặc thuốc chống tiểu cầu). (38337414)<br>**Đối chiếu tiếng Anh** · &gt;200 mg/dL may be targeted in severe hemorrhage, especially in the context of other coagulopathies that are difficult to correct (e.g., thrombocytopenia or antiplatelet agents). ( 38337414 )<br>[PMID 38337414](https://pubmed.ncbi.nlm.nih.gov/38337414/)
+- Sau khi bắt đầu chạy ECMO, nồng độ fibrinogen giảm do fibrinogen bị hấp phụ lên bề mặt hệ thống tuần hoàn ngoài cơ thể (hiệu ứng Vroman). (41384770)<br>**Đối chiếu tiếng Anh** · Fibrinogen levels fall after going on circuit because fibrinogen adsorbs to the circuit (Vroman effect). ( 41384770 )<br>[PMID 41384770](https://pubmed.ncbi.nlm.nih.gov/41384770/)
 - ⚠ Nồng độ Fibrinogen có thể thấp giả ở những bệnh nhân đang nhận DTI. (32371744) TEG-6S có thể được ưa thích trong tình huống đó. (38337414)<br>[PMID 32371744](https://pubmed.ncbi.nlm.nih.gov/32371744/) · [PMID 38337414](https://pubmed.ncbi.nlm.nih.gov/38337414/)
 
-<a name="phan-27-muc-32"></a>
+<a name="phan-27-muc-33"></a>
 
 ### \[3/7\] INR
 
 - INR tương quan kém với chảy máu lâm sàng trong các rối loạn đông máu phức tạp (ví dụ, DIC, xơ gan, nhiễm trùng huyết, ECMO).
-- Một số nguồn khuyến cáo sử dụng FFP để "điều chỉnh" INR tăng cao, nhưng không có bằng chứng nào ủng hộ điều này. (38457000)<br>[PMID 38457000](https://pubmed.ncbi.nlm.nih.gov/38457000/)
 - Các thuật toán thông thường để truyền FFP ở những bệnh nhân nặng mà không có ECMO có thể được áp dụng. (38457000)<br>[PMID 38457000](https://pubmed.ncbi.nlm.nih.gov/38457000/)
   - TEG có thể giúp xác định liệu đông máu enzyme thực sự bị tổn thương hay đã được cân bằng lại.
+  - Một số tài liệu khuyến cáo dùng huyết tương tươi đông lạnh (FFP) để “điều chỉnh” INR tăng, nhưng chưa có bằng chứng ủng hộ cách làm này. (38457000)<br>**Đối chiếu tiếng Anh** · Some sources recommend using FFP to “correct” an elevated INR, but no evidence supports this. ( 38457000 )<br>[PMID 38457000](https://pubmed.ncbi.nlm.nih.gov/38457000/)
 - INR có thể được kéo dài bởi DTI (chất ức chế thrombin trực tiếp). (36703184)<br>[PMID 36703184](https://pubmed.ncbi.nlm.nih.gov/36703184/)
 
-<a name="phan-27-muc-38"></a>
+<a name="phan-27-muc-39"></a>
 
 ### \[4/7\] Điện não đồ (huyết khối)
 
@@ -1820,7 +1864,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
   - Nhắm mục tiêu thời gian R 16-24 có thể dẫn đến chống đông điều trị phụ.
   - TEG-5000 có thể quá nhạy cảm với heparin (với dấu vết TEG đường phẳng xảy ra ở mức heparin điều trị).
 
-<a name="phan-27-muc-47"></a>
+<a name="phan-27-muc-48"></a>
 
 ### \[5/7\] PTT
 
@@ -1841,7 +1885,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
   - 50-70 giây hoặc 2-2,5 lần so với điểm giữa của phạm vi bình thường được khuyến nghị bởi hướng dẫn ISTH ECMO. (36700496)<br>[PMID 36700496](https://pubmed.ncbi.nlm.nih.gov/36700496/)
   - 40-60 giây có thể là đủ cho VV ECMO và cũng trong thai kỳ. (Sách đỏ 6e; mục tiêu đề nghị cho VV ECMO của Rodriguez et al.; Maybauer 2022; 40990339; Thử nghiệm EOLIA nhắm mục tiêu 40-55 giây, về cơ bản là giống nhau)<br>[PMID 38337414](https://pubmed.ncbi.nlm.nih.gov/38337414/) · [PMID 40990339](https://pubmed.ncbi.nlm.nih.gov/40990339/)
   - &gt; 75 giây có thể tương quan với tăng nguy cơ xuất huyết. (31045921)<br>[PMID 31045921](https://pubmed.ncbi.nlm.nih.gov/31045921/)
-  - (Anti-Xa so với PTT để theo dõi heparin được thảo luận thêm trong phần dưới đây.)<br>[Theo dõi đông máu và các mục tiêu](ecmo.md#phan-27-muc-83)
+  - Xem thêm phần so sánh anti-Xa và PTT trong theo dõi điều trị bằng heparin.<br>[\[5/7\] PTT](ecmo.md#phan-27-muc-48) · [\[6/7\] Hoạt tính anti-Xa](ecmo.md#phan-27-muc-70)
 - Mục tiêu với các chất ức chế thrombin trực tiếp (bivalirudin, argatroban):
   - Nói chung, các phạm vi mục tiêu tương tự được sử dụng như với heparin (được liệt kê ở trên). (36700496, Maybauer 2022)<br>[PMID 36700496](https://pubmed.ncbi.nlm.nih.gov/36700496/)
   - Có được một PTT cơ bản trước khi bắt đầu. Nếu PTT cơ bản thấp hoặc cao bất thường, PTT mục tiêu có thể cần điều chỉnh.
@@ -1849,29 +1893,50 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
     - Hướng dẫn của ISTH ECMO khuyên bạn nên nhắm mục tiêu 50-70 giây hoặc gấp 2-2,5 lần mức bình thường với argatroban. (Hướng dẫn của ISTH ECMO 36700496; 37763010)<br>[PMID 36700496](https://pubmed.ncbi.nlm.nih.gov/36700496/) · [PMID 37763010](https://pubmed.ncbi.nlm.nih.gov/37763010/)
   - (Xem thêm thảo luận trong chương về thuốc chống đông ở đây:)<br>[Thuốc ức chế thrombin trực tiếp (bivalirudin và argatroban)](heparin.md#phan-11)
 
-<a name="phan-27-muc-69"></a>
+<a name="phan-27-muc-70"></a>
 
-### \[6/7\] mức chống Xa
+### \[6/7\] Hoạt tính anti-Xa
 
-- Nồng độ Anti-Xa trực tiếp đo lường tác dụng của heparin đối với đông máu. Nó chỉ được sử dụng để chuẩn độ heparin không phân đoạn.
-- Nồng độ Anti-Xa không thể hiện cân bằng cầm máu tổng thể của bệnh nhân. (38671589)<br>[PMID 38671589](https://pubmed.ncbi.nlm.nih.gov/38671589/)
-- Nồng độ anti-Xa có thể là chỉ số tốt nhất về hiệu quả của heparin. Nồng độ anti-Xa dưới điều trị tương quan với huyết khối lâm sàng. (31045921)<br>[PMID 31045921](https://pubmed.ncbi.nlm.nih.gov/31045921/)
-- Sai thấp chống Xa xảy ra với: (35080509)<br>[PMID 35080509](https://pubmed.ncbi.nlm.nih.gov/35080509/)
-  - Hemoglobin không có huyết tương &gt; 50 mg/dL.<br>**Đối chiếu tiếng Anh** · Plasma-free hemoglobin &gt;50 mg/dL. ⚡️<br>[Tan máu](ecmo.md#phan-33)
+**Đối chiếu tiếng Anh** · \[6/7\] anti-Xa level
+
+- Hoạt tính anti-Xa đo trực tiếp tác dụng của heparin lên quá trình đông máu. Xét nghiệm này chỉ được dùng để điều chỉnh liều heparin không phân đoạn.
+- Hoạt tính anti-Xa không phản ánh cân bằng cầm máu tổng thể của bệnh nhân. (38671589)<br>**Đối chiếu tiếng Anh** · Anti-Xa level does not represent the patient’s overall hemostatic balance. ( 38671589 )<br>[PMID 38671589](https://pubmed.ncbi.nlm.nih.gov/38671589/)
+- Hoạt tính anti-Xa có thể là chỉ số tốt nhất phản ánh hiệu quả của heparin. Hoạt tính anti-Xa dưới ngưỡng điều trị có tương quan với sự xuất hiện huyết khối trên lâm sàng. (31045921)<br>**Đối chiếu tiếng Anh** · Anti-Xa level may be the best indicator of heparin efficacy . Subtherapeutic anti-Xa levels correlate with clinical thrombosis . ( 31045921 )<br>[PMID 31045921](https://pubmed.ncbi.nlm.nih.gov/31045921/)
+- Kết quả hoạt tính anti-Xa có thể thấp giả trong các trường hợp sau. (35080509)<br>**Đối chiếu tiếng Anh** · Falsely low anti-Xa occurs with: ( 35080509 )<br>[PMID 35080509](https://pubmed.ncbi.nlm.nih.gov/35080509/)
+  - Hemoglobin tự do trong huyết tương &gt;50 mg/dL.<br>**Đối chiếu tiếng Anh** · Plasma-free hemoglobin &gt;50 mg/dL. ⚡️<br>[Tan máu](ecmo.md#phan-32)
   - Triglyceride &gt; 500 mg/dL. (36703184)<br>**Đối chiếu tiếng Anh** · Triglycerides &gt;500 mg/dL. ( 36703184 )<br>[PMID 36703184](https://pubmed.ncbi.nlm.nih.gov/36703184/)
   - Bilirubin &gt; 6 mg/dL.<br>**Đối chiếu tiếng Anh** · Bilirubin &gt;6 mg/dL.
-  - Liệu pháp Methylene xanh.
-- Mục tiêu chống Xa cấp:
+  - Điều trị bằng xanh methylen.<br>**Đối chiếu tiếng Anh** · Methylene blue therapy.
+- Hoạt tính anti-Xa mục tiêu<br>**Đối chiếu tiếng Anh** · Target anti-Xa level:
   - 0,3-0,7 IU/ml là mục tiêu thông thường để điều trị chống đông nói chung.<br>**Đối chiếu tiếng Anh** · 0.3-0.7 IU/ml is the usual target for therapeutic anticoagulation in general.
   - 0,3-0,5 IU/ml được khuyến nghị bởi hướng dẫn ISTH ECMO. (36700496)<br>**Đối chiếu tiếng Anh** · 0.3-0.5 IU/ml is recommended by ISTH ECMO guidelines. ( 36700496 )<br>[PMID 36700496](https://pubmed.ncbi.nlm.nih.gov/36700496/)
   - 0,2-0,3 IU/ml được sử dụng cho VV ECMO trong thử nghiệm EOLIA. (29791822)<br>**Đối chiếu tiếng Anh** · 0.2-0.3 IU/ml was utilized for VV ECMO in the EOLIA trial. ( 29791822 )<br>[PMID 29791822](https://pubmed.ncbi.nlm.nih.gov/29791822/)
   - ELSO khuyến cáo 0,2-0,4 IU/ml trong thai kỳ. (40990339)<br>**Đối chiếu tiếng Anh** · 0.2-0.4 IU/ml is recommended in pregnancy by ELSO. ( 40990339 )<br>[PMID 40990339](https://pubmed.ncbi.nlm.nih.gov/40990339/)
+- (Xem thêm tại đây về cách phối hợp anti-Xa và PTT để theo dõi chống đông bằng heparin ở bệnh nhân được hỗ trợ tuần hoàn cơ học, bao gồm ECMO và Impella.)<br>[theo dõi truyền heparin](heparin.md#phan-6-muc-70)
 
-<a name="phan-27-muc-83"></a>
+<a name="phan-27-muc-85"></a>
 
-### \[7/7\] Tích hợp anti-Xa &amp; PTT để theo dõi tình trạng kháng đông heparin ở bệnh nhân hỗ trợ cơ học (bao gồm ECMO &amp; Impella)
+### \[7/7\] Nồng độ hemoglobin
 
-- Thảo luận thêm ở đây:<br>[theo dõi truyền heparin](heparin.md#phan-6-muc-70)
+**Đối chiếu tiếng Anh** · \[7/7\] hemoglobin level
+
+### Nhận định chung về mục tiêu truyền máu
+
+- Nồng độ hemoglobin &gt;7 g/dL là đủ cho hầu hết bệnh nhân. (38999360)<br>**Đối chiếu tiếng Anh** · Hemoglobin &gt;7 g/dL is adequate for most patients. ( 38999360 )<br>[PMID 38999360](https://pubmed.ncbi.nlm.nih.gov/38999360/)
+- Hemoglobin &gt;8 g/dL là mục tiêu hợp lý khi bệnh nhân đang có thiếu máu cục bộ cơ tim.<br>**Đối chiếu tiếng Anh** · Hemoglobin &gt;8 g/dL is a reasonable target in active myocardial ischemia.
+- Có thể cân nhắc mục tiêu hemoglobin &gt;9 g/dL khi xuất huyết khó kiểm soát được cho là có liên quan đến rối loạn chức năng tiểu cầu. Lợi ích này mới chỉ có trên lý thuyết và chưa được chứng minh. Bổ sung fibrinogen có nhiều khả năng mang lại hiệu quả hơn.<br>**Đối chiếu tiếng Anh** · Hemoglobin &gt;9 g/dL might potentially be considered for refractory bleeding felt to relate to platelet dysfunction (theoretical rather than proven benefit; fibrinogen supplementation is more likely to be effective).
+- Đôi khi có thể truyền máu để đạt nồng độ hemoglobin 10 g/dL nhằm cải thiện cung cấp oxy (DO₂). Tuy nhiên, tốt nhất nên tránh cách này vì có bằng chứng cho thấy chiến lược truyền máu hạn chế có thể cải thiện kết cục. (28704244)<br>**Đối chiếu tiếng Anh** · Blood transfusion to target a hemoglobin of 10 g/dL may occasionally be used to improve oxygen delivery (DO2). However, this should ideally be avoided, given evidence that a restrictive transfusion strategy may improve outcomes. ( 28704244 )<br>[PMID 28704244](https://pubmed.ncbi.nlm.nih.gov/28704244/)
+
+### Nguy cơ và hạn chế của truyền hồng cầu
+
+- Độ nhớt của máu tăng khi nồng độ hemoglobin cao hơn, có thể cản trở dòng máu qua hệ thống ECMO và trong cơ thể.
+- Tan máu nội mạch có thể tăng khi nồng độ hemoglobin cao hơn, kéo theo các biến chứng như suy thận và tăng đông.
+- Về đông máu, hematocrit cao hơn làm tăng xu hướng đông máu. Điều này thường bất lợi, nhưng có thể có lợi khi bệnh nhân đang xuất huyết.
+- Nguy cơ mắc hội chứng suy hô hấp cấp tiến triển (ARDS).
+- Nguy cơ quá tải tuần hoàn liên quan đến truyền máu (TACO).
+- Hình thành kháng thể đồng loài (có thể đặc biệt đáng lo ngại ở bệnh nhân cần ghép tạng).
+- Khả năng cung cấp O₂ của hồng cầu được truyền có thể hạn chế. Chưa rõ truyền máu có thực sự cải thiện việc cung cấp oxy cho mô hay không. (Schmidt 2022)<br>**Đối chiếu tiếng Anh** · Limited O2 delivery from transfused erythrocytes : It’s unclear whether transfused blood truly improves oxygen delivery to the tissues. (Schmidt 2022)
+- Ức chế miễn dịch.
 
 <a name="phan-28"></a>
 
@@ -1889,13 +1954,13 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 
 - Có thể sử dụng thang điểm ISTH DIC.<br>[Tiêu chuẩn chẩn đoán DIC](dic.md#phan-6)
 - Sử dụng D-dimer?
-  - Độ cao của D-dimer không đặc hiệu, nhưng các giá trị tăng rõ rệt có ý nghĩa lớn hơn.
-  - Nồng độ D-dimer tăng có thể phản ánh DIC hoặc sự hình thành cục máu đông trong máy bơm hoặc máy tạo oxy (đề xuất bằng cách tăng D-dimer ổn định). (36703184)<br>[PMID 36703184](https://pubmed.ncbi.nlm.nih.gov/36703184/)
+  - D-dimer tăng là dấu hiệu không đặc hiệu, nhưng mức tăng rất cao có ý nghĩa hơn.
+  - D-dimer tăng có thể phản ánh DIC hoặc sự hình thành huyết khối trong bơm hay bộ trao đổi oxy. D-dimer tăng đều đặn gợi ý có huyết khối trong các bộ phận này. (36703184)<br>**Đối chiếu tiếng Anh** · Elevated D-dimer may reflect DIC or clot formation in the pump or oxygenator (suggested by steady increases in D-dimer). ( 36703184 )<br>[PMID 36703184](https://pubmed.ncbi.nlm.nih.gov/36703184/)
 
 ### điều trị DIC
 
 - \[1\] Quản lý nguyên nhân nếu có thể:
-  - Nếu huyết khối màng là nguyên nhân, thay thế màng hoặc toàn bộ mạch. Trong trường hợp không có nguyên nhân thay thế, tăng D-dimer dự đoán nhu cầu trao đổi mạch. (Maybauer 2022)
+  - Nếu nguyên nhân là huyết khối ở màng trao đổi khí, hãy thay màng hoặc toàn bộ hệ thống ECMO. Khi không tìm thấy nguyên nhân nào khác, D-dimer tăng dần dự báo sẽ cần thay hệ thống ECMO. (Maybauer 2022)<br>**Đối chiếu tiếng Anh** · If membrane thrombosis is causative, replace the membrane or the entire circuit. If no alternative cause is identified, rising D-dimer predicts the need for circuit exchange. (Maybauer 2022)
   - Nếu do nhiễm trùng huyết, điều trị nhiễm trùng huyết.
 - \[2\] Xử trí hỗ trợ với thay thế yếu tố khi cần thiết (ví dụ, chảy máu tích cực).
 - (Thảo luận thêm về việc xử trí DIC:)<br>[Đông máu nội mạch lan tỏa (DIC)](dic.md) · [emcrit.org](https://emcrit.org/ibcc/dic/#top)
@@ -1932,11 +1997,11 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 
 ### Điều trị
 
-- Điều trị có thể được xem xét khi đối mặt với chảy máu dai dẳng hoặc đe dọa tính mạng (dựa trên giả định rằng AVWS có thể góp phần vào tình trạng chống đông máu thực sự). Tuy nhiên, không có bằng chứng chất lượng cao để hỗ trợ điều này. Thật không may, bất kỳ chiến lược để cung cấp vWF sẽ bị hạn chế bởi tiêu thụ vWF liên tục.
+- Có thể cân nhắc điều trị khi xuất huyết kéo dài hoặc đe dọa tính mạng, dựa trên giả định rằng hội chứng von Willebrand mắc phải (AVWS) có thể góp phần vào tình trạng chống đông tổng thể. Tuy nhiên, chưa có bằng chứng chất lượng cao ủng hộ cách điều trị này. Đáng tiếc là hiệu quả của mọi biện pháp bổ sung vWF đều bị hạn chế vì vWF liên tục bị tiêu thụ.
 - DDAVP có thể làm tăng nồng độ vWF thoáng qua. Điều này đã được tìm thấy là không hiệu quả trong một nghiên cứu liên quan đến bệnh nhân COVID-19. Tuy nhiên, tính tổng quát của nghiên cứu này có thể bị hạn chế do sự suy giảm vWF nội mô quan sát thấy trong COVID. (38925492)<br>[PMID 38925492](https://pubmed.ncbi.nlm.nih.gov/38925492/)
-- Cryoprecipitate có thể được sử dụng để hoàn thành mức vWF và VIII. Điều này chưa được nghiên cứu như một liệu pháp đặc hiệu cho AVWD ở bệnh nhân ECMO. Tuy nhiên, về lý thuyết, đây có thể là lý do để ưu tiên tủa lạnh hơn fibrinogen cô đặc khi điều trị giảm fibrinogen máu ở bệnh nhân đang chạy ECMO có xuất huyết.
+- Tủa lạnh có thể khôi phục nồng độ vWF và yếu tố VIII. Chưa có nghiên cứu đánh giá tủa lạnh như một liệu pháp đặc hiệu cho bệnh von Willebrand mắc phải (AVWD) ở bệnh nhân chạy ECMO. Tuy vậy, về lý thuyết, đây có thể là lý do để ưu tiên tủa lạnh hơn chế phẩm fibrinogen cô đặc khi điều trị giảm fibrinogen máu ở bệnh nhân chạy ECMO đang xuất huyết.
 - Các thuốc chống tiêu sợi huyết (ví dụ acid tranexamic hoặc acid aminocaproic) đã cho thấy hiệu quả trong bệnh von Willebrand type 2A do các nguyên nhân khác, nhưng chưa được đánh giá ở bệnh nhân chạy ECMO. Có thể cân nhắc các thuốc này khi xuất huyết kháng trị đe dọa tính mạng và không còn lựa chọn nào tốt hơn. (39133377)<br>**Đối chiếu tiếng Anh** · Antifibrinolytics (e.g., tranexamic acid or aminocaproic acid) have demonstrated efficacy for other etiologies of von Willebrand Disease 2A, but this hasn’t been evaluated in ECMO patients. This could be considered for refractory, life-threatening bleeding in the absence of better options. ( 39133377 )<br>[PMID 39133377](https://pubmed.ncbi.nlm.nih.gov/39133377/)
-- Mức vWF phục hồi nhanh chóng sau khi ngưng ECMO. (Sách đỏ 6e)
+- Nồng độ vWF phục hồi nhanh sau khi ngừng ECMO. (Red Book 6e)<br>**Đối chiếu tiếng Anh** · vWF levels recover quickly after ECMO is discontinued. (Red Book 6e)
 
 <a name="phan-30"></a>
 
@@ -1971,12 +2036,13 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 ### các vị trí chảy máu phổ biến
 
 - Vị trí đặt ống thông là phổ biến nhất. (Taha 2024)
-- Vị trí phẫu thuật/thủ thuật khác (ví dụ: sau phẫu thuật tim).
+- Các vị trí can thiệp thủ thuật hoặc phẫu thuật khác (ví dụ sau phẫu thuật tim lồng ngực).
 - Phổi, bao gồm ho ra máu liên quan hút (6%).
-- Xuất huyết tiêu hóa (\~ 5%). (36703184)<br>[PMID 36703184](https://pubmed.ncbi.nlm.nih.gov/36703184/)
-- Xuất huyết nội sọ (\~ 3%).
+- Xuất huyết tiêu hóa (khoảng 5–8%). (36703184, 41384770)<br>**Đối chiếu tiếng Anh** · Gastrointestinal bleeding (\~5-8%). ( 36703184 ; 41384770 )<br>[PMID 36703184](https://pubmed.ncbi.nlm.nih.gov/36703184/) · [PMID 41384770](https://pubmed.ncbi.nlm.nih.gov/41384770/)
+- Xuất huyết nội sọ (khoảng 3–5%).<br>**Đối chiếu tiếng Anh** · Intracranial hemorrhage (\~3-5%).
 - Xuất huyết sau phúc mạc.
 - Tràn máu màng phổi.
+- Chèn ép tim do dịch màng ngoài tim.
 
 ### sinh lý bệnh xuất huyết trong ECMO
 
@@ -2007,45 +2073,22 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 
 - Kiểm soát nguồn chảy máu.
   - Kiểm soát cầm máu cục bộ là lý tưởng (ví dụ, đóng gói, kiểm soát phẫu thuật, thuyên tắc mạch).
-  - Thuốc cầm máu tại chỗ có thể hữu ích cho chảy máu nông.
+  - Các thuốc hoặc vật liệu cầm máu tại chỗ có thể giúp kiểm soát chảy máu nông.
 - Truyền hồng cầu để bù lượng máu mất.
 - Điều chỉnh mức độ chống đông mục tiêu:
-  - Có thể cần phải tạm thời giữ thuốc chống đông máu cho xuất huyết nặng (ví dụ, xuất huyết nội sọ).
+  - Có thể cần tạm ngừng thuốc chống đông khi xuất huyết nặng (ví dụ xuất huyết nội sọ).<br>**Đối chiếu tiếng Anh** · Temporarily holding anticoagulation may be required for severe hemorrhage (e.g., intracranial hemorrhage).
   - Đối với chảy máu thảm khốc, đảo ngược heparin với protamine có thể được xem xét (nhưng điều này có nguy cơ hình thành cục máu đông màng phổi cao). (Maybauer 2022)<br>[Protamine để đảo ngược tác dụng của heparin và heparin trọng lượng phân tử thấp (LMWH)](reverse.md#phan-16)
   - Đối với chảy máu vừa phải, giảm mức độ chống đông mục tiêu có thể là một sự thỏa hiệp hợp lý.
   - Cân nhắc tăng lưu lượng ECMO để giảm nguy cơ huyết khối mạch.
 - Giải quyết các rối loạn đông máu khác:
   - Truyền tủa lạnh để đạt nồng độ fibrinogen &gt;150-200 mg/dL.<br>**Đối chiếu tiếng Anh** · Cryoprecipitate to target fibrinogen levels &gt;150-200 mg/dL.
-  - Truyền tiểu cầu cho mục tiêu &gt; 50 b/L.
+  - Truyền tiểu cầu để đạt mục tiêu &gt;50–100 tỷ/L.<br>**Đối chiếu tiếng Anh** · Platelet transfusion to target &gt;50-100 b/L.
   - Canxi quản lý cho hạ canxi máu đáng kể.
   - FFP có thể được xem xét (ví dụ, nếu heparinase-TEG cho thấy thời gian R kéo dài về mặt bệnh lý).
-  - Desmopressin (DDAVP) có thể là một liệu pháp hợp lý để cải thiện chức năng tiểu cầu và làm giảm hội chứng von Willebrand mắc phải, nhưng không có bằng chứng hỗ trợ việc sử dụng nó.
+  - Desmopressin (DDAVP) có thể là lựa chọn hợp lý để cải thiện chức năng tiểu cầu và giảm mức độ nặng của hội chứng von Willebrand mắc phải, nhưng chưa có bằng chứng ủng hộ việc sử dụng thuốc này.
   - Chảy máu không kiểm soát được, đe dọa tính mạng đã được điều trị thành công bằng thuốc chống tiêu sợi huyết (axit aminocaproic hoặc axit tranexamic). Tuy nhiên, do nguy cơ huyết khối mạch, điều này chỉ nên được sử dụng cho xuất huyết kháng trị. (Schmidt 2022)
 
 <a name="phan-32"></a>
-
-## Nồng độ hemoglobin tối ưu
-
-[optimal hemoglobin](https://emcrit.org/ibcc/ecmo/#optimal_hemoglobin) · [↑ Đầu chương](#dau-chuong)
-
-### Nhận xét chung về các mục tiêu truyền máu
-
-- Hemoglobin &gt; 7 g/dL là đủ cho hầu hết bệnh nhân. (38999360)<br>**Đối chiếu tiếng Anh** · Hemoglobin &gt;7 g/dL is adequate for most patients. ( 38999360 )<br>[PMID 38999360](https://pubmed.ncbi.nlm.nih.gov/38999360/)
-- Hemoglobin &gt; 8 g/dL là chỉ tiêu hợp lý trong điều trị thiếu máu cơ tim cục bộ.<br>**Đối chiếu tiếng Anh** · Hemoglobin &gt;8 g/dL is a reasonable target in the setting of active myocardial ischemia.
-- Truyền máu để nhắm mục tiêu hemoglobin 10 g/dL đôi khi có thể được sử dụng để cải thiện việc cung cấp oxy (DO 2). Tuy nhiên, điều này lý tưởng nên tránh, với bằng chứng cho thấy chiến lược truyền máu hạn chế có thể cải thiện kết quả. (28704244)<br>**Đối chiếu tiếng Anh** · Blood transfusion to target a hemoglobin of 10 g/dL may occasionally be used to improve oxygen delivery (DO2). However, this should ideally be avoided, given evidence that a restrictive transfusion strategy may improve outcomes. ( 28704244 )<br>[PMID 28704244](https://pubmed.ncbi.nlm.nih.gov/28704244/)
-
-### nguy cơ và hạn chế liên quan đến truyền hồng cầu
-
-- Độ nhớt: Nồng độ hemoglobin cao hơn làm tăng độ nhớt của máu, có thể làm giảm lưu lượng qua mạch và cơ thể.
-- Tan máu nội mạch: Nồng độ hemoglobin cao hơn có thể làm tăng tan máu nội mạch, với các biến chứng ở hạ lưu từ quá trình đó (ví dụ, suy thận, tăng đông máu).
-- Đông máu: Hematocrit cao hơn sẽ làm tăng xu hướng đông máu (thường không mong muốn, nhưng điều này có thể được mong muốn cho bệnh nhân xuất huyết liên tục).
-- Nguy cơ ARDS.
-- Rủi ro quá tải khối lượng (TACO).
-- Miễn dịch đồng loài (có thể đặc biệt có vấn đề đối với những bệnh nhân cần ghép tạng).
-- Cung cấp O2 hạn chế từ hồng cầu truyền: Không rõ liệu truyền máu có thực sự cải thiện việc cung cấp oxy cho các mô hay không. (Schmidt 2022)
-- Ức chế miễn dịch.
-
-<a name="phan-33"></a>
 
 ## Tan máu
 
@@ -2117,9 +2160,10 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 ### hậu quả của tan máu
 
 - \[1\] Tổn thương thận cấp.
-- \[2\] Huyết khối (kích hoạt tiểu cầu).
-- \[3\] Sự suy giảm oxit nitơ làm tăng trương lực mạch máu.
-- (Nó cũng can thiệp vào xét nghiệm chống Xa đo màu.)<br>[Theo dõi đông máu và các mục tiêu](ecmo.md#phan-27)
+- \[2\] Hemoglobin tự do thúc đẩy tình trạng viêm và tăng xu hướng hình thành huyết khối thông qua việc hoạt hóa các mẫu phân tử liên quan đến tổn thương. Các phân tử này kích hoạt tế bào nội mô, tiểu cầu và dòng thác đông máu.<br>**Đối chiếu tiếng Anh** · \[2\] Free hemoglobin promotes an inflammatory prothrombotic state (by activating damage-associated molecular patterns that activate endothelial cells, platelets, and the coagulation cascade).
+- \[3\] Tan máu kích thích hoạt hóa nội mô và giải phóng tPA, làm tăng tiêu sợi huyết và nguy cơ chảy máu. (41384770)<br>**Đối chiếu tiếng Anh** · \[3\] Hemolysis stimulates endothelial activation with tPA release, increasing fibrinolysis and bleeding risk. ( 41384770 )<br>[PMID 41384770](https://pubmed.ncbi.nlm.nih.gov/41384770/)
+- \[4\] Sự suy giảm oxit nitric (NO) làm tăng trương lực mạch máu.<br>**Đối chiếu tiếng Anh** · \[4\] Nitrogen oxide depletion increases vascular tone.
+- (Tình trạng này cũng gây nhiễu xét nghiệm anti-Xa bằng phương pháp đo màu.)<br>**Đối chiếu tiếng Anh** · (It also interferes with the colorimetric anti-Xa assay. ⚡️ )<br>[Theo dõi đông máu và các mục tiêu](ecmo.md#phan-27)
 
 ### xử trí tan máu
 
@@ -2132,9 +2176,9 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
   - Các thành phần mạch có thể cần phải được thay đổi (ví dụ: màng phổi hoặc toàn bộ mạch).
   - Tối ưu hóa thuốc chống đông máu để tránh huyết khối đang diễn ra.<br>**Đối chiếu tiếng Anh** · Optimize anticoagulation to avoid ongoing thrombosis.
 - Thay thế bộ trao đổi nhiệt nếu nó bị trục trặc. (Schmidt 2022)
-- Thiếu máu có thể cần truyền PRBC (thảo luận về huyết sắc tố đích:).<br>[Nồng độ hemoglobin tối ưu](ecmo.md#phan-32)
+- Thiếu máu có thể cần truyền PRBC (thảo luận về huyết sắc tố đích:).<br>[\[7/7\] Nồng độ hemoglobin](ecmo.md#phan-27-muc-85)
 
-<a name="phan-34"></a>
+<a name="phan-33"></a>
 
 ## Chèn ép tim do dịch màng ngoài tim
 
@@ -2160,7 +2204,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 - Sinh lý học Tamponade có thể khó phân biệt hơn trong bối cảnh ECMO.
 - Chèn ép khu vực của một số buồng tim có thể gây ra sự vắng mặt của sinh lý chèn ép cổ điển.
 
-<a name="phan-35"></a>
+<a name="phan-34"></a>
 
 ## Biến chứng ở phổi
 
@@ -2192,7 +2236,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
   - Chống đông máu được chỉ định (bao gồm cả khả năng điều chỉnh cường độ chống đông máu).<br>**Đối chiếu tiếng Anh** · Anticoagulation is indicated (including potentially adjusting the intensity of anticoagulation).
   - Đối với PE bán khối lượng/khối lượng, tPA thường chống chỉ định trong bối cảnh ECMO (dựa trên rối loạn đông máu phức tạp tiềm ẩn). PE lớn, trung tâm có thể được điều trị bằng cắt huyết khối cơ học. (Thảo luận thêm: Large)<br>**Đối chiếu tiếng Anh** · For submassive/massive PE, tPA is generally contraindicated in the context of ECMO (based on the underlying complex coagulopathy). Large, central PE may be treated with mechanical thrombectomy. (Further discussion: 📖 )<br>[Thuyên tắc phổi nguy cơ trung bình và cao](pe.md) · [emcrit.org](https://emcrit.org/ibcc/pe/#top)
 
-<a name="phan-36"></a>
+<a name="phan-35"></a>
 
 ## Các vấn đề tiêu hóa
 
@@ -2213,7 +2257,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 - Không có bằng chứng rõ ràng về dự phòng loét do stress tối ưu ở bệnh nhân ECMO.
 - Thuốc ức chế bơm proton (PPI) có hiệu quả hơn thuốc chẹn H2 (giảm 0,5% xuất huyết tiêu hóa đáng kể về mặt lâm sàng dựa trên thử nghiệm PEPTIC). (31950977)<br>[PMID 31950977](https://pubmed.ncbi.nlm.nih.gov/31950977/)
 
-<a name="phan-37"></a>
+<a name="phan-36"></a>
 
 ## Tổn thương thận cấp (AKI)
 
@@ -2246,7 +2290,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 
 - Xét nghiệm nước tiểu, bao gồm phân tích trầm tích.
 - Đo nồng độ creatinine kinase.
-- Đánh giá tan máu.<br>[Tan máu](ecmo.md#phan-33)
+- Đánh giá tan máu.<br>[Tan máu](ecmo.md#phan-32)
 - Nồng độ thuốc liên quan (ví dụ, vancomycin, aminoglycoside, tacrolimus).
 - Siêu âm thận.
 
@@ -2255,13 +2299,13 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 - Chăm sóc hỗ trợ chung cho TTTC như đã thảo luận ở đây:.<br>[Xử trí AKI](aki.md#phan-5)
 - Lọc máu có thể được thực hiện thông qua một vị trí truy cập riêng biệt hoặc bằng cách truy cập vào mạch ECMO. Khi có thể, tốt hơn là nên tách lọc máu khỏi mạch ECMO để giữ mạch ECMO đơn giản nhất có thể và tạo điều kiện khắc phục sự cố.
 
-<a name="phan-38"></a>
+<a name="phan-37"></a>
 
 ## Biến chứng thần kinh
 
 [neurological complications](https://emcrit.org/ibcc/ecmo/#neurological_complications) · [↑ Đầu chương](#dau-chuong)
 
-<a name="phan-38-muc-1"></a>
+<a name="phan-37-muc-1"></a>
 
 ### tổn thương não thiếu oxy-thiếu máu cục bộ (còn gọi là thiếu máu não toàn cầu)
 
@@ -2279,7 +2323,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 - \[1\] Điều trị sau ngừng tuần hoàn theo các phác đồ hồi sức tiêu chuẩn (bao gồm kiểm soát thân nhiệt theo mục tiêu). Có thể dùng hệ thống ECMO để kiểm soát thân nhiệt, nhờ đó không cần thêm thiết bị kiểm soát nhiệt độ. 📖<br>**Đối chiếu tiếng Anh** · \[1\] Post-arrest treatment involves standard resuscitative pathways (including targeted temperature management). The ECMO circuit may be used to control temperature, eliminating the need for additional temperature-control devices. 📖<br>[Chăm sóc sau ngừng tuần hoàn](post-arrest.md)
 - \[2\] Tránh bất kỳ thuốc an thần hoặc opioid tác dụng kéo dài nào có thể cản trở việc dự đoán thần kinh.<br>**Đối chiếu tiếng Anh** · \[2\] Avoid any long-acting sedatives or opioids that may interfere with neuroprognostication.
 
-<a name="phan-38-muc-12"></a>
+<a name="phan-37-muc-12"></a>
 
 ### Đột quỵ thiếu máu não
 
@@ -2309,13 +2353,13 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 - Huyết áp: Bệnh nhân nhồi máu não cấp mới không phải ECMO không được can thiệp nên được cho phép tăng huyết áp cho phép lên đến 220/120 mm để thúc đẩy tưới máu vùng nửa tối thiếu máu cục bộ. Tuy nhiên, điều này thường không an toàn và không thể đạt được trong bối cảnh ECMO.
   - VA ECMO: Chức năng tim thường không thể chịu được quá tải, do đó huyết áp rất cao không thể dung nạp được. (39620302)<br>[PMID 39620302](https://pubmed.ncbi.nlm.nih.gov/39620302/)
 
-<a name="phan-38-muc-33"></a>
+<a name="phan-37-muc-33"></a>
 
 ### tắc mạch không khí não
 
 - Xem phần trên về mạch không khí:<br>[Khí trong hệ thống ECMO](ecmo.md#phan-19)
 
-<a name="phan-38-muc-35"></a>
+<a name="phan-37-muc-35"></a>
 
 ### ICH (xuất huyết nội sọ)
 
@@ -2341,14 +2385,14 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 
 ### Xử trí
 
-- Thuốc chống đông phải được giữ và có khả năng đảo ngược (mặc dù đảo ngược có thể mang nguy cơ cao bị huyết khối màng phổi). Lưu lượng mạch ECMO có thể được tăng lên để giảm nguy cơ huyết khối mạch. Thời gian giữ thuốc chống đông tùy thuộc vào từng bệnh nhân cụ thể. Theo dõi chặt chẽ bằng chứng huyết khối cũng có thể hướng dẫn xử trí (ví dụ, kiểm tra trực quan huyết khối và áp lực mạch). (33814895)<br>**Đối chiếu tiếng Anh** · Anticoagulation must be held and potentially reversed (although reversal may carry high risks of membrane lung thrombosis). ECMO circuit flow may be increased to reduce the risk of circuit thrombosis. How long to hold anticoagulation depends on patient specifics. Close monitoring for evidence of thrombosis may also guide management (e.g., visual inspection for thrombi and circuit pressures). ( 33814895 )<br>[PMID 33814895](https://pubmed.ncbi.nlm.nih.gov/33814895/)
+- Phải tạm ngừng thuốc chống đông và có thể cần đảo ngược tác dụng chống đông (mặc dù việc đảo ngược có thể làm tăng đáng kể nguy cơ huyết khối trong bộ trao đổi oxy qua màng). Có thể tăng lưu lượng qua hệ thống ECMO để giảm nguy cơ huyết khối trong hệ thống. Thời gian tạm ngừng chống đông tùy thuộc vào từng bệnh nhân. Theo dõi sát dấu hiệu huyết khối cũng có thể giúp định hướng xử trí (ví dụ quan sát trực tiếp để tìm huyết khối và theo dõi áp lực trong hệ thống). (33814895)<br>**Đối chiếu tiếng Anh** · Anticoagulation must be held and potentially reversed (although reversal may carry high risks of membrane lung thrombosis). ECMO circuit flow may be increased to reduce the risk of circuit thrombosis. How long to hold anticoagulation depends on patient specifics. Close monitoring for evidence of thrombosis may also guide management (e.g., visual inspection for thrombi and circuit pressures). ( 33814895 )<br>[PMID 33814895](https://pubmed.ncbi.nlm.nih.gov/33814895/)
 - Số lượng tiểu cầu nên được duy trì ở mức&gt; 50.000. (Sách đỏ 6e)
 - Kiểm soát huyết áp để giảm sự giãn nở khối máu tụ.
 - Các chủ đề liên quan:
   - Khảo sát huyết học và xử trí chảy máu trên ECMO:<br>[Chảy máu](ecmo.md#phan-31)
   - Chiến lược điều trị chung cho xuất huyết nội sọ:<br>[emcrit.org](https://emcrit.org/ibcc/ich/#rapid_reference:_intracerebral_hemorrhage)
 
-<a name="phan-38-muc-59"></a>
+<a name="phan-37-muc-59"></a>
 
 ### CVST (huyết khối xoang tĩnh mạch não)
 
@@ -2361,7 +2405,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
   - Có thể cân nhắc can thiệp nội mạch lấy huyết khối cơ học. (39620302)<br>[PMID 39620302](https://pubmed.ncbi.nlm.nih.gov/39620302/)
   - (Thêm thông tin về xử trí CVST:)<br>[Điều trị](cvt.md#phan-5)
 
-<a name="phan-38-muc-68"></a>
+<a name="phan-37-muc-68"></a>
 
 ### Co giật
 
@@ -2370,7 +2414,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
   - Propofol và benzodiazepin có thể bị cô lập bởi mạch ECMO, do đó có thể cần liều cao hơn bình thường.
   - Levetiracetam không bị cô lập đáng kể (liên kết protein &lt; 10%, LogP-0,6). (31599814)<br>[PMID 31599814](https://pubmed.ncbi.nlm.nih.gov/31599814/)
 
-<a name="phan-39"></a>
+<a name="phan-38"></a>
 
 ## Thiếu máu chi
 
@@ -2409,7 +2453,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
   - Nếu tất cả các phương pháp khác đều thất bại, có thể cần phải cắt cụt chi.
   - Tiêu cơ vân có thể cần được điều trị y tế.
 
-<a name="phan-40"></a>
+<a name="phan-39"></a>
 
 ## Tiếp cận nhiễm trùng ở người bệnh đang chạy ECMO
 
@@ -2447,9 +2491,9 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 
 ### dược lý kháng sinh trong ECMO
 
-- Thảo luận dưới đây<br>[Kháng sinh](ecmo.md#phan-41-muc-117)
+- Thảo luận dưới đây<br>[Kháng sinh](ecmo.md#phan-40-muc-138)
 
-<a name="phan-41"></a>
+<a name="phan-40"></a>
 
 ## Dược lý học trong ECMO
 
@@ -2458,7 +2502,7 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
 ### phương pháp tiếp cận chung để xác định nguy cơ cô lập mạch ECMO
 
 - LogP có thể là yếu tố tiên lượng quan trọng nhất của sự cô lập thuốc: (41303095)<br>[PMID 41303095](https://pubmed.ncbi.nlm.nih.gov/41303095/)
-  - LogP &gt; 2 ✌ gợi ý cô lập hơn.
+  - LogP &gt; 2 ✌️ gợi ý thuốc bị giữ lại nhiều hơn trong hệ thống ECMO. (35593878)<br>**Đối chiếu tiếng Anh** · LogP &gt; 2 ✌️ suggests more sequestration. ( 35593878 )<br>[PMID 35593878](https://pubmed.ncbi.nlm.nih.gov/35593878/)
   - LogP &lt; 1 gợi ý ít cô lập hơn.
 - Liên kết protein có thể là yếu tố quyết định thứ cấp của quá trình cô lập:
   - Liên kết protein &gt; 80% cho thấy sự cô lập nhiều hơn.
@@ -2486,13 +2530,13 @@ Cường độ chống đông có thể được cá nhân hóa dựa trên các
   - \[1\] Nếu có thể kiểm tra nồng độ thuốc (ví dụ vancomycin, phenobarbital), hãy làm theo điều này một cách cẩn thận.
   - \[2\] Đối với thuốc an thần/thuốc giảm đau, quản lý trong boluses PRN có thể cho phép cá nhân hóa liều trong khi tránh tích lũy thuốc (có thể là kết quả của truyền không liên tục và tích cực cai sữa).
 
-<a name="phan-41-muc-26"></a>
+<a name="phan-40-muc-26"></a>
 
 ### Giảm đau và an thần
 
-Hầu hết các loại thuốc thần kinh là lipophilic (vì điều này là cần thiết để thâm nhập vào não). Điều này khiến nhiều thuốc an thần và thuốc giảm đau hấp thụ tương đối mạnh vào mạch ECMO. Tuy nhiên, vì nhiều loại thuốc này được chuẩn độ để có hiệu lực, chúng vẫn có thể được sử dụng hiệu quả - mặc dù có lẽ với liều cao hơn và chú ý hơn đến việc chuẩn độ liều. Hiệu quả chính xác của mạch ECMO đối với nhu cầu về liều an thần và giảm đau không hoàn toàn rõ ràng; nó có thể không có tác dụng to lớn, đặc biệt là vào cuối quá trình chạy ECMO, sau khi mạch đã trở nên hơi bão hòa với thuốc. (36470736)
+Phần lớn các thuốc tác động lên hệ thần kinh đều ưa lipid vì đặc tính này cần thiết để thuốc đi vào não. Do đó, nhiều thuốc an thần và giảm đau bị hấp phụ tương đối mạnh lên bề mặt hệ thống ECMO. Tuy nhiên, nhiều thuốc trong số này được chỉnh liều theo đáp ứng nên vẫn có thể sử dụng hiệu quả, dù có thể cần liều cao hơn và phải theo dõi sát hơn khi chỉnh liều. Chưa rõ chính xác hệ thống ECMO ảnh hưởng đến nhu cầu liều thuốc an thần và giảm đau ở mức nào. Ảnh hưởng có thể không lớn, đặc biệt về cuối đợt hỗ trợ ECMO, khi hệ thống đã bão hòa thuốc một phần. (36470736) Bệnh nhân chạy ECMO có thể hưởng lợi từ chiến lược giảm đau và an thần đa mô thức, nhất là khi phối hợp các thuốc hỗ trợ có đặc tính dược lý thuận lợi.
 
-[PMID 36470736](https://pubmed.ncbi.nlm.nih.gov/36470736/)
+**Đối chiếu tiếng Anh** · Most neuroactive medications are lipophilic (since this is required to penetrate the brain). This causes many sedatives and analgesics to adsorb relatively strongly to the ECMO circuit. However, because many of these drugs are titrated to effect, they may still be used effectively , albeit perhaps at higher doses and with closer attention to titration. The exact effect of the ECMO circuit on the need for sedative and analgesic doses is not entirely clear; it may not have a tremendous effect (especially toward the end of the ECMO run, after the circuit has become somewhat saturated with medication). ( 36470736 ) ECMO patients may benefit from a multimodal analgosedation strategy (especially utilizing adjunctive agents with favorable pharmacology).<br>[PMID 36470736](https://pubmed.ncbi.nlm.nih.gov/36470736/)
 
 ### liệu pháp không dùng thuốc để cải thiện sự thoải mái
 
@@ -2501,29 +2545,29 @@ Hầu hết các loại thuốc thần kinh là lipophilic (vì điều này là
 
 ### Tổng quan về các đại lý
 
-- Acetaminophen
+- Acetaminophen 🟢 ↗️<br>[Acetaminophen](pain.md#phan-2)
 - Nhóm opioid:
-  - Hydromorphone
-  - Morphine
-  - Fentanyl
-- Propofol
+  - Hydromorphone 🟢 ↗️<br>[HYDROmorphone (IV/PO)](pain.md#phan-5-muc-202)
+  - Morphine 🟢 ↗️<br>[Morphine (IV/PO)](pain.md#phan-5-muc-258)
+  - Fentanyl 🔴 ↗️<br>[fentanyl (IV)](pain.md#phan-5-muc-80)
+  - Oxycodone 🟢 ↗️<br>[Oxycodone đường uống (PO)](pain.md#phan-5-muc-323)
+- Propofol 🔴 ↗️<br>[Propofol](sz.md#phan-13)
 - Chất chủ vận Alpha-2:
-  - Dexmedetomidine
-  - Guanfacine
-- Ketamine
+  - Dexmedetomidine 🔴 ↗️<br>[Dexmedetomidine](pain.md#phan-8)
+  - Guanfacine 🟡 ↗️<br>[Chống chỉ định, tương tác và tác dụng không mong muốn](pain.md#phan-9-muc-1)
+- Ketamine 🟡 ↗️<br>[Ketamine](sz.md#phan-14)
 - Nhóm benzodiazepine
-  - Lorazepam
-  - Midazolam
+  - Lorazepam 🟡 ↗️<br>[Giảm đau và an thần tại ICU](pain.md) · [↗](https://emcrit.org/ibcc/pain/#lorazepam)
+  - Midazolam 🔴 ↗️<br>[Giảm đau và an thần tại ICU](pain.md) · [↗](https://emcrit.org/ibcc/pain/#midazolam)
 - Thuốc chống loạn thần
-  - Quetiapine:
-  - Droperidol
-  - Olanzapine
-  - Haloperidol
-- Phenobarbital Phen (có thể kiểm tra mức độ)
-- Valproic acid Val (có thể kiểm tra mức độ)
-- Methocarbamol
+  - Quetiapine 🟡 ↗️<br>[Quetiapine](delirium.md#phan-4)
+  - Olanzapine 🔴 ↗️<br>[Thuốc chống loạn thần đường tĩnh mạch (IV) thường dùng (haloperidol, droperidol, olanzapine)](delirium.md#phan-1)
+  - Haloperidol 🔴 ↗️<br>[Thuốc chống loạn thần đường tĩnh mạch (IV) thường dùng (haloperidol, droperidol, olanzapine)](delirium.md#phan-1)
+- Phenobarbital 🟢 ↗️ (có thể định lượng nồng độ thuốc)<br>[Phenobarbital](sz.md#phan-11)
+- Acid valproic 🟡 ↗️ (có thể định lượng nồng độ thuốc)<br>[Acid valproic](sz.md#phan-10)
+- Methocarbamol 🟢 ↗️<br>[Methocarbamol](pain.md#phan-3)
 
-### acetaminophen
+### Acetaminophen 🟢 ↗️
 
 [Acetaminophen](pain.md#phan-2)
 
@@ -2532,19 +2576,25 @@ Hầu hết các loại thuốc thần kinh là lipophilic (vì điều này là
 
 ### Nhóm opioid
 
-- Hydromorphone Hydro (LogP 0,9; Liên kết protein 10%): (Taha 2024)
+- 🏆 Hydromorphone 🟢 ↗️ (LogP 0.9, gắn protein 10%) (Taha 2024)<br>**Đối chiếu tiếng Anh** · 🏆 Hydromorphone 🟢 ↗️ (LogP 0.9; 10% protein binding): (Taha 2024)<br>[HYDROmorphone (IV/PO)](pain.md#phan-5-muc-202)
   - Nói chung, nó là một opioid ưa thích cho bệnh nhân ECMO. (Taha 2024)
-  - Sự di cư nên thấp.
+  - Dự kiến tỷ lệ thuốc bị giữ lại trong hệ thống thấp (&lt;25%).<br>**Đối chiếu tiếng Anh** · Sequestration should be low (&lt;25%).
   - Một số nghiên cứu cho thấy rằng việc sử dụng hydromorphone tương quan với việc giảm nhu cầu opioid và cải thiện số ngày sống mà không bị mê sảng hoặc hôn mê, so với fentanyl. (38999360)<br>[PMID 38999360](https://pubmed.ncbi.nlm.nih.gov/38999360/)
-- Morphine Mor (LogP 0,9; 30-40% liên kết protein):
+- Morphine 🟢 ↗️ (LogP 0.9, gắn protein 30–40%)<br>**Đối chiếu tiếng Anh** · Morphine 🟢 ↗️ (LogP 0.9; 30-40% protein binding):<br>[Morphine (IV/PO)](pain.md#phan-5-muc-258)
   - Tần suất di căn thấp (&lt; 10-20% mất trong 24 giờ). (36470736)<br>[PMID 36470736](https://pubmed.ncbi.nlm.nih.gov/36470736/)
   - Sự giải phóng histamine và tích lũy các chất chuyển hóa hoạt động trong suy thận hạn chế việc sử dụng nó. (Taha 2024)
-- Fentanyl (LogP 4.1; 80-85% liên kết protein)
-  - Có thể hữu ích cho giảm đau rất ngắn (ví dụ, cho các thủ tục). Đây là loại thuốc phiện được sử dụng phổ biến nhất trong cả ba loại opioid được sử dụng phổ biến. (Taha 2024)
+- Fentanyl 🔴 ↗️ (LogP 4.1, gắn protein 80–85%)<br>**Đối chiếu tiếng Anh** · Fentanyl 🔴 ↗️ (LogP 4.1; 80-85% protein binding)<br>[fentanyl (IV)](pain.md#phan-5-muc-80)
+  - Có thể hữu ích khi cần giảm đau trong thời gian rất ngắn, chẳng hạn khi làm thủ thuật.
+  - Thuốc bị giữ lại nhiều trong hệ thống ECMO. (Taha 2024)<br>**Đối chiếu tiếng Anh** · Highly sequestered. (Taha 2024)
+- Oxycodone 🟢 ↗️ (LogP 0.7, gắn protein 45%).<br>**Đối chiếu tiếng Anh** · Oxycodone 🟢 ↗️ (LogP 0.7; protein binding 45%).<br>[Oxycodone đường uống (PO)](pain.md#phan-5-muc-323)
+  - Ít khả năng thuốc bị giữ lại trong hệ thống ECMO.
+  - Có thể hữu ích khi chức năng thận suy giảm (chống chỉ định hydromorphone nếu mức lọc cầu thận GFR &lt;&lt;30 mL/phút).<br>**Đối chiếu tiếng Anh** · May be useful in renal dysfunction (hydromorphone contraindicated if GFR &lt;&lt;30 ml/min).
 
-### propofol
+### Propofol 🔴 ↗️
 
-- Dược động học:
+[Propofol](sz.md#phan-13)
+
+- Đặc điểm dược động học cho thấy thuốc bị giữ lại nhiều trong hệ thống ECMO
   - LogP 3,8-4,1; 95-99% liên kết protein.
   - Mất có thể là \~ 70% trong 30 phút và \~ 90% trong năm giờ. (36470736)<br>[PMID 36470736](https://pubmed.ncbi.nlm.nih.gov/36470736/)
 - Propofol an toàn khi sử dụng với các máy tạo oxy màng hiện tại. Tuy nhiên, nó sẽ được cô lập đáng kể trong mạch ECMO để có thể cần liều cao hơn. Không rõ làm thế nào để cân bằng nhu cầu liều cao hơn với việc giảm thiểu hội chứng truyền propofol.
@@ -2552,57 +2602,78 @@ Hầu hết các loại thuốc thần kinh là lipophilic (vì điều này là
 
 ### chất chủ vận alpha-2 trung ương
 
-- Truyền Dexmedetomidine:<br>[Dexmedetomidine](pain.md#phan-8)
+- Truyền dexmedetomidine 🔴 ↗️<br>[Dexmedetomidine](pain.md#phan-8)
   - Dược động học: LogP 3.3; 94-97% liên kết protein. (Taha 2024)
-  - Mạch sẽ hấp thụ đáng kể dexmedetomidine (30-90% mất trong 24 giờ). (36470736) Liều cao hơn có thể được yêu cầu, đặc biệt là nếu mạch thay đổi. (Sách đỏ 6e)<br>[PMID 36470736](https://pubmed.ncbi.nlm.nih.gov/36470736/)
-- guanfacine đường ruột:<br>[Chống chỉ định, tương tác và tác dụng không mong muốn](pain.md#phan-9-muc-1)
+  - Hệ thống ECMO hấp phụ một lượng lớn dexmedetomidine (mất 30–90% lượng thuốc trong 24 giờ). (36470736)<br>**Đối chiếu tiếng Anh** · The circuit will substantially adsorb dexmedetomidine (30-90% loss in 24 hours). ( 36470736 )<br>[PMID 36470736](https://pubmed.ncbi.nlm.nih.gov/36470736/)
+  - Liều tối đa được khuyến cáo vẫn là 1.5 mcg/kg/giờ do nguy cơ nhịp tim chậm và hạ huyết áp. (35593878)<br>**Đối chiếu tiếng Anh** · Max dose of 1.5 mcg/kg/hr still recommended due to risk of bradycardia and hypotension. ( 35593878 )<br>[PMID 35593878](https://pubmed.ncbi.nlm.nih.gov/35593878/)
+  - Có thể sử dụng thuốc này, nhưng hiệu quả có thể hạn chế.
+- 🏆 Guanfacine đường tiêu hóa 🟡 ↗️<br>[Chống chỉ định, tương tác và tác dụng không mong muốn](pain.md#phan-9-muc-1)
   - Dược động học: LogP \~ 1,7; 70% protein liên kết. (PubChem).<br>[PubChem](https://pubchem.ncbi.nlm.nih.gov/compound/Guanfacine)
-  - Guanfacine có khả năng bị cô lập trong mạch ECMO, nhưng liều cao có thể được thử nghiệm.
+  - Guanfacine có khả năng bị giữ lại trong hệ thống ECMO, nhưng có thể sử dụng liều cao.
+  - Guanfacine có thể giúp duy trì huyết động ổn định hơn so với dexmedetomidine.
 
-### ketamine
+### Ketamine 🟡 ↗️
 
-- Dược động học: Log P \~ 3; \~ 35-47% liên kết protein.
-- Sự di căn có thể ở mức độ trung bình. (36470736) Tuy nhiên, nhiều nghiên cứu mô tả việc sử dụng ketamine thành công ở bệnh nhân ECMO.<br>[PMID 36470736](https://pubmed.ncbi.nlm.nih.gov/36470736/)
+[Ketamine](sz.md#phan-14)
+
+- Dược động học
+  - Về dược động học, LogP khoảng 2.2 và tỷ lệ gắn protein khoảng 35–54%. (35593878)<br>**Đối chiếu tiếng Anh** · Pharmacokinetics: Log P \~2.2; \~35-54% protein binding. ( 35593878 )<br>[PMID 35593878](https://pubmed.ncbi.nlm.nih.gov/35593878/)
+  - Sự di căn có thể ở mức độ trung bình. (36470736) Tuy nhiên, nhiều nghiên cứu mô tả việc sử dụng ketamine thành công ở bệnh nhân ECMO.<br>[PMID 36470736](https://pubmed.ncbi.nlm.nih.gov/36470736/)
+- 🏆 Truyền ketamine ở liều giảm đau có thể giúp hạn chế nhu cầu dùng opioid.
+- 🏆 Ketamine ở liều an thần
+  - Có thể bắt đầu ở mức 0.5 mg/kg/giờ. (35593878) Phối hợp với thuốc chủ vận alpha-2, propofol và/hoặc benzodiazepin có thể giúp tránh trạng thái phân ly không hoàn toàn.<br>**Đối chiếu tiếng Anh** · Can be started at 0.5 mg/kg/hour. ( 35593878 ) Co-administration with alpha-2 agonists, propofol, and/or benzodiazepines may avoid partial dissociation.<br>[PMID 35593878](https://pubmed.ncbi.nlm.nih.gov/35593878/)
+  - Có thể chỉnh liều ketamine theo đáp ứng thực tế bằng cách dùng lần lượt các liều 50 mg. Sau khi xác định được liều nạp có hiệu quả, có thể ước tính lượng thuốc truyền mỗi giờ bằng khoảng 0.4 lần liều nạp. Ví dụ, nếu tiêm bolus tĩnh mạch 100 mg ketamine đạt được trạng thái phân ly, dự kiến truyền 40 mg/giờ sẽ có hiệu quả. (Xem tại đây cách tính để chuyển từ liều nạp tĩnh mạch sang truyền duy trì liên tục.)<br>**Đối chiếu tiếng Anh** · Empiric ketamine titration may be used by giving sequential 50 mg doses of ketamine. After determining the effective loading dose of ketamine, the infusion rate may be estimated as \~0.4 times the loading dose (e.g., if a 100 mg IV bolus of ketamine achieved dissociation, then an infusion of 40 mg/hour would be expected to be effective). (Mathematical conversion of an IV loading dose to a continuous maintenance infusion is discussed here .)<br>[Quy đổi giữa liều nạp tiêm nhanh và tốc độ truyền liên tục](pharmacokinetics.md#phan-15)
 
 ### Nhóm benzodiazepine
 
-- Dược động học:
-  - Lorazepam: Lo LogP 2.2; 85% liên kết protein.
-  - Midazolam: LogP 3.9; 97% liên kết protein. Mất mạch có thể lên tới 50% trong một giờ và \~ 85% trong một giờ. (36470736)<br>[PMID 36470736](https://pubmed.ncbi.nlm.nih.gov/36470736/)
-  - Diazepam: LogP 2,8; 98% liên kết protein.
-- Thời gian tác dụng của benzodiazepine sẽ ngắn hơn vì thuốc bị hệ thống ECMO loại bỏ.
-- Midazolam có thể hữu ích cho việc an thần theo thủ thuật.
-- Benzodiazepine thường không được ưa thích trong ICU do tăng nguy cơ mê sảng ICU.
+- 🏆 Lorazepam 🟡 ↗️ LogP 2.2–2.4, gắn protein 85%.<br>**Đối chiếu tiếng Anh** · 🏆 Lorazepam : 🟡 ↗️ LogP 2.2-2.4; 85% protein binding.<br>[Giảm đau và an thần tại ICU](pain.md) · [↗](https://emcrit.org/ibcc/pain/#lorazepam)
+  - Thuốc bị giữ lại trong hệ thống ở mức vừa phải (60%). (35593878)<br>**Đối chiếu tiếng Anh** · Moderately sequestered (60%). ( 35593878 )<br>[PMID 35593878](https://pubmed.ncbi.nlm.nih.gov/35593878/)
+  - Cần cảnh giác với độc tính của propylene glycol.
+  - Có thể chọn đường uống vì sinh khả dụng đường uống khoảng 90%. Dùng dạng viên nén giúp tránh phơi nhiễm với propylene glycol.<br>**Đối chiếu tiếng Anh** · Oral bioavailability is \~90% , so this is an option (use of tablet formulation avoids propylene glycol exposure).
+- Midazolam 🔴 ↗️ LogP 3.9, gắn protein 97%.<br>**Đối chiếu tiếng Anh** · Midazolam : 🔴 ↗️ LogP 3.9; 97% protein binding.<br>[Giảm đau và an thần tại ICU](pain.md) · [↗](https://emcrit.org/ibcc/pain/#midazolam)
+  - Lượng thuốc bị mất trong hệ thống ECMO có thể lên đến 50% trong một giờ và khoảng 85% trong khoảng thời gian một giờ. (36470736)<br>**⚠ Cần đối chiếu nguồn. Nguồn ghi hai tỷ lệ thất thoát midazolam khác nhau cho cùng khoảng thời gian một giờ. Không suy ra tốc độ thất thoát hoặc liều bù từ các tỷ lệ này.**<br>**Đối chiếu tiếng Anh** · Circuit loss may be up to 50% in one hour, and \~85% over one hour. ( 36470736 )<br>[PMID 36470736](https://pubmed.ncbi.nlm.nih.gov/36470736/)
+  - Có thể hữu ích để an thần khi làm thủ thuật.
+- Clonazepam 🟡 LogP 2.2–2.4, gắn protein 85%.<br>**Đối chiếu tiếng Anh** · Clonazepam : 🟡 LogP 2.2-2.4; 85% protein binding.
+  - Thuốc có lẽ bị giữ lại trong hệ thống ở mức vừa phải, nhưng hiện chưa có dữ liệu.
+  - Có thể cần dùng liều cao hơn đôi chút. (35593878)<br>**Đối chiếu tiếng Anh** · Slightly higher doses may be required. ( 35593878 )<br>[PMID 35593878](https://pubmed.ncbi.nlm.nih.gov/35593878/)
+  - Theo Crow và cộng sự, clonazepam 3 mg uống hai lần mỗi ngày (PO BID) tương đương khoảng 1 mg lorazepam mỗi giờ. (35593878) Khác biệt chính là clonazepam có thời gian bán thải dài hơn (30–40 giờ so với khoảng 12 giờ của lorazepam). Tuy nhiên, clonazepam có một số bất lợi, gồm tương tác qua CYP3A4, chịu ảnh hưởng của rối loạn chức năng gan nhiều hơn, mất nhiều thời gian hơn để đạt trạng thái ổn định và thải trừ chậm hơn nếu an thần quá mức. Nhìn chung, cách đơn giản hơn có thể là dùng tổng liều lorazepam tương đương và chia thành nhiều lần hơn, chẳng hạn mỗi 4–6 giờ.<br>**Đối chiếu tiếng Anh** · Crow et al. suggest 3 mg PO BID clonazepam as roughly equivalent to lorazepam 1 mg/hr. ( 35593878 ) The primary difference between clonazepam and lorazepam is that clonazepam has a longer half-life (30-40 hours, compared with \~12 hours for lorazepam). However, clonazepam has several disadvantages (CYP3A4 interactions, greater sensitivity to hepatic dysfunction, slower time to steady-state, slower clearance if there is sedative overshoot). Overall, it may be easier just to give an equivalent amount of lorazepam with more frequent dosing intervals (e.g., q4-6 hours).<br>[PMID 35593878](https://pubmed.ncbi.nlm.nih.gov/35593878/)
+- (Diazepam có LogP 2.8 và tỷ lệ gắn protein 98%. Không khuyến cáo dùng vì thời gian bán thải dài và thuốc bị giữ lại nhiều trong hệ thống ECMO.)<br>**Đối chiếu tiếng Anh** · (Diazepam: LogP 2.8; 98% protein binding. Not recommended because of its long half-life and high sequestration.)
+- (Dưới đây là một số benzodiazepin khác. Không thuốc nào có đặc tính dược lý vượt trội rõ rệt so với lorazepam.)
+  - Alprazolam 🟡 LogP 2.1, gắn protein 80%.<br>**Đối chiếu tiếng Anh** · Alprazolam: 🟡 LogP 2.1, 80% protein binding.
+  - Clobazam 🟡 LogP 2.1, gắn protein 85%.<br>**Đối chiếu tiếng Anh** · Clobazam: 🟡 LogP 2.1, 85% protein binding.
+  - Oxazepam 🟡 LogP 2.2, gắn protein 97%.<br>**Đối chiếu tiếng Anh** · Oxazepam: 🟡 LogP 2.2, 97% protein binding.
 
 ### Thuốc chống loạn thần
 
-- Dược động học:
-  - Quetiapine: Que LogP 2,8; 80% liên kết protein.
-  - Droperidol: LogP 3,5; 85% liên kết protein.
-  - Olanzapine: LogP 4; 93% liên kết protein.
-  - Haloperidol: LogP 4.3; 90% liên kết protein.
-  - Chlorpromazine: LogP 5.4; &gt; 90% liên kết protein.
-  - Lurasidone: LogP 5,6; 99% liên kết protein.
-- Nhìn chung, thuốc chống loạn thần có khả năng bị cô lập đáng kể bởi mạch ECMO. Haloperidol IV có thể được sử dụng cho các trường hợp khẩn cấp về hành vi. Tuy nhiên, việc sử dụng liên tục các thuốc chống loạn thần không điển hình bổ trợ dường như không đạt được các mục tiêu dược động học.
+- Quetiapine 🟡 ↗️ LogP 2.8, gắn protein 80%.<br>**Đối chiếu tiếng Anh** · Quetiapine : 🟡 ↗️ LogP 2.8; 80% protein binding;<br>[Quetiapine](delirium.md#phan-4)
+  - Thuốc có khả năng bị giữ lại trong hệ thống ở mức vừa phải. (35593878)<br>**Đối chiếu tiếng Anh** · Likely moderate sequestration. ( 35593878 )<br>[PMID 35593878](https://pubmed.ncbi.nlm.nih.gov/35593878/)
+- Droperidol 🔴 ↗️ LogP 3.5, gắn protein 85%.<br>**Đối chiếu tiếng Anh** · Droperidol: 🔴 ↗️ LogP 3.5; 85% protein binding.<br>[Thuốc chống loạn thần đường tĩnh mạch (IV) thường dùng (haloperidol, droperidol, olanzapine)](delirium.md#phan-1)
+- Olanzapine 🔴 ↗️ LogP 4, gắn protein 93%.<br>**Đối chiếu tiếng Anh** · Olanzapine: 🔴 ↗️ LogP 4; 93% protein binding.<br>[Thuốc chống loạn thần đường tĩnh mạch (IV) thường dùng (haloperidol, droperidol, olanzapine)](delirium.md#phan-1)
+- Haloperidol 🔴 ↗️ LogP 4.3, gắn protein 90%.<br>**Đối chiếu tiếng Anh** · Haloperidol: 🔴 ↗️ LogP 4.3; 90% protein binding.<br>[Thuốc chống loạn thần đường tĩnh mạch (IV) thường dùng (haloperidol, droperidol, olanzapine)](delirium.md#phan-1)
+  - Có thể dùng haloperidol đường tĩnh mạch trong các tình huống cấp cứu do rối loạn hành vi. Tuy nhiên, khi dùng kéo dài các thuốc chống loạn thần không điển hình để hỗ trợ điều trị, có vẻ khó đạt được các mục tiêu dược động học.
+- Chlorpromazine: LogP 5.4; &gt; 90% liên kết protein.
+- Lurasidone: LogP 5,6; 99% liên kết protein.
 
-### phenobarbital
+### Phenobarbital 🟢 ↗️
 
-- Dược động học: Pharma LogP 1,5; 50% liên kết protein.
+[Phenobarbital](sz.md#phan-11)
+
+- Về dược động học, LogP là 1.5 và tỷ lệ gắn protein là 50%.<br>**Đối chiếu tiếng Anh** · Pharmacokinetics: LogP 1.5; 50% protein binding.
 - Quá trình chuyển hóa cực kỳ chậm và khả năng kiểm tra nồng độ phenobarbital tạo điều kiện chuẩn độ an toàn cho phenobarbital có hiệu lực.
 - Phenobarbital có thể là một tác nhân hữu ích cho thuốc an thần bổ trợ trong bối cảnh ECMO. (Curran et al.)<br>[Curran et al.](https://journals.lww.com/ccmjournal/citation/2022/01001/947__the_use_of_phenobarbital_in_ecmo.913.aspx)
 - Một hạn chế lớn của phenobarbital là nó gây ra enzyme cytochrom P450 với nhiều tương tác thuốc-thuốc. Điều này có thể làm phức tạp thêm dược động học, đặc biệt là ở những bệnh nhân dùng nhiều loại thuốc.
 
-### axit valproic
+### Acid valproic 🟡 ↗️
 
 [Acid valproic](sz.md#phan-10)
 
-- Dược động học: LogP 2,8; Liên kết protein 90-95%.
+- Về dược động học, LogP là 2.8 và tỷ lệ gắn protein là 90–95%.<br>**Đối chiếu tiếng Anh** · Pharmacokinetics: LogP 2.8; 90-95% protein binding.
 - Axit valproic có đặc tính ổn định tâm trạng có thể giúp kiểm soát một số bệnh nhân mê sảng kích động dai dẳng chịu được các tác nhân được sử dụng phổ biến hơn.
 - Acid valproic đã được dùng thành công để kiểm soát co giật ở bệnh nhân chạy ECMO. (33198577) Có thể cân nhắc dùng thuốc này khi kích động kháng trị. Một ưu điểm của acid valproic là có thể đo nồng độ thuốc. Tuy nhiên, cần thận trọng khi diễn giải nồng độ valproate toàn phần vì ở bệnh nhân giảm albumin máu, phần thuốc tự do có thể chiếm tỷ lệ cao hơn.<br>**Đối chiếu tiếng Anh** · Valproic acid has been used successfully in ECMO patients for seizure management. ( 33198577 ) It could be considered for refractory agitation. An advantage of valproic acid is the ability to measure drug levels (however, caution is required when measuring total valproate level since the free level may be proportionally higher among patients with hypoalbuminemia).<br>[PMID 33198577](https://pubmed.ncbi.nlm.nih.gov/33198577/)
 
 ### tác nhân bổ trợ khác
 
-- Methocarbamol: Met LogP 0f 0,6; Liên kết protein 50%.
+- Methocarbamol 🟢 ↗️ LogP 0.6, gắn protein 50%.<br>**Đối chiếu tiếng Anh** · Methocarbamol: 🟢 ↗️ LogP 0f 0.6; Protein binding of 50%.<br>[Methocarbamol](pain.md#phan-3)
 
 ### liệt
 
@@ -2613,7 +2684,7 @@ Hầu hết các loại thuốc thần kinh là lipophilic (vì điều này là
 - Cisatracurium là tác nhân tốt nhất để truyền dịch liệt liên tục. Độ thanh thải của nó không bị ảnh hưởng bởi rối loạn chức năng thận hoặc gan, điều này thường gặp ở những bệnh nhân dùng ECMO. Cisatracurium ít lipophilic hơn rocuronium hoặc vecuronium, vì vậy nó có khả năng cô lập ECMO ít hơn. Cisatracurium cũng có thể có tỷ lệ biến chứng thần kinh cơ thấp hơn so với thuốc tê liệt aminosteroid (rocuronium, vecuronium).
 - Cần theo dõi sát mức độ phong bế thần kinh cơ bằng kích thích chuỗi bốn xung (TOF) và điều chỉnh liều thuốc giãn cơ theo đáp ứng.
 
-<a name="phan-41-muc-117"></a>
+<a name="phan-40-muc-138"></a>
 
 ### Kháng sinh
 
@@ -2657,7 +2728,7 @@ Dưới đây là các kháng sinh có ích hơn cho bệnh nhân ECMO. Kháng s
 - Caspofungin (tỷ lệ gắn protein 95%, Vd 0,3–2 L/kg, LogP −3,8). Liều thông thường có thể đủ, mặc dù các nghiên cứu đang mâu thuẫn. (32816724, 37300631)<br>[Nhóm echinocandin (micafungin, caspofungin, anidulafungin)](antifungal.md#phan-7) · [PMID 32816724](https://pubmed.ncbi.nlm.nih.gov/32816724/) · [PMID 37300631](https://pubmed.ncbi.nlm.nih.gov/37300631/)
 - Micafungin Mi (&gt; 99% liên kết protein; Vd 0,2 L/kg; LogP -1,6). Các nghiên cứu còn hạn chế, một số cho thấy không có sự khác biệt, nhưng nghiên cứu EMPIRICUS cho thấy giảm 23% diện tích dưới đường cong. (37300631) Tăng liều lên \~ 150 mg/ngày có thể là đủ. (39367501)<br>**Đối chiếu tiếng Anh** · Micafungin 💉 (&gt;99% protein binding; Vd 0.2 L/kg; LogP -1.6). Studies are limited, with some suggesting no difference, but the EMPIRICUS study suggests a 23% reduction in area under the curve. ( 37300631 ) A dose escalation to \~150 mg/day is likely adequate. ( 39367501 )<br>[Nhóm echinocandin (micafungin, caspofungin, anidulafungin)](antifungal.md#phan-7) · [PMID 37300631](https://pubmed.ncbi.nlm.nih.gov/37300631/) · [PMID 39367501](https://pubmed.ncbi.nlm.nih.gov/39367501/)
 
-<a name="phan-42"></a>
+<a name="phan-41"></a>
 
 ## Chẩn đoán hình ảnh trong ECMO
 
@@ -2665,7 +2736,7 @@ Dưới đây là các kháng sinh có ích hơn cho bệnh nhân ECMO. Kháng s
 
 Có vô số cấu hình ECMO có thể. Các cuộc thảo luận sau đây đề cập đến những cái phổ biến nhất.
 
-<a name="phan-42-muc-2"></a>
+<a name="phan-41-muc-2"></a>
 
 ### VV ECMO với hai ống thông
 
@@ -2680,7 +2751,7 @@ Có vô số cấu hình ECMO có thể. Các cuộc thảo luận sau đây đ�
 - Ống thông dẫn lưu tĩnh mạch: Đầu xa ở IVC dưới, 5-10 cm dưới ngã ba RA/IVC, phía trên sự phân chia của tĩnh mạch chậu. (33272724)<br>[PMID 33272724](https://pubmed.ncbi.nlm.nih.gov/33272724/)
 - Cannula hồi lưu động mạch: Đầu xa ở tâm nhĩ phải.
 
-<a name="phan-42-muc-10"></a>
+<a name="phan-41-muc-10"></a>
 
 ### VV ECMO với một ống thông đơn
 
@@ -2693,7 +2764,7 @@ Có vô số cấu hình ECMO có thể. Các cuộc thảo luận sau đây đ�
 - Đây là một ống thông đơn, có hai bóng đèn, được đặt tương tự như ống thông Swan-Ganz, với đầu ống thông nằm trong động mạch phổi chính.
 - Các cổng thoát nước phải nhô ra trên tâm nhĩ phải. (33272724)<br>[PMID 33272724](https://pubmed.ncbi.nlm.nih.gov/33272724/)
 
-<a name="phan-42-muc-16"></a>
+<a name="phan-41-muc-16"></a>
 
 ### ngoại vi VA ECMO
 
@@ -2704,13 +2775,13 @@ Có vô số cấu hình ECMO có thể. Các cuộc thảo luận sau đây đ�
   - Thường ở động mạch chậu chung hoặc động mạch chủ đầu xa.
   - (Không cần chụp X-quang hàng ngày.)
 
-<a name="phan-43"></a>
+<a name="phan-42"></a>
 
 ## Lựa chọn người bệnh phù hợp với ECMO
 
 [candidacy for ECMO](https://emcrit.org/ibcc/ecmo/#candidacy_for_ECMO) · [↑ Đầu chương](#dau-chuong)
 
-<a name="phan-43-muc-1"></a>
+<a name="phan-42-muc-1"></a>
 
 ### lựa chọn bệnh nhân cho VV ECMO
 
@@ -2767,7 +2838,7 @@ Có vô số cấu hình ECMO có thể. Các cuộc thảo luận sau đây đ�
 
 - Có thể sử dụng thang điểm RESP để dự đoán tử vong.<br>[respscore.com](https://www.respscore.com/)
 
-<a name="phan-43-muc-43"></a>
+<a name="phan-42-muc-43"></a>
 
 ### lựa chọn bệnh nhân cho VA ECMO
 
@@ -2838,6 +2909,7 @@ Có vô số cấu hình ECMO có thể. Các cuộc thảo luận sau đây đ�
 1. 35279765 Gabelloni M, Faggioni L, Cioni D, Mendola V, Falaschi Z, Coppola S, Corradi F, Isirdi A, Brandi N, Coppola F, Granata V, Golfieri R, Grassi R, Neri E. Extracorporeal membrane oxygenation (ECMO) in COVID-19 patients: a pocket guide for radiologists. Radiol Med. 2022 Apr;127(4):369-382. doi: 10.1007/s11547-022-01473-w \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35279765/) · [DOI](https://doi.org/10.1007/s11547-022-01473-w)
 1. 35326801 Gomez F, Veita J, Laudanski K. Antibiotics and ECMO in the Adult Population-Persistent Challenges and Practical Guides. Antibiotics (Basel). 2022 Mar 4;11(3):338. doi: 10.3390/antibiotics11030338 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35326801/) · [DOI](https://doi.org/10.3390/antibiotics11030338)
 1. 35348527 Bridges BC, Dhar A, Ramanathan K, Steflik HJ, Schmidt M, Shekar K. Extracorporeal Life Support Organization Guidelines for Fluid Overload, Acute Kidney Injury, and Electrolyte Management. ASAIO J. 2022 May 1;68(5):611-618. doi: 10.1097/MAT.0000000000001702 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35348527/) · [DOI](https://doi.org/10.1097/MAT.0000000000001702)
+1. 35593878 Crow J, Lindsley J, Cho SM, Wang J, Lantry JH 3rd, Kim BS, Tahsili-Fahadan P. Analgosedation in Critically Ill Adults Receiving Extracorporeal Membrane Oxygenation Support. ASAIO J. 2022 Dec 1;68(12):1419-1427. doi: 10.1097/MAT.0000000000001758 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35593878/) · [DOI](https://doi.org/10.1097/MAT.0000000000001758)
 1. 35689697 Levy JH, Staudinger T, Steiner ME. How to manage anticoagulation during extracorporeal membrane oxygenation. Intensive Care Med. 2022 Aug;48(8):1076-1079. doi: 10.1007/s00134-022-06723-z \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35689697/) · [DOI](https://doi.org/10.1007/s00134-022-06723-z)
 1. 36108651 Volod O, Wegner J. Viscoelastic Testing in the Management of Adult Patients on Mechanical Circulatory Support Devices with Focus on Extracorporeal Membrane Oxygenation. Semin Thromb Hemost. 2022 Oct;48(7):814-827. doi: 10.1055/s-0042-1756303 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36108651/) · [DOI](https://doi.org/10.1055/s-0042-1756303)
 1. 36167522 Scott EJ, Rotar E, Dahl JJ, Beller JP, Money DT, Chancellor WZ, Mehaffey JH, Morisette M, Yarboro LT, Teman NR. Discordance among assays for monitoring? Anticoagulation during extracorporeal life support. Perfusion. 2023 Nov;38(8):1714-1721. doi: 10.1177/02676591221129741 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/36167522/) · [DOI](https://doi.org/10.1177/02676591221129741)
@@ -2873,7 +2945,9 @@ Có vô số cấu hình ECMO có thể. Các cuộc thảo luận sau đây đ�
 1. 40990339 O’Neil ER, Shehatta AL, Agerstrand C, Sampson C, Siddiqui F, Nair P, Schou AL, Kattan J, Naoum EE, Anders M, Ramanathan K, Nardo MD; Reviewers:. ELSO 2025 NARRATIVE GUIDELINE ON PREGNANT AND PERIPARTUM EXTRACORPOREAL MEMBRANE OXYGENATION. ASAIO J. 2025 Sep 24. doi: 10.1097/MAT.0000000000002556 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40990339/) · [DOI](https://doi.org/10.1097/MAT.0000000000002556)
 1. 41139354 Lauriero F, Cicchetti G, Perazzolo A, De Vizio S, Perla D, Meduri A, Marano R, Larici AR, Natale L. Imaging insights in veno-venous and veno-arterial extracorporeal membrane oxygenation (ECMO): CT protocols, underlying pathophysiology, and main complications. Insights Imaging. 2025 Oct 26;16(1):229. doi: 10.1186/s13244-025-02100-8 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41139354/) · [DOI](https://doi.org/10.1186/s13244-025-02100-8)
 1. 41319119 Greendyk RA, Abrams D, Agerstrand C. Weaning from venovenous extracorporeal membrane oxygenation for acute respiratory failure: challenges and opportunities. Curr Opin Crit Care. 2026 Feb 1;32(1):68-74. doi: 10.1097/MCC.0000000000001341 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41319119/) · [DOI](https://doi.org/10.1097/MCC.0000000000001341)
+1. 41384770 Saura O, Levy D, Schmidt M. Anticoagulation and hemostasis in the extracorporeal membrane oxygenation patient. Curr Opin Anaesthesiol. 2026 Feb 1;39(1):39-45. doi: 10.1097/ACO.0000000000001603 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41384770/) · [DOI](https://doi.org/10.1097/ACO.0000000000001603)
 1. 42087610 Supady A. Improving outcomes of patients with venovenous extracorporeal membrane oxygenation. Perfusion. 2026 May;41(1\_suppl):83S-94S. doi: 10.1177/02676591261424665 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/42087610/) · [DOI](https://doi.org/10.1177/02676591261424665)
+1. 43063236 Giani M, Frazzei M, Martucci G, Buchtele N. Anticoagulation strategies for extracorporeal membrane oxygenation: agents, intensity, and monitoring. Curr Opin Anaesthesiol. 2026 Dec 2. doi: 10.1097/ACO.0000000000001727 \[PubMed\] · [PubMed](https://pubmed.ncbi.nlm.nih.gov/43063236/) · [DOI](https://doi.org/10.1097/ACO.0000000000001727)
 1. MacLaren, G. (2022). Extracorporeal Life Support: The ELSO Red Book 6th Edition.
 1. Maybauer, M. O. (2022). Extracorporeal membrane oxygenation: An Interdisciplinary Problem-Based Learning Approach. Oxford University Press.
 1. Schmidt, G. A. (2022). Extracorporeal membrane oxygenation for adults. Springer Nature.
@@ -2887,6 +2961,7 @@ Có vô số cấu hình ECMO có thể. Các cuộc thảo luận sau đây đ�
 1. PMID 35608503 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/35608503/)
 1. PMID 32962727 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/32962727/)
 1. PMID 41085892 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41085892/)
+1. PMID 24508200 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/24508200/)
 1. academic.oup.com · 8671584 · [academic.oup.com](https://academic.oup.com/ajrccm/article-abstract/212/8/1829/8671584?redirectedFrom=fulltext)
 1. PMID 31736407 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/31736407/)
 1. medicine.iu.edu · vasoactive ventilation renal score calculator · [medicine.iu.edu](https://medicine.iu.edu/pediatrics/clinical-care/vasoactive-ventilation-renal-score-calculator)
@@ -2895,9 +2970,9 @@ Có vô số cấu hình ECMO có thể. Các cuộc thảo luận sau đây đ�
 1. PMID 22315270 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/22315270/)
 1. ncbi.nlm.nih.gov · Sedhai et al 2020 · [ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK555971/)
 1. PMID 29791822 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/29791822/)
+1. PMID 28704244 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/28704244/)
 1. PMID 15982339 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/15982339/)
 1. PMID 32232501 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/32232501/)
-1. PMID 28704244 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/28704244/)
 1. PMID 25902047 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/25902047/)
 1. PMID 40730295 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/40730295/)
 1. PMID 34826395 · [PubMed](https://pubmed.ncbi.nlm.nih.gov/34826395/)

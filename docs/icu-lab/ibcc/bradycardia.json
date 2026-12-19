@@ -750,7 +750,7 @@
    ]
   },
   {
-   "title": "Đánh giá nhịp chậm",
+   "title": "Đánh giá",
    "en": "evaluation",
    "anchor": "evaluation",
    "rows": [
@@ -775,7 +775,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Block nhánh bó có thể phản ánh rối loạn chức năng hệ thống dẫn truyền."
+     "text": "Block nhánh có thể phản ánh rối loạn chức năng hệ dẫn truyền.",
+     "compare": "Bundle branch block may reflect conduction system dysfunction."
     },
     {
      "kind": "li",
@@ -1368,7 +1369,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đôi khi có thể xảy ra block dẫn truyền không liên tục. Ngay cả khi những điều này xảy ra với thời gian đều đặn trong các cụm (ví dụ, nhánh bó phải Wenckebach), bất kỳ blốc dưới nút nào cũng hỗ trợ chẩn đoán Mobitz II."
+     "text": "Đôi khi xuất hiện block dẫn truyền từng lúc. Ngay cả khi các lần block xuất hiện đều đặn trong từng nhóm nhịp (ví dụ hiện tượng Wenckebach ở nhánh phải), bất kỳ block nào nằm dưới nút nhĩ thất cũng ủng hộ chẩn đoán Mobitz II.",
+     "compare": "Intermittent conduction blocks may sometimes occur. Even if these occur with regular timing within clumps (e.g., right bundle branch Wenckebach), any infranodal block supports a Mobitz II diagnosis ."
     },
     {
      "kind": "li",
@@ -1615,13 +1617,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[b] Hình thái: các nguyên tắc tương tự có thể được sử dụng ở đây như những nguyên tắc được sử dụng để phân biệt nhịp nhanh thất so với nhịp nhanh trên thất với sự bất thường (ví dụ, nhịp bắt hoặc hợp nhất có thể giúp xác nhận sự hiện diện của nhịp thất).",
+     "text": "[b] Về hình thái, có thể áp dụng các nguyên tắc tương tự như khi phân biệt nhịp nhanh thất với nhịp nhanh trên thất dẫn truyền lệch hướng. Ví dụ, nhát bắt được thất hoặc nhát hỗn hợp có thể giúp xác nhận nhịp có nguồn gốc từ thất.",
      "links": [
       [
        "storm",
        "approach_to_wide_complex_tachycardia"
       ]
-     ]
+     ],
+     "compare": "[b] Morphology: similar principles may be utilized here as those utilized to differentiate ventricular tachycardia versus supraventricular tachycardia with aberrancy (e.g., capture or fusion beats may help confirm the presence of a ventricular rhythm). 📖"
     },
     {
      "kind": "li",
@@ -3628,7 +3631,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khối nhánh bó mới."
+     "text": "Block nhánh mới xuất hiện.",
+     "compare": "New bundle branch block."
     },
     {
      "kind": "li",

@@ -1471,7 +1471,8 @@
     },
     {
      "kind": "li",
-     "text": "Một số bệnh nhân có thể có thể trạng thể tích bình thường hoặc tăng thể tích (ví dụ, do suy tim hoặc suy thận khi lọc máu). Nên giữ lại dịch ở những bệnh nhân như vậy."
+     "text": "Một số bệnh nhân có thể có thể tích tuần hoàn bình thường hoặc tăng (ví dụ do suy tim hoặc suy thận đang lọc máu). Không nên truyền dịch cho các bệnh nhân này.",
+     "compare": "Some patients may present with euvolemia or hypervolemia (e.g., due to heart failure or renal failure on dialysis). Fluid should be withheld in such patients."
     },
     {
      "kind": "li",
@@ -5447,5 +5448,17 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "ams",
+   "neutrophil/lymphocyte_ratio_(NLR)",
+   "Tỷ số bạch cầu trung tính trên lympho bào (NLR)"
+  ],
+  [
+   "ams",
+   "procalcitonin_&_CRP_(C-reactive_protein)",
+   "Procalcitonin và protein phản ứng C (CRP)"
+  ]
  ]
 }

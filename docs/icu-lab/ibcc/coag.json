@@ -95,7 +95,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "(Hộp mực cầm máu toàn cầu cũ hơn không bao gồm heparinase trong xét nghiệm fibrinogen chức năng. Do đó, nếu có heparin, nó có thể dẫn đến kết quả fibrinogen bất thường. (41177689)",
+     "text": "Bộ xét nghiệm Global Hemostasis phiên bản cũ không có heparinase trong xét nghiệm chức năng fibrinogen. Do đó, sự hiện diện của heparin có thể làm sai lệch kết quả fibrinogen. (41177689)",
+     "compare": "(The older Global Hemostasis cartridge doesn’t include heparinase in the functional fibrinogen assay. Consequently, if heparin is present, it may lead to aberrant fibrinogen results. ( 41177689 )",
      "pmids": [
       "41177689"
      ]
@@ -1002,7 +1003,8 @@
     },
     {
      "kind": "li",
-     "text": "Quang sai toàn cầu trong hệ thống đông máu sẽ có xu hướng ảnh hưởng đến cả INR và PTT (ví dụ, DIC)."
+     "text": "Các rối loạn ảnh hưởng đến toàn bộ hệ thống đông máu thường làm thay đổi cả INR và PTT, ví dụ như trong đông máu nội mạch lan tỏa (DIC).",
+     "compare": "Global aberrations in the coagulation system will tend to affect both INR and PTT (e.g., DIC)."
     },
     {
      "kind": "s",
@@ -2089,5 +2091,12 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "heparin",
+   "apixlevel",
+   "Theo dõi nồng độ apixaban"
+  ]
  ]
 }

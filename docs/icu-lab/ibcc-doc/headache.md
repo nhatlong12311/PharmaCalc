@@ -14,7 +14,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - [Khai thác bệnh sử và khám người bệnh đau đầu](#phan-1)
 - [Chẩn đoán phân biệt](#phan-2)
-- [Đánh giá nhịp chậm](#phan-3)
+- [Đánh giá](#phan-3)
 - [Tài liệu tham khảo](#tai-lieu)
 
 <a name="phan-1"></a>
@@ -908,7 +908,7 @@ Các câu hỏi năng suất cao để hỏi bệnh nhân là màu tím.
 
 <a name="phan-3"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/headache/#evaluation) · [↑ Đầu chương](#dau-chuong)
 

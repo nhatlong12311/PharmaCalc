@@ -217,7 +217,7 @@ Xét nghiệm thường không cho thấy gì nhiều, nhưng điều quan trọ
   - Phân tích nước tiểu và trầm tích.
 - Các xét nghiệm bổ sung cần xem xét:
   - Nồng độ thuốc liên quan (ví dụ: vancomycin, aminoglycoside, cyclosporine, tacrolimus).
-  - Axit uric, nếu có lo ngại về hội chứng ly giải khối u.<br>[Chẩn đoán sốc](tls.md#phan-4)
+  - Axit uric, nếu có lo ngại về hội chứng ly giải khối u.<br>[Chẩn đoán](tls.md#phan-4)
   - Huyết sắc tố không có huyết tương nếu nghi ngờ tan máu.
   - Tỷ lệ albumin/creatinine trong nước tiểu (có thể chỉ ra suy thận nội tại, được thảo luận dưới đây).<br>[Tỷ số albumin/creatinin niệu (uACR)](aki.md#phan-13)
 - Các xét nghiệm bổ sung trong xơ gan:
@@ -668,7 +668,7 @@ Xét nghiệm thường không cho thấy gì nhiều, nhưng điều quan trọ
 
 ### Dấu hiệu lâm sàng
 
-- Rối loạn vận động trong ICU:
+- Rối loạn vận động:<br>**Đối chiếu tiếng Anh** · Movement disorders:
   - Giật cơ và chứng vẹo cột sống ("giật cơ âm tính"). Myoclonus có chẩn đoán phân biệt rộng rãi. Trong trường hợp không có một lời giải thích thay thế cho chứng giật cơ, điều này có thể gợi ý cao về bệnh não do uremic.<br>[Giật cơ](move.md#phan-9)
   - Run.
   - Co thắt cơ bắp (bao gồm co thắt carpopedal tự phát). (Louis 2021)

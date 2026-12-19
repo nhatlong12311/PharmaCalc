@@ -174,7 +174,7 @@ Công thức máu toàn phần là xét nghiệm được yêu cầu phổ biế
   - Macrolides.
   - Trimethoprim-sulfamethoxazole.
   - Vancomycin.
-- Thuốc chống động kinh và nồng độ thuốc tự do
+- Thuốc chống động kinh<br>**Đối chiếu tiếng Anh** · Antiseizure medications
   - Phenytoin.
   - Carbamazepine.
   - Valproic acid.
@@ -924,7 +924,7 @@ Công thức máu toàn phần là xét nghiệm được yêu cầu phổ biế
   - Trimethoprim-sulfamethoxazole.
   - Vancomycin.
 - NEURO/PSYCH:
-  - Thuốc chống động kinh và nồng độ thuốc tự do:
+  - Thuốc chống động kinh:<br>**Đối chiếu tiếng Anh** · Antiseizure medications :
     - Carbamazepine.
     - Lamotrigine.
     - Oxcarbazepine.

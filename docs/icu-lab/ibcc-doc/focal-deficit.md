@@ -216,7 +216,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - Một xét nghiệm quan trọng nhất xét nghiệm.
 - Nên luôn luôn được lấy STAT trên bất cứ ai có bất kỳ thay đổi thần kinh.
-- Nếu có nghi ngờ về tính hợp lệ của glucose ngón tay, hãy xem xét lấy máu tĩnh mạch cho các xét nghiệm và sau đó dùng dextrose đường tĩnh mạch (thảo luận thêm ở đây).<br>[Chẩn đoán sốc](hypoglycemia.md#phan-3)
+- Nếu có nghi ngờ về tính hợp lệ của glucose ngón tay, hãy xem xét lấy máu tĩnh mạch cho các xét nghiệm và sau đó dùng dextrose đường tĩnh mạch (thảo luận thêm ở đây).<br>[Chẩn đoán](hypoglycemia.md#phan-3)
 
 ### Các xét nghiệm bổ sung
 
@@ -278,7 +278,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ### \[3\] Ngừng truyền thuốc chống đông máu
 
-- Nếu bệnh nhân đang được truyền heparin, hãy cân nhắc giữ nó trong khi chờ hình ảnh thần kinh cấp cứu.
+- Nếu bệnh nhân đang được truyền heparin, cần đặc biệt cân nhắc tạm ngừng truyền trong khi chờ chẩn đoán hình ảnh thần kinh cấp cứu.<br>**Đối chiếu tiếng Anh** · If the patient is on a heparin infusion, strongly consider holding it pending emergent neurological imaging.
 
 ### \[4\] Cân nhắc liệu pháp ưu trương
 

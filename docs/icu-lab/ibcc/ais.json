@@ -1440,7 +1440,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "1a (Nhồi máu não 1):"
+     "text": "1a (Nhồi máu não chuyển dạng xuất huyết loại 1):",
+     "compare": "1a (Hemorrhagic infarction 1) :"
     },
     {
      "kind": "li",
@@ -1455,7 +1456,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "1b (Nhồi máu não xuất huyết 2):"
+     "text": "1b (Nhồi máu não chuyển dạng xuất huyết loại 2):",
+     "compare": "1b (Hemorrhagic infarct 2) :"
     },
     {
      "kind": "li",
@@ -2046,11 +2048,13 @@
    "rows": [
     {
      "kind": "p",
-     "text": "Khái niệm nhồi máu cơ tim so với vùng nửa tối thiếu máu cục bộ có liên quan nhiều nhất về mặt lâm sàng đối với nhồi máu tuần hoàn trước mạch máu lớn, nơi chúng có thể được xác định rõ về mặt X quang. Tuy nhiên, các khái niệm chung áp dụng cho bất kỳ đột quỵ thiếu máu cục bộ nào."
+     "text": "Trên lâm sàng, khái niệm phân biệt lõi nhồi máu và vùng tranh tối tranh sáng do thiếu máu cục bộ có ý nghĩa nhất trong nhồi máu do tắc mạch lớn thuộc tuần hoàn trước, vì hình ảnh học có thể phân định rõ hai vùng này. Tuy nhiên, các nguyên lý chung vẫn áp dụng cho mọi trường hợp đột quỵ thiếu máu cục bộ.",
+     "compare": "The concept of core infarct vs. ischemic penumbra is clinically most relevant for large vessel anterior circulation infarcts, where these can be well defined radiologically. However, the general concepts apply to any ischemic stroke."
     },
     {
      "kind": "s",
-     "text": "nhồi máu cơ tim"
+     "text": "Lõi nhồi máu",
+     "compare": "core infarct"
     },
     {
      "kind": "li",
@@ -2058,11 +2062,12 @@
     },
     {
      "kind": "li",
-     "text": "Định nghĩa X quang của nhồi máu lõi dựa trên sự phát triển của phù độc tế bào, phản ánh sưng tế bào thần kinh. Phù gây độc tế bào gây hạn chế khuếch tán trên MRI, tiêu chuẩn tham chiếu để xác định nhồi máu cơ tim. Tuy nhiên, kỹ thuật CT cũng có thể xác định được nhồi máu cơ tim."
+     "text": "Trên hình ảnh học, lõi nhồi máu được xác định dựa vào sự xuất hiện của phù độc tế bào, phản ánh tình trạng sưng tế bào thần kinh. Loại phù này gây hạn chế khuếch tán trên MRI, phương pháp tham chiếu để xác định lõi nhồi máu. Tuy nhiên, các kỹ thuật CT cũng có thể xác định lõi nhồi máu.",
+     "compare": "The radiological definition of core infarct is based on the development of cytotoxic edema , reflecting neuronal cell swelling. This cytotoxic edema causes diffusion restriction on MRI, the reference standard for defining the core infarct. However, CT techniques can also identify the core infarct."
     },
     {
      "kind": "li",
-     "text": "Đối với nhồi máu não bán cầu trước, thể tích nhồi máu lõi trên ~ 50-70 ml cho thấy đáp ứng kém với liệu pháp can thiệp nội mạch. (31485117)",
+     "text": "Trong nhồi máu ở phần trước bán cầu đại não, thể tích lõi nhồi máu trên khoảng 50–70 ml gợi ý khả năng đáp ứng kém với điều trị nội mạch. (31485117)",
      "compare": "For anterior hemispheric infarctions, a core infarct volume over ~50-70 ml suggests a poor responsiveness to endovascular therapy. ( 31485117 )",
      "pmids": [
       "31485117"
@@ -2870,7 +2875,8 @@
     },
     {
      "kind": "s",
-     "text": "Phân loại nhồi máu não vùng lõi so với vùng nửa tối thiếu máu cục bộ bằng CT tưới máu",
+     "text": "Phân biệt lõi nhồi máu và vùng tranh tối tranh sáng do thiếu máu cục bộ bằng CT tưới máu",
+     "compare": "sorting out infarct core versus ischemic penumbra using CT perfusion",
      "media": [
       {
        "kind": "image",
@@ -2883,7 +2889,8 @@
     },
     {
      "kind": "li",
-     "text": "Nhồi máu cơ tim được định nghĩa là lưu lượng máu não < 30%."
+     "text": "Lõi nhồi máu được xác định là vùng có lưu lượng máu não <30%.",
+     "compare": "Core infarct is defined as cerebral blood flow <30%."
     },
     {
      "kind": "li",
@@ -2905,7 +2912,8 @@
     },
     {
      "kind": "li",
-     "text": "Nhồi máu cơ tim cộng với nửa nửa não thiếu máu cục bộ được xác định dựa trên thời gian vận chuyển tối đa tăng > 6 giây."
+     "text": "Toàn bộ vùng gồm lõi nhồi máu và vùng tranh tối tranh sáng do thiếu máu cục bộ được xác định dựa vào thời gian vận chuyển tối đa kéo dài >6 giây.",
+     "compare": "Core infarct plus ischemic penumbra is identified based on elevated maximal transit time >6 seconds."
     },
     {
      "kind": "li",
@@ -3485,7 +3493,8 @@
     },
     {
      "kind": "li",
-     "text": "\"Dấu hiệu vỏ não\" (ví dụ, không quan tâm) có thể hoặc không thể được nhìn thấy. Không có dấu hiệu vỏ não có thể chỉ ra nhồi máu màng đệm (trái ngược với nhồi máu não).",
+     "text": "Có thể có hoặc không có các dấu hiệu tổn thương vỏ não (ví dụ, hội chứng bỏ quên nửa người). Khi không có các dấu hiệu này, nên nghĩ tới nhồi máu vùng cấp máu của động mạch mạch mạc thay vì động mạch não giữa (MCA).",
+     "compare": "“Cortical signs” (e.g., hemineglect) may or may not be seen. An absence of cortical signs may point towards a choroidal infarction (as opposed to an MCA infarct).",
      "media": [
       {
        "kind": "image",
@@ -3664,7 +3673,8 @@
     },
     {
      "kind": "s",
-     "text": "Nhồi máu não đồi trước (12%)"
+     "text": "Nhồi máu phần trước đồi thị (12%)",
+     "compare": "anterior thalamic infarct (12%)"
     },
     {
      "kind": "li",
@@ -4543,5 +4553,12 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "exam",
+   "brainstem_anatomy",
+   "Giải phẫu thân não"
+  ]
  ]
 }

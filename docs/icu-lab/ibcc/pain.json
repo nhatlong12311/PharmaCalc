@@ -2223,7 +2223,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Thời gian hoạt động ngắn sẽ giúp rút ống nhanh hơn (cho phép bạn giữ opioid và nhanh chóng hết tác dụng)."
+     "text": "Thời gian tác dụng ngắn giúp thuận lợi cho việc rút ống nội khí quản vì thuốc nhanh hết tác dụng khi tạm ngừng opioid.",
+     "compare": "Short duration of activity is helpful to facilitate extubation (allows you to hold opioid and have it wear off quickly)."
     },
     {
      "kind": "li",
@@ -3300,8 +3301,11 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Truyền: ~ 0,4-3 mg/giờ.",
-     "compare": "Infusion: ~0.4–3 mg/hour."
+     "text": "Truyền tĩnh mạch khoảng 0,4–3 mg/giờ. Với người bệnh đang chạy ECMO, cân nhắc khởi đầu ở mức 1 mg/giờ. (35593878)",
+     "compare": "Infusion: ~0.4–3 mg/hour. For ECMO patients, consider starting at 1 mg/hour. ( 35593878 )",
+     "pmids": [
+      "35593878"
+     ]
     },
     {
      "kind": "li",
@@ -6745,7 +6749,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giữ nếu HATT < 100 mm hoặc có thuốc an thần."
+     "text": "Tạm ngừng nếu huyết áp tâm thu <100 mmHg hoặc bệnh nhân đã an thần.",
+     "compare": "Hold if SBP <100 mm or sedated."
     },
     {
      "kind": "li",
@@ -7307,15 +7312,6 @@
     },
     {
      "kind": "li",
-     "depth": 1,
-     "text": "Độc tính của Propylene glycol có thể là kết quả của liều cao lorazepam đường tĩnh mạch. Tránh sử dụng > 1 mg/kg/ngày lorazepam. (18657015)",
-     "compare": "Propylene glycol toxicity may result from high doses of IV lorazepam. Avoid using >1 mg/kg/day lorazepam. ( 18657015 )",
-     "pmids": [
-      "18657015"
-     ]
-    },
-    {
-     "kind": "li",
      "text": "Diazepam :"
     },
     {
@@ -7771,12 +7767,23 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "IV đã khởi phát trong 15-20 phút."
+     "text": "Khi dùng đường tĩnh mạch, thuốc bắt đầu có tác dụng sau 15–20 phút.",
+     "compare": "IV has an onset in 15-20 minutes."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "PO: IV: IM có chuyển đổi 1: 1: 1 (mặc dù thời gian trễ khác nhau thành Tmax)."
+     "text": "Tỷ lệ quy đổi liều giữa ba đường uống, tiêm tĩnh mạch và tiêm bắp (PO, IV, IM) là 1:1:1, dù thời gian để đạt nồng độ đỉnh (Tmax) khác nhau.",
+     "compare": "PO:IV:IM has a 1:1:1 conversion (despite differing lag time to Tmax)."
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "⚠️ Lorazepam tĩnh mạch liều cao có thể gây ngộ độc propylene glycol. Tránh dùng lorazepam >1 mg/kg/ngày hoặc truyền ở mức khoảng 2–3 mg/giờ khi dùng chế phẩm 1 mg/mL. (18657015) Theo tác giả, nếu có chế phẩm 2 mg/mL thì các giới hạn này có thể tăng lên khoảng gấp đôi.",
+     "compare": "⚠️ Propylene glycol toxicity may result from high doses of IV lorazepam. Avoid using >1 mg/kg/day lorazepam or ~2-3 mg/hr infusion (with a 1 mg/ml formulation). ( 18657015 ) If you have access to a 2 mg/ml formulation, these limits may be roughly doubled.",
+     "pmids": [
+      "18657015"
+     ]
     },
     {
      "kind": "li",
@@ -7829,6 +7836,13 @@
       "23551983",
       "30616675"
      ]
+    },
+    {
+     "kind": "li",
+     "depth": 1,
+     "text": "Truyền liên tục thường không phải lựa chọn ưu tiên. Một số tài liệu nêu liều tới 0,1 mg/kg/giờ, nhưng ở mức này nguy cơ ngộ độc propylene glycol cao. Nếu dùng >1 mg/kg/ngày, nên sàng lọc ngộ độc propylene glycol bằng khoảng trống áp lực thẩm thấu. Bản gốc ghi mức giới hạn lý tưởng là ≤0,04 mg/giờ (khoảng ≤3 mg/giờ). Khi cần liều cao hơn, có thể dùng lorazepam đường uống để giảm liều tĩnh mạch cần thiết, qua đó tránh ngộ độc propylene glycol.",
+     "caution": "Hai tốc độ truyền lorazepam trong ngoặc và ngoài ngoặc không khớp nhau dù cùng ghi đơn vị mg/giờ. Không dùng các con số này để tính liều hoặc cài đặt bơm truyền. Cần kiểm tra lại với tài liệu dược và phác đồ đã duyệt.",
+     "compare": "Continuous infusion: Not generally preferred. References list doses up to 0.1 mg/kg/hour, but this will push into a range where propylene glycol toxicity is likely. If using >1 mg/kg/day, screening for propylene glycol toxicity with osmolal gap is warranted. Ideally, limit the infusion to ≦0.04 mg/hour (~≦3 mg/hour). When higher doses are needed, oral lorazepam could be used to reduce the required IV doses (thereby avoiding propylene glycol toxicity)."
     },
     {
      "kind": "s",
@@ -10373,6 +10387,19 @@
    ]
   },
   {
+   "text": "35593878 Crow J, Lindsley J, Cho SM, Wang J, Lantry JH 3rd, Kim BS, Tahsili-Fahadan P. Analgosedation in Critically Ill Adults Receiving Extracorporeal Membrane Oxygenation Support. ASAIO J. 2022 Dec 1;68(12):1419-1427. doi: 10.1097/MAT.0000000000001758 [PubMed]",
+   "links": [
+    [
+     "PubMed",
+     "https://pubmed.ncbi.nlm.nih.gov/35593878/"
+    ],
+    [
+     "DOI",
+     "https://doi.org/10.1097/MAT.0000000000001758"
+    ]
+   ]
+  },
+  {
    "text": "pmc.ncbi.nlm.nih.gov · Huddard et al.",
    "links": [
     [
@@ -10652,5 +10679,32 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "antiarrhythmic",
+   "class_1b:_lidocaine_&_mexiletine",
+   "Nhóm 1b · Lidocaine và mexiletine"
+  ],
+  [
+   "htn",
+   "propranolol",
+   "Propranolol"
+  ],
+  [
+   "delirium",
+   "lurasidone",
+   "Lurasidone"
+  ],
+  [
+   "opioid",
+   "naloxone_pharmacology",
+   "Dược lý naloxone"
+  ],
+  [
+   "buprenorphine",
+   "",
+   "Cai opioid và khởi trị buprenorphin"
+  ]
  ]
 }

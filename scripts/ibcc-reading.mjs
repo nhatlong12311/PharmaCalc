@@ -128,6 +128,11 @@ function renderChapter(key, book) {
   ];
   book.sections.forEach((s, i) => lines.push('- [' + plain(s.title) + '](#' + sectionId(i) + ')'));
   if (book.references?.length) lines.push('- [Tài liệu tham khảo](#tai-lieu)');
+  if (book.related?.length) {
+    lines.push('', '<details>', '<summary>Đọc thêm từ mục lục gốc · ' + book.related.length + '</summary>', '');
+    for (const [chapter, anchor, title] of book.related) lines.push('- ' + local(chapter, anchor, title));
+    lines.push('', '</details>');
+  }
   book.sections.forEach((s, i) => {
     lines.push('', mark(sectionId(i)), '', '## ' + plain(s.title), '',
       original(key, s.anchor, s.en) + ' · ' + jump, '');

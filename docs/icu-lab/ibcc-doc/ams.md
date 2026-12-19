@@ -25,6 +25,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Tổng phân tích nước tiểu và cấy nước tiểu](#phan-11)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Tiếp cận nhiễm trùng hệ thần kinh trung ương](id.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## 2\) Xuống thang kháng sinh
@@ -602,7 +609,7 @@ Dữ liệu nuôi cấy cũ cho thấy các sinh vật kháng thuốc là một 
 
 ### chủ đề liên quan
 
-- Thời gian chênh lệch với dương tính đối với nuôi cấy nhiễm trùng đường:<br>[Chẩn đoán sốc](line.md#phan-4)
+- Thời gian chênh lệch với dương tính đối với nuôi cấy nhiễm trùng đường:<br>[Chẩn đoán](line.md#phan-4)
 - Khả năng các sinh vật khác nhau phản ánh viêm nội tâm mạc:<br>[Các xét nghiệm cần thực hiện](endo.md#phan-3)
 
 <a name="phan-7-muc-42"></a>

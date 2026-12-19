@@ -399,7 +399,7 @@ Chẩn đoán phân biệt: mô hoại tử của bất kỳ nguyên nhân nào 
 **Đối chiếu tiếng Anh** · \[3\] discontinue nephrotoxic medications
 
 - Ngừng bất kỳ loại thuốc độc thận nào (được liệt kê ở đây).<br>[Các chất độc với thận](aki.md#phan-3)
-- Cân nhắc việc giữ hoặc giảm liều thuốc có thể làm giảm tưới máu thận (ví dụ: thuốc chẹn beta).
+- Cân nhắc việc tạm ngừng hoặc giảm liều thuốc có thể làm giảm tưới máu thận (ví dụ: thuốc chẹn beta).<br>**Đối chiếu tiếng Anh** · Consider holding or dose-reducing medications that may decrease renal perfusion (e.g. beta-blockers).
 
 <a name="phan-10-muc-14"></a>
 

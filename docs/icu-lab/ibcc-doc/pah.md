@@ -67,7 +67,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### các triệu chứng khác:
 
 - Đánh trống ngực.
-- Đau ngực do nhồi máu não thất phải, hoặc chèn ép động mạch vành trái.
+- Đau thắt ngực do thiếu máu cục bộ dưới nội tâm mạc thất phải hoặc do thân chung động mạch vành trái bị chèn ép thay đổi theo chu kỳ tim.<br>**Đối chiếu tiếng Anh** · Anginal chest pain (due to subendocardial ischemia of the right ventricle, or dynamic compression of the left main coronary artery).
 - Khàn tiếng do hội chứng Ortner: động mạch phổi giãn làm suy yếu dây thần kinh thanh quản tái phát trái, gây liệt dây thanh trái. Rối loạn chức năng thần kinh thanh quản tái phát cũng có thể là kết quả của sự giãn nở tâm nhĩ trái hoặc động mạch chủ (hội chứng tim). (31174660)<br>[PMID 31174660](https://pubmed.ncbi.nlm.nih.gov/31174660/)
 - Ho ra máu (hiếm, có thể nặng; do lưu lượng máu bất thường trong hệ thống mạch máu phổi dẫn đến vỡ động mạch phế quản). (42416589)<br>[PMID 42416589](https://pubmed.ncbi.nlm.nih.gov/42416589/)
 
@@ -1084,7 +1084,7 @@ PVOD/PCH: Tăng áp phổi (lưu ý giãn tâm thất phải) với đục thủ
 - Bất thường trên điện tâm đồ, bao gồm:
   - LAD (độ lệch trục trái).
   - LVH (phì đại thất trái).
-  - LBBB (khối nhánh bó bên trái).
+  - Block nhánh trái (LBBB).<br>**Đối chiếu tiếng Anh** · LBBB (left bundle branch block).
 - Kết quả chụp CT:
   - Diện tích tối đa nhĩ trái &gt; 27-30 cm². (29530618)<br>**Đối chiếu tiếng Anh** · Left atrial maximal area &gt;27-30 cm2. 📖 ( 29530618 )<br>[\[3a\] giãn nhĩ trái](cxr.md#phan-5-muc-1) · [PMID 29530618](https://pubmed.ncbi.nlm.nih.gov/29530618/)
 - Siêu âm tim:
@@ -1260,7 +1260,7 @@ PVOD/PCH: Tăng áp phổi (lưu ý giãn tâm thất phải) với đục thủ
 - Chẩn đoán phân biệt của một V/Q quét bất thường bao gồm:
   - IPAH (tăng áp động mạch phổi vô căn) hoặc PVOD/PCH (bệnh tắc tĩnh mạch phổi/u máu mao mạch phổi) có thể gây ra nhiều khiếm khuyết tưới máu nhỏ, dưới phân đoạn.
   - Chèn ép mạch máu bên ngoài do hạch bạch huyết, viêm trung thất xơ hóa hoặc khối u.
-  - Viêm mạch phổi và xuất huyết phế nang.
+  - Viêm mạch phổi.<br>**Đối chiếu tiếng Anh** · Pulmonary vasculitis.
   - Sarcoma động mạch phổi.
   - PE trước đó với huyết khối còn lại, trong trường hợp không có tăng áp phổi.
 

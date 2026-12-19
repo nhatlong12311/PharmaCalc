@@ -19,6 +19,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Sai sót cần tránh](#phan-5)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Candida trong nước tiểu](candida.md#phan-7)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Nhiễm trùng tiết niệu liên quan ống thông (CAUTI) có thực sự tồn tại?
@@ -128,7 +135,7 @@ Vi khuẩn niệu với sự hiện diện của một ống thông hoạt độ
 ### Procalcitonin
 
 - Vai trò của procalcitonin trong nhiễm trùng đường tiết niệu đòi hỏi phải nghiên cứu thêm. Tuy nhiên, dường như procalcitonin &gt; 0,5 nhạy cảm để phát hiện nhiễm trùng đường tiết niệu với vãng khuẩn huyết. (27979420, 25944771)<br>[PMID 27979420](https://pubmed.ncbi.nlm.nih.gov/27979420/) · [PMID 25944771](https://pubmed.ncbi.nlm.nih.gov/25944771/)
-- Đối với những bệnh nhân có nghi ngờ lâm sàng thấp về nhiễm trùng đường tiết niệu (ví dụ: không có giảm bạch cầu trung tính, tắc nghẽn hoặc phẫu thuật tiết niệu), procalcitonin &lt; 0,5 ng/ml có thể hỗ trợ quyết định giữ kháng sinh.<br>**Đối chiếu tiếng Anh** · For patients in whom the clinical suspicion is low for CAUTI (e.g., no neutropenia, obstruction, or urologic surgery), a procalcitonin &lt;0.5 ng/ml may support the decision to withhold antibiotics.
+- Ở bệnh nhân ít có khả năng nhiễm khuẩn tiết niệu liên quan đến ống thông (CAUTI) trên lâm sàng (ví dụ không giảm bạch cầu trung tính, không tắc nghẽn và không phẫu thuật tiết niệu), procalcitonin &lt;0,5 ng/ml có thể củng cố quyết định chưa dùng kháng sinh.<br>**Đối chiếu tiếng Anh** · For patients in whom the clinical suspicion is low for CAUTI (e.g., no neutropenia, obstruction, or urologic surgery), a procalcitonin &lt;0.5 ng/ml may support the decision to withhold antibiotics.
 
 <a name="phan-3"></a>
 
@@ -142,7 +149,7 @@ Vi khuẩn niệu với sự hiện diện của một ống thông hoạt độ
 
 - Không rõ chính xác khi nào nên bắt đầu dùng kháng sinh trong quá trình đánh giá chẩn đoán nhiễm trùng đường tiết niệu.
   - Đối với bệnh nhân có dấu hiệu lâm sàng sốc nhiễm khuẩn hoặc sốt giảm bạch cầu trung tính, không nên trì hoãn việc dùng kháng sinh.<br>**Đối chiếu tiếng Anh** · For patients with clinical signs of septic shock or neutropenic fever, antibiotic initiation should not be delayed.
-  - Đối với bệnh nhân bị sốt đơn độc, kháng sinh thường nên được giữ lại trong khi chờ điều tra bổ sung (sốt không phải là dấu hiệu cho kháng sinh!).
+  - Ở bệnh nhân chỉ có sốt đơn thuần, thường nên trì hoãn dùng kháng sinh trong khi chờ đánh giá thêm (sốt đơn thuần không phải là chỉ định dùng kháng sinh).<br>**Đối chiếu tiếng Anh** · For patients with an isolated fever, antibiotics should generally be withheld pending additional investigation (fever isn’t an indication for antibiotics!).
 
 <a name="phan-3-muc-5"></a>
 

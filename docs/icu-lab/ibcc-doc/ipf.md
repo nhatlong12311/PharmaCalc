@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Dịch tễ học](#phan-2)
 - [Biểu hiện lâm sàng](#phan-3)
 - [Xét nghiệm](#phan-4)
@@ -30,9 +30,16 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Xơ phổi tiến triển](#phan-16)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Ghép phổi ở người bệnh phổi kẽ](lt.md#phan-3-muc-13)
+
+</details>
+
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/ipf/#basics) · [↑ Đầu chương](#dau-chuong)
 
@@ -451,7 +458,7 @@ Nhìn chung, tất cả các thuốc uống có vẻ hiệu quả tương tự. 
   - Trong IPF, INPULSIS-1 và INPULSIS-2 cho thấy giảm tiến triển bệnh.
   - Nintedanib cũng dường như làm giảm tỷ lệ đợt cấp của bệnh. (ERS handbook 3rd ed.)
   - Các thử nghiệm bao gồm các bệnh nhân có UIP có thể. (36630775)<br>[PMID 36630775](https://pubmed.ncbi.nlm.nih.gov/36630775/)
-- Bệnh xơ phổi tiến triển không do ung thư phổi.
+- Bệnh phổi xơ hóa tiến triển không thuộc nhóm xơ phổi vô căn (IPF).<br>**Đối chiếu tiếng Anh** · Non-IPF progressive fibrotic lung disease.
 - Ung thư phổi (có lẽ liên quan đến ức chế VEGF).
 
 ### Chống chỉ định
@@ -497,7 +504,7 @@ Nhìn chung, tất cả các thuốc uống có vẻ hiệu quả tương tự. 
 ### Các chỉ định và bằng chứng
 
 - Thử nghiệm FIBRONEER-IPF: (40387033, 41738262)<br>[PMID 40387033](https://pubmed.ncbi.nlm.nih.gov/40387033/) · [PMID 41738262](https://pubmed.ncbi.nlm.nih.gov/41738262/)
-  - Đối tượng nghiên cứu: 1177 bệnh nhân suy thận mạn giai đoạn cuối. Đa số (77%) đã được điều trị kháng xơ hóa nền (nintedanib hoặc pirfenidone).
+  - Nghiên cứu gồm 1177 bệnh nhân xơ phổi vô căn (IPF). Đa số (77%) đã được điều trị nền bằng thuốc chống xơ hóa (nintedanib hoặc pirfenidone).<br>**Đối chiếu tiếng Anh** · Subjects : 1177 IPF patients. Most of whom (77%) were already on background antifibrotic therapy (nintedanib or pirfenidone).
   - Can thiệp: ngẫu nhiên 1: 1: 1 với giả dược, 9 hoặc 18 mg BID.<br>**Đối chiếu tiếng Anh** · Interventions : 1:1:1 randomization to placebo, 9, or 18 mg BID.
   - Kết quả:
     - Sau một năm, FVC thay đổi trung bình −115 mL (nhóm 18 mg), −140 mL (nhóm 9 mg) hoặc −180 mL (nhóm chứng).<br>**Đối chiếu tiếng Anh** · Mean reduction in FVC after one year was -115 mL (18 mg group), -140 (9 mg group), or -180 (control).
@@ -731,7 +738,7 @@ Xơ phổi kết hợp và khí phế thũng (CPFE): Các trường phổi trên
 
 - Có thể chiếm \~ 15% IPF.
 - Có thể khiến bệnh nhân có biểu hiện IPF ở độ tuổi trẻ bất thường.
-- Tiền sử gia đình: Một số dạng có lây truyền gen trội trên nhiễm sắc thể thường (xơ phổi gia đình).
+- Tiền sử gia đình. Một số thể di truyền trội trên nhiễm sắc thể thường (xơ phổi gia đình).<br>**Đối chiếu tiếng Anh** · Family history : Some forms have autosomal dominant transmission ( familial pulmonary fibrosis ).
 
 ### Biểu hiện lâm sàng ngoài phổi
 

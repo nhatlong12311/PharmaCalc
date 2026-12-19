@@ -587,11 +587,11 @@ Có một số lý do cho thấy MAP (huyết áp trung bình) là phương phá
   - Liều có thể tăng lên 10 mg q12, nhưng hầu hết bệnh nhân cho thấy không cải thiện ở liều cao hơn 5 mg q 12. Tác dụng bất lợi có thể thường gặp hơn ở liều trên 5 mg mỗi 12 giờ.<br>**Đối chiếu tiếng Anh** · Dosing can be increased to 10 mg q12, but most patients show no improvement at doses higher than 5 mg q12. Adverse effects may be more common at doses higher than 5 mg q12hr.
   - Liều Q6hr có thể tạo ra hiệu ứng mượt mà hơn đối với xu hướng huyết áp so với liều Q12hr.<br>**Đối chiếu tiếng Anh** · Q6hr dosing may produce a smoother effect on BP trends than Q12hr dosing.
 - Khởi trị isradipine tại ICU để giảm dần và ngừng truyền thuốc hạ huyết áp trong cơn tăng huyết áp cấp cứu<br>**Đối chiếu tiếng Anh** · Initiation of isradipine in ICU to wean off antihypertensive infusions in the context of hypertensive emergency:
-  - Đặt hàng 2,5 mg q6hrs với các thông số giữ (để giữ nếu BP nằm trong mục tiêu).<br>**Đối chiếu tiếng Anh** · Order 2.5 mg q6hrs with hold parameters (to hold if BP is within goal).
+  - Chỉ định 2,5 mg mỗi 6 giờ, kèm tiêu chí tạm ngừng thuốc (bỏ qua liều nếu huyết áp đã nằm trong khoảng mục tiêu).<br>**Đối chiếu tiếng Anh** · Order 2.5 mg q6hrs with hold parameters (to hold if BP is within goal).
   - Đánh giá lại bệnh nhân sau \~ 4 giờ.
   - Nếu liều 2,5 mg đầu tiên đủ để kiểm soát huyết áp, hãy cân nhắc thay đổi thứ tự thành 2,5 mg q 12 giờ.<br>**Đối chiếu tiếng Anh** · If the first 2.5 mg dose is sufficient to control BP, consider changing the order to 2.5 mg q12 hours.
   - Nếu huyết áp (BP) vẫn cao, tiếp tục dùng 2.5 mg mỗi 6 giờ theo đúng y lệnh.<br>**Đối chiếu tiếng Anh** · If BP remains high, continue with the 2.5 mg q6hr order as written.
-  - Chiến lược này cho phép isradipine được tăng cường đến một liều lượng hàng ngày cao hợp lý trong một thời trang nhanh chóng. Tuy nhiên, sử dụng các thông số giữ và liều gia tăng nhỏ sẽ giảm thiểu nguy cơ hạ huyết áp.
+  - Chiến lược này cho phép nhanh chóng tăng dần isradipine đến liều hằng ngày tương đối cao. Đặt tiêu chí tạm ngừng thuốc và tăng liều từng bước nhỏ giúp giảm thiểu nguy cơ tụt huyết áp.<br>**Đối chiếu tiếng Anh** · This strategy allows isradipine to be up-titrated to a reasonably high daily dosage in a prompt fashion. However, using hold parameters and small incremental doses minimizes the risk of hypotension.
 
 ### Liều felodipine
 
@@ -1114,7 +1114,7 @@ Nhận xét chung:
 **Đối chiếu tiếng Anh** · propranolol dosing for VT storm (ventricular tachycardia)
 
 - Phác đồ IV: (10942741, 25745472, 32345562)<br>[PMID 10942741](https://pubmed.ncbi.nlm.nih.gov/10942741/) · [PMID 25745472](https://pubmed.ncbi.nlm.nih.gov/25745472/) · [PMID 32345562](https://pubmed.ncbi.nlm.nih.gov/32345562/)
-  - Tải truyền là 0,15 mg/kg IV trong 10 phút (\~ 10 mg). Theo dõi nhịp tim và giữ truyền nếu nhịp tim giảm &lt; 45 b/m.<br>**Đối chiếu tiếng Anh** · Loading infusion is 0.15 mg/kg IV over 10 minutes (\~10 mg). Follow heart rate and hold the infusion if the heart rate falls &lt;45 b/m.
+  - Truyền tĩnh mạch liều nạp 0,15 mg/kg trong 10 phút (\~10 mg). Theo dõi nhịp tim và tạm ngừng truyền nếu nhịp tim giảm xuống &lt;45 lần/phút.<br>**Đối chiếu tiếng Anh** · Loading infusion is 0.15 mg/kg IV over 10 minutes (\~10 mg). Follow heart rate and hold the infusion if the heart rate falls &lt;45 b/m.
   - Bảo trì: \~ 3-5 mg IV Q6hr.<br>**Đối chiếu tiếng Anh** · Maintenance: \~3-5 mg IV Q6hr.
 - Phác đồ uống:
   - Propranolol 40 mg PO q6hr đã được chứng minh là vượt trội so với metoprolol (50 mg q6hr), với việc giảm 2,7 lần rối loạn nhịp tim. (29699616)<br>**Đối chiếu tiếng Anh** · Propranolol 40 mg PO q6hr has been shown to be superior to metoprolol (50 mg q6hr), with a 2.7-fold reduction in arrhythmias. ( 29699616 )<br>[PMID 29699616](https://pubmed.ncbi.nlm.nih.gov/29699616/)
@@ -1460,7 +1460,7 @@ Nhận xét chung:
   - Trong V-HEFT 1, prazosin không cải thiện tỷ lệ tử vong, trong khi kết hợp hydralazine cộng với isosorbide dinitrate đã cải thiện tỷ lệ tử vong. Do đó, prazosin có thể kém hơn so với sự kết hợp hydralazine cộng với isosorbide dinitrate để điều trị suy tim mạn tính.
 - Tăng sản tuyến tiền liệt lành tính:
   - Bệnh nhân thường được kê toa thuốc chẹn alpha cho BPH mạn tính.
-  - Nó thường thích hợp để giữ lại thuốc chẹn alpha được kê đơn cho BPH mãn tính cho bệnh nhân bị bệnh cấp tính. (Wellington 3e)<br>**Đối chiếu tiếng Anh** · It is often appropriate to withhold alpha-blockers prescribed for chronic BPH for acutely ill patients. (Wellington 3e)
+  - Nó thường thích hợp để tạm ngừng thuốc chẹn alpha được kê đơn cho BPH mãn tính cho bệnh nhân bị bệnh cấp tính. (Wellington 3e)<br>**Đối chiếu tiếng Anh** · It is often appropriate to withhold alpha-blockers prescribed for chronic BPH for acutely ill patients. (Wellington 3e)
 - Bệnh Raynaud.
 
 ### thuốc chẹn alpha cụ thể

@@ -38,6 +38,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Nhồi máu ổ khuyết](#phan-24)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Giải phẫu thân não](exam.md#phan-35)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Các vấn đề chính trong xử trí đột quỵ tại ICU
@@ -443,10 +450,10 @@ Biến đổi xuất huyết có thể là kết quả của sự tiến triển
 ### Heidelberg Phân loại biến đổi xuất huyết sau đột quỵ
 
 - Lớp 1: Biến đổi xuất huyết trong ổ nhồi máu.
-  - 1a (Nhồi máu não 1):
+  - 1a (Nhồi máu não chuyển dạng xuất huyết loại 1):<br>**Đối chiếu tiếng Anh** · 1a (Hemorrhagic infarction 1) :
     - Đốm xuất huyết rải rác không có hiệu ứng khối (thường ở rìa của nhồi máu).
     - Tác động tối thiểu đến kết quả.
-  - 1b (Nhồi máu não xuất huyết 2):
+  - 1b (Nhồi máu não chuyển dạng xuất huyết loại 2):<br>**Đối chiếu tiếng Anh** · 1b (Hemorrhagic infarct 2) :
     - Đốm xuất huyết hợp lưu không có tác dụng khối lượng (xảy ra trong suốt nhồi máu).
     - Tác động tối thiểu đến kết quả.
   - 1c (Tụ máu nhu mô 1):
@@ -618,13 +625,17 @@ Mục tiêu của chương này là cung cấp một nền tảng để hiểu r
 
 [core infarct vs. ischemic penumbra](https://emcrit.org/ibcc/ais/#core_infarct_vs._ischemic_penumbra) · [↑ Đầu chương](#dau-chuong)
 
-Khái niệm nhồi máu cơ tim so với vùng nửa tối thiếu máu cục bộ có liên quan nhiều nhất về mặt lâm sàng đối với nhồi máu tuần hoàn trước mạch máu lớn, nơi chúng có thể được xác định rõ về mặt X quang. Tuy nhiên, các khái niệm chung áp dụng cho bất kỳ đột quỵ thiếu máu cục bộ nào.
+Trên lâm sàng, khái niệm phân biệt lõi nhồi máu và vùng tranh tối tranh sáng do thiếu máu cục bộ có ý nghĩa nhất trong nhồi máu do tắc mạch lớn thuộc tuần hoàn trước, vì hình ảnh học có thể phân định rõ hai vùng này. Tuy nhiên, các nguyên lý chung vẫn áp dụng cho mọi trường hợp đột quỵ thiếu máu cục bộ.
 
-### nhồi máu cơ tim
+**Đối chiếu tiếng Anh** · The concept of core infarct vs. ischemic penumbra is clinically most relevant for large vessel anterior circulation infarcts, where these can be well defined radiologically. However, the general concepts apply to any ischemic stroke.
+
+### Lõi nhồi máu
+
+**Đối chiếu tiếng Anh** · core infarct
 
 - Lõi nhồi máu là mô đã bị tổn thương không thể phục hồi. Ngay cả khi có thể mở ngay mạch máu, nhồi máu lõi sẽ không hồi phục.
-- Định nghĩa X quang của nhồi máu lõi dựa trên sự phát triển của phù độc tế bào, phản ánh sưng tế bào thần kinh. Phù gây độc tế bào gây hạn chế khuếch tán trên MRI, tiêu chuẩn tham chiếu để xác định nhồi máu cơ tim. Tuy nhiên, kỹ thuật CT cũng có thể xác định được nhồi máu cơ tim.
-- Đối với nhồi máu não bán cầu trước, thể tích nhồi máu lõi trên \~ 50-70 ml cho thấy đáp ứng kém với liệu pháp can thiệp nội mạch. (31485117)<br>**Đối chiếu tiếng Anh** · For anterior hemispheric infarctions, a core infarct volume over \~50-70 ml suggests a poor responsiveness to endovascular therapy. ( 31485117 )<br>[PMID 31485117](https://pubmed.ncbi.nlm.nih.gov/31485117/)
+- Trên hình ảnh học, lõi nhồi máu được xác định dựa vào sự xuất hiện của phù độc tế bào, phản ánh tình trạng sưng tế bào thần kinh. Loại phù này gây hạn chế khuếch tán trên MRI, phương pháp tham chiếu để xác định lõi nhồi máu. Tuy nhiên, các kỹ thuật CT cũng có thể xác định lõi nhồi máu.<br>**Đối chiếu tiếng Anh** · The radiological definition of core infarct is based on the development of cytotoxic edema , reflecting neuronal cell swelling. This cytotoxic edema causes diffusion restriction on MRI, the reference standard for defining the core infarct. However, CT techniques can also identify the core infarct.
+- Trong nhồi máu ở phần trước bán cầu đại não, thể tích lõi nhồi máu trên khoảng 50–70 ml gợi ý khả năng đáp ứng kém với điều trị nội mạch. (31485117)<br>**Đối chiếu tiếng Anh** · For anterior hemispheric infarctions, a core infarct volume over \~50-70 ml suggests a poor responsiveness to endovascular therapy. ( 31485117 )<br>[PMID 31485117](https://pubmed.ncbi.nlm.nih.gov/31485117/)
 
 ### thiếu máu cục bộ vùng nửa tối
 
@@ -841,14 +852,14 @@ CT tưới máu rất hữu ích để đánh giá vùng nửa tối thiếu má
 
 [PMID 32224753](https://pubmed.ncbi.nlm.nih.gov/32224753/)
 
-### Phân loại nhồi máu não vùng lõi so với vùng nửa tối thiếu máu cục bộ bằng CT tưới máu
+### Phân biệt lõi nhồi máu và vùng tranh tối tranh sáng do thiếu máu cục bộ bằng CT tưới máu
 
-[Hình 3](https://i0.wp.com/emcrit.org/wp-content/uploads/2021/06/ctperfusion.jpg?resize=600%2C321&amp;ssl=1)
+**Đối chiếu tiếng Anh** · sorting out infarct core versus ischemic penumbra using CT perfusion<br>[Hình 3](https://i0.wp.com/emcrit.org/wp-content/uploads/2021/06/ctperfusion.jpg?resize=600%2C321&amp;ssl=1)
 
-- Nhồi máu cơ tim được định nghĩa là lưu lượng máu não &lt; 30%.
+- Lõi nhồi máu được xác định là vùng có lưu lượng máu não &lt;30%.<br>**Đối chiếu tiếng Anh** · Core infarct is defined as cerebral blood flow &lt;30%.
   - Thể tích lõi thiếu máu &lt; 50-70 ml gợi ý tiên lượng thuận lợi sau can thiệp. (29364767)<br>**Đối chiếu tiếng Anh** · An ischemic core volume &lt;50-70 ml suggests a favorable prognosis following intervention. ( 29364767 )<br>[PMID 29364767](https://pubmed.ncbi.nlm.nih.gov/29364767/)
   - 👻 Khả năng tưới máu của CT để dự đoán nhồi máu mô không hoàn hảo. \~ 10% thời gian, nhồi máu lõi có thể vượt quá thể tích nhồi máu cuối cùng &gt; 10 ml (điều này được gọi là "lõi nhồi máu ma"). Những bệnh nhân trẻ tuổi hơn, những người được can thiệp nhanh hơn, những người có tái tưới máu hoàn toàn hơn và những người có tài sản thế chấp cao hơn có thể có nhiều khả năng được cứu sống mô hơn, có thể dẫn đến hiện tượng lõi ma. (38272571)<br>**Đối chiếu tiếng Anh** · 👻 The ability of CT perfusion to predict tissue infarction isn’t perfect. \~10% of the time, the core infarct may exceed the final infarct volume by &gt;10 ml (this is called “ghost infarct core”). Younger patients, those who receive faster intervention, those with more complete revascularization, and those with superior collaterals may be more likely to experience greater tissue salvage, which can lead to the ghost-core phenomenon. ( 38272571 )<br>[PMID 38272571](https://pubmed.ncbi.nlm.nih.gov/38272571/)
-- Nhồi máu cơ tim cộng với nửa nửa não thiếu máu cục bộ được xác định dựa trên thời gian vận chuyển tối đa tăng &gt; 6 giây.
+- Toàn bộ vùng gồm lõi nhồi máu và vùng tranh tối tranh sáng do thiếu máu cục bộ được xác định dựa vào thời gian vận chuyển tối đa kéo dài &gt;6 giây.<br>**Đối chiếu tiếng Anh** · Core infarct plus ischemic penumbra is identified based on elevated maximal transit time &gt;6 seconds.
   - Nếu điều này phù hợp với nhồi máu lõi, thể tích của vùng nửa tối thiếu máu cục bộ là nhỏ (một nhồi máu hoàn toàn).
   - Nếu lõi thiếu máu cục bộ nhỏ hơn nhiều, thì thể tích vùng nửa tối thiếu máu cục bộ phải lớn (ngụ ý mô não có thể cứu vãn đáng kể).<br>**Đối chiếu tiếng Anh** · If the ischemic core is much smaller, then the volume of ischemic penumbra must be large (implying significant salvageable brain tissue).
   - Tỷ lệ không phù hợp của vùng nửa tối/lõi (tỷ lệ &gt; 1,2-1,8 cho thấy lợi ích từ điều trị nội mạch). (32947473) Tỷ lệ không khớp &gt; 1,2 được sử dụng trong EXTEND IA, trong khi tỷ lệ không khớp &gt; 1,8 được sử dụng trong SWIFT PRIME.<br>[Hình 4](https://i0.wp.com/emcrit.org/wp-content/uploads/2021/06/perfusionmap.jpg?resize=750%2C385&amp;ssl=1) · [PMID 32947473](https://pubmed.ncbi.nlm.nih.gov/32947473/)
@@ -1000,7 +1011,7 @@ CT tưới máu rất hữu ích để đánh giá vùng nửa tối thiếu má
   - Liệt nửa người bên.
   - Mất cảm giác bán cầu đối bên.
   - Hemianopia đối bên.
-- "Dấu hiệu vỏ não" (ví dụ, không quan tâm) có thể hoặc không thể được nhìn thấy. Không có dấu hiệu vỏ não có thể chỉ ra nhồi máu màng đệm (trái ngược với nhồi máu não).<br>[Hình 12](https://i0.wp.com/emcrit.org/wp-content/uploads/2021/06/acamcapcaterr.jpg?resize=400%2C640&amp;ssl=1)
+- Có thể có hoặc không có các dấu hiệu tổn thương vỏ não (ví dụ, hội chứng bỏ quên nửa người). Khi không có các dấu hiệu này, nên nghĩ tới nhồi máu vùng cấp máu của động mạch mạch mạc thay vì động mạch não giữa (MCA).<br>**Đối chiếu tiếng Anh** · “Cortical signs” (e.g., hemineglect) may or may not be seen. An absence of cortical signs may point towards a choroidal infarction (as opposed to an MCA infarct).<br>[Hình 12](https://i0.wp.com/emcrit.org/wp-content/uploads/2021/06/acamcapcaterr.jpg?resize=400%2C640&amp;ssl=1)
 
 ### Giải phẫu
 
@@ -1049,7 +1060,9 @@ Thalami là trung tâm tiếp sức và xử lý quan trọng kết nối vỏ n
 
 [Hình 16](https://i0.wp.com/emcrit.org/wp-content/uploads/2021/06/thalmaiccva.jpg?resize=700%2C725&amp;ssl=1)
 
-### Nhồi máu não đồi trước (12%)
+### Nhồi máu phần trước đồi thị (12%)
+
+**Đối chiếu tiếng Anh** · anterior thalamic infarct (12%)
 
 - Nguồn cung cấp mạch máu: động mạch đồi thị bắt nguồn từ động mạch giao tiếp sau.
 - Tác dụng lâm sàng dường như là kết quả phần lớn từ các tác động lên hệ thống limbic (hạt nhân phía sau trung gian). Các biểu hiện có thể gồm mất định hướng, hưng phấn, thờ ơ, thiếu khả năng tự nhận thức về tình trạng của mình hoặc thiếu tính tự phát, suy giảm khả năng ghi nhớ thông tin mới và thất ngôn xuyên vỏ (khi tổn thương bên trái, bệnh nhân nói ngập ngừng nhưng vẫn có thể nhắc lại lời người khác). (29460331)<br>[PMID 29460331](https://pubmed.ncbi.nlm.nih.gov/29460331/)

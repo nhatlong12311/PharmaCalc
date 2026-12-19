@@ -3,7 +3,7 @@
  "date": "2026-09-10",
  "sections": [
   {
-   "title": "Kiến thức cơ bản về chậm làm rỗng dạ dày",
+   "title": "Kiến thức cơ bản",
    "en": "basics",
    "anchor": "basics",
    "rows": [
@@ -1482,7 +1482,8 @@
     },
     {
      "kind": "li",
-     "text": "Bệnh xơ phổi tiến triển không do ung thư phổi."
+     "text": "Bệnh phổi xơ hóa tiến triển không thuộc nhóm xơ phổi vô căn (IPF).",
+     "compare": "Non-IPF progressive fibrotic lung disease."
     },
     {
      "kind": "li",
@@ -1646,7 +1647,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đối tượng nghiên cứu: 1177 bệnh nhân suy thận mạn giai đoạn cuối. Đa số (77%) đã được điều trị kháng xơ hóa nền (nintedanib hoặc pirfenidone)."
+     "text": "Nghiên cứu gồm 1177 bệnh nhân xơ phổi vô căn (IPF). Đa số (77%) đã được điều trị nền bằng thuốc chống xơ hóa (nintedanib hoặc pirfenidone).",
+     "compare": "Subjects : 1177 IPF patients. Most of whom (77%) were already on background antifibrotic therapy (nintedanib or pirfenidone)."
     },
     {
      "kind": "li",
@@ -2485,7 +2487,8 @@
     },
     {
      "kind": "li",
-     "text": "Tiền sử gia đình: Một số dạng có lây truyền gen trội trên nhiễm sắc thể thường (xơ phổi gia đình)."
+     "text": "Tiền sử gia đình. Một số thể di truyền trội trên nhiễm sắc thể thường (xơ phổi gia đình).",
+     "compare": "Family history : Some forms have autosomal dominant transmission ( familial pulmonary fibrosis )."
     },
     {
      "kind": "s",
@@ -3043,5 +3046,12 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "lt",
+   "ildtrx",
+   "Ghép phổi ở người bệnh phổi kẽ"
+  ]
  ]
 }

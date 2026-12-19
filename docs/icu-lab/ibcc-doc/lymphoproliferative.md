@@ -21,6 +21,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các chữ viết tắt trong phần hô hấp](#phan-7)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Viêm phổi kẽ lympho bào (LIP)](fb-lip.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## U lympho mô lympho liên quan niêm mạc (MALT)

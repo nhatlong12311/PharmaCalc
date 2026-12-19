@@ -20,6 +20,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Điều trị](#phan-6)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Phân biệt nhiễm Nocardia và nhiễm Actinomyces](actinomycosis.md#phan-7-muc-12)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Dịch tễ học
@@ -33,7 +40,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
     - Ghép tim hoặc phổi có nguy cơ 1-3.5%.
     - Thận hoặc gan: &lt; 1% nguy cơ.
   - Các yếu tố nguy cơ khác đối với nhiễm Nocardia trong dân số này:
-    - Nồng độ máng cao của chất ức chế calcineurin.
+    - Nồng độ đáy cao của chất ức chế calcineurin.<br>**Đối chiếu tiếng Anh** · High trough levels of calcineurin inhibitor.
     - Liều steroid cao.
     - Nhiễm CMV trong vòng sáu tháng trước đó.
   - Nguy cơ nhiễm trùng cao nhất ngay sau khi ghép, nhưng \~ 15% nhiễm trùng có thể xảy ra &gt; 5 năm sau khi ghép. (36314911)<br>[PMID 36314911](https://pubmed.ncbi.nlm.nih.gov/36314911/)

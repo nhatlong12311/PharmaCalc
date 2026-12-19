@@ -31,6 +31,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Nhiễm lao tiềm ẩn (LTBI)](#phan-17)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Tràn mủ màng phổi mạn tính do lao](pleural.md#phan-18)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Diễn biến tự nhiên của bệnh lao

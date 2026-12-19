@@ -15,7 +15,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Tra cứu nhanh](#phan-1)
 - [Vì sao nhịp tim chậm có thể nguy hiểm](#phan-2)
 - [Các nguyên nhân thường gặp](#phan-3)
-- [Đánh giá nhịp chậm](#phan-4)
+- [Đánh giá](#phan-4)
 - [Block nhĩ thất (AV) độ 1](#phan-5)
 - [Block nhĩ thất Mobitz I](#phan-6)
 - [Block nhĩ thất Mobitz II](#phan-7)
@@ -263,7 +263,7 @@ Nguồn hình — The Internet Book of Critical Care, emcrit.org/IBCC/bradycardi
 
 <a name="phan-4"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/bradycardia/#evaluation) · [↑ Đầu chương](#dau-chuong)
 
@@ -272,7 +272,7 @@ Nguồn hình — The Internet Book of Critical Care, emcrit.org/IBCC/bradycardi
 - \[1\] Chẩn đoán nhịp tim? (ví dụ, nhịp tim chậm xoang so với block tim). Nếu chẩn đoán không rõ ràng, tập trung vào mức độ rối loạn chức năng: (Sadhu 2023)
   - Khoảng PP cho thấy rối loạn chức năng nút xoang.
   - Khoảng PR phản ánh rối loạn chức năng nút nhĩ thất.
-  - Block nhánh bó có thể phản ánh rối loạn chức năng hệ thống dẫn truyền.
+  - Block nhánh có thể phản ánh rối loạn chức năng hệ dẫn truyền.<br>**Đối chiếu tiếng Anh** · Bundle branch block may reflect conduction system dysfunction.
   - Xem thêm về các dạng blốc tim
     - Block nhĩ thất (AV) độ 1<br>[Block nhĩ thất (AV) độ 1](bradycardia.md#phan-5)
     - Blốc nhĩ thất Mobitz I (Wenckebach)<br>[Block nhĩ thất Mobitz I](bradycardia.md#phan-6)
@@ -438,7 +438,7 @@ Mobitz I (còn gọi là block Wenckebach) thường là một hiện tượng l
 ### Tính năng ECG ủng hộ Mobitz II
 
 - QRS có phức hợp mở rộng (ví dụ, block hai lá).
-  - Đôi khi có thể xảy ra block dẫn truyền không liên tục. Ngay cả khi những điều này xảy ra với thời gian đều đặn trong các cụm (ví dụ, nhánh bó phải Wenckebach), bất kỳ blốc dưới nút nào cũng hỗ trợ chẩn đoán Mobitz II.
+  - Đôi khi xuất hiện block dẫn truyền từng lúc. Ngay cả khi các lần block xuất hiện đều đặn trong từng nhóm nhịp (ví dụ hiện tượng Wenckebach ở nhánh phải), bất kỳ block nào nằm dưới nút nhĩ thất cũng ủng hộ chẩn đoán Mobitz II.<br>**Đối chiếu tiếng Anh** · Intermittent conduction blocks may sometimes occur. Even if these occur with regular timing within clumps (e.g., right bundle branch Wenckebach), any infranodal block supports a Mobitz II diagnosis .
 - Tiền sử ngất.
 - Mối liên quan với MI trước. (O'Keefe 2021)
 - Nhịp tim: nhịp nhanh xoang nhẹ (ví dụ, \~ 100-120 b/m) có thể chống lại Mobitz I, vì kích hoạt giao cảm liên quan đến nhịp nhanh xoang thường sẽ cải thiện chức năng nút nhĩ thất.
@@ -531,7 +531,7 @@ Mobitz I (còn gọi là block Wenckebach) thường là một hiện tượng l
 - \[2\] Nhịp thoát bộ nối ở bệnh nhân có bệnh lý dẫn truyền từ trước.
   - Có thể dựa vào hai đặc điểm sau để phân biệt nhịp thoát thất với nhịp thoát bộ nối dẫn truyền lệch hướng.
   - \[a\] Tần số nhịp thoát bộ nối thường khoảng 40–55 lần/phút, trong khi nhịp thoát thất thường khoảng 30–40 lần/phút.
-  - \[b\] Hình thái: các nguyên tắc tương tự có thể được sử dụng ở đây như những nguyên tắc được sử dụng để phân biệt nhịp nhanh thất so với nhịp nhanh trên thất với sự bất thường (ví dụ, nhịp bắt hoặc hợp nhất có thể giúp xác nhận sự hiện diện của nhịp thất).<br>[Tiếp cận nhịp nhanh QRS rộng](storm.md#phan-1)
+  - \[b\] Về hình thái, có thể áp dụng các nguyên tắc tương tự như khi phân biệt nhịp nhanh thất với nhịp nhanh trên thất dẫn truyền lệch hướng. Ví dụ, nhát bắt được thất hoặc nhát hỗn hợp có thể giúp xác nhận nhịp có nguồn gốc từ thất.<br>**Đối chiếu tiếng Anh** · \[b\] Morphology: similar principles may be utilized here as those utilized to differentiate ventricular tachycardia versus supraventricular tachycardia with aberrancy (e.g., capture or fusion beats may help confirm the presence of a ventricular rhythm). 📖<br>[Tiếp cận nhịp nhanh QRS rộng](storm.md#phan-1)
 - \[3\] Nếu nhịp tim &gt; \~ 50 b/m, thì đây có thể là nhịp tự phát (AIVR).<br>[Nhịp tự thất gia tốc (AIVR)](storm.md#phan-20)
 
 ### Ý nghĩa lâm sàng
@@ -1156,7 +1156,7 @@ Mọi sự cố máy tạo nhịp đều quan trọng về lâm sàng vì có th
 
 - Các dấu hiệu trên điện tâm đồ: Các gai Pacemaker xảy ra ngay trước, trong hoặc sau phức hợp P/QRS.
 - Nguyên nhân bao gồm:
-  - Khối nhánh bó mới.
+  - Block nhánh mới xuất hiện.<br>**Đối chiếu tiếng Anh** · New bundle branch block.
   - Hư hỏng lớp cách điện của dây điện cực.
   - Bất thường điện giải.
   - Thuốc chống loạn nhịp IC loại. (Berberian 2021)

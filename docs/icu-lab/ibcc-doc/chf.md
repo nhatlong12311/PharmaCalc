@@ -28,6 +28,15 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Sai sót cần tránh](#phan-14)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 3</summary>
+
+- [Tiếp cận chung để tối ưu hóa huyết động](shock.md#phan-6)
+- [Viêm cơ tim](myocarditis.md)
+- [Thông tim phải và diễn giải huyết động](rhc.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Phân loại sốc theo SCAI SHOCK
@@ -403,7 +412,7 @@ Chỉ định hỗ trợ cơ học cho bệnh nhân không đáp ứng với cá
 ### VA-ECMO
 
 - VA-ECMO phản ánh mức hỗ trợ lớn nhất cho những bệnh nhân ốm yếu nhất (ví dụ: bệnh nhân suy hô hấp và/hoặc suy tim hai thất). (29655828)<br>[PMID 29655828](https://pubmed.ncbi.nlm.nih.gov/29655828/)
-- Ứng cử viên cho VA-ECMO được thảo luận ở đây:<br>[lựa chọn bệnh nhân cho VA ECMO](ecmo.md#phan-43-muc-43)
+- Ứng cử viên cho VA-ECMO được thảo luận ở đây:<br>[lựa chọn bệnh nhân cho VA ECMO](ecmo.md#phan-42-muc-43)
 
 <a name="phan-9"></a>
 
@@ -422,7 +431,7 @@ Chỉ định hỗ trợ cơ học cho bệnh nhân không đáp ứng với cá
 - Thuốc chẹn beta rất tốt cho suy tim mạn tính, bù trừ, nhưng có khả năng nguy hiểm trong suy tim mất bù (phì đại âm tính có thể làm suy giảm chức năng tim).<br>**Đối chiếu tiếng Anh** · Beta-blockers are fantastic for chronic, compensated heart failure, but potentially dangerous in decompensated heart failure (negative inotropy may further impair cardiac function).
 - Không nên bắt đầu dùng thuốc chẹn beta trong trường hợp suy tim mất bù.
 - Có nhiều tranh cãi về việc liệu nên tiếp tục dùng thuốc chẹn beta ở những bệnh nhân trước đây đã dùng thuốc này.
-  - Thuốc chẹn beta nên được giữ ở những bệnh nhân bị sốc tim.
+  - Nên tạm ngừng thuốc chẹn beta ở bệnh nhân sốc tim.<br>**Đối chiếu tiếng Anh** · Beta-blockers should be held in patients with cardiogenic shock.
   - Đối với những bệnh nhân không bị sốc, có thể tiếp tục dùng thuốc chẹn beta (có lẽ với liều giảm ban đầu).
 - Xin lưu ý rằng một beta-blocker là đối diện với đưa ra một thuốc tăng co bóp cơ tim. Vì vậy, bất kỳ sự nhiệt tình nào đối với việc sử dụng dobutamine trong suy tim nên chuyển thành ác cảm tương đương và ngược lại đối với thuốc chẹn beta.
 
@@ -440,7 +449,7 @@ Chỉ định hỗ trợ cơ học cho bệnh nhân không đáp ứng với cá
 - Chống chỉ định/cẩn thận:<br>**Đối chiếu tiếng Anh** · Contraindications/cautions :
   - ⚠ GFR &lt;20 ml/phút.<br>**Đối chiếu tiếng Anh** · ⚠️ GFR &lt;20 ml/min.
   - Bất kỳ tiền sử của DKA.
-  - Không ăn carbohydrate (ví dụ: NPO): nên tạm thời giữ thuốc ức chế SGLT2.
+  - ⚠️ Khi bệnh nhân không được cung cấp carbohydrate (ví dụ phải nhịn ăn uống, NPO), nên tạm ngừng thuốc ức chế SGLT2.<br>**Đối chiếu tiếng Anh** · ⚠️ No carbohydrate intake (e.g., NPO): SGLT2 inhibitors should be held temporarily .
   - ⚠ Đái tháo đường típ 1.
   - ⚠ Đái tháo đường típ 2 đang điều trị bằng sulfonylurea, insulin và/hoặc meglitinide (ví dụ, repaglinide). Đây chỉ là một chống chỉ định tương đối. Việc bổ sung chất ức chế SGLT2 có thể làm tăng nguy cơ hạ đường huyết. Hạ nồng độ của các thuốc khác nên được xem xét, tùy thuộc vào mức độ kiểm soát đường huyết. (37125324)<br>**Đối chiếu tiếng Anh** · ⚠️ Type-2 diabetes being treated with sulfonylurea, insulin, and/or meglitinide (e.g., repaglinide). This is only a relative contraindication. The addition of an SGLT2 inhibitor may increase the risk of hypoglycemia. Down-titration of other agents should be considered, depending on the level of glycemic control. ( 37125324 )<br>[PMID 37125324](https://pubmed.ncbi.nlm.nih.gov/37125324/)
   - ⚠ Tiền sử nhiễm trùng đường sinh dục hoặc tiết niệu tái phát (đặc biệt ở những bệnh nhân đái tháo đường).
@@ -777,7 +786,7 @@ Chỉ định hỗ trợ cơ học cho bệnh nhân không đáp ứng với cá
 - Chống chỉ định/cẩn thận:<br>**Đối chiếu tiếng Anh** · Contraindications/cautions :
   - ⚠ GFR &lt;20 ml/phút. Empagliflozin chống chỉ định cho GFR &lt; 20 ml/phút (EMPEROR-Reduced và EMPEROR-Preserved sử dụng ngưỡng GFR &gt; 20 ml/phút được tính theo công thức CKD-EPI). (37125324)<br>**Đối chiếu tiếng Anh** · ⚠️ GFR &lt;20 ml/min. Empagliflozin is contraindicated for GFR &lt;20 ml/min (EMPEROR-Reduced and EMPEROR-Preserved used a cutoff of GFR&gt;20 ml/min as calculated using CKD-EPI formula). ( 37125324 )<br>[PMID 37125324](https://pubmed.ncbi.nlm.nih.gov/37125324/)
   - Bất kỳ tiền sử của DKA.
-  - Không ăn carbohydrate (ví dụ: NPO): nên tạm thời giữ thuốc ức chế SGLT2.
+  - ⚠️ Khi bệnh nhân không được cung cấp carbohydrate (ví dụ phải nhịn ăn uống, NPO), nên tạm ngừng thuốc ức chế SGLT2.<br>**Đối chiếu tiếng Anh** · ⚠️ No carbohydrate intake (e.g., NPO): SGLT2 inhibitors should be held temporarily .
   - ⚠ Đái tháo đường típ 1.
   - ⚠ Đái tháo đường típ 2 đang điều trị bằng sulfonylurea, insulin và/hoặc meglitinide (ví dụ, repaglinide). Đây chỉ là một chống chỉ định tương đối. Việc bổ sung chất ức chế SGLT2 có thể làm tăng nguy cơ hạ đường huyết. Hạ nồng độ của các thuốc này nên được xem xét, tùy thuộc vào mức độ kiểm soát đường huyết. (37125324)<br>**Đối chiếu tiếng Anh** · ⚠️ Type-2 diabetes being treated with sulfonylurea, insulin, and/or meglitinide (e.g., repaglinide). This is only a relative contraindication. The addition of an SGLT2 inhibitor may increase the risk of hypoglycemia. Down-titration of these agents should be considered, depending on the level of glycemic control. ( 37125324 )<br>[PMID 37125324](https://pubmed.ncbi.nlm.nih.gov/37125324/)
   - ⚠ Tiền sử nhiễm trùng đường sinh dục hoặc tiết niệu tái phát (đặc biệt ở những bệnh nhân đái tháo đường).

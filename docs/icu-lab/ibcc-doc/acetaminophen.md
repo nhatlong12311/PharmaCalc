@@ -247,8 +247,8 @@ Chống chỉ định và liều lượng than hoạt tính được thảo lu�
 - Điều trị có thể như sau:
   - Triệu chứng duy nhất là đỏ bừng mặt; tiếp tục dùng acetylcystein và theo dõi cẩn thận bệnh nhân.
   - Mề đay: Diphenhydramine đường tĩnh mạch 1 mg/kg, xem xét một steroid, tiếp tục acetylcysteine.<br>**Đối chiếu tiếng Anh** · Urticaria: IV diphenhydramine 1 mg/kg, consider a steroid, continue acetylcysteine.
-  - Phù mạch: Diphenhydramine tĩnh mạch 1 mg/kg, steroid, giữ acetylcysteine trong một giờ.<br>**Đối chiếu tiếng Anh** · Angioedema: IV diphenhydramine 1 mg/kg, steroid, hold acetylcysteine for one hour.
-  - Triệu chứng hô hấp hoặc hạ huyết áp: Diphenhydramine đường tĩnh mạch 1 mg/kg, steroid, giữ acetylcysteine trong một giờ, epinephrine (tiêm bắp hoặc tiêm truyền).<br>**Đối chiếu tiếng Anh** · Respiratory symptoms or hypotension: IV diphenhydramine 1 mg/kg, steroid, hold acetylcysteine for one hour, epinephrine (intramuscular bolus or infusion).
+  - Phù mạch: Diphenhydramine tĩnh mạch 1 mg/kg, steroid, tạm ngừng acetylcysteine trong một giờ.<br>**Đối chiếu tiếng Anh** · Angioedema: IV diphenhydramine 1 mg/kg, steroid, hold acetylcysteine for one hour.
+  - Triệu chứng hô hấp hoặc hạ huyết áp: Diphenhydramine đường tĩnh mạch 1 mg/kg, steroid, tạm ngừng acetylcysteine trong một giờ, epinephrine (tiêm bắp hoặc tiêm truyền).<br>**Đối chiếu tiếng Anh** · Respiratory symptoms or hypotension: IV diphenhydramine 1 mg/kg, steroid, hold acetylcysteine for one hour, epinephrine (intramuscular bolus or infusion).
 - Những phản ứng này không phải là phản ứng dị ứng. Acetylcystein có thể được tiếp tục hoặc tiếp tục (có lẽ với tốc độ thấp hơn ban đầu). Suy gan đã được báo cáo khi ngừng sử dụng acetylcystein không phù hợp do sợ "dị ứng" không phù hợp. (17046490) Đừng làm thế.<br>[PMID 17046490](https://pubmed.ncbi.nlm.nih.gov/17046490/)
 - Sợ phản ứng phản vệ không nên hạn chế việc sử dụng acetylcysteine đường tĩnh mạch. Những phản ứng này không phổ biến, nhẹ và có thể điều trị được. Trong một nghiên cứu liên quan đến 6.455 đợt điều trị acetylcystein, dường như không có bất kỳ tác hại nghiêm trọng nào từ phản ứng phản vệ (ví dụ: tử vong). (29423816)<br>[PMID 29423816](https://pubmed.ncbi.nlm.nih.gov/29423816/)
 
@@ -439,7 +439,7 @@ Chống chỉ định và liều lượng than hoạt tính được thảo lu�
 - Điều này xảy ra ở 10-25% bệnh nhân và &gt; 50% bệnh nhân bị suy gan cấp. (29605069)<br>[PMID 29605069](https://pubmed.ncbi.nlm.nih.gov/29605069/)
 - Các cơ chế tiềm năng bao gồm:
   - Tác động trực tiếp của các chất chuyển hóa độc hại.
-  - Hội chứng gan thận gây tổn thương thận cấp (HRS-AKI).
+  - Hội chứng gan thận.<br>**Đối chiếu tiếng Anh** · Hepatorenal syndrome.
 - Xử trí:
   - Chăm sóc hỗ trợ chung (như đối với bất kỳ bệnh nhân nào bị tổn thương thận).
   - Lọc máu có thể được yêu cầu tạm thời (phục hồi thận thường xảy ra cuối cùng nếu bệnh nhân sống sót).

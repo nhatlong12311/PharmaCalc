@@ -13,7 +13,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ## Trong chương này
 
 - [Giới thiệu](#phan-1)
-- [Chẩn đoán sốc](#phan-2)
+- [Chẩn đoán](#phan-2)
 - [Các nguyên nhân gây sốc](#phan-3)
 - [Đánh giá nguyên nhân gây sốc](#phan-4)
 - [Ổn định ban đầu](#phan-5)
@@ -40,6 +40,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Fludrocortisone](#phan-26)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Dược lý aminophylline và theophylline](caffeine.md#phan-3)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Giới thiệu
@@ -58,7 +65,7 @@ Các loại sốc khác nhau biểu hiện khác nhau. Ví dụ, bệnh nhân nh
 
 <a name="phan-2"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/shock/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 
@@ -146,7 +153,9 @@ Mottling không đặc biệt nhạy cảm, nhưng khi có mặt nó là rất �
 - Huyết khối van nhân tạo.
 - Tắc nghẽn đường ra thất trái (LVOTO).
 
-### Suy thất phải (RV)
+### Suy thất phải
+
+**Đối chiếu tiếng Anh** · RV failure
 
 - Thuyên tắc phổi.
 - Tăng áp phổi mạn tính mất bù.

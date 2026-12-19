@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Dịch tễ học](#phan-2)
 - [Diễn tiến giữa các thể bệnh](#phan-3)
 - [Nhiễm Coccidioides ở phổi thể cấp tính](#phan-4)
@@ -27,7 +27,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/cocci/#basics) · [↑ Đầu chương](#dau-chuong)
 

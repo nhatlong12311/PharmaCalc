@@ -27,6 +27,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Căng trương lực do propofol, còn gọi là kích thích thần kinh hoặc kích động dữ dội do propofol](#phan-13)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Ngộ độc và hội chứng cai baclofen](baclofen.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Quản lý thuốc điều trị bệnh Parkinson trong ICU
@@ -262,7 +269,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Thuốc hóa trị liệu, cyclosporine.
   - Thuốc đối kháng dopamine (bao gồm thuốc chống loạn thần và một số thuốc chống nôn).
   - Lithium.
-  - Ngộ độc thuốc chống trầm cảm ba vòng.
+  - Thuốc chống trầm cảm ba vòng.<br>**Đối chiếu tiếng Anh** · Tricyclic antidepressants.
 - Bệnh Parkinson sau suy nhược: Sau khi nhiễm các loại virus khác nhau (coxsackie, EBV, HSV, CMV, VZV, HIV, cúm, viêm não B Nhật Bản, bại liệt, sởi, viêm não ngựa phương Tây, virus West Nile, virus viêm màng não lymphocytic).
 - Tự miễn dịch/paraneoplastic:
   - Hội chứng kháng phospholipid.
@@ -270,7 +277,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Bệnh sarcoidosis.
   - Kháng thể chống lại LGI1, IgLON5, thụ thể Dopamine D2, Ma2 hoặc Ri.
 - Độc tố:
-  - Ngộ độc khí carbon monoxide.
+  - Carbon monoxide (CO).<br>**Đối chiếu tiếng Anh** · Carbon monoxide.
   - Cadimi.
   - Xyanua.
   - Methanol.
@@ -367,7 +374,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Thuốc tránh thai.
   - Levodopa, chất chủ vận dopamine (ví dụ, gây ra hội chứng rối loạn vận động-tăng thân nhiệt, đã thảo luận ở trên). (27907965)<br>[Hội chứng Parkinson kèm sốt rất cao](move.md#phan-4) · [PMID 27907965](https://pubmed.ncbi.nlm.nih.gov/27907965/)
 - Độc tố:
-  - Ngộ độc khí carbon monoxide.
+  - Carbon monoxide (CO).<br>**Đối chiếu tiếng Anh** · Carbon monoxide.
   - Kim loại (mangan, tali, thủy ngân).
   - Toluene.
   - Methanol.

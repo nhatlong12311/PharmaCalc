@@ -67,7 +67,7 @@ Không thể cung cấp hướng dẫn đầy đủ về cách quản lý mọi 
 
 - Bệnh nhân hồi sức tích cực có nguy cơ cao bị suy thận và sảng.
 - Các thuốc có khả năng gây độc cho thận thường cần tạm ngừng gồm NSAID, ACEi và ARB.
-- Các thuốc gây mê phổ biến để giữ: Các loại thuốc benzodiazepin PRN (nếu không sử dụng thường xuyên).
+- Các thuốc thường gây sảng cần tạm ngừng gồm benzodiazepin dùng khi cần (nếu không dùng thường xuyên).<br>**Đối chiếu tiếng Anh** · Common deliriogenic medications to hold: PRN benzodiazepines (if not using frequently).
 
 ### (#5) Khi chưa chắc chắn, cân nhắc tạm ngưng thuốc
 
@@ -76,7 +76,7 @@ Không thể cung cấp hướng dẫn đầy đủ về cách quản lý mọi 
   - Giảm gánh nặng không cần thiết cho điều dưỡng &amp; chăm sóc dược.
   - Tập trung chú ý vào các loại thuốc quan trọng hơn.
   - Đơn giản hóa việc xử trí tổng thể (ví dụ: nếu có phản ứng bất lợi tiềm ẩn của thuốc, việc dùng ít thuốc hơn có thể làm rõ loại thuốc nào là nguyên nhân).
-- (Thảo luận thêm đằng sau lý do giữ thuốc không liên quan là ở đây.)<br>[emcrit.org](https://emcrit.org/pulmcrit/polypharmacy/)
+- (Thảo luận thêm đằng sau lý do tạm ngừng thuốc không liên quan là ở đây.)<br>**Đối chiếu tiếng Anh** · (Further discussion behind the rationale for holding extraneous medications is here .)<br>[emcrit.org](https://emcrit.org/pulmcrit/polypharmacy/)
 
 ### (#6) Cân nhắc dùng phần mềm kiểm tra tương tác cho danh sách thuốc cuối cùng
 
@@ -108,12 +108,12 @@ Không thể cung cấp hướng dẫn đầy đủ về cách quản lý mọi 
 
 - Điều này thường được sử dụng để xử trí rung nhĩ.
 - Ở những bệnh nhân có huyết động mạnh, diltiazem thường nên được tiếp tục để ngăn ngừa rung nhĩ với đáp ứng thất nhanh.
-- Khi nghi ngờ, giữ diltiazem và theo dõi huyết động.
+- Khi nghi ngờ, tạm ngừng diltiazem và theo dõi huyết động.<br>**Đối chiếu tiếng Anh** · When in doubt, hold diltiazem and follow the hemodynamics.
 
 ### Thuốc ức chế men chuyển (ACE) và chẹn thụ thể angiotensin (ARB)
 
 - Những yếu tố này làm giảm khả năng thích ứng của thận với tình trạng giảm tưới máu, do đó làm tăng nguy cơ tổn thương thận cấp tính để đáp ứng với tình trạng giảm tưới máu.
-- ACEi và ARB thường nên được giữ khi nhập ICU.
+- ACEi và ARB thường nên tạm ngừng khi nhập ICU.<br>**Đối chiếu tiếng Anh** · ACEi and ARBs should generally be held upon ICU admission.
 - Các trường hợp ngoại lệ khi tiếp tục dùng thuốc ức chế men chuyển có ý nghĩa:
   - (a) Bệnh nhân lọc máu chu kỳ, không có nguy cơ suy giảm chức năng thận.
   - (b) Bệnh nhân ổn định huyết động với suy tim nặng, trong đó ACEi đang được sử dụng để điều trị suy tim.
@@ -122,13 +122,13 @@ Không thể cung cấp hướng dẫn đầy đủ về cách quản lý mọi 
 
 **Đối chiếu tiếng Anh** · most other antihypertensives
 
-- Việc tiếp tục dựa trên đánh giá mức độ nghiêm trọng của tăng huyết áp so với nguy cơ hạ huyết áp. Khi nghi ngờ, tốt hơn là nên giữ thuốc hạ huyết áp tác dụng kéo dài (err ở bên cạnh Bp cao hơn một chút). Sẽ dễ dàng hơn (và có lẽ an toàn hơn) để cho phép Bp trôi dạt cao một chút và sau đó điều trị bằng thuốc hạ huyết áp PRN (thay vì gây hạ huyết áp đòi hỏi phải dùng thuốc vận mạch).
+- Việc tiếp tục dựa trên đánh giá mức độ nghiêm trọng của tăng huyết áp so với nguy cơ hạ huyết áp. Khi nghi ngờ, tốt hơn là nên tạm ngừng thuốc hạ huyết áp tác dụng kéo dài (err ở bên cạnh Bp cao hơn một chút). Sẽ dễ dàng hơn (và có lẽ an toàn hơn) để cho phép Bp trôi dạt cao một chút và sau đó điều trị bằng thuốc hạ huyết áp PRN (thay vì gây hạ huyết áp đòi hỏi phải dùng thuốc vận mạch).<br>**Đối chiếu tiếng Anh** · Continuation is based on a judgement of the severity of hypertension versus risk of hypotension. When in doubt, it’s generally better to hold long-acting antihypertensives (err on the side of a slightly higher Bp). It’s somewhat easier (and perhaps safer) to allow the Bp to drift a little high and then treat with PRN antihypertensives (rather than inducing hypotension that requires a vasopressor).
 - Thường có thể tiếp tục dùng thuốc chẹn kênh calci nhóm dihydropyridine (ví dụ, amlodipine, nifedipine giải phóng kéo dài). Đây là những thuốc hạ huyết áp tương đối an toàn.<br>**Đối chiếu tiếng Anh** · Dihydropyridine calcium channel blockers (e.g., amlodipine, nifedipine extended release) can often be continued. These are among the more benign antihypertensives.
 - Clonidine thường không nên ngưng nếu có thể (ngừng thuốc có thể gây tăng huyết áp cai).<br>**Đối chiếu tiếng Anh** · Clonidine should not generally be discontinued if possible (discontinuation may cause withdrawal hypertension).
 
 ### digoxin
 
-- Giữ liều tiếp theo và kiểm tra nồng độ digoxin.
+- Tạm ngừng liều tiếp theo và kiểm tra nồng độ digoxin.<br>**Đối chiếu tiếng Anh** · Hold further doses &amp; check a digoxin level.
 - Sau đó, cân nhắc tiếp tục digoxin với việc theo dõi nồng độ hàng ngày.
 
 ### Nhóm statin
@@ -137,7 +137,7 @@ Không thể cung cấp hướng dẫn đầy đủ về cách quản lý mọi 
 
 ### thuốc lợi tiểu
 
-- Có thể giữ nguyên trạng thái ban đầu nếu bệnh nhân không ổn định về huyết động.
+- Ban đầu có thể tạm ngừng các thuốc này nếu huyết động không ổn định.<br>**Đối chiếu tiếng Anh** · These may be held initially if the patient is hemodynamically unstable.
 - Nói chung, bạn có thể bổ sung thuốc lợi tiểu tại nhà càng sớm càng tốt. Nếu quên điều này, nó sẽ thúc đẩy quá tải âm lượng.
   - Một số bệnh nhân sẽ không sản xuất nhiều nước tiểu mà không có thuốc lợi tiểu - hãy ý thức về điều này và không đuổi sản lượng nước tiểu thấp của họ với dịch.
 
@@ -150,7 +150,7 @@ Không thể cung cấp hướng dẫn đầy đủ về cách quản lý mọi 
 ### Thuốc dạng hít điều trị COPD hoặc hen
 
 - Bệnh nhân bị bệnh cấp tính thường quá ốm để dùng thuốc thông qua ống hít định liều hoặc ống hít khô (điều này đòi hỏi sự phối hợp và nỗ lực hợp lý).
-- Tốt nhất là bạn nên giữ tất cả các ống hít mạn tính tại thời điểm nhập khoa hồi sức tích cực.
+- Tốt nhất là bạn nên tạm ngừng tất cả các thuốc hít dùng dài hạn tại thời điểm nhập khoa hồi sức tích cực.<br>**Đối chiếu tiếng Anh** · It’s generally best to hold all chronic inhalers at the time of admission to the ICU.
 - Bệnh nhân không có bệnh phổi cấp tính thường có thể được điều trị bằng phương pháp xông albuterol PRN.
 - Bệnh nhân đợt cấp COPD có thể được điều trị bằng albuterol/ipratropium nebulization q4-q6hrs cộng với PRN albuterol.
 
@@ -192,7 +192,7 @@ Không thể cung cấp hướng dẫn đầy đủ về cách quản lý mọi 
   - (b) Các thủ thuật cần được thực hiện (đặc biệt là các thủ thuật thần kinh như chọc dò tủy sống).
 - 🚨 DOACs được thận xóa, vì vậy bệnh nhân bị tổn thương thận cấp tính trên DOACs thường sẽ trình bày với nồng độ thuốc điều trị trên. Những bệnh nhân này có thể vẫn chống đông chức năng trong nhiều ngày (ngay cả khi không dùng thêm DOAC).
 - Cách tiếp cận chung đối với DOAC:
-  - Giữ lấy.
+  - Tạm ngừng các thuốc này.<br>**Đối chiếu tiếng Anh** · Hold them.
   - Kiểm tra nồng độ anti-Xa.
   - Điều trị thêm phụ thuộc vào nồng độ anti-Xa, mức độ chỉ định chống đông máu và chức năng thận. Nếu cần dùng thuốc chống đông, thì heparin có thể được bắt đầu tại một số thời điểm (truyền heparin hoặc heparin trọng lượng phân tử thấp). Lưu ý rằng DOAC có thể khiến bệnh nhân bị chống đông trong nhiều ngày trong bối cảnh suy thận.
 
@@ -209,7 +209,7 @@ Không thể cung cấp hướng dẫn đầy đủ về cách quản lý mọi 
 
 ### Thuốc điều trị đái tháo đường ngoài insulin
 
-- Giữ tất cả các loại thuốc này (đặc biệt là metformin).
+- Tạm ngừng tất cả các loại thuốc này (đặc biệt là metformin).<br>**Đối chiếu tiếng Anh** · Hold all of these (especially metformin).
 - Kiểm soát đường huyết trong ICU nên được quản lý bằng insulin.
 
 ### Insulin nền tác dụng kéo dài
@@ -267,7 +267,7 @@ Không thể cung cấp hướng dẫn đầy đủ về cách quản lý mọi 
 
 ### Thuốc chống loạn thần
 
-- Những điều này thường nên được tiếp tục nếu có thể (mặc dù nếu bệnh nhân bị ngất, thuốc chống loạn thần có thể cần phải được giữ hoặc giảm liều).
+- Những điều này thường nên được tiếp tục nếu có thể (mặc dù nếu bệnh nhân bị ngất, thuốc chống loạn thần có thể cần phải tạm ngừng hoặc giảm liều).<br>**Đối chiếu tiếng Anh** · These should generally be continued if possible (although if the patient is obtunded, antipsychotics may need to be held or dose-reduced).
 - Clozapine nên được tiếp tục nếu có thể (nếu ngưng, thì clozapine phải được tiếp tục với liều tăng dần).<br>**Đối chiếu tiếng Anh** · Clozapine should be continued if at all possible (if discontinued, then clozapine must be resumed with a gradual dose up-titration).
 
 ### Thuốc điều trị bệnh Parkinson
@@ -284,7 +284,7 @@ Không thể cung cấp hướng dẫn đầy đủ về cách quản lý mọi 
   - Chúng được đào thải qua thận. Trong suy thận, chúng sẽ tích lũy và có khả năng dẫn đến tắc nghẽn (đặc biệt là baclofen).
   - Ngừng hoàn toàn có thể dẫn đến cai nghiện.
 - Nói chung:
-  - Đối với những bệnh nhân bị ngất xỉu, hãy giữ những thứ này tạm thời. Sau đó, khi bệnh nhân tỉnh táo, tiếp tục điều trị với liều lượng bằng một nửa liều cơ bản với liều lượng tăng theo thời gian.
+  - Tạm ngừng các thuốc này nếu bệnh nhân giảm tri giác. Khi bệnh nhân tỉnh lại, dùng lại với một nửa liều ban đầu rồi tăng dần liều theo thời gian.<br>**Đối chiếu tiếng Anh** · For patients who are obtunded , hold these temporarily. Subsequently, once the patient is awake, resume therapy at half the baseline dose with up-titration over time.
   - Đối với bệnh nhân có tình trạng tinh thần nguyên vẹn, tiếp tục điều trị (với điều chỉnh liều thận phù hợp).<br>**Đối chiếu tiếng Anh** · For patients with intact mental status , continue therapy (with renal dose adjustment as appropriate).
 
 ### Thuốc có thể gây sảng

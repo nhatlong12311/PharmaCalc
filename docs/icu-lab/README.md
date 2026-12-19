@@ -39,13 +39,15 @@ Chọn **IBCC** ở thanh trên của Bộ công cụ học ICU. Mũi tên quay 
 
 Mục lục tiếng Việt dựa trên [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của Josh Farkas, © Farkas Medical LLC. Mỗi mục có tên gốc, ghi chú học tập, ngày ghi trên trang nguồn và đường dẫn về EMCrit. Thư viện có phần giới thiệu và 13 chuyên khoa. Các liên kết trùng nguồn vẫn có thể dẫn đến các tiểu mục khác nhau. Bản dịch dựa trên nội dung văn bản tại thời điểm biên soạn. Bản trên EMCrit có thể được sửa về sau.
 
-[Mục lục bản đọc trên GitHub](ibcc-doc/README.md) gồm 427 mục tra cứu dẫn đến 3.375 phần thuộc 280 trang nguồn. Chọn tên tiếng Việt để đọc bản dịch, tên tiếng Anh để xem bài gốc. Trong PharmaCalc, mở `#ibcc` để tra cứu hoặc `#ibcc/47` để đọc ngay [chương nhiễm toan ceton](ibcc-doc/dka.md). Toàn chương hiển thị liên tục. Khi một mục dẫn thẳng đến giữa chương, chọn **Đầu chương** để trở lại đầu. Ghi nhớ nhanh được thu gọn ở cuối bài.
+[Mục lục bản đọc trên GitHub](ibcc-doc/README.md) gồm 427 mục tra cứu dẫn đến 3.374 phần thuộc 280 trang nguồn. Chọn tên tiếng Việt để đọc bản dịch, tên tiếng Anh để xem bài gốc. Trong PharmaCalc, mở `#ibcc` để tra cứu hoặc `#ibcc/47` để đọc ngay [chương nhiễm toan ceton](ibcc-doc/dka.md). Toàn chương hiển thị liên tục. Khi một mục dẫn thẳng đến giữa chương, chọn **Đầu chương** để trở lại đầu. Ghi nhớ nhanh được thu gọn ở cuối bài.
 
 Tài liệu tham khảo được giữ bằng ngôn ngữ xuất bản. Chọn số tài liệu phía trên nội dung để tìm theo tác giả, tên bài, PMID hoặc DOI. Chọn **Xem hình** để tải hình từ nguồn trực tuyến. Nội dung của 8 phần trước đây chỉ có hình đã được chuyển thành chữ tiếng Việt. Các hình khác có thể còn chú thích tiếng Anh. Âm thanh, video và bảng tính mở bằng liên kết. Bản ngoại tuyến chứa văn bản, danh mục trích dẫn và liên kết, không chứa tệp đa phương tiện.
 
 Tìm theo tên Việt hoặc Anh ở mục lục, kể cả khi gõ không dấu. Dùng **Tìm toàn văn** để tìm trong nội dung tiếng Việt. Dùng **Tìm trong chương** để xem từng đoạn khớp. Trong bản ngoại tuyến, **Đối chiếu câu gốc** mở nguyên văn tiếng Anh cho một số đoạn về liều, chống chỉ định và các điểm cần kiểm tra. Ở những đoạn đã phát hiện nghi vấn về nguồn, cảnh báo cũng xuất hiện trong kết quả tìm kiếm. Những đoạn khác vẫn có thể chứa lỗi.
 
 Dữ liệu tiếng Việt được dịch máy cục bộ bằng [VinAI Translate English to Vietnamese](https://huggingface.co/handez911/vinai-translate-en2vi-ct2-int8) kết hợp biên tập thuật ngữ và kiểm tra tự động. Chưa có thẩm định lâm sàng. Đối chiếu hình, bảng dạng ảnh, tài liệu tham khảo và các điểm chưa rõ bằng liên kết nguồn ngay dưới tiêu đề phần. Không dùng bản dịch này để quyết định điều trị. Từ khóa tìm kiếm không được gửi cho trang nguồn. Khi mở bằng đường dẫn IBCC, mã chủ đề nằm sau dấu # trong địa chỉ của ứng dụng. Liên kết dẫn tới trang gốc không kèm từ khóa hay dữ liệu biểu mẫu.
+
+[Báo cáo đối chiếu từng chương và hướng dẫn dùng gói cập nhật](ibcc-kiem-tra.md)
 
 ### Cập nhật thư viện IBCC
 

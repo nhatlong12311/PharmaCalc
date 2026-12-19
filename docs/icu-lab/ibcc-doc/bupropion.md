@@ -13,7 +13,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ## Trong chương này
 
 - [Tổng quan về ngộ độc bupropion](#phan-1)
-- [Đánh giá nhịp chậm](#phan-2)
+- [Đánh giá](#phan-2)
 - [Diễn tiến lâm sàng](#phan-3)
 - [Than hoạt tính](#phan-4)
 - [Rửa toàn bộ ruột](#phan-5)
@@ -38,7 +38,7 @@ Bupropion ngày càng được sử dụng cho một số chỉ định (trầm 
 
 <a name="phan-2"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/bupropion/#evaluation) · [↑ Đầu chương](#dau-chuong)
 
@@ -275,7 +275,7 @@ Bupropion ngày càng được sử dụng cho một số chỉ định (trầm 
 ### Chỉ định và ưu điểm
 
 - Trầm cảm, rối loạn cảm xúc theo mùa.
-- Cai thuốc lá ở người mắc bệnh hô hấp.
+- Cai thuốc lá.<br>**Đối chiếu tiếng Anh** · Smoking cessation .
   - Ngoài ra, nó có chức năng như một thuốc chống trầm cảm.
   - Nó có thể ngăn ngừa tăng cân.
   - Nó có thể được sử dụng một cách an toàn kết hợp với một miếng dán nicotine.

@@ -273,7 +273,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - Chấn thương phẫu thuật (bao gồm co rút, chấn thương mạch máu).
 - Khối u tồn dư.
-- Biến đổi xuất huyết của nhồi máu não cục bộ.
+- Chuyển dạng xuất huyết của ổ nhồi máu não do thiếu máu cục bộ.<br>**Đối chiếu tiếng Anh** · Hemorrhagic transformation of an ischemic infarction.
 - Rối loạn đông máu.
 - Tăng huyết áp trong quá trình hồi phục. (26426239)<br>[PMID 26426239](https://pubmed.ncbi.nlm.nih.gov/26426239/)
 - Hạ huyết áp nội sọ.
@@ -593,7 +593,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
     - Lactate dịch não tủy có thể giúp làm rõ chẩn đoán. (Smith 2025)
   - Mủ màng cứng dưới màng cứng, mủ màng cứng ngoài màng cứng.<br>[Tụ mủ dưới màng cứng](ba.md#phan-6) · [Áp xe não](ba.md) · [emcrit.org](https://emcrit.org/ibcc/ba/#intracranial_epidural_abscess)
   - Áp xe não.<br>[Áp xe não](ba.md)
-  - Nhiễm trùng phần cứng (ví dụ, viêm tâm thất do ống dẫn lưu tâm thất ngoài).<br>[Viêm não thất](evd.md#phan-7)
+  - Nhiễm trùng liên quan đến dụng cụ y tế (ví dụ viêm não thất do ống dẫn lưu não thất ra ngoài 📖).<br>**Đối chiếu tiếng Anh** · Hardware infection (e.g., ventriculitis due to an external ventricular drain 📖 ).<br>[Viêm não thất](evd.md#phan-7)
 
 ### đánh giá sốt có thể bao gồm
 
@@ -620,7 +620,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - Điều này sẽ khác nhau tùy thuộc vào vị trí giải phẫu của nhiễm trùng, nhưng một số chủ đề chung thường là:
 - Có thể cần phải thăm dò và cắt lọc.
 - Loại bỏ bất kỳ phần cứng hoặc ống dẫn lưu bị nhiễm trùng nào (có thể cần phải đặt ống dẫn lưu mới, vô trùng).
-- Kháng sinh đường tĩnh mạch với độ che phủ thích hợp (ví dụ: cefepime/meropenem cộng với vancomycin). Tuy nhiên, ở những bệnh nhân ổn định sớm được phẫu thuật dẫn lưu (ví dụ, đối với áp xe), tạm thời giữ lại kháng sinh có thể là hợp lý trong khi chờ thu thập cấy.
+- Dùng kháng sinh tĩnh mạch với phổ tác dụng phù hợp (ví dụ cefepime hoặc meropenem phối hợp vancomycin). Tuy nhiên, ở bệnh nhân ổn định sắp được phẫu thuật dẫn lưu (ví dụ dẫn lưu áp xe), có thể hợp lý khi trì hoãn dùng kháng sinh cho đến khi lấy mẫu nuôi cấy.<br>**Đối chiếu tiếng Anh** · IV antibiotics with appropriate coverage (e.g., cefepime/meropenem plus vancomycin). However, in stable patients who are soon to have surgical drainage (e.g., for an abscess), temporarily withholding antibiotics may be reasonable pending culture collection.
 
 ### (tài liệu liên quan)
 
@@ -628,7 +628,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - (Áp xe não:)<br>[Áp xe não](ba.md)
 - (Áp xe ngoài màng cứng nội sọ:)<br>[Áp xe não](ba.md) · [emcrit.org](https://emcrit.org/ibcc/ba/#intracranial_epidural_abscess)
 - (Mủ màng cứng dưới màng cứng:)<br>[Tụ mủ dưới màng cứng](ba.md#phan-6)
-- (Viêm thất do ống dẫn lưu thất ngoài:)<br>[Viêm não thất](evd.md#phan-7)
+- (Viêm não thất do ống dẫn lưu não thất ra ngoài 📖)<br>**Đối chiếu tiếng Anh** · (Ventriculitis due to an external ventricular drain: 📖 )<br>[Viêm não thất](evd.md#phan-7)
 
 <a name="phan-16"></a>
 

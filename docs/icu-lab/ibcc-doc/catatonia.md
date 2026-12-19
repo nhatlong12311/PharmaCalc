@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Dịch tễ học](#phan-2)
 - [Biểu hiện lâm sàng](#phan-3)
 - [Khám lâm sàng](#phan-4)
@@ -28,7 +28,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/catatonia/#basics) · [↑ Đầu chương](#dau-chuong)
 
@@ -225,7 +225,7 @@ Hai cuốn sách hướng dẫn tâm thần chính (DSM-5 và ICD-11) đã xác 
   - Echophenomena: bắt chước lời nói của người giám định (echolalia) hoặc chuyển động (echopraxia).
   - Verbigeration: sự lặp lại liên tục và không có hướng của các từ, cụm từ hoặc câu.
   - Tính linh hoạt của sáp: nhẹ và thậm chí cả khả năng chống lại vị trí của người kiểm tra.
-  - Catalepsy: cảm ứng thụ động của một tư thế (thường là người khám di chuyển thụ động chi của bệnh nhân) vẫn giữ được trọng lực.
+  - Giữ nguyên thế (catalepsy) là tình trạng bệnh nhân duy trì một tư thế chống lại trọng lực sau khi được đặt vào tư thế đó một cách thụ động (thường do người khám di chuyển chi của bệnh nhân).<br>**Đối chiếu tiếng Anh** · Catalepsy : passive induction of a posture (typically, the examiner passively moves the patient’s extremity) which remains held against gravity.
 
 Đáp ứng các tiêu chí này không nhất thiết đảm bảo chẩn đoán chứng trương lực cơ - vì vậy chẩn đoán phân biệt thay thế vẫn phải được xem xét. Tuy nhiên, các tiêu chuẩn chẩn đoán có thể hữu ích để cung cấp các tiêu chuẩn khách quan cho chẩn đoán.
 
@@ -396,7 +396,7 @@ Theo truyền thống, lorazepam đã được sử dụng như một thách th�
 
 - Chỉ định để xem xét chọc dò thắt lưng bao gồm:
   - Dấu hiệu lâm sàng/triệu chứng nhiễm trùng.
-  - Giai đoạn đầu tiên của chứng đau thắt ngực mà không có lời giải thích thay thế.
+  - Đợt căng trương lực đầu tiên mà không tìm được nguyên nhân nào khác giải thích.<br>**Đối chiếu tiếng Anh** · First episode of catatonia without an alternative explanation.
 - Nếu chọc dò tủy sống được thực hiện, hãy cân nhắc đặt bảng điều khiển viêm não tự miễn (CSF và huyết thanh).
 
 <a name="phan-9"></a>

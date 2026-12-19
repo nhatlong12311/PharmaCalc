@@ -16,7 +16,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các yếu tố khởi phát RCVS](#phan-2)
 - [Đặc điểm lâm sàng](#phan-3)
 - [Chẩn đoán hình ảnh](#phan-4)
-- [Chẩn đoán sốc](#phan-5)
+- [Chẩn đoán](#phan-5)
 - [Xử trí](#phan-6)
 - [Tiên lượng](#phan-7)
 - [Giới thiệu và sinh lý bệnh của hội chứng co mạch não có hồi phục (RCVS)](#phan-8)
@@ -246,7 +246,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-5"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/rcvs/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 
@@ -447,7 +447,7 @@ Chẩn đoán thường được điều khiển chủ yếu bởi một tiền 
   - Loạn sản xơ cơ, hội chứng Marfan, hội chứng Ehlers-Danlos.
   - U lympho nội mạch.
   - Bệnh Moyamoya.
-  - CADASIL (bệnh động mạch trội trên nhiễm sắc thể thường não với nhồi máu dưới vỏ não và bệnh não chất trắng).
+  - CADASIL (bệnh động mạch não di truyền trội trên nhiễm sắc thể thường, kèm nhồi máu dưới vỏ và bệnh chất trắng não).<br>**Đối chiếu tiếng Anh** · CADASIL (cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy).
   - Bệnh mạch phóng xạ.
   - Bệnh hồng cầu hình liềm.
   - Viêm mạch hệ thống.
@@ -460,7 +460,7 @@ Chẩn đoán thường được điều khiển chủ yếu bởi một tiền 
 
 ### Chẩn đoán
 
-- RCVS vs. PACNS được thảo luận ở trên.<br>[Chẩn đoán sốc](rcvs.md#phan-5)
+- RCVS vs. PACNS được thảo luận ở trên.<br>[Chẩn đoán](rcvs.md#phan-5)
 
 ### Xử trí
 

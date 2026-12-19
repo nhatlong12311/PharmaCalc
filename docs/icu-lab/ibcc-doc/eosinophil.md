@@ -120,7 +120,7 @@ Số lượng bạch cầu ái toan trong COPD dự đoán lợi ích từ stero
   - Trimethoprim-sulfamethoxazole.
   - Vancomycin.
 - NEURO/PSYCH:
-  - Thuốc chống động kinh và nồng độ thuốc tự do:
+  - Thuốc chống động kinh:<br>**Đối chiếu tiếng Anh** · Antiseizure medications :
     - Carbamazepine.
     - Lamotrigine.
     - Oxcarbazepine.
@@ -1500,7 +1500,7 @@ Những cụm từ này mô tả sự tiến hóa của bệnh điển hình. Tu
   - Can thiệp: ngẫu nhiên 1:1 với benralizumab (30 mg) hoặc mepolizumab (300 mg) q 4 tuần trong 1 năm.<br>**Đối chiếu tiếng Anh** · Intervention: 1:1 randomization to BENRAlizumab (30 mg) or MEPOlizumab (300 mg) q4 wks for 1 year.
   - Kết quả:
     - Sự thuyên giảm về cơ bản là như nhau giữa hai nhóm.
-    - 41% bệnh nhân được điều trị bằng benralizumab so với 26% với mepolizumab.
+    - Đã ngừng được hoàn toàn corticosteroid đường uống ở 41% bệnh nhân điều trị bằng benralizumab, so với 26% bệnh nhân điều trị bằng mepolizumab.<br>**Đối chiếu tiếng Anh** · Complete withdrawal of oral steroid was achieved in 41% of patients treated with benralizumab versus 26% with mepolizumab.
     - Số lượng bạch cầu ái toan tuyệt đối sau điều trị là 32/uL ở nhóm benralizumab so với 72/uL ở nhóm mepolizumab.<br>[Hình 11](https://i0.wp.com/emcrit.org/wp-content/uploads/2022/11/biologicschema.jpg?resize=700%2C435&amp;ssl=1)
 
 <a name="phan-10"></a>

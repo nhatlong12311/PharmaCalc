@@ -258,7 +258,7 @@ Ngay sau khi đặt nội khí quản, etCO2 có thể giúp điều chỉnh cà
   - Bệnh nhân lớn hơn sẽ cần thông khí nhiều hơn.
   - Bệnh nhân hoạt động trao đổi chất nhiều hơn (ví dụ, sốt, run rẩy) sẽ cần thông khí nhiều hơn.
   - Tăng khoảng chết bệnh lý (ví dụ, ARDS, hen suyễn) sẽ làm tăng nhu cầu thông khí phút.
-  - Lo lắng hoặc đau có thể khiến bệnh nhân tăng thông khí, tăng thông khí phút của họ nhiều hơn mức cần thiết (có khả năng gây ra chứng hạ huyết áp).
+  - Lo âu hoặc đau có thể khiến bệnh nhân tăng thông khí, làm thông khí phút vượt mức cần thiết (có thể gây giảm thán khí máu (hypocarbia)).<br>**Đối chiếu tiếng Anh** · Anxiety or pain may cause patients to hyperventilate, increasing their minute ventilation to more than is required (potentially causing hypocarbia).
   - Thể tích thủy triều rất thấp có thể làm tăng yêu cầu thông khí phút vì một phần lớn hơn của mỗi hơi thở bị lãng phí thông khí không gian chết giải phẫu (tức là khí quản và đường thở lớn).
 - Bệnh nhân tỉnh dậy kích hoạt máy thở thường sẽ tự điều chỉnh thông khí trong phút của họ để duy trì PaCO2 bình thường. Ví dụ, nếu chức năng phổi của họ xấu đi với không gian chết ngày càng xấu đi, họ sẽ tự nhiên tăng thông khí phút để đạt được PaCO2 ổn định. Một ngoại lệ, tất nhiên, là opioid và thuốc an thần (đặc biệt là propofol) làm giảm ổ hô hấp, vì vậy bệnh nhân dùng những thứ này có thể không điều chỉnh chính xác CO2 của chính họ.
 - Thông khí phút là một thông số cực kỳ quan trọng mà không nhận được sự chú ý mà nó xứng đáng. Ví dụ:

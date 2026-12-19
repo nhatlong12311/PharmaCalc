@@ -14,7 +14,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - [Sử dụng lithium trong điều trị](#phan-1)
 - [Các thể lâm sàng](#phan-2)
-- [Đánh giá nhịp chậm](#phan-3)
+- [Đánh giá](#phan-3)
 - [Nồng độ lithium trong máu và lượng thuốc đã uống](#phan-4)
 - [Khử độc đường tiêu hóa](#phan-5)
 - [Hồi sức dịch và lợi tiểu](#phan-6)
@@ -169,7 +169,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-3"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/lithium/#evaluation) · [↑ Đầu chương](#dau-chuong)
 
@@ -224,7 +224,7 @@ Chẩn đoán và đánh giá phân biệt sẽ khác nhau đáng kể, tùy thu
   - Trong nhiễm độc mạn tính, độc tính có thể xảy ra ở mức lithium huyết thanh thấp hơn.
   - Một số báo cáo cho thấy khả năng nhiễm độc lithium lâm sàng mặc dù nồng độ trong huyết thanh trong phạm vi "điều trị".
 - Hướng dẫn rất thô về mức lithium
-  - 0,5 – 1,25 mM là trị liệu (khi đo bằng mức máng, 12 giờ sau liều trước).
+  - 0,5 – 1,25 mM là trị liệu (khi đo bằng nồng độ đáy, 12 giờ sau liều trước).<br>**Đối chiếu tiếng Anh** · 0.5 – 1.25 mM is therapeutic (when measured as a trough level, 12 hours after the prior dose).
   - &gt; 1,5 mM có thể phù hợp với nhiễm độc.
   - &gt; 3,5-4 mM có thể phù hợp với nhiễm độc nặng.<br>[Hình 2](https://i0.wp.com/emcrit.org/wp-content/uploads/2020/10/lithiumlevel.jpg?resize=550%2C497&amp;ssl=1)
 

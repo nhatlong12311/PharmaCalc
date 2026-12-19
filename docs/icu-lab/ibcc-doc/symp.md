@@ -13,7 +13,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ## Trong chương này
 
 - [Biểu hiện lâm sàng](#phan-1)
-- [Đánh giá nhịp chậm](#phan-2)
+- [Đánh giá](#phan-2)
 - [Tổng quan về xử trí](#phan-3)
 - [Kích động](#phan-4)
 - [Cơn động kinh](#phan-5)
@@ -29,6 +29,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Hội chứng cai chất cường giao cảm](#phan-15)
 - [Tổng quan](#phan-16)
 - [Tài liệu tham khảo](#tai-lieu)
+
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Ngộ độc thuốc chống trầm cảm ba vòng](nacb.md)
+
+</details>
 
 <a name="phan-1"></a>
 
@@ -90,7 +97,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-2"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/symp/#evaluation) · [↑ Đầu chương](#dau-chuong)
 

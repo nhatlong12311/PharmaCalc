@@ -28,6 +28,15 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Corticosteroid](#phan-14)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 3</summary>
+
+- [Hội chứng Brown-Sequard (hemicord)](cord.md#phan-3-muc-4)
+- [Hội chứng tủy trước](cord.md#phan-3-muc-15)
+- [Hội chứng tủy trung tâm](cord.md#phan-3-muc-27)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Dịch tễ học

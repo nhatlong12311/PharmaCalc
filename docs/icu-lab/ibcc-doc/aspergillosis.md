@@ -255,7 +255,7 @@ Nội soi phế quản nên được xem xét nếu bệnh nhân đủ ổn đ�
   - Posaconazole là một điều trị tiền tuyến thay thế khác. Một RCT vào năm 2021 đã tìm thấy kết quả tương đương từ posaconazole so với voriconazole. (33549194) Liều posaconazole được nghiên cứu là 300 mg hai lần trong ngày đầu, sau đó dùng 300 mg mỗi ngày. Đây là liều tương tự thường được sử dụng để điều trị dự phòng nấm, nhấn mạnh rằng nó thường được dung nạp tốt. Các tác dụng phụ thường gặp bao gồm kéo dài QTc, xét nghiệm chức năng gan bất thường hoặc tương tác thuốc-thuốc do hệ thống CYP.<br>**Đối chiếu tiếng Anh** · Posaconazole is another alternative front-line treatment. An RCT in 2021 found equivalent outcomes from posaconazole versus voriconazole. ( 33549194 ) The dose of posaconazole studied was 300 mg twice daily for the first day, followed by 300 mg daily. This is the same dose that is often utilized for antifungal prophylaxis, which underlines that it is generally well tolerated. Common adverse effects include QTc prolongation, abnormal liver function tests, or drug-drug interactions due to the CYP system.<br>[PMID 33549194](https://pubmed.ncbi.nlm.nih.gov/33549194/)
   - Posaconazole chưa được khuyến cáo là tác nhân tiền tuyến theo hướng dẫn (trước thử nghiệm năm 2021).
   - Posaconazole có thể có lợi thế là ít tác dụng phụ hơn voriconazole (ví dụ, giảm nguy cơ biến cố thần kinh bất lợi) cũng như hoạt động chống lại Mucorales. (38286175, 36836246)<br>[PMID 38286175](https://pubmed.ncbi.nlm.nih.gov/38286175/) · [PMID 36836246](https://pubmed.ncbi.nlm.nih.gov/36836246/)
-  - Theo dõi liều điều trị được khuyến cáo với một máng mục tiêu là 1 mg/L. (36836246)<br>**Đối chiếu tiếng Anh** · Therapeutic dose monitoring is recommended with a target trough of 1 mg/L. ( 36836246 )<br>[PMID 36836246](https://pubmed.ncbi.nlm.nih.gov/36836246/)
+  - Theo dõi liều điều trị được khuyến cáo với một nồng độ đáy mục tiêu là 1 mg/L. (36836246)<br>**Đối chiếu tiếng Anh** · Therapeutic dose monitoring is recommended with a target trough of 1 mg/L. ( 36836246 )<br>[PMID 36836246](https://pubmed.ncbi.nlm.nih.gov/36836246/)
 
 ### echinocandin bổ trợ?
 
@@ -309,7 +309,7 @@ Nội soi phế quản nên được xem xét nếu bệnh nhân đủ ổn đ�
   - Chuyển sang dùng azole đường tiêm nếu có lo ngại về sự hấp thu thuốc.
   - Chuyển sang một azole khác trong nỗ lực tránh kháng thuốc (một vòng quay được đề xuất là voriconazole thành posaconazole, posaconazole thành isavuconazole hoặc isavuconazole thành posaconazole). (38286175)<br>[PMID 38286175](https://pubmed.ncbi.nlm.nih.gov/38286175/)
   - Thêm một echinocandin cho tác dụng hiệp đồng (ví dụ, xương sống azole/amphotericin + echinocandin).
-  - Chuyển sang liposomal amphotericin 5 mg/kg/ngày (điều này có thể bao gồm đồng nhiễm trùng với nhiễm trùng niêm mạc hoặc nhiễm trùng thay thế như fusariois). (38286175)<br>**Đối chiếu tiếng Anh** · Transition to liposomal amphotericin 5 mg/kg/day (this may cover coinfection with mucormycosis or alternative infections such as fusariosis). ( 38286175 )<br>[PMID 38286175](https://pubmed.ncbi.nlm.nih.gov/38286175/)
+  - Chuyển sang amphotericin dạng liposome 5 mg/kg/ngày (thuốc có thể tác dụng trên cả nấm Mucorales nếu có đồng nhiễm hoặc trên các tác nhân gây bệnh khác như nấm Fusarium). (38286175)<br>**Đối chiếu tiếng Anh** · Transition to liposomal amphotericin 5 mg/kg/day (this may cover coinfection with mucormycosis or alternative infections such as fusariosis). ( 38286175 )<br>[PMID 38286175](https://pubmed.ncbi.nlm.nih.gov/38286175/)
 
 <a name="phan-10"></a>
 
@@ -570,7 +570,7 @@ Bệnh nấm aspergillosis khí phế quản có thể được chia thành kho�
 - Các triệu chứng ban đầu là cục bộ:
   - Điều này có thể bắt đầu với nghẹt mũi/xoang và/hoặc đau quanh ổ mắt.
   - Điều này có thể phát triển với sự phát triển của lồi mắt, liệt mắt, hóa trị và mất thị lực. (26633781)<br>[PMID 26633781](https://pubmed.ncbi.nlm.nih.gov/26633781/)
-  - (Những đặc điểm này có thể giống với bệnh nấm niêm mạc mũi não; thảo luận dưới đây).<br>[Nhiễm nấm Mucorales thể mũi não](aspergillosis.md#phan-15)
+  - (Những đặc điểm này có thể giống với nhiễm nấm Mucorales thể mũi – não được trình bày bên dưới).<br>**Đối chiếu tiếng Anh** · (These features may resemble rhinocerebral mucormycosis; discussed below ).<br>[Nhiễm nấm Mucorales thể mũi não](aspergillosis.md#phan-15)
 - Bệnh nhân cuối cùng có thể phát triển:
   - Hội chứng nứt hốc mắt trên: liệt các cơ ngoài nhãn cầu, sự tham gia của bộ phận V1 của dây thần kinh sinh ba, và đôi khi là dây thần kinh thị giác. (31378870)<br>[PMID 31378870](https://pubmed.ncbi.nlm.nih.gov/31378870/)
   - Huyết khối xoang hang có thể xảy ra (với liệt mắt, đau hốc mắt, sụp mi và lồi mắt). (26633781)<br>[PMID 26633781](https://pubmed.ncbi.nlm.nih.gov/26633781/)
@@ -623,7 +623,7 @@ Bệnh nấm aspergillosis khí phế quản có thể được chia thành kho�
 
 ### Đại cương
 
-- Nhiễm trùng niêm mạc phổi xâm lấn thường tương tự như nhiễm trùng phổi xâm lấn aspergillosis.
+- Nhiễm nấm Mucorales xâm lấn ở phổi thường tương tự nhiễm nấm Aspergillus xâm lấn ở phổi.<br>**Đối chiếu tiếng Anh** · Invasive pulmonary mucormycosis is generally similar to invasive pulmonary aspergillosis.
 - Mucormycosis đề cập đến nhiễm trùng bởi các thành viên của bộ Mucorales và họ Mucoraceae, bao gồm một số chi như được liệt kê dưới đây: (35000717; 35396054)<br>[PMID 35000717](https://pubmed.ncbi.nlm.nih.gov/35000717/) · [PMID 35396054](https://pubmed.ncbi.nlm.nih.gov/35396054/)
   - Rhizopus spp.
   - Mucor spp.
@@ -677,8 +677,8 @@ Bệnh nấm aspergillosis khí phế quản có thể được chia thành kho�
 
 ### manh mối gợi ý mucormycosis chứ không phải aspergillosis:
 
-- &gt; 10 tổn thương nốt gợi ý chẩn đoán bệnh niêm mạc (tỷ lệ chênh là 20). (Murray 2022)
-- Dấu hiệu sừng ngược phổ biến hơn trong bệnh nấm niêm mạc (đặc biệt nếu có vành hợp nhất bên ngoài &gt; 1 cm). Re (Fishman 2023)<br>[emcrit.org](https://emcrit.org/ibcc/thoracic-ct/#atoll_sign_%28reverse_halo_sign%29)
+- Có &gt;10 tổn thương dạng nốt gợi ý chẩn đoán nhiễm nấm Mucorales (tỷ số chênh là 20). (Murray 2022)<br>**Đối chiếu tiếng Anh** · &gt;10 nodular lesions suggest a diagnosis of mucormycosis (odds ratio of 20). (Murray 2022)
+- Dấu hiệu quầng sáng đảo ngược thường gặp hơn trong nhiễm nấm Mucorales (đặc biệt nếu vành đông đặc bên ngoài dày &gt;1 cm). 📖 (Fishman 2023)<br>**Đối chiếu tiếng Anh** · Reverse-halo sign is more common in mucormycosis (especially if there is a &gt;1 cm outer consolidation rim). 📖 (Fishman 2023)<br>[emcrit.org](https://emcrit.org/ibcc/thoracic-ct/#atoll_sign_%28reverse_halo_sign%29)
 - Tràn dịch màng phổi (tỷ lệ chênh là 5). (33965160)<br>[PMID 33965160](https://pubmed.ncbi.nlm.nih.gov/33965160/)
 - Nhiễm trùng xoang đồng thời (tỷ lệ chênh là 25). (32196429)<br>[PMID 32196429](https://pubmed.ncbi.nlm.nih.gov/32196429/)
 - Điều trị voriconazole trước đây (tỷ lệ chênh lệch 7). (32196429)<br>[PMID 32196429](https://pubmed.ncbi.nlm.nih.gov/32196429/)
@@ -721,16 +721,16 @@ Bệnh nấm aspergillosis khí phế quản có thể được chia thành kho�
 - Đánh giá giai đoạn: Chụp CT xoang, não, bụng và khung chậu có thể giúp đánh giá các vị trí di căn của nhiễm trùng có thể làm thay đổi cách xử trí. MRI là thích hợp hơn nếu có mối quan tâm liên quan đến sự liên quan của xoang, não hoặc mắt. (36983475)<br>[PMID 36983475](https://pubmed.ncbi.nlm.nih.gov/36983475/)
 - Ức chế miễn dịch ngược nếu có thể, ví dụ:
   - Giảm bạch cầu trung tính có thể được điều trị bằng yếu tố kích thích khuẩn lạc bạch cầu hạt (G-CSF) hoặc yếu tố kích thích tế bào bạch cầu hạt/bạch cầu đơn nhân (GM-CSF).
-  - Tăng đường huyết nên được quản lý thích hợp (tăng đường huyết đặc biệt liên quan đến bệnh nấm niêm mạc).
+  - Cần kiểm soát tăng đường huyết thích hợp (tăng đường huyết có liên quan đặc biệt đến nhiễm nấm Mucorales).<br>**Đối chiếu tiếng Anh** · Hyperglycemia should be managed appropriately (hyperglycemia has been especially associated with mucormycosis).
   - Steroid nên được cai sữa hoặc ngưng càng sớm càng tốt.
 
 ### điều trị kháng sinh
 
-- Liposomal amphotericin thường được coi là liệu pháp tiền tuyến. Bệnh nhân bị nhiễm trùng niêm mạc có thể được hưởng lợi từ liều amphotericin cao hơn bình thường (thảo luận thêm ở đây:)<br>[Amphotericin B dạng liposome](antifungal.md#phan-8)
-- Isavuconazole dường như có hiệu quả trong một thử nghiệm đơn tay so với các biện pháp kiểm soát trong lịch sử. (26969258) Do đó, isavuconazole đã được FDA chấp thuận cho liệu pháp điều trị đầu tay của bệnh nấm niêm mạc và đã được xác nhận bởi các hướng dẫn gần đây. (Fishman 2023) Hướng dẫn của châu Âu khuyến cáo isavuconazole tiêm tĩnh mạch là liệu pháp tiền tuyến ở những bệnh nhân bị rối loạn chức năng thận. (36983475)<br>[PMID 26969258](https://pubmed.ncbi.nlm.nih.gov/26969258/) · [PMID 36983475](https://pubmed.ncbi.nlm.nih.gov/36983475/)
+- Amphotericin dạng liposome thường được coi là liệu pháp đầu tay. Bệnh nhân nhiễm nấm Mucorales có thể hưởng lợi từ liều amphotericin cao hơn thông thường (xem thêm tại đây 📖).<br>**Đối chiếu tiếng Anh** · Liposomal amphotericin is generally regarded as front-line therapy. Patients with mucormycosis might benefit from higher doses of amphotericin than usual (discussed further here: 📖 )<br>[Amphotericin B dạng liposome](antifungal.md#phan-8)
+- Isavuconazole cho thấy hiệu quả trong một thử nghiệm đơn nhóm so với nhóm chứng lịch sử. (26969258) Trên cơ sở đó, FDA đã phê duyệt isavuconazole để điều trị đầu tay nhiễm nấm Mucorales và các hướng dẫn gần đây cũng ủng hộ việc này. (Fishman 2023) Hướng dẫn châu Âu khuyến cáo dùng isavuconazole đường tĩnh mạch làm liệu pháp đầu tay ở bệnh nhân suy giảm chức năng thận. (36983475)<br>**Đối chiếu tiếng Anh** · Isavuconazole appeared to be effective in a single-arm trial compared to historic controls. ( 26969258 ) Consequently, isavuconazole was FDA-approved for first-line therapy of mucormycosis and has been endorsed by recent guidelines. (Fishman 2023) European guidelines recommend intravenous isavuconazole as front-line therapy among patients with renal dysfunction. ( 36983475 )<br>[PMID 26969258](https://pubmed.ncbi.nlm.nih.gov/26969258/) · [PMID 36983475](https://pubmed.ncbi.nlm.nih.gov/36983475/)
 - Liệu pháp kép với cả liposomal amphotericin cộng với isavuconazole đã được báo cáo, nhưng lợi ích của nó không rõ ràng. Điều này có thể hợp lý cho những bệnh nhân không thể trải qua phẫu thuật. Các mô hình động vật đã tìm thấy sự sống sót được cải thiện với liệu pháp kép. (36983475)<br>[PMID 36983475](https://pubmed.ncbi.nlm.nih.gov/36983475/)
 - Các đại lý có vẻ không hiệu quả:<br>**Đối chiếu tiếng Anh** · Agents that do not seem effective:
-  - Echinocandin (ví dụ, caspofungin) có thể có hiệu quả hiệp đồng khi kết hợp với amphotericin, nhưng điều này vẫn chưa rõ ràng. Hướng dẫn gần đây của Liên đoàn Châu Âu về Ung thư Y khoa khuyến cáo chống lại việc sử dụng echinocandin để điều trị bệnh nấm niêm mạc. (31699664)<br>[PMID 31699664](https://pubmed.ncbi.nlm.nih.gov/31699664/)
+  - Các echinocandin (ví dụ caspofungin) có thể có tác dụng hiệp đồng khi phối hợp với amphotericin, nhưng điều này vẫn chưa rõ. Hướng dẫn gần đây của Liên đoàn Nấm học Y khoa châu Âu khuyến cáo không sử dụng echinocandin để điều trị nhiễm nấm Mucorales (mucormycosis). (31699664)<br>**Đối chiếu tiếng Anh** · Echinocandins (e.g., caspofungin) might exert synergistic efficacy when combined with amphotericin, but this remains unclear. Recent guidelines by the European Confederation for Medical Mycology recommended against the use of echinocandins for the treatment of mucormycosis. ( 31699664 )<br>[PMID 31699664](https://pubmed.ncbi.nlm.nih.gov/31699664/)
   - Voriconazole không hiệu quả chống lại bệnh mucormycosis.
 
 ### phẫu thuật cắt bỏ
@@ -761,7 +761,7 @@ Bệnh nấm aspergillosis khí phế quản có thể được chia thành kho�
 
 ### Dịch tễ học
 
-- Nhiễm trùng niêm mạc mũi não xâm lấn chỉ giới hạn ở những bệnh nhân bị ức chế miễn dịch. Các yếu tố nguy cơ bao gồm:
+- Nhiễm nấm Mucorales xâm lấn thể mũi – não chỉ xảy ra ở bệnh nhân bị ức chế miễn dịch. Các yếu tố nguy cơ bao gồm những yếu tố sau.<br>**Đối chiếu tiếng Anh** · Invasive rhinocerebral mucormycosis is restricted to patients with immunosuppression. Risk factors include the following:
   - Bệnh tiểu đường, đặc biệt là DKA (bệnh toan ceton đái tháo đường).
   - Bệnh bạch cầu (đặc biệt là giảm bạch cầu trung tính kéo dài, hoặc nếu trải qua ghép tế bào gốc allogeneic).
   - Ghép tạng.

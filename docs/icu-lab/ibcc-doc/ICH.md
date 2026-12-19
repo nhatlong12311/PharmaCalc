@@ -546,7 +546,7 @@ MRI thường không được thực hiện ngay lập tức do các hạn chế
 
 - Xuất huyết não thất nguyên phát là xuất huyết vào tâm thất mà không có ICH nhu mô liên quan.
 - Xuất huyết não thất nguyên phát hiếm gặp, chiếm 3% xuất huyết nội sọ không do chấn thương. (34618759)<br>[PMID 34618759](https://pubmed.ncbi.nlm.nih.gov/34618759/)
-- Chẩn đoán phân biệt: đôi khi, viêm não thất có thể giống với xuất huyết não thất.
+- Chẩn đoán phân biệt trên hình ảnh học đôi khi gặp khó khăn vì viêm não thất có thể giống xuất huyết não thất.<br>**Đối chiếu tiếng Anh** · Differential diagnosis : occasionally, ventriculitis may radiologically mimic an intraventricular hemorrhage.
 
 ### nguyên nhân gây xuất huyết não thất
 

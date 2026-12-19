@@ -522,7 +522,7 @@ Không có bất kỳ bằng chứng cấp I nào về HLH trong y học chăm s
 
 - Một số khuyến nghị chỉ ra rằng tacrolimus có thể được thay thế cho cyclosporine. (30992265) Có rất ít bằng chứng trực tiếp liên quan đến tacrolimus, nhưng hành động của nó cực kỳ giống với cyclosporine.<br>[PMID 30992265](https://pubmed.ncbi.nlm.nih.gov/30992265/)
 - Tacrolimus có thể được sử dụng thay thế cho cyclosporine nếu cần thiết vì lý do hậu cần (ví dụ: xét nghiệm bệnh viện không cho phép theo dõi chặt chẽ nồng độ cyclosporine).
-- 2002 Hướng dẫn của EULAR/ACR khuyến nghị liều tacrolimus 0,1 mg/kg/ngày chia q12 giờ (tức là 0,05 mg/kg q12 giờ), nhắm mục tiêu mức máng 8-20 ng/ml. (37486733)<br>**Đối chiếu tiếng Anh** · 2002 EULAR/ACR guidelines recommend a tacrolimus dose of 0.1 mg/kg/day divided q12 hours (i.e., 0.05 mg/kg q12 hours ), targeting a trough level of 8-20 ng/ml. ( 37486733 )<br>[PMID 37486733](https://pubmed.ncbi.nlm.nih.gov/37486733/)
+- 2002 Hướng dẫn của EULAR/ACR khuyến nghị liều tacrolimus 0,1 mg/kg/ngày chia q12 giờ (tức là 0,05 mg/kg q12 giờ), nhắm mục tiêu nồng độ đáy 8-20 ng/ml. (37486733)<br>**Đối chiếu tiếng Anh** · 2002 EULAR/ACR guidelines recommend a tacrolimus dose of 0.1 mg/kg/day divided q12 hours (i.e., 0.05 mg/kg q12 hours ), targeting a trough level of 8-20 ng/ml. ( 37486733 )<br>[PMID 37486733](https://pubmed.ncbi.nlm.nih.gov/37486733/)
 
 <a name="phan-12"></a>
 

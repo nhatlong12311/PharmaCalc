@@ -16,7 +16,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Dịch tễ học ngộ độc thuốc kháng cholinergic](#phan-2)
 - [Biểu hiện lâm sàng](#phan-3)
 - [Chẩn đoán phân biệt](#phan-4)
-- [Đánh giá nhịp chậm](#phan-5)
+- [Đánh giá](#phan-5)
 - [Physostigmine và rivastigmine](#phan-6)
 - [Điều trị kích động](#phan-7)
 - [Điều trị co giật do thuốc kháng cholinergic](#phan-8)
@@ -114,7 +114,7 @@ Có hàng trăm chất có hoạt tính kháng cholinergic. Dưới đây là m�
 
 <a name="phan-5"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/anticholinergic/#evaluation) · [↑ Đầu chương](#dau-chuong)
 

@@ -152,7 +152,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - Suy tim tâm thu có thể liên quan đến nhiều nguyên nhân, bao gồm:
   - Nhồi máu cơ tim.
-  - Vi mạch huyết khối gây tắc vi mạch (mặc dù thông tim bình thường).
+  - Bệnh vi mạch huyết khối gây tắc các vi mạch, dù kết quả thông tim có vẻ bình thường.<br>**Đối chiếu tiếng Anh** · Thrombotic microangiopathy causing microvascular occlusions (despite a normal-appearing cardiac catheterization).
   - Viêm cơ tim.
   - Bệnh cơ tim Takotsubo.
 - Viêm nội tâm mạc Libman-Sacks không nhiễm trùng (đặc biệt là viêm nội tâm mạc liên quan lupus). (38534211)<br>[PMID 38534211](https://pubmed.ncbi.nlm.nih.gov/38534211/)

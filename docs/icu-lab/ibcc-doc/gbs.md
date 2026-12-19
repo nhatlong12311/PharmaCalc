@@ -28,6 +28,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Hội chứng Guillain–Barré (GBS) do thuốc ức chế điểm kiểm soát miễn dịch](#phan-14)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [\[#4/6\] Tổn thương LMN gây bệnh lý thần kinh ngoại biên](nm.md#phan-3-muc-52)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Định nghĩa và các thể bệnh

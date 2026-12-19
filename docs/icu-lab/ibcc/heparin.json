@@ -931,7 +931,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[2] Cần nhanh chóng dừng/giữ thuốc chống đông:"
+     "text": "[2] Cần nhanh chóng ngừng hẳn hoặc tạm ngừng điều trị chống đông",
+     "compare": "[2] Need to rapidly stop/hold anticoagulation :"
     },
     {
      "kind": "li",
@@ -1118,7 +1119,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Kiểm tra mức chống Xa:"
+     "text": "Kiểm tra hoạt tính anti-Xa:",
+     "compare": "Check an anti-Xa level:"
     },
     {
      "kind": "li",
@@ -1174,7 +1176,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Nồng độ chống Xa có thể cung cấp một phép đo chính xác hơn về tác dụng sinh lý của heparin."
+     "text": "[1] Hoạt tính anti-Xa có thể cung cấp một phép đo chính xác hơn về tác dụng sinh lý của heparin.",
+     "compare": "[1] Anti-Xa levels may provide a more accurate measurement of the physiologic effect of heparin ."
     },
     {
      "kind": "li",
@@ -1189,7 +1192,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[4] Bệnh nhân bị viêm cấp tính hoặc mang thai có thể có nồng độ yếu tố VIII tăng cao, có xu hướng làm giảm PTT. Theo dõi chống Xa có thể được ưu tiên trong tình huống này."
+     "text": "[4] Bệnh nhân bị viêm cấp tính hoặc mang thai có thể có nồng độ yếu tố VIII tăng cao, có xu hướng làm giảm PTT. Theo dõi anti-Xa có thể được ưu tiên trong tình huống này.",
+     "compare": "[4] Patients with acute inflammation or pregnancy may have elevated factor VIII levels, which may tend to decrease the PTT. Anti-Xa monitoring may be preferred in this situation."
     },
     {
      "kind": "li",
@@ -1384,7 +1388,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mức chống Xa thấp giả:"
+     "text": "Hoạt tính anti-Xa thấp giả:",
+     "compare": "Falsely low anti-Xa levels :"
     },
     {
      "kind": "li",
@@ -1415,7 +1420,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[2] DIC. Nồng độ PTT tăng không tương xứng có liên quan đến giảm tiểu cầu đồng thời và INR > ~ 1,5. (37954899, 36167522)",
+     "text": "[2] DIC. PTT kéo dài không tương xứng có liên quan đến tình trạng đồng thời giảm tiểu cầu và INR > khoảng 1,5. (37954899, 36167522)",
+     "compare": "[2] DIC. Disproportionately elevated PTT levels are associated with concomitant thrombocytopenia and INR >~1.5. ( 37954899 , 36167522 )",
      "pmids": [
       "37954899",
       "36167522"
@@ -1424,7 +1430,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[3] Thiếu hụt FXI-FXII do hỗ trợ cơ học. Điều này dẫn đến mức PTT tăng cao mà không làm tăng nguy cơ chảy máu. Trong tình huống này, PTT có thể bị bỏ qua, với việc chuẩn độ heparin liên tục dựa trên mức độ chống Xa. (35550692)",
+     "text": "[3] Thiếu các yếu tố XI và XII do hỗ trợ cơ học, khiến PTT kéo dài nhưng không tăng nguy cơ xuất huyết. Trong tình huống này có thể bỏ qua PTT và tiếp tục chỉnh liều heparin theo hoạt tính anti-Xa. (35550692)",
+     "compare": "[3] FXI-FXII deficiency due to mechanical support. This results in an elevated PTT level without an increased risk of bleeding. In this situation, the PTT may be ignored , with ongoing heparin titration based on anti-Xa level. ( 35550692 )",
      "pmids": [
       "35550692"
      ]
@@ -1491,7 +1498,7 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "[2] Cá nhân hóa các mục tiêu chống đông máu có thể là hợp lý (ví dụ: nhắm mục tiêu mức chống Xa 0,3-0,5 IU/ml thay vì 0,3-0,7 IU/ml).",
+     "text": "[2] Cá nhân hóa các mục tiêu chống đông máu có thể là hợp lý (ví dụ: nhắm mục tiêu hoạt tính anti-Xa 0,3-0,5 IU/ml thay vì 0,3-0,7 IU/ml).",
      "compare": "[2] Personalizing anticoagulation targets might be reasonable (e.g., targeting an anti-Xa level of 0.3-0.5 IU/ml rather than 0.3-0.7 IU/ml)."
     },
     {
@@ -1821,7 +1828,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chìa khóa để chẩn đoán là đo hoạt tính chống Xa, đo lường chính xác hơn hoạt động của heparin (không bị ảnh hưởng bởi yếu tố VIII và/hoặc fibrinogen)."
+     "text": "Chìa khóa chẩn đoán là đo hoạt tính anti-Xa. Xét nghiệm này phản ánh hoạt tính của heparin chính xác hơn và không bị ảnh hưởng bởi yếu tố VIII hoặc fibrinogen.",
+     "compare": "The key to diagnosis is measuring the anti-Xa activity, a more accurate measurement of heparin’s activity (which is not affected by factor VIII and/or fibrinogen)."
     },
     {
      "kind": "li",
@@ -1848,7 +1856,8 @@
     },
     {
      "kind": "li",
-     "text": "✓ Mức chống Xa."
+     "text": "✓ Hoạt tính anti-Xa.",
+     "compare": "✓ Anti-Xa level ."
     },
     {
      "kind": "li",
@@ -1946,7 +1955,8 @@
     },
     {
      "kind": "li",
-     "text": "⚠ Thận trọng: DTI có thể bị kháng giả với theo dõi PTT (giống hệt với heparin). Mức PTT thấp bất ngờ có thể báo trước các vấn đề ở đây (đặc biệt nếu có nồng độ fibrinogen và/hoặc yếu tố VIII tăng cao rõ rệt). Đáng tiếc là chưa có cách đơn giản để theo dõi các thuốc ức chế thrombin trực tiếp trong trường hợp giả kháng thuốc, trừ khi bệnh viện có xét nghiệm đo hoạt tính kháng yếu tố IIa bằng phương pháp tạo màu."
+     "text": "⚠️ Khi theo dõi bằng PTT, thuốc ức chế thrombin trực tiếp (DTI) cũng có thể biểu hiện tình trạng giả kháng thuốc như heparin. PTT ngắn bất ngờ có thể báo trước vấn đề này, nhất là khi nồng độ fibrinogen hoặc yếu tố VIII tăng rõ rệt. Hiện chưa có cách đơn giản để theo dõi thuốc ức chế thrombin trực tiếp khi có giả kháng thuốc, trừ khi bệnh viện có xét nghiệm đo hoạt tính kháng yếu tố IIa bằng phương pháp tạo màu.",
+     "compare": "⚠️ Caution: DTIs may be subject to pseudo-resistance with PTT monitoring (identical to heparin). An unexpectedly low PTT level may foreshadow problems here (especially if there are markedly elevated fibrinogen and/or Factor VIII levels). Unfortunately, there is no simple solution to monitoring direct thrombin inhibitors in pseudo-resistance (unless your hospital has a chromogenic anti-factor IIa assay)."
     },
     {
      "kind": "s",
@@ -2141,7 +2151,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cân nặng <45 kg (♀) hoặc <57 kg (♂): 0,75 mg/kg trọng lượng cơ thể thực tế hàng ngày QHS; kiểm tra nồng độ chống Xa.",
+     "text": "Cân nặng <45 kg (nữ) hoặc <57 kg (nam) dùng 0,75 mg/kg cân nặng thực tế mỗi ngày trước khi đi ngủ (QHS). Kiểm tra hoạt tính anti-Xa.",
      "compare": "Weight <45 kg (♀) or <57 kg (♂): 0.75 mg/kg actual body weight daily QHS; check anti-Xa levels."
     },
     {
@@ -2198,7 +2208,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Liều dùng hai lần mỗi ngày tránh được mức độ máng điều trị phụ (mức độ máng có thể là yếu tố quyết định chính về hiệu quả).",
+     "text": "Dùng thuốc hai lần mỗi ngày giúp tránh tình trạng nồng độ đáy thấp hơn ngưỡng điều trị. Nồng độ đáy nhiều khả năng là yếu tố chính quyết định hiệu quả.",
      "compare": "Twice-daily dosing avoids sub-therapeutic trough levels (trough levels are likely the primary determinant of efficacy)."
     },
     {
@@ -2264,7 +2274,7 @@
     },
     {
      "kind": "li",
-     "text": "Phân loại liều cho suy thận? Một số tác giả đã đề nghị dùng enoxaparin theo cách phân loại tinh tế hơn, như hình dưới đây, cho bệnh nhân có chức năng thận biên giới. (28381917) Liều dùng này vẫn chưa được chấp nhận rộng rãi, nhưng nó có thể là một sự cân nhắc trong các tình huống được chọn (với sự theo dõi chặt chẽ về mức độ chống Xa).",
+     "text": "Có nên chia liều theo nhiều mức suy thận? Một số tác giả đề xuất chia liều enoxaparin thành nhiều mức chi tiết hơn, như hình dưới, cho bệnh nhân có chức năng thận ở mức ranh giới. (28381917) Cách chia liều này chưa được chấp nhận rộng rãi nhưng có thể cân nhắc trong một số tình huống chọn lọc, kèm theo dõi sát hoạt tính anti-Xa.",
      "compare": "Graded dosing for renal insufficiency? Some authors have suggested dosing enoxaparin in a more finely graded fashion, as shown below, for patients with borderline renal function. 📄 ( 28381917 ) This dosing scheme has yet to gain widespread acceptance, but it may be a consideration in select situations (with close monitoring of anti-Xa levels).",
      "resources": [
       [
@@ -2307,7 +2317,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "BMI 40-50: Bắt đầu từ 0,8 mg/kg q12 giờ, theo mức chống Xa. (30574790)",
+     "text": "BMI 40-50: Bắt đầu từ 0,8 mg/kg q12 giờ, theo hoạt tính anti-Xa. (30574790)",
      "compare": "BMI 40-50: Start at 0.8 mg/kg q12 hours, follow anti-Xa levels. ( 30574790 )",
      "pmids": [
       "30574790"
@@ -2316,7 +2326,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "BMI > 50: Bắt đầu từ 0,7 mg/kg q12 giờ, theo mức chống Xa. (Erstad 2022)",
+     "text": "BMI > 50: Bắt đầu từ 0,7 mg/kg q12 giờ, theo hoạt tính anti-Xa. (Erstad 2022)",
      "compare": "BMI >50: Start at 0.7 mg/kg q12 hours, follow anti-Xa levels. (Erstad 2022)"
     },
     {
@@ -2448,7 +2458,8 @@
     },
     {
      "kind": "li",
-     "text": "Chuẩn độ dựa trên mức đỉnh chống Xa:"
+     "text": "Điều chỉnh liều theo hoạt tính anti-Xa đỉnh",
+     "compare": "Titration based on anti-Xa peak level :"
     },
     {
      "kind": "li",
@@ -2473,7 +2484,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "1.6-2: Giữ liều tiếp theo 3 giờ, giảm 30%."
+     "text": "1,6–2: Hoãn liều tiếp theo 3 giờ, giảm liều 30%.",
+     "compare": "1.6-2: Hold next dose 3 hours, decrease 30%."
     },
     {
      "kind": "li",
@@ -2483,7 +2495,8 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Giữ enoxaparin."
+     "text": "Tạm ngừng enoxaparin.",
+     "compare": "Hold enoxaparin."
     },
     {
      "kind": "li",
@@ -2873,7 +2886,7 @@
     },
     {
      "kind": "li",
-     "text": "Chống chỉ định chung cho bất kỳ thuốc chống Xa uống nào:",
+     "text": "Chống chỉ định chung của các thuốc ức chế yếu tố Xa đường uống",
      "compare": "General contraindications for any oral anti-Xa :"
     },
     {
@@ -3306,48 +3319,56 @@
     },
     {
      "kind": "li",
-     "text": "Suy gan: Tránh ở Child-Pugh lớp BC.",
+     "text": "Suy gan. Tránh dùng ở bệnh nhân Child-Pugh nhóm B hoặc C.",
      "compare": "Hepatic failure : Avoid in Child-Pugh class B-C."
     },
     {
      "kind": "li",
-     "text": "Béo phì: Không điều chỉnh, nhưng tránh sớm sau phẫu thuật giảm béo do sự hấp thu không rõ ràng.",
+     "text": "Béo phì. Không cần chỉnh liều, nhưng tránh dùng trong giai đoạn sớm sau phẫu thuật giảm cân vì chưa rõ mức độ hấp thu.",
      "compare": "Obesity : No adjustment, but avoid early after bariatric surgery due to unclear absorption."
     },
     {
      "kind": "s",
      "anchor": "apixlevel",
-     "text": "Theo dõi"
+     "text": "Theo dõi nồng độ apixaban",
+     "compare": "monitoring"
     },
     {
      "kind": "p",
-     "text": "Mức apixaban là mức chống Xa nhiễm sắc thể được hiệu chỉnh để đo apixaban. Cơ chế của xét nghiệm giống hệt với nồng độ kháng Xa được sử dụng để điều chỉnh liều truyền heparin. Như vậy, mức apixaban chỉ là một thước đo hợp lệ về phơi nhiễm apixaban khi không có các loại thuốc khác ức chế yếu tố X."
+     "text": "Định lượng apixaban bằng xét nghiệm hoạt tính anti-Xa theo phương pháp tạo màu, được hiệu chuẩn riêng cho apixaban. Nguyên lý xét nghiệm giống hệt xét nghiệm anti-Xa dùng để chỉnh liều heparin truyền tĩnh mạch. Vì vậy, kết quả đo chỉ phản ánh đúng mức độ phơi nhiễm apixaban khi không có thuốc khác ức chế yếu tố X.",
+     "compare": "Apixaban level is a chromogenic anti-Xa level calibrated to measure apixaban. The assay’s mechanics are identical to an anti-Xa level used to dose-adjust a heparin infusion. As such, an apixaban level is only a valid measure of apixaban exposure in the absence of other medications that inhibit factor X."
     },
     {
      "kind": "s",
-     "text": "chỉ dẫn tiềm năng để kiểm tra mức apixaban"
+     "text": "Các tình huống có thể cần định lượng apixaban",
+     "compare": "potential indications for checking an apixaban level"
     },
     {
      "kind": "li",
-     "text": "[1] Xuất huyết hoạt động."
+     "text": "[1] Đang xuất huyết.",
+     "compare": "[1] Active hemorrhage."
     },
     {
      "kind": "li",
-     "text": "[2] Cần một thủ tục khẩn cấp/khẩn cấp."
+     "text": "[2] Cần thực hiện thủ thuật cấp cứu hoặc khẩn cấp.",
+     "compare": "[2] Need for an emergent/urgent procedure."
     },
     {
      "kind": "li",
-     "text": "[3] Dược động học bất thường dự kiến, ví dụ:"
+     "text": "[3] Dự kiến dược động học bất thường trong các trường hợp sau.",
+     "compare": "[3] Expected abnormal pharmacokinetics, e.g.:"
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Cực trọng lượng."
+     "text": "Cân nặng rất thấp hoặc rất cao.",
+     "compare": "Extremes of weight."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Người già."
+     "text": "Người cao tuổi.",
+     "compare": "Elderly."
     },
     {
      "kind": "li",
@@ -3357,23 +3378,28 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tương tác thuốc-thuốc dự kiến sẽ ảnh hưởng đến nồng độ apixaban."
+     "text": "Dự kiến có tương tác giữa các thuốc ảnh hưởng đến nồng độ apixaban.",
+     "compare": "Drug-drug interactions are expected to affect apixaban levels."
     },
     {
      "kind": "li",
-     "text": "[4] Thất bại lâm sàng với huyết khối đột phá."
+     "text": "[4] Điều trị thất bại trên lâm sàng với huyết khối xuất hiện dù đang dùng thuốc.",
+     "compare": "[4] Clinical failure with breakthrough thrombosis."
     },
     {
      "kind": "li",
-     "text": "[5] Đánh giá tuân thủ điều trị."
+     "text": "[5] Đánh giá mức độ tuân thủ dùng thuốc.",
+     "compare": "[5] Evaluation of medication adherence."
     },
     {
      "kind": "s",
-     "text": "giới hạn kiểm tra cho mức apixaban"
+     "text": "Hạn chế của xét nghiệm định lượng apixaban",
+     "compare": "test limitations for apixaban level"
     },
     {
      "kind": "li",
-     "text": "Các loại thuốc khác sẽ làm tăng mức apixaban đo được:"
+     "text": "Những thuốc khác làm tăng kết quả đo nồng độ apixaban",
+     "compare": "Other medications that will elevate the measured apixaban level:"
     },
     {
      "kind": "li",
@@ -3388,7 +3414,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Bất kỳ chất ức chế Xa nào khác (ví dụ, rivaroxaban, edoxaban)."
+     "text": "Các thuốc ức chế yếu tố Xa khác (ví dụ rivaroxaban, edoxaban).",
+     "compare": "Any other Xa inhibitors (e.g., rivaroxaban, edoxaban)."
     },
     {
      "kind": "li",
@@ -3400,7 +3427,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "[1] Tan máu (huyết sắc tố không có huyết tương> 50 mg/dL).",
+     "text": "[1] Tan máu (hemoglobin tự do trong huyết tương >50 mg/dL).",
      "compare": "[1] Hemolysis (plasma-free hemoglobin >50 mg/dL). ⚡️",
      "links": [
       [
@@ -3426,15 +3453,18 @@
     },
     {
      "kind": "s",
-     "text": "giá trị quy chuẩn cho mức apixaban"
+     "text": "Giá trị tham chiếu của nồng độ apixaban",
+     "compare": "normative values for apixaban level"
     },
     {
      "kind": "li",
-     "text": "Mức độ phụ thuộc vào chỉ định, liều lượng và thời gian sau khi dùng (cao điểm so với máng)."
+     "text": "Nồng độ phụ thuộc vào chỉ định, liều và thời gian từ lúc dùng thuốc đến khi lấy mẫu (nồng độ đỉnh hay nồng độ đáy).",
+     "compare": "Levels depend on the indication, dose, and time after administration (peak vs. trough)."
     },
     {
      "kind": "li",
-     "text": "Biến thể theo chỉ định có thể liên quan đến quần thể bệnh nhân đang được nghiên cứu.",
+     "text": "Sự khác biệt theo chỉ định có thể liên quan đến quần thể bệnh nhân được nghiên cứu.",
+     "compare": "Variation by indication may relate to the patient population being studied.",
      "media": [
       {
        "kind": "image",
@@ -3447,24 +3477,26 @@
     },
     {
      "kind": "p",
-     "text": "Bảng tiêu chuẩn cho các mức apixaban quy định. Hoạt động chống Xa dường như được thể hiện trong các đơn vị LMWH. (31089975)",
+     "text": "Bảng giá trị tham chiếu của nồng độ apixaban. Hoạt tính anti-Xa dường như được biểu thị bằng đơn vị của heparin trọng lượng phân tử thấp (LMWH). (31089975)",
+     "compare": "Standard table for normative apixaban levels. Anti-Xa activity appears to be expressed in LMWH units. ( 31089975 )",
      "pmids": [
       "31089975"
      ]
     },
     {
      "kind": "s",
-     "text": "giá trị cắt rất thô cho mức apixaban"
+     "text": "Các ngưỡng nồng độ apixaban chỉ mang tính ước lượng rất sơ bộ",
+     "compare": "very rough cutoff values for apixaban level"
     },
     {
      "kind": "li",
-     "text": "> 50 ng/mL: tương quan gần với mức độ điều trị.",
+     "text": ">50 ng/mL tương ứng gần đúng với nồng độ điều trị.",
      "compare": ">50 ng/mL: roughly correlates with a therapeutic level."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong chảy máu nặng, mức > 50 ng/mL cho thấy DOAC nên được đảo ngược (ví dụ: với PCC). (26637710)",
+     "text": "Trong trường hợp xuất huyết nặng, nồng độ >50 ng/mL cho thấy cần đảo ngược tác dụng của thuốc chống đông đường uống trực tiếp (DOAC), ví dụ bằng PCC. (26637710)",
      "compare": "In major bleeding, a level >50 ng/mL indicates that the DOAC should be reversed (e.g., with PCC). ( 26637710 )",
      "pmids": [
       "26637710"
@@ -3473,7 +3505,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong đột quỵ thiếu máu não cục bộ cấp tính, mức < 50 ng/mL thường được coi là điểm chuẩn dưới mức có thể an toàn để điều trị tiêu sợi huyết. (31484174)",
+     "text": "Trong đột quỵ thiếu máu não cấp, <50 ng/mL thường được coi là ngưỡng mà dưới đó việc dùng thuốc tiêu sợi huyết có thể an toàn. (31484174)",
      "compare": "In acute ischemic stroke, a level <50 ng/mL is often regarded as a benchmark below which it may be safe to administer thrombolysis. ( 31484174 )",
      "pmids": [
       "31484174"
@@ -3481,7 +3513,7 @@
     },
     {
      "kind": "li",
-     "text": "30-50 ng/mL: tương quan gần với một số hoạt động đáng kể của thuốc. (39089758)",
+     "text": "30–50 ng/mL tương ứng gần đúng với mức hoạt tính của thuốc còn đáng kể. (39089758)",
      "compare": "30-50 ng/mL: roughly correlates with some significant drug activity. ( 39089758 )",
      "pmids": [
       "39089758"
@@ -3490,7 +3522,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nếu cần phải làm thủ thuật xâm lấn có nguy cơ chảy máu cao, DOAC nên được đảo ngược trước khi làm thủ thuật. (26637710)",
+     "text": "Nếu cần thực hiện ngay thủ thuật xâm lấn có nguy cơ chảy máu cao, nên đảo ngược tác dụng của DOAC trước thủ thuật. (26637710)",
+     "compare": "If an invasive procedure with high bleeding risk is immediately required, DOAC should be reversed before the procedure. ( 26637710 )",
      "pmids": [
       "26637710"
      ]
@@ -3498,7 +3531,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong chảy máu đe dọa tính mạng, đảo ngược có thể được xem xét ở mức 30-50 ng/mL. (39029742)",
+     "text": "Trong trường hợp xuất huyết đe dọa tính mạng, có thể cân nhắc đảo ngược tác dụng của thuốc ở nồng độ 30–50 ng/mL. (39029742)",
      "compare": "In life-threatening bleeding, reversal can be considered at levels of 30-50 ng/mL. ( 39029742 )",
      "pmids": [
       "39029742"
@@ -4121,13 +4154,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PTT cao 11-20 giây: Giữ truyền trong 1 giờ và giảm 0,15 mcg/kg/phút; lặp lại trong 3 giờ.",
+     "text": "PTT cao hơn mục tiêu 11–20 giây: Tạm ngừng truyền 1 giờ rồi giảm tốc độ 0,15 mcg/kg/phút, kiểm tra lại sau 3 giờ.",
      "compare": "PTT 11-20 seconds high : Hold infusion for 1 hour and decrease by 0.15 mcg/kg/min; repeat in 3 hours."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "PTT > 20 giây cao: Giữ truyền trong 1 giờ và giảm 0,2 mcg/kg/phút; lặp lại trong 3 giờ. (dựa trên Maybauer 2022)",
+     "text": "PTT cao hơn mục tiêu >20 giây: Tạm ngừng truyền 1 giờ rồi giảm tốc độ 0,2 mcg/kg/phút, kiểm tra lại sau 3 giờ. (Theo Maybauer 2022)",
      "compare": "PTT >20 seconds high : Hold infusion for 1 hour and decrease by 0.2 mcg/kg/min; repeat in 3 hours. (based on Maybauer 2022)"
     },
     {
@@ -4213,7 +4246,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PTT trên phạm vi: Giữ trong một giờ, sau đó giảm 50% tỷ lệ và lặp lại PTT hai giờ sau khi khởi động lại. (28057952, giao thức UWMedicine)",
+     "text": "PTT vượt khoảng mục tiêu: Tạm ngừng truyền 1 giờ, sau đó giảm tốc độ truyền 50% và kiểm tra PTT 2 giờ sau khi truyền lại. (28057952, phác đồ UWMedicine)",
+     "compare": "PTT above range : Hold for one hour, then decrease the rate by 50% and repeat PTT two hours after restarting. ( 28057952 , UWMedicine protocol )",
      "pmids": [
       "28057952"
      ],
@@ -4282,12 +4316,14 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "PTT 10-19 giây trên phạm vi: Giữ 1 giờ. Giảm 30%. Lặp lại PTT 2 giờ sau khi khởi động lại."
+     "text": "PTT cao hơn khoảng mục tiêu 10–19 giây: Tạm ngừng truyền 1 giờ. Giảm 30%. Kiểm tra PTT 2 giờ sau khi truyền lại.",
+     "compare": "PTT 10-19 seconds above range : Hold 1 hour. Decrease by 30%. Repeat PTT 2 hours after restarting."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "PTT ≧ 20 giây trên phạm vi: Giữ 1 giờ. Giảm 50%. Lặp lại PTT 2 giờ sau khi khởi động lại. (37671395)",
+     "text": "PTT cao hơn khoảng mục tiêu ≥20 giây: Tạm ngừng truyền 1 giờ. Giảm 50%. Kiểm tra PTT 2 giờ sau khi truyền lại. (37671395)",
+     "compare": "PTT ≧20 seconds above range : Hold 1 hour. Decrease by 50%. Repeat PTT 2 hours after restarting. ( 37671395 )",
      "pmids": [
       "37671395"
      ]
@@ -6484,7 +6520,8 @@
     },
     {
      "kind": "li",
-     "text": "Số lượng tiểu cầu (xem xét giữ cho giảm tiểu cầu nặng)."
+     "text": "Số lượng tiểu cầu (xem xét tạm ngừng nếu giảm tiểu cầu nặng).",
+     "compare": "Platelet count (consider holding for severe thrombocytopenia)."
     },
     {
      "kind": "li",
@@ -6764,7 +6801,8 @@
     },
     {
      "kind": "li",
-     "text": "Số lượng tiểu cầu (xem xét giữ cho giảm tiểu cầu nặng)."
+     "text": "Số lượng tiểu cầu (xem xét tạm ngừng nếu giảm tiểu cầu nặng).",
+     "compare": "Platelet count (consider holding for severe thrombocytopenia)."
     },
     {
      "kind": "li",

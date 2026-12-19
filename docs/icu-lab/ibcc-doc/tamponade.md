@@ -395,7 +395,7 @@ Việc xử trí chèn ép quan trọng là dẫn lưu dịch tràn – và đó
 ### tăng nhịp tim nếu cần thiết
 
 - Tamponade tạo ra một giới hạn về lượng máu làm đầy tâm trương và thể tích đột quỵ. Điều này làm cho cung lượng tim phụ thuộc mạnh vào nhịp tim (hãy nhớ rằng cung lượng tim bằng nhịp tim nhân với thể tích đột quỵ).
-- Hầu hết bệnh nhân sẽ phát triển nhịp tim nhanh bù trừ một cách tự nhiên. Tuy nhiên, nhịp tim nhanh có thể không có ở những bệnh nhân có nhiễm sắc thể âm tính (ví dụ, thuốc chẹn beta) hoặc ở những bệnh nhân mắc bệnh hệ thống dẫn truyền.
+- Đa số bệnh nhân có nhịp tim nhanh bù trừ. Tuy nhiên, có thể không thấy nhịp nhanh ở bệnh nhân đang dùng thuốc làm chậm nhịp tim (như thuốc chẹn beta) hoặc có bệnh lý hệ dẫn truyền tim.<br>**Đối chiếu tiếng Anh** · Most patients will naturally develop a compensatory tachycardia. However, tachycardia may be absent in patients on negative chronotropes (e.g., beta-blockers) or in patients with conduction system disease.
 - Nếu nhịp tim của bệnh nhân không bình thường hoặc nhịp tim chậm, sử dụng một thuốc tăng co bóp cơ tim để tăng tốc nhịp tim có thể có lợi. (29137910) Epinephrine có thể là một lựa chọn hợp lý để tăng nhịp tim, mà không gây giãn mạch toàn thân.<br>[PMID 29137910](https://pubmed.ncbi.nlm.nih.gov/29137910/)
 
 ### Giảm áp lực trong khoang màng ngoài tim

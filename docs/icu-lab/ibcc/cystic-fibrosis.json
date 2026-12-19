@@ -943,7 +943,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong ho ra máu nặng, giữ thông đường thở."
+     "text": "Khi ho ra máu nặng, tạm ngừng các biện pháp làm sạch đờm dịch đường thở.",
+     "compare": "In severe hemoptysis, hold airway clearance."
     },
     {
      "kind": "li",
@@ -952,7 +953,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giữ thuốc chống đông máu và kiểm tra chức năng đông máu."
+     "text": "Tạm ngừng thuốc chống đông và kiểm tra chức năng đông máu.",
+     "compare": "Hold anticoagulants and check coagulation functions."
     },
     {
      "kind": "li",
@@ -1070,7 +1072,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Giữ các liệu pháp thông khí tích cực hơn (ví dụ, những liệu pháp liên quan đến áp lực dương hoặc thông khí gõ)."
+     "text": "Tạm ngừng các biện pháp làm sạch đờm dịch đường thở mạnh hơn (ví dụ các biện pháp sử dụng áp lực dương hoặc thông khí gõ).",
+     "compare": "Hold more aggressive airway clearance therapies (e.g., those involving positive pressure or percussive ventilation)."
     },
     {
      "kind": "li",
@@ -1110,7 +1113,8 @@
    "rows": [
     {
      "kind": "li",
-     "text": "Xơ nang có thể dẫn đến xơ gan vì sự khô ống mật gây ứ mật sau đó."
+     "text": "Bệnh xơ nang có thể dẫn đến xơ gan vì tình trạng cô đặc dịch trong đường mật gây ứ mật về sau.",
+     "compare": "Cystic fibrosis may lead to cirrhosis because desiccation of the biliary ducts causes subsequent cholestasis."
     },
     {
      "kind": "li",
@@ -1513,5 +1517,17 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "bronchiectasis",
+   "advlabtest",
+   "Đánh giá khi nghi ngờ xơ nang"
+  ],
+  [
+   "ntm",
+   "nontuberculous_mycobacterium_in_cystic_fibrosis",
+   "Nhiễm Mycobacterium ngoài lao ở người bệnh xơ nang"
+  ]
  ]
 }

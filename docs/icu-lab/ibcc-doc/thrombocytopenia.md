@@ -570,7 +570,7 @@ Chẩn đoán phân biệt giảm tiểu cầu là khá rộng. Dưới đây l�
 - Chất ức chế thrombin trực tiếp (DTI) so với chất ức chế Xa:
   - Ưu điểm của thuốc ức chế thrombin trực tiếp:
     - Argatroban được FDA chấp thuận (mặc dù điều này dựa trên dữ liệu rất yếu).
-    - Ưu điểm chính là chúng được truyền tĩnh mạch liên tục, vì vậy chúng có thể được giữ nếu chảy máu xảy ra.
+    - Ưu điểm chính là chúng được truyền tĩnh mạch liên tục, vì vậy chúng có thể tạm ngừng nếu chảy máu xảy ra.<br>**Đối chiếu tiếng Anh** · The primary advantage is that these are given by continuous IV infusion, so they can be held if bleeding occurs.
   - Nhược điểm của thuốc ức chế thrombin trực tiếp:
     - Không thể theo dõi chính xác nồng độ thuốc điều trị ở những bệnh nhân DIC phức tạp. Truyền dịch được chuẩn độ dựa trên mức PTT, nhưng mức PTT có thể bị ảnh hưởng bởi nhiều yếu tố khác nhau ở bệnh nhân bị bệnh nặng. Nồng độ PTT có thể tăng do rối loạn chức năng gan, sử dụng warfarin hoặc DIC - dẫn đến việc sử dụng thuốc chống đông máu không đầy đủ. (31274032)<br>[PMID 31274032](https://pubmed.ncbi.nlm.nih.gov/31274032/)
   - Ưu điểm của thuốc ức chế Xa:

@@ -321,7 +321,7 @@ Không có tiêu chuẩn chẩn đoán được công bố cho suy giáp mất b
 
 - THỜI GIAN LÀM BẢN VẼ PHÒNG NGHIỆM:
   - Ngay sau khi tiêm hormone tuyến giáp ngoại sinh, nồng độ đỉnh sẽ tăng lên.
-  - Nồng độ hormone tuyến giáp lý tưởng nên được kiểm tra như một mức độ máng.
+  - Nồng độ hormone tuyến giáp lý tưởng nên được kiểm tra như một nồng độ đáy.<br>**Đối chiếu tiếng Anh** · Thyroid hormone levels should ideally be checked as a trough level .
 - TSH :
   - Nếu TSH không giảm, bệnh nhân có thể cần dùng liều cao hơn của hormone tuyến giáp.<br>**Đối chiếu tiếng Anh** · If TSH fails to decrease, the patient may require higher dosing of thyroid hormone.
   - Tuy nhiên, TSH thường giảm với tốc độ \~ 50% mỗi tuần.
@@ -509,7 +509,7 @@ Không có tiêu chuẩn chẩn đoán được công bố cho suy giáp mất b
 
 - Một liều khởi đầu điển hình trong suy giáp là 25 mcg một lần mỗi ngày, với sự gia tăng 12,5-25 mcg/ngày mỗi 1-2 tuần. Tuy nhiên, ở những bệnh nhân cao tuổi hoặc những người có bệnh tim, liều ban đầu là 5 mcg/ngày có thể được sử dụng, với chuẩn độ tăng 5 mcg.<br>**Đối chiếu tiếng Anh** · A typical starting dose in hypothyroidism is 25 mcg once daily, with increases of 12.5-25 mcg/day every 1-2 weeks. However, in elderly patients or those with cardiac disease, an initial dose of 5 mcg/day may be used, with titration in 5 mcg increments.
 - Liều duy trì thông thường là 25-75 mcg mỗi ngày.<br>**Đối chiếu tiếng Anh** · The usual maintenance dose is 25-75 mcg daily.
-- Liều dùng hai lần mỗi ngày thường được ưu tiên để giảm thiểu sự thay đổi từ đỉnh đến máng.<br>**Đối chiếu tiếng Anh** · Twice-daily dosing is often preferred to minimize peak-to-trough variability.
+- Liều dùng hai lần mỗi ngày thường được ưu tiên để giảm thiểu sự thay đổi từ đỉnh đến đáy.<br>**Đối chiếu tiếng Anh** · Twice-daily dosing is often preferred to minimize peak-to-trough variability.
 - Khi thay thế liothyronine bằng levothyroxine, tỷ lệ 1: 3 thường được sử dụng (ví dụ, 25 mcg liothyronine tương đương với 75 mcg levothyroxine).<br>**Đối chiếu tiếng Anh** · When substituting liothyronine for levothyroxine, a 1:3 ratio is generally used (e.g., 25 mcg of liothyronine is equivalent to 75 mcg of levothyroxine).
 
 ### Theo dõi

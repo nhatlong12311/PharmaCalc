@@ -32,6 +32,8 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 [creating a tube feeding perscription](https://emcrit.org/ibcc/food/#creating_a_tube_feeding_perscription) · [↑ Đầu chương](#dau-chuong)
 
+[Kiểm tra thành phần dinh dưỡng của chế độ nuôi ăn qua ống](https://clincalc.com/Nutrition/Analysis.aspx)
+
 <a name="phan-1-muc-1"></a>
 
 ### \[#1/5\] xem xét nguy cơ hội chứng cho ăn lại
@@ -165,7 +167,7 @@ Máy tính trực tuyến
 - Tránh làm gián đoạn việc cho ăn bằng ống để rút nội khí quản có thể<br>**Đối chiếu tiếng Anh** · Avoid interrupting tube feeding for possible extubation
   - Nếu bệnh nhân có ống thông, không nên ngừng cho ăn cho đến khi có quyết định rút ống thở. Trước khi rút nội khí quản, ống có thể được đặt để hút.
   - Nếu bệnh nhân có ống cho ăn nhỏ, thì không thể đặt ống cho ăn để hút. Thông thường, các ống này được đặt trong ruột non, do đó nguy cơ nôn là thấp. Đối với bệnh nhân có ống cho ăn sau môn vị, có thể không cần phải cho ăn trước khi rút nội khí quản.
-  - Trong tình huống bất thường mà một bệnh nhân có một ống cho ăn nhỏ được đặt trong dạ dày, có thể hợp lý để giữ thức ăn trong vài giờ trước khi rút nội khí quản.
+  - Trong trường hợp ít gặp khi bệnh nhân có ống nuôi ăn cỡ nhỏ đặt trong dạ dày, có thể cân nhắc tạm ngừng nuôi ăn vài giờ trước khi rút nội khí quản.<br>**Đối chiếu tiếng Anh** · In the unusual situation that a patient has a small-bore feeding tube placed in the stomach, it might be reasonable to hold feedings for a few hours prior to extubation.
 - Tránh gián đoạn cho các thủ tục<br>**Đối chiếu tiếng Anh** · Avoid interruptions for procedures
   - Nhiều bệnh viện có văn hóa làm cho bệnh nhân "NPO sau nửa đêm" cho bất kỳ thủ tục nào (ví dụ, các thủ thuật X quang can thiệp nhỏ). Những gián đoạn như vậy thường không cần thiết và nên tránh bất cứ khi nào có thể. Tuy nhiên, cần trao đổi và thống nhất việc này với đơn vị thực hiện thủ thuật.<br>**Đối chiếu tiếng Anh** · Many hospitals have a culture of making patients “NPO post midnight” for any procedure (e.g., minor interventional radiology procedures). Such interruptions are generally unnecessary and should be avoided whenever possible. However, this needs to be negotiated with the service performing the procedure.
 - Không thường xuyên kiểm tra thể tích dạ dày dư (GRV)
@@ -176,7 +178,7 @@ Máy tính trực tuyến
 
 ### giảm thiểu gián đoạn: giao thức cho ăn dựa trên khối lượng
 
-- Một chiến lược để kê đơn cho ăn bằng ống thông là xác định khối lượng dinh dưỡng mục tiêu hàng ngày. Nếu dinh dưỡng được giữ trong vài giờ, thì khối lượng mục tiêu nên được quản lý trong thời gian còn lại. Do đó, việc gián đoạn hạn chế trong việc cho ăn sẽ không ngăn cản bệnh nhân đạt được mục tiêu dinh dưỡng của họ.
+- Một chiến lược để kê đơn cho ăn bằng ống thông là xác định khối lượng dinh dưỡng mục tiêu hàng ngày. Nếu dinh dưỡng tạm ngừng trong vài giờ, thì khối lượng mục tiêu nên được quản lý trong thời gian còn lại. Do đó, việc gián đoạn hạn chế trong việc cho ăn sẽ không ngăn cản bệnh nhân đạt được mục tiêu dinh dưỡng của họ.<br>**Đối chiếu tiếng Anh** · One strategy for prescribing tube feeding is to define a daily target volume of nutrition. If nutrition is held for several hours, then the target volume should be administered over the remaining duration. Thus, limited interruptions in feeding will not prevent the patient from reaching their nutritional targets.
 - Một số nghiên cứu đã chỉ ra rằng các phác đồ cho ăn dựa trên thể tích cho phép bệnh nhân đạt được mục tiêu dinh dưỡng đáng tin cậy hơn. (30741491)<br>[PMID 30741491](https://pubmed.ncbi.nlm.nih.gov/30741491/)
 
 <a name="phan-3"></a>
@@ -221,7 +223,7 @@ Máy tính trực tuyến
 
 ### xử trí - liệu pháp dòng 1st
 
-- Cho ăn bằng ống KHÔNG nên được giữ do tiêu chảy!<br>**Đối chiếu tiếng Anh** · 🛑 Tube feeding should NOT be held due to diarrhea!
+- Cho ăn bằng ống KHÔNG nên tạm ngừng do tiêu chảy!<br>**Đối chiếu tiếng Anh** · 🛑 Tube feeding should NOT be held due to diarrhea!
 - Các loại thuốc có khả năng gây bệnh nên ngưng thuốc, nếu có thể.
 - Chất xơ hòa tan lên men an toàn và hiệu quả trong RCT (thảo luận ở trên).<br>[\[#5/5\] đảm bảo đủ chất xơ](food.md#phan-1-muc-66)
 
@@ -493,7 +495,7 @@ Máy tính trực tuyến
   - TPN cung cấp 1-2 lít dịch mỗi ngày. Trong số những bệnh nhân bị bệnh nặng khi dùng thêm thuốc và truyền dịch, điều này có thể dẫn đến tổng lượng dịch đầu vào vài lít.
   - Thuốc lợi tiểu nên được sử dụng tích cực, khi cần thiết để thiết lập một sự cân bằng dịch thậm chí net. (thêm về lợi tiểu ở đây)<br>[Thuốc lợi tiểu và theo dõi đáp ứng](diurese.md)
 - Các xét nghiệm chức năng gan nên được theo dõi hàng tuần (vì TPN có thể thúc đẩy ứ mật).
-- Nên định lượng triglyceride định kỳ (ví dụ ban đầu mỗi 2 tuần hoặc mỗi 2 ngày ở bệnh nhân đang truyền propofol). Nếu triglyceride tăng trên 400-500 mg/dL, lượng lipid được cung cấp trong TPN nên giảm. Nếu nồng độ triglyceride tăng trên 1.000 mg/dL, TPN nên được giữ.<br>**Đối chiếu tiếng Anh** · Triglyceride levels should be measured periodically (e.g., every 2 weeks initially, or every 2 days in patients on propofol infusions). If triglycerides rise above 400-500 mg/dL, the amount of lipid provided in TPN should be reduced. If triglyceride levels rise above 1,000 mg/dL, TPN should be held.
+- Nên định lượng triglyceride định kỳ (ví dụ ban đầu mỗi 2 tuần hoặc mỗi 2 ngày ở bệnh nhân đang truyền propofol). Nếu triglyceride tăng trên 400-500 mg/dL, lượng lipid được cung cấp trong TPN nên giảm. Nếu nồng độ triglyceride tăng trên 1.000 mg/dL, TPN nên tạm ngừng.<br>**Đối chiếu tiếng Anh** · Triglyceride levels should be measured periodically (e.g., every 2 weeks initially, or every 2 days in patients on propofol infusions). If triglycerides rise above 400-500 mg/dL, the amount of lipid provided in TPN should be reduced. If triglyceride levels rise above 1,000 mg/dL, TPN should be held.
 - Đường cong sốt nên được theo dõi, với ngưỡng thấp để lấy mẫu máu để đánh giá nhiễm trùng đường truyền.
 
 ### Mẹo

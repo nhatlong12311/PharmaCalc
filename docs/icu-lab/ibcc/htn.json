@@ -2024,7 +2024,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Đặt hàng 2,5 mg q6hrs với các thông số giữ (để giữ nếu BP nằm trong mục tiêu).",
+     "text": "Chỉ định 2,5 mg mỗi 6 giờ, kèm tiêu chí tạm ngừng thuốc (bỏ qua liều nếu huyết áp đã nằm trong khoảng mục tiêu).",
      "compare": "Order 2.5 mg q6hrs with hold parameters (to hold if BP is within goal)."
     },
     {
@@ -2047,7 +2047,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Chiến lược này cho phép isradipine được tăng cường đến một liều lượng hàng ngày cao hợp lý trong một thời trang nhanh chóng. Tuy nhiên, sử dụng các thông số giữ và liều gia tăng nhỏ sẽ giảm thiểu nguy cơ hạ huyết áp."
+     "text": "Chiến lược này cho phép nhanh chóng tăng dần isradipine đến liều hằng ngày tương đối cao. Đặt tiêu chí tạm ngừng thuốc và tăng liều từng bước nhỏ giúp giảm thiểu nguy cơ tụt huyết áp.",
+     "compare": "This strategy allows isradipine to be up-titrated to a reasonably high daily dosage in a prompt fashion. However, using hold parameters and small incremental doses minimizes the risk of hypotension."
     },
     {
      "kind": "s",
@@ -3911,7 +3912,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Tải truyền là 0,15 mg/kg IV trong 10 phút (~ 10 mg). Theo dõi nhịp tim và giữ truyền nếu nhịp tim giảm < 45 b/m.",
+     "text": "Truyền tĩnh mạch liều nạp 0,15 mg/kg trong 10 phút (~10 mg). Theo dõi nhịp tim và tạm ngừng truyền nếu nhịp tim giảm xuống <45 lần/phút.",
      "compare": "Loading infusion is 0.15 mg/kg IV over 10 minutes (~10 mg). Follow heart rate and hold the infusion if the heart rate falls <45 b/m."
     },
     {
@@ -5066,7 +5067,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nó thường thích hợp để giữ lại thuốc chẹn alpha được kê đơn cho BPH mãn tính cho bệnh nhân bị bệnh cấp tính. (Wellington 3e)",
+     "text": "Nó thường thích hợp để tạm ngừng thuốc chẹn alpha được kê đơn cho BPH mãn tính cho bệnh nhân bị bệnh cấp tính. (Wellington 3e)",
      "compare": "It is often appropriate to withhold alpha-blockers prescribed for chronic BPH for acutely ill patients. (Wellington 3e)"
     },
     {

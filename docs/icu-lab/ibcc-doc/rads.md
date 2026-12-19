@@ -29,6 +29,31 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Bệnh não do thuốc cản quang (CIE), còn gọi là độc tính thần kinh do thuốc cản quang (CIN)](#phan-15)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 19</summary>
+
+- [Não úng thủy](icp.md#phan-16)
+- [\[#1/3\] Các kiểu tổn thương trên lát cắt ngang MRI tủy sống](cord.md#phan-8-muc-4)
+- [Viêm não tủy rải rác cấp tính (ADEM) và bệnh liên quan kháng thể kháng MOG (MOGAD)](myelin.md#phan-1)
+- [Các rối loạn phổ viêm tủy thị thần kinh (NMOSD)](myelin.md#phan-2)
+- [Ngộ độc khí carbon monoxide · Chẩn đoán hình ảnh thần kinh](co.md#phan-9)
+- [Suy gan cấp (ALF) · Chẩn đoán](alf.md#phan-2)
+- [Bệnh não kéo dài do hạ đường huyết](hypoglycemia.md#phan-10)
+- [Ngộ độc methanol và ethylene glycol · Chẩn đoán hình ảnh thần kinh](alcohols.md#phan-15)
+- [Bệnh não do hội chứng urê huyết cao](aki.md#phan-8)
+- [Bệnh não Wernicke do thiếu thiamin · Hình ảnh hệ thần kinh trung ương](wernicke.md#phan-5-muc-27)
+- [Tổn thương sợi trục lan tỏa (DAI)](tbi.md#phan-2)
+- [Máu tụ ngoài màng cứng](tbi.md#phan-4)
+- [Máu tụ dưới màng cứng](tbi.md#phan-5)
+- [Tổng quan chẩn đoán hình ảnh đột quỵ](ais.md#phan-13)
+- [Huyết khối tĩnh mạch não (CVT) · Chẩn đoán hình ảnh](cvt.md#phan-4)
+- [Xuất huyết trong nhu mô não (ICH) · Chụp CT không tiêm thuốc cản quang](ICH.md#phan-3)
+- [Xuất huyết dưới nhện (SAH) · CT không tiêm thuốc cản quang](sah.md#phan-8-muc-1)
+- [Hội chứng bệnh não sau có hồi phục (PRES) · Chẩn đoán hình ảnh](pres.md#phan-4)
+- [Hội chứng co mạch não có hồi phục (RCVS)](rcvs.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Giới thiệu
@@ -382,7 +407,7 @@ Giá trị ADC bình thường là 650–1000 × 10⁻⁶ mm²/s.
 - Ngấm thuốc màng não mềm<br>[Ngấm thuốc màng não mềm](rads.md#phan-9)
 - Ngấm thuốc màng cứng<br>[Ngấm thuốc màng cứng](rads.md#phan-10)
 - Ngấm thuốc theo hồi não<br>[Ngấm thuốc theo hồi não](rads.md#phan-11)
-- Tăng cường màng não thất &amp; viêm tâm thất<br>[Viêm não thất](evd.md#phan-7)
+- Ngấm thuốc quanh não thất và viêm não thất<br>**Đối chiếu tiếng Anh** · Periventricular enhancement &amp; ventriculitis<br>[Viêm não thất](evd.md#phan-7)
 - Khối đơn độc ngấm thuốc<br>[Khối đơn độc ngấm thuốc](rads.md#phan-12)
 - Tổn thương tăng cường vòng<br>[Tổn thương ngấm thuốc dạng viền](rads.md#phan-13)
 
@@ -626,7 +651,7 @@ Còn được gọi là tăng cường vỏ não hoặc gyriform, điều này l
   - ADEM (viêm não tủy phổ biến cấp tính).
   - MS (đa xơ cứng).
   - Hội chứng bệnh não sau có hồi phục (PRES).
-  - CADASIL (Bệnh động mạch trội trên nhiễm sắc thể thường não với nhồi máu dưới vỏ và bệnh não chất trắng).
+  - CADASIL (bệnh động mạch não di truyền trội trên nhiễm sắc thể thường, kèm nhồi máu dưới vỏ và bệnh chất trắng não).<br>**Đối chiếu tiếng Anh** · CADASIL (Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy).
 
 <a name="phan-15"></a>
 

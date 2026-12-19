@@ -34,6 +34,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Hệ thống đo điện não đồ (EEG) nhanh tại giường Ceribell](#phan-20)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Bệnh Creutzfeldt–Jakob (CJD)](parasite.md#phan-3)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Phóng điện dạng động kinh
@@ -420,7 +427,7 @@ Dịch tiết dạng động kinh bao gồm các loại sau: (33475321)
 - SIRPID được báo cáo trong một loạt các điều kiện:
   - Đột quỵ, xuất huyết nội sọ, xuất huyết dưới nhện.
   - Chấn thương sọ não.
-  - Bệnh não thiếu oxy-nhồi máu não.
+  - Bệnh não do thiếu oxy và thiếu máu cục bộ.<br>**Đối chiếu tiếng Anh** · Hypoxic-ischemic encephalopathy.
   - Rối loạn chuyển hóa độc hại (ví dụ, độc tính của thuốc, hạ natri máu).
   - Rối loạn thoái hóa thần kinh (ví dụ, bệnh Creutzfeldt-Jakob). (29262437)<br>[PMID 29262437](https://pubmed.ncbi.nlm.nih.gov/29262437/)
 
@@ -690,7 +697,7 @@ Tạo tác cơ bắp có thể khiến việc giải thích EEG khó khăn hoặ
   - (Phần lớn bệnh nhân được đặt nội khí quản sẽ chịu được tình trạng tê liệt thoáng qua mà không có bất kỳ vấn đề về tim phổi nào.)
 - (2) Bệnh nhân phải hôn mê lâm sàng (ví dụ, không đáp ứng với các kích thích đau).<br>**Đối chiếu tiếng Anh** · (2) The patient must be clinically comatose (e.g., unresponsive to painful stimuli).
 - (3) Bệnh nhân nên được điều trị ổn định bằng thuốc an thần:
-  - Thường nên giữ bất kỳ thuốc an thần nào trước khi kiểm tra thần kinh. Trong trường hợp này, các thuốc an thần nên được giữ trong vài lần bán hủy trước khi tê liệt (để tránh tình huống thuốc an thần hết tác dụng trong khi bệnh nhân bị tê liệt).<br>**Đối chiếu tiếng Anh** · It is usually desirable to hold any sedating agents prior to neurological examination. In this scenario, the sedating agents should be held for several half-lives prior to paralysis (to avoid a situation where the sedation wears off while the patient is paralyzed).
+  - Thường nên tạm ngừng các thuốc an thần trước khi khám thần kinh. Trong tình huống này, nên ngừng thuốc an thần trước khi dùng thuốc gây liệt cơ một khoảng thời gian bằng vài lần thời gian bán thải của thuốc an thần (để tránh tình trạng thuốc an thần hết tác dụng khi bệnh nhân vẫn còn liệt cơ).<br>**Đối chiếu tiếng Anh** · It is usually desirable to hold any sedating agents prior to neurological examination. In this scenario, the sedating agents should be held for several half-lives prior to paralysis (to avoid a situation where the sedation wears off while the patient is paralyzed).
   - Trong một số tình huống, tê liệt có thể được mong muốn trong khi bệnh nhân đang được an thần (ví dụ, theo dõi ức chế bùng nổ trong điều trị động kinh trạng thái, trong khi truyền thuốc gây mê). Trong trường hợp này, truyền thuốc gây tê nên được duy trì ở liều ổn định trước và trong khi tê liệt.
 - Liệt mà không cần thuốc an thần là an toàn và chấp nhận được - nhưng chỉ khi bệnh nhân đã được đánh giá cẩn thận và được coi là hôn mê sâu và ổn định. (28187794)<br>[PMID 28187794](https://pubmed.ncbi.nlm.nih.gov/28187794/)
 
@@ -816,7 +823,7 @@ Các dấu hiệu sau đây có thể xảy ra khi mức độ nghiêm trọng c
   - Thuốc:
     - Thuốc an thần (benzodiazepin, barbiturat, propofol).
     - Giao cảm.
-    - Ngộ độc thuốc chống trầm cảm ba vòng.
+    - Thuốc chống trầm cảm ba vòng.<br>**Đối chiếu tiếng Anh** · Tricyclic antidepressants.
   - Hội chứng cai rượu.
   - Cường giáp.
 - Trong số những bệnh nhân hôn mê có hoạt động beta chiếm ưu thế, có thể phân biệt được hai dạng "hôn mê beta":

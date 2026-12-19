@@ -26,6 +26,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Biến chứng phổi của bệnh bạch cầu lympho mạn tính](#phan-12)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 2</summary>
+
+- [Tràn dịch màng phổi ác tính](pleural.md#phan-19)
+- [Thuyên tắc phổi do mảnh u đại thể](pulmonary-embolism.md#phan-9-muc-17)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Tiếp cận rối loạn chức năng phổi ở người bệnh ung thư
@@ -513,7 +521,7 @@ Ung thư biểu mô bạch huyết với dày vách ngăn nốt, nốt trung tâ
 
 - U phổi tắc nghẽn thường xảy ra trong bối cảnh bệnh ác tính đã biết. Tuy nhiên, đôi khi thuyên tắc khối u phổi có thể là biểu hiện của ung thư.
 - Trong số những bệnh nhân chết vì bệnh ác tính, \~ 2% có bệnh lý vi mạch huyết khối u phổi (dựa trên các nghiên cứu khám nghiệm tử thi). Tỷ lệ có thể cao hơn ở ung thư biểu mô tuyến dạ dày (có lẽ \~ 15%). (27502464)<br>[PMID 27502464](https://pubmed.ncbi.nlm.nih.gov/27502464/)
-- Tuy nhiên, vi mạch huyết khối u phổi khó chẩn đoán, do đó tần suất chẩn đoán trước khi chết là &lt; 1%.
+- Tuy nhiên, bệnh vi mạch huyết khối ở phổi do khối u rất khó chẩn đoán nên tỷ lệ được chẩn đoán khi bệnh nhân còn sống là &lt;1%.<br>**Đối chiếu tiếng Anh** · However, pulmonary tumor thrombotic microangiopathy is difficult to diagnose, so the frequency of antemortem diagnosis is &lt;1%.
 
 ### thường gây ra bởi ung thư biểu mô tuyến tiết chất nhầy
 

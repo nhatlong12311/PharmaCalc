@@ -20,6 +20,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Trazodone](#phan-6)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Thuốc nhóm phenothiazine (chlorpromazine, prochlorperazine, promethazine)](antiemetic.md#phan-7)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Thuốc chống loạn thần đường tĩnh mạch (IV) thường dùng (haloperidol, droperidol, olanzapine)

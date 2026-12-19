@@ -248,7 +248,9 @@ Nhìn chung, thuốc giãn mạch phổi dạng hít cực kỳ an toàn. Mối 
 
 - Huyết áp tâm thu: Tính chọn lọc của phổi là tương đối, do đó có thể hạ huyết áp.
 
-### Chấm dứt thai kỳ
+### Cách đưa thuốc vào đường hô hấp
+
+**Đối chiếu tiếng Anh** · Delivery
 
 - Epoprostenol được phân phối dưới dạng bơm tiêm cho máy phun sương lưới rung.
 - Thở máy xâm lấn
@@ -301,7 +303,7 @@ Nhìn chung, thuốc giãn mạch phổi dạng hít cực kỳ an toàn. Mối 
   - Lợi ích oxy hóa thực sự có thể ổn định khoảng 5-10 ppm.
   - Liều quá mức thực sự có thể làm suy giảm oxy hóa (vì iNO bắt đầu xâm nhập vào phế nang thông khí kém).<br>**Đối chiếu tiếng Anh** · Excessive dosing may actually impair oxygenation (because iNO starts to penetrate poorly ventilated alveoli).
   - Đánh giá hiệu quả về tỷ lệ P/F (lý tưởng là thấy cải thiện &gt; 20%).
-- Suy thất phải cấp:
+- Suy thất phải:<br>**Đối chiếu tiếng Anh** · RV failure :
   - Hiệu ứng huyết động phổi có xu hướng ổn định khoảng 20 ppm.
   - Liều tối đa hợp lý có thể là 40 ppm.
   - Đánh giá hiệu quả dựa trên PVR (kháng mạch phổi) và cung lượng tim. Một số bệnh nhân có thể thấy PVR và CO cải thiện mà không có nhiều thay đổi về áp lực động mạch phổi.
@@ -320,7 +322,9 @@ Nhìn chung, thuốc giãn mạch phổi dạng hít cực kỳ an toàn. Mối 
   - Nguy cơ methemoglobinemia tăng cao do sử dụng đồng thời các loại thuốc khác thúc đẩy nó (ví dụ, nitroglycerin, nitroprusside).
   - Giảm liều iNO nếu nồng độ methemoglobin trên \~ 2,5%.
 
-### Chấm dứt thai kỳ
+### Cách đưa thuốc vào đường hô hấp
+
+**Đối chiếu tiếng Anh** · Delivery
 
 - NO có thể được đưa vào cơ thể qua ống nội khí quản, ngạnh mũi, thông khí không xâm lấn hoặc ống thông mũi lưu lượng cao. (30206010)<br>[PMID 30206010](https://pubmed.ncbi.nlm.nih.gov/30206010/)
 - Nếu iNO được đưa qua ngạnh mũi, sẽ có sự pha loãng khí đáng kể trên đường đến khí quản. Do đó, có thể hợp lý khi sử dụng nồng độ nitric oxide cao hơn một chút khi dùng nó qua ngạnh mũi (ví dụ, 50 ppm, được sử dụng trong thử nghiệm iNOPE). (30633959)<br>[PMID 30633959](https://pubmed.ncbi.nlm.nih.gov/30633959/)
@@ -376,7 +380,9 @@ Nhìn chung, thuốc giãn mạch phổi dạng hít cực kỳ an toàn. Mối 
 
 - Nitroglycerin được chuyển hóa thành iNO, vì vậy theo dõi methemoglobin ở những bệnh nhân vẫn còn dùng nitroglycerin khí dung trong thời gian dài.
 
-### Chấm dứt thai kỳ
+### Cách đưa thuốc vào đường hô hấp
+
+**Đối chiếu tiếng Anh** · Delivery
 
 - Nitroglycerin có thể được đưa vào cơ thể qua máy phun sương cho cả bệnh nhân đặt nội khí quản hoặc không đặt nội khí quản. Nếu có sẵn, máy phun sương dạng lưới rung sẽ tốt hơn máy phun sương dạng tia đơn giản.
 
@@ -449,7 +455,9 @@ Nhìn chung, thuốc giãn mạch phổi dạng hít cực kỳ an toàn. Mối 
 - BP (về tích tụ milrinone gây hạ huyết áp toàn thân).
 - Chức năng thận và lượng nước tiểu (tổn thương thận cấp có thể thúc đẩy tích tụ).
 
-### Chấm dứt thai kỳ
+### Cách đưa thuốc vào đường hô hấp
+
+**Đối chiếu tiếng Anh** · Delivery
 
 - Quản lý phổi có thể yêu cầu sử dụng một dạng milrinone tập trung hơn.
 

@@ -230,7 +230,9 @@ ACLF đề cập đến xơ gan mất bù gây suy tạng. Có khoảng một ch
 
 ### GI
 
-### Xuất huyết tiêu hóa cấp
+### Xuất huyết tiêu hóa
+
+**Đối chiếu tiếng Anh** · GI hemorrhage
 
 - Dự phòng loét do căng thẳng bằng PPI ngay cả khi không đặt nội khí quản (hướng dẫn của ACG ủng hộ PPI hơn H 2 RA). (35006099)<br>[PMID 35006099](https://pubmed.ncbi.nlm.nih.gov/35006099/)
 - Nên sớm cân nhắc dùng PPI theo kinh nghiệm với liều 40 mg đường tĩnh mạch (IV), ngày hai lần (BID).<br>**Đối chiếu tiếng Anh** · Low threshold for empiric 40 mg IV BID PPI .
@@ -279,7 +281,7 @@ ACLF đề cập đến xơ gan mất bù gây suy tạng. Có khoảng một ch
 
 ### kháng sinh có thể được chỉ định cho
 
-- Xuất huyết tiêu hóa cấp.
+- Xuất huyết tiêu hóa.<br>**Đối chiếu tiếng Anh** · GI hemorrhage.
 - Nghi ngờ sốc nhiễm khuẩn.
 - Nắm được/nghi ngờ vị trí nhiễm trùng (ví dụ: viêm phổi).
 

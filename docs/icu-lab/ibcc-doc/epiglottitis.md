@@ -14,7 +14,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - [Dấu hiệu và triệu chứng](#phan-1)
 - [Chẩn đoán phân biệt](#phan-2)
-- [Chẩn đoán sốc](#phan-3)
+- [Chẩn đoán](#phan-3)
 - [Điều trị nội khoa](#phan-4)
 - [Áp xe nắp thanh quản](#phan-5)
 - [Chỉ định đặt nội khí quản](#phan-6)
@@ -67,7 +67,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-3"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/epiglottitis/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

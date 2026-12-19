@@ -184,7 +184,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
     - Nếu bệnh nhân đang được cải thiện, thì việc xử trí bảo tồn hơn có thể là hợp lý.
     - Suy giảm thần kinh trùng với sự khởi đầu của các bất thường điện não đồ có thể gợi ý rằng các bất thường điện não đồ gây ra sự suy giảm.
     - Nếu bệnh nhân có tình trạng tâm thần thay đổi mà không có lời giải thích thay thế, điều này có thể ủng hộ điều trị.
-  - \[b\] Rối loạn nền có thể điều trị được: Nếu có một lời giải thích rõ ràng cho các phát hiện EEG có thể điều trị được (ví dụ, bệnh não gan), điều này có thể tranh luận về việc giữ liệu pháp chống động kinh trong khi quan sát xem bệnh nhân có đáp ứng với điều trị rối loạn nền hay không.
+  - \[b\] Rối loạn nền có thể điều trị được: Nếu có một lời giải thích rõ ràng cho các phát hiện EEG có thể điều trị được (ví dụ, bệnh não gan), điều này có thể tranh luận về việc tạm ngừng liệu pháp chống động kinh trong khi quan sát xem bệnh nhân có đáp ứng với điều trị rối loạn nền hay không.<br>**Đối chiếu tiếng Anh** · \[b\] Treatable underlying disorder : If there is a clear explanation for the EEG findings that is treatable (e.g., hepatic encephalopathy), this might argue for holding antiepileptic therapy while observing whether the patient responds to treatment of the underlying disorder.
   - c. Rủi ro thu giữ tổng thể:
     - Tiền sử động kinh hoặc co giật lâm sàng gần đây ủng hộ điều trị.
     - Rối loạn thần kinh cấp tính có nguy cơ co giật cao nên được điều trị (ví dụ, chấn thương sọ não, xuất huyết nội sọ).

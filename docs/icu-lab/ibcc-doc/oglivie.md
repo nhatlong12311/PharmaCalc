@@ -12,10 +12,10 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Biểu hiện lâm sàng](#phan-2)
 - [Chẩn đoán phân biệt](#phan-3)
-- [Đánh giá nhịp chậm](#phan-4)
+- [Đánh giá](#phan-4)
 - [Nguyên nhân](#phan-5)
 - [Tiếp cận và xử trí](#phan-6)
 - [Neostigmine và pyridostigmine (thuốc ức chế acetylcholinesterase, enzym phân hủy AcH)](#phan-7)
@@ -23,7 +23,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/oglivie/#basics) · [↑ Đầu chương](#dau-chuong)
 
@@ -84,7 +84,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-4"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/oglivie/#evaluation) · [↑ Đầu chương](#dau-chuong)
 
@@ -130,7 +130,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Thuốc kháng histamine
   - Thuốc giãn cơ (ví dụ, baclofen, cyclobenzaprine, tizanidine)
   - Thuốc Parkinson
-- Ngộ độc thuốc chẹn kênh calci.
+- Thuốc chẹn kênh calci.<br>**Đối chiếu tiếng Anh** · Calcium channel blockers.
 - Đại lý Alpha-adrenergic.
 - Clonidin, dexmedetomidin.
 
@@ -288,7 +288,7 @@ Tham khảo ý kiến với gastroenterology và/hoặc phẫu thuật. Không c
   - Khởi động lại pyridostigmine khi bệnh nhân tiếp cận rút nội khí quản. (27907966)<br>[PMID 27907966](https://pubmed.ncbi.nlm.nih.gov/27907966/)
 - Bệnh nhân không đặt nội khí quản, trước đây trên pyridostigmine mãn tính:
   - Tiếp tục phác đồ dùng thuốc tại nhà của bệnh nhân.<br>**Đối chiếu tiếng Anh** · Continue the patient’s home dosing regimen.
-  - Pyridostigmine không bao giờ nên ngừng ở những bệnh nhân không được đặt nội khí quản. (33896522) Một nguyên nhân của cơn nhược cơ không dùng pyridostigmine theo quy định, vì vậy không có ý nghĩa gì khi giữ pyridostigmine của bệnh nhân - điều này có thể làm cho vấn đề tồi tệ hơn.<br>**Đối chiếu tiếng Anh** · Pyridostigmine should never be stopped in patients who are not intubated. ( 33896522 ) One cause of myasthenic crisis is not taking pyridostigmine as prescribed, so it doesn’t make sense to hold the patient’s pyridostigmine – this could make matters even worse.<br>[PMID 33896522](https://pubmed.ncbi.nlm.nih.gov/33896522/)
+  - Không bao giờ ngừng pyridostigmine ở bệnh nhân chưa đặt nội khí quản. (33896522) Dùng pyridostigmine không đúng chỉ định là một nguyên nhân gây cơn nhược cơ, do đó tạm ngừng pyridostigmine là không hợp lý và có thể khiến tình trạng bệnh nặng hơn.<br>**Đối chiếu tiếng Anh** · Pyridostigmine should never be stopped in patients who are not intubated. ( 33896522 ) One cause of myasthenic crisis is not taking pyridostigmine as prescribed, so it doesn’t make sense to hold the patient’s pyridostigmine – this could make matters even worse.<br>[PMID 33896522](https://pubmed.ncbi.nlm.nih.gov/33896522/)
 - Chẩn đoán mới về nhược cơ (bệnh nhân ngây thơ pyridostigmine):
   - Có thể cân nhắc khởi đầu với liều thấp (ví dụ, 60 mg đường uống \[PO\] mỗi 6 giờ).<br>**Đối chiếu tiếng Anh** · It may be reasonable to start at a low dose (e.g., 60 mg PO q6hr).
   - (Nếu bệnh nhân đã được đặt nội khí quản, pyridostigmine có thể được bắt đầu khi bệnh nhân đang tiến gần đến rút nội khí quản.)

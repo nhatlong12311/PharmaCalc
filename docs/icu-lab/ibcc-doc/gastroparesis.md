@@ -12,19 +12,19 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Biểu hiện lâm sàng](#phan-2)
 - [Dịch tễ học](#phan-3)
 - [Nguyên nhân](#phan-4)
 - [Chẩn đoán phân biệt](#phan-5)
-- [Đánh giá nhịp chậm](#phan-6)
+- [Đánh giá](#phan-6)
 - [Tiêu chuẩn chẩn đoán](#phan-7)
 - [Điều trị](#phan-8)
 - [Tài liệu tham khảo](#tai-lieu)
 
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/gastroparesis/#basics) · [↑ Đầu chương](#dau-chuong)
 
@@ -68,11 +68,11 @@ Các triệu chứng có thể thay đổi tùy thuộc vào bối cảnh lâm s
 
 - Các tác nhân kháng cholinergic, ví dụ:
   - Diphenhydramine.
-  - Ngộ độc thuốc chống trầm cảm ba vòng.
+  - Thuốc chống trầm cảm ba vòng.<br>**Đối chiếu tiếng Anh** · Tricyclic antidepressants.
   - Atropine, glycopyrrolate.
   - Hyoscyamine, scopolamine.
 - Thuốc chủ vận beta-adrenergic.
-- Ngộ độc thuốc chẹn kênh calci.
+- Thuốc chẹn kênh calci.<br>**Đối chiếu tiếng Anh** · Calcium channel blockers.
 - Levodopa.
 - Nhóm opioid.
 - Octreotide.
@@ -118,7 +118,7 @@ Các triệu chứng có thể thay đổi tùy thuộc vào bối cảnh lâm s
 
 <a name="phan-6"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [evaluation](https://emcrit.org/ibcc/gastroparesis/#evaluation) · [↑ Đầu chương](#dau-chuong)
 

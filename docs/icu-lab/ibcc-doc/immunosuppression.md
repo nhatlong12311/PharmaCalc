@@ -62,8 +62,8 @@ Thuốc chống thải ghép nên được xử trí lý tưởng cùng với m�
     - Tacrolimus được chuyển hóa ở gan, do đó mức tacrolimus không bị ảnh hưởng. Tuy nhiên, tacrolimus có khả năng gây độc cho thận, vì vậy nên giảm liều trong bối cảnh tổn thương thận cấp tính.
     - Không ngừng tacrolimus theo phản xạ (nguy cơ thải ghép thường lớn hơn độc tính trên thận khi mức độ điều trị).
     - Hầu hết các chương trình ghép thận đều chuyển sang mức thấp của các phạm vi mục tiêu cụ thể của cơ quan (ví dụ, nhắm mục tiêu mức đáy \~ 4-6 ng/mL trong ghép thận lâu dài).<br>**Đối chiếu tiếng Anh** · Most transplant programs shift to the low end of organ-specific target ranges (e.g., target a trough level of \~4-6 ng/mL in longstanding kidney transplant).
-    - Nếu nồng độ máng tacrolimus là siêu trị liệu (&gt; 15 ng/mL), hãy xem xét giảm liều hoặc giữ tacrolimus. Nếu AKI được cho là do nồng độ tacrolimus điều trị trên điều trị, đây có thể là một lập luận mạnh mẽ hơn để tạm thời giữ tacrolimus.<br>**Đối chiếu tiếng Anh** · If tacrolimus trough level is supratherapeutic (&gt;15 ng/mL), consider dose reduction or holding tacrolimus. If AKI is believed to be caused by supratherapeutic tacrolimus levels, this may be a stronger argument to temporarily hold tacrolimus.
-    - Thực hiện theo mức độ máng tacrolimus hàng ngày và chức năng thận cẩn thận.
+    - Nếu nồng độ đáy tacrolimus vượt ngưỡng điều trị (&gt;15 ng/mL), cân nhắc giảm liều hoặc tạm ngừng tacrolimus. Nếu nghi ngờ tổn thương thận cấp (AKI) là do nồng độ tacrolimus vượt ngưỡng điều trị thì có thêm cơ sở để tạm ngừng tacrolimus.<br>**Đối chiếu tiếng Anh** · If tacrolimus trough level is supratherapeutic (&gt;15 ng/mL), consider dose reduction or holding tacrolimus. If AKI is believed to be caused by supratherapeutic tacrolimus levels, this may be a stronger argument to temporarily hold tacrolimus.
+    - Thực hiện theo nồng độ đáy tacrolimus hàng ngày và chức năng thận cẩn thận.<br>**Đối chiếu tiếng Anh** · Follow daily tacrolimus trough levels and renal function carefully .
 - \[2\] Bệnh lý vi mạch huyết khối có từ trước.
 - \[3\] Tăng huyết áp không kiểm soát được.
 - \[4\] Thai kỳ.
@@ -128,7 +128,7 @@ Thuốc chống thải ghép nên được xử trí lý tưởng cùng với m�
 
 ### một số điểm chung:
 
-- Điều chỉnh liều dựa trên mức độ máng. Ở bệnh nhân ghép, mức đích phụ thuộc vào cơ quan được ghép và thời gian kể từ khi ghép. Phương pháp này thường được thiết kế riêng cho từng bệnh nhân. Một số mục tiêu thô được liệt kê dưới đây, nhưng chúng sẽ không áp dụng cho tất cả bệnh nhân.
+- Điều chỉnh liều dựa trên nồng độ đáy. Ở bệnh nhân ghép, mức đích phụ thuộc vào cơ quan được ghép và thời gian kể từ khi ghép. Phương pháp này thường được thiết kế riêng cho từng bệnh nhân. Một số mục tiêu thô được liệt kê dưới đây, nhưng chúng sẽ không áp dụng cho tất cả bệnh nhân.<br>**Đối chiếu tiếng Anh** · Adjust the dose based on trough levels. ⚠️ In transplant patients, the target level depends on the organ being transplanted and the time since transplantation. This will often be tailored to the patient. Some rough targets are listed below, but these will not apply to all patients.
 - Không gian liều chính xác q12 giờ (không phải "hai lần mỗi ngày"). (27254639)<br>[PMID 27254639](https://pubmed.ncbi.nlm.nih.gov/27254639/)
 
 ### tacrolimus
@@ -143,7 +143,7 @@ Thuốc chống thải ghép nên được xử trí lý tưởng cùng với m�
   - Khởi đầu: Mục tiêu \~ 8-12 ng/mL với liệu pháp đồng điều trị mycophenolate trong vài tháng đầu (nếu azathioprine được sử dụng, có thể cần nồng độ cao hơn).<br>**Đối chiếu tiếng Anh** · Initiation: Target \~8-12 ng/mL with mycophenolate co-therapy for the first few months (if azathioprine is used, higher levels may be required).
   - Bảo trì: Mục tiêu \~ 5-8 ng/ml.<br>**Đối chiếu tiếng Anh** · Maintenance: Target \~5-8 ng/ml .
     - 6-8 ng/mL có thể hợp lý để duy trì lâu dài sau ghép thận (nồng độ thấp hơn làm tăng nguy cơ thải ghép; nồng độ cao hơn có thể làm tăng nguy cơ độc tính trên thận do tacrolimus gây ra). (40142628, 39232611, 38884261)<br>**Đối chiếu tiếng Anh** · 6-8 ng/mL may be reasonable for long-term maintenance after kidney transplantation (lower levels increase rejection risk; higher levels may increase the risk of tacrolimus-induced nephrotoxicity). ( 40142628 , 39232611 , 38884261 )<br>[PMID 40142628](https://pubmed.ncbi.nlm.nih.gov/40142628/) · [PMID 39232611](https://pubmed.ncbi.nlm.nih.gov/39232611/) · [PMID 38884261](https://pubmed.ncbi.nlm.nih.gov/38884261/)
-    - Hiếm khi, tacrolimus liều thấp được kết hợp với thuốc ức chế mTOR liều thấp. Trong trường hợp đó, máng tacrolimus mục tiêu sẽ thấp hơn (ví dụ: 2-4 ng/ml để điều trị duy trì lâu dài). (40142628)<br>**Đối chiếu tiếng Anh** · Rarely, low-dose tacrolimus is combined with a low-dose mTOR inhibitor. In that case, the target tacrolimus trough will be lower (e.g., 2-4 ng/ml for long-term maintenance therapy). ( 40142628 )<br>[PMID 40142628](https://pubmed.ncbi.nlm.nih.gov/40142628/)
+    - Hiếm khi, tacrolimus liều thấp được kết hợp với thuốc ức chế mTOR liều thấp. Trong trường hợp đó, nồng độ đáy tacrolimus mục tiêu sẽ thấp hơn (ví dụ: 2-4 ng/ml để điều trị duy trì lâu dài). (40142628)<br>**Đối chiếu tiếng Anh** · Rarely, low-dose tacrolimus is combined with a low-dose mTOR inhibitor. In that case, the target tacrolimus trough will be lower (e.g., 2-4 ng/ml for long-term maintenance therapy). ( 40142628 )<br>[PMID 40142628](https://pubmed.ncbi.nlm.nih.gov/40142628/)
     - Mục tiêu của từng bệnh nhân có thể được thay đổi lên hoặc xuống do các đợt thải ghép, nhiễm trùng hoặc ác tính. (38500081)<br>[PMID 38500081](https://pubmed.ncbi.nlm.nih.gov/38500081/)
 - Ghép gan:
   - Khởi đầu: Mục tiêu 12-19 ng/ml.<br>**Đối chiếu tiếng Anh** · Initiation: Target 12-19 ng/ml.
@@ -158,7 +158,7 @@ Thuốc chống thải ghép nên được xử trí lý tưởng cùng với m�
     - 80 kg: 3 mg BID.
     - 93 kg: 3,5 mg BID.<br>**Đối chiếu tiếng Anh** · 93 kg: 3.5 mg BID.
     - Làm tròn đến 0,5 mg gần nhất (viên nang 0,5 mg có sẵn).<br>**Đối chiếu tiếng Anh** · Round to the closest 0.5 mg (0.5 mg capsules are available).
-  - Hướng dẫn khuyến cáo nhắm mục tiêu mức máng 5-10 ng/mL. (Hướng dẫn ACR/CHEST) Đối với liệu pháp cảm ứng trong bệnh nặng không kiểm soát được, một số tác giả đã gợi ý rằng một máng mục tiêu cao hơn có thể hiệu quả hơn (ví dụ: \~ 10-15 ng/ml). (34602377, 36764512)<br>**Đối chiếu tiếng Anh** · Guidelines recommend targeting a trough level of 5-10 ng/mL . ( ACR/CHEST guidelines ) For induction therapy in uncontrolled severe disease, some authors have suggested that a higher target trough might be more effective (e.g., \~10-15 ng/ml). ( 34602377 , 36764512 )<br>[PMID 38973731](https://pubmed.ncbi.nlm.nih.gov/38973731/) · [PMID 34602377](https://pubmed.ncbi.nlm.nih.gov/34602377/) · [PMID 36764512](https://pubmed.ncbi.nlm.nih.gov/36764512/)
+  - Hướng dẫn khuyến cáo nhắm mục tiêu nồng độ đáy 5-10 ng/mL. (Hướng dẫn ACR/CHEST) Đối với liệu pháp cảm ứng trong bệnh nặng không kiểm soát được, một số tác giả đã gợi ý rằng một nồng độ đáy mục tiêu cao hơn có thể hiệu quả hơn (ví dụ: \~ 10-15 ng/ml). (34602377, 36764512)<br>**Đối chiếu tiếng Anh** · Guidelines recommend targeting a trough level of 5-10 ng/mL . ( ACR/CHEST guidelines ) For induction therapy in uncontrolled severe disease, some authors have suggested that a higher target trough might be more effective (e.g., \~10-15 ng/ml). ( 34602377 , 36764512 )<br>[PMID 38973731](https://pubmed.ncbi.nlm.nih.gov/38973731/) · [PMID 34602377](https://pubmed.ncbi.nlm.nih.gov/34602377/) · [PMID 36764512](https://pubmed.ncbi.nlm.nih.gov/36764512/)
 - Suy thận:
   - Xem phần trên về chống chỉ định với tacrolimus.<br>**Đối chiếu tiếng Anh** · See the section above on contraindications to tacrolimus.
 - Rối loạn chức năng gan:
@@ -168,10 +168,10 @@ Thuốc chống thải ghép nên được xử trí lý tưởng cùng với m�
 
 ### cyclosporine
 
-- (Lưu ý: Là một xấp xỉ rất thô, một máng tacrolimus 5-8 ng/mL có thể ức chế miễn dịch tương tự so với một máng cyclosporine 75-150 ng/mL.)<br>**Đối chiếu tiếng Anh** · (Note: As a very rough approximation, a tacrolimus trough of 5-8 ng/mL might be similarly immunosuppressive as compared to a cyclosporine trough of 75-150 ng/mL.)
+- (Lưu ý: Là một xấp xỉ rất thô, một nồng độ đáy tacrolimus 5-8 ng/mL có thể ức chế miễn dịch tương tự so với một nồng độ đáy cyclosporine 75-150 ng/mL.)<br>**Đối chiếu tiếng Anh** · (Note: As a very rough approximation, a tacrolimus trough of 5-8 ng/mL might be similarly immunosuppressive as compared to a cyclosporine trough of 75-150 ng/mL.)
 - Ghép phổi:
   - &lt;1 năm:
-    - Mức máng mục tiêu: 250-350 ng/mL.<br>**Đối chiếu tiếng Anh** · Target trough level: 250-350 ng/mL.
+    - Nồng độ đáy mục tiêu: 250-350 ng/mL.<br>**Đối chiếu tiếng Anh** · Target trough level: 250-350 ng/mL.
     - Liều ban đầu: 5 mg/kg mỗi ngày chia làm hai lần. (36774158)<br>**Đối chiếu tiếng Anh** · Initial dose: 5 mg/kg per day in two divided doses. ( 36774158 )<br>[PMID 36774158](https://pubmed.ncbi.nlm.nih.gov/36774158/)
   - &gt; 1 năm: 200-300 ng/ml.<br>**Đối chiếu tiếng Anh** · &gt;1 year: 200-300 ng/ml.
 - Ghép thận:
@@ -186,7 +186,7 @@ Thuốc chống thải ghép nên được xử trí lý tưởng cùng với m�
   - Bảo dưỡng: 100-200 ng/ml.<br>**Đối chiếu tiếng Anh** · Maintenance: 100-200 ng/ml.
 - ILD liên quan đến viêm cơ:
   - 3 mg/kg/ngày ban đầu, chia hai lần mỗi ngày. (38973731)<br>**Đối chiếu tiếng Anh** · 3 mg/kg/day initially, divided twice daily. ( 38973731 )<br>[PMID 38973731](https://pubmed.ncbi.nlm.nih.gov/38973731/)
-  - Hướng dẫn của ACR/CHEN khuyến nghị nhắm mục tiêu mức máng từ 100-150 ng/mL. (38973731) Tuy nhiên, các hướng dẫn khác đã đề xuất nhắm mục tiêu nồng độ máng cao hơn một chút (150-200 ng/mL) ở những bệnh nhân có mức độ nghiêm trọng hơn và tiên lượng xấu hơn. (34602377)<br>**Đối chiếu tiếng Anh** · ACR/CHEST guidelines recommend targeting trough levels between 100-150 ng/mL. ( 38973731 ) However, other guidelines have suggested targeting slightly higher trough levels (150-200 ng/mL) in patients with greater severity and worse prognosis. ( 34602377 )<br>[PMID 38973731](https://pubmed.ncbi.nlm.nih.gov/38973731/) · [PMID 34602377](https://pubmed.ncbi.nlm.nih.gov/34602377/)
+  - Hướng dẫn ACR/CHEST khuyến cáo nồng độ đáy mục tiêu 100–150 ng/mL. (38973731) Tuy nhiên, một số hướng dẫn khác đề xuất nồng độ đáy mục tiêu cao hơn một chút (150–200 ng/mL) ở bệnh nhân có bệnh nặng hơn và tiên lượng xấu hơn. (34602377)<br>**Đối chiếu tiếng Anh** · ACR/CHEST guidelines recommend targeting trough levels between 100-150 ng/mL. ( 38973731 ) However, other guidelines have suggested targeting slightly higher trough levels (150-200 ng/mL) in patients with greater severity and worse prognosis. ( 34602377 )<br>[PMID 38973731](https://pubmed.ncbi.nlm.nih.gov/38973731/) · [PMID 34602377](https://pubmed.ncbi.nlm.nih.gov/34602377/)
 - Hội chứng DRESS:
   - Một loạt các từ Harvard báo cáo sử dụng 3-5 mg/kg chia hai lần mỗi ngày trong 7 ngày, tiếp theo là 1,5-2,5 mg/kg chia hai lần mỗi ngày trong bảy ngày. (32159726)<br>**Đối chiếu tiếng Anh** · A series from Harvard reported utilizing 3-5 mg/kg divided twice daily for 7 days, followed by 1.5-2.5 mg/kg divided twice daily for seven days. ( 32159726 )<br>[PMID 32159726](https://pubmed.ncbi.nlm.nih.gov/32159726/)
   - Một loạt các trường đại học Colorado báo cáo thường sử dụng 4-5 mg/kg chia hai lần mỗi ngày cho 5-7 ngày. (37632913)<br>**Đối chiếu tiếng Anh** · A series from the University of Colorado reported generally using 4-5 mg/kg divided twice daily for 5-7 days. ( 37632913 )<br>[PMID 37632913](https://pubmed.ncbi.nlm.nih.gov/37632913/)
@@ -297,7 +297,7 @@ Nồng độ toàn bộ tacrolimus trong máu với IR-Tac, ER-Tac và LCPT. (A)
 - Hội chứng viêm cấp tính: (30927190)<br>[PMID 30927190](https://pubmed.ncbi.nlm.nih.gov/30927190/)
   - Phản ứng viêm nghịch lý liên quan đến sốt, đau khớp, viêm khớp, đau cơ và tăng CRP (protein phản ứng C).
   - Xảy ra trong vòng vài tuần đến vài tháng kể từ khi bắt đầu điều trị hoặc leo thang liều.
-  - Sau khi giữ mycophenolate, cải thiện sẽ được nhìn thấy trong vòng 1-2 ngày.
+  - Sau khi tạm ngừng mycophenolate, cải thiện sẽ được nhìn thấy trong vòng 1-2 ngày.<br>**Đối chiếu tiếng Anh** · After holding mycophenolate, improvement should be seen within 1-2 days.
 - Tăng nguy cơ ác tính (u lympho, ung thư da).
 - Tăng nguy cơ nhiễm trùng nhất định:
   - Kích hoạt lại HBV, HCV, HSV hoặc CMV.
@@ -504,7 +504,7 @@ Nồng độ toàn bộ tacrolimus trong máu với IR-Tac, ER-Tac và LCPT. (A)
 
 ### Tác dụng không mong muốn
 
-- ⚠ Chữa lành vết thương kém: Sirolimus có thể được giữ tạm thời để phẫu thuật.
+- ⚠ Chữa lành vết thương kém: Sirolimus có thể tạm ngừng để phẫu thuật.<br>**Đối chiếu tiếng Anh** · ⚠️ Poor wound healing : Sirolimus may be held temporarily for surgery.
 - Giảm tiểu cầu: giảm tiểu cầu, giảm bạch cầu, thiếu máu, giảm bạch cầu. (28784214)<br>[PMID 28784214](https://pubmed.ncbi.nlm.nih.gov/28784214/)
 - Phát ban da, loét miệng.
 - Tiêu hóa: Tiêu chảy, buồn nôn, viêm niêm mạc. (28784214)<br>[PMID 28784214](https://pubmed.ncbi.nlm.nih.gov/28784214/)
@@ -548,8 +548,8 @@ Nồng độ toàn bộ tacrolimus trong máu với IR-Tac, ER-Tac và LCPT. (A)
   - Ghép thận: mục tiêu 4-14 ng/ml.<br>**Đối chiếu tiếng Anh** · Kidney transplant : target 4-14 ng/ml.
 - Lymphangioleiomyomatosis: mục tiêu là biến, thường \~ 5-10 ng/ml.<br>**Đối chiếu tiếng Anh** · Lymphangioleiomyomatosis : target is variable, often \~5-10 ng/ml.
   - Liều khởi đầu có thể dao động từ 1 đến 2 mg mỗi ngày.<br>**Đối chiếu tiếng Anh** · The starting dose may range from 1 to 2 mg daily.
-  - Thử nghiệm mang tính bước ngoặt MILES đã khởi xướng sirolimus ở mức 2 mg/ngày và chuẩn độ liều để đạt được mức máng mục tiêu là 5-15 ng/ml (với hầu hết bệnh nhân thực sự đạt được mức máng trong khoảng 5-10 ng/ml). (21410393)<br>**Đối chiếu tiếng Anh** · The landmark MILES trial initiated sirolimus at 2 mg/day and titrated the dose to achieve a target trough level of 5-15 ng/ml (with most patients actually achieving a trough level between 5-10 ng/ml). ( 21410393 )<br>[PMID 21410393](https://pubmed.ncbi.nlm.nih.gov/21410393/)
-  - Sirolimus liều thấp (1 mg/ngày, máng máu mục tiêu &lt; 5-10 ng/mL) có thể có hiệu quả như liều cao hơn. (39168181)<br>**Đối chiếu tiếng Anh** · Low-dose sirolimus (1 mg/day, target blood trough &lt;5-10 ng/mL) may be as effective as higher doses. ( 39168181 )<br>[PMID 39168181](https://pubmed.ncbi.nlm.nih.gov/39168181/)
+  - Thử nghiệm mang tính bước ngoặt MILES đã khởi xướng sirolimus ở mức 2 mg/ngày và chuẩn độ liều để đạt được nồng độ đáy mục tiêu là 5-15 ng/ml (với hầu hết bệnh nhân thực sự đạt được nồng độ đáy trong khoảng 5-10 ng/ml). (21410393)<br>**Đối chiếu tiếng Anh** · The landmark MILES trial initiated sirolimus at 2 mg/day and titrated the dose to achieve a target trough level of 5-15 ng/ml (with most patients actually achieving a trough level between 5-10 ng/ml). ( 21410393 )<br>[PMID 21410393](https://pubmed.ncbi.nlm.nih.gov/21410393/)
+  - Sirolimus liều thấp (1 mg/ngày, nồng độ đáy trong máu mục tiêu &lt; 5-10 ng/mL) có thể có hiệu quả như liều cao hơn. (39168181)<br>**Đối chiếu tiếng Anh** · Low-dose sirolimus (1 mg/day, target blood trough &lt;5-10 ng/mL) may be as effective as higher doses. ( 39168181 )<br>[PMID 39168181](https://pubmed.ncbi.nlm.nih.gov/39168181/)
 - Rối loạn chức năng thận: Điều chỉnh liều thường không cần thiết.<br>**Đối chiếu tiếng Anh** · Renal dysfunction : Dose adjustment isn’t generally necessary.
 - Rối loạn chức năng gan:
   - Xơ gan Child-Pugh A hoặc B: giảm liều 33%.

@@ -12,19 +12,19 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Nguyên nhân gây hội chứng suy hô hấp cấp tiến triển (ARDS)](#phan-2)
 - [Biểu hiện lâm sàng của tổn thương phế nang lan tỏa (DAD)](#phan-3)
 - [Đặc điểm hình ảnh của DAD](#phan-4)
 - [Nội soi phế quản](#phan-5)
-- [Tìm nguyên nhân hạ đường huyết](#phan-6)
-- [Chẩn đoán sốc](#phan-7)
+- [Thăm dò tìm nguyên nhân](#phan-6)
+- [Chẩn đoán](#phan-7)
 - [Xử trí DAD](#phan-8)
 - [Tài liệu tham khảo](#tai-lieu)
 
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/dad/#basics) · [↑ Đầu chương](#dau-chuong)
 
@@ -237,7 +237,7 @@ Tổn thương tái phát do liệu pháp miễn dịch cho ung thư biểu mô 
 
 <a name="phan-6"></a>
 
-## Tìm nguyên nhân hạ đường huyết
+## Thăm dò tìm nguyên nhân
 
 [investigation](https://emcrit.org/ibcc/dad/#investigation) · [↑ Đầu chương](#dau-chuong)
 
@@ -246,7 +246,7 @@ Tổn thương tái phát do liệu pháp miễn dịch cho ung thư biểu mô 
 
 <a name="phan-7"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/dad/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

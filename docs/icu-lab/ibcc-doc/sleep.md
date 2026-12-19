@@ -387,7 +387,9 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Buồn ngủ ban ngày quá mức.
 - (Thảo luận thêm về OSA ở trên:).<br>[Ngưng thở tắc nghẽn khi ngủ (OSA)](sleep.md#phan-2)
 
-### quang sai sinh lý lớn hơn so với OSA không biến chứng:
+### Rối loạn sinh lý rõ hơn so với ngưng thở tắc nghẽn khi ngủ (OSA) không biến chứng
+
+**Đối chiếu tiếng Anh** · greater physiological aberration than in uncomplicated OSA:
 
 - Giảm thông khí:
   - Buổi sáng đau đầu.
@@ -552,9 +554,9 @@ AEOHS có thể được gây ra bởi một loạt các bệnh lý làm suy gi�
 ### Đại cương
 
 - Điều trị bất kỳ nguyên nhân gây mưa nào có thể xác định được.
-- Thuốc an thần nên được giữ.
+- Thuốc an thần nên tạm ngừng.<br>**Đối chiếu tiếng Anh** · Sedating medications should be held.
 - Dự phòng DVT được dùng liều lượng thích hợp (cần liều cao hơn trong béo phì).
-- Cân nhắc giữ hoặc tránh các thuốc tăng co bóp âm tính (ví dụ, thuốc chẹn beta) ở bệnh nhân suy thất phải mất bù.
+- Cân nhắc tạm ngừng hoặc tránh các thuốc làm giảm sức co bóp cơ tim (ví dụ, thuốc chẹn beta) ở bệnh nhân suy thất phải mất bù.<br>**Đối chiếu tiếng Anh** · Consider holding or avoiding negative inotropes (e.g., beta-blockers) in patients with decompensated right ventricular failure.
 - Tư thế bệnh nhân: Nếu có thể, sử dụng Trendelenburg ngược có thể giúp giảm tải bụng từ cơ hoành (nghĩa là nghiêng toàn bộ giường để đầu được nâng lên). (22050666) Tư thế lý tưởng có thể là đặt giường ở vị trí 'ghế' – nhưng điều này thường không khả thi.<br>[PMID 22050666](https://pubmed.ncbi.nlm.nih.gov/22050666/)
 
 ### BiPAP

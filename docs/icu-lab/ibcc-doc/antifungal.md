@@ -26,6 +26,15 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Ivermectin](#phan-12)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 3</summary>
+
+- [Điều trị kháng virus trong bệnh cúm](influenza.md#phan-4-muc-53)
+- [Thuốc ức chế neuraminidase (oseltamivir và peramivir)](influenza.md#phan-5)
+- [Baloxavir](influenza.md#phan-6)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Bảng độ nhạy của nấm với thuốc kháng nấm
@@ -124,10 +133,10 @@ Johnson MD, Moore WJ 2025 Nhiễm trùng (40113496)
 
 - Theo dõi các xét nghiệm chức năng gan có thể được khuyến khích trong khi điều trị mãn tính (ví dụ, ban đầu, sau hai tuần, và sau đó hàng tháng).
 - Nếu kéo dài ở đường cơ sở, hãy xem xét theo khoảng QTc.
-- Sử dụng theo dõi thuốc điều trị khi điều trị nhiễm nấm xâm lấn, đặc biệt là ở ICU. (36823543) Kiểm tra mức độ máng sau \~ 4-5 ngày điều trị và lặp lại vào tuần sau (hoặc thường xuyên hơn, PRN). (22761409, ESCMID18)<br>[PMID 36823543](https://pubmed.ncbi.nlm.nih.gov/36823543/) · [PMID 22761409](https://pubmed.ncbi.nlm.nih.gov/22761409/) · [PMID 29544767](https://pubmed.ncbi.nlm.nih.gov/29544767/)
+- Sử dụng theo dõi thuốc điều trị khi điều trị nhiễm nấm xâm lấn, đặc biệt là ở ICU. (36823543) Kiểm tra nồng độ đáy sau \~ 4-5 ngày điều trị và lặp lại vào tuần sau (hoặc thường xuyên hơn, PRN). (22761409, ESCMID18)<br>**Đối chiếu tiếng Anh** · Use therapeutic drug monitoring when treating invasive fungal infections, especially in the ICU. ( 36823543 ) Check trough levels after \~4-5 days of therapy and repeat the following week (or more frequently, PRN). ( 22761409 , ESCMID18 )<br>[PMID 36823543](https://pubmed.ncbi.nlm.nih.gov/36823543/) · [PMID 22761409](https://pubmed.ncbi.nlm.nih.gov/22761409/) · [PMID 29544767](https://pubmed.ncbi.nlm.nih.gov/29544767/)
   - Mức đáy mục tiêu là \~ 2-6 mg/L đối với bệnh nhân bị bệnh đa ổ hoặc bệnh aspergillosis lan tỏa. (ESCMID 18)<br>**Đối chiếu tiếng Anh** · Target trough level is \~2-6 mg/L for patients with multifocal disease or disseminated aspergillosis. ( ESCMID18 )<br>[PMID 29544767](https://pubmed.ncbi.nlm.nih.gov/29544767/)
-  - Mức máng dưới &lt; 1-2 mg/L có liên quan đến thất bại điều trị, vì vậy hãy xem xét việc tăng liều.<br>**Đối chiếu tiếng Anh** · Trough levels below &lt;1-2 mg/L are associated with treatment failure, so consider dose escalation.
-  - Nồng độ máng trên \~ 5,5-6 mg/dL có liên quan đến tăng nguy cơ mê sảng và độc tính gan.<br>**Đối chiếu tiếng Anh** · Trough levels over \~5.5-6 mg/dL are associated with an increased risk of delirium and hepatotoxicity.
+  - Nồng độ đáy dưới &lt; 1-2 mg/L có liên quan đến thất bại điều trị, vì vậy hãy xem xét việc tăng liều.<br>**Đối chiếu tiếng Anh** · Trough levels below &lt;1-2 mg/L are associated with treatment failure, so consider dose escalation.
+  - Nồng độ đáy trên \~ 5,5-6 mg/dL có liên quan đến tăng nguy cơ mê sảng và độc tính gan.<br>**⚠ Cần đối chiếu nguồn. Câu gốc ghi nồng độ voriconazole theo mg/dL trong khi các ngưỡng ở hai câu trước dùng mg/L. Không dùng ngưỡng này để chỉnh liều khi chưa xác minh đơn vị.**<br>**Đối chiếu tiếng Anh** · Trough levels over \~5.5-6 mg/dL are associated with an increased risk of delirium and hepatotoxicity.
   - EUCAST định nghĩa &gt; 1 mg/L là điểm dừng cho độ nhạy voriconazole trong số Aspergillus fumigatus. (36836260)<br>**Đối chiếu tiếng Anh** · EUCAST defines &gt;1 mg/L as the breakpoint for voriconazole sensitivity among Aspergillus fumigatus. ( 36836260 )<br>[PMID 36836260](https://pubmed.ncbi.nlm.nih.gov/36836260/)
 
 ### Dược lý
@@ -308,9 +317,9 @@ Johnson MD, Moore WJ 2025 Nhiễm trùng (40113496)
 - Theo dõi các xét nghiệm chức năng gan có thể được khuyến khích trong điều trị mãn tính (ví dụ, đường cơ sở, sau một tháng, sau đó cứ sau 1-2 tháng).
 - Nếu kéo dài ở đường cơ sở, hãy xem xét theo khoảng QTc.
 - Theo dõi liều điều trị có thể được xem xét vì \~ 20% bệnh nhân có thể có nồng độ thuốc điều trị phụ ngay cả khi sử dụng công thức viên nén. (32478597) Với chu kỳ bán rã dài, một trạng thái ổn định đạt được sau khoảng một tuần.<br>[PMID 32478597](https://pubmed.ncbi.nlm.nih.gov/32478597/)
-  - Máng đích &gt; 1 mg/L để điều trị aspergillosis xâm lấn. (36836246) Nồng độ cao hơn có thể cần thiết để điều trị Mucorales, Fusarium và Scedosporium spp. (36836260)<br>**Đối chiếu tiếng Anh** · Target trough &gt;1 mg/L to treat invasive aspergillosis. ( 36836246 ) Higher levels may be needed to treat Mucorales, Fusarium, and Scedosporium spp. ( 36836260 )<br>[PMID 36836246](https://pubmed.ncbi.nlm.nih.gov/36836246/) · [PMID 36836260](https://pubmed.ncbi.nlm.nih.gov/36836260/)
-  - Máng đích &gt; 1,2 ug/mL đối với bệnh nấm blastomycosis. (39701898)<br>**Đối chiếu tiếng Anh** · Target trough &gt;1.2 ug/mL for blastomycosis. ( 39701898 )<br>[PMID 39701898](https://pubmed.ncbi.nlm.nih.gov/39701898/)
-  - Máng đích &gt; 0,7 mg/L để dự phòng kháng nấm.<br>**Đối chiếu tiếng Anh** · Target trough &gt;0.7 mg/L for antifungal prophylaxis.
+  - Nồng độ đáy đích &gt; 1 mg/L để điều trị aspergillosis xâm lấn. (36836246) Nồng độ cao hơn có thể cần thiết để điều trị Mucorales, Fusarium và Scedosporium spp. (36836260)<br>**Đối chiếu tiếng Anh** · Target trough &gt;1 mg/L to treat invasive aspergillosis. ( 36836246 ) Higher levels may be needed to treat Mucorales, Fusarium, and Scedosporium spp. ( 36836260 )<br>[PMID 36836246](https://pubmed.ncbi.nlm.nih.gov/36836246/) · [PMID 36836260](https://pubmed.ncbi.nlm.nih.gov/36836260/)
+  - Nồng độ đáy đích &gt; 1,2 ug/mL đối với bệnh nấm blastomycosis. (39701898)<br>**Đối chiếu tiếng Anh** · Target trough &gt;1.2 ug/mL for blastomycosis. ( 39701898 )<br>[PMID 39701898](https://pubmed.ncbi.nlm.nih.gov/39701898/)
+  - Nồng độ đáy đích &gt; 0,7 mg/L để dự phòng kháng nấm.<br>**Đối chiếu tiếng Anh** · Target trough &gt;0.7 mg/L for antifungal prophylaxis.
   - Nồng độ posaconazole cao hơn dường như không tương quan với bất kỳ nguy cơ tác dụng phụ cao hơn nào. (32478597)<br>[PMID 32478597](https://pubmed.ncbi.nlm.nih.gov/32478597/)
   - Điểm dừng posaconazole của EUCAST đối với A. fumigatus là &gt; 0,25 mg/L. (36836260) Đáng chú ý, hầu hết các loại thuốc đều ở trong các mô, do đó nồng độ trong huyết thanh có thể không cao lắm.<br>**Đối chiếu tiếng Anh** · The EUCAST posaconazole breakpoint for A. fumigatus is &gt;0.25 mg/L. ( 36836260 ) Notably, most of the drug is in the tissues, so the serum level may not be very high.<br>[PMID 36836260](https://pubmed.ncbi.nlm.nih.gov/36836260/)
 
@@ -491,7 +500,7 @@ Johnson MD, Moore WJ 2025 Nhiễm trùng (40113496)
 ### Giám sát itraconazole
 
 - \[1\] Theo dõi thuốc điều trị:
-  - Nồng độ thuốc nên được đo sau hai tuần điều trị. Mức máng mục tiêu là 2-5 mcg/mL. (36675937; 36836350)<br>**Đối chiếu tiếng Anh** · Drug levels should be measured after two weeks of therapy. The target trough level is 2-5 mcg/mL . ( 36675937 ; 36836350 )<br>[PMID 36675937](https://pubmed.ncbi.nlm.nih.gov/36675937/) · [PMID 36836350](https://pubmed.ncbi.nlm.nih.gov/36836350/)
+  - Nồng độ thuốc nên được đo sau hai tuần điều trị. Nồng độ đáy mục tiêu là 2-5 mcg/mL. (36675937; 36836350)<br>**Đối chiếu tiếng Anh** · Drug levels should be measured after two weeks of therapy. The target trough level is 2-5 mcg/mL . ( 36675937 ; 36836350 )<br>[PMID 36675937](https://pubmed.ncbi.nlm.nih.gov/36675937/) · [PMID 36836350](https://pubmed.ncbi.nlm.nih.gov/36836350/)
   - Hầu hết các xét nghiệm kiểm tra điều này bằng cách sử dụng HPLC (sắc ký lỏng hiệu suất cao), báo cáo cả nồng độ itraconazole và hydroxy-itraconazole. Vì hydroxy-itraconazole có hoạt tính chống nấm tương tự như thuốc mẹ, tổng số của hai hợp chất này nên được coi là tổng nồng độ của thuốc hoạt tính.
   - Aspergillus được coi là nhạy cảm với itraconazole nếu MIC là 1 mg/L. (36836260)<br>**Đối chiếu tiếng Anh** · Aspergillus is considered sensitive to itraconazole if the MIC is 1 mg/L. ( 36836260 )<br>[PMID 36836260](https://pubmed.ncbi.nlm.nih.gov/36836260/)
 - \[2\] Theo dõi các xét nghiệm chức năng gan có thể được khuyến khích trong điều trị mãn tính (ví dụ, đường cơ sở, sau một tháng, sau đó cứ sau 1-2 tháng).
@@ -906,7 +915,7 @@ Johnson MD, Moore WJ 2025 Nhiễm trùng (40113496)
 - Phòng ngừa độc tính trên thận:
   - a\] Hồi sức đủ thể tích và tăng cường lượng nước tiểu. Ví dụ, bắt đầu truyền LR ở 100 cc/giờ và nhằm mục đích cân bằng dịch thuần.<br>**Đối chiếu tiếng Anh** · \[a\] Adequate volume resuscitation &amp; promotion of urine output. For example, initiate an LR infusion at 100 cc/hr and aim for a net even fluid balance.
   - \[b\] Tránh nước tiểu có tính axit cũng có thể làm giảm sự hình thành tinh thể. Tuy nhiên, sự kết tinh của acyclovir ít phụ thuộc vào pH hơn so với các loại thuốc khác (ví dụ, trimethoprim), vì vậy điều này có thể có giá trị hạn chế.
-  - c\] Truyền acyclovir chậm trong vòng 2 giờ. Đặc biệt là sau liều ban đầu, liều tiếp theo có thể được dùng chậm hơn. Để tối ưu hóa hiệu quả dược lực học của acyclovir, chúng tôi đề xuất nhắm mục tiêu một mức máng thích hợp (mực &gt; 50% nồng độ ức chế tối thiểu, MIC). (38364888) Điều này ngụ ý rằng truyền acyclovir chậm hơn có thể cải thiện đạt được mục tiêu PK/PD đồng thời làm giảm độc tính trên thận.<br>**Đối chiếu tiếng Anh** · \[c\] Infuse acyclovir slowly over 2 hours . Especially after the initial dose, subsequent doses may be administered more slowly. To optimize the pharmacodynamic efficacy of acyclovir, it has been suggested that we target an adequate trough level (trough &gt;50% of the minimum inhibitory concentration, MIC). ( 38364888 ) This implies that slower infusion of acyclovir could improve PK/PD target attainment while simultaneously reducing nephrotoxicity.<br>[PMID 38364888](https://pubmed.ncbi.nlm.nih.gov/38364888/)
+  - \[c\] Truyền acyclovir chậm trong vòng 2 giờ. Đặc biệt là sau liều ban đầu, liều tiếp theo có thể được dùng chậm hơn. Để tối ưu hóa hiệu quả dược lực học của acyclovir, chúng tôi đề xuất nhắm mục tiêu một nồng độ đáy thích hợp (nồng độ đáy &gt;50% nồng độ ức chế tối thiểu, MIC). (38364888) Điều này ngụ ý rằng truyền acyclovir chậm hơn có thể cải thiện đạt được mục tiêu PK/PD đồng thời làm giảm độc tính trên thận.<br>**Đối chiếu tiếng Anh** · \[c\] Infuse acyclovir slowly over 2 hours . Especially after the initial dose, subsequent doses may be administered more slowly. To optimize the pharmacodynamic efficacy of acyclovir, it has been suggested that we target an adequate trough level (trough &gt;50% of the minimum inhibitory concentration, MIC). ( 38364888 ) This implies that slower infusion of acyclovir could improve PK/PD target attainment while simultaneously reducing nephrotoxicity.<br>[PMID 38364888](https://pubmed.ncbi.nlm.nih.gov/38364888/)
   - \[d\] Giảm liều trong rối loạn chức năng thận (như trên).
   - e\] Tránh các độc tố thận đồng thời.<br>**Đối chiếu tiếng Anh** · \[e\] Avoid concurrent nephrotoxins.
   - f\] Hạn chế thời gian điều trị nếu có thể.
@@ -999,7 +1008,7 @@ Johnson MD, Moore WJ 2025 Nhiễm trùng (40113496)
 - Công thức máu toàn bộ với sự khác biệt (theo dõi số lượng bạch cầu trung tính tuyệt đối).
 - Xét nghiệm chức năng gan (ganciclovir có thể gây tổn thương gan).
 - Nồng độ ganciclovir huyết thanh:
-  - Có thể đo nồng độ máng và đỉnh (đặc biệt hữu ích trong rối loạn chức năng thận, bệnh nguy kịch hoặc dược động học không thể đoán trước).
+  - Có thể đo nồng độ đáy và đỉnh (đặc biệt hữu ích trong rối loạn chức năng thận, bệnh nguy kịch hoặc dược động học không thể đoán trước).<br>**Đối chiếu tiếng Anh** · Trough and peak levels can be measured (especially useful in renal dysfunction, critical illness, or unpredictable pharmacokinetics).
   - Mức mục tiêu điển hình: 1-3 mg/L (dự phòng) hoặc 2-4 mg/L (điều trị).<br>**Đối chiếu tiếng Anh** · Typical target levels: 1-3 mg/L (prophylaxis) or 2-4 mg/L (treatment).
 - CMV DNA PCR tải lượng virus có thể được sử dụng để đánh giá đáp ứng với điều trị.
 

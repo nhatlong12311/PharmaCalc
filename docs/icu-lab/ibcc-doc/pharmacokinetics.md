@@ -359,7 +359,7 @@ Xem xét chuyển đổi PO&gt; IV
 - Có thể liên kết các thuốc cơ bản, ví dụ:
   - Lidocaine.
   - Opioid tổng hợp.
-  - Ngộ độc thuốc chống trầm cảm ba vòng.
+  - Thuốc chống trầm cảm ba vòng.<br>**Đối chiếu tiếng Anh** · Tricyclic antidepressants.
 - Các yếu tố ảnh hưởng đến mức độ glycoprotein alpha-1-acid:
   - Giảm trong:
     - Thai kỳ.
@@ -472,7 +472,7 @@ Xem xét chuyển đổi PO&gt; IV
 
 ### Cơ chất của CYP2C9
 
-- Thuốc chống động kinh và nồng độ thuốc tự do:
+- Thuốc chống động kinh:<br>**Đối chiếu tiếng Anh** · Antiseizure medications :
   - Ketamine (nhỏ, không đáng kể về mặt lâm sàng).
   - Phenobarbital (chính).
   - Phenytoin (chính; \~ 90%).
@@ -641,7 +641,7 @@ Xem xét chuyển đổi PO&gt; IV
 - Tim mạch:
   - Amiodarone.
   - Atorvastatin, simvastatin (nguy cơ tiêu cơ vân khi kết hợp với thuốc ức chế CYP3A4). (Muller 2016) Statin ít bị ảnh hưởng bao gồm pravastatin và rosuvastatin.
-  - Ngộ độc thuốc chẹn kênh calci:
+  - Thuốc chẹn kênh calci:<br>**Đối chiếu tiếng Anh** · Calcium channel blockers :
     - Amlodipin.
     - Nifedipine.
     - Felodipine.
@@ -1003,7 +1003,7 @@ Warfarin hoặc DOAC (thuốc chống đông đường uống tác dụng trực
 - Aspirin :
   - Aspirin liều thấp thường an toàn (ví dụ 81 mg/ngày). Nó thường được sử dụng trong phòng ngừa tiền sản giật. (30704579)<br>**Đối chiếu tiếng Anh** · Low-dose aspirin is generally safe (e.g., 81 mg/day). It is commonly used in the prevention of preeclampsia. ( 30704579 )<br>[PMID 30704579](https://pubmed.ncbi.nlm.nih.gov/30704579/)
   - Nên tránh dùng aspirin liều cao do nguy cơ đóng ống động mạch sớm. (30704579)<br>**Đối chiếu tiếng Anh** · High-dose aspirin should be avoided due to the risk of premature closure of the ductus arteriosus. ( 30704579 )<br>[PMID 30704579](https://pubmed.ncbi.nlm.nih.gov/30704579/)
-- Clopidogrel là chất ức chế P2Y12 được ưa thích trong thai kỳ (Loại B). Tuy nhiên, bạn nên dùng trong thời gian ngắn nhất có thể. Clopidogrel nên được giữ trong một tuần trước khi gây tê ngoài màng cứng. (30704579)<br>[PMID 30704579](https://pubmed.ncbi.nlm.nih.gov/30704579/)
+- Clopidogrel là chất ức chế P2Y12 được ưa thích trong thai kỳ (Loại B). Tuy nhiên, bạn nên dùng trong thời gian ngắn nhất có thể. Clopidogrel nên tạm ngừng trong một tuần trước khi gây tê ngoài màng cứng. (30704579)<br>**Đối chiếu tiếng Anh** · Clopidogrel is the preferred P2Y12 inhibitor in pregnancy (Class B). However, it should be used for the shortest duration possible. Clopidogrel should be held for a week before epidural anesthesia. ( 30704579 )<br>[PMID 30704579](https://pubmed.ncbi.nlm.nih.gov/30704579/)
 
 <a name="phan-8-muc-64"></a>
 

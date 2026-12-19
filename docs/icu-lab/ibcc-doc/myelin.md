@@ -75,7 +75,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Viêm tủy ngang thường cấp tính, thường có suy giảm vận động nặng và rối loạn chức năng cơ vòng. Điều này có thể giống với viêm tủy mềm cấp tính do nhiễm trùng ruột. (31162318)<br>[PMID 31162318](https://pubmed.ncbi.nlm.nih.gov/31162318/)
   - Tiên lượng thuận lợi, với hầu hết bệnh nhân hồi phục tốt mặc dù bị các cơn nặng.
 - Hội chứng FLAMES
-  - Định nghĩa: Tổn thương tăng cường FLAIR trong viêm não E liên quan M OG có co giật S.
+  - FLAMES được định nghĩa là các tổn thương tăng tín hiệu trên FLAIR trong viêm não liên quan đến MOG có co giật.<br>**Đối chiếu tiếng Anh** · Definition: FLAIR-hyperintense lesions in M OG-associated E ncephalitis with S eizures.
   - Triệu chứng: Giảm ý thức, co giật và thiếu sót khu trú.
   - X quang, bệnh nhân có viêm não vỏ não một bên với tổn thương FLAIR-tăng cường. Có thể có viêm màng não. (33522737, 38830071)<br>[PMID 33522737](https://pubmed.ncbi.nlm.nih.gov/33522737/) · [PMID 38830071](https://pubmed.ncbi.nlm.nih.gov/38830071/)
 - Một số bệnh nhân có thể có kháng thể kháng MOG, gợi ý sự chồng chéo tiềm năng. (38830071)<br>[Viêm lympho mạn tính với ngấm thuốc quanh mạch ở cầu não đáp ứng với steroid (CLIPPERS)](myelin.md#phan-13) · [PMID 38830071](https://pubmed.ncbi.nlm.nih.gov/38830071/)
@@ -380,7 +380,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### điều trị viêm tủy ngang vô căn
 
 - Liệu pháp steroid liều cao có thể được chứng minh ở hầu hết bệnh nhân. (26595866)<br>[PMID 26595866](https://pubmed.ncbi.nlm.nih.gov/26595866/)
-- Điều trị không nên được giữ lại trong khi chờ kết quả xét nghiệm kháng thể (có thể cần thiết để phân biệt các loại viêm tủy tự miễn khác nhau). (33522737)<br>[PMID 33522737](https://pubmed.ncbi.nlm.nih.gov/33522737/)
+- Điều trị không nên tạm ngừng trong khi chờ kết quả xét nghiệm kháng thể (có thể cần thiết để phân biệt các loại viêm tủy tự miễn khác nhau). (33522737)<br>**Đối chiếu tiếng Anh** · Treatment shouldn’t be withheld while awaiting antibody test results (which may be required to distinguish different types of autoimmune myelitis). ( 33522737 )<br>[PMID 33522737](https://pubmed.ncbi.nlm.nih.gov/33522737/)
 - Thông tin thêm về xử trí các rối loạn khử myelin viêm dưới đây.<br>[Điều trị](myelin.md#phan-8)
 
 <a name="phan-8"></a>

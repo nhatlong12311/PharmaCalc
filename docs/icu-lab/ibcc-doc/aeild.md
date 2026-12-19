@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Tìm nguyên nhân hạ đường huyết](#phan-1)
+- [Thăm dò tìm nguyên nhân](#phan-1)
 - [Điều trị](#phan-2)
 - [Định nghĩa và tổng quan](#phan-3)
 - [Ghép phổi](#phan-4)
@@ -21,7 +21,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Tìm nguyên nhân hạ đường huyết
+## Thăm dò tìm nguyên nhân
 
 [investigation](https://emcrit.org/ibcc/aeild/#investigation) · [↑ Đầu chương](#dau-chuong)
 

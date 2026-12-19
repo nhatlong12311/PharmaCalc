@@ -37,6 +37,16 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các chữ viết tắt trong chương này](#phan-23)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 4</summary>
+
+- [Hội chứng chồng lấp giãn phế quản và COPD (BCOS)](bronchiectasis.md#phan-13)
+- [Dupilumab ức chế rộng rãi đáp ứng miễn dịch loại 2 thông qua IL4/IL13.](asthma-2.md#phan-23-muc-56)
+- [Hướng dẫn đưa vào danh sách chờ ghép phổi theo từng bệnh lý](lt.md#phan-3)
+- [Tràn khí màng phổi tự phát thứ phát](pneumothorax.md#phan-10)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Các định nghĩa
@@ -551,7 +561,7 @@ Hai khía cạnh chính của đánh giá là gánh nặng triệu chứng hiệ
 
 - Chăm sóc hỗ trợ cơ bản:
   - Giảm tiếp xúc với yếu tố nguy cơ:
-    - Cai thuốc lá ở người mắc bệnh hô hấp.
+    - Cai thuốc lá.<br>**Đối chiếu tiếng Anh** · Smoking cessation.
     - Tránh ô nhiễm không khí (ví dụ, chất kích thích nghề nghiệp hoặc bếp đốt sinh khối).<br>**Đối chiếu tiếng Anh** · Avoid air pollution (e.g., occupational irritants or biomass-burning stoves).
   - Tiêm chủng (ví dụ: cúm, Pneumococcus, COVID, RSV, TDAP).
   - Hỗ trợ dinh dưỡng cho người bệnh suy dinh dưỡng.
@@ -1021,7 +1031,9 @@ Dưới đây là một cách tiếp cận ban đầu chung đối với liệu 
 
 ### Xử trí
 
-### Cai thuốc lá ở người mắc bệnh hô hấp
+### Cai thuốc lá
+
+**Đối chiếu tiếng Anh** · smoking cessation
 
 - Điều này hoàn toàn quan trọng.
 - Xem chương về cai thuốc lá:<br>[Thuốc hỗ trợ cai thuốc lá và hội chứng cai nicotin](smoking-cessation.md) · [emcrit.org](https://emcrit.org/ibcc/smoking-cessation/#top)

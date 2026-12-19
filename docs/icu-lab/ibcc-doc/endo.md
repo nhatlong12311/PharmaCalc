@@ -388,7 +388,7 @@ Những cải tiến trong chẩn đoán X quang ngày càng hữu ích trong c�
 
 ### Chẩn đoán hình ảnh
 
-- Nhồi máu cơ tim do thiếu máu cục bộ có xu hướng nhỏ, nhiều, ở các độ tuổi khác nhau, phân bố giữa các vùng mạch máu khác nhau và thường tập trung dọc theo vùng lưu vực ngoại vi hoặc viền trắng xám. (31964490)<br>[PMID 31964490](https://pubmed.ncbi.nlm.nih.gov/31964490/)
+- Các ổ nhồi máu não do thiếu máu cục bộ thường nhỏ, nhiều ổ, hình thành ở các thời điểm khác nhau, phân bố ở nhiều vùng cấp máu và thường tập trung dọc vùng ranh giới cấp máu ngoại vi hoặc ranh giới chất xám – chất trắng. (31964490)<br>**Đối chiếu tiếng Anh** · Ischemic infarcts tend to be small, multiple, of variable ages, distributed among various vascular territories, and often concentrated along the peripheral watershed territory or the grey-white border. ( 31964490 )<br>[PMID 31964490](https://pubmed.ncbi.nlm.nih.gov/31964490/)
 - Nhồi máu não thường gây ra biến đổi xuất huyết (đáng chú ý trên CT) hoặc chảy máu vi mô nhỏ hơn ở vùng vỏ não (đáng chú ý trên MRI trình tự SWE/GRE). (33741796)<br>[PMID 33741796](https://pubmed.ncbi.nlm.nih.gov/33741796/)
 
 ### Xử trí
@@ -409,7 +409,7 @@ Những cải tiến trong chẩn đoán X quang ngày càng hữu ích trong c�
 - Phình động mạch mycotic do vi khuẩn thường nằm trong các nhánh xa của MCA (động mạch não giữa). Ngoài ra, phình mạch nấm có xu hướng liên quan đến vòng Willis.
 - Biểu hiện lâm sàng:
   - Thường là kết quả của chảy máu phình mạch (bao gồm xuất huyết dưới nhện và/hoặc xuất huyết trong não). Điều này thường là cấp tính, công khai và thảm khốc. Vỡ phình động mạch mycotic mang tỷ lệ tử vong 80%. (Louis 2021)
-  - Nhồi máu cơ tim cũng có thể xảy ra.
+  - Cũng có thể xảy ra nhồi máu não.<br>**Đối chiếu tiếng Anh** · Infarction can also occur.
 - Điều trị phình động mạch chưa vỡ:
   - Tiền sử tự nhiên rất khác nhau (ví dụ, 30% phình mạch có thể biến mất, trong khi 20% có thể to lên). (Wijdicks 2023)
   - Liệu pháp bảo tồn so với xử trí can thiệp trước có thể có kết quả tương tự. (33868550)<br>[PMID 33868550](https://pubmed.ncbi.nlm.nih.gov/33868550/)

@@ -22,6 +22,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Bệnh não do nhiễm khuẩn huyết](#phan-8)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 2</summary>
+
+- [Tỷ số bạch cầu trung tính trên lympho bào (NLR)](ams.md#phan-4)
+- [Procalcitonin và protein phản ứng C (CRP)](ams.md#phan-3)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Các định nghĩa sốc nhiễm khuẩn
@@ -346,7 +354,7 @@ Khi nhiễm khuẩn huyết và sốc nhiễm khuẩn ngày càng được chú 
 
 - Đối với hầu hết các bệnh nhân không mất nhiều dịch, lượng dịch vừa phải là hợp lý (\~ 30 cc/kg hoặc \~ 2 lít).<br>**Đối chiếu tiếng Anh** · For most patients without major fluid losses, a moderate fluid volume is reasonable (\~30 cc/kg or \~2 liters).
 - Bệnh nhân hiếm gặp có thể có tiền sử mất thể tích đáng kể (ví dụ: buồn nôn, nôn, tiêu chảy, lượng PO kém). Những bệnh nhân này có thể được hưởng lợi từ hồi sức dịch thể tích lớn hơn.
-- Một số bệnh nhân có thể có thể trạng thể tích bình thường hoặc tăng thể tích (ví dụ, do suy tim hoặc suy thận khi lọc máu). Nên giữ lại dịch ở những bệnh nhân như vậy.
+- Một số bệnh nhân có thể có thể tích tuần hoàn bình thường hoặc tăng (ví dụ do suy tim hoặc suy thận đang lọc máu). Không nên truyền dịch cho các bệnh nhân này.<br>**Đối chiếu tiếng Anh** · Some patients may present with euvolemia or hypervolemia (e.g., due to heart failure or renal failure on dialysis). Fluid should be withheld in such patients.
 - Đối với bệnh nhân viêm phổi và hạ huyết áp nhẹ, vấn đề sinh lý chính của họ thường là thiếu oxy máu và tăng công thở. Những bệnh nhân này được hưởng lợi từ chiến lược bảo tồn dịch bao gồm liệu pháp vận mạch sớm.
 
 ### Lựa chọn dịch truyền

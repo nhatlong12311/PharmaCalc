@@ -353,7 +353,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - D20W (20% dextrose) với tốc độ \~ 25 ml/giờ.<br>**Đối chiếu tiếng Anh** · D20W (20% dextrose) at a rate of \~25 ml/hour.
   - Đối với bệnh nhân tăng natri máu do nhiễm độc axit valproic, nước được cung cấp với dextrose đường tĩnh mạch sẽ có lợi.
   - Đối với bệnh nhân phù não, lượng nước lớn là không mong muốn. Trong tình huống đó, D50W có thể thích hợp hơn (ví dụ: một ống 50 ml D50W cứ sau sáu giờ).
-- Việc giữ lại protein trong giai đoạn cấp tính của việc uống axit valproic có thể là hợp lý (ít nhất là cho đến khi nồng độ amoniac được kiểm soát).
+- Có thể cân nhắc tạm ngừng cung cấp protein trong giai đoạn cấp sau khi uống acid valproic (ít nhất cho đến khi kiểm soát được nồng độ amoniac).<br>**Đối chiếu tiếng Anh** · Withholding protein administration in the acute phase of a valproic acid ingestion may be sensible (at least until the ammonia levels are controlled).
 
 ### Thẩm tách máu
 

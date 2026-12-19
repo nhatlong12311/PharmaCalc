@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Chẩn đoán sốc](#phan-1)
+- [Chẩn đoán](#phan-1)
 - [Triệu chứng](#phan-2)
 - [Nguyên nhân](#phan-3)
 - [Đánh giá nguyên nhân](#phan-4)
@@ -25,7 +25,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/hypomagnesemia/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

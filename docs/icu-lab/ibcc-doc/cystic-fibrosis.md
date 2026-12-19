@@ -20,6 +20,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Phức hợp Burkholderia cepacia](#phan-6)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 2</summary>
+
+- [Đánh giá khi nghi ngờ xơ nang](bronchiectasis.md#phan-8-muc-28)
+- [Nhiễm Mycobacterium ngoài lao ở người bệnh xơ nang](ntm.md#phan-5)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Đánh giá đợt cấp bệnh xơ nang (CF)
@@ -303,9 +311,9 @@ Chỉ định tiềm năng cho steroid:
   - Đối với ho ra máu nặng như một trường hợp riêng biệt, vẫn còn tranh cãi liệu phương pháp điều trị giãn phế quản bổ sung có giúp ích hay không.
 - Tiếp tục điều trị thông khí?
   - Trong ho ra máu nhẹ, có thể tiếp tục làm sạch đường thở và điều trị bằng đường hô hấp. (de Moraes 2024)
-  - Trong ho ra máu nặng, giữ thông đường thở.
+  - Khi ho ra máu nặng, tạm ngừng các biện pháp làm sạch đờm dịch đường thở.<br>**Đối chiếu tiếng Anh** · In severe hemoptysis, hold airway clearance.
 - Tối ưu hóa các thông số đông máu.
-  - Giữ thuốc chống đông máu và kiểm tra chức năng đông máu.
+  - Tạm ngừng thuốc chống đông và kiểm tra chức năng đông máu.<br>**Đối chiếu tiếng Anh** · Hold anticoagulants and check coagulation functions.
   - Xem xét vitamin K đường tĩnh mạch trong CF, vì bệnh nhân có thể bị rối loạn chức năng tuyến tụy với sự kém hấp thu vitamin tan trong chất béo.
 - Xem xét axit tranexamic hít.<br>[Ho ra máu và nguy cơ tắc đường thở](hemoptysis.md) · [emcrit.org](https://emcrit.org/ibcc/hemoptysis/#nebulized_tranexamic_acid_%28TXA%29)
   - Bệnh nhân giãn phế quản thường chảy máu từ đường thở lớn, có thể là mục tiêu dễ chịu hơn với axit tranexamic hít vào.
@@ -332,7 +340,7 @@ Chỉ định tiềm năng cho steroid:
   - Quản lý tràn khí màng phổi có triệu chứng lớn hơn hoặc nhiều hơn bằng dẫn lưu ống ngực.
 - Làm sạch đường thở và dùng thuốc
   - Thuốc xịt nên được tiếp tục.
-  - Giữ các liệu pháp thông khí tích cực hơn (ví dụ, những liệu pháp liên quan đến áp lực dương hoặc thông khí gõ).
+  - Tạm ngừng các biện pháp làm sạch đờm dịch đường thở mạnh hơn (ví dụ các biện pháp sử dụng áp lực dương hoặc thông khí gõ).<br>**Đối chiếu tiếng Anh** · Hold more aggressive airway clearance therapies (e.g., those involving positive pressure or percussive ventilation).
 - Gây dính màng phổi
   - Phù màng phổi có thể ngăn ngừa tái phát tràn khí màng phổi. Điều này có thể làm tăng độ phức tạp của phẫu thuật ghép phổi tiếp theo, mặc dù các nghiên cứu gần đây đã chỉ ra rằng làm xơ màng phổi không làm tăng đáng kể các biến chứng. (Murray 2022)
   - Phẫu thuật mở màng phổi thường được khuyến cáo sau một lần tái phát tràn khí màng phổi. Tuy nhiên, tỷ lệ tái phát cao, vì vậy nhiều trung tâm xem xét gây dính màng phổi sau tràn khí màng phổi lần đầu. (Fishman 2023)
@@ -345,7 +353,7 @@ Chỉ định tiềm năng cho steroid:
 
 [cirrhosis in CF](https://emcrit.org/ibcc/cystic-fibrosis/#cirrhosis_in_CF) · [↑ Đầu chương](#dau-chuong)
 
-- Xơ nang có thể dẫn đến xơ gan vì sự khô ống mật gây ứ mật sau đó.
+- Bệnh xơ nang có thể dẫn đến xơ gan vì tình trạng cô đặc dịch trong đường mật gây ứ mật về sau.<br>**Đối chiếu tiếng Anh** · Cystic fibrosis may lead to cirrhosis because desiccation of the biliary ducts causes subsequent cholestasis.
 - Cần có một chỉ số cao về nghi ngờ khả năng mắc bệnh gan và chảy máu do giãn tĩnh mạch ở bệnh nhân xơ nang (bất kể tiếp xúc với rượu).
 - Xử trí xơ gan và các biến chứng của nó tương tự như xử trí xơ gan giữa các quần thể bệnh nhân khác.
 

@@ -53,6 +53,20 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Tiểu não](#phan-39)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 8</summary>
+
+- [\[#4B\] Tổng quan về liệt dây III](pupil.md#phan-13-muc-106)
+- [Bệnh não do độc chất hoặc rối loạn chuyển hóa](coma.md#phan-2-muc-40)
+- [Thoát vị móc hồi cạnh hải mã](coma.md#phan-8)
+- [Thoát vị trung tâm xuống dưới qua lều tiểu não](coma.md#phan-9)
+- [Thoát vị hướng lên qua lều tiểu não](coma.md#phan-10)
+- [Thoát vị hạnh nhân tiểu não](coma.md#phan-11)
+- [Thoát vị dưới liềm đại não](coma.md#phan-12)
+- [Di lệch thân não do khối choán chỗ ở tiểu não](coma.md#phan-13)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Tra cứu nhanh và khám thần kinh sơ bộ

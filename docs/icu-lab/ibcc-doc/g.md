@@ -174,7 +174,7 @@ Chương này cung cấp một cái nhìn tổng quan về các vấn đề thư
 - Thận thường là cơ quan đầu tiên bị tổn thương do giảm tưới máu. Tổn thương thận có mối tương quan chặt chẽ với tăng tỷ lệ tử vong. Do đó, các loại thuốc sau đây nên tránh bất cứ khi nào có thể.
 - Theo nguyên tắc chung, nên tránh dùng NSAID ở ICU vì cả độc tính trên thận lẫn nguy cơ xuất huyết tiêu hóa. Phần dưới trình bày chi tiết hơn về điều trị đau ở bệnh nhân nguy kịch. Điều trị này không bao gồm NSAID. (11979336)<br>**Đối chiếu tiếng Anh** · NSAIDs should be avoided as a rule in the ICU (due to both nephrotoxicity and risk of GI bleeding). Treatment of pain in critically ill patients is explored further below. 📖 This does not involve NSAIDs. ( 11979336 )<br>[Giảm đau và kiểm soát đau](g.md#phan-9) · [PMID 11979336](https://pubmed.ncbi.nlm.nih.gov/11979336/)
 - Thuốc ức chế men chuyển &amp; thuốc chẹn thụ thể angiotensin (ARB)
-  - ACEi/ARB thường không nên được bắt đầu để kiểm soát huyết áp, ngoại trừ trong một số tình huống được chọn (ví dụ suy thận mãn tính, SCAPE, hoặc nhồi máu cơ tim loại I). Đối với bệnh nhân ACEi/ARB chỉ dùng cho tăng huyết áp, cân nhắc giữ các thuốc này.<br>[Phù phổi cấp do cường giao cảm (SCAPE)](scape.md) · [Nhồi máu cơ tim týp 1](mi.md) · [emcrit.org](https://emcrit.org/ibcc/scape/#top) · [emcrit.org](https://emcrit.org/ibcc/mi/#ACE-inhibitor)
+  - ACEi/ARB thường không nên được bắt đầu để kiểm soát huyết áp, ngoại trừ trong một số tình huống được chọn (ví dụ suy thận mãn tính, SCAPE, hoặc nhồi máu cơ tim loại I). Đối với bệnh nhân ACEi/ARB chỉ dùng cho tăng huyết áp, cân nhắc tạm ngừng các thuốc này.<br>**Đối chiếu tiếng Anh** · ACEi/ARB generally shouldn’t be initiated for control of blood pressure, except in select situations (e.g. chronic anuric renal failure, SCAPE 📖 , or type-I myocardial infarction 📖 ). For patients on ACEi/ARB solely for hypertension, consider holding these.<br>[Phù phổi cấp do cường giao cảm (SCAPE)](scape.md) · [Nhồi máu cơ tim týp 1](mi.md) · [emcrit.org](https://emcrit.org/ibcc/scape/#top) · [emcrit.org](https://emcrit.org/ibcc/mi/#ACE-inhibitor)
   - ACEi/ARB thường nên được tiếp tục cho những bệnh nhân suy tim và giảm phân suất tống máu đã dùng các thuốc này mạn tính.
 - Vancomycin được sử dụng quá mức. Vancomycin không có vai trò đối với nhiễm khuẩn huyết ổ bụng hoặc nhiễm khuẩn tiết niệu do cộng đồng. Hầu hết bệnh nhân viêm mô tế bào không mủ có thể được điều trị đơn giản bằng cefazolin. Linezolid có thể thích hợp hơn vancomycin đối với viêm phổi do MRSA, đặc biệt là ở những bệnh nhân có chức năng thận yếu.
 
@@ -209,7 +209,7 @@ Chương này cung cấp một cái nhìn tổng quan về các vấn đề thư
 - (2) Giảm tiểu cầu (số lượng tiểu cầu &lt;\~ 30.000 hoặc &lt;\~ 50.000 và giảm) (22929300)<br>[PMID 22929300](https://pubmed.ncbi.nlm.nih.gov/22929300/)
 - (3) Thủ tục dự kiến:
   - Dự phòng huyết khối tĩnh mạch sâu không phải là vấn đề đáng kể đối với hầu hết các thủ thuật ICU, ngoại trừ chọc dò tủy sống.
-  - X quang can thiệp có thể thích giữ dự phòng huyết khối tĩnh mạch sâu; khi nghi ngờ điều này nên được làm rõ với họ trước.
+  - X quang can thiệp có thể thích tạm ngừng dự phòng huyết khối tĩnh mạch sâu; khi nghi ngờ điều này nên được làm rõ với họ trước.<br>**Đối chiếu tiếng Anh** · Interventional radiology may prefer to hold DVT prophylaxis; when in doubt this should be clarified with them in advance.
 - (Lưu ý: Bệnh nhân xơ gan và INR tăng thường không rối loạn đông máu và thường cần điều trị dự phòng huyết khối tĩnh mạch sâu.) (23506859)<br>[PMID 23506859](https://pubmed.ncbi.nlm.nih.gov/23506859/)
 
 ### Dự phòng huyết khối tĩnh mạch sâu (DVT) khi GFR &gt;30 ml/min
@@ -373,7 +373,7 @@ Chương này cung cấp một cái nhìn tổng quan về các vấn đề thư
 [Phòng tránh và hạn chế gián đoạn nuôi ăn](food.md#phan-2)
 
 - Các hướng dẫn dinh dưỡng gần đây khuyến cáo không nên kiểm tra thể tích dạ dày còn lại. (26773077, 19861528, 23321763)<br>[PMID 26773077](https://pubmed.ncbi.nlm.nih.gov/26773077/) · [PMID 19861528](https://pubmed.ncbi.nlm.nih.gov/19861528/) · [PMID 23321763](https://pubmed.ncbi.nlm.nih.gov/23321763/)
-- Không nên giữ ống dẫn thức ăn dựa trên thể tích dư thừa dạ dày tăng cao. Cho ăn có thể được tiếp tục trừ khi có dấu hiệu lâm sàng của không dung nạp thức ăn (ví dụ như chướng bụng/khó chịu, nôn).
+- Không nên ngừng nuôi ăn qua ống chỉ vì thể tích dịch tồn lưu dạ dày tăng. Có thể tiếp tục nuôi ăn nếu không có dấu hiệu lâm sàng của bất dung nạp (ví dụ chướng bụng, khó chịu ở bụng, nôn).<br>**Đối chiếu tiếng Anh** · Tube feeds shouldn’t be held based on elevated gastric residual volumes. Feeding may be continued unless there are clinical signs of feeding intolerance (e.g. abdominal distension/discomfort, emesis).
 
 <a name="phan-9"></a>
 
@@ -849,7 +849,7 @@ Chuyển bệnh nhân ra khỏi ICU là một quá trình phức tạp không th
   - Dấu hiệu sinh tồn không cần phải bình thường đối với bệnh nhân rời khỏi ICU. Tuy nhiên, các bất thường cần được điều tra đầy đủ và không xấu đi.
 - L abs:
   - Xem xét các xét nghiệm mới nhất để biết giá trị nào cần can thiệp trước khi chuyển.
-  - Xét nghiệm có khả năng giữ một chuyển giao: kali, lactate, hemoglobin, và giá trị khí máu.
+  - Các xét nghiệm dễ làm chậm việc chuyển bệnh nhân nhất gồm kali, lactate, hemoglobin và khí máu.<br>**Đối chiếu tiếng Anh** · Labs most likely to hold up a transfer: potassium, lactate, hemoglobin, and blood gas values.
   - Giống như các chỉ số sinh tồn, các xét nghiệm không cần phải bình thường. Tuy nhiên, các bất thường cần được điều tra và quản lý thích hợp.
 - R N:
   - Thảo luận với bác sĩ sản khoa bên giường bệnh xem có bất kỳ rào cản nào khi chuyển lên sàn không.

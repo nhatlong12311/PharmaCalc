@@ -277,7 +277,7 @@ Nguồn: Larson MD, Hướng dẫn thực hành về đồng tử học cầm ta
 
 ### Park và cộng sự. 2025
 
-- Các tác giả so sánh đồng tử đồ nối tiếp giữa nhóm bệnh nhân nhồi máu cơ tim cục bộ thoát vị (màu đỏ) với nhóm bệnh nhân không thoát vị (màu xanh). (39792838)<br>[PMID 39792838](https://pubmed.ncbi.nlm.nih.gov/39792838/)
+- Các tác giả so sánh kết quả đo đồng tử liên tiếp ở bệnh nhân nhồi máu vùng động mạch não giữa (MCA) có thoát vị não (màu đỏ) với những bệnh nhân không bị thoát vị não (màu xanh). (39792838)<br>**Đối chiếu tiếng Anh** · These authors compared serial pupilometry among patients with MCA infarction who herniated (red) with that of patients who did not herniate (blue). ( 39792838 )<br>[PMID 39792838](https://pubmed.ncbi.nlm.nih.gov/39792838/)
 - CV và DV phân biệt hai nhóm bệnh nhân này rất sớm (&gt; 24 giờ trước khi thoát vị). Bệnh nhân trong nhóm thoát vị có giá trị thấp dao động đáng kể, trong khi bệnh nhân không thoát vị có giá trị cao vẫn ổn định.
 - Tỷ lệ co thắt% cao hơn NPi là yếu tố tiên lượng sớm thoát vị. (39792838)<br>[Hình 3](https://i0.wp.com/emcrit.org/wp-content/uploads/2026/02/mcaherniation.jpg?resize=700%2C726&amp;ssl=1) · [PMID 39792838](https://pubmed.ncbi.nlm.nih.gov/39792838/)
 

@@ -377,7 +377,7 @@ Sỏi phế quản được định nghĩa là vật liệu vôi hóa trong lòn
 
 ### Xử trí
 
-- Điều trị ung thư biểu mô tế bào gan.<br>[Nhiễm Histoplasma ở phổi thể hang mạn tính (CCPH)](histoplasmosis.md#phan-14-muc-30)
+- Điều trị nhiễm Histoplasma ở phổi thể hang mạn tính (CCPH).<br>**Đối chiếu tiếng Anh** · Treatment of CCPH.<br>[Nhiễm Histoplasma ở phổi thể hang mạn tính (CCPH)](histoplasmosis.md#phan-14-muc-30)
 
 <a name="phan-7"></a>
 
@@ -579,7 +579,7 @@ ARDS do nhiễm histoplasmosis lan truyền nhanh trong bối cảnh HIV chưa �
 - Bệnh histoplasmosis phổi cấp tính:
   - Độ nhạy \~ 70% vào tuần thứ sáu. (Fishman 2023)
   - Cuối cùng, độ nhạy tăng lên \~ 98%.
-- CCPH (hiểu mô phổi hang động mãn tính):
+- CCPH (nhiễm Histoplasma ở phổi thể hang mạn tính)<br>**Đối chiếu tiếng Anh** · CCPH (chronic cavitary pulmonary histoplasmosis) :
   - Độ nhạy là \~ 95%.
   - Đây có thể là nơi huyết thanh học hữu ích hơn về mặt lâm sàng. (36836350)<br>[PMID 36836350](https://pubmed.ncbi.nlm.nih.gov/36836350/)
 - Nhiễm Histoplasma lan tỏa tiến triển:
@@ -659,7 +659,7 @@ ARDS do nhiễm histoplasmosis lan truyền nhanh trong bối cảnh HIV chưa �
 
 - Nguyên tắc chung<br>[Hoạt tính của thuốc kháng nấm đối với Histoplasma](histoplasmosis.md#phan-14-muc-5)
 - Nhiễm histoplasmosis phổi cấp tính<br>[Nhiễm Histoplasma phổi cấp](histoplasmosis.md#phan-14-muc-12)
-- CCPH (hiểm histoplasmosis phổi hang động mãn tính)<br>[Nhiễm Histoplasma ở phổi thể hang mạn tính (CCPH)](histoplasmosis.md#phan-14-muc-30)
+- CCPH (nhiễm Histoplasma ở phổi thể hang mạn tính)<br>**Đối chiếu tiếng Anh** · CCPH (chronic cavitary pulmonary histoplasmosis)<br>[Nhiễm Histoplasma ở phổi thể hang mạn tính (CCPH)](histoplasmosis.md#phan-14-muc-30)
 - PDH (hiểu mô chất rải rác tiến triển)<br>[Nhiễm Histoplasma lan tỏa tiến triển (PDH)](histoplasmosis.md#phan-14-muc-33)
 
 <a name="phan-14-muc-5"></a>

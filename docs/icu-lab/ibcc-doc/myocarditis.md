@@ -212,7 +212,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - Điều trị:
   - Ức chế miễn dịch tích cực có thể bao gồm:
     - Mạch Methylprednisolone (1.000 mg/ngày x 3 d), sau đó duy trì ở mức 1 mg/kg/ngày trong nhiều tháng với liều giảm dần sau đó.<br>**Đối chiếu tiếng Anh** · Methylprednisolone pulse (1,000 mg/day x3d), then maintenance at 1 mg/kg/day for months with a subsequent slow taper.
-    - Thuốc ức chế calcineurin (ví dụ tacrolimus hoặc cyclosporine uống hai lần mỗi ngày ban đầu nhắm mục tiêu mức máng 150-250 ng/ml).<br>**Đối chiếu tiếng Anh** · Calcineurin inhibitor (e.g., tacrolimus or oral cyclosporine twice daily initially targeting trough levels 150-250 ng/ml).
+    - Thuốc ức chế calcineurin (ví dụ tacrolimus hoặc cyclosporine uống hai lần mỗi ngày ban đầu nhắm mục tiêu nồng độ đáy 150-250 ng/ml).<br>**Đối chiếu tiếng Anh** · Calcineurin inhibitor (e.g., tacrolimus or oral cyclosporine twice daily initially targeting trough levels 150-250 ng/ml).
     - Globulin kháng thymocyte (ATG) hoặc alemtuzumab đường tĩnh mạch (kháng thể kháng CD 52). (37014337)<br>[PMID 37014337](https://pubmed.ncbi.nlm.nih.gov/37014337/)
   - Có thể cần hỗ trợ cơ học và tăng co bóp cơ.
   - Vị trí đặt ICD có thể là khôn ngoan (ngay cả khi phân suất tống máu hồi phục). (33176455)<br>[PMID 33176455](https://pubmed.ncbi.nlm.nih.gov/33176455/)
@@ -252,7 +252,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Lidocaine.
   - Phenytoin, carbamazepine.
   - Sulfonylureas.
-  - Ngộ độc thuốc chống trầm cảm ba vòng.
+  - Thuốc chống trầm cảm ba vòng.<br>**Đối chiếu tiếng Anh** · Tricyclic antidepressants.
 - Thuốc không ung thư có độc tính trực tiếp trên tim:
   - Steroid đồng hóa.
   - Catecholamine (bao gồm amphetamine và cocaine).

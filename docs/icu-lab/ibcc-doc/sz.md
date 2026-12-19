@@ -37,6 +37,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Chế độ ăn sinh ceton](#phan-23)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 2</summary>
+
+- [Co giật trong thai kỳ](ob.md#phan-4)
+- [Xử trí co giật do ngộ độc](tox.md#phan-16)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Điều trị phần 1 – Giờ đầu tiên
@@ -233,7 +241,7 @@ Nhiều yếu tố thường phối hợp làm giảm ngưỡng khởi phát cơ
     - GABA-A chất chủ vận (benzodiazepin, barbiturat).
     - Chất chủ vận GABA-B (baclofen).
     - Gabapentin.
-    - Thuốc chống động kinh và nồng độ thuốc tự do.
+    - Thuốc chống động kinh.<br>**Đối chiếu tiếng Anh** · Antiseizure medications.
 - Độc tính:
   - Nghiện rượu:
     - Hội chứng cai rượu.
@@ -678,7 +686,7 @@ Thuốc chống động kinh duy trì thường có hiệu quả tương tự tr
 
 - Ngất do tim ("ngất do co giật") - Có thể gây ra các chuyển động co giật ngắn, bao gồm giật cơ, lệch đầu/mắt hoặc tự động.
   - Co giật so với ngất được thảo luận ở đây:<br>[\[4/4\] Các tình trạng giống ngất](syncope.md#phan-2-muc-81)
-- Rối loạn vận động trong ICU:
+- Rối loạn vận động:<br>**Đối chiếu tiếng Anh** · Movement disorders :
   - Propofol điên cuồng.<br>[Rối loạn vận động trong ICU](move.md) · [emcrit.org](https://emcrit.org/ibcc/move/#propofol_neuroexcitation_%28%E2%80%9Cpropofol_frenzy%E2%80%9D%29)
   - Rigors.
   - Run.
@@ -1002,7 +1010,7 @@ Thuốc chống động kinh duy trì thường có hiệu quả tương tự tr
 **Đối chiếu tiếng Anh** · dosing for refractory agitated delirium
 
 - \[#1\] Liều nạp: 40 mg/kg lên đến 3.000 mg, trên 5-10 phút. (34300194) Đối với các vấn đề hành vi ít nghiêm trọng hơn, có thể sử dụng liều nạp thấp hơn (30 mg/kg IV). (10372567, 28833346, Dược liệu chăm sóc quan trọng 2e)<br>**Đối chiếu tiếng Anh** · \[#1\] Loading dose: 40 mg/kg up to 3,000 mg, over 5-10 min . ( 34300194 ) For less severe behavioral problems, a lower loading dose (30 mg/kg IV) may be used. ( 10372567 , 28833346 , Critical Care Pharmacotherapy 2e)<br>[PMID 34300194](https://pubmed.ncbi.nlm.nih.gov/34300194/) · [PMID 10372567](https://pubmed.ncbi.nlm.nih.gov/10372567/) · [PMID 28833346](https://pubmed.ncbi.nlm.nih.gov/28833346/)
-- \[#2\] Liều duy trì: Liều duy trì ban đầu là 20-30 mg/kg mỗi ngày chia liều (q6hr hoặc q8hr). Liều Q6hr có thể tối ưu hóa hiệu quả (mức máng) và giảm thiểu độc tính (mức đỉnh cao). (28833346, 27693975) Dựa trên hướng dẫn liều lượng cho rối loạn lưỡng cực, văn bản Dược lý Chăm sóc Quan trọng khuyến cáo liều duy trì 30 mg/kg/ngày. (11958165)<br>**Đối chiếu tiếng Anh** · \[#2\] Maintenance dose: The initial maintenance dose is 20-30 mg/kg daily in divided doses (q6hr or q8hr). Q6hr dosing may optimize efficacy (trough levels) and minimize toxicity (high peak levels). ( 28833346 , 27693975 ) Based on dosing guidelines for bipolar disorder, the Critical Care Pharmacotherapy text recommends 30 mg/kg/day as a maintenance dose . ( 11958165 )<br>[PMID 28833346](https://pubmed.ncbi.nlm.nih.gov/28833346/) · [PMID 27693975](https://pubmed.ncbi.nlm.nih.gov/27693975/) · [PMID 11958165](https://pubmed.ncbi.nlm.nih.gov/11958165/)
+- \[#2\] Liều duy trì ban đầu là 20–30 mg/kg mỗi ngày, chia liều mỗi 6 hoặc 8 giờ. Dùng mỗi 6 giờ có thể giúp tối ưu hóa hiệu quả (qua nồng độ đáy) và giảm độc tính do nồng độ đỉnh cao. (28833346, 27693975) Dựa trên hướng dẫn liều dùng cho rối loạn lưỡng cực, sách Critical Care Pharmacotherapy khuyến nghị dùng liều duy trì 30 mg/kg/ngày. (11958165)<br>**Đối chiếu tiếng Anh** · \[#2\] Maintenance dose: The initial maintenance dose is 20-30 mg/kg daily in divided doses (q6hr or q8hr). Q6hr dosing may optimize efficacy (trough levels) and minimize toxicity (high peak levels). ( 28833346 , 27693975 ) Based on dosing guidelines for bipolar disorder, the Critical Care Pharmacotherapy text recommends 30 mg/kg/day as a maintenance dose . ( 11958165 )<br>[PMID 28833346](https://pubmed.ncbi.nlm.nih.gov/28833346/) · [PMID 27693975](https://pubmed.ncbi.nlm.nih.gov/27693975/) · [PMID 11958165](https://pubmed.ncbi.nlm.nih.gov/11958165/)
 - \[#3\] Liều duy trì có thể được tăng dần để có hiệu lực khi cần thiết, với liều tối đa 60 mg/kg mỗi ngày chia liều (ví dụ: 30 mg/kg q12hr).<br>**Đối chiếu tiếng Anh** · \[#3\] The maintenance dose may be gradually up-titrated to effect as needed, with a maximal dose of 60 mg/kg daily in divided doses (e.g., 30 mg/kg q12hr).
 - Thời gian bán hủy của axit valproic là \~ 14 giờ, do đó nồng độ thuốc sẽ không đạt đến trạng thái ổn định cho đến vài ngày sau khi thay đổi liều. Có hai cách để điều chỉnh liều lượng:<br>**Đối chiếu tiếng Anh** · The half-life of valproic acid is \~14 hours, so that drug levels won’t reach steady state until a few days after a dose change. There are two ways to adjust dosing:
   - (i) Liều có thể tăng lên tương đối nhanh (ví dụ: hàng ngày), nhưng lưu ý rằng mức sẽ tiếp tục tăng trong vài ngày sau khi tăng liều. Do đó, một khi đạt được hiệu quả điều trị, có thể hợp lý để giảm liều hàng ngày một chút.
@@ -1028,7 +1036,7 @@ Thuốc chống động kinh duy trì thường có hiệu quả tương tự tr
 
 - Nếu bệnh nhân đáp ứng tốt trên lâm sàng, kiểm tra mức độ sau 3-5 ngày, một khi trạng thái ổn định đã đạt được.
 - Nếu có lo ngại về độc tính hoặc mức độ không đầy đủ, hãy kiểm tra mức độ sớm hơn.
-- Valproate phải luôn được đo như một mức máng ngay trước khi dùng liều.
+- Valproate phải luôn được đo như một nồng độ đáy ngay trước khi dùng liều.<br>**Đối chiếu tiếng Anh** · Valproate should always be measured as a trough level immediately before a dose .
 
 ### diễn giải nồng độ axit valproic toàn phần
 
@@ -1152,7 +1160,7 @@ Thuốc chống động kinh duy trì thường có hiệu quả tương tự tr
 - \[#2\] Bảo dưỡng:
   - Liều truyền thống: 2-3 mg/kg/ngày cho hàng ngày hoặc chia q12hr (ví dụ, 50-100 mg IV q12hr). (33896531; 34300194, 34798964, 38580318)<br>**Đối chiếu tiếng Anh** · Traditional dosing: 2-3 mg/kg/day given daily or divided q12hr (e.g., 50-100 mg IV q12hr). ( 33896531 ; 34300194 , 34798964 , 38580318 )<br>[PMID 33896531](https://pubmed.ncbi.nlm.nih.gov/33896531/) · [PMID 34300194](https://pubmed.ncbi.nlm.nih.gov/34300194/) · [PMID 34798964](https://pubmed.ncbi.nlm.nih.gov/34798964/) · [PMID 38580318](https://pubmed.ncbi.nlm.nih.gov/38580318/)
   - Liều chính xác trong ICU: thảo luận dưới đây.<br>**Đối chiếu tiếng Anh** · Precision dosing in ICU: discussed below.
-- Mức máng có thể được theo dõi để đảm bảo liều lượng thích hợp (xem bên dưới).<br>**Đối chiếu tiếng Anh** · Trough levels may be monitored to ensure appropriate dosing (see below).
+- Nồng độ đáy có thể được theo dõi để đảm bảo liều lượng thích hợp (xem bên dưới).<br>**Đối chiếu tiếng Anh** · Trough levels may be monitored to ensure appropriate dosing (see below).
 - Suy thận và/hoặc suy gan: Theo dõi nồng độ phenobarbital và tái liều cho phù hợp.
 - IHD: 20-50% dialyzable. Dùng liều trước khi lọc máu và một nửa liều duy trì sau mỗi lần lọc máu. Theo dõi mức độ. (36999346)<br>[PMID 36999346](https://pubmed.ncbi.nlm.nih.gov/36999346/)
 - CRRT: Không cần điều chỉnh liều. Theo dõi mức độ. (36999346)<br>**Đối chiếu tiếng Anh** · CRRT : No dose adjustment required. Monitor levels. ( 36999346 )<br>[PMID 36999346](https://pubmed.ncbi.nlm.nih.gov/36999346/)
@@ -1165,8 +1173,8 @@ Thuốc chống động kinh duy trì thường có hiệu quả tương tự tr
 **Đối chiếu tiếng Anh** · precision dosing strategy for phenobarbital in the ICU
 
 - Đôi khi, điều quan trọng là nhắm mục tiêu chính xác hơn nồng độ phenobarbital. Ví dụ, nếu phenobarbital đang được sử dụng làm thuốc chống động kinh chính cho bệnh nhân bị tắc nghẽn liên tục, việc đạt được chính xác mức độ thuốc cụ thể có thể hữu ích.
-- Liều phenobarbital chính xác có thể đạt được bằng cách theo dõi tuần tự mức độ máng phenobarbital (ví dụ: q12hr hoặc q24hr). Sau mỗi cấp máng, một bolus tải lại tùy chỉnh được tính toán và quản lý ngay lập tức.<br>**Đối chiếu tiếng Anh** · Precise phenobarbital dosing can be achieved by serially monitoring phenobarbital trough levels (e.g., q12hr or q24hr). Following each trough level, a customized re-loading bolus is calculated and immediately administered.
-- Công thức dưới đây có thể được sử dụng để tính toán liều bolus tải lại cần thiết, dựa trên từng mức máng:
+- Có thể định liều phenobarbital chính xác bằng cách theo dõi liên tiếp nồng độ đáy của thuốc (ví dụ mỗi 12 hoặc 24 giờ). Sau mỗi lần đo nồng độ đáy, tính liều nạp bổ sung riêng cho từng bệnh nhân và dùng ngay dưới dạng bolus.<br>**Đối chiếu tiếng Anh** · Precise phenobarbital dosing can be achieved by serially monitoring phenobarbital trough levels (e.g., q12hr or q24hr). Following each trough level, a customized re-loading bolus is calculated and immediately administered.
+- Có thể dùng công thức dưới đây để tính liều bolus nạp bổ sung cần thiết dựa trên từng kết quả đo nồng độ đáy.<br>**Đối chiếu tiếng Anh** · The formula below can be used to calculate the required re-loading bolus dose, based on each trough level:
   - Nồng độ phenobarbital được đo bằng ug/mL.
   - Thời gian bán hủy thường có thể xấp xỉ 80 giờ, trừ khi nó được biết đến (từ tính toán dược động học).
   - Nếu chưa biết chính xác thể tích phân bố (Vd), có thể ước tính Vd ≈ 0,6 × cân nặng. Với bệnh nhân có cân nặng bất thường (ví dụ béo phì bệnh lý), có thể định lượng phenobarbital 2 giờ sau liều nạp ban đầu để xác nhận đã đạt nồng độ thích hợp và tính Vd.<br>**Đối chiếu tiếng Anh** · The volume of distribution (V D ) can be approximated as 0.6(weight), unless it is specifically known. For patients with unusual weight (such as morbid obesity), it may be helpful to check a phenobarbital level 2 hours after the initial loading dose (to confirm an adequate level was achieved and to calculate V D ).<br>[Hình 4](https://i0.wp.com/emcrit.org/wp-content/uploads/2025/04/pbtxprecise.jpg?resize=750%2C118&amp;ssl=1)
@@ -1320,7 +1328,9 @@ Mức \~ 1,5 \[Liều tính bằng mg/kg\]
 - Lưu ý: FOSphenytoin là tiền chất của phenytoin. Nó hòa tan trong nước nhiều hơn (vì vậy nó không bao gồm propylene glycol). Fosphenytoin được định lượng theo liều phenytoin tương đương ("tương đương phenytoin" hoặc "PE").
   - Luôn đặt mua FOSphenytoin cho liều nạp tĩnh mạch. Phenytoin được hòa tan trong propylene glycol và có thể dẫn đến hoại tử mô nghiêm trọng ("hội chứng găng tay tím") nếu nó thoát mạch.
 
-### \[5d\] Mức độ máng fosphenytoin: theo dõi
+### \[5d\] Nồng độ đáy fosphenytoin: theo dõi
+
+**Đối chiếu tiếng Anh** · \[5d\] fosphenytoin trough levels: monitoring
 
 ### mức phenytoin tự do
 
@@ -1430,7 +1440,7 @@ Mức \~ 1,5 \[Liều tính bằng mg/kg\]
     - Tổn thương thần kinh.
     - Tuổi trẻ.
     - Rối loạn chuyển hóa lipid cơ bản.
-- Rối loạn vận động trong ICU:
+- Rối loạn vận động:<br>**Đối chiếu tiếng Anh** · Movement disorders :
   - Myoclonus hiếm khi được báo cáo (không phải hoạt động co giật). (Wellington 3e)
   - Thỉnh thoảng có thể xảy ra tình trạng điên cuồng Propofol sau khi dùng thuốc an thần theo thủ thuật.<br>[Rối loạn vận động trong ICU](move.md) · [emcrit.org](https://emcrit.org/ibcc/move/#propofol_neuroexcitation_%28%E2%80%9Cpropofol_frenzy%E2%80%9D%29)
   - Mở mắt apraxia.<br>[emcrit.org](https://emcrit.org/pulmcrit/propofol-eye-opening/)
@@ -1633,8 +1643,9 @@ Mức \~ 1,5 \[Liều tính bằng mg/kg\]
 
 **Đối chiếu tiếng Anh** · dosing: complete dissociative analgosedation
 
-- Ketamine được truyền với tốc độ 1-5 mg/kg/giờ.<br>**Đối chiếu tiếng Anh** · Ketamine is infused at a rate of 1-5 mg/kg/hour.
+- Truyền ketamine với tốc độ khoảng 0,5–5 mg/kg/giờ.<br>**Đối chiếu tiếng Anh** · Ketamine is infused at a rate of \~0.5-5 mg/kg/hour.
 - Mục tiêu là hoàn toàn phân ly.
+- Có thể dò liều ketamine theo đáp ứng bằng cách dùng lần lượt từng liều 50 mg. Sau khi xác định liều nạp có hiệu quả, có thể ước tính tốc độ truyền mỗi giờ bằng khoảng 0,3–0,4 lần liều nạp. Ví dụ, nếu tiêm nhanh 100 mg ketamine tĩnh mạch đạt trạng thái phân ly thì dự kiến truyền 30–40 mg/giờ sẽ có hiệu quả. Xem phần liên kết về cách tính tốc độ truyền duy trì liên tục từ liều nạp tĩnh mạch.<br>**Đối chiếu tiếng Anh** · Empiric ketamine titration may be used by giving sequential 50 mg doses of ketamine. After determining the effective loading dose of ketamine, the infusion rate may be estimated as \~0.3-0.4 times the loading dose (e.g., if a 100 mg IV bolus of ketamine achieved dissociation, then an infusion of 30-40 mg/hour would be expected to be effective). (Mathematical conversion of an IV loading dose to a continuous maintenance infusion is discussed here .)<br>[Quy đổi giữa liều nạp tiêm nhanh và tốc độ truyền liên tục](pharmacokinetics.md#phan-15)
 
 ### ketamine: dược lý, cơ chế hoạt động
 
@@ -1694,7 +1705,7 @@ Mức \~ 1,5 \[Liều tính bằng mg/kg\]
 **Đối chiếu tiếng Anh** · contraindications &amp; drug interactions
 
 - Bất ổn huyết động
-- Viêm phổi
+- Bệnh rối loạn chuyển hóa porphyrin (porphyria)<br>**Đối chiếu tiếng Anh** · Porphyria
 - Pentobarbital có nhiều tương tác thuốc-thuốc.
 
 ### Tác dụng không mong muốn
@@ -1727,7 +1738,7 @@ Mức \~ 1,5 \[Liều tính bằng mg/kg\]
 
 - \[1\] Theo dõi EEG liên tục là cần thiết cho tất cả các bệnh nhân trải qua hôn mê pentobarbital. Nếu trung tâm của bạn không có máy theo dõi điện não đồ liên tục, bệnh nhân sẽ cần được chuyển đến một trung tâm có máy.
   - Thông thường, truyền dịch được chuẩn độ để đạt được sự ức chế nổ.
-  - Nếu bệnh nhân có dấu hiệu điện não đồ hoàn toàn bằng phẳng, hãy cân nhắc giảm liều hoặc giữ hoàn toàn truyền dịch.
+  - Nếu điện não đồ (EEG) trở nên hoàn toàn đẳng điện, cân nhắc giảm liều hoặc ngừng hẳn truyền thuốc.<br>**Đối chiếu tiếng Anh** · If the patient develops a completely flat EEG tracing, consider reducing the dose or holding the infusion entirely.
 - \[2\] Nồng độ huyết thanh mục tiêu 10-20 ug/mL. (33176370) Tuy nhiên, đây thường là một xét nghiệm gửi đi, vì vậy nó không hữu ích cho việc chuẩn độ liều ngay lập tức.<br>**Đối chiếu tiếng Anh** · \[2\] Target serum level 10-20 ug/mL. ( 33176370 ) However, this is often a send-out laboratory test, so it’s not helpful for immediate dose titration.<br>[PMID 33176370](https://pubmed.ncbi.nlm.nih.gov/33176370/)
 
 ### hôn mê pentobarbital: dược lý, cơ chế hoạt động
@@ -2063,7 +2074,7 @@ Mức \~ 1,5 \[Liều tính bằng mg/kg\]
   - Dấu hiệu độc tính hoặc tác dụng phụ.
   - Tương tác thuốc đáng kể.
   - Thai kỳ.
-- Phạm vi máng điều trị có thể là:
+- Khoảng nồng độ đáy có thể đạt hiệu quả điều trị<br>**Đối chiếu tiếng Anh** · Therapeutic trough range may be:
   - \~ 3-15 mg/L cho chỉ định chống co giật.<br>**Đối chiếu tiếng Anh** · \~3-15 mg/L for anti-seizure indication.
   - \~ 1-6 mg/L cho chỉ định ổn định tâm trạng. (Riederer 2020)<br>**Đối chiếu tiếng Anh** · \~1-6 mg/L for mood stabilization indications. (Riederer 2020)
 
@@ -2164,7 +2175,7 @@ Mức \~ 1,5 \[Liều tính bằng mg/kg\]
 ### Theo dõi
 
 - Theo dõi thuốc điều trị được khuyến cáo.
-- Mức độ máng điều trị có thể là 10-40 mcg/ml. Tuy nhiên, không có mối liên quan rõ ràng giữa nồng độ huyết thanh và hiệu quả lâm sàng. (Riederer 2022)<br>**Đối chiếu tiếng Anh** · Therapeutic trough levels may be 10-40 mcg/ml. However, there is no clear relationship between serum levels and clinical efficacy. (Riederer 2022)
+- Nồng độ đáy điều trị có thể là 10-40 mcg/ml. Tuy nhiên, không có mối liên quan rõ ràng giữa nồng độ huyết thanh và hiệu quả lâm sàng. (Riederer 2022)<br>**Đối chiếu tiếng Anh** · Therapeutic trough levels may be 10-40 mcg/ml. However, there is no clear relationship between serum levels and clinical efficacy. (Riederer 2022)
 
 ### Dược lý
 
@@ -2300,7 +2311,7 @@ Mức \~ 1,5 \[Liều tính bằng mg/kg\]
 
 - Mức carbamazepine:
   - Đo lường thường xuyên được khuyến cáo, đặc biệt là trong quá trình chuẩn độ liều.
-  - Mức độ điều trị (máng) là 4-12 ug/mL.<br>**Đối chiếu tiếng Anh** · Therapeutic level (trough) is 4-12 ug/mL.
+  - Nồng độ điều trị (đo ở thời điểm đáy) là 4–12 ug/mL.<br>**Đối chiếu tiếng Anh** · Therapeutic level (trough) is 4-12 ug/mL.
   - Mức &gt; 10-15 ug/mL có thể tương ứng với mất phương hướng và mất điều hòa.<br>**Đối chiếu tiếng Anh** · Levels &gt;10-15 ug/mL may correspond with disorientation and ataxia.
   - Mức &gt; 15-25 ug/mL có thể tương ứng với sự hung hăng và ảo giác.<br>**Đối chiếu tiếng Anh** · Levels &gt;15-25 ug/mL may correspond with aggression and hallucinations.
   - Mức &gt; 25 ug/mL có thể tương ứng với co giật và hôn mê. (Riederer 2022)<br>**Đối chiếu tiếng Anh** · Levels &gt;25 ug/mL may correspond with seizures and coma. (Riederer 2022)

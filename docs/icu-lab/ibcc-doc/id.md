@@ -39,6 +39,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Viêm màng não mạn tính](#phan-25)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 2</summary>
+
+- [Tăng lympho bào không điển hình](pulm-id.md#phan-8)
+- [Viêm não do HSV](virus.md#phan-1)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Khai thác bệnh sử và tiền sử liên quan nhiễm trùng
@@ -381,20 +389,20 @@ Một số bệnh nhiễm trùng có xu hướng biểu hiện với các hội 
 
 - Aspirin: Không cần phải được tổ chức. (Anh 2018; 30154234)<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
 - Thuốc ức chế P2Y12 (clopidogrel, ticagrelor, prasugrel):
-  - Lý tưởng nhất, giữ trong một tuần và tiếp tục sáu giờ sau LP. (Anh 2018; 30154234)<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
+  - Lý tưởng nhất, tạm ngừng trong một tuần và tiếp tục sáu giờ sau LP. (Anh 2018; 30154234)<br>**Đối chiếu tiếng Anh** · Ideally, hold for a week and resume six hours after LP. (British 2018; 30154234 )<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
   - Các ấn phẩm gần đây đã gợi ý rằng các thuốc chống tiểu cầu có thể không gây nguy cơ tụ máu đáng kể về mặt lâm sàng, ngay cả khi điều trị bằng thuốc chống tiểu cầu kép. (29573815, 31378231) Nếu chọc dò tủy sống khẩn cấp là cần thiết về mặt lâm sàng, có thể thực hiện nó mặc dù có các thuốc chống tiểu cầu. Nếu không rõ liệu bệnh nhân có tuân thủ liệu pháp chống tiểu cầu hay không, các xét nghiệm chức năng tiểu cầu có thể được xem xét để đánh giá điều này (thảo luận thêm ở đây:).<br>[Xét nghiệm đông máu thường quy và đàn hồi đồ cục máu (TEG)](coag.md) · [emcrit.org](https://emcrit.org/ibcc/coag/#platelet_dysfunction_in_critical_illness) · [PMID 29573815](https://pubmed.ncbi.nlm.nih.gov/29573815/) · [PMID 31378231](https://pubmed.ncbi.nlm.nih.gov/31378231/)
-- Tirofiban, eptifibatide: Giữ trong 4-8 giờ trước LP, khởi động lại 24 giờ sau LP. (Anh 2018; 30154234)<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
-- Abciximab: Giữ trong 48 giờ trước khi LP, tiếp tục 24 giờ sau LP. (Anh 2018; 30154234)<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
-- Dipyridamole: Giữ trong 24 giờ trước khi LP, tiếp tục 6 giờ sau khi LP. (Anh 2018; 30154234)<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
-- Cilostazol: Giữ trong 42 giờ trước LP, tiếp tục 6 giờ sau LP. (Anh 2018; 30154234)<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
+- Tirofiban, eptifibatide: Tạm ngừng trong 4-8 giờ trước khi chọc dò thắt lưng, dùng lại 24 giờ sau LP. (Anh 2018; 30154234)<br>**Đối chiếu tiếng Anh** · Tirofiban, eptifibatide : Hold for 4-8 hours before LP, restart 24 hours after LP. (British 2018; 30154234 )<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
+- Abciximab: Tạm ngừng trong 48 giờ trước khi chọc dò thắt lưng, tiếp tục 24 giờ sau LP. (Anh 2018; 30154234)<br>**Đối chiếu tiếng Anh** · Abciximab : Hold for 48 hours before LP, resume 24 hours after LP. (British 2018; 30154234 )<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
+- Dipyridamole: Tạm ngừng trong 24 giờ trước khi chọc dò thắt lưng, tiếp tục 6 giờ sau khi LP. (Anh 2018; 30154234)<br>**Đối chiếu tiếng Anh** · Dipyridamole : Hold for 24 hours before LP, resume 6 hours after LP. (British 2018; 30154234 )<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
+- Cilostazol: Tạm ngừng trong 42 giờ trước khi chọc dò thắt lưng, tiếp tục 6 giờ sau LP. (Anh 2018; 30154234)<br>**Đối chiếu tiếng Anh** · Cilostazol : Hold for 42 hours before LP, resume 6 hours after LP. (British 2018; 30154234 )<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
 - Warfarin :
   - Mục tiêu INR ≦ 1,4. (Anh 2018; 30154234)<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
   - Trong các tình huống khẩn cấp/khẩn cấp, có thể cần phải chủ động đảo ngược một số rối loạn đông máu (ví dụ, sử dụng phức hợp prothrombin cô đặc để đảo ngược warfarin). Đảo ngược thuốc chống đông máu được thảo luận thêm ở đây:<br>[Đảo ngược tác dụng thuốc chống đông](reverse.md)
-- Liều dự phòng LMWH: Giữ trong 12 giờ trước khi LP, tiếp tục 4 giờ sau LP. (Anh 2018; 30154234)<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
-- Liều điều trị LMWH: Giữ trong 24 giờ trước khi LP, tiếp tục 4 giờ sau LP (hoặc 24 giờ sau LP nếu chấn thương). (Anh 2018; 30154234) Xem xét kiểm tra nồng độ anti-Xa, đặc biệt là ở những bệnh nhân bị rối loạn chức năng thận.<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
-- Heparin không phân đoạn truyền tĩnh mạch: Giữ trong 4-6 giờ trước khi LP và nhắm mục tiêu tỷ lệ APTT &lt; 1,4. Tiếp tục 1 giờ sau LP. (Anh 2018; 30154234)<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
+- Liều dự phòng LMWH: Tạm ngừng trong 12 giờ trước khi chọc dò thắt lưng, tiếp tục 4 giờ sau LP. (Anh 2018; 30154234)<br>**Đối chiếu tiếng Anh** · LMWH prophylaxis-dose : Hold for 12 hours before LP, resume 4 hours after LP. (British 2018; 30154234 )<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
+- Liều điều trị LMWH: Tạm ngừng trong 24 giờ trước khi chọc dò thắt lưng, tiếp tục 4 giờ sau LP (hoặc 24 giờ sau LP nếu chấn thương). (Anh 2018; 30154234) Xem xét kiểm tra nồng độ anti-Xa, đặc biệt là ở những bệnh nhân bị rối loạn chức năng thận.<br>**Đối chiếu tiếng Anh** · LMWH treatment-dose : Hold for 24 hours before LP, resume 4 hours after LP (or 24 hours after LP if traumatic). (British 2018; 30154234 ) Consider checking an anti-Xa level, especially in patients with renal dysfunction.<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
+- Heparin không phân đoạn truyền tĩnh mạch: Tạm ngừng trong 4-6 giờ trước khi chọc dò thắt lưng và nhắm mục tiêu tỷ lệ APTT &lt; 1,4. Tiếp tục 1 giờ sau LP. (Anh 2018; 30154234)<br>**Đối chiếu tiếng Anh** · IV unfractionated heparin : Hold for 4-6 hours before LP and target an APTT ratio &lt;1.4. Resume 1 hour after LP. (British 2018; 30154234 )<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
 - SQ 5000 IU heparin không phân đoạn để dự phòng DVT: Chọc dò thắt lưng an toàn &gt; 4-6 giờ sau liều cuối cùng. Khi nghi ngờ, có thể xem xét kiểm tra mức anti-Xa. (Hướng dẫn của ASRE, ấn bản thứ 5, 39880411)<br>**Đối chiếu tiếng Anh** · SQ 5000 IU unfractionated heparin for DVT prophylaxis : Lumbar puncture is safe &gt;4-6 hours after the last dose. When in doubt, checking an anti-Xa level may be considered. (ASRE guidelines, 5th edition, 39880411 )<br>[PMID 39880411](https://pubmed.ncbi.nlm.nih.gov/39880411/)
-- Dự phòng Fondaparinux: Giữ trong 36 giờ trước khi LP, tiếp tục 6-12 giờ sau LP. (Anh 2018; 30154234)<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
+- Dự phòng Fondaparinux: Tạm ngừng trong 36 giờ trước khi chọc dò thắt lưng, tiếp tục 6-12 giờ sau LP. (Anh 2018; 30154234)<br>**Đối chiếu tiếng Anh** · Fondaparinux prophylaxis : Hold for 36 hours before LP, resume 6-12 hours after LP. (British 2018; 30154234 )<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
 - Fondaparinux điều trị: "Tránh LP" (Anh 2018; 30154234)<br>**Đối chiếu tiếng Anh** · Fondaparinux treatment : “Avoid LP” (British 2018; 30154234 )<br>[PMID 30154234](https://pubmed.ncbi.nlm.nih.gov/30154234/)
 - Anti-Xa DOACS (ví dụ: apixaban): Kiểm tra mức apixaban, hành động phù hợp (xem thêm thảo luận ở đây:).<br>[Nồng độ apixaban](reverse.md#phan-7)
   - ⚠ Cẩn thận với bệnh nhân bị rối loạn chức năng thận. Ví dụ, suy thận cấp có thể gây tích tụ thuốc chống đông đường uống trực tiếp, có thể kéo dài trong vài ngày (sau khi nhiều bác sĩ có thể quên rằng bệnh nhân ban đầu đã dùng chúng).
@@ -978,7 +986,7 @@ Thêm về sự xâm nhập màng não trong chương kháng sinh ở đây.
 
 ### Chọc dò thắt lưng
 
-- Giữ dự phòng huyết khối tĩnh mạch sâu để tạo điều kiện chọc dò tủy sống.
+- Tạm ngừng dự phòng huyết khối tĩnh mạch sâu để tạo điều kiện chọc dò tủy sống.<br>**Đối chiếu tiếng Anh** · Hold DVT prophylaxis to facilitate lumbar puncture.
 - Chọc dò thắt lưng:
   - Đo áp suất mở &amp; xét nghiệm LP.<br>[Các xét nghiệm dịch não tủy (CSF) cần làm và áp lực mở](id.md#phan-8)
   - MAP mục tiêu &gt; \[60 + 0,7 (Áp suất mở tính bằng cm)\]<br>[\[#6/7\] Xử trí ICP &amp; CPP](id.md#phan-20-muc-82)

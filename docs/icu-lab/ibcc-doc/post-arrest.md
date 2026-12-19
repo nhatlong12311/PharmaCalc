@@ -468,7 +468,7 @@ Phản xạ đồng tử và giác mạc hoạt động tương tự.
 ### thu thập dữ liệu EEG chất lượng cao
 
 - Đánh giá đầy đủ một bệnh nhân hôn mê, sau khi ngừng tuần hoàn thường bao gồm các bước sau đây được áp dụng hàng ngày:
-  - (1) Giữ bất kỳ truyền thuốc an thần nào nếu bệnh nhân đang dùng thuốc an thần (bệnh nhân hôn mê có thể được truyền propofol để ức chế giật cơ). Những điều này nên được tổ chức cho một vài chu kỳ bán rã để có được một bản ghi tối ưu.
+  - (1) Tạm ngừng truyền tất cả các thuốc an thần nếu bệnh nhân đang được an thần (bệnh nhân hôn mê có thể đang được truyền propofol để kiểm soát giật cơ). Nên ngừng thuốc trong thời gian tương ứng với vài chu kỳ bán thải để thu được bản ghi tối ưu.<br>**Đối chiếu tiếng Anh** · (1) Hold any sedative infusions if patients are on sedation (comatose patients may be on a propofol infusion to suppress myoclonus). These should be held for several half-lives to obtain an optimal recording.
     - Nếu EEG thu được khi dùng thuốc an thần, không nên sử dụng cho mục đích tiên lượng.<br>**Đối chiếu tiếng Anh** · ⚠️ If the EEG is obtained on sedation, it should not be used for prognostication purposes.
   - (2) Thực hiện kiểm tra thần kinh hoàn chỉnh.
   - (3) Các hiện tượng vận động (ví dụ, giật cơ, run rẩy, hô hấp) có thể che khuất EEG. Nếu bệnh nhân hôn mê lâm sàng và điện não đồ không rõ ràng, thì nên dùng thuốc tê để có được điện não đồ chất lượng cao (thảo luận thêm ở đây: If).<br>[Dùng thuốc giãn cơ để loại bỏ nhiễu trên điện não đồ (EEG)](eeg.md#phan-17)

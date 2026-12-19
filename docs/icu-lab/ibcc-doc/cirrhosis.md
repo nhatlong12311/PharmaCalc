@@ -194,7 +194,7 @@ Mọi người làm cho việc giải thích TEG trở nên quá phức tạp. N
 - INR, PTT, và Fibrinogen.
 - Huyết khối (TEG), nếu có.
 - Canxi hoặc iCa (nếu truyền máu lớn).
-- Nếu tiếp xúc với heparin hoặc apixaban: kiểm tra mức độ chống Xa.
+- Nếu tiếp xúc với heparin hoặc apixaban: kiểm tra hoạt tính anti-Xa.<br>**Đối chiếu tiếng Anh** · If exposed to heparin or apixaban: check anti-Xa level.
 
 <a name="phan-3-muc-7"></a>
 
@@ -460,7 +460,7 @@ Trong xơ gan, giảm các yếu tố đông máu làm cho sự cân bằng gi�
     - Sarcopenia. (37390489, 40180845)<br>[PMID 37390489](https://pubmed.ncbi.nlm.nih.gov/37390489/) · [PMID 40180845](https://pubmed.ncbi.nlm.nih.gov/40180845/)
 - Suy thất phải và tăng áp phổi:
   - Áp lực PA trung bình &gt; 45 mm được coi là chống chỉ định tuyệt đối của AASLD. (37390489)<br>**Đối chiếu tiếng Anh** · Mean PA pressure &gt;45 mm is considered an absolute contraindication by AASLD. ( 37390489 )<br>[PMID 37390489](https://pubmed.ncbi.nlm.nih.gov/37390489/)
-- Suy thất trái mất bù cấp:
+- Suy thất trái:<br>**Đối chiếu tiếng Anh** · LV failure :
   - Suy tim giai đoạn C hoặc D, hoặc EF &lt; 50% được coi là chống chỉ định tuyệt đối của AASLD. (37390489)<br>**Đối chiếu tiếng Anh** · Stage C or D heart failure, or documented EF &lt;50% is considered an absolute contraindication by AASLD. ( 37390489 )<br>[PMID 37390489](https://pubmed.ncbi.nlm.nih.gov/37390489/)
   - Bệnh van tim nặng là chống chỉ định tuyệt đối. (37603109)<br>**Đối chiếu tiếng Anh** · Severe valvular disease is an absolute contraindication. ( 37603109 )<br>[PMID 37603109](https://pubmed.ncbi.nlm.nih.gov/37603109/)
 - Rối loạn chức năng gan nặng là chống chỉ định:<br>**Đối chiếu tiếng Anh** · Severe hepatic dysfunction is a contraindication :

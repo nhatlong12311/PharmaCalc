@@ -365,7 +365,8 @@
     },
     {
      "kind": "li",
-     "text": "Sử dụng theo dõi thuốc điều trị khi điều trị nhiễm nấm xâm lấn, đặc biệt là ở ICU. (36823543) Kiểm tra mức độ máng sau ~ 4-5 ngày điều trị và lặp lại vào tuần sau (hoặc thường xuyên hơn, PRN). (22761409, ESCMID18)",
+     "text": "Sử dụng theo dõi thuốc điều trị khi điều trị nhiễm nấm xâm lấn, đặc biệt là ở ICU. (36823543) Kiểm tra nồng độ đáy sau ~ 4-5 ngày điều trị và lặp lại vào tuần sau (hoặc thường xuyên hơn, PRN). (22761409, ESCMID18)",
+     "compare": "Use therapeutic drug monitoring when treating invasive fungal infections, especially in the ICU. ( 36823543 ) Check trough levels after ~4-5 days of therapy and repeat the following week (or more frequently, PRN). ( 22761409 , ESCMID18 )",
      "pmids": [
       "36823543",
       "22761409",
@@ -384,14 +385,15 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Mức máng dưới < 1-2 mg/L có liên quan đến thất bại điều trị, vì vậy hãy xem xét việc tăng liều.",
+     "text": "Nồng độ đáy dưới < 1-2 mg/L có liên quan đến thất bại điều trị, vì vậy hãy xem xét việc tăng liều.",
      "compare": "Trough levels below <1-2 mg/L are associated with treatment failure, so consider dose escalation."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nồng độ máng trên ~ 5,5-6 mg/dL có liên quan đến tăng nguy cơ mê sảng và độc tính gan.",
-     "compare": "Trough levels over ~5.5-6 mg/dL are associated with an increased risk of delirium and hepatotoxicity."
+     "text": "Nồng độ đáy trên ~ 5,5-6 mg/dL có liên quan đến tăng nguy cơ mê sảng và độc tính gan.",
+     "compare": "Trough levels over ~5.5-6 mg/dL are associated with an increased risk of delirium and hepatotoxicity.",
+     "caution": "Câu gốc ghi nồng độ voriconazole theo mg/dL trong khi các ngưỡng ở hai câu trước dùng mg/L. Không dùng ngưỡng này để chỉnh liều khi chưa xác minh đơn vị."
     },
     {
      "kind": "li",
@@ -1074,7 +1076,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Máng đích > 1 mg/L để điều trị aspergillosis xâm lấn. (36836246) Nồng độ cao hơn có thể cần thiết để điều trị Mucorales, Fusarium và Scedosporium spp. (36836260)",
+     "text": "Nồng độ đáy đích > 1 mg/L để điều trị aspergillosis xâm lấn. (36836246) Nồng độ cao hơn có thể cần thiết để điều trị Mucorales, Fusarium và Scedosporium spp. (36836260)",
      "compare": "Target trough >1 mg/L to treat invasive aspergillosis. ( 36836246 ) Higher levels may be needed to treat Mucorales, Fusarium, and Scedosporium spp. ( 36836260 )",
      "pmids": [
       "36836246",
@@ -1084,7 +1086,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Máng đích > 1,2 ug/mL đối với bệnh nấm blastomycosis. (39701898)",
+     "text": "Nồng độ đáy đích > 1,2 ug/mL đối với bệnh nấm blastomycosis. (39701898)",
      "compare": "Target trough >1.2 ug/mL for blastomycosis. ( 39701898 )",
      "pmids": [
       "39701898"
@@ -1093,7 +1095,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Máng đích > 0,7 mg/L để dự phòng kháng nấm.",
+     "text": "Nồng độ đáy đích > 0,7 mg/L để dự phòng kháng nấm.",
      "compare": "Target trough >0.7 mg/L for antifungal prophylaxis."
     },
     {
@@ -1779,7 +1781,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nồng độ thuốc nên được đo sau hai tuần điều trị. Mức máng mục tiêu là 2-5 mcg/mL. (36675937; 36836350)",
+     "text": "Nồng độ thuốc nên được đo sau hai tuần điều trị. Nồng độ đáy mục tiêu là 2-5 mcg/mL. (36675937; 36836350)",
      "compare": "Drug levels should be measured after two weeks of therapy. The target trough level is 2-5 mcg/mL . ( 36675937 ; 36836350 )",
      "pmids": [
       "36675937",
@@ -3254,7 +3256,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "c] Truyền acyclovir chậm trong vòng 2 giờ. Đặc biệt là sau liều ban đầu, liều tiếp theo có thể được dùng chậm hơn. Để tối ưu hóa hiệu quả dược lực học của acyclovir, chúng tôi đề xuất nhắm mục tiêu một mức máng thích hợp (mực > 50% nồng độ ức chế tối thiểu, MIC). (38364888) Điều này ngụ ý rằng truyền acyclovir chậm hơn có thể cải thiện đạt được mục tiêu PK/PD đồng thời làm giảm độc tính trên thận.",
+     "text": "[c] Truyền acyclovir chậm trong vòng 2 giờ. Đặc biệt là sau liều ban đầu, liều tiếp theo có thể được dùng chậm hơn. Để tối ưu hóa hiệu quả dược lực học của acyclovir, chúng tôi đề xuất nhắm mục tiêu một nồng độ đáy thích hợp (nồng độ đáy >50% nồng độ ức chế tối thiểu, MIC). (38364888) Điều này ngụ ý rằng truyền acyclovir chậm hơn có thể cải thiện đạt được mục tiêu PK/PD đồng thời làm giảm độc tính trên thận.",
      "compare": "[c] Infuse acyclovir slowly over 2 hours . Especially after the initial dose, subsequent doses may be administered more slowly. To optimize the pharmacodynamic efficacy of acyclovir, it has been suggested that we target an adequate trough level (trough >50% of the minimum inhibitory concentration, MIC). ( 38364888 ) This implies that slower infusion of acyclovir could improve PK/PD target attainment while simultaneously reducing nephrotoxicity.",
      "pmids": [
       "38364888"
@@ -3575,7 +3577,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Có thể đo nồng độ máng và đỉnh (đặc biệt hữu ích trong rối loạn chức năng thận, bệnh nguy kịch hoặc dược động học không thể đoán trước)."
+     "text": "Có thể đo nồng độ đáy và đỉnh (đặc biệt hữu ích trong rối loạn chức năng thận, bệnh nguy kịch hoặc dược động học không thể đoán trước).",
+     "compare": "Trough and peak levels can be measured (especially useful in renal dysfunction, critical illness, or unpredictable pharmacokinetics)."
     },
     {
      "kind": "li",
@@ -4613,5 +4616,22 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "influenza",
+   "anti-viral_therapy",
+   "Điều trị kháng virus trong bệnh cúm"
+  ],
+  [
+   "influenza",
+   "neuraminidase_inhibitors_(oseltamivir_&_peramivir)",
+   "Thuốc ức chế neuraminidase (oseltamivir và peramivir)"
+  ],
+  [
+   "influenza",
+   "baloxivir",
+   "Baloxavir"
+  ]
  ]
 }

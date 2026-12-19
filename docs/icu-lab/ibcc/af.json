@@ -154,7 +154,8 @@
     },
     {
      "kind": "s",
-     "text": "nhịp tim ở bệnh nhân nhồi máu cơ tim cấp"
+     "text": "Tần số tim ở bệnh nhân rung nhĩ (AF)",
+     "compare": "heart rate among patients in AF"
     },
     {
      "kind": "li",
@@ -1372,7 +1373,7 @@
     },
     {
      "kind": "li",
-     "text": "Quan trọng hơn việc lựa chọn thuốc có thể là chuẩn độ liều thích hợp. Cụ thể, truyền diltiazem liên tục có thể gây ra vấn đề nếu chúng được tăng cường và sau đó được phép tích lũy theo thời gian. Ngoài ra, liều metoprolol ngắt quãng tự nhiên khuyến khích các y tá suy nghĩ về từng liều và giữ liều ở những bệnh nhân bắt đầu bị hạ huyết áp.",
+     "text": "Điều chỉnh liều phù hợp có thể còn quan trọng hơn việc lựa chọn thuốc. Cụ thể, truyền diltiazem liên tục có thể gây vấn đề nếu tăng liều rồi để thuốc tích lũy theo thời gian. Khi dùng metoprolol ngắt quãng, điều dưỡng có xu hướng cân nhắc từng liều và tạm hoãn dùng thuốc khi bệnh nhân bắt đầu hạ huyết áp.",
      "compare": "More important than the drug selection might be proper dose titration . Specifically, continuous diltiazem infusions can cause problems if they are up-titrated and subsequently allowed to accumulate over time. Alternatively, intermittent dosing of metoprolol naturally encourages nurses to think about each dose and hold doses in patients who are beginning to become hypotensive."
     },
     {
@@ -1504,7 +1505,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Trong số những bệnh nhân AF lâu năm đã từng dùng thuốc chống đông máu, điều này thường sẽ được tiếp tục (trừ khi cần phải giữ nó để làm thủ thuật hoặc chảy máu)."
+     "text": "Bệnh nhân rung nhĩ lâu năm đã dùng thuốc chống đông thường sẽ tiếp tục điều trị, trừ khi cần tạm ngừng để làm thủ thuật hoặc do chảy máu.",
+     "compare": "Among patients with long-standing AF who have been previously on anticoagulation, this will often be continued (unless it is necessary to hold it for a procedure or bleeding)."
     }
    ]
   },
@@ -2576,5 +2578,12 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "antiarrhythmic",
+   "class_3:_ibutilide,_dofetilide,_and_sotalol",
+   "Nhóm 3 · Ibutilide, dofetilide và sotalol"
+  ]
  ]
 }

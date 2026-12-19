@@ -26,6 +26,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các thang phân độ xuất huyết dưới nhện (SAH)](#phan-12)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [\[#6/9\] Đau đầu sét đánh](headache.md#phan-1-muc-98)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Xử trí ban đầu và chăm sóc hỗ trợ trong xuất huyết dưới nhện (SAH)
@@ -51,7 +58,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - Chất điện giải, bao gồm mức MAGNESIUM hàng ngày.
 - Xét nghiệm đông máu:
   - INR, PTT, fibrinogen.
-  - Các nghiên cứu khác trong các tình huống cụ thể (ví dụ, mức độ chống Xa, TEG).
+  - Các nghiên cứu khác trong các tình huống cụ thể (ví dụ, hoạt tính anti-Xa, TEG).<br>**Đối chiếu tiếng Anh** · Other studies in specific situations (e.g., anti-Xa level, TEG).
 - CRP.
 - Chụp CT mạch (CTA) và/hoặc chụp CT không thuốc cản quang lặp lại để đánh giá độ ổn định.
 
@@ -142,7 +149,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - Nimodipine Ni (thuốc chẹn kênh canxi dihydropyridine):<br>[Thuốc chẹn kênh calci nhóm dihydropyridine đường uống](htn.md#phan-11)
   - Nếu có thể, nimodipine nên được dùng cho tất cả bệnh nhân SAH phình mạch trong tối đa 21 ngày. (34308493)<br>[PMID 34308493](https://pubmed.ncbi.nlm.nih.gov/34308493/)
   - Bằng chứng loại I hỗ trợ cải thiện kết quả lâm sàng (mặc dù, thật tò mò, nimodipine chưa được chứng minh là ảnh hưởng đến co thắt mạch máu; nó có thể ảnh hưởng đến các mạch có kích thước nhỏ hơn).
-  - Liều nimodipine thông thường là 60 mg q4hrs trong 21 ngày. Đối với bệnh nhân hạ huyết áp ranh giới, điều này có thể giảm (ví dụ, xuống còn 30 mg q4hr). Cho liều thấp hơn thường xuyên hơn có thể hữu ích (ví dụ: 30 mg q2hrs hoặc thậm chí 15 mg q1hr với các thông số giữ). (Smith 2025)<br>**Đối chiếu tiếng Anh** · The usual dose of nimodipine is 60 mg q4hrs for 21 days . For patients with borderline hypotension, this may be reduced (e.g., to 30 mg q4hr). Giving lower doses more frequently may be helpful (e.g., 30 mg q2hrs or even 15 mg q1hr with hold parameters). (Smith 2025)
+  - Liều nimodipine thường dùng là 60 mg mỗi 4 giờ trong 21 ngày. Nếu huyết áp thấp ở mức giới hạn, có thể giảm liều (ví dụ 30 mg mỗi 4 giờ). Dùng liều thấp hơn với khoảng cách ngắn hơn có thể hữu ích (ví dụ 30 mg mỗi 2 giờ hoặc thậm chí 15 mg mỗi giờ kèm tiêu chí tạm ngừng thuốc). (Smith 2025)<br>**Đối chiếu tiếng Anh** · The usual dose of nimodipine is 60 mg q4hrs for 21 days . For patients with borderline hypotension, this may be reduced (e.g., to 30 mg q4hr). Giving lower doses more frequently may be helpful (e.g., 30 mg q2hrs or even 15 mg q1hr with hold parameters). (Smith 2025)
   - Nhưng tránh hạ huyết áp!<br>**Đối chiếu tiếng Anh** · ⚠️ But avoid hypotension!
 - Euvolemia.
 - Tránh hạ huyết áp.<br>**Đối chiếu tiếng Anh** · Avoid hypotension .
@@ -579,7 +586,7 @@ Chẩn đoán phân biệt và cách tiếp cận cần phải được điều 
   - Bệnh cơ tim Takotsubo.
   - Suy thượng thận trung ương.
 - Tác dụng của thuốc (ví dụ, an thần).
-- Nhiễm trùng: (ví dụ, viêm tâm thất sau khi đặt ống dẫn lưu tâm thất).
+- Nhiễm trùng (ví dụ viêm não thất sau khi đặt ống dẫn lưu não thất).<br>**Đối chiếu tiếng Anh** · Infection: (e.g., ventriculitis following ventricular drain placement).
 - Sốt cao (ví dụ: sốt trung ương).
 - Sự thay đổi chuyển hóa (ví dụ, hạ đường huyết, hạ natri máu, hạ capnia/tăng capnia, tăng ure máu).
 

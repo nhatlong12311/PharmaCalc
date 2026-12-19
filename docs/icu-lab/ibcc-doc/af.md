@@ -30,6 +30,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Sai sót cần tránh](#phan-16)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Nhóm 3 · Ibutilide, dofetilide và sotalol](antiarrhythmic.md#phan-6)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Giới thiệu
@@ -78,7 +85,9 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Nếu không rõ liệu có sóng P hay sóng rung, hãy xem xét lấy điện tâm đồ Lewis Lead. Cũng nên xem xét so sánh với hình thái sóng P trong các ECG trước đó (nếu trước đây bệnh nhân có sóng P lớn, được xác định rõ và bây giờ chúng đã biến mất, thì điều này hỗ trợ chẩn đoán AF).<br>[Lewis Lead ECG](https://emcrit.org/emcrit/lewis-lead/)
 - (Một ngoại lệ đối với các tiêu chí này là nếu AF được kết hợp với block tim, thì đáp ứng thất có thể là thường xuyên.)
 
-### nhịp tim ở bệnh nhân nhồi máu cơ tim cấp
+### Tần số tim ở bệnh nhân rung nhĩ (AF)
+
+**Đối chiếu tiếng Anh** · heart rate among patients in AF
 
 - Đối với hầu hết bệnh nhân không dùng thuốc ức chế nút nhĩ thất, rung nhĩ sẽ có nhịp tim \~ 120-180.
 - Nếu tần số tim &gt;&gt;200, hãy nghĩ đến khả năng có đường dẫn truyền phụ (rung nhĩ \[AF\] kèm hội chứng Wolff-Parkinson-White).
@@ -420,7 +429,7 @@ Cung lượng tim = Tần số tim × Thể tích nhát bóp
 - Nhiều bệnh nhân nặng phát triển AF do tăng trương lực giao cảm. (24685669) Điều này ngụ ý một tiện ích lớn hơn của thuốc chẹn beta ở bệnh nhân ICU, vì họ giải quyết vấn đề sinh lý cơ bản. Một số dữ liệu bổ sung hỗ trợ công dụng của thuốc chẹn beta trong AF ở bệnh nhân ICU:<br>[PMID 24685669](https://pubmed.ncbi.nlm.nih.gov/24685669/)
   - Một nghiên cứu trước/sau khi thiếu diltiazem cho thấy chuyển từ diltiazem sang metoprolol dẫn đến cải thiện thành công và giảm tỷ lệ hạ huyết áp ở bệnh nhân ICU. Một nghiên cứu hồi cứu ở những bệnh nhân bị bệnh nặng cũng cho thấy tỷ lệ thất bại thấp hơn khi sử dụng metoprolol, khi so sánh với diltiazem. (28328711)<br>[before/after study](https://journals.lww.com/ccmjournal/Citation/2020/01001/278__EVALUATION_OF_METOPROLOL_VERSUS_DILTIAZEM_FOR.245.aspx) · [PMID 28328711](https://pubmed.ncbi.nlm.nih.gov/28328711/)
   - Thuốc chẹn beta được khuyến cáo là thuốc đầu tay để kiểm soát nhịp tim sau phẫu thuật tim (một tình huống có một số điểm tương đồng với AF trong số các bệnh nhân bị bệnh nặng khác). (31700500)<br>[PMID 31700500](https://pubmed.ncbi.nlm.nih.gov/31700500/)
-- Quan trọng hơn việc lựa chọn thuốc có thể là chuẩn độ liều thích hợp. Cụ thể, truyền diltiazem liên tục có thể gây ra vấn đề nếu chúng được tăng cường và sau đó được phép tích lũy theo thời gian. Ngoài ra, liều metoprolol ngắt quãng tự nhiên khuyến khích các y tá suy nghĩ về từng liều và giữ liều ở những bệnh nhân bắt đầu bị hạ huyết áp.<br>**Đối chiếu tiếng Anh** · More important than the drug selection might be proper dose titration . Specifically, continuous diltiazem infusions can cause problems if they are up-titrated and subsequently allowed to accumulate over time. Alternatively, intermittent dosing of metoprolol naturally encourages nurses to think about each dose and hold doses in patients who are beginning to become hypotensive.
+- Điều chỉnh liều phù hợp có thể còn quan trọng hơn việc lựa chọn thuốc. Cụ thể, truyền diltiazem liên tục có thể gây vấn đề nếu tăng liều rồi để thuốc tích lũy theo thời gian. Khi dùng metoprolol ngắt quãng, điều dưỡng có xu hướng cân nhắc từng liều và tạm hoãn dùng thuốc khi bệnh nhân bắt đầu hạ huyết áp.<br>**Đối chiếu tiếng Anh** · More important than the drug selection might be proper dose titration . Specifically, continuous diltiazem infusions can cause problems if they are up-titrated and subsequently allowed to accumulate over time. Alternatively, intermittent dosing of metoprolol naturally encourages nurses to think about each dose and hold doses in patients who are beginning to become hypotensive.
 
 ### \#3/3: nếu bệnh nhân tiếp tục có tốc độ nhanh:
 
@@ -462,7 +471,7 @@ Quan trọng nhất: đánh giá lại để đảm bảo không có vấn đề
   - Nếu AF kéo dài trong nhiều tuần, thì ngày càng có nhiều khả năng bệnh nhân có thể phát triển AF liên tục. Trong tình huống này, thuốc chống đông có thể có lợi.
 - AF mãn tính
   - Đối với những bệnh nhân xuất hiện AF mạn tính, thuốc chống đông máu có thể được xem xét tương tự như bệnh nhân ngoại trú (ví dụ, dựa trên điểm CHA 2 DS 2 - VASC).
-  - Trong số những bệnh nhân AF lâu năm đã từng dùng thuốc chống đông máu, điều này thường sẽ được tiếp tục (trừ khi cần phải giữ nó để làm thủ thuật hoặc chảy máu).
+  - Bệnh nhân rung nhĩ lâu năm đã dùng thuốc chống đông thường sẽ tiếp tục điều trị, trừ khi cần tạm ngừng để làm thủ thuật hoặc do chảy máu.<br>**Đối chiếu tiếng Anh** · Among patients with long-standing AF who have been previously on anticoagulation, this will often be continued (unless it is necessary to hold it for a procedure or bleeding).
 
 <a name="phan-12"></a>
 

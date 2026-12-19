@@ -13,7 +13,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ## Trong chương này
 
 - [Định nghĩa và phân loại](#phan-1)
-- [Chẩn đoán sốc](#phan-2)
+- [Chẩn đoán](#phan-2)
 - [Nguyên nhân suy gan cấp](#phan-3)
 - [Đánh giá bằng xét nghiệm và chẩn đoán hình ảnh](#phan-4)
 - [Ghép gan](#phan-5)
@@ -68,7 +68,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-2"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/alf/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 
@@ -519,7 +519,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### hỗ trợ dinh dưỡng
 
 - Trong ALF cấp tính, protein quá mức có thể làm tăng nồng độ amoni máu.
-  - Cân nhắc giữ dinh dưỡng ban đầu (trong 24-48 giờ đầu nhập ICU).
+  - Cân nhắc tạm hoãn nuôi dưỡng trong 24-48 giờ đầu sau khi nhập ICU.<br>**Đối chiếu tiếng Anh** · Consider holding nutrition initially (for the first 24-48 hours of ICU admission).
   - Nếu bệnh não tăng ammonemic xảy ra, điều này nên được điều trị tích cực (ví dụ, với CRRT) như mô tả dưới đây. Dinh dưỡng có thể được bắt đầu sau khi nồng độ amoniac đã được kiểm soát trong phạm vi an toàn.
   - Dinh dưỡng có thể được bắt đầu từ từ (ví dụ, 1 g/kg protein mỗi ngày) với việc theo dõi chặt chẽ nồng độ amoniac. (37377263)<br>**Đối chiếu tiếng Anh** · Nutrition can be started slowly (e.g., 1 g/kg protein per day) with close monitoring of ammonia levels. ( 37377263 )<br>[PMID 37377263](https://pubmed.ncbi.nlm.nih.gov/37377263/)
 - Trong ALF bán cấp, dinh dưỡng đường ruột tiêu chuẩn thường có thể được sử dụng với theo dõi nồng độ amoniac.

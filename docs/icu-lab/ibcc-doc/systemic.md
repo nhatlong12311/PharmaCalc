@@ -18,6 +18,19 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Biến chứng phổi sau ghép tế bào gốc tạo máu](#phan-4)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 7</summary>
+
+- [Tràn dịch màng phổi do bệnh gan](pleural.md#phan-26)
+- [Tràn mủ màng phổi tự phát do vi khuẩn (SBE)](sbp.md#phan-6)
+- [Tăng áp động mạch phổi (PAH) liên quan tăng áp lực tĩnh mạch cửa](pah.md#phan-17)
+- [Tăng amylase dịch màng phổi và các nguyên nhân tràn dịch từ tụy](pleural.md#phan-27)
+- [Hội chứng ngực cấp trong bệnh hồng cầu hình liềm](sickle-chest.md)
+- [Tăng áp phổi (PH) trong bệnh hồng cầu hình liềm](pah.md#phan-23)
+- [Ứ trệ tuần hoàn do tăng bạch cầu](onc.md#phan-16)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Rối loạn hô hấp ở người mắc bệnh viêm ruột

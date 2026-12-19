@@ -51,7 +51,9 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1-muc-10"></a>
 
-### cân nhắc tỷ lệ cho nhịp tim nhanh và giới hạn tốc độ
+### Đánh giá tần số tim và các giới hạn tần số khi có nhịp nhanh
+
+**Đối chiếu tiếng Anh** · rate considerations for tachycardia &amp; speed limits
 
 ### tỷ lệ rối loạn nhịp tim khác nhau:
 
@@ -90,7 +92,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ### Chia nhịp nhanh trên thất (SVT) thành năm nhóm
 
-- Không thường xuyên<br>[1\) nếu không đều](svt.md#phan-2-muc-8)
+- Không thường xuyên<br>[1\) Nếu nhịp không đều](svt.md#phan-2-muc-8)
 - Nhiều P hơn QRS<br>[2\) nếu nhiều P hơn phức QRS](svt.md#phan-2-muc-17)
 - Sóng P không thể phát hiện<br>[3\) sóng P không thể phát hiện](svt.md#phan-2-muc-22)
 - Cùng số P và QRS:
@@ -99,7 +101,9 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-2-muc-8"></a>
 
-### 1\) nếu không đều
+### 1\) Nếu nhịp không đều
+
+**Đối chiếu tiếng Anh** · 1\) if irregular
 
 ### Nguyên nhân nhịp không đều
 
@@ -108,7 +112,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Đầu mối: Sóng P có độ bất thường cao, với một số sóng P được xác định rõ về hình thái học thay đổi.
 - \[3\] Nhịp nhanh xoang với PAC thường xuyên.<br>[Ngoại tâm thu nhĩ (PAC)](svt.md#phan-16-muc-14)
 - \[4\] Khối biến:
-  - AFlutter với khối biến.<br>[chẩn đoán AFlutter](svt.md#phan-6-muc-1)
+  - AFlutter với khối biến.<br>[Chẩn đoán cuồng nhĩ (AFlutter)](svt.md#phan-6-muc-1)
   - Nhịp nhanh nhĩ tiêu điểm + khối biến đổi.<br>[Nhịp nhanh nhĩ khu trú có block](svt.md#phan-9-muc-48)
 
 <a name="phan-2-muc-17"></a>
@@ -365,17 +369,19 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### chẩn đoán phân biệt AF
 
 - Đây là nhịp tim bị chẩn đoán sai nhiều nhất, vì vậy hãy cẩn thận.
-- \[1\] Bất thường: xem chẩn đoán phân biệt bất thường.<br>[1\) nếu không đều](svt.md#phan-2-muc-8)
+- \[1\] Bất thường: xem chẩn đoán phân biệt bất thường.<br>[1\) Nếu nhịp không đều](svt.md#phan-2-muc-8)
 - \[2\] AF điều hòa = AF cộng với block tim và nhịp thoát vị khớp nối (gợi ý ngộ độc digoxin). Đây là một chẩn đoán đầy thách thức, vì nó bắt chước chặt chẽ run.
 
 <a name="phan-5-muc-20"></a>
 
-### Hiện tượng Ashman (còn gọi là quang sai phụ thuộc gia tốc)
+### Hiện tượng Ashman (dẫn truyền lệch hướng khi tần số tim tăng)
+
+**Đối chiếu tiếng Anh** · Ashman phenomenon (aka acceleration-dependent aberrancy)
 
 ### Đại cương
 
 - Nhịp tim chậm hơn làm kéo dài thời kỳ trơ của hệ dẫn truyền tim. Vì vậy, sau một chuỗi nhịp chậm, một hoặc nhiều nhịp nhanh có thể dẫn đến dẫn truyền lệch hướng, biểu hiện bằng một nhịp hoặc một chuỗi nhịp dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · Slower beats increase the conduction system’s refractory period. Thus, a run of slow beats followed by fast beat(s) can lead to aberrancy, which may consist of a single aberrant beat or a run of aberrant beats.
-- Sự sai lệch thường gặp nhất trong hình thái RBBB.
+- Dẫn truyền lệch hướng thường có hình thái block nhánh phải (RBBB).<br>**Đối chiếu tiếng Anh** · Aberrancy is most often in an RBBB morphology.
 - Điều này có thể xảy ra với bất kỳ nhịp điệu cơ bản nào, nhưng thường thấy nhất trong AF.
 - Quan trọng về mặt lâm sàng vì điều này thường bị nhầm lẫn là PVC hoặc nhịp nhanh thất ngắn.
   - Nếu nhịp phức tạp rộng đều đặn, chúng phải là nhịp nhanh thất (vì AF sẽ tạo ra nhịp đập không đều).<br>**Đối chiếu tiếng Anh** · ⚠️ If the wide-complex beats are regular , they must be ventricular tachycardia (because AF would generate irregular beats).<br>[Hình 4](https://i0.wp.com/emcrit.org/wp-content/uploads/2020/08/ashman.jpg?resize=550%2C311&amp;ssl=1)
@@ -388,7 +394,9 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-6-muc-1"></a>
 
-### chẩn đoán AFlutter
+### Chẩn đoán cuồng nhĩ (AFlutter)
+
+**Đối chiếu tiếng Anh** · diagnosis of AFlutter
 
 ### Sóng cuồng nhĩ và phân biệt cuồng nhĩ điển hình với không điển hình
 
@@ -405,7 +413,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Thông thường, tốc độ phun xịt sẽ tương đối cố định theo thời gian.
   - Nếu tốc độ tăng dần/giảm, điều này lập luận chống lại rung!
 - 3: 1 cuồng loạn, 4: 1 cuồng loạn, vv, có thể xảy ra với thuốc nút hoặc bệnh hệ thống dẫn truyền.
-- Cuồng 1: 1 có thể xảy ra và cực kỳ nguy hiểm (có xu hướng thoái hóa thành VF). Nếu thường được thực hiện bất thường, bắt chước nhịp nhanh thất. Cuồng động 1: 1 có thể được gây ra bởi:<br>**Đối chiếu tiếng Anh** · 1:1 flutter can occur and is extremely dangerous (with a tendency to degenerate into VF). If is often conducted aberrantly , mimicking VT. 1:1 flutter may be caused by:
+- Cuồng nhĩ dẫn truyền 1:1 có thể xảy ra và cực kỳ nguy hiểm vì có xu hướng chuyển thành rung thất (VF). Dẫn truyền thường lệch hướng nên có thể giống nhịp nhanh thất (VT). Các nguyên nhân có thể gây cuồng nhĩ dẫn truyền 1:1 gồm<br>**Đối chiếu tiếng Anh** · 1:1 flutter can occur and is extremely dangerous (with a tendency to degenerate into VF). If is often conducted aberrantly , mimicking VT. 1:1 flutter may be caused by:
   - WPW.
   - Tiếng ồn giảm xuống &lt;220 b/m (ví dụ, do thuốc chống loạn nhịp IA, IC hoặc III).
   - Catechol tăng hoặc cường giáp làm tăng khả năng dẫn truyền nút AV.
@@ -568,7 +576,9 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-8-muc-11"></a>
 
-### WPW có đường dẫn truyền phụ hiện khi nhịp xoang bình thường (NSR)
+### Hội chứng WPW với đường dẫn truyền phụ biểu hiện khi nhịp xoang bình thường (NSR)
+
+**Đối chiếu tiếng Anh** · WPW with non-concealed bypass tract in NSR
 
 ### những phát hiện chính trên ECG
 
@@ -679,12 +689,12 @@ AF với WPW (ECG Wave Maven trường hợp 512)
 
 ### Chẩn đoán phân biệt điện tâm đồ
 
-- \[1\] AF với quang sai (ví dụ, khối nhánh bó):
+- \[1\] Rung nhĩ (AF) với dẫn truyền lệch hướng, ví dụ do block nhánh<br>**Đối chiếu tiếng Anh** · \[1\] AF with aberrancy (e.g., a bundle branch block):
   - AF w/BBB chậm hơn AF với WPW.
   - AF w/BBB gây ra các phức hợp đồng nhất.
 - \[2\] Xoắn đỉnh (Torsades de Pointes)
   - TdP so với {AF+WPW} được thảo luận ở đây:<br>[Định nghĩa và nguyên nhân nhịp nhanh thất đa hình](storm.md#phan-12)
-- \[3\] Thường xuyên bị nhồi máu cơ tim hoặc AVRT.
+- \[3\] Thường xuyên xuất hiện các cơn ngắn nhịp nhanh thất (VT) hoặc nhịp nhanh vào lại nhĩ thất (AVRT).<br>**Đối chiếu tiếng Anh** · \[3\] Frequent bursts of VT or AVRT.
 
 ### Đại cương
 
@@ -783,7 +793,7 @@ AF với WPW (ECG Wave Maven trường hợp 512)
 
 ### Chẩn đoán phân biệt
 
-- Cuồng nhĩ r: điều này được thảo luận trong phần trên trên AFlutter:<br>[chẩn đoán AFlutter](svt.md#phan-6-muc-1)
+- Cuồng nhĩ r: điều này được thảo luận trong phần trên trên AFlutter:<br>[Chẩn đoán cuồng nhĩ (AFlutter)](svt.md#phan-6-muc-1)
   - Các khối biến đổi có thể gây ra sự bất thường, mô phỏng AFlutter.
 - Nhịp nhanh xoang có block nhĩ thất.
 
@@ -806,7 +816,7 @@ AF với WPW (ECG Wave Maven trường hợp 512)
   - Đường cơ sở phẳng (không có sóng rung hoặc rung).
   - Thay đổi khoảng PP, PR và RR (không đều, dẫn truyền AV không đều).
 - Các tính năng khác có thể được nhìn thấy:
-  - Sai lệch liên quan đến tỷ lệ (cơ chế kiểu Ashman, do chu kỳ dài theo sau là chu kỳ ngắn).
+  - Dẫn truyền lệch hướng phụ thuộc tần số theo cơ chế kiểu Ashman, do một chu kỳ dài theo sau bởi một chu kỳ ngắn.<br>**Đối chiếu tiếng Anh** · Rate-related aberrancy (Ashman-type mechanism, due to a long cycle followed by a short cycle).
   - Một số sóng P lạc chỗ có thể bị chặn do khúc xạ AV ("MAT với block").<br>[Hình 13](https://i0.wp.com/emcrit.org/wp-content/uploads/2017/01/mat-750x321.png?resize=600%2C257)
 
 ### Chẩn đoán phân biệt
@@ -816,7 +826,7 @@ AF với WPW (ECG Wave Maven trường hợp 512)
   - Cả AF và MAT đều bất thường.
   - Sự uốn cong cơ bản trong AF thô có thể bắt chước sóng P.
   - Nếu sóng P không rõ ràng không đi trước hầu hết các nhịp đập, thì chẩn đoán có thể là AF.
-- WAP (máy tạo nhịp nhĩ lang thang) xảy ra với tốc độ chậm hơn (được thảo luận trong phần dưới đây).
+- Chủ nhịp nhĩ di chuyển (WAP) xảy ra ở tần số chậm hơn (xem phần dưới).<br>**Đối chiếu tiếng Anh** · WAP (wandering atrial pacemaker) occurs at a slower rate (discussed in the section below).
 
 ### Dịch tễ học
 
@@ -847,7 +857,9 @@ AF với WPW (ECG Wave Maven trường hợp 512)
 
 <a name="phan-10-muc-40"></a>
 
-### WAP (máy tạo nhịp nhĩ lang thang)
+### Chủ nhịp nhĩ di chuyển (WAP)
+
+**Đối chiếu tiếng Anh** · WAP (wandering atrial pacemaker)
 
 ### Chẩn đoán WAP bằng điện tâm đồ
 
@@ -1096,7 +1108,7 @@ AF với WPW (ECG Wave Maven trường hợp 512)
 ### QRS rộng do PVC hoặc PAC/PJC dẫn truyền lệch hướng
 
 - Tìm sóng P:
-  - Sóng P dương trước QRS ủng hộ PAC với quang sai.
+  - Sóng P dương trước phức bộ QRS gợi ý ngoại tâm thu nhĩ (PAC) dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · Positive P-wave before QRS favors PAC with aberrancy.
   - Sóng P âm:
     - P xảy ra &lt;110 ms sau QRS có thể ủng hộ PJC
     - P xảy ra &gt; 200 ms sau QRS có thể ủng hộ PVC
@@ -1110,7 +1122,7 @@ AF với WPW (ECG Wave Maven trường hợp 512)
 ### Ngoại tâm thu nhĩ (PAC) có dẫn truyền xuống thất
 
 - Sóng P sớm, thường có hình thái bất thường.
-- Hình thái QRS thường bình thường, nhưng có thể xảy ra bất thường liên quan đến tốc độ (RBBB &gt; LBBB).
+- Hình thái QRS thường bình thường, nhưng có thể xảy ra dẫn truyền lệch hướng phụ thuộc tần số (dạng block nhánh phải thường gặp hơn dạng block nhánh trái, RBBB &gt; LBBB).<br>**Đối chiếu tiếng Anh** · QRS morphology is usually normal, but rate-related aberrancy may occur (RBBB &gt; LBBB).
 - Tạm dừng sau PAC:
   - Thông thường, PAC đặt lại sóng P, tạo ra một khoảng dừng không bù (khoảng cách giữa các sóng P bình thường nhỏ hơn hai lần chiều dài chu kỳ bình thường).
   - Nút SA sẽ không được đặt lại nếu có một khối lối vào xoang nhĩ. Điều này gây ra một sự tạm dừng bù đắp (khoảng cách giữa các sóng P bình thường là gấp đôi chiều dài chu kỳ bình thường).
@@ -1151,7 +1163,7 @@ AF với WPW (ECG Wave Maven trường hợp 512)
   - Sóng P đảo ngược có thể được đặt chồng lên QRS.
   - Sóng P đảo ngược có thể được nhìn thấy ngay sau QRS.
 - Khoảng thời gian ghép của PJC với QRS thường không đổi.
-- Dẫn truyền sai lệch có thể xảy ra (có thể bắt chước PVC).
+- Có thể xảy ra dẫn truyền lệch hướng, tạo hình ảnh giống ngoại tâm thu thất (PVC).<br>**Đối chiếu tiếng Anh** · Aberrant conduction can occur (which may mimic PVCs).
 - Thường thấy tạm dừng không bù.
 
 ### ý nghĩa lâm sàng?
@@ -1175,9 +1187,9 @@ AF với WPW (ECG Wave Maven trường hợp 512)
 
 ### Chẩn đoán phân biệt
 
-- PJC (phức hợp đường nối sớm) với quang sai. Các đặc điểm sau đây gợi ý chẩn đoán này:
-  - PJC có quang sai có thể có phức hợp QRS hẹp hơn PVC (quy tắc dự đoán tương tự so với VT so với SVT có quang sai).
-  - Sóng P ngược dòng với tạm dừng không bù có thể hỗ trợ chẩn đoán PJC có quang sai.
+- Ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng. Các đặc điểm sau gợi ý chẩn đoán này<br>**Đối chiếu tiếng Anh** · PJC (premature junctional complex) with aberrancy . The following features suggest this diagnosis:
+  - Ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng có thể có phức bộ QRS hẹp hơn ngoại tâm thu thất (PVC). Có thể dùng các quy tắc dự đoán tương tự như khi phân biệt nhịp nhanh thất (VT) với nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · PJC with aberrancy may have a QRS complex that is narrower than a PVC (similar prediction rules compared to VT vs. SVT with aberrancy).
+  - Sóng P ngược dòng kèm khoảng nghỉ bù không hoàn toàn có thể ủng hộ chẩn đoán ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · Retrograde P-waves with a non-compensatory pause may support the diagnosis of PJCs with aberrancy.
   - (Thảo luận thêm về PJC trong phần trên.)
 
 ### ý nghĩa lâm sàng &amp; xử trí

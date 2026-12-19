@@ -212,7 +212,7 @@ Xem phần dưới đây về liều lượng vitamin K.
 ### \[2/3\] Xử trí
 
 - \[1\] PCC 4 yếu tố (KCENTRA)<br>[Phức hợp prothrombin cô đặc (PCC)](reverse.md#phan-11)
-  - CHÚ THÍCH: PCC bốn yếu tố sẽ không ảnh hưởng đến mức chống Xa (chỉ đo lượng DOAC trong cơ thể bệnh nhân).
+  - Lưu ý. PCC 4 yếu tố không làm thay đổi hoạt tính anti-Xa (xét nghiệm này chỉ đo lượng DOAC trong cơ thể bệnh nhân).<br>**Đối chiếu tiếng Anh** · NOTE: The four-factor PCC will not affect the anti-Xa level (which measures only the amount of DOAC in the patient’s body).
 - \[2\] Nếu ăn trong vòng &lt;2 giờ, có thể xem xét than hoạt tính 50g.<br>**Đối chiếu tiếng Anh** · \[2\] If ingested within &lt;2 hours, may consider activated charcoal 50g.
 - \[3\] Nếu INR tăng, cân nhắc 10 mg vitamin K đường tĩnh mạch để loại trừ thiếu hụt vitamin K.<br>**Đối chiếu tiếng Anh** · \[3\] If INR is elevated, consider 10 mg IV vitamin K to exclude vitamin K deficiency.
 
@@ -241,7 +241,7 @@ Xem phần dưới đây về liều lượng vitamin K.
 
 Phần này chuyển sang chương về thuốc chống đông máu ở đây.
 
-[Theo dõi](heparin.md#phan-10-muc-85)
+[Theo dõi nồng độ apixaban](heparin.md#phan-10-muc-85)
 
 <a name="phan-8"></a>
 
@@ -464,7 +464,7 @@ Phần này chuyển sang chương về thuốc chống đông máu ở đây.
     - Nếu không: 1.500 đơn vị.<br>**Đối chiếu tiếng Anh** · Otherwise: 1,500 units .
   - Lặp lại INR STAT sau 30 phút. Nếu INR &gt; 1,4, cho thêm PCC.
 
-### liều PCC để đảo ngược chống Xa (XABAN)
+### Liều PCC để đảo ngược tác dụng của các thuốc ức chế yếu tố Xa (nhóm xaban)
 
 **Đối chiếu tiếng Anh** · dosing PCC for anti-Xa (XABAN) reversal
 
@@ -888,7 +888,7 @@ Phần này chuyển sang chương về thuốc chống đông máu ở đây.
 - Cho từ từ trong 15 phút (dùng nhanh có thể gây hạ huyết áp, nhịp tim chậm và phản ứng phản vệ).
 - MONITOR mức Xa (hoặc PTT) &amp; quan sát phục hồi:
   - \[i\] Kiểm tra nồng độ Xa (hoặc PTT) 10-15 phút sau khi dùng liều protamine.
-    - Protamine trung hòa \~ 50% enoxaparin, vì vậy đừng mong đợi bình thường hóa mức độ chống Xa. (Albin 2022)
+    - Protamine trung hòa khoảng 50% tác dụng của enoxaparin, vì vậy không nên kỳ vọng hoạt tính anti-Xa trở về bình thường. (Albin 2022)<br>**Đối chiếu tiếng Anh** · Protamine neutralizes \~50% of enoxaparin, so don’t expect normalization of anti-Xa level. (Albin 2022)
   - \[ii\] Khi nồng độ Xa (hoặc PTT) đạt mục tiêu, kiểm tra lại Xa/PTT sau 2 giờ (protamine kéo dài \~ 2 giờ). Có thể cần nhiều liều protamine, đặc biệt là heparin trọng lượng phân tử thấp.
     - LMWH: có thể cân nhắc tái liều 0,5 mg protamine mỗi mg enoxaparin nếu chảy máu vẫn còn hoặc nồng độ anti-Xa tăng (tối đa 25 mg).<br>**Đối chiếu tiếng Anh** · LMWH: may consider re-dosing at 0.5 mg protamine per mg enoxaparin if bleeding persists or anti-Xa level is rising (max 25 mg).
   - \[iii\] Sau đó kiểm tra Xa/PTT q4 giờ trong 24 giờ (để đánh giá sự hồi phục heparin).
@@ -1038,14 +1038,14 @@ Phần này chuyển sang chương về thuốc chống đông máu ở đây.
 
 - Bệnh nhân có INR điều trị trên mà không chảy máu thường gặp phải. Dưới đây là một đánh giá chung có thể giúp hướng dẫn xử trí. Tuy nhiên, điều này không dựa trên bằng chứng đáng kể. Quan trọng nhất, xử trí nên được cá nhân hóa dựa trên các yếu tố cụ thể của bệnh nhân.
 - INR 3-5 mà không chảy máu:
-  - Giữ warfarin.
+  - Tạm ngừng warfarin.<br>**Đối chiếu tiếng Anh** · Hold warfarin.
   - Tiếp tục với liều thấp hơn khi INR đang điều trị.
 - INR 5-9 không chảy máu:
-  - Giữ 1-2 liều warfarin.
+  - Tạm ngừng 1-2 liều warfarin.<br>**Đối chiếu tiếng Anh** · Hold 1-2 doses of warfarin.
   - Vitamin K 1-2,5 mg PO/IV nếu có nguy cơ chảy máu.<br>**Đối chiếu tiếng Anh** · Vitamin K 1-2.5 mg PO/IV if risk for bleeding.
   - Tiếp tục dùng warfarin với liều thấp hơn khi INR đang được điều trị.
 - INR &gt; 9 mà không chảy máu:
-  - Giữ 1-2 liều warfarin.
+  - Tạm ngừng 1-2 liều warfarin.<br>**Đối chiếu tiếng Anh** · Hold 1-2 doses of warfarin.
   - Vitamin K 2,5-5 mg PO/IV.<br>**Đối chiếu tiếng Anh** · Vitamin K 2.5-5 mg PO/IV.
   - Lặp lại vitamin K trong 24 giờ nếu INR vẫn tăng.
   - Tiếp tục dùng warfarin với liều thấp hơn khi INR đang điều trị. (Bojar 2021)

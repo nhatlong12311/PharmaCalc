@@ -217,7 +217,7 @@ Hệ thống cấp độ sau đây dựa trên sức mạnh tổng thể của b
 
 ### Chỉ định và ưu điểm
 
-- Cai thuốc lá ở người mắc bệnh hô hấp.
+- Cai thuốc lá.<br>**Đối chiếu tiếng Anh** · Smoking cessation.
 
 ### Liều dùng
 

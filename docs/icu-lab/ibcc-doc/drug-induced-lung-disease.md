@@ -24,6 +24,16 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Nhóm opioid](#phan-10)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 4</summary>
+
+- [Daptomycin](antibiotics.md#phan-12)
+- [Viêm phổi do thuốc ức chế điểm kiểm soát miễn dịch](pulm-cancer.md#phan-10)
+- [Sirolimus](immunosuppression.md#phan-5)
+- [Bệnh phổi do tiêm tĩnh mạch chất chứa bột talc](pneumoconiosis.md#phan-8)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Mở đầu và những hạn chế của dữ liệu

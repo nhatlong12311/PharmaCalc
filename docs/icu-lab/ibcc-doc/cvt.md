@@ -201,7 +201,7 @@ Trung vị thời gian trễ giữa biểu hiện ban đầu và chẩn đoán l
 
 - Giảm mật độ trên CT scan có thể phản ánh phù não hoặc nhồi máu tĩnh mạch. Chúng có thể được phân biệt trên MRI (phù não gây phù mạch, trong khi nhồi máu gây ra hạn chế khuếch tán).
 - Các đặc điểm gợi ý nguồn gốc phù/nhồi máu tĩnh mạch:
-  - a\] Nhồi máu não kéo dài trên nhiều vùng động mạch khác nhau.
+  - \[a\] Ổ nhồi máu não trải rộng qua nhiều vùng cấp máu của các động mạch khác nhau.<br>**Đối chiếu tiếng Anh** · \[a\] Infarct spans multiple different arterial territories.
   - \[b\] Nhồi máu liên quan đến mô sâu hơn, trong khi vẫn bảo tồn vỏ não.
   - c\] Nhồi máu hai bên (có thể xảy ra do huyết khối xoang dọc hoặc tĩnh mạch não sâu).
   - d) Phù não không cân xứng và/hoặc biến dạng xuất huyết.
@@ -384,7 +384,7 @@ Trung vị thời gian trễ giữa biểu hiện ban đầu và chẩn đoán l
 - Các xoang tĩnh mạch màng cứng thiếu van, cho phép máu chảy theo nhiều hướng. Cùng với một số kết nối tĩnh mạch nối, điều này có thể cho phép định tuyến lại máu tĩnh mạch để khắc phục huyết khối (ở một mức độ nhất định).
 - Nếu máu sao lưu đủ, những hậu quả sau đây có thể xảy ra:
   - (#1) Phù não do áp lực mao mạch tăng cao. Điều này có thể làm suy giảm chức năng não nhưng có thể đảo ngược (ví dụ, nếu tắc nghẽn được giải quyết).
-  - (#2) Ứ máu trong các mô cuối cùng có thể dẫn đến nhồi máu cơ tim, có thể trở nên không hồi phục. Sự kết hợp của mô nhồi máu cộng với áp lực tĩnh mạch tăng cao có thể dẫn đến biến đổi xuất huyết của nhồi máu.
+  - (#2) Ứ máu trong mô cuối cùng có thể dẫn đến nhồi máu do thiếu máu cục bộ và tổn thương này có thể không hồi phục. Sự kết hợp giữa mô nhồi máu và tăng áp lực tĩnh mạch có thể dẫn đến chuyển dạng xuất huyết của ổ nhồi máu.<br>**Đối chiếu tiếng Anh** · (#2) Blood stasis in the tissues may eventually lead to ischemic infarction, which may become irreversible. The combination of infarcted tissue plus elevated venous pressure may lead to hemorrhagic transformation of the infarction.
 - Thông thường, các xoang tĩnh mạch đóng một vai trò trong việc dẫn lưu dịch não tủy (đặc biệt là thông qua các hạt nhện, chảy vào xoang dọc trên). Huyết khối xoang do đó có thể dẫn đến não úng thủy lan tỏa (dịch não tủy quá mức gây giãn tâm thất và tăng áp lực nội sọ).
   - Truyền dịch não úng thủy là vấn đề lớn nhất nếu xoang dọc trên bị huyết khối.
 

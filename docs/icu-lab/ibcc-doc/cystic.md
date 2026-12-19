@@ -24,6 +24,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Nang phổi phát hiện tình cờ](#phan-10)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Viêm phổi kẽ lympho bào (LIP)](fb-lip.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Định nghĩa các dạng tổn thương giống nang trên hình ảnh học

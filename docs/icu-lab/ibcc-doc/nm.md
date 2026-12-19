@@ -30,6 +30,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Lựa chọn giữa thay huyết tương và IVIG](#phan-16)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Suy hô hấp trong cơn nhược cơ](myasthenia.md)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Khai thác bệnh sử và khám lâm sàng
@@ -287,7 +294,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Đánh giá xét nghiệm:
     - DNT: Thông thường, tăng bạch cầu lympho với protein tăng cao, nhưng tăng bạch cầu trung tính có thể xuất hiện sớm.
     - Việc xác định virus phụ thuộc vào loại virus.
-  - MRI có thể cho thấy các tổn thương tủy sống chiếm ưu thế là vật chất xám liên quan đến sừng trước (một mô hình "mắt rắn" - chi tiết hơn về hình ảnh tủy sống ở đây).<br>[\[#1/3\] Các hình ảnh cộng hưởng từ liên quan đến trục](cord.md#phan-8-muc-4)
+  - MRI có thể cho thấy các tổn thương tủy sống chiếm ưu thế là vật chất xám liên quan đến sừng trước (một mô hình "mắt rắn" - chi tiết hơn về hình ảnh tủy sống ở đây).<br>[\[#1/3\] Các kiểu tổn thương trên lát cắt ngang MRI tủy sống](cord.md#phan-8-muc-4)
   - Các nghiên cứu điện chẩn đoán có thể cho thấy phản ứng vận động biên độ thấp với phản ứng cảm giác được bảo tồn.
 - Điều trị:
   - Điều trị nói chung là hỗ trợ.
@@ -821,7 +828,7 @@ Phần này tập trung vào rối loạn chuyển hóa porphyrin cấp tính kh
   - Nitrofurantoin.
   - Rifampin.
   - Trimethoprim-sulfamethoxazole.
-- Thuốc chống động kinh và nồng độ thuốc tự do:
+- Thuốc chống động kinh:<br>**Đối chiếu tiếng Anh** · Antiseizure medications :
   - Barbiturat.
   - Carbamazepine.
   - Oxcarbazepine.

@@ -698,7 +698,7 @@ Củng cố phế nang hai bên do DAH liên quan đến lupus. (22934226)
 
 - Huyết sắc tố giảm có thể chỉ ra xuất huyết phế nang lan tỏa.
 - \~ 75% trường hợp bị viêm thận lupus (hội chứng phổi-thận). (Fishman 2023)
-- Mức bổ sung thường thấp. (22934226)<br>[PMID 22934226](https://pubmed.ncbi.nlm.nih.gov/22934226/)
+- Nồng độ bổ thể thường thấp. (22934226)<br>**Đối chiếu tiếng Anh** · Complement levels are frequently low. ( 22934226 )<br>[PMID 22934226](https://pubmed.ncbi.nlm.nih.gov/22934226/)
 - (Đưa ra các xét nghiệm kháng thể kháng phospholipid sớm, vì điều này có thể ảnh hưởng đến liệu pháp.)
 
 ### Chẩn đoán phân biệt
@@ -715,7 +715,7 @@ Củng cố phế nang hai bên do DAH liên quan đến lupus. (22934226)
 - (1) Steroid là thuốc chính trong điều trị cấp tính (ví dụ, methylprednisolone liều xung). Các liệu pháp ức chế miễn dịch bổ sung cũng có thể được sử dụng (ví dụ, mycophenolate hoặc azathioprine, có thể là rituximab). Một số báo cáo mô tả giai thoại về việc sử dụng thành công phương pháp tách huyết tương hoặc globulin miễn dịch tiêm tĩnh mạch (IVIG), nhưng không có bằng chứng kết luận.
   - Ức chế miễn dịch tích cực hơn có thể là hợp lý ở những bệnh nhân có bằng chứng về hoạt động lupus toàn thân.
 - (2) Đối với hầu hết bệnh nhân bị DAH, bất kỳ rối loạn đông máu nào cũng nên được điều trị tích cực (với mục tiêu ngăn ngừa xuất huyết thêm vào phổi).
-  - Tuy nhiên, nếu DAH là do hội chứng kháng phospholipid, điều này rất phức tạp. Thuốc chống đông cho bệnh nhân có hội chứng kháng thể kháng phospholipid về mặt lý thuyết có thể có lợi (với khái niệm rằng microthrombi đang gây tắc nghẽn tĩnh mạch dẫn đến xuất huyết - đặc biệt là trong bối cảnh hội chứng kháng phospholipid thảm khốc). (27842704) Thuốc chống đông có thể cần phải được giữ tạm thời cho xuất huyết cấp tính, nhưng thường nên được khởi động lại ngay sau đó. Các cuộc thảo luận đa ngành có thể giúp làm sáng tỏ việc xử trí tối ưu. (31493005)<br>[PMID 27842704](https://pubmed.ncbi.nlm.nih.gov/27842704/) · [PMID 31493005](https://pubmed.ncbi.nlm.nih.gov/31493005/)
+  - Tuy nhiên, nếu xuất huyết phế nang lan tỏa (DAH) do hội chứng kháng phospholipid, việc xử trí sẽ phức tạp. Về lý thuyết, điều trị chống đông có thể có lợi ở bệnh nhân mắc hội chứng kháng thể kháng phospholipid (theo giả thuyết vi huyết khối gây ứ máu tĩnh mạch dẫn đến xuất huyết, đặc biệt trong hội chứng kháng phospholipid thể thảm khốc). (27842704) Khi xuất huyết cấp có thể cần tạm ngừng thuốc chống đông, nhưng thường nên dùng lại sớm sau đó. Hội chẩn đa chuyên khoa có thể giúp xác định cách xử trí tối ưu. (31493005)<br>**Đối chiếu tiếng Anh** · However, if DAH is caused by antiphospholipid syndrome , this is complicated. Anticoagulation for patients with antiphospholipid antibody syndrome might theoretically be beneficial (with the concept that microthrombi are causing venous congestion that leads to hemorrhage – especially in the context of catastrophic antiphospholipid syndrome). ( 27842704 ) Anticoagulation may need to be held temporarily for acute hemorrhage, but should often be restarted soon thereafter. Multidisciplinary discussions may help elucidate the optimal management. ( 31493005 )<br>[PMID 27842704](https://pubmed.ncbi.nlm.nih.gov/27842704/) · [PMID 31493005](https://pubmed.ncbi.nlm.nih.gov/31493005/)
 
 ### Tiên lượng
 

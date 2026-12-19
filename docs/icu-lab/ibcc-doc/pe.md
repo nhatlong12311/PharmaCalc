@@ -29,11 +29,20 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Lưới lọc tĩnh mạch chủ dưới (IVC) trong thuyên tắc phổi ở mọi kích thước huyết khối](#phan-15)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Điều trị thuyên tắc phổi kèm ho ra máu](pulmonary-embolism.md#phan-18)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Hướng dẫn hồi sức người bệnh thuyên tắc phổi (PE) nguy cơ cao
 
 [resuscitation guide for high-risk PE](https://emcrit.org/ibcc/pe/#resuscitation_guide_for_high-risk_PE) · [↑ Đầu chương](#dau-chuong)
+
+[Phiếu PERT một trang để in (PDF)](https://emcrit.org/wp-content/uploads/2026/03/PERT-CHEAT-SHEET.pdf)
 
 <a name="phan-1-muc-1"></a>
 

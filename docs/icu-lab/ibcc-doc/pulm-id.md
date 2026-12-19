@@ -35,6 +35,15 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các dạng hình thái của nấm](#phan-21)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 3</summary>
+
+- [Tăng áp phổi (PH) nhóm I (PAH) liên quan HIV](pah.md#phan-16)
+- [Thuốc ức chế calcineurin (tacrolimus, cyclosporine)](immunosuppression.md#phan-2)
+- [Sirolimus](immunosuppression.md#phan-5)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Khai thác bệnh sử nhiễm trùng và các yếu tố liên quan
@@ -356,7 +365,7 @@ Danh sách các mầm bệnh sau đây rõ ràng không đầy đủ. Khi xem x�
     - Ghép tim hoặc phổi có nguy cơ 1-3.5%.
     - Thận hoặc gan: &lt; 1% nguy cơ.
   - Các yếu tố nguy cơ bổ sung cho bệnh tiểu đêm ở quần thể này:
-    - Nồng độ máng cao của chất ức chế calcineurin.
+    - Nồng độ đáy cao của chất ức chế calcineurin.<br>**Đối chiếu tiếng Anh** · High trough levels of calcineurin inhibitor.
     - Liều steroid cao.
     - Nhiễm CMV trong vòng sáu tháng trước đó.
   - Nguy cơ nhiễm trùng cao nhất ngay sau khi ghép, nhưng \~ 15% nhiễm trùng có thể xảy ra &gt; 5 năm sau khi ghép. (36314911)<br>[PMID 36314911](https://pubmed.ncbi.nlm.nih.gov/36314911/)
@@ -1547,7 +1556,7 @@ Steroid có thể làm tăng nguy cơ nhiễm trùng. Các bệnh nhiễm trùng
 
 - Sử dụng IVIG là điều cần thiết để ngăn ngừa và quản lý các biến chứng.
 - Bệnh nhân có thể được dùng liều IVIG duy trì hàng tháng.
-- Mức IVIG máng:
+- Nồng độ đáy IVIG:<br>**Đối chiếu tiếng Anh** · Trough IVIG levels:
   - Ban đầu, mức IgG rãnh &gt; 750 mg/dL có thể là hợp lý.<br>**Đối chiếu tiếng Anh** · Initially a trough level of IgG &gt;750 mg/dL may be reasonable.
   - Đối với bệnh nhân bị ức chế miễn dịch (ví dụ, đối với GLILD), nên nhắm mục tiêu nồng độ globulin miễn dịch thấp hơn (ví dụ, nồng độ IgG &gt; 1.000 mg/dL). (31128118)<br>**Đối chiếu tiếng Anh** · For patients receiving immunosuppression (e.g., for GLILD), higher trough levels of immunoglobulin should be targeted (e.g., IgG level &gt;1,000 mg/dL). ( 31128118 )<br>[PMID 31128118](https://pubmed.ncbi.nlm.nih.gov/31128118/)
 
@@ -1696,7 +1705,7 @@ Viêm phổi mùn gây đồng nhiễm gây chết người với cả Nocardia 
 ### Dịch tễ học
 
 - Hiếm.
-- Hầu hết các trường hợp là lẻ tẻ hoặc trội trên nhiễm sắc thể thường với sự xâm nhập không đầy đủ.
+- Phần lớn các trường hợp xuất hiện lẻ tẻ hoặc di truyền trội trên nhiễm sắc thể thường với độ thâm nhập không hoàn toàn.<br>**Đối chiếu tiếng Anh** · Most cases are sporadic or autosomal dominant with incomplete penetrance.
 
 ### Biểu hiện lâm sàng
 

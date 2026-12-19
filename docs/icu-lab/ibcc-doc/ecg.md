@@ -118,6 +118,40 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Hội chứng Wolff–Parkinson–White (WPW)](#phan-104)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 28</summary>
+
+- [Chẩn đoán rung nhĩ (AF)](svt.md#phan-5)
+- [Chẩn đoán cuồng nhĩ (AFlutter)](svt.md#phan-6-muc-1)
+- [Nhịp tự thất gia tốc (AIVR)](storm.md#phan-20)
+- [Hiện tượng Ashman (dẫn truyền lệch hướng khi tần số tim tăng)](svt.md#phan-5-muc-20)
+- [Nhịp nhanh vào lại nút nhĩ thất (AVNRT)](svt.md#phan-7)
+- [Nhịp nhanh thất hai chiều](storm.md#phan-19)
+- [Nhịp thoát bộ nối](bradycardia.md#phan-11)
+- [Nhịp thoát thất](bradycardia.md#phan-12)
+- [Nhịp nhanh nhĩ khu trú (FAT)](svt.md#phan-9)
+- [Nhịp nhanh không đều](svt.md#phan-2-muc-8)
+- [Nhịp nhanh bộ nối](svt.md#phan-15)
+- [Nhịp nhanh nhĩ đa ổ (MAT)](svt.md#phan-10)
+- [Block nhĩ thất Mobitz I](bradycardia.md#phan-6)
+- [Ngoại tâm thu nhĩ (PAC)](svt.md#phan-16-muc-14)
+- [Đọc ECG ở người có máy tạo nhịp tim](bradycardia.md#phan-24)
+- [Ngoại tâm thu bộ nối (PJC)](svt.md#phan-16-muc-39)
+- [Định nghĩa và nguyên nhân nhịp nhanh thất đa hình](storm.md#phan-12)
+- [Hội chứng WPW với đường dẫn truyền phụ biểu hiện khi nhịp xoang bình thường (NSR)](svt.md#phan-8-muc-11)
+- [Ngoại tâm thu thất (PVC)](svt.md#phan-16-muc-51)
+- [Kéo dài khoảng QT](storm.md#phan-14)
+- [Rối loạn chức năng nút xoang](bradycardia.md#phan-13)
+- [Nhịp nhanh vào lại nút xoang (SNRT)](svt.md#phan-12)
+- [Nhịp nhanh xoang](svt.md#phan-11)
+- [Đánh giá tần số tim và các giới hạn tần số khi có nhịp nhanh](svt.md#phan-1-muc-10)
+- [Hội chứng Takotsubo](takotsubo.md)
+- [Phó tâm thu thất](storm.md#phan-21)
+- [Chủ nhịp nhĩ di chuyển (WAP)](svt.md#phan-10-muc-40)
+- [Tiếp cận nhịp nhanh QRS rộng](storm.md#phan-1)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Nhịp và tần số tim
@@ -148,7 +182,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Đường dẫn phụ kiện (ví dụ: AF + WPW).
     - Sẽ gây ra rối loạn nhịp tim phức tạp.
   - VT.
-    - Lưu ý rằng nhịp tim đơn thuần &gt; 220 có thể tạo ra quang sai liên quan đến nhịp tim, do đó QRS phức tạp rộng ít đặc hiệu hơn đối với nhịp nhanh thất trong bối cảnh này.
+    - Lưu ý rằng chỉ riêng tần số tim &gt;220 lần/phút cũng có thể gây dẫn truyền lệch hướng phụ thuộc tần số. Vì vậy, trong bối cảnh này, phức bộ QRS rộng ít đặc hiệu hơn cho nhịp nhanh thất (VT).<br>**Đối chiếu tiếng Anh** · Note that a heart rate &gt;220 alone may produce a rate-related aberrancy, so wide-complex QRS is less specific for VT in this context.
   - ⚠ DCCV nên được xem xét ở đây.
 - Sinus tach: Lên đến \~ 175.
   - Về mặt lý thuyết, đau xoang có thể lên đến (220 tuổi). Tuy nhiên, ở người trưởng thành không tập thể dục và không say rượu, nhịp nhanh xoang hiếm khi vượt quá &gt; 175 nhịp/phút.
@@ -845,7 +879,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - Khoảng PR là bình thường.
 - Phức QRS được mở rộng (ví dụ, block hai lá).
-  - Đôi khi có thể xảy ra block dẫn truyền không liên tục. Ngay cả khi những điều này xảy ra với thời gian đều đặn trong các cụm (ví dụ, nhánh bó phải Wenckebach), bất kỳ khối hạ hạch nào cũng hỗ trợ chẩn đoán Mobitz II.
+  - Đôi khi xuất hiện block dẫn truyền từng lúc. Ngay cả khi các lần block xuất hiện đều đặn trong từng nhóm nhịp (ví dụ hiện tượng Wenckebach ở nhánh phải), bất kỳ block nào nằm dưới nút nhĩ thất cũng ủng hộ chẩn đoán Mobitz II.<br>**Đối chiếu tiếng Anh** · Intermittent conduction blocks may sometimes occur. Even if these occur with regular timing within clumps (e.g., right bundle branch Wenckebach), any infranodal block supports a Mobitz II diagnosis .
 - Bối cảnh lâm sàng ủng hộ Mobitz II:
   - Tiền sử ngất (mặc dù ngất do phế vị có thể xảy ra, vì vậy đây không phải là dấu hiệu chắc chắn).
   - Mối liên quan với MI trước. (O'Keefe 2021)
@@ -938,7 +972,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Thông thường, tốc độ phun xịt sẽ tương đối cố định theo thời gian.
   - Nếu tốc độ tăng dần/giảm, điều này lập luận chống lại rung!
 - 3: 1 cuồng loạn, 4: 1 cuồng loạn, vv, có thể xảy ra với thuốc nút hoặc bệnh hệ thống dẫn truyền.
-- Cuồng 1: 1 có thể xảy ra và cực kỳ nguy hiểm (có xu hướng thoái hóa thành VF). Nó thường được thực hiện bất thường, bắt chước nhịp nhanh thất. Cuồng động 1: 1 có thể được gây ra bởi:<br>**Đối chiếu tiếng Anh** · 1:1 flutter can occur and is extremely dangerous (with a tendency to degenerate into VF). It is often conducted aberrantly , mimicking VT. 1:1 flutter may be caused by:
+- Cuồng nhĩ dẫn truyền 1:1 có thể xảy ra và cực kỳ nguy hiểm vì có xu hướng chuyển thành rung thất (VF). Dẫn truyền thường lệch hướng nên có thể giống nhịp nhanh thất (VT). Các nguyên nhân có thể gây cuồng nhĩ dẫn truyền 1:1 gồm<br>**Đối chiếu tiếng Anh** · 1:1 flutter can occur and is extremely dangerous (with a tendency to degenerate into VF). It is often conducted aberrantly , mimicking VT. 1:1 flutter may be caused by:
   - WPW.
   - Tiếng ồn giảm xuống &lt;220 b/m (ví dụ, do thuốc chống loạn nhịp IA, IC hoặc III).
   - Catechol tăng hoặc cường giáp làm tăng khả năng dẫn truyền nút AV.
@@ -1353,7 +1387,7 @@ Cơ sở khoa học
 
 ### Nhịp trên thất dẫn truyền lệch hướng
 
-- BBB hoặc IVCD (sai lệch mạn tính hoặc phụ thuộc vào tốc độ).
+- Block nhánh (BBB) hoặc chậm dẫn truyền trong thất (IVCD), với dẫn truyền lệch hướng mạn tính hoặc phụ thuộc tần số.<br>**Đối chiếu tiếng Anh** · BBB or IVCD (chronic or rate-dependent aberrancy).
 - Con đường phụ kiện.
 - Thuốc chẹn kênh natri hoặc tăng kali máu:
   - Có thể gây nhịp chậm phức tạp rộng với sóng P vô hình.
@@ -1366,7 +1400,7 @@ Cơ sở khoa học
 - Nhịp điệu nhịp nhàng.
 - Thoát thất.<br>[Nhịp thoát thất](ecg.md#phan-35-muc-17)
   - Thoát thất là \~ 20-40 b/m.
-  - (Thoát vị trí giao nhau thường là \~ 40-55 b/m; nó có thể rộng do quang sai.)
+  - Nhịp thoát bộ nối thường có tần số khoảng 40–55 lần/phút. Phức bộ QRS có thể rộng do dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · (Junctional escape is usually \~40-55 b/m; it may be wide due to aberrancy.)
 - AIVR. ⏈<br>[Nhịp tự thất gia tốc (AIVR)](ecg.md#phan-17)
   - AIVR là \~ 55-110 b/m.
   - Nếu tỷ lệ &lt; 120 và hình thái phù hợp với nhịp nhanh thất, hãy xem xét AIVR.<br>[Nhịp tự thất gia tốc (AIVR)](ecg.md#phan-17)
@@ -1445,7 +1479,7 @@ Cơ sở khoa học
 ### \[c\] Phân ly sóng P rõ ràng (sóng P xuất hiện đều, độc lập với QRS)
 
 - Đây là cơ bản chẩn đoán của VT (độ đặc hiệu 99%). (Griffin 2022)
-- Về mặt lý thuyết, sóng P phân ly cũng có thể được nhìn thấy trong nhịp nhanh liên hợp với sự bất thường (nghĩa là sự phân ly giữa tâm nhĩ và nút nhĩ thất).
+- Về lý thuyết, cũng có thể thấy sóng P phân ly trong nhịp nhanh bộ nối dẫn truyền lệch hướng do có sự phân ly giữa tâm nhĩ và nút nhĩ thất.<br>**Đối chiếu tiếng Anh** · Theoretically, dissociated P-waves could also be seen in junctional tachycardia with aberrancy (i.e., dissociation between the atria and the AV node).
 - Trong thực tế, phân ly sóng P rõ ràng là chẩn đoán hiệu quả của huyết khối tĩnh mạch sâu.
 
 ### \[d\] ECG chuyển đạo Lewis
@@ -1501,7 +1535,9 @@ Hình thái cụ thể có thể gợi ý VT hoặc SVT. (18180024)
 
 ### \[#7b/7\] Dạng LBBB, phân biệt nhịp nhanh thất với dẫn truyền lệch hướng
 
-Chỉ 20% trường hợp bất thường liên quan đến tỷ lệ có kiểu hình LBBB, vì vậy hãy thận trọng khi chẩn đoán bất thường LBBB liên quan đến tỷ lệ. (Griffin 2022)
+⚠ Chỉ 20% trường hợp dẫn truyền lệch hướng phụ thuộc tần số có dạng block nhánh trái (LBBB). Vì vậy, cần thận trọng khi chẩn đoán dẫn truyền lệch hướng dạng LBBB phụ thuộc tần số. (Griffin 2022)
+
+**Đối chiếu tiếng Anh** · ⚠️ Only 20% of rate-related aberrancy has an LBBB pattern, so be cautious about diagnosing rate-related LBBB aberrancy. (Griffin 2022)
 
 ### V1
 
@@ -1549,14 +1585,14 @@ Chỉ 20% trường hợp bất thường liên quan đến tỷ lệ có kiểu
 
 ### Dấu hiệu trên ECG
 
-- Thời gian nhịp chậm hơn -&gt; Nhanh hơn nhịp đập (s) -&gt; Aberrancy.
-- Sai lệch thường là hình thái RBBB.
+- Một giai đoạn tim đập chậm hơn → một hoặc nhiều nhịp nhanh hơn → dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · Period of slower beats –&gt; Faster beat(s) —&gt; Aberrancy.
+- Dẫn truyền lệch hướng thường có hình thái block nhánh phải (RBBB).<br>**Đối chiếu tiếng Anh** · Aberrancy is usually RBBB morphology.
 - Điều này có thể xảy ra với bất kỳ nhịp điệu nào, nhưng phổ biến nhất với AF.
 
 ### Chẩn đoán phân biệt
 
-- Nhịp đơn: Nhịp nhĩ trái so với nhịp nhĩ có sai lệch (không quan trọng về mặt lâm sàng).
-- Chạy nhịp: NSVT so với nhịp nhĩ với sự bất thường.
+- Nếu chỉ có một nhịp, phân biệt ngoại tâm thu thất (PVC) với nhịp nhĩ dẫn truyền lệch hướng. Phân biệt này ít có ý nghĩa lâm sàng.<br>**Đối chiếu tiếng Anh** · Single beat : PVC vs. atrial beat with aberrancy (not important clinically).
+- Nếu có một chuỗi nhịp, phân biệt nhịp nhanh thất không bền bỉ (NSVT) với chuỗi nhịp nhĩ dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · Run of beats : NSVT vs. atrial beats with aberrancy.
   - Trong bối cảnh AF, nếu nhịp tim phức tạp rộng đều đặn, chúng phải là nhịp nhanh thất (vì AF sẽ tạo ra nhịp đập bất thường).<br>**Đối chiếu tiếng Anh** · In the context of AF, if the wide-complex beats are regular , they must be ventricular tachycardia (because AF would generate irregular beats).
 
 <a name="phan-21"></a>
@@ -1672,7 +1708,7 @@ Chỉ 20% trường hợp bất thường liên quan đến tỷ lệ có kiểu
 
 ### Chẩn đoán phân biệt điện tâm đồ
 
-- SVT với quang sai hai chiều:
+- Nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng hai chiều<br>**Đối chiếu tiếng Anh** · SVT with bidirectional aberrancy:
   - RBBB với luân phiên LAFB và LPFB.
   - Luân phiên RBBB và LBBB.
 - Bigeminy thất (lưu ý rằng trong nhịp nhanh thất hai chiều, nhịp đập cách đều nhau).
@@ -1839,7 +1875,7 @@ Chỉ 20% trường hợp bất thường liên quan đến tỷ lệ có kiểu
 ### Khía cạnh lâm sàng
 
 - Huyết khối tĩnh mạch đa hình Catecholaminergic là một bệnh lý kênh dẫn đến huyết khối tĩnh mạch (mặc dù tim có cấu trúc bình thường). Nó là kết quả của các đột biến làm tăng nồng độ canxi nội bào, dẫn đến trì hoãn quá trình khử cực và kích hoạt hoạt động.
-- Sự lây truyền có thể là gen trội trên nhiễm sắc thể thường hoặc gen lặn trên nhiễm sắc thể thường.
+- Bệnh có thể di truyền trội hoặc lặn trên nhiễm sắc thể thường.<br>**Đối chiếu tiếng Anh** · Transmission may be autosomal dominant or autosomal recessive.
 - Khởi phát thường trước \~ 40 tuổi, nhưng bệnh nhân có thể xuất hiện ở mọi lứa tuổi. (Griffin 2022)
 - VT là do kích thích catecholamine (ví dụ, căng thẳng về cảm xúc hoặc thể chất, bao gồm cả tập thể dục).
 - Bệnh nhân có nguy cơ cao bị cơn bão VT (vì khử rung tim giải phóng nhiều catecholamine hơn, dẫn đến một chu kỳ luẩn quẩn.)
@@ -2271,7 +2307,7 @@ Bất kỳ sự cố máy tạo nhịp tim nào cũng quan trọng về mặt l�
     - Quá nhiều nhịp đập.
     - Tăng đột biến máy tạo nhịp xảy ra ngay trước, trong hoặc sau phức hợp P/QRS.
   - Nguyên nhân bao gồm:
-    - Khối nhánh bó mới.
+    - Block nhánh mới xuất hiện.<br>**Đối chiếu tiếng Anh** · New bundle branch block.
     - Chuyển đạo cách điện phá vỡ.
     - Bất thường điện giải.
     - Thuốc chống loạn nhịp IC loại. (Berberian 2021)
@@ -2451,7 +2487,7 @@ Alternans điện được định nghĩa là một biến thể nhịp đập t
 
 ### Dấu hiệu trên điện tâm đồ
 
-- Mẫu RBBB (tổng thể trông giống SVT với quang sai hơn VT).
+- Hình thái block nhánh phải (RBBB), nhìn chung giống nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng hơn là nhịp nhanh thất (VT).<br>**Đối chiếu tiếng Anh** · RBBB pattern (which overall looks more like SVT with aberrancy than VT).
 - Phức hợp tương đối hẹp:
   - Thời gian QRS 100-140 ms (hẹp hơn hầu hết các VT).
   - Khoảng RS ngắn (khởi động R đến nadir S) 60-80 ms (thường &gt; 100 ms ở các loại VT khác).
@@ -2910,7 +2946,7 @@ Các vị trí nguồn gốc khác đã được mô tả, nhưng chúng ít ph�
 ### Thiếu máu cơ tim thành sau do tắc RCA hoặc LCX
 
 - \~ V2-V4 cho thấy ST trầm cảm/làm phẳng (một hình thức tinh tế hơn của ST trầm cảm).
-- Thiếu máu não sau cấp tính có thể gây mất/đảo ngược sóng T ở V 2 - V 4.
+- Thiếu máu cục bộ cơ tim thành sau ở giai đoạn tối cấp có thể gây mất hoặc đảo sóng T ở các chuyển đạo V2–V4.<br>**Đối chiếu tiếng Anh** · Hyperacute posterior ischemia may cause loss/inversion of T-waves in V2-V4.
 - Tái tưới máu có thể gây ra sóng T xuống hoặc sóng T cao ở V 2 - V 4.
 - Xảy ra với \~ 70% tổn thương RCA và \~ 30% tổn thương LCX.
 
@@ -4041,7 +4077,7 @@ Thận trọng: ⚠ Thường không thể sắp xếp điều này từ một E
   - Đường cơ sở phẳng (không có sóng rung hoặc rung).
   - Thay đổi khoảng PP, PR và RR (không đều, dẫn truyền AV không đều).
 - Các tính năng khác có thể được nhìn thấy:
-  - Sai lệch liên quan đến tỷ lệ (cơ chế kiểu Ashman, do chu kỳ dài theo sau là chu kỳ ngắn).
+  - Dẫn truyền lệch hướng phụ thuộc tần số theo cơ chế kiểu Ashman, do một chu kỳ dài theo sau bởi một chu kỳ ngắn.<br>**Đối chiếu tiếng Anh** · Rate-related aberrancy (Ashman-type mechanism, due to a long cycle followed by a short cycle).
   - Một số sóng P lạc chỗ có thể bị chặn do khúc xạ AV ("MAT với block").
 
 ### Chẩn đoán phân biệt
@@ -4049,7 +4085,7 @@ Thận trọng: ⚠ Thường không thể sắp xếp điều này từ một E
 - PAC đa tiêu với nhịp xoang:
   - Sự khác biệt là máy tạo nhịp nhĩ chiếm ưu thế.
   - Nhịp xoang với PAC đa ổ nên có mức độ đều đặn cao hơn.
-- WAP WA (máy tạo nhịp nhĩ lang thang) xảy ra với tốc độ chậm hơn.<br>[Chủ nhịp nhĩ di chuyển (WAP)](ecg.md#phan-102)
+- Chủ nhịp nhĩ di chuyển (WAP) xảy ra ở tần số chậm hơn.<br>**Đối chiếu tiếng Anh** · WAP ⏈ (wandering atrial pacemaker) occurs at a slower rate.<br>[Chủ nhịp nhĩ di chuyển (WAP)](ecg.md#phan-102)
 - Rung nhĩ thô:
   - Cả AF và MAT đều bất thường.
   - Sự uốn cong cơ bản trong AF thô có thể bắt chước sóng P.
@@ -4094,7 +4130,7 @@ Thận trọng: ⚠ Thường không thể sắp xếp điều này từ một E
   - Nhịp nhanh thất.
   - Nhịp tim thất.
   - Khối nhánh không liên tục.
-  - Sai lệch liên quan đến tỷ lệ.
+  - Dẫn truyền lệch hướng phụ thuộc tần số.<br>**Đối chiếu tiếng Anh** · Rate-related aberrancy.
   - Kích thích trước thất với dẫn truyền không liên tục qua đường phụ.
 - Thời gian của ký ức sóng T có thể liên quan đến thời gian dẫn truyền thất trái bất thường. Ví dụ, 10 phút tạo nhịp thất có thể tạo ra TWI trí nhớ trong 15 phút, trong khi hai năm tạo nhịp thất có thể khiến TWI trí nhớ tồn tại đến 18 tháng. (32426667)<br>[PMID 32426667](https://pubmed.ncbi.nlm.nih.gov/32426667/)
 - Sóng T bộ nhớ thường được coi là tương đối lành tính. Tuy nhiên, chúng có liên quan đến rối loạn nhịp tim ác tính, bao gồm xoắn đỉnh.
@@ -4894,7 +4930,7 @@ Mobitz I (còn gọi là block Wenckebach) thường là một hiện tượng l
 ### QRS rộng do PVC hoặc PAC/PJC dẫn truyền lệch hướng
 
 - Tìm sóng P:
-  - Sóng P dương trước QRS ủng hộ PAC với quang sai.
+  - Sóng P dương trước phức bộ QRS gợi ý ngoại tâm thu nhĩ (PAC) dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · Positive P-wave before QRS favors PAC with aberrancy.
   - Sóng P âm:
     - P xảy ra &lt;110 ms sau QRS có thể ủng hộ PJC
     - P xảy ra &gt; 200 ms sau QRS có thể ủng hộ PVC
@@ -4908,7 +4944,7 @@ Mobitz I (còn gọi là block Wenckebach) thường là một hiện tượng l
 ### Ngoại tâm thu nhĩ (PAC) có dẫn truyền xuống thất
 
 - Sóng P sớm, thường có hình thái bất thường.
-- Hình thái QRS thường bình thường, nhưng có thể xảy ra bất thường liên quan đến tốc độ (RBBB &gt; LBBB).
+- Hình thái QRS thường bình thường, nhưng có thể xảy ra dẫn truyền lệch hướng phụ thuộc tần số (dạng block nhánh phải thường gặp hơn dạng block nhánh trái, RBBB &gt; LBBB).<br>**Đối chiếu tiếng Anh** · QRS morphology is usually normal, but rate-related aberrancy may occur (RBBB &gt; LBBB).
 - Tạm dừng sau PAC:
   - Thông thường, PAC đặt lại sóng P, tạo ra một khoảng dừng không bù (khoảng cách giữa các sóng P bình thường nhỏ hơn hai lần chiều dài chu kỳ bình thường).
   - Nút SA sẽ không được đặt lại nếu có một khối lối vào xoang nhĩ. Điều này gây ra một sự tạm dừng bù đắp (khoảng cách giữa các sóng P bình thường là gấp đôi chiều dài chu kỳ bình thường).
@@ -4949,7 +4985,7 @@ Mobitz I (còn gọi là block Wenckebach) thường là một hiện tượng l
   - Sóng P đảo ngược có thể được đặt chồng lên QRS.
   - Sóng P đảo ngược có thể được nhìn thấy ngay sau QRS.
 - Khoảng thời gian ghép của PJC với QRS thường không đổi.
-- Dẫn truyền sai lệch có thể xảy ra (có thể bắt chước PVC).
+- Có thể xảy ra dẫn truyền lệch hướng, tạo hình ảnh giống ngoại tâm thu thất (PVC).<br>**Đối chiếu tiếng Anh** · Aberrant conduction can occur (which may mimic PVCs).
 - Thường thấy tạm dừng không bù.
 
 ### ý nghĩa lâm sàng?
@@ -4973,9 +5009,9 @@ Mobitz I (còn gọi là block Wenckebach) thường là một hiện tượng l
 
 ### Chẩn đoán phân biệt
 
-- PJC (phức hợp đường nối sớm) với quang sai. Các đặc điểm sau đây gợi ý chẩn đoán này:
-  - PJC có quang sai có thể có phức hợp QRS hẹp hơn PVC (quy tắc dự đoán tương tự so với VT so với SVT có quang sai).
-  - Sóng P ngược dòng với tạm dừng không bù có thể hỗ trợ chẩn đoán PJC có quang sai.
+- Ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng. Các đặc điểm sau gợi ý chẩn đoán này<br>**Đối chiếu tiếng Anh** · PJC (premature junctional complex) with aberrancy . The following features suggest this diagnosis:
+  - Ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng có thể có phức bộ QRS hẹp hơn ngoại tâm thu thất (PVC). Có thể dùng các quy tắc dự đoán tương tự như khi phân biệt nhịp nhanh thất (VT) với nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · PJC with aberrancy may have a QRS complex that is narrower than a PVC (similar prediction rules compared to VT vs. SVT with aberrancy).
+  - Sóng P ngược dòng kèm khoảng nghỉ bù không hoàn toàn có thể ủng hộ chẩn đoán ngoại tâm thu bộ nối (PJC) dẫn truyền lệch hướng.<br>**Đối chiếu tiếng Anh** · Retrograde P-waves with a non-compensatory pause may support the diagnosis of PJCs with aberrancy.
   - (Thảo luận thêm về PJC trong phần trên.)
 
 ### ý nghĩa lâm sàng &amp; xử trí
@@ -5177,7 +5213,7 @@ Mobitz I (còn gọi là block Wenckebach) thường là một hiện tượng l
   - RBBB mới cộng với LAHB đặc biệt đáng lo ngại.
   - (Thảo luận về các khối mới trong MI:).<br>[Block nhánh (BBB) và nhồi máu cơ tim (MI)](ecg.md#phan-23)
 - \[3\] Ống thông PA.
-- \[4\] Sai lệch liên quan đến tốc độ: Gói bên phải dài hơn bên trái, làm cho nó có nhiều khả năng bị block dẫn truyền liên quan đến tốc độ.
+- \[4\] Dẫn truyền lệch hướng phụ thuộc tần số. Nhánh phải bó His dài hơn nhánh trái nên dễ xảy ra block dẫn truyền phụ thuộc tần số hơn.<br>**Đối chiếu tiếng Anh** · \[4\] Rate-related aberrancy : The right bundle is longer than the left, making it more likely to experience rate-related conduction block.
 - \[5\] Viêm cơ tim.
 
 ### Nguyên nhân mãn tính của RBBB
@@ -5354,7 +5390,7 @@ Mobitz I (còn gọi là block Wenckebach) thường là một hiện tượng l
   - \[1\] RBBB và LAHB tạo phức dương rộng ở các dây dẫn trước dây phải.
   - \[2\] Sóng T siêu cấp cũng tạo ra độ lệch dương.
 - Tổng các lực này tạo ra một hình dạng vây cá mập. Điều này tương tự như hình dáng "mộ" cổ điển hơn, nhưng sự hiện diện của một khối nhánh làm cho độ dốc dần dần hơn so với "mộ" thẳng.
-- Mối tương quan lâm sàng: Những bệnh nhân này có nhồi máu não LAD đầu gần mức độ nặng. Họ có nguy cơ cao bị sốc tim hoặc block tim.
+- Trên lâm sàng, những bệnh nhân này đang bị nhồi máu cơ tim diện rộng do tổn thương đoạn gần động mạch liên thất trước (LAD). Họ có nguy cơ cao bị sốc tim hoặc block tim.<br>**Đối chiếu tiếng Anh** · Clinical correlation: These patients are having a massive proximal LAD infarction. They are at high risk of cardiogenic shock or heart block.
 - (Ví dụ:)<br>[emcrit.org](https://emcrit.org/ibcc/rbbb/#antfin)
 
 <a name="phan-87-muc-14"></a>
@@ -6383,12 +6419,12 @@ Thảo luận ở đây:
 
 ### Chẩn đoán phân biệt điện tâm đồ
 
-- \[1\] AF với quang sai (ví dụ, khối nhánh bó):
+- \[1\] Rung nhĩ (AF) với dẫn truyền lệch hướng, ví dụ do block nhánh<br>**Đối chiếu tiếng Anh** · \[1\] AF with aberrancy (e.g., a bundle branch block):
   - AF w/BBB chậm hơn AF với WPW.
   - AF w/BBB gây ra các phức hợp đồng nhất.
 - \[2\] Xoắn đỉnh (Torsades de Pointes)
   - TdP so với {AF+WPW} được thảo luận ở đây:<br>[Nhịp nhanh thất đa hình (VT)](ecg.md#phan-80)
-- \[3\] Thường xuyên bị nhồi máu cơ tim hoặc AVRT.
+- \[3\] Thường xuyên xuất hiện các cơn ngắn nhịp nhanh thất (VT) hoặc nhịp nhanh vào lại nhĩ thất (AVRT).<br>**Đối chiếu tiếng Anh** · \[3\] Frequent bursts of VT or AVRT.
 
 ### Đại cương
 

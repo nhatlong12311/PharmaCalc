@@ -275,6 +275,14 @@ function Chapter({topic,anchor,scroll,navigate,resume}){
           {references.length} {label('tài liệu tham khảo','references')}
         </button>}
       </div>
+      {!!book.related?.length&&<details className="ib-compare ib-also" open={resume?.showRelated}>
+        <summary>{label('Đọc thêm từ mục lục gốc','Further reading from the original contents')} · {book.related.length}</summary>
+        {book.related.map(([key,id,title])=>
+          <button className="ib-related" key={key+'#'+id} type="button" translate="no"
+            onClick={()=>navigate(relatedTopic(key,id),id,{section:-1,row:-1,showRelated:true})}>
+            <BookOpen size={14}/>{title}<ChevronRight size={14}/>
+          </button>)}
+      </details>}
       <div ref={toolbar} className="ib-reader-tools">
         <div className="ib-choice"><FileText size={17}/>
           <select ref={selector} aria-label={label('Chọn phần trong chương','Section in chapter')} defaultValue={0} onChange={e=>go(+e.target.value)}>

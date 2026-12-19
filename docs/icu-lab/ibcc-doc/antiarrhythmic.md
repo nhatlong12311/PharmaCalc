@@ -24,6 +24,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Cơ chế phát sinh rối loạn nhịp tim](#phan-10)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 2</summary>
+
+- [Ngộ độc digoxin và glycosid tim](dig.md)
+- [Bổ sung magnesi đường tĩnh mạch](hypomagnesemia.md#phan-7)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Nhóm 0 · Ivabradine
@@ -1266,7 +1274,7 @@ Trong AF/Flutter, thuốc chẹn beta hoặc diltiazem thường được dùng 
 
 - Hầu hết độc tính sẽ chỉ kéo dài vài giây:
   - Vô tâm thu &lt;5 giây.
-  - Khó thở, sắp chết.
+  - Khó thở, cảm giác sắp chết.<br>**Đối chiếu tiếng Anh** · Dyspnea, impending doom.
   - Ăn cắp động mạch vành có thể gây thiếu máu cơ tim thoáng qua (adenosine đôi khi được sử dụng để kiểm tra căng thẳng cơ tim hóa học). (Opie 2021)
   - Xả nước.
   - Nhịp tim chậm gây ra có thể dẫn đến rung thất. (Scarth &amp; Smith 2025)
@@ -1437,7 +1445,7 @@ Trong AF/Flutter, thuốc chẹn beta hoặc diltiazem thường được dùng 
   - Rối loạn nhịp do Digoxin.
   - Nhịp nhanh thất phải.
 - Điều trị có thể bao gồm:
-  - Ngộ độc thuốc chẹn kênh calci.
+  - Thuốc chẹn kênh calci.<br>**Đối chiếu tiếng Anh** · Calcium channel blockers.
   - Thuốc chẹn beta hoặc diltiazem (giảm gián tiếp canxi nội bào).
   - Thuốc chặn kênh natri (tăng ngưỡng cần thiết để tạo ra sự đột quỵ bất thường). (Goodman &amp; Gillman 14e)
 

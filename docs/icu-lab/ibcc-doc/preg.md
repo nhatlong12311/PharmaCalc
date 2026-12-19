@@ -35,6 +35,15 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Nhiễm trùng phổi trong thai kỳ](#phan-21)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 3</summary>
+
+- [Ho ra máu không nặng](hemoptysis.md#phan-11)
+- [Bệnh nhược cơ trong thai kỳ](ob.md#phan-6)
+- [Ung thư nguyên bào nuôi di căn](ob.md#phan-7)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Giới thiệu
@@ -584,7 +593,7 @@ Việc xử trí rối loạn nhịp tim phần lớn giống như đối với 
   - Đối với bệnh nhân ổn định, kiểm soát tỷ lệ thường được sử dụng ban đầu. Trong số những bệnh nhân có tim bình thường về cấu trúc, rung nhĩ thường sẽ trở lại nhịp xoang. Nếu các triệu chứng vẫn tồn tại mặc dù kiểm soát tốc độ, có thể thử kiểm soát nhịp tim. (Hameed 2020)
 - Kiểm soát tần số thất:
   - Beta-blockade (thường là liệu pháp bước đầu; ví dụ, 5 mg metoprolol đường tĩnh mạch, liều lên đến 15 mg tổng số nếu cần, sau đó chuyển sang metoprolol đường uống nếu thành công).<br>**Đối chiếu tiếng Anh** · Beta-blockade (usually first-line therapy; e.g., 5 mg IV metoprolol, dosed up to 15 mg total if needed, followed by a transition to oral metoprolol if successful 💉 ).<br>[Rung nhĩ và cuồng nhĩ ở người bệnh nặng](af.md) · [emcrit.org](https://emcrit.org/ibcc/af/#beta-blockers)
-  - Ngộ độc thuốc chẹn kênh calci.
+  - Thuốc chẹn kênh calci.<br>**Đối chiếu tiếng Anh** · Calcium channel blockers.
   - Digoxin.
 - Kiểm soát nhịp điệu:
   - Các lựa chọn y tế bao gồm flecainide, propafenone, sotalol, hoặc ibutilide.
@@ -1256,7 +1265,9 @@ Một lượng nhỏ không khí thường đi vào hệ thống tĩnh mạch m�
 - Việc điều trị suy thất phải mất bù được thảo luận ở đây:<br>[Suy thất phải cấp](rv.md) · [emcrit.org](https://emcrit.org/ibcc/rv/#top)
 - Mất bù nặng sớm trong thai kỳ có thể cần xem xét chấm dứt thai kỳ để ngăn ngừa tử vong cho mẹ. (Lapinsky 2020) Mất bù vào những thời điểm sau đó có thể cần sinh nhanh.
 
-### Chấm dứt thai kỳ
+### Sinh con
+
+**Đối chiếu tiếng Anh** · delivery
 
 - Phương thức sinh: Sinh thường và mổ lấy thai đều có rủi ro và lợi ích. Mổ lấy thai ngoài ý muốn có thể có nguy cơ cao nhất. Điều này sẽ được xác định bởi nhóm sản khoa.
 - Thời gian sinh: Nên sinh theo kế hoạch ở khoảng 34-36 tuần, sinh sớm hơn trong trường hợp suy giảm triệu chứng. (33406332)<br>[PMID 33406332](https://pubmed.ncbi.nlm.nih.gov/33406332/)

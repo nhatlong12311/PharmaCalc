@@ -47,10 +47,29 @@ test('IBCC · chỉ mục khớp nội dung, gồm liên kết giữa các chư�
       }
     }
   }
-  assert.equal(count,3375);
+  assert.equal(count,3374);
   assert.ok(links>5000);
   assert.ok(locateSection(chapters.get('ecg').sections,'rhythm')>=0);
   assert.ok(locateSection(chapters.get('mi').sections,'pitfalls')>=0);
+});
+
+test('IBCC · đọc thêm từ mục lục gốc đi đúng chương, đúng tiểu mục',()=>{
+  let total=0;
+  for(const [chapter,{related=[]}] of chapters){
+    const targets=new Set();
+    for(const [key,anchor,title] of related){
+      assert.notEqual(key,chapter);
+      assert.ok(title.trim());
+      assert.equal(relatedTopic(key,anchor).chapter,key);
+      assert.ok(locateSection(chapters.get(key).sections,anchor)>=0,key+'#'+anchor);
+      targets.add(key+'#'+anchor);
+    }
+    assert.equal(targets.size,related.length);
+    total+=targets.size;
+  }
+  assert.equal(total,211);
+  for(const [key,url] of [['food','clincalc.com'],['pe','PERT-CHEAT-SHEET.pdf'],['antibiotics','antibiograms/#references']])
+    assert.ok(chapters.get(key).sections[0].resources.some(([,href])=>href.includes(url)));
 });
 
 test('IBCC · tìm theo tên Anh – Việt, chữ viết tắt, đề mục và chuyên khoa',()=>{
@@ -181,7 +200,7 @@ test('IBCC · giữ nguyên các phần văn bản, sơ đồ và tài liệu th
       }
     }
   }
-  assert.deepEqual(totals,{rows:122174,image:1680,sheet:3,audio:24,video:23,references:9024});
+  assert.deepEqual(totals,{rows:122215,image:1680,sheet:3,audio:24,video:23,references:9029});
   for(const [key,anchor] of [
     ['bradycardia','rapid_reference'],['pulmonary-embolism','rapid_reference'],['line','rapid_reference'],
     ['shock','rapid_reference'],['opioid','treatment_overview'],['contrast','algorithm'],
@@ -195,6 +214,33 @@ test('IBCC · giữ nguyên các phần văn bản, sơ đồ và tài liệu th
   assert.equal(new Set(steps.map(r=>r.anchor)).size,8);
   const dex=chapters.get('pain').sections.flatMap(s=>s.rows).filter(r=>r.caution?.includes('dexmedetomidine'));
   assert.equal(dex.length,2);
+});
+
+test('IBCC · theo dõi ECMO hằng ngày, thay đổi về thuốc và câu cần đối chiếu',()=>{
+  const rows=key=>chapters.get(key).sections.flatMap(s=>s.rows);
+  const first=chapters.get('ecmo').sections[0];
+  assert.equal(first.anchor,'CardioHelp_cheat_sheet_&_daily_monitoring');
+  assert.ok(first.rows.some(r=>r.kind==='s'&&r.text.includes('hằng ngày')));
+  assert.ok(first.rows.some(r=>r.text.includes('48 giờ')&&r.text.includes('propofol')));
+  assert.ok(rows('ecmo').some(r=>r.anchor==='optimal_hemoglobin'));
+  assert.ok(rows('ecmo').some(r=>r.text.includes('D-dimer')&&r.pmids?.includes('24508200')));
+  assert.ok(rows('ecmo').some(r=>r.caution?.includes('midazolam')&&r.compare.includes('85%')));
+  assert.ok(rows('pain').some(r=>r.caution?.includes('lorazepam')&&r.compare.includes('0.04 mg/hour')));
+  assert.ok(rows('sz').some(r=>r.compare?.includes('~0.5-5 mg/kg/hour')&&r.text.includes('0,5–5 mg/kg/giờ')));
+  const heparin=rows('valves').find(r=>r.compare?.includes('Heparin infusion should be held'));
+  assert.match(heparin.text,/tạm ngừng truyền heparin trong khi truyền alteplase/i);
+  assert.ok(rows('antibiotics').some(r=>r.caution?.includes('gentamicin')&&r.compare.includes('ng/L')));
+  assert.ok(rows('antifungal').some(r=>r.caution?.includes('voriconazole')&&r.compare.includes('mg/dL')));
+});
+
+test('IBCC · tiêu đề dùng chung không gắn nhầm bệnh hoặc cách dùng thuốc',()=>{
+  for(const [key,{sections}] of chapters)for(const section of sections){
+    if(key!=='shock'&&section.en.toLowerCase()==='diagnosis')assert.doesNotMatch(section.title,/sốc/i);
+    if(key!=='gastroparesis'&&section.en.toLowerCase()==='basics')assert.doesNotMatch(section.title,/dạ dày/i);
+  }
+  const delivery=chapters.get('pulmvaso').sections.flatMap(s=>s.rows).filter(r=>r.compare==='Delivery');
+  assert.equal(delivery.length,4);
+  for(const r of delivery)assert.match(r.text,/đưa thuốc/);
 });
 
 test('IBCC · mỗi chương có bản đọc GitHub, kiểm tra liên kết và vị trí trong bài',()=>{

@@ -29,6 +29,18 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Các chữ viết tắt trong phần hô hấp](#phan-15)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 6</summary>
+
+- [Thăm dò chức năng hô hấp khi tắc nghẽn đường thở lớn](pfts.md#phan-5)
+- [Viêm khí phế quản do Aspergillus](aspergillosis.md#phan-10)
+- [Viêm trung thất dạng u hạt, còn gọi là u hạt trung thất](histoplasmosis.md#phan-3)
+- [Tổn thương đường thở lớn](sarcoidosis.md#phan-14)
+- [Viêm trung thất xơ hóa](histoplasmosis.md#phan-5)
+- [Hít sặc dị vật](aspiration.md#phan-7)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Hình ảnh nội soi phế quản trong bệnh lý đường thở lớn
@@ -730,9 +742,9 @@ Viêm đa sụn tái phát: dày lên lan tỏa, mịn màng của khí quản t
 - Kiểm tra có thể cho thấy loét và hoại tử.
 - Sinh thiết mô có thể đánh giá bất kỳ nhiễm trùng cục bộ nào.<br>[Hình 10](https://i0.wp.com/emcrit.org/wp-content/uploads/2022/12/nectrachea.jpg?resize=400%2C398&amp;ssl=1) · [emcrit.org](https://emcrit.org/ibcc/airway/attachment/nectrachea/)
 
-Phân đoạn niêm mạc khí quản hoại tử liên quan đến thành trước và thành bên, do nhiễm trùng niêm mạc ở bệnh nhân đái tháo đường chưa được chẩn đoán. (28665704)
+Hoại tử một đoạn niêm mạc khí quản ở thành trước và thành bên do nhiễm nấm Mucorales ở bệnh nhân đái tháo đường chưa được chẩn đoán. (28665704)
 
-[PMID 28665704](https://pubmed.ncbi.nlm.nih.gov/28665704/)
+**Đối chiếu tiếng Anh** · Segment of necrotic tracheal mucosa involving the anterior and lateral walls, due to mucormycosis in a patient with undiagnosed diabetes. ( 28665704 )<br>[PMID 28665704](https://pubmed.ncbi.nlm.nih.gov/28665704/)
 
 ### chẩn đoán phân biệt: các nguyên nhân khác của hoại tử khí quản/loét
 

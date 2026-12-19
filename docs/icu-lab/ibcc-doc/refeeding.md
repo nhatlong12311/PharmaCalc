@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Kiến thức cơ bản về chậm làm rỗng dạ dày](#phan-1)
+- [Kiến thức cơ bản](#phan-1)
 - [Dịch tễ học](#phan-2)
 - [Biểu hiện lâm sàng](#phan-3)
 - [Các bất thường xét nghiệm](#phan-4)
@@ -24,7 +24,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Kiến thức cơ bản về chậm làm rỗng dạ dày
+## Kiến thức cơ bản
 
 [basics](https://emcrit.org/ibcc/refeeding/#basics) · [↑ Đầu chương](#dau-chuong)
 
@@ -200,7 +200,7 @@ Hiệp hội Dinh dưỡng Đường tiêu hóa và Đường tiêm Hoa Kỳ (AS
 ### \[4\] sử dụng thận trọng insulin
 
 - Insulin ngoại sinh sẽ làm trầm trọng thêm các bất thường về điện giải liên quan đến hội chứng cho ăn lại (ví dụ: hạ phosphate máu, hạ kali máu).
-- \[a\] Hạ kali máu hoặc hạ phospho máu không kiểm soát được là chống chỉ định với insulin. Giữ insulin cho đến khi có thể nạp đầy điện giải một cách thích hợp.<br>**Đối chiếu tiếng Anh** · \[a\] Uncontrolled hypokalemia or hypophosphatemia are contraindications to insulin. Hold insulin until electrolytes can be repleted appropriately.
+- \[a\] Hạ kali máu hoặc hạ phosphat máu chưa kiểm soát là chống chỉ định dùng insulin. Tạm ngừng insulin đến khi bù điện giải thích hợp.<br>**Đối chiếu tiếng Anh** · \[a\] Uncontrolled hypokalemia or hypophosphatemia are contraindications to insulin. Hold insulin until electrolytes can be repleted appropriately.
 - \[b\] Tránh sử dụng insulin tích cực (ví dụ: cho phép glucose tăng lên \~ 250 mg/dL).<br>**Đối chiếu tiếng Anh** · \[b\] Avoid aggressive insulin administration (e.g., allowing glucose to rise to \~250 mg/dL).
 
 ### \[5\] quá tải khối lượng

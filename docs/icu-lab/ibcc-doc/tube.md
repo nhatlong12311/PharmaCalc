@@ -150,7 +150,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### Yếu tố nguy cơ hít sặc
 
 - Bệnh lý tiêu hóa đang diễn tiến
-  - Xuất huyết tiêu hóa.
+  - Xuất huyết tiêu hóa.<br>**Đối chiếu tiếng Anh** · GI hemorrhage.
   - Tắc ruột cơ học hoặc liệt ruột.
   - Bệnh nhân có biểu hiện buồn nôn và nôn.
 - Liệt dạ dày (ví dụ, do đái tháo đường).
@@ -784,7 +784,7 @@ DSI-NPV liên quan đến việc đặt nội khí quản sau đó là thông kh
 
 - \[1\] Nguy cơ trụy tuần hoàn cực kỳ cao, gợi ý bởi một hoặc nhiều dấu hiệu sau.
   - Chèn ép tim do dịch màng ngoài tim.
-  - Suy thất phải cấp:
+  - Suy thất phải:<br>**Đối chiếu tiếng Anh** · RV failure:
     - Thuyên tắc phổi nặng.
     - Tăng áp phổi mạn tính nặng.
   - Hạ huyết áp kháng trị dù đã dùng thuốc tăng co bóp cơ tim và vận mạch.

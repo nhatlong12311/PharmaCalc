@@ -15,7 +15,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Quy trình xử trí hen ở người chưa đặt nội khí quản](#phan-1)
 - [Đặt nội khí quản cho người bệnh hen](#phan-2)
 - [Quy trình xử trí hen ở người đã đặt nội khí quản](#phan-3)
-- [Chẩn đoán sốc](#phan-4)
+- [Chẩn đoán](#phan-4)
 - [Phân tầng nguy cơ](#phan-5)
 - [Cơ sở sinh lý của điều trị hen](#phan-6)
 - [Nhiễm toan lactic trong quá trình điều trị hen](#phan-7)
@@ -451,7 +451,7 @@ Mục tiêu theo dõi cần được điều chỉnh phù hợp với chế đ�
 
 <a name="phan-4"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/asthma/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

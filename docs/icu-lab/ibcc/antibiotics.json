@@ -92,6 +92,16 @@
      "kind": "li",
      "text": "[5b] Liều chọn (xem xét GFR & BMI)."
     }
+   ],
+   "resources": [
+    [
+     "Kháng sinh đồ và hình minh họa",
+     "https://emcrit.org/squirt/antibiograms/"
+    ],
+    [
+     "Tài liệu tham khảo của chương kháng sinh",
+     "https://emcrit.org/squirt/antibiograms/#references"
+    ]
    ]
   },
   {
@@ -554,8 +564,9 @@
     {
      "kind": "li",
      "depth": 2,
-     "text": "Nồng độ máng phải <1 ng/L.",
-     "compare": "Trough concentration should be <1 ng/L."
+     "text": "Theo bản gốc, nồng độ đáy nên <1 ng/L.",
+     "compare": "Trough concentration should be <1 ng/L.",
+     "caution": "Đơn vị ng/L của nồng độ đáy gentamicin trong câu gốc khác với các đơn vị được dùng ở các mục gần đó. Không dùng con số này để chỉnh liều. Cần xác minh lại với phòng xét nghiệm và tài liệu dược."
     },
     {
      "kind": "li",
@@ -693,13 +704,13 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Máng sớm (6 giờ trước khi dùng thuốc) nên <1 mcg/ml. Kiểm tra điều này nếu có lo ngại về suy thận cấp có thể dẫn đến thất bại của liều khoảng thời gian kéo dài.",
+     "text": "Nồng độ đáy đo sớm (6 giờ trước liều kế tiếp) nên <1 mcg/mL. Kiểm tra thông số này khi lo ngại suy thận cấp có thể khiến phác đồ kéo dài khoảng cách giữa các liều không còn phù hợp.",
      "compare": "Early trough (6 hours before dose) should be <1 mcg/ml. Check this if there is concern for acute renal failure that may lead to failure of extended-interval dosing."
     },
     {
      "kind": "li",
      "depth": 1,
-     "text": "Máng thực sự: thường không thể phát hiện (<0,5 mcg/ml).",
+     "text": "Nồng độ đáy thực sự: thường không thể phát hiện (<0,5 mcg/ml).",
      "compare": "True trough: typically undetectable (<0.5 mcg/ml)."
     },
     {
@@ -813,7 +824,7 @@
     },
     {
      "kind": "li",
-     "text": "Mức máng mục tiêu: <1 mg/L.",
+     "text": "Nồng độ đáy mục tiêu: <1 mg/L.",
      "compare": "Target trough level: <1 mg/L."
     },
     {
@@ -9129,7 +9140,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nosocomial: được sử dụng trong viêm màng não/viêm não liên quan đến phần cứng."
+     "text": "Trong nhiễm khuẩn bệnh viện, thuốc được dùng điều trị viêm màng não hoặc viêm não thất liên quan đến dụng cụ y tế.",
+     "compare": "Nosocomial: used in hardware-associated meningitis/ventriculitis."
     },
     {
      "kind": "li",
@@ -11286,7 +11298,7 @@
     },
     {
      "kind": "li",
-     "text": "Liều vancomycin thông thường dựa trên mức độ máng:",
+     "text": "Liều vancomycin thông thường dựa trên nồng độ đáy:",
      "compare": "Conventional vancomycin dosing is based on trough levels:"
     },
     {
@@ -11304,7 +11316,7 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Máng < 10 mcg/ml có thể thúc đẩy sự xuất hiện của vi khuẩn kháng thuốc.",
+     "text": "Nồng độ đáy < 10 mcg/ml có thể thúc đẩy sự xuất hiện của vi khuẩn kháng thuốc.",
      "compare": "Troughs <10 mcg/ml may promote the emergence of resistant bacteria."
     },
     {
@@ -16081,5 +16093,227 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "other-bacteria",
+   "acinetobacter",
+   "Acinetobacter"
+  ],
+  [
+   "other-bacteria",
+   "Citrobacter_freundii_complex",
+   "Phức hợp Citrobacter freundii"
+  ],
+  [
+   "other-bacteria",
+   "Enterobacter_cloacae_complex",
+   "Phức hợp Enterobacter cloacae"
+  ],
+  [
+   "other-bacteria",
+   "Enterococcus",
+   "Enterococcus (cầu khuẩn đường ruột)"
+  ],
+  [
+   "other-bacteria",
+   "Escherichia_coli",
+   "Escherichia coli"
+  ],
+  [
+   "other-bacteria",
+   "Haemophilus_influenzae",
+   "Haemophilus influenzae"
+  ],
+  [
+   "other-bacteria",
+   "Klebsiella_species",
+   "Các loài Klebsiella"
+  ],
+  [
+   "other-bacteria",
+   "hvkp",
+   "Klebsiella pneumoniae siêu độc lực (hvKp)"
+  ],
+  [
+   "other-bacteria",
+   "Moraxella_catarrhalis",
+   "Moraxella catarrhalis"
+  ],
+  [
+   "other-bacteria",
+   "Morganella_morganii",
+   "Morganella morganii"
+  ],
+  [
+   "other-bacteria",
+   "Proteus_species",
+   "Các loài Proteus"
+  ],
+  [
+   "other-bacteria",
+   "Pseudomonas_aeruginosa",
+   "Pseudomonas aeruginosa (trực khuẩn mủ xanh)"
+  ],
+  [
+   "other-bacteria",
+   "Rhodococcus_equi",
+   "Rhodococcus equi"
+  ],
+  [
+   "other-bacteria",
+   "Serratia_species",
+   "Các loài Serratia"
+  ],
+  [
+   "other-bacteria",
+   "Staph,_coagulase_negative_(CoNS)",
+   "Tụ cầu coagulase âm tính (CoNS)"
+  ],
+  [
+   "other-bacteria",
+   "Staph,_MSSA",
+   "Tụ cầu vàng nhạy methicillin (MSSA)"
+  ],
+  [
+   "other-bacteria",
+   "Staph,_MRSA",
+   "Tụ cầu vàng kháng methicillin (MRSA)"
+  ],
+  [
+   "other-bacteria",
+   "Strep,_group_A_(GAS)",
+   "Liên cầu nhóm A (GAS)"
+  ],
+  [
+   "other-bacteria",
+   "Strep,_group_B_(GBS,_Streptococcus_agalactiae)",
+   "Liên cầu nhóm B (GBS, Streptococcus agalactiae)"
+  ],
+  [
+   "other-bacteria",
+   "AmpC_inducible_beta-lactamase",
+   "Enzym beta-lactamase AmpC cảm ứng"
+  ],
+  [
+   "other-bacteria",
+   "riskstratampc",
+   "Các vi khuẩn thường mang gen mã hóa beta-lactamase AmpC cảm ứng"
+  ],
+  [
+   "other-bacteria",
+   "txampc",
+   "Điều trị nhiễm vi khuẩn nghi sinh beta-lactamase AmpC cảm ứng"
+  ],
+  [
+   "other-bacteria",
+   "extended-spectrum_beta-lactamases_(ESBL)",
+   "Enzym beta-lactamase phổ rộng (ESBL)"
+  ],
+  [
+   "other-bacteria",
+   "CRE_(carbapenem-resistant_Enterobacterales)",
+   "Vi khuẩn thuộc bộ Enterobacterales kháng carbapenem (CRE)"
+  ],
+  [
+   "ams",
+   "2)_de-escalation_of_antibiotics",
+   "2) Xuống thang kháng sinh"
+  ],
+  [
+   "ams",
+   "3)_limiting_duration_of_therapy",
+   "3) Giới hạn thời gian điều trị"
+  ],
+  [
+   "ams",
+   "aecopdtx",
+   "Đợt cấp COPD: thời gian dùng kháng sinh"
+  ],
+  [
+   "ams",
+   "captx",
+   "Viêm phổi cộng đồng: thời gian dùng kháng sinh"
+  ],
+  [
+   "ams",
+   "vaptx",
+   "Thời gian dùng kháng sinh trong viêm phổi bệnh viện"
+  ],
+  [
+   "ams",
+   "utitx",
+   "Thời gian dùng kháng sinh trong nhiễm khuẩn tiết niệu phức tạp và viêm thận bể thận"
+  ],
+  [
+   "ams",
+   "gnbtx",
+   "Nhiễm khuẩn huyết: thời gian dùng kháng sinh"
+  ],
+  [
+   "ams",
+   "vascath",
+   "Nhiễm trùng catheter nội mạch"
+  ],
+  [
+   "ams",
+   "celtx",
+   "Viêm mô tế bào: thời gian kháng sinh"
+  ],
+  [
+   "ams",
+   "neuttx",
+   "Thời gian dùng kháng sinh trong sốt giảm bạch cầu trung tính"
+  ],
+  [
+   "ams",
+   "abdotx",
+   "Nhiễm trùng ổ bụng: thời gian dùng kháng sinh"
+  ],
+  [
+   "ams",
+   "procalcitonin_&_CRP_(C-reactive_protein)",
+   "Procalcitonin và protein phản ứng C (CRP)"
+  ],
+  [
+   "ams",
+   "rational_approach_to_treatment_failure",
+   "Đánh giá và xử trí hợp lý khi điều trị thất bại"
+  ],
+  [
+   "ams",
+   "approach_to_archival_culture_data_showing_drug-resistant_organisms",
+   "Cách sử dụng kết quả cấy trước đây có vi sinh vật kháng thuốc"
+  ],
+  [
+   "ams",
+   "blood_culture",
+   "Cấy máu"
+  ],
+  [
+   "ams",
+   "verigene",
+   "Xét nghiệm PCR multiplex Verigene"
+  ],
+  [
+   "ams",
+   "gram_stain_interpretation",
+   "Diễn giải kết quả nhuộm Gram"
+  ],
+  [
+   "ams",
+   "MRSA_nares_PCR",
+   "Xét nghiệm PCR tìm MRSA trong mẫu ngoáy mũi"
+  ],
+  [
+   "ams",
+   "sputum_gram_stain",
+   "Nhuộm Gram đờm"
+  ],
+  [
+   "ams",
+   "urinalysis_&_urine_culture",
+   "Tổng phân tích nước tiểu và cấy nước tiểu"
+  ]
  ]
 }

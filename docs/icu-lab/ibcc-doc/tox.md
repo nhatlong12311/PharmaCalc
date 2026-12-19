@@ -149,7 +149,7 @@ Hãy cẩn thận: Nhiễm độc hỗn hợp hoặc bệnh nhân có nhiều v�
 
 - Glucose ngón tay.
   - Tăng đường huyết có thể gợi ý:
-    - Ngộ độc thuốc chẹn kênh calci.
+    - Thuốc chẹn kênh calci.<br>**Đối chiếu tiếng Anh** · Calcium channel blockers.
     - Methylxanthines (caffeine, theophylline).
     - Beta-agonists.
     - Glucagon.
@@ -340,7 +340,7 @@ Những bất thường quan trọng thường thấy bao gồm:
 - THC :
   - Các yếu tố có thể gây dương tính giả gồm dronabinol, efavirenz, NSAIDs (hiếm gặp), pantoprazole, promethazine và thực phẩm chứa thành phần từ cây gai dầu. (33568074)<br>[PMID 33568074](https://pubmed.ncbi.nlm.nih.gov/33568074/)
   - Có thể duy trì dương tính trong nhiều ngày đến vài tuần sau khi sử dụng.
-- Ngộ độc thuốc chống trầm cảm ba vòng:
+- Thuốc chống trầm cảm ba vòng:<br>**Đối chiếu tiếng Anh** · Tricyclic antidepressants :
   - Dị tính giả do: Carbamazepine, cetirizine, cyclobenzaprine, cyproheptadine, diphenhydramine, hydroxyzine, quetiapine. Mặc dù các chất này không phải là ba vòng, nhiều chất trong số chúng có đặc tính phong tỏa kênh natri - vì vậy chúng có thể có độc tính tương tự (ví dụ: carbamazepine, cyclobenzaprine, diphenhydramine). Thêm về độc tính chặn kênh natri ở đây. Điện tâm đồ là đánh giá tốt nhất về độc tính phong tỏa kênh natri.<br>[Ngộ độc thuốc chẹn kênh natri ở tim và thuốc chống trầm cảm ba vòng](nacb.md) · [emcrit.org](https://emcrit.org/ibcc/nacb/#top) · [ECG](https://emcrit.org/ibcc/nacb/#EKG_findings_in_sodium_channel_blockade)
 
 <a name="phan-9"></a>

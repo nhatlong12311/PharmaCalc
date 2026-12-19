@@ -4585,7 +4585,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Khó thở, sắp chết."
+     "text": "Khó thở, cảm giác sắp chết.",
+     "compare": "Dyspnea, impending doom."
     },
     {
      "kind": "li",
@@ -5211,7 +5212,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Ngộ độc thuốc chẹn kênh calci."
+     "text": "Thuốc chẹn kênh calci.",
+     "compare": "Calcium channel blockers."
     },
     {
      "kind": "li",
@@ -5788,5 +5790,17 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "dig",
+   "",
+   "Ngộ độc digoxin và glycosid tim"
+  ],
+  [
+   "hypomagnesemia",
+   "intravenous_magnesium",
+   "Bổ sung magnesi đường tĩnh mạch"
+  ]
  ]
 }

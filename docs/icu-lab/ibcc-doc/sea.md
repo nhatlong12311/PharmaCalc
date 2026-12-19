@@ -14,7 +14,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - [Dịch tễ học và yếu tố nguy cơ](#phan-1)
 - [Dấu hiệu lâm sàng](#phan-2)
-- [Chẩn đoán sốc](#phan-3)
+- [Chẩn đoán](#phan-3)
 - [Lựa chọn kháng sinh](#phan-4)
 - [Điều trị can thiệp](#phan-5)
 - [Cơ chế bệnh sinh](#phan-6)
@@ -88,7 +88,7 @@ Giáo dục truyền thống là chẩn đoán SEA trên cơ sở bộ ba đau, 
 
 <a name="phan-3"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/sea/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 
@@ -145,7 +145,7 @@ Thuật toán sau đây là hợp lý (mặc dù nó sẽ hoạt động tốt h
   - Thuốc cản quang thường có mặt, có thể giúp xác định sự trưởng thành của áp xe:
     - Sự tăng cường trong suốt tổn thương cho thấy giai đoạn đờm sớm. (33324773) Loại này có thể không dẫn lưu qua da, vì nó thiếu lõi lỏng.<br>[PMID 33324773](https://pubmed.ncbi.nlm.nih.gov/33324773/)
     - Một mô hình tăng cường độ tương phản của thuốc cản quang cho thấy áp xe thực sự. (Wijdicks 2019)
-- Viêm tủy xương đốt sống liền kề (T 1 - nhọn) và/hoặc viêm đĩa đệm (T 2 - hạ huyết áp) là phổ biến.
+- Thường gặp viêm xương tủy ở đốt sống lân cận (giảm tín hiệu trên T1) và/hoặc viêm đĩa đệm (tăng tín hiệu trên T2).<br>**Đối chiếu tiếng Anh** · Adjacent vertebral osteomyelitis (T1-hypointensity) and/or discitis (T2-hyperintensity) are common.
 - Xem xét MRI của toàn bộ cột sống nếu có một mối quan tâm cho các tổn thương bỏ qua, xảy ra trong \~ 15% trường hợp. (35063888) Các yếu tố nguy cơ cho sự hiện diện của tổn thương bỏ qua bao gồm: (32694325)<br>[PMID 35063888](https://pubmed.ncbi.nlm.nih.gov/35063888/) · [PMID 32694325](https://pubmed.ncbi.nlm.nih.gov/32694325/)
   - Biểu hiện muộn (ví dụ, triệu chứng trong &gt; 7 ngày).
   - Nhiễm trùng ngoài tủy sống.

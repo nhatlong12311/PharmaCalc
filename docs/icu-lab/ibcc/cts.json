@@ -927,7 +927,8 @@
     },
     {
      "kind": "s",
-     "text": "Suy thất trái (LV)"
+     "text": "Suy thất trái",
+     "compare": "LV failure"
     },
     {
      "kind": "li",
@@ -944,7 +945,8 @@
     },
     {
      "kind": "s",
-     "text": "Suy thất phải (RV)"
+     "text": "Suy thất phải",
+     "compare": "RV failure"
     },
     {
      "kind": "li",
@@ -2983,7 +2985,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Nhịp nhanh thất có thể xảy ra với dẫn truyền ngược 1: 1, hoặc có thể có nhiều khử cực thất hơn khử cực tâm nhĩ (ví dụ: 📸). Nếu có nhiều khử cực tâm thất hơn khử cực tâm nhĩ, điều này chứng minh đó là VT (không SVT với quang sai).",
+     "text": "Trong nhịp nhanh thất có thể có dẫn truyền ngược 1:1 hoặc số lần khử cực thất nhiều hơn số lần khử cực nhĩ (xem hình minh họa). Nếu số lần khử cực thất nhiều hơn số lần khử cực nhĩ thì có thể khẳng định đây là nhịp nhanh thất (VT), loại trừ nhịp nhanh trên thất (SVT) dẫn truyền lệch hướng.",
+     "compare": "Ventricular tachycardia may occur with 1:1 retrograde conduction, or there may be more ventricular depolarizations than atrial depolarizations (example: 📸 ). If there are more ventricular depolarizations than atrial depolarizations, this proves it is VT (not SVT with aberrancy).",
      "resources": [
       [
        "📸",
@@ -4176,7 +4179,8 @@
     },
     {
      "kind": "li",
-     "text": "Liên quan đến liệt tim không đặc hiệu (nhồi máu cơ tim-tái tưới máu) (~ 30%; đặt ống thông không đáng kể)."
+     "text": "Tổn thương không đặc hiệu liên quan đến gây liệt tim (thiếu máu cục bộ – tái tưới máu) (~30%, thông tim không phát hiện bất thường đáng kể).",
+     "compare": "Nonspecific cardioplegia-related (ischemia-reperfusion)(~30%; catheterization unremarkable)."
     },
     {
      "kind": "li",
@@ -4818,7 +4822,8 @@
     },
     {
      "kind": "li",
-     "text": "Giữ cho ăn tạm thời"
+     "text": "Tạm ngừng nuôi dưỡng",
+     "compare": "Hold feeding temporarily"
     },
     {
      "kind": "li",
@@ -6196,7 +6201,8 @@
     {
      "kind": "li",
      "depth": 1,
-     "text": "Aspirin nên được giữ ở những bệnh nhân bị giảm tiểu cầu."
+     "text": "Nên tạm ngừng aspirin ở bệnh nhân giảm tiểu cầu.",
+     "compare": "Aspirin should be held among patients with thrombocytopenia."
     },
     {
      "kind": "li",
@@ -11003,5 +11009,12 @@
     ]
    ]
   }
+ ],
+ "related": [
+  [
+   "thrombocytopenia",
+   "epidemiologyhit",
+   "[0] Phân tầng nguy cơ và dịch tễ học của HIT"
+  ]
  ]
 }

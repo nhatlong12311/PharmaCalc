@@ -1643,7 +1643,7 @@ Một số tiêu chuẩn được sử dụng để dự đoán nhu cầu dẫn 
 - Chảy máu màng phổi sau khi điều trị lytic:
   - Điều này xảy ra ở 2-3% bệnh nhân và thường không nghiêm trọng. Tuy nhiên, nó có thể can thiệp vào liệu pháp lytic đang diễn ra.
   - Các yếu tố nguy cơ chảy máu bao gồm thuốc chống đông máu, tăng ure máu và giảm tiểu cầu (&lt; 100 b/L).
-  - Đối với bệnh nhân có nguy cơ chảy máu trên trung bình, xem xét giữ hoặc giảm liều thuốc chống đông toàn thân trong khi điều trị lytic trong màng phổi. (36229045)<br>[PMID 36229045](https://pubmed.ncbi.nlm.nih.gov/36229045/)
+  - Đối với bệnh nhân có nguy cơ chảy máu trên trung bình, xem xét tạm ngừng hoặc giảm liều thuốc chống đông toàn thân trong khi điều trị lytic trong màng phổi. (36229045)<br>**Đối chiếu tiếng Anh** · For patients at above-average risk of bleeding, consider holding or dose-reducing systemic anticoagulation during intrapleural lytic therapy. ( 36229045 )<br>[PMID 36229045](https://pubmed.ncbi.nlm.nih.gov/36229045/)
 - Chống chỉ định với tiêu sợi huyết trong màng phổi có thể bao gồm: (36229045)<br>**Đối chiếu tiếng Anh** · Contraindications to intrapleural fibrinolytics may include: ( 36229045 )<br>[PMID 36229045](https://pubmed.ncbi.nlm.nih.gov/36229045/)
   - Xuất huyết nặng hoặc chấn thương.
   - Đã trải qua phẫu thuật lớn trong năm ngày trước đó.

@@ -14,7 +14,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 - [Tra cứu nhanh](#phan-1)
 - [Lời mở đầu và tuyên bố miễn trừ trách nhiệm](#phan-2)
-- [Chẩn đoán sốc](#phan-3)
+- [Chẩn đoán](#phan-3)
 - [Mục tiêu điều trị theo CIWA so với RASS](#phan-4)
 - [Tìm hiểu dược lý của phenobarbital](#phan-5)
 - [Ưu điểm của phenobarbital so với benzodiazepine](#phan-6)
@@ -34,6 +34,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Acamprosate](#phan-20)
 - [Disulfiram](#phan-21)
 - [Tài liệu tham khảo](#tai-lieu)
+
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [\[4d\] phenobarbital: theo dõi](sz.md#phan-11-muc-59)
+
+</details>
 
 <a name="phan-1"></a>
 
@@ -80,7 +87,7 @@ Có rất nhiều (có lẽ là vô số) cách hợp lý để điều trị ca
 
 <a name="phan-3"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/etoh/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

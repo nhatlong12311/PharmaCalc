@@ -12,7 +12,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Chẩn đoán sốc](#phan-1)
+- [Chẩn đoán](#phan-1)
 - [Yếu tố khởi phát phù phổi cấp do cường giao cảm (SCAPE)](#phan-2)
 - [CPAP hoặc BiPAP](#phan-3)
 - [Nitroglycerine](#phan-4)
@@ -27,7 +27,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 <a name="phan-1"></a>
 
-## Chẩn đoán sốc
+## Chẩn đoán
 
 [diagnosis](https://emcrit.org/ibcc/scape/#diagnosis) · [↑ Đầu chương](#dau-chuong)
 

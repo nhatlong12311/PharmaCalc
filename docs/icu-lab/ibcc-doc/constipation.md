@@ -125,7 +125,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 ### magiê citrate trong một liều cathartic
 
 - Magnesium citrate chống chỉ định trong suy thận (GFR &lt; 20-30 ml/phút).<br>**Đối chiếu tiếng Anh** · ⚠️ Magnesium citrate is contraindicated in renal failure (GFR &lt;20-30 ml/min).
-- Xem xét chia liều để nó có thể được giữ cho đến khi bệnh nhân đi tiêu đầy đủ (ví dụ, 150 ml mỗi 12 giờ, tổng cộng 300 ml).<br>**Đối chiếu tiếng Anh** · Consider divided doses so it can be held until the patient is passing bowel movements adequately (e.g., 150 ml every 12 hours, for a total of 300 ml).
+- Cân nhắc chia liều để có thể tạm hoãn các liều tiếp theo cho đến khi bệnh nhân đi tiêu đủ (ví dụ 150 ml mỗi 12 giờ, tổng cộng 300 ml).<br>**Đối chiếu tiếng Anh** · Consider divided doses so it can be held until the patient is passing bowel movements adequately (e.g., 150 ml every 12 hours, for a total of 300 ml).
 - Đây có thể là một lựa chọn tốt cho những bệnh nhân không thể tuân thủ uống nhiều lít polyethylene glycol.
 - (Thêm về dược lý của magiê uống:)<br>[Hạ magnesi máu](hypomagnesemia.md) · [emcrit.org](https://emcrit.org/ibcc/hypomagnesemia/#pomg)
 

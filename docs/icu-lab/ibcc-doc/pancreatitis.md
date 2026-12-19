@@ -30,6 +30,15 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Biến chứng mạch máu](#phan-16)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 3</summary>
+
+- [2\) viêm tụy cấp](pleural.md#phan-27-muc-11)
+- [3\) Rò tụy – màng phổi](pleural.md#phan-27-muc-17)
+- [4\) Cổ trướng do tụy](pleural.md#phan-27-muc-30)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Dấu hiệu lâm sàng

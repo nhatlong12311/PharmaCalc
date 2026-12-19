@@ -51,11 +51,63 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Dược lực học](#phan-37)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 44</summary>
+
+- [Acinetobacter](other-bacteria.md#phan-1)
+- [Phức hợp Citrobacter freundii](other-bacteria.md#phan-2)
+- [Phức hợp Enterobacter cloacae](other-bacteria.md#phan-3)
+- [Enterococcus (cầu khuẩn đường ruột)](other-bacteria.md#phan-4)
+- [Escherichia coli](other-bacteria.md#phan-5)
+- [Haemophilus influenzae](other-bacteria.md#phan-6)
+- [Các loài Klebsiella](other-bacteria.md#phan-7)
+- [Klebsiella pneumoniae siêu độc lực (hvKp)](other-bacteria.md#phan-7-muc-65)
+- [Moraxella catarrhalis](other-bacteria.md#phan-9)
+- [Morganella morganii](other-bacteria.md#phan-10)
+- [Các loài Proteus](other-bacteria.md#phan-12)
+- [Pseudomonas aeruginosa (trực khuẩn mủ xanh)](other-bacteria.md#phan-14)
+- [Rhodococcus equi](other-bacteria.md#phan-13)
+- [Các loài Serratia](other-bacteria.md#phan-15)
+- [Tụ cầu coagulase âm tính (CoNS)](other-bacteria.md#phan-16)
+- [Tụ cầu vàng nhạy methicillin (MSSA)](other-bacteria.md#phan-17)
+- [Tụ cầu vàng kháng methicillin (MRSA)](other-bacteria.md#phan-18)
+- [Liên cầu nhóm A (GAS)](other-bacteria.md#phan-19)
+- [Liên cầu nhóm B (GBS, Streptococcus agalactiae)](other-bacteria.md#phan-20)
+- [Enzym beta-lactamase AmpC cảm ứng](other-bacteria.md#phan-22)
+- [Các vi khuẩn thường mang gen mã hóa beta-lactamase AmpC cảm ứng](other-bacteria.md#phan-22-muc-7)
+- [Điều trị nhiễm vi khuẩn nghi sinh beta-lactamase AmpC cảm ứng](other-bacteria.md#phan-22-muc-23)
+- [Enzym beta-lactamase phổ rộng (ESBL)](other-bacteria.md#phan-23)
+- [Vi khuẩn thuộc bộ Enterobacterales kháng carbapenem (CRE)](other-bacteria.md#phan-24)
+- [2\) Xuống thang kháng sinh](ams.md#phan-1)
+- [3\) Giới hạn thời gian điều trị](ams.md#phan-2)
+- [Đợt cấp COPD: thời gian dùng kháng sinh](ams.md#phan-2-muc-3)
+- [Viêm phổi cộng đồng: thời gian dùng kháng sinh](ams.md#phan-2-muc-9)
+- [Thời gian dùng kháng sinh trong viêm phổi bệnh viện](ams.md#phan-2-muc-60)
+- [Thời gian dùng kháng sinh trong nhiễm khuẩn tiết niệu phức tạp và viêm thận bể thận](ams.md#phan-2-muc-70)
+- [Nhiễm khuẩn huyết: thời gian dùng kháng sinh](ams.md#phan-2-muc-81)
+- [Nhiễm trùng catheter nội mạch](ams.md#phan-2-muc-134)
+- [Viêm mô tế bào: thời gian kháng sinh](ams.md#phan-2-muc-148)
+- [Thời gian dùng kháng sinh trong sốt giảm bạch cầu trung tính](ams.md#phan-2-muc-151)
+- [Nhiễm trùng ổ bụng: thời gian dùng kháng sinh](ams.md#phan-2-muc-155)
+- [Procalcitonin và protein phản ứng C (CRP)](ams.md#phan-3)
+- [Đánh giá và xử trí hợp lý khi điều trị thất bại](ams.md#phan-5)
+- [Cách sử dụng kết quả cấy trước đây có vi sinh vật kháng thuốc](ams.md#phan-6)
+- [Cấy máu](ams.md#phan-7)
+- [Xét nghiệm PCR multiplex Verigene](ams.md#phan-7-muc-42)
+- [Diễn giải kết quả nhuộm Gram](ams.md#phan-8)
+- [Xét nghiệm PCR tìm MRSA trong mẫu ngoáy mũi](ams.md#phan-9)
+- [Nhuộm Gram đờm](ams.md#phan-10)
+- [Tổng phân tích nước tiểu và cấy nước tiểu](ams.md#phan-11)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Danh mục cần kiểm tra trước khi bắt đầu kháng sinh
 
 [checklist for starting antibiotic](https://emcrit.org/ibcc/antibiotics/#checklist_for_starting_antibiotic) · [↑ Đầu chương](#dau-chuong)
+
+[Kháng sinh đồ và hình minh họa](https://emcrit.org/squirt/antibiograms/) · [Tài liệu tham khảo của chương kháng sinh](https://emcrit.org/squirt/antibiograms/#references)
 
 ### \[#1/5\] Rà soát kết quả vi sinh
 
@@ -200,7 +252,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Liều dùng một lần mỗi ngày an toàn hơn và được khuyến cáo bởi hướng dẫn của Hiệp hội Tim mạch Châu Âu:<br>**Đối chiếu tiếng Anh** · Once-daily dosing is safer and recommended by European Society of Cardiology guidelines:
     - 3 mg/kg (tối đa 240 mg) IV mỗi ngày.<br>**Đối chiếu tiếng Anh** · 3 mg/kg (max 240 mg) IV daily.
     - Theo dõi nồng độ gentamicin ít nhất một lần mỗi tuần.
-    - Nồng độ máng phải &lt;1 ng/L.<br>**Đối chiếu tiếng Anh** · Trough concentration should be &lt;1 ng/L.
+    - Theo bản gốc, nồng độ đáy nên &lt;1 ng/L.<br>**⚠ Cần đối chiếu nguồn. Đơn vị ng/L của nồng độ đáy gentamicin trong câu gốc khác với các đơn vị được dùng ở các mục gần đó. Không dùng con số này để chỉnh liều. Cần xác minh lại với phòng xét nghiệm và tài liệu dược.**<br>**Đối chiếu tiếng Anh** · Trough concentration should be &lt;1 ng/L.
     - Đỉnh (1 giờ sau khi dùng thuốc) nên là \~ 10-12 mg/L. (37622656)<br>**Đối chiếu tiếng Anh** · Peak (1 hour after dose) should be \~10-12 mg/L. ( 37622656 )<br>[PMID 37622656](https://pubmed.ncbi.nlm.nih.gov/37622656/)
 - ECMO: (&lt; 30% liên kết protein; LogP &lt; 0). Khối lượng phân phối thường tăng lên, nhưng aminoglycosides không được hấp phụ bởi mạch. Cần sử dụng giám sát chặt chẽ. Hạn chế chính là độc tính trên thận và hạn chế xâm nhập vào một số mô nhất định.
 
@@ -245,8 +297,8 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Hình ở đây để giải thích các cấp trung bình.<br>[emcrit.org](https://emcrit.org/squirt/antibiograms/#once-daily_aminoglycoside_nomogram)
 - \[2\] Nếu điều trị tiếp tục trong &lt; 7 ngày, nên kiểm tra mức trung bình thứ hai (nhưng nói chung, điều trị &gt; 1 tuần có thể không nên).
 - Mức bổ sung có thể được kiểm tra nếu có lo ngại về tích lũy thuốc:
-  - Máng sớm (6 giờ trước khi dùng thuốc) nên &lt;1 mcg/ml. Kiểm tra điều này nếu có lo ngại về suy thận cấp có thể dẫn đến thất bại của liều khoảng thời gian kéo dài.<br>**Đối chiếu tiếng Anh** · Early trough (6 hours before dose) should be &lt;1 mcg/ml. Check this if there is concern for acute renal failure that may lead to failure of extended-interval dosing.
-  - Máng thực sự: thường không thể phát hiện (&lt;0,5 mcg/ml).<br>**Đối chiếu tiếng Anh** · True trough: typically undetectable (&lt;0.5 mcg/ml).
+  - Nồng độ đáy đo sớm (6 giờ trước liều kế tiếp) nên &lt;1 mcg/mL. Kiểm tra thông số này khi lo ngại suy thận cấp có thể khiến phác đồ kéo dài khoảng cách giữa các liều không còn phù hợp.<br>**Đối chiếu tiếng Anh** · Early trough (6 hours before dose) should be &lt;1 mcg/ml. Check this if there is concern for acute renal failure that may lead to failure of extended-interval dosing.
+  - Nồng độ đáy thực sự: thường không thể phát hiện (&lt;0,5 mcg/ml).<br>**Đối chiếu tiếng Anh** · True trough: typically undetectable (&lt;0.5 mcg/ml).
 
 <a name="phan-2-muc-115"></a>
 
@@ -284,7 +336,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - Nhiễm trùng gram âm toàn thân khác: 6-8 mg/L.<br>**Đối chiếu tiếng Anh** · Other systemic gram-negative infections: 6-8 mg/L.
   - Viêm nội tâm mạc: 3-4 mg/L. (26373316, 26320109)<br>**Đối chiếu tiếng Anh** · Endocarditis: 3-4 mg/L. ( 26373316 , 26320109 )<br>[PMID 26373316](https://pubmed.ncbi.nlm.nih.gov/26373316/) · [PMID 26320109](https://pubmed.ncbi.nlm.nih.gov/26320109/)
   - Viêm bàng quang: 3-4 mg/L. (UVM Green Book)<br>**Đối chiếu tiếng Anh** · Cystitis: 3-4 mg/L. (UVM Green Book)
-- Mức máng mục tiêu: &lt;1 mg/L.<br>**Đối chiếu tiếng Anh** · Target trough level: &lt;1 mg/L.
+- Nồng độ đáy mục tiêu: &lt;1 mg/L.<br>**Đối chiếu tiếng Anh** · Target trough level: &lt;1 mg/L.
 
 ### Dược lý
 
@@ -2528,7 +2580,7 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - Nhiễm trùng khớp giả.
 - Viêm màng não:
   - Bệnh nhân mắc phải do cộng đồng: đặc biệt là điều trị Streptococcus pneumoniae kháng PCN.
-  - Nosocomial: được sử dụng trong viêm màng não/viêm não liên quan đến phần cứng.
+  - Trong nhiễm khuẩn bệnh viện, thuốc được dùng điều trị viêm màng não hoặc viêm não thất liên quan đến dụng cụ y tế.<br>**Đối chiếu tiếng Anh** · Nosocomial: used in hardware-associated meningitis/ventriculitis.
 - Nhiễm Legionella.
 - Bệnh lao (sử dụng chính).
 
@@ -3060,10 +3112,10 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
   - GFR 30-70: q24.
   - GFR 20-29: q48.
   - Nếu GFR &lt;20, kiểm tra nồng độ thuốc mỗi 24 giờ và dùng lại khi nồng độ giảm xuống dưới ngưỡng điều trị (khoảng mỗi 3-7 ngày).
-- Liều vancomycin thông thường dựa trên mức độ máng:<br>**Đối chiếu tiếng Anh** · Conventional vancomycin dosing is based on trough levels:
+- Liều vancomycin thông thường dựa trên nồng độ đáy:<br>**Đối chiếu tiếng Anh** · Conventional vancomycin dosing is based on trough levels:
   - Nhiễm trùng da/mô mềm: mục tiêu 10-15 mcg/ml.<br>**Đối chiếu tiếng Anh** · Skin/soft tissue infection: target 10-15 mcg/ml.
   - Vi khuẩn huyết, viêm nội tâm mạc, viêm phổi, viêm màng não: mục tiêu 15-20 mcg/ml.<br>**Đối chiếu tiếng Anh** · Bacteremia, endocarditis, pneumonia, meningitis: target 15-20 mcg/ml.
-  - Máng &lt; 10 mcg/ml có thể thúc đẩy sự xuất hiện của vi khuẩn kháng thuốc.<br>**Đối chiếu tiếng Anh** · Troughs &lt;10 mcg/ml may promote the emergence of resistant bacteria.
+  - Nồng độ đáy &lt; 10 mcg/ml có thể thúc đẩy sự xuất hiện của vi khuẩn kháng thuốc.<br>**Đối chiếu tiếng Anh** · Troughs &lt;10 mcg/ml may promote the emergence of resistant bacteria.
 - IHD :
   - Liều nạp ban đầu không thay đổi (25 mg/kg).<br>**Đối chiếu tiếng Anh** · Initial loading dose is unchanged (25 mg/kg).
   - 10 mg/kg dùng trong giờ cuối cùng của mỗi buổi chạy thận nhân tạo. (Sách xanh UVM)<br>**Đối chiếu tiếng Anh** · 10 mg/kg administered during the final hour of each hemodialysis session. (UVM Green Book)

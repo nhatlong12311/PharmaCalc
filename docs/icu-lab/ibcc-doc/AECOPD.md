@@ -12,14 +12,14 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 
 ## Trong chương này
 
-- [Đánh giá nhịp chậm](#phan-1)
+- [Đánh giá](#phan-1)
 - [Xử trí](#phan-2)
 - [Các cơ chế sinh lý bệnh quan trọng trong xử trí COPD](#phan-3)
 - [Tài liệu tham khảo](#tai-lieu)
 
 <a name="phan-1"></a>
 
-## Đánh giá nhịp chậm
+## Đánh giá
 
 [EVALUATION](https://emcrit.org/ibcc/AECOPD/#EVALUATION) · [↑ Đầu chương](#dau-chuong)
 
@@ -167,7 +167,7 @@ Bệnh nhân có tiền sử "COPD" thường xuyên đến bệnh viện với 
 
 ### \[2\] Thuốc giãn phế quản
 
-- \[1\] Giữ tất cả các ống hít nhà. Bệnh nhân bị bệnh cấp tính thường quá khó thở để uống thuốc tại nhà đúng cách (ống hít có liều lượng, v.v.).
+- \[1\] Tạm ngừng tất cả các thuốc dạng hít mà bệnh nhân dùng tại nhà. Bệnh nhân trong giai đoạn bệnh cấp thường khó thở đến mức không thể sử dụng đúng cách các thuốc này (ví dụ bình hít định liều).<br>**Đối chiếu tiếng Anh** · \[1\] Hold all home inhalers . Acutely ill patients are usually too breathless to take their home medications properly (metered-dose inhalers, etc.).
 - \[2\] Đặt hàng như sau:
   - Albuterol cộng với ipratropium phun sương q4hr hoặc q6hr theo lịch trình.
   - Albuterol phun sương Q2hr PRN.

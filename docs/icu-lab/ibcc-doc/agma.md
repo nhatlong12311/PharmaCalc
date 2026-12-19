@@ -431,7 +431,7 @@ AG thấp có thể được coi là khoảng trống anion ≦ 3 mM. (37783490)
   - Ethylene glycol (xét nghiệm tại chỗ có thể xác định nhầm axit glycolic là axit lactic). (31418093)<br>[PMID 31418093](https://pubmed.ncbi.nlm.nih.gov/31418093/)
   - Methanol.
   - Ngộ độc ethanol (nồng độ lactate thường &lt; 5 mM). (31474479, 36558947)<br>[PMID 31474479](https://pubmed.ncbi.nlm.nih.gov/31474479/) · [PMID 36558947](https://pubmed.ncbi.nlm.nih.gov/36558947/)
-- Ngộ độc khí carbon monoxide.
+- Carbon monoxide (CO).<br>**Đối chiếu tiếng Anh** · Carbon monoxide.
 - Xyanua.
 - Salicylate (mặc dù hầu hết sự tăng khoảng trống anion không phải do lactate).
 - Giao cảm (cocaine, amphetamine, cathinones).
@@ -476,7 +476,7 @@ AG thấp có thể được coi là khoảng trống anion ≦ 3 mM. (37783490)
   - (Thảo luận thêm về cách tiếp cận nhiễm trùng huyết:)<br>[Sốc nhiễm khuẩn](sepsis.md) · [emcrit.org](https://emcrit.org/ibcc/sepsis/#rapid_reference)
 - Bệnh nhân ngộ độc: xem xét đánh giá
   - Acetaminophen.
-  - Ngộ độc khí carbon monoxide.
+  - Carbon monoxide (CO).<br>**Đối chiếu tiếng Anh** · Carbon monoxide.
   - Salicylates.
   - Rượu độc.
 
@@ -529,7 +529,7 @@ AG thấp có thể được coi là khoảng trống anion ≦ 3 mM. (37783490)
   - Bệnh tiểu đường phụ thuộc insulin có xu hướng xuất hiện ở độ tuổi trẻ.
 - Bệnh cơ tim:
   - Bệnh cơ tim phì đại thường gặp nhất.
-  - Tăng nguy cơ nhồi máu cơ tim và nhịp nhanh thất.
+  - Tăng nguy cơ rung nhĩ (AF) và nhịp nhanh thất.<br>**Đối chiếu tiếng Anh** · Increased risk of AF and ventricular tachycardia.
 - Rối loạn chức năng thận:
   - Có thể gây xơ hóa cầu thận cục bộ (FSGS) và viêm thận kẽ ống thận.
   - Cuối cùng dẫn đến bệnh thận mạn tính. (39766231)<br>[PMID 39766231](https://pubmed.ncbi.nlm.nih.gov/39766231/)
@@ -556,7 +556,7 @@ AG thấp có thể được coi là khoảng trống anion ≦ 3 mM. (37783490)
 
 ### Điều trị
 
-- Thuốc chống động kinh và nồng độ thuốc tự do.
+- Thuốc chống động kinh.<br>**Đối chiếu tiếng Anh** · Antiseizure medications.
   - Nên tránh dùng propofol nếu có thể.<br>**Đối chiếu tiếng Anh** · Propofol should be avoided if possible.
   - Nên tránh dùng valproate ở những bệnh nhân mắc bệnh liên quan đến POLG.<br>**Đối chiếu tiếng Anh** · Valproate should be avoided in patients with POLG-related disease.
 - Steroid có thể có lợi trong giai đoạn cấp tính của các giai đoạn giống như đột quỵ (mặc dù điều này còn gây tranh cãi và bằng chứng còn yếu). (41999163)<br>[PMID 41999163](https://pubmed.ncbi.nlm.nih.gov/41999163/)

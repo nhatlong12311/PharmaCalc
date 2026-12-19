@@ -32,6 +32,13 @@ Bản gốc [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của
 - [Xử trí SCLC giai đoạn khu trú hoặc lan tràn](#phan-18)
 - [Tài liệu tham khảo](#tai-lieu)
 
+<details>
+<summary>Đọc thêm từ mục lục gốc · 1</summary>
+
+- [Biến chứng phổi của nhiễm HIV](pulm-id.md#phan-9)
+
+</details>
+
 <a name="phan-1"></a>
 
 ## Sàng lọc ung thư phổi
