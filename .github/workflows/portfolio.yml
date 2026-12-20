@@ -1,0 +1,91 @@
+name: Publish PharmaCalc to portfolio
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pharmacalc-portfolio
+  cancel-in-progress: true
+
+jobs:
+  test:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: Rebuild even when dist was not committed
+        run: |
+          npm ci --no-audit --no-fund
+          npm run build
+          npm test
+      - uses: actions/checkout@v4
+        with:
+          repository: nhatlong12311/long-pharmadesk
+          ref: main
+          path: _portfolio
+          persist-credentials: false
+          sparse-checkout: portfolio-demos
+      - name: Validate the public library and both portfolio editions
+        env:
+          CHROMIUM_PATH: /usr/bin/google-chrome
+        run: |
+          python3 scripts/portfolio-release.py "$RUNNER_TEMP/preview/pharmacalc" "$RUNNER_TEMP/release"
+          npm install --prefix "$RUNNER_TEMP/qa" --no-audit --no-fund playwright-core@1.58.2
+          NODE_PATH="$RUNNER_TEMP/qa/node_modules" node scripts/check-portfolio.cjs "$RUNNER_TEMP/preview"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tested-shell
+          path: ${{ runner.temp }}/release
+          if-no-files-found: error
+          retention-days: 1
+  publish:
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: tested-shell
+          path: release
+      - name: Publish the tested files and their immutable URL together
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          mkdir output
+          cd output
+          git init -q -b portfolio-release
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          if git ls-remote --exit-code origin refs/heads/portfolio-release; then
+            git fetch --depth=1 origin portfolio-release
+            git merge --ff-only FETCH_HEAD
+          fi
+          mkdir -p dist
+          for file in index.html sw.js icon-180.png icon-192.png icon-512.png manifest.webmanifest NOTICE.txt; do
+            cp "../release/dist/$file" "dist/$file"
+          done
+          git add dist
+          git commit --allow-empty -m "Build PharmaCalc $GITHUB_SHA"
+          jq --arg revision "$(git rev-parse HEAD)" --arg source "$GITHUB_SHA" \
+            '{revision: $revision, source: $source, files: .}' ../release/hashes.json > release.json
+          git add release.json
+          git commit -m "Publish verified PharmaCalc $GITHUB_SHA"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          git push origin HEAD:refs/heads/portfolio-release
