@@ -42,19 +42,7 @@ jobs:
                   await p.waitForTimeout(1500);await collect('pre',2000);
                   
                   for(const [label,index,count] of runs){
-                    const b=p.locator('button').filter({hasText:new RegExp('^'+(label==='+'?'\\+':label)+'
-                    if(!await b.count()){out('button-missing',[slug,label,index]);continue}
-                    for(let i=0;i<count;i++)await b.click({timeout:2000});
-                    const id=label+'['+index+']×'+count;
-                    await p.waitForTimeout(300);await collect(id+'@0');
-                    await p.waitForTimeout(2900);await collect(id+'@5');
-                  }
-                  out('buttons',[slug,await p.evaluate(()=>[...document.querySelectorAll('button')].map(x=>x.innerText.slice(0,45)).filter(Boolean))]);
-                }catch(e){out('err',[slug,e.message.slice(0,280)])}
-                await p.close();
-              }
-            }finally{await browser.close()}
-          })();,'i')}).nth(index);
+                    const b=p.locator('button').filter({hasText:new RegExp('^'+(label==='+'?'\\+':label)+'$','i')}).nth(index);
                     if(!await b.count()){out('button-missing',[slug,label,index]);continue}
                     for(let i=0;i<count;i++)await b.click();
                     const id=label+'['+index+']×'+count;
