@@ -48,6 +48,12 @@ Muốn dùng riêng, tải [ICU-Lab-Viet.html](ICU-Lab-Viet.html) rồi mở tro
 
 ## Theo dõi tại giường
 
+[Đối chiếu từng ca với PulmCritCare](doi-chieu-mo-phong.md) ghi số đo, các thao tác đã kiểm tra và những khác biệt còn lại.
+
+Sau khi chỉnh máy, chạm vào một chỉ số để xem giá trị trước và ngay sau thao tác. Bảng sẽ bổ sung số đo ở các mốc 1, 2, 5, 9, 10, 30 và 60 giây mô phỏng khi thời gian trôi qua. Đóng bảng để đồng hồ tiếp tục chạy. Nếu bấm cùng một nút liên tiếp, ô **Trước** giữ giá trị đầu chuỗi. Các mốc tính từ lần bấm cuối.
+
+Ở ECMO, chạm **PaO₂ → So sánh với mô phỏng PulmCritCare** để đối chiếu hai cách ước tính. Chú ý phân biệt SpO₂ tay phải với SpO₂ chân. Ở T06 và T16, kiểm tra lại phép đo khi thấy ký hiệu ⚠. Ở I16, đọc hai ô **CO tim + CP** và **CPO tim + CP** để tách riêng phần hỗ trợ của VA-ECMO.
+
 **Bedside Monitor** mở sẵn dưới mặt máy. Trên điện thoại, nhấn **Tại giường** để đến bảng. Bấm từng ô để xem ý nghĩa, đơn vị và mức thay đổi từ đầu ca. Ba biểu đồ nhỏ dùng thang tự điều chỉnh và hiển thị tối đa 60 giây gần nhất. Chạm biểu đồ để mở màn hình xu hướng. Chuông tắt mặc định, chọn **Bật âm** nếu cần. Cảnh báo trên màn hình luôn hoạt động.
 
 | Phòng | Số ô | Nội dung |
@@ -55,7 +61,7 @@ Muốn dùng riêng, tải [ICU-Lab-Viet.html](ICU-Lab-Viet.html) rồi mở tro
 | Máy thở | 28 | Sinh hiệu, khí máu, Crs, Raw, Vₜ/kg, rò khí, áp lực, thể tích, nhịp thở và thông khí phút |
 | Thông tim phải | 19 | Áp lực, lưu lượng, oxy, PAPi, CPO, SVR và PVR. Có thể xem riêng RA, RV, PA, PCWP hoặc cả bốn sóng |
 | ECMO | 30 | Người bệnh, khí máu, huyết học, áp lực trước và sau màng, dòng trả động mạch và tĩnh mạch |
-| Impella | 20 | Huyết động, huyết học, tưới máu chi, dòng điện động cơ, áp lực và lưu lượng dịch bảo vệ |
+| Impella | 20 hoặc 22 | Huyết động, huyết học, tưới máu chi, dòng điện động cơ, áp lực và lưu lượng dịch bảo vệ |
 
 Khi tạm dừng, thay đổi cài đặt có thể làm đổi ngay các đại lượng tính trực tiếp. Những chỉ số có thời gian đáp ứng như khí máu sẽ tiếp tục thay đổi khi đồng hồ chạy lại. Điểm mục tiêu là tỷ lệ tiêu chí của ca đang đạt. **Tổng kết** có bảng mẫu khi bắt đầu và sau thao tác cuối 10 giây, 60 giây. Dữ liệu của lượt bạn thực hiện nằm trong **Thay đổi của người bệnh** và **Nhật ký thao tác**.
 

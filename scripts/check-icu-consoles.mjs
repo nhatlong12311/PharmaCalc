@@ -51,6 +51,32 @@ try{
     await click('[data-vf-hold="insp"]');
     await click('[data-vf-tab="loop"]');
     assert.equal(await page.locator('[data-vf-tab="loop"]').getAttribute('aria-pressed'),'true');
+    // Group rapid clicks on the same knob. Take the baseline before the first click,
+    // while elapsed time is measured from the last click.
+    await load('vent',1);
+    const down='[data-vf-dial="vt"] [data-vf-by="-1"]';
+    await click(down);
+    await page.evaluate(()=>tick(S,.75));
+    await click(down);
+    const samples=await page.evaluate(()=>{
+      const data=[num(S.start.vte),num(S.snap.v.vte)];
+      let previous=0;
+      for(const t of [1,2,5,9,10,30,60]){
+        tick(S,t-previous);
+        previous=t;
+        data.push(num(S.snap.v.vte));
+      }
+      updateUI();
+      return data;
+    });
+    assert.deepEqual(samples.slice(0,2),['700','600']);
+    await click('[data-vital="vte"]');
+    assert.deepEqual(await page.locator('.responseReadings span b').allTextContents(),samples);
+    assert.ok(await page.evaluate(()=>$('modalbody').scrollWidth<=$('modalbody').clientWidth+2));
+    await click('#x');
+    await load('vent',18);
+    await click('[data-vf-dial="ps"] [data-vf-by="1"]');
+    assert.equal(await page.evaluate(()=>S.model.settings.ps),10);
     await load('rhc',1);
     await click('#bedside [data-spark="map"]');
     await click('#chartToggle');
@@ -63,7 +89,15 @@ try{
     await click('[data-ipfkey="purge"]');
     await click('[data-ipfaction="purgecheck"]');
     assert.ok(await page.evaluate(()=>!!S.recent));
+    await load('impella',16);
+    assert.ok(await page.evaluate(()=>['coLV','cpoLV'].every(k=>
+      document.querySelector('[data-vital="'+k+'"] b').textContent===
+      document.querySelector('[data-ipfmetric="'+k+'"] b').textContent)));
     await load('ecmo',3);
+    await click('[data-vital="pao2"]');
+    await click('#modalbody .focused summary');
+    assert.ok(await page.locator('#modalbody .focused details p').isVisible());
+    await click('#x');
     for(let i=0;i<3;i++)await click('[data-ec-step="rpm"][data-by="1"]');
     assert.ok(await page.evaluate(()=>S.snap.v.rpm===4000&&S.snap.v.flow<4));
     await click('[data-ec-step="sweep"][data-by="1"]');
