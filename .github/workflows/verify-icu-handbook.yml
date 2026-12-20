@@ -1,13 +1,13 @@
-name: Render Vietnamese ICU teaching media
+name: Check public ICU resources
 on:
   push:
     branches: [codex/check-icu-media-8ee58a0]
 permissions:
   contents: read
 jobs:
-  render:
+  audit:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
         with:
@@ -15,27 +15,27 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: npm ci
-      - name: Render original simulations and package attributed Commons images
+      - name: Public teaching controls and media
         run: |
-          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/icu" playwright-core@1.55.0 @ffmpeg-installer/linux-x64@4.1.0
-          mkdir -p docs/icu-lab/media
-          node --input-type=module <<'NODE'
-          import sharp from 'sharp';
-          const urls=["https://upload.wikimedia.org/wikipedia/commons/f/fa/MorisonNoText.png","https://upload.wikimedia.org/wikipedia/commons/e/e0/FluidMorisonsPouchEctop.PNG","https://upload.wikimedia.org/wikipedia/commons/a/ad/PericardialeffusionUS.PNG","https://upload.wikimedia.org/wikipedia/commons/e/eb/Sea_shore_sign_on_a_lung_ultrasound.jpg","https://upload.wikimedia.org/wikipedia/commons/c/cf/B_lines_on_a_lung_ultrasound_of_a_patient_with_fibrosis.jpg"];
-          for(const [i,u] of urls.entries()){
-            const file=await fetch(u,{headers:{'User-Agent':'PharmaCalcStudy/1.0 (https://github.com/nhatlong12311/PharmaCalc)'}});
-            if(!file.ok)throw Error(u+' '+file.status);
-            const meta=await sharp(Buffer.from(await file.arrayBuffer())).resize({width:1080,withoutEnlargement:true}).webp({quality:90}).toFile('docs/icu-lab/media/us'+i+'.webp');
-            console.log('Image',i,meta.width,meta.height);
-          }
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/icu" playwright-core@1.55.0
+          cat > "$RUNNER_TEMP/icu/study.cjs" <<'NODE'
+          const {chromium}=require('playwright-core');
+          const a=require('node:fs').readFileSync('docs/icu-lab/ICU-Lab-Viet.html','utf8');
+          const h=JSON.parse(a.split('const HANDBOOK=')[1].split(';\nconst CASES=')[0]);
+          const urls=[...new Set([...h.matchAll(/href="(https:\/\/www.pulmcritcare.com\/topics\/[^"]+)"/g)].map(m=>m[1]).filter(u=>!u.endsWith('/questions')))];
+          const out=(type,x)=>console.log('public-'+type,JSON.stringify(x).slice(0,5500));
+          (async()=>{
+            for(const term of ['lung ultrasound','echocardiography','pericardial effusion ultrasound','FAST ultrasound','ultrasound deep vein thrombosis']){
+              const req=new URL('https://commons.wikimedia.org/w/api.php');
+              req.search=new URLSearchParams({action:'query',format:'json',generator:'search',gsrsearch:'filetype:video '+term,gsrnamespace:6,gsrlimit:8,prop:'imageinfo',iiprop:'url|extmetadata|size'});
+              const r=await fetch(req,{headers:{'User-Agent':'PharmaCalcStudy/1.0 (https://github.com/nhatlong12311/PharmaCalc)'}});
+              for(const v of Object.values((await r.json()).query?.pages||{})){
+                let m=v.imageinfo?.[0]||{},z=m.extmetadata||{};
+                out('moving',[v.title,m.size,m.url?.split('?')[0],z.LicenseShortName?.value,z.LicenseUrl?.value,z.Artist?.value?.replace(/<[^>]+>/g,'').trim().slice(0,200),z.ImageDescription?.value?.replace(/<[^>]+>/g,'').trim().slice(0,150)]);
+              }
+              await new Promise(r=>setTimeout(r,1100));
+            }
+          })();
           NODE
-          export FFMPEG="$RUNNER_TEMP/icu/node_modules/@ffmpeg-installer/linux-x64/ffmpeg"
-          export PLAYWRIGHT_CORE="$RUNNER_TEMP/icu/node_modules/playwright-core"
-          node scripts/render-icu-media.mjs
-          du -h docs/icu-lab/media/*
-      - uses: actions/upload-artifact@v4
-        with:
-          name: icu-visuals
-          path: docs/icu-lab/media
-          retention-days: 3
+          node "$RUNNER_TEMP/icu/study.cjs"
+          which ffmpeg || true
