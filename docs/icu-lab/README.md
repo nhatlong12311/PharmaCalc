@@ -4,6 +4,13 @@ Trong PharmaCalc, mở **Sổ tay ICU → PulmCritCare · Tiếng Việt** để
 
 Muốn dùng riêng, tải [ICU-Lab-Viet.html](ICU-Lab-Viet.html) rồi mở trong trình duyệt có JavaScript. Tệp đã chứa các bài học, câu hỏi, phông chữ và mô hình. Hai bản in đi kèm là [Giáo trình ICU](ICU-tieng-Viet.pdf) và [86 ca mô phỏng](86-ca-mo-phong-ICU.pdf). Các liên kết tới tài liệu gốc cần mạng.
 
+## Hình, phim và phát lại
+
+- Trong màn hình đọc, chọn **Hình & phim** để mở 30 sơ đồ theo chương hoặc xem ảnh siêu âm. **Video** mở bốn phim mô phỏng tiếng Việt và 11 phim siêu âm có chú giải. Tư liệu ngoại tuyến và thông tin tác giả ở [thư mục media](media/README.md). Năm liên kết YouTube mở bản gốc bên ngoài khi có mạng.
+- Trong phòng mô phỏng, chọn **Hình tương tác** để xem cơ học phổi, đường đi ống thông tim phải, vòng tuần hoàn ECMO hoặc vị trí bơm Impella. Chạm vào các cấu trúc, quan sát đáp ứng và thử đối chiếu với thông số trên máy.
+- Chọn **Video & diễn biến** để phát lại một trong 86 lượt mẫu, chuyển tới từng thao tác, chỉnh tốc độ hoặc trở về phiên đang chạy. Mốc đầu giữ hình 3 giây để đọc số liệu. Các thao tác liên tiếp có thể cùng thời điểm, dùng nút từng bước để xem riêng.
+- Chọn **Đo sóng** để xem dải sóng tĩnh và đối chiếu hai mốc A, B. **Ngưỡng riêng** chỉ áp dụng trong phiên. Tắt chuông 60 giây giữ nguyên cảnh báo bằng hình ảnh. Thời lượng ở thư viện ca là thời gian gợi ý từ danh mục ca, không phải giới hạn xử trí.
+
 ## Đi từ bài đọc đến thực hành
 
 - Chọn **Mục lục** để xem số mục đã học từng chương. Chọn **Đọc 4 tuần** để xem 20 bài theo tuần. **Lưu bài** đánh dấu các bài cần đọc lại.
