@@ -26,7 +26,14 @@ jobs:
           import {writeFile} from 'node:fs/promises';
           const urls=["https://upload.wikimedia.org/wikipedia/commons/b/bb/Diagnostic-value-of-harmonic-transthoracic-echocardiography-in-native-valve-infective-endocarditis-1476-7120-5-20-S1.ogv","https://upload.wikimedia.org/wikipedia/commons/4/47/Diagnostic-value-of-harmonic-transthoracic-echocardiography-in-native-valve-infective-endocarditis-1476-7120-5-20-S2.ogv","https://upload.wikimedia.org/wikipedia/commons/a/ad/Respiratory-maneuvers-in-echocardiography-a-review-of-clinical-applications-1476-7120-7-42-S1.ogv","https://upload.wikimedia.org/wikipedia/commons/1/14/Pacing-stress-echocardiography-1476-7120-3-36-S1.ogv","https://upload.wikimedia.org/wikipedia/commons/1/19/Pacing-stress-echocardiography-1476-7120-3-36-S2.ogv","https://upload.wikimedia.org/wikipedia/commons/7/70/Emergency-department-diagnosis-of-upper-extremity-deep-venous-thrombosis-using-bedside-2036-7902-4-4-S1.ogv","https://upload.wikimedia.org/wikipedia/commons/c/c0/Emergency-department-diagnosis-of-upper-extremity-deep-venous-thrombosis-using-bedside-2036-7902-4-4-S2.ogv","https://upload.wikimedia.org/wikipedia/commons/c/c1/Emergency-department-diagnosis-of-upper-extremity-deep-venous-thrombosis-using-bedside-2036-7902-4-4-S3.ogv","https://upload.wikimedia.org/wikipedia/commons/7/7f/Emergency-department-diagnosis-of-upper-extremity-deep-venous-thrombosis-using-bedside-2036-7902-4-4-S4.ogv","https://upload.wikimedia.org/wikipedia/commons/9/9b/Playing-games-with-a-thrombus-a-dangerous-match.-Paradoxical-embolism-from-a-huge-central-venous-1476-7120-8-6-S1.ogv","https://upload.wikimedia.org/wikipedia/commons/e/e9/Playing-games-with-a-thrombus-a-dangerous-match.-Paradoxical-embolism-from-a-huge-central-venous-1476-7120-8-6-S2.ogv"];
           for(const [i,u] of urls.entries()){
-            const r=await fetch(u,{headers:{'User-Agent':'PharmaCalcStudy/1.0 (https://github.com/nhatlong12311/PharmaCalc)'}});
+            let r;
+            for(let attempts=0;attempts<3;attempts++){
+              await new Promise(done=>setTimeout(done,6000));
+              r=await fetch(u,{headers:{'User-Agent':'PharmaCalcStudy/1.0 (https://github.com/nhatlong12311/PharmaCalc)'}});
+              if(r.status!==429)break;
+              const wait=r.headers.get('retry-after')||'90';
+              await new Promise(done=>setTimeout(done,Math.max(90000,Number(wait)*1000||Date.parse(wait)-Date.now())));
+            }
             if(!r.ok)throw Error(u+' '+r.status);
             const file=process.env.RUNNER_TEMP+'/exam.ogv';
             await writeFile(file,Buffer.from(await r.arrayBuffer()));
