@@ -1,0 +1,48 @@
+name: Check public ICU resources
+on:
+  push:
+    branches: [codex/check-icu-media-8ee58a0]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Public teaching controls and media
+        run: |
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/icu" playwright-core@1.55.0
+          cat > "$RUNNER_TEMP/icu/study.cjs" <<'NODE'
+          const {chromium}=require('playwright-core');
+          const a=require('node:fs').readFileSync('docs/icu-lab/ICU-Lab-Viet.html','utf8');
+          const h=JSON.parse(a.split('const HANDBOOK=')[1].split(';\nconst CASES=')[0]);
+          const urls=[...new Set([...h.matchAll(/href="(https:\/\/www.pulmcritcare.com\/topics\/[^"]+)"/g)].map(m=>m[1]).filter(u=>!u.endsWith('/questions')))];
+          const out=(type,x)=>console.log('public-'+type,JSON.stringify(x).slice(0,5500));
+          (async()=>{
+            for(const host of ['https://www.pulmcritcare.com','https://pulmcritcare-simulation.vercel.app']){
+              try{const res=await fetch(host+'/robots.txt');out('rules',[host,res.status,(await res.text()).slice(0,500)])}catch(e){out('err',e.message)}
+            }
+            const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true});
+            try{
+              const page=await browser.newPage();
+              page.setDefaultTimeout(16000);
+              await page.route('**/*',r=>['video','media','font','image'].includes(r.request().resourceType())?r.abort():r.continue());
+              for(const url of ['https://www.pulmcritcare.com/','https://www.pulmcritcare.com/topics/simulators',...['vent/vent-01','ecmo/ecmo-01','impella/imp-01','rhc/rhc-01'].map(q=>'https://pulmcritcare-simulation.vercel.app/'+q),...urls.filter(q=>q.includes('pocus/')&&/efast|physics|aorta|lung-ultrasound|deep-vein/.test(q)).slice(0,6)]){
+                try{
+                  const res=await page.goto(url,{waitUntil:'domcontentloaded'});
+                  await page.waitForTimeout(1200);
+                  const data=await page.evaluate(()=>[document.title,[...document.querySelectorAll('button')].map(x=>x.innerText.trim()).filter(Boolean).slice(0,100),[...document.querySelectorAll('img,video,iframe,source')].map(x=>[x.src?.slice(0,190),x.alt?.slice(0,50)]).slice(0,25),[...document.querySelectorAll('nav a')].map(a=>a.href).slice(0,15),document.body.innerText.slice(0,420)]);
+                  out('audit',[url,res.status(),...data]);
+                }catch(e){out('err',[url,e.message.slice(0,130)])}
+              }
+            }finally{await browser.close()}
+          })();
+          NODE
+          node "$RUNNER_TEMP/icu/study.cjs"
+          which ffmpeg || true
