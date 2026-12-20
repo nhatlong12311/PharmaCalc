@@ -20,7 +20,7 @@ APK chạy ngoại tuyến. Chọn **Đồng bộ qua trình duyệt** rồi ch�
 
 ## Bộ công cụ học ICU
 
-Chọn **Sổ tay ICU → Bộ công cụ học ICU** để mở ICU Lab tiếng Việt. Thử thay đổi một thông số trong ca làm quen hoặc vào **Thư viện ca** để chọn một trong 86 tình huống. Mục **Sổ tay ICU** bên trong phòng mô phỏng có 30 chương học và liên kết tới các ca ở chương 26–29.
+Từ **Sổ tay ICU → PulmCritCare · Tiếng Việt**, bạn có thể tìm 369 mục, ôn 541 câu hỏi, nhập lại số liệu trong 21 bài khí máu và đọc sơ đồ ở 48 bài POCUS. Gõ mã như `E03` trong Sổ tay để mở bài tương ứng. Chọn **Sổ tay ICU → Bộ công cụ học ICU** để mở ICU Lab tiếng Việt. Thử thay đổi một thông số trong ca làm quen hoặc vào **Thư viện ca** để chọn một trong 86 tình huống. Mục **Sổ tay ICU** bên trong phòng mô phỏng có 30 chương học và liên kết tới các ca ở chương 26–29.
 
 - [Hướng dẫn và cách kiểm tra bản tích hợp](docs/icu-lab/README.md)
 - [ICU Lab tiếng Việt chạy độc lập](docs/icu-lab/ICU-Lab-Viet.html) · Tải tệp rồi mở trong trình duyệt.
