@@ -296,7 +296,7 @@ button.qanswer:disabled{opacity:.8}.qanswer.wrong:disabled,.qanswer.right:disabl
 .pFault select{appearance:auto}
 #actresult{scroll-margin-top:62px}
 @media(max-width:480px){#pShortcuts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#pShortcuts button{padding:10px 4px}}
-</style></head>
+#vIllustrated{background:#0c1e2c;border-top:3px solid #325263;padding:12px;scroll-margin-top:72px;min-width:0}#instrument{min-width:0}#vIllustrated>.bedhead{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}#vIllustrated h3{margin:0 auto 0 0;font-size:16px}#vIllustrated>.bedhead button{font-size:13px;color:#a8e4f5;background:#1b3b4b;padding:8px;border-radius:7px}#pShortcuts #vTrainer,#pShortcuts #vCinema{color:#99ffdd;background:#124241}.big #vIllustrated{display:none}@media(max-width:480px){#vIllustrated{padding:8px}} </style></head>
 <body>
 <header class="mast"><div class="wrap mastrow">
 <div class="brand"><span class="mark" data-icon="pulse"></span>ICU<span>Lab</span></div>
@@ -323,7 +323,7 @@ button.qanswer:disabled{opacity:.8}.qanswer.wrong:disabled,.qanswer.right:disabl
 <div id="alarm" hidden role="status"></div>
 <div class="monbody"><div id="canvaswrap"><canvas id="canvas" aria-label="Ba đồ thị diễn biến theo thời gian của người bệnh"></canvas><div id="readout"></div></div><div id="vitals"></div></div>
 <div class="valuesBar"><div id="submetrics"></div><button id="detail">Tất cả <i data-icon="more"></i></button></div>
-<div id="quickSet"></div><div id="deviceBar"></div><div id="pShortcuts"><button id="pMonitor">Tại giường</button><button id="pActions">Can thiệp</button><button id="pPatient">Người bệnh</button><button id="pTheory">Xem bài học</button></div><section id="bedside" aria-label="Theo dõi tại giường"></section></section>
+<div id="quickSet"></div><div id="deviceBar"></div><div id="pShortcuts"><button id="vTrainer">Hình tương tác</button><button id="vCinema">Video &amp; diễn biến</button><button id="pMonitor">Tại giường</button><button id="pActions">Can thiệp</button><button id="pPatient">Người bệnh</button><button id="pTheory">Xem bài học</button></div><section id="bedside" aria-label="Theo dõi tại giường"></section><section id="vIllustrated"><div class="bedhead"><h3>Hình tương tác</h3><button id="vMovie">Xem video</button><button id="vFold">Thu gọn</button></div><div id="instrument"></div></section></section>
 <aside id="settings" class="card">
 <div class="cardtop"><h2><i data-icon="sliders"></i><span id="knobtitle">Điều chỉnh</span></h2><button class="textbtn" id="returnknobs" title="Khôi phục các giá trị cài đặt ban đầu"><i data-icon="reset"></i>Ban đầu</button></div>
 <div id="controls"></div>
@@ -2843,7 +2843,7 @@ function enter(s){
  $('leg').innerHTML=s.n?`${s.data.code} &nbsp;·&nbsp; ${s.data.level} &nbsp;·&nbsp; ${s.modelSteps?'Theo mẫu':s.quiz?'Có hướng dẫn':'Tự thực hành'}`:'Thực hành tự do';
  $('caseTitle').innerHTML=`${esc(s.n?s.data.title:ROOMS[s.k])} <button id="pick" title="Chọn tình huống khác">${s.n?'Đổi ca':'Chọn ca'} ${ic('down',15)}</button>`;
  $('pick').onclick=()=>showCases(S.k);$('speed').value=String(s.speed);
- graphHeader();renderMeters();monitorSetup();renderControls();renderPanel();running();updateUI();resizePlot();
+ graphHeader();renderMeters();monitorSetup();renderControls();renderPanel();running();drawTrainer(s);updateUI();resizePlot();
  window.scrollTo(0,0)
 }
 function running(){
@@ -2889,7 +2889,7 @@ function updateUI(){
  S.lastGoal=complete;watchGoals(complete);
  if($('goalBadge')){setText($('goalBadge'),goals.filter(g=>g.ok).length+'/'+goals.length);$('goalBadge').classList.toggle('good',!!complete)}
  for(const e of qa('[data-action]'))e.classList.toggle('selected',!!model.actions[e.dataset.action].active?.());
- syncKnobs();refreshMonitor();
+ syncKnobs();refreshMonitor();if(deviceUpdate)deviceUpdate();if(window.stripUpdate)window.stripUpdate(S);
 }
 const decimals=h=>String(h.step).split('.')[1]?.length||0;
 const getVal=(h,value)=>h.options?h.options[value]:num(value,decimals(h))+(h.unit?' '+h.unit:'');
@@ -3151,6 +3151,1100 @@ document.addEventListener('visibilitychange',()=>{lastTick=performance.now()});
 new ResizeObserver(entries=>{
     for(const e of entries)e.target.style.setProperty('--dockTop','min(10px, calc(100vh - '+(Math.ceil(e.target.offsetHeight)+12)+'px))')
  }).observe($('settings'));
+
+const deviceViews={};
+let deviceUpdate=null;
+function drawTrainer(s){
+ const root=$('instrument');
+ root.replaceChildren();
+ const api={
+    action(id){
+      const a=s.model.actions.find(a=>a.id===id);
+      if(!a){toast('Thao tác này không áp dụng cho cấu hình hiện tại.');return ''}
+      doAction(a);toast(s.recent);return s.recent;
+    },
+    set(key,value){
+      const knob=s.model.controls.find(c=>c.key===key);
+      if(knob&&(!knob.show||knob.show()))changeKnob(knob,value);
+    },
+    explain(title,body){openDialog(title,'<p>'+esc(body)+'</p>','anatomy')},
+    metric(key){metricTable(key)}
+ };
+ deviceUpdate=deviceViews[s.k](root,s,api);
+ $('vTrainer').onclick=()=>{root.hidden=false;$('vFold').textContent='Thu gọn';$('vIllustrated').scrollIntoView({block:'start'})};
+ $('vFold').onclick=()=>{root.hidden=!root.hidden;$('vFold').textContent=root.hidden?'Mở hình':'Thu gọn';if(!root.hidden)deviceUpdate()};
+ root.hidden=false;$('vFold').textContent='Thu gọn';
+ $('vCinema').onclick=()=>openCinema(s.k,s.n||CLIP_INFO[s.k].n,!s.n);
+ $('vMovie').onclick=()=>openCinema(s.k,s.n||CLIP_INFO[s.k].n,true);
+ if(window.stripSetup)window.stripSetup(s);
+}
+
+;
+const CLIP_INFO={
+ vent:{code:'M01',n:1,title:'Đọc áp lực và thể tích',keys:['vtkg','plat','paco2'],captions:[
+ 'Người bệnh nặng 66 kg theo cân nặng dự đoán. Mỗi nhịp 700 mL tương ứng 10,6 mL/kg.',
+ 'Giữ cuối thì hít vào khi người bệnh thụ động. Phân biệt áp lực đỉnh với bình nguyên.',
+ 'Ở ca mẫu, giảm thể tích còn 400 mL, chỉnh tần số lên 19 lần/phút. Quan sát áp lực.',
+ 'Áp lực bình nguyên giảm. Theo dõi cả CO₂ và pH sau khi thay đổi thông khí.']},
+ rhc:{code:'T06',n:6,title:'Kiểm tra áp lực bít',keys:['pa','pcwp','co'],captions:[
+ 'Áp lực bít 34 mmHg cao hơn áp lực động mạch phổi trung bình. Kết quả này đáng tin không?',
+ 'Kiểm tra hình dạng sóng và vị trí ống thông. Không diễn giải sức cản mạch phổi từ số đo sai.',
+ 'Trong ca mẫu, xác minh lại phép đo cho áp lực bít 12 mmHg. Huyết áp vẫn ổn định.',
+ 'Chênh áp qua phổi là 12 mmHg. Chia cho cung lượng tim 4,8 L/phút được 2,5 đơn vị Wood.']},
+ ecmo:{code:'E03',n:3,title:'Khí quét và thải CO₂',keys:['sweep','paco2','ph'],captions:[
+ 'Người bệnh đang chạy VV-ECMO. PaCO₂ cao và pH thấp. Đọc lưu lượng khí quét.',
+ 'Phân biệt khí quét qua màng với dòng máu qua bơm. Hai thông số không có cùng tác dụng.',
+ 'Thử tăng khí quét trong mô hình. Khi thải CO₂ tăng, PaCO₂ giảm dần và pH tăng.',
+ 'Mô hình tua nhanh đáp ứng. Trên người bệnh thật, giảm PaCO₂ quá nhanh có thể gây hại.']},
+ impella:{code:'I03',n:3,title:'Vị trí bơm và dòng máu',keys:['flow','map','cpo'],captions:[
+ 'Dòng bơm thấp dù đang ở mức P7. Kiểm tra tín hiệu vị trí và huyết áp của người bệnh.',
+ 'Siêu âm trong ca này gợi ý bơm lệch vị trí. Tăng mức hỗ trợ không giải quyết được nguyên nhân.',
+ 'Nhóm chuyên trách mô phỏng hiệu chỉnh vị trí dưới hướng dẫn hình ảnh. Đọc lại dòng bơm.',
+ 'Dòng bơm, huyết áp và công suất tim cải thiện. Tiếp tục đánh giá tưới máu và tan máu.']}
+};
+;
+
+;(()=>{
+// Read the same 60 Hz samples as the ventilator screen. Calling model.sample()
+// here would advance the model a second time and disturb holds and triggering.
+deviceViews.vent=(root,s,api)=>{
+ const markup=String.raw`
+ <style>
+ .vBreath{--sky:#80e4fc;--gold:#ffce71;--sea:#72efbc;color:#e9f6ff;line-height:1.45;font-size:14px}
+ .vBreath .vGrid{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+ .vBreath .vGrid>div{min-width:0;flex:1 1 295px}
+ .vBreath button{border:1px solid #36536a;color:#d8eefb;background:#163447;font:inherit;border-radius:9px;line-height:1.3;padding:8px;min-height:38px;cursor:pointer}
+ .vBreath button:hover,.vBreath button:focus-visible{background:#285372;border-color:var(--sky)}
+ .vBreath button[aria-pressed=true]{color:#08262d;background:var(--sky)}
+ .vBreath button:disabled{opacity:.45;cursor:default}
+ .vBreath .vStrip{display:flex;gap:5px;flex-wrap:wrap;margin-block:7px}
+ .vBreath .vStrip>*{flex:1 1 auto;font-size:13px}
+ .vBreath .vNumbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;gap:4px}
+ .vBreath .vNumbers>div{background:#10293a;padding:6px 1px;border-radius:8px}
+ .vBreath small{font-size:12px;color:#adccdd}
+ .vBreath b{font-variant-numeric:tabular-nums}
+ .vBreath .vNumbers b{display:block;font-size:19px}
+ .vBreath .vLabel{display:flex;justify-content:space-between;gap:5px;flex-wrap:wrap;align-items:baseline}
+ .vBreath .vPhoto{width:100%;height:auto;max-width:425px;display:block;margin:auto;touch-action:pan-y}
+ .vBreath .vPhoto text{font:600 14px system-ui,sans-serif;fill:#d0ebfb}
+ .vBreath .vPhoto [data-tipv]{cursor:pointer;outline:none}
+ .vBreath .vPhoto [data-tipv]:is(:focus-visible,:hover) rect{stroke:var(--sky);stroke-width:2}
+ .vBreath .vPress{display:flex;background:#081925;height:14px;border-radius:7px;overflow:hidden;margin:9px 0}
+ .vBreath .vPress i{display:block;min-width:0}
+ .vBreath .vKeys{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ .vBreath .vKeys button{display:flex;gap:3px;align-items:baseline;flex-wrap:wrap;justify-content:space-between;font-size:13px;background:#10293a}
+ .vBreath .vKeys b{font-size:16px}
+ .vBreath .vHint{padding:10px;border-left:3px solid var(--sky);margin:10px 0 6px;background:#112d40;border-radius:0 8px 8px 0;color:#d6eafa;font-size:13px}
+ .vBreath [data-v=feedback]{margin-block:7px;color:var(--gold);font-size:13px}
+ .vBreath [data-v=trace]{touch-action:pan-y;cursor:crosshair;display:block;width:100%;height:74px}
+ .vBreath input[type=range]{width:100%;margin:5px 0;accent-color:var(--sky)}
+ .vBreath [hidden]{display:none!important}
+ .vBreath [data-v=details]{padding:7px 0}
+ .vBreath .vHeading{font-weight:650;color:#f3fbff}
+ .vBreath .vBlock{background:#081a29;padding:10px;border-radius:12px}
+ </style>
+ <div class="vBreath">
+ <div class="vGrid">
+  <div class="vBlock">
+   <div class="vLabel"><b class="vHeading" data-v="phase"></b><small data-v="clock"></small></div>
+   <svg viewBox="0 0 368 256" class="vPhoto" role="group" aria-label="Cơ học hô hấp minh họa theo dạng sóng. Chọn ống, phổi hoặc đường rò để giải thích.">
+    <defs>
+     <linearGradient id="vbT" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#123c51"/><stop offset="1" stop-color="#0a2437"/></linearGradient>
+     <radialGradient id="vbL" cx=".5" cy=".55" r=".76"><stop stop-color="#268291"/><stop offset="1" stop-color="#123d55"/></radialGradient>
+     <g id="vbUnit">
+      <path d="M173 89 Q158 66 130 89 C101 112 83 175 87 210 Q91 230 114 219 Q132 209 162 207 Q181 201 171 175 Q164 151 173 134 Q179 97 173 89Z" fill="url(#vbL)" stroke="#6eb2c5" stroke-width="1.7"/>
+      <g stroke="#98d5da" fill="none" stroke-linecap="round" stroke-linejoin="round">
+       <path d="M169 125 147 140 131 168 116 193 M147 140 137 118 142 102 M131 168 150 184" stroke-width="5"/>
+       <path d="M137 118 125 115 M146 139 118 146 M131 168 110 167 M150 184 155 194 M150 184 159 172 M116 193 106 199" stroke-width="2.4"/>
+      </g>
+      <g fill="#88f5d1" fill-opacity=".48" stroke="#7ce6d2" stroke-width="1">
+       <circle cx="143" cy="102" r="7"/><circle cx="125" cy="115" r="6"/><circle cx="119" cy="145" r="7"/><circle cx="110" cy="166" r="7"/><circle cx="106" cy="198" r="8"/><circle cx="121" cy="201" r="6"/><circle cx="155" cy="194" r="7"/><circle cx="158" cy="171" r="6"/>
+      </g>
+     </g>
+    </defs>
+    <path d="M157 14 V38 Q157 50 110 58 Q65 65 62 104 L53 230 Q100 245 184 238 Q268 245 315 230 L306 104 Q303 65 258 58 Q211 50 211 38 V14" fill="url(#vbT)" stroke="#32576a" stroke-width="1.5"/>
+    <path d="M67 226 Q119 196 178 214 M190 214 Q249 196 301 226" fill="none" stroke="#8db3be" stroke-width="3.5" data-v="dia"/>
+    <g data-v="lungs"><use href="#vbUnit"/><use href="#vbUnit" transform="translate(368 0) scale(-1 1)"/></g>
+    <path d="M184 117 C173 136 174 170 198 184 Q216 193 211 164 Q209 134 184 117" fill="#cf7787" opacity=".75"/>
+    <g stroke-linecap="round" fill="none">
+     <path d="M184 0 V110 L155 137 M184 110 L213 137" stroke="#316378" stroke-width="20"/>
+     <path data-v="lumen" d="M184 0 V110 L155 137 M184 110 L213 137" stroke="#6dc6df" stroke-width="14"/>
+     <path data-v="gas" d="M184 0 V110 L153 138 M184 0 V110 L215 138" stroke="#cdf6ff" stroke-width="4" stroke-dasharray="6 14"/>
+     <path data-v="escape" d="M187 65 Q227 70 242 34" stroke="#ff978f" stroke-width="4" stroke-dasharray="4 8"/>
+    </g>
+    <g tabindex="0" role="button" data-tipv="air" aria-label="Giải thích sức cản">
+     <path d="M111 28 H148 L177 49" stroke="#719ab4" fill="none"/>
+     <rect x="2" y="8" width="110" height="39" rx="9" fill="#103348" stroke="#42677c"/>
+     <text x="57" y="33" text-anchor="middle" data-v="raw"></text>
+    </g>
+    <g tabindex="0" role="button" data-tipv="loss" aria-label="Giải thích rò khí">
+     <rect x="252" y="8" width="114" height="39" rx="9" fill="#103348" stroke="#42677c"/>
+     <text x="309" y="33" text-anchor="middle" data-v="loss"></text>
+    </g>
+    <g tabindex="0" role="button" data-tipv="lung" aria-label="Giải thích độ giãn nở">
+     <rect x="2" y="211" width="108" height="37" rx="9" fill="#103348" stroke="#42677c"/>
+     <text x="56" y="235" text-anchor="middle" data-v="crs"></text>
+    </g>
+    <g tabindex="0" role="button" data-tipv="trap" aria-label="Giải thích bẫy khí">
+     <rect x="224" y="211" width="142" height="37" rx="9" fill="#103348" stroke="#42677c"/>
+     <text x="295" y="235" text-anchor="middle" data-v="auto"></text>
+    </g>
+   </svg>
+   <div class="vNumbers">
+    <div><small>Paw · cmH₂O</small><b data-v="paw" style="color:var(--gold)"></b></div>
+    <div><small>Dòng · L/ph</small><b data-v="flow" style="color:var(--sea)"></b></div>
+    <div><small>V · mL</small><b data-v="vol" style="color:var(--sky)"></b></div>
+   </div>
+   <div class="vLabel" data-v="details"><small>Dòng khí · 8 giây</small><button data-v="capture" aria-pressed="false">Giữ hình</button></div>
+   <svg data-v="trace" role="img" aria-label="Dòng khí theo thời gian. Trên đường giữa là hít vào, dưới là thở ra." viewBox="0 0 320 80" preserveAspectRatio="none">
+    <path d="M0 20 H320 M0 60 H320 M40 0 V80 M80 0 V80 M120 0 V80 M160 0 V80 M200 0 V80 M240 0 V80 M280 0 V80" stroke="#17364a" fill="none"/>
+    <path d="M0 40 H320" stroke="#416478" stroke-dasharray="3 4"/>
+    <path data-v="graph" stroke="#76ecbd" fill="none" stroke-width="1.8"/>
+    <path data-v="cursor" stroke="#ffd37a" stroke-width="2" d="M0 0V80"/>
+   </svg>
+   <div data-v="scrubber" hidden>
+    <input data-v="seek" type="range" min="0" step="1" aria-label="Đọc lại từng thời điểm trên đường dòng khí">
+    <small>Chỉ giữ đường dòng khí và ba số đo Paw, dòng, V. Nhãn trên phổi mô tả trạng thái hiện tại. Máy, thông số và bệnh nhân vẫn theo thời gian mô phỏng.</small>
+   </div>
+  </div>
+  <div>
+   <div class="vLabel"><span class="vHeading">Cơ học hiện tại</span><small data-v="mode"></small></div>
+   <div class="vStrip"><button data-vmode="vc">VC</button><button data-vmode="pc">PC</button><button data-vmode="ps">PS / CPAP</button></div>
+   <div class="vLabel"><small data-v="in"></small><small data-v="out"></small></div>
+   <div class="vPress"><i data-v="ib" style="background:var(--sky)"></i><i data-v="eb" style="background:#3f738e"></i></div>
+   <div class="vLabel"><small data-v="vi"></small><small data-v="vte"></small></div>
+   <div class="vHint" data-v="hint"></div>
+   <div class="vLabel"><span class="vHeading">Áp lực ước tính</span><small>cmH₂O</small></div>
+   <div class="vPress" data-v="bars">
+    <i data-part="0" style="background:#819bb6"></i>
+    <i data-part="1" style="background:var(--gold)"></i>
+    <i data-part="2" style="background:var(--sea)"></i>
+    <i data-part="3" style="background:var(--sky)"></i>
+   </div>
+   <div class="vKeys">
+    <button data-tipv="base">PEEP hữu hiệu <b data-v="pe" style="color:#bbd1ee"></b></button>
+    <button data-tipv="trap">Nội sinh <b data-v="ai" style="color:var(--gold)"></b></button>
+    <button data-tipv="delta">ΔP <b data-v="dp" style="color:var(--sea)"></b></button>
+    <button data-tipv="resist">Đỉnh − Pplat <b data-v="res" style="color:var(--sky)"></b></button>
+   </div>
+   <div class="vLabel" style="margin-top:7px"><b data-v="plat"></b><b data-v="pip"></b></div>
+   <div class="vStrip"><button data-va="insp">Giữ cuối hít vào</button><button data-va="exp">Giữ cuối thở ra</button></div>
+   <div class="vStrip"><button data-va="effort">Nỗ lực thở</button><button data-va="abg">Khí máu</button><button data-v="baseline">Ghi mốc</button></div>
+   <div data-v="feedback" role="status"></div>
+   <div data-v="compare" hidden><small data-v="point"></small><div class="vKeys" data-v="values"></div></div>
+   <small>Sơ đồ minh họa. Chạm nhãn trên hình hoặc thành phần áp lực để giải thích.</small>
+  </div>
+ </div>
+ </div>`;
+ root.innerHTML=markup;
+
+ const all=q=>Array.from(root.querySelectorAll(q)), e=Object.fromEntries(all('[data-v]').map(a=>[a.dataset.v,a]));
+ const set=(k,v)=>{if(e[k].textContent!==v)e[k].textContent=v};
+ const fmt=(v,d=1)=>Number.isFinite(v)?v.toFixed(d).replace('.',',').replace('-','−'):'—';
+ const tips={
+  air:['Raw · Sức cản đường thở','Đơn vị cmH₂O·s/L. Ở VC, khi lưu lượng đều và người bệnh thụ động, Raw x dòng (L/s) xấp xỉ chênh đỉnh − bình nguyên. Tăng sức cản làm tăng áp lực đỉnh và có thể cản trở thở ra. Độ hẹp trên hình chỉ mang tính minh họa.'],
+  loss:['Thể tích rò','Ước tính từ chênh lệch thể tích vào và ra trong cùng chu kỳ. Rò có thể xảy ra ở nhiều vị trí. Kiểm tra dây, bóng chèn và người bệnh. Đường rò trên sơ đồ không định vị nguyên nhân.'],
+  lung:['Crs · Độ giãn nở hệ hô hấp','Đơn vị mL/cmH₂O. Khi bệnh nhân thụ động, không rò, Crs xấp xỉ Vₜ chia ΔP. Crs thấp khiến cùng một thể tích tạo áp lực đàn hồi cao hơn. Thành ngực và bụng cũng ảnh hưởng kết quả.'],
+  trap:['PEEP nội sinh','Nếu dòng thở ra chưa về 0 trước nhịp kế tiếp, nghĩ đến bẫy khí. So sánh PEEP toàn phần khi giữ cuối thở ra và PEEP đặt. Đo khi thụ động và không rò.'],
+  base:['PEEP hữu hiệu trong mô hình','Phần áp lực nền do máy duy trì, được mô hình giảm khi rò. Cộng phần nội sinh để ước tính PEEP toàn phần. Đây là số liệu mô hình, cần kiểm tra chất lượng phép đo.'],
+  delta:['Áp lực đẩy','ΔP = áp lực bình nguyên − PEEP toàn phần. Phép giữ cuối hít vào cần dòng bằng không, không có gắng sức hay rò lớn.'],
+  resist:['Áp lực do sức cản','Chênh lệch đỉnh − Pplat được dùng để thấy thành phần sức cản ở VC dòng đều, khi người bệnh thụ động. Không suy Raw từ chênh lệch này ở chế độ dòng giảm dần, khi có rò hoặc có nỗ lực.']
+ };
+ for(const a of all('[data-tipv]')){
+   a.onclick=()=>api.explain(...tips[a.dataset.tipv]);
+   if(a.tagName.toLowerCase()==='g')a.onkeydown=evt=>{if(['Enter',' '].includes(evt.key)){evt.preventDefault();a.onclick()}};
+ }
+ const modes=all('[data-vmode]'),bars=all('[data-part]');
+ for(const a of modes)a.onclick=()=>api.set('mode',a.dataset.vmode);
+ for(const a of all('[data-va]'))a.onclick=()=>{api.action(a.dataset.va);set('feedback',s.recent||'')};
+ let reference=null,frozen=null,lastTime=-1,travel=0;
+ const links=[['vte','Vₜ ra, mL',0],['plat','Pplat',1],['auto','Nội sinh',1],['paco2','PaCO₂',0]];
+ e.values.innerHTML=links.map(([k,t])=>'<button data-vmetric="'+k+'">'+t+'<b></b></button>').join('');
+ const diffs=all('[data-vmetric]');
+ for(const a of diffs)a.onclick=()=>api.metric(a.dataset.vmetric);
+ e.baseline.onclick=()=>{
+  reference={...s.snap.v};
+  set('point','Δ so với giây '+fmt(s.time)+' · Chạm để xem chi tiết chỉ số');
+  e.compare.hidden=false;update();
+ };
+ function capture(t){
+   frozen=s.samples.slice(-481);
+   e.seek.max=frozen.length-1;e.seek.value=Math.round(t*(frozen.length-1));
+   e.scrubber.hidden=false;set('capture','Trực tiếp');e.capture.setAttribute('aria-pressed','true');
+   update();
+ }
+ e.capture.onclick=()=>{
+   if(!frozen)return capture(1);
+   frozen=null;e.scrubber.hidden=true;set('capture','Giữ hình');e.capture.setAttribute('aria-pressed','false');update();
+ };
+ e.trace.onclick=evt=>{
+   const r=e.trace.getBoundingClientRect();
+   const fraction=Math.max(0,Math.min(1,(evt.clientX-r.left)/Math.max(1,r.width)));
+   if(!frozen)return capture(fraction);
+   e.seek.value=Math.round(fraction*(frozen.length-1));update();
+ };
+ e.seek.oninput=()=>update();
+ function update(){
+   const v=s.snap.v,m=s.model.settings,seq=frozen||s.samples.slice(-481);
+   const idx=frozen?+e.seek.value:seq.length-1,z=seq[idx];
+   if(!z)return;
+   const vc=m.mode==='vc',off=v.rr===0,vol=v.vte/Math.max(.01,1-v.leakf),doubled=vc&&vol>1.4*m.vt;
+   const phase=Math.abs(z.flow)<.1?'Dòng ≈ 0':z.flow>0?'Dòng vào':'Dòng ra';
+   set('phase',phase);set('clock',frozen?'Đã giữ · '+fmt(seq[seq.length-1].t-z.t,2)+' s trước mốc':'Trực tiếp · '+fmt(z.t,2)+' s');
+   set('raw','Raw '+fmt(v.raw));set('loss','Rò '+fmt(v.leak,0)+'%');set('crs','Crs '+fmt(v.crs));set('auto','PEEPi '+fmt(v.auto));
+   set('paw',fmt(z.paw));set('flow',fmt(z.flow));set('vol',fmt(z.vol,0));
+   const k=Math.min(1.3,Math.max(0,z.vol)/900);
+   e.lungs.setAttribute('transform','translate(184 106) scale('+(.92+k*.1)+' '+(.9+k*.18)+') translate(-184 -106)');
+   e.dia.setAttribute('transform','translate(0 '+(k*14-5)+')');
+   e.lumen.setAttribute('stroke-width',Math.max(4,Math.min(16,14*Math.sqrt(10/v.raw))));
+   if(!frozen&&lastTime>=0)travel=(travel+Math.sign(z.flow)*Math.min(46,Math.abs(z.flow))*(s.time-lastTime))%20;
+   lastTime=s.time;
+   e.gas.setAttribute('stroke-dashoffset',-travel);
+   e.gas.setAttribute('stroke',z.flow>0?'#ddfff3':'#ffd48d');
+   e.gas.setAttribute('opacity',Math.abs(z.flow)>.1?1:0);
+   e.escape.setAttribute('opacity',v.leak>0?1:0);
+   e.escape.setAttribute('stroke-dashoffset',-travel);
+   const height=Math.max(25,...seq.map(p=>Math.abs(p.flow)));
+   const x=i=>(320*i/Math.max(1,seq.length-1)).toFixed(1);
+   e.graph.setAttribute('d',seq.map((p,i)=>(i?'L':'M')+x(i)+' '+(40-36*p.flow/height).toFixed(1)).join(''));
+   e.cursor.setAttribute('transform','translate('+x(idx)+' 0)');
+   for(const a of modes)a.setAttribute('aria-pressed',String(m.mode===a.dataset.vmode));
+   set('mode',(m.mode==='ps'&&!m.ps?'CPAP':m.mode.toUpperCase())+' · '+fmt(v.rr,0)+' lần/phút');
+   const ti=doubled?2*v.tin+.042:v.tin;
+   set('in',off?'Chưa có nhịp':(doubled?'Hai nhịp vào ':'Hít vào ')+fmt(ti,2)+' s');
+   set('out',off?'':'Thở ra '+fmt(v.te,2)+' s');
+   e.ib.style.width=(off?0:100*ti/(ti+v.te))+'%';e.eb.style.width=(off?0:100*v.te/(ti+v.te))+'%';
+   set('vi','Vào '+fmt(vol,0)+' mL');set('vte','Ra '+fmt(v.vte,0)+' mL');
+   const hint=off?'Không có nhịp hiệu quả. Kiểm tra kết nối, chế độ và nỗ lực thở.':
+    v.leak>0?'Mất '+fmt(vol-v.vte,0)+' mL mỗi chu kỳ. Đối chiếu hai thể tích và kiểm tra nguồn rò trước khi diễn giải áp lực.':
+    doubled?'Hai nhịp máy liền nhau. So sánh tổng thể tích vào với Vₜ đặt và quan sát điểm dòng thở ra bắt đầu.':
+    v.auto>=3?'PEEP nội sinh tăng. Giữ hình để xem dòng ngay trước nhịp kế tiếp. So sánh thời gian thở ra và sức cản.':
+    vc?'Dòng hít vào ≈ '+fmt(.06*vol/ti)+' L/phút. Giữ cuối hít vào để xem phần áp lực mất đi khi dòng ngừng.':
+    'Máy giới hạn áp lực. Chú ý dòng giảm dần và Vₜ thay đổi theo sức cản, độ giãn nở hoặc nỗ lực thở.';
+   set('hint',hint);
+   const resist=v.pip-v.plat,pe=Math.max(0,v.plat-v.dp-v.auto);
+   const show=vc&&!off&&v.leak===0&&!doubled;
+   e.bars.hidden=!show;
+   [pe,v.auto,v.dp,Math.max(resist,0)].forEach((a,i)=>bars[i].style.width=100*a/Math.max(1,v.pip)+'%');
+   set('pe',fmt(pe));set('ai',fmt(v.auto));set('dp',off?'—':fmt(v.dp));set('res',show?fmt(resist):'—');
+   set('plat','Pplat '+(off?'—':fmt(v.plat)));set('pip','Đỉnh '+(off?'—':fmt(v.pip)));
+   if(reference)links.forEach(([key,name,d],i)=>{
+     const val=v[key]-reference[key];
+     diffs[i].querySelector('b').textContent=(val>0?'+':'')+fmt(val,d);
+   });
+ }
+ update();
+ return update;
+};
+})();
+;
+
+;(()=>{
+deviceViews.impella=(root,s,api)=>{
+ const mode=s.data.seed.mode||s.dev||'CP',rp=mode==='RP',va=mode==='ecmella',big=mode==='5.5';
+ const modelName=va?'ECMELLA · CP + VA-ECMO':'Impella '+mode;
+ const f=(v,d=0)=>Number.isFinite(v)?v.toFixed(d).replace('.',','):'—';
+ const clip=(x,min,max)=>Math.max(min,Math.min(max,x));
+ const tags=rp?['TM chủ dưới','Van ba lá','Thất phải','Van ĐM phổi','ĐM phổi']:['Thất trái','Van ĐM chủ','ĐM chủ','Van hai lá','Nhĩ trái'];
+ const texts=rp?[
+ 'Đầu hút mô phỏng ở đoạn tĩnh mạch chủ dưới gần nhĩ phải. Dòng hồi lưu quyết định lượng máu đến bơm.',
+ 'Ống đi qua van ba lá. Khi lưu lượng giảm, cần đối chiếu tư thế thiết bị với hình ảnh và dấu hiệu ứ máu.',
+ 'Dòng qua RP đi tắt qua thất phải. Máu được đưa đến phổi trước khi về tim trái. Đánh giá cả hai thất khi thay đổi hỗ trợ.',
+ 'Cửa trả cần nằm ở phía động mạch phổi của van. Đọc dạng sóng động mạch phổi cùng hình ảnh xác nhận vị trí.',
+ 'Dòng máu từ bơm hướng về phổi. Cung lượng hệ thống còn phụ thuộc khả năng tiếp nhận và tống máu của thất trái.'
+ ]:[
+ 'Máu từ thất trái đi vào cửa hút. Tín hiệu hút có thể xuất hiện khi thất trái nhỏ, hồi lưu thấp, suy thất phải hoặc bơm lệch trục.',
+ 'Ở vị trí phù hợp, cửa hút phía thất trái và cửa trả phía động mạch chủ nằm ở hai bên van. Sóng vị trí giống sóng thất có thể gợi ý thiết bị nằm quá sâu.',
+ va?'VA-ECMO ngoại biên có thể làm tăng hậu tải. Đánh giá hiệu áp, mức độ mở van, áp lực bít và siêu âm khi cân đối hai dòng hỗ trợ.':'Bơm đưa máu vào động mạch chủ lên. Cùng mức P, lưu lượng thay đổi theo lượng máu sẵn có ở cửa hút và chênh áp qua bơm.',
+ 'Cần xem trục đầu hút so với bộ máy van hai lá. Tiếp xúc dây chằng hoặc thành thất có thể liên quan đến hút và tan máu.',
+ 'Máu từ phổi qua nhĩ trái về thất trái. Áp lực bít là chỉ dấu gián tiếp. Không dùng một trị số đơn lẻ để suy ra thể tích cần bù.'
+ ];
+ const points=rp?[[9,242,88,220],[9,158,125,147],[254,232,206,196],[253,110,213,88],[9,38,159,38]]:
+ [[10,240,142,209],[10,114,135,104],[10,51,129,61],[249,175,216,122],[236,72,224,89]];
+ const anchors=points.map(([x,y,tx,ty],i)=>{
+  const edge=x<100?x+34:x+12;
+  return `<g data-ipx-info="${i}" role="button" tabindex="0" aria-label="${tags[i]}"><path d="M${edge} ${y+6}L${tx} ${ty}" stroke="#bde1e6" stroke-width="1.1"/><circle cx="${tx}" cy="${ty}" r="2.6" fill="#fff"/><rect x="${x-5}" y="${y-16}" width="${tags[i].length*7.25+11}" height="23" rx="6" fill="#0b2231" opacity=".94"/><text x="${x}" y="${y}" fill="#daedf2" font-size="13" font-weight="600">${tags[i]}</text></g>`;
+ }).join('');
+ const mainTube=rp?'M90 211Q91 115 121 142C181 194 204 204 204 61':'M168 174 Q151 131 151 72';
+ const chamber=rp?`
+ <path d="M89 61V241M204 122V65C204 35 162 33 138 38M204 63Q208 24 299 38" stroke="#266082" stroke-width="35" fill="none"/>
+ <path d="M89 62V241M204 122V65C204 35 162 33 138 38M204 63Q208 24 299 38" stroke="#123853" stroke-width="23" fill="none"/>
+ <path d="M100 89Q61 73 58 124C55 156 72 183 102 175L123 154C136 124 130 92 100 89Z" stroke="#4f91ad" stroke-width="5" fill="url(#ipxRight)"/>
+ <path d="M115 128C152 72 173 159 187 90L219 90C250 131 275 227 204 240C141 250 116 192 106 158Z" fill="#285778" stroke="#6096a9" stroke-width="2"/>
+ <path d="M109 165Q164 261 217 211Q238 183 214 91H194C183 144 176 147 136 120Z" fill="url(#ipxRight)"/>
+ <path d="M113 158l21 11M133 126l4 13M188 87l10 -6M220 87l-10 -6" stroke="#c7dee8" stroke-width="4" stroke-linecap="round"/>
+ <path d="M90 210L90 252" stroke="#b6d5e6" stroke-width="4"/>
+ <text x="28" y="106" font-size="12" fill="#b7d3e6">Nhĩ phải</text>
+ <path d="M204 61Q197 37 145 38M204 61Q226 32 293 38" class="ipx-jet" stroke="#62d5ff" fill="none" stroke-width="4" stroke-dasharray="4 11"/>
+ `:`
+ <path d="M181 36L168 8M211 30L208 4M241 34L247 7" stroke="#9c4a5d" stroke-width="16" fill="none"/>
+ <path d="M151 107V75C151 3 291 10 298 82L300 201" stroke="#8e485b" stroke-width="44" fill="none"/>
+ <path d="M151 107V75C151 3 291 10 298 82L300 201" stroke="#562e42" stroke-width="32" fill="none"/>
+ <path d="M184 108C184 63 246 59 251 95Q259 126 221 132L186 126Z" stroke="#b65f76" stroke-width="5" fill="url(#ipxLeft)"/>
+ <path d="M130 105L170 105Q173 114 190 106C250 117 270 247 210 248Q133 253 109 186Q97 139 130 105Z" fill="#7e374b" stroke="#ce7584" stroke-width="2"/>
+ <path data-ipx-chamber fill="url(#ipxLeft)" stroke="#cb778b" stroke-width="2"/>
+ <path d="M200 108L187 121M228 126L207 130M134 104l10 -5M168 104l-10 -5" stroke="#fcd5cf" stroke-width="4" stroke-linecap="round"/>
+ <path d="M190 119L206 183M207 131L220 177" stroke="#cd8c92" fill="none" stroke-width="1.3"/>
+ <path data-ipx-wire stroke="#d5dee4" stroke-width="4" fill="none"/>
+ <path class="ipx-jet" d="M151 66Q159 23 222 34" fill="none" stroke="#ff9b90" stroke-width="5" stroke-dasharray="5 10"/>
+ ${va?'<path d="M321 246Q300 245 300 211V84" stroke="#a3afc6" stroke-width="9" fill="none"/><path data-ipx-va d="M321 246Q300 245 300 211V84" fill="none" stroke="#ffb993" stroke-width="5" stroke-dasharray="6 9"/><path d="M292 93l8 -14 8 14Z" fill="#ffb993"/><text x="238" y="262" fill="#ffc691" font-size="12">Trả VA-ECMO</text>':''}
+ `;
+ const click=(id,title)=>s.model.actions.some(a=>a.id===id)?`<button data-ipx-act="${id}">${title}</button>`:'';
+ const tile=(key,title,unit)=>`<button class="ipx-tile" data-ipx-metric="${key}"><span>${title}</span><b data-ipx="${key}"></b> <small>${unit}</small></button>`;
+ root.innerHTML=`<div class="ipx">
+ <style>
+ .ipx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,322px),1fr));gap:12px;color:#d9ebf5;font-size:14px;line-height:1.4;text-align:left}
+ .ipx>div{min-width:0;position:relative;background:#102938;border:1px solid #29495e;border-radius:13px;padding:11px}
+ .ipx .ipx-title{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;font-size:15px;letter-spacing:.1px;font-weight:650}
+ .ipx svg.ipx-heart{display:block;width:100%;height:auto;max-height:315px;margin:6px auto}
+ .ipx [data-ipx-info]{cursor:pointer}
+ .ipx [data-ipx-info]:hover text,.ipx [data-ipx-info]:focus text{fill:#fff599;text-decoration:underline}
+ .ipx .ipx-small{color:#aecbd9;font-size:12px;line-height:1.5;margin:8px 0}
+ .ipx .ipx-buttons{display:flex;gap:5px;flex-wrap:wrap}
+ .ipx button{padding:8px;border-radius:8px;background:#1c3c4e;color:#def3fb;font-size:13px;line-height:1.35;border:1px solid #386276;min-height:37px;min-width:0;white-space:normal}
+ .ipx button:hover{border-color:#8edcea;background:#214e66}
+ .ipx .ipx-p{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:3px;margin:8px 0}
+ .ipx .ipx-p button{padding:3px;font-weight:600}
+ .ipx button[aria-pressed=true]{background:#67e3d0;color:#082930}
+ .ipx .ipx-row{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:6px 0}
+ .ipx .ipx-tile{background:#0b1f2d;text-align:left;border-color:#24475a}
+ .ipx .ipx-tile span{display:block;color:#b8d6e3;font-size:12px}
+ .ipx .ipx-tile b,.ipx [data-ipx=p]{color:#6af0d5;font-size:19px;font-variant-numeric:tabular-nums}
+ .ipx .ipx-tile small{font-size:11px;color:#b2cddc}
+ .ipx [data-ipx-warn=yes],.ipx [data-ipx-warn=yes] b{color:#ffc292}
+ .ipx .ipx-read{margin:9px 0 0;color:#d7ecf5;line-height:1.55}
+ .ipx .ipx-status{font-weight:600;color:#85e2d2;font-size:13px}
+ .ipx .ipx-rule{margin:12px 0;border-top:1px solid #305366}
+ .ipx .ipx-box{margin-top:8px;padding:9px 11px;background:#0c2130;border-left:3px solid #75ded8;border-radius:4px}
+ .ipx [hidden]{display:none!important}
+ </style>
+ <div>
+ <div class="ipx-title">${modelName}<span class="ipx-status" data-ipx="state"></span></div>
+ <svg class="ipx-heart" viewBox="0 0 356 272" aria-label="Đường đi của máu qua bơm ${modelName}">
+ <defs>
+ <radialGradient id="ipxRight"><stop stop-color="#1e5270"/><stop offset="1" stop-color="#16334c"/></radialGradient>
+ <radialGradient id="ipxLeft"><stop stop-color="#753a4d"/><stop offset="1" stop-color="#3c2539"/></radialGradient>
+ </defs>
+ ${chamber}
+ <g data-ipx-pump>
+ ${!rp&&!big?'<path d="M168 175Q175 207 160 204C146 201 153 189 160 194" stroke="#d5dee4" stroke-width="3.5" fill="none"/>':''}
+ <path d="${mainTube}" stroke="#b9ccd5" stroke-width="14" stroke-linecap="round" fill="none"/>
+ <path d="${mainTube}" stroke="#244457" stroke-width="9" stroke-linecap="round" fill="none"/>
+ <path d="${mainTube}" class="ipx-jet" stroke="#71f4ed" stroke-width="5" stroke-linecap="round" fill="none" stroke-dasharray="4 11"/>
+ <path d="${rp?'M81 206L90 192L99 206 M195 77L204 63L213 77':'M156 167L162 152L173 163 M142 87L151 73L160 87'}" fill="none" stroke="#72f6e7" stroke-width="3"/>
+ <circle data-ipx-suction cx="${rp?90:168}" cy="${rp?211:174}" r="12" fill="none" stroke-width="2.6" stroke="#ffc584"/>
+ <circle cx="${rp?90:168}" cy="${rp?211:174}" r="5" fill="#adfff7"/>
+ <circle cx="${rp?204:151}" cy="${rp?61:72}" r="5" fill="#ffce84"/>
+ </g>
+ ${anchors}
+ </svg>
+ <div class="ipx-small"><span style="color:#adfff7">● Cửa hút</span> → <span style="color:#ffce84">● Cửa trả</span> · Chọn tên cấu trúc để đọc. Hình minh họa, không dùng đo khoảng cách.</div>
+ <div class="ipx-buttons">${click('echo','Siêu âm')}${click('position','Nhóm chỉnh vị trí')}${click('hemolysis','Tan máu')}${click('exam','Khám tưới máu')}</div>
+ <div class="ipx-read" data-ipx="cue"></div>
+ </div>
+ <div>
+ <div class="ipx-title">Hỗ trợ tuần hoàn <span data-ipx="p"></span></div>
+ <div class="ipx-p">${Array.from({length:9},(_,i)=>`<button aria-label="Mức P ${i+1}" data-ipx-level="${i+1}">${i+1}</button>`).join('')}</div>
+ <div class="ipx-row">${tile('flow','Lưu lượng bơm','L/phút')}${tile('current','Dòng động cơ','mA')}</div>
+ ${va?'<div class="ipx-buttons"><button data-ipx-dir="-1">− VA</button><button data-ipx="va" data-ipx-metric="pp"></button><button data-ipx-dir="1">+ VA</button></div>':''}
+ <div class="ipx-rule"></div>
+ <div class="ipx-title">Đường dịch bảo vệ<span class="ipx-status" data-ipx="line"></span></div>
+ <div class="ipx-row">${tile('purge','Áp lực','mmHg')}${tile('purgeflow','Lưu lượng','mL/giờ')}</div>
+ <div class="ipx-small" data-ipx="balance"></div>
+ <div class="ipx-buttons">${click('purgecheck','Kiểm tra')}${click('purge','Xử lý tắc')}${click('purgebalance','Thể tích dịch')}</div>
+ <div class="ipx-rule"></div>
+ <div class="ipx-buttons"><button data-ipx-save>Ghi mốc so sánh</button><button data-ipx-clear hidden>Xóa mốc</button></div>
+ <div class="ipx-small" data-ipx="delta"></div>
+ <div class="ipx-box" data-ipx="response" hidden role="status"></div>
+ </div></div>`;
+
+ const get=q=>root.querySelector(q),all=q=>Array.from(root.querySelectorAll(q));
+ const panel=Object.fromEntries(all('[data-ipx]').map(el=>[el.dataset.ipx,el]));
+ const put=(key,msg)=>{if(panel[key].textContent!==msg)panel[key].textContent=msg};
+ const warn=(key,on)=>{const mark=on?'yes':'no';if(panel[key].dataset.ipxWarn!==mark)panel[key].dataset.ipxWarn=mark};
+ const clear=get('[data-ipx-clear]'),shape=get('[data-ipx-chamber]'),pump=get('[data-ipx-pump]'),halo=get('[data-ipx-suction]'),wire=get('[data-ipx-wire]'),ec=get('[data-ipx-va]');
+ const jets=all('.ipx-jet'),levels=all('[data-ipx-level]'),arrows=all('[data-ipx-dir]');
+ let mark=null,t=s.time,offset=0,offsetVA=0;
+ const explain=i=>api.explain(tags[i],texts[i]);
+ for(const g of all('[data-ipx-info]')){
+   g.onclick=()=>explain(+g.dataset.ipxInfo);
+   g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();e.stopPropagation();g.onclick()}};
+ }
+ for(const el of all('[data-ipx-metric]'))el.onclick=()=>api.metric(el.dataset.ipxMetric);
+ for(const el of all('[data-ipx-act]'))el.onclick=()=>{
+   api.action(el.dataset.ipxAct);
+   panel.response.hidden=!s.recent;put('response',s.recent||'');
+ };
+ for(const btn of levels)btn.onclick=()=>api.set('p',+btn.dataset.ipxLevel);
+ for(const btn of arrows)btn.onclick=()=>api.set('va',clip(s.model.settings.va+Number(btn.dataset.ipxDir)*.1,2,6));
+ get('[data-ipx-save]').onclick=()=>{mark={...s.snap.v,p:s.model.settings.p,time:s.time};draw()};
+ clear.onclick=()=>{mark=null;draw()};
+ function draw(){
+   if(panel.response.textContent!==s.recent)panel.response.hidden=true;
+   const v=s.snap.v,b=s.model.settings,dt=Math.max(0,s.time-t);t=s.time;
+   offset=(offset+dt*Math.max(0,v.flow)*9)%150;
+   offsetVA=(offsetVA+dt*(b.va||0)*8)%150;
+   const suck=v.suction>.15,mis=!rp&&!!v.mis;
+   const swing=clip(((s.samples?.[s.samples.length-1]?.inlet||0)-8)/110,0,1);
+   const movable=typeof matchMedia!=='function'||!matchMedia('(prefers-reduced-motion: reduce)').matches;
+   if(shape){
+     const dx=clip((14-v.pcwp)*1.9+v.suction*8+(movable?swing*6:0),-10,27);
+     shape.setAttribute('d',`M134 105L168 105Q174 115 191 110C${230-dx} 117 ${254-dx} 226 204 229Q${149+dx} 226 ${126+dx} 182Q${110+dx} 140 134 105Z`);
+     pump.setAttribute('transform',mis?'translate(7 48)':'translate(0 0)');
+     wire.setAttribute('d',(mis?'M158 120Q151 103 151 74':'M151 74')+(big?'Q153 44 180 31L167 7H111':'C151 3 291 10 298 82L300 242'));
+   }
+   halo.setAttribute('opacity',suck?'1':'.15');
+   if(movable){
+     for(const jet of jets)jet.setAttribute('stroke-dashoffset',-offset);
+     if(ec)ec.setAttribute('stroke-dashoffset',-offsetVA);
+   }
+   jets[0].setAttribute('opacity',mis?0:1);
+   if(va){
+     put('va','VA '+f(b.va,1)+' L/phút · PP '+f(v.pp)+' mmHg');
+     arrows[0].disabled=b.va<=2;arrows[1].disabled=b.va>=6;
+   }
+   for(let j=0;j<levels.length;j++)levels[j].setAttribute('aria-pressed',String(j+1===b.p));
+   put('state',v.vt?'Nhịp nhanh thất':mis?'Kiểm tra vị trí':suck?'Báo hút':'Đang hỗ trợ');
+   warn('state',v.vt||mis||suck);
+   put('p','P-'+b.p);
+   put('flow',f(v.flow,1));put('current',f(v.current));put('purge',f(v.purge));put('purgeflow',f(v.purgeflow,1));
+   const abnormal=v.purge>850||v.purgeflow<6||v.blocked;
+   warn('flow',suck||v.flow<1.5);warn('purge',v.purge>850);warn('purgeflow',v.purgeflow<6);warn('line',abnormal);
+   put('line',abnormal?'Cần kiểm tra':'Đang theo dõi');
+   put('balance',(v.heparin?'Có heparin':'Không heparin')+' · Tích lũy '+f(v.purgeVolume,2)+' mL'+(v.altAC?' · Chống đông thay thế':''));
+   put('cue',mis?'Tín hiệu cửa trả giống sóng thất. Đối chiếu vị trí hai cửa với van trên siêu âm.':suck?
+    (rp?'Kiểm tra hồi lưu về nhĩ phải và vị trí cửa hút.':v.cvp>16?'Hút dù CVP cao. Đánh giá thất phải và lượng máu về thất trái.':'Kiểm tra mức hỗ trợ, độ đầy thất trái và trục cửa hút trên siêu âm.'):
+    va?'Quan sát đồng thời hiệu áp và áp lực bít khi thay đổi tương quan hai bơm.':rp?'Đánh giá CVP và khả năng nhận máu của thất trái sau hỗ trợ thất phải.':
+    big?'Ống 5.5 minh họa qua đường nách. Đánh giá trục cửa hút trong thất trái và lưu lượng khi thay đổi mức P.':
+    'Đối chiếu tín hiệu vị trí, sóng thất trái và dao động dòng động cơ với hình ảnh siêu âm.');
+   clear.hidden=!mark;
+   const delta=(key,d=0)=>{const v1=+(v[key]-mark[key]).toFixed(d);return (v1>0?'+':'')+f(v1,d)};
+   put('delta',mark?'So với P-'+mark.p+' cách đây '+f(t-mark.time)+' s · Dòng bơm '+delta('flow',1)+' L/phút · MAP '+delta('map')+' mmHg · CVP '+delta('cvp')+' mmHg · PCWP '+delta('pcwp')+' mmHg · Hb tự do '+delta('pfhb')+' mg/dL':'Ghi mốc trước khi đổi mức P để xem chênh lệch lưu lượng và huyết động trong phiên.');
+ }
+ draw();return draw;
+};
+})();
+
+;
+
+;(()=>{
+ const help={
+   inlet:['Đường hút tĩnh mạch','Máu đi từ hệ tĩnh mạch đến bơm. Áp lực đầu hút âm hơn nhưng lưu lượng không tăng tương ứng gợi ý giới hạn dẫn lưu. Đối chiếu tiền tải, vị trí ống và dấu rung dây. Đường nét đứt chỉ hướng dòng, không phải phép đo vận tốc.'],
+   pump:['Bơm ly tâm','Cùng một tốc độ bơm có thể tạo các lưu lượng khác nhau. Dòng phụ thuộc tiền tải và sức cản đường trả. Khi lưu lượng giảm, đối chiếu áp lực đầu hút và tình trạng hệ thống trước khi diễn giải tốc độ.'],
+   membrane:['Màng trao đổi khí','Máu đi từ bơm qua màng. Khí quét ảnh hưởng chủ yếu tới thải CO₂. PO₂ sau màng cần được xem cùng FdO₂ và lưu lượng máu. So sánh chênh áp trước và sau màng ở cùng lưu lượng.'],
+   out:['Đường trả và vị trí trộn máu','VV trả máu vào tĩnh mạch. VA trả máu vào động mạch và hỗ trợ tuần hoàn. Ở cấu hình lai, tổng dòng trả động mạch và tĩnh mạch bằng dòng bơm. Cản trở nhánh tĩnh mạch tăng làm tăng tỷ lệ dòng động mạch. Hai nhánh có thể khác nhau dù tổng dòng như cũ.'],
+   patient:['Trao đổi khí ở người bệnh','Dòng hữu hiệu loại phần máu bị hút trở lại ngay sau khi trả. Khi SpO₂ thấp mà bão hòa trước màng cao, xem lại tái tuần hoàn. Ở VA ngoại biên, đối chiếu oxy hóa tay phải và thân dưới để nhận diện thiếu oxy chênh lệch.'],
+   gas:['Khí cấp vào màng','Khí quét qua các sợi rỗng của màng. Trong mô hình, lưu lượng khí quét thực tế có thể về 0 dù giá trị cài đặt vẫn lớn hơn 0. Phân biệt ngừng thử có giám sát với sự cố mất khí.']
+ };
+ const ribbon=(name,d,color)=>'<g data-path="'+name+'"><path d="'+d+'" fill="none" stroke="#081722" stroke-width="15"/><path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="10"/><path d="'+d+'" fill="none" stroke="#f3fdff" stroke-linecap="round" stroke-width="3.2" stroke-dasharray="5 19" opacity=".95"/></g>';
+ const zone=key=>'data-ehelp="'+key+'" role="button" tabindex="0" aria-label="'+help[key][0]+'"';
+ const fmt=(x,n=0)=>Number.isFinite(x)?x.toFixed(n).replace('.',','):'—';
+ const codes={pven:'Áp lực hút',pint:'Trước màng',part:'Sau màng',dp:'ΔP qua màng',pre:'SO₂ trước màng',post:'PO₂ sau màng',recirc:'Tái tuần hoàn',qeff:'Dòng hữu hiệu',spo2:'SpO₂ tay phải',lower:'SpO₂ thân dưới'};
+ const actions={inspect:'Kiểm tra dây',gas:'Khí máu qua màng',branches:'Đo hai nhánh',radial:'Khí máu tay phải',echo:'Siêu âm tim',avalon:'Ống hai nòng',hybrid:'Cấu hình lai',trial:'Thử ngừng khí quét',resume:'Cấp lại sau thử cai',secure:'Bảo vệ đường trả',deair:'Xử trí khí',repair:'Xác nhận an toàn',drive:'Truyền động dự phòng',restoreGas:'Kiểm tra nguồn khí',rhythm:'Đánh giá nhịp'};
+ deviceViews.ecmo=(root,s,api)=>{
+ const get=key=>root.querySelector('[data-ef="'+key+'"]');
+ const acts=new Set(s.model.actions.map(a=>a.id));
+ const control=key=>s.model.controls.find(a=>a.key===key);
+ const modeOpts=Object.keys(control('mode')?.options||{});
+ root.innerHTML=`<style>
+ .ecVis{min-width:0;font:inherit;font-size:14px;color:#e0f1f5;line-height:1.45;--ecLo:#9cb4c7}
+ .ecVis [hidden]{display:none!important}
+ .ecVis .evTop,.ecVis .evBtns,.ecVis .evState{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+ .ecVis .evTop{justify-content:space-between;margin-bottom:10px}
+ .ecVis .evTop strong{color:#6ce7ce;letter-spacing:.04em;font-size:16px}
+ .ecVis .evGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,308px),1fr));gap:12px;align-items:center}
+ .ecVis button{border:1px solid #35536a;background:#172f42;color:#dceef9;border-radius:9px;padding:9px 11px;line-height:1.3;font:inherit;min-width:0;white-space:normal;cursor:pointer}
+ .ecVis button:hover,.ecVis button[aria-pressed=true]{background:#205057;color:#a0fce2;border-color:#61b1a7}
+ .ecVis .evRead{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+ .ecVis .evRead button{padding:7px 9px;text-align:left;font-size:12px;color:#b4cada}
+ .ecVis .evRead b{display:inline-block;font-size:18px;color:#edfbff;font-variant-numeric:tabular-nums}
+ .ecVis .evRead button.evWarn{border-color:#e79d78;background:#362b2d}
+ .ecVis .evRead .evWarn b{color:#ffc49d}
+ .ecVis .evGrid svg{width:100%;height:auto;max-height:none;display:block;background:#081b29;border-radius:14px}
+ .ecVis svg text{font-size:15px;fill:#bed4e1;font-family:inherit}
+ .ecVis svg text.evValue{font-size:20px;font-weight:700;fill:#f6fdff}
+ .ecVis svg [data-ehelp]{cursor:pointer}
+ .ecVis svg [data-ehelp]:hover,.ecVis svg [data-ehelp]:focus{filter:brightness(1.35);outline:1px dashed #94e1dd}
+ .ecVis .evNote{font-size:12px;color:#adc3d3;margin:7px 0;line-height:1.45}
+ .ecVis .evState{padding:8px 0;font-size:13px;color:#92efdc}
+ .ecVis .evState.evWarn{color:#ffbaa9}
+ .ecVis .evAdjust{background:#102d40;border-radius:10px;padding:10px 12px;margin-bottom:8px}
+ .ecVis .evAdjust label{display:flex;justify-content:space-between;gap:6px;align-items:center;color:#e5f6ff;flex-wrap:wrap}
+ .ecVis .evAdjust input{width:100%;appearance:auto;accent-color:#65e6cc;min-height:28px;background:none;margin:0}
+ .ecVis .evAdjust b{font-variant-numeric:tabular-nums;color:#89efe4}
+ .ecVis .evSplit{overflow:hidden;background:#d66473;border-radius:5px;height:8px}
+ .ecVis .evSplit i{display:block;background:#4ad8cf;height:100%}
+ .ecVis .evExtra{margin-top:8px;padding:10px 12px;border-radius:8px;background:#123143;color:#c7e5f6;line-height:1.5;font-size:13px}
+ </style><div class="ecVis">
+ <div class="evTop"><strong data-ef="mode"></strong><div class="evBtns">${modeOpts.map(k=>'<button data-emode="'+k+'">'+k+'</button>').join('')}</div></div>
+ <div class="evGrid"><div>
+ <svg viewBox="0 0 480 312" role="group" aria-label="Dòng máu qua hệ thống ECMO. Chọn người bệnh, đường ống, bơm hoặc màng để đọc giải thích.">
+ <defs>
+   <linearGradient id="ecmVFace" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#286c9d"/><stop offset="1" stop-color="#b85567"/></linearGradient>
+   <pattern id="ecmVMesh" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#e6fbff" opacity=".58"/></pattern>
+ </defs>
+ <g ${zone('patient')}>
+   <path d="M46 72C49 67 42 65 40 54C37 39 46 27 59 27S82 38 79 54C76 67 70 68 73 73L105 86Q118 91 116 109L107 205L86 216H32L12 205L3 109Q2 91 16 86Z" fill="#1a3a4d" stroke="#447089" stroke-width="1.8"/>
+   <path d="M55 81V107L39 122M63 81V107L79 122" fill="none" stroke="#8ca9b6" stroke-width="5"/>
+   <path d="M49 105C28 101 17 154 22 162Q43 170 50 153ZM69 105C90 101 101 154 96 162Q75 170 68 153Z" fill="#437585" stroke="#8babbc"/>
+   <path d="M59 138C45 122 35 141 45 154L62 168Q88 146 78 136Q70 126 59 138Z" fill="#d05b71" stroke="#ffadbb" stroke-width="2"/>
+ </g>
+ <g ${zone('inlet')}>
+ ${ribbon('drain','M49 150V256Q49 284 78 284H319Q339 284 346 267','#347eb4')}
+ <g data-ef="aux">${ribbon('extra','M28 180V227Q28 251 49 251','#488bba')}</g>
+ <text x="86" y="238">Hút tĩnh mạch</text><text class="evValue" x="86" y="264" data-ef="ven"></text>
+ <path d="M213 273L227 284L213 295" fill="none" stroke="#c4edff" stroke-width="3"/>
+ </g>
+ <g ${zone('out')}>
+ ${ribbon('return','M363 76H236','#c85461')}
+ <g data-ef="art">
+ ${ribbon('a','M236 76V55Q236 38 218 38H134Q110 38 110 64V192H86','#e97380')}
+ <text x="119" y="24" data-ef="qa" style="fill:#ffa9b5;font-size:17px;font-weight:bold"></text>
+ <path d="M191 29L180 38L191 47" fill="none" stroke="#fff1ec" stroke-width="3"/>
+ </g>
+ <g data-ef="vein">
+ ${ribbon('v','M236 76V121Q236 142 216 142H66','#32b8b1')}
+ <path d="M181 133L170 142L181 151" fill="none" stroke="#ddfaf2" stroke-width="3"/>
+ <text x="126" y="175" data-ef="qv" style="fill:#75ebe1;font-size:17px;font-weight:bold"></text>
+ <g data-ef="clamp"><path data-ef="jawL" d="M212 90H225L234 103L225 116H212Z" fill="#fcc16b" stroke="#ffe5b6"/><path data-ef="jawR" d="M260 90H247L238 103L247 116H260Z" fill="#fcc16b" stroke="#ffe5b6"/></g>
+ </g>
+ <circle cx="236" cy="76" r="6.5" fill="#f7bdc0" stroke="#973944" stroke-width="2"/>
+ <text x="247" y="56" data-ef="returnP"></text>
+ <g data-ef="bubble" fill="#f9fdff" stroke="#53dafa" stroke-width="1.8"><circle cx="270" cy="75" r="5"/><circle cx="281" cy="73" r="3"/><circle cx="290" cy="78" r="4"/></g>
+ <path data-ef="lock" d="M290 61L317 90M290 90L317 61" stroke="#ffb16a" stroke-width="7" stroke-linecap="round"/>
+ </g>
+ <g ${zone('membrane')}>
+ ${ribbon('pump','M379 219V170','#397ba4')}
+ <rect x="338" y="72" width="82" height="101" rx="15" fill="#263f55" stroke="#b4d9e8" stroke-width="2"/>
+ <rect x="345" y="80" width="68" height="85" rx="11" fill="url(#ecmVFace)"/>
+ <rect x="345" y="80" width="68" height="85" rx="11" fill="url(#ecmVMesh)"/>
+ <rect x="341" y="104" width="76" height="41" rx="7" fill="#092132" opacity=".93"/>
+ <text x="379" y="120" text-anchor="middle">ΔP</text>
+ <text x="379" y="139" text-anchor="middle" data-ef="dp" class="evValue"></text>
+ <text x="367" y="191" text-anchor="end" data-ef="pumpP"></text>
+ </g>
+ <g ${zone('gas')}>
+ <path d="M435 47V104Q435 112 424 112" fill="none" stroke="#83daac" stroke-width="4" stroke-dasharray="6 4" data-ef="dash"/>
+ <text x="451" y="21" text-anchor="end">Khí quét</text><text x="451" y="41" text-anchor="end" data-ef="sweep" class="evValue"></text>
+ </g>
+ <g ${zone('pump')}>
+ <circle cx="379" cy="249" r="40" fill="#15344a" stroke="#65b7d9" stroke-width="3"/>
+ <circle cx="379" cy="249" r="31" fill="none" stroke="#36617a" stroke-width="4"/>
+ <g data-ef="rotor" fill="#7dd7fa">${Array.from({length:6},(_,i)=>'<path transform="rotate('+(i*60)+' 379 249)" d="M379 249Q346 240 363 225Q355 238 379 249Z"/>').join('')}</g>
+ <circle cx="379" cy="249" r="7" fill="#dbf8ff"/>
+ <text x="323" y="229" text-anchor="end" data-ef="flow" class="evValue"></text>
+ <text x="323" y="252" text-anchor="end" data-ef="rpm"></text>
+ </g></svg>
+ <p class="evNote">Chọn một bộ phận trên sơ đồ để đọc giải thích. Dòng máu và khí tính bằng L/phút, áp lực tính bằng mmHg. Tốc độ hình chỉ có tính minh họa.</p>
+ </div>
+ <div class="evRead">${Object.entries(codes).map(([k,t])=>'<button data-eval="'+k+'">'+t+'<br><b></b> '+(['recirc','pre','spo2','lower'].includes(k)?'%':k==='qeff'?'L/phút':'mmHg')+'</button>').join('')}</div>
+ </div>
+ <div class="evState" data-ef="state"></div>
+ <div class="evAdjust" data-ef="adjust"><label>Kẹp nhánh trả tĩnh mạch <b data-ef="res"></b><input type="range" min="0" max="100" step="1" data-ef="gate" aria-label="Mức cản trở nhánh tĩnh mạch"/></label>
+ <div class="evSplit"><i data-ef="bar"></i></div><p class="evNote" data-ef="split"></p>
+ </div>
+ <div class="evBtns">${Object.entries(actions).filter(([k])=>acts.has(k)).map(([k,t])=>'<button data-eact="'+k+'">'+t+'</button>').join('')}</div>
+ <div hidden class="evExtra" data-ef="feedback" role="status"></div>
+ </div>`;
+
+ const attr=(el,key,value)=>el.setAttribute(key,String(value));
+ const visible=(k,on)=>get(k).style.display=on?'':'none';
+ const label=(el,t)=>{if(el.textContent!==t)el.textContent=t};
+ const fields=Array.from(root.querySelectorAll('[data-eval]'),b=>[b,b.querySelector('b'),s.model.metrics.find(m=>m.key===b.dataset.eval)]);
+ const toggles=Array.from(root.querySelectorAll('[data-emode]'));
+ const buttons=Array.from(root.querySelectorAll('[data-eact]'));
+ const pipe=Array.from(root.querySelectorAll('[data-path]'),g=>({el:g.lastElementChild,key:g.dataset.path,offset:0}));
+ const less=typeof matchMedia!=='undefined'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let rotor=0,last=s.time;
+ const showResult=()=>{if(s.recent){get('feedback').hidden=false;label(get('feedback'),s.recent)}};
+ get('gate').oninput=e=>api.set('res',Number(e.target.value));
+ for(const button of toggles)button.onclick=()=>api.set('mode',button.dataset.emode);
+ for(const button of buttons)button.onclick=()=>{api.action(button.dataset.eact);showResult()};
+ for(const [button] of fields)button.onclick=()=>api.metric(button.dataset.eval);
+ for(const g of root.querySelectorAll('[data-ehelp]')){
+   g.onclick=()=>api.explain(...help[g.dataset.ehelp]);
+   g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();g.onclick()}};
+ }
+ function paint(){
+   const {v,circuit:c}=s.snap,st=s.model.settings;
+   const dt=less?0:Math.min(.5,Math.max(0,s.time-last));last=s.time;
+   const hybrid=!!control('res')&&!!control('res').show?.();
+   if(!get('feedback').hidden&&get('feedback').textContent!==s.recent)get('feedback').hidden=true;
+   const arterial=hybrid||c.mode==='VA';
+   const venous=hybrid||c.mode!=='VA';
+   label(get('mode'),'ECMO · '+c.mode);
+   for(const b of toggles)attr(b,'aria-pressed',b.dataset.emode===st.mode);
+   visible('art',arterial);visible('vein',venous);
+   visible('aux',c.extraDrain);visible('bubble',c.bubble);visible('lock',c.isolated);
+   visible('clamp',hybrid);
+   for(const k of pipe){
+     const q=k.key==='a'?v.qa:k.key==='v'?v.qv:v.flow;
+     k.offset=(k.offset-dt*q*10)%24;
+     attr(k.el,'stroke-dashoffset',k.offset);
+     attr(k.el,'opacity',q>.005 ? .88 : 0);
+   }
+   rotor=(rotor+v.rpm*dt*.037)%360;
+   attr(get('rotor'),'transform','rotate('+rotor+' 379 249)');
+   attr(get('dash'),'opacity',v.sweep ? .94 : .2);
+   attr(get('dash'),'stroke-dashoffset',less?0:-s.time*v.sweep*5%10);
+   label(get('ven'),fmt(v.pven)+' mmHg');
+   label(get('returnP'),fmt(v.part)+' mmHg');
+   label(get('pumpP'),fmt(v.pint)+' mmHg');
+   label(get('qa'),'ĐM '+fmt(v.qa,2));
+   label(get('qv'),'TM '+fmt(v.qv,2));
+   label(get('dp'),fmt(v.dp));
+   label(get('sweep'),fmt(v.sweep,1));
+   label(get('rpm'),fmt(v.rpm)+' v/phút');
+   label(get('flow'),fmt(v.flow,2)+' L/phút');
+   for(const [button,b,m] of fields){
+     label(b,fmt(v[m.key],m.digits));
+     button.classList.toggle('evWarn',!!m.warn?.(v));
+   }
+   const signals=[c.bubble&&'Có khí trong dây',c.isolated&&'Cách ly đường trả',v.flow<.01&&'Không có dòng máu',v.sweep===0&&(c.trial?'Đang thử ngừng khí quét':'Không có khí quét'),c.extraDrain&&'Đường hút bổ sung',c.cpr&&'Đang ép tim',c.rhythm].filter(Boolean);
+   label(get('state'),signals.join(' · '));get('state').classList.toggle('evWarn',c.bubble||c.isolated||v.flow<.01||!!s.snap.alarms.length);
+   get('adjust').hidden=!hybrid;
+   if(hybrid){
+     const frac=v.flow>.005?v.qv/v.flow:0;
+     attr(get('jawL'),'transform','translate('+((st.res-100)*.085)+' 0)');
+     attr(get('jawR'),'transform','translate('+((100-st.res)*.085)+' 0)');
+     get('gate').value=st.res;label(get('res'),fmt(st.res)+' / 100');
+     get('bar').style.width=(100*frac)+'%';
+     get('bar').parentElement.hidden=v.flow<=.005;
+     label(get('split'),v.flow>.005?'Tĩnh mạch '+fmt(100*frac)+'% · Động mạch '+fmt(100*(1-frac))+'% · Tăng mức kẹp để tăng tỷ lệ dòng động mạch.':'Chưa thể tính tỷ lệ khi không có dòng máu.');
+   }
+   for(const b of buttons){
+     const k=b.dataset.eact;
+     b.hidden=({branches:!hybrid,hybrid,avalon:st.mode!=='VV',trial:c.trial||arterial,resume:!c.trial,secure:!c.bubble||c.isolated,deair:!c.isolated||!c.bubble,repair:!(c.phase==='air'||c.bubble||s.n===19||s.n===6),drive:!((c.phase==='drive'||s.n===14)&&v.flow<.01),restoreGas:v.sweep>0||c.trial,radial:!arterial,rhythm:!['vf','pea'].includes(c.phase)})[k]||false;
+   }
+ }
+ paint();return paint;
+ };
+})();
+
+;
+
+;(()=>{
+ const chambers=[
+  ['right','RA','Nhĩ phải','#65d6ff',84,112,'Đường áp lực thấp. Sóng a do nhĩ co và sóng v do máu trở về trong lúc van ba lá đóng. Sự hiện diện và độ cao từng sóng còn phụ thuộc nhịp và chức năng van.'],
+  ['rv','RV','Thất phải','#78e6be',146,175,'Đỉnh tâm thu nhô cao khi thất phải co. Đầu tâm trương áp lực hạ nhanh rồi tăng dần trong lúc đổ đầy. Đối chiếu đỉnh RV với động mạch phổi.'],
+  ['pa','PA','Động mạch phổi','#ffd282',192,70,'Khấc trên nhánh xuống tương ứng với đóng van động mạch phổi. So với thất phải, áp lực tâm trương thường cao hơn.'],
+  ['wedge','PCWP','Áp lực bít','#ffa9b3',278,46,'Dạng sóng nhĩ truyền trễ, mất khấc đóng van động mạch phổi. Xác minh tín hiệu và đọc ở cuối thì thở ra. Không suy ra áp lực nhĩ trái từ một số đo chưa tin cậy.']
+ ];
+ // These refer only to the original vignette and its unmodified baseline.
+ const topics=['Giảm thể tích','Suy bơm tim','Giãn mạch phân bố','Tắc nghẽn','Cơ chế phối hợp','Sai số phép đo','Tăng áp phổi hoặc khảo sát gắng sức','Cung lượng cao','Luồng thông trái → phải'];
+ const baseline=[null,
+  [0,'Chảy máu, áp lực đổ đầy cả hai bên thấp, cung lượng giảm và nhịp nhanh.'],
+  [1,'Sau nhồi máu, cung lượng thấp và PCWP cao gợi ý suy thất trái.'],
+  [2,'Hạ huyết áp trong khi cung lượng cao và sức cản hệ thống thấp gợi ý giãn mạch.'],
+  [3,'Tăng gánh thất phải cấp, RA cao và PCWP thấp kèm giảm cung lượng phù hợp với tắc nghẽn tuần hoàn phổi.'],
+  [3,'Sau phẫu thuật tim, các áp lực đổ đầy gần bằng nhau gợi ý chèn ép tim. Cần đối chiếu siêu âm.'],
+  [5,'Sóng bít quá phẳng, PCWP vượt xa áp lực tâm trương phổi. Cần xác minh lại trước khi kết luận sung huyết.'],
+  [6,'Áp lực phổi và sức cản phổi tăng rõ, áp lực bít thấp. Mẫu hình trước mao mạch.'],
+  [6,'PCWP cao và PVR ban đầu không vượt 2 WU. Mẫu hình sau mao mạch đơn thuần.'],
+  [6,'PCWP và PVR đều cao. Mẫu hình phối hợp trước và sau mao mạch.'],
+  [1,'Giảm cung lượng sau nhồi máu kèm sóng v lớn trên đường bít gợi ý hở hai lá cấp. Cần kiểm tra bằng siêu âm.'],
+  [1,'Áp lực đổ đầy cao, công suất tim rất thấp và giảm tưới máu kéo dài.'],
+  [6,'Khó thở khi vận động dù các áp lực lúc nghỉ chưa giải thích được triệu chứng. Đối chiếu biến đổi PCWP và cung lượng khi gắng sức.'],
+  [7,'Tình trạng xơ gan kèm cung lượng cao, sức cản hệ thống thấp và tăng áp lực đổ đầy.'],
+  [8,'Bão hòa oxy nhĩ phải tăng rõ so với tĩnh mạch chủ. Hãy kiểm tra chuỗi mẫu oxy từng buồng.'],
+  [6,'Áp lực phổi lúc nghỉ tăng nhẹ. Đáp ứng PCWP với thay đổi tiền tải giúp nhận ra bất thường đổ đầy tiềm ẩn.'],
+  [5,'Các kênh cùng thấp bất thường so với bệnh cảnh. Xem lại độ cao và điểm không của đầu đo.'],
+  [1,'Nhồi máu thành dưới, RA cao hơn PCWP, xung động động mạch phổi hẹp. Nghĩ đến suy thất phải cấp.'],
+  [4,'Nhiễm khuẩn, giãn mạch tương đối và tăng áp lực đổ đầy trái kèm lưu lượng không đáp ứng nhu cầu.'],
+  [3,'Tụt EtCO₂ đột ngột và tăng gánh thất phải khi rút đường truyền gợi ý tắc mạch do khí.'],
+  [3,'Tụt oxy và EtCO₂ kèm giảm cung lượng khi lọc máu. Kiểm tra ngay khả năng có khí trong hệ thống.']
+ ];
+ const fmt=(x,d=0)=>Number.isFinite(x)?x.toFixed(d).replace('.',','):'—';
+ const txt=(el,value)=>{if(el.textContent!==value)el.textContent=value};
+ const route=['M79 12 C79 47 76 86 84 112',' Q91 131 112 137 Q119 178 146 175',' C178 172 147 115 169 86 Q176 75 192 70',' Q228 62 251 61 Q269 56 278 46'];
+ deviceViews.rhc=(root,s,api)=>{
+   const makeKeys=(key,labels)=>labels.map((label,i)=>`<button type="button" data-${key}="${i}">${label}</button>`).join('');
+   const labels=chambers.map(x=>x[1]);
+   const item=baseline[s.n];
+   root.innerHTML=`<style>
+   .rhcTutor{font-size:14px;line-height:1.48;color:#d5e6ed;font-variant-numeric:tabular-nums}
+   .rhcTutor *{box-sizing:border-box}
+   .rhcTutor button{background:#183748;color:#e3f3f8;border:1px solid #365969;font:inherit;line-height:1.3;border-radius:8px;padding:9px;white-space:normal;text-align:center;min-width:0;min-height:38px}
+   .rhcTutor button:hover,.rhcTutor button[aria-pressed=true],.rhcTutor button.rcGood{background:#124d4a;color:#a8ffee;border-color:#64dcca}
+   .rhcTutor button.rcMiss{background:#532c39;border-color:#f6a7a5;color:#ffc4bf}
+   .rhcTutor button:focus-visible,.rhcTutor input:focus-visible{outline:2px solid #ffce72;outline-offset:2px}
+   .rhcTutor .rcPanel{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:start}
+   .rhcTutor .rcKeys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+   .rhcTutor .rcKeys button{padding:8px 2px}
+   .rhcTutor .rcActions{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+   .rhcTutor .rcActions button{flex:1 1 auto}
+   .rhcTutor .rcHeader{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:5px;margin-bottom:6px}
+   .rhcTutor .rcHeader strong{color:#f1fbff;font-size:15px}
+   .rhcTutor .rcSmall{font-size:12px;color:#b3cad5}
+   .rhcTutor .rcText{margin:8px 0;color:#c6dbe5}
+   .rhcTutor .rcData{color:#90eddd}
+   .rhcTutor svg{display:block;max-width:100%;height:auto;width:100%;margin:auto}
+   .rhcTutor svg[data-heart]{max-width:410px}
+   .rhcTutor input{display:block;accent-color:#6be2cf;width:100%;height:26px;margin:4px 0}
+   .rhcTutor details{border:1px solid #305364;background:#112a39;padding:10px;border-radius:10px;margin-top:8px;color:#d5e6ed}
+   .rhcTutor summary{font-weight:600;color:#c6ecfa;cursor:pointer;padding:3px;white-space:normal}
+   .rhcTutor [hidden]{display:none!important}
+   </style>
+   <div class="rhcTutor">
+   <div class="rcPanel"><div>
+   <div class="rcHeader"><strong>Đường đi của ống thông</strong><span class="rcSmall">Swan–Ganz</span></div>
+   <svg data-heart viewBox="0 0 340 220" role="img" aria-label="Qua tĩnh mạch chủ trên vào nhĩ phải, thất phải, thân và nhánh động mạch phổi">
+    <defs><linearGradient id="rhRight" x2=".3" y2="1"><stop stop-color="#155778"/><stop offset="1" stop-color="#142e4a"/></linearGradient>
+    <linearGradient id="rhLeft" x2=".8" y2="1"><stop stop-color="#72414e"/><stop offset="1" stop-color="#432c3c"/></linearGradient></defs>
+    <g fill="#132e3f" stroke="#2c5366" stroke-width="1.4">
+     <path d="M42 24Q13 43 8 109T23 172L50 164Q43 118 54 84L55 41Q57 22 42 24Z"/>
+     <path d="M276 20Q312 17 328 95T309 173L268 162Q260 120 264 89L254 49Q253 30 276 20Z"/>
+    </g>
+    <g stroke="#864451" fill="none" stroke-width="10" stroke-linecap="round"><path d="M288 87Q256 104 220 108M283 126L228 121M202 139Q221 67 209 42Q198 12 154 31L129 48" /></g>
+    <g stroke="#b56a75" fill="url(#rhLeft)" stroke-width="2">
+     <path d="M186 83C219 68 256 94 237 131L201 152L168 122Z"/>
+     <path d="M152 131Q179 111 193 134Q234 119 241 161Q246 196 210 211Q169 212 137 193Q169 168 152 131Z"/>
+    </g>
+    <g fill="url(#rhRight)" stroke="#4689ab" stroke-width="2">
+     <path d="M65 10L65 74C42 95 43 130 67 146L66 185L91 185L92 150Q116 153 128 130Q145 90 92 74L91 10"/>
+     <path d="M105 144Q123 142 134 120L149 102L176 111Q164 151 185 178L201 207C161 202 104 199 105 144Z"/>
+    </g>
+    <g fill="none" stroke="#296588" stroke-linecap="round" stroke-linejoin="round">
+     <path d="M157 114Q148 59 217 63L249 62" stroke-width="23"/>
+     <path d="M183 71Q119 51 39 74" stroke-width="14"/>
+     <path d="M247 62L299 38M247 62L306 68M39 74L26 48M39 74L24 115" stroke-width="8"/>
+    </g>
+    <g fill="none" stroke="#7ab4d0" stroke-width="2" stroke-linecap="round"><path d="M99 154L116 161M124 126L141 137M147 105Q153 112 158 105Q164 114 170 108"/></g>
+    <g fill="#cbe8f6" font-size="12">
+     <text x="99" y="20">TM chủ trên</text><text x="69" y="95">RA</text><text x="127" y="193">RV</text>
+     <text x="214" y="48">PA</text><text x="269" y="18">Bít</text>
+     <text x="198" y="111">Nhĩ trái</text><text x="192" y="170">Thất trái</text><text x="266" y="198">Phổi trái</text>
+    </g>
+    <path d="${route.join('')}" stroke="#91b4c4" stroke-dasharray="3 4" fill="none"/>
+    <path data-cat stroke="#ffe290" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <g data-tipmark><circle r="9" stroke="#ffdf82" stroke-width="1.5" fill="#ffd67533"/><circle r="4" fill="#ffdc78" stroke="#fff3cb"/></g>
+   </svg>
+   <div class="rcKeys">${makeKeys('location',labels)}</div>
+   <div data-sitehelp class="rcText"></div>
+   <div class="rcSmall">Vị trí trên hình dùng để đối chiếu các đường ghi. PCWP là đoạn ghi bít được tái dựng. Tránh duy trì bóng bít hoặc bơm lại khi nghi bít quá mức.</div>
+   </div><div>
+   <div class="rcHeader"><strong data-caption></strong><span data-pressure></span></div>
+   <svg viewBox="0 0 332 132" role="img" aria-label="Đoạn sóng áp lực hai giây, đơn vị mmHg">
+    <rect fill="#081a27" x="32" y="7" width="294" height="101" rx="5"/>
+    <path stroke="#294755" stroke-width="1" d="M32 8H326M32 58H326M32 108H326M105.5 8V108M179 8V108M252.5 8V108"/>
+    <g fill="#b4cedc" font-size="11"><text x="27" y="13" text-anchor="end" data-upper></text><text x="27" y="62" text-anchor="end" data-mid></text><text x="27" y="108" text-anchor="end" data-lower></text><text x="32" y="124">0</text><text x="179" y="124" text-anchor="middle">1</text><text x="326" y="124" text-anchor="end">2 giây</text></g>
+    <polyline fill="none" stroke-width="1.85" stroke-linejoin="round" data-line/>
+    <line data-needle y1="8" y2="108" stroke="#fff" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle data-dot r="3" fill="#fdfcf6"/>
+   </svg>
+   <input type="range" min="0" max="120" value="60" step="1" aria-label="Di chuyển con trỏ đo áp lực">
+   <div class="rcHeader"><span data-probe class="rcData"></span><button data-fix>Giữ sóng</button></div>
+   <div data-reading class="rcSmall"></div>
+   <div class="rcActions"><button data-act="wave">Đọc sóng</button><button data-act="zero">Điểm 0</button><button data-act="confirm">Xác minh bít</button></div>
+   <div data-result role="status" class="rcText"></div>
+   <div class="rcActions"><button data-test>Thử nhận diện sóng</button><button data-reset hidden>Về theo dõi</button></div>
+   <div data-choices hidden><div class="rcKeys">${makeKeys('guess',labels)}</div>
+   <div class="rcText" role="status" data-solution></div></div>
+   </div></div>
+   <details><summary>Tính chỉ số từ số đo hiện tại</summary><div class="rcActions" data-formulas>
+    <button data-m="pvr"></button><button data-m="papi"></button><button data-m="cpo"></button><button data-m="ci"></button></div>
+    <div data-caution class="rcSmall"></div></details>
+   ${item?`<details><summary>Nhận định lúc bàn giao · ${s.data.code}</summary><div class="rcText" data-baseline></div><div class="rcActions">${makeKeys('shock',topics)}</div><div role="status" data-check></div></details>`:''}
+   </div>`;
+
+   const el=sel=>root.querySelector(sel),all=sel=>Array.from(root.querySelectorAll(sel));
+   let site=0,held=null,quiz=-1,prev=-1,selection=-1,attempts=0,correct=0;
+   const keys=all('[data-location]'),guesses=all('[data-guess]'),meter=el('input[type=range]');
+   function select(i){
+     site=i;
+     const c=chambers[i];
+     el('[data-cat]').setAttribute('d',route.slice(0,i+1).join(''));
+     el('[data-tipmark]').setAttribute('transform','translate('+c[4]+' '+c[5]+')');
+     keys.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+     txt(el('[data-sitehelp]'),c[1]+' · '+c[6]);
+   }
+   function frame(i){
+     const v=s.snap.v, samples=s.samples||[];
+     const key=chambers[i][0];
+     const values=Array.from({length:121},(_,j)=>samples[samples.length-121+j]?.[key]??s.model.sample(s.time+(j-120)/60,v)[key]);
+     const high=Math.ceil((Math.max(...values)+1)/5)*5, low=Math.floor((Math.min(...values)-1)/5)*5;
+     const y=values.map(a=>8+100*(high-a)/(high-low));
+     const summary=[fmt(v.ra)+' TB',fmt(v.rvsys)+' tâm thu',fmt(v.pas)+'/'+fmt(v.pad)+' ('+fmt(v.pa)+')',fmt(v.pcwp)+' TB'][i];
+     const clue=i===3&&v.flat?'Tín hiệu gần như phẳng. Cần loại trừ bít quá mức và xác nhận lại phép đo.':i===3&&v.vwave>8?'Sóng v lớn. Đối chiếu với hở hai lá và độ giãn nở nhĩ trái.':chambers[i][6];
+     return {values, y, low,high,summary,clue,when:s.time};
+   }
+   const line=el('[data-line]'),dot=el('[data-dot]'),needle=el('[data-needle]');
+   function paint(){
+     const hidden=quiz>=0&&selection<0;
+     const c=chambers[quiz>=0?quiz:site];
+     const f=held||frame(site);
+     const color=hidden?'#effafe':c[3];
+     txt(el('[data-caption]'),hidden?'Nhận diện vị trí đo':c[2]);
+     txt(el('[data-pressure]'),(hidden?'':f.summary+' ')+'mmHg');
+     el('[data-pressure]').style.color=color;
+     line.setAttribute('stroke',color);
+     line.setAttribute('points',f.y.map((y,i)=>(32+294*i/120).toFixed(2)+','+y.toFixed(2)).join(' '));
+     txt(el('[data-lower]'),fmt(f.low));txt(el('[data-mid]'),fmt((f.low+f.high)/2,(f.high+f.low)%2?1:0));txt(el('[data-upper]'),fmt(f.high));
+     const q=+meter.value,x=32+q*294/120;
+     dot.setAttribute('cx',x);dot.setAttribute('cy',f.y[q]);
+     needle.setAttribute('x1',x);needle.setAttribute('x2',x);
+     txt(el('[data-probe]'),fmt(q/60,2)+' s · '+fmt(f.values[q],1)+' mmHg');
+     txt(el('[data-reading]'),held?'Đã giữ đường ghi ở giây '+fmt(f.when,1)+'. Đồng hồ người bệnh độc lập với đường ghi này.':'Kéo con trỏ để giữ và đo một điểm. Giá trị tại điểm có thể khác áp lực trung bình.');
+     txt(el('[data-fix]'),held?'Theo dõi trực tiếp':'Giữ sóng');
+     el('[data-fix]').hidden=quiz>=0;
+     const v=s.snap.v;
+     const bad=!!v.flat||s.snap.alarms.some(x=>x.includes('không phù hợp với khám'));
+     txt(el('[data-m=pvr]'),'PVR = (mPAP − PCWP) / CO · '+(bad?'Cần kiểm tra':fmt(v.pvr,2)+' WU'));
+     txt(el('[data-m=papi]'),'PAPi = (PASP − PADP) / RA · '+(bad||v.ra<1?'Chưa tin cậy':fmt(v.papi,2)));
+     txt(el('[data-m=cpo]'),'CPO = MAP × CO / 451 · '+fmt(v.cpo,2)+' W');
+     txt(el('[data-m=ci]'),'CI = CO / BSA · '+fmt(v.ci,2)+' L/phút/m²');
+     txt(el('[data-caution]'),bad?'Kiểm tra mốc 0 và chất lượng tín hiệu bít trước khi tính.':'Chọn một chỉ số để so sánh với ban đầu. Chú ý sai số của CO khi có hở ba lá nặng hoặc luồng thông.');
+   }
+   function reset(){
+     held=null;quiz=-1;selection=-1;
+     el('[data-choices]').hidden=true;el('[data-reset]').hidden=true;
+     txt(el('[data-test]'),'Thử nhận diện sóng');
+   }
+   function go(i){
+     reset();select(i);
+     if(i<2&&s.model.settings.port!==chambers[i][1].toLowerCase())api.set('port',chambers[i][1].toLowerCase());
+     paint();
+   }
+   keys.forEach((b,i)=>b.onclick=()=>go(i));
+   meter.oninput=()=>{held??=frame(site);paint()};
+   el('[data-fix]').onclick=()=>{held=held?null:frame(site);paint()};
+   el('[data-reset]').onclick=()=>{reset();paint()};
+   all('[data-act]').forEach(b=>b.onclick=()=>{
+     reset();api.action(b.dataset.act);
+     txt(el('[data-result]'),s.recent||'');paint();
+   });
+   all('[data-m]').forEach(b=>b.onclick=()=>api.metric(b.dataset.m));
+   el('[data-test]').onclick=()=>{
+     selection=-1;
+     quiz=prev<0?Math.floor(Math.random()*4):(prev+1+Math.floor(Math.random()*3))%4;
+     prev=quiz;held=frame(quiz);
+     txt(el('[data-test]'),'Đổi đường ghi');
+     el('[data-choices]').hidden=false;el('[data-reset]').hidden=false;
+     txt(el('[data-solution]'),'Chọn nguồn của đường ghi đã giữ ở trên. Sơ đồ bên cạnh vẫn chỉ vị trí bạn vừa khảo sát.');
+     guesses.forEach(b=>{b.classList.remove('rcGood','rcMiss');b.disabled=false});
+     paint();
+   };
+   guesses.forEach((b,i)=>b.onclick=()=>{
+     if(selection>=0||quiz<0)return;
+     selection=i;attempts++;if(i===quiz)correct++;
+     guesses.forEach((a,j)=>{a.classList.toggle('rcMiss',i===j&&j!==quiz);a.classList.toggle('rcGood',j===quiz);a.disabled=true});
+     txt(el('[data-solution]'),(i===quiz?'Đúng. ':'Đáp án là '+chambers[quiz][1]+'. ')+held.clue+' Đúng '+correct+'/'+attempts+' lượt trong màn hình này.');
+     paint();
+   });
+   if(item){
+     const v=s.start||s.snap.v;
+     txt(el('[data-baseline]'),s.data.brief+' MAP '+fmt(v.map)+', RA '+fmt(v.ra)+', PCWP '+fmt(v.pcwp)+', PA '+fmt(v.pas)+'/'+fmt(v.pad)+' mmHg. CO '+fmt(v.co,1)+' L/phút. Nhận định nào giải thích tốt nhất bệnh cảnh ban đầu?');
+     const opts=all('[data-shock]');
+     opts.forEach((b,i)=>b.onclick=()=>{
+       opts.forEach((a,j)=>{a.classList.toggle('rcMiss',i===j&&j!==item[0]);a.classList.toggle('rcGood',j===item[0])});
+       txt(el('[data-check]'),(i===item[0]?'Đúng. ':'Phù hợp nhất là '+topics[item[0]].toLowerCase()+'. ')+item[1]);
+     });
+   }
+   select(s.model.settings.port==='rv'?1:0);paint();
+   return paint;
+ };
+})();
+
+;
+
+;(()=>{
+ const states=new WeakMap();
+ function stateFor(s){
+   if(!states.has(s))states.set(s,{bounds:[],alerts:[],last:'',quietUntil:0});
+   return states.get(s);
+ }
+ const rootCss=document.createElement('style');
+ rootCss.textContent=`
+ #screen.big #stripPanel{display:none}
+ #stripPanel{display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:0 12px 9px;color:#c3deec;font-size:13px}
+ #stripPanel button{border-radius:7px;background:#173444;border:1px solid #325264;color:inherit;line-height:1.3;padding:8px 10px;font-weight:600}
+ #stripPanel button:hover{background:#245366}
+ #stripPanel #stripStatus{width:100%;border-left:3px solid #feaa65;background:#432f2b;color:#ffd2a3;padding:7px 9px;font-variant-numeric:tabular-nums}
+ #stripPanel #stripQuiet{color:#ffd2a3;border-color:#a77a59}
+ #stripPanel .spTiny{color:#8faebb}
+ #bedside [data-vital].spOutside{box-shadow:inset 0 0 0 2px #ffab6a}
+ .spBox{font-size:14px;font-variant-numeric:tabular-nums}
+ .spBox .spBar{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-bottom:8px}
+ .spBox .spBar>*:last-child{margin-left:auto}
+ .spBox select{border-radius:8px;border:1px solid #b8d0dc;font-size:16px;background:#f5fafb;padding:6px 9px;color:#20485c}
+ .spBox .spScope{background:#0b1d2a;color:#e7f3ff;border-radius:10px;padding:8px 12px;margin:0 0 6px}
+ .spBox .spBoard{position:relative;touch-action:none;cursor:crosshair;user-select:none;-webkit-user-select:none;background-image:linear-gradient(to right,#35506469 1px,transparent 1px);background-size:8.3333% 100%}
+ .spBox .spBoard svg{width:100%;height:clamp(100px,23vh,220px);display:block}
+ .spBox .spCursor{position:absolute;top:0;bottom:0;width:2px;pointer-events:none;background:currentColor}
+ .spBox .spCursor span{position:absolute;top:0;left:-9px;width:20px;font-size:12px;font-weight:750;text-align:center;border-radius:4px}
+ .spBox #spB span{top:auto;bottom:0}
+ .spBox .spTimes{font-size:12px;display:flex;justify-content:space-between;color:#c3dce9;padding:5px 0}
+ .spBox .spNumbers{display:grid;grid-template-columns:minmax(68px,1.65fr) repeat(3,minmax(0,1fr));align-items:center;font-size:14px;text-align:right}
+ .spBox .spNumbers div{padding:3px 0;overflow-wrap:anywhere}
+ .spBox .spNumbers div:nth-child(4n+1){text-align:left}
+ .spBox .spSlider{display:grid;align-items:center;gap:9px;grid-template-columns:44px 1fr 76px;font-size:13px;margin-top:3px}
+ .spBox .spSlider output{text-align:right}
+ .spBox .spSlider input{height:31px;--progress:50%}
+ .spBox .spHelp{font-size:13px;line-height:1.5;color:#4e6b7b;margin:9px 0 12px}
+ .spBox .spRow{display:grid;grid-template-columns:minmax(0,1.65fr) repeat(2,minmax(0,1fr));align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid #dae7ec}
+ .spBox .spRow input{width:100%;min-width:0;padding:7px 5px;border:1px solid #bcd4de;border-radius:7px;background:white;font-size:16px;color:#173c51}
+ .spBox .spRow small{display:block;color:#456472;font-size:12px;overflow-wrap:anywhere}
+ .spBox .spRow strong{font-size:14px;color:#0b6d68}
+ .spBox #spError{color:#a12e1d;font-weight:600;margin:7px 0}
+ @media(max-width:540px){#stripPanel{font-size:12px;padding-inline:9px}#stripPanel .spTiny{display:none}.spBox .spNumbers{font-size:12px}.spBox .spRow{gap:5px}.spBox .spRow strong{font-size:13px}}
+ `;
+ document.head.append(rootCss);
+ const colors=['#70ebd3','#ffd078'];
+ const position=(range,value,max)=>{
+   range.max=max;range.value=value;
+   range.style.setProperty('--progress',100*value/(max||1)+'%');
+ };
+ function freeze(s){
+   const rows=s.samples.slice(),last=rows.length-1;
+   if(last<1)return;
+   const waves=viewWaves().slice();
+   if(s.k==='rhc'&&!s.trace)waves.splice(1,0,{key:'rv',label:'RV',unit:'mmHg',color:'#6ee9ad'});
+   const spans=[3,6,12,18].filter(t=>t*60<=last);
+   if(!spans.length)spans.push(last/60);
+   let width=Math.min(last,60*(spans.includes(s.window)?s.window:spans[0])),offset=last-width;
+   let cursors=[Math.round(width*.32),Math.round(width*.68)];
+   const slider=(id,txt)=>`<label class="spSlider"><b>${txt}</b><input type="range" min="0" step="1" id="${id}" aria-label="${txt}"><output id="${id}Out" for="${id}"></output></label>`;
+   openDialog('Đóng băng và đo sóng',`<div class="spBox">
+    <div class="spBar"><b>${esc(ROOMS[s.k])} · ${clock(s.time)}</b><label>Cửa sổ <select id="spWidth">${spans.map(t=>`<option value="${Math.round(60*t)}" ${Math.round(t*60)===width?'selected':''}>${num(t)} s</option>`).join('')}</select></label></div>
+    <div class="spScope">
+     <div class="spBoard" id="spBoard"><svg id="spPlot" viewBox="0 0 1000 400" preserveAspectRatio="none" role="img" aria-label="Các sóng đã dừng, cùng thang thời gian"></svg>
+     ${colors.map((c,i)=>`<div id="sp${'AB'[i]}" class="spCursor" style="color:${c}"><span style="color:#0c2431;background:${c}">${'AB'[i]}</span></div>`).join('')}</div>
+     <div class="spTimes"><span id="spLeft"></span><b id="spDelta"></b><span id="spRight"></span></div>
+     <div class="spNumbers" id="spNumbers"></div>
+    </div>
+    ${slider('spPan','Cuộn')}${slider('spRA','Mốc A')}${slider('spRB','Mốc B')}
+    <div class="spHelp">Kéo vạch trên sóng hoặc dùng thanh trượt. Thời gian tính từ lúc dừng, 0 s là mẫu mới nhất. Δ là B trừ A. Mỗi hàng tự co giãn trục dọc, đọc các giá trị trong bảng.${rows[0].t<0?' Các mẫu trước khi bắt đầu ca minh họa trạng thái ban đầu.':''}</div>
+    <button class="primary" id="spDone">Trở lại màn hình</button>
+   </div>`,'strip',true);
+   $('spDone').onclick=closeDialog;
+   const rel=i=>num((offset+i-last)/60,2)+' s';
+   function measure(){
+     for(let i=0;i<2;i++){
+       const code='AB'[i],value=cursors[i];
+       $('sp'+code).style.left=100*value/width+'%';
+       position($('spR'+code),value,width);
+       setText($('spR'+code+'Out'),rel(value));
+     }
+     const [a,b]=cursors;
+     setText($('spDelta'),'|Δt| '+num(Math.abs(a-b)/60,3)+' s');
+     $('spNumbers').innerHTML='<div>Tín hiệu</div><b style="color:'+colors[0]+'">A</b><b style="color:'+colors[1]+'">B</b><b>Δ</b>'+waves.map(w=>{
+       const x=rows[offset+a][w.key],y=rows[offset+b][w.key];
+       const d=w.key==='pump'?2:1;
+       return `<div style="color:${w.color}">${esc(w.label.split(' · ')[0])} <small>${esc(w.unit)}</small></div><div>${num(x,d)}</div><div>${num(y,d)}</div><div>${num(y-x,d)}</div>`;
+     }).join('');
+   }
+   function draw(){
+     position($('spPan'),offset,last-width);
+     $('spPan').disabled=last===width;
+     setText($('spPanOut'),rel(width));
+     setText($('spLeft'),rel(0));setText($('spRight'),rel(width));
+     const step=400/waves.length,visible=rows.slice(offset,offset+width+1);
+     $('spPlot').innerHTML=waves.map((w,j)=>{
+       const yy=visible.map(v=>v[w.key]),min=Math.min(...yy),max=Math.max(...yy),size=Math.max(.05,max-min);
+       const Y=v=>step*(j+.5-.8*(v-(max+min)/2)/size);
+       const points=yy.map((v,i)=>numSvg(i*1000/width)+','+numSvg(Y(v))).join(' ');
+       return `<line x2="1000" y1="${step*j}" y2="${step*j}" stroke="#395469" vector-effect="non-scaling-stroke"/>${min<0&&max>0?`<line x2="1000" y1="${Y(0)}" y2="${Y(0)}" stroke="#6d8390" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>`:''}<polyline fill="none" stroke-width="1.5" stroke="${w.color}" vector-effect="non-scaling-stroke" points="${points}"/>`;
+     }).join('');
+     measure();
+   }
+   $('spPan').oninput=e=>{offset=+e.target.value;draw()};
+   $('spWidth').onchange=e=>{
+     const w=+e.target.value;
+     cursors=cursors.map(i=>Math.round(i*w/width));
+     offset=clamp(offset+width-w,0,last-w);width=w;draw();
+   };
+   for(let i=0;i<2;i++)$('spR'+'AB'[i]).oninput=e=>{cursors[i]=+e.target.value;measure()};
+   const board=$('spBoard');
+   const slot=e=>{const r=board.getBoundingClientRect();return clamp(Math.round(width*(e.clientX-r.left)/r.width),0,width)};
+   let drag=-1;
+   board.onpointerdown=e=>{
+     if(!e.isPrimary)return;
+     const x=slot(e);drag=cursors[0]===cursors[1]?Number(x>cursors[0]):Number(Math.abs(x-cursors[1])<Math.abs(x-cursors[0]));
+     board.setPointerCapture(e.pointerId);cursors[drag]=x;measure();
+   };
+   board.onpointermove=e=>{if(e.isPrimary&&drag>=0){cursors[drag]=slot(e);measure()}};
+   board.onlostpointercapture=()=>{drag=-1};
+   draw();
+ }
+
+ function limits(s,state){
+   const keys=['spo2','map','hr',...({vent:['pip','plat','vte','ve','rr','peep','etco2'],rhc:['co','ra','pcwp','pa','ci','svo2'],ecmo:['flow','pven','dp','paco2','post','rpm'],impella:['flow','purge','purgeflow','current','cpo','pfhb']})[s.k]];
+   const metrics=keys.map(key=>s.model.metrics.find(a=>a.key===key)).filter(Boolean);
+   openDialog('Ngưỡng báo động riêng',`<div class="spBox">
+    <div class="spHelp">Chỉ áp dụng cho phiên ${esc(ROOMS[s.k])} này. Bỏ trống nếu không muốn đặt giới hạn. Âm báo dùng chung nút Bật âm của máy. Cảnh báo gốc vẫn hoạt động. Các giá trị này chỉ dùng để thực hành.</div>
+    <div class="spRow"><b>Hiện tại</b><b>Dưới</b><b>Trên</b></div>
+    ${metrics.map(m=>{
+      const b=state.bounds.find(l=>l.m.key===m.key);
+      return `<div class="spRow"><div><strong>${esc(m.label)}</strong><small>${num(s.snap.v[m.key],m.digits)} ${esc(m.unit)}</small></div>${['low','high'].map((k,j)=>`<input type="text" id="sp-${m.key}-${k}" maxlength="12" ${m.key==='pven'?'':'inputmode="decimal"'} aria-label="${esc(m.label)} · ${j?'giới hạn trên':'giới hạn dưới'}" value="${b?.[k]==null?'':String(b[k]).replace('.',',')}" placeholder="—">`).join('')}</div>`;
+    }).join('')}
+    <div id="spError" role="alert"></div>
+    <div class="spBar"><button class="primary" id="spApply">Áp dụng</button><button class="linebtn" id="spClear">Xóa các ô</button></div>
+    ${state.alerts.length?'<details><summary>Biến đổi cảnh báo gần đây</summary>'+state.alerts.map(line=>'<div class="spHelp">'+esc(line)+'</div>').join('')+'</details>':''}
+   </div>`,'limits');
+   $('spClear').onclick=()=>{qa('.spRow input',$('modalbody')).forEach(el=>{el.value=''});setText($('spError'),'Bấm Áp dụng để bỏ toàn bộ ngưỡng riêng.')};
+   $('spApply').onclick=()=>{
+     const bounds=[];
+     for(const m of metrics){
+       const inputs=['low','high'].map(k=>$('sp-'+m.key+'-'+k));
+       const vals=inputs.map(el=>{
+         const raw=el.value.trim().replace(',','.').replace('−','-');
+         return raw===''?null:/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(raw)?Number(raw):NaN;
+       });
+       const [low,high]=vals,err=vals.findIndex(v=>v!=null&&(!Number.isFinite(v)||m.key==='spo2'&&(v<0||v>100)));
+       if(err>=0||low!=null&&high!=null&&low>=high){
+         setText($('spError'),m.label+' · '+(err>=0?(m.key==='spo2'?'Nhập số từ 0 đến 100.':'Hãy nhập số hợp lệ.'):'Giới hạn trên phải lớn hơn giới hạn dưới.'));
+         inputs[err>=0?err:1].focus();return;
+       }
+       if(low!=null||high!=null)bounds.push({m,low,high});
+     }
+     state.bounds=bounds;state.quietUntil=0;closeDialog();window.stripUpdate(s);
+   };
+ }
+ function warnings(s,bounds){
+   const out=[];
+   for(const {m,low,high} of bounds){
+     const n=s.snap.v[m.key];
+     const hit=low!=null&&n<low?-1:high!=null&&n>high?1:0;
+     if(hit)out.push({id:m.key+':'+hit,key:m.key,label:m.label+' '+num(n,Math.max(1,m.digits))+(hit<0?' < '+low:' > '+high).replace('.',',')+' '+m.unit});
+   }
+   return out;
+ }
+ function chime(s){
+   if(!soundEnabled||!soundContext||s.snap.alarms.length||s.paused||readingIBCC||document.hidden||$('modal').open||$('reader').open||performance.now()<nextBeep)return;
+   nextBeep=performance.now()+3800;
+   const c=soundContext,t=c.currentTime,o=c.createOscillator(),g=c.createGain();
+   o.frequency.value=570;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.045,t+.015);g.gain.exponentialRampToValueAtTime(.0001,t+.21);
+   o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+.23);
+ }
+ let active;
+ window.stripSetup=s=>{
+   active=s;
+   const state=stateFor(s);
+   $('stripPanel')?.remove();
+   $('deviceBar').insertAdjacentHTML('afterend',`<div id="stripPanel"><button id="stripFreeze">Đo sóng A/B</button><button id="stripLimits">Ngưỡng riêng</button><span class="spTiny">Theo phiên</span><button hidden id="stripQuiet"></button><div id="stripStatus" hidden role="status"></div></div>`);
+   $('stripFreeze').onclick=()=>freeze(s);
+   $('stripLimits').onclick=()=>limits(s,state);
+   $('stripQuiet').onclick=()=>{state.quietUntil=state.quietUntil>s.time?0:s.time+60;window.stripUpdate(s)};
+   window.stripUpdate(s);
+ };
+ window.stripUpdate=s=>{
+   if(!s||active!==s||!$('stripPanel'))return;
+   const state=stateFor(s),list=warnings(s,state.bounds),count=state.bounds.length;
+   const sig=list.map(x=>x.id).join('|'),label=list.map(x=>x.label).join(' · ');
+   if(state.last!==sig){
+     state.alerts.unshift(clock(s.time)+' · '+(label||'Hết cảnh báo theo ngưỡng riêng'));
+     state.alerts.length=Math.min(12,state.alerts.length);state.last=sig;
+   }
+   setText($('stripLimits'),'Ngưỡng riêng'+(count?' · '+count:''));
+   $('stripStatus').hidden=!sig;if(sig)setText($('stripStatus'),'Ngưỡng riêng · '+label);
+   for(const [el,,m] of s.bedCells)el.classList.toggle('spOutside',list.some(x=>x.key===m.key));
+   const quiet=Math.ceil(state.quietUntil-s.time),button=$('stripQuiet');
+   button.hidden=!soundEnabled||(!sig&&quiet<=0);
+   if(!button.hidden)setText(button,quiet>0?'Bật lại âm riêng · '+quiet+' s':'Tắt âm riêng 60 s');
+   if(sig&&quiet<=0)chime(s);
+ };
+})();
+
  const initialKey=location.hash.slice(1).toLowerCase(),initialLab=Object.keys(ROOMS).find(k=>k===initialKey||CASES[k].some(d=>d.code.toLowerCase()===initialKey))||'vent';
 enter(setup(initialLab,CASES[initialLab].find(d=>d.code.toLowerCase()===initialKey)?.n||0));
 document.fonts.ready.then(resizePlot);
