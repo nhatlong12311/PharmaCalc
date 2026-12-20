@@ -241,3 +241,117 @@ test('Embedded teaching media and the original offline files match byte for byte
     assert.ok(bytes.length>512&&bytes.equals(Buffer.from(assets[file].split(',')[1],'base64')),file);
   }
 });
+
+function simulatedCase(room,n){
+  const model=LABS[room](n,{...CASES[room][n-1].seed});
+  const advance=(seconds=0)=>{
+    let frame=model.step(0);
+    for(let i=0;i<60*seconds;i++)frame=model.step(1/60);
+    return frame;
+  };
+  const action=id=>model.actions.find(a=>a.id===id).run();
+  return {settings:model.settings,advance,action};
+}
+
+test('M01 separates the mechanical response from gas exchange and updates oxygen after FiO₂',()=>{
+  assert.ok(HANDBOOK.includes(CASES.vent[0].brief));
+  assert.ok(!HANDBOOK.includes('Áp lực đỉnh 34 cmH₂O.'));
+  const {settings,advance}=simulatedCase('vent',1);
+  const a=advance(1).v;
+  assert.equal(Math.round(a.pip),32);
+  assert.equal(Math.round(a.plat),24);
+  assert.equal(a.crs,44);
+  assert.equal(a.raw,10);
+  settings.vt=650;
+  const b=advance().v;
+  assert.ok(b.plat<a.plat&&b.pip<a.pip);
+  assert.equal(b.paco2,a.paco2);
+  const c=advance(4).v;
+  assert.ok(c.paco2>b.paco2&&c.ph<b.ph);
+  settings.rr=18;
+  const d=advance(4).v;
+  assert.ok(d.paco2<c.paco2&&d.ph>c.ph);
+  settings.fio2=70;
+  assert.equal(advance().v.pao2,d.pao2);
+  assert.ok(advance(4).v.pao2>d.pao2+30);
+});
+
+test('E03 separates suction, sweep and oxygen fraction, and E25 conserves split flow',()=>{
+  const {settings,advance}=simulatedCase('ecmo',3);
+  const baseline=advance().v;
+  settings.rpm=4000;
+  const {v,alarms}=advance(5);
+  assert.ok(alarms.some(s=>s.includes('Hút xẹp')));
+  assert.ok(v.flow<baseline.flow&&v.pven<baseline.pven&&v.pfhb>baseline.pfhb);
+  assert.ok(Math.abs(v.pint-v.part-v.dp)<1e-7);
+  settings.rpm=3400;
+  assert.ok(advance().v.flow>v.flow);
+  const before=advance(5).v;
+  settings.fdo2=.9;
+  const after=advance(4).v;
+  assert.ok(after.post>before.post&&after.spo2>before.spo2);
+  assert.equal(after.paco2,before.paco2);
+  settings.sweep=4.5;
+  const gas=advance(4).v;
+  assert.ok(gas.paco2<50&&gas.ph>after.ph);
+  assert.equal(gas.flow,after.flow);
+  const hybrid=simulatedCase('ecmo',25);
+  const low=hybrid.advance().v;
+  hybrid.settings.res=48;
+  const high=hybrid.advance().v;
+  assert.ok(high.qa>low.qa&&high.qv<low.qv);
+  assert.ok(Math.abs(high.qa+high.qv-high.flow)<1e-7);
+});
+
+test('A failed ECMO drive cannot deliver flow even when the operator raises the setpoint',()=>{
+  const circuit=LABS.ecmo(0,{});
+  circuit.step(0);
+  circuit.faults.find(a=>a.id==='drive').run();
+  circuit.settings.rpm=4400;
+  const {v,alarms}=circuit.step(1/60);
+  for(const key of ['rpm','flow','qa','qv','dp','qeff'])assert.equal(v[key],0,key);
+  assert.equal(circuit.settings.rpm,4400);
+  assert.ok(alarms.length);
+  circuit.actions.find(a=>a.id==='drive').run();
+  assert.ok(circuit.step(.05).v.flow>0);
+});
+
+test('T01 volume response evolves with time and T06 invalid wedge resolves only after confirmation',()=>{
+  const {advance,action}=simulatedCase('rhc',1);
+  const a=advance().v;
+  action('volumeup');
+  const b=advance(1).v,c=advance(4).v;
+  assert.ok(a.co<b.co&&b.co<c.co&&c.co>4);
+  assert.ok(c.map>a.map&&c.ra>a.ra&&c.pcwp>a.pcwp);
+  assert.ok(Math.abs(c.cpo-c.map*c.co/451)<1e-7);
+  const t6=simulatedCase('rhc',6);
+  const before=t6.advance(3).v;
+  assert.ok(before.flat&&before.pcwp>before.pa);
+  t6.action('confirm');
+  const after=t6.advance(3).v;
+  assert.ok(!after.flat&&after.pcwp<after.pa);
+  assert.equal(after.pcwp,12);
+  assert.equal(after.pvr,2.5);
+});
+
+test('Impella P-level supports a filled ventricle but a depleted inlet is flow limited',()=>{
+  const {settings,advance}=simulatedCase('impella',1);
+  const a=advance(1).v;
+  settings.p=4;
+  const b=advance(5).v;
+  assert.ok(b.co>a.co&&b.flow>a.flow&&b.map>a.map&&b.lactate>a.lactate);
+  settings.p=6;
+  const c=advance(5).v;
+  assert.ok(c.cpo>b.cpo&&c.pcwp<b.pcwp&&c.lactate<b.lactate);
+  assert.ok(Math.abs(c.cpo-c.map*c.co/451)<1e-7);
+  const depleted=simulatedCase('impella',2);
+  const low=depleted.advance(4).v;
+  assert.ok(low.suction>.5&&low.flow<1);
+  depleted.settings.p=7;
+  const lower=depleted.advance(4).v;
+  assert.ok(lower.flow<low.flow&&lower.suction>.5&&lower.pfhb>low.pfhb);
+  depleted.settings.p=5;
+  depleted.action('fluid');depleted.action('fluid');
+  const recovered=depleted.advance(6).v;
+  assert.ok(recovered.suction<.1&&recovered.flow>2);
+});

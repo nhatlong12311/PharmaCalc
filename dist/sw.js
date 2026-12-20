@@ -4,7 +4,7 @@ const prefix = 'pharmadesk:' + encodeURIComponent(scope) + ':';
 const sourceId = '1d6c3658c742b4097ec9a52b253c858f877ca620407c28e97f6642d824cdc71d';
 const openCatalog = sourceId.startsWith('catalog:');
 const handbookHash = openCatalog ? sourceId.slice(8) : sourceId;
-const cacheName = prefix + 'd84b06ca49f3:' + handbookHash;
+const cacheName = prefix + '75996c3e5640:' + handbookHash;
 const absolute = path => new URL(path, scope).href;
 const shell = absolute('./');
 const index = absolute('./index.html');
