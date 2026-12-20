@@ -37,9 +37,18 @@ Muốn dùng riêng, tải [ICU-Lab-Viet.html](ICU-Lab-Viet.html) rồi mở tro
 3. Dùng **Bàn giao**, **Can thiệp**, **Nhật ký** và **Tổng kết** để đối chiếu mục tiêu với diễn biến. Trình duyệt hỗ trợ tải tệp có thể xuất CSV.
 4. Đọc thêm trong **Sổ tay ICU** của phòng mô phỏng. Sổ tay có 369 mục thuộc 30 chương. Ở chương 26–29, chọn **Thực hành tiếng Việt** để chuyển tới ca tương ứng.
 
+## Bốn mặt máy
+
+- **Máy thở** dùng ô màu vàng để chuyển VC, PC hoặc PS/CPAP. Chọn **Dạng sóng** để xem áp lực, lưu lượng và thể tích, hoặc **Vòng lặp** để đối chiếu quan hệ giữa các đại lượng. Trong VC, nút trên máy thay đổi Vₜ theo bước 50 mL, tần số 2 lần/phút, PEEP 2 cmH₂O, FiO₂ 10 điểm phần trăm, Ti 0,15 giây và ngưỡng kích hoạt 0,8 L/phút. Có thể nhập trực tiếp hoặc dùng thanh trượt trong **Cài đặt** để chỉnh nhỏ hơn.
+- **ECMO** hiển thị vòng tuần hoàn phía trên bảng điều khiển. Theo dõi tốc độ đặt và dòng máu thực khi thay đổi RPM, FdO₂ và khí quét. Cấu hình lai có kẹp phân dòng. Trong E03, thử tăng từ 3.400 lên 4.000 vòng/phút để quan sát báo hút, dòng máu, áp lực hút và Hb tự do. Đặt lại ca trước khi thử tăng riêng khí quét.
+- **Impella** hiển thị sóng vị trí và dòng điện động cơ, mức P, lưu lượng bơm, cung lượng và công suất tim. Chọn **Purge** để kiểm tra hệ thống dịch bảo vệ. So sánh đáp ứng của I01 và I02 để phân biệt thiếu hỗ trợ với thiếu máu về đầu hút.
+- **RHC** cho chọn RA, RV, PA, PCWP hoặc **Tất cả**. Thay đổi khoảng ghi 2, 4 hoặc 8 giây. Ở T01 thử tăng tiền tải rồi theo dõi CO, MAP và PCWP. Ở T06 đối chiếu trước và sau khi xác minh áp lực bít. Việc chọn đường ghi PCWP chỉ mở đoạn sóng mô phỏng.
+
+**Diễn biến** hiển thị thao tác gần nhất và ba chỉ số trước – sau. Trên màn hình nhỏ, chạm dải so sánh bên dưới máy để mở xu hướng. **Phân tích sóng** mở màn hình đồ thị chi tiết. Chọn **Về mặt máy** để tiếp tục chỉnh thông số trong cùng phiên. Khi cần dừng để đo, dùng **Đo sóng A/B**. Mũi tên trên từng ô tại giường so sánh với ngay trước thao tác gần nhất, còn cửa sổ chi tiết so với lúc bắt đầu ca.
+
 ## Theo dõi tại giường
 
-**Bedside Monitor** mở sẵn dưới dạng sóng. Trên điện thoại, nhấn **Tại giường** để đến bảng. Bấm từng ô để xem ý nghĩa, đơn vị và mức thay đổi từ đầu ca. Ba biểu đồ nhỏ dùng thang tự điều chỉnh và hiển thị tối đa 60 giây gần nhất. Chạm biểu đồ để mở màn hình xu hướng. Chuông tắt mặc định, chọn **Bật âm** nếu cần. Cảnh báo trên màn hình luôn hoạt động.
+**Bedside Monitor** mở sẵn dưới mặt máy. Trên điện thoại, nhấn **Tại giường** để đến bảng. Bấm từng ô để xem ý nghĩa, đơn vị và mức thay đổi từ đầu ca. Ba biểu đồ nhỏ dùng thang tự điều chỉnh và hiển thị tối đa 60 giây gần nhất. Chạm biểu đồ để mở màn hình xu hướng. Chuông tắt mặc định, chọn **Bật âm** nếu cần. Cảnh báo trên màn hình luôn hoạt động.
 
 | Phòng | Số ô | Nội dung |
 | --- | ---: | --- |
@@ -95,3 +104,5 @@ npm test
 ```
 
 `src/icu/LearningLab.jsx` nạp trực tiếp tệp HTML ở đây vào khung cách ly khi mở bộ công cụ. Tệp HTML là nguồn dùng chung cho các bản đóng gói. Kiểm tra lại cả `dist/index.html` và `dist/PharmaDesk.html`, gồm việc tìm ca E03, mở M01 từ sổ tay, lưu dấu đã học rồi quay lại công cụ tính. Bài kiểm thử `tests/icu-learning.test.js` kiểm tra liên kết giữa ca và bài đọc, các câu hỏi, các chỉ số tại giường, đáp ứng tức thời và theo thời gian, cùng diễn biến mẫu của cả 86 ca.
+
+Để kiểm tra giao diện ngoại tuyến trong Chromium, chạy `node scripts/check-icu-consoles.mjs` với `playwright-core` và Chrome hoặc Chromium. Có thể đặt `PLAYWRIGHT_CORE` và `CHROME_PATH` thành đường dẫn cục bộ giống khi tạo video. Lệnh kiểm tra 86 ca và 4 phiên tự do tại chiều rộng 1.280, 390 và 320 px, sau đó thao tác trực tiếp trên cả bốn máy.
