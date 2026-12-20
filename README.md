@@ -4,6 +4,14 @@ Bản thử nghiệm tiếng Việt và tiếng Anh cho nhân viên y tế, dùn
 
 [Đọc 84 bài Sổ tay ICU ngay trên GitHub](docs/icu-academy/README.md) · [33 chuyên đề](docs/icu-academy/chuyen-de.md) · [Bản tin y văn](docs/icu-academy/y-van.md)
 
+## Cập nhật bản trên portfolio
+
+[Mở bản đầy đủ](https://long-pharmadesk.vercel.app/pharmacalc/day-du.html) · [Xem trạng thái phát hành](https://github.com/nhatlong12311/PharmaCalc/actions/workflows/portfolio.yml)
+
+Mỗi lần merge hoặc đẩy lên `main`, GitHub Actions tự build lại từ mã nguồn, chạy bộ kiểm thử và mở thử cả hai bản bằng Chrome. Bản đầy đủ phải có 1.825 chuyên luận và tra được Vancomycin khi chặn tải dữ liệu bổ sung. Bạn không cần sửa portfolio hoặc tự tạo lại `dist` cho quy trình này.
+
+Chỉ khi các bước đều đạt, quy trình mới cập nhật nhánh `portfolio-release`. Nhánh này chỉ chứa phần ứng dụng đã kiểm thử, mã nguồn phiên bản và mã kiểm tra tệp. Thư viện thuốc công khai được ghép riêng trên Vercel. Sau vài phút, mở lại ứng dụng để nhận bản mới. Tệp HTML đã tải về cần được tải lại. Nếu xảy ra lỗi, xem bước thất bại trong Actions và chạy lại sau khi khắc phục. Có thể dùng **Run workflow** trên `main` để phát hành lại.
+
 ## PharmaCalc 0.4.0 · Đồng bộ công cụ nhanh
 
 Trang chủ có ô tra thuốc, hai thẻ CrCl và TDM, cùng danh sách công cụ nhanh. Nút **+** tìm công thức và mở thẳng công cụ. Chọn **Sổ tay ICU** trên thanh dưới để tra theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
