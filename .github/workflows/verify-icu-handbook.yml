@@ -55,6 +55,7 @@ jobs:
                 }catch(e){out('err',[rel,e.message.slice(0,100)])}
               }
             }finally{await browser.close()}
-          })();          NODE
+          })();
+          NODE
           node "$RUNNER_TEMP/icu/study.cjs"
           which ffmpeg || true
