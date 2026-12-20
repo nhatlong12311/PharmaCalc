@@ -32,8 +32,10 @@ jobs:
                 const p=await browser.newPage({viewport:{width,height:850}});
                 const errors=[];
                 p.on('pageerror',err=>errors.push(err.message));
+                p.setDefaultTimeout(12000);
+                p.on('pageerror',err=>console.error('PAGE:',err.message));
                 await p.goto('file://'+resolve('dist/'+name+'.html'));
-                await p.locator('.drawer-trigger').first().click({timeout:15000});
+                await p.locator('.lab-dock button:last-child').first().click({timeout:15000});
                 await p.locator('.shortcut-pcc').click();
                 const lab=p.frameLocator('.icu-learning-frame');
                 const book=lab.frameLocator('#pages');
@@ -52,7 +54,27 @@ jobs:
                 await book.locator('#bM01 > summary').click();
                 await book.locator('[data-pcc="run:M01"]').click();
                 await lab.locator('#bedside [data-vital=spo2]').waitFor();
-                console.log(name,width,errors);
+                if(await lab.locator('#bedside [data-vital]').count()!==28)throw Error('Missing monitor values');
+                await lab.locator('[data-mini=vt] [data-shift="1"]').click();
+                for(const room of ['rhc','impella','ecmo']){
+                  await lab.locator('[data-room='+room+']').click();
+                  await lab.locator('#pActions').click();
+                  await lab.locator('#fault').selectOption({index:1});
+                  await lab.locator('#inject').click();
+                  await lab.locator('#actresult').waitFor();
+                  console.log('Checked',room,'at',width);
+                }
+                const overflow=await lab.locator('body').evaluate(el=>el.scrollWidth-el.clientWidth);
+                console.log(name,width,'overflow',overflow,errors);
+                await p.locator('.drawer-top .icon-btn').first().click();
+                await p.locator('.drawer-search input').first().fill('K01');
+                await p.locator('.shortcut-pcc').click();
+                await book.locator('[id="bK01"][open] [data-pcc="gas:K01"]').click();
+                await book.locator('#gasDialog[open]').waitFor();
+                await book.locator('[data-ga-close]').click();
+                await book.locator('[id="bK01"] [data-pcc="star:K01"]').click();
+                await p.waitForFunction(()=>JSON.parse(localStorage.getItem('pharmacalc.icu-study.v1')||'{}').marks?.includes('K01'));
+                console.log('Search and bookmarks OK',name);
                 if(errors.length)throw Error(errors.join('\n'));
                 await p.close();
               }
@@ -65,5 +87,25 @@ jobs:
           name: PharmaCalc-ICU
           path: |
             dist/
-            build/PharmaDesk-web.zip
           retention-days: 5
+
+  package:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    if: github.ref == 'refs/heads/codex/verify-icu-handbook-2b27b5b' && github.repository == 'nhatlong12311/PharmaCalc'
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2b27b5bd4c87f78843f9d6421b283a387bf632cc
+      - uses: actions/download-artifact@v4
+        with:
+          name: PharmaCalc-ICU
+          path: dist
+      - name: Stage the verified application files on the ICU branch only
+        run: |
+          git add -- dist/index.html dist/PharmaDesk.html dist/sw.js
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Đóng gói bản web và tệp HTML có bộ thực hành ICU đã kiểm thử"
+          git push origin HEAD:refs/heads/codex/pulmcritcare-viet
