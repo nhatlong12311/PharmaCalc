@@ -199,3 +199,45 @@ test('Practice engine reveals loss of compliance and ECMO air alarms',()=>{
   const alarm=circuit.step(.1);
   assert.ok(alarm.circuit.bubble&&alarm.alarms.length>0);
 });
+
+test('The 30 chapter diagrams and 4 device illustrations are wired into the handbook',()=>{
+  const plates=HANDBOOK.slice(HANDBOOK.indexOf(';(()=>{\n// Sơ đồ tự biên soạn.'),HANDBOOK.indexOf('window.pccPlate=i=>plates[i];')+'window.pccPlate=i=>plates[i];\n})();'.length);
+  const {pccPlate}=runInNewContext(plates+'\n;({pccPlate:window.pccPlate})',{window:{}});
+  const drawings=new Set();
+  for(let i=1;i<=30;i++){
+    const {title,svg,caption}=pccPlate(i);
+    assert.ok(title&&caption&&svg.includes('<svg')&&!svg.includes('NaN'));
+    drawings.add(svg);
+  }
+  assert.equal(drawings.size,30);
+  for(const room of Object.keys(CASES))assert.ok(source.includes('deviceViews.'+room+'='));
+});
+
+test('Each of the 86 replays matches the reference table for that particular simulation',()=>{
+  const build=source.slice(source.indexOf('function playback(k,d){'),source.indexOf('let movieFrame=0;'));
+  const {playback}=runInNewContext(build+'\n;({playback})',{LABS,getVal:(knob,value)=>String(value)});
+  for(const [key,rows] of Object.entries(CASES)){
+    for(const d of rows){
+      const {model,frames,intervention,end}=playback(key,d);
+      for(const [t,col] of [[0,1],[intervention+10,2],[end,3]]){
+        const at=frames.find(f=>Math.abs(f.t-t)<.001);
+        for(const line of d.demo[1][1].split('\n').slice(1)){
+          const cells=line.split('\t');
+          const m=model.metrics.find(a=>a.label+(a.unit?' ('+a.unit+')':'')===cells[0]);
+          assert.equal(at.v[m.key].toFixed(m.digits).replace('.',','),cells[col],d.code+' '+cells[0]);
+        }
+      }
+    }
+  }
+});
+
+test('Embedded teaching media and the original offline files match byte for byte',()=>{
+  const block=source.slice(source.indexOf('/* ICU_MEDIA_BEGIN */'),source.indexOf('/* ICU_MEDIA_END */'));
+  const assets=JSON.parse(block.slice(block.indexOf('{'),block.lastIndexOf('}')+1));
+  assert.equal(Object.keys(assets).length,20);
+  for(const file of Object.keys(assets)){
+    assert.ok(/^(?:us[0-4]\.webp|(?:M01|T06|E03|I03|scan(?:\d|10))\.mp4)$/.test(file));
+    const bytes=readFileSync(new URL('../docs/icu-lab/media/'+file,import.meta.url));
+    assert.ok(bytes.length>512&&bytes.equals(Buffer.from(assets[file].split(',')[1],'base64')),file);
+  }
+});
