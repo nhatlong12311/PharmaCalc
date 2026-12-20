@@ -2,6 +2,9 @@ node_modules/
 .env
 .env.*
 *.log
+__pycache__/
+*.pyc
+/_portfolio/
 .DS_Store
 /build/
 /android/.signing/
@@ -19,6 +22,10 @@ PharmaDesk-thu-vien*.json
 Kich-hoat.html
 Thu-vien.zip
 book.json
+# Reviewed calculator tables distributed with PharmaCalc.
+!/src/special/book.json
+!/src/hepatic/v9/book.json
+
 # Local OCR exports and unencrypted bilingual files
 book-vi.json
 Thu-vien-hop-nhat-*.zip

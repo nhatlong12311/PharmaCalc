@@ -1,12 +1,14 @@
 import {presetValues} from '../i18n/locale.js';
 import {useLayoutEffect, useRef} from 'react';
-import { Activity, Pencil, RotateCcw, ArrowLeftRight, BookOpen, Calculator, ChevronDown, CircleAlert, FlaskConical, Pill, Table2 } from 'lucide-react';
+import { Activity, Pencil, ArrowLeftRight, BookOpen, Calculator, ChevronDown, CircleAlert, FlaskConical, Pill, Table2 } from 'lucide-react';
 import {OpenEvidence} from '../OpenEvidence.jsx';
+import {FeatureHeader} from '../FeatureHeader.jsx';
 import { Form, Field, FormHeader, Select, Submit, Heading, useForm } from '../parts.jsx';
 import { initialValues, activeValues, visibleFields, evaluate } from './core.js';
 import { sources } from './references.js';
 import { CrrtFields, CrrtNotes } from './Crrt.jsx';
 import { crrtExample, detailed, referenceOnly, updateCrrtInputs } from './crrt-form.js';
+import { machineSnapshot } from './crrt-session.js';
 import { VancoChart } from './VancoChart.jsx';
 import { cmsTable } from './colistin.js';
 import {nvi,reading} from './reading.js';
@@ -49,7 +51,7 @@ function Explanations({calc,main,p}){
   const lines=main?(regular?[calc.formulas[selected]]:[]):calc.formulas;
   return <div className="icu-notes">
     {regular&&p.method==='consensus'&&<ColistinTable/>}
-    <details className="icu-info"><summary><BookOpen size={18}/>Công thức và lưu ý<ChevronDown size={17}/></summary>
+    <details className="icu-info" open={!main&&matchMedia("(min-width:821px)").matches}><summary><BookOpen size={18}/>Công thức và lưu ý<ChevronDown size={17}/></summary>
       <div className="explainer">{main&&!regular&&<MethodInfo p={p}/>}{lines.map((line,i)=><p key={i}>{line}</p>)}
         {byCrcl&&(p.input==='calc'||p.method==='garonzik')&&<><p>IBW = 50 (nam) hoặc 45,5 (nữ) + 0,91 × (chiều cao cm − 152,4). AdjBW = IBW + 0,4 × (cân nặng thực − IBW).</p>
         {p.input==='calc'&&<p>CG dùng AdjBW. Với SCr theo mg/dL, CrCl = (140 − tuổi) × AdjBW / (72 × SCr), nhân 0,85 ở nữ. Với µmol/L, CrCl = (140 − tuổi) × AdjBW × F / SCr. F là 1,23 ở nam và 1,04 ở nữ. Hai cách có thể hơi chênh nhau do làm tròn hệ số.</p>}</>}
@@ -57,6 +59,18 @@ function Explanations({calc,main,p}){
       </div>
     </details>
   </div>
+}
+function ClearanceSteps({steps}){
+  const number=n=>reading(['',n,'',4]);
+  return <details className="icu-info result-details clearance-steps">
+    <summary><Calculator size={17}/>Cách tính CL toàn phần<ChevronDown size={17}/></summary>
+    <ol>{steps.map(([label,terms,value,unit='mL/phút'])=><li key={label}>
+      <b>{label}</b>
+      <div>{terms.length>0&&<>{terms.map(x=>typeof x==='number'?number(x):x).join(' ')} ≈ </>}
+        <strong>{number(value)} {unit}</strong></div>
+    </li>)}</ol>
+    <p className="clinical-note">Chỉ làm tròn khi hiển thị. Giờ máy chạy chỉ ảnh hưởng đến phần qua lọc. CL ngoài quả lọc đã bao gồm phần thận tồn dư.</p>
+  </details>;
 }
 function Readings({rows}){
   return <dl>{rows.map((row,i)=><div key={i}><dt>{row[0]}</dt><dd>{reading(row)} {row[2]&&<span>{row[2]}</span>}</dd></div>)}</dl>;
@@ -79,9 +93,11 @@ export function Outcomes({calc,r,p,hasExample,main}){
         {r.aucStatus&&<div className={'auc-band-label '+r.aucStatus.tone}>{r.aucStatus.label}</div>}
       </div>
       {r.chart&&<div data-vanco-chart={r.chart.kind}><VancoChart chart={r.chart}/></div>}
+      {calc.id==='crrt'&&p.exampleSa&&<p className="clinical-note">Ví dụ meropenem mục 7 giả định SA = SC khi Qd ≤ 2000 mL/giờ. Đối chiếu với màng lọc thực tế.</p>}
       {!!rest.length&&<Readings rows={rest}/>}
       {r.warnings.map((w,i)=><div className="note" key={i}><CircleAlert size={17}/><span>{w}</span></div>)}
       {r.caveat&&<p className="clinical-note">{r.caveat}</p>}
+      {r.clearance?.length>0&&<ClearanceSteps steps={r.clearance}/>}
       {!!r.comparison?.length&&<details className="icu-info result-details vanco-comparison">
         <summary><FlaskConical size={17}/>Phương án đối chiếu<ChevronDown size={17}/></summary>
         <Readings rows={r.comparison}/>
@@ -128,17 +144,15 @@ function renderField(f){
 }
 export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   const id=calc.id,main=id==='colistin',crrt=id==='crrt', report=useRef(null),form=useRef(null);
-  const {p=presetValues(initialValues(calc)),r,hasExample=false,error='',editing=false}=forms[id]||{};
-  const save=data=>setForms(all=>({...all,[id]:data}));
+  const {p=presetValues(initialValues(calc)),r,hasExample=false,error=''}=forms[id]||{};
+  const save=data=>setForms(all=>({...all,[id]:crrt&&data.hasExample?
+    {beforeExample:all[id]?.beforeExample,...data}:data}));
   const clear=()=>save({p:presetValues(initialValues(calc))});
   const update=diff=>{
     if(crrt&&'drug' in diff){
-      save({p:updateCrrtInputs(p,diff)});
-      form.current?.closest('.drawer-content')?.scrollTo(0,0);
-      return;
-    }
-    if(crrt&&p.drug==='vanco'&&(diff.vMode||diff.vStage)){
-      save({p:{...presetValues(initialValues(calc)),drug:'vanco',vMode:p.vMode,vStage:p.vStage,...diff}});
+      const real=hasExample?{machine:forms[id]?.beforeExample}:p;
+      save({p:updateCrrtInputs(real,diff)});
+      window.scrollTo(0,0);
       return;
     }
     const next=crrt?updateCrrtInputs(p,diff):{...p,...diff};
@@ -156,7 +170,8 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
   function sample(){
     const values=presetValues({...initialValues(calc),...(main?colistinDemo(calc,p):crrt?crrtExample(p.drug,p):calc.exampleFor?.(p)??calc.example)});
     if(id==='sofa'||id==='sofa-2')delete values.sheet;
-    save({p:values,hasExample:true});
+    const snapshot=crrt&&!hasExample?{beforeExample:machineSnapshot(activeValues(calc,p))}:{};
+    save({p:values,hasExample:true,...snapshot});
   }
   function submit(e){
     e.preventDefault();
@@ -165,7 +180,9 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
       const output=evaluate(calc,p);
       save({p,r:output,hasExample});
       const result=output.rows[0];
-      onRecord({at:Date.now(),page:main?'colistin':'icu',id,key:id,p,hasExample,title:crrt?'CRRT · '+output.caption:calc.title,
+      const recordValues={...p};
+      if(crrt)delete recordValues.machine;
+      onRecord({at:Date.now(),page:main?'colistin':'icu',id,key:id,p:recordValues,hasExample,title:crrt?'CRRT · '+output.caption:calc.title,
         subtitle:result[0]+' · '+reading(result)+' '+(result[2]||'')});
 
     }catch(err){
@@ -176,20 +193,21 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
     }
   }
   useLayoutEffect(()=>{
-    if(!r || (main && !matchMedia('(max-width:820px)').matches))return;
-    const token=requestAnimationFrame(()=>report.current?.scrollIntoView({block:'start'}));
+    if(!r)return;
+    const token=requestAnimationFrame(()=>{
+      const top=report.current?.getBoundingClientRect().top;
+      if(matchMedia('(max-width:820px)').matches||top<0){
+        report.current?.scrollIntoView({block:'start'});
+      }
+    });
     return ()=>cancelAnimationFrame(token);
-  },[r,main]);
+  },[r]);
   const context={p,r,hasExample,error,submit,update,clear,prefix:main?'cms-':'icu-'};
   const fields=visibleFields(calc,p);
-  const compact=r&&!editing&&!main&&fields.length>=5;
-  const edit=()=>{
-    save({p,r,hasExample,editing:true});
-    requestAnimationFrame(()=>{
-      form.current?.focus({preventScroll:true});
-      form.current?.scrollIntoView({block:'start'});
-    });
-  };
+  function edit(){
+    form.current?.focus({preventScroll:true});
+    form.current?.scrollIntoView({block:'start'});
+  }
   const description=main?'Colistimethat natri (CMS) ở người lớn. Kiểm tra kỹ đơn vị MIU và mg CBA.':crrt?'Lọc máu liên tục · Người lớn':calc.group==='infusion'?'Bơm tiêm và vận mạch · Người lớn':(calc.score?'Thang điểm · ':'')+'Mục '+calc.section+' · Người lớn';
   const circuit=crrt&&p.drug==='circuit';
   const submitLabel=main?'Tính liều Colistin':!crrt?'Tính kết quả':
@@ -197,31 +215,37 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
     ['filter','clearance'].includes(p.goal)?'Tính thanh thải':
     detailed(p)||p.drug==='model'?'Ước tính liều':'Xem liều tham khảo';
   return <Form.Provider value={context}>
-    <div className={main?'intro':'tool-intro'}>
-      <div>{main?<h1>{calc.title}</h1>:<h2>{calc.title}</h2>}<p>{description}</p></div>
+    <FeatureHeader className={main?'intro':'tool-intro'} id={id} group={calc.group}
+      title={calc.title} caption={main?null:description} description={main?description:null}>
       {main&&<OpenEvidence drug="colistimethate sodium (CMS)" section="dose"/>}
       {(!crrt||crrtExample(p.drug))&&
         <button type="button" className="example" onClick={sample}><FlaskConical size={17}/>Dùng ví dụ</button>}
-    </div>
+    </FeatureHeader>
     <div className={main?'workspace cms-workspace':'tool-stack'}>
-      {compact&&<div className="icu-review panel">
-        <button className="quiet" type="button" aria-expanded="false" aria-controls="icu-inputs" onClick={edit}>
-          <Pencil size={16}/>Xem và sửa {calc.score?'tiêu chí':'thông số'}
-        </button>
-        <button className="quiet reset" type="button" onClick={clear}><RotateCcw size={16}/>Đặt lại</button>
-      </div>}
-      <form ref={form} id={main?'cms-inputs':'icu-inputs'} tabIndex={-1} hidden={!!compact} className="icu-form panel" noValidate onSubmit={submit} autoComplete="off">
-        {crrt&&!p.drug?<div className="form-heading"><Heading icon={Pill}>Thuốc và máy lọc</Heading></div>:
-          <FormHeader title={main||(crrt&&p.drug==='vanco')?'Thông tin tính liều':circuit?'Thông số lọc':crrt?'Thuốc đã chọn':calc.score?'Đánh giá':'Thông số đầu vào'} icon={circuit?Activity:main||crrt?Pill:Calculator}/>}
+      <form ref={form} id={main?'cms-inputs':'icu-inputs'} tabIndex={-1} className="icu-form panel" noValidate onSubmit={submit} autoComplete="off">
+        {crrt&&!p.drug&&!p.machine?<div className="form-heading"><Heading icon={Pill}>Thuốc và máy lọc</Heading></div>:
+          <FormHeader title={main||(crrt&&p.drug==='vanco')?'Thông tin tính liều':circuit?'Thông số lọc':crrt?p.drug?'Thuốc đã chọn':'Thuốc và máy lọc':calc.score?'Đánh giá':'Thông số đầu vào'} icon={circuit?Activity:main||crrt?Pill:Calculator}/>}
         {calc.score&&calc.lead&&<p className="method-note score-lead">{calc.lead}</p>}
         {crrt?<CrrtFields fields={fields} renderField={renderField}/>:<div className="grid-fields">
           {calc.score?fields.map(f=><ScoreField key={f.key} field={f}/>):fields.map(renderField)}
         </div>}
         {main&&<MethodInfo p={p}/>}
+        {id==='potassium'&&<button type="button" className="crrt-choose" onClick={()=>openTool('salt-kcl')}>
+          <ArrowLeftRight size={17}/>Quy đổi kali nhanh · mg, mEq, chế phẩm
+        </button>}
         {(!crrt||(p.drug&&!referenceOnly(p)))&&<Submit text={submitLabel}/>}
+        {circuit&&<button type="button" className="crrt-choose" onClick={()=>update({drug:''})}><Pill size={17}/>{hasExample?'Chọn thuốc · Thoát ví dụ':'Chọn thuốc với máy này'}</button>}
       </form>
       <div className="result-stack clinical-result">
-        {r?<div className="report" ref={report}><Outcomes {...{calc,r,p,main,hasExample}}/></div>:main&&
+        {r?<div className="report" ref={report}>
+          <Outcomes {...{calc,r,p,main,hasExample}}/>
+          {id==='child-pugh'&&<button type="button" className="primary" onClick={()=>openTool('hepatic')}>
+            <Pill size={18}/>Chỉnh liều khi suy gan
+          </button>}
+          {!main&&<button className="quiet icu-edit" type="button" onClick={edit} aria-controls="icu-inputs">
+            <Pencil size={16}/>Xem và sửa {calc.score?'tiêu chí':'thông số'}
+          </button>}
+        </div>:main&&
           <article className="panel cms-intro">
             <Heading icon={ArrowLeftRight}>Đơn vị Colistin</Heading>
             <div className="cms-eq">1 MIU ≈ 33 mg CBA ≈ 80 mg CMS</div>
@@ -229,7 +253,6 @@ export function IcuCalculator({calc,forms,setForms,onRecord,openTool}){
             <button className="link" onClick={()=>openTool('cms-units')}>Quy đổi đơn vị <ArrowLeftRight size={16}/></button>
           </article>}
         {crrt?<CrrtNotes calc={calc} p={p} Source={Source}/>:<Explanations calc={calc} main={main} p={p}/>}
-        {!main&&<p className="clinical-note">{crrt?'Chỉ dùng cho ca mô phỏng ở người lớn.':'Công cụ tham khảo theo sổ tay ICU.'} Chưa thẩm định để sử dụng lâm sàng.</p>}
       </div>
     </div>
   </Form.Provider>

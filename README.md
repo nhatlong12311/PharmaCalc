@@ -12,11 +12,44 @@ Mỗi lần merge hoặc đẩy lên `main`, GitHub Actions tự build lại t�
 
 Chỉ khi các bước đều đạt, quy trình mới cập nhật nhánh `portfolio-release`. Nhánh này chỉ chứa phần ứng dụng đã kiểm thử, mã nguồn phiên bản và mã kiểm tra tệp. Thư viện thuốc công khai được ghép riêng trên Vercel. Sau vài phút, mở lại ứng dụng để nhận bản mới. Tệp HTML đã tải về cần được tải lại. Nếu xảy ra lỗi, xem bước thất bại trong Actions và chạy lại sau khi khắc phục. Có thể dùng **Run workflow** trên `main` để phát hành lại.
 
+## Sổ tay chỉnh liều
+
+[Sổ tay chỉnh liều](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#icu) trong PharmaCalc gồm nguyên tắc chỉnh liều, theo dõi nồng độ thuốc (TDM) và ví dụ theo từng tình huống. Mở [Sổ tay ICU](https://so-tay-icu.kh-ng-gian-l-8982.chatgpt.site/) để đọc [84 bài dược lâm sàng](https://so-tay-icu.kh-ng-gian-l-8982.chatgpt.site/#icu/hoc-icu) và thực hành mô phỏng trong ứng dụng riêng. Nếu đã đánh dấu bài học trong PharmaCalc, chọn **Hướng dẫn → Chuyển tiến độ học dược lâm sàng** rồi xác nhận trong Sổ tay ICU.
+
+### IBCC tiếng Việt
+
+[Đọc 427 mục IBCC trên GitHub](docs/icu-lab/ibcc-doc/README.md) · [Nhiễm toan ceton](docs/icu-lab/ibcc-doc/dka.md) · [Sốc và thuốc vận mạch](docs/icu-lab/ibcc-doc/shock.md) · [Đánh giá nhịp tim chậm](docs/icu-lab/ibcc-doc/bradycardia.md)
+
+Bản web tải dữ liệu chương từ `dist/ibcc.bin` khi cần. [PharmaDesk.html](dist/PharmaDesk.html) và hai bản trên portfolio nhúng sẵn dữ liệu này. Xem [phạm vi bản dịch và hướng dẫn cập nhật](docs/icu-lab/ibcc-kiem-tra.md).
+
+Mở [Sổ tay chỉnh liều → IBCC](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#icu/ibcc) để tra 427 mục từ 280 trang.
+
+- Chọn một từ khóa tra nhanh, nhập tên bệnh, thuốc, chữ viết tắt hoặc lọc theo chuyên khoa và nhóm chủ đề. Ví dụ, **Hô hấp → Bệnh đường thở** thu hẹp danh sách từ 113 xuống 10 mục.
+- Tìm được cả tiếng Anh và tiếng Việt không dấu. **Tìm toàn văn** mở rộng tìm kiếm sang nội dung trong các chương thuộc nhóm đang chọn. Khi quay lại từ bài đọc, ứng dụng giữ bộ lọc và từ khóa trong thẻ trình duyệt.
+- Trong mỗi chương, mở **Mục lục** để lọc tiêu đề và chuyển đến từng phần. Dùng **Tìm trong chương** để tìm và tô sáng từ khóa trong bài. Chọn **Bản gốc** để xem nguồn của phần đang đọc.
+- Các mã PMID được ẩn trong bài và kết quả tìm kiếm. Mở **Mục lục → Tài liệu tham khảo** khi cần tra danh sách nguồn của chương.
+- Trong kết quả chỉnh liều, nút **Tra trong IBCC** giữ từ khóa trên thiết bị.
+
+Nguồn là [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của Josh Farkas trên EMCrit, © Farkas Medical LLC. Bản dịch máy tiếng Việt chưa được thẩm định lâm sàng, chỉ dùng để học. Đối chiếu với nguồn gốc, nhất là liều, đơn vị và chống chỉ định. Mục IBCC không tự điền thông số hoặc thay đổi công thức trong công cụ tính.
+
+### Chỉnh liều và TDM
+
+Trong 25 bài ngoài CRRT và 39 bài TDM, đọc **Tra nhanh** rồi chọn **Xem ca mô phỏng**. Chuyển giữa ca ban đầu và tình huống thứ hai để so sánh các bước tính, kết luận và mốc kiểm tra lại. Hai phương án độc lập. Khi thiếu căn cứ quy đổi thành liều, bài nêu dấu hiệu cần xử trí và dữ kiện còn thiếu.
+
+- [Suy thận](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#icu/so-tay/renal) minh họa cách đổi CrCl theo diện tích da để tra liều levetiracetam. [Lọc máu theo phiên](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#icu/so-tay/ihd) có bảng IHD và PIRRT/SLED riêng. Mở bảng để lọc dòng theo tên thuốc.
+- [Ví dụ vancomycin](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#icu/so-tay/tdm/vancomycin) tính từng phần AUC từ hai nồng độ. Để kiểm tra lại trên công cụ TDM thuốc, chọn **Hai nồng độ**, mở **Nâng cao** và chọn **Sổ tay ICU**.
+
+- [TDM theo thuốc](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#icu/so-tay/tdm) có 39 bài. Chọn thuốc rồi chọn **Xem ca mô phỏng**. Mỗi ca có thời điểm lấy mẫu, cách diễn giải, hướng xử trí, mốc kiểm tra lại và mục nguồn. Các con số giả định dùng để học. Một số thuốc chỉ cần theo dõi tác dụng hoặc độc tính.
+- [Lọc máu liên tục](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#icu/so-tay/crrt) có bảng tra CL theo tên thuốc, điều kiện áp dụng và nguồn. Dòng ‡ là CL ngoài quả lọc có thể gồm cả thận. Không coi dữ liệu thiếu là 0.
+- Ca meropenem 70 kg minh họa cách thu nước tiểu, tính CrCl, ước tính phần thận của thuốc rồi tính CL toàn phần và liều duy trì theo Css. Chọn vô niệu và máy chạy 24 giờ để trở về ví dụ ICU §4.2. Đây là bài tập riêng, khác ca CVVHDF 80 kg trong công cụ tính.
+- Trong kết quả **Liều thuốc khi CRRT**, mở **Cách tính CL toàn phần** để xem từng số hạng và phép tính duy trì nếu có. Giờ ngừng máy chỉ thay đổi phần qua lọc trong mô hình. Công thức Matzke đã bao gồm phần thận còn lại.
+- [Suy gan](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#icu/so-tay/suy-gan) có sáu bài với ví dụ chấm Child-Pugh, cách chọn dữ liệu của thuốc và giới hạn của mô hình ở suy gan cấp.
+
 ## PharmaCalc 0.4.0 · Đồng bộ công cụ nhanh
 
-Trang chủ có ô tra thuốc, hai thẻ CrCl và TDM, cùng danh sách công cụ nhanh. Nút **+** tìm công thức và mở thẳng công cụ. Chọn **Sổ tay ICU** trên thanh dưới để tra theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu.
+Trang chủ có ô tra thuốc, hai thẻ CrCl và TDM, cùng danh sách công cụ nhanh. Nút **+** mở **Bộ công cụ** để tra theo nhóm, tên công thức, thuốc hoặc thang điểm. Có thể tìm bằng tiếng Việt không dấu. Chọn **Sổ tay** trên thanh dưới để đọc nguyên tắc chỉnh liều và TDM.
 
-Trong **Công cụ nhanh**, chọn **Ghim & sắp xếp** rồi **Ghim thêm** để tìm và chọn nhiều công cụ. Có thể ghim ngay khi đang tra trong Sổ tay ICU. Kéo nút sáu chấm, chạm để chọn vị trí hoặc dùng phím ↑, ↓, Home, End. Để bỏ ghim, chọn dấu trừ trong chế độ sắp xếp. **Khôi phục mặc định** đưa danh sách về sáu mục ban đầu. Khi dùng ẩn danh, danh sách ghim lưu trên thiết bị.
+Trong **Công cụ nhanh**, chọn **Ghim & sắp xếp** rồi **Ghim thêm** để tìm và chọn nhiều công cụ. Có thể ghim ngay khi đang tra trong Bộ công cụ. Kéo nút sáu chấm, chạm để chọn vị trí hoặc dùng phím ↑, ↓, Home, End. Để bỏ ghim, chọn dấu trừ trong chế độ sắp xếp. **Khôi phục mặc định** đưa danh sách về 11 mục ban đầu. Khi dùng ẩn danh, danh sách ghim lưu trên thiết bị.
 
 Trên [bản web hỗ trợ đồng bộ](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/), chọn **Đăng nhập ChatGPT để đồng bộ** trên thiết bị có ghim cũ trước. Sau khi hiện **Đã đồng bộ**, đăng nhập cùng tài khoản trên máy khác. Nếu có thay đổi đồng thời, chọn giữ bản trên máy hoặc bản trên tài khoản. Hệ thống chỉ đồng bộ thứ tự mã công cụ, không đồng bộ biểu mẫu, ca bệnh hay kết quả. [Chính sách quyền riêng tư](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/privacy).
 
@@ -26,37 +59,40 @@ APK chạy ngoại tuyến. Chọn **Đồng bộ qua trình duyệt** rồi ch�
 
 [Xem báo cáo đối chiếu công thức với 5 sổ tay](KIEM-TRA-CONG-THUC.md) để kiểm tra từng ví dụ, các điểm chưa rõ và danh sách biểu mẫu đã thử.
 
-## Bộ công cụ học ICU
+## Sổ tay ICU · Học và mô phỏng
 
-Từ **Sổ tay ICU → PulmCritCare · Tiếng Việt**, bạn có thể tìm 369 mục, ôn 541 câu hỏi, nhập lại số liệu trong 21 bài khí máu và đọc sơ đồ ở 48 bài POCUS. Gõ mã như `E03` trong Sổ tay để mở bài tương ứng. Chọn **Sổ tay ICU → Bộ công cụ học ICU** để mở ICU Lab tiếng Việt. Thử thay đổi một thông số trong ca làm quen hoặc vào **Thư viện ca** để chọn một trong 86 tình huống. Mục **Sổ tay ICU** bên trong phòng mô phỏng có 30 chương học và liên kết tới các ca ở chương 26–29.
+[Mở Sổ tay ICU](https://so-tay-icu.kh-ng-gian-l-8982.chatgpt.site/) · [Mã nguồn và hướng dẫn](standalone-icu/README.md) · [Theo dõi tại giường](docs/icu-lab/README.md#theo-dõi-tại-giường)
 
-- [Hướng dẫn và cách kiểm tra bản tích hợp](docs/icu-lab/README.md)
-- [ICU Lab tiếng Việt chạy độc lập](docs/icu-lab/ICU-Lab-Viet.html) · Tải tệp rồi mở trong trình duyệt.
-- [Giáo trình ICU](docs/icu-lab/ICU-tieng-Viet.pdf) · [86 ca và phân tích](docs/icu-lab/86-ca-mo-phong-ICU.pdf)
+PharmaCalc v33 mở Sổ tay ICU bằng liên kết. Ứng dụng riêng trong `standalone-icu/` dùng giao diện v6 và tích hợp các cập nhật từ PR #1–5. Hai ứng dụng có bản dựng và bộ nhớ đệm riêng. Đẩy lên GitHub cập nhật quy trình portfolio của PharmaCalc. Hai trang trên ChatGPT Sites được phát hành riêng.
 
-Các ca và mô hình sinh lý được giản lược để tự học, chưa được thẩm định lâm sàng. Không dùng các giá trị mô phỏng để đặt máy, kê đơn hoặc điều trị.
+Mở **Bài đọc ICU** để chọn **Hồi sức** hoặc **Dược lâm sàng**. Hồi sức gồm 369 mục, 541 câu hỏi, 21 tình huống khí máu và 48 bài POCUS. **Thư viện ca** có 86 tình huống ở bốn phòng mô phỏng. Xem [đối chiếu số đo và thời gian đáp ứng](docs/icu-lab/doi-chieu-mo-phong.md). Các ca được giản lược để tự học. Không dùng giá trị mô phỏng để cài thiết bị, kê đơn hoặc điều trị.
 
-### Tra cứu IBCC bằng tiếng Việt
+- **12 tuần** gồm 84 bài, 121 chặng ca mô phỏng, 84 câu phản biện và 252 câu tự kiểm tra có lời giải. Mỗi bài có kế hoạch dành 45 phút cho đọc, tính toán, giải ca, ôn cách quãng và tự chấm. Nền bài từ ICU Workspace v2.2. Bài 01–08 có thêm phần luyện chuyên sâu đã biên tập.
+- **Đọc kèm ACCP 2023** tích hợp câu vận dụng trong từng bài. Có 33 chuyên đề và chỉ mục 20 chương liên kết hai chiều. Các tình huống được biên soạn để tự học. Tách riêng các hướng dẫn, nhãn thuốc và nghiên cứu cập nhật. Không kèm sách gốc.
+- **Hồ sơ K** nối 21 quyết định của một ca giả định trong ba tuần đầu. Điểm tính theo lần trả lời đầu tiên trong lần mở mục học.
+- **Y văn** lưu bản tin 01 ngày 14/12/2026 gồm năm nghiên cứu, liên kết với bài và chuyên đề tương ứng. **Rà soát cuối ngày** cung cấp bảng kiểm trống, không lưu ca bệnh.
+- Chỉ các mã bài tự đánh dấu được lưu cục bộ khi trình duyệt cho phép. Tiến độ tách khỏi lịch gửi, Workspace và đồng bộ ghim. Sổ tay ICU tải phần dược khi cần và có bản HTML ngoại tuyến riêng. Liên kết tài liệu bên ngoài cần mạng.
 
-[Đọc 427 mục IBCC trên GitHub](docs/icu-lab/ibcc-doc/README.md) · [Nhiễm toan ceton](docs/icu-lab/ibcc-doc/dka.md) · [Sốc và thuốc vận mạch](docs/icu-lab/ibcc-doc/shock.md) · [Đánh giá nhịp tim chậm](docs/icu-lab/ibcc-doc/bradycardia.md)
+- [ICU Lab tiếng Việt](docs/icu-lab/ICU-Lab-Viet.html) · [Giáo trình ICU](docs/icu-lab/ICU-tieng-Viet.pdf) · [86 ca và phân tích](docs/icu-lab/86-ca-mo-phong-ICU.pdf)
 
-Vào **Sổ tay ICU → Bộ công cụ học ICU → IBCC**. Trong lúc đọc, đồng hồ mô phỏng tạm dừng. Để tra nhanh từ ngoài phòng mô phỏng, chọn **Sổ tay ICU → Tra cứu IBCC**, hoặc mở bản PharmaCalc đã cập nhật với đuôi `#ibcc`.
+Dựng Sổ tay ICU từ thư mục gốc bằng Node.js 24. Lệnh cuối tạo `standalone-icu/build/So-tay-ICU.html` có cả bài đọc, hình và phim.
 
-- Chọn chuyên khoa hoặc gõ tên bệnh, thuốc hay chữ viết tắt. Ví dụ, thử `soc nhiem khuan`, `DKA` hay `vancomycin`.
-- Chọn **Tìm toàn văn** để rà các đoạn trong sách. Mở kết quả để đến đoạn khớp đầu tiên. **Tìm trong chương** liệt kê các đoạn còn lại. Mỗi chương hiển thị liên tục. Chọn tiêu đề phần để chuyển nhanh hoặc chọn **Đầu chương** để đọc từ đầu. Ghi nhớ nhanh nằm cuối chương.
-- Bản web và [tệp PharmaDesk.html](dist/PharmaDesk.html) nhúng nội dung đọc ngoại tuyến. Tải tệp HTML về máy rồi mở bằng trình duyệt. Nội dung tiếng Việt và danh mục tài liệu tham khảo có sẵn ngoại tuyến. Hình gốc, video, âm thanh, bảng tính và liên kết đến các bài báo cần mạng.
+```sh
+npm --prefix standalone-icu ci
+npm --prefix standalone-icu run build
+npm --prefix standalone-icu test
+node standalone-icu/build-offline.mjs
+```
 
-Nguồn [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/), Josh Farkas, EMCrit, © Farkas Medical LLC. Thư viện gồm 427 mục tra cứu, tương ứng 280 trang nguồn. Một chương có thể xuất hiện ở nhiều chuyên khoa. Ghi nhớ nhanh do PharmaCalc biên soạn. Phần dịch máy chưa được thẩm định lâm sàng và có thể sai thuật ngữ hoặc đảo nghĩa. Luôn đối chiếu bản gốc và quy trình tại cơ sở, đặc biệt trước khi dùng thông tin về thuốc.
-
-[Phạm vi bản dịch và gói cập nhật web IBCC](docs/icu-lab/ibcc-kiem-tra.md) · Tệp cập nhật dành cho trang PharmaCalc chính thức. Việc gộp mã vào GitHub không tự thay đổi trang đang chạy.
+Khi sửa [học liệu dược](src/icu/academy/), đồng bộ các tệp JSON tương ứng trong `standalone-icu/src/academy/` rồi chạy `node scripts/export-icu-notes.mjs` để cập nhật bản đọc trên GitHub. Có thể tạo bản chỉ gồm khóa học dược bằng `node scripts/build-icu-course.mjs`.
 
 ## Mở ứng dụng
 
-[Mở PharmaDesk trên web](https://pharmacalc.bountifulhornbill2.chatgpt.site/) để tra cứu Anh – Việt và dùng tất cả công cụ trên cùng một trang công khai. Không cần tài khoản hay mã kích hoạt. Đường dẫn thư viện cũ tự chuyển về trang này.
+[Mở PharmaCalc trên web](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/) để tra thuốc Anh – Việt và dùng các công cụ. Đăng nhập khi cần đồng bộ danh sách ghim qua tài khoản.
 
-Nếu chỉ thấy 8 thuốc DailyMed hoặc thông báo chưa mở được thư viện, hãy mở [PharmaCalc trên portfolio](https://long-pharmadesk.vercel.app/pharmacalc/) hoặc [bản đầy đủ kèm các chuyên luận](https://long-pharmadesk.vercel.app/pharmacalc/day-du.html). Bản đầy đủ tải khoảng 22 MB trong lần mở đầu. Không cần xóa dữ liệu trình duyệt.
+Nếu chỉ thấy 8 thuốc DailyMed hoặc thông báo chưa mở được thư viện, hãy mở [PharmaCalc trên portfolio](https://long-pharmadesk.vercel.app/pharmacalc/) hoặc [bản đầy đủ kèm các chuyên luận](https://long-pharmadesk.vercel.app/pharmacalc/day-du.html). Tệp HTML đầy đủ có dung lượng khoảng 32 MB. Không cần xóa dữ liệu trình duyệt.
 
-- **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Tra thuốc cục bộ và các công cụ tính vẫn dùng được ngoại tuyến từ lần mở đầu. APK không yêu cầu quyền Internet. OpenEvidence, PubMed và liên kết nguồn IBCC mở bằng trình duyệt ngoài.
+- **Android** · Tải `PharmaDesk.apk` từ nguồn tin cậy, kiểm tra chữ ký rồi mở tệp trên máy Android 8.0 trở lên có Android System WebView đã cập nhật. Tra thuốc cục bộ và các công cụ tính vẫn dùng được ngoại tuyến từ lần mở đầu. APK không yêu cầu quyền Internet. OpenEvidence và PubMed mở bằng trình duyệt ngoài.
 - **Web** · Giải nén `PharmaDesk-web.zip` và đặt các tệp cùng thư mục trên máy chủ HTTPS. `index.html` nằm ngay ở thư mục gốc của gói.
 - Có thể mở `dist/PharmaDesk.html` trong trình duyệt cho phép chạy JavaScript từ tệp cục bộ. Tất cả mã, phông chữ, hình minh họa đều được nhúng sẵn.
 - Trong Safari trên iPhone, chọn Chia sẻ → Thêm vào Màn hình chính. Trong Chrome trên Android, chọn ⋮ → Thêm vào màn hình chính.
@@ -230,23 +266,9 @@ Dựa trên mục 6.1 của *Sổ tay công thức dược lâm sàng ICU ngư�
 - **Garonzik 2011** có công thức riêng cho liều nạp và duy trì, cần nhập nồng độ đích. **Nhãn FDA** dùng nhóm chức năng thận và loại cân nặng do người dùng chọn. Không phối hợp các phương pháp. Phần nhãn FDA mô phỏng bảng trong sổ tay, chưa đối chiếu trực tiếp với nhãn hiện hành.
 - **IHD, SLED và CRRT** áp dụng các quy tắc riêng của đồng thuận 2019 trong sổ tay. Với SLED cần nhập liều nền đã xác nhận và thời gian lọc thực tế. Đánh giá lại khi chuyển phương thức lọc.
 
-## Sổ tay ICU
+## Bộ công cụ ICU
 
-[Mở mục lục và đọc trực tiếp trên GitHub](docs/icu-academy/README.md). Sau khi dựng ứng dụng từ mã nguồn mới, chọn **Sổ tay ICU → Học dược lâm sàng ICU** trên thanh dưới. Tìm không dấu bằng `bai 08`, `tuan 3`, `ho so k`, `Bayesian` hoặc `tho may`. Chọn tên tuần để xem cả bảy bài. Nút quay lại giữ từ khóa và vị trí tra cứu.
-
-- **12 tuần** gồm 84 bài, 121 chặng ca mô phỏng, 84 câu phản biện và 252 câu tự kiểm tra có lời giải. Mỗi bài có kế hoạch dành 45 phút cho đọc, tính toán, giải ca, ôn cách quãng và tự chấm. Nền bài từ ICU Workspace v2.2. Bài 01–08 có thêm phần luyện chuyên sâu đã biên tập.
-- **Đọc kèm ACCP 2023** tích hợp câu vận dụng trong từng bài. Có 33 chuyên đề và chỉ mục 20 chương liên kết hai chiều. Các tình huống được biên soạn để tự học. Tách riêng các hướng dẫn, nhãn thuốc và nghiên cứu cập nhật. Không kèm sách gốc.
-- **Hồ sơ K** nối 21 quyết định của một ca giả định trong ba tuần đầu. Điểm tính theo lần trả lời đầu tiên trong lần mở mục học.
-- **Y văn** lưu bản tin 01 ngày 14/12/2026 gồm năm nghiên cứu, liên kết với bài và chuyên đề tương ứng. **Rà soát cuối ngày** cung cấp bảng kiểm trống, không lưu ca bệnh.
-- Chỉ các mã bài tự đánh dấu được lưu cục bộ khi trình duyệt cho phép. Tiến độ tách khỏi lịch gửi, Workspace và đồng bộ ghim. Nội dung học được nhúng khi dựng bản web và HTML ngoại tuyến. Liên kết tài liệu bên ngoài cần mạng.
-
-[Học liệu và giao diện](src/icu/academy/) dùng chung cho các bản dựng. Kiểm tra cấu trúc và liên kết với `node --test tests/icu-academy.test.js`. Các ca và phép tính minh họa dành cho người lớn, chưa được thẩm định lâm sàng. Cần đối chiếu nguồn, quy trình bệnh viện và quyết định của ê-kíp trước khi áp dụng.
-
-Bản có sẵn trong `dist/` chưa bao gồm mục học này. Sau `npm ci`, chạy `npm run build:web` để dựng lại toàn bộ hoặc `node scripts/build-icu-course.mjs` để tạo riêng `build/So-tay-ICU.html` mà không cần thư viện thuốc. Khi sửa học liệu, chạy `node scripts/export-icu-notes.mjs` để cập nhật bản đọc trên GitHub.
-
-### Tra cứu và công cụ tính
-
-Sau mục học có **Liều thuốc khi CRRT**, **Thang điểm lâm sàng**, sáu nhóm thực hành và bảng kiểm đi buồng. Ngoài phần thang điểm, có 22 công cụ tính trong danh sách thường dùng. Chọn **Xem thêm** trong từng nhóm hoặc tìm kiếm để truy cập 16 công cụ còn lại. Những phép tính dược động học cơ bản như hằng số thải trừ, liều nạp theo thể tích phân bố và ngoại suy nồng độ đã được ẩn khỏi giao diện. Liều nạp theo phác đồ cụ thể và các cảnh báo an toàn vẫn hiển thị.
+Mở **Bộ công cụ** bằng nút **+** trên thanh dưới. **Liều thuốc khi CRRT** và **Thang điểm lâm sàng** nằm đầu danh sách, tiếp đến là sáu nhóm thực hành và bảng kiểm đi buồng. Ngoài phần thang điểm, có 22 công cụ tính trong danh sách thường dùng. Chọn **Xem thêm** trong từng nhóm hoặc tìm kiếm để truy cập 16 công cụ còn lại. Những phép tính dược động học cơ bản như hằng số thải trừ, liều nạp theo thể tích phân bố và ngoại suy nồng độ đã được ẩn khỏi giao diện. Liều nạp theo phác đồ cụ thể và các cảnh báo an toàn vẫn hiển thị.
 
 Sau khi tính, các biểu mẫu trong sổ tay có ít nhất năm trường sẽ thu gọn. Nhấn **Xem và sửa thông số** hoặc **Xem và sửa tiêu chí** để kiểm tra lại. Thay đổi đầu vào sẽ xóa kết quả cũ. Cảnh báo nằm ngoài phần thông số chi tiết.
 
@@ -258,7 +280,7 @@ Chọn riêng **NEE Goradia**, **NEE Kotani** hoặc **VIS**. Vasopressin nhập
 
 ### Thang điểm lâm sàng
 
-Mở **Sổ tay ICU → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang trong ô tìm kiếm của sổ tay. Có 40 biểu mẫu và 17 mục tra cứu, dựa trên *Sổ tay thang điểm lâm sàng cho dược sĩ hồi sức (ICU)*.
+Mở **Bộ công cụ → Thang điểm lâm sàng** hoặc gõ trực tiếp tên thang trong ô tìm công cụ. Có 40 biểu mẫu và 17 mục tra cứu, dựa trên *Sổ tay thang điểm lâm sàng cho dược sĩ hồi sức (ICU)*.
 
 - **Chấm gì, khi nào?** gợi ý các đánh giá hằng ngày và theo tình huống. Các nhóm bên dưới gồm an thần, ý thức, đau và sảng, suy tạng, tim mạch, dự phòng và đánh giá theo tình huống.
 - Trả lời đủ các mục bắt buộc. Ô chưa chọn không được tính là 0. Ví dụ, khi đặt ống và không đánh giá được lời nói, chọn **VT** để ghi các thành phần Glasgow. Khi đó biểu mẫu không tính tổng GCS hoặc GCS-P.
@@ -267,7 +289,7 @@ Mở **Sổ tay ICU → Thang điểm lâm sàng** hoặc gõ trực tiếp tên
 
 ### Liều thuốc khi CRRT
 
-Trong **Sổ tay ICU → Liều thuốc khi CRRT**, tìm tên hoạt chất hoặc mở danh mục 24 thuốc và nhóm thuốc. Dữ liệu lấy từ *Tính liều thuốc trong CRRT – công thức, bảng hệ số và mẫu nhập thông số* (mục 1–9) và *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Chọn **Hệ số** để tra 20 mục thông số dược động học hoặc **Liều công bố** để đối chiếu 16 phác đồ. Có thể tìm theo tên thuốc trong từng mục. Các giá trị điển hình và phác đồ trích dẫn chưa được thẩm định độc lập với từng nghiên cứu gốc. Chỉ dùng dữ liệu mô phỏng.
+Trong **Bộ công cụ → Liều thuốc khi CRRT**, tìm tên hoạt chất hoặc mở danh mục 24 thuốc và nhóm thuốc. Dữ liệu lấy từ *Tính liều thuốc trong CRRT – công thức, bảng hệ số và mẫu nhập thông số* (mục 1–9) và *Sổ tay công thức và cách tính cho dược sĩ lâm sàng ICU (người lớn)*. Chọn **Hệ số** để tra 20 mục thông số dược động học hoặc **Liều công bố** để đối chiếu 16 phác đồ. Có thể tìm theo tên thuốc trong từng mục. Các giá trị điển hình và phác đồ trích dẫn chưa được thẩm định độc lập với từng nghiên cứu gốc. Chỉ dùng dữ liệu mô phỏng.
 
 | Lựa chọn | Cách dùng |
 | --- | --- |
@@ -301,7 +323,7 @@ Trong **Chọn thuốc**, mở **Thông số máy và FF** để tính phân su�
 
 #### Vancomycin khi CRRT
 
-Mở **Sổ tay ICU → Liều thuốc khi CRRT → Vancomycin** để ước tính thanh thải theo CVVH, CVVHD hoặc CVVHDF và mô phỏng liều duy trì theo AUC₂₄ hoặc tỷ lệ CL. Ô ghi chú mẫu TDM trong mô hình này chỉ lưu thông tin để đối chiếu.
+Mở **Bộ công cụ → Liều thuốc khi CRRT → Vancomycin** để ước tính thanh thải theo CVVH, CVVHD hoặc CVVHDF và mô phỏng liều duy trì theo AUC₂₄ hoặc tỷ lệ CL. Ô ghi chú mẫu TDM trong mô hình này chỉ lưu thông tin để đối chiếu.
 
 Nhấn **Liều và TDM vancomycin** để mở biểu mẫu riêng cho vancomycin tĩnh mạch. Chọn **Truyền liên tục** hoặc **Truyền ngắt quãng**, sau đó chọn tình huống. Nút **Dùng ví dụ** điền dữ liệu mô phỏng cho lựa chọn hiện tại. Khi đổi cách truyền hoặc tình huống, ứng dụng xóa dữ liệu của biểu mẫu này để tránh dùng lại thông số cũ.
 
@@ -372,7 +394,7 @@ npm test
 npm run build:all
 ```
 
-APK dùng WebView để mở tệp HTML đã nhúng, mặc định là `dist/PharmaDesk.html`. Quá trình build kiểm tra chữ ký, căn chỉnh và so sánh từng byte HTML bên trong APK với bản độc lập. Có thể cài trên máy thử nghiệm kết nối qua Android Platform Tools bằng `adb install -r build/PharmaDesk.apk`. Kiểm tra cả bốn mục chính, biểu đồ TDM, Sổ tay ICU, phím Quay lại và thao tác xoay màn hình khi ngắt mạng.
+APK dùng WebView để mở tệp HTML đã nhúng, mặc định là `dist/PharmaDesk.html`. Quá trình build kiểm tra chữ ký, căn chỉnh và so sánh từng byte HTML bên trong APK với bản độc lập. Có thể cài trên máy thử nghiệm kết nối qua Android Platform Tools bằng `adb install -r build/PharmaDesk.apk`. Kiểm tra cả bốn mục chính, biểu đồ TDM, Sổ tay chỉnh liều, phím Quay lại và thao tác xoay màn hình khi ngắt mạng.
 
 **Khóa ký** · Mặc định lần build đầu tạo chứng chỉ thử nghiệm và mật khẩu riêng trong `android/.signing/`. Thư mục này được Git bỏ qua. Không chia sẻ hoặc đưa vào tệp ZIP. Sao lưu ở nơi riêng tư nếu cần cập nhật đè lên bản đã cài. Hai APK ký bằng khóa khác nhau không cập nhật đè lên nhau. Có thể cung cấp khóa riêng bằng biến môi trường `PHARMA_KEYSTORE`, `PHARMA_KEY_ALIAS`, `PHARMA_STORE_PASSWORD` và `PHARMA_KEY_PASSWORD` nếu mật khẩu khóa khác mật khẩu kho. Tăng `android:versionCode` trong `android/AndroidManifest.xml` khi phát hành bản mới. Tên phiên bản lấy từ `package.json`.
 

@@ -110,7 +110,11 @@ test('same account restores order and explicit empty lists, separate IDs with id
   const a2=await save('a',a1,[]);
   assert.deepEqual((await get('a')).ids,[]);
   const all=[...catalogById.keys(), ...directTools].reverse();
-  assert.equal(all.length,110);
+  assert.equal(all.length,196);
+  assert.ok(all.includes('hepatic'));
+  assert.ok(!all.includes('icu-dose'));
+  for(const id of ['electro','insulin','icu-tdm','nicardipine','linezolid-matsumoto','insulin-iv'])
+    assert.ok(all.includes(id),id);
   const a3=await save('a',a2,all);
   assert.deepEqual(await get('a'),a3);
   assert.deepEqual(await get('b'),b1);

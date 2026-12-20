@@ -1,41 +1,40 @@
+import {FeatureHeader,ToolBadge} from './FeatureHeader.jsx';
 import {useEffect,useRef,useState,useSyncExternalStore} from 'react';
 import {
-  BookOpen,Brain,Calculator,ChartNoAxesCombined,Check,ChevronRight,ClipboardCheck,Droplets,
-  FlaskConical,GripVertical,HeartPulse,MinusCircle,Pin,Pill,Plus,RotateCcw,Search,
-  SquareFunction,Stethoscope,Syringe,Tablets,Weight,Cloud,CloudCheck,CloudOff,RefreshCw,LogOut
+  Check,ChevronDown,ChevronRight,GripVertical,MinusCircle,Pin,Plus,RotateCcw,Search,
+  Cloud,CloudCheck,CloudOff,RefreshCw,LogOut
 } from 'lucide-react';
 import {Dialog} from './parts.jsx';
 import {matchesText,searchGroups,groups} from './icu/catalog.js';
 import {t} from './i18n/translate.js';
 import {language} from './i18n/locale.js';
-import {defaultPins,directTools,togglePin,movePin} from './tool-pins.js';
+import {generalTools,icuTools} from './tool-directory.js';
+import {LearningLink,matchesLearning} from './icu/StudyLinks.jsx';
+import {defaultPins,dosingPins,dosingSections,directTools,togglePin,movePin} from './tool-pins.js';
 import {DeviceLink,PhoneTransfer} from './PhonePins.jsx';
 import {createPinStore} from './pin-sync.js';
 import {useReorder} from './useReorder.js';
 
-const icons={
-  renal:[Weight,'sky'],pk:[Pill,'apricot'],electro:[FlaskConical,'lemon'],infusion:[Syringe,'lilac'],
-  cardio:[HeartPulse,'rose'],nutrition:[SquareFunction,'leaf'],neuro:[Brain,'lilac'],
-  vascular:[HeartPulse,'rose'],organs:[Stethoscope,'sky']
-};
 const info=new Map();
 for(const group of groups){
-  for(const item of group.items){
-    const [Icon,tint]=icons[group.key]||[item.fields?ClipboardCheck:BookOpen,'leaf'];
-    info.set(item.id,[Icon,item.title,group.title,tint]);
-  }
+  for(const item of group.items)info.set(item.id,[group.key,item.title,group.title]);
 }
 for(const [id,...data] of [
-  ['crcl',Calculator,'Tính CrCl','Cockcroft–Gault','sky'],
-  ['tdm',ChartNoAxesCombined,'TDM thuốc','Vancomycin, gentamicin, amikacin','apricot'],
-  ['drugs',Tablets,'Tra thuốc','Thư viện thuốc','leaf'],
-  ['colistin',Pill,'Liều Colistin','CMS, CBA, MIU','apricot'],
-  ['crrt',Droplets,'Lọc máu liên tục','CRRT','sky'],
-  ['scores',ClipboardCheck,'Thang điểm lâm sàng','SOFA, GCS, 4T…','leaf'],
-  ['syringe-rate',Syringe,'Bơm tiêm điện','Tốc độ truyền','lilac'],
-  ['electro',FlaskConical,'Điện giải và toan kiềm','Na⁺, K⁺, Ca²⁺…','lemon'],
-  ['cardio',HeartPulse,'Tim mạch và hô hấp','MAP, QTc, P/F…','rose']
-])info.set(id,data);
+  ['crcl','Tính CrCl','Cockcroft–Gault'],
+  ['tdm','TDM thuốc','Vancomycin, gentamicin, amikacin'],
+  ['drugs','Tra thuốc','Thư viện thuốc'],
+  ['colistin','Liều Colistin','CMS, CBA, MIU'],
+  ['insulin','Insulin','Truyền, tiêm dưới da, DKA, HHS'],
+  ['icu-tdm','Chỉnh liều và TDM','Heparin, digoxin, kháng nấm…'],
+  ['nicardipine','Chuyển nicardipin sang uống','Tĩnh mạch → viên nang'],
+  ['hepatic','Chỉnh liều khi suy gan','Child-Pugh · Hệ số và quy tắc'],
+  ['crrt','Lọc máu liên tục','CRRT · Thuốc và máy lọc'],
+  ['special','Chỉnh liều ICU đặc biệt','IHD, TPE, ECMO, ARC và các tình huống khác'],
+  ['scores','Thang điểm lâm sàng','SOFA, GCS, 4T…'],
+  ['syringe-rate','Bơm tiêm điện','Tốc độ truyền'],
+  ['electro','Điện giải và toan kiềm','Na⁺, K⁺, Ca²⁺…'],
+  ['cardio','Tim mạch và hô hấp','MAP, QTc, P/F…']
+])info.set(id,[id,...data]);
 
 export function useToolPins(){
   const [store]=useState(createPinStore);
@@ -103,8 +102,8 @@ function PinNotice({pins}){
   </div>
 }
 function ToolLabel({id}){
-  const [Icon,name,sub,tint]=info.get(id);
-  return <><span className={'tool-chip '+tint}><Icon size={23}/></span>
+  const [group,name,sub]=info.get(id);
+  return <><ToolBadge id={id} group={group}/>
     <span className="quick-copy"><strong>{name}</strong><small>{sub}</small></span></>;
 }
 
@@ -124,36 +123,85 @@ function Choice({id,pins,selecting,launch}){
     <span>{info.get(id)[1]}</span>
     <span className="choice-mark">{on?<Check size={16}/>:<Plus size={16}/>}</span>
   </button>;
-  return <div className="launcher-row">
-    <button type="button" className="pin-link" onClick={()=>launch(id)}><ToolLabel id={id}/></button>
+  return <div className="launcher-row" data-entry={id}>
+    <button type="button" className="pin-link" data-tool={id} onClick={()=>launch(id)}><ToolLabel id={id}/></button>
     <PinToggle id={id} pins={pins}/>
   </div>;
 }
 
-export function Launcher({launch,onClose,lang,pins,selecting=false}){
-  const [query,setQuery]=useState('');
+function Toolkit({entry,view,en}){
+  const [current,setCurrent]=useState(view.expandedGroup);
+  return <>
+    <div className="tools-main">{generalTools.map(entry)}</div>
+    <h2>{en?'ICU tools':'Công cụ ICU'}</h2>
+    <div className="tools-icu">
+      {icuTools.map(({key,id,title,items})=>{
+        if(id)return entry(id);
+        const expanded=current===key;
+        return <section key={key} className={'tools-family'+(expanded?' is-open':'')}>
+          <button type="button" data-family={key} aria-expanded={expanded} onClick={()=>{
+            view.expandedGroup=expanded?null:key;
+            setCurrent(view.expandedGroup);
+          }}>
+            <ToolBadge id={key}/>
+            <span className="quick-copy"><strong>{title}</strong><small>{items.length} {en?'tools':'công cụ'}</small></span>
+            <ChevronDown size={19}/>
+          </button>
+          {expanded&&<div className="tools-children">{items.map(item=>entry(item.id))}</div>}
+        </section>;
+      })}
+    </div>
+  </>;
+}
+
+export function Launcher({launch,onClose,lang,pins,selecting=false,view}){
+  const [query,setQuery]=useState(view?.query||'');
   const needle=query.trim(),en=lang==='en';
+  const learning=!selecting&&!!needle&&matchesLearning(needle);
+  function change(value){
+    setQuery(value);
+    if(!selecting){view.query=value;window.scrollTo(0,0)}
+  }
   const filtered=searchGroups(needle,undefined,t);
-  const direct=directTools.filter(id=>{
+  const direct=[...directTools.filter(id=>!dosingSections.includes(id)),...dosingSections].filter(id=>{
     const [,name,desc]=info.get(id);
     return matchesText([name,desc,t(name),t(desc)].join(' '),needle);
   });
   const entry=id=><Choice key={id} {...{id,pins,selecting,launch}}/>;
-  return <Dialog title={selecting?(en?'Pin tools':'Ghim công cụ'):(en?'Calculators':'Công cụ tính')} icon={selecting?Pin:Calculator} onClose={onClose}>
-    <div className="pin-picker">
+  const list=<div className={selecting?'pin-picker':'tool-directory'}>
       <div className="launcher-search"><Search size={19}/><input type="search" value={query}
         placeholder={en?'Search tools, drugs or scores…':'Tìm công cụ, thuốc, thang điểm…'}
-        aria-label={en?'Find a tool':'Tìm công cụ'} onChange={e=>{setQuery(e.target.value);e.target.closest('.pin-picker').scrollTop=0}}/></div>
+        aria-label={en?'Find a tool':'Tìm công cụ'} onChange={e=>{
+            change(e.target.value);
+            if(selecting)e.target.closest('.pin-picker').scrollTop=0;
+          }}/></div>
+      {!selecting&&!needle?<Toolkit {...{entry,view,en}}/>:<>
+      {learning&&<LearningLink/>}
       {direct.length>0&&<div className="quick-list">{direct.map(entry)}</div>}
-      {filtered.map(g=><section className="launch-group" key={g.key}><h3>{g.title}</h3>
-        {g.items.map(item=>entry(item.id))}
-      </section>)}
-      {!filtered.length&&!direct.length&&<p>Không tìm thấy mục phù hợp.</p>}
-    </div>
+      {filtered.map(g=>{
+        if(!needle&&['electro','insulin','icu-tdm','special'].includes(g.key)){
+          return <details className="launch-group picker-family" key={g.key}>
+            <summary>{g.title} · {g.items.length}<ChevronRight size={16}/></summary>
+            {g.items.map(item=>entry(item.id))}
+          </details>;
+        }
+        return <section className="launch-group" key={g.key}><h3>{g.title}</h3>
+          {g.items.map(item=>entry(item.id))}
+        </section>
+      })}
+      {!filtered.length&&!direct.length&&!learning&&<p>Không tìm thấy mục phù hợp.</p>}
+      </>}
+    </div>;
+  if(!selecting)return <>
+    <FeatureHeader id="quick" title={en?'Toolkit':'Bộ công cụ'} caption={en?'Clinical pharmacy':'Dược lâm sàng'}/>
+    {list}<PinNotice pins={pins}/>
+  </>;
+  return <Dialog title={en?'Pin tools':'Ghim công cụ'} icon={Pin} onClose={onClose}>
+    {list}
     <PinNotice pins={pins}/>
-    {selecting&&<button type="button" className="primary finish-pins" onClick={onClose}>
+    <button type="button" className="primary finish-pins" onClick={onClose}>
       <Check size={18}/>{en?'Done':'Xong'} · {pins.ids.length} {en?'pinned':'đã ghim'}
-    </button>}
+    </button>
   </Dialog>;
 }
 
@@ -203,14 +251,19 @@ export function QuickTools({pins,lang,launch}){
         return <div key={id} data-pin-id={id} role="listitem" className="pin-row">
           {editing&&<button type="button" data-unpin className="remove-pin" aria-label={(en?'Unpin ':'Bỏ ghim ')+name} onClick={()=>unpin(id,i)}><MinusCircle size={20}/></button>}
           {editing?<div className="pin-link"><ToolLabel id={id}/></div>:
-            <button type="button" className="pin-link" onClick={()=>launch(id)}><ToolLabel id={id}/></button>}
+            <button type="button" className="pin-link" data-tool={id} onClick={()=>launch(id)}><ToolLabel id={id}/></button>}
           {ids.length>1&&<button type="button" className="pin-grip" data-grab title={en?'Drag or choose position':'Kéo hoặc chọn vị trí'}
             aria-label={(en?'Move ':'Di chuyển ')+name+', '+(i+1)+' / '+ids.length}
             aria-haspopup="dialog" aria-keyshortcuts="ArrowUp ArrowDown Home End" {...handle(id)}><GripVertical size={21}/></button>}
         </div>
       })}
     </div>
-    {!editing&&!empty&&<button className="all-pins" type="button" onClick={()=>launch('quick')}>{en?'See all tools':'Xem tất cả công cụ'}<ChevronRight size={16}/></button>}
+    {editing&&dosingPins.filter(id=>!ids.includes(id)).map(id=>
+      <button type="button" key={id} className="picker-choice" data-pin-toggle={id}
+        onClick={()=>pins.toggle(id)}>
+        <span>{en?'Pin':'Ghim'} {info.get(id)[1]}</span><span className="choice-mark"><Plus size={16}/></span>
+      </button>)}
+    {!editing&&!empty&&<button className="all-pins" data-tool="quick" type="button" onClick={()=>launch('quick')}>{en?'See all tools':'Xem tất cả công cụ'}<ChevronRight size={16}/></button>}
     <PinNotice pins={pins}/>
     {placing&&ids.includes(placing)&&<Dialog title={en?'Choose position':'Chọn vị trí'} icon={GripVertical} onClose={()=>setPlacing(null)}>
       <p className="place-name">{info.get(placing)[1]}</p>

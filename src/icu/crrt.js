@@ -34,23 +34,28 @@ export function preDilution(p, flow) {
   return {qp, factor:positive(qp / (qp + p.preFlow / 60), 'Hệ số tiền pha loãng')};
 }
 
-function dilutionFactor(p, flow, warnings) {
+function dilutionFactor(p, flow) {
   if (p.dilution === 'post') return 1;
   if (p.dilution !== 'pre') throw Error('Chọn vị trí pha loãng.');
   const {factor} = preDilution(p, flow);
   if (p.flowMode === 'parts' && p.preFlow > p.replacement)
     throw Error('Dịch tiền pha loãng không được vượt tổng dịch thay thế.');
-  if (p.flowMode === 'parts' && p.dialysate > 0)
-    warnings.push('Mô hình một hệ số SC áp dụng hệ số pha loãng cho cả phần thẩm tách. Đối chiếu với mô hình CVVHDF tách riêng đối lưu và khuếch tán.');
-
   return factor;
+}
+
+// Bản gộp §4.2, §25. The net removal belongs to one route only. In
+// CVVHD the whole effluent is handled by SA. All flows are in mL/h.
+export function filterComponents(sc,sa,ultrafiltration,dialysate,factor){
+  const convective=sc*ultrafiltration*factor/60;
+  const diffusive=sa*dialysate/60;
+  return {convective,diffusive,onFilter:convective+diffusive};
 }
 
 // §8.1 và §8.4. So sánh trực tiếp số giờ chạy để giữ đúng các mốc 90% và 80%.
 export function downtimeWarnings(hours) {
   if (hours > 21.6) return [];
   const quality = hours <= 19.2 ? ' Dịch thải thực nhận ước tính không quá 80% mức kê đơn.' : '';
-  const review = hours < 20 ? ' Máy ngừng trên 4 giờ. Mốc xem lại liều 4–6 giờ dựa trên tổng quan nhi khoa.' : '';
+  const review = hours < 20 ? ' Máy ngừng trên 4 giờ. Đánh giá lại liều khi ngừng trên 4–6 giờ trong 24 giờ (bản gộp mục 4.1).' : '';
   return ['Máy ngừng ít nhất 10% thời gian trong ngày.' + quality + review];
 }
 
@@ -86,8 +91,12 @@ export function runningFilter(p) {
   const warnings = [];
   const sc = nonnegative(p.sc, 'Hệ số sàng Sc', 1);
   const flow = runningFlow(p);
-  const factor = dilutionFactor(p, flow, warnings);
-  const onFilter = sc * flow / 60 * factor;
+  const factor = dilutionFactor(p, flow);
+  const qd=p.flowMode==='parts'?p.dialysate:0;
+  if(qd>2000)throw Error('Qd trên 2000 mL/giờ. Chọn cách tính theo phương thức lọc và nhập SA riêng.');
+  if(qd>0)warnings.push('Giả định SA = SC khi Qd ≤ 2000 mL/giờ. Chỉ pha loãng phần đối lưu, giữ nguyên phần thẩm tách (mục 4.2).');
+  if(p.flowMode==='direct'&&p.dilution==='pre')warnings.push('Chỉ biết tổng dịch thải nên hệ số pha loãng áp dụng cho toàn bộ dòng dịch. Với CVVHDF, nhập riêng từng dòng để tránh giảm nhầm phần thẩm tách.');
+  const {onFilter}=filterComponents(sc,sc,flow-qd,qd,factor);
   return {flow,factor,onFilter,sc,warnings};
 }
 

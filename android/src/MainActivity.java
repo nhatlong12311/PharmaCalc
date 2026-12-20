@@ -30,6 +30,7 @@ public final class MainActivity extends Activity {
     private static final String APP = "file:///android_asset/PharmaDesk.html";
     private static final String PAPER = "https://pubmed.ncbi.nlm.nih.gov/1244564/";
     private static final String OPEN_EVIDENCE = "https://www.openevidence.com/";
+    private static final String ICU_GUIDE = "https://so-tay-icu.kh-ng-gian-l-8982.chatgpt.site/";
     private static final String SYNC = "https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#android-pins=";
     private WebView page;
     private Map<String, String> ibccLinks;
@@ -84,10 +85,13 @@ public final class MainActivity extends Activity {
                 if (request.isForMainFrame() && request.hasGesture()) {
                     if (OPEN_EVIDENCE.equals(uri.toString())) openBrowser(OPEN_EVIDENCE);
                     else if (PAPER.equals(uri.toString())) openBrowser(PAPER);
-                    else if (isIbccSource(uri)) {
-                        String source = "https://emcrit.org" + uri.getEncodedPath();
-                        if (uri.getEncodedFragment() != null) source += "#" + uri.getEncodedFragment();
-                        openBrowser(source);
+                    else if (ICU_GUIDE.equals(uri.buildUpon().fragment(null).build().toString())) {
+                        String progress = uri.getFragment();
+                        if (progress == null) openBrowser(ICU_GUIDE);
+                        else if (validStudyFragment(progress))
+                            openBrowser(ICU_GUIDE + "#" + Uri.encode(progress, ",~.=-"));
+                        else if (validCourseFragment(progress))
+                            openBrowser(ICU_GUIDE + "#" + Uri.encode(progress, "/,=-"));
                     }
                     else if (uri.toString().startsWith(SYNC)) {
                         String payload = uri.toString().substring(SYNC.length());
@@ -106,17 +110,11 @@ public final class MainActivity extends Activity {
         page.loadUrl(APP);
     }
 
-    private static boolean isIbccSource(Uri uri) {
-        return "https".equals(uri.getScheme()) && "emcrit.org".equals(uri.getEncodedAuthority())
-            && uri.getEncodedQuery() == null && uri.getEncodedPath() != null
-            && uri.getEncodedPath().matches("/(ibcc/[a-zA-Z0-9-]+|pulmcrit/app)/");
-    }
-
-    // Only an exact address embedded at build time can leave the offline WebView.
-    // Load on the first request, without forwarding any additional query or fragment.
+    // Resolve a user-initiated click to the exact URL shipped in the APK.
+    // Never append fragments, query strings or other data from the WebView.
     private String findIbccResource(String address) {
         if (ibccLinks == null) {
-            Map<String,String> catalog = new HashMap<>();
+            Map<String, String> catalog = new HashMap<>();
             try (BufferedReader reader = new BufferedReader(
                     new InputStreamReader(getAssets().open("ibcc-resources.txt"), "UTF-8"))) {
                 String line;
@@ -131,8 +129,43 @@ public final class MainActivity extends Activity {
         return ibccLinks.get(address);
     }
 
+    // Mirror progressLink in guide-links.js. Check each ID separately so even
+    // the longest transfer never needs a deeply nested regex match.
+    private static boolean validStudyFragment(String value) {
+        if (value.length() > 3010 || !value.startsWith("tien-do=")) return false;
+        String[] groups = value.substring("tien-do=".length()).split("~", -1);
+        if (groups.length != 2 || (groups[0].isEmpty() && groups[1].isEmpty())) return false;
+        for (int i = 0; i < groups.length; i++) {
+            if (groups[i].isEmpty()) continue;
+            String[] ids = groups[i].split(",", -1);
+            if (ids.length > (i == 0 ? 86 : 369)) return false;
+            String pattern = i == 0 ? "[EMIT][0-9]{2}" : "(?:[0-9]{2}\\.|[A-ZĐ])[0-9]{2}";
+            for (String id : ids) if (!id.matches(pattern)) return false;
+        }
+        return true;
+    }
+
+    // Match the same public bookmarks as academy/routes.js. A transfer has
+    // its own fragment and can carry only distinct numeric lesson IDs.
+    private static boolean validCourseFragment(String value) {
+        if (value.length() > 261) return false;
+        if (value.startsWith("nhap-duoc=")) {
+            boolean[] seen = new boolean[85];
+            for (String part : value.substring("nhap-duoc=".length()).split(",", -1)) {
+                if (!part.matches("[1-9][0-9]?")) return false;
+                int id = Integer.parseInt(part);
+                if (id > 84 || seen[id]) return false;
+                seen[id] = true;
+            }
+            return true;
+        }
+        return value.matches("icu/hoc-icu(?:/(?:bai-(?:0[1-9]|[1-7][0-9]|8[0-4])"
+            + "|chuyen-de-(?:0[1-9]|[12][0-9]|3[0-3])|ho-so-k-(?:0[1-9]|1[0-9]|2[01])"
+            + "|accp-(?:0[1-9]|1[0-9]|20)|y-van-0[1-5]|cuoi-ngay-01))?");
+    }
+
     private static boolean validPayload(String value) {
-        return value.length() <= 1800 && value.matches("[0-9a-f]{32}\\.[a-z0-9,-]*");
+        return value.length() <= 3500 && value.matches("[0-9a-f]{32}\\.[a-z0-9,-]*");
     }
 
     // The return path contains only a one-time nonce and an allowlisted order.
@@ -174,7 +207,7 @@ public final class MainActivity extends Activity {
     }
 
     @Override public void onBackPressed() {
-        // A dialog may have its own navigation (ICU tool → group → list).
+        // A dialog can have its own navigation.
         page.evaluateJavascript("(function(){var d=document.querySelector('dialog[open]');"
             + "if(!d)return false;d.dispatchEvent(new Event('cancel',{cancelable:true}));return true})()",
             handled -> {

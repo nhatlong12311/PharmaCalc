@@ -1,0 +1,30 @@
+.kp-panel {container-type:inline-size;display:grid;grid-template-columns:minmax(0,1fr);gap:12px;line-height:1.52;margin-top:6px;padding-top:18px;border-top:1px solid var(--edge);font-size:1rem}
+.icu-lab .kp-panel h3 {font-size:1.15rem;color:#144d3a}
+.kp-options {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;background:#eff4f1;border-radius:16px;padding:4px}
+.kp-options button {gap:5px;min-height:46px;padding:8px 5px;border-radius:12px;color:var(--dark);font-weight:640;font-size:.93rem;line-height:1.35}
+.kp-options button[aria-pressed=true] {color:white;background:#18583f}
+.kp-options button[aria-pressed=false]:hover {background:white}
+.kp-scope {font-size:.93rem;color:#364f44}
+.kp-form,.kp-result {display:grid;gap:13px;grid-template-columns:minmax(0,1fr)}
+.kp-form .il-field {font-size:.97rem}
+.kp-form .il-input>input,.kp-form .il-select>span {min-width:0}
+.kp-form .il-input>span {white-space:nowrap}
+.kp-label {padding:10px 12px;border-radius:10px;color:#174f40;background:#ebf5ef;font-size:.96rem}
+.kp-label span {display:block;margin-top:3px}
+.kp-form .kp-label,.kp-form .kq-note {margin-top:7px}
+.kp-form .il-calculate {font-size:1rem;padding:8px 12px;line-height:1.35}
+.kp-out {scroll-margin-top:16px;outline:none}
+.kp-result {font-variant-numeric:tabular-nums}
+.kp-result ol {list-style:none;counter-reset:bag-step;display:grid;gap:14px;padding:0;margin:0}
+.kp-result li {counter-increment:bag-step;border-top:1px solid var(--line);padding-top:12px}
+.kp-result h4 {display:flex;gap:9px;align-items:center;font-size:1.02rem;color:#174f40}
+.kp-result h4:before {content:counter(bag-step);border-radius:50%;color:#174f40;background:#e0f0e7;font-weight:680;flex:none;width:27px;line-height:27px;font-size:.95rem;text-align:center}
+.kp-result li p {margin-top:6px;text-wrap:pretty}
+.kp-result li:last-child {background:#e9f5eb;border-radius:13px;padding:12px 14px;border:0}
+.kp-result li:last-child h4:before {background:white}
+.kp-result .il-explain {font-size:.95rem}
+@container (max-width:325px){
+  .kp-options {grid-template-columns:minmax(0,1fr)}
+  .kp-form .il-input {gap:4px;padding-inline:10px}
+  .kp-result li:last-child {padding-inline:11px}
+}

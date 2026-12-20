@@ -1,6 +1,6 @@
 # Bộ công cụ học ICU
 
-Trong PharmaCalc, mở **Sổ tay ICU → PulmCritCare · Tiếng Việt** để đọc bài hoặc **Sổ tay ICU → Bộ công cụ học ICU** để vào thẳng máy mô phỏng. Gõ mã như `M01` hoặc `E03` vào ô tìm kiếm của Sổ tay để đi thẳng đến bài tương ứng. Trên giao diện tiếng Anh, chọn **ICU guide → ICU learning toolkit**. Bài học, ca bệnh và màn hình mô phỏng dùng tiếng Việt.
+Mở [Sổ tay ICU](https://so-tay-icu.kh-ng-gian-l-8982.chatgpt.site/), chọn **Bài đọc ICU** để đọc Hồi sức và Dược lâm sàng hoặc **Thư viện ca** để thực hành. Ứng dụng có [mã nguồn và hướng dẫn riêng](../../standalone-icu/README.md). PharmaCalc mở Sổ tay ICU bằng liên kết.
 
 Muốn dùng riêng, tải [ICU-Lab-Viet.html](ICU-Lab-Viet.html) rồi mở trong trình duyệt có JavaScript. Tệp đã chứa các bài học, câu hỏi, phông chữ và mô hình. Hai bản in đi kèm là [Giáo trình ICU](ICU-tieng-Viet.pdf) và [86 ca mô phỏng](86-ca-mo-phong-ICU.pdf). Các liên kết tới tài liệu gốc cần mạng.
 
@@ -67,15 +67,15 @@ Khi tạm dừng, thay đổi cài đặt có thể làm đổi ngay các đại
 
 ## Đọc IBCC trong PharmaCalc
 
-Chọn **IBCC** ở thanh trên của Bộ công cụ học ICU. Mũi tên quay lại lần lượt đưa bạn về kết quả tra cứu, mục lục hoặc phòng mô phỏng. Bấm **×** sẽ đóng cả sổ tay và kết thúc ca. Tệp mô phỏng độc lập `ICU-Lab-Viet.html` vẫn dùng riêng cho 30 chương và 86 ca. Trình đọc IBCC nằm trong ứng dụng PharmaCalc.
+Trong PharmaCalc, mở [Sổ tay chỉnh liều → IBCC](https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#icu/ibcc). Mũi tên quay lại đưa bạn về danh sách kết quả và giữ bộ lọc.
 
 Mục lục tiếng Việt dựa trên [Internet Book of Critical Care](https://emcrit.org/ibcc/toc/) của Josh Farkas, © Farkas Medical LLC. Mỗi mục có tên gốc, ghi chú học tập, ngày ghi trên trang nguồn và đường dẫn về EMCrit. Thư viện có phần giới thiệu và 13 chuyên khoa. Các liên kết trùng nguồn vẫn có thể dẫn đến các tiểu mục khác nhau. Bản dịch dựa trên nội dung văn bản tại thời điểm biên soạn. Bản trên EMCrit có thể được sửa về sau.
 
-[Mục lục bản đọc trên GitHub](ibcc-doc/README.md) gồm 427 mục tra cứu dẫn đến 3.374 phần thuộc 280 trang nguồn. Chọn tên tiếng Việt để đọc bản dịch, tên tiếng Anh để xem bài gốc. Trong PharmaCalc, mở `#ibcc` để tra cứu hoặc `#ibcc/47` để đọc ngay [chương nhiễm toan ceton](ibcc-doc/dka.md). Toàn chương hiển thị liên tục. Khi một mục dẫn thẳng đến giữa chương, chọn **Đầu chương** để trở lại đầu. Ghi nhớ nhanh được thu gọn ở cuối bài.
+[Mục lục bản đọc trên GitHub](ibcc-doc/README.md) gồm 427 mục tra cứu dẫn đến 3.374 phần thuộc 280 trang nguồn. Chọn tên tiếng Việt để đọc bản dịch, tên tiếng Anh để xem bài gốc. Ví dụ, tìm `DKA` để đọc [chương nhiễm toan ceton](ibcc-doc/dka.md).
 
-Tài liệu tham khảo được giữ bằng ngôn ngữ xuất bản. Chọn số tài liệu phía trên nội dung để tìm theo tác giả, tên bài, PMID hoặc DOI. Chọn **Xem hình** để tải hình từ nguồn trực tuyến. Nội dung của 8 phần trước đây chỉ có hình đã được chuyển thành chữ tiếng Việt. Các hình khác có thể còn chú thích tiếng Anh. Âm thanh, video và bảng tính mở bằng liên kết. Bản ngoại tuyến chứa văn bản, danh mục trích dẫn và liên kết, không chứa tệp đa phương tiện.
+Tài liệu tham khảo được giữ bằng ngôn ngữ xuất bản. Mở **Mục lục → Tài liệu tham khảo** để xem danh sách nguồn. Chọn **Xem hình** để tải hình từ nguồn trực tuyến. Nội dung của 8 phần trước đây chỉ có hình đã được chuyển thành chữ tiếng Việt. Các hình khác có thể còn chú thích tiếng Anh. Âm thanh, video và bảng tính mở bằng liên kết. Bản ngoại tuyến chứa văn bản, danh mục trích dẫn và liên kết, không chứa tệp đa phương tiện.
 
-Tìm theo tên Việt hoặc Anh ở mục lục, kể cả khi gõ không dấu. Dùng **Tìm toàn văn** để tìm trong nội dung tiếng Việt. Dùng **Tìm trong chương** để xem từng đoạn khớp. Trong bản ngoại tuyến, **Đối chiếu câu gốc** mở nguyên văn tiếng Anh cho một số đoạn về liều, chống chỉ định và các điểm cần kiểm tra. Ở những đoạn đã phát hiện nghi vấn về nguồn, cảnh báo cũng xuất hiện trong kết quả tìm kiếm. Những đoạn khác vẫn có thể chứa lỗi.
+Tìm theo tên Việt hoặc Anh ở mục lục, kể cả khi gõ không dấu. Dùng **Tìm toàn văn** để tìm trong nội dung tiếng Việt. Dùng **Tìm trong chương** để xem từng đoạn khớp. Khi cần kiểm tra một phần, chọn **Bản gốc** để mở trang trên EMCrit.
 
 Dữ liệu tiếng Việt được dịch máy cục bộ bằng [VinAI Translate English to Vietnamese](https://huggingface.co/handez911/vinai-translate-en2vi-ct2-int8) kết hợp biên tập thuật ngữ và kiểm tra tự động. Chưa có thẩm định lâm sàng. Đối chiếu hình, bảng dạng ảnh, tài liệu tham khảo và các điểm chưa rõ bằng liên kết nguồn ngay dưới tiêu đề phần. Không dùng bản dịch này để quyết định điều trị. Từ khóa tìm kiếm không được gửi cho trang nguồn. Khi mở bằng đường dẫn IBCC, mã chủ đề nằm sau dấu # trong địa chỉ của ứng dụng. Liên kết dẫn tới trang gốc không kèm từ khóa hay dữ liệu biểu mẫu.
 
@@ -94,7 +94,7 @@ Dữ liệu tiếng Việt được dịch máy cục bộ bằng [VinAI Transla
 ## Dữ liệu và giới hạn
 
 - Khi ra khỏi bộ công cụ, phiên đang chạy và nhật ký sẽ kết thúc. Nếu trình duyệt cho phép, thiết bị lưu mã bài đã học, bài đã đánh dấu, bài vừa đọc, câu đã trả lời đúng hoặc sai, ca đã xem tổng kết và ca đã đạt mục tiêu. Điểm chọn mốc POCUS chỉ giữ trong phiên. Tiến độ này độc lập với đồng bộ ghim và lịch sử tính của PharmaCalc.
-- Bản web và bản HTML nhúng toàn bộ bộ công cụ. Các PDF dùng để đọc riêng. Android lấy nội dung từ bản HTML trong quy trình đóng gói hiện có. Việc mở liên kết ngoài và tải CSV phụ thuộc trình duyệt hoặc WebView.
+- Bản web Sổ tay ICU có bộ nhớ đệm riêng. Bản HTML ngoại tuyến trong `standalone-icu/build/` nhúng cả học liệu, ảnh và video. Việc mở liên kết ngoài và tải CSV phụ thuộc trình duyệt.
 - Bản biên soạn độc lập theo tài liệu học tập và [các phòng mô phỏng của PulmCritCare](https://www.pulmcritcare.com/topics/simulators). Nội dung tiếng Việt gồm phần tổng quan, phân tích và bài tập biên soạn theo các trang công khai. Hình ảnh, video, câu hỏi gốc và toàn văn các bài báo bên ngoài có thể cần mở qua liên kết nguồn. Các thao tác khả dụng phụ thuộc từng ca. Các mô hình, dạng sóng và thời gian đáp ứng là minh họa và có thể khác trang gốc.
 - Công cụ chưa được thẩm định lâm sàng. Chỉ dùng tình huống giả lập. Không dựa vào kết quả để cài thiết bị, kê đơn hoặc điều trị người bệnh thật.
 
@@ -109,6 +109,6 @@ npm run build:sync
 npm test
 ```
 
-`src/icu/LearningLab.jsx` nạp trực tiếp tệp HTML ở đây vào khung cách ly khi mở bộ công cụ. Tệp HTML là nguồn dùng chung cho các bản đóng gói. Kiểm tra lại cả `dist/index.html` và `dist/PharmaDesk.html`, gồm việc tìm ca E03, mở M01 từ sổ tay, lưu dấu đã học rồi quay lại công cụ tính. Bài kiểm thử `tests/icu-learning.test.js` kiểm tra liên kết giữa ca và bài đọc, các câu hỏi, các chỉ số tại giường, đáp ứng tức thời và theo thời gian, cùng diễn biến mẫu của cả 86 ca.
+Tệp `ICU-Lab-Viet.html` ở đây là bản tham chiếu cho `tests/icu-learning.test.js` và `tests/icu-response.test.js`. Khi cập nhật mô hình hoặc học liệu, đồng bộ thay đổi sang [ứng dụng độc lập](../../standalone-icu/README.md), dựng lại và kiểm tra cả hai. Các phép thử đối chiếu giá trị mô phỏng phục vụ kiểm tra phần mềm.
 
 Để kiểm tra giao diện ngoại tuyến trong Chromium, chạy `node scripts/check-icu-consoles.mjs` với `playwright-core` và Chrome hoặc Chromium. Có thể đặt `PLAYWRIGHT_CORE` và `CHROME_PATH` thành đường dẫn cục bộ giống khi tạo video. Lệnh kiểm tra 86 ca và 4 phiên tự do tại chiều rộng 1.280, 390 và 320 px, sau đó thao tác trực tiếp trên cả bốn máy.

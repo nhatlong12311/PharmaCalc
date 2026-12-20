@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import {clinicalDecimals,clinicalInputText,presetValues,language,locale,selectLanguage} from './i18n/locale.js';
 import {t} from './i18n/translate.js';
 import { createRoot } from 'react-dom/client';
-import { BookOpen, ChevronRight, Clock3, History, FlaskConical, ShieldCheck, Trash2, Download } from 'lucide-react';
+import { BookOpen, ChevronRight, Clock3, FlaskConical, ShieldCheck, Trash2, Download } from 'lucide-react';
 import { calculate, defaults, example, fmt, titles, drugs, isVanco } from './calculations.js';
 import { Form, Dialog } from './parts.jsx';
 import { CrclForm, CrclResult, crclLabel } from './crcl.jsx';
@@ -11,16 +11,22 @@ import { TdmReport } from './report.jsx';
 import {activation} from './drugs/startup.js';
 import {OpenEvidence} from './OpenEvidence.jsx';
 import {DrugLookup} from './drugs/DrugLookup.jsx';
-import {Drawer} from './icu/Drawer.jsx';
+import {StudyMoved,StudyTransfer} from './icu/StudyLinks.jsx';
+import {Guide} from './icu/Guide.jsx';
+import {Handbook} from './icu/Handbook.jsx';
 import {IcuCalculator} from './icu/Calculator.jsx';
 import {toolsById} from './icu/catalog.js';
 import {evaluate,initialValues} from './icu/core.js';
 import {version} from '../package.json';
 import {privacyVi} from './privacy.js';
 import {Header,Home,Dock} from './Home.jsx';
+import {FeatureHeader} from './FeatureHeader.jsx';
 import {Launcher,useToolPins} from './Pins.jsx';
-import {catalogById} from './tool-pins.js';
+import {routeFor,toolPath,pageVisits} from './navigation.js';
 import {flushSync} from 'react-dom';
+import {changePage,rememberOrigin} from './motion.js';
+import kidney from './art/nephron.svg';
+import assay from './art/assay.svg';
 import './style.css';
 import './tdm.css';
 import './chart.css';
@@ -29,10 +35,8 @@ import './drugs/style.css';
 
 import './lab.css';
 import './pins.css';
-
-const routes = ['home','crcl','tdm','colistin','drugs'];
-const ibccRoute=()=>/^#ibcc(?:\/\d{1,3})?$/.test(location.hash)?location.hash.slice(1):'';
-const getRoute=()=>location.hash.startsWith('#drugs/')?'drugs':routes.find(id=>id===location.hash.slice(1)) || 'home';
+import './motion.css';
+import './features.css';
 
 function Help({book,onClose}){
   return <Dialog title="Hướng dẫn" icon={BookOpen} onClose={onClose}>
@@ -58,12 +62,14 @@ function Help({book,onClose}){
     <p>Chọn VI hoặc EN ở thanh trên để đổi ngôn ngữ của cả công cụ tính và thư viện thuốc Anh – Việt. Bản dịch máy chưa được thẩm định. Hãy đối chiếu với bản gốc.</p>
     <p>Chọn <b>Tìm cả nội dung</b> để tìm trong các chuyên luận.{book?.lazy&&!book.inline&&<> Lần đầu có thể cần tải thêm dữ liệu. Trình duyệt lưu danh mục và các chuyên luận đã tải để mở nhanh hơn. Để xóa dữ liệu này, chọn <b>Thư viện → Xóa bộ nhớ đệm</b>.</>}</p>
     <p>Để mở tài liệu trên thiết bị, chọn <b>Thư viện → Chọn tệp sách</b>. Để lưu bản dịch vừa tạo, chọn <b>Thư viện → Xuất JSON</b>.</p>
-    <h3>Sổ tay ICU</h3>
-    <p>Chọn Sổ tay ICU ở thanh dưới để tìm công cụ tính, bảng tra và bảng kiểm. Có thể tìm không dấu. Nhấn <b>Xem thêm</b> trong mỗi nhóm để mở các mục ít dùng. Các nội dung này dựa trên sổ tay do người dùng cung cấp và chưa được đối chiếu độc lập với từng tài liệu gốc.</p>
-    <h3>{language==='en'?'ICU learning toolkit':'Bộ công cụ học ICU'}</h3>
-    <p>{language==='en'?'Open ICU guide → ICU learning toolkit for Vietnamese lessons, simulations and the IBCC reader. These educational models are not validated for patient care.':'Vào Sổ tay ICU → Bộ công cụ học ICU. Chọn IBCC để đọc các chương hồi sức bằng tiếng Việt. Chọn phòng để thử chỉnh thông số hoặc mở Thư viện ca để thực hành có hướng dẫn. Các mô hình chỉ dùng để học, chưa được thẩm định lâm sàng.'}</p>
+    <h3>Bộ công cụ</h3>
+    <p>Nhấn dấu cộng ở thanh dưới để mở các phép tính, thang điểm, bảng tra và bảng kiểm ICU. Có thể tìm không dấu và ghim công cụ lên trang chủ.</p>
+    <h3>{language==='en'?'Dose adjustment guide':'Sổ tay chỉnh liều'}</h3>
+    <p>{language==='en'?'Open Guide to read dose adjustment principles and drug monitoring examples. Search by drug or clinical situation. The ICU handbook link opens the course and simulations in a separate app.':'Mở Sổ tay trên thanh dưới để đọc nguyên tắc chỉnh liều, xem ca mẫu theo dõi nồng độ thuốc (TDM) và đối chiếu nguồn. Tìm theo tên thuốc hoặc tình huống. Liên kết Sổ tay ICU mở ứng dụng riêng để học dược lâm sàng và thực hành mô phỏng.'}</p>
+    <p>{language==='en'?'IBCC lets you search by topic, specialty or full text. Open a chapter or save the text once to read offline. This Vietnamese machine translation is for study only. Check the original on EMCrit.':'Chọn IBCC để tra chủ đề theo chuyên khoa, tìm toàn văn hoặc tìm trong từng chương. Mở một chương hoặc chọn tải về để lưu phần chữ khi thiết bị cho phép. Đây là bản dịch máy để học. Đối chiếu với bản gốc trên EMCrit trước khi sử dụng.'}</p>
+    <StudyTransfer/>
     <h3>Thang điểm lâm sàng</h3>
-    <p>Trong Sổ tay ICU, mở <b>Thang điểm lâm sàng</b> hoặc tìm trực tiếp tên thang. Chọn đủ từng tiêu chí trước khi tính. Mục có nhãn <b>Tra cứu</b> cung cấp bảng tóm tắt. Với các thang chỉ cộng điểm thành phần, cần chấm từng mục theo phiếu gốc. SOFA gốc và SOFA-2 dùng hai phiếu riêng.</p>
+    <p>Trong Bộ công cụ, mở <b>Thang điểm lâm sàng</b> hoặc tìm trực tiếp tên thang. Chọn đủ từng tiêu chí trước khi tính. Mục có nhãn <b>Tra cứu</b> cung cấp bảng tóm tắt. Với các thang chỉ cộng điểm thành phần, cần chấm từng mục theo phiếu gốc. SOFA gốc và SOFA-2 dùng hai phiếu riêng.</p>
     <h3>Liều thuốc khi CRRT</h3>
     <p>Mở <b>Liều thuốc khi CRRT</b> và tìm hoạt chất. Chọn <b>Hệ số</b> hoặc <b>Liều công bố</b> để tra từng bảng. Chọn <b>Thông số máy và FF</b> để tính phân suất lọc và so sánh vị trí bù dịch khi chưa chọn thuốc. Khi mô phỏng, chọn phương thức lọc, nhập dòng dịch khi máy chạy và CrCl niệu. Mở <b>Thông số chi tiết</b> để xem các thành phần thanh thải. Chọn <b>Dùng ví dụ</b> tại màn hình chọn thuốc để thử ca meropenem. Không suy ra lịch dùng từ tổng liều.</p>
     <p>Trong <b>Vancomycin → Liều và TDM vancomycin</b>, chọn truyền liên tục hoặc ngắt quãng và tình huống lọc máu. Khi chỉnh theo nồng độ, dùng Css ổn định hoặc hai mẫu trong cùng khoảng liều. Riêng biểu mẫu CRRT tính giờ lấy mẫu từ <b>lúc bắt đầu truyền</b>. Mục TDM thuốc trên thanh chính tính giờ lấy mẫu vancomycin từ lúc kết thúc truyền.</p>
@@ -79,8 +85,9 @@ function Help({book,onClose}){
     </div>}
   </Dialog>
 }
-function HistoryList({entries,onClose,clear,restore}){
-  return <Dialog title="Lịch sử tính" icon={History} onClose={onClose}>
+function HistoryList({entries,clear,restore}){
+  return <section className="history-page">
+    <FeatureHeader id="history" title="Lịch sử tính"/>
     <p>Chỉ lưu trong bộ nhớ của trang. Tải lại trang sẽ xóa lịch sử.</p>
     {!entries.length?<div className="empty-list"><Clock3/><div>Chưa có phép tính nào.</div></div>:
       <><div className="log">{entries.map((item,i)=><button key={item.at} onClick={()=>restore(item)}>
@@ -88,7 +95,7 @@ function HistoryList({entries,onClose,clear,restore}){
           <small translate="no">{item.hasExample?t('Ví dụ · '):''}{clinicalDecimals(t(item.subtitle))}</small></span>
         <time>{new Date(item.at).toLocaleTimeString(locale(),{hour:'2-digit',minute:'2-digit'})}</time><ChevronRight size={17}/>
       </button>)}</div><button className="quiet clear-log" onClick={clear}><Trash2 size={16}/>Xóa lịch sử</button></>}
-  </Dialog>
+  </section>
 }
 function scrollToReport(ref){
   if(!window.matchMedia('(max-width: 820px)').matches && ref.current?.getBoundingClientRect().top>=0)return;
@@ -102,58 +109,56 @@ function App(){
     selectLanguage(next);
     setLang(next);
   }
+  const [view,setView]=useState(()=>routeFor(location.hash));
+  const {page,tool,category}=view;
+  const reading=page==='icu'&&!tool&&!category;
   useEffect(()=>{
     document.documentElement.lang=lang;
-    document.title=lang==='en'?'PharmaCalc · Drug library and clinical pharmacy tools':'PharmaCalc · Tra thuốc và công cụ dược lâm sàng';
-  },[lang]);
+    if(view.academy)document.title='PharmaCalc · Sổ tay ICU';
+    else if(view.ibcc)document.title='PharmaCalc · IBCC';
+    else if(reading)document.title=lang==='en'?'PharmaCalc · Dose adjustment guide':'PharmaCalc · Sổ tay chỉnh liều';
+    else document.title=lang==='en'?'PharmaCalc · Drug library and clinical pharmacy tools':'PharmaCalc · Tra thuốc và công cụ dược lâm sàng';
+  },[lang,reading,view.academy,view.ibcc]);
   const pins=useToolPins();
-  const [page,setPage]=useState(getRoute);
   const [mode,setMode]=useState('v-emp'),[drug,setDrug]=useState('vanco');
-  const [forms,setForms]=useState({}),[modal,setModal]=useState(()=>ibccRoute()?'icu':'');
+  const [forms,setForms]=useState({}),[modal,setModal]=useState('');
   const [history,setHistory]=useState([]);
-  const [tool,choose]=useState(null);
   const [library,setLibrary]=useState(activation);
   const result=useRef();
-  const [category,setCategory]=useState(ibccRoute);
-  function openTool(id){
-    setCategory('');choose(catalogById.get(id)||toolsById.get(id)||null);setModal('icu');
-  }
   function launch(key){
-    if(routes.includes(key)){setModal('');location.hash=key;return}
-    if(['history','help','quick','pins'].includes(key)){setModal(key);return}
-    if(['scores','electro','cardio'].includes(key)){
-      choose(null);setCategory(key);setModal('icu');return;
-    }
-    openTool(key);
+    if(key==='help'||key==='pins'){setModal(key);return}
+    setModal('');
+    location.hash=toolPath(key);
   }
   function record(entry) {
     setHistory(h=>[entry,...h.filter(v=>v.id!==entry.id||JSON.stringify(v.p)!==JSON.stringify(entry.p))].slice(0,15));
   }
-  const shared={forms,setForms,onRecord:record,openTool};
+  const shared={forms,setForms,onRecord:record,openTool:launch};
   const isCrcl=page==='crcl', key=isCrcl?'crcl':mode;
   const id=isCrcl?key:drug+key;
   const {p=presetValues(defaults(key,drug)),r=null,error='',hasExample=false}=forms[id]||{};
   const save=data=>setForms(all=>({...all,[id]:data}));
   useEffect(()=>{
+    const visit=pageVisits(view,window.history);
+    let current=view;
+    const restoration=window.history.scrollRestoration;
+    window.history.scrollRestoration='manual';
     const jump=()=>{
-      if(ibccRoute()){
-        choose(null);setCategory(ibccRoute());setModal('icu');return;
-      }
       const next=activation();
-      const route=getRoute();
+      const destination=visit(location.hash,window.scrollY);
       const render=()=>{
-        flushSync(()=>{if(next)setLibrary(next);setPage(route);setModal('')});
-        window.scrollTo(0,0);
+        flushSync(()=>{if(next)setLibrary(next);setView(destination);setModal('')});
+        window.scrollTo(0,destination.scroll||0);
         document.querySelector('main')?.focus({preventScroll:true});
       };
-      if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-        const transition=document.startViewTransition(render);
-        transition.ready.catch(()=>{}); // Rapid navigation can skip an animation.
-      }
-      else render();
+      changePage(current,destination,render);
+      current=destination;
     };
     addEventListener('hashchange',jump);
-    return ()=>removeEventListener('hashchange',jump);
+    return ()=>{
+      removeEventListener('hashchange',jump);
+      window.history.scrollRestoration=restoration;
+    };
   },[]);
   const selectDrug=d=>{
     setDrug(d);
@@ -196,27 +201,35 @@ function App(){
     if(next==='icu'||next==='colistin'){
       const calc=toolsById.get(k), restored={...initialValues(calc),...values};
       setForms(all=>({...all,[formId]:{p:restored,r:evaluate(calc,restored),hasExample:ex}}));
-      if(next==='icu')openTool(k);
-      else {setPage(next);location.hash=next}
+      launch(next==='icu'?k:next);
       return;
     }
     if(next==='tdm'){setMode(k);setDrug(d)}
     setForms(all=>({...all,[formId]:{p:values,r:calculate(k,values),hasExample:ex}}));
-    setPage(next);location.hash=next;
+    launch(next);
     requestAnimationFrame(()=>requestAnimationFrame(()=>result.current?.scrollIntoView({block:'start'})));
   }
   const context={p,r,error,hasExample,update,clear:()=>save({p:presetValues(defaults(key,drug))}),submit,mode:key,drug};
   return <>
-    <Header page={page} lang={lang} onLanguage={changeLanguage} open={launch}/>
-    <main className={'shell page-'+page} key={page} tabIndex={-1}>
-    {page==='home'?<Home {...{lang,library,setLibrary,launch,history,restore,pins}}/>:page==='drugs'?<DrugLookup englishUI={lang==='en'} library={library} setLibrary={setLibrary} goToTdm={d=>{selectDrug(d);location.hash='tdm'}}/>:page==='colistin'?<IcuCalculator calc={toolsById.get('colistin')} {...shared}/>: <Form.Provider value={context}>
-      <div className="intro">
-        <div><h1>{isCrcl?'Độ thanh thải creatinin (CrCl)':'Theo dõi nồng độ thuốc (TDM)'}</h1>
+    <Header {...{view,lang,pins}} onLanguage={changeLanguage} open={launch}/>
+    <main className={'shell page-'+page} key={tool?.id||category||page} tabIndex={-1} onClickCapture={rememberOrigin}>
+    {view.academy?<StudyMoved academy={view.academy}/>:reading?<Guide key={location.hash} view={view}/>:page==='icu'?<Handbook {...{view,launch}} {...shared}/>:
+      page==='history'?<HistoryList entries={history} clear={()=>setHistory([])} restore={restore}/>:
+      page==='quick'?<Launcher {...{launch,pins,lang,view}}/>:
+      page==='home'?<Home {...{lang,library,setLibrary,launch,history,restore,pins}}/>:
+      page==='drugs'?<DrugLookup englishUI={lang==='en'} library={library} setLibrary={setLibrary} goToTdm={d=>{selectDrug(d);location.hash='tdm'}}/>:
+      page==='colistin'?<IcuCalculator calc={toolsById.get('colistin')} {...shared}/>: <Form.Provider value={context}>
+      <div className="intro feature-detail" data-feature={page}>
+        <div>
+          <span className="feature-caption">{isCrcl?(lang==='en'?'Creatinine clearance':'Độ thanh thải creatinin'):(lang==='en'?'Therapeutic drug monitoring':'Theo dõi nồng độ thuốc')}</span>
+          <h1 className="card-name">{isCrcl?'Tính CrCl':'TDM thuốc'}</h1>
           <p>{isCrcl?'Ước tính theo công thức Cockcroft–Gault cho người trưởng thành.':'Mô phỏng liều và nồng độ thuốc ở người trưởng thành.'}</p>
         </div>
+        <img className="card-art" src={isCrcl?kidney:assay} alt=""/>
         <OpenEvidence drug={isCrcl?undefined:drugs[drug]} section={isCrcl?'crcl':'tdm'}/>
         <button className="example" onClick={sample}><FlaskConical size={17}/>{' '}<span>Dùng ví dụ</span></button>
       </div>
+      {!isCrcl&&<button className="il-other" onClick={()=>launch('icu-tdm')}><BookOpen size={17}/>{lang==='en'?'Other drugs and TDM':'Chỉnh liều và TDM các thuốc khác'}</button>}
       {!isCrcl&&<TdmSettings selectDrug={selectDrug} selectMode={setMode}/>}
       <div className="workspace" key={id}>
         {isCrcl?<CrclForm/>:<TdmInput/>}
@@ -225,13 +238,8 @@ function App(){
     </Form.Provider>}
     <footer><ShieldCheck size={17}/><span>{lang==='en'?'For simulated cases only. Not clinically validated.':'Chỉ dùng cho ca mô phỏng. Chưa thẩm định lâm sàng.'}</span></footer>
     </main>
-    <Dock {...{page,lang,modal}} open={launch}/>
-    {(modal==='quick'||modal==='pins')&&<Launcher pins={pins} selecting={modal==='pins'} lang={lang} launch={launch} onClose={()=>setModal('')}/>}
-    {modal==='icu'&&<Drawer key={category} pins={pins} category={category} {...shared} tool={tool} choose={choose} onClose={()=>{
-      if(ibccRoute())window.history.replaceState(null,'','#home');
-      setModal('');
-    }}/>}
-    {modal==='history'&&<HistoryList entries={history} clear={()=>setHistory([])} restore={restore} onClose={()=>setModal('')}/>}
+    <Dock page={page==='icu'&&!reading?'quick':page} lang={lang}/>
+    {modal==='pins'&&<Launcher pins={pins} selecting lang={lang} launch={launch} onClose={()=>setModal('')}/>}
     {modal==='help'&&<Help book={library?.book} onClose={()=>setModal('')}/>}
   </>;
 }

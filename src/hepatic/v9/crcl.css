@@ -1,0 +1,10 @@
+.rc-head .rc-toggle {background:var(--tint);padding-inline:12px;flex:none}
+.rc-editor .il-field {font-size:14px}
+.rc-editor .rc-options {grid-template-columns:repeat(2,minmax(0,1fr))}
+.rc-pair {display:grid;grid-template-columns:minmax(0,0.75fr) minmax(0,1.25fr);gap:10px;align-items:end}
+.rc-pair .rc-options button {min-height:50px}
+.rc-editor .rc-equation {display:grid;gap:4px;font-size:14px;line-height:1.5;color:var(--dark);font-variant-numeric:tabular-nums}
+.rc-panel .rc-result {font-variant-numeric:tabular-nums}
+.rc-result strong {font-size:16px}
+.rc-result small {font-size:13px}
+.rc-panel .rc-manual {justify-self:start}

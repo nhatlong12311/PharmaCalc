@@ -99,8 +99,7 @@
 .rx-library .primary{font-size:15px}
 .rx-privacy{background:#edfaf7;color:var(--dark);font-size:13px;padding:12px;border-radius:10px}
 .rx-busy{display:flex;align-items:center;gap:9px}
-.rx-busy svg{color:var(--teal);animation:rx-turn 1.2s infinite linear}
-@keyframes rx-turn{to{transform:rotate(360deg)}}
+.rx-busy svg{color:var(--teal)}
 @media(max-width:1040px){
   .rx-reader.panel{padding:22px 23px 18px}.rx-grid{gap:17px}
   .rx-controls{padding-inline:14px}

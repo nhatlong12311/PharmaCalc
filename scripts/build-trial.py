@@ -4,6 +4,7 @@ Inputs: the local build under dist/ and a directory containing the two published
 Reads data elements only. Never copies an executable script from either portfolio
 document. Pins the two public ZIP exports. No personal library is accepted.
 """
+import argparse
 import base64
 from hashlib import sha256
 from io import BytesIO
@@ -12,9 +13,13 @@ from pathlib import Path
 import re
 import zipfile
 
-import sys
 ROOT = Path(__file__).resolve().parents[1]
-INPUT = Path(sys.argv[1]) if len(sys.argv)==2 else ROOT/'private-library'
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('input', nargs='?', type=Path, default=ROOT/'private-library')
+parser.add_argument('--ibcc-standalone', action='store_true',
+                    help='Also write build/PharmaDesk-ibcc.html with all chapters for offline use and Android.')
+args = parser.parse_args()
+INPUT = args.input
 DIST = ROOT / 'dist'
 OUT = ROOT / 'build/trial'
 PIN = '5c632dc8e5edf051791d3654966824868aca6cb9249d9d3e9c73631650f113d9'
@@ -99,6 +104,13 @@ def bundle():
     require(record_count == COUNT and index['coverage']['sections'] ==
             {'done':section_count,'total':section_count}, 'incorrect section count')
     source = (DIST/'index.html').read_text()
+    # Expose only the data file identified by this build. The compact portable
+    # HTML on Sites has a per-file limit and must never try to fetch over file:.
+    ibcc = (DIST/'ibcc.bin').read_bytes()
+    ibcc_tag = ('<script id="ibcc-pack" type="application/octet-stream" data-mode="hosted" '
+                f'data-size="{len(ibcc)}" data-sha256="{sha256(ibcc).hexdigest()}"></script>')
+    require(source.count(ibcc_tag) == 1 and b'<' not in ibcc, 'missing or mismatched IBCC pack')
+    outputs['ibcc.bin'] = ibcc
     marker, = re.findall(r'<script id="pharma-database" [^>]*></script>', source)
     require(source.count(REG)==1 and source.count(marker)==1, 'build format changed')
     meta = {'catalog':catalog, 'standalone':True,
@@ -124,7 +136,7 @@ def bundle():
     offline = offline.replace(marker,'\n'.join(inline))
     require('rel="manifest"' not in offline and REG not in offline, 'portable still needs server')
     outputs['index.html'] = published.encode()
-    outputs['PharmaDesk.html'] = offline.encode()
+    outputs['PharmaDesk.html'] = offline.replace(ibcc_tag, ibcc_tag.replace('"hosted"', '"limited"')).encode()
     for name in ('NOTICE.txt','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'):
         outputs[name] = (DIST/name).read_bytes()
     sw = (ROOT/'public/sw.js').read_text()
@@ -140,6 +152,14 @@ def bundle():
         require((OUT/name).read_bytes() == data, 'readback mismatch: '+name)
     require(metadata((OUT/'index.html').read_text()) == meta and
             re.findall(BLOCK,(OUT/'PharmaDesk.html').read_text()) == blocks, 'data readback mismatch')
+    if args.ibcc_standalone:
+        inline_ibcc = ibcc_tag.replace('"hosted"', '"inline"').replace('</script>', ibcc.decode('ascii')+'</script>')
+        full = offline.replace(ibcc_tag, inline_ibcc).encode()
+        dest = OUT.parent/'PharmaDesk-ibcc.html'
+        require(full.count(ibcc) == 1, 'missing inline IBCC')
+        dest.write_bytes(full)
+        require(dest.read_bytes() == full, 'IBCC standalone readback mismatch')
+        print('Full standalone', dest, len(full), 'bytes')
     print(f'{record_count} records, {section_count} bilingual sections, {len(files)} groups + catalog verified')
     print(f'{len(outputs)} files, {sum(map(len,outputs.values()))} bytes. Worker {version}, {OUT}')
 

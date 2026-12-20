@@ -1,17 +1,22 @@
-import {decodePins} from './tool-pins.js';
+import {catalogById,directTools,migrateDosePins} from './tool-pins.js';
 
 export const phoneSite='https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/';
 const prefix='#android-pins=',key='pharmacalc.android.transfer.v1';
 const maxAge=15*60*1000;
+// Mirrors MainActivity.validPayload for both the browser fragment and return Intent.
+export const maxTransferLength=3500;
 export function isAndroidApp(){
   return location.href.split('#')[0]==='file:///android_asset/PharmaDesk.html';
 }
 export function parseTransfer(value){
-  if(typeof value!=='string'||value.length>1800||!/^[a-f0-9]{32}\.[a-z0-9,-]*$/.test(value))return null;
+  if(typeof value!=='string'||value.length>maxTransferLength||!/^[a-f0-9]{32}\.[a-z0-9,-]*$/.test(value))return null;
   const [nonce,list]=value.split('.');
   const ids=list?list.split(','):[];
-  if(JSON.stringify(decodePins(JSON.stringify(ids)))!==JSON.stringify(ids))return null;
-  return {nonce,ids};
+  // Validate before migration. An old APK may send the former ICU shortcut,
+  // but invalid or repeated IDs must not be silently removed during expansion.
+  if(new Set(ids).size!==ids.length||
+    ids.some(id=>id!=='icu-dose'&&!directTools.includes(id)&&!catalogById.has(id)))return null;
+  return {nonce,ids:migrateDosePins(ids)};
 }
 export function fromPhone(nonce,ids){return phoneSite+prefix+nonce+'.'+ids.join(',')}
 export function toPhone(nonce,ids){

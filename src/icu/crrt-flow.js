@@ -1,6 +1,6 @@
 // Tính liều thuốc trong CRRT, §2–3. Lưu lượng tính bằng mL/giờ sau
 // khi đổi Qb. Các thành phần thanh thải trả về tính bằng mL/phút.
-import {positive,nonnegative,plasmaFlow,downtimeWarnings} from './crrt.js';
+import {positive,nonnegative,plasmaFlow,downtimeWarnings,filterComponents} from './crrt.js';
 
 // The same circuit is used by the dosing model and by the drug-independent
 // FF worksheet. A missing drug coefficient must never imply zero clearance.
@@ -51,13 +51,13 @@ function circuitFlow(p) {
   if (bloodToDialysate != null && bloodToDialysate < 2.5)
     warnings.push('Tỷ số Qb / Qd trong CVVHD dưới 2,5 sau khi quy đổi cùng đơn vị. Kiểm tra hiệu quả lọc.');
   if (pre > 0 && post > 0)
-    warnings.push('Bù cả trước và sau màng. Công thức áp dụng hệ số pha loãng cho toàn bộ phần đối lưu là suy luận từ hai cách bù riêng lẻ.');
+    warnings.push('Bù cả trước và sau màng. Theo mục 25 bản gộp, hệ số pha loãng áp dụng cho toàn bộ phần đối lưu.');
   warnings.push(...downtimeWarnings(hours));
   return {qb,qp,quf,pre,post,qd,net,flow,meanFlow,intensity,factor,ff,uptime,downtime,
     concentrationRatio,bloodToPre,bloodToDialysate,warnings};
 }
 
-const convectiveCl = (sc,quf,factor) => sc * quf * factor / 60;
+const convectiveCl = (sc,quf,factor) => filterComponents(sc,0,quf,0,factor).convective;
 
 export function calculateFlow(p) {
   const f = circuitFlow(p);
@@ -66,9 +66,7 @@ export function calculateFlow(p) {
   const sc = convection ? nonnegative(p.sc, 'Hệ số sàng SC', 1) : 0;
   const sa = diffusion ? nonnegative(p.sa, 'Hệ số bão hòa SA', 1) : 0;
   // CVVHDF counts Qnet once in convection. Only convection is diluted.
-  const convective = convectiveCl(sc,f.quf,f.factor);
-  const diffusive = sa * (convection ? f.qd : f.qd + f.net) / 60;
-  const onFilter = convective + diffusive;
+  const {convective,diffusive,onFilter}=filterComponents(sc,sa,convection?f.quf:0,convection?f.qd:f.qd+f.net,f.factor);
   return {...f,convective,diffusive,onFilter,membrane:onFilter * f.uptime};
 }
 

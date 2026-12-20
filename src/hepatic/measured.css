@@ -1,0 +1,60 @@
+.hm-panel {
+  max-width:760px;
+  margin-inline:auto;
+  padding:var(--pad,16px);
+  border:1px solid var(--edge);
+  border-radius:20px;
+  background:white;
+}
+.hm-picker,.hm-form,.hm-output,.hm-formula {
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  min-width:0;
+  gap:12px;
+}
+.hm-picker {gap:7px;font-weight:640;font-size:15px}
+.hm-picker .wrapping-select {
+  background:var(--soft);
+  color:var(--ink);
+  min-height:50px;
+  font-size:16px;
+  font-weight:590;
+}
+.hm-head,.hm-actions {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px 12px;
+}
+.hm-head h3 {flex:1 1 200px}
+.hm-head .example {
+  min-height:44px;
+  height:auto;
+  padding:8px 12px;
+  color:var(--dark);
+  background:var(--tint);
+  border:0;
+  border-radius:24px;
+}
+.hm-actions .primary {width:auto;flex:1 1 135px;min-height:48px;height:auto;padding:10px 8px}
+.hm-form .htdm-check {padding:6px 0;min-height:38px;font-size:15px}
+.hm-form .htdm-field {font-size:15px}
+.hm-output {scroll-margin:15px}
+.hm-output .hp-sim-result {display:grid;gap:8px}
+.hm-output .hp-sim-result small {font-size:16px;letter-spacing:0;font-weight:570}
+.hm-output .hp-sim-result strong {line-height:1.22;font-variant-numeric:tabular-nums}
+.hm-formula {
+  border-top:1px solid var(--line);
+  padding-top:12px;
+  color:var(--text);
+  font-size:15px;
+  gap:5px;
+}
+.hm-formula b {color:var(--dark)}
+.hm-formula p+p {font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:470px){
+  .hm-panel {padding:13px}
+  .hm-form .htdm-grid {grid-template-columns:minmax(0,1fr);gap:9px}
+  .hm-form .hp-warn,.hm-form .hp-sample {font-size:14px;padding:10px 12px}
+}

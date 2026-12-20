@@ -34,10 +34,6 @@ button.pin-grip:active {transform:none;cursor:grabbing}
   .reordering .pin-row:not(.dragging) {transition:transform .16s var(--fast)}
 }
 .pin-sr {position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;white-space:nowrap}
-.drawer-top .pin-toggle {margin-left:auto;background:#ffffffaa;color:var(--ink);width:38px;height:38px}
-.drawer-top .pin-toggle[aria-pressed=true] {background:var(--dark);color:white}
-.drawer-top .pin-toggle+.icon-btn:last-child {margin-left:0}
-.drawer-top .icon-btn {flex:none}
 .pin-picker,.place-list {max-height:min(54vh,520px);max-height:min(54dvh,520px);overflow-y:auto;overscroll-behavior:contain;scroll-padding:6px}
 .pin-picker {scroll-padding-top:55px}
 .pin-picker .launcher-search {box-shadow:0 0 0 7px white}
@@ -71,8 +67,6 @@ button.pin-grip:active {transform:none;cursor:grabbing}
   .editing-pins .pin-link {gap:8px}
   .pin-row {gap:1px}
   .pin-grip {margin-right:-4px}
-  .drawer-top {gap:8px}
-  .drawer-top h2 {font-size:17px}
 }
 
 /* Sign-in is optional. Keep the whole row usable on narrow phones. */
@@ -105,3 +99,35 @@ button.pin-grip:active {transform:none;cursor:grabbing}
 .phone-transfer p svg {vertical-align:middle;color:var(--teal)}
 .privacy-info {margin-top:14px;border-radius:14px;background:var(--soft);padding:13px}
 .privacy-info summary {color:var(--teal);font-weight:650}
+
+/* Unified catalogue. Keep a separate hit area for the pin on every row. */
+.tool-directory h2 {margin:26px 0 9px;font-size:20px;letter-spacing:-.65px}
+.tools-main,.tools-icu {display:grid;gap:0 24px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.tools-main {margin-top:17px;gap:10px}
+.tools-main .launcher-row {border:none;background:var(--soft);border-radius:17px;padding-inline:12px 4px}
+.tools-icu>.launcher-row,.tools-family {border-bottom:1px solid var(--line);min-width:0}
+.tools-family>button {width:100%;justify-content:flex-start;gap:14px;padding:10px 0;text-align:left}
+.tools-family>button>svg {margin-inline:auto 12px;color:var(--muted)}
+.tools-family.is-open {grid-column:1/-1}
+.tools-family.is-open>button>svg {transform:rotate(180deg)}
+.tools-children {background:var(--soft);padding:0 9px 0 16px;border-radius:18px;margin-bottom:12px}
+.tools-children .quick-copy small,.tools-children .tool-chip {display:none}
+.tools-children .pin-link {min-height:50px}
+@media(max-width:820px){
+  .tools-icu {grid-template-columns:minmax(0,1fr)}
+  .tools-family>button {gap:11px}
+  .tools-main .tool-chip {height:34px;width:34px;border-radius:11px}
+  .tools-main .tool-chip svg {width:19px}
+  .tools-main .launcher-row {padding:0 2px 0 8px;gap:0}
+  .tools-main .pin-link {min-height:58px;gap:7px}
+  .tools-main .quick-copy strong {font-size:14px}
+  .tools-main .quick-copy small {display:none}
+  .tools-main .pin-toggle {width:38px}
+}
+@media(max-width:375px){
+  .tools-main {gap:6px}
+  .tools-main .tool-chip {display:none}
+  .tools-main .launcher-row {padding-left:12px}
+  .tools-main .pin-toggle {width:40px}
+  .tools-main .pin-link {min-height:48px}
+}

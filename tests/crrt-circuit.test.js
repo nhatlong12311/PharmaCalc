@@ -55,7 +55,7 @@ test('Máy CRRT §3, §7 · bù hỗn hợp CVVHDF chỉ pha loãng phần đố
     close(value(actual,'CL đối lưu khi chạy'),16.5*7560/7960);
     assert.equal(value(actual,'Qb / Qd'),undefined);
     assert.deepEqual(actual.dilution,circuit().dilution);
-    assert.match(actual.warnings.join(' '),/suy luận/);
+    assert.match(actual.warnings.join(' '),/mục 25 bản gộp/);
   }
   close(value(m,'CL quả lọc khi chạy'),16.5*7560/7960+15);
   assert.equal(value(r,'CL quả lọc khi chạy'),undefined);

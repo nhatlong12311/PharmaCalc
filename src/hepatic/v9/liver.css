@@ -1,0 +1,51 @@
+.shortcut-hepatic .tile {background:#fff5f3;color:#99404e;display:grid;place-items:center;width:48px;height:48px;border-radius:16px;flex:none}
+.shortcut-hepatic {background:#f9dde1;border-color:#f5cbd1}
+.liver9>h1 {margin-bottom:5px}
+.liver9>.il-books {margin-block:18px}
+.liver9 .il-select,.liver9 .il-select select,.liver9 .il-select>span,.liver9 .il-input input {min-width:0}
+.liver9 .il-select select {cursor:pointer}
+.liver9 .il-entry,.liver9 .il-output {scroll-margin-top:76px}
+.liver9 .il-confirm {line-height:1.5}
+.lv-choices,.lv-matches {display:flex;gap:7px}
+.lv-choices button,.lv-matches button {flex:1;min-height:46px;border:1px solid var(--edge);border-radius:13px;color:var(--dark);font-weight:610;font-size:15px}
+.lv-matches {flex-wrap:wrap}
+.lv-matches button {padding:0 14px;flex:auto}
+.lv-choices [aria-pressed=true],.lv-matches [aria-pressed=true] {background:var(--dark);color:white;border-color:var(--dark)}
+.lv-select {margin:0 0 17px;max-width:680px}
+.lv-search,.lv-amount,.lv-dose {display:grid;grid-template-columns:minmax(0,1fr);gap:9px}
+.lv-search .il-search input {font-weight:450}
+.lv-amount {border-top:1px solid var(--line);padding-top:12px}
+.lv-amount b {font-size:21px;color:var(--dark)}
+.lv-amount p,.lv-dose span,.lv-dose .il-field {font-size:14px;color:var(--muted);font-weight:490}
+.lv-dose {border-top:1px solid var(--line);padding-top:14px;font-weight:610;font-size:15px}
+.lv-dose .il-input,.lv-dose .il-select span,.lv-dose .il-select {color:var(--ink);font-size:16px}
+.lv-dose .il-select .il-muted {color:var(--muted)}
+.lv-index {display:grid;grid-template-columns:minmax(0,1fr)}
+.lv-index button,.lv-jump {display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;text-align:left;font-size:15px;font-weight:590;color:var(--teal);padding:9px 3px;border-top:1px solid var(--line);line-height:1.45}
+.lv-jump {background:var(--tint);padding:11px 14px;border:0;border-radius:14px;justify-content:flex-start}
+.lv-jump svg:last-child {margin-left:auto}
+.lv-index button[aria-pressed=true],.lv-index button:hover {color:var(--dark);background:var(--tint);border-radius:13px;padding-inline:12px;border-color:transparent}
+.lv-score {margin-block:-7px}
+@media(max-width:540px){
+  .liver9>.il-books {margin-block:13px;gap:2px;padding:3px}
+  .liver9>.il-books button {padding:2px;font-size:clamp(12px,3.5vw,14px);letter-spacing:-.3px}
+  .liver9 .il-card {border-radius:19px}
+}
+.liver9 .il-answer strong {font-size:clamp(20px,2.4vw,26px);margin:0 0 5px}
+.lv-auto {display:grid;grid-template-columns:minmax(0,1fr);gap:8px;font-size:14px}
+.lv-picked {background:#eff7ec;border:1px solid #d6e9d1;padding:12px 14px;border-radius:15px}
+.lv-picked h3 {display:flex;align-items:center;gap:7px;margin-bottom:6px;color:var(--teal);font-size:15px}
+.lv-auto dl,.lv-auto dd {margin:0}
+.lv-auto dl>div {display:flex;gap:8px;justify-content:space-between;align-items:baseline;padding-block:5px}
+.lv-auto dl>div+div {border-top:1px solid #24533b14}
+.lv-auto dt {color:var(--text);line-height:1.45}
+.lv-auto small {font-size:12px;color:var(--muted);white-space:nowrap}
+.lv-auto dd {text-align:right;font-size:15px;font-weight:650;color:var(--dark);font-variant-numeric:tabular-nums}
+.lv-facts {border:1px solid var(--edge);border-radius:14px;padding-inline:12px}
+.lv-facts summary {min-height:44px;color:var(--teal)}
+.lv-facts dl {margin-bottom:10px}
+.lv-facts dl>div {display:grid;gap:3px}
+.lv-facts dd {text-align:left;font-weight:560;line-height:1.45;font-size:14px}
+.lv-note {color:var(--muted);line-height:1.5}
+.lv-missing {margin-top:5px}
+.lv-facts summary small {display:block;font-size:14px;font-weight:530;white-space:normal;margin-top:2px}

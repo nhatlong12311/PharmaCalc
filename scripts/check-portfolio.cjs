@@ -25,6 +25,10 @@ async function check(browser, full) {
     viewport:{width:full ? 390 : 1280, height:900}});
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
+  await page.route(/\/(?:ibcc\.bin|handbook\.pack)(?:\?|$)/, route => {
+    errors.push('Unexpected pack request ' + route.request().url());
+    return route.abort();
+  });
   if (full) await page.route(/\.json(?:\?|$)/, route => {
     errors.push('Unexpected library request ' + route.request().url());
     return route.abort();
@@ -34,14 +38,24 @@ async function check(browser, full) {
   assert.equal(result.status(), 200);
   await page.getByText(full ? '1.825' : '1,825', {exact:true}).waitFor();
   assert.equal(await page.getAttribute('html', 'lang'), lang);
-  await page.getByRole('button', {name:/ICU/}).first().waitFor();
   await page.fill('.library-search input', 'Vancocin');
   await page.getByRole('option', {name:/Vancomycin/i}).first().click();
   await page.waitForSelector('.mg-quick');
   assert.match(await page.innerText('.rx-title h2'), /Vancomycin/i);
+
+  // The learning app is linked externally. Dosing and IBCC remain readable here.
+  await page.click('.lab-dock a[href="#icu"]');
+  const study = page.locator('.guide-heading a.guide-link');
+  assert.equal(await study.getAttribute('href'), 'https://so-tay-icu.kh-ng-gian-l-8982.chatgpt.site/');
+  assert.equal(await page.getAttribute('#ibcc-pack', 'data-mode'), 'inline');
+  await page.click('.guide-tabs [data-tool="ibcc"]');
+  await page.fill('.ib-filters input', 'dka');
+  await page.locator('button[data-topic="47"]').first().click();
+  await page.locator('.ib-section').first().waitFor({timeout:18000});
+  assert.equal(await page.getAttribute('.ib-chapter-top .ib-source', 'href'), 'https://emcrit.org/ibcc/dka/');
   assert.deepEqual(errors, []);
   await page.close();
-  console.log(file, lang, 'passed: 1825 monographs and Vancocin lookup');
+  console.log(file, lang, 'passed: 1825 monographs, Vancocin lookup, ICU link and embedded IBCC');
 }
 
 (async () => {

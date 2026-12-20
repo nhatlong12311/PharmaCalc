@@ -1,0 +1,34 @@
+details.htdm-tool {
+  min-width:0;
+  color:var(--text);
+  background:white;
+  border:1px solid var(--edge);
+  border-radius:16px;
+  overflow-wrap:anywhere;
+}
+.htdm-tool+.htdm-tool {margin-top:10px}
+.htdm-tool>summary {min-height:52px;font-size:15px;color:var(--dark)}
+.htdm-body,.htdm-result {display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.htdm-body {padding:0 16px 16px;font-size:15px}
+.htdm-body .htdm-note {padding:10px 12px;border-radius:10px;font-size:14px;color:#774413;background:#fff5e4}
+.htdm-body .htdm-formula {color:var(--text)}
+.htdm-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));
+  align-items:end;
+  gap:12px;
+}
+.htdm-field {min-width:0;display:grid;gap:6px;font-size:14px;font-weight:590}
+.htdm-field .select select {font-size:16px;min-width:0}
+.htdm-check {display:flex;align-items:flex-start;gap:10px;cursor:pointer;grid-column:1/-1;min-height:44px;padding-block:6px}
+.htdm-check input {flex:none;width:20px;height:20px;margin:2px 0;accent-color:var(--teal)}
+.htdm-buttons {display:flex;align-items:center;gap:16px}
+.htdm-buttons .primary {flex:1;min-height:44px;height:auto;padding:10px 16px}
+.htdm-buttons .quiet {min-height:44px;color:var(--dark);padding-inline:4px}
+.htdm-result dl {margin:0;background:var(--tint);border-radius:12px;padding:6px 13px}
+.htdm-result dl>div {display:flex;flex-wrap:wrap;gap:3px 10px;justify-content:space-between;padding:7px 0}
+.htdm-result dd {margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+@media(max-width:390px) {
+  .htdm-tool>summary {padding:12px}
+  .htdm-body {padding:0 12px 12px}
+}

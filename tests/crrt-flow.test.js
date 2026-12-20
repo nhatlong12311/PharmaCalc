@@ -37,7 +37,7 @@ test('CRRT §2.5 · CVVH trước, sau và kết hợp, bỏ qua Qd và SA', () 
   const both = run({...cvvh,preFlow:300,postFlow:700});
   close(both.ff,1100/7860);
   close(both.membrane,16.5*7560/7860);
-  assert.match(both.warnings.join(' '),/suy luận/);
+  assert.match(both.warnings.join(' '),/mục 25 bản gộp/);
 });
 
 test('CRRT · CVVHD dùng SA cho cả Qd và dịch rút, bỏ qua dịch bù và SC', () => {

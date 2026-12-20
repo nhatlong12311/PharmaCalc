@@ -31,7 +31,7 @@ main.shell {padding-block:16px calc(118px + env(safe-area-inset-bottom));outline
 .library-top h1 {font-size:clamp(30px,3.05vw,44px);font-weight:745;letter-spacing:-.054em;margin-block:9px 17px;line-height:1.18}
 .library-top h1 button {letter-spacing:inherit;position:relative;z-index:1}
 .art-button {position:absolute;right:-5%;width:48%;height:100%;top:0;z-index:0}
-.art-button img {width:100%;height:99%;object-fit:contain;transform:rotate(-3deg);transition:transform .45s var(--fast)}
+.art-button img {width:100%;height:99%;object-fit:contain;transform:rotate(-3deg)}
 .library-search {width:55%;gap:9px;background:#ffffffbd;border-radius:50px;height:46px;padding-inline:16px;position:relative;transition:box-shadow .2s,background .2s}
 .library-search:focus-within {background:white;box-shadow:0 0 0 3px #1e664821}
 .library-search input,.launcher-search input {font-size:16px;background:none;outline:0;border:0;flex:1;padding:0;height:100%}
@@ -47,10 +47,10 @@ main.shell {padding-block:16px calc(118px + env(safe-area-inset-bottom));outline
 .library-stats svg {width:19px;height:19px}
 .library-stats b {display:block;font-size:21px;letter-spacing:-.7px;font-weight:710;line-height:1.25}
 .small-cards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
-.home-card {display:block;min-height:217px;position:relative;overflow:hidden;isolation:isolate;padding:calc(var(--pad) - 3px);transition:transform .28s var(--fast)}
+.home-card {display:block;min-height:217px;position:relative;overflow:hidden;isolation:isolate;padding:calc(var(--pad) - 3px)}
 .home-card>span {font-size:15px;line-height:1.4;letter-spacing:-.35px;font-weight:600}
 .home-card>strong {display:block;font-size:clamp(26px,2.4vw,36px);letter-spacing:-.055em;line-height:1.16;font-weight:750;margin-top:7px}
-.home-card img {height:57%;position:absolute;bottom:1%;right:2%;width:74%;object-fit:contain;object-position:right bottom;transition:transform .45s var(--fast);transform-origin:70% 78%}
+.home-card img {height:57%;position:absolute;bottom:1%;right:2%;width:74%;object-fit:contain;object-position:right bottom}
 .home-card.sky img {height:51%;right:4%;bottom:3%;transform:rotate(-8deg)}
 .home-card.apricot img {transform:rotate(4deg);width:73%;right:0}
 .sky {background:var(--blue)}
@@ -67,7 +67,7 @@ main.shell {padding-block:16px calc(118px + env(safe-area-inset-bottom));outline
 .quick-copy {display:flex;flex-direction:column;min-width:0}
 .quick-copy strong,.recent-list strong {font-size:16px;font-weight:670;letter-spacing:-.43px;line-height:1.4}
 .quick-copy small,.recent-list small {font-size:14px;color:var(--muted);margin-top:2px;font-weight:465;line-height:1.35}
-.tool-chip {flex:none;width:48px;height:48px;border-radius:17px;display:grid;place-items:center;transition:transform .23s var(--fast)}
+.tool-chip {flex:none;width:48px;height:48px;border-radius:17px;display:grid;place-items:center}
 .tool-chip svg {stroke-width:2.1}
 .tool-chip.apricot {color:#953c1c}.tool-chip.sky {color:#12599e}.tool-chip.leaf {color:#326336}.tool-chip.lilac {color:#59418a}.tool-chip.lemon {color:#854717}.tool-chip.rose {color:#a23e56}
 .launcher-search {padding:0 15px;gap:10px;background:var(--soft);border-radius:22px;height:47px;margin-bottom:8px;position:sticky;top:0;z-index:1}
@@ -76,15 +76,15 @@ main.shell {padding-block:16px calc(118px + env(safe-area-inset-bottom));outline
 .recent-list {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .recent-list button {text-align:left;gap:13px;padding:14px 17px;background:#f4f7f3;border-radius:17px;justify-content:flex-start}
 .recent-list small {display:block;overflow-wrap:anywhere}
-.lab-dock {position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);height:auto;width:min(calc(100% - 32px),508px);padding:7px;gap:3px;justify-content:space-evenly;z-index:15;border-radius:50px;background:#fffffffa;box-shadow:0 7px 22px #132c2214,0 2px 6px #132c220d;border:1px solid #e3e9e5;view-transition-name:appdock}
-.lab-dock>a,.lab-dock>button {flex:1;flex-direction:column;padding:8px 0 7px;justify-content:center;gap:4px;font-size:12px;line-height:1.25;min-height:55px;color:#4a5e54;font-weight:565;letter-spacing:-.17px;border-radius:50px;transition:color .25s,background .25s}
+.lab-dock {position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);height:auto;width:min(calc(100% - 32px),508px);padding:7px;gap:3px;justify-content:space-evenly;z-index:15;border-radius:50px;background:#fff;box-shadow:0 7px 22px #132c2214,0 2px 6px #132c220d;border:1px solid #e3e9e5}
+.lab-dock>a,.lab-dock>button {flex:1;flex-direction:column;padding:8px 0 7px;justify-content:center;gap:4px;font-size:12px;line-height:1.25;min-height:55px;color:#4a5e54;font-weight:565;letter-spacing:-.17px;border-radius:50px;transition:color .14s,background-color .14s}
 .lab-dock svg {height:21px;width:21px}
-.lab-dock a[aria-current],.lab-dock button[aria-expanded=true] {background:#e0f2d6;color:var(--dark);font-weight:690}
+.lab-dock a[aria-current]:not(.lab-plus) {background:#e0f2d6;color:var(--dark);font-weight:690}
 .lab-dock a[aria-current]:after {display:none}
 .lab-dock>.lab-plus {background:#112820;color:white;flex:none;width:50px;min-height:50px;height:50px;margin-inline:8px;box-shadow:0 3px 5px #16292114}
 .lab-dock>.lab-plus.in-calc {box-shadow:0 0 0 4px var(--leaf)}
 .lab-dock>.lab-plus svg {width:27px;height:27px;stroke-width:2}
-.lab-dock>.lab-plus:active {transform:scale(.91)}
+.lab-dock>.lab-plus:active {background:#275c49}
 footer {color:#587067;margin:25px 0 0;letter-spacing:-.1px}
 footer svg {color:var(--teal)}
 /* Calculator surfaces */
@@ -96,21 +96,12 @@ footer svg {color:var(--teal)}
 .icu-form .label,.field .label,.rx-controls .flex-between {font-size:14px}
 .sex button[aria-pressed=true],.score-choice .selected {color:var(--dark);border-color:#528668;background:var(--tint);box-shadow:none}
 .hero {background:var(--blue);color:var(--ink);box-shadow:none}
-.hero .wave,.hero:after {display:none}
+.hero:after {display:none}
 .hero .waiting,.hero .copy {color:var(--ink);background:#ffffffad}
-.hero .waiting span {background:#245e94}
-.hero img {filter:none}
 .awaiting.panel,.auc-summary.panel {background:#ffdfc9;color:var(--ink);border-color:transparent}
 .awaiting.panel h2,.awaiting.panel p {color:var(--ink)}
-.awaiting .illustrated {background:none;width:94px;height:auto;box-shadow:none;margin:0 0 10px}
-.awaiting .illustrated img {width:100%}
 .icu-output,.cms-intro .cms-eq {background:#d9efc6;border-color:transparent;color:var(--ink)}
 .icu-number {color:#164c3a}
-dialog.icu-drawer {background:#f6f8f5}
-.icu-drawer .drawer-top {background:var(--leaf)}
-.icu-drawer .drawer-top .icon-btn {background:#ffffff91;color:var(--ink);margin-right:0}
-.icu-drawer .category,.icu-drawer .shortcut,.icu-drawer .cat-head {border-radius:18px}
-.icu-drawer .cat-head,.icu-drawer .shortcut {color:var(--ink)}
 .rx-grid .rx-controls {background:#daefc6}
 .rx-grid .rx-search {background:white;border-color:transparent}
 .rx-grid .rx-row[aria-current] {background:#eef7e7}
@@ -119,12 +110,10 @@ dialog.icu-drawer {background:#f6f8f5}
 .rx-grid .rx-catalog.panel {max-height:calc(100dvh - 126px)}
 body.fallback-open .lab-dock {pointer-events:none}
 @media(hover:hover) {
-  .home-card:hover {transform:translateY(-3px)}
-  .home-card:hover img,.art-button:hover img {transform:rotate(2deg) translateY(-4px) scale(1.05)}
+  .home-card:hover {box-shadow:inset 0 0 0 2px #214c651f}
   .library-stats button:hover>span:first-child {background:white}
-  .quick-list button:hover .tool-chip {transform:rotate(-8deg) scale(1.06)}
   .quick-list button:hover strong,.home-heading button:hover,.launch-group button:hover {color:var(--teal)}
-  .lab-dock>a:not([aria-current]):hover,.lab-dock>button:not(.lab-plus):hover {background:#f0f6ed}
+  .lab-dock>a:not([aria-current]):not(.lab-plus):hover {background:#f0f6ed}
 }
 @media(max-width:1020px) {
   .shell,.lab-wrap {width:calc(100% - 48px)}
@@ -190,26 +179,124 @@ body.fallback-open .lab-dock {pointer-events:none}
   .home-card>span {font-size:12.5px}
   .home-card img,.home-card.apricot img {height:49%}
   .lab-dock {gap:0}
-  .lab-dock>.lab-plus {width:39px;min-height:39px;height:39px;margin-inline:1px}
+  .lab-dock>.lab-plus {margin-inline:1px}
   .lab-dock>a,.lab-dock>button {font-size:10px;letter-spacing:-.3px}
 }
-@media(prefers-reduced-motion:no-preference) {
-  .lab-dock a[aria-current],.tool-chip {animation:pop-in .32s var(--fast)}
-  .library-card,.home-card,.home-shortcuts,.icu-result,.drug-hits {animation:rise .42s var(--fast) backwards}
-  .home-card.sky {animation-delay:.045s}.home-card.apricot {animation-delay:.08s}
-  .home-shortcuts {animation-delay:.13s}
-  dialog[open]:not(.modal-fallback) {animation:rise .27s var(--fast)}
-  dialog[open].icu-drawer:not(.modal-fallback) {animation:slide-in .3s var(--fast)}
-  .art-button img {animation:unpack .62s var(--fast)}
-  .home-card.sky,.page-crcl .hero {view-transition-name:renalcard}
-  .home-card.apricot,.page-tdm .awaiting,.page-tdm .auc-summary {view-transition-name:tdmcard}
-  .library-card,.rx:not(.rx-reading) .rx-catalog {view-transition-name:librarycard}
-  ::view-transition-group(*) {animation-duration:.34s;animation-timing-function:var(--fast)}
-}
-@keyframes rise {from {opacity:0;transform:translateY(12px)}}
-@keyframes pop-in {from {transform:scale(.89)}}
-@keyframes slide-in {from {transform:translateX(-95%)}}
-@keyframes unpack {from {transform:rotate(10deg) translateY(-9px) scale(.92);opacity:.3}}
 @media(prefers-reduced-motion:reduce) {
   *,*:before,*:after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+
+/* The guide, tool directory and history use the same page and dock as CrCl. */
+.lab-header {padding-top:env(safe-area-inset-top)}
+.lab-actions .pin-toggle {background:var(--soft);color:var(--teal)}
+.lab-actions .pin-toggle[aria-pressed=true] {background:var(--dark);color:white}
+.lab-back,.lab-round,.lab-actions .language-switch {min-height:44px}
+.lab-round {min-width:44px}
+.handbook,.reference,.history-page,.page-quick {max-width:820px;margin-inline:auto}
+.handbook>.icu-search,.tool-directory>.launcher-search,.history-page>p {margin-top:18px}
+.handbook>.icu-search,.reference>.icu-search {border-radius:25px;background:var(--soft)}
+.handbook .cat-head,.handbook .shortcut {color:var(--ink)}
+.handbook .category,.handbook .shortcut,.handbook .cat-head {border-radius:18px}
+.handbook .cat-links:first-child button:first-child {border-top:0}
+.history-page>p {color:var(--muted);font-size:15px}
+.history-page .log {margin-top:22px}
+.history-page .log button {min-height:66px;text-align:left;gap:12px}
+.history-page .log span {overflow-wrap:anywhere}
+.history-page .log time {font-size:13px}
+.history-page .log small {margin-top:3px}
+.clear-log,.icu-edit {min-height:44px}
+.icu-edit {color:var(--teal);font-weight:625}
+.tool-directory .launcher-search {top:max(8px,env(safe-area-inset-top));box-shadow:0 0 0 10px white;z-index:3}
+.tool-directory .launcher-search:focus-within {box-shadow:inset 0 0 0 2px var(--teal),0 0 0 10px white}
+.tool-directory .launch-group h3 {padding-block:24px 2px;font-size:17px;color:var(--teal)}
+.tool-directory .launcher-row {scroll-margin-top:70px}
+.tool-directory .pin-link {padding-block:10px}
+.page-icu .tool-intro {gap:18px;margin-bottom:23px}
+.page-icu .tool-intro p {font-size:15px}
+.tool-intro .example {min-height:44px;padding-inline:15px;color:var(--dark);background:var(--tint);border-color:transparent}
+.tool-stack .icu-form {scroll-margin-top:16px}
+.tool-stack .clinical-result {min-width:0}
+.tool-stack .icu-info,.tool-stack .icu-form {border-color:var(--edge)}
+.tool-stack .icu-info summary {color:var(--dark);min-height:52px}
+.tool-stack .icu-form .reset {min-height:42px}
+.tool-stack .icu-form .wrapping-select {min-height:49px;overflow-wrap:anywhere}
+.tool-stack .icu-form .wrapping-select select {font-size:16px}
+.tool-stack .icu-form .field .label {overflow-wrap:anywhere}
+@media(min-width:821px) {
+  .tool-stack {grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);align-items:start;gap:clamp(18px,2vw,26px)}
+  .tool-stack .icu-form {padding:clamp(18px,2vw,26px);border-radius:var(--rad)}
+  .tool-stack .icu-form .grid-fields {row-gap:16px}
+  .tool-stack .icu-form .submit {margin-top:22px}
+  .tool-stack .icu-notes .explainer {font-size:16px}
+  .tool-stack .icu-edit {display:none}
+  .tool-stack .icu-info summary {font-size:16px;gap:12px}
+  .handbook .shortcuts {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .handbook .shortcuts>:only-child {grid-column:1/-1}
+  .handbook .cat-links button {font-size:15px}
+  .page-quick .quick-list {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:25px}
+}
+@media(max-width:820px) {
+  .page-icu .tool-intro {gap:10px;margin-bottom:15px}
+  .tool-intro h1,.reference h1,.handbook h1,.history-page h1,.page-quick h1 {font-size:clamp(21px,5.8vw,26px);letter-spacing:-.65px}
+  .page-icu .tool-intro p {font-size:13px;line-height:1.4}
+  .tool-intro .example {padding-inline:12px;font-size:13px;gap:6px}
+  .lab-actions {gap:7px}
+  .lab-back {padding:8px 13px;gap:6px;font-size:14px}
+  .lab-actions .language-switch button {min-height:36px}
+  .tool-stack .icu-form .form-heading {margin-bottom:12px}
+  .icu-form .entry input,.icu-form .select select {font-size:16px}
+  .page-icu .field .label {font-size:14px;line-height:1.4}
+  .page-icu .tool-stack .icu-form {padding:15px}
+  .page-icu .icu-form .form-heading h2 {font-size:17px;gap:8px}
+  .page-icu .icu-form .reset {font-size:13px}
+  .page-icu .icu-form .entry {padding-right:8px}
+  .handbook .icu-search input::placeholder {font-size:13px}
+  .tool-directory input::placeholder {font-size:14px}
+}
+@media(max-width:390px) {
+  .page-icu .tool-stack .icu-form {padding:12px}
+  .page-icu .field .label {font-size:13px}
+  .page-icu .icu-form .form-heading h2 {font-size:16px}
+  .lab-actions {gap:4px}
+  .lab-actions .language-switch button {min-width:32px}
+  .lab-back {font-size:13px;padding:8px 10px;gap:4px}
+  .page-icu .tool-intro h1 {font-size:20px}
+  .page-icu .tool-intro .example {padding-inline:10px;font-size:12px}
+  .page-icu .icu-form .wrapping-select {padding-left:9px;padding-right:25px;font-size:13px}
+  .page-icu .icu-form .select svg {right:7px}
+  .page-icu .icu-form .entry input {padding-left:8px}
+}
+@media(max-width:350px) {
+  .page-icu .icu-form .reset {font-size:12px}
+  .page-icu .icu-form .form-heading h2 {font-size:15px}
+  .page-icu .tool-intro {align-items:flex-start}
+  .lab-back {font-size:12px;padding-inline:7px}
+  .page-icu .tool-intro .example {padding-inline:8px}
+  .handbook .icu-search input::placeholder {font-size:12px}
+  .tool-directory input::placeholder {font-size:13px}
+}
+/* Keep the focused field above the software keyboard. */
+@media(max-width:820px) and (pointer:coarse) {
+  body:has(main input:focus:not([type=checkbox]):not([type=radio])) .lab-dock {display:none}
+}
+/* Small viewports and phone landscape need the full height for entry.
+   Reserve the dock's space below the content rather than overlaying a form. */
+@media(max-height:745px) {
+  main.shell.page-icu,main.shell.page-colistin,main.shell.page-crcl,main.shell.page-tdm {padding-bottom:18px}
+  :is(.page-icu,.page-colistin,.page-crcl,.page-tdm)+.lab-dock {
+    position:relative;inset:auto;transform:none;margin:0 auto calc(12px + env(safe-area-inset-bottom))
+  }
+}
+/* Sample and validation notices increase the height of the CrCl form. */
+@media(max-width:820px) and (min-height:746px) and (max-height:920px) {
+  main.shell.page-crcl:has(.submit .note) {padding-bottom:18px}
+  .page-crcl:has(.submit .note)+.lab-dock {
+    position:relative;inset:auto;transform:none;margin:0 auto calc(12px + env(safe-area-inset-bottom))
+  }
+}
+@media(max-width:820px) and (min-height:746px) and (max-height:830px) {
+  main.shell.page-crcl {padding-bottom:18px}
+  .page-crcl+.lab-dock {
+    position:relative;inset:auto;transform:none;margin:0 auto calc(12px + env(safe-area-inset-bottom))
+  }
 }

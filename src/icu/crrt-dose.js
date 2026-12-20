@@ -1,12 +1,13 @@
 // Tính liều thuốc trong CRRT, mục 3–4. Inputs have been validated and
 // filtered by core.evaluate. No fallback to a population PK value here.
+import {clearanceSteps} from './clearance-steps.js';
 import {calculateFlow,circuitDetails,dilutionComparison} from './crrt-flow.js';
-import {urinaryCrcl} from './crrt.js';
+import {nonnegative,urinaryCrcl} from './crrt.js';
 import {crrtDrugs} from './crrt-drugs.js';
 
 export function calculateDose(p){
   const warnings=[];
-  if(crrtDrugs[p.drug]?.inferredDose&&['ratio','auc','css'].includes(p.goal))
+  if(crrtDrugs[p.drug]?.inferredDose&&['ratio','auc','css','frec'].includes(p.goal))
     warnings.push('Phép tính liều này là ngoại suy. Mục 5 của tài liệu CRRT chưa xếp thuốc này vào nhóm tính liều theo công thức và đích.');
   if(p.drug==='fluconazole'&&p.goal==='auc')
     warnings.push('Phép tính dùng AUC₂₄ toàn phần. Đích AUC tự do/MIC ≥100 của fluconazol là một tỷ số, không dùng 100 thay cho AUC₂₄.');
@@ -30,14 +31,17 @@ export function calculateDose(p){
   const result={...f,sc,sa,warnings};
   if(p.goal==='filter')return result;
 
-  const crcl=urinaryCrcl(p,warnings);
+  const crcl=p.renal==='drug'?null:urinaryCrcl(p,warnings);
   const matzke=p.drug==='vancomycin'&&p.vancoCl==='matzke';
   // Matzke already includes renal clearance. Do not add Dettli to it.
   const outside=matzke?3.66:p.outside;
   let residual=0;
   if(matzke){
+    if(crcl==null)throw Error('Cần CrCl niệu cho công thức Matzke.');
     residual=0.689*crcl;
     warnings.push('Matzke 1984 ước tính CL ngoài quả lọc bằng 3,66 + 0,689 × CrCl niệu. Không cộng thêm CL thận hoặc giá trị 14–17 mL/phút.');
+  }else if(p.renal==='drug'){
+    residual=nonnegative(p.residual,'CL thận tồn dư của thuốc');
   }else if(p.renal!=='anuria'){
     const renalNormal=p.renalBasis==='fe'?p.normal*p.fe:p.renalNormal;
     if(p.normal!=null&&renalNormal>p.normal)throw Error('CL thận bình thường của thuốc không thể lớn hơn CL toàn phần bình thường.');
@@ -52,6 +56,13 @@ export function calculateDose(p){
   let dose24=null;
   switch(p.goal){
     case 'ratio': dose24=p.daily*ratio; break;
+    case 'frec':
+      // §4.2 uses the baseline *anuric* maintenance dose. Guard the
+      // denominator when the filter accounts for all clearance.
+      if(!(share<1))throw Error('FrEC = 100%. Không thể tính liều theo FrEC. Kiểm tra CL ngoài quả lọc.');
+      dose24=p.anuricDose/(1-share);
+      if(residual>0)warnings.push('Còn thanh thải thận tồn dư. Mục 4.2 dùng liều nền khi vô niệu. Kiểm tra lại tính phù hợp của liều nền.');
+      break;
     case 'css': dose24=p.css*litres*24; break;
     case 'auc': dose24=p.auc*litres; break;
     case 'clearance': break;
@@ -75,10 +86,14 @@ export function doseReadings(p,name){
   if(p.goal==='css')rows.push(['Duy trì truyền liên tục ước tính',m.dose24,'mg/24 giờ',2]);
   if(p.goal==='auc')rows.push(['Duy trì theo AUC₂₄ ước tính',m.dose24,'mg/24 giờ',2]);
   if(p.goal==='ratio')rows.push(['Duy trì theo tỷ lệ CL ước tính',m.dose24,'mg/24 giờ',2]);
+  if(p.goal==='frec')rows.push(['Duy trì theo FrEC ước tính',m.dose24,'mg/24 giờ',2]);
   if(m.load!=null)rows.push(['Liều nạp ước tính riêng',m.load,'mg',2]);
   if(m.total!=null)rows.push(clearance('CL toàn phần',m.total));
   rows.push(clearance('CL quả lọc trung bình',m.membrane));
-  if(m.share!=null)rows.push(['Tỷ lệ CL qua quả lọc',m.share*100,'%',1]);
+  if(m.share!=null){
+    rows.push(['Tỷ lệ CL qua quả lọc',m.share*100,'%',1]);
+    details.push(['FrEC = CL lọc trung bình / CL toàn phần',m.share,'',5]);
+  }
   if(m.ratio!=null)rows.push(['CL so với bình thường',m.ratio*100,'%',2]);
   if(m.qp!=null)details.push(['Lưu lượng huyết tương Qp',m.qp,'mL/giờ',1]);
   details.push(['Tổng siêu lọc Quf',m.quf,'mL/giờ',1]);
@@ -94,7 +109,7 @@ export function doseReadings(p,name){
   if(p.modality!=='cvvh')details.push(clearance('CL khuếch tán khi chạy',m.diffusive));
   details.push(clearance('CL quả lọc khi chạy',m.onFilter));
   if(m.total!=null){
-    details.push(['CrCl niệu',m.crcl,'mL/phút',3]);
+    if(m.crcl!=null)details.push(['CrCl niệu',m.crcl,'mL/phút',3]);
     // Regression coefficients are not two independently measured routes of elimination.
     if(p.drug==='vancomycin'&&p.vancoCl==='matzke')
       details.push(clearance('CL ngoài quả lọc (Matzke)',m.outside+m.residual));
@@ -107,10 +122,11 @@ export function doseReadings(p,name){
   }
   if(p.normal!=null)details.push(clearance('CL bình thường',p.normal));
   if(p.daily!=null)details.push(['Liều chuẩn',p.daily,'mg/24 giờ',2]);
+  if(p.goal==='frec')details.push(['Liều vô niệu / (1 − FrEC)',m.dose24,'mg/24 giờ',2],['Liều nền khi vô niệu',p.anuricDose,'mg/24 giờ',2]);
   if(p.css!=null)details.push(['Css đích',p.css,'mg/L',3]);
   if(p.auc!=null)details.push(['AUC₂₄ đích',p.auc,'mg·giờ/L',2]);
   if(m.load!=null)details.push(['Vd',m.volumeL,'L',3],['Đích cho liều nạp',p.loadTarget,'mg/L',3]);
   const caveat=m.dose24==null?'Chỉ ước tính thanh thải. Chưa tính liều dùng.':
     'Mô phỏng ban đầu, chưa thẩm định. Không suy ra lịch dùng từ tổng liều ngày. Xác nhận bằng nồng độ thuốc và quy trình tại cơ sở.';
-  return {caption:name+' · '+p.modality.toUpperCase(),rows,details,dilution:dilutionComparison(m,m.sc),caveat,warnings:m.warnings};
+  return {caption:name+' · '+p.modality.toUpperCase(),rows,details,clearance:clearanceSteps(p,m),dilution:dilutionComparison(m,m.sc),caveat,warnings:m.warnings};
 }

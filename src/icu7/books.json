@@ -1,0 +1,2567 @@
+[
+  {
+    "file": "bu-dien-giai-va-insulin-icu (1).docx",
+    "title": "Bù kali, điện giải và liều insulin tại ICU – Công thức, giới hạn liều và ca mẫu",
+    "sections": [
+      {
+        "key": "intro",
+        "title": "Phạm vi và đơn vị",
+        "blocks": [
+          {
+            "text": "Phạm vi: người lớn tại ICU. Tài liệu tra cứu cho dược sĩ lâm sàng, không thay thế phác đồ của bệnh viện hay y lệnh."
+          },
+          {
+            "text": "Quy ước đơn vị: kali mEq/L = mmol/L; glucose mg/dL (chia 18 ra mmol/L); phospho 1 mg/dL = 0,323 mmol/L; magnesi độc tính ghi theo mEq/L."
+          },
+          {
+            "label": "Khuôn chung cho mọi điện giải và insulin:"
+          },
+          {
+            "text": "Ước tính thiếu hụt bằng công thức."
+          },
+          {
+            "text": "Cho một liều giới hạn bởi tốc độ và nồng độ an toàn."
+          },
+          {
+            "text": "Đo lại rồi mới cho liều kế tiếp, vì đáp ứng thực tế dao động rộng so với công thức."
+          }
+        ],
+        "group": ""
+      },
+      {
+        "key": "1.0",
+        "title": "Quy đổi đơn vị kali",
+        "blocks": [
+          {
+            "label": "Nguyên tắc"
+          },
+          {
+            "text": "Kali hóa trị 1 nên 1 mEq = 1 mmol, cả với liều thuốc lẫn nồng độ huyết thanh (mEq/L = mmol/L)."
+          },
+          {
+            "text": "mEq và mmol chỉ lượng ion kali, không phụ thuộc muối. Số mg hoặc g thì phụ thuộc muối, và phải ghi rõ là khối lượng muối hay khối lượng kali nguyên tố."
+          },
+          {
+            "text": "Y lệnh ghi theo g, mg, ống, viên hoặc mL đều quy về mEq kali trước khi so với giới hạn tốc độ, nồng độ và liều ngày ở mục 1.1."
+          },
+          {
+            "label": "Công thức"
+          },
+          {
+            "rows": [
+              [
+                "Cần tính",
+                "Công thức"
+              ],
+              [
+                "mEq kali từ khối lượng muối",
+                "mg muối × số ion kali trong phân tử / khối lượng mol"
+              ],
+              [
+                "mg muối từ mEq",
+                "mEq × khối lượng mol / số ion kali"
+              ],
+              [
+                "mEq/mL của dung dịch C% (g/100 mL)",
+                "C × 10 × số ion kali / khối lượng mol"
+              ],
+              [
+                "Thể tích cần rút (mL)",
+                "mEq cần / nồng độ (mEq/mL)"
+              ],
+              [
+                "Tốc độ bơm (mL/giờ)",
+                "Tốc độ kali (mEq/giờ) / nồng độ sau pha (mEq/mL)"
+              ],
+              [
+                "Kali huyết thanh sang mg/dL (hiếm dùng)",
+                "mmol/L × 3,91"
+              ]
+            ]
+          },
+          {
+            "label": "Hệ số theo muối"
+          },
+          {
+            "rows": [
+              [
+                "Muối (khối lượng mol)",
+                "mg cho 1 mEq kali",
+                "mEq kali trong 1 g",
+                "Căn cứ"
+              ],
+              [
+                "Kali clorid (74,55)",
+                "74,6",
+                "13,4",
+                "Nhãn FDA: 1,5 g = 20 mEq"
+              ],
+              [
+                "Kali nguyên tố (39,1)",
+                "39,1",
+                "25,6",
+                "Nhãn FDA: 10 mEq = 0,39 g kali"
+              ],
+              [
+                "Kali acetat (98,1)",
+                "98",
+                "10,2",
+                "Nhãn FDA: 3,93 g = 40 mEq"
+              ],
+              [
+                "Kali citrat monohydrat (324,4; 3 ion kali)",
+                "108",
+                "9,2",
+                "Nhãn FDA: 540 mg = 5 mEq"
+              ],
+              [
+                "Kali bicarbonat (100,1)",
+                "100",
+                "10,0",
+                "Tính từ khối lượng mol"
+              ],
+              [
+                "Kali gluconat (234,3)",
+                "234",
+                "4,3",
+                "Tính từ khối lượng mol"
+              ],
+              [
+                "Kali phosphat tiêm (hỗn hợp hai muối)",
+                "—",
+                "—",
+                "Kê theo mmol phospho: 1 mmol phospho đi kèm 1,47 mEq kali"
+              ]
+            ]
+          },
+          {
+            "label": "Chế phẩm thường gặp"
+          },
+          {
+            "rows": [
+              [
+                "Chế phẩm",
+                "Hàm lượng muối",
+                "Kali"
+              ],
+              [
+                "Kali clorid tiêm 7,45%",
+                "74,5 mg/mL",
+                "1 mEq/mL"
+              ],
+              [
+                "Kali clorid tiêm 10%",
+                "100 mg/mL; ống 5 mL = 0,5 g; ống 10 mL = 1 g",
+                "1,34 mEq/mL; 6,7 mEq/ống 5 mL; 13,4 mEq/ống 10 mL"
+              ],
+              [
+                "Kali clorid tiêm 14,9% (đậm đặc, nhãn FDA)",
+                "149 mg/mL",
+                "2 mEq/mL; 10 mEq = 5 mL; 20 mEq = 10 mL; 40 mEq = 20 mL"
+              ],
+              [
+                "Kali clorid tiêm 22,4% (đậm đặc, nhãn FDA)",
+                "224 mg/mL",
+                "3 mEq/mL"
+              ],
+              [
+                "Túi pha sẵn trong nước",
+                "746 mg, 1,49 g hoặc 2,98 g trong 100 mL",
+                "10, 20 hoặc 40 mEq/100 mL (100, 200, 400 mEq/L)"
+              ],
+              [
+                "Dịch truyền có kali clorid",
+                "1,49 g/L hoặc 2,98 g/L",
+                "20 hoặc 40 mEq/L"
+              ],
+              [
+                "Dung dịch uống 10%",
+                "1,5 g/15 mL",
+                "20 mEq/15 mL (1,3 mEq/mL)"
+              ],
+              [
+                "Dung dịch uống 20%",
+                "3 g/15 mL",
+                "40 mEq/15 mL (2,6 mEq/mL)"
+              ],
+              [
+                "Gói bột uống",
+                "1,5 g",
+                "20 mEq"
+              ],
+              [
+                "Viên hoặc nang giải phóng kéo dài",
+                "600 mg; 750 mg; 1125 mg; 1500 mg",
+                "8; 10; 15; 20 mEq"
+              ],
+              [
+                "Kali phosphat tiêm",
+                "3 mmol phospho/mL",
+                "4,4 mEq/mL (170 mg kali)"
+              ],
+              [
+                "Kali acetat tiêm",
+                "196 mg/mL",
+                "2 mEq/mL"
+              ],
+              [
+                "Kali citrat viên giải phóng kéo dài",
+                "540 mg; 1080 mg",
+                "5; 10 mEq"
+              ]
+            ]
+          },
+          {
+            "label": "Quy đổi nhanh với kali clorid"
+          },
+          {
+            "rows": [
+              [
+                "Kali",
+                "Kali clorid",
+                "Tiêm 10%",
+                "Tiêm 14,9%",
+                "Viên 600 mg",
+                "Dung dịch uống 10%"
+              ],
+              [
+                "10 mEq",
+                "0,75 g",
+                "7,5 mL",
+                "5 mL",
+                "1,25 viên",
+                "7,5 mL"
+              ],
+              [
+                "20 mEq",
+                "1,49 g",
+                "14,9 mL (1,5 ống 10 mL)",
+                "10 mL",
+                "2,5 viên",
+                "15 mL"
+              ],
+              [
+                "40 mEq",
+                "2,98 g",
+                "29,8 mL (3 ống 10 mL)",
+                "20 mL",
+                "5 viên",
+                "30 mL"
+              ]
+            ]
+          },
+          {
+            "text": "Chiều ngược lại: 1 g kali clorid = 13,4 mEq; 2 g = 26,8 mEq; 3 g = 40,2 mEq."
+          },
+          {
+            "label": "Bẫy thường gặp"
+          },
+          {
+            "text": "\"Gam\" không rõ nghĩa: 1 g kali clorid = 13,4 mEq, nhưng 1 g kali nguyên tố = 25,6 mEq, gần gấp đôi."
+          },
+          {
+            "text": "\"Ống\" không phải đơn vị liều: 10 mL chứa 13,4 mEq (10%), 20 mEq (14,9%) hoặc 30 mEq (22,4%). Luôn đọc nồng độ trên nhãn ống đang dùng."
+          },
+          {
+            "text": "Dung dịch uống 10% và 20% khác nhau gấp đôi theo mL."
+          },
+          {
+            "text": "Cùng số mg nhưng khác muối thì khác mEq: 600 mg kali clorid = 8 mEq; 540 mg kali citrat = 5 mEq."
+          },
+          {
+            "text": "Kali phosphat kê theo mmol phospho; kali đi kèm phải cộng vào tổng kali trong ngày."
+          },
+          {
+            "text": "Cộng mọi nguồn kali (dịch truyền, dinh dưỡng tĩnh mạch, phosphat, đường uống) trước khi so với giới hạn 24 giờ."
+          }
+        ],
+        "group": "Kali"
+      },
+      {
+        "key": "1.1",
+        "title": "Hạ kali máu",
+        "blocks": [
+          {
+            "label": "Ước tính"
+          },
+          {
+            "rows": [
+              [
+                "Nội dung",
+                "Công thức / con số",
+                "Ghi chú"
+              ],
+              [
+                "Thiếu hụt toàn cơ thể",
+                "Khoảng 100 mEq cho mỗi 0,3 mEq/L kali giảm",
+                "Ước tính thấp để tránh tăng kali (Gennari, New England Journal of Medicine, 1998)"
+              ],
+              [
+                "Mức tăng dự kiến",
+                "10 mEq làm tăng khoảng 0,1 mEq/L",
+                "Quy tắc tổng quan; trung vị thực tế ở bệnh nhân nội trú chỉ 0,05 mEq/L cho mỗi 10 mEq"
+              ],
+              [
+                "Tại ICU",
+                "20–80 mEq tĩnh mạch làm tăng trung bình 0,27 (hạ nhẹ) và 0,45 mEq/L (hạ vừa)",
+                "Dữ liệu quan sát"
+              ]
+            ]
+          },
+          {
+            "text": "Không dùng ước tính thiếu hụt khi kali dịch chuyển vào tế bào: insulin, chủ vận beta, kiềm máu, liệt chu kỳ."
+          },
+          {
+            "label": "Giới hạn liều và tốc độ"
+          },
+          {
+            "rows": [
+              [
+                "Tình huống",
+                "Tốc độ",
+                "Nồng độ",
+                "Tối đa 24 giờ"
+              ],
+              [
+                "Kali trên 2,5 mEq/L (nhãn FDA)",
+                "Không quá 10 mEq/giờ",
+                "Đến 40 mEq/L",
+                "200 mEq"
+              ],
+              [
+                "Khẩn cấp: kali dưới 2 mEq/L kèm biến đổi điện tim hoặc liệt cơ (nhãn FDA)",
+                "Đến 40 mEq/giờ, theo dõi điện tim liên tục",
+                "Nồng độ cao chỉ qua đường trung tâm",
+                "400 mEq"
+              ],
+              [
+                "Đường trung tâm (tổng quan)",
+                "Đến 20 mEq/giờ, có theo dõi nhịp",
+                "—",
+                "—"
+              ],
+              [
+                "Đường ngoại vi (tổng quan)",
+                "Không quá 10 mEq/giờ",
+                "Khoảng 40 mmol/L để hạn chế viêm tĩnh mạch",
+                "—"
+              ],
+              [
+                "Đường uống (nhãn FDA)",
+                "40–100 mEq/ngày chia 2–5 lần; mỗi lần không quá 40 mEq",
+                "—",
+                "200 mEq"
+              ]
+            ]
+          },
+          {
+            "text": "Pha trong natri clorid 0,9%; không pha trong glucose vì glucose làm giảm kali."
+          },
+          {
+            "text": "Không bao giờ tiêm tĩnh mạch trực tiếp dung dịch kali đậm đặc chưa pha loãng."
+          },
+          {
+            "text": "Đường uống: khi kali trên 2,5 mEq/L, không triệu chứng nặng và ruột hoạt động. Dưới 2,5 mEq/L: tĩnh mạch."
+          },
+          {
+            "text": "Suy thận: nhãn chỉ ghi bắt đầu ở mức thấp và theo dõi thường xuyên, không có tỷ lệ giảm cụ thể."
+          },
+          {
+            "label": "Bậc liều tại ICU (từ nghiên cứu, không phải hướng dẫn)"
+          },
+          {
+            "rows": [
+              [
+                "Kali (mmol/L)",
+                "Liều",
+                "Cách truyền",
+                "Mức tăng đỉnh"
+              ],
+              [
+                "3,2–3,5",
+                "20 mmol",
+                "100 mL trong 1 giờ",
+                "0,5"
+              ],
+              [
+                "3,0–3,2",
+                "30 mmol",
+                "100 mL trong 1 giờ",
+                "0,9"
+              ],
+              [
+                "Dưới 3,0",
+                "40 mmol",
+                "100 mL trong 1 giờ",
+                "1,1"
+              ]
+            ]
+          },
+          {
+            "text": "Nguồn: Hamill và cộng sự, Critical Care Medicine, 1991. Tốc độ này vượt mức 10 mEq/giờ của nhãn, chỉ dùng qua đường trung tâm với theo dõi điện tim liên tục."
+          },
+          {
+            "label": "Quy trình"
+          },
+          {
+            "text": "Kiểm tra và bù magnesi trước hoặc song song; hạ kali kháng trị thường chỉ điều chỉnh được khi magnesi về bình thường."
+          },
+          {
+            "text": "Chọn muối: kali clorid là mặc định; kali phosphat khi kèm thiếu phosphat; muối acetat hoặc citrat khi toan chuyển hóa."
+          },
+          {
+            "text": "Đo lại: đỉnh nằm ở cuối đợt truyền; hạ kali nặng đo mỗi 2–4 giờ."
+          },
+          {
+            "text": "Ngưỡng bù 3,5 hay 4,0 mEq/L không tạo khác biệt kết cục trong đoàn hệ ICU lớn. Sau mổ bắc cầu vành, chỉ bù khi dưới 3,6 mEq/L không kém hơn giữ từ 4,5 mEq/L (thử nghiệm TIGHT-K, JAMA, 2024)."
+          },
+          {
+            "text": "Nguy cơ hội chứng nuôi ăn lại: đo kali, magnesi, phosphat trước khi nuôi và mỗi 12 giờ trong 3 ngày đầu (ASPEN 2020)."
+          }
+        ],
+        "group": "Kali"
+      },
+      {
+        "key": "1.2",
+        "title": "Tăng kali máu cấp",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Thuốc",
+                "Liều",
+                "Mức giảm kali",
+                "Khởi phát / kéo dài"
+              ],
+              [
+                "Calci gluconat 10% hoặc calci clorid 10%",
+                "Gluconat 1–2 g hoặc clorid 0,5–1 g trong 2–5 phút; lặp lại sau 5 phút nếu điện tim chưa cải thiện",
+                "Không giảm kali (ổn định màng tế bào)",
+                "1–3 phút / 30–60 phút"
+              ],
+              [
+                "Insulin thường + glucose",
+                "10 đơn vị tĩnh mạch + 25 g glucose; 50 g nếu glucose dưới 100 mg/dL; có thể không cần glucose nếu trên 200 mg/dL",
+                "0,6–1,2 mEq/L sau 1 giờ",
+                "15–30 phút / 2–6 giờ"
+              ],
+              [
+                "Salbutamol khí dung",
+                "10–20 mg",
+                "0,6–1,0 mEq/L",
+                "30 phút / 2–4 giờ"
+              ],
+              [
+                "Natri bicarbonat",
+                "50 mEq trong 5 phút; chỉ khi có toan chuyển hóa",
+                "Yếu hoặc không có",
+                "—"
+              ],
+              [
+                "Natri zirconi cyclosilicat",
+                "10 g ngày 3 lần, đến 48 giờ",
+                "0,4 sau 2 giờ; 1,1 sau 48 giờ",
+                "1 giờ"
+              ],
+              [
+                "Patiromer",
+                "8,4 g ngày 1 lần, tối đa 25,2 g/ngày; không dùng cho cấp cứu",
+                "0,2 sau 7 giờ",
+                "4–7 giờ"
+              ],
+              [
+                "Lọc máu",
+                "Dịch lọc kali thấp",
+                "Khoảng 1 mmol/L trong giờ đầu",
+                "Tức thì"
+              ]
+            ]
+          },
+          {
+            "label": "Lưu ý về insulin trong tăng kali"
+          },
+          {
+            "text": "Liều dưới 10 đơn vị (5 đơn vị hoặc 0,1 đơn vị/kg, tối đa 10) giảm hạ đường huyết mà không khác về mức giảm kali trong phân tích gộp 10 đoàn hệ (Moussavi và cộng sự, Pharmacotherapy, 2021); một số nghiên cứu riêng lẻ thấy 5 đơn vị kém hiệu quả hơn."
+          },
+          {
+            "text": "Hạ đường huyết gặp ở khoảng 17% bệnh nhân, trung bình 2 giờ sau insulin. Theo dõi glucose mỗi 30 phút trong giờ đầu, rồi mỗi giờ ít nhất 4–6 giờ, lâu hơn khi suy thận."
+          },
+          {
+            "text": "Phối hợp insulin-glucose với salbutamol giảm kali nhiều hơn từng thuốc đơn lẻ: 1,3 so với 1,1 và 0,8 mEq/L sau 60 phút (Montassier và cộng sự, JAMA Internal Medicine, 2026)."
+          }
+        ],
+        "group": "Kali"
+      },
+      {
+        "key": "2.1",
+        "title": "Hạ natri máu",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Nội dung",
+                "Công thức"
+              ],
+              [
+                "Thiếu hụt natri (mEq)",
+                "Hệ số nước × cân nặng × (natri đích − natri hiện tại); hệ số 0,6 (nam), 0,5 (nữ)"
+              ],
+              [
+                "Adrogué–Madias: thay đổi natri cho mỗi lít dịch",
+                "(Natri dịch + kali dịch − natri máu) / (tổng nước cơ thể + 1)"
+              ],
+              [
+                "Natri hiệu chỉnh theo glucose",
+                "Natri đo + 1,6 × (glucose − 100)/100; hệ số 2,4 theo Hillier, 4,0 khi glucose trên 400 mg/dL"
+              ]
+            ]
+          },
+          {
+            "text": "Công thức giả định hệ kín. Mức tăng thực tế thường vượt dự đoán và sai số trong các nghiên cứu là khoảng 5–6 mmol/L, nên luôn đo lại."
+          },
+          {
+            "label": "Natri clorid 3% khi có triệu chứng nặng"
+          },
+          {
+            "rows": [
+              [
+                "Nội dung",
+                "Hội đồng chuyên gia Hoa Kỳ 2013",
+                "Hướng dẫn châu Âu 2014"
+              ],
+              [
+                "Bolus",
+                "100 mL trong 10 phút, tối đa 3 lần",
+                "150 mL trong 20 phút, lặp lại 2 lần"
+              ],
+              [
+                "Đích sớm",
+                "Tăng 4–6 mEq/L trong 1–2 giờ",
+                "Tăng 5 mmol/L"
+              ],
+              [
+                "Đo lại",
+                "Sau mỗi bolus, rồi mỗi 4–6 giờ",
+                "Sau mỗi bolus, rồi mỗi 6 giờ"
+              ],
+              [
+                "Giới hạn, nguy cơ hủy myelin thấp",
+                "10 mEq/L trong 24 giờ đầu (bản gốc nêu 10–12); 18 trong 48 giờ",
+                "10 trong 24 giờ đầu, sau đó 8 mỗi 24 giờ"
+              ],
+              [
+                "Giới hạn, nguy cơ hủy myelin cao",
+                "Không quá 8 trong bất kỳ 24 giờ nào",
+                "—"
+              ]
+            ]
+          },
+          {
+            "text": "Nguy cơ cao: natri từ 105 trở xuống, nghiện rượu, hạ kali, suy dinh dưỡng, bệnh gan."
+          },
+          {
+            "text": "Thử nghiệm SALSA: bolus 2 mL/kg so với truyền liên tục không khác về điều chỉnh quá mức, nhưng ít phải hạ natri trở lại hơn."
+          },
+          {
+            "text": "Điều chỉnh quá mức: ngừng dịch làm tăng natri, cho glucose 5% kèm desmopressin 2–4 mcg mỗi 6–8 giờ, đo natri mỗi 2 giờ."
+          }
+        ],
+        "group": "Natri"
+      },
+      {
+        "key": "2.2",
+        "title": "Tăng natri máu",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Nội dung",
+                "Công thức"
+              ],
+              [
+                "Thiếu hụt nước tự do (L)",
+                "0,6 × cân nặng × (natri/140 − 1)"
+              ],
+              [
+                "Thanh thải nước tự do điện giải",
+                "Thể tích nước tiểu × [1 − (natri niệu + kali niệu)/natri máu]; nếu dương thì cộng vào lượng cần bù"
+              ]
+            ]
+          },
+          {
+            "text": "Tốc độ kinh điển: không quá 0,5 mmol/L/giờ, khoảng 10 mmol/L/ngày khi mạn hoặc không rõ thời gian. Dữ liệu quan sát gần đây không thấy điều chỉnh nhanh hơn có hại."
+          }
+        ],
+        "group": "Natri"
+      },
+      {
+        "key": "3.1",
+        "title": "Magnesi",
+        "blocks": [
+          {
+            "text": "Quy đổi: 1 g magnesi sulfat = 8,12 mEq = khoảng 4 mmol."
+          },
+          {
+            "text": "Nhãn FDA, thiếu nhẹ: 1 g tiêm bắp mỗi 6 giờ × 4 liều. Thiếu nặng: 5 g pha trong 1 lít, truyền tĩnh mạch trong 3 giờ."
+          },
+          {
+            "text": "Tốc độ tiêm tĩnh mạch không quá 150 mg/phút; pha loãng đến 20% trở xuống."
+          },
+          {
+            "text": "Phác đồ tổng quan: 8–12 g trong 24 giờ đầu, rồi 4–6 g/ngày trong 3–4 ngày; không quá 2 g/giờ."
+          },
+          {
+            "text": "Suy thận: 25–50% liều (tổng quan). Nhãn: suy thận nặng không quá 20 g trong 48 giờ, theo dõi nồng độ."
+          },
+          {
+            "text": "Xoắn đỉnh: 2 g tĩnh mạch bất kể nồng độ magnesi."
+          },
+          {
+            "text": "Mức tăng dự kiến tại ICU: trung vị 0,15 mg/dL cho mỗi gam."
+          },
+          {
+            "text": "Độc tính: phản xạ gân giảm khi trên 4 mEq/L; mất phản xạ và nguy cơ liệt hô hấp quanh 10 mEq/L. Kiểm tra phản xạ gối trước mỗi liều lặp lại."
+          }
+        ],
+        "group": "Magnesi, phosphat, calci"
+      },
+      {
+        "key": "3.2",
+        "title": "Phosphat (kali phosphat tĩnh mạch, nhãn FDA)",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Phospho huyết thanh",
+                "Liều phospho",
+                "Kali đi kèm"
+              ],
+              [
+                "1,8 mg/dL đến giới hạn dưới bình thường",
+                "0,16–0,31 mmol/kg",
+                "0,23–0,46 mEq/kg"
+              ],
+              [
+                "1–1,7 mg/dL",
+                "0,32–0,43 mmol/kg",
+                "0,47–0,63 mEq/kg"
+              ],
+              [
+                "Dưới 1 mg/dL",
+                "0,44–0,64 mmol/kg",
+                "0,64–0,94 mEq/kg"
+              ]
+            ]
+          },
+          {
+            "text": "Liều đơn tối đa 45 mmol phospho (66 mEq kali). Liều từ 50 mmol hoặc truyền nhanh trong 1–3 giờ đã gây ngừng tim và tử vong."
+          },
+          {
+            "text": "Tốc độ tối đa: ngoại vi 6,8 mmol/giờ (kali 10 mEq/giờ); trung tâm 15 mmol/giờ (kali 22 mEq/giờ). Theo dõi điện tim khi kali vượt 10 mEq/giờ."
+          },
+          {
+            "text": "Mỗi mmol phospho đi kèm khoảng 1,47 mEq kali. Chỉ dùng khi kali dưới 4 mEq/L; từ 4 trở lên thì dùng natri phosphat."
+          },
+          {
+            "text": "Chỉnh calci về bình thường trước; không truyền chung với dịch chứa calci."
+          },
+          {
+            "text": "eGFR 30–60: bắt đầu ở đầu thấp của khoảng liều. Suy thận nặng: chống chỉ định theo nhãn dạng pha sẵn."
+          },
+          {
+            "text": "Cân nặng: dùng cân thực; cân nhắc cân hiệu chỉnh khi béo phì."
+          },
+          {
+            "text": "Công thức Bech: liều (mmol) = 0,5 × cân nặng × (1,25 − phospho [mmol/L])."
+          },
+          {
+            "text": "Đo lại 2 giờ sau truyền nếu phospho ban đầu dưới 1,5 mg/dL; theo dõi kèm calci, kali, magnesi."
+          }
+        ],
+        "group": "Magnesi, phosphat, calci"
+      },
+      {
+        "key": "3.3",
+        "title": "Calci",
+        "blocks": [
+          {
+            "text": "Calci hiệu chỉnh = calci đo + 0,8 × (4 − albumin [g/dL]). Tại ICU công thức này kém tin cậy; ưu tiên đo calci ion hóa."
+          },
+          {
+            "text": "Quy đổi: 1 g calci gluconat = 93 mg calci nguyên tố (4,65 mEq); 1 g calci clorid = khoảng 270 mg (13,6 mEq)."
+          },
+          {
+            "text": "Calci gluconat (nhãn FDA, hạ calci cấp có triệu chứng): 1000–2000 mg, lặp lại mỗi 6 giờ nếu cần; tốc độ không quá 200 mg/phút; pha 10–50 mg/mL khi tiêm bolus."
+          },
+          {
+            "text": "Truyền liên tục: khởi đầu 5,4–21,5 mg/kg/giờ, pha 5,8–10 mg/mL."
+          },
+          {
+            "text": "Theo dõi calci mỗi 4–6 giờ (ngắt quãng) hoặc mỗi 1–4 giờ (liên tục). Suy thận: bắt đầu ở liều thấp nhất, đo mỗi 4 giờ."
+          },
+          {
+            "text": "Không pha chung với ceftriaxon."
+          },
+          {
+            "text": "Truyền máu khối lượng lớn: ưu tiên calci clorid, điều trị khi calci ion hóa dưới 0,9 mmol/L (hướng dẫn chấn thương châu Âu, 2023)."
+          },
+          {
+            "text": "Chống đông citrat khi CRRT: tỷ số calci toàn phần/ion hóa từ 2,5 trở lên gợi ý tích lũy citrat."
+          }
+        ],
+        "group": "Magnesi, phosphat, calci"
+      },
+      {
+        "key": "4",
+        "title": "Bicarbonat và công thức toan kiềm",
+        "blocks": [
+          {
+            "text": "Liều bicarbonat (mmol) = 0,5 × cân nặng × (bicarbonat đích − đo được); đích pH khoảng 7,20; đánh giá lại 30 phút sau truyền."
+          },
+          {
+            "text": "Nhãn FDA: 2–5 mEq/kg trong 4–8 giờ; không điều chỉnh hoàn toàn trong 24 giờ đầu."
+          },
+          {
+            "text": "Dung dịch 8,4% = 1 mEq/mL; 4,2% = 0,5 mEq/mL."
+          },
+          {
+            "text": "Bằng chứng: lợi ích tử vong chỉ thấy khi pH từ 7,10 trở xuống; ở tổn thương thận cấp nặng, bicarbonat giảm nhu cầu lọc máu nhưng không giảm tử vong 90 ngày (BICARICU-2, JAMA, 2025)."
+          },
+          {
+            "rows": [
+              [
+                "Chỉ số",
+                "Công thức",
+                "Lưu ý"
+              ],
+              [
+                "Áp lực thẩm thấu tính toán",
+                "2 × natri + glucose/18 + BUN/2,8",
+                "Khoảng trống thẩm thấu bình thường dưới 10"
+              ],
+              [
+                "Áp lực thẩm thấu hiệu dụng",
+                "2 × natri + glucose/18",
+                "Không tính urê"
+              ],
+              [
+                "Khoảng trống anion",
+                "Natri − (clo + bicarbonat)",
+                "—"
+              ],
+              [
+                "Khoảng trống anion hiệu chỉnh",
+                "Khoảng trống anion + 2,5 × (4 − albumin)",
+                "Giá trị còn tranh luận"
+              ],
+              [
+                "Công thức Winter",
+                "PaCO₂ dự kiến = 1,5 × bicarbonat + 8 ± 2",
+                "Toan chuyển hóa"
+              ],
+              [
+                "Phân suất thải natri",
+                "(Natri niệu × creatinin máu)/(natri máu × creatinin niệu) × 100",
+                "Dưới 1% gợi ý trước thận"
+              ]
+            ]
+          }
+        ],
+        "group": ""
+      },
+      {
+        "key": "5.1",
+        "title": "Truyền tĩnh mạch tại ICU",
+        "blocks": [
+          {
+            "text": "Bắt đầu khi glucose kéo dài từ 180 mg/dL trở lên. Đích 140–180 mg/dL (ADA) hoặc 140–200 mg/dL (SCCM 2024)."
+          },
+          {
+            "text": "Đích chặt 80–110 mg/dL làm tăng hạ đường huyết nặng và tử vong (NICE-SUGAR)."
+          },
+          {
+            "text": "Pha insulin thường 0,1–1 đơn vị/mL trong natri clorid 0,9%; theo dõi glucose và kali."
+          },
+          {
+            "text": "Công thức hệ số nhân: tốc độ (đơn vị/giờ) = hệ số × (glucose − 60). Hệ số khởi đầu thường 0,01–0,02; chỉnh ±0,01 theo đích."
+          },
+          {
+            "text": "Phác đồ Yale chỉnh cho đích 140–180: bolus và tốc độ đầu = glucose/200, làm tròn 0,5 đơn vị."
+          },
+          {
+            "text": "Theo dõi glucose mỗi giờ; mỗi 2 giờ khi ổn định."
+          },
+          {
+            "text": "Cứu hạ đường huyết: glucose 50% (mL) = (100 − glucose) × 0,4. Công thức từ một phần mềm; dữ liệu hồi cứu gợi ý hệ số 0,5."
+          }
+        ],
+        "group": "Insulin"
+      },
+      {
+        "key": "5.2",
+        "title": "Toan ceton và tăng áp lực thẩm thấu (đồng thuận ADA/EASD 2024)",
+        "blocks": [
+          {
+            "text": "Insulin thường tĩnh mạch 0,1 đơn vị/kg/giờ. Chỉ bolus 0,1 đơn vị/kg khi chậm có đường truyền."
+          },
+          {
+            "text": "Glucose dưới 250 mg/dL: giảm còn 0,05 đơn vị/kg/giờ, thêm glucose 5–10%, giữ glucose quanh 200 mg/dL đến khi hết toan ceton."
+          },
+          {
+            "text": "Tăng áp lực thẩm thấu không nhiễm ceton đáng kể: khởi đầu 0,05 đơn vị/kg/giờ."
+          },
+          {
+            "text": "Kali: bắt đầu bù khi dưới 5,0 mmol/L, đích 4–5 mmol/L, 20–30 mmol cho mỗi lít dịch. Nếu dưới 3,5 mmol/L: bù 10 mmol/giờ và hoãn insulin đến khi trên 3,5."
+          },
+          {
+            "text": "Đo kali 2 giờ sau khi bắt đầu insulin, rồi mỗi 4 giờ đến khi hết toan ceton."
+          },
+          {
+            "text": "Bicarbonat chỉ khi pH dưới 7,0."
+          },
+          {
+            "text": "Hết toan ceton: ceton máu dưới 0,6 mmol/L và pH từ 7,3 hoặc bicarbonat từ 18 mmol/L trở lên."
+          },
+          {
+            "text": "Insulin nền 0,15–0,3 đơn vị/kg: tiếp tục liều đang dùng ở nhà, hoặc bắt đầu ở người mới chẩn đoán; cho sớm song song với truyền là lựa chọn còn tranh luận vì nguy cơ hạ đường huyết và hạ kali."
+          }
+        ],
+        "group": "Insulin"
+      },
+      {
+        "key": "5.3",
+        "title": "Chuyển từ truyền sang tiêm dưới da",
+        "blocks": [
+          {
+            "text": "Lấy tốc độ truyền trung bình của 6–8 giờ ổn định gần nhất, ngoại suy ra 24 giờ."
+          },
+          {
+            "text": "Tổng liều ngày = khoảng 60% giá trị đó (ADA)."
+          },
+          {
+            "text": "Chia 50% nền và 50% theo bữa; chỉ cho liều bữa ăn khi bệnh nhân ăn được."
+          },
+          {
+            "text": "Tiêm insulin nền 2 giờ trước khi ngừng truyền."
+          },
+          {
+            "text": "Bệnh nhân không có đái tháo đường, chưa từng dùng insulin và chỉ cần từ 2 đơn vị/giờ trở xuống: có thể chỉ dùng liều hiệu chỉnh, không cần nền (Idrees và cộng sự, Nature Reviews Endocrinology, 2025)."
+          },
+          {
+            "text": "Đái tháo đường typ 1: không bao giờ ngừng truyền khi chưa có insulin nền."
+          },
+          {
+            "text": "Dữ liệu hồi cứu: mức quy đổi 50–59% cho nhiều kết quả trong đích nhất; từ 80% trở lên gây hạ đường huyết nhiều nhất."
+          }
+        ],
+        "group": "Insulin"
+      },
+      {
+        "key": "5.4",
+        "title": "Khởi đầu tiêm dưới da theo cân nặng",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Nhóm bệnh nhân",
+                "Tổng liều ngày (đơn vị/kg)"
+              ],
+              [
+                "Từ 70 tuổi, gầy, mới tăng đường huyết",
+                "0,2–0,3"
+              ],
+              [
+                "eGFR dưới 45",
+                "0,2–0,25"
+              ],
+              [
+                "Thể trạng bình thường, có đái tháo đường",
+                "0,4"
+              ],
+              [
+                "Thừa cân",
+                "0,5"
+              ],
+              [
+                "Béo phì, dùng corticoid, kháng insulin",
+                "0,6–0,8"
+              ]
+            ]
+          },
+          {
+            "text": "Khoảng khởi đầu thường dùng theo ADA là 0,3–0,6 đơn vị/kg/ngày. Thang hiệu chỉnh tỷ lệ với tổng liều ngày: thấp (dưới 40 đơn vị/ngày), vừa (40–80), cao (trên 80)."
+          }
+        ],
+        "group": "Insulin"
+      },
+      {
+        "key": "5.5",
+        "title": "Hệ số hiệu chỉnh và tỷ lệ carbohydrat",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Chỉ số",
+                "Insulin tác dụng nhanh",
+                "Insulin thường"
+              ],
+              [
+                "Hệ số nhạy (mg/dL cho mỗi đơn vị)",
+                "1800 / tổng liều ngày",
+                "1500 / tổng liều ngày"
+              ],
+              [
+                "Tỷ lệ carbohydrat (g cho mỗi đơn vị)",
+                "500 / tổng liều ngày",
+                "450 / tổng liều ngày"
+              ]
+            ]
+          },
+          {
+            "text": "Liều hiệu chỉnh = (glucose hiện tại − đích) / hệ số nhạy. Mẫu số là tổng liều ngày, không phải cân nặng. Các quy tắc này dựa trên kinh nghiệm lâm sàng."
+          }
+        ],
+        "group": "Insulin"
+      },
+      {
+        "key": "5.6",
+        "title": "Dinh dưỡng và corticoid",
+        "blocks": [
+          {
+            "text": "Nuôi ăn qua ống: giữ liều nền, thêm 1 đơn vị cho mỗi 10–15 g carbohydrat; insulin thường mỗi 6 giờ hoặc NPH mỗi 8–12 giờ."
+          },
+          {
+            "text": "Ngừng nuôi ăn đột ngột: truyền glucose trong suốt thời gian insulin còn tác dụng."
+          },
+          {
+            "text": "Dinh dưỡng tĩnh mạch: 1 đơn vị insulin thường cho mỗi 10 g glucose pha trong túi, chỉnh hằng ngày."
+          },
+          {
+            "text": "Corticoid tác dụng trung bình dùng 1 lần/ngày: NPH tiêm cùng lúc với corticoid."
+          },
+          {
+            "text": "Theo cân nặng: 0,1 đơn vị/kg cho mỗi 10 mg prednison, tối đa 0,4 đơn vị/kg (Wallace và Metzger, Annals of Pharmacotherapy, 2018)."
+          },
+          {
+            "text": "Theo liều corticoid: 0,3–0,5 đơn vị cho mỗi mg prednison tương đương; hoặc 5–10 đơn vị (liều thấp), 10–20 đơn vị (liều cao) (Gianchandani và cộng sự, Annals of Internal Medicine, 2024)."
+          },
+          {
+            "text": "Dexamethason, corticoid nhiều lần/ngày hoặc trên 40 mg prednison tương đương: tăng tổng liều ngày, phần theo bữa chiếm 60–70%."
+          },
+          {
+            "text": "Giảm corticoid: giảm insulin tương ứng trong ngày."
+          }
+        ],
+        "group": "Insulin"
+      },
+      {
+        "key": "5.7",
+        "title": "Chỉnh giảm",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Tình huống",
+                "Điều chỉnh"
+              ],
+              [
+                "Có hạ đường huyết",
+                "Giảm tổng liều 10–20%"
+              ],
+              [
+                "Glucose đói dưới 100 mg/dL",
+                "Xem lại liều nền (dự báo hạ đường huyết trong 24 giờ)"
+              ],
+              [
+                "Glucose đói dưới 70 mg/dL",
+                "Giảm 20% liều nền"
+              ],
+              [
+                "Glucose đói dưới 54 mg/dL",
+                "Giảm 50% liều nền"
+              ],
+              [
+                "Tối trước mổ",
+                "Giảm 25% liều nền; NPH còn một nửa"
+              ],
+              [
+                "Ngày chạy thận nhân tạo",
+                "Giảm 25% liều nền"
+              ]
+            ]
+          }
+        ],
+        "group": "Insulin"
+      },
+      {
+        "key": "6",
+        "title": "Ca mẫu tính sẵn",
+        "blocks": [
+          {
+            "label": "Kali"
+          },
+          {
+            "rows": [
+              [
+                "Dữ kiện",
+                "Phép tính",
+                "Kết quả"
+              ],
+              [
+                "Kali 2,9, đích 4,0 mEq/L",
+                "(4,0 − 2,9)/0,3 × 100",
+                "Thiếu hụt khoảng 367 mEq"
+              ],
+              [
+                "Liều 40 mEq",
+                "40/10 × 0,05 đến 0,1",
+                "Tăng 0,2–0,4 mEq/L"
+              ],
+              [
+                "40 mEq ở 10 mEq/giờ",
+                "40/10",
+                "Ít nhất 4 giờ"
+              ],
+              [
+                "Túi 20 mEq/100 mL, 10 mEq/giờ",
+                "10/(20/100)",
+                "50 mL/giờ"
+              ],
+              [
+                "Ống kali clorid 10% 10 mL (1 g)",
+                "1 g × 13,4 mEq/g",
+                "Khoảng 13,4 mEq"
+              ],
+              [
+                "Cần 40 mEq từ ống kali clorid 10%",
+                "40/1,34",
+                "29,8 mL, khoảng 3 ống 10 mL"
+              ],
+              [
+                "3 ống kali clorid 10% 10 mL pha vào 1000 mL natri clorid 0,9%",
+                "3 × 13,4/1,03",
+                "Khoảng 39 mEq/L; 10 mEq/giờ ứng với khoảng 256 mL/giờ"
+              ],
+              [
+                "20 mEq trong bơm tiêm 50 mL (14,9 mL kali clorid 10%, natri clorid 0,9% vừa đủ)",
+                "20/50; 10/0,4",
+                "400 mEq/L, chỉ qua đường trung tâm; 10 mEq/giờ ứng với 25 mL/giờ"
+              ],
+              [
+                "Uống 5 viên kali clorid 600 mg",
+                "5 × 8",
+                "40 mEq, bằng trần một lần uống"
+              ],
+              [
+                "Kali phosphat 15 mmol phospho",
+                "15 × 1,47",
+                "Kèm khoảng 22 mEq kali"
+              ],
+              [
+                "Tăng kali, 60 kg, insulin theo cân nặng",
+                "0,1 × 60",
+                "6 đơn vị"
+              ]
+            ]
+          },
+          {
+            "label": "Natri"
+          },
+          {
+            "rows": [
+              [
+                "Dữ kiện",
+                "Phép tính",
+                "Kết quả"
+              ],
+              [
+                "Nữ 60 kg, natri 112; 1 lít natri clorid 3% (513 mEq/L)",
+                "(513 − 112)/(0,5 × 60 + 1)",
+                "Tăng 12,9 mEq/L cho mỗi lít"
+              ],
+              [
+                "Thể tích để tăng 5 mEq/L",
+                "5/12,9 × 1000",
+                "Khoảng 387 mL"
+              ],
+              [
+                "Một bolus 150 mL",
+                "0,15 × 12,9",
+                "Tăng khoảng 1,9 mEq/L"
+              ],
+              [
+                "Thiếu hụt natri đến đích 120",
+                "0,5 × 60 × (120 − 112)",
+                "240 mEq"
+              ],
+              [
+                "Nam 70 kg, natri 160",
+                "0,6 × 70 × (160/140 − 1)",
+                "Thiếu 6 lít nước tự do"
+              ],
+              [
+                "Natri 128, glucose 600",
+                "128 + 1,6 × 5 (hoặc 2,4 × 5)",
+                "136 (hoặc 140) mEq/L"
+              ]
+            ]
+          },
+          {
+            "label": "Magnesi, phosphat, calci, toan kiềm"
+          },
+          {
+            "rows": [
+              [
+                "Dữ kiện",
+                "Phép tính",
+                "Kết quả"
+              ],
+              [
+                "Magnesi sulfat 4 g",
+                "4 × 8,12; 4 × 0,15",
+                "32,5 mEq; tăng khoảng 0,6 mg/dL"
+              ],
+              [
+                "Phospho 1,4 mg/dL, 70 kg",
+                "0,32 × 70",
+                "22,4 mmol phospho"
+              ],
+              [
+                "Kali đi kèm",
+                "22,4 × 1,47",
+                "Khoảng 33 mEq"
+              ],
+              [
+                "Thể tích dung dịch đậm đặc 3 mmol/mL",
+                "22,4/3",
+                "7,5 mL"
+              ],
+              [
+                "Thời gian truyền ngoại vi",
+                "22,4/6,8",
+                "Ít nhất 3,3 giờ"
+              ],
+              [
+                "Calci 7,2 mg/dL, albumin 2,0 g/dL",
+                "7,2 + 0,8 × 2",
+                "8,8 mg/dL"
+              ],
+              [
+                "70 kg, bicarbonat 4, đích 8 mmol/L",
+                "0,5 × 70 × 4",
+                "140 mmol"
+              ],
+              [
+                "Natri 140, clo 104, bicarbonat 18, albumin 2",
+                "(140 − 104 − 18) + 2,5 × 2",
+                "Khoảng trống anion hiệu chỉnh 23"
+              ],
+              [
+                "Bicarbonat 10 mmol/L",
+                "1,5 × 10 + 8",
+                "PaCO₂ dự kiến 23 ± 2 mmHg"
+              ],
+              [
+                "Natri 128, glucose 600",
+                "2 × 128 + 600/18",
+                "Áp lực thẩm thấu hiệu dụng 289"
+              ]
+            ]
+          },
+          {
+            "label": "Insulin (người 70 kg)"
+          },
+          {
+            "rows": [
+              [
+                "Dữ kiện",
+                "Phép tính",
+                "Kết quả"
+              ],
+              [
+                "Glucose 260, hệ số 0,02",
+                "(260 − 60) × 0,02",
+                "4 đơn vị/giờ"
+              ],
+              [
+                "Toan ceton, khởi đầu",
+                "0,1 × 70",
+                "7 đơn vị/giờ"
+              ],
+              [
+                "Toan ceton, glucose dưới 250",
+                "0,05 × 70",
+                "3,5 đơn vị/giờ"
+              ],
+              [
+                "Đang truyền 2 đơn vị/giờ, chuyển tiêm dưới da",
+                "2 × 24 × 60%",
+                "28,8 đơn vị/ngày; nền 14,4 đơn vị"
+              ],
+              [
+                "Khởi đầu 0,4 đơn vị/kg",
+                "0,4 × 70",
+                "28 đơn vị/ngày"
+              ],
+              [
+                "Tổng liều 40 đơn vị/ngày",
+                "1800/40; 500/40",
+                "Hệ số nhạy 45 mg/dL; 12,5 g carbohydrat mỗi đơn vị"
+              ],
+              [
+                "Glucose 250, đích 150",
+                "(250 − 150)/45",
+                "Khoảng 2 đơn vị"
+              ],
+              [
+                "Glucose 50 mg/dL khi đang truyền insulin",
+                "(100 − 50) × 0,4",
+                "20 mL glucose 50%"
+              ],
+              [
+                "Túi dinh dưỡng chứa 250 g glucose",
+                "250/10",
+                "25 đơn vị insulin thường"
+              ],
+              [
+                "Prednison 40 mg",
+                "0,1 × 70 × 4",
+                "28 đơn vị NPH (bằng mức trần 0,4 đơn vị/kg)"
+              ]
+            ]
+          }
+        ],
+        "group": ""
+      },
+      {
+        "key": "7",
+        "title": "Điểm chưa xác nhận được từ nguồn",
+        "blocks": [
+          {
+            "text": "Bậc liều kali \"3,5–3,9 cho 20; 3,0–3,4 cho 40; dưới 3,0 cho 60–80 mEq\" và quy tắc giảm 50% khi suy thận: là quy ước tại chỗ, không có trong nhãn hay hướng dẫn đã tra."
+          },
+          {
+            "text": "Nồng độ kali 80 mEq/L qua đường ngoại vi: không có nguồn ủng hộ."
+          },
+          {
+            "text": "Hệ số quy đổi của kali bicarbonat và kali gluconat ở mục 1.0 tính từ khối lượng mol, chưa đối chiếu với nhãn chế phẩm."
+          },
+          {
+            "text": "Hàm lượng ống kali clorid tiêm, viên uống và viên kali–magnesi aspartat lưu hành tại Việt Nam chưa đối chiếu với nhãn đăng ký; cần đọc nồng độ trên nhãn chế phẩm khoa đang dùng trước khi áp hệ số."
+          },
+          {
+            "text": "Liều magnesi theo cân nặng 0,5–1 mEq/kg và hệ số nước 0,45 cho nữ cao tuổi."
+          },
+          {
+            "text": "Hàm lượng 513 mEq/L của natri clorid 3% là hằng số sách giáo khoa."
+          },
+          {
+            "text": "Tốc độ glucose 5% cụ thể để hạ natri trở lại sau điều chỉnh quá mức."
+          },
+          {
+            "text": "Các quy tắc 1800/1500 và 500/450 chưa được hướng dẫn nội trú nào xác nhận."
+          },
+          {
+            "text": "Công thức glucose 50% cứu hạ đường huyết lấy từ một phần mềm, chưa được thẩm định tiến cứu."
+          }
+        ],
+        "group": ""
+      }
+    ]
+  },
+  {
+    "file": "chinh-lieu-tdm-icu-nicardipin-khang-nam.docx",
+    "title": "Chỉnh liều và TDM tại ICU: 8 thuốc, chuyển nicardipin IV sang uống, levetiracetam và thuốc kháng nấm",
+    "sections": [
+      {
+        "key": "intro",
+        "title": "Phạm vi và đơn vị",
+        "blocks": [
+          {
+            "text": "Phạm vi: người lớn tại ICU. Đây là tài liệu tra cứu, không thay y lệnh. Liều ngoài nhãn được ghi rõ \"ngoài nhãn\". Đích aPTT tính bằng giây và khoảng nồng độ thuốc phụ thuộc phòng xét nghiệm của bệnh viện. Nguồn được ghi trong ngoặc ở cuối mỗi mục."
+          }
+        ],
+        "group": ""
+      },
+      {
+        "key": "A0",
+        "title": "Bảng tổng quan",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Thuốc",
+                "Chỉ số và đích",
+                "Thời điểm lấy mẫu",
+                "Kiểu chỉnh"
+              ],
+              [
+                "Enoxaparin",
+                "Anti-Xa đỉnh: dự phòng 0,2–0,5; điều trị mỗi 12 giờ 0,6–1,0 IU/mL",
+                "4 giờ sau tiêm, từ liều thứ 3",
+                "Bảng % theo anti-Xa"
+              ],
+              [
+                "Heparin",
+                "aPTT 1,5–2,5 lần chứng hoặc anti-Xa 0,3–0,7 IU/mL",
+                "6 giờ sau khởi đầu và sau mỗi lần chỉnh",
+                "Bảng đơn vị/kg/giờ"
+              ],
+              [
+                "Digoxin",
+                "0,5–0,9 ng/mL (suy tim)",
+                "Trước liều hoặc ≥6 giờ sau liều",
+                "Tuyến tính, theo CrCl"
+              ],
+              [
+                "Phenytoin",
+                "Tự do 1–2 mcg/mL; toàn phần 10–20 mcg/mL",
+                "2 giờ sau nạp tĩnh mạch; đáy khi ổn định",
+                "Michaelis-Menten"
+              ],
+              [
+                "Valproat",
+                "Toàn phần 50–100 mcg/mL; tự do 5–15 mcg/mL",
+                "Đáy; không sớm hơn 2 giờ sau nạp",
+                "Theo nồng độ tự do"
+              ],
+              [
+                "Linezolid",
+                "Đáy 2–7 hoặc 2–8 mg/L",
+                "Đáy từ ngày 3, sau đó hằng tuần",
+                "Tuyến tính, đo lại"
+              ],
+              [
+                "Tacrolimus",
+                "Đáy theo tạng ghép",
+                "Đáy 12 giờ, sau 5 liều không đổi",
+                "Tuyến tính"
+              ],
+              [
+                "Beta-lactam",
+                "Nồng độ tự do trên MIC suốt khoảng liều; 4–8 lần MIC (SFPT/SFAR)",
+                "Đáy hoặc Css sau 24–48 giờ",
+                "±25–50% hoặc đổi cách truyền"
+              ]
+            ]
+          }
+        ],
+        "group": "CHỈNH LIỀU TÁM THUỐC"
+      },
+      {
+        "key": "A1",
+        "title": "Enoxaparin",
+        "blocks": [
+          {
+            "label": "Liều nhãn"
+          },
+          {
+            "text": "Dự phòng nội khoa: 40 mg tiêm dưới da ngày 1 lần."
+          },
+          {
+            "text": "Điều trị huyết khối tĩnh mạch sâu: 1 mg/kg mỗi 12 giờ hoặc 1,5 mg/kg ngày 1 lần."
+          },
+          {
+            "text": "CrCl dưới 30 mL/phút: dự phòng 30 mg ngày 1 lần; điều trị 1 mg/kg ngày 1 lần."
+          },
+          {
+            "label": "Cân nặng (ngoài nhãn)"
+          },
+          {
+            "text": "Béo phì, dự phòng: BMI trên 40 dùng 40 mg mỗi 12 giờ hoặc 0,5 mg/kg; BMI trên 50 dùng 60 mg mỗi 12 giờ."
+          },
+          {
+            "text": "Béo phì, điều trị: theo cân thực, không đặt trần, ưu tiên mỗi 12 giờ."
+          },
+          {
+            "text": "Dưới 50 kg, dự phòng: ưu tiên heparin 5000 đơn vị mỗi 8–12 giờ; enoxaparin 30 mg/ngày là lựa chọn thay thế."
+          },
+          {
+            "label": "Quy trình theo anti-Xa"
+          },
+          {
+            "text": "Lấy mẫu đỉnh 3–5 giờ sau tiêm, sau ít nhất 3 liều."
+          },
+          {
+            "text": "Dự phòng: đích 0,3–0,5 (ngày 1 lần) hoặc 0,2–0,4 (mỗi 12 giờ). Ngoài đích thì tăng hoặc giảm 10 mg, đo lại sau liều thứ 3."
+          },
+          {
+            "text": "Điều trị: chỉnh theo bảng, đo lại 4 giờ sau liều kế tiếp."
+          },
+          {
+            "rows": [
+              [
+                "Anti-Xa (IU/mL)",
+                "Ngừng liều kế?",
+                "Thay đổi liều"
+              ],
+              [
+                "Dưới 0,35",
+                "Không",
+                "Tăng 25%"
+              ],
+              [
+                "0,35–0,49",
+                "Không",
+                "Tăng 10%"
+              ],
+              [
+                "0,5–1,1",
+                "Không",
+                "Giữ nguyên"
+              ],
+              [
+                "1,2–1,5",
+                "Không",
+                "Giảm 20%"
+              ],
+              [
+                "1,6–2,0",
+                "Không",
+                "Giảm 30%"
+              ],
+              [
+                "Trên 2,0",
+                "Có, đến khi còn 0,5",
+                "Giảm 40%"
+              ]
+            ]
+          },
+          {
+            "text": "Trung hòa: protamin 1 mg cho mỗi 1 mg enoxaparin nếu tiêm trong 8 giờ trước; 0,5 mg cho mỗi 1 mg nếu quá 8 giờ. Protamin trung hòa tối đa khoảng 60% hoạt tính anti-Xa."
+          },
+          {
+            "text": "Giới hạn: đích anti-Xa chưa được thẩm định với kết cục lâm sàng. Hướng dẫn thuyên tắc phổi AHA/ACC 2026 xếp lợi ích theo dõi anti-Xa tại ICU là chưa xác lập; ASH 2018 đề nghị không chỉnh theo anti-Xa khi CrCl dưới 30 hoặc béo phì."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA enoxaparin; Curry và cộng sự, Annals of Pharmacotherapy, 2019; Smythe và cộng sự, Journal of Thrombosis and Thrombolysis, 2016; Pannucci và cộng sự, Annals of Surgery, 2022; Witt và cộng sự, Blood Advances, 2018)"
+          }
+        ],
+        "group": "CHỈNH LIỀU TÁM THUỐC"
+      },
+      {
+        "key": "A2",
+        "title": "Heparin không phân đoạn",
+        "blocks": [
+          {
+            "label": "Khởi đầu"
+          },
+          {
+            "text": "Huyết khối tĩnh mạch (Raschke): nạp 80 đơn vị/kg, truyền 18 đơn vị/kg/giờ."
+          },
+          {
+            "text": "Hội chứng vành cấp (ACC/AHA 2025): nạp 60 đơn vị/kg (tối đa 4000), truyền 12 đơn vị/kg/giờ (tối đa 1000 đơn vị/giờ), đích aPTT 60–80 giây."
+          },
+          {
+            "text": "Nhãn (bệnh nhân 68 kg): 5.000 đơn vị tiêm tĩnh mạch, rồi 20.000–40.000 đơn vị/24 giờ."
+          },
+          {
+            "text": "Béo phì: chưa đủ bằng chứng để chọn loại cân nặng; cân thực làm tăng tỷ lệ aPTT vượt đích."
+          },
+          {
+            "label": "Bảng chỉnh liều"
+          },
+          {
+            "rows": [
+              [
+                "aPTT",
+                "Anti-Xa (IU/mL)",
+                "Chỉnh theo aPTT",
+                "Chỉnh theo anti-Xa"
+              ],
+              [
+                "Dưới 35 giây",
+                "≤0,1",
+                "Nạp lại 80 đơn vị/kg, tăng 4 đơn vị/kg/giờ",
+                "Như cột aPTT"
+              ],
+              [
+                "35–45 giây",
+                "0,1–0,29",
+                "Nạp lại 40 đơn vị/kg, tăng 2",
+                "Như cột aPTT"
+              ],
+              [
+                "46–70 giây",
+                "0,3–0,7",
+                "Giữ nguyên",
+                "Giữ nguyên"
+              ],
+              [
+                "71–90 giây",
+                "0,71–1,0",
+                "Giảm 2",
+                "Ngừng 1 giờ, giảm 2"
+              ],
+              [
+                "Trên 90 giây",
+                "Trên 1,0",
+                "Ngừng 1 giờ, giảm 3",
+                "Ngừng, đo mỗi giờ đến khi còn 0,7, giảm 4"
+              ]
+            ]
+          },
+          {
+            "text": "Khoảng aPTT theo giây phụ thuộc thuốc thử; mỗi phòng xét nghiệm phải hiệu chuẩn theo anti-Xa 0,3–0,7."
+          },
+          {
+            "label": "Quy trình"
+          },
+          {
+            "text": "Xét nghiệm nền: aPTT, INR, tiểu cầu."
+          },
+          {
+            "text": "Đo 6 giờ sau khởi đầu và sau mỗi lần chỉnh, đến khi có 2 kết quả liên tiếp trong đích; sau đó hằng ngày."
+          },
+          {
+            "text": "Tiểu cầu từ ngày 4 đến ngày 14: mỗi 2–3 ngày (nội khoa) hoặc cách ngày (sau mổ, chấn thương)."
+          },
+          {
+            "text": "Cần trên 35.000 đơn vị/ngày: chuyển sang chỉnh theo anti-Xa."
+          },
+          {
+            "text": "Trung hòa: 1 mg protamin cho 100 đơn vị heparin đã truyền trong 2–3 giờ gần nhất; không quá 50 mg mỗi liều, tiêm chậm trong 10 phút."
+          },
+          {
+            "case": "Ca mẫu (70 kg, túi 25.000 đơn vị/250 mL): nạp 5600 đơn vị; truyền 1260 đơn vị/giờ = 12,6 mL/giờ; aPTT 35–45 giây thì tăng lên 20 đơn vị/kg/giờ = 14 mL/giờ."
+          },
+          {
+            "source": "(Nguồn: Garcia và cộng sự, Chest, 2012; Rao và cộng sự, Journal of the American College of Cardiology, 2025; Flanagan và cộng sự, Journal of Thrombosis and Thrombolysis, 2025; Cuker và cộng sự, Blood Advances, 2018; nhãn FDA heparin và protamin)"
+          }
+        ],
+        "group": "CHỈNH LIỀU TÁM THUỐC"
+      },
+      {
+        "key": "A3",
+        "title": "Digoxin",
+        "blocks": [
+          {
+            "label": "Công thức theo nhãn"
+          },
+          {
+            "text": "Liều nạp tĩnh mạch: tổng 8–12 mcg/kg; cho một nửa trước, rồi 1/4 mỗi 6–8 giờ, hai lần. Đường uống: 10–15 mcg/kg."
+          },
+          {
+            "text": "Liều duy trì = liều nạp × % thải mỗi ngày / 100, với % thải mỗi ngày = 14 + CrCl/5."
+          },
+          {
+            "text": "Duy trì khi thận bình thường: tĩnh mạch 2,4–3,6 mcg/kg/ngày; uống 3,4–5,1 mcg/kg/ngày."
+          },
+          {
+            "text": "Tính theo cân nặng nạc; giảm liều khi béo phì hoặc phù."
+          },
+          {
+            "text": "Công thức tổng quát: liều duy trì = Css × CL × khoảng liều / F (F khoảng 0,7 với viên nén, 1,0 với tĩnh mạch)."
+          },
+          {
+            "label": "Đích và lấy mẫu"
+          },
+          {
+            "text": "Suy tim: 0,5–0,9 ng/mL; từ 1,2 ng/mL trở lên là có hại."
+          },
+          {
+            "text": "Rung nhĩ: chưa có khoảng đích hiệu quả; đo để phát hiện độc tính."
+          },
+          {
+            "text": "Lấy mẫu trước liều hoặc ít nhất 6 giờ sau liều; ổn định sau 7 ngày (CrCl 100) đến 19 ngày (CrCl 10)."
+          },
+          {
+            "label": "Tương tác và giải độc"
+          },
+          {
+            "text": "Amiodaron: đo nồng độ trước, rồi giảm liều digoxin 30–50%."
+          },
+          {
+            "text": "Kháng thể kháng digoxin: số lọ = nồng độ (ng/mL) × cân nặng (kg) / 100, làm tròn lên; theo kinh nghiệm 6 lọ (ngộ độc mạn) hoặc 20 lọ (cấp, không rõ lượng)."
+          },
+          {
+            "case": "Ca mẫu (60 kg, CrCl 30): % thải = 14 + 30/5 = 20%; nạp 10 mcg/kg = 600 mcg; duy trì = 600 × 20% = 120 mcg/ngày."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA Lanoxin và DigiFab; Ahmed và cộng sự, European Heart Journal, 2006; Joglar và cộng sự, Journal of the American College of Cardiology, 2024)"
+          }
+        ],
+        "group": "CHỈNH LIỀU TÁM THUỐC"
+      },
+      {
+        "key": "A4",
+        "title": "Phenytoin",
+        "blocks": [
+          {
+            "label": "Liều nạp"
+          },
+          {
+            "text": "Liều nạp = Vd × nồng độ đích / (S × F); Vd 0,7 L/kg; S = 0,92 với muối natri."
+          },
+          {
+            "text": "Nhãn: 10–15 mg/kg tĩnh mạch, không quá 50 mg/phút, rồi 100 mg mỗi 6–8 giờ. Fosphenytoin: 15–20 mg PE/kg, tốc độ 100–150 mg PE/phút."
+          },
+          {
+            "text": "Liều nạp bổ sung = (đích − đo được) × Vd / (S × F) (dạng quy ước)."
+          },
+          {
+            "label": "Hiệu chỉnh albumin"
+          },
+          {
+            "text": "Nồng độ hiệu chỉnh = nồng độ đo / (X × albumin [g/dL] + 0,1). X = 0,2 thông thường; 0,1 ở bệnh thận giai đoạn cuối; 0,29 trong đoàn hệ hồi sức thần kinh."
+          },
+          {
+            "text": "Ở bệnh nhân ICU các phương trình này kém chính xác; ưu tiên đo nồng độ tự do (đích 1–2 mcg/mL)."
+          },
+          {
+            "label": "Chỉnh liều duy trì (Michaelis-Menten)"
+          },
+          {
+            "text": "Từ một cặp liều–nồng độ ổn định: Vmax = liều × S × (Km + Css) / Css."
+          },
+          {
+            "text": "Liều mới = Vmax × Css đích / (Km + Css đích), chia cho S."
+          },
+          {
+            "text": "Tham số quần thể: Vmax 5–9 mg/kg/ngày; Km 5–6 mg/L."
+          },
+          {
+            "text": "Không đổi liều sớm hơn 7–10 ngày; tăng liều từ 10% đã có thể làm nồng độ tăng không tương xứng."
+          },
+          {
+            "text": "Quy tắc kinh nghiệm: thêm 100 mg nếu nồng độ ≤8 mcg/mL; không quá 50 mg nếu cao hơn."
+          },
+          {
+            "text": "Tương tác: nuôi ăn liên tục qua ống làm giảm hấp thu (thường ngừng ăn 2 giờ trước và sau liều). Valproat làm tăng 60% phần tự do của phenytoin."
+          },
+          {
+            "case": "Ca mẫu (60 kg, albumin 2,0 g/dL, đang dùng 300 mg/ngày): nạp cho đích 15 mg/L ≈ 685 mg. Nồng độ đo 6 mg/L hiệu chỉnh thành 12 (X = 0,2) hoặc 8,8 (X = 0,29). Với Css 8 mg/L và Km giả định 5 mg/L, đưa lên 14 mg/L cần khoảng 359 mg/ngày."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA phenytoin và Cerebyx; Patsalos và cộng sự, Epilepsia, 2008; Kiang và Ensom, Annals of Pharmacotherapy, 2016; Brodie và Dichter, New England Journal of Medicine, 1996)"
+          }
+        ],
+        "group": "CHỈNH LIỀU TÁM THUỐC"
+      },
+      {
+        "key": "A5",
+        "title": "Acid valproic",
+        "blocks": [
+          {
+            "label": "Liều"
+          },
+          {
+            "text": "Liều nạp = Vd × mức tăng nồng độ mong muốn; Vd 0,22 L/kg."
+          },
+          {
+            "text": "Trạng thái động kinh (ngoài nhãn): 40 mg/kg, tối đa 3000 mg, trong 10 phút (ESETT)."
+          },
+          {
+            "text": "Nhãn: khởi đầu 10–15 mg/kg/ngày, tăng 5–10 mg/kg mỗi tuần, tối đa 60 mg/kg/ngày; truyền trong 60 phút, không quá 20 mg/phút."
+          },
+          {
+            "label": "Nồng độ tự do"
+          },
+          {
+            "text": "Phần tự do bình thường khoảng 10%; ở bệnh nhân ICU trung vị 35%."
+          },
+          {
+            "text": "Mỗi 2,5 mcg/mL nồng độ tự do tăng thêm gắn với giảm tiểu cầu (OR 1,15) và độc gan (OR 1,11)."
+          },
+          {
+            "text": "Phương trình Hermida: nồng độ chuẩn hóa = phần tự do (%) theo albumin × nồng độ đo / 6,5; chỉ hợp lệ khi nồng độ toàn phần dưới 75 mg/L, không urê huyết cao, không vàng da."
+          },
+          {
+            "text": "Độ tương hợp của các phương trình chỉ 57–72%; nên đo trực tiếp nồng độ tự do khi albumin thấp."
+          },
+          {
+            "label": "Lưu ý ICU"
+          },
+          {
+            "text": "Carbapenem: nồng độ valproat giảm 42–72% trong 24 giờ; tăng liều không bù được; hồi phục sau 1–2 tuần."
+          },
+          {
+            "text": "Tăng amoniac có triệu chứng: ngừng thuốc; levocarnitin 100 mg/kg tĩnh mạch, rồi 50 mg/kg (tối đa 3 g) mỗi 8 giờ."
+          },
+          {
+            "text": "Xơ gan: thanh thải thuốc tự do giảm 50%; chống chỉ định khi rối loạn chức năng gan đáng kể."
+          },
+          {
+            "case": "Ca mẫu (60 kg): nâng nồng độ từ 30 lên 80 mg/L cần 0,22 × 60 × 50 = 660 mg."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA valproat; Chamberlain và cộng sự, The Lancet, 2020; Webb và cộng sự, Neurocritical Care, 2025; Fisch và cộng sự, Neurology, 2021; Chai và cộng sự, Expert Opinion on Drug Safety, 2021)"
+          }
+        ],
+        "group": "CHỈNH LIỀU TÁM THUỐC"
+      },
+      {
+        "key": "A6",
+        "title": "Linezolid",
+        "blocks": [
+          {
+            "text": "Liều nhãn: 600 mg tĩnh mạch hoặc uống mỗi 12 giờ; không chỉnh theo thận."
+          },
+          {
+            "label": "Công thức Matsumoto (người Nhật trưởng thành)"
+          },
+          {
+            "text": "CL (L/giờ) = 0,0258 × CLcr + 2,03"
+          },
+          {
+            "text": "AUC₂₄ = 18,2 × đáy + 134,4"
+          },
+          {
+            "text": "Liều/ngày (mg) = CL × AUC₂₄"
+          },
+          {
+            "label": "Quy trình"
+          },
+          {
+            "text": "Đo đáy từ ngày 3, sau đó hằng tuần; công thức máu hằng tuần."
+          },
+          {
+            "text": "Đáy trên 7–8 mg/L: giảm liều theo tỷ lệ (liều mới = liều cũ × đích / đo được), rồi đo lại."
+          },
+          {
+            "text": "Đáy dưới 2 mg/L: tăng số lần dùng hoặc truyền liên tục."
+          },
+          {
+            "label": "Chế độ đề xuất theo nguy cơ (ngoài nhãn, cần định lượng)"
+          },
+          {
+            "text": "eGFR dưới 60 hoặc suy gan nặng: 300 mg mỗi 12 giờ."
+          },
+          {
+            "text": "Tăng thanh thải thận: 450–600 mg mỗi 8 giờ, hoặc truyền liên tục 2400 mg/ngày."
+          },
+          {
+            "text": "CRRT: liều chuẩn đủ cho bệnh nhân vô niệu với MIC ≤2."
+          },
+          {
+            "text": "Tương tác: rifampicin làm giảm AUC khoảng 32%; thận trọng với thuốc tác động serotonin."
+          },
+          {
+            "case": "Ca mẫu: CLcr 30 mL/phút, đích đáy 5 mg/L: CL = 2,80 L/giờ; AUC₂₄ = 225,4; liều ≈ 632 mg/ngày. Đang dùng 1200 mg/ngày, đáy 14, đích 6 mg/L: liều mới ≈ 514 mg/ngày."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA linezolid; Matsumoto và cộng sự, International Journal of Antimicrobial Agents, 2014; Bandín-Vilar và cộng sự, Clinical Pharmacokinetics, 2022; Cojutti và cộng sự, Journal of Antimicrobial Chemotherapy, 2019)"
+          }
+        ],
+        "group": "CHỈNH LIỀU TÁM THUỐC"
+      },
+      {
+        "key": "A7",
+        "title": "Tacrolimus",
+        "blocks": [
+          {
+            "label": "Đích đáy theo nhãn (máu toàn phần)"
+          },
+          {
+            "text": "Thận (phối hợp MMF): 4–11 ng/mL trong 12 tháng đầu."
+          },
+          {
+            "text": "Gan: 5–20 ng/mL."
+          },
+          {
+            "text": "Tim: 10–20 ng/mL trong 3 tháng đầu, sau đó 5–15 ng/mL."
+          },
+          {
+            "text": "Công thức: liều mới = liều hiện tại × đáy đích / đáy đo được; chỉ áp dụng sau 5 liều không đổi."
+          },
+          {
+            "label": "Chuyển đường dùng và dạng bào chế"
+          },
+          {
+            "text": "Tĩnh mạch: 0,03–0,05 mg/kg/ngày truyền liên tục. Tỷ lệ uống/tĩnh mạch ước 4–5 lần."
+          },
+          {
+            "text": "Ngậm dưới lưỡi: khoảng 50% liều uống."
+          },
+          {
+            "text": "Sang Envarsus: 80% tổng liều ngày của dạng phóng thích tức thì."
+          },
+          {
+            "label": "Tương tác"
+          },
+          {
+            "text": "Voriconazol, posaconazol: giảm tacrolimus còn một phần ba liều ban đầu, đo đáy trong 1–3 ngày."
+          },
+          {
+            "text": "Rifampicin: tăng gấp đôi liều lúc đầu rồi chỉnh theo đáy."
+          },
+          {
+            "text": "Nirmatrelvir/ritonavir: ngừng tacrolimus, bắt đầu lại khoảng 3 ngày sau đợt điều trị."
+          },
+          {
+            "text": "Nicardipin: làm tăng nồng độ tacrolimus; đo đáy thường xuyên."
+          },
+          {
+            "text": "Yếu tố sinh lý: hematocrit thấp làm giảm nồng độ máu toàn phần trong khi phần tự do có thể vẫn đủ; tiêu chảy nhiễm khuẩn làm đáy tăng trung bình 2,3 lần; suy gan nặng cần liều thấp hơn."
+          },
+          {
+            "case": "Ca mẫu: 6 mg/ngày, đáy 12, đích 8 ng/mL: liều mới 4 mg/ngày; thêm voriconazol: 2 mg/ngày."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA Prograf, tacrolimus và Envarsus XR; Sparkes và cộng sự, Clinical Transplantation, 2019; Sikma và cộng sự, Clinical Pharmacokinetics, 2020)"
+          }
+        ],
+        "group": "CHỈNH LIỀU TÁM THUỐC"
+      },
+      {
+        "key": "A8",
+        "title": "Beta-lactam",
+        "blocks": [
+          {
+            "label": "Đích"
+          },
+          {
+            "text": "Đồng thuận 2026 (ACCP, ESCMID, IDSA, SCCM): tối thiểu nồng độ tự do trên MIC suốt khoảng liều; 4 lần MIC cho vị trí thấm kém."
+          },
+          {
+            "text": "SFPT/SFAR 2019: 4–8 lần MIC; không vượt 8 lần MIC."
+          },
+          {
+            "text": "Đổi toàn phần sang tự do: đích toàn phần = đích tự do / phần tự do. Phần tự do: meropenem gần 1,0; piperacilin, cefepim, imipenem 0,8; ceftazidim 0,9; ceftriaxon khoảng 0,1 (trung vị 0,33 ở ICU)."
+          },
+          {
+            "label": "Quy trình"
+          },
+          {
+            "text": "Liều nạp bằng một liều đơn đầy đủ, không giảm theo thận, rồi truyền kéo dài hoặc liên tục ngay."
+          },
+          {
+            "text": "Lấy mẫu sau 24–48 giờ: đáy (ngắt quãng) hoặc Css (liên tục); đo lại sau mỗi lần chỉnh và khi huyết động, thận hoặc lọc máu thay đổi."
+          },
+          {
+            "text": "Dưới đích: tăng số lần dùng, chuyển truyền liên tục, hoặc tăng liều đơn 25–50%."
+          },
+          {
+            "text": "Trên đích: giảm 25–50%; rất cao hoặc có độc tính thì ngừng, rồi dùng lại liều thấp hơn."
+          },
+          {
+            "text": "Thang theo Css/MIC (Gatti): dưới 2 tăng 50%; 2–4 tăng 25%; 8–10 giảm 25%; trên 10 giảm 50%."
+          },
+          {
+            "text": "Truyền liên tục: liều/ngày = 24 × CL × Css đích; tốc độ mới = tốc độ cũ × Css đích / Css đo."
+          },
+          {
+            "text": "Ngưỡng độc tính: cefepim đáy trên 20 mg/L; meropenem đáy trên 64 mg/L (thần kinh), trên 44 mg/L (thận); piperacilin truyền liên tục Css trên 157 mg/L."
+          },
+          {
+            "label": "Liều theo thận (nhãn)"
+          },
+          {
+            "rows": [
+              [
+                "Thuốc",
+                "Liều đầy đủ",
+                "Giảm bậc 1",
+                "Giảm bậc 2",
+                "Giảm bậc 3"
+              ],
+              [
+                "Meropenem (ổ bụng biến chứng)",
+                "CrCl >50: 1 g mỗi 8 giờ",
+                "26–50: 1 g mỗi 12 giờ",
+                "10–25: 500 mg mỗi 12 giờ",
+                "<10: 500 mg mỗi 24 giờ"
+              ],
+              [
+                "Piperacilin-tazobactam (viêm phổi bệnh viện)",
+                ">40: 4,5 g mỗi 6 giờ",
+                "20–40: 3,375 g mỗi 6 giờ",
+                "<20: 2,25 g mỗi 6 giờ",
+                "—"
+              ],
+              [
+                "Cefepim (liều cao)",
+                ">60: 2 g mỗi 8 giờ",
+                "30–60: 2 g mỗi 12 giờ",
+                "11–29: 2 g mỗi 24 giờ",
+                "<11: 1 g mỗi 24 giờ"
+              ],
+              [
+                "Ceftazidim",
+                "—",
+                "31–50: 1 g mỗi 12 giờ",
+                "16–30: 1 g mỗi 24 giờ",
+                "6–15: 500 mg mỗi 24 giờ"
+              ]
+            ]
+          },
+          {
+            "label": "Ngoài nhãn tại ICU"
+          },
+          {
+            "text": "Tăng thanh thải thận (CrCl >130): meropenem 2 g mỗi 8 giờ truyền 3 giờ; piperacilin-tazobactam truyền liên tục khoảng 20 g piperacilin/ngày."
+          },
+          {
+            "text": "CRRT: meropenem 1 g mỗi 8 giờ truyền 3 giờ; dùng liều đầy đủ trong 48 giờ đầu rồi mới giảm."
+          },
+          {
+            "text": "Độ ổn định: meropenem thay túi mỗi 8 giờ ở 25–37°C; piperacilin-tazobactam ổn định 24 giờ."
+          },
+          {
+            "case": "Ca mẫu: meropenem truyền liên tục 3 g/ngày, Css 4 mg/L, đích 8 mg/L: tăng lên 6 g/ngày. Piperacilin truyền liên tục, CrCl 100, đích 16 mg/L: liều/ngày (g) = 0,1418 × 100 + 4,0912 ≈ 18,3 g (toán đồ El-Haffaf)."
+          },
+          {
+            "source": "(Nguồn: Barreto và cộng sự, Pharmacotherapy, 2026; Guilhaumou và cộng sự, Critical Care, 2019; Gatti và cộng sự, Critical Care, 2022; El-Haffaf và cộng sự, Clinical Pharmacokinetics, 2022; nhãn FDA meropenem, piperacilin-tazobactam, cefepim, ceftazidim)"
+          }
+        ],
+        "group": "CHỈNH LIỀU TÁM THUỐC"
+      },
+      {
+        "key": "B1",
+        "title": "Hai quy tắc của nhãn",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Thuốc uống được chọn",
+                "Thời điểm cho liều uống đầu"
+              ],
+              [
+                "Nicardipin viên nang, ngày 3 lần",
+                "1 giờ trước khi ngừng truyền"
+              ],
+              [
+                "Thuốc hạ áp uống khác",
+                "Khi ngừng truyền"
+              ]
+            ]
+          },
+          {
+            "text": "Nhãn không có lịch giảm tốc độ truyền. Liều truyền theo nhãn: khởi đầu 5 mg/giờ, tăng 2,5 mg/giờ mỗi 15 phút (mỗi 5 phút nếu cần hạ nhanh), tối đa 15 mg/giờ. Tụt huyết áp hoặc nhịp nhanh: ngừng truyền, khi ổn định bắt đầu lại ở 3–5 mg/giờ."
+          }
+        ],
+        "group": "CHUYỂN NICARDIPIN TĨNH MẠCH SANG THUỐC UỐNG"
+      },
+      {
+        "key": "B2",
+        "title": "Bảng quy đổi của nhãn (viên nang phóng thích tức thì)",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Nicardipin uống",
+                "Tốc độ truyền tương đương",
+                "Liều tĩnh mạch/ngày so với liều uống/ngày"
+              ],
+              [
+                "20 mg mỗi 8 giờ",
+                "0,5 mg/giờ",
+                "20%"
+              ],
+              [
+                "30 mg mỗi 8 giờ",
+                "1,2 mg/giờ",
+                "32%"
+              ],
+              [
+                "40 mg mỗi 8 giờ",
+                "2,2 mg/giờ",
+                "44%"
+              ]
+            ]
+          },
+          {
+            "text": "Tỷ lệ tăng theo liều vì chuyển hóa qua gan lần đầu bão hòa (sinh khả dụng khoảng 35% ở liều 30 mg)."
+          },
+          {
+            "text": "Tốc độ truyền trên 2,2 mg/giờ không có liều nicardipin uống tương đương trong nhãn (liều tối đa 40 mg ngày 3 lần). Bệnh nhân đang cần 5–15 mg/giờ thường phải giảm dần và phối hợp thêm thuốc uống khác."
+          },
+          {
+            "text": "Bảng này chỉ áp dụng cho viên phóng thích tức thì uống mỗi 8 giờ; dạng phóng thích kéo dài cần tra thông tin sản phẩm tại chỗ."
+          }
+        ],
+        "group": "CHUYỂN NICARDIPIN TĨNH MẠCH SANG THUỐC UỐNG"
+      },
+      {
+        "key": "B3",
+        "title": "Động học khi ngừng truyền",
+        "blocks": [
+          {
+            "text": "Nồng độ giảm theo ba pha: bán thải khoảng 3 phút, 45 phút và 14 giờ (pha cuối chỉ thấy sau truyền kéo dài)."
+          },
+          {
+            "text": "Tác dụng hạ áp mất 50% sau 30 ± 7 phút; phần còn lại giảm dần trong nhiều giờ."
+          },
+          {
+            "text": "Hệ quả: huyết áp có thể tăng lại trong 30–60 phút sau khi ngừng đột ngột, nhất là sau truyền ngắn."
+          }
+        ],
+        "group": "CHUYỂN NICARDIPIN TĨNH MẠCH SANG THUỐC UỐNG"
+      },
+      {
+        "key": "B4",
+        "title": "Thuốc uống: khởi phát và thời gian đạt tác dụng",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Thuốc",
+                "Liều khởi đầu (nhãn)",
+                "Đỉnh tác dụng",
+                "Đạt ổn định",
+                "Qua ống thông"
+              ],
+              [
+                "Nicardipin viên nang",
+                "20 mg ngày 3 lần (20–40 mg ngày 3 lần)",
+                "1–2 giờ; hơn nửa tác dụng mất ở cuối khoảng liều 8 giờ",
+                "2–3 ngày; chờ ít nhất 3 ngày trước khi tăng liều",
+                "Chưa có dữ liệu mở nang"
+              ],
+              [
+                "Amlodipin",
+                "5 mg ngày 1 lần (2,5 mg nếu già yếu hoặc suy gan); tối đa 10 mg",
+                "Nồng độ đỉnh 6–12 giờ",
+                "7–8 ngày; chỉnh mỗi 7–14 ngày",
+                "Viên thường, nghiền được"
+              ],
+              [
+                "Nifedipin phóng thích kéo dài",
+                "30 mg ngày 1 lần; thường 30–60 mg; không quá 90 mg",
+                "2,5–5 giờ, đỉnh hai 6–12 giờ",
+                "Chỉnh trong 7–14 ngày",
+                "Không nghiền, không bẻ"
+              ],
+              [
+                "Labetalol",
+                "Sau đường tĩnh mạch: 200 mg, rồi 200–400 mg sau 6–12 giờ",
+                "2–4 giờ",
+                "24–72 giờ; tăng liều mỗi ngày khi nội trú",
+                "Viên thường"
+              ]
+            ]
+          },
+          {
+            "text": "Amlodipin uống không làm giảm huyết áp trong 6 giờ đầu so với không điều trị (đoàn hệ 9.166 bệnh nhân nội trú), nên không thay thế được nicardipin truyền trong vài giờ."
+          },
+          {
+            "text": "Không dùng nifedipin phóng thích tức thì để hạ áp cấp."
+          }
+        ],
+        "group": "CHUYỂN NICARDIPIN TĨNH MẠCH SANG THUỐC UỐNG"
+      },
+      {
+        "key": "B5",
+        "title": "Quy trình đề xuất (tổng hợp từ nhãn, dược động học và ý kiến chuyên gia)",
+        "blocks": [
+          {
+            "text": "Điều kiện bắt đầu: huyết áp ổn định trong đích với tốc độ truyền thấp hoặc đang giảm; đường tiêu hóa dùng được; đã qua giai đoạn nguy cơ tụt áp (6–12 giờ đầu)."
+          },
+          {
+            "text": "Bắt đầu thuốc uống sớm: thuốc tác dụng dài bắt đầu song song với đường truyền, 6–12 giờ sau khi bắt đầu truyền (ý kiến chuyên gia). Trong xuất huyết não, bắt đầu thuốc uống trong 24 giờ đầu gắn với thời gian truyền và nằm ICU ngắn hơn, nhưng đây là dữ liệu hồi cứu một trung tâm."
+          },
+          {
+            "label": "Chọn thuốc:"
+          },
+          {
+            "text": "Tốc độ truyền ≤2,2 mg/giờ và có nicardipin uống: chọn liều theo bảng B2, uống liều đầu 1 giờ trước khi ngừng truyền."
+          },
+          {
+            "text": "Tốc độ cao hơn hoặc dùng thuốc khác: gối đầu, giảm dần tốc độ truyền trong 18–36 giờ theo huyết áp khi thuốc uống phát huy tác dụng."
+          },
+          {
+            "text": "Bước giảm: chưa có bước giảm được công bố. Bước 2,5 mg/giờ là bước tăng liều của nhãn; dùng làm bước giảm là thực hành tại chỗ."
+          },
+          {
+            "text": "Chỉnh thuốc uống hằng ngày hoặc hơn một lần mỗi ngày thay vì chờ; chỉnh thường xuyên hơn gắn với thời gian truyền và nằm ICU ngắn hơn (dữ liệu thăm dò)."
+          },
+          {
+            "text": "Sau khi ngừng truyền: theo dõi sát huyết áp và mạch ít nhất 30–60 phút, rồi nhiều giờ tiếp theo. Với nicardipin uống, đo ở đỉnh (1–2 giờ) và ở đáy (8 giờ sau liều)."
+          },
+          {
+            "text": "Huyết áp tăng lại: dùng liều tĩnh mạch khi cần hoặc chỉnh thuốc uống đã có trước khi thêm thuốc mới; có thể truyền lại ở 3–5 mg/giờ."
+          },
+          {
+            "text": "Mục tiêu thời gian: ngừng hẳn đường tĩnh mạch trong 72 giờ; ra khỏi ICU khi huyết áp ổn định ít nhất 24 giờ không cần thuốc tĩnh mạch."
+          }
+        ],
+        "group": "CHUYỂN NICARDIPIN TĨNH MẠCH SANG THUỐC UỐNG"
+      },
+      {
+        "key": "B6",
+        "title": "Đích huyết áp theo chỉ định",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Bệnh cảnh",
+                "Đích",
+                "Ghi chú chuyển thuốc"
+              ],
+              [
+                "Cơn tăng huyết áp cấp cứu",
+                "Giảm ≤25% trong giờ đầu; dưới 160/100 trong 2–6 giờ; 130–140 trong 24–48 giờ",
+                "Giảm dần nicardipin trong 18–36 giờ"
+              ],
+              [
+                "Xuất huyết não",
+                "Tâm thu 130–140; dưới 130 có thể có hại",
+                "Thuốc uống trong 24 giờ đầu: truyền 55,5 so với 121,6 giờ, nằm ICU 2 so với 5 ngày"
+              ],
+              [
+                "Nhồi máu não sau tái thông",
+                "Dưới 180/105 trong 24 giờ; không hạ tâm thu dưới 140 trong 24–72 giờ sau lấy huyết khối thành công",
+                "—"
+              ],
+              [
+                "Bóc tách động mạch chủ",
+                "Tâm thu dưới 120 trong giờ đầu, nhịp tim ≤60; chẹn beta trước thuốc giãn mạch",
+                "Chuyển xong trong 72 giờ: nằm ICU 3,6 so với 10,5 ngày"
+              ],
+              [
+                "Xuất huyết dưới nhện",
+                "Không có đích cụ thể; tránh huyết áp trung bình dưới 65",
+                "Chưa có nghiên cứu chuyển thuốc"
+              ]
+            ]
+          }
+        ],
+        "group": "CHUYỂN NICARDIPIN TĨNH MẠCH SANG THUỐC UỐNG"
+      },
+      {
+        "key": "B7",
+        "title": "Suy gan, suy thận, tương tác",
+        "blocks": [
+          {
+            "text": "Suy gan nặng: nicardipin uống khởi đầu 20 mg ngày 2 lần (AUC tăng 4 lần, bán thải 19 giờ). Đường tĩnh mạch: cân nhắc liều thấp, thận trọng khi tăng áp cửa."
+          },
+          {
+            "text": "Suy thận: nồng độ nicardipin tăng khoảng 2 lần; khởi đầu 20 mg ngày 3 lần và chỉnh thận trọng."
+          },
+          {
+            "text": "Nicardipin làm tăng nồng độ ciclosporin và tacrolimus; cimetidin làm tăng nồng độ nicardipin."
+          },
+          {
+            "text": "Nicardipin không bảo vệ khỏi hội chứng ngừng chẹn beta; giảm chẹn beta từ từ."
+          },
+          {
+            "text": "Qua ống thông: chỉ nghiền hoặc mở dạng phóng thích tức thì; tráng 15–30 mL nước trước và sau."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA nicardipin tiêm và viên nang, amlodipin, nifedipin phóng thích kéo dài, labetalol; Peixoto, New England Journal of Medicine, 2019; Zhu và cộng sự, Neurocritical Care, 2020; Michaud và cộng sự, Annals of Pharmacotherapy, 2020; Ghazi và cộng sự, PLoS One, 2021; Jones và cộng sự, Journal of the American College of Cardiology, 2025; Greenberg và cộng sự, Stroke, 2022)"
+          }
+        ],
+        "group": "CHUYỂN NICARDIPIN TĨNH MẠCH SANG THUỐC UỐNG"
+      },
+      {
+        "key": "C0",
+        "title": "Bảng tổng quan",
+        "blocks": [
+          {
+            "rows": [
+              [
+                "Thuốc",
+                "TDM thường quy?",
+                "Mẫu và thời điểm",
+                "Đích hiệu quả",
+                "Ngưỡng độc tính"
+              ],
+              [
+                "Levetiracetam",
+                "Không; chọn lọc (tăng thanh thải thận, suy thận, lọc máu, thai kỳ)",
+                "Đáy, sau khoảng 2 ngày",
+                "12–46 mg/L (mô tả quần thể); 6–20 mg/L dùng trong hồi sức thần kinh",
+                "Chưa xác định"
+              ],
+              [
+                "Voriconazol",
+                "Có",
+                "Đáy, ngày 3–5; lặp lại sau 4 ngày khi đổi liều",
+                "≥1 mg/L; ≥2 mg/L khi nhiễm nặng",
+                "<5,5 mg/L; <4 mg/L ở người châu Á"
+              ],
+              [
+                "Fluconazol",
+                "Không; cân nhắc ở ICU, CRRT, CrCl >150, béo phì",
+                "Đáy",
+                "fAUC/MIC ≥100; đáy ≥10–15 mg/L (MIC 4)",
+                "Chưa xác định"
+              ],
+              [
+                "Posaconazol",
+                "Có với hỗn dịch; ngày càng thường quy với viên và tĩnh mạch khi điều trị",
+                "Đáy, ngày 5–7",
+                "Dự phòng ≥0,7; điều trị ≥1,0 mg/L",
+                "Chưa rõ; 3,75 mg/L thường dùng"
+              ],
+              [
+                "Itraconazol",
+                "Có",
+                "Đáy, ngày 5–7 (đến ngày 10–14)",
+                "0,5–1 mg/L (HPLC); tổng với hydroxy-itraconazol >1–1,5",
+                ">3–5 mg/L"
+              ],
+              [
+                "Isavuconazol",
+                "Không; cân nhắc ở ICU, ECMO, lọc máu",
+                "Đáy, sau ngày 5–7",
+                ">1 mg/L (một số dùng >2)",
+                "Khoảng 4,6–5,9 mg/L"
+              ],
+              [
+                "Flucytosin",
+                "Có",
+                "Đỉnh 2 giờ sau liều, sau 3–5 liều",
+                "Đỉnh 25–100 mg/L; đáy 20–40",
+                "Đỉnh ≥100 mg/L"
+              ],
+              [
+                "Echinocandin",
+                "Không",
+                "AUC (lấy mẫu giới hạn)",
+                "Chưa thẩm định",
+                "Chưa xác định"
+              ],
+              [
+                "Amphotericin B",
+                "Không",
+                "—",
+                "—",
+                "—"
+              ]
+            ]
+          }
+        ],
+        "group": "TDM LEVETIRACETAM VÀ THUỐC KHÁNG NẤM"
+      },
+      {
+        "key": "C1",
+        "title": "Levetiracetam",
+        "blocks": [
+          {
+            "text": "Dược động học: sinh khả dụng khoảng 100%; gắn protein dưới 10%; Vd 0,5–0,7 L/kg; 66% thải nguyên dạng qua thận; bán thải 6–8 giờ; tuyến tính từ 500 đến 5000 mg."
+          },
+          {
+            "text": "Khoảng tham chiếu: 12–46 mg/L là trung bình ± 1 độ lệch chuẩn ở bệnh nhân ngoại trú, chưa được thẩm định với hiệu quả hay độc tính. Chưa có đích riêng cho ICU."
+          },
+          {
+            "text": "Lấy mẫu: đáy ngay trước liều; ổn định sau khoảng 2 ngày; tách huyết thanh sớm (thuốc thủy phân trong ống nghiệm làm kết quả thấp giả)."
+          },
+          {
+            "text": "Công thức chỉnh liều: liều mới = liều hiện tại × đáy đích / đáy đo được (cùng khoảng liều). Rút ngắn khoảng liều xuống mỗi 8 giờ làm tăng đáy hiệu quả hơn tăng liều mỗi 12 giờ."
+          },
+          {
+            "label": "Liều theo thận (nhãn; CrCl chuẩn hóa theo 1,73 m²)"
+          },
+          {
+            "rows": [
+              [
+                "CrCl (mL/phút/1,73 m²)",
+                "Liều",
+                "Khoảng liều"
+              ],
+              [
+                "Trên 80",
+                "500–1500 mg",
+                "Mỗi 12 giờ"
+              ],
+              [
+                "50–80",
+                "500–1000 mg",
+                "Mỗi 12 giờ"
+              ],
+              [
+                "30–50",
+                "250–750 mg",
+                "Mỗi 12 giờ"
+              ],
+              [
+                "Dưới 30",
+                "250–500 mg",
+                "Mỗi 12 giờ"
+              ],
+              [
+                "Lọc máu chu kỳ",
+                "500–1000 mg, thêm 250–500 mg sau lọc",
+                "Mỗi 24 giờ"
+              ]
+            ]
+          },
+          {
+            "label": "ICU (ngoài nhãn, từ mô hình dược động học quần thể)"
+          },
+          {
+            "text": "Thận bình thường: ít nhất 1000 mg mỗi 12 giờ hoặc 500 mg mỗi 8 giờ."
+          },
+          {
+            "text": "Tăng thanh thải thận (CrCl ≥130): ít nhất 1500 mg mỗi 12 giờ; 1500–2000 mg mỗi 8 giờ trong một số mô hình. Thanh thải 4,6–5,6 L/giờ, bán thải khoảng 5 giờ."
+          },
+          {
+            "text": "CRRT (vô niệu): 750 mg mỗi 12 giờ ở dịch thải 20–25 mL/kg/giờ; 1000 mg mỗi 12 giờ ở 35 mL/kg/giờ (CVVHD). Hệ số sàng 0,89."
+          },
+          {
+            "text": "Liều nạp trạng thái động kinh: 60 mg/kg, tối đa 4500 mg, trong 10 phút (ESETT)."
+          },
+          {
+            "case": "Ca mẫu: 1000 mg mỗi 12 giờ, đáy 6 mg/L, đích 12 mg/L: 2000 mg mỗi 12 giờ, hoặc chuyển sang chia mỗi 8 giờ; đo lại sau 2 ngày."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA Keppra; Patsalos và cộng sự, Epilepsia, 2008; Spencer và cộng sự, Pharmacotherapy, 2011; Bilbao-Meseguer và cộng sự, Pharmaceutics, 2021; Kharouba và cộng sự, Neurocritical Care, 2025; Chaijamorn và cộng sự, Epilepsia, 2021; Chamberlain và cộng sự, The Lancet, 2020)"
+          }
+        ],
+        "group": "TDM LEVETIRACETAM VÀ THUỐC KHÁNG NẤM"
+      },
+      {
+        "key": "C2",
+        "title": "Voriconazol",
+        "blocks": [
+          {
+            "text": "Liều nhãn: nạp 6 mg/kg tĩnh mạch mỗi 12 giờ trong 24 giờ đầu, rồi 4 mg/kg mỗi 12 giờ; uống 200 mg mỗi 12 giờ. Xơ gan Child-Pugh A/B: liều nạp chuẩn, liều duy trì giảm một nửa."
+          },
+          {
+            "label": "Đích đáy"
+          },
+          {
+            "text": "Thông thường: 1–5,5 mg/L. Nhiễm nặng hoặc hệ thần kinh trung ương: ≥2 mg/L."
+          },
+          {
+            "text": "Hướng dẫn Nhật Bản 2022: ≥1 mg/L (≥2 mg/L với aspergillus xâm lấn); dưới 4 mg/L ở người châu Á; liều duy trì 3 mg/kg mỗi 12 giờ ở người châu Á."
+          },
+          {
+            "text": "Lấy mẫu: đáy trong 30 phút trước liều; lần đầu ngày 3–5 (ngày 5 ở người châu Á nếu lâm sàng cho phép); lặp lại 4 ngày sau khi đổi liều, khi đổi đường dùng, thêm hoặc ngừng thuốc tương tác, hoặc CRP thay đổi nhiều."
+          },
+          {
+            "text": "Động học phi tuyến: không dùng công thức tỷ lệ. Tăng từ 200 lên 300 mg uống (hoặc 3 lên 4 mg/kg tĩnh mạch) mỗi 12 giờ làm AUC tăng khoảng 2,5 lần."
+          },
+          {
+            "label": "Bậc chỉnh liều (tổng hợp từ các chương trình đã công bố; chưa có toán đồ thẩm định chung)"
+          },
+          {
+            "rows": [
+              [
+                "Đáy (mg/L)",
+                "Xử trí"
+              ],
+              [
+                "Dưới 1",
+                "Tăng 25–50% liều ngày (ví dụ uống 200 lên 300 mg mỗi 12 giờ)"
+              ],
+              [
+                "Trong đích",
+                "Giữ nguyên"
+              ],
+              [
+                "Trên ngưỡng trên, không độc tính",
+                "Giảm 25–50%"
+              ],
+              [
+                "Trên 10, hoặc có độc tính",
+                "Bỏ 1 liều, rồi giảm 50%"
+              ]
+            ]
+          },
+          {
+            "label": "Yếu tố ảnh hưởng"
+          },
+          {
+            "text": "CYP2C19: chuyển hóa kém gặp ở 15–20% người châu Á; AUC cao gấp khoảng 4 lần. Kiểu gen không thay thế TDM."
+          },
+          {
+            "text": "Viêm: CRP tăng 10, 50, 100 mg/L gắn với đáy tăng 6%, 35%, 82%. Dùng xu hướng CRP để quyết định đo lại, không dùng làm công thức chỉnh liều."
+          },
+          {
+            "text": "Rifampicin: chống chỉ định. Phenytoin: tăng liều duy trì voriconazol lên 5 mg/kg tĩnh mạch hoặc 400 mg uống mỗi 12 giờ. Tacrolimus: giảm còn một phần ba. Omeprazol ≥40 mg: giảm một nửa."
+          },
+          {
+            "text": "CrCl dưới 50: ưu tiên đường uống (tá dược SBECD tích lũy); không cần giảm liều voriconazol."
+          },
+          {
+            "text": "BMI ≥35: tính liều tĩnh mạch theo cân nặng hiệu chỉnh."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA voriconazol; Patterson và cộng sự, Clinical Infectious Diseases, 2016; Takesue và cộng sự, Clinical Therapeutics, 2022; Park và cộng sự, Clinical Infectious Diseases, 2012; Jiang và Lin, Frontiers in Pharmacology, 2024; Bolcato và cộng sự, Journal of Clinical Medicine, 2021)"
+          }
+        ],
+        "group": "TDM LEVETIRACETAM VÀ THUỐC KHÁNG NẤM"
+      },
+      {
+        "key": "C3",
+        "title": "Fluconazol",
+        "blocks": [
+          {
+            "text": "Đích: fAUC₂₄/MIC ≥100. Quy tắc tại giường: liều/MIC >100, tức MIC 4 mg/L cần ≥400 mg/ngày, MIC 8 mg/L cần ≥800 mg/ngày. Đáy 10–15 mg/L tương ứng đích này ở MIC 4."
+          },
+          {
+            "text": "Liều (IDSA 2016): nạp 800 mg (12 mg/kg), rồi 400 mg (6 mg/kg) mỗi ngày, theo cân thực."
+          },
+          {
+            "text": "Thận (nhãn): sau liều nạp, CrCl ≤50 mL/phút dùng 50% liều; lọc máu chu kỳ dùng 100% sau mỗi buổi lọc."
+          },
+          {
+            "text": "CRRT (ngoài nhãn): 800 mg/ngày; liều nạp theo cân nặng 1000–1800 mg (mô hình Vuong 2026). CRRT làm thanh thải tăng khoảng 3 lần."
+          },
+          {
+            "text": "ICU: 13–27% đáy dưới 10–15 mg/L với liều chuẩn; chỉnh liều theo TDM không cải thiện 48 giờ đầu vì chậm kết quả, nên liều khởi đầu đủ quan trọng hơn."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA fluconazol; Pappas và cộng sự, Clinical Infectious Diseases, 2016; Vuong và cộng sự, Infection, 2026; Van Daele và cộng sự, Microorganisms, 2021; Muilwijk và cộng sự, Antimicrobial Agents and Chemotherapy, 2020)"
+          }
+        ],
+        "group": "TDM LEVETIRACETAM VÀ THUỐC KHÁNG NẤM"
+      },
+      {
+        "key": "C4",
+        "title": "Posaconazol",
+        "blocks": [
+          {
+            "text": "Liều nhãn: viên phóng thích chậm 300 mg ngày 2 lần ngày đầu, rồi 300 mg ngày 1 lần; hỗn dịch dự phòng 200 mg ngày 3 lần. Hai dạng không thay thế nhau theo mg."
+          },
+          {
+            "text": "Đích đáy: dự phòng ≥0,7 mg/L; điều trị ≥1,0 mg/L (1,25 mg/L cũng được dùng). Lấy mẫu ngày 5–7."
+          },
+          {
+            "label": "Chỉnh liều:"
+          },
+          {
+            "text": "Hỗn dịch: chia nhiều lần, uống cùng bữa ăn nhiều mỡ, ngừng thuốc ức chế bơm proton; không tăng quá 800 mg/ngày; chuyển sang viên hoặc tĩnh mạch."
+          },
+          {
+            "text": "Viên: động học tuyến tính đến 300 mg; tăng lên 400 mg/ngày nếu đáy thấp, giảm còn 200 mg/ngày nếu ≥2,5 mg/L; hoặc đổi một lần 25–50% theo tỷ lệ."
+          },
+          {
+            "text": "ICU: chỉ 40% đáy ≥0,7 và 26% ≥1 mg/L."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA posaconazol; Chen và cộng sự, Drugs, 2020; König và cộng sự, Infection, 2023; Krekel và cộng sự, Transplant Infectious Disease, 2025)"
+          }
+        ],
+        "group": "TDM LEVETIRACETAM VÀ THUỐC KHÁNG NẤM"
+      },
+      {
+        "key": "C5",
+        "title": "Itraconazol",
+        "blocks": [
+          {
+            "text": "Đích đáy (HPLC hoặc khối phổ): 0,5–1 mg/L itraconazol; tổng với hydroxy-itraconazol trên 1–1,5 mg/L. Độc tính trên 3–5 mg/L."
+          },
+          {
+            "text": "Kết quả bằng thử nghiệm sinh học cao gấp 3–7 lần HPLC; phải biết phương pháp của phòng xét nghiệm."
+          },
+          {
+            "text": "Lấy mẫu ngày 5–7; trạng thái ổn định có thể mất khoảng 2 tuần."
+          },
+          {
+            "source": "(Nguồn: Pappas và cộng sự, Clinical Infectious Diseases, 2016; Patterson và cộng sự, Clinical Infectious Diseases, 2016)"
+          }
+        ],
+        "group": "TDM LEVETIRACETAM VÀ THUỐC KHÁNG NẤM"
+      },
+      {
+        "key": "C6",
+        "title": "Isavuconazol",
+        "blocks": [
+          {
+            "text": "Liều nhãn: 372 mg isavuconazonium sulfat mỗi 8 giờ × 6 liều, rồi 372 mg ngày 1 lần."
+          },
+          {
+            "text": "Không cần TDM thường quy; cân nhắc ở ICU, ECMO, lọc máu, béo phì, dùng kéo dài."
+          },
+          {
+            "text": "Đích: trên 1 mg/L (một số chuyên gia trên 2 mg/L). Ngưỡng độc tính đề xuất 4,6–5,9 mg/L."
+          },
+          {
+            "text": "ICU: trung bình 2,02 so với 4,15 mg/L ngoài ICU; lọc máu khoảng 0,9 mg/L."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA Cresemba; Wichmann và cộng sự, Infection, 2025; Mikulska và cộng sự, Journal of Antimicrobial Chemotherapy, 2024)"
+          }
+        ],
+        "group": "TDM LEVETIRACETAM VÀ THUỐC KHÁNG NẤM"
+      },
+      {
+        "key": "C7",
+        "title": "Flucytosin",
+        "blocks": [
+          {
+            "text": "Liều nhãn: 50–150 mg/kg/ngày chia mỗi 6 giờ."
+          },
+          {
+            "text": "Lấy mẫu: đỉnh 2 giờ sau liều, sau 3–5 liều (trong 72 giờ). Đích: đỉnh 25–100 mg/L; đáy 20–40 mg/L. Độc tủy và gan khi đỉnh ≥100 mg/L."
+          },
+          {
+            "text": "Không có TDM: công thức máu 2 lần mỗi tuần."
+          },
+          {
+            "rows": [
+              [
+                "CrCl (mL/phút)",
+                "Liều"
+              ],
+              [
+                "Trên 40",
+                "25 mg/kg mỗi 6 giờ"
+              ],
+              [
+                "21–40",
+                "25 mg/kg mỗi 12 giờ"
+              ],
+              [
+                "10–20",
+                "25 mg/kg mỗi 24 giờ"
+              ],
+              [
+                "Dưới 10",
+                "25 mg/kg mỗi 48 giờ"
+              ],
+              [
+                "Lọc máu chu kỳ",
+                "25–50 mg/kg mỗi 48–72 giờ, sau lọc"
+              ]
+            ]
+          },
+          {
+            "case": "Ca mẫu (60 kg): liều đơn 25 mg/kg = 1500 mg."
+          },
+          {
+            "source": "(Nguồn: nhãn FDA Ancobon; Hướng dẫn nhiễm trùng cơ hội ở người lớn nhiễm HIV của HHS, 2026; Stamm và cộng sự, American Journal of Medicine, 1987)"
+          }
+        ],
+        "group": "TDM LEVETIRACETAM VÀ THUỐC KHÁNG NẤM"
+      },
+      {
+        "key": "C8",
+        "title": "Echinocandin và amphotericin B",
+        "blocks": [
+          {
+            "text": "Echinocandin: không TDM thường quy; phơi nhiễm ở ICU thấp hơn người khỏe (caspofungin khoảng 50%). Đề xuất từ mô hình: caspofungin nạp 2 mg/kg rồi 1,25 mg/kg; micafungin 200 mg cho MIC ≥0,032 mg/L. Chưa có đích được thẩm định lâm sàng."
+          },
+          {
+            "text": "Amphotericin B: không TDM; chưa có đích hiệu quả hay ngưỡng độc tính được thẩm định."
+          },
+          {
+            "source": "(Nguồn: Kim và cộng sự, Therapeutic Drug Monitoring, 2022; Märtson và cộng sự, Antimicrobial Agents and Chemotherapy, 2020; Schelenz và cộng sự, The Lancet Infectious Diseases, 2026)"
+          }
+        ],
+        "group": "TDM LEVETIRACETAM VÀ THUỐC KHÁNG NẤM"
+      },
+      {
+        "key": "D",
+        "title": "ĐIỂM CHƯA XÁC NHẬN ĐƯỢC",
+        "blocks": [
+          {
+            "text": "Hệ số của công thức Jusko và Koup–Jusko (digoxin); quy tắc tăng liều phenytoin 100/50/30 mg."
+          },
+          {
+            "text": "Bước giảm tốc độ nicardipin: chưa có nguồn công bố; mọi bước giảm là thực hành tại chỗ."
+          },
+          {
+            "text": "Quy đổi từ tốc độ nicardipin trên 2,2 mg/giờ sang amlodipin, nifedipin hoặc labetalol: chưa có."
+          },
+          {
+            "text": "Mở nang nicardipin cho qua ống thông: chưa có dữ liệu."
+          },
+          {
+            "text": "Bảng chỉnh liều voriconazol nguyên văn của CPIC 2017, BSMM 2014 và hướng dẫn Trung Quốc 2018: chưa đọc được bản gốc."
+          },
+          {
+            "text": "Phần TDM của hướng dẫn candida ECMM/ISHAM/ASM 2025: chưa đọc được."
+          },
+          {
+            "text": "Đích levetiracetam riêng cho ICU và liều trên 6 g/ngày: chưa có dữ liệu lâm sàng."
+          }
+        ],
+        "group": ""
+      }
+    ]
+  }
+]

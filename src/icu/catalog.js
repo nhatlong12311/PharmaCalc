@@ -1,3 +1,6 @@
+import {tabs,topicOf,aliases} from '../icu7/catalog.js';
+import {specialItems} from '../special/sections.js';
+import {drugs as hepaticDrugs} from '../hepatic/v9/drugs.js';
 import {scoreGroups} from './scores/index.js';
 import {infusionGuides,infusionSources} from './infusion.js';
 import renal from './renal.js';
@@ -11,7 +14,17 @@ import { references } from './references.js';
 
 // An explicit menu keeps intermediate calculations out of navigation and search.
 // Each secondary item lives under "Xem thêm" within its clinical group.
-const index=new Map([...renal,...pk,...dialysis,...electro,...cardio,...infusionGuides,...references,crrt].map(c=>[c.id,c]));
+const hepatic={
+  id:'hepatic',title:'Chỉnh liều khi suy gan',section:'1–15',source:'Chỉnh liều thuốc ở suy gan: bảng hệ số và quy tắc',
+  keywords:'xơ gan Child-Pugh suy gan hepatic liver cirrhosis hệ số chiết xuất CYP3A4 AUC TDM citrat argatroban '+hepaticDrugs.map(d=>d.name).join(' ')
+};
+// Publish each calculator in the same directory and pin catalogue as the
+// original handbook. The document-specific form retains its own safeguards.
+const [minerals,insulin,tdm,transition]=tabs.map(tab=>tab.items.map(calc=>({
+  id:calc.id,title:calc.title,section:calc.section,lab:calc,
+  keywords:[topicOf(calc.section).title,aliases[calc.section],calc.keywords].filter(Boolean).join(' ')
+})));
+const index=new Map([hepatic,...specialItems,...minerals,...insulin,...tdm,...transition,...renal,...pk,...dialysis,...electro,...cardio,...infusionGuides,...references,crrt].map(c=>[c.id,c]));
 function group(key,title,common,extra=[]){
   const items=[...common,...extra].map(id=>{
     if(!index.has(id)) throw Error('Không tìm thấy mục '+id);
@@ -22,6 +35,8 @@ function group(key,title,common,extra=[]){
 }
 export const handbookGroups=[
   group('crrt','Lọc máu liên tục',['crrt']),
+  group('special','Tình huống ICU đặc biệt',specialItems.map(s=>s.id)),
+  group('hepatic','Chức năng gan',['hepatic']),
   group('renal','Thận và cân nặng',
     ['urine-crcl','ckd-epi-2021','body-size','kegfr'],
     ['d3c','cg-bmi','arctic','choose-renal','renal-recovery']),
@@ -29,8 +44,11 @@ export const handbookGroups=[
     ['ihd-drugs','polymyxin-dose','beta-lactam','ecmo-drugs'],
     ['ihd-sled-supplement','ecmo-sedation']),
   group('electro','Điện giải và toan kiềm',
-    ['na-glucose','free-water','adroguemadias','calcium','anion-gap','paco2'],
+    [...minerals.map(t=>t.id),'na-glucose','free-water','adroguemadias','calcium','anion-gap','paco2'],
     ['na-change','osmolality','delta-ratio','fena','feurea','potassium','magnesium']),
+  group('insulin','Insulin',insulin.map(t=>t.id)),
+  group('icu-tdm','Chỉnh liều và TDM',tdm.map(t=>t.id)),
+  group('nicardipine','Chuyển nicardipin sang uống',transition.map(t=>t.id)),
   group('infusion','Bơm tiêm và chống đông',
     ['syringe-rate','norepinephrine-equivalent'],['infusion-safety','anticoagulation-review']),
   group('cardio','Tim mạch và hô hấp',

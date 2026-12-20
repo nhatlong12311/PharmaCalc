@@ -13,7 +13,7 @@ button,a{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 button,select,summary{cursor:pointer}
 button,a{outline-offset:4px}
 button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;background:none;padding:0;transition:background .16s,color .16s,border-color .16s,box-shadow .16s}
-button:active{transform:translateY(1px)}
+button:active:not(:disabled){opacity:.88}
 svg{flex-shrink:0}
 .lucide{stroke-width:1.9}
 a{text-decoration:none;color:var(--teal)}
@@ -123,7 +123,7 @@ footer svg{color:#6b8395}
 .no-scroll{overflow:hidden}
 dialog{width:min(490px,calc(100% - 30px));max-height:85vh;max-height:85dvh;background:white;padding:0;border:none;color:var(--ink);border-radius:20px;box-shadow:0 16px 85px #001c3055;overscroll-behavior:contain}
 dialog.modal-fallback{pointer-events:auto;display:block;z-index:1000;position:fixed;box-shadow:0 0 0 200vmax #112a4166}
-dialog.modal-fallback:not(.icu-drawer):not(.rx-ref-pop){top:50%;left:50%;margin:0;transform:translate(-50%,-50%);overflow:auto}
+dialog.modal-fallback:not(.rx-ref-pop){top:50%;left:50%;margin:0;transform:translate(-50%,-50%);overflow:auto}
 body.fallback-open>#app>:is(header,main){pointer-events:none}
 dialog::backdrop{background:#112a4166;backdrop-filter:blur(3px)}
 .dialog-in{padding:25px 26px}

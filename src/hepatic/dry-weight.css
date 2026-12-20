@@ -1,0 +1,15 @@
+.hp-dry {display:grid;gap:10px;min-width:0;font-size:14px}
+.hp-dry-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end}
+.hp-dry-grid label {display:grid;gap:6px;min-width:0;font-weight:590}
+.hp-dry-grid input,.hp-dry-grid select {
+  width:100%;min-width:0;min-height:46px;font-weight:500;font-size:16px;
+  color:var(--ink);background:white;border:1px solid var(--edge);border-radius:12px;padding:8px 10px
+}
+.hp-dry-choice {position:relative;min-width:0}
+.hp-dry-grid select {appearance:none;padding-right:28px;text-overflow:ellipsis}
+.hp-dry-choice svg {position:absolute;pointer-events:none;top:50%;right:8px;transform:translateY(-50%)}
+.hp-dry-grid :is(input,select):focus-visible {outline:2px solid var(--teal);outline-offset:1px}
+.hp-dry>p:not(.hp-danger) {color:var(--muted)}
+.hp-dry-output {display:grid;gap:3px;padding:10px 12px;background:var(--tint);border-radius:12px;color:var(--dark);font-variant-numeric:tabular-nums}
+.hp-dry-output strong {font-size:17px}
+@media(max-width:380px){.hp-dry-grid {grid-template-columns:minmax(0,1fr)}}

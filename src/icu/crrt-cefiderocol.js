@@ -32,7 +32,7 @@ export function cefiderocolDose(p){
   const flow=quf+qd;
   if(!Number.isSafeInteger(flow))throw Error('Kiểm tra tổng lưu lượng và đơn vị mL/giờ.');
   const band=bands.find(([min,max])=>flow>=min&&flow<=max);
-  if(!band)throw Error('Nhãn Fetroja không quy định liều cho lưu lượng '+flow+' mL/giờ. Không làm tròn để chọn liều. Đối chiếu bảng 2 và quy trình tại cơ sở.');
+  if(!band)throw Error('Nhãn Fetroja không quy định liều cho lưu lượng '+flow+' mL/giờ. Mục 4.4 có khoảng trống dù hàm Python mục 25 chia bậc liên tục. Không làm tròn để chọn liều. Đối chiếu bảng 2 và quy trình tại cơ sở.');
   const basis={cvvh:'Quf',cvvhd:'Qd',cvvhdf:'Quf + Qd'}[p.modality];
   return {caption:'Cefiderocol',rows:[
     ['Liều ban đầu theo nhãn',band[3]],

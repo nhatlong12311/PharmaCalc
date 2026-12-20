@@ -1,0 +1,4527 @@
+{
+  "constants": [
+    "HYPOTHERMIA_CL_RATIO = {\"fentanyl\": 726 / 1331, \"propofol\": 2046 / 2665, \"morphin\": 1201 / 1687}",
+    "MILRINONE_RENAL = [(5, 0.20), (10, 0.23), (20, 0.28), (30, 0.33), (40, 0.38), (50, 0.43)]",
+    "ESETT = {\"levetiracetam\": (60, 4500), \"fosphenytoin\": (20, 1500), \"valproat\": (40, 3000)}"
+  ],
+  "code": {
+    "bmi": "def bmi(weight_kg, height_cm):\n    return weight_kg / (height_cm / 100) ** 2",
+    "bsa": "def bsa(height_cm, weight_kg):\n    \"\"\"DuBois (m2). Thứ tự: chiều cao trước, cân nặng sau.\"\"\"\n    return 0.007184 * height_cm ** 0.725 * weight_kg ** 0.425",
+    "ibw": "def ibw(height_cm, female):\n    return (45.5 if female else 50) + 0.91 * (height_cm - 152.4)",
+    "adjbw": "def adjbw(tbw, ibw_kg, factor=0.4):\n    return tbw if tbw <= ibw_kg else ibw_kg + factor * (tbw - ibw_kg)",
+    "lbw": "def lbw(tbw, height_cm, female):\n    b = bmi(tbw, height_cm)\n    return 9270 * tbw / ((8780 + 244 * b) if female else (6680 + 216 * b))",
+    "cg": "def cg(age, weight_kg, scr_mg_dl, female):\n    \"\"\"Cockcroft-Gault; không làm tròn creatinin; truyền loại cân muốn dùng.\"\"\"\n    c = (140 - age) * weight_kg / (72 * scr_mg_dl)\n    return c * 0.85 if female else c",
+    "cg_weight": "def cg_weight(weight_kg, height_cm, female):\n    b, i = bmi(weight_kg, height_cm), ibw(height_cm, female)\n    return weight_kg if b < 18.5 else (i if b < 25 else adjbw(weight_kg, i))",
+    "ckd_epi_2021": "def ckd_epi_2021(scr, age, female):\n    k, a = (0.7, -0.241) if female else (0.9, -0.302)\n    r = scr / k\n    e = 142 * min(r, 1) ** a * max(r, 1) ** -1.200 * 0.9938 ** age\n    return e * 1.012 if female else e",
+    "bis1": "def bis1(scr, age, female):\n    e = 3736 * scr ** -0.87 * age ** -0.95\n    return e * 0.82 if female else e",
+    "fas": "def fas(scr, age, female):\n    e = 107.3 / (scr / (0.7 if female else 0.9))\n    return e * 0.988 ** (age - 40) if age > 40 else e",
+    "deindex": "def deindex(egfr_per_173, bsa_m2):\n    return egfr_per_173 * bsa_m2 / 1.73",
+    "crcl_measured": "def crcl_measured(ucr_mg_dl, urine_ml, scr_mg_dl, minutes, bsa_m2=None):\n    c = ucr_mg_dl * urine_ml / (scr_mg_dl * minutes)\n    return c if bsa_m2 is None else c * 1.73 / bsa_m2",
+    "arc_score": "def arc_score(age, trauma, msofa):\n    return (6 if age <= 50 else 0) + (3 if trauma else 0) + (1 if msofa <= 4 else 0)",
+    "arctic_score": "def arctic_score(age, scr_mg_dl, male):\n    p = 4 if age < 56 else (3 if age <= 75 else 0)\n    return p + (3 if scr_mg_dl < 0.7 else 0) + (2 if male else 0)",
+    "loading_dose_mg": "def loading_dose_mg(c_target, vd_l_kg, weight_kg):\n    return c_target * vd_l_kg * weight_kg",
+    "predicted_peak": "def predicted_peak(dose_mg_kg, vd_l_kg):\n    return dose_mg_kg / vd_l_kg",
+    "dose_from_auc": "def dose_from_auc(cl_l_h, auc=500):\n    return cl_l_h * auc",
+    "ci_dose_g_day": "def ci_dose_g_day(cl_l_h, css_mg_l):\n    return cl_l_h * css_mg_l * 24 / 1000",
+    "css_continuous": "def css_continuous(daily_mg, cl_l_h):\n    return daily_mg / 24 / cl_l_h",
+    "pump_ml_h": "def pump_ml_h(dose_mcg_kg_min, weight_kg, conc_mcg_ml):\n    return dose_mcg_kg_min * weight_kg * 60 / conc_mcg_ml",
+    "meropenem_ci_pea": "def meropenem_ci_pea(crcl, css):\n    return (0.078 * crcl + 2.85) * css * 24 / 1000",
+    "vancomycin_ci_pea": "def vancomycin_ci_pea(crcl, css):\n    return (0.029 * crcl + 0.94) * css * 24 / 1000",
+    "cl_crrt": "def cl_crrt(sc, q_pre=0, q_post=0, q_uf=0, q_d=0, qb_ml_min=200, hct=0.30, sa=None, hours=24):\n    \"\"\"Thanh thải quả lọc (mL/phút); lưu lượng dịch mL/giờ.\"\"\"\n    sa = sc if sa is None else sa\n    qp = qb_ml_min * 60 * (1 - hct)\n    f = qp / (qp + q_pre) if q_pre > 0 else 1.0\n    return (sc * (q_pre + q_post + q_uf) * f + sa * q_d) / 60 * hours / 24",
+    "frec": "def frec(cl_filter, cl_nonrenal, cl_residual=0):\n    return cl_filter / (cl_filter + cl_nonrenal + cl_residual)",
+    "dose_for_css": "def dose_for_css(css_mg_l, cl_total_ml_min, hours=24):\n    return css_mg_l * cl_total_ml_min * 60 / 1000 * hours",
+    "cefiderocol_crrt": "def cefiderocol_crrt(q_eff_l_h):\n    \"\"\"Nhãn FDA, truyền 3 giờ.\"\"\"\n    if q_eff_l_h <= 2: return \"1,5 g mỗi 12 giờ\"\n    if q_eff_l_h <= 3: return \"2 g mỗi 12 giờ\"\n    if q_eff_l_h <= 4: return \"1,5 g mỗi 8 giờ\"\n    return \"2 g mỗi 8 giờ\"",
+    "cefiderocol_by_crcl": "def cefiderocol_by_crcl(crcl):\n    \"\"\"Nhãn FDA, không lọc máu, truyền 3 giờ.\"\"\"\n    if crcl >= 120: return \"2 g mỗi 6 giờ\"\n    if crcl >= 60: return \"2 g mỗi 8 giờ\"\n    if crcl >= 30: return \"1,5 g mỗi 8 giờ\"\n    if crcl >= 15: return \"1 g mỗi 8 giờ\"\n    return \"0,75 g mỗi 12 giờ\"",
+    "removed_fraction": "def removed_fraction(cl_filter_l_h, cl_base_l_h, vd_l, hours):\n    \"\"\"Mô hình một ngăn; ước tính cao với thuốc tái phân bố chậm.\"\"\"\n    return 1 - math.exp(-(cl_filter_l_h + cl_base_l_h) * hours / vd_l)",
+    "half_life": "def half_life(cl_l_h, vd_l):\n    return 0.693 * vd_l / cl_l_h",
+    "supplemental_dose": "def supplemental_dose(vd_l_kg, kg, c_target, c_post_rebound):\n    return max(0.0, vd_l_kg * kg * (c_target - c_post_rebound))",
+    "vancomycin_ihd": "def vancomycin_ihd(kg, timing=\"sau\", membrane=\"cao\", before_72h=False):\n    \"\"\"ASHP/IDSA 2020: (nạp mg, (duy trì thấp, duy trì cao) mg).\"\"\"\n    t = {(\"sau\", \"thap\"): (25, (7.5, 7.5)), (\"sau\", \"cao\"): (25, (10, 10)),\n         (\"trong\", \"thap\"): (30, (7.5, 10)), (\"trong\", \"cao\"): (35, (10, 15))}\n    load, (a, b) = t[(timing, membrane)]\n    k = 1.25 if before_72h else 1.0\n    return load * kg, (a * kg * k, b * kg * k)",
+    "vancomycin_pirrt": "def vancomycin_pirrt(c_pre):\n    return \"hoãn liều\" if c_pre > 30 else (\"500 mg\" if c_pre >= 20 else \"1.000 mg\")",
+    "colistin_cba_day": "def colistin_cba_day(mode=\"khong_loc\", hours=0, base=130):\n    if mode == \"IHD\": return base + (40 if hours <= 3 else 50)\n    if mode == \"SLED\": return base * (1 + 0.10 * hours)\n    return base",
+    "plasma_volume": "def plasma_volume(kg, hct, k=0.065):\n    return k * kg * (1 - hct)",
+    "tpe_removed_plasma": "def tpe_removed_plasma(n_pv):\n    return 1 - math.exp(-n_pv)",
+    "tpe_removed_body": "def tpe_removed_body(pv_l, vd_l, n_pv):\n    return min(1.0, pv_l / vd_l) * tpe_removed_plasma(n_pv)",
+    "eculizumab_tpe": "def eculizumab_tpe(last_dose_mg):\n    return 300 if last_dose_mg == 300 else 600",
+    "ravulizumab_tpe": "def ravulizumab_tpe(kg, last_dose_mg):\n    if kg < 40: raise ValueError(\"Nhãn không có liều dưới 40 kg\")\n    t = {2400: 1200, 3000: 1500} if kg < 60 else ({2700: 1500, 3300: 1800} if kg < 100 else {3000: 1500, 3600: 1800})\n    return t[last_dose_mg]",
+    "column_cl": "def column_cl(qb_ml_min, hct, c_in, c_out):\n    return qb_ml_min * (1 - hct) * (c_in - c_out) / c_in",
+    "amikacin_ecmo_mg_kg": "def amikacin_ecmo_mg_kg(positive_balance, bmi_value):\n    return 25 if not positive_balance else (30 if bmi_value >= 22 else 35)",
+    "argatroban_ecmo": "def argatroban_ecmo(msofa):\n    return max(0.0, 0.54 - 0.012 * msofa)",
+    "ecmo_sequestration": "def ecmo_sequestration(logp, protein_binding_pct):\n    if logp > 2 and protein_binding_pct > 70: return \"cao\"\n    if logp < 1 and protein_binding_pct < 30: return \"thấp\"\n    return \"khó đoán\"",
+    "fu_at_albumin": "def fu_at_albumin(fu_normal, alb, alb_normal=40):\n    return 1 / (1 + (alb / alb_normal) * (1 - fu_normal) / fu_normal)",
+    "phenytoin_corrected": "def phenytoin_corrected(total_mg_l, alb_g_dl, x=0.2):\n    \"\"\"x = 0,2; 0,1 (suy thận giai đoạn cuối); 0,29 (Kane). Kém tin cậy ở ICU.\"\"\"\n    return total_mg_l / (x * alb_g_dl + 0.1)",
+    "calcium_corrected": "def calcium_corrected(ca_mg_dl, alb_g_dl):\n    return ca_mg_dl + 0.8 * (4.0 - alb_g_dl)",
+    "anion_gap_corrected": "def anion_gap_corrected(ag, alb_g_dl):\n    return ag + 2.5 * (4.0 - alb_g_dl)",
+    "burn_fluid": "def burn_fluid(weight_kg, tbsa_pct, ml_per_kg=2):\n    \"\"\"(tổng mL, mL/giờ 8 giờ đầu, mL/giờ 16 giờ sau); 2 = ABA, 4 = Parkland.\"\"\"\n    t = ml_per_kg * weight_kg * tbsa_pct\n    return t, t / 16, t / 32",
+    "vanc_cl_burn": "def vanc_cl_burn(crcl):\n    return 6.73 * (crcl / 111.67) ** 0.708",
+    "pip_cl_burn": "def pip_cl_burn(crcl, days_after_burn):\n    return 16.6 * (crcl / 132) - 0.0874 * days_after_burn",
+    "cl_fraction_hypothermia": "def cl_fraction_hypothermia(temp_c, pct_per_degree):\n    \"\"\"Ngoại suy, không phải toán đồ.\"\"\"\n    return (1 - pct_per_degree / 100) ** max(0, 37 - temp_c)",
+    "midazolam_cl_icu": "def midazolam_cl_icu(age):\n    return 11.3 - 0.14 * (age - 57)",
+    "apixaban_af_dose_mg": "def apixaban_af_dose_mg(age, weight_kg, scr_mg_dl):\n    return 2.5 if (age >= 80) + (weight_kg <= 60) + (scr_mg_dl >= 1.5) >= 2 else 5",
+    "levetiracetam_band": "def levetiracetam_band(crcl_per_173):\n    if crcl_per_173 > 80: return (500, 1500)\n    if crcl_per_173 >= 50: return (500, 1000)\n    if crcl_per_173 >= 30: return (250, 750)\n    return (250, 500)",
+    "mgso4_total_24h": "def mgso4_total_24h(load_g, rate_g_h):\n    return load_g + rate_g_h * 24",
+    "rid_percent": "def rid_percent(milk_mg_l, maternal_mg_day, maternal_kg, milk_l_kg_day=0.15):\n    return milk_mg_l * milk_l_kg_day / (maternal_mg_day / maternal_kg) * 100",
+    "cpo": "def cpo(map_mmhg, co_l_min, rap_mmhg=0):\n    return (map_mmhg - rap_mmhg) * co_l_min / 451",
+    "vis": "def vis(dopamine=0, dobutamine=0, epinephrine=0, norepinephrine=0, milrinone=0, vasopressin_u_kg_min=0):\n    return dopamine + dobutamine + 100 * epinephrine + 100 * norepinephrine + 10 * milrinone + 10000 * vasopressin_u_kg_min",
+    "milrinone_rate_label": "def milrinone_rate_label(crcl_per_173):\n    \"\"\"Nội suy tuyến tính bảng nhãn (mcg/kg/phút).\"\"\"\n    p = MILRINONE_RENAL\n    if crcl_per_173 <= p[0][0]: return p[0][1]\n    if crcl_per_173 >= p[-1][0]: return p[-1][1]\n    for (x0, y0), (x1, y1) in zip(p, p[1:]):\n        if x0 <= crcl_per_173 <= x1:\n            return y0 + (y1 - y0) * (crcl_per_173 - x0) / (x1 - x0)",
+    "tac_with_azole": "def tac_with_azole(daily_mg, azole):\n    return daily_mg / 3 if azole in (\"voriconazol\", \"posaconazol\") else None",
+    "csa_with_azole": "def csa_with_azole(daily_mg, azole):\n    f = {\"voriconazol\": 0.5, \"posaconazol\": 0.75}.get(azole)\n    return daily_mg * f if f else None",
+    "tac_po_to_iv": "def tac_po_to_iv(po_daily_mg, ratio=4):\n    return po_daily_mg / ratio",
+    "mmf_to_ecmps": "def mmf_to_ecmps(mmf_mg):\n    return mmf_mg * 0.72",
+    "ganciclovir_induction": "def ganciclovir_induction(crcl, kg):\n    if crcl >= 70: return (5 * kg, \"mỗi 12 giờ\")\n    if crcl >= 50: return (2.5 * kg, \"mỗi 12 giờ\")\n    if crcl >= 25: return (2.5 * kg, \"mỗi 24 giờ\")\n    if crcl >= 10: return (1.25 * kg, \"mỗi 24 giờ\")\n    return (1.25 * kg, \"ba lần mỗi tuần sau lọc máu\")",
+    "esett_dose": "def esett_dose(drug, kg):\n    per_kg, cap = ESETT[drug]\n    return min(per_kg * kg, cap)",
+    "lorazepam_dose": "def lorazepam_dose(kg):\n    return min(0.1 * kg, 4)",
+    "calc_osm": "def calc_osm(na, glucose_mg_dl, bun_mg_dl):\n    return 2 * na + glucose_mg_dl / 18 + bun_mg_dl / 2.8",
+    "pcc_warfarin": "def pcc_warfarin(inr, kg):\n    w = min(kg, 100)\n    if inr < 2: return 0\n    if inr < 4: return min(25 * w, 2500)\n    if inr <= 6: return min(35 * w, 3500)\n    return min(50 * w, 5000)",
+    "protamine_for_enoxaparin": "def protamine_for_enoxaparin(enoxaparin_mg, hours_since_dose):\n    if hours_since_dose > 12: return 0\n    return min(enoxaparin_mg * (1 if hours_since_dose <= 8 else 0.5), 50)",
+    "mascc": "def mascc(burden, no_hypotension, no_copd, solid_or_no_fungal, no_dehydration, outpatient, age_under_60):\n    return burden + 5 * no_hypotension + 4 * no_copd + 4 * solid_or_no_fungal + 3 * no_dehydration + 3 * outpatient + 2 * age_under_60",
+    "meropenem_lee": "def meropenem_lee(crcl, kg):\n    return (9.7 * crcl / 120, 14.6 * kg / 61)",
+    "tocilizumab_crs": "def tocilizumab_crs(kg):\n    return min((12 if kg < 30 else 8) * kg, 800)"
+  },
+  "title": "Sổ tay chỉnh liều thuốc ở ICU theo tình huống đặc biệt (bản gộp)",
+  "parts": [
+    "PHẦN A. KỸ THUẬT NGOÀI CƠ THỂ",
+    "PHẦN B. THAY ĐỔI SINH LÝ BỆNH",
+    "PHẦN C. NHÓM BỆNH NHÂN",
+    "PHẦN D. TỔNG HỢP"
+  ],
+  "sections": [
+    {
+      "key": "0",
+      "title": "Cách dùng tài liệu",
+      "blocks": [
+        {
+          "text": "Phạm vi: người lớn ở ICU, 17 tình huống chia ba nhóm. Nhóm A, kỹ thuật ngoài cơ thể: CRRT; lọc máu ngắt quãng (IHD) và kéo dài ngắt quãng (PIRRT/SLED); thay huyết tương (TPE); lọc hấp phụ; ECMO. Nhóm B, thay đổi sinh lý bệnh: tăng thanh thải thận (ARC); béo phì; giảm albumin; bỏng nặng; sốc nhiễm khuẩn giai đoạn hồi sức dịch; hạ thân nhiệt chủ động. Nhóm C, nhóm bệnh nhân: người cao tuổi suy yếu; thai kỳ và sau sinh; sốc tim; ghép tạng; hồi sức thần kinh; sốt giảm bạch cầu hạt và hồi sức huyết học.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Bản chất của liều: liều khởi đầu để đối chiếu, không phải y lệnh. Chữ \"(nhãn)\" là liều trên nhãn FDA Hoa Kỳ cho đúng tình huống đó; mọi liều khác là ngoài nhãn, lấy từ nghiên cứu dược động học nhỏ, mô phỏng hoặc đồng thuận. Nhãn đăng ký tại Việt Nam chưa được đối chiếu.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Bản gộp này khác bảy tài liệu thành phần ở đâu: giữ quy tắc nền, công thức, ví dụ số, liều theo thuốc và hàm Python; lược cột mức bằng chứng và phần lớn trích dẫn theo từng ô (tra ở tài liệu thành phần); gộp một lưu đồ, một mục điểm khác lời nhãn, một mục chưa xác nhận, một bộ hàm đã bỏ trùng. Mục 21 ghi các điểm đã đối chiếu lại giữa các phần.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Nguyên tắc ưu tiên: khi đo được nồng độ thuốc thì nồng độ quyết định, không phải công thức.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Ký hiệu: CrCl = thanh thải creatinin; mCrCl = CrCl đo từ nước tiểu; CG = Cockcroft-Gault; TBW/IBW/AdjBW/LBW = cân thực/lý tưởng/hiệu chỉnh/khối nạc; BSA = diện tích da; Vd = thể tích phân bố; CL = thanh thải; fu = tỷ lệ tự do; Css = nồng độ ổn định; AUC = diện tích dưới đường cong; PTA = xác suất đạt đích; fT>MIC = thời gian nồng độ tự do trên MIC; TDM = đo nồng độ thuốc; Sc/SA = hệ số sàng/bão hòa; Qeff = dịch thải; FrEC = phần thanh thải do quả lọc; ER = tỷ lệ chiết xuất; PV = thể tích huyết tương; CBA = colistin base có hoạt tính (1 triệu đơn vị ≈ 33 mg CBA); CNI = tacrolimus, ciclosporin; C0 = nồng độ đáy; C/D = nồng độ trên liều; PE = đương lượng phenytoin; PCC = phức hợp prothrombin; LMWH/UFH = heparin trọng lượng phân tử thấp/không phân đoạn; MAP = huyết áp trung bình; TOF = kích thích chuỗi bốn; TBSA = diện tích bỏng; ANC = bạch cầu hạt trung tính.",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "1",
+      "title": "Lưu đồ bảy bước chung",
+      "blocks": [
+        {
+          "text": "Xác định tình huống và giai đoạn: kỹ thuật và lịch chạy (loại màng, dịch thải, giờ chạy, tuổi cột hoặc vòng tuần hoàn); pha bệnh (bỏng 0–48 giờ hay tăng chuyển hóa; sốc đang hồi sức hay đã rút dịch; làm lạnh hay làm ấm; tuổi thai; thời gian sau ghép; ANC).",
+          "kind": "step"
+        },
+        {
+          "text": "Thu thông số nền: cân thực, chiều cao, cân trước bệnh (hoặc trước mang thai, trước bỏng); creatinin không làm tròn; mCrCl 8–24 giờ khi nghi ARC hoặc khối cơ thấp; albumin, hematocrit; nước tiểu; đường dùng thuốc hiện tại; danh sách thuốc tương tác.",
+          "kind": "step"
+        },
+        {
+          "text": "Liều nạp theo Vd: cho đủ, không giảm vì suy thận, lọc máu hay CRRT. Ngoại lệ giảm: digoxin; lidocain, propofol ở người cao tuổi và sốc tim. Thuốc ức chế miễn dịch không có liều nạp.",
+          "kind": "step"
+        },
+        {
+          "text": "Liều duy trì theo CL: cộng mọi đường thải (thận tồn dư, ngoài thận, quả lọc, cột); tăng liều hoặc tần suất khi ARC; giảm tốc độ thuốc chiết xuất gan cao khi cung lượng tim thấp hoặc khi lạnh; CNI theo nồng độ đáy.",
+          "kind": "step"
+        },
+        {
+          "text": "Đường dùng, cách truyền, thời điểm: beta-lactam truyền kéo dài sau một liều nạp; cho thuốc sau phiên IHD, TPE; tránh đường uống và dưới da cho thuốc thiết yếu khi sốc.",
+          "kind": "step"
+        },
+        {
+          "text": "Xét sự kiện làm đổi liều: bắt đầu hoặc ngừng lọc máu; máy ngừng trên 4–6 giờ; thay quả lọc, cột, vòng ECMO; hết ARC hoặc xuất hiện tổn thương thận cấp; hết sốc và rút dịch; làm ấm; sinh con; thêm hoặc ngừng thuốc tương tác.",
+          "kind": "step"
+        },
+        {
+          "text": "Đo nồng độ và đánh giá lại hằng ngày: vancomycin, aminoglycosid, beta-lactam (nếu có), linezolid, azol, phenytoin tự do, valproat, digoxin, anti-Xa, aPTT, tacrolimus.",
+          "kind": "step"
+        }
+      ]
+    },
+    {
+      "key": "2",
+      "title": "Bản đồ tình huống",
+      "blocks": [
+        {
+          "table": 0
+        }
+      ]
+    },
+    {
+      "key": "3",
+      "title": "Mười quy tắc xuyên suốt",
+      "blocks": [
+        {
+          "text": "Liều nạp phụ thuộc Vd, liều duy trì phụ thuộc CL; hai quyết định tách rời nhau.",
+          "kind": "step"
+        },
+        {
+          "text": "Creatinin \"bình thường\" không loại trừ ARC và không loại trừ suy thận ở người khối cơ thấp hoặc sản phụ; khi liều phụ thuộc thận, đo mCrCl.",
+          "kind": "step"
+        },
+        {
+          "text": "Quả lọc, cột hay phiên lọc chỉ đáng kể khi chiếm trên 25–30% thanh thải toàn phần (quy ước, chưa thẩm định bằng kết cục).",
+          "kind": "step"
+        },
+        {
+          "text": "Beta-lactam: một liều nạp rồi truyền kéo dài hoặc liên tục. Surviving Sepsis Campaign 2026 khuyến cáo mạnh (tử vong ngắn hạn RR 0,91; 0,85–0,97); phân tích gộp 18 thử nghiệm cho tử vong 90 ngày RR 0,86, cần điều trị 26 người (Abdul-Aziz et al., JAMA, 2024).",
+          "kind": "step"
+        },
+        {
+          "text": "Không giảm beta-lactam theo thận trong 24–48 giờ đầu của nhiễm khuẩn nặng; ngoại lệ là vancomycin và aminoglycosid (nạp đủ, liều kế theo nồng độ).",
+          "kind": "step"
+        },
+        {
+          "text": "Thuốc gắn protein cao: nồng độ toàn phần thấp không có nghĩa là thiếu thuốc; ưu tiên nồng độ tự do (phenytoin, valproat, ceftriaxon, ertapenem).",
+          "kind": "step"
+        },
+        {
+          "text": "Lấy mẫu đúng lúc: trước phiên IHD; từ 2 giờ sau TPE; không sát lúc thay quả lọc hay cột.",
+          "kind": "step"
+        },
+        {
+          "text": "Liều cao có giá: cefepim và độc thần kinh (các ngưỡng đáy công bố 7,7–49 mg/L, thường dùng 20–35 mg/L; Css khoảng 36 mg/L khi truyền liên tục); amikacin đỉnh trên 80 mg/L; vancomycin AUC trên 600.",
+          "kind": "step"
+        },
+        {
+          "text": "Mỗi lần thêm thuốc ức chế hoặc cảm ứng enzym phải ghi luôn kế hoạch chỉnh liều lúc ngừng thuốc đó.",
+          "kind": "step"
+        },
+        {
+          "text": "Phần lớn chỉnh liều trong tài liệu chưa có thử nghiệm kết cục; TDM beta-lactam chưa cho thấy cải thiện kết cục trong các thử nghiệm ngẫu nhiên (TARGET, DOLPHIN).",
+          "kind": "step"
+        }
+      ]
+    },
+    {
+      "key": "4",
+      "title": "CRRT (CVVH, CVVHD, CVVHDF)",
+      "blocks": [
+        {
+          "text": "Trừ cefiderocol, mọi liều khi CRRT đều ngoài nhãn. Cường độ CRRT kê đơn không dự báo chắc thanh thải thuốc ở từng bệnh nhân (nghiên cứu RENAL: 40 so với 25 mL/kg/giờ, thanh thải meropenem qua quả lọc 23 so với 21 mL/phút).",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "4.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 1
+        }
+      ]
+    },
+    {
+      "key": "4.2",
+      "title": "Công thức (lưu lượng mL/giờ; chia 60 ra mL/phút)",
+      "blocks": [
+        {
+          "table": 2
+        },
+        {
+          "text": "Ví dụ (70 kg): lưu lượng máu 200 mL/phút, Hct 30%: Qp 8.400 mL/giờ; bù trước màng 2.000 mL/giờ cho hệ số 0,81. CVVH với Sc 0,9, bù 2.000, rút 100 mL/giờ: 31,5 mL/phút (sau màng) so với 25,4 mL/phút (trước màng, giảm 19%). Ở 1,75 L/giờ (25 mL/kg/giờ): meropenem (Sc 0,9) 26,3; vancomycin (Sc 0,7) 20,4; daptomycin (Sc 0,13) 3,8 mL/phút. Meropenem vô niệu, thanh thải ngoài thận 50 mL/phút: FrEC 34%; truyền liên tục cho Css 8 mg/L cần khoảng 880 mg/24 giờ; máy chạy 18 giờ thì thanh thải lọc còn 19,7 mL/phút.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "4.3",
+      "title": "Bốn nhóm thuốc",
+      "blocks": [
+        {
+          "table": 3
+        }
+      ]
+    },
+    {
+      "key": "4.4",
+      "title": "Liều khởi đầu theo thuốc",
+      "blocks": [
+        {
+          "text": "Beta-lactam",
+          "kind": "text"
+        },
+        {
+          "table": 4
+        },
+        {
+          "text": "Kháng khuẩn khác",
+          "kind": "text"
+        },
+        {
+          "table": 5
+        },
+        {
+          "text": "Kháng nấm, kháng virus, lao",
+          "kind": "text"
+        },
+        {
+          "table": 6
+        },
+        {
+          "text": "Thuốc không phải kháng sinh",
+          "kind": "text"
+        },
+        {
+          "table": 7
+        }
+      ]
+    },
+    {
+      "key": "4.5",
+      "title": "Tình huống đặc biệt và TDM",
+      "blocks": [
+        {
+          "text": "Máy ngừng 6 giờ (mô phỏng SMARRT, vô niệu): giữ liều nếu tổng liều ngày meropenem đến 3 g hoặc piperacilin đến 8 g ở 1,5–2,5 L/giờ (đến 4 g và 12 g khi trên 2,5 L/giờ); cao hơn thì tạm hoãn. Còn nước tiểu: meropenem 4–6 g/ngày, piperacilin 12 g/ngày.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Ngừng hẳn CRRT, thận chưa hồi phục: truyền liên tục meropenem 1,5–3 g/24 giờ hoặc piperacilin 6–8 g/24 giờ đạt đích từ 90%.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Màng AN69-ST, oXiris, PMMA: không giảm colistin; AN69-ST 1,5 m² cần piperacilin gấp đôi màng 0,9 m²; chưa có số liệu oXiris.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Chỉnh beta-lactam truyền liên tục theo Css: trên 10 lần MIC giảm 50%; 8–10 lần giảm 25%; 2–4 lần tăng 25%; dưới 2 lần tăng 50%.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Đích: beta-lactam tự do 4–8 lần MIC; vancomycin AUC 400–600; colistin 2 mg/L (độc từ 4); linezolid 2–7 mg/L; teicoplanin 15–30 mg/L; lacosamid 5–12 mg/L.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Mất qua CRRT: acid amin 10–15 g/ngày (protein đến 1,7 g/kg/ngày); selen, đồng, thiamin, vitamin C, folat; hạ phosphat ở đến 80%.",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "5",
+      "title": "Lọc máu ngắt quãng (IHD) và kéo dài ngắt quãng (PIRRT/SLED)",
+      "blocks": [
+        {
+          "text": "Số liệu IHD phần lớn từ bệnh nhân suy thận mạn ổn định. Mọi liều PIRRT đều ngoài nhãn. Không dùng liều CRRT cho IHD và ngược lại.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "5.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 8
+        }
+      ]
+    },
+    {
+      "key": "5.2",
+      "title": "Công thức (CL tính L/giờ, Vd tính L)",
+      "blocks": [
+        {
+          "table": 9
+        },
+        {
+          "text": "Ví dụ (70 kg): gentamicin (Vd 21 L, CL lọc 6, CL nền 0,23) dự đoán loại 69% sau 4 giờ, đo thực sau dội 50–54%. Vancomycin (Vd 49 L, CL lọc 7,2, CL nền 0,44): 46% sau 4 giờ; bán thải 4,4 giờ trong phiên, 77 giờ giữa các phiên. Bổ sung theo nồng độ (Vd 0,7 L/kg, đích 17,5, sau dội 8 mg/L): 466 mg. Vancomycin sau lọc màng thấm cao: nạp 1.750 mg, duy trì 700 mg, 875 mg trước khoảng nghỉ 72 giờ. Daptomycin 6 mg/kg: 420 mg, 630 mg trước khoảng nghỉ 72 giờ. Colistin: ngày IHD 4 giờ 180 mg CBA; ngày SLED 8 giờ 234 mg CBA. PIRRT 8 giờ: meropenem bị loại khoảng 78%, levetiracetam khoảng 68%.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "5.3",
+      "title": "Năm nhóm thuốc",
+      "blocks": [
+        {
+          "table": 10
+        }
+      ]
+    },
+    {
+      "key": "5.4",
+      "title": "Liều khởi đầu khi IHD",
+      "blocks": [
+        {
+          "table": 11
+        }
+      ]
+    },
+    {
+      "key": "5.5",
+      "title": "PIRRT/SLED",
+      "blocks": [
+        {
+          "text": "Thông số: lưu lượng máu 100–300 mL/phút, dịch thẩm tách 100–400 mL/phút, 6–12 giờ, 4–7 ngày/tuần.",
+          "kind": "text"
+        },
+        {
+          "table": 12
+        }
+      ]
+    },
+    {
+      "key": "5.6",
+      "title": "Tình huống đặc biệt và lấy mẫu",
+      "blocks": [
+        {
+          "text": "Phiên phát sinh: thêm liều bổ sung; vancomycin, aminoglycosid đo trước phiên kế. Phiên cắt ngắn: giảm hoặc bỏ liều bổ sung.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Chuyển từ CRRT sang IHD hoặc PIRRT: bỏ liều CRRT, xếp liều vào sau phiên.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Ngộ độc (EXTRIP): IHD là kỹ thuật ưu tiên. Lithium: lọc khi suy thận kèm nồng độ trên 4,0 mEq/L hoặc có rối loạn ý thức, co giật, loạn nhịp; đo lại sau 2, 6, 12 giờ. Metformin: lactat trên 20 mmol/L, pH đến 7,0 hoặc sốc. Salicylat: trên 100 mg/dL (trên 90 nếu suy thận). Digoxin: không lọc. Khi lọc: acetylcystein ít nhất 12,5 mg/kg/giờ, fomepizol mỗi 4 giờ.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Lấy mẫu: trước phiên; không lấy trong phiên hoặc trong 2 giờ sau phiên. Vancomycin trước lọc 15–20 mg/L; gentamicin đỉnh 7–10, trước lọc 3,5–5 mg/L; amikacin đỉnh khoảng 20, trước lọc dưới 10 mg/L.",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "6",
+      "title": "Thay huyết tương (TPE)",
+      "blocks": [
+        {
+          "text": "Chỉ thuốc ức chế bổ thể và caplacizumab có lịch bổ sung trên nhãn. Số liệu khác là báo cáo ca và nghiên cứu dưới 12–30 bệnh nhân.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "6.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 13
+        }
+      ]
+    },
+    {
+      "key": "6.2",
+      "title": "Công thức và ví dụ",
+      "blocks": [
+        {
+          "table": 14
+        },
+        {
+          "text": "Ví dụ (70 kg, Hct 0,35): PV 2,96 L (Kaplan), 3,03 L (Nadler, cao 1,70 m). Trao đổi 1,5 PV: thuốc có Vd 0,15 L/kg mất khoảng 22%; kháng thể đơn dòng (Vd 0,07 L/kg) khoảng 47%. Trao đổi 1 PV: Vd 0,7 L/kg mất 3,8%; Vd 7 L/kg mất 0,4%.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "6.3",
+      "title": "Nhóm thuốc và số liệu",
+      "blocks": [
+        {
+          "table": 15
+        },
+        {
+          "text": "Enoxaparin: bán thải trong phiên 0,897 giờ so với 5,26 giờ (1 ca); đo anti-Xa, giảm liều lại khi ngừng TPE. Warfarin: không diễn giải INR ngay sau phiên.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Chảy máu: 2/62 (3%) khi fibrinogen 80–100 mg/dL không bù huyết tương, cả hai đang dùng chống đông uống.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Levothyroxin bị loại mạnh (dùng trong quá liều, giảm khoảng 50% fT4, fT3).",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "6.4",
+      "title": "Liều bổ sung trên nhãn",
+      "blocks": [
+        {
+          "table": 16
+        }
+      ]
+    },
+    {
+      "key": "7",
+      "title": "Lọc hấp phụ",
+      "blocks": []
+    },
+    {
+      "key": "7.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 17
+        },
+        {
+          "text": "Công thức: CL cột = lưu lượng máu × (1 − Hct) × ER; lượng hấp phụ = tổng Qp × chênh lệch nồng độ × thời gian; liều bổ sung xấp xỉ lượng hấp phụ. Ví dụ: HA380, lưu lượng máu 120 mL/phút, Hct 0,30: vancomycin ER 0,90 cho 76 mL/phút, ER 0,28 cho 24 mL/phút. Qp 5,04 L/giờ, chênh 8 mg/L trong giờ đầu và 3 mg/L trong 3 giờ sau: khoảng 86 mg.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "7.2",
+      "title": "Theo thiết bị và thuốc",
+      "blocks": [
+        {
+          "table": 18
+        }
+      ]
+    },
+    {
+      "key": "8",
+      "title": "ECMO",
+      "blocks": [
+        {
+          "text": "Chưa có hướng dẫn liều kháng sinh chính thức. ASAP ECMO (85 bệnh nhân): chỉ 56,5% đạt đích, dao động trên 5 lần.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "8.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 19
+        },
+        {
+          "text": "Mất thuốc ngoài cơ thể sau 24 giờ: nhiều: fentanyl còn 3%, midazolam 13%, propofol 11% (5 giờ), dexmedetomidin mất 67–93%, voriconazol đến 71%, posaconazol 64%. Vừa: ciclosporin còn 78%, caspofungin 56–83%, micafungin 26–67%, ceftriaxon 80%. Không đáng kể: morphin, vancomycin, linezolid, fluconazol, ciprofloxacin, cefiderocol, tigecyclin, daptomycin, polymyxin B. Meropenem mất do kém bền ở 37°C, không do vòng.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "8.2",
+      "title": "Công thức và ví dụ",
+      "blocks": [
+        {
+          "text": "Pha loãng do dịch mồi: nồng độ sau = trước × Vd / (Vd + thể tích mồi). Mồi 0,5 L: amikacin còn 97,2%, vancomycin 99,0%.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Amikacin (Touchard, TBW tối đa 120 kg): cân bằng dịch 24 giờ âm 25 mg/kg; dương và BMI từ 22: 30 mg/kg; dương và BMI dưới 22: 35 mg/kg. Người 70 kg: 1.750, 2.100, 2.450 mg.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Argatroban (Dingman, một trung tâm): mcg/kg/phút = 0,54 − 0,012 × SOFA sửa đổi (điểm 10 cho 0,42; điểm 20 cho 0,30).",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "8.3",
+      "title": "Liều khởi đầu theo thuốc (ngoài nhãn nếu khác liều chuẩn)",
+      "blocks": [
+        {
+          "table": 20
+        }
+      ]
+    },
+    {
+      "key": "8.4",
+      "title": "An thần và chống đông",
+      "blocks": [
+        {
+          "text": "An thần: fentanyl trung vị 140 mcg/giờ khi an thần nhẹ; hydromorphon hoặc morphin khi nhu cầu leo thang; propofol liều thường (tăng triglycerid 34,7%); dexmedetomidin không vượt liều thông thường; giảm liều khi rút ECMO.",
+          "kind": "bullet"
+        },
+        {
+          "text": "UFH: bolus 50–100 đơn vị/kg lúc đặt ống (70 kg: 3.500–7.000 đơn vị); truyền thường 5–20 đơn vị/kg/giờ (trích qua nguồn thứ cấp); đích anti-Xa 0,3–0,7 đơn vị/mL, aPTT 1,5–2,5 lần nền. aPTT trên 70 giây liên quan chảy máu.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Bivalirudin: trung vị 0,15 mg/kg/giờ; nhu cầu tăng 75–125% khi lọc máu; liều can thiệp mạch vành trên nhãn (1,75 mg/kg/giờ) không áp dụng.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Argatroban: đa số khởi đầu 0,1–0,3 mcg/kg/phút; 2 mcg/kg/phút (liều nhãn cho giảm tiểu cầu do heparin) gây chảy máu nặng.",
+          "kind": "bullet"
+        },
+        {
+          "text": "ECMO kèm CRRT: xét riêng từng kỹ thuật; kháng sinh thân nước dùng liều CRRT, giữ liều nạp ở mức ECMO.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Sự kiện: thay vòng hoặc màng thì lặp lại nạp voriconazol và đo lại đáy; rút ECMO thì posaconazol tăng lại.",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "9",
+      "title": "Tăng thanh thải thận (ARC)",
+      "blocks": [
+        {
+          "text": "Chỉ cefiderocol có liều ARC trên nhãn. Chưa tìm thấy thử nghiệm ngẫu nhiên kiểm chứng kết cục của chỉnh liều theo ARC.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "9.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 21
+        }
+      ]
+    },
+    {
+      "key": "9.2",
+      "title": "Công thức, thang điểm, ví dụ",
+      "blocks": [
+        {
+          "table": 22
+        },
+        {
+          "text": "Ví dụ (nam 35 tuổi, chấn thương, 70 kg, 170 cm, creatinin 0,6; nước tiểu 8 giờ 1.400 mL, creatinin niệu 45 mg/dL): mCrCl 218,8 mL/phút (209 mL/phút/1,73 m²) so với CG 170. Điểm ARC 10; ARCTIC 9. Meropenem liên tục ở CrCl 200: 3,5 g/ngày (Css 8), 7,1 g/ngày (Css 16). Vancomycin liên tục Css 20: 3,2 g/ngày (CrCl 200), 2,3 g/ngày (CrCl 130).",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "9.3",
+      "title": "Liều theo thuốc",
+      "blocks": [
+        {
+          "table": 23
+        }
+      ]
+    },
+    {
+      "key": "10",
+      "title": "Béo phì",
+      "blocks": []
+    },
+    {
+      "key": "10.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 24
+        }
+      ]
+    },
+    {
+      "key": "10.2",
+      "title": "Công thức và ví dụ",
+      "blocks": [
+        {
+          "text": "IBW (Devine): nam 50, nữ 45,5, cộng 0,91 × (cao cm − 152,4). AdjBW = IBW + 0,4 × (TBW − IBW).",
+          "kind": "bullet"
+        },
+        {
+          "text": "LBW (Janmahasatian): nam 9.270 × TBW / (6.680 + 216 × BMI); nữ 9.270 × TBW / (8.780 + 244 × BMI).",
+          "kind": "bullet"
+        },
+        {
+          "text": "Nạp phenytoin (Abernethy): 14 mg/kg × IBW + 19 mg/kg × (TBW − IBW). Nạp colistin (Garonzik): mg CBA = Css × 2,0 × cân (số nhỏ hơn giữa IBW và TBW), tối đa 300 mg.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Ví dụ (nam 50 tuổi, 165 cm, 120 kg, creatinin 1,0): BMI 44,1; IBW 61,5; AdjBW 84,9; LBW 68,7 kg. CG: 150 (TBW), 106 (AdjBW), 86 (LBW), 77 (IBW) mL/phút. BSA 2,23 m²; eGFR 90 bỏ chuẩn hóa thành 116 mL/phút. Vancomycin nạp 25 mg/kg TBW: 3.000 mg. Gentamicin 5 mg/kg AdjBW: 424 mg; amikacin 25 mg/kg AdjBW: 2.122 mg. Enoxaparin 1 mg/kg: 120 mg so với 0,8 mg/kg: 96 mg mỗi 12 giờ. Phenytoin nạp 1.973 mg (Abernethy) so với 1.698 mg (20 mg/kg AdjBW). Acyclovir 10 mg/kg: 615 mg (IBW) so với 849 mg (AdjBW). Voriconazol AdjBW: nạp 509 mg, duy trì 340 mg. Daptomycin 6 mg/kg: 720 mg (TBW) so với 509 mg (AdjBW).",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "10.3",
+      "title": "Loại cân theo thuốc",
+      "blocks": [
+        {
+          "table": 25
+        }
+      ]
+    },
+    {
+      "key": "11",
+      "title": "Giảm albumin máu",
+      "blocks": []
+    },
+    {
+      "key": "11.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 26
+        }
+      ]
+    },
+    {
+      "key": "11.2",
+      "title": "Công thức và ví dụ",
+      "blocks": [
+        {
+          "table": 27
+        },
+        {
+          "text": "Ví dụ (albumin 2,0 g/dL): thuốc gắn 95%: fu từ 5% lên 9,5%. Phenytoin toàn phần 8 mg/L hiệu chỉnh thành 16; 26,7 hoặc 11,8 mg/L tùy X, tức ba kết luận khác nhau. Calci 7,6 thành 9,2 mg/dL. Khoảng trống anion 10 thành 15.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "11.3",
+      "title": "Theo thuốc",
+      "blocks": [
+        {
+          "table": 28
+        }
+      ]
+    },
+    {
+      "key": "12",
+      "title": "Bỏng nặng (từ 20% TBSA)",
+      "blocks": []
+    },
+    {
+      "key": "12.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 29
+        }
+      ]
+    },
+    {
+      "key": "12.2",
+      "title": "Công thức và ví dụ",
+      "blocks": [
+        {
+          "text": "Dịch 24 giờ đầu: Parkland 4 mL × kg × %TBSA; mức ABA 2 mL × kg × %TBSA; nửa trong 8 giờ đầu. Quy tắc số mười: %TBSA (tròn chục) × 10 mL/giờ, cộng 100 mL/giờ mỗi 10 kg trên 80 kg.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Vancomycin ở bỏng (Shi): CL = 6,73 × (CrCl/111,67)^0,708 L/giờ. Piperacilin (Jeon): CL = 16,6 × (CrCl/132) − 0,0874 × ngày sau bỏng. Liều liên tục g/ngày = CL × Css × 24 / 1.000.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Thuật toán Hill: vancomycin 15 mg/kg mỗi 8 giờ nếu CrCl từ 80; mỗi 6 giờ nếu thêm tuổi đến 40 và creatinin đến 0,8.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Ví dụ (nam 70 kg, 40% TBSA): Parkland 11.200 mL (700 rồi 350 mL/giờ); ABA 5.600 mL (350 rồi 175 mL/giờ); nước tiểu đích từ 35 mL/giờ. Ngày 10, mCrCl 160: vancomycin CL 8,68 L/giờ, khoảng 4.340 mg/ngày (62 mg/kg/ngày) cho AUC 500; piperacilin CL 19,2 L/giờ, liên tục 7,4 g/ngày (Css 16) đến 29,6 g/ngày (Css 64).",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "12.3",
+      "title": "Theo thuốc (pha tăng chuyển hóa)",
+      "blocks": [
+        {
+          "table": 30
+        }
+      ]
+    },
+    {
+      "key": "13",
+      "title": "Sốc nhiễm khuẩn giai đoạn hồi sức dịch",
+      "blocks": []
+    },
+    {
+      "key": "13.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 31
+        }
+      ]
+    },
+    {
+      "key": "13.2",
+      "title": "Công thức và ví dụ (70 kg)",
+      "blocks": [
+        {
+          "text": "Liều nạp = đích × Vd × cân; đỉnh dự đoán = liều (mg/kg) / Vd. Tốc độ bơm mL/giờ = liều (mcg/kg/phút) × cân × 60 / nồng độ (mcg/mL).",
+          "kind": "bullet"
+        },
+        {
+          "text": "Amikacin đích đỉnh 64 mg/L, Vd 0,41: khoảng 1.837 mg. Gentamicin 7 mg/kg: đỉnh 24,1 mg/L (Vd 0,29) so với 14,6 mg/L (Vd 0,48). Vancomycin nạp 20, 25, 35 mg/kg: 1.400, 1.750, 2.450 mg.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Noradrenalin 0,25 mcg/kg/phút (base): 17,5 mcg/phút; bơm 4 mg base/50 mL: 13,1 mL/giờ. Vasopressin 0,03 đơn vị/phút với 20 đơn vị/50 mL: 4,5 mL/giờ. Dịch 30 mL/kg: 2.100 mL.",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "13.3",
+      "title": "Liều 24–48 giờ đầu và vận mạch",
+      "blocks": [
+        {
+          "table": 32
+        }
+      ]
+    },
+    {
+      "key": "14",
+      "title": "Hạ thân nhiệt chủ động và kiểm soát thân nhiệt đích",
+      "blocks": [
+        {
+          "text": "AHA 2025: duy trì 32–37,5°C ít nhất 36 giờ; ERC-ESICM 2022: ngăn sốt trên 37,7°C ít nhất 72 giờ. Làm lạnh 33°C ít gặp hơn trước.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "14.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 33
+        }
+      ]
+    },
+    {
+      "key": "14.2",
+      "title": "Công thức và ví dụ (70 kg, 33°C)",
+      "blocks": [
+        {
+          "text": "Phần thanh thải còn lại = (1 − r)^(37 − nhiệt độ): 75% (r 7%) đến 37% (r 22%); là ngoại suy, không phải toán đồ. Tốc độ mới = tốc độ cũ × tỷ số thanh thải.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Fentanyl 105 mcg/giờ thành khoảng 57 mcg/giờ (tỷ số 0,55); propofol 210 mg/giờ thành khoảng 161 mg/giờ (0,77); morphin giảm 29%; remifentanil giảm khoảng 30% mỗi 5°C. UFH 1.260 đơn vị/giờ còn 580–720 đơn vị/giờ. Làm ấm 33 lên 37°C: 8–16 giờ.",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "14.3",
+      "title": "Theo thuốc và chống run",
+      "blocks": [
+        {
+          "table": 34
+        },
+        {
+          "table": 35
+        },
+        {
+          "text": "Hạ thân nhiệt do tai nạn: dưới 30°C hoãn thuốc vận mạch (có nguồn cho phép một liều adrenalin 1 mg); 30–35°C gấp đôi khoảng cách adrenalin, amiodaron, lidocain.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "15",
+      "title": "Người cao tuổi suy yếu",
+      "blocks": []
+    },
+    {
+      "key": "15.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 36
+        }
+      ]
+    },
+    {
+      "key": "15.2",
+      "title": "Công thức và ví dụ",
+      "blocks": [
+        {
+          "text": "CG = (140 − tuổi) × cân / (72 × creatinin), × 0,85 nếu nữ. Chọn cân: TBW nếu BMI dưới 18,5; IBW nếu 18,5–24,9; AdjBW nếu từ 25.",
+          "kind": "bullet"
+        },
+        {
+          "text": "CKD-EPI 2021 = 142 × min(Cr/κ, 1)^α × max(Cr/κ, 1)^−1,200 × 0,9938^tuổi × 1,012 nếu nữ (κ 0,7 nữ, 0,9 nam; α −0,241 nữ, −0,302 nam).",
+          "kind": "bullet"
+        },
+        {
+          "text": "BIS1 = 3.736 × Cr^−0,87 × tuổi^−0,95 × 0,82 nếu nữ. FAS = 107,3 / (Cr/Q) × 0,988^(tuổi − 40), Q 0,7 nữ, 0,9 nam.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Propofol ở nữ: CL (mL/kg/phút) = 37,87 − 0,198 × tuổi.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Ví dụ (nữ 80 tuổi, 45 kg, 150 cm, creatinin 0,6): CG 53,1 (TBW), 31,9 nếu làm tròn creatinin (thấp hơn 40%); CKD-EPI 90,7; BIS1 74,4; FAS 77,2 mL/phút/1,73 m²; CG chuẩn hóa theo BSA 67,1. Hệ quả: levetiracetam thuộc nhóm 50–80 của nhãn (500–1.000 mg mỗi 12 giờ); apixaban 2,5 mg hai lần mỗi ngày (đủ hai tiêu chí tuổi và cân); enoxaparin trong nhồi máu ST chênh lên 0,75 mg/kg là 33,75 mg mỗi 12 giờ, không bolus; vancomycin nạp 900–1.125 mg, AUC 500 cần khoảng 1.000 mg/ngày; midazolam CL 8,08 L/giờ; propofol khởi mê 45–67,5 mg.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "15.3",
+      "title": "Theo thuốc",
+      "blocks": [
+        {
+          "table": 37
+        },
+        {
+          "text": "Beers 2023 theo thận (chọn lọc): ciprofloxacin giảm khi CrCl dưới 30; cotrimoxazol giảm 15–29, tránh dưới 15; dabigatran, fondaparinux tránh dưới 30; enoxaparin giảm dưới 30; gabapentin, pregabalin giảm dưới 60; levetiracetam giảm từ 80 trở xuống. Khi rời ICU: ngừng chống loạn thần khi hết triệu chứng; ghi ngày ngừng của thuốc mới bắt đầu ở ICU.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "16",
+      "title": "Phụ nữ có thai và sau sinh",
+      "blocks": []
+    },
+    {
+      "key": "16.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 38
+        }
+      ]
+    },
+    {
+      "key": "16.2",
+      "title": "Ví dụ (30 tuổi, 32 tuần, 70 kg, cân trước mang thai 58 kg)",
+      "blocks": [
+        {
+          "text": "CG với creatinin 0,5: 150,6 (cân trước mang thai) so với 181,8 mL/phút (cân hiện tại); creatinin 0,8 cho 94,1, đã vượt bách phân vị 95 của thai kỳ. Gentamicin 5 mg/kg: 350, 290 hoặc 262 mg tùy loại cân. Vancomycin dự phòng liên cầu nhóm B 20 mg/kg: 1.400 mg mỗi 8 giờ. Enoxaparin 1 mg/kg: 58 hoặc 70 mg mỗi 12 giờ. UFH: bolus 5.600 đơn vị, truyền 1.260 đơn vị/giờ. Magnesi: 4 g rồi 1 g/giờ là 28 g/24 giờ; 6 g rồi 2 g/giờ là 54 g, vượt trần 30–40 g của nhãn. Liều tương đối ở trẻ = [nồng độ sữa (mg/L) × 0,15] / liều mẹ (mg/kg/ngày) × 100.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "16.3",
+      "title": "Theo thuốc",
+      "blocks": [
+        {
+          "table": 39
+        },
+        {
+          "text": "Mốc gây tê trục thần kinh: UFH dưới da 5.000 đơn vị: chờ 4–6 giờ; 7.500–10.000 đơn vị: 12 giờ; trên 10.000 mỗi liều: 24 giờ; UFH tĩnh mạch: ngừng 4–6 giờ; LMWH liều thấp: 12 giờ; LMWH trung gian hoặc điều trị: 24 giờ. Dùng lại: ít nhất 1 giờ (UFH), 12 hoặc 24 giờ sau gây tê và ít nhất 4 giờ sau rút catheter (LMWH).",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "17",
+      "title": "Sốc tim và suy tim cung lượng thấp",
+      "blocks": []
+    },
+    {
+      "key": "17.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 40
+        }
+      ]
+    },
+    {
+      "key": "17.2",
+      "title": "Công thức và ví dụ",
+      "blocks": [
+        {
+          "text": "Công suất tim = MAP × cung lượng tim / 451 (dưới 0,6 W gợi ý sốc tim). Chỉ số tim = cung lượng / BSA. Chỉ số đập động mạch phổi = (tâm thu − tâm trương động mạch phổi) / áp lực nhĩ phải.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Điểm vận mạch = dopamin + dobutamin + 100 × adrenalin + 100 × noradrenalin + 10 × milrinon + 10.000 × vasopressin (đơn vị/kg/phút).",
+          "kind": "bullet"
+        },
+        {
+          "text": "Milrinon theo thận (bảng nhãn): CrCl 5, 10, 20, 30, 40, 50 ứng với 0,20; 0,23; 0,28; 0,33; 0,38; 0,43 mcg/kg/phút. Furosemid tĩnh mạch ngày = 2,5 × liều uống tại nhà (thử nghiệm DOSE).",
+          "kind": "bullet"
+        },
+        {
+          "text": "Ví dụ (nam 65 tuổi, 70 kg, MAP 60, cung lượng 3,0, CrCl 35; noradrenalin 0,1 và dobutamin 5 mcg/kg/phút): công suất tim 0,40 W; chỉ số tim 1,66; điểm vận mạch 15. Milrinon nội suy 0,355 mcg/kg/phút (7,5 mL/giờ dung dịch 200 mcg/mL); liều chuyên gia 0,0625–0,125 là 1,3–2,6 mL/giờ. Lidocain: nửa liều nạp 25–50 mg, duy trì đến 1 mg/phút. Amiodaron ngày đầu 1.050 mg. Furosemid uống 80 mg/ngày ứng với 200 mg tĩnh mạch/ngày. Vancomycin AUC 500: 1.145 so với 1.750 mg/ngày.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "17.3",
+      "title": "Theo thuốc",
+      "blocks": [
+        {
+          "table": 41
+        }
+      ]
+    },
+    {
+      "key": "18",
+      "title": "Ghép tạng và suy giảm miễn dịch",
+      "blocks": []
+    },
+    {
+      "key": "18.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 42
+        },
+        {
+          "text": "Ví dụ (70 kg, tacrolimus 5 mg hai lần mỗi ngày): thêm voriconazol: còn khoảng 3,3 mg/ngày; ciclosporin 400 còn 200 mg/ngày. Truyền liên tục khoảng 2,5 mg/ngày; Envarsus XR 8 mg. Ganciclovir 5 mg/kg: 350 mg mỗi 12 giờ. Cotrimoxazol cho viêm phổi do Pneumocystis 15–20 mg/kg/ngày trimethoprim: 1.050–1.400 mg/ngày.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "18.2",
+      "title": "Tương tác và kháng vi sinh vật",
+      "blocks": [
+        {
+          "table": 43
+        },
+        {
+          "table": 44
+        },
+        {
+          "text": "Đích: tacrolimus theo tạng (ghép thận với MMF 4–11 ng/mL; gan 5–20; tim 10–20 rồi 5–15); voriconazol 1–5,5 mg/L ngày 5–7; posaconazol dự phòng từ 0,7, điều trị từ 1 mg/L; mycophenolat AUC 30–60.",
+          "kind": "text"
+        }
+      ]
+    },
+    {
+      "key": "19",
+      "title": "Hồi sức thần kinh",
+      "blocks": []
+    },
+    {
+      "key": "19.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 45
+        }
+      ]
+    },
+    {
+      "key": "19.2",
+      "title": "Công thức và ví dụ (30 tuổi, 70 kg)",
+      "blocks": [
+        {
+          "text": "Áp lực thẩm thấu tính = 2 × natri + glucose/18 + BUN/2,8; khoảng trống = đo − tính (ngừng mannitol khi trên 10 hoặc từ 20 tùy nguồn). Tải thẩm thấu: mannitol 5,5 mOsm/g; muối 3% 1,026 mOsm/mL; 23,4% 8 mOsm/mL.",
+          "kind": "bullet"
+        },
+        {
+          "text": "PCC cho warfarin: INR 2 đến dưới 4: 25 đơn vị/kg (tối đa 2.500); 4–6: 35 (3.500); trên 6: 50 (5.000). Protamin cho enoxaparin: 1 mg mỗi mg nếu trong 8 giờ, 0,5 mg nếu quá 8 giờ, tối đa 50 mg.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Levetiracetam 4.200 mg; fosphenytoin 1.400 mg PE (ít nhất 9,3 phút); valproat 2.800 mg. Mannitol 0,5 g/kg (35 g) khoảng 192 mOsm, tương đương 187 mL muối 3%. PCC 1.750, 2.450 hoặc 3.500 đơn vị.",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "19.3",
+      "title": "Theo thuốc",
+      "blocks": [
+        {
+          "table": 46
+        }
+      ]
+    },
+    {
+      "key": "20",
+      "title": "Sốt giảm bạch cầu hạt và hồi sức huyết học",
+      "blocks": []
+    },
+    {
+      "key": "20.1",
+      "title": "Quy tắc nền",
+      "blocks": [
+        {
+          "table": 47
+        }
+      ]
+    },
+    {
+      "key": "20.2",
+      "title": "Công thức và ví dụ (45 tuổi, 70 kg, CrCl 150)",
+      "blocks": [
+        {
+          "text": "MASCC: triệu chứng nhẹ 5 (vừa 3); không tụt huyết áp 5; không bệnh phổi tắc nghẽn 4; u đặc hoặc chưa nhiễm nấm 4; không mất nước 3; ngoại trú 3; dưới 60 tuổi 2.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Css khi truyền liên tục = liều ngày / 24 / CL. Meropenem (Lee): CL = 9,7 × (CrCl/120); Vd = 14,6 × (cân/61).",
+          "kind": "bullet"
+        },
+        {
+          "text": "Leucovorin (nhãn): thải bình thường 15 mg mỗi 6 giờ × 10 liều; thải chậm sớm (từ 50 µM ở 24 giờ, từ 5 µM ở 48 giờ hoặc creatinin gấp đôi): 150 mg tĩnh mạch mỗi 3 giờ đến dưới 1 µM, rồi 15 mg mỗi 3 giờ đến dưới 0,05 µM.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Ví dụ: MASCC 16. Meropenem CL 12,1 L/giờ; liên tục 6 g/ngày cho Css khoảng 20,6 mg/L. Piperacilin 16 g/ngày cho khoảng 37,0 mg/L. Amikacin đỉnh 60 mg/L cần khoảng 1.600 mg (22,8 mg/kg). Venetoclax 400 còn 70 mg với posaconazol. Tocilizumab 560 mg; glucarpidase 3.500 đơn vị.",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "20.3",
+      "title": "Theo thuốc",
+      "blocks": [
+        {
+          "table": 48
+        }
+      ]
+    },
+    {
+      "key": "21",
+      "title": "Điểm đã đối chiếu lại giữa các phần",
+      "blocks": [
+        {
+          "table": 49
+        }
+      ]
+    },
+    {
+      "key": "22",
+      "title": "Tình huống phối hợp",
+      "blocks": [
+        {
+          "table": 50
+        }
+      ]
+    },
+    {
+      "key": "23",
+      "title": "Điểm khác với lời nhãn (chọn lọc)",
+      "blocks": [
+        {
+          "text": "Vancomycin: nhãn 2 g/ngày (1 g mỗi 12 giờ); y văn theo cân và AUC: nạp 20–35 mg/kg, bỏng 40–70 mg/kg/ngày, dự phòng liên cầu nhóm B 20 mg/kg mỗi 8 giờ.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Amikacin: nhãn 15 mg/kg/ngày, tối đa 1,5 g, tránh đỉnh trên 35 mcg/mL; y văn 25–30 mg/kg nhắm đỉnh 60–80 mg/L.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Gentamicin: nhãn 3–5 mg/kg/ngày chia ba; y văn 5–7 mg/kg một lần.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Meropenem, piperacilin-tazobactam, cefepim: truyền kéo dài hoặc liên tục và liều trên mức nhãn (meropenem 2 g mỗi 8 giờ hoặc 6 g/ngày; piperacilin 20 g/ngày) đều ngoài nhãn.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Daptomycin: nhãn 6 mg/kg (mỗi 48 giờ khi CrCl dưới 30); y văn mỗi 24 giờ khi CRRT, PIRRT; 10–12 mg/kg ở bỏng, sốc.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Linezolid: nhãn 600 mg mỗi 12 giờ; y văn mỗi 8 giờ ở ARC, bỏng, ECMO.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Polymyxin B: nhãn giảm liều khi suy thận; đồng thuận 2019 không chỉnh.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Levetiracetam: nhãn tối đa 1.500 mg mỗi 12 giờ, truyền 15 phút; y văn đến 6 g/ngày khi ARC và 60 mg/kg truyền 10 phút trong trạng thái động kinh.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Enoxaparin: nhãn 1 mg/kg mỗi 12 giờ và dự phòng 40 mg mỗi ngày; y văn 0,7–0,8 mg/kg ở BMI từ 40 và 40 mg mỗi 12 giờ ở chấn thương, bỏng.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Argatroban, bivalirudin khi ECMO: thấp hơn nhiều so với liều nhãn của chỉ định gốc.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Magnesi sulfat: nhãn tối đa 30–40 g/24 giờ; phác đồ 6 g rồi 2 g/giờ cho 54 g.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Hydralazin tĩnh mạch: nhãn 20–40 mg; ACOG 5–10 mg.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Milrinon: nhãn có liều nạp và 0,33–0,38 mcg/kg/phút ở CrCl 30–40; chuyên gia bỏ nạp, dùng 0,0625–0,125.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Lidocain: nhãn 1–4 mg/phút; số liệu ICU suy tim ủng hộ không quá 1 mg/phút.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Vasopressin: nhãn chỉnh dần; thực hành cố định 0,03 đơn vị/phút; chưa nghiên cứu trong sốc tim.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Dexmedetomidin: nhãn 0,2–0,7 mcg/kg/giờ, không quá 24 giờ; chống run đến 1,5 mcg/kg/giờ.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Digoxin: bảng nhãn cho liều cao hơn liều hướng dẫn 0,125 mg.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Acyclovir, rocuronium, colistin ở béo phì: nhãn dùng IBW, TBW, IBW; y văn nghiêng về AdjBW cho acyclovir và rocuronium.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Sirolimus với posaconazol: nhãn chống chỉ định; có nơi giảm 30–65%.",
+          "kind": "bullet"
+        },
+        {
+          "text": "PCC cho thuốc ức chế Xa, acid tranexamic sau sinh, bromocriptin, hydrocortison trong sốc, rasburicase liều cố định, tacrolimus dưới lưỡi: ngoài nhãn.",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "24",
+      "title": "Chưa xác nhận được",
+      "blocks": [
+        {
+          "text": "Bằng chứng kết cục: chưa có thử nghiệm kết cục cho liều khi CRRT, PIRRT, TPE, hấp phụ, ECMO, ARC, giảm albumin, bỏng; quy tắc hoãn giảm liều theo thận chỉ có số liệu quan sát; chưa có hướng dẫn về thuốc ức chế miễn dịch khi nhiễm khuẩn huyết.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Số liệu trái chiều: liều duy trì vancomycin và liều colistin khi CRRT; mức meropenem bị loại mỗi phiên SLED (78% so với khoảng 20%); khoảng chờ sau rituximab; voriconazol, piperacilin khi ECMO; ARC và thất bại điều trị; AdjBW so với LBW trong CG; ertapenem và tử vong khi albumin thấp; cefepim ở bỏng; midazolam và đích kali khi làm lạnh; haloperidol và tử vong; loại cân cho gentamicin và LMWH trong thai kỳ; ngưỡng độc magnesi; hấp thu dưới da khi dùng vận mạch; letermovir và tacrolimus; truyền kéo dài trong sốt giảm bạch cầu hạt.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Chưa tìm thấy số liệu: ampicilin-sulbactam liều cao, minocyclin, foscarnet, enoxaparin điều trị, màng oXiris khi CRRT; polymyxin B khi IHD; HA330/HA380 ở người; lacosamid và thuốc chống đông uống ở ARC; meropenem trong thai kỳ; aminoglycosid và beta-lactam trong sốc tim; dược động học khi làm lạnh của meropenem, piperacilin-tazobactam, enoxaparin.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Nguồn chưa đọc trực tiếp: văn bản gốc ELSO 2021, Surviving Sepsis Campaign 2021, NCS 2012, RCOG, ASRA; bảng liều đầy đủ của Hoff 2020 và Heintz 2009.",
+          "kind": "bullet"
+        },
+        {
+          "text": "Công thức suy diễn hoặc giá trị giả định: tỷ lệ bị loại theo mô hình một ngăn; tỷ lệ loại khỏi toàn cơ thể khi TPE; lũy thừa mức giảm thanh thải theo nhiệt độ; nội suy bảng milrinon; tốc độ bơm theo nồng độ pha (cần đối chiếu nồng độ pha của đơn vị).",
+          "kind": "bullet"
+        },
+        {
+          "text": "Phần bị lược trong bản gộp: cột mức bằng chứng và trích dẫn theo ô; bảng thuốc khi cho con bú; danh sách Beers đầy đủ; bảng số liệu TPE theo từng thuốc; một số thuốc ít dùng; khoảng một nửa số hàm phụ. Tra ở bảy tài liệu thành phần.",
+          "kind": "bullet"
+        }
+      ]
+    },
+    {
+      "key": "25",
+      "title": "Hàm Python (đã bỏ trùng)",
+      "blocks": [
+        {
+          "text": "Kiểm tra với các ví dụ: cg(80, 45, 0.6, True) cho 53,1; ckd_epi_2021(0.6, 80, True) cho 90,7; bis1(0.6, 80, True) cho 74,4; crcl_measured(45, 1400, 0.6, 480) cho 218,75; arctic_score(35, 0.6, True) cho 9; adjbw(120, 61.466) cho 84,88; lbw(120, 165, False) cho 68,66; meropenem_ci_pea(200, 8) cho 3,54; cl_crrt(0.9, q_pre=2000, q_uf=100) cho 25,4; frec(26.25, 50) cho 0,34; dose_for_css(8, 76.25) cho 878; removed_fraction(6, 0.23, 21, 4) cho 0,69; vancomycin_ihd(70) cho (1750, (700, 700)); colistin_cba_day(\"SLED\", 8) cho 234; tpe_removed_body(2.9575, 10.5, 1.5) cho 0,22; column_cl(120, 0.30, 100, 10) cho 75,6; argatroban_ecmo(10) cho 0,42; fu_at_albumin(0.05, 20) cho 0,095; phenytoin_corrected(8, 2.0) cho 16; burn_fluid(70, 40, 4) cho (11200, 700, 350); vanc_cl_burn(160) cho 8,68; cl_fraction_hypothermia(33, 7) cho 0,75; midazolam_cl_icu(80) cho 8,08; apixaban_af_dose_mg(80, 45, 0.6) cho 2,5; cpo(60, 3.0) cho 0,40; milrinone_rate_label(35) cho 0,355; tac_with_azole(10, \"voriconazol\") cho 3,33; esett_dose(\"levetiracetam\", 70) cho 4.200; pcc_warfarin(5, 70) cho 2.450; mascc(3, 0, 1, 1, 1, 0, 1) cho 16; meropenem_lee(150, 70) cho 12,1 và 16,8.",
+          "kind": "text"
+        }
+      ]
+    }
+  ],
+  "tables": [
+    [
+      [
+        "Tình huống",
+        "Cơ chế chính",
+        "Hướng đổi liều",
+        "Mục"
+      ],
+      [
+        "CRRT",
+        "Loại thuốc tự do theo dịch thải, liên tục",
+        "Không dùng liều lọc máu chu kỳ; nhiều thuốc cần liều gần bình thường",
+        "4"
+      ],
+      [
+        "IHD, PIRRT",
+        "Loại thuốc theo phiên, dội sau lọc",
+        "Cho sau phiên; PIRRT dễ thiếu liều",
+        "5"
+      ],
+      [
+        "TPE",
+        "Loại thuốc trong lòng mạch, kể cả gắn protein",
+        "Cho sau phiên; kháng thể đơn dòng mất nhiều",
+        "6"
+      ],
+      [
+        "Lọc hấp phụ",
+        "Hấp phụ bão hòa được, mạnh nhất ở cột mới",
+        "Bổ sung quanh lúc lắp cột (vancomycin)",
+        "7"
+      ],
+      [
+        "ECMO",
+        "Giữ thuốc thân dầu trong vòng tuần hoàn",
+        "Nạp đủ; đo nồng độ; thận và CRRT mới là yếu tố chính với kháng sinh thân nước",
+        "8"
+      ],
+      [
+        "ARC",
+        "Thải qua thận tăng dù creatinin bình thường",
+        "Tăng liều, tần suất, truyền kéo dài",
+        "9"
+      ],
+      [
+        "Béo phì",
+        "Vd và CL không tăng tỷ lệ với cân",
+        "Chọn loại cân theo từng thuốc",
+        "10"
+      ],
+      [
+        "Giảm albumin",
+        "fu, Vd, CL toàn phần tăng; nồng độ tự do ít đổi",
+        "Không tăng liều theo nồng độ toàn phần; beta-lactam gắn cao thì rút ngắn khoảng cách",
+        "11"
+      ],
+      [
+        "Bỏng",
+        "Sốc bỏng rồi tăng chuyển hóa kèm ARC",
+        "Sau 48–72 giờ dễ thiếu liều",
+        "12"
+      ],
+      [
+        "Sốc nhiễm khuẩn",
+        "Vd tăng do thoát mạch và bù dịch",
+        "Nạp đủ; hoãn giảm beta-lactam theo thận 24–48 giờ",
+        "13"
+      ],
+      [
+        "Hạ thân nhiệt",
+        "Chuyển hóa qua CYP giảm, kéo dài sau làm ấm",
+        "Giảm tốc độ an thần, opioid, heparin",
+        "14"
+      ],
+      [
+        "Cao tuổi suy yếu",
+        "Công thức creatinin ước tính cao; não nhạy thuốc",
+        "Liều thấp thuốc thần kinh trung ương; thận theo nhiều phương pháp",
+        "15"
+      ],
+      [
+        "Thai kỳ, sau sinh",
+        "Lọc cầu thận và nhiều enzym tăng; đảo chiều sau sinh",
+        "Dễ thiếu liều thuốc thải thận; giảm sớm sau sinh",
+        "16"
+      ],
+      [
+        "Sốc tim",
+        "Lưu lượng máu gan, thận, ruột giảm",
+        "Giảm thuốc chiết xuất cao; đường tĩnh mạch",
+        "17"
+      ],
+      [
+        "Ghép tạng",
+        "Tương tác CYP3A với CNI, mTOR",
+        "Chỉnh khi thêm và khi ngừng thuốc tương tác",
+        "18"
+      ],
+      [
+        "Hồi sức thần kinh",
+        "ARC; tương tác thuốc chống co giật",
+        "Levetiracetam liều cao hơn; nạp đủ trong trạng thái động kinh",
+        "19"
+      ],
+      [
+        "Sốt giảm bạch cầu hạt",
+        "Vd và CL đều tăng",
+        "Beta-lactam liều đủ, truyền kéo dài",
+        "20"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Chỉ thuốc tự do qua màng; thiếu số đo thì Sc ≈ 1 − tỷ lệ gắn protein",
+        "Tương quan với Sc đo chỉ vừa (R² 0,41–0,55)"
+      ],
+      [
+        "2",
+        "Dễ lọc: thân nước, thải thận, gắn protein thấp, Vd nhỏ",
+        "Dễ: Vd dưới 0,3 L/kg. Khó: gắn protein trên 80–90% hoặc Vd trên 1 L/kg"
+      ],
+      [
+        "3",
+        "Quả lọc đáng kể khi chiếm phần lớn thanh thải",
+        "FrEC trên 25–30%"
+      ],
+      [
+        "4",
+        "Liều nạp không giảm",
+        "Ngoại lệ: digoxin"
+      ],
+      [
+        "5",
+        "Không giảm beta-lactam 24–48 giờ đầu",
+        "Với liều chuẩn, 29–100% không đạt 4 lần MIC của Pseudomonas trong 48 giờ đầu (cefepim 2 g mỗi 12 giờ: 0% đạt)"
+      ],
+      [
+        "6",
+        "Tính theo dịch thải thực nhận",
+        "Thực nhận/kê đơn cần trên 0,80"
+      ],
+      [
+        "7",
+        "Bù trước màng làm giảm thanh thải",
+        "Khoảng 15–20% (CVVHDF), từ 30% (CVVH)"
+      ],
+      [
+        "8",
+        "Cộng thận tồn dư",
+        "Meropenem: CL (L/giờ) = 3,68 + 0,22 × (nước tiểu mL/24 giờ ÷ 100)"
+      ],
+      [
+        "9",
+        "Thanh thải ngoài thận ở tổn thương thận cấp cao hơn suy thận mạn",
+        "Imipenem 90–95 so với 50 mL/phút; meropenem 40–60 so với 30–35; vancomycin khoảng 16 so với 6"
+      ],
+      [
+        "10",
+        "Dịch thải trên 2,5–3 L/giờ: liều đủ, truyền kéo dài",
+        "Quan hệ không chắc ở từng bệnh nhân"
+      ],
+      [
+        "11",
+        "Beta-lactam truyền 3–4 giờ hoặc liên tục",
+        "Đạt đích với tổng liều ngày thấp hơn (SMARRT)"
+      ],
+      [
+        "12",
+        "TDM khi có thể",
+        "Lần đầu sau 24–48 giờ; lặp lại sau mọi thay đổi"
+      ],
+      [
+        "13",
+        "Máy ngừng thì thanh thải giảm đột ngột",
+        "Đánh giá lại khi ngừng trên 4–6 giờ trong 24 giờ"
+      ],
+      [
+        "14",
+        "Màng hấp phụ thuốc, bão hòa được",
+        "AN69/PAN: aminoglycosid, colistin, levofloxacin; PMMA, polysulfon: teicoplanin"
+      ]
+    ],
+    [
+      [
+        "Bước",
+        "Công thức"
+      ],
+      [
+        "Lưu lượng huyết tương",
+        "Qp = lưu lượng máu (mL/phút) × 60 × (1 − Hct)"
+      ],
+      [
+        "CVVH bù sau màng",
+        "CL lọc = Sc × (Qpost + Quf); giữ phân suất lọc đến 25%"
+      ],
+      [
+        "CVVH bù trước màng",
+        "CL lọc = Sc × (Qpre + Quf) × Qp / (Qp + Qpre)"
+      ],
+      [
+        "CVVHD",
+        "CL lọc = SA × (Qd + Quf)"
+      ],
+      [
+        "CVVHDF",
+        "Phần đối lưu + SA × Qd (thiếu SA thì dùng Sc khi Qd đến 2 L/giờ)"
+      ],
+      [
+        "Giờ máy chạy",
+        "CL lọc thực = CL lọc × giờ chạy / 24"
+      ],
+      [
+        "Toàn phần, FrEC",
+        "CL toàn phần = ngoài thận + thận tồn dư + lọc; FrEC = CL lọc / CL toàn phần"
+      ],
+      [
+        "Duy trì theo đích",
+        "Liều 24 giờ = Css × CL toàn phần × 24, hoặc AUC đích × CL toàn phần"
+      ],
+      [
+        "Duy trì theo tỷ lệ",
+        "Liều = liều bình thường × CL toàn phần / CL bình thường"
+      ],
+      [
+        "Duy trì theo FrEC",
+        "Liều = liều khi vô niệu / (1 − FrEC)"
+      ]
+    ],
+    [
+      [
+        "Nhóm",
+        "Thuốc"
+      ],
+      [
+        "A. Không chỉnh vì CRRT",
+        "Moxifloxacin, tigecyclin, doxycyclin, clindamycin, metronidazol, azithromycin, linezolid (kèm TDM), ceftriaxon, echinocandin, voriconazol, posaconazol, isavuconazol, amphotericin B lipid, rifampin, propofol, dexmedetomidin, fentanyl, midazolam"
+      ],
+      [
+        "B. Liều bằng hoặc gần liều thận bình thường",
+        "Colistin, polymyxin B, fosfomycin, daptomycin (mỗi 24 giờ), ciprofloxacin, levofloxacin, cotrimoxazol, fluconazol, flucytosin, levetiracetam, lacosamid; meropenem, piperacilin-tazobactam, cefepim khi dịch thải từ 3 L/giờ hoặc còn nước tiểu"
+      ],
+      [
+        "C. Nạp đủ, duy trì theo nồng độ",
+        "Vancomycin, amikacin, gentamicin, tobramycin, teicoplanin; ganciclovir, acyclovir"
+      ],
+      [
+        "D. Tích lũy dù có CRRT",
+        "Milrinon, GS-441524 (remdesivir), chất chuyển hóa morphin, cilastatin, vaborbactam, enoxaparin điều trị (chưa có số liệu), dabigatran"
+      ]
+    ],
+    [
+      [
+        "Thuốc (Sc)",
+        "Liều khởi đầu",
+        "Ghi chú"
+      ],
+      [
+        "Meropenem (0,9)",
+        "500 mg mỗi 8 giờ truyền 3 giờ (vô niệu, 1–2 L/giờ); 500 mg mỗi 6 giờ hoặc 1 g mỗi 8 giờ truyền 3 giờ khi MIC 2–4, còn nước tiểu hoặc từ 3 L/giờ; liên tục 2–4 g/24 giờ",
+        "Mô hình gộp 78 bệnh nhân: 1 g mỗi 8 giờ truyền 3 giờ hoặc 2–4 g/24 giờ liên tục; đáy trên 45–64 mg/L liên quan độc tính"
+      ],
+      [
+        "Imipenem",
+        "0,5 g mỗi 6 giờ (MIC đến 2); đến 1 g mỗi 6 giờ (MIC 4–16)",
+        "Cilastatin tích lũy; co giật"
+      ],
+      [
+        "Ertapenem",
+        "1 g mỗi 24 giờ",
+        "8 bệnh nhân"
+      ],
+      [
+        "Piperacilin-tazobactam (0,8)",
+        "3,375 g mỗi 8 giờ truyền 4 giờ; 4,5 g mỗi 8 giờ truyền 4 giờ khi CVVHDF từ 3 L/giờ; liên tục 9 g/ngày sau ngày đầu 11,25 g",
+        "Css piperacilin trên 157 mg/L liên quan độc tính"
+      ],
+      [
+        "Cefepim (0,78–0,86)",
+        "1 g mỗi 8 giờ (1 L/giờ); 1 g mỗi 6 giờ hoặc 2 g mỗi 8–12 giờ (từ 2 L/giờ); từ 3 L/giờ truyền 4 giờ",
+        "Đáy trên 20–22 mg/L: nguy cơ độc thần kinh"
+      ],
+      [
+        "Ceftazidim",
+        "Nạp 2 g, rồi 2 g mỗi 8 giờ truyền kéo dài hoặc 3 g/24 giờ liên tục",
+        ""
+      ],
+      [
+        "Ceftriaxon (0,69)",
+        "2 g mỗi 24 giờ hoặc 1 g mỗi 12 giờ, không giảm",
+        "Khi CVVHDF kèm albumin thấp, 1 g mỗi 24 giờ đủ trong một nghiên cứu"
+      ],
+      [
+        "Cefazolin",
+        "1–2 g mỗi 12 giờ",
+        "Rất ít số liệu"
+      ],
+      [
+        "Ampicilin-sulbactam",
+        "Chưa có số liệu CRRT",
+        "Không dùng liều suy thận nặng (suy diễn)"
+      ],
+      [
+        "Ceftazidim-avibactam",
+        "1,25–2,5 g mỗi 8 giờ",
+        "Chưa đồng thuận"
+      ],
+      [
+        "Ceftolozan-tazobactam",
+        "Nạp 3 g, rồi 0,75 g mỗi 8 giờ; từ 1,5 g mỗi 8 giờ nếu cần 100% fT>MIC",
+        "6–11 bệnh nhân"
+      ],
+      [
+        "Meropenem-vaborbactam",
+        "2 g mỗi 8 giờ khi MIC đến 1",
+        "Vaborbactam tích lũy"
+      ],
+      [
+        "Imipenem-relebactam",
+        "200/100 mg mỗi 6 giờ ở 25 mL/kg/giờ",
+        "Ex vivo"
+      ],
+      [
+        "Cefiderocol (nhãn, truyền 3 giờ)",
+        "Dịch thải đến 2 L/giờ: 1,5 g mỗi 12 giờ; 2,1–3: 2 g mỗi 12 giờ; 3,1–4: 1,5 g mỗi 8 giờ; từ 4,1: 2 g mỗi 8 giờ",
+        "Đã kiểm chứng tiến cứu; chỉnh thêm theo thận tồn dư"
+      ],
+      [
+        "Sulbactam-durlobactam",
+        "Dưới 3 L/giờ: 1 g/1 g mỗi 8 giờ truyền 3 giờ; 3–5 L/giờ: mỗi 6 giờ",
+        "Ex vivo, 1 ca"
+      ]
+    ],
+    [
+      [
+        "Thuốc (Sc)",
+        "Liều khởi đầu",
+        "Đích, ghi chú"
+      ],
+      [
+        "Vancomycin (0,7–0,89)",
+        "ASHP/IDSA 2020: nạp 20–25 mg/kg TBW; duy trì 7,5–10 mg/kg mỗi 12 giờ ở 20–25 mL/kg/giờ. Toán đồ SMARRT 2026: nạp 1.500 mg (70–90 kg) hoặc 2.000 mg (90–120 kg); duy trì 750 mg/ngày (đến 1,5 L/giờ), 750–1.000 mg/ngày (1,5–2), 1.000 mg/ngày (2–3), 1.500 mg/ngày (3,5–5 L/giờ)",
+        "AUC 400–600; đo trong 24 giờ đầu"
+      ],
+      [
+        "Teicoplanin",
+        "4 liều nạp 10–12 mg/kg mỗi 12 giờ; rồi 10 mg/kg mỗi 48 giờ (CVVH), 8 (CVVHD) hoặc 6 mg/kg (CVVHDF) mỗi 24 giờ",
+        "Đáy 15–30 mg/L"
+      ],
+      [
+        "Linezolid (0,8)",
+        "600 mg mỗi 12 giờ",
+        "Đáy 2–7 mg/L"
+      ],
+      [
+        "Daptomycin (0,13)",
+        "6–8 mg/kg mỗi 24 giờ; 8 mg/kg khi từ 3 L/giờ; không dùng mỗi 48 giờ",
+        "Theo dõi CPK"
+      ],
+      [
+        "Amikacin",
+        "25–30 mg/kg; lặp lại khi dưới 2,5–5 mg/L, thường sau 36–48 giờ",
+        "Đỉnh/MIC 8–10"
+      ],
+      [
+        "Gentamicin, tobramycin",
+        "5–7 mg/kg; lặp lại khi gentamicin dưới 2 mg/L",
+        ""
+      ],
+      [
+        "Colistin (0,22–0,59)",
+        "Nạp 300 mg CBA (9 triệu đơn vị, không vượt); duy trì 220 mg CBA mỗi 12 giờ (đồng thuận quốc tế 2019)",
+        "Đích Css 2 mg/L. Với liều này, loạt 20 bệnh nhân có Css trung bình 8,07 mg/L (vượt ngưỡng 3–4). Phương án thấp hơn đã nghiên cứu: 9 triệu rồi 3 triệu đơn vị mỗi 8 giờ đạt đáy từ 2,5 mg/L ở cả 10 bệnh nhân CVVHD. Đo nồng độ nếu có"
+      ],
+      [
+        "Polymyxin B",
+        "Nạp 2–2,5 mg/kg; 1,25–1,5 mg/kg mỗi 12 giờ; không chỉnh",
+        "AUC 50–100"
+      ],
+      [
+        "Fosfomycin tĩnh mạch",
+        "8 g mỗi 12 giờ; 16 g/ngày truyền kéo dài khi còn nước tiểu hoặc trên 2,5–3 L/giờ",
+        ""
+      ],
+      [
+        "Ciprofloxacin",
+        "400 mg mỗi 8–12 giờ",
+        ""
+      ],
+      [
+        "Levofloxacin",
+        "Ít nhất 750 mg mỗi 24 giờ",
+        "Không đơn trị kinh nghiệm Gram âm"
+      ],
+      [
+        "Cotrimoxazol",
+        "Không giảm liều",
+        ""
+      ],
+      [
+        "Tigecyclin",
+        "100 mg rồi 50 mg mỗi 12 giờ; liều cao 200 rồi 100 mg mỗi 12 giờ",
+        "Giảm khi Child-Pugh C"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Liều khởi đầu",
+        "Ghi chú"
+      ],
+      [
+        "Fluconazol",
+        "Nạp 12 mg/kg; 800 mg/ngày",
+        "CRRT chiếm khoảng 62% thanh thải"
+      ],
+      [
+        "Voriconazol, posaconazol, isavuconazol, echinocandin, amphotericin B lipid",
+        "Liều chuẩn; TDM azol",
+        "SBECD không tích lũy khi CVVH"
+      ],
+      [
+        "Flucytosin",
+        "25 mg/kg mỗi 12 giờ; bắt buộc TDM",
+        "Báo cáo ca"
+      ],
+      [
+        "Acyclovir",
+        "3,5–10 mg/kg mỗi 24 giờ",
+        "Có thể thiếu khi lưu lượng cao"
+      ],
+      [
+        "Ganciclovir",
+        "2,5 mg/kg mỗi 24 giờ",
+        "9 bệnh nhân"
+      ],
+      [
+        "Oseltamivir",
+        "Chưa có liều chuẩn",
+        "Tích lũy khi CVVHDF"
+      ],
+      [
+        "Remdesivir",
+        "Nhãn không chỉnh",
+        "GS-441524 cao gấp 3–7 lần"
+      ],
+      [
+        "Ethambutol",
+        "15 mg/kg rồi theo nồng độ",
+        "1 ca"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Xử trí",
+        "Ghi chú"
+      ],
+      [
+        "Levetiracetam (Sc 0,89)",
+        "750 mg mỗi 12 giờ ở 20–25 mL/kg/giờ; 1.000 mg mỗi 12 giờ ở 35 mL/kg/giờ; Child-Pugh C: 500–750 mg mỗi 12 giờ",
+        "Liều mô phỏng cho bệnh nhân vô niệu; còn nước tiểu thì tăng"
+      ],
+      [
+        "Lacosamid (0,80)",
+        "Gần liều thận bình thường",
+        "7 bệnh nhân"
+      ],
+      [
+        "Phenytoin, valproat, phenobarbital",
+        "Giữ liều ban đầu; theo nồng độ (tự do)",
+        ""
+      ],
+      [
+        "Gabapentin",
+        "100–300 mg mỗi 12 giờ",
+        ""
+      ],
+      [
+        "Enoxaparin dự phòng",
+        "40 mg/ngày",
+        "Không tích lũy"
+      ],
+      [
+        "Enoxaparin điều trị",
+        "Ưu tiên UFH",
+        "Chưa có nghiên cứu"
+      ],
+      [
+        "Digoxin",
+        "Giảm liều nạp; theo nồng độ",
+        ""
+      ],
+      [
+        "Midazolam",
+        "Theo thang an thần",
+        "Chất chuyển hóa glucuronid bị lọc một phần"
+      ],
+      [
+        "Morphin",
+        "Tránh; chọn fentanyl",
+        ""
+      ],
+      [
+        "Milrinon",
+        "Khởi đầu thấp, theo dõi loạn nhịp",
+        "Bán thải 20 giờ khi CVVH"
+      ],
+      [
+        "Dabigatran",
+        "Idarucizumab",
+        "Nồng độ tăng lại ở 57% sau ngừng lọc"
+      ],
+      [
+        "Lithium, metformin (ngộ độc)",
+        "IHD trước, CRRT khi không có",
+        "EXTRIP"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Khó lọc: gắn protein trên 80–90%, Vd trên 0,7–1 L/kg, phân tử trên khoảng 500 Da",
+        "Tính chất thuốc chỉ giải thích 27% dao động ở 89 thuốc"
+      ],
+      [
+        "2",
+        "Màng thông lượng cao loại thuốc nhiều hơn số liệu cũ",
+        "Vancomycin 55 mL/phút (thập niên 1980) so với 100–150 mL/phút"
+      ],
+      [
+        "3",
+        "Liều nạp không giảm, không hoãn vì phiên lọc",
+        "Ngoại lệ: vancomycin, aminoglycosid theo cân và nồng độ"
+      ],
+      [
+        "4",
+        "Mặc định cho thuốc sau phiên",
+        "Vancomycin cho trong phiên mất 20–40% liều"
+      ],
+      [
+        "5",
+        "Dội sau lọc",
+        "Vancomycin 16–36% trong 3–6 giờ; gentamicin khoảng 28% sau 1,5 giờ"
+      ],
+      [
+        "6",
+        "Công thức một ngăn ước tính cao",
+        "Vancomycin: nồng độ giảm 33% nhưng chỉ thu hồi 17% trong dịch"
+      ],
+      [
+        "7",
+        "Khoảng nghỉ 72 giờ cần liều cao hơn",
+        "Vancomycin +25%; daptomycin +50%; cefazolin 3 g; ceftazidim 2 g"
+      ],
+      [
+        "8",
+        "Beta-lactam chỉ cho sau lọc thiếu ở ngày 3",
+        "Meropenem 2 g chỉ sau lọc: 43,8% ở ngày 3; cho hằng ngày 99–100%"
+      ],
+      [
+        "9",
+        "Tổn thương thận cấp khác suy thận mạn",
+        "Thanh thải nền cao hơn; phiên phát sinh cần bổ sung"
+      ],
+      [
+        "10",
+        "PIRRT cần liều cao hơn IHD",
+        "Phiên 9 giờ: beta-lactam cao hơn 50–100%, trừ piperacilin-tazobactam"
+      ],
+      [
+        "11",
+        "TDM; các nguồn lệch nhau nhiều",
+        "Ở SLED: ngày thiếu liều piperacilin-tazobactam 80%, meropenem 65%; liều dược sĩ khuyến cáo lệch 4–12 lần"
+      ]
+    ],
+    [
+      [
+        "Mục",
+        "Công thức"
+      ],
+      [
+        "Tỷ lệ chiết xuất",
+        "ER = (vào − ra) / vào; CL lọc ≈ lưu lượng máu × ER, hoặc SA × Qd"
+      ],
+      [
+        "Tỷ lệ bị loại trong phiên",
+        "1 − e^(−(CL nền + CL lọc) × giờ / Vd)"
+      ],
+      [
+        "Bán thải",
+        "0,693 × Vd / CL"
+      ],
+      [
+        "Liều bổ sung theo tỷ lệ",
+        "Tỷ lệ bị loại × liều thường dùng"
+      ],
+      [
+        "Liều bổ sung theo nồng độ",
+        "Vd × (đích − nồng độ sau khi đã dội)"
+      ]
+    ],
+    [
+      [
+        "Nhóm",
+        "Thuốc"
+      ],
+      [
+        "A. Không bị lọc đáng kể",
+        "Ceftriaxon (không cho trong phiên thông lượng cao), echinocandin, amphotericin B liposom, levofloxacin, moxifloxacin, polymyxin B, phenytoin, apixaban, fentanyl, methadon, midazolam, digoxin, amlodipin, carvedilol, labetalol, propranolol"
+      ],
+      [
+        "B. Liều suy thận, cho sau phiên",
+        "Cefepim, ceftazidim, cefazolin, meropenem, imipenem, ampicilin-sulbactam, ceftazidim-avibactam, ceftolozan-tazobactam, cefiderocol, daptomycin, linezolid, fluconazol, ganciclovir, oseltamivir, cotrimoxazol, ciprofloxacin"
+      ],
+      [
+        "C. Có liều bổ sung riêng sau phiên",
+        "Piperacilin-tazobactam, ertapenem, colistin, acyclovir, levetiracetam, lacosamid, gabapentin, pregabalin, phenobarbital"
+      ],
+      [
+        "D. Theo cân và nồng độ",
+        "Vancomycin, gentamicin, tobramycin, amikacin"
+      ],
+      [
+        "E. Tích lũy hoặc tránh",
+        "Morphin, enoxaparin điều trị, dabigatran, SBECD của voriconazol tĩnh mạch, chất chuyển hóa midazolam, metformin, lithium"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Bị loại mỗi phiên",
+        "Liều nhãn",
+        "Y văn (ngoài nhãn), ghi chú"
+      ],
+      [
+        "Cefepim",
+        "68% (3 giờ)",
+        "1 g ngày 1, rồi 500 mg mỗi 24 giờ (sốt giảm bạch cầu 1 g), sau lọc",
+        "Nạp 2 g rồi 1 g mỗi 24 giờ sau lọc; liều cao tăng độc thần kinh"
+      ],
+      [
+        "Ceftazidim",
+        "55–88%",
+        "Nạp 1 g, rồi 1 g sau mỗi phiên",
+        "2 g trước khoảng nghỉ 72 giờ"
+      ],
+      [
+        "Ceftriaxon",
+        "Không đáng kể",
+        "Không chỉnh, đến 2 g/ngày",
+        "Không cho trong phiên"
+      ],
+      [
+        "Cefazolin",
+        "60–62%",
+        "CrCl đến 10: nửa liều mỗi 18–24 giờ",
+        "2 g – 2 g – 3 g sau lọc, hoặc 20 mg/kg sau lọc"
+      ],
+      [
+        "Meropenem",
+        "Khoảng 50%",
+        "CrCl dưới 10: nửa liều mỗi 24 giờ",
+        "500 mg mỗi 24 giờ sau lọc, hoặc nạp 1 g rồi 500 mg mỗi 12 giờ; cho hằng ngày"
+      ],
+      [
+        "Imipenem",
+        "Bị lọc tốt",
+        "200 mg mỗi 6 giờ hoặc 500 mg mỗi 12 giờ, sau lọc",
+        "Nguy cơ co giật"
+      ],
+      [
+        "Ertapenem",
+        "30–70%",
+        "500 mg mỗi 24 giờ; thêm 150 mg nếu cho trong 6 giờ trước phiên",
+        "Độc thần kinh 10% ở bệnh nhân lọc máu"
+      ],
+      [
+        "Piperacilin-tazobactam",
+        "30–40% (nhãn); ER 64% màng cao",
+        "2,25 g mỗi 12 giờ (viêm phổi bệnh viện mỗi 8 giờ), thêm 0,75 g sau phiên",
+        "Mô phỏng 4,5 g mỗi 12 giờ (vượt nhãn)"
+      ],
+      [
+        "Ampicilin-sulbactam",
+        "35% / 45%",
+        "CrCl 5–14: 1,5–3 g mỗi 24 giờ",
+        "Sau lọc"
+      ],
+      [
+        "Ceftazidim-avibactam",
+        "Khoảng 55%",
+        "0,94 g mỗi 24 giờ (CrCl 6–15) hoặc mỗi 48 giờ (đến 5), sau lọc",
+        ""
+      ],
+      [
+        "Ceftolozan-tazobactam",
+        "66% / 56%",
+        "Nạp 750 mg rồi 150 mg mỗi 8 giờ; viêm phổi: nạp 2,25 g rồi 450 mg mỗi 8 giờ",
+        ""
+      ],
+      [
+        "Cefiderocol",
+        "Khoảng 60%",
+        "0,75 g mỗi 12 giờ truyền 3 giờ, ngay sau lọc",
+        ""
+      ],
+      [
+        "Vancomycin",
+        "25–50%",
+        "Nhãn cũ không còn phù hợp",
+        "ASHP/IDSA 2020. Sau lọc: nạp 25 mg/kg; duy trì 7,5 (màng thấm thấp) hoặc 10 mg/kg (cao). Trong 60–90 phút cuối phiên: nạp 30 hoặc 35 mg/kg; duy trì 7,5–10 hoặc 10–15 mg/kg. Trước lọc 15–20 mg/L"
+      ],
+      [
+        "Gentamicin, tobramycin",
+        "Khoảng 54%; 25–70%",
+        "1–1,7 mg/kg sau mỗi phiên",
+        "Nạp 2–3 mg/kg rồi 1–2 mg/kg sau phiên; hoặc 4–6 mg/kg ngay trước phiên (an toàn chưa rõ)"
+      ],
+      [
+        "Amikacin",
+        "Các nguồn lệch nhau",
+        "—",
+        "5–7,5 mg/kg sau phiên, theo nồng độ"
+      ],
+      [
+        "Daptomycin",
+        "39–50%",
+        "6 mg/kg mỗi 48 giờ (nhiễm khuẩn huyết tụ cầu vàng), 4 mg/kg (da, mô mềm), sau lọc",
+        "3 lần/tuần sau lọc; 6 lên 9 mg/kg trước khoảng nghỉ 72 giờ"
+      ],
+      [
+        "Linezolid",
+        "Khoảng 30%",
+        "600 mg mỗi 12 giờ, liều sau lọc",
+        "Giảm tiểu cầu 42,9% so với 16,8% khi suy thận"
+      ],
+      [
+        "Colistin",
+        "Khoảng 10% mỗi giờ",
+        "Không có dòng lọc máu",
+        "Nạp 300 mg CBA; ngày không lọc 130 mg CBA/ngày; ngày lọc thêm 40 mg (3 giờ) hoặc 50 mg (4 giờ) sau phiên"
+      ],
+      [
+        "Polymyxin B",
+        "Chưa có số liệu",
+        "Nhãn ghi giảm khi suy thận",
+        "Không chỉnh (đồng thuận 2019)"
+      ],
+      [
+        "Levofloxacin",
+        "Không đáng kể",
+        "750 rồi 500 mg mỗi 48 giờ, hoặc 500 rồi 250 mg mỗi 48 giờ",
+        ""
+      ],
+      [
+        "Cotrimoxazol (PJP)",
+        "Vừa phải",
+        "Không khuyến cáo khi CrCl dưới 15",
+        "5 mg/kg trimethoprim mỗi 24 giờ sau lọc"
+      ],
+      [
+        "Fluconazol",
+        "Khoảng 50%",
+        "100% liều sau mỗi phiên",
+        "Nạp 800 rồi 400–800 mg sau lọc"
+      ],
+      [
+        "Acyclovir",
+        "Khoảng 60% (6 giờ)",
+        "Nửa liều mỗi 24 giờ, thêm một liều sau phiên",
+        ""
+      ],
+      [
+        "Ganciclovir",
+        "Khoảng 50%",
+        "Tấn công 1,25 mg/kg, duy trì 0,625 mg/kg, 3 lần/tuần sau lọc",
+        ""
+      ],
+      [
+        "Oseltamivir",
+        "Bị lọc",
+        "30 mg ngay, rồi 30 mg sau mỗi phiên",
+        ""
+      ],
+      [
+        "Levetiracetam",
+        "Khoảng 50%",
+        "500–1.000 mg mỗi 24 giờ, thêm 250–500 mg sau lọc",
+        "Chia 2 lần/ngày giữ nồng độ tốt hơn"
+      ],
+      [
+        "Lacosamid",
+        "AUC giảm 50%",
+        "Bổ sung đến 50% liều sau phiên 4 giờ",
+        ""
+      ],
+      [
+        "Gabapentin; pregabalin",
+        "35%; 50%",
+        "Thêm 125–350 mg; 25–150 mg sau phiên",
+        ""
+      ],
+      [
+        "Phenobarbital",
+        "20–50%",
+        "—",
+        "Bổ sung theo nồng độ"
+      ],
+      [
+        "Enoxaparin",
+        "Không bị lọc",
+        "Chưa phê duyệt cho lọc máu",
+        "Dự phòng 20 mg/ngày hoặc UFH; điều trị: UFH"
+      ],
+      [
+        "Apixaban",
+        "Khoảng 4%",
+        "Không bổ sung",
+        "2,5 mg hai lần mỗi ngày cho AUC ngang 5 mg ở thận bình thường"
+      ],
+      [
+        "Hydromorphon",
+        "40–55%",
+        "Khởi đầu 1/4–1/2 liều",
+        ""
+      ],
+      [
+        "Digoxin",
+        "Không",
+        "—",
+        "10–25% liều thường mỗi 48 giờ; theo nồng độ"
+      ],
+      [
+        "Insulin",
+        "—",
+        "—",
+        "Giảm đến 25% liều nền ngày lọc"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Bị loại mỗi phiên",
+        "Liều trong y văn"
+      ],
+      [
+        "Vancomycin",
+        "26–42%; bán thải 64 giờ ngoài phiên, 7 giờ trong phiên",
+        "Nạp 20–25 mg/kg, không hoãn; 15 mg/kg sau phiên hoặc trong 60–90 phút cuối; rồi theo nồng độ trước phiên: trên 30 mg/L hoãn, 20–30 cho 500 mg, dưới 20 cho 1.000 mg. Mô hình (80 kg, SLED 8 giờ hằng ngày): nạp 2.400 rồi 1.600 mg/ngày, đạt đích 71–80%, nguy cơ AUC từ 700 khoảng 21–23%"
+      ],
+      [
+        "Meropenem",
+        "78% (một tổng quan ghi khoảng 20%)",
+        "Vô niệu 0,5 g mỗi 8 giờ; còn nước tiểu 1 g mỗi 12 giờ; liên tục 2 g/24 giờ"
+      ],
+      [
+        "Piperacilin-tazobactam",
+        "Khoảng 60% (6 giờ)",
+        "4,5 g mỗi 8 giờ, hoặc 4,5 g mỗi 12 giờ thêm 2,25 g sau phiên"
+      ],
+      [
+        "Cefepim",
+        "—",
+        "1 g mỗi 12 giờ; liều đầu cho lúc bắt đầu phiên (xác suất từ 20 mg/L là 78% so với 26% nếu cho 15 giờ trước)"
+      ],
+      [
+        "Ceftazidim; imipenem",
+        "—",
+        "2 g mỗi 12 giờ; 500 mg mỗi 12 giờ (mô phỏng)"
+      ],
+      [
+        "Ertapenem",
+        "Bán thải 6,7 giờ trong phiên",
+        "1 g mỗi 24 giờ"
+      ],
+      [
+        "Gentamicin",
+        "Bán thải 153 so với 14 giờ",
+        "6 mg/kg mỗi 48 giờ, 30–60 phút trước phiên"
+      ],
+      [
+        "Amikacin",
+        "—",
+        "Cần khoảng 19 mg/kg cho đỉnh 40 mg/L (hồi cứu)"
+      ],
+      [
+        "Daptomycin",
+        "23,3%",
+        "6 mg/kg mỗi 24 giờ"
+      ],
+      [
+        "Linezolid",
+        "33,9%",
+        "600 mg mỗi 12 giờ; TDM"
+      ],
+      [
+        "Colistin",
+        "SLED chiếm 67,4% thanh thải ngày lọc",
+        "Nền 130 mg CBA/ngày, cộng 10% cho mỗi giờ SLED"
+      ],
+      [
+        "Fluconazol",
+        "—",
+        "Nạp 800 mg, rồi 400 mg mỗi 12 giờ"
+      ],
+      [
+        "Cotrimoxazol",
+        "Giảm 64% và 84% (1 ca)",
+        "15 mg/kg/ngày trimethoprim chia 4 lần"
+      ],
+      [
+        "Levetiracetam",
+        "Thanh thải 74 mL/phút",
+        "750 mg mỗi 12 giờ (PIRRT hằng ngày)"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Chỉ thuốc trong lòng mạch bị loại đáng kể; ngược với lọc máu, gắn protein cao thì bị loại nhiều",
+        "Vd dưới 0,2 L/kg và gắn protein trên 80%"
+      ],
+      [
+        "2",
+        "Thời điểm cho thuốc ảnh hưởng nhất",
+        "Ceftriaxon ngay trước phiên mất 23–25%, cho 6 giờ trước mất 11,5–16,6%; phenobarbital 38% so với 3% liều ngày"
+      ],
+      [
+        "3",
+        "Kháng thể đơn dòng, IVIG mất nhiều",
+        "45–77% mỗi phiên; rituximab 47–54% ở phiên đầu; basiliximab 64,6%"
+      ],
+      [
+        "4",
+        "Vd trên 1–2 L/kg gần như không mất",
+        "Digoxin 0,1–3,4%; ciclosporin 0,2–0,3%; tacrolimus không đổi"
+      ],
+      [
+        "5",
+        "Phần lớn phân tử nhỏ mất ít",
+        "2–25%, thường dưới 10% khi đã phân bố xong"
+      ],
+      [
+        "6",
+        "Chỉ đo nồng độ huyết thanh thì ước tính cao",
+        "Vancomycin: báo cáo ca 27–48,5%, đo huyết tương thải chỉ 6,3%"
+      ],
+      [
+        "7",
+        "Dội sau phiên",
+        "Phenytoin giảm 48% cuối phiên, chỉ 15% sau 1 giờ"
+      ],
+      [
+        "8",
+        "Hiệu suất giảm dần theo thể tích",
+        "1 PV loại 63%; 1,5 PV 78%; 2 PV 86% chất trong lòng mạch"
+      ],
+      [
+        "9",
+        "Thay bằng albumin làm giảm yếu tố đông máu",
+        "Fibrinogen 482 xuống 223 mg/dL; antithrombin 103% xuống 54%; aPTT hồi phục khoảng 4 giờ, fibrinogen 48–72 giờ"
+      ],
+      [
+        "10",
+        "Ngừng ức chế men chuyển 24–48 giờ trước TPE",
+        "Phản ứng không điển hình 14/14 so với 7%"
+      ]
+    ],
+    [
+      [
+        "Mục",
+        "Công thức"
+      ],
+      [
+        "PV (Kaplan)",
+        "0,065 × cân × (1 − Hct)"
+      ],
+      [
+        "Thể tích máu (Nadler)",
+        "Nam: 0,3669 × cao(m)³ + 0,03219 × kg + 0,6041. Nữ: 0,3561 × cao(m)³ + 0,03308 × kg + 0,1833"
+      ],
+      [
+        "Tỷ lệ loại khỏi huyết tương",
+        "1 − e^(−số PV trao đổi)"
+      ],
+      [
+        "Tỷ lệ loại khỏi toàn cơ thể (ước tính trần, suy diễn)",
+        "min(1, PV / Vd) × (1 − e^(−số PV))"
+      ],
+      [
+        "Liều bổ sung theo nồng độ",
+        "Vd × (đích − nồng độ đo từ 2 giờ sau phiên)"
+      ]
+    ],
+    [
+      [
+        "Nhóm",
+        "Thuốc",
+        "Xử trí"
+      ],
+      [
+        "A. Không mất đáng kể",
+        "Tacrolimus, ciclosporin, digoxin, amiodaron, voriconazol, prednison, levetiracetam (5%), carbamazepin, valproat (7%), ceftazidim (2–9%), cefepim (2,1–6,7%), amikacin (2,09%), apixaban (10% liều ngày)",
+        "Không chỉnh"
+      ],
+      [
+        "B. Tùy thời điểm",
+        "Ceftriaxon, teicoplanin (19,5%), phenobarbital, cefoperazon-sulbactam, meropenem (14,2% của 1 g; chỉ 54% đạt 40% T>MIC ở MIC 4), mycophenolat (AUC thấp hơn 19,5% khi TPE trong 4 giờ sau liều), cyclophosphamid, micafungin (40%, 1 ca), amphotericin B",
+        "Cho sau phiên; nếu buộc cho trước thì chờ hết pha phân bố (cefepim truyền xong 1,5 giờ trước phiên chỉ mất 4%)"
+      ],
+      [
+        "C. Mất nhiều",
+        "Rituximab, IVIG, basiliximab, natalizumab (giảm 92% sau ba phiên)",
+        "Xếp sau phiên hoặc sau cả đợt. Rituximab: chờ 48–72 giờ sau truyền (KDOQI); khoảng chờ tối ưu chưa thẩm định"
+      ],
+      [
+        "D. Theo nồng độ",
+        "Vancomycin, gentamicin, tobramycin, phenytoin tự do (mất 2,5–10%), heparin, enoxaparin",
+        "Lấy mẫu từ 2 giờ sau phiên"
+      ],
+      [
+        "E. Lịch trên nhãn",
+        "Eculizumab, ravulizumab, gefurulimab, caplacizumab",
+        "Mục 6.4"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Quy tắc"
+      ],
+      [
+        "Eculizumab",
+        "Sau mỗi phiên: 300 mg nếu liều gần nhất 300 mg; 600 mg nếu từ 600 mg; trong 60 phút sau phiên. Truyền huyết tương tươi đông lạnh: 300 mg, 60 phút trước mỗi lần"
+      ],
+      [
+        "Ravulizumab",
+        "Trong 4 giờ sau phiên. 40 đến dưới 60 kg: liều gần nhất 2.400 thì 1.200 mg; 3.000 thì 1.500. 60 đến dưới 100 kg: 2.700 thì 1.500; 3.300 thì 1.800. Từ 100 kg: 3.000 thì 1.500; 3.600 thì 1.800. Sau đợt IVIG: 600 mg"
+      ],
+      [
+        "Gefurulimab",
+        "300 mg trong 4 giờ sau phiên; dưới 80 kg sau mỗi hai phiên, từ 80 kg sau mỗi phiên"
+      ],
+      [
+        "Caplacizumab",
+        "Ngày 1: 11 mg tĩnh mạch ít nhất 15 phút trước TPE, rồi 11 mg dưới da sau phiên. Ngày TPE sau: 11 mg dưới da sau phiên. Sau đợt: 11 mg mỗi ngày trong 30 ngày, có thể thêm tối đa 28 ngày"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Hấp phụ bão hòa được, mạnh nhất ở những phút đến giờ đầu của cột mới",
+        "HA380: loại vancomycin trên 90% ở phút 10, còn 28% ở giờ 4 (cừu)"
+      ],
+      [
+        "2",
+        "Beta-lactam có thể được giải phóng trở lại",
+        "CytoSorb trên lợn: thanh thải qua cột chuyển âm ở giờ 6"
+      ],
+      [
+        "3",
+        "Tính thân dầu chỉ dự đoán một phần",
+        "r² 0,43; quyết định là thanh thải qua cột so với nội sinh"
+      ],
+      [
+        "4",
+        "Ngưỡng có ý nghĩa",
+        "Cột chiếm trên 30% thanh thải toàn phần"
+      ],
+      [
+        "5",
+        "Thay cột là khởi động lại hấp phụ",
+        "CytoSorb: chỉnh vancomycin, bivalirudin trong 3 ngày đầu"
+      ],
+      [
+        "6",
+        "Màng AN69 tích điện âm gắn thuốc mang điện dương",
+        "Gentamicin 14,9 trong 16,6 mg, không hồi phục"
+      ],
+      [
+        "7",
+        "Thời gian chạy",
+        "CytoSorb 24 giờ mỗi cột; HA330/380, Toraymyxin, Seraph 2–4 giờ"
+      ]
+    ],
+    [
+      [
+        "Thiết bị",
+        "Số liệu",
+        "Xử trí"
+      ],
+      [
+        "CytoSorb: vancomycin",
+        "Thanh thải tăng đến 291% ngay sau lắp cột (7 bệnh nhân đang CRRT); AUC giảm 93 mg·giờ/L",
+        "Thêm 500 mg truyền 2 giờ với mỗi cột mới; TDM"
+      ],
+      [
+        "CytoSorb: linezolid, fluconazol",
+        "Lợn: thanh thải toàn phần +115%, +282%",
+        "Tăng liều; TDM"
+      ],
+      [
+        "CytoSorb: amphotericin B liposom, posaconazol, teicoplanin",
+        "+75%, +32%, +31%",
+        "TDM nếu có"
+      ],
+      [
+        "CytoSorb: meropenem, piperacilin, cefepim, ceftriaxon, ciprofloxacin, metronidazol, clindamycin, anidulafungin, ganciclovir",
+        "Không đáng kể",
+        "Không chỉnh"
+      ],
+      [
+        "CytoSorb: tobramycin",
+        "Bị loại sớm, gần 0 sau 1 giờ",
+        "Truyền xong trước khi bắt đầu cột mới"
+      ],
+      [
+        "CytoSorb: thuốc khác",
+        "Ticagrelor giảm 67% (thử nghiệm STAR-T không đạt tiêu chí chính); apixaban, rivaroxaban giảm nhanh; bivalirudin cần chỉnh 3 ngày đầu; nhu cầu opioid tăng 72 giờ; ngoài cơ thể: methylprednisolon 92%, mycophenolat 80%, ciclosporin 61%, tacrolimus không đáng kể",
+        "Theo dõi đông máu, thang đau; TDM ciclosporin"
+      ],
+      [
+        "HA380",
+        "Chỉ có số liệu cừu và ống nghiệm",
+        "Tác giả đề xuất thêm ít nhất 25–35% vancomycin, gentamicin; chưa có số liệu ở người"
+      ],
+      [
+        "Seraph 100",
+        "Ở người (17 bệnh nhân): thanh thải kháng sinh không khác 0",
+        "Không tăng liều; aminoglycosid: bắt đầu Seraph ít nhất 30–60 phút sau truyền"
+      ],
+      [
+        "Toraymyxin",
+        "Meropenem: ER 0 (8 bệnh nhân)",
+        "Không chỉnh; theo dõi linezolid"
+      ],
+      [
+        "MARS",
+        "Piperacilin giảm 34% mỗi phiên 8 giờ; 31,6% mẫu sau phiên dưới 80 mg/L",
+        "Truyền kéo dài hoặc liên tục; đo trước và sau phiên"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Thuốc thân dầu, gắn protein cao bị giữ trong vòng",
+        "logP trên 2 và gắn trên 70%: cân nhắc chỉnh; logP dưới 1 và gắn dưới 30%: ít bị giữ"
+      ],
+      [
+        "2",
+        "Mất sớm rồi bão hòa; vòng mới giữ nhiều hơn",
+        "Fentanyl mất khoảng 70% trong giờ đầu; vancomycin giảm 36% ở vòng mới so với 11% ở vòng 5 ngày"
+      ],
+      [
+        "3",
+        "Số liệu ngoài cơ thể phóng đại mức mất thực",
+        "Vòng thử dưới 1 L"
+      ],
+      [
+        "4",
+        "Kháng sinh thân nước: ECMO hiếm khi quyết định",
+        "Thận, CRRT, cân nặng, albumin quyết định"
+      ],
+      [
+        "5",
+        "Thuốc thân nước cần liều nạp theo cân ở mức cao",
+        "Amikacin, vancomycin từ 25 mg/kg"
+      ],
+      [
+        "6",
+        "Beta-lactam: mức cao của liều chuẩn, truyền kéo dài, TDM",
+        "Piperacilin truyền liên tục: 48% không đạt đích so với 13%"
+      ],
+      [
+        "7",
+        "An thần tùy chiến lược",
+        "An thần sâu: midazolam +18 mg/ngày, morphin +29 mg/ngày; an thần nhẹ: không tăng"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Số liệu chính",
+        "Liều khởi đầu"
+      ],
+      [
+        "Meropenem",
+        "Không khác chứng về Vd, CL",
+        "Mức cao của liều chuẩn, truyền kéo dài hoặc liên tục"
+      ],
+      [
+        "Piperacilin-tazobactam",
+        "Như bệnh nhân nặng không ECMO; có nghiên cứu chỉ 20% đạt đích",
+        "4,5 g mỗi 6 giờ truyền 4 giờ hoặc liên tục; TDM"
+      ],
+      [
+        "Cefepim",
+        "Vd cao gấp 2,8 lần; đáy dễ vượt ngưỡng độc",
+        "Liều theo thận; cân nhắc nạp 2–3 g; TDM"
+      ],
+      [
+        "Ceftriaxon, ceftazidim-avibactam, cefiderocol",
+        "Thận và albumin quyết định",
+        "Liều chuẩn; chú ý ARC"
+      ],
+      [
+        "Vancomycin",
+        "ECMO không phải hiệp biến; CL 3,20 so với 0,15 L/giờ khi lọc máu",
+        "Nạp từ 25 mg/kg (tối đa 3 g), rồi 12,5–20 mg/kg mỗi 12 giờ; theo AUC"
+      ],
+      [
+        "Teicoplanin",
+        "—",
+        "600 mg mỗi 12 giờ × 3 rồi 400 mg/ngày; khi CRRT 800 rồi 600 mg"
+      ],
+      [
+        "Linezolid",
+        "Trên 80% dưới ngưỡng (52 bệnh nhân)",
+        "600 mg mỗi 8 giờ cho nhiễm khuẩn nặng; TDM; theo dõi tiểu cầu"
+      ],
+      [
+        "Amikacin",
+        "39% có đỉnh dưới 60 mg/L sau 25 mg/kg",
+        "Từ 25 mg/kg TBW; 30–35 mg/kg khi cân bằng dịch dương"
+      ],
+      [
+        "Ciprofloxacin",
+        "—",
+        "400 mg mỗi 8 giờ"
+      ],
+      [
+        "Colistin, polymyxin B",
+        "Polymyxin B: AUC cao hơn khi ECMO",
+        "Liều chuẩn; không tăng polymyxin B"
+      ],
+      [
+        "Daptomycin",
+        "Chỉ CrCl ảnh hưởng",
+        "10 mg/kg (CrCl 30–90), 12 mg/kg (trên 90) theo mô hình"
+      ],
+      [
+        "Voriconazol",
+        "Đáy 1,9 so với 4,4 mg/L; 51,5% dưới ngưỡng",
+        "6 mg/kg mỗi 12 giờ trong 2 ngày (lặp lại sau thay màng), rồi 3–4 mg/kg; đáy 1–5,5 hoặc 2–6 mg/L"
+      ],
+      [
+        "Posaconazol",
+        "0,7 so với 1,2 mg/L",
+        "Điều trị: cân nhắc 400 mg/ngày; TDM"
+      ],
+      [
+        "Isavuconazol",
+        "Không mất qua màng",
+        "400 mg liều đầu, 200 mg mỗi 8 giờ × 5, rồi 200 mg/ngày; TDM"
+      ],
+      [
+        "Fluconazol",
+        "—",
+        "Nạp 12 mg/kg, rồi 6 mg/kg/ngày"
+      ],
+      [
+        "Caspofungin; micafungin",
+        "—",
+        "70–100 mg/ngày; 150 mg/ngày"
+      ],
+      [
+        "Amphotericin B liposom",
+        "Báo cáo ca trái chiều",
+        "5–8 mg/kg"
+      ],
+      [
+        "Oseltamivir",
+        "CVVHDF làm tích lũy 4–5 lần",
+        "Liều theo thận"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Định nghĩa bằng mCrCl",
+        "Từ 130 mL/phút/1,73 m²"
+      ],
+      [
+        "2",
+        "Phổ biến",
+        "ICU chung 20–65%; chấn thương sọ não 82–85%; xuất huyết dưới nhện 82–100%; bỏng 65–71%; chấn thương 67%"
+      ],
+      [
+        "3",
+        "Yếu tố nguy cơ",
+        "Tuổi đến 50–55, nam, chấn thương, bệnh thần kinh cấp, bỏng, nhiễm khuẩn huyết, creatinin thấp"
+      ],
+      [
+        "4",
+        "Công thức ước tính thấp",
+        "Ngày có ARC: đo 166, CG 145, MDRD 143, CKD-EPI 116; CG nhận ra 62%"
+      ],
+      [
+        "5",
+        "Thang sàng lọc chỉ dùng khi creatinin bình thường",
+        "ARCTIC từ 6: độ nhạy 84,3%, đặc hiệu 68,2%; giá trị dự báo âm khoảng 81%"
+      ],
+      [
+        "6",
+        "Xuất hiện sớm, kéo dài",
+        "Đỉnh quanh ngày 5; có thể đến 3 tuần"
+      ],
+      [
+        "7",
+        "Nằm lâu: eGFR tăng giả do mất cơ",
+        "Kiểm tra bằng mCrCl"
+      ],
+      [
+        "8",
+        "Beta-lactam thiếu phơi nhiễm",
+        "CrCl từ 170 dự báo dưới 4 lần MIC (OR 10,1)"
+      ],
+      [
+        "9",
+        "Kết cục trái chiều",
+        "Trước–sau ở viêm phổi bệnh viện: thất bại 10% (tăng liều) so với 23% (HR 0,35); phân tích phụ BLING II không khác"
+      ],
+      [
+        "10",
+        "Liều cao có giá",
+        "Cefepim liên tục 6 g/ngày: quá liều ở 32% bệnh nhân ARC"
+      ]
+    ],
+    [
+      [
+        "Mục",
+        "Công thức"
+      ],
+      [
+        "mCrCl",
+        "(creatinin niệu × thể tích nước tiểu mL) / (creatinin máu × số phút); 8 giờ = 480 phút"
+      ],
+      [
+        "Chuẩn hóa",
+        "CrCl × 1,73 / BSA; BSA = 0,007184 × cao(cm)^0,725 × cân^0,425"
+      ],
+      [
+        "Điểm ARC (Udy)",
+        "Tuổi đến 50: 6; chấn thương: 3; SOFA cải biên đến 4: 1. Từ 7: cao"
+      ],
+      [
+        "ARCTIC",
+        "Tuổi dưới 56: 4; 56–75: 3; creatinin dưới 0,7 mg/dL: 3; nam: 2. Từ 6: nguy cơ cao"
+      ],
+      [
+        "CKD-EPI làm mốc thay thế",
+        "96,5 (tối ưu); 87,3 (loại trừ); 125,2 (khẳng định)"
+      ],
+      [
+        "Meropenem liên tục (Pea)",
+        "g/24 giờ = (0,078 × CrCl + 2,85) × Css × 24 / 1.000"
+      ],
+      [
+        "Vancomycin liên tục (Pea)",
+        "g/24 giờ = (0,029 × CrCl + 0,94) × Css × 24 / 1.000"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Mốc nhãn",
+        "Liều y văn khi ARC"
+      ],
+      [
+        "Cefiderocol",
+        "2 g mỗi 8 giờ truyền 3 giờ (CrCl 60–119)",
+        "2 g mỗi 6 giờ truyền 3 giờ khi CrCl từ 120 (nhãn)"
+      ],
+      [
+        "Ceftolozan-tazobactam",
+        "3 g mỗi 8 giờ (viêm phổi bệnh viện)",
+        "Không cần tăng (PTA trên 99%)"
+      ],
+      [
+        "Meropenem",
+        "1 g mỗi 8 giờ",
+        "2 g mỗi 8 giờ truyền 3 giờ (MIC đến 2); MIC 4–8 truyền 4–6 giờ hoặc liên tục"
+      ],
+      [
+        "Piperacilin-tazobactam",
+        "4,5 g mỗi 6 giờ",
+        "Liên tục 20 g/2,5 g mỗi ngày"
+      ],
+      [
+        "Cefepim",
+        "2 g mỗi 8 giờ",
+        "Truyền 3 giờ kèm TDM; liên tục 4 g/ngày; tránh 6 g/ngày"
+      ],
+      [
+        "Ceftazidim",
+        "—",
+        "Nạp 2 g rồi liên tục 10–12 g/ngày"
+      ],
+      [
+        "Ceftriaxon",
+        "1–2 g/ngày, tối đa 4 g",
+        "2 g mỗi 12 giờ"
+      ],
+      [
+        "Ceftazidim-avibactam",
+        "2,5 g mỗi 8 giờ",
+        "Trái chiều; có mô hình đề xuất mỗi 6 giờ"
+      ],
+      [
+        "Vancomycin",
+        "2 g/ngày",
+        "Nạp 20–35 mg/kg (tối đa 3 g); 15–20 mg/kg mỗi 8–12 giờ; liên tục 30–40 mg/kg/ngày. Mỗi 8 giờ so với 12 giờ: AUC trên 400 ở 82% so với 46%, tổn thương thận cấp 28,6% so với 10,7%"
+      ],
+      [
+        "Amikacin",
+        "15 mg/kg/ngày",
+        "Nạp 25–35 mg/kg; mẫu 6–11 giờ sau liều để chọn khoảng cách"
+      ],
+      [
+        "Levetiracetam",
+        "Tối đa 1.500 mg mỗi 12 giờ",
+        "1.000 mg mỗi 8 giờ hoặc 2.000 mg mỗi 12 giờ; mô hình ICU 1.500–2.000 mg mỗi 8 giờ"
+      ],
+      [
+        "Enoxaparin dự phòng",
+        "40 mg mỗi ngày",
+        "Chấn thương: 40 mg mỗi 12 giờ hoặc 0,5 mg/kg mỗi 12 giờ; theo anti-Xa"
+      ],
+      [
+        "Linezolid",
+        "600 mg mỗi 12 giờ",
+        "600 mg mỗi 8 giờ khi CrCl 110–150 (mô hình Việt Nam); liên tục 75 mg/giờ"
+      ],
+      [
+        "Daptomycin",
+        "4–6 mg/kg",
+        "Mô hình: 12 mg/kg khi CrCl trên 90"
+      ],
+      [
+        "Lacosamid, thuốc chống đông uống",
+        "—",
+        "Chưa có số liệu; edoxaban không dùng khi CrCl trên 95 (rung nhĩ, nhãn)"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Không có một loại cân cho mọi thuốc",
+        "Nạp theo Vd, duy trì theo CL"
+      ],
+      [
+        "2",
+        "Ngưỡng",
+        "BMI từ 30 (độ III từ 40) hoặc TBW trên 120–130% IBW; ngưỡng châu Á chưa có nghiên cứu liều riêng"
+      ],
+      [
+        "3",
+        "CG theo TBW ước tính cao, theo IBW thấp",
+        "Độ III: TBW cao 19–34%; IBW thấp 15–30%"
+      ],
+      [
+        "4",
+        "CG theo AdjBW (hệ số 0,4), CG theo LBW và CKD-EPI bỏ chuẩn hóa tương đương",
+        "Trong ±10–15% so với mức lọc đo; AdjBW lệch −5,9 mL/phút"
+      ],
+      [
+        "5",
+        "Bỏ chuẩn hóa eGFR trước khi chỉnh liều",
+        "Trong ±30%: 74% so với 42%"
+      ],
+      [
+        "6",
+        "Thuốc thân nước, khoảng hẹp: AdjBW hoặc LBW",
+        "Aminoglycosid, voriconazol (BMI từ 35), acyclovir, amphotericin B liposom"
+      ],
+      [
+        "7",
+        "An thần, giảm đau thân dầu: IBW, AdjBW hoặc LBW",
+        "Fentanyl theo IBW giảm tổng opioid từ 931 xuống 538 mg"
+      ],
+      [
+        "8",
+        "Liều cố định dễ thiếu",
+        "Piperacilin liên tục 16 g/ngày: 64% so với 93%; linezolid PTA 34% ở MIC 2"
+      ],
+      [
+        "9",
+        "Vận mạch: liều tuyệt đối",
+        "Liều theo cân cho tổng noradrenalin cao hơn mà không nhanh đạt đích"
+      ],
+      [
+        "10",
+        "Enoxaparin điều trị ở BMI từ 40: giảm mg/kg",
+        "Đạt đích 66% ở 0,75–0,85 mg/kg so với 42% ở từ 0,95 mg/kg"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Nạp",
+        "Duy trì",
+        "Ghi chú"
+      ],
+      [
+        "Vancomycin",
+        "TBW 20–25 mg/kg, tối đa 3 g",
+        "Theo AUC; thường không quá 4,5 g/ngày",
+        "ASHP/IDSA 2020"
+      ],
+      [
+        "Gentamicin, tobramycin",
+        "AdjBW 5–6 mg/kg hoặc LBW",
+        "Theo nồng độ",
+        "Nhãn: khối nạc"
+      ],
+      [
+        "Amikacin",
+        "AdjBW",
+        "Theo nồng độ",
+        "Các phần khác dùng TBW (ECMO); chưa thống nhất"
+      ],
+      [
+        "Daptomycin",
+        "TBW (nhãn)",
+        "TBW; AdjBW khi liều cao",
+        "CPK trên 1.000 ở 8,4% (6 mg/kg TBW)"
+      ],
+      [
+        "Cefazolin dự phòng",
+        "2 g; 3 g từ 120 kg",
+        "Nhắc lại sau 4 giờ",
+        "Trái chiều"
+      ],
+      [
+        "Piperacilin-tazobactam, meropenem, cefepim",
+        "Liều chuẩn",
+        "Truyền kéo dài; CrCl quan trọng hơn BMI",
+        ""
+      ],
+      [
+        "Linezolid",
+        "600 mg",
+        "Mỗi 12 giờ đến khoảng 150 kg; mỗi 8 giờ kèm TDM khi MIC từ 2",
+        ""
+      ],
+      [
+        "Colistin",
+        "Số nhỏ hơn giữa IBW và TBW",
+        "Theo CrCl, tối đa 360 mg CBA/ngày",
+        "Nhãn: IBW"
+      ],
+      [
+        "Polymyxin B",
+        "TBW 2,0–2,5 mg/kg",
+        "TBW 1,25–1,5 mg/kg mỗi 12 giờ",
+        "Ít kinh nghiệm liều đơn trên 200 mg"
+      ],
+      [
+        "Acyclovir",
+        "IBW (nhãn)",
+        "IBW hoặc AdjBW",
+        "AUC 15,2 so với 24,0; độc thận trái chiều"
+      ],
+      [
+        "Voriconazol",
+        "6 mg/kg AdjBW khi BMI từ 35",
+        "4 mg/kg AdjBW rồi theo đáy",
+        "Trong đích 80% (AdjBW) so với 29% (TBW)"
+      ],
+      [
+        "Fluconazol",
+        "TBW 12 mg/kg",
+        "TBW 6 mg/kg",
+        "Trái chiều"
+      ],
+      [
+        "Micafungin; caspofungin",
+        "—; 2 mg/kg TBW",
+        "200 mg khi trên 125 kg; 1,25 mg/kg TBW",
+        ""
+      ],
+      [
+        "Amphotericin B liposom",
+        "Giới hạn khoảng 100 kg hoặc AdjBW",
+        "",
+        "Độc thận 57% (TBW) so với 35%"
+      ],
+      [
+        "Enoxaparin điều trị",
+        "—",
+        "BMI từ 40: 0,7–0,8 mg/kg TBW mỗi 12 giờ; không dùng một lần mỗi ngày",
+        "Thử nghiệm 54 bệnh nhân: 89,3% so với 76,9% (p = 0,29)"
+      ],
+      [
+        "Enoxaparin dự phòng",
+        "—",
+        "BMI từ 40: 40 mg mỗi 12 giờ; từ 50: 0,4–0,5 mg/kg mỗi 12 giờ",
+        ""
+      ],
+      [
+        "UFH",
+        "80 đơn vị/kg",
+        "18 đơn vị/kg/giờ; loại cân chưa thống nhất",
+        ""
+      ],
+      [
+        "Thuốc chống đông uống",
+        "—",
+        "BMI từ 40: rivaroxaban hoặc apixaban liều chuẩn; tránh dabigatran, edoxaban",
+        "ISTH 2021"
+      ],
+      [
+        "Propofol",
+        "LBW",
+        "IBW hoặc AdjBW",
+        "TBW gây tụt huyết áp 30% so với 16%"
+      ],
+      [
+        "Midazolam, fentanyl, dexmedetomidin, ketamin",
+        "IBW hoặc AdjBW",
+        "IBW hoặc AdjBW",
+        "Chỉnh theo đáp ứng"
+      ],
+      [
+        "Rocuronium",
+        "TBW (nhãn); SCCM 2016: IBW hoặc AdjBW",
+        "Theo TOF",
+        "Trái chiều"
+      ],
+      [
+        "Succinylcholin; sugammadex",
+        "TBW",
+        "—",
+        ""
+      ],
+      [
+        "Phenytoin",
+        "Abernethy, hoặc 20 mg/kg AdjBW, hoặc ít nhất 15 mg/kg TBW",
+        "Theo nồng độ tự do",
+        "Liều cố định 1.000 mg chỉ đạt đích 29%"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "fu, Vd, CL toàn phần của thuốc gắn albumin cao đều tăng",
+        "Vd tăng đến 100% (ceftriaxon, flucloxacilin, ertapenem, daptomycin)"
+      ],
+      [
+        "2",
+        "Thuốc chiết xuất thấp ở trạng thái ổn định: nồng độ tự do gần như không đổi",
+        "Nồng độ toàn phần lệch khoảng 2 lần"
+      ],
+      [
+        "3",
+        "Dễ bị ảnh hưởng: gắn cao, thải nhanh, Vd dưới khoảng 1,3 L/kg",
+        "Ertapenem, teicoplanin, ceftriaxon, flucloxacilin, cefazolin"
+      ],
+      [
+        "4",
+        "Chưa có ngưỡng albumin thẩm định",
+        "Dưới 25 g/L; từ 20 g/L trở xuống (ceftriaxon); dưới 30 g/L (chống co giật)"
+      ],
+      [
+        "5",
+        "Beta-lactam gắn cao: rút ngắn khoảng cách hoặc truyền liên tục",
+        ""
+      ],
+      [
+        "6",
+        "Không tăng liều vì nồng độ toàn phần thấp",
+        "Daptomycin, phenytoin, valproat, mycophenolat, teicoplanin, tacrolimus (khi Hct thấp)"
+      ],
+      [
+        "7",
+        "Công thức hiệu chỉnh kém ở ICU",
+        "Phenytoin khớp 77%; valproat 42%; calci Payne phát hiện 15,2% hạ calci thật so với 62,8% của calci toàn phần"
+      ],
+      [
+        "8",
+        "Không truyền albumin để sửa dược động học",
+        "Nhiễm khuẩn huyết: tử vong RR 0,94; sau truyền, công thức phenytoin mất giá trị"
+      ]
+    ],
+    [
+      [
+        "Mục",
+        "Công thức"
+      ],
+      [
+        "fu ước tính (chỉ sàng lọc)",
+        "1 / [1 + (albumin bệnh nhân / bình thường) × (1 − fu) / fu]"
+      ],
+      [
+        "Quy tắc Musteata",
+        "Có ý nghĩa nếu 90 × tỷ lệ giảm albumin × tỷ lệ gắn ≥ Vd (L)"
+      ],
+      [
+        "Phenytoin hiệu chỉnh",
+        "Toàn phần / (X × albumin g/dL + 0,1); X = 0,2; 0,1 khi suy thận giai đoạn cuối (ngưỡng không thống nhất, sai số lớn ở bệnh nhân lọc máu); 0,29 (Kane)"
+      ],
+      [
+        "Calci hiệu chỉnh (Payne)",
+        "Calci + 0,8 × (4,0 − albumin g/dL); ở ICU đo calci ion hóa"
+      ],
+      [
+        "Khoảng trống anion (Figge)",
+        "Khoảng trống + 2,5 × (4,0 − albumin g/dL)"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Thay đổi",
+        "Xử trí"
+      ],
+      [
+        "Ceftriaxon",
+        "fu ở ICU 33%; albumin từ 20 g/L trở xuống làm PTA giảm đến 20%",
+        "2 g mỗi 12 giờ đến CrCl 90; liên tục 2 g/24 giờ phủ CrCl 0–180"
+      ],
+      [
+        "Ertapenem",
+        "Vd 17 so với 8 L; nồng độ tự do trên 2 mg/L chỉ 6 giờ",
+        "IDSA 2026: ưu tiên meropenem hoặc imipenem ở bệnh nhân nặng hoặc giảm albumin"
+      ],
+      [
+        "Flucloxacilin",
+        "fu 7–72%",
+        "Đo nồng độ tự do; liên tục 8–12 g/ngày (trái chiều)"
+      ],
+      [
+        "Cefazolin",
+        "39% có nồng độ toàn phần dưới 40 mg/L",
+        "1 g mỗi 8 giờ (CrCl 50) đến 2 g mỗi 6 giờ (CrCl 215)"
+      ],
+      [
+        "Teicoplanin",
+        "Đáy toàn phần 10,5 so với 17,1 mg/L, đáy tự do không khác",
+        "Chưa ngã ngũ: tăng nạp hay chấp nhận đích toàn phần thấp"
+      ],
+      [
+        "Daptomycin",
+        "fu dao động 8 lần; AUC tự do không đổi",
+        "Không tăng liều; đáy 3,2–24,3 mg/L"
+      ],
+      [
+        "Vancomycin, fluconazol, tigecyclin",
+        "Không ảnh hưởng",
+        "Không chỉnh"
+      ],
+      [
+        "Micafungin; caspofungin",
+        "AUC thấp hơn ở ICU",
+        "150 mg; 70–150 mg khi trên 70 kg hoặc albumin thấp (ngoài nhãn)"
+      ],
+      [
+        "Phenytoin",
+        "fu tăng",
+        "Nồng độ tự do 1–2 mg/L"
+      ],
+      [
+        "Valproat",
+        "fu 3–50%",
+        "Nồng độ tự do; đích chưa thống nhất (4–12, 5–15 hoặc 7–23 mg/L)"
+      ],
+      [
+        "Mycophenolat",
+        "AUC toàn phần 30,1 xuống 17,7; CL tự do không đổi",
+        "Không tăng liều"
+      ],
+      [
+        "Warfarin",
+        "Nhạy hơn",
+        "Theo INR"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Hai pha: sốc bỏng (Vd tăng, CL giảm), rồi tăng chuyển hóa (CL tăng, albumin thấp, AAG cao)",
+        "Mốc chuyển 48 giờ đến ngày 5; quay lại pha hồi sức khi nhiễm khuẩn huyết hoặc phẫu thuật"
+      ],
+      [
+        "2",
+        "ARC là nguyên nhân thiếu liều thường gặp nhất",
+        "ARC ở 70,6%; CrCl trung bình 160 mL/phút; TBSA không dự báo"
+      ],
+      [
+        "3",
+        "ARC làm giảm đạt đích beta-lactam",
+        "100% so với 71,4% số mẫu"
+      ],
+      [
+        "4",
+        "Quyết định liều là CrCl, không phải bản thân bỏng",
+        ""
+      ],
+      [
+        "5",
+        "Protein đổi hai chiều",
+        "Albumin 2,2 so với 4,4 g/dL; AAG 221–268 so với 83 mg/dL; fu phenytoin tăng, fu lidocain giảm"
+      ],
+      [
+        "6",
+        "Pha I giảm, pha II bảo tồn",
+        "Lorazepam: CL 4,28 so với 1,16 mL/phút/kg"
+      ],
+      [
+        "7",
+        "Succinylcholin: tránh sau pha cấp (nhãn chống chỉ định)",
+        "24 giờ đầu được coi là an toàn; 24–48 giờ vùng xám; tránh từ sau 48 giờ; nguy cơ tăng kali đỉnh ngày 7–10"
+      ],
+      [
+        "8",
+        "Kháng thuốc giãn cơ không khử cực",
+        "Từ khoảng 1 tuần; rocuronium 1,2 mg/kg khởi phát 86 so với 57 giây"
+      ],
+      [
+        "9",
+        "Enoxaparin dự phòng liều chuẩn thường thiếu",
+        "30 mg mỗi 12 giờ: 79% dưới đích"
+      ],
+      [
+        "10",
+        "Dịch: khởi đầu thấp, chỉnh theo nước tiểu",
+        "ABA: 2 mL/kg/%TBSA; nước tiểu 0,5 mL/kg/giờ"
+      ],
+      [
+        "11",
+        "Không dùng vitamin C liều cao thường quy",
+        "VICTORY: 40,8% so với 29,7% (tỷ số nguy cơ hiệu chỉnh 1,28; 0,99–1,65)"
+      ],
+      [
+        "12",
+        "Thuốc bôi có tác dụng toàn thân",
+        "Mafenid: toan chuyển hóa; bạc sulfadiazin: giảm bạch cầu thoáng qua ngày 2–4"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Liều y văn",
+        "Ghi chú"
+      ],
+      [
+        "Vancomycin",
+        "40–70 mg/kg/ngày chia mỗi 6–12 giờ, theo AUC",
+        "Liều thường: chỉ 12,5% đáy trong khoảng; liên tục đạt đích 73,3% so với 26,7%"
+      ],
+      [
+        "Piperacilin-tazobactam",
+        "4,5 g mỗi 6 giờ truyền 4 giờ, hoặc liên tục 13,5–18 g/ngày; từ 31,5 g/ngày khi ARC kèm TDM",
+        ""
+      ],
+      [
+        "Meropenem",
+        "1–2 g mỗi 8 giờ truyền 3 giờ; ARC: nạp 1–2 g rồi liên tục 3–6 g/ngày",
+        ""
+      ],
+      [
+        "Cefepim; ceftazidim",
+        "2 g mỗi 8 giờ truyền 4 giờ; 2 g mỗi 8 giờ truyền 3 giờ",
+        "Số liệu cefepim trái chiều"
+      ],
+      [
+        "Imipenem",
+        "500 mg mỗi 6 giờ; 1 g mỗi 6 giờ khi ARC",
+        ""
+      ],
+      [
+        "Gentamicin; tobramycin; amikacin",
+        "7 mg/kg; 10 mg/kg; trên 20 mg/kg (ICU chung 25–30)",
+        "Nhãn gentamicin: đo nồng độ ở bỏng rộng"
+      ],
+      [
+        "Daptomycin; linezolid",
+        "10–12 mg/kg/ngày; 600 mg mỗi 8 giờ",
+        "AUC giảm 47%; 42,5 so với 98,1 mg·giờ/L"
+      ],
+      [
+        "Fluconazol; micafungin",
+        "Từ 400 mg/ngày (nạp 12 mg/kg); 100–150 mg",
+        ""
+      ],
+      [
+        "Enoxaparin dự phòng",
+        "Khởi đầu 40 mg mỗi 12 giờ (18–65 tuổi, trên 50 kg, CrCl trên 60); đỉnh anti-Xa 0,2–0,4; chỉnh mỗi lần 10 mg",
+        "Chảy máu ảnh hưởng ghép da 2% lên 15% (không ý nghĩa)"
+      ],
+      [
+        "Rocuronium",
+        "Đầu trên của nhãn 1,2 mg/kg; 1,5 mg/kg ngoài nhãn",
+        "Theo dõi TOF"
+      ],
+      [
+        "Phenytoin",
+        "Theo nồng độ tự do",
+        "fu tăng 2–3 lần"
+      ],
+      [
+        "Propranolol",
+        "Trung bình 1,9 mg/kg/ngày, chỉnh để nhịp tim giảm 15–20%",
+        "Thử nghiệm Việt Nam: tụt huyết áp 11,9%, hạ đường huyết 17,7%"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Vd thuốc thân nước tăng sớm",
+        "Đến gấp 2; gentamicin 0,48 so với 0,29 L/kg; amikacin 0,41 L/kg"
+      ],
+      [
+        "2",
+        "Kháng sinh trong 1 giờ; liều đầu đủ theo cân kể cả khi tổn thương thận cấp",
+        "Surviving Sepsis Campaign 2026"
+      ],
+      [
+        "3",
+        "Hoãn giảm beta-lactam theo thận 24–48 giờ",
+        "Tổn thương thận cấp hết trong 48 giờ ở 57,2%; tử vong OR 0,67 (chỉ số liệu quan sát)"
+      ],
+      [
+        "4",
+        "Ngoại lệ",
+        "Vancomycin, aminoglycosid theo nồng độ; piperacilin trên 96 mg/L đi kèm tử vong cao hơn"
+      ],
+      [
+        "5",
+        "Liều nạp beta-lactam chỉ có mô phỏng",
+        "Piperacilin 8 g truyền 3 giờ; cefepim hoặc ceftazidim 4 g truyền 3 giờ; meropenem 2 g truyền 30 phút"
+      ],
+      [
+        "6",
+        "Vancomycin nạp theo TBW",
+        "20–35 mg/kg, tối đa 3 g; 25 mg/kg: AUC ngày đầu từ 400 ở 88,0% so với 53,8%"
+      ],
+      [
+        "7",
+        "Amikacin liều đầu cao nhưng không quá",
+        "Đỉnh trên 60 mg/L: 39% (25 mg/kg), 76% (30 mg/kg); đỉnh trên 80 đi kèm tử vong 56,8% so với 28,3%"
+      ],
+      [
+        "8",
+        "Colistin luôn có liều nạp",
+        "300 mg CBA; liều duy trì đầu sau 12–24 giờ"
+      ],
+      [
+        "9",
+        "Đường dưới da kém tin cậy khi dùng vận mạch",
+        "Số liệu trái chiều; insulin truyền tĩnh mạch"
+      ],
+      [
+        "10",
+        "Ghi noradrenalin theo dạng base",
+        "1 mg base ≈ 2 mg tartrat"
+      ],
+      [
+        "11",
+        "Sau hồi sức: Vd co lại, ARC xuất hiện",
+        "Đỉnh quanh ngày 5"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Nhãn",
+        "Y văn cho sốc nhiễm khuẩn"
+      ],
+      [
+        "Meropenem",
+        "1 g mỗi 8 giờ",
+        "Nạp 1–2 g, rồi truyền kéo dài hoặc liên tục"
+      ],
+      [
+        "Piperacilin-tazobactam",
+        "4,5 g mỗi 6 giờ",
+        "Nạp 4,5 g rồi liên tục 18 g/ngày (CrCl 50–130)"
+      ],
+      [
+        "Vancomycin",
+        "2 g/ngày",
+        "Nạp 20–35 mg/kg; liên tục 30–40 mg/kg/ngày, Css 20–25 mg/L"
+      ],
+      [
+        "Amikacin",
+        "15 mg/kg/ngày, tối đa 1,5 g",
+        "Liều đầu 25–30 mg/kg"
+      ],
+      [
+        "Gentamicin",
+        "3–5 mg/kg/ngày chia ba",
+        "7 mg/kg một lần"
+      ],
+      [
+        "Colistin",
+        "2,5–5 mg/kg/ngày",
+        "Nạp 300 mg CBA; 300–360 mg CBA/ngày khi thận bình thường"
+      ],
+      [
+        "Daptomycin",
+        "6 mg/kg",
+        "10 mg/kg (CrCl 30–90); 12 mg/kg (trên 90)"
+      ],
+      [
+        "Teicoplanin",
+        "—",
+        "Nạp 12–15 mg/kg mỗi 12 giờ, 3–5 liều"
+      ],
+      [
+        "Fluconazol",
+        "Đến 400 mg/ngày",
+        "Nạp 800 mg (12 mg/kg), rồi 400 mg (6 mg/kg)"
+      ],
+      [
+        "Caspofungin",
+        "70 rồi 50 mg",
+        "Nạp 2 mg/kg, rồi 1,25 mg/kg"
+      ],
+      [
+        "Noradrenalin",
+        "Khởi đầu 8–12 mcg/phút; duy trì 2–4 mcg/phút",
+        "Đầu tay; MAP 65 mmHg"
+      ],
+      [
+        "Vasopressin",
+        "Khởi đầu 0,01 đơn vị/phút, tăng 0,005 mỗi 10–15 phút",
+        "Thực hành: cố định 0,03 đơn vị/phút"
+      ],
+      [
+        "Adrenalin",
+        "0,05–2 mcg/kg/phút",
+        "Thuốc thứ ba hoặc khi rối loạn chức năng tim"
+      ],
+      [
+        "Angiotensin II",
+        "Khởi đầu 20 ng/kg/phút; không quá 80 trong 3 giờ đầu; duy trì không quá 40",
+        "Sau noradrenalin"
+      ],
+      [
+        "Hydrocortison",
+        "Không có liều riêng",
+        "200 mg/ngày; 2026: tử vong RR 0,92 (0,83–1,01), hết sốc RR 1,29"
+      ],
+      [
+        "Fludrocortison",
+        "Ngoài nhãn",
+        "50 mcg qua đường tiêu hóa 7 ngày (APROCCHSS: 43% so với 49%)"
+      ],
+      [
+        "Dịch tinh thể",
+        "—",
+        "Ít nhất 30 mL/kg trong 3 giờ; cân hiệu chỉnh hoặc lý tưởng nếu BMI trên 30"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Thanh thải thuốc qua CYP giảm khi lạnh",
+        "7–22% mỗi °C (74% nghiên cứu là tiền lâm sàng)"
+      ],
+      [
+        "2",
+        "Số liệu ở người nhỏ, trái chiều",
+        "Ở 33–34°C: fentanyl 726 so với 1.331 mL/phút; propofol 2.046 so với 2.665; morphin 1.201 so với 1.687; midazolam không đổi"
+      ],
+      [
+        "3",
+        "Ảnh hưởng kéo dài sau làm ấm",
+        "CYP2C19: thấp hơn 40% ở 33°C, vẫn thấp 29% ở 36°C"
+      ],
+      [
+        "4",
+        "Phenytoin tích lũy",
+        "AUC tăng 180%, CL giảm 67%"
+      ],
+      [
+        "5",
+        "Tránh midazolam truyền kéo dài",
+        "Ưu tiên propofol, remifentanil hoặc fentanyl"
+      ],
+      [
+        "6",
+        "Giãn cơ kéo dài, cho theo nhu cầu",
+        "Vecuronium CL giảm 11,3% mỗi °C; cisatracurium: nhãn giảm nửa tốc độ khi hạ thân nhiệt trong mổ bắc cầu vành; TOF không tin cậy khi lạnh"
+      ],
+      [
+        "7",
+        "Chống run theo bậc (BSAS đến 1)",
+        "Xem 14.3"
+      ],
+      [
+        "8",
+        "UFH: giảm liều",
+        "Nhu cầu giảm 43–54%; aPTT mỗi 6 giờ"
+      ],
+      [
+        "9",
+        "Clopidogrel kém hiệu quả",
+        "Không đáp ứng 82% so với 26%; ticagrelor 0–1%"
+      ],
+      [
+        "10",
+        "Kali hạ khi lạnh, dội khi ấm",
+        "Đáy 3,2 mmol/L; bù trên 3,5 gây dội đến 7,1; ngừng bù trước làm ấm"
+      ],
+      [
+        "11",
+        "Insulin: nhu cầu cao khi lạnh, giảm khi ấm",
+        "15,2 so với 7 đơn vị/giờ; đích 140–180 mg/dL"
+      ],
+      [
+        "12",
+        "Tiên lượng thần kinh chờ thuốc được thải",
+        "Từ 72 giờ sau bình nhiệt và ngừng an thần"
+      ],
+      [
+        "13",
+        "Làm ấm chậm",
+        "Không nhanh hơn 0,5°C/giờ"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Xử trí"
+      ],
+      [
+        "Fentanyl, propofol, morphin, remifentanil",
+        "Giảm tốc độ theo tỷ số trên, chỉnh theo thang an thần; tác dụng còn sau làm ấm"
+      ],
+      [
+        "Dexmedetomidin",
+        "Chưa có dược động học khi lạnh; theo dõi nhịp chậm"
+      ],
+      [
+        "Phenytoin",
+        "Tránh; nếu dùng, đo nồng độ tự do qua giai đoạn làm ấm. Co giật khi lạnh: levetiracetam hoặc valproat"
+      ],
+      [
+        "Vecuronium, rocuronium, cisatracurium",
+        "Bolus theo nhu cầu; cần theo dõi điện não"
+      ],
+      [
+        "Clopidogrel; ticagrelor; cangrelor",
+        "Tránh; ticagrelor nghiền qua ống thông; cangrelor khi nghi ngờ hấp thu (chảy máu nặng RR 1,50)"
+      ],
+      [
+        "Vancomycin, aminoglycosid",
+        "Liều thường, theo nồng độ (số liệu trái chiều)"
+      ],
+      [
+        "Meropenem, piperacilin-tazobactam, enoxaparin",
+        "Chưa có số liệu; theo quy tắc ICU chung"
+      ],
+      [
+        "Kháng sinh dự phòng sau ngừng tim",
+        "Amoxicilin-clavulanat 2 ngày giảm viêm phổi sớm 19% so với 34%; hướng dẫn chưa thống nhất"
+      ]
+    ],
+    [
+      [
+        "Bậc chống run",
+        "Thuốc và liều y văn (ngoài nhãn)"
+      ],
+      [
+        "Nền",
+        "Paracetamol; làm ấm da bề mặt"
+      ],
+      [
+        "1",
+        "Buspiron nạp 30 mg rồi 15 mg mỗi 8 giờ; magnesi bolus 4–6 g rồi 1–3 g/giờ (giữ từ 2,0 mg/dL)"
+      ],
+      [
+        "2",
+        "Dexmedetomidin 0,2–1,5 mcg/kg/giờ (vượt mức 0,7 của nhãn); meperidin 25–75 mg ngắt quãng"
+      ],
+      [
+        "3",
+        "Propofol, opioid"
+      ],
+      [
+        "4",
+        "Giãn cơ bolus theo nhu cầu"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Thanh thải qua gan giảm do thể tích và lưu lượng máu gan",
+        "Ở tuổi 70: lưu lượng giảm 18%; thanh thải thuốc thăm dò CYP giảm 30–40%; suy yếu giảm thêm khoảng 20%"
+      ],
+      [
+        "2",
+        "Không làm tròn creatinin lên 1,0 mg/dL",
+        "Làm tròn cho 44 mL/phút trong khi CrCl đo 56; MDRD ước tính cao 29%, CKD-EPI cao 18%; CG ít lệch nhất"
+      ],
+      [
+        "3",
+        "Khối cơ thấp: thêm cystatin C hoặc đo mức lọc",
+        "KDIGO 2024 (mức 1C); cystatin C tăng do viêm, corticoid"
+      ],
+      [
+        "4",
+        "Dùng nhiều phương pháp để có một khoảng",
+        "Trong ±30%: BIS1 95%, CG 87%, CKD-EPI 78% (Berlin); đoàn hệ Reykjavik không thấy BIS hơn"
+      ],
+      [
+        "5",
+        "Nhạy cảm dược lực quan trọng hơn dược động học",
+        "Liều propofol đến mất ý thức giảm 14,8%, 25,2%, 38,5% ở 65–74, 75–84, từ 85 tuổi"
+      ],
+      [
+        "6",
+        "An thần không benzodiazepin",
+        "PADIS 2025: dexmedetomidin so với propofol, sảng RR 0,55, nhịp chậm RR 1,65"
+      ],
+      [
+        "7",
+        "Benzodiazepin tích lũy",
+        "Midazolam: bán thải gấp đôi, CL giảm khoảng 25%; CL (L/giờ) = 11,3 − 0,14 × (tuổi − 57)"
+      ],
+      [
+        "8",
+        "Chống loạn thần: liều thấp, ngắn ngày, có ngày ngừng",
+        "AID-ICU: tử vong 90 ngày 36,3% so với 43,3% (tiêu chí phụ); MIND-USA không hiệu quả; 21–24% mang thuốc ra viện"
+      ],
+      [
+        "9",
+        "Kháng sinh theo thận, không theo tuổi",
+        "Vancomycin từ 80 tuổi: CL khoảng 2,0 L/giờ; cefepim độc thần kinh khi eGFR dưới 30 (OR 10,06)"
+      ],
+      [
+        "10",
+        "Aminoglycosid, fluoroquinolon nguy cơ cao hơn",
+        "Liều giãn cách, đáy không phát hiện được ở 18–24 giờ; đứt gân HR 2,40"
+      ],
+      [
+        "11",
+        "Suy yếu chấm theo tình trạng 2 tuần trước nhập viện",
+        "Nguy cơ tăng rõ từ CFS 6"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Quy định hoặc số liệu",
+        "Xử trí khởi đầu"
+      ],
+      [
+        "Propofol",
+        "Nhãn: khởi mê 1–1,5 mg/kg, không tiêm nhanh; an thần ICU khởi đầu 5 mcg/kg/phút",
+        "Đầu thấp, chỉnh chậm"
+      ],
+      [
+        "Dexmedetomidin",
+        "Nhãn: cân nhắc giảm liều trên 65 tuổi",
+        "Bỏ liều nạp ở ICU; theo dõi nhịp"
+      ],
+      [
+        "Remifentanil; fentanyl",
+        "Nhãn: giảm 50% liều khởi đầu trên 65 tuổi; fentanyl đầu thấp",
+        ""
+      ],
+      [
+        "Hydromorphon; morphin",
+        "Nhãn: 1/4–1/2 liều khi suy thận; morphin tích lũy chất chuyển hóa",
+        "Tránh morphin khi CrCl thấp"
+      ],
+      [
+        "Etomidat; rocuronium",
+        "0,2 mg/kg; rocuronium khởi phát 135 so với 90 giây ở trên 80 tuổi",
+        "Chờ lâu hơn; theo dõi TOF"
+      ],
+      [
+        "Haloperidol",
+        "0,5–1 mg; y lệnh giới hạn 3–5 ngày",
+        "Chỉ khi kích động nguy hiểm; QTc"
+      ],
+      [
+        "Cefepim",
+        "Bệnh não, giật cơ ở người cao tuổi suy thận",
+        "Chỉnh theo thận hằng ngày"
+      ],
+      [
+        "Gentamicin",
+        "7 mg/kg, dưới 3 ngày; khoảng cách 24, 36, 48 giờ theo CrCl 90–120, 60–90, 30–60",
+        ""
+      ],
+      [
+        "Enoxaparin",
+        "Nhãn, nhồi máu ST chênh lên từ 75 tuổi: không bolus, 0,75 mg/kg mỗi 12 giờ, tối đa 75 mg cho hai liều đầu; CrCl dưới 30: 1 mg/kg mỗi ngày",
+        "Anti-Xa khi dưới 45 kg"
+      ],
+      [
+        "Apixaban",
+        "Nhãn: 2,5 mg hai lần mỗi ngày khi có ít nhất hai trong ba (từ 80 tuổi, đến 60 kg, creatinin từ 1,5)",
+        "Không giảm khi chỉ một tiêu chí"
+      ],
+      [
+        "Dabigatran, edoxaban",
+        "Quy tắc tuổi và cân có ở châu Âu, không có trong nhãn Hoa Kỳ",
+        "Theo nhãn lưu hành tại chỗ"
+      ],
+      [
+        "Digoxin",
+        "Đích 0,5 đến dưới 0,9 ng/mL; tử vong cao hơn từ 1,2",
+        "0,125 mg mỗi ngày hoặc cách ngày nếu trên 70 tuổi, suy thận, khối nạc thấp"
+      ],
+      [
+        "Levetiracetam",
+        "Nhãn theo CrCl chuẩn hóa: trên 80: 500–1.500; 50–80: 500–1.000; 30–50: 250–750; dưới 30: 250–500 mg mỗi 12 giờ",
+        ""
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Thể tích, cung lượng, lọc cầu thận tăng",
+        "Huyết tương +40–50%; lọc cầu thận +40–50% từ cuối ba tháng đầu"
+      ],
+      [
+        "2",
+        "Creatinin \"bình thường\" thấp hơn",
+        "Đáy 47 µmol/L (0,53 mg/dL); bách phân vị 95 ba tháng giữa 59 µmol/L (0,67 mg/dL); khoảng 0,53–0,87 mg/dL"
+      ],
+      [
+        "3",
+        "Không dùng eGFR",
+        "MDRD, CKD-EPI thấp đến 20%; CG theo cân hiện tại ước tính cao. CrCl nước tiểu: ADQI 2025 cho là có thể dùng để chỉnh liều; hướng dẫn thận học Anh 2019 coi là kém tin cậy. Nếu buộc ước tính: CG theo cân trước mang thai"
+      ],
+      [
+        "4",
+        "Albumin giảm khoảng 22%",
+        "Khoảng thai kỳ 28–37 g/L"
+      ],
+      [
+        "5",
+        "Enzym đổi hai chiều",
+        "Tăng: CYP3A4 35–38%, CYP2D6 đến 48%, CYP2C9, UGT1A4. Giảm: CYP1A2 đến 65%, CYP2C19"
+      ],
+      [
+        "6",
+        "Sau sinh về lại không cùng lúc",
+        "Enzym khoảng 2 tuần; albumin, huyết tương khoảng 5 tuần"
+      ],
+      [
+        "7",
+        "Beta-lactam thải nhanh hơn, chưa có phác đồ thẩm định",
+        "Piperacilin: CL tăng 80–185%, AUC giảm 14–41%; meropenem chưa có số liệu"
+      ],
+      [
+        "8",
+        "Gentamicin một lần mỗi ngày",
+        "5 mg/kg: thành công 94% so với 89%"
+      ],
+      [
+        "9",
+        "LMWH theo cân, không đo anti-Xa thường quy",
+        "CL 0,78 so với 0,52 L/giờ; ngoại lệ suy thận, béo phì, van cơ học (đỉnh 1,0–1,2)"
+      ],
+      [
+        "10",
+        "Dự phòng huyết khối: liều trung gian không hơn liều thấp",
+        "Highlow: 2% so với 3% (RR 0,69; 0,32–1,47)"
+      ],
+      [
+        "11",
+        "Warfarin chỉ cho van cơ học; không dùng thuốc chống đông uống trực tiếp",
+        ""
+      ],
+      [
+        "12",
+        "Thuốc chống co giật: tăng liều trong thai kỳ, giảm sớm sau sinh",
+        "Lamotrigin: liều lúc sinh 191% lúc thụ thai, giảm từ ngày 2 sau sinh; levetiracetam: C/D giảm 54%"
+      ],
+      [
+        "13",
+        "Nhiễm khuẩn huyết",
+        "SMFM 2023: kháng sinh trong 1 giờ; 1–2 L dịch trong 3 giờ; noradrenalin; hydrocortison 200 mg/ngày"
+      ],
+      [
+        "14",
+        "Ngừng tim",
+        "Liều thuốc không đổi; đường truyền trên cơ hoành; nghĩ đến ngộ độc magnesi"
+      ],
+      [
+        "15",
+        "Cho con bú",
+        "Liều tương đối ở trẻ dưới 10% thường tương thích; tránh codein, tramadol, amiodaron, thuốc chống đông uống trực tiếp"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Liều theo hướng dẫn",
+        "Nhãn và lưu ý"
+      ],
+      [
+        "Piperacilin-tazobactam, cefazolin",
+        "Truyền kéo dài; cefazolin dự phòng 2 g",
+        "Áp dụng quy tắc ARC theo mCrCl"
+      ],
+      [
+        "Vancomycin",
+        "Điều trị: theo AUC. Dự phòng liên cầu nhóm B: 20 mg/kg mỗi 8 giờ, tối đa 2 g mỗi liều",
+        "Nhãn 1 g mỗi 12 giờ"
+      ],
+      [
+        "Gentamicin",
+        "5 mg/kg một lần mỗi ngày",
+        "Nhãn 3 mg/kg/ngày chia ba"
+      ],
+      [
+        "Tránh hoặc có điều kiện",
+        "Tetracyclin, fluoroquinolon; cotrimoxazol tránh ba tháng đầu và sau tuần 32; nitrofurantoin tránh gần sinh",
+        ""
+      ],
+      [
+        "UFH",
+        "Bolus 80 đơn vị/kg rồi 18 đơn vị/kg/giờ; anti-Xa 0,3–0,7; dùng khi mức lọc dưới 30 hoặc gần sinh",
+        "Ngừng 4–6 giờ trước thủ thuật"
+      ],
+      [
+        "Magnesi sulfat",
+        "ACOG: nạp 4–6 g trong 20–30 phút rồi 1–2 g/giờ. Creatinin 1,0–1,5 mg/dL hoặc thiểu niệu: duy trì 1 g/giờ, đo mỗi 4 giờ. Mất phản xạ khoảng 9 mg/dL; ức chế hô hấp khoảng 12 mg/dL",
+        "Nhãn: nạp 4–6 g trong 15 phút, 1–2 g/giờ, tối đa 30–40 g/24 giờ; suy thận nặng hoặc nước tiểu dưới 0,5 mL/kg/giờ: nạp 4 g, 1 g/giờ, tối đa 20 g/48 giờ"
+      ],
+      [
+        "Calci gluconat",
+        "ACOG: 1 g tĩnh mạch trong 3 phút",
+        "Liều giữa các nguồn khác nhau"
+      ],
+      [
+        "Labetalol; hydralazin; nifedipin",
+        "20, 40, 80 mg cách 10 phút; 5–10 mg cộng dồn tối đa 20 mg; 10, 20, 20 mg cách 20 phút",
+        "Nhãn labetalol tổng 300 mg; nhãn hydralazin 20–40 mg"
+      ],
+      [
+        "Oxytocin",
+        "Dự phòng 10 đơn vị",
+        "Nhãn: 10–40 đơn vị trong 1.000 mL hoặc 10 đơn vị tiêm bắp"
+      ],
+      [
+        "Acid tranexamic",
+        "1 g tĩnh mạch trong 3 giờ đầu; lặp lại một lần",
+        "WOMAN: 1,5% so với 1,9%; ngoài nhãn"
+      ],
+      [
+        "Bệnh cơ tim chu sinh",
+        "Trong thai kỳ tránh ức chế men chuyển, chẹn thụ thể; bromocriptin 2,5 mg kèm chống đông",
+        "Ngoài nhãn; ESC 2025 mức IIb"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Vd và CL đều giảm",
+        "Quan trọng với digoxin, lidocain"
+      ],
+      [
+        "2",
+        "Lưu lượng máu gan giảm",
+        "Còn 76%, 54%, 46% ở suy tim nhẹ, vừa, nặng (giá trị mô hình)"
+      ],
+      [
+        "3",
+        "Gan: ứ huyết và thiếu oxy",
+        "Viêm gan thiếu oxy khoảng 15% ca sốc tim; men gan về bình thường sau 3–7 ngày"
+      ],
+      [
+        "4",
+        "Đường uống kém tin cậy",
+        "Furosemid uống: sinh khả dụng khoảng 50% (10–90%)"
+      ],
+      [
+        "5",
+        "Đường dưới da kém tin cậy khi dùng vận mạch",
+        "UFH tĩnh mạch trong sốc tim do nhồi máu"
+      ],
+      [
+        "6",
+        "CrCl là ước tính cao; đổi chiều sau hồi sức",
+        "Vancomycin CL 2,29 (phân suất tống máu dưới 40%) so với 3,50 L/giờ"
+      ],
+      [
+        "7",
+        "Noradrenalin đầu tay; tránh dopamin, adrenalin",
+        "Dopamin: loạn nhịp 24,1% so với 12,4%; adrenalin: sốc trơ 37% so với 7% (OPTIMA-CC)"
+      ],
+      [
+        "8",
+        "Milrinon và dobutamin tương đương; chọn theo thận",
+        "DOREMI: 49% so với 54%; milrinon mất lợi khi tổn thương thận cấp (RR 1,04 so với 0,42)"
+      ],
+      [
+        "9",
+        "Lidocain: nửa liều nạp, tốc độ thấp",
+        "1 mg/phút: trong khoảng 78,6%; 2 mg/phút: vượt ngưỡng 71,4%"
+      ],
+      [
+        "10",
+        "Amiodaron tĩnh mạch: không chỉnh theo thận; tụt huyết áp theo tốc độ",
+        "Không quá 30 mg/phút"
+      ],
+      [
+        "11",
+        "An thần: giảm liều",
+        "Propofol CL thấp hơn 38%; midazolam bán thải gấp đôi; propofol so với midazolam: tử vong 38% so với 52% (quan sát)"
+      ],
+      [
+        "12",
+        "Kháng tiểu cầu uống hấp thu kém",
+        "Morphin giảm AUC ticagrelor 36%; cangrelor ức chế đủ 100% so với 22%, biến cố 38% so với 41%"
+      ],
+      [
+        "13",
+        "Thuốc mạn tính",
+        "Ngừng metformin, ức chế SGLT2; chẹn beta ngừng khi cần thuốc tăng co bóp"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Nhãn",
+        "Thực hành trong sốc tim"
+      ],
+      [
+        "Dobutamin",
+        "Khởi đầu 0,5–1; thường 2–20 mcg/kg/phút",
+        "Khởi đầu 2,5, đích khoảng 5; không chỉnh theo thận"
+      ],
+      [
+        "Milrinon",
+        "Nạp 50 mcg/kg trong 10 phút; 0,375–0,75 mcg/kg/phút; tối đa 1,13 mg/kg/ngày; bảng thận",
+        "Bỏ nạp; khởi đầu 0,125; CrCl 10–50: 0,0625–0,125; dưới 10: thuốc khác"
+      ],
+      [
+        "Levosimendan",
+        "Không lưu hành tại Hoa Kỳ",
+        "0,1–0,2 mcg/kg/phút trong 24 giờ; 0,05 khi CrCl dưới 30"
+      ],
+      [
+        "Adrenalin",
+        "—",
+        "Khởi đầu 0,02–0,04; tránh trên 0,1 mcg/kg/phút"
+      ],
+      [
+        "Vasopressin",
+        "Sốc giãn mạch sau mổ tim: khởi đầu 0,03 đơn vị/phút",
+        "Chưa nghiên cứu trong sốc tim (ESC 2026)"
+      ],
+      [
+        "Lidocain",
+        "Bolus 50–100 mg, truyền 1–4 mg/phút; nửa liều nạp khi suy tim hoặc trên 70 tuổi",
+        "Đến 1 mg/phút; giảm nửa sau 24 giờ; khoảng 1,5–6 mcg/mL"
+      ],
+      [
+        "Amiodaron",
+        "150 mg trong 10 phút, 1 mg/phút trong 6 giờ, rồi 0,5 mg/phút",
+        "Theo dõi huyết áp, men gan"
+      ],
+      [
+        "Digoxin",
+        "Bảng theo khối nạc và CrCl",
+        "0,125 mg mỗi ngày hoặc cách ngày; đích 0,5 đến dưới 0,9 ng/mL"
+      ],
+      [
+        "Ticagrelor, prasugrel; cangrelor",
+        "—",
+        "Nghiền qua ống thông; cangrelor khi không tin cậy đường tiêu hóa (mức 2b)"
+      ],
+      [
+        "Warfarin",
+        "—",
+        "Giảm liều, đo INR dày hơn"
+      ],
+      [
+        "Furosemid",
+        "Phù phổi cấp: 40 mg tĩnh mạch, lên 80 mg sau 1 giờ",
+        "2,5 lần liều uống tại nhà; natri niệu giờ 2 trên 50–70 mEq/L hoặc nước tiểu 100–150 mL/giờ; không đạt thì gấp đôi"
+      ],
+      [
+        "Acetazolamid; thiazid",
+        "Nhãn 250–375 mg mỗi ngày",
+        "ADVOR 500 mg tĩnh mạch: hết ứ dịch 42,2% so với 30,5%; CLOROTIC: giảm cân nhiều hơn, thận xấu đi 46,5% so với 17,2%"
+      ],
+      [
+        "Dung dịch rửa Impella",
+        "Heparin 25–50 đơn vị/mL; bicarbonat 25–50 mEq/L khi không dung nạp heparin",
+        ""
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "CNI, mTOR chỉnh theo nồng độ, không theo mức lọc",
+        ""
+      ],
+      [
+        "2",
+        "Voriconazol, posaconazol: giảm ngay",
+        "Tacrolimus còn một phần ba (nhãn); ciclosporin còn một nửa (voriconazol) hoặc ba phần tư (posaconazol); đo đáy trong 1–3 ngày; sirolimus chống chỉ định"
+      ],
+      [
+        "3",
+        "Isavuconazol, fluconazol: không có mức giảm định sẵn",
+        "Isavuconazol: nhu cầu liều thực chỉ đổi khoảng 1,3 lần; fluconazol: tacrolimus uống tăng đến 5 lần"
+      ],
+      [
+        "4",
+        "Letermovir: tác dụng tăng dần hai tuần",
+        "C/D tacrolimus +22% (ngày 2–4) đến +81% (ngày 12–14); ghép tạng đặc: liều giảm 40% ngày 7, 57% ngày 30; không giảm trước, đo đáy hai lần mỗi tuần"
+      ],
+      [
+        "5",
+        "Ngừng thuốc ức chế phải tăng liều lại",
+        "Chuyển posaconazol hoặc voriconazol sang isavuconazol: liều tacrolimus khoảng gấp đôi; ngừng letermovir: liều lên 136,6%"
+      ],
+      [
+        "6",
+        "Thuốc cảm ứng",
+        "Rifampin: gấp đôi lúc đầu rồi tăng theo đáy; phenytoin, carbamazepin, phenobarbital: tacrolimus cần 2–3 lần"
+      ],
+      [
+        "7",
+        "Macrolid; chẹn calci",
+        "Clarithromycin, erythromycin: tránh hoặc giảm đến 50%; azithromycin tối thiểu"
+      ],
+      [
+        "8",
+        "Nirmatrelvir-ritonavir",
+        "Ngừng tacrolimus và mTOR; ciclosporin còn 20%; dùng lại 20–25% từ 48 giờ sau đợt"
+      ],
+      [
+        "9",
+        "Tacrolimus tĩnh mạch chỉ truyền liên tục",
+        "Nhãn 0,03–0,05 mg/kg/ngày (thận, gan), 0,01 (tim); tỷ lệ tĩnh mạch so với uống khoảng 1:4"
+      ],
+      [
+        "10",
+        "Dạng bào chế không thay nhau theo mg",
+        "Dưới lưỡi khoảng 50% (trái chiều); sang Envarsus XR 80%; MMF 1.000 mg = EC-MPS 720 mg"
+      ],
+      [
+        "11",
+        "Tiêu chảy và thiếu máu làm sai lệch",
+        "Viêm ruột: đáy tăng 2,3 lần; Hct 0,45 xuống 0,30: nồng độ tự do tăng 1,5 lần"
+      ],
+      [
+        "12",
+        "Kiểu gen CYP3A5",
+        "Người biểu hiện: 1,5–2 lần liều thường, không quá 0,3 mg/kg/ngày"
+      ],
+      [
+        "13",
+        "Nhiễm khuẩn huyết: chưa có hướng dẫn",
+        "Ngừng thuốc chống chuyển hóa, hydrocortison 50 mg mỗi 6 giờ, giữ CNI liều giảm; số liệu trái chiều"
+      ]
+    ],
+    [
+      [
+        "Thuốc thêm",
+        "Tacrolimus",
+        "Ciclosporin",
+        "Sirolimus, everolimus"
+      ],
+      [
+        "Voriconazol",
+        "Một phần ba",
+        "Một nửa",
+        "Chống chỉ định"
+      ],
+      [
+        "Posaconazol",
+        "Một phần ba",
+        "Ba phần tư",
+        "Chống chỉ định (nhãn)"
+      ],
+      [
+        "Isavuconazol",
+        "Không giảm trước; đo sớm",
+        "AUC +29%",
+        "AUC sirolimus +84%"
+      ],
+      [
+        "Letermovir",
+        "Đo đáy hai lần mỗi tuần",
+        "Letermovir 240 mg/ngày",
+        "AUC 3,4 lần"
+      ],
+      [
+        "Rifampin",
+        "Gấp đôi rồi theo đáy",
+        "Tương tự",
+        "Tương tự"
+      ],
+      [
+        "Nirmatrelvir-ritonavir",
+        "Ngừng",
+        "Còn 20%",
+        "Ngừng"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Liều chuẩn",
+        "Theo thận"
+      ],
+      [
+        "Ganciclovir",
+        "5 mg/kg mỗi 12 giờ",
+        "CrCl 50–69: 2,5 mg/kg mỗi 12 giờ; 25–49: 2,5 mg/kg mỗi 24 giờ; 10–24: 1,25 mg/kg mỗi 24 giờ; dưới 10: 1,25 mg/kg ba lần mỗi tuần sau lọc"
+      ],
+      [
+        "Valganciclovir",
+        "900 mg hai lần mỗi ngày",
+        "40–59: 450 mg hai lần; 25–39: 450 mg mỗi ngày; 10–24: 450 mg mỗi 2 ngày"
+      ],
+      [
+        "Foscarnet",
+        "90 mg/kg mỗi 12 giờ",
+        "Theo CrCl mL/phút/kg (1,0–1,4: 70 mg/kg mỗi 12 giờ; dưới 0,4: không khuyến cáo)"
+      ],
+      [
+        "Letermovir; maribavir",
+        "480 mg (240 với ciclosporin); 400 mg hai lần mỗi ngày",
+        "Maribavir 1.200 mg hai lần với phenytoin"
+      ],
+      [
+        "Cotrimoxazol điều trị",
+        "15–20 mg/kg/ngày trimethoprim",
+        "CrCl 15–30: nửa liều; dưới 15: nhãn không khuyến cáo"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "ARC rất thường gặp",
+        "74% gộp; mCrCl 147,9 so với CG 109,1"
+      ],
+      [
+        "2",
+        "Levetiracetam thiếu khi ARC",
+        "1.000 mg mỗi 12 giờ đạt đáy từ 6 mg/L ở khoảng 50%; 1.000 mg mỗi 8 giờ hoặc 2.000 mg mỗi 12 giờ trên 90%"
+      ],
+      [
+        "3",
+        "Bậc 1: benzodiazepin đủ liều",
+        "Lorazepam 0,1 mg/kg (tối đa 4 mg mỗi liều, lặp lại một lần) hoặc midazolam tiêm bắp 10 mg"
+      ],
+      [
+        "4",
+        "Bậc 2: ba thuốc tương đương (ESETT)",
+        "Levetiracetam 60 mg/kg (tối đa 4.500 mg), fosphenytoin 20 mg PE/kg (tối đa 1.500), valproat 40 mg/kg (tối đa 3.000): 47%, 45%, 46%"
+      ],
+      [
+        "5",
+        "Fosphenytoin theo mg PE",
+        "Không quá 150 mg PE/phút; phenytoin 50 mg/phút"
+      ],
+      [
+        "6",
+        "Valproat và carbapenem: tránh",
+        "Giảm 67% (meropenem), 72% (ertapenem); tăng liều không khắc phục"
+      ],
+      [
+        "7",
+        "Phenytoin theo nồng độ tự do",
+        "Đích tự do 1–2 mg/L"
+      ],
+      [
+        "8",
+        "Thuốc cảm ứng enzym",
+        "AUC nimodipin giảm khoảng 7 lần; tránh với apixaban, rivaroxaban"
+      ],
+      [
+        "9",
+        "Thuốc thẩm thấu",
+        "Mannitol nhãn 0,25 g/kg mỗi 6–8 giờ; natri dưới 155; áp lực thẩm thấu dưới 320; so với muối ưu trương không khác về kết cục"
+      ],
+      [
+        "10",
+        "Dự phòng co giật ngắn",
+        "Chấn thương sọ não 7 ngày; xuất huyết não không dự phòng"
+      ],
+      [
+        "11",
+        "Nimodipin",
+        "60 mg mỗi 4 giờ trong 21 ngày, chỉ đường tiêu hóa; xơ gan 30 mg mỗi 4 giờ"
+      ],
+      [
+        "12",
+        "Đảo ngược chống đông",
+        "Andexanet alfa đã rút khỏi thị trường Hoa Kỳ từ 22/12/2025; PCC bốn yếu tố là lựa chọn cho thuốc ức chế Xa"
+      ],
+      [
+        "13",
+        "Huyết áp trong xuất huyết não",
+        "Đích tâm thu 140 (130–150) mmHg; thận trọng khi mức lọc dưới 60"
+      ],
+      [
+        "14",
+        "Hội chứng truyền propofol",
+        "Nguy cơ khi trên 4 mg/kg/giờ quá 48 giờ"
+      ]
+    ],
+    [
+      [
+        "Nhóm",
+        "Thuốc và liều"
+      ],
+      [
+        "Bậc 2 khác",
+        "Lacosamid 200–400 mg (nhãn nạp 200 mg); phenobarbital 15–20 mg/kg"
+      ],
+      [
+        "Bậc 3 (truyền)",
+        "Midazolam nạp 0,2 mg/kg, 0,05–2 mg/kg/giờ; propofol nạp 1–2 mg/kg, 30–200 mcg/kg/phút; pentobarbital nạp 5 mg/kg, 0,5–5 mg/kg/giờ; ketamin nạp 1–3 mg/kg, 1–10 mg/kg/giờ"
+      ],
+      [
+        "Thẩm thấu",
+        "Mannitol 0,25–1 g/kg; muối 3% bolus 150 mL hoặc 2,5–5 mL/kg; muối 23,4% 30 mL đường trung tâm"
+      ],
+      [
+        "Đảo ngược",
+        "Warfarin: PCC theo INR kèm vitamin K 10 mg. Dabigatran: idarucizumab 5 g. Thuốc ức chế Xa: PCC 2.000 đơn vị hoặc 25–50 đơn vị/kg (ngoài nhãn). Heparin: protamin 1 mg mỗi 100 đơn vị, tối đa 50 mg"
+      ],
+      [
+        "Hạ áp",
+        "Nicardipin 5 mg/giờ, tăng 2,5 mỗi 5–15 phút, tối đa 15 mg/giờ; clevidipin 1–2 mg/giờ, gấp đôi mỗi 90 giây, không quá 1.000 mL/24 giờ"
+      ],
+      [
+        "Nhiễm khuẩn thần kinh trung ương",
+        "Ceftriaxon 2 g mỗi 12 giờ; meropenem 2 g mỗi 8 giờ; cefepim 2 g mỗi 8 giờ; ampicilin 2 g mỗi 4 giờ; vancomycin 15–20 mg/kg mỗi 8–12 giờ; acyclovir 10 mg/kg mỗi 8 giờ; dexamethason 0,15 mg/kg mỗi 6 giờ trong 4 ngày"
+      ],
+      [
+        "Khác",
+        "Acid tranexamic 1 g trong 10 phút rồi 1 g trong 8 giờ (CRASH-3, trong 3 giờ đầu); hạ natri sau xuất huyết dưới nhện: fludrocortison 0,1–0,4 mg/ngày, muối 3% 100–150 mL"
+      ]
+    ],
+    [
+      [
+        "#",
+        "Quy tắc",
+        "Con số, ngưỡng"
+      ],
+      [
+        "1",
+        "Định nghĩa; phân tầng",
+        "Sốt từ 38,3°C hoặc từ 38,0°C trong 1 giờ; ANC đến 500/µL; MASCC dưới 21 là nguy cơ cao; kháng sinh trong 1 giờ"
+      ],
+      [
+        "2",
+        "Vd và CL đều tăng",
+        "Cefepim: Vd 26,4 so với 18,4 L; CL 12,9 so với 8,6 L/giờ"
+      ],
+      [
+        "3",
+        "Cefepim 2 g mỗi 8 giờ truyền 30 phút đủ khi MIC đến 4",
+        "MIC 8: truyền 4 giờ, 2 g mỗi 6 giờ hoặc liên tục 3–4 g/ngày"
+      ],
+      [
+        "4",
+        "Piperacilin; meropenem",
+        "CrCl trên 90 hoặc MIC 8–16: liên tục 12–16 g/ngày; meropenem đến 6 g/ngày liên tục (mô hình)"
+      ],
+      [
+        "5",
+        "Truyền kéo dài: bằng chứng riêng trái chiều",
+        "Thử nghiệm Ram: 74,4% so với 55,1%; BEATLE: 50,6% so với 63,0%"
+      ],
+      [
+        "6",
+        "Vancomycin: CL cao hơn 27,7%; chỉ thêm khi có chỉ định",
+        "Tăng duy trì khoảng 25%, giữ liều nạp"
+      ],
+      [
+        "7",
+        "Aminoglycosid Vd lớn",
+        "0,38–0,40 L/kg; amikacin 20–30 mg/kg"
+      ],
+      [
+        "8",
+        "Kháng nấm kinh nghiệm sau 4–7 ngày sốt",
+        "Caspofungin so với amphotericin B liposom: 33,9% so với 33,7%; độc thận 2,6% so với 11,5%"
+      ],
+      [
+        "9",
+        "Azol và thuốc điều trị ung thư",
+        "Venetoclax 70 mg với posaconazol, 100 mg với thuốc ức chế mạnh khác (nhãn); ibrutinib 140 mg với voriconazol, 70 mg với posaconazol; vincristin tránh azol"
+      ],
+      [
+        "10",
+        "Yếu tố kích thích dòng bạch cầu hạt",
+        "Không thường quy khi đã sốt; filgrastim 5 mcg/kg/ngày khi nguy cơ cao"
+      ],
+      [
+        "11",
+        "Độc tính",
+        "Cefepim: nguy cơ tăng mạnh sau CAR-T (OR 19,7); vancomycin kèm piperacilin-tazobactam: tổn thương thận cấp OR 2,55"
+      ],
+      [
+        "12",
+        "Ly giải u",
+        "Rasburicase nhãn 0,2 mg/kg/ngày; thực hành cố định 3–6 mg; chống chỉ định khi thiếu G6PD; không kiềm hóa nước tiểu"
+      ],
+      [
+        "13",
+        "Methotrexat liều cao",
+        "Dịch ít nhất 2,5 L/m²/ngày, pH nước tiểu từ 7; leucovorin theo nồng độ; glucarpidase 50 đơn vị/kg"
+      ],
+      [
+        "14",
+        "Hội chứng giải phóng cytokin",
+        "Tocilizumab 8 mg/kg (tối đa 800 mg), cách ít nhất 8 giờ, tối đa bốn liều"
+      ]
+    ],
+    [
+      [
+        "Thuốc",
+        "Liều chuẩn",
+        "Khi ARC hoặc MIC cao (ngoài nhãn)"
+      ],
+      [
+        "Cefepim",
+        "2 g mỗi 8 giờ; CrCl 30–60: 2 g mỗi 12 giờ; 11–29: 2 g mỗi 24 giờ",
+        "Truyền 4 giờ, hoặc nạp 2 g rồi liên tục 4 g/ngày"
+      ],
+      [
+        "Piperacilin-tazobactam",
+        "4,5 g mỗi 6 giờ",
+        "Truyền 4 giờ hoặc liên tục 12–16 g piperacilin/ngày"
+      ],
+      [
+        "Meropenem",
+        "1–2 g mỗi 8 giờ",
+        "Truyền 3 giờ; liên tục đến 6 g/ngày"
+      ],
+      [
+        "Vancomycin",
+        "15 mg/kg mỗi 12 giờ",
+        "Tăng khoảng 25%; theo AUC; đánh giá lại khi ANC hồi phục"
+      ],
+      [
+        "Amikacin",
+        "15 mg/kg/ngày, tối đa 1,5 g",
+        "20–30 mg/kg một lần mỗi ngày, 2–3 ngày"
+      ],
+      [
+        "Caspofungin; amphotericin B liposom",
+        "70 rồi 50 mg; 3 mg/kg/ngày",
+        ""
+      ],
+      [
+        "Voriconazol; posaconazol; isavuconazol",
+        "6 mg/kg hai liều rồi 4 mg/kg mỗi 12 giờ; 300 mg hai lần ngày 1 rồi 300 mg mỗi ngày; 200 mg mỗi 8 giờ sáu liều rồi 200 mg mỗi ngày",
+        "Voriconazol đáy 1–5,5 mg/L (trên 5,5: độc thần kinh 31%)"
+      ],
+      [
+        "Allopurinol",
+        "300–800 mg/ngày; mức lọc 10–20: 200 mg; dưới 10: 100 mg",
+        "Sàng lọc HLA-B*58:01 ở người gốc Á"
+      ],
+      [
+        "Dự phòng",
+        "Cotrimoxazol một viên mỗi ngày hoặc viên gấp đôi ba lần mỗi tuần; acyclovir 400–800 mg hai lần mỗi ngày",
+        "Tạm ngừng cotrimoxazol quanh methotrexat liều cao"
+      ]
+    ],
+    [
+      [
+        "Điểm",
+        "Các tài liệu thành phần ghi",
+        "Cách ghi trong bản gộp"
+      ],
+      [
+        "Hàm tính BSA",
+        "Hai bản có thứ tự tham số ngược nhau (cân trước hoặc chiều cao trước)",
+        "Một hàm duy nhất bsa(height_cm, weight_kg) ; gọi sai thứ tự sẽ cho kết quả sai"
+      ],
+      [
+        "Tỷ lệ ARC ở bệnh thần kinh",
+        "85% và 100% (tài liệu ARC); 82% và 82% (tài liệu thần kinh)",
+        "Ghi khoảng: chấn thương sọ não 82–85%, xuất huyết dưới nhện 82–100%"
+      ],
+      [
+        "Ngưỡng độc thần kinh của cefepim",
+        "20–22; 20–35; 7,7–49 mg/L; Css 36,7 mg/L",
+        "Ghi cả khoảng; ngưỡng thường dùng là đáy 20–35 mg/L"
+      ],
+      [
+        "Loại cân cho amikacin",
+        "AdjBW (ARC, béo phì); TBW tối đa 120 kg (ECMO); chưa rõ (sốc)",
+        "Giữ theo từng bối cảnh; ghi rõ là chưa thống nhất; đo đỉnh sau liều đầu"
+      ],
+      [
+        "Đích anti-Xa của enoxaparin điều trị",
+        "0,5–1,1 (thử nghiệm ở béo phì); 0,6–1,0 (thai kỳ, cao tuổi)",
+        "Dùng khoảng của phòng xét nghiệm; van cơ học trong thai kỳ 1,0–1,2"
+      ],
+      [
+        "Hệ số 0,1 trong công thức phenytoin",
+        "CrCl dưới 15 hoặc lọc máu; ngưỡng 10–30 tùy nguồn",
+        "Ghi là không thống nhất; ưu tiên nồng độ tự do"
+      ],
+      [
+        "Ceftriaxon khi CRRT",
+        "2 g mỗi 24 giờ không giảm; 1 g mỗi 24 giờ đủ khi CVVHDF kèm albumin thấp",
+        "Ghi cả hai; chọn theo MIC và mức độ nặng"
+      ],
+      [
+        "CrCl nước tiểu trong thai kỳ",
+        "Tài liệu thai kỳ coi là lựa chọn tốt hơn",
+        "Bổ sung: đồng thuận ADQI 2025 cho phép dùng để chỉnh liều; hướng dẫn thận học Anh 2019 coi là kém tin cậy và khó thực hiện"
+      ],
+      [
+        "Vancomycin khi CRRT",
+        "Toán đồ SMARRT thiếu bậc 1,5–2 L/giờ và liều nạp",
+        "Bổ sung bậc 750–1.000 mg/ngày và liều nạp 1.500 mg (70–90 kg), 2.000 mg (90–120 kg)"
+      ],
+      [
+        "Colistin khi CRRT",
+        "Chỉ ghi liều đồng thuận",
+        "Bổ sung trần liều nạp 9 triệu đơn vị và phương án 3 triệu đơn vị mỗi 8 giờ đã nghiên cứu; giữ cảnh báo Css 8,07 mg/L"
+      ],
+      [
+        "Andexanet alfa",
+        "Tài liệu thần kinh ghi đã rút; các tài liệu chống đông cũ hơn chưa được đọc lại",
+        "Ghi rõ đã rút khỏi Hoa Kỳ từ 22/12/2025; mọi chỗ còn nêu andexanet cần sửa theo"
+      ],
+      [
+        "Đích digoxin",
+        "0,5–0,9 ng/mL",
+        "Ghi đúng theo hướng dẫn: 0,5 đến dưới 0,9 ng/mL; phần digoxin trong tài liệu TDM cũ chưa được đọc lại"
+      ],
+      [
+        "Magnesi khi suy thận",
+        "\"Suy thận nặng\"",
+        "Nhãn áp dụng cả khi nước tiểu dưới 0,5 mL/kg/giờ"
+      ],
+      [
+        "Ngưỡng hội chứng truyền propofol",
+        "4 mg/kg/giờ quá 48 giờ",
+        "Giữ; nhãn ghi trên 5 mg/kg/giờ"
+      ],
+      [
+        "Vasopressin theo nhãn",
+        "Khởi đầu 0,01 (sốc nhiễm khuẩn) và 0,03 đơn vị/phút (sau mổ tim)",
+        "Hai chỉ định khác nhau, không mâu thuẫn"
+      ]
+    ],
+    [
+      [
+        "Tình huống",
+        "Xử trí"
+      ],
+      [
+        "ARC kèm giảm albumin",
+        "Hai cơ chế cộng nhau với ceftriaxon, cefazolin, ertapenem: ceftriaxon 2 g mỗi 12 giờ; tránh ertapenem"
+      ],
+      [
+        "Béo phì kèm ARC",
+        "Đo mCrCl; vancomycin nạp theo TBW (trần 3 g), duy trì theo AUC"
+      ],
+      [
+        "ECMO kèm CRRT",
+        "Xét riêng từng kỹ thuật; kháng sinh thân nước theo liều CRRT, nạp ở mức ECMO; bivalirudin cần liều cao hơn 75–125%"
+      ],
+      [
+        "CytoSorb kèm CRRT",
+        "Vancomycin thêm 500 mg với mỗi cột mới; đánh giá lại linezolid, fluconazol"
+      ],
+      [
+        "Bỏng kèm sốc nhiễm khuẩn",
+        "Quay lại pha hồi sức: nạp đủ; duy trì theo mCrCl"
+      ],
+      [
+        "Bỏng kèm CRRT",
+        "Thanh thải meropenem nội tại cao hơn (12,85 so với 6,43 L/giờ): đầu cao của liều CRRT"
+      ],
+      [
+        "Sốc nhiễm khuẩn kèm tổn thương thận cấp ngày đầu",
+        "Beta-lactam đủ liều 24–48 giờ; vancomycin, aminoglycosid theo nồng độ"
+      ],
+      [
+        "Hết sốc, rút dịch",
+        "Vd co lại; tìm ARC quanh ngày 5"
+      ],
+      [
+        "Kiểm soát thân nhiệt sau can thiệp mạch vành",
+        "Tránh clopidogrel; ticagrelor nghiền hoặc cangrelor; UFH khởi đầu thấp"
+      ],
+      [
+        "Bắt đầu làm ấm",
+        "Ngừng bù kali; giảm insulin; chỉnh lại UFH"
+      ],
+      [
+        "Người cao tuổi suy yếu kèm sốc tim",
+        "Lidocain nửa liều nạp; propofol, opioid đầu thấp; digoxin 0,125 mg cách ngày"
+      ],
+      [
+        "Sản phụ tiền sản giật kèm tổn thương thận cấp",
+        "Magnesi nạp 4 g, 1 g/giờ, đo mỗi 4 giờ; calci gluconat sẵn tại giường"
+      ],
+      [
+        "Sau sinh trong ICU",
+        "Giảm lamotrigin, levetiracetam từ những ngày đầu; đánh giá lại thuốc thải thận"
+      ],
+      [
+        "Sốc tim kèm tổn thương thận cấp",
+        "Ưu tiên dobutamin; milrinon 0,0625–0,125 mcg/kg/phút, không nạp"
+      ],
+      [
+        "Người ghép tạng bắt đầu voriconazol",
+        "Tacrolimus còn một phần ba; đo đáy 1–3 ngày; ghi kế hoạch tăng liều khi ngừng azol"
+      ],
+      [
+        "Người ghép tạng co giật",
+        "Ưu tiên levetiracetam; phenytoin làm tacrolimus cần tăng 2–3 lần"
+      ],
+      [
+        "Người ghép tạng sốc nhiễm khuẩn",
+        "Tạm ngừng thuốc chống chuyển hóa; hydrocortison 200 mg/ngày; giữ CNI liều giảm"
+      ],
+      [
+        "Chấn thương sọ não có ARC cần dự phòng co giật",
+        "Levetiracetam 1.000 mg mỗi 8 giờ hoặc 2.000 mg mỗi 12 giờ, 7 ngày"
+      ],
+      [
+        "Đang dùng valproat, cần carbapenem",
+        "Đổi kháng sinh hoặc đổi thuốc chống co giật; không dựa vào tăng liều valproat"
+      ],
+      [
+        "Xuất huyết não khi dùng thuốc ức chế Xa",
+        "PCC bốn yếu tố; tâm thu 140 mmHg"
+      ],
+      [
+        "Sốt giảm bạch cầu hạt có sốc và ARC",
+        "Nạp đủ; beta-lactam truyền kéo dài hoặc liên tục; amikacin 25–30 mg/kg một liều, đo đỉnh"
+      ],
+      [
+        "Lú lẫn mới khi dùng cefepim",
+        "Kiểm tra CrCl, đo đáy; đổi thuốc; nguy cơ cao hơn nhiều sau CAR-T"
+      ],
+      [
+        "Venetoclax, bắt đầu posaconazol",
+        "Venetoclax 70 mg; trở lại liều cũ 2–3 ngày sau ngừng posaconazol"
+      ]
+    ]
+  ],
+  "functions": [
+    "bmi",
+    "bsa",
+    "ibw",
+    "adjbw",
+    "lbw",
+    "cg",
+    "cg_weight",
+    "ckd_epi_2021",
+    "bis1",
+    "fas",
+    "deindex",
+    "crcl_measured",
+    "arc_score",
+    "arctic_score",
+    "loading_dose_mg",
+    "predicted_peak",
+    "dose_from_auc",
+    "ci_dose_g_day",
+    "css_continuous",
+    "pump_ml_h",
+    "meropenem_ci_pea",
+    "vancomycin_ci_pea",
+    "cl_crrt",
+    "frec",
+    "dose_for_css",
+    "cefiderocol_crrt",
+    "cefiderocol_by_crcl",
+    "removed_fraction",
+    "half_life",
+    "supplemental_dose",
+    "vancomycin_ihd",
+    "vancomycin_pirrt",
+    "colistin_cba_day",
+    "plasma_volume",
+    "tpe_removed_plasma",
+    "tpe_removed_body",
+    "eculizumab_tpe",
+    "ravulizumab_tpe",
+    "column_cl",
+    "amikacin_ecmo_mg_kg",
+    "argatroban_ecmo",
+    "ecmo_sequestration",
+    "fu_at_albumin",
+    "phenytoin_corrected",
+    "calcium_corrected",
+    "anion_gap_corrected",
+    "burn_fluid",
+    "vanc_cl_burn",
+    "pip_cl_burn",
+    "cl_fraction_hypothermia",
+    "midazolam_cl_icu",
+    "apixaban_af_dose_mg",
+    "levetiracetam_band",
+    "mgso4_total_24h",
+    "rid_percent",
+    "cpo",
+    "vis",
+    "milrinone_rate_label",
+    "tac_with_azole",
+    "csa_with_azole",
+    "tac_po_to_iv",
+    "mmf_to_ecmps",
+    "ganciclovir_induction",
+    "esett_dose",
+    "lorazepam_dose",
+    "calc_osm",
+    "pcc_warfarin",
+    "protamine_for_enoxaparin",
+    "mascc",
+    "meropenem_lee",
+    "tocilizumab_crs"
+  ],
+  "source": "so-tay-chinh-lieu-icu-tinh-huong-dac-biet-ban-gop.docx",
+  "sha256": "7e661cd2b3626e5ff3931836376120f75cc0511937253618675e9f2538f51f4d"
+}

@@ -74,7 +74,7 @@ test('Vancomycin CRRT · hiệu chỉnh pha loãng và thời gian đúng một 
     dilution:'pre',blood:200,hct:30,preFlow:1000,renal:'collection',creatinineUnit:'si',
     ucrSI:'3,536',scrSI:'141,44',volume:900,duration:24});
   near(details(r,'CrCl niệu'),15.625);
-  near(details(r,'CL quả lọc trung bình'),1.47*8400/9400*20/24);
+  near(details(r,'CL quả lọc trung bình'),0.7*(1.1*8400/9400+1)*20/24);
   near(details(r,'CL ngoài quả lọc (Matzke)'),(3.66+.689*15.625)*.06);
   assert.ok(r.warnings.some(s=>s.includes('ngừng')));
   assert.match(r.warnings.join(' '),/SC.*pha loãng.*thẩm tách/);

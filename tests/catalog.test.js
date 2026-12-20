@@ -8,8 +8,9 @@ test('Sổ tay chia theo nhu cầu sử dụng, mỗi mục xuất hiện một 
   const items=groups.flatMap(g=>g.items);
   assert.equal(calculators.filter(c=>!c.score).length,38);
   assert.equal(calculators.filter(c=>!c.score&&!c.secondary).length,22);
-  assert.equal(items.filter(i=>!i.score).length,46);
+  assert.equal(items.filter(i=>!i.score).length,130);
   assert.equal(items[0].id,'crrt');
+  assert.deepEqual(searchGroups('chinh lieu khi suy gan').flatMap(g=>g.items.map(x=>x.id)),['hepatic']);
   assert.ok(!items.some(c=>/^(pk-|crrt-)/.test(c.id)));
   assert.ok(!items.some(c=>['creatinine-half-life','ihd-sled-filter','ecmo'].includes(c.id)));
   assert.ok(items.find(c=>c.id==='d3c').secondary);
@@ -30,8 +31,12 @@ test('Tất cả ví dụ dùng được với bộ kiểm tra dữ liệu của
 test('Tìm không dấu theo tên nhóm, công thức, thuốc và ký tự chỉ số dưới',()=>{
   const hits=q=>searchGroups(q).flatMap(g=>g.items.map(i=>i.id));
   assert.deepEqual(hits('dien giai'),hits('ĐIỆN GIẢI'));
-  assert.equal(hits('dien giai').length,13);
-  assert.deepEqual(hits('dien giai KALI'),['adroguemadias','potassium']);
+  assert.equal(hits('dien giai').length,33);
+  const kali=hits('dien giai KALI');
+  for(const id of ['adroguemadias','potassium','salt-k-deficit','potassium-phosphate'])assert.ok(kali.includes(id));
+  assert.ok(hits('linezolid').includes('linezolid-matsumoto'));
+  assert.ok(hits('insulin DKA').includes('insulin-dka'));
+  assert.ok(hits('nicardipin').includes('nicardipine'));
   assert.ok(hits('pao2').includes('pf-ratio'));
   assert.ok(hits('colistin').includes('cms-units'));
   assert.deepEqual(hits('xyzxyz'),[]);

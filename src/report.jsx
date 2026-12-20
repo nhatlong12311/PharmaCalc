@@ -1,4 +1,4 @@
-import assay from './art/assay.svg';
+import {EntryProgress} from './EntryProgress.jsx';
 import {locale} from './i18n/locale.js';
 import { useRef, useEffect, useLayoutEffect } from 'react';
 import { Activity, ChevronDown, CircleAlert, ListFilter } from 'lucide-react';
@@ -209,7 +209,8 @@ export function TdmReport(){
   const Report={'v-emp':VancoStart,'v-2':VancoTwo,'a-start':AmgStart,'a-once':AmgTwo,'a-trad':AmgTwo}[mode];
   if(!r)return <div className="result-stack">
     <div className="awaiting panel">
-      <span className="illustrated"><img src={assay} alt=""/></span><h2>{drugs[drug]} · {titles[mode]}</h2>
+      <h2>{drugs[drug]} · {titles[mode]}</h2>
+      <EntryProgress/>
       <p>Nhập thông số và chọn <b>Tính TDM</b> để xem AUC và biểu đồ nồng độ theo thời gian.</p>
     </div>
     <Guidance/>

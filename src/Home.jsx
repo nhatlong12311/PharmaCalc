@@ -1,6 +1,6 @@
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {ArrowLeft,BookOpen,Bookmark,CircleHelp,Clock3,House,LibraryBig,Pill,Plus,Search,Tablets,X} from 'lucide-react';
-import {QuickTools} from './Pins.jsx';
+import {ArrowLeft,ChevronRight,BookOpen,Bookmark,CircleHelp,Clock3,House,LibraryBig,Pill,Plus,Search,Tablets,X} from 'lucide-react';
+import {QuickTools,PinToggle} from './Pins.jsx';
 import {useLibrary} from './drugs/DrugLookup.jsx';
 import {search} from './drugs/catalog.js';
 import {locale} from './i18n/locale.js';
@@ -9,12 +9,23 @@ import bottle from './art/dispensary.svg';
 import kidney from './art/nephron.svg';
 import assay from './art/assay.svg';
 
-export function Header({page,lang,onLanguage,open}){
-  const en=lang==='en';
+export function Header({view,lang,pins,onLanguage,open}){
+  const {page,tool,category,from}=view,en=lang==='en';
+  const pinned=tool?.id||category||(['crcl','tdm','colistin'].includes(page)?page:null);
+  const labels={
+    home:en?'Home':'Trang chủ',icu:en?'Guide':'Sổ tay',scores:en?'Scores':'Thang điểm',
+    electro:en?'Electrolytes':'Điện giải',insulin:'Insulin','icu-tdm':'TDM',cardio:en?'Cardiopulmonary':'Tim mạch',
+    quick:en?'Toolkit':'Bộ công cụ',history:en?'History':'Lịch sử',colistin:'Colistin',
+    special:en?'ICU cases':'ICU đặc biệt'
+  };
+  const parent=view.academy||view.ibcc?'icu':page==='icu'&&(tool||category)?(tool?.score?'scores':'quick'):'home';
+  const back=labels[from]?from:parent;
+  const goBack=from?()=>window.history.back():view.ibcc?.id?()=>{location.hash='icu/ibcc'}:()=>open(parent);
   return <header className="lab-header"><div className="lab-wrap">
     {page==='home'?<a className="lab-wordmark" href="#home"><img src={mark} alt="" width="40" height="40"/>PharmaCalc</a>:
-      <a href="#home" className="lab-back"><ArrowLeft size={20}/>{en?'Home':'Trang chủ'}</a>}
+      <button type="button" className="lab-back" onClick={goBack}><ArrowLeft size={20}/>{(view.studyParent||view.ibcc&&from||from&&!labels[from])?(en?'Back':'Quay lại'):view.ibcc?.id?'IBCC':labels[back]}</button>}
     <div className="lab-actions">
+      {pinned&&<PinToggle id={pinned} pins={pins}/>}
       <div className="language-switch" role="group" aria-label="Ngôn ngữ">
         {['vi','en'].map(code=><button key={code} data-locale={code} lang={code} type="button"
           aria-label={code==='vi'?'Tiếng Việt':'English'} translate="no"
@@ -25,14 +36,15 @@ export function Header({page,lang,onLanguage,open}){
   </div></header>
 }
 
-export function Dock({page,lang,open,modal}){
-  const en=lang==='en',inCalc=['crcl','tdm','colistin'].includes(page);
-  return <nav className="lab-dock" aria-label="Công cụ">
-    <a href="#home" aria-current={page==='home'?'page':undefined}><House/>{en?'Home':'Trang chủ'}</a>
-    <a href="#drugs" aria-current={page==='drugs'?'page':undefined}><Tablets/>{en?'Drugs':'Tra thuốc'}</a>
-    <button type="button" className={'lab-plus'+(inCalc?' in-calc':'')} title={en?'Calculators':'Công cụ tính'} aria-label={en?'Calculators':'Công cụ tính'} aria-haspopup="dialog" onClick={()=>open('quick')}><Plus/></button>
-    <button type="button" onClick={()=>open('history')} aria-expanded={modal==='history'}><Clock3/>Lịch sử</button>
-    <button type="button" onClick={()=>open('icu')} aria-expanded={modal==='icu'} aria-haspopup="dialog"><BookOpen/>{en?'ICU guide':'Sổ tay ICU'}</button>
+export function Dock({page,lang}){
+  const en=lang==='en',inCalc=['crcl','tdm','colistin','quick'].includes(page);
+  const current=id=>page===id?'page':undefined;
+  return <nav className="lab-dock" aria-label="Công cụ" data-section-id={inCalc?'quick':page}>
+    <a href="#home" aria-current={current('home')}><House/>{en?'Home':'Trang chủ'}</a>
+    <a href="#drugs" aria-current={current('drugs')}><Tablets/>{en?'Drugs':'Tra thuốc'}</a>
+    <a href="#quick" className={'lab-plus'+(inCalc?' in-calc':'')} aria-current={current('quick')} title={en?'Toolkit':'Bộ công cụ'} aria-label={en?'Toolkit':'Bộ công cụ'}><Plus/></a>
+    <a href="#history" aria-current={current('history')}><Clock3/>Lịch sử</a>
+    <a href="#icu" aria-current={current('icu')}><BookOpen/>{en?'Guide':'Sổ tay'}</a>
   </nav>
 }
 
@@ -58,11 +70,11 @@ function DrugCard({lang,library,setLibrary}){
     }
   }
   useEffect(()=>{move(-1)},[text]);
-  return <section className="library-card">
+  return <section className="library-card" data-feature="drugs">
     <div className="library-top">
       <div className="library-caption"><BookOpen size={17}/>{current?.book?.sample?'DailyMed':current?.bilingual?(en?'English & Vietnamese':'Thư viện Anh – Việt'):(en?'Drug library':'Thư viện thuốc')}</div>
-      <h1><button disabled={loading} type="button" onClick={()=>lookUp()}>{en?'Drug lookup':'Tra cứu thuốc'}</button></h1>
-      <button type="button" disabled={loading} className="art-button" aria-label={en?'Browse drugs':'Mở danh mục thuốc'} onClick={()=>lookUp()}><img src={bottle} alt=""/></button>
+      <h1><button className="card-name" disabled={loading} type="button" onClick={()=>lookUp()}>{en?'Drug lookup':'Tra cứu thuốc'}</button></h1>
+      <button type="button" disabled={loading} className="art-button" aria-label={en?'Browse drugs':'Mở danh mục thuốc'} onClick={()=>lookUp()}><img className="card-art" src={bottle} alt=""/></button>
       <form className="library-search" role="search" onSubmit={e=>{e.preventDefault();if(!loading)lookUp(text.trim(),false,show&&cursor>=0?options[cursor]?.id??null:null)}}
         onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))focus(false)}}>
         <Search size={19}/>
@@ -94,13 +106,15 @@ export function Home({lang,library,setLibrary,launch,history,restore,pins}){
     <div className="home-cards">
       <DrugCard {...{lang,library,setLibrary}}/>
       <div className="small-cards">
-        <a className="home-card sky" href="#crcl">
-          <span>{en?'Kidney function':'Chức năng thận'}</span><strong>Tính CrCl</strong>
-          <img src={kidney} alt=""/>
+        <a className="home-card sky" data-feature="crcl" href="#crcl">
+          <span>{en?'Kidney function':'Chức năng thận'}</span><strong className="card-name">Tính CrCl</strong>
+          <small>Cockcroft–Gault</small>
+          <img className="card-art" src={kidney} alt=""/>
         </a>
-        <a className="home-card apricot" href="#tdm">
-          <span>{en?'Drug levels':'Nồng độ thuốc'}</span><strong>TDM thuốc</strong>
-          <img src={assay} alt=""/>
+        <a className="home-card apricot" data-feature="tdm" href="#tdm">
+          <span>{en?'Drug levels':'Nồng độ thuốc'}</span><strong className="card-name">TDM thuốc</strong>
+          <small>{en?'3 antibiotics':'3 kháng sinh'}</small>
+          <img className="card-art" src={assay} alt=""/>
         </a>
       </div>
     </div>

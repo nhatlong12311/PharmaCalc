@@ -14,10 +14,11 @@ npm run build
 node --test --test-isolation=none tests/*.test.js
 ```
 
-Mặc định ứng dụng nhúng `dist/PharmaDesk.html`. Để dùng bản đầy đủ, tạo tệp HTML độc lập theo hướng dẫn ở [README](../README.md), kiểm tra quyền phân phối thư viện rồi đặt `PHARMA_STANDALONE` trỏ tới tệp đó. Nếu đã tạo gói thử nghiệm, dùng lệnh sau.
+Mặc định ứng dụng nhúng `dist/PharmaDesk.html` với các chương IBCC để đọc ngoại tuyến. Nếu dùng thư viện thuốc của bản thử nghiệm, kiểm tra quyền phân phối thư viện rồi tạo tệp độc lập từ dữ liệu đã công bố theo hướng dẫn ở [README](../README.md). Tệp gọn `build/trial/PharmaDesk.html` thiếu nội dung các chương IBCC. Dùng tùy chọn dưới đây để nhúng cả thư viện và các chương vào Android.
 
 ```sh
-export PHARMA_STANDALONE=build/trial/PharmaDesk.html
+python3 scripts/build-trial.py /duong/dan/thu-vien --ibcc-standalone
+export PHARMA_STANDALONE=build/PharmaDesk-ibcc.html
 ```
 
 ## Cài thử
@@ -55,7 +56,7 @@ Chỉ dùng `build/PharmaDesk.aab` sau khi lệnh kết thúc thành công. Scri
 
 ## Kiểm tra trước khi xét duyệt
 
-1. Cài từ kênh thử nghiệm nội bộ trên Play. Kiểm tra mở lạnh, xoay màn hình, nút Quay lại, thao tác ghim, kéo thả, ca mô phỏng và tra cứu khi mất mạng. Thử bằng hai tài khoản riêng nếu bật đồng bộ. Xác minh phần nào lưu trên thiết bị và phần nào được gửi đến máy chủ.
+1. Cài từ kênh thử nghiệm nội bộ trên Play. Kiểm tra mở lạnh, xoay màn hình, nút Quay lại, thao tác ghim, kéo thả, tra cứu thuốc và đọc IBCC khi mất mạng. Khi có mạng, chạm Sổ tay ICU để mở ứng dụng học và mô phỏng riêng trong trình duyệt. Thử chuyển tiến độ khi người dùng chủ động chọn và quay lại PharmaCalc. Thử bằng hai tài khoản riêng nếu bật đồng bộ. Xác minh phần nào lưu trên thiết bị và phần nào được gửi đến máy chủ.
 2. Kiểm tra báo cáo trước khi ra mắt, yêu cầu API mục tiêu hiện hành và quyền ứng dụng. Chuẩn bị ảnh chụp, biểu tượng, mô tả, email hỗ trợ, phân loại nội dung và hướng dẫn truy cập cho nhóm xét duyệt.
 3. Hoàn thành khai báo ứng dụng sức khỏe và mục An toàn dữ liệu theo hành vi thực tế của bản phát hành. Công bố chính sách quyền riêng tư trên URL công khai và trong ứng dụng. Nêu rõ dữ liệu được xử lý, lưu, đồng bộ, cách xóa và cách liên hệ. Kiểm tra quy trình xóa tài khoản nếu ứng dụng cho phép tạo tài khoản.
 4. Xác nhận quyền phân phối chuyên luận và nguồn công thức. Nhờ người có chuyên môn kiểm tra công thức, đơn vị, đối tượng sử dụng và giới hạn lâm sàng. Xác định tình trạng pháp lý của phần mềm y tế tại thị trường dự kiến. Nếu chưa được thẩm định, giữ cảnh báo rõ ràng về phạm vi mô phỏng và yêu cầu tham khảo chuyên gia y tế trước khi quyết định điều trị. Không dùng hồ sơ bệnh nhân thật làm dữ liệu thử hoặc ảnh minh họa.

@@ -11,6 +11,7 @@ import {BookLabel} from './Reading.jsx';
 import {Reader,Marked} from './Reader.jsx';
 import {Library} from './Library.jsx';
 import {ChunkStatus,useChunk,useMobile} from './useChunk.jsx';
+import bottle from '../art/dispensary.svg';
 
 // The DailyMed summaries use the same bilingual schema as the main library.
 const sample={label:'Tra nhanh · DailyMed',sourceLanguage:'en',sample:true,assets:new Map(),warnings:[],
@@ -130,10 +131,11 @@ function Lookup({englishUI,state,goToTdm,open,patch,resume}){
   const libraryButton=resume?<button className="example" onClick={resume}><BookOpen size={17}/>Quay lại thư viện</button>:
     <button className="example" onClick={open}><FolderOpen size={18}/>Thư viện</button>;
   return <div className={'rx'+(reading?' rx-reading':'')}>
-    <div className={"rx-intro"+(resume?" rx-quick-intro":"")}>
-      <div><h1>Tra cứu thuốc</h1>
+    <div className={"rx-intro feature-detail"+(resume?" rx-quick-intro":"")} data-feature="drugs">
+      <div><h1 className="card-name">{englishUI?'Drug lookup':'Tra cứu thuốc'}</h1>
         <p><span><BookLabel text={book.label}/></span><span>{englishUI?describe(book.records,'en'):summary}</span></p>
       </div>
+      <img className="card-art" src={bottle} alt=""/>
       <div className="rx-tools">
         {(!mobile||!reading)&&libraryButton}
       </div>

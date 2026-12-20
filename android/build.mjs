@@ -4,8 +4,9 @@ import {openSync, closeSync, copyFileSync, cpSync, existsSync, mkdirSync, mkdtem
 import {randomBytes} from 'node:crypto';
 import {join, resolve} from 'node:path';
 import sharp from 'sharp';
-import {icuResources} from '../scripts/icu-resources.mjs';
 import {ibccResources} from '../scripts/ibcc.mjs';
+import {sourceUrl} from '../src/icu/ibcc/library.js';
+import outlines from '../src/icu/ibcc/outlines.json' with {type:'json'};
 
 const sdk=process.env.ANDROID_HOME || process.env.ANDROID_SDK_ROOT;
 if(!sdk) throw Error('Set ANDROID_HOME to the Android SDK directory.');
@@ -32,6 +33,19 @@ const outputDir=process.env.PHARMA_PRIVATE_HTML==='1'?'private-library':'build';
 const standalone=process.env.PHARMA_STANDALONE||
   (process.env.PHARMA_PRIVATE_HTML==='1'?'private-library/PharmaDesk.html':'dist/PharmaDesk.html');
 const minSdk=readFileSync(manifest,'utf8').match(/android:minSdkVersion="(\d+)"/)[1];
+
+// Include the reader's original-article links alongside its cited resources.
+// Bind even the fragment to the published outline, without a host wildcard.
+async function ibccAllowlist(){
+  const links=new Set((await ibccResources()).trimEnd().split('\n'));
+  links.add(sourceUrl('toc'));
+  for(const [chapter,sections] of Object.entries(outlines)){
+    if(!/^[a-zA-Z0-9-]+$/.test(chapter))throw Error('Invalid IBCC chapter');
+    links.add(sourceUrl(chapter));
+    for(const [,,anchor] of sections)links.add(sourceUrl(chapter,anchor));
+  }
+  return [...links].sort().join('\n')+'\n';
+}
 
 function signingKey(){
   if(customSigning){
@@ -93,7 +107,7 @@ try {
   for(const dir of [assets,classes,dex,join(resource,'drawable-xxxhdpi')])mkdirSync(dir,{recursive:true});
   cpSync('android/res',resource,{recursive:true});
   copyFileSync(standalone,join(assets,'PharmaDesk.html'));
-  writeFileSync(join(assets,'ibcc-resources.txt'),(await ibccResources())+(await icuResources()));
+  writeFileSync(join(assets,'ibcc-resources.txt'),await ibccAllowlist());
   await sharp('public/mark.svg',{density:1200}).resize(256,256)
     .extend({top:88,bottom:88,left:88,right:88,background:'#00000000'}).png().toFile(join(resource,'drawable-xxxhdpi/mark.png'));
   android('aapt2','compile','--dir',resource,'-o',compiled);

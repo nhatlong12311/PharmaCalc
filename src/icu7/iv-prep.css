@@ -1,0 +1,38 @@
+.iv-hub {border:1px solid #cadece;background:#fff;border-radius:17px;margin:0 0 16px;overflow-wrap:anywhere}
+.icu-lab.iv-hub>summary {color:#134e3a;background:#e9f5e6;padding:12px 16px;font-size:1rem;border-radius:16px;cursor:pointer;line-height:1.45;min-height:52px}
+.iv-hub>summary svg:last-child {margin-left:auto}
+.icu-lab.iv-hub[open]>summary {border-radius:16px 16px 0 0}
+.icu-lab.iv-hub[open]>summary svg:first-child {transform:none}
+.icu-lab.iv-hub[open] details:not([open])>summary svg {transform:none}
+.iv-hub>.iv-prep {max-width:700px;margin:auto;padding:clamp(13px,3vw,22px)}
+.iv-prep,.iv-body,.iv-form,.iv-linked {display:grid;gap:13px;min-width:0;grid-template-columns:minmax(0,1fr);font-size:1rem;text-align:left;line-height:1.5;color:#1e372e}
+.iv-prep {container-type:inline-size}
+.iv-linked {padding-top:15px;margin-top:4px;border-top:1px solid var(--line)}
+.icu-lab .iv-linked h3 {font-size:1.15rem;color:#124b38}
+.iv-prep .il-field {font-size:.96rem}
+.iv-prep .il-input input,.iv-prep .il-select span {min-width:0}
+.iv-prep :is(.il-input,.il-select) {min-height:50px}
+.iv-prep .il-select select {min-height:44px}
+.iv-prep .il-calculate {font-size:1rem;padding:9px 14px;line-height:1.35}
+.iv-prep .il-calculate:disabled {color:#466056;background:#e8efeb}
+.iv-tip,.iv-scope {font-size:.93rem;line-height:1.52;color:#405d52}
+.iv-form>div>.iv-tip,.iv-form .iv-route,.iv-route-warning {margin-top:9px}
+.iv-route {display:grid;gap:5px;font-size:.93rem}
+.iv-route p {color:#315046;padding:9px 11px;border-radius:9px;background:#f1f5f2;border-left:3px solid transparent}
+.iv-route .iv-active {color:#104936;background:#e6f5eb;border-left-color:#237458}
+.iv-ribbon {background:#edf5ff;border-radius:12px;padding:12px 14px;color:#244a6c;display:grid;gap:4px;line-height:1.42;font-size:.93rem}
+.iv-ribbon strong {font-size:1.05rem}
+.iv-result .iv-flow {font-size:1.18rem;font-weight:700;color:#124c39}
+.iv-output,.iv-result,.iv-prep :is(select,input,button,summary) {scroll-margin-top:15px}
+.iv-output:focus {outline:none}
+.iv-result .il-warn {display:block;line-height:1.55}
+.iv-quantity {display:inline-block;max-width:100%}
+.iv-sources a,.iv-prep .iv-clear,.iv-fill {display:flex;align-items:center;gap:6px;color:#126048;font-size:.95rem;font-weight:620;min-height:44px;text-align:left;line-height:1.46}
+.iv-sources a {text-decoration:underline;text-underline-offset:3px}
+.iv-fill {margin-top:7px;background:#e9f5e6;border-radius:12px;width:100%;padding:8px}
+.iv-prep :is(button,summary,a):focus-visible {outline:3px solid #237458;outline-offset:2px}
+@container(max-width:330px){
+  .iv-prep .il-input {padding-inline:9px;gap:3px}
+  .iv-prep .il-select {padding-inline:10px}
+  .iv-prep .il-input>span {font-size:.85rem}
+}

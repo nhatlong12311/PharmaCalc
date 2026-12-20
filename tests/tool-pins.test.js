@@ -3,8 +3,8 @@ import test from 'node:test';
 import {groups} from '../src/icu/catalog.js';
 import {decodePins,defaultPins,directTools,dropIndex,movePin,togglePin} from '../src/tool-pins.js';
 
-test('Lần đầu mở trang chủ có sáu công cụ theo thứ tự mặc định',()=>{
-  assert.deepEqual(defaultPins,['colistin','crrt','scores','syringe-rate','electro','cardio']);
+test('Công cụ nhanh có bốn mục riêng rồi đến chỉnh liều suy gan',()=>{
+  assert.deepEqual(defaultPins,['colistin','crrt','scores','syringe-rate','cardio','electro','insulin','icu-tdm','nicardipine','hepatic','special']);
   assert.deepEqual(decodePins(null),defaultPins);
   assert.deepEqual(decodePins(JSON.stringify(defaultPins)),defaultPins);
 });
@@ -63,4 +63,20 @@ test('Kéo lên qua trung điểm các hàng có độ cao khác nhau',()=>{
   assert.equal(dropIndex(rects,3,-100),2);
   assert.equal(dropIndex(rects,3,-101),1);
   assert.equal(dropIndex(rects,3,-500),0);
+});
+
+test('Ghim ICU bản 7 tách thành các mục mới, giữ nguyên vị trí đã chọn và danh sách trống',()=>{
+  const read=ids=>decodePins(JSON.stringify(ids));
+  const old=['colistin','crrt','scores','syringe-rate','electro','cardio'];
+  assert.deepEqual(read(old),old);
+  assert.deepEqual(read(['icu-dose']),['electro','insulin','icu-tdm','nicardipine']);
+  assert.deepEqual(read(['tdm','icu-dose','crcl','electro','icu-dose','hepatic']),
+    ['tdm','insulin','icu-tdm','nicardipine','crcl','electro','hepatic']);
+  assert.deepEqual(read(['insulin','tdm','icu-dose','electro','nicardipine']),
+    ['insulin','tdm','icu-tdm','electro','nicardipine']);
+  assert.deepEqual(read([]),[]);
+  const custom=togglePin(movePin(defaultPins,'hepatic',0),'insulin');
+  assert.deepEqual(read(custom),custom);
+  assert.equal(read(custom)[0],'hepatic');
+  assert.equal(read(custom).includes('insulin'),false);
 });

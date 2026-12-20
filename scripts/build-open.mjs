@@ -4,6 +4,7 @@ import {readFile,writeFile,copyFile,mkdir,mkdtemp} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {BlobWriter,Uint8ArrayReader,Uint8ArrayWriter,ZipReader,ZipWriter} from '@zip.js/zip.js/lib/zip-core.js';
 import {checkBookSize,maxJsonMiB,readBook} from '../src/drugs/catalog.js';
+import {ibccTag} from './ibcc.mjs';
 import {checkEdition,splitLibrary} from './split-library.mjs';
 
 const args=process.argv.slice(2);
@@ -51,6 +52,10 @@ const catalog=await splitLibrary(book,put);
 const manifest={catalog,archive:await writeArchive(bytes)};
 if(extra)manifest.extra=await writeArchive(extra.bytes);
 const source=await readFile(new URL('dist/index.html',root),'utf8');
+const ibcc=await readFile(new URL('dist/ibcc.bin',root));
+const hosted=ibccTag(ibcc,true);
+if(source.split(hosted).length!==2)throw Error('Gói IBCC không khớp. Hãy chạy npm run build trước.');
+await put('ibcc.bin',ibcc);
 const tag=/<script id="pharma-database" [^>]*><\/script>/;
 if(!tag.test(source))throw Error('Cần chạy npm run build trước.');
 const registration='if(location.protocol!=="file:" && "serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(()=>{});';
@@ -79,7 +84,7 @@ if(isPublic){
     const encoded=Buffer.from(await writer.close()).toString('base64');
     blocks.push('<script type="application/octet-stream" id="rx-'+sha256+'">'+encoded+'</script>');
   }
-  const portable=source.replace(registration,'').replace(/<link rel="manifest"[^>]*><link rel="apple-touch-icon"[^>]*>/,'')
+  const portable=source.replace(hosted,()=>ibccTag(ibcc,false)).replace(registration,'').replace(/<link rel="manifest"[^>]*><link rel="apple-touch-icon"[^>]*>/,'')
     .replace(tag,()=>blocks.join('\n'));
   await put('PharmaDesk.html',portable);
 }else{

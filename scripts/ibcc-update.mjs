@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import {readFile,writeFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {Uint8ArrayReader,Uint8ArrayWriter,ZipWriter} from '@zip.js/zip.js/lib/zip-core.js';
+import {ibccTag} from './ibcc.mjs';
 import {chapterCount,readChapter} from '../src/icu/ibcc/library.js';
 
 const pin='5c632dc8e5edf051791d3654966824868aca6cb9249d9d3e9c73631650f113d9';
@@ -28,16 +29,24 @@ for(const page of [web,original]){
 }
 const slot=/<script id="pharma-database" type="application\/octet-stream" data-format="gcm" data-sha256="[0-9a-f]{64}"><\/script>/;
 assert.ok(slot.test(web),'Expected a hosted web build without an inline library');
-const page=web.replace(slot,live);
-const offline=await read('dist/PharmaDesk.html');
-const chapters=/<script type="application\/octet-stream" id="ibcc-([A-Za-z0-9-]+)">([A-Za-z0-9+/=]+)<\/script>/g;
-const names=new Set();
-for(const [tag,key,bytes] of page.matchAll(chapters)){
-  assert.ok(!names.has(key)&&offline.includes(tag),'Duplicate or inconsistent chapter '+key);
-  names.add(key);
+// The two-file overlay cannot rely on ibcc.bin being present on the old host.
+// Verify the hosted and offline packs before inlining the offline edition.
+const pack=await readFile(new URL('dist/ibcc.bin',root));
+const hosted=ibccTag(pack,true);
+assert.equal(web.split(hosted).length,2,'Missing or inconsistent hosted IBCC pack');
+const payload=pack.toString('utf8');
+const chapters=JSON.parse(payload);
+assert.ok(JSON.stringify(chapters)===payload,'Invalid or duplicate IBCC chapter entries');
+assert.equal(Object.keys(chapters).length,chapterCount);
+for(const [key,bytes] of Object.entries(chapters)){
+  assert.match(key,/^[A-Za-z0-9-]+$/);
+  assert.match(bytes,/^[A-Za-z0-9+/=]+$/);
   assert.deepEqual(await readChapter(key,bytes),JSON.parse(await read('docs/icu-lab/ibcc/'+key+'.json')),key);
 }
-assert.equal(names.size,chapterCount);
+const inline=ibccTag(pack,false);
+const offline=await read('dist/PharmaDesk.html');
+assert.ok(offline.includes(inline),'Missing or inconsistent offline IBCC pack');
+const page=web.replace(slot,live).replace(hosted,inline);
 const template=await read('public/sw.js');
 for(const token of ['HANDBOOK_SHA256','BUILD_ID'])assert.equal(template.split(token).length,2);
 const worker=template.replace('HANDBOOK_SHA256','catalog:'+pin);
@@ -50,4 +59,4 @@ for(const [file,text] of [['index.html',page],['sw.js',worker.replace('BUILD_ID'
 }
 const overlay=await zip.close();
 await writeFile(new URL('docs/icu-lab/PharmaCalc-IBCC-update.zip',root),overlay);
-console.log(names.size,'chapters, worker',version,'ZIP SHA-256',createHash('sha256').update(overlay).digest('hex'));
+console.log(chapterCount,'chapters, worker',version,'ZIP SHA-256',createHash('sha256').update(overlay).digest('hex'));

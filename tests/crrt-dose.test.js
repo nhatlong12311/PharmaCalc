@@ -125,7 +125,7 @@ test('CRRT · chỉ gợi ý hệ số đúng phương thức, tách thuốc tra
   assert.deepEqual(suggestedValues(p),{sa:'0,69'});
   assert.deepEqual(suggestedValues({...p,modality:'cvvhdf'}),{sc:'0,86',sa:'0,78'});
   assert.deepEqual(suggestedValues({...p,sa:'0,7'}),{});
-  for(const drug of ['linezolid','echinocandin','cazavi','amikacin','teicoplanin']){
+  for(const drug of ['voriconazole','echinocandin','cazavi','amikacin','teicoplanin']){
     assert.deepEqual(visibleFields(crrt,{...sample,drug}).map(f=>f.key),['drug']);
     assert.throws(()=>run({drug}),/tra cứu/);
   }
@@ -144,15 +144,18 @@ test('CRRT · phát hiện cách viết hàng nghìn dễ nhầm và cân nặng
 
 test('CRRT · gợi ý meropenem không áp đặt SA lên SC đã sửa',()=>{
   const p={...initialValues(crrt),drug:'meropenem',modality:'cvvhdf',goal:'filter'};
-  assert.deepEqual(suggestedValues(p),{sc:'0,9',sa:'0,9'});
+  assert.deepEqual(suggestedValues(p),{sc:'0,9'});
+  assert.deepEqual(suggestedValues({...p,dialysate:2000}),{sc:'0,9',sa:'0,9'});
   assert.deepEqual(suggestedValues({...p,sc:'0,8'}),{});
   assert.deepEqual(suggestedValues({...p,scSource:'binding',binding:25}),{});
   assert.match(run({sc:0.7}).warnings.join(' '),/SC và SA/);
 });
 
-test('CRRT · chuyển sang CVVHDF khi đã biết cả thẩm tách và bù trước màng',()=>{
-  assert.throws(()=>evaluate(crrt,{...crrt.example,flowMode:'parts',dilution:'pre',blood:180,hct:30,
-    preFlow:1000,replacement:1000,dialysate:1000,net:100}),/CVVHDF/);
+test('CRRT §4.2 · đồng nhất thanh thải CVVHDF khi biết cả thẩm tách và bù trước màng',()=>{
+  const p={...crrt.example,flowMode:'parts',dilution:'pre',blood:180,hct:30,
+    preFlow:1000,replacement:1000,dialysate:1000,net:100};
+  close(value(evaluate(crrt,p),'CL quả lọc trung bình'),filterCL);
+  assert.throws(()=>evaluate(crrt,{...p,dialysate:2001}),/SA/);
 });
 
 test('CRRT · thiếu Qb và Hct chỉ chặn ước tính thanh thải khi có bù trước màng',()=>{

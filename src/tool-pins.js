@@ -3,16 +3,24 @@
 import {groups} from './icu/catalog.js';
 
 export const pinStorageKey='pharmacalc.home.pins.v1';
-export const defaultPins=Object.freeze(['colistin','crrt','scores','syringe-rate','electro','cardio']);
+export const dosingSections=Object.freeze(['electro','insulin','icu-tdm','nicardipine']);
+export const dosingPins=Object.freeze([...dosingSections,'hepatic','special']);
+export const defaultPins=Object.freeze(['colistin','crrt','scores','syringe-rate','cardio',...dosingPins]);
 export const catalogById=new Map(groups.flatMap(g=>g.items.map(item=>[item.id,item])));
-export const directTools=['crcl','tdm','colistin','drugs','scores','electro','cardio'];
+export const directTools=['crcl','tdm','colistin','drugs','scores','electro','insulin','icu-tdm','cardio'];
 const allowed=new Set([...directTools,...catalogById.keys()]);
 
+// Only expand the previous combined shortcut. Keep existing pins in their
+// chosen places, including an explicitly pinned electrolyte group.
+export function migrateDosePins(ids){
+  const missing=dosingSections.filter(id=>!ids.includes(id));
+  return [...new Set(ids.flatMap(id=>id==='icu-dose'?missing:[id]))];
+}
 export function decodePins(value){
   try {
     const raw=JSON.parse(value);
     if(!Array.isArray(raw))return defaultPins;
-    const valid=[...new Set(raw.filter(id=>allowed.has(id)))];
+    const valid=migrateDosePins(raw).filter(id=>allowed.has(id));
     // A deliberately empty list is a valid preference, unlike all-obsolete IDs.
     return raw.length&&!valid.length?defaultPins:valid;
   } catch {return defaultPins}

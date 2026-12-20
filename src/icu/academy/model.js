@@ -36,8 +36,8 @@ export function recordChoice(attempts,round,key){
 
 const normalize=text=>String(text).normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'')
   .replace(/đ/g,'d').replace(/[^a-z0-9]+/g,' ').trim();
-const general=new Set(['','icu','hoc','hoc icu','icu academy','academy','khoa hoc','duoc lam sang icu','84 bai','12 tuan','bai hoc','bai hoc icu','critical care pharmacy']);
-export function initialQuery(value){return general.has(normalize(value))?'':value.trim()}
+const general=new Set(['','icu','hoc','hoc icu','icu academy','academy','khoa hoc','duoc lam sang icu','84 bai','12 tuan','bai hoc','bai hoc icu','so tay icu','hoc duoc lam sang icu','dashboard icu','critical care pharmacy']);
+export function initialQuery(value=''){return general.has(normalize(value))?'':value.trim()}
 
 // Build this once, on demand. Keep the title and a full-text field separate
 // so a direct match ranks ahead of mentions in case answers or citations.

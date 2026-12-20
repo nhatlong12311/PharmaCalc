@@ -1,3 +1,4 @@
+import {urineStep} from './clearance-steps.js';
 import {locale} from '../i18n/locale.js';
 // Vancomycin IV in adults on CRRT. Filter CL from the shared machine model is
 // in mL/min. All subsequent pharmacokinetic calculations here use L/h.
@@ -20,6 +21,7 @@ function positive(x){
 function predictedClearance(p,details,warnings){
   const stop=p.vStage==='stop';
   let filter=0, base, intensity, interceptOnly=false;
+  const clearance=[];
   if(usesFilter(p)){
     const sc=p.scMode==='sample'?p.ufLevel/p.serumLevel:p.sc;
     if(sc>1)throw Error('Sc vượt 1. Kiểm tra nồng độ dịch siêu lọc và huyết thanh.');
@@ -36,6 +38,8 @@ function predictedClearance(p,details,warnings){
     if(p.dilution==='pre')details.push(['Hệ số tiền pha loãng',f.factor,'',4]);
     details.push(['CL quả lọc khi chạy',f.onFilter*0.06,clUnit,3]);
     if(!stop)details.push(['CL quả lọc trung bình',filter,clUnit,3]);
+    if(!stop)clearance.push(['CL quả lọc trung bình',[f.onFilter*0.06,'×',p.hours,'/',24],filter,clUnit]);
+    else clearance.push(['CL quả lọc khi chạy',[],filter,clUnit]);
     warnings.push(...f.warnings);
     if(sc<0.65||sc>0.8)warnings.push('Sc ngoài khoảng tham khảo 0,65–0,8 trong tài liệu. Kiểm tra lại hệ số và màng lọc.');
     if(f.downtime>0)warnings.push('CL quả lọc đã hiệu chỉnh theo số giờ máy chạy. '+(continuous(p)
@@ -45,6 +49,8 @@ function predictedClearance(p,details,warnings){
   if(usesUrine(p)){
     const crcl=urinaryCrcl(p,warnings,{beforeStop:p.vStage==='stop'});
     base=(3.66+0.689*crcl)*0.06;
+    clearance.unshift(['CL ngoài quả lọc (Matzke)',['(',3.66,'+',0.689,'×',crcl,')','×',0.06],base,clUnit]);
+    if(p.renal==='collection')clearance.unshift(urineStep(p,crcl));
     details.push(['CrCl niệu',crcl,'mL/phút',2],['CL ngoài quả lọc (Matzke)',base,clUnit,4]);
     if(crcl===0){
       interceptOnly=stop;
@@ -54,6 +60,7 @@ function predictedClearance(p,details,warnings){
   }else{
     base=positive(p.clSource==='cl'?p.priorCl:p.priorDose/p.priorAuc);
     details.push(['CL thực trước thay đổi',base,clUnit,4]);
+    clearance.unshift(['CL thực trước thay đổi',[],base,clUnit]);
     if(p.vStage==='stop'&&base-filter<=8*Number.EPSILON*Math.max(base,filter))
       throw Error('CL thực phải lớn hơn CL quả lọc trước khi ngừng. Kiểm tra bộ số đo hoặc dùng CrCl niệu có định giờ.');
   }
@@ -71,7 +78,8 @@ function predictedClearance(p,details,warnings){
       ['Mốc xem xét chỉnh liều','Khi quả lọc chiếm trên 25–30% CL toàn phần.']);
   }
   details.push(['CL sau tính toán',cl,clUnit,4]);
-  return {cl,intensity,interceptOnly};
+  if(usesFilter(p))clearance.push(['CL toàn phần',[base,stop?'−':'+',filter],cl,clUnit]);
+  return {cl,intensity,interceptOnly,clearance};
 }
 
 function measured(p,ci,details,warnings){
@@ -205,5 +213,5 @@ export function vancomycinResult(p){
   if(within&&!excessRate)caveat='Css đang trong khoảng 20–25 mg/L. Bảng theo dõi trong tài liệu giữ nguyên tốc độ và tiếp tục theo dõi.';
   if(tdm&&!ci)caveat='Ước tính ở trạng thái ổn định, giả định MIC 1 mg/L. Không áp dụng nếu có liều xen giữa hoặc thanh thải thay đổi.';
   const stage={initial:'Khởi đầu',tdm:'TDM',start:'Bắt đầu CRRT',stop:'Ngừng CRRT'}[p.vStage];
-  return {caption:'Vancomycin · '+(ci?'Liên tục':'Ngắt quãng')+' · '+stage,rows,details,warnings,caveat,chart,aucStatus,comparison};
+  return {caption:'Vancomycin · '+(ci?'Liên tục':'Ngắt quãng')+' · '+stage,rows,details,warnings,caveat,chart,aucStatus,comparison,clearance:r.clearance};
 }

@@ -2,14 +2,14 @@ import {build} from 'esbuild';
 import {createHash} from 'node:crypto';
 import {readFile,writeFile,mkdir,copyFile} from 'node:fs/promises';
 import sharp from 'sharp';
-import {packIBCC} from './scripts/ibcc.mjs';
+import {ibccTag,packIBCC} from './scripts/ibcc.mjs';
 
 await mkdir('dist',{recursive:true});
 const {outputFiles}=await build({
   entryPoints:['src/main.jsx'],bundle:true,jsx:'automatic',jsxImportSource:'pharmadesk',
   alias:{'pharmadesk/jsx-runtime':'./src/i18n/jsx-runtime.js'},format:'iife',target:['safari15','chrome95'],
   define:{'process.env.NODE_ENV':'"production"'},write:false,outfile:'site.js',minify:true,charset:'utf8',
-  loader:{'.html':'text','.woff2':'dataurl','.svg':'dataurl'},
+  loader:{'.woff2':'dataurl','.svg':'dataurl'},
   plugins:[{
     name:'pdf-worker',
     setup(b){
@@ -42,6 +42,7 @@ if(pack.length<=32||pack.toString('ascii',0,4)!=='PDK1')throw Error('Cần có g
 const sha=createHash('sha256').update(pack).digest('hex');
 await writeFile('dist/handbook.pack',pack);
 const ibcc=await packIBCC();
+await writeFile('dist/ibcc.bin',ibcc);
 const html=hosted=>`<!doctype html>
 <html lang="vi"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -52,8 +53,8 @@ const html=hosted=>`<!doctype html>
 ${hosted?'<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes">':''}
 <style>${css}</style></head><body>
 <div id="app"></div><noscript>Vui lòng bật JavaScript để dùng PharmaDesk.</noscript>
-${ibcc}
 <script id="pharma-database" type="application/octet-stream" data-format="gcm" data-sha256="${sha}">${hosted?'':pack.toString('base64')}</script>
+${ibccTag(ibcc,hosted)}
 <script>${hosted?'/*LOCAL_DOWNLOADS*/':''}
 ${js.replace(/<\/script/gi,'<\\/script')}
 ${hosted?'if(location.protocol!=="file:" && "serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(()=>{});':''}</script>

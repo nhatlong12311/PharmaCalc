@@ -95,7 +95,7 @@ test('CRRT §8.1 và §8.4 · ba ngưỡng thời gian không dùng kết quả 
     assert.doesNotMatch(notes('21,601'),/10%/);
     assert.match(notes('21,6'),/10%/);
     assert.doesNotMatch(notes(20),/trên 4 giờ/);
-    assert.match(notes('19,999'),/trên 4 giờ.*nhi khoa/);
+    assert.match(notes('19,999'),/trên 4 giờ.*4–6 giờ.*mục 4.1/);
     assert.doesNotMatch(notes('19,201'),/80%/);
     assert.match(notes('19,2'),/80%/);
   }

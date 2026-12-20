@@ -3,8 +3,9 @@ import test from 'node:test';
 import {readFileSync} from 'node:fs';
 import topics from '../src/icu/ibcc/topics.json' with {type:'json'};
 import outlines from '../src/icu/ibcc/outlines.json' with {type:'json'};
-import {chapterCount,findInChapter,groups,locateSection,readChapter,relatedTopic,scanChapters,searchIBCC,sourceUrl,topicCount} from '../src/icu/ibcc/library.js';
+import {chapterCount,findInChapter,groups,subgroups,locateSection,readChapter,relatedTopic,scanChapters,searchIBCC,sourceUrl,topicCount} from '../src/icu/ibcc/library.js';
 import {Uint8ArrayReader,Uint8ArrayWriter,ZipWriter} from '@zip.js/zip.js/lib/zip-core.js';
+import {readingText,readingResources} from '../src/icu/ibcc/citations.js';
 
 const chapters=new Map(Object.keys(outlines).map(key=>[
   key,JSON.parse(readFileSync(new URL('../docs/icu-lab/ibcc/'+key+'.json',import.meta.url),'utf8'))
@@ -92,6 +93,39 @@ test('IBCC · tìm theo tên Anh – Việt, chữ viết tắt, đề mục và
   assert.equal(locateSection(sections,'missing'),-1);
 });
 
+test('IBCC · thu hẹp từng chuyên khoa theo nhóm chủ đề có trong tài liệu',()=>{
+  assert.equal(groups.flatMap(subgroups).length,59);
+  for(const group of groups){
+    const entries=topics.filter(t=>t.group===group);
+    assert.deepEqual(subgroups(group),[...new Set(entries.map(t=>t.sub).filter(Boolean))]);
+    for(const sub of subgroups(group)){
+      assert.deepEqual(searchIBCC('',group,sub).map(r=>r.topic),entries.filter(t=>t.sub===sub));
+    }
+  }
+  assert.equal(searchIBCC('','Hô hấp').length,113);
+  assert.equal(searchIBCC('','Hô hấp','Bệnh đường thở').length,10);
+  assert.deepEqual(searchIBCC('','Nội tiết','Bệnh đường thở'),[]);
+});
+
+test('IBCC · tìm tên, đề mục và toàn văn chỉ trong nhóm đang chọn',async()=>{
+  const group='Hô hấp',sub='Bệnh đường thở';
+  const scope=new Set(topics.filter(t=>t.group===group&&t.sub===sub).map(t=>t.chapter));
+  const opened=[];
+  let last;
+  await scanChapters('hen',group,key=>{
+    opened.push(key);
+    return chapters.get(key);
+  },new AbortController().signal,value=>{last=value},sub);
+  assert.deepEqual(opened,[...scope]);
+  assert.equal(last.total,scope.size);
+  assert.equal(last.done,last.total);
+  assert.equal(last.failed,0);
+  for(const matches of [searchIBCC('hen',group,sub),last.results]){
+    assert.ok(matches.some(r=>r.topic.chapter==='asthma'));
+    assert.ok(matches.every(({topic})=>topic.group===group&&topic.sub===sub));
+  }
+});
+
 test('IBCC · ưu tiên đúng chủ đề khi nhiều mục trỏ cùng chương hoặc cùng phần',async()=>{
   for(const id of [128,129,257,258,400,412,421]){
     const topic=topics.find(t=>t.id===id);
@@ -126,6 +160,59 @@ test('IBCC · câu cần kiểm tra có nguyên văn và trích đoạn tìm ki�
   assert.doesNotMatch(hit.text,/1[.,]5/);
 });
 
+test('IBCC · bỏ trích dẫn trong bài và kết quả tìm, giữ nguyên dữ liệu nguồn',async()=>{
+  const {sections}=chapters.get('adrenal-crisis');
+  const source=sections[0].rows[5];
+  assert.match(source.text,/\(39227085\)$/);
+  assert.equal(readingText(source),source.text.replace(' (39227085)',''));
+  assert.deepEqual(findInChapter(sections,'39227085'),[]);
+  const hit=findInChapter(sections,'hoi chung da tuyen tu mien').find(h=>h.section===0&&h.row===5);
+  assert.equal(hit.text,readingText(source));
+  assert.match(source.text,/\(39227085\)$/);
+  let last;
+  await scanChapters('39227085','Nội tiết',k=>chapters.get(k),new AbortController().signal,v=>{last=v});
+  assert.deepEqual(last.results,[]);
+  assert.equal(last.failed,0);
+});
+
+test('IBCC · giữ nguyên số lâm sàng khi bỏ mã trong chú thích hỗn hợp',()=>{
+  const examples=[
+    ['Khả năng (98%; 33630183).','Khả năng (98%).'],
+    ['Cân nặng 50 kg. (71399) Liều 1,5 mg/kg. (3 7055089)','Cân nặng 50 kg. Liều 1,5 mg/kg.'],
+    ['Năm 2021 (39227085, Opie 2021).','Năm 2021 (Opie 2021).'],
+    ['A (PMID 33273175; 30969503), B (PMC7122238).','A, B.'],
+    ['( 33778499',''],
+    ['( 21482725)',''],
+    ['Xét nghiệm (MAYO 80066). (S-18982) 1000000 IU (1000000 IU) NCT05307003.']
+  ];
+  for(const [text,expected=text] of examples)
+    assert.equal(readingText({text,pmids:['71399','37055089','33778499']}),expected);
+  const tool=['MDCalc','https://www.mdcalc.com/'];
+  assert.deepEqual(readingResources([['PMID 34724392','https://pubmed.ncbi.nlm.nih.gov/34724392/'],
+    ['30996631','https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6422218/'],tool]),[tool]);
+});
+
+test('IBCC · toàn bộ bài đọc giữ số liệu và không hiện mã PubMed',()=>{
+  let empty=0;
+  for(const {sections} of chapters.values())for(const {rows} of sections)for(const row of rows){
+    const text=readingText(row);
+    if(text!==row.text){
+      const source=row.text.replace(/\b(\d{1,7}) (\d{1,7})\b/g,(value,a,b)=>row.pmids?.includes(a+b)?a+b:value);
+      const numbers=s=>s.match(/\b\d{1,4}\b/g);
+      assert.deepEqual(numbers(text),numbers(source),source);
+      assert.doesNotMatch(text,/\(\s*\)|\0/);
+    }
+    if(!text){
+      empty++;
+      assert.match(row.text,/^\(\s*\d+\)?$/);
+      assert.ok(!row.media&&!row.caution&&!row.links&&!row.anchor);
+    }
+    assert.doesNotMatch(text,/\b(?:PMID\s*\d+|PMC\d+)\b/i);
+    for(const id of row.pmids??[])assert.ok(!text.includes(id),text);
+  }
+  assert.equal(empty,12);
+});
+
 test('IBCC · giải nén ngoại tuyến, từ chối gói hỏng hoặc nhầm chương',async()=>{
   const zip=new ZipWriter(new Uint8ArrayWriter(),{useWebWorkers:false});
   const data=chapters.get('dka');
@@ -153,7 +240,7 @@ test('IBCC · tìm toàn văn theo chuyên khoa, báo tệp lỗi và hủy tìm
   for(const {topic,resume,excerpt} of state.results){
     assert.equal(topic.group,'Nội tiết');
     const section=chapters.get(topic.chapter).sections[resume.section];
-    assert.equal(excerpt,resume.row===-1?section.title:section.rows[resume.row].text);
+    assert.equal(excerpt,resume.row===-1?section.title:readingText(section.rows[resume.row]));
   }
   let called=false;
   await scanChapters('insulin','',key=>{

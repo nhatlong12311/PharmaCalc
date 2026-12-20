@@ -35,8 +35,8 @@ test('CRRT · tiền pha loãng nhận Q máu theo phút, dịch bù theo giờ 
   const r = filterKinetics({flowMode:'parts',dialysate:1000,replacement:1000,net:100,
     ...pre,sc:0.7,hours:18});
   close(r.factor,8400/9400);
-  close(r.onFilter,24.5 * 8400/9400);
-  close(r.membrane * 0.06,1.47 * 8400/9400 * 0.75);
+  close(r.onFilter,0.7*(1100*8400/9400+1000)/60);
+  close(r.membrane * 0.06,0.7*(1.1*8400/9400+1)*0.75);
   assert.equal(r.meanFlow,1575);
   assert.ok(r.warnings.some(x=>x.includes('4–6')));
   const model = calculate({...pre,sc:0.7,hours:18});
@@ -44,13 +44,13 @@ test('CRRT · tiền pha loãng nhận Q máu theo phút, dịch bù theo giờ 
   assert.ok(r.warnings.every(x=>model.warnings.includes(x)));
 });
 
-test('CRRT · mô hình một SC chặn Hct dạng phân số và cảnh báo pha loãng phần thẩm tách', () => {
+test('CRRT · mô hình một SC chặn Hct dạng phân số và giữ nguyên phần thẩm tách', () => {
   const parts = {...sample,...pre};
   for (const hct of [0.3,1,100]) assert.throws(()=>filterKinetics({...parts,hct}),/Hct/);
   const r = filterKinetics(parts);
-  close(r.onFilter,0.9*2100/60*8400/9400);
+  close(r.onFilter,0.9*(1100*8400/9400+1000)/60);
   assert.match(r.warnings.join(' '),/SC.*pha loãng.*thẩm tách/);
-  for (const input of [sample,{...parts,dialysate:0},{...circuit,...pre}])
+  for (const input of [{...parts,dialysate:0},circuit])
     assert.doesNotMatch(filterKinetics(input).warnings.join(' '),/thẩm tách/);
 });
 
@@ -96,17 +96,18 @@ test('CRRT · mẫu §8.3 tính CrCl, CL tồn dư và tổng liều không làm
   close(r.dose24,1495.9375);
   assert.ok(r.warnings.some(s=>s.includes('suy diễn')));
   const known = calculate({renal:'known',crcl:15.625,flowMode:'direct',effluent:2100});
-  assert.deepEqual(known,r);
+  assert.match(r.warnings.join(' '),/SA = SC/);
+  assert.deepEqual({...known,warnings:r.warnings},r);
 });
 
 test('CRRT · quy đổi lưu lượng tiền pha loãng, chỉ hiệu chỉnh thời gian trên CL quả lọc', () => {
   const r = calculate({...pre,hours:18,sc:0.8});
   close(r.factor,8400/9400);
-  close(r.onFilter,25.02127659574468);
-  close(r.membrane,18.76595744680851);
+  close(r.onFilter,26.43971631205674);
+  close(r.membrane,19.829787234042556);
   close(r.residual,18.229166666666668);
-  close(r.total,86.99512411347518);
-  close(r.dose24,1304.9268617021277);
+  close(r.total,88.05895390070923);
+  close(r.dose24,1320.8843085106384);
   assert.equal(r.meanFlow,1575);
   assert.equal(r.intensity,19.6875);
   assert.equal(r.downtime,6);

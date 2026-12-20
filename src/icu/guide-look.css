@@ -1,0 +1,93 @@
+/* The same heading stays in place as readers move between the three shelves. */
+.dose-guide .guide-heading {margin-bottom:12px;overflow-wrap:anywhere}
+.dose-guide .guide-heading .guide-link {
+  display:inline-flex;width:fit-content;gap:7px;margin:0;
+  padding:0 13px;border-radius:30px;color:var(--ink);background:#ffffffce;
+}
+.dose-guide .guide-heading[data-feature^="ibcc"] .card-name {
+  line-height:1.23;font-size:clamp(1.28rem,4.95vw,1.75rem);text-wrap:balance;
+}
+.dose-guide .guide-tabs {
+  grid-template-columns:30% 44% 26%;gap:0;isolation:isolate;
+  margin:0 0 12px;border-radius:27px;background:var(--soft);
+}
+.dose-guide .guide-tabs button {line-height:1.3;border-radius:24px;padding-inline:2px}
+.dose-guide .guide-tabs [aria-pressed="true"] {
+  background:#d7f3c2;color:var(--ink);font-weight:700;box-shadow:0 1px 3px #163e2112
+}
+.dose-guide>.guide-find,.ib-reader .ib-search,.ib-reader .ib-choice,.guide-filter select {
+  background:#fff;border:1px solid var(--edge);border-radius:24px;
+}
+.dose-guide>.guide-find,.ib-reader .ib-search {gap:9px;padding-inline:14px}
+.dose-guide>.guide-find input,.ib-reader .ib-search input,.ib-reader .ib-choice select {font-size:16px}
+.dose-guide>.guide-find input {min-height:44px}
+.dose-guide .guide-about {font-size:.9rem;line-height:1.55;margin:12px 2px;color:#4c6259}
+.dose-guide .guide-filter select {background:var(--soft);border-color:transparent;font-weight:590}
+.dose-guide .guide-filter svg {right:16px}
+.guide-group h2 {letter-spacing:-.03em;font-size:1.15rem}
+.dose-guide .guide-row h3 button {border-radius:16px}
+.dose-guide .guide-row.is-open {border-color:transparent}
+.dose-guide .guide-row.is-open h3 button {
+  padding-inline:12px;background:#edf6e8;border-radius:20px 20px 0 0;
+}
+.dose-guide .guide-row .guide-text {border-radius:0 0 20px 20px;padding-top:12px}
+.dose-guide .guide-nav button,.dose-guide .guide-choice button,.dose-guide .ib-pages button {border-radius:22px}
+.dose-guide .guide-nav {padding-block:8px}
+.dose-guide .guide-nav button:first-child {background:#d8eaff;color:#234769}
+.dose-guide .guide-nav .guide-case-link {background:#ffdfc9;color:#763f23}
+.dose-guide .guide-nav button:active {background:var(--dark);color:white}
+.dose-guide .guide-choice div {border-radius:24px}
+.dose-guide .guide-action {
+  gap:10px;justify-content:flex-start;text-align:left;border-radius:18px;line-height:1.4;
+  padding:10px 13px;background:#dcf3cb;color:var(--ink);
+}
+.dose-guide .guide-action>svg:last-child {flex:none;margin-left:auto}
+.dose-guide .guide-action .tool-chip {width:37px;height:37px;border-radius:13px}
+.dose-guide .guide-intro {font-size:.94rem}
+.dose-guide .guide-intro ol {
+  counter-reset:tdm-step;padding:0;list-style:none;display:grid;gap:8px;margin:12px 0;
+}
+.dose-guide .guide-intro li {position:relative;padding:0 0 0 34px;counter-increment:tdm-step}
+.dose-guide .guide-intro li::before {
+  content:counter(tdm-step);position:absolute;left:0;top:0;
+  border-radius:50%;width:24px;line-height:24px;text-align:center;
+  color:var(--ink);background:#dbf1cd;font-size:.85rem;font-weight:670;
+}
+.dose-guide .guide-intro li:nth-child(2)::before {background:#cbe4ff}
+.dose-guide .guide-intro li:nth-child(3)::before {background:#ffddc5}
+.dose-guide .guide-hint {padding-inline:13px;background:#f4f8f5;border-radius:15px}
+.dose-guide .guide-hint summary {gap:7px}
+
+/* Keep chapter titles, controls and clinical warnings readable at small widths. */
+.ib-reader .ib-intro {padding:1px 3px;background:none;margin-bottom:0;gap:7px}
+.ib-reader .ib-intro p {margin:0}
+.ib-reader .ib-groups button {border-radius:18px;line-height:1.4}
+.ib-reader .ib-number {width:38px;height:38px;border-radius:13px}
+.ib-reader .ib-number svg {color:inherit}
+.ib-reader .ib-switch {border-radius:24px;background:var(--soft)}
+.ib-reader .ib-switch button {border-radius:21px;min-height:44px}
+.ib-reader .ib-switch button[aria-pressed=true] {background:#dcf3cb}
+.ib-reader .ib-match>button {gap:10px;padding:14px 1px}
+.ib-reader .ib-match-copy {flex:1}
+.ib-reader .ib-match>button>.tool-chip {place-items:center;flex:none;height:38px;width:38px;border-radius:13px}
+.ib-reader .ib-match>button>svg,.ib-reader .ib-groups button>svg {flex:none}
+.ib-reader .ib-reader-tools .ib-outline-trigger {border-radius:22px;background:#dcf3cb;color:var(--ink)}
+.ib-reader .ib-reader-tools .ib-outline-trigger[aria-expanded=true] {background:var(--dark);color:white}
+.ib-reader .ib-index {background:#eaf6fa;color:#285769;border-radius:16px;padding:4px 10px}
+.ib-reader .ib-section {border-radius:22px}
+.ib-reader .ib-section-head {margin-bottom:9px}
+.ib-reader :is(.ib-index,.ib-outline-trigger small) {font-variant-numeric:tabular-nums}
+.ib-reader .ib-progress {height:4px}
+.ib-reader .ib-progress span {background:#378860}
+@media(max-width:380px) {
+  .dose-guide .guide-heading .guide-link {padding-inline:10px}
+  .dose-guide .guide-heading .guide-link svg:first-child {display:block}
+  .ib-reader .ib-match>button {gap:7px}
+  .ib-reader .ib-match>button>.tool-chip {width:33px;height:33px;border-radius:12px}
+  .ib-reader .ib-reader-tools .ib-search {padding-inline:9px;gap:6px}
+}
+@media(max-width:520px) {
+  .dose-guide .guide-row.is-open h3 button {padding-inline:10px}
+  .dose-guide .guide-choice:only-of-type div {border-radius:17px}
+  .dose-guide .guide-choice:only-of-type button {border-radius:14px}
+}

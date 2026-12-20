@@ -20,7 +20,7 @@ function hint(key,p){
     case 'clSource':return p.vStage==='start'?'Dùng kết quả đo khi chưa lọc máu.':'Dùng CL toàn thân khi máy chạy ổn định. Nếu tính từ liều ngày và AUC₂₄, cả hai phải thuộc cùng phác đồ ổn định.';
     case 'rate':return 'Nhập tốc độ tính bằng mg/giờ. Vd chỉ dùng cho ước tính thời gian bán thải và thời gian giảm nồng độ.';
     case 'c1':return <><b>Tính giờ từ đầu truyền.</b> Lấy mẫu 1 sau khi truyền xong 1–2 giờ, mẫu 2 ngay trước liều kế.</>;
-    case 'flowMode':return (p.vStage==='stop'?'Dùng lưu lượng khi máy còn chạy trước khi ngừng.':'Nhập lưu lượng khi máy chạy, chưa trừ thời gian ngừng.')+' Dùng chung SC cho toàn bộ dịch thải.'+(p.flowMode==='parts'?' Nhập 0 cho dòng dịch không dùng.':'');
+    case 'flowMode':return (p.vStage==='stop'?'Dùng lưu lượng khi máy còn chạy trước khi ngừng.':'Nhập lưu lượng khi máy chạy, chưa trừ thời gian ngừng.')+(p.flowMode==='parts'?' Nhập 0 cho dòng không dùng. Với Qd đến 2 L/giờ, tạm lấy SA bằng Sc. Trên mức này cần SA riêng theo phương thức lọc.':' Chỉ biết tổng dịch thải, dùng một Sc là ước tính.');
     case 'renal':return 'Chỉ dùng CrCl niệu, không thay bằng Cockcroft–Gault hay eGFR.';
     case 'initialVd':return p.vMode==='ci'?'Đối chiếu liều nạp theo Vd với liều theo cân nặng. Không cộng hai liều.':'Chỉ cần Vd khi muốn tính thêm thời gian bán thải.';
     case 'bagDose':return 'Nhập cả hai thông số nếu cần tính mL/giờ. Dùng thể tích cuối cùng sau khi pha.';
@@ -71,9 +71,9 @@ export function VancoNotes({p}){
           <><p>ke = ln(C₁ / C₂) / (t₂ − t₁). Giờ lấy mẫu tính từ đầu truyền. Ngoại suy đỉnh cuối truyền và đáy trước liều kế theo thải trừ bậc một.</p>
           <p>AUC một khoảng liều = thời gian truyền × (đỉnh + đáy) / 2 + (đỉnh − đáy) / ke. AUC₂₄ bằng kết quả này nhân 24 / khoảng liều theo giờ. CL thực = tổng liều ngày / AUC₂₄.</p></>:
           <>{usesUrine(p)&&<p>CL ngoài quả lọc (L/giờ) = (3,66 + 0,689 × CrCl niệu) × 0,06. Đã bao gồm phần thận tồn dư.</p>}
-          {usesFilter(p)&&<><p>CL quả lọc khi máy chạy = SC × dịch thải (L/giờ) × hệ số pha loãng. SC = nồng độ dịch siêu lọc / nồng độ huyết thanh. Dùng một SC cho toàn bộ dịch thải là phép gần đúng.</p>
+          {usesFilter(p)&&<><p>{p.flowMode==='parts'?'CL quả lọc khi chạy = Sc × (dịch thay thế + dịch rút ròng) × hệ số pha loãng + SA × dịch thẩm tách. Lưu lượng theo L/giờ. Giả định SA = Sc khi Qd đến 2 L/giờ theo mục 4.2.':'CL quả lọc khi chạy ≈ Sc × dịch thải (L/giờ) × hệ số pha loãng. Khi có thẩm tách và bù trước màng, nhập riêng từng dòng.'} Sc = nồng độ dịch siêu lọc / nồng độ huyết thanh.</p>
             {p.vStage!=='stop'&&<p>CL quả lọc trung bình = CL khi chạy × số giờ chạy / 24. Hiệu chỉnh này chỉ áp dụng cho phần thanh thải qua máy.</p>}
-            {p.dilution==='pre'&&<p>Hệ số = Qp / (Qp + dịch bù trước màng), với Qp = lưu lượng máu (mL/phút) × 60 × (1 − Hct / 100). Cả hai lưu lượng tính bằng mL/giờ. Mô hình này áp dụng hệ số cho toàn bộ dịch thải. Mô hình CVVHDF trong bảng hệ số CRRT chỉ hiệu chỉnh phần đối lưu.</p>}</>}
+            {p.dilution==='pre'&&<p>Hệ số = Qp / (Qp + dịch bù trước màng), với Qp = lưu lượng máu (mL/phút) × 60 × (1 − Hct / 100). Cả hai lưu lượng tính bằng mL/giờ. Khi nhập riêng các dòng, chỉ hiệu chỉnh phần đối lưu.</p>}</>}
           {p.vStage==='initial'&&<p>CL toàn phần = CL ngoài quả lọc + CL quả lọc. Liều nạp 20–25 mg/kg cân nặng thực, tối đa 3000 mg.{!ci&&' Ở mức dịch thải 20–25 mL/kg/giờ, liều duy trì khởi đầu tham khảo là 7,5–10 mg/kg mỗi 12 giờ. Không cộng hai cách tính liều.'}</p>}
           {p.vStage==='initial'&&<p>Bán thải dự đoán = 0,693 × Vd / CL. Vd khi CRRT thường 0,4–1,4 L/kg.{ci&&' Liều nạp lý thuyết = Css đích × Vd. Tài liệu ưu tiên nạp theo cân nặng.'}</p>}
           {p.vStage==='start'&&<p>CL mới = CL trước lọc + CL quả lọc.</p>}

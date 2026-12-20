@@ -5,7 +5,7 @@ import {fmt,num,weightTypes,mg,micro} from './calculations.js';
 import {clinicalInputText} from './i18n/locale.js';
 import {bmiBounds,crclRow} from './icu/renal.js';
 import {reading} from './icu/reading.js';
-import kidneys from './art/nephron.svg';
+import {EntryProgress} from './EntryProgress.jsx';
 
 export function WeightHelp(){
   return <>
@@ -31,13 +31,6 @@ export function CrclForm() {
     </div>
     <Submit/>
   </form>
-}
-
-function Wave(){
-  return <svg className="wave" aria-hidden="true" viewBox="0 0 500 230" preserveAspectRatio="none">
-    <defs><linearGradient id="fade"><stop stopColor="white" stopOpacity="0"/><stop offset=".52" stopColor="white" stopOpacity=".44"/><stop offset="1" stopColor="white" stopOpacity=".87"/></linearGradient></defs>
-    {Array.from({length:22},(_,i)=><path key={i} fill="none" stroke="url(#fade)" strokeWidth=".85" opacity={.37+i*.009} d={'M-10 '+(150+i*4)+' C150 '+(310-i*5)+' 233 '+(60+i*6)+' 367 '+(162+i*2)+' S510 '+(69+i*6)+' 570 '+(60+i*2)}/>)}
-  </svg>
 }
 
 function Equation({r,p}) {
@@ -80,11 +73,10 @@ export function CrclResult() {
   const basis=r&&p.weightType==='auto'?'BMI '+bmiLabel(r.bmi)+' · '+r.kind:weightTypes[p.weightType];
   return <div className="result-stack">
     <section className={'hero '+(r?'filled':'')} aria-live="polite">
-      <Wave/><img src={kidneys} alt="" aria-hidden="true"/>
       <div className="hero-inner">
         <ResultHeader>Kết quả CrCl</ResultHeader>
-        <div className={'measurement '+(r&&r.value>=1000?'compact':'')}><strong>{r?crclLabel(r.value):'—'}</strong> mL/phút</div>
-        {r?<CopyText text={(hasExample?'VÍ DỤ · ':'')+'CrCl ước tính (Cockcroft–Gault) '+crclLabel(r.value)+' mL/phút · '+(p.sex==='M'?'Nam':'Nữ')+', '+clinicalInputText(p.age)+' tuổi · '+basis+' '+fmt(r.wt,2)+' kg · SCr '+clinicalInputText(p.scr)+' '+p.unit+'. Chỉ tham khảo.'}/>:<div className="waiting"><span/>Chờ nhập dữ liệu</div>}
+        {r?<div className={'measurement '+(r.value>=1000?'compact':'')}><strong>{crclLabel(r.value)}</strong> mL/phút</div>:<EntryProgress/>}
+        {r?<CopyText text={(hasExample?'VÍ DỤ · ':'')+'CrCl ước tính (Cockcroft–Gault) '+crclLabel(r.value)+' mL/phút · '+(p.sex==='M'?'Nam':'Nữ')+', '+clinicalInputText(p.age)+' tuổi · '+basis+' '+fmt(r.wt,2)+' kg · SCr '+clinicalInputText(p.scr)+' '+p.unit+'. Chỉ tham khảo.'}/>:<div className="waiting">Cockcroft–Gault · mL/phút</div>}
       </div>
     </section>
     {r&&<div className="patient-detail panel">

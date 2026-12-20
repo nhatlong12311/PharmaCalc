@@ -1,18 +1,10 @@
 .brand-block{display:flex;align-items:center;gap:15px}
-.drawer-trigger{height:39px;width:39px;color:#31566a;border:1px solid #d9e5eb;border-radius:11px}
-.drawer-trigger:hover{background:var(--tint);border-color:#baddd9;color:var(--dark)}
-.icu-drawer{margin:0;position:fixed;inset:0 auto 0 0;width:min(500px,100%);max-width:100%;height:100vh;max-height:100vh;height:100dvh;max-height:100dvh;border-radius:0 21px 21px 0;background:var(--bg);overflow:hidden}
-.drawer-in{display:flex;flex-direction:column;height:100%}
-.drawer-top,.tool-intro,.outcome-title,.drawer-search,.cat-head,.cat-links button,.icu-info summary,.icu-result dl>div{display:flex;align-items:center}
-.drawer-top{gap:12px;padding:18px 24px;padding-top:max(18px,env(safe-area-inset-top));background:white;border-bottom:1px solid var(--line)}
-.drawer-top h2{outline:none;font-size:20px}
-.drawer-top .icon-btn:last-child{margin-left:auto}
-.drawer-content{padding:21px 22px calc(24px + env(safe-area-inset-bottom));height:100%;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
-.drawer-search{gap:10px;color:#74909f;border-radius:13px;background:white;padding:0 14px;border:1px solid var(--edge)}
-.drawer-search:focus-within{border-color:var(--teal);box-shadow:0 0 0 3px #00857c18}
-.drawer-search input{border:none;width:100%;outline:0;background:transparent;height:47px;font-size:16px;color:var(--ink)}
-.drawer-search input::placeholder{font-size:14px;color:#72899d}
-.drawer-count{font-size:13px;color:#537084;margin:17px 1px 12px}
+.tool-intro,.outcome-title,.icu-search,.cat-head,.cat-links button,.icu-info summary,.icu-result dl>div{display:flex;align-items:center}
+.icu-search{gap:10px;color:#74909f;border-radius:13px;background:white;padding:0 14px;border:1px solid var(--edge)}
+.icu-search:focus-within{border-color:var(--teal);box-shadow:0 0 0 3px #00857c18}
+.icu-search input{border:none;width:100%;outline:0;background:transparent;height:47px;font-size:16px;color:var(--ink)}
+.icu-search input::placeholder{font-size:14px;color:#72899d}
+.icu-count{font-size:13px;color:#537084;margin:17px 1px 12px}
 .categories,.tool-stack,.icu-notes{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 .category,.icu-info{background:white;border-radius:15px;border:1px solid #dfe8ee;box-shadow:0 1px 4px #24435908}
 .cat-head,.cat-links button{width:100%;justify-content:flex-start;text-align:left;letter-spacing:-.2px}
@@ -29,10 +21,10 @@
 .cat-links button{padding:12px 0;font-size:14px;font-weight:515;color:#3b5368;border-top:1px solid #e9eef3;min-height:47px}
 .cat-links svg{margin-left:auto}
 .clinical-note,.source-line{font-size:12.5px;line-height:1.6;color:#5a7085}
-.drawer-content>.clinical-note{margin:20px 3px 0}
+.handbook>.clinical-note{margin:20px 3px 0}
 .icu-result .clinical-note{margin-top:14px}
 .tool-intro{gap:10px;justify-content:space-between;margin-bottom:18px}
-.tool-intro h2,.reference h2{font-size:20px;letter-spacing:-.5px;line-height:1.28;text-wrap:balance}
+.tool-intro h1,.reference h1{line-height:1.25;text-wrap:balance}
 .tool-intro p{margin-top:6px;font-size:13px;color:var(--muted)}
 .tool-intro .example{padding:0 11px;font-size:13px}
 .tool-stack,.clinical-result{gap:15px}
@@ -92,21 +84,15 @@
 .rounds input{flex-shrink:0;width:19px;height:19px;margin:1px 0;accent-color:var(--teal)}
 @media(max-width:950px){
  .brand-block{gap:9px}
- .drawer-trigger{width:36px;height:36px}
  .bar nav{gap:11px}
 }
 @media(max-width:820px){
  .bar nav{gap:0}
- .drawer-trigger{background:none;border:0;margin-left:-7px}
  .brand-block{gap:5px}
  .cms-eq{font-size:18px}
 }
 @media(max-width:540px){
- .icu-drawer{border-radius:0}
- .drawer-top{padding:13px 19px;padding-top:max(13px,env(safe-area-inset-top))}
- .drawer-content{padding:17px 15px calc(20px + env(safe-area-inset-bottom))}
  .cat-head{font-size:14px;gap:8px;padding:12px}
- .tool-intro h2,.reference h2{font-size:18px}
  .tool-stack .panel,.reference .panel{padding:16px}
  .tool-stack .icu-result{padding:0}
  .icu-form .label{font-size:13px}
@@ -129,7 +115,6 @@
  .cms-eq{font-size:17px}
 }
 @media(max-width:380px){
- .drawer-content{padding-inline:11px}
  .icu-form .grid-fields{column-gap:9px}
  .tool-stack .icu-form{padding:14px}
  .icu-form input::placeholder{font-size:11px}
@@ -139,7 +124,7 @@
  .icu-form .form-heading h2{font-size:14px}
  .cms-eq{font-size:15px}
 }
-.drawer-search+.categories{margin-top:16px}
+.icu-search+.categories{margin-top:16px}
 .shortcut{display:flex;text-align:left;justify-content:flex-start;width:100%;border-radius:15px;background:#fff;border:1px solid #dfe8ee;padding:13px;gap:11px;color:#243d54;font-weight:625;letter-spacing:-.2px}
 .shortcut>svg{margin-left:auto;color:#678093}
 .shortcut-crrt{background:linear-gradient(115deg,#dcf6f1,#f2fbfa);border-color:#b5e5dd;color:#006e69}
@@ -223,7 +208,7 @@
 .score-choice input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
 .score-choice .selected{color:var(--dark);background:#e6faf5;border-color:var(--teal);font-weight:690;box-shadow:inset 0 0 0 .5px var(--teal)}
 .score-choice label:focus-within{outline:2px solid #50bfb3;outline-offset:2px}
-.reference h3,.reference p,.tool-intro h2,.icu-form legend{overflow-wrap:anywhere}
+.reference h3,.reference p,.tool-intro h1,.icu-form legend{overflow-wrap:anywhere}
 .vanco-toggle,.vanco-hint{display:flex;gap:9px;align-items:center}
 .vanco-form,.vanco-path{margin-top:14px}
 .vanco-toggle{background:#f0f4f7;gap:4px;padding:4px;border-radius:12px;margin-bottom:16px}
@@ -263,13 +248,6 @@
 .crrt-bibliography{font-size:13px;padding-left:20px;margin:12px 0 0}
 .crrt-bibliography li+li{margin-top:10px}
 
-/* Keep controls for reviewing long forms in view with the result. */
-.icu-form[hidden]{display:none}
-.tool-stack .icu-review{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 14px}
-.icu-review .quiet{min-height:44px;line-height:1.3;text-align:left}
-.icu-review .quiet:first-child{color:var(--dark);font-weight:650}
-.icu-review .quiet svg{flex:none}
-.icu-review+.icu-form+.clinical-result .report{scroll-margin-top:78px}
 .tool-stack .icu-form .grid-fields{row-gap:12px}
 .tool-stack .icu-form .form-heading{margin-bottom:14px}
 .tool-stack .icu-form .submit{margin-top:16px}
@@ -277,15 +255,4 @@
 .tool-stack .icu-form:focus-visible{outline:2px solid var(--teal)}
 .cat-infusion .tile{background:#e7f5fc;color:#146995}
 
-/* Let the monitor use the full screen without resizing the calculator drawer. */
-.icu-drawer.with-learning{width:100%;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}
-.icu-drawer.with-learning .drawer-top{padding:6px 14px;padding-top:max(6px,env(safe-area-inset-top));gap:10px}
-.icu-drawer.with-learning .drawer-top h2{font-size:clamp(15px,4vw,18px)}
-.icu-learning-frame{flex:1;width:100%;min-height:0;border:0;background:#f0f5f6}
-.shortcut-learning{background:#f1faf5;border-color:#beded0}
-.shortcut-learning .tile{background:#d7f2e3;color:#126552}
-
-.pcc-entry{display:grid;gap:8px;min-width:0}
-.shortcut-pcc{background:#f1f8ff;border-color:#c6dcee;color:#194572}
-.shortcut-pcc .tile{background:#dbeeff;color:#1e538c}
-.shortcut-pcc small{color:#426382;overflow-wrap:anywhere}
+.crrt-help-link{display:flex;align-items:center;min-height:44px;color:var(--teal);font-size:.95rem;font-weight:620;text-decoration:underline;text-underline-offset:3px}

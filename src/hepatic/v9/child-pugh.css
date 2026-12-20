@@ -1,0 +1,32 @@
+.cp-panel,.cp-editor,.cp-field {display:grid;grid-template-columns:minmax(0,1fr);gap:9px;min-width:0}
+.cp-heading .lv-score {background:var(--tint);border-radius:13px;padding-inline:12px;margin:0}
+.cp-panel :is(.cp-hint,.cp-foot) {font-size:14px;color:var(--muted);line-height:1.45}
+.cp-panel p {margin:0}
+.cp-editor {gap:13px;background:#f7faf7;padding:12px;border:1px solid var(--edge);border-radius:17px}
+.cp-method,.cp-levels {display:grid;gap:6px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cp-method {grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);padding:4px;border-radius:14px;background:#e8f0eb}
+.cp-method button,.cp-levels button {padding:6px 4px;min-height:44px;line-height:1.35;font-size:14px;font-weight:610;border-radius:11px;color:var(--dark)}
+.cp-method button[aria-pressed=true] {background:white;box-shadow:0 1px 4px #15352718}
+.cp-field {gap:6px;font-size:14px}
+.cp-field b {font-weight:620}
+.cp-levels button {display:flex;flex-direction:column;gap:1px;align-items:center;justify-content:center;background:white;border:1px solid var(--edge);font-variant-numeric:tabular-nums}
+.cp-levels small {display:block;color:var(--muted);font-size:12px;font-weight:480}
+.cp-levels [aria-pressed=true] {background:var(--dark);color:white;border-color:var(--dark)}
+.cp-levels [aria-pressed=true] small {color:#e7f4e1}
+.cp-long {grid-template-columns:minmax(0,1fr)}
+.cp-long button {flex-direction:row;gap:8px;padding:7px 10px;align-items:center;justify-content:space-between;text-align:left}
+.cp-long small,.cp-foot button {flex:none;white-space:nowrap}
+.cp-lab input {min-width:0}
+.cp-panel .cp-unit {border-radius:12px;background:#fff3df;color:#7d4008;font-size:14px;padding:9px 11px}
+.cp-foot {border-top:1px solid var(--edge);padding-top:7px}
+.cp-foot span {font-size:12px}
+.cp-state:empty {display:none}
+.cp-total {display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap;justify-content:space-between;padding:11px 12px;background:#e6f5db;border-radius:13px;color:#174f3c;font-size:14px}
+.cp-total small {width:100%}
+.cp-bands button {font-size:16px}
+.cp-bands span {margin-left:4px;font-weight:480;font-size:13px}
+@media(max-width:365px){
+  .cp-editor {padding:9px}
+  .cp-levels button,.cp-method button {font-size:13px}
+  .cp-bands span {margin-left:1px;font-size:12px}
+}

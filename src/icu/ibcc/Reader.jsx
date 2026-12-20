@@ -1,93 +1,165 @@
+/** @jsxImportSource react */
 import {useCallback,useEffect,useLayoutEffect,useMemo,useRef,useState} from 'react';
-import {ArrowLeft,BookOpen,BookOpenText,ChevronDown,ChevronRight,ExternalLink,FileText,LibraryBig,Search,X} from 'lucide-react';
+import {BookOpen,ChevronDown,ChevronRight,ChevronLeft,ExternalLink,List,Search,X,Download,CheckCircle2,LibraryBig,
+  HeartPulse,Brain,Wind,ShieldPlus,FlaskConical,Pill,Droplets,ScanLine,Baby,Stethoscope,Microscope,Activity,ShieldAlert} from 'lucide-react';
 import {language} from '../../i18n/locale.js';
+import {ToolBadge} from '../../FeatureHeader.jsx';
 import {isAndroidAsset} from '../../open-evidence.js';
-import {chapterCount,findInChapter,groups,locateSection,readChapter,relatedTitle,relatedTopic,scanChapters,searchIBCC,sourceUrl,topicCount,topicById,sectionCount} from './library.js';
+import {chapterCount,findInChapter,groups,subgroups,locateSection,relatedTitle,relatedTopic,scanChapters,searchIBCC,sourceUrl,topicCount,topicById} from './library.js';
+import {highlightParts,matchesHeading} from './highlight.js';
+import {readingText,readingResources} from './citations.js';
+import {loadChapter,preparePack,hasOfflinePack,portableMissing,packSizeMB} from './storage.js';
 import './reader.css';
 
 const label=(vi,en)=>language==='en'?en:vi;
+const icons={'Giới thiệu':BookOpen,'Tim mạch':HeartPulse,'Nội tiết':Activity,'Tiêu hóa và gan mật':Stethoscope,
+  'Huyết học và ung thư':Droplets,'Bệnh truyền nhiễm':Microscope,'Thận, điện giải và toan kiềm':FlaskConical,
+  'Thần kinh':Brain,'Sản khoa':Baby,'Dược lý':Pill,'Hô hấp':Wind,'Chẩn đoán hình ảnh':ScanLine,
+  'Thấp khớp và miễn dịch':ShieldPlus,'Độc chất và y học nghiện':ShieldAlert};
+const suggestions=['Kháng sinh','Sốc nhiễm khuẩn','DKA','Tăng kali','Insulin','ECMO'];
+function Highlight({text,query}){
+  if(!query)return text;
+  return highlightParts(text,query).map((part,i)=>part.hit?<mark key={i}>{part.text}</mark>:part.text);
+}
 function Source({chapter='toc',anchor,children}){
   return <a className="ib-source" href={sourceUrl(chapter,anchor)} target={isAndroidAsset(location)?'_self':'_blank'}
     rel="noopener noreferrer">{children}<ExternalLink size={14}/></a>;
 }
 
-export function IBCCLink({onOpen,hits}){
-  const result=hits?.[0];
-  return <button className="shortcut shortcut-ibcc" type="button" onClick={onOpen}>
-    <span className="tile"><BookOpenText size={21}/></span>
-    <span>{label('Tra cứu IBCC','IBCC reference')}<small translate="no">{result?
-      (result.title||result.topic.title):label('Hồi sức tích cực · '+topicCount+' mục tiếng Việt','Critical care · '+topicCount+' topics in Vietnamese')}</small></span>
-    <ChevronRight size={19}/>
-  </button>;
-}
-function SearchBox({value,onChange,placeholder}){
-  return <div className="drawer-search">
-    <Search size={19}/>
-    <input type="search" aria-label={placeholder} placeholder={placeholder} autoComplete="off" value={value} onChange={e=>onChange(e.target.value)}/>
+const onlineGuide='https://pharmacalc-lab.kh-ng-gian-l-8982.chatgpt.site/#icu/ibcc';
+
+function OfflineStatus({scanned}){
+  const [state,setState]=useState('initial');
+  useEffect(()=>{
+    let active=true;
+    if(!portableMissing)hasOfflinePack().then(saved=>{
+      if(active&&saved)setState(old=>old==='initial'?'saved':old);
+    }).catch(()=>{});
+    return ()=>{active=false};
+  },[scanned]);
+  async function save(){
+    setState('busy');
+    try{setState(await preparePack()?'saved':'session')}catch{setState('failed')}
+  }
+  if(portableMissing)return <p className="ib-limited">Bản gọn chỉ có mục lục. <a href={onlineGuide} target="_blank" rel="noreferrer">Mở toàn văn trên PharmaCalc</a></p>;
+  return <div className="ib-offline" role="status">
+    {state==='saved'?<span><CheckCircle2 size={16}/>{label('Đã lưu văn bản ngoại tuyến','Text saved offline')}</span>:
+      <button type="button" disabled={state==='busy'} onClick={save}><Download size={16}/>
+        {state==='busy'?label('Đang tải…','Saving…'):label('Tải để đọc ngoại tuyến','Save for offline reading')+' · '+packSizeMB+' MB'}</button>}
+    {state==='failed'&&<p>Chưa tải được dữ liệu. Kiểm tra kết nối và thử lại.</p>}
+    {state==='session'&&<p>Trình duyệt chỉ giữ văn bản trong lần mở này.</p>}
   </div>;
 }
-const load=key=>readChapter(key,document.getElementById('ibcc-'+key)?.textContent);
-function Directory({query,setQuery,group,setGroup,open}){
-  const topics=useMemo(()=>searchIBCC(query,group),[query,group]);
-  const [full,setFull]=useState(false);
-  const [scan,setScan]=useState(null);
+
+function SearchBox({value,onChange,placeholder}){
+  return <div className="ib-search">
+    <Search size={19}/>
+    <input type="search" aria-label={placeholder} placeholder={placeholder} autoComplete="off" value={value} onChange={e=>onChange(e.target.value)}/>
+    {value&&<button type="button" aria-label={label('Xóa từ khóa','Clear search')} onClick={()=>onChange('')}><X size={17}/></button>}
+  </div>;
+}
+function Directory({visit,open}){
+  const [query,setQuery]=useState(visit.query||'');
+  const [group,setGroup]=useState(visit.group||'');
+  const [sub,setSub]=useState(visit.sub||'');
+  const choices=useMemo(()=>subgroups(group),[group]);
+  const directory=useRef(null);
+  const [limit,setLimit]=useState(visit.limit||40);
+  const topics=useMemo(()=>searchIBCC(query,group,sub),[query,group,sub]);
+  const [full,setFull]=useState(!!visit.full);
+  const [scan,setScan]=useState(visit.scan||null);
+  const [failed,setFailed]=useState(false);
   const results=full?(scan?.results||[]):topics;
-  const pending=full&&(!scan||scan.done<scan.total);
+  const pending=full&&!failed&&(!scan||scan.done<scan.total);
+  useLayoutEffect(()=>{
+    Object.assign(visit,{query,group,sub,limit,full,scan:full&&scan?.done===scan?.total?scan:null});
+  },[visit,query,group,sub,limit,full,scan]);
   useEffect(()=>{
-    setScan(null);
-    if(!full)return;
+    if(!full){setScan(null);setFailed(false);return}
+    if(visit.scan)return;
     const controller=new AbortController();
-    scanChapters(query,group,load,controller.signal,setScan);
+    preparePack().then(()=>scanChapters(query,group,loadChapter,controller.signal,setScan,sub))
+      .catch(()=>{if(!controller.signal.aborted)setFailed(true)});
     return ()=>controller.abort();
-  },[full,query,group]);
-  const [limit,setLimit]=useState(40);
+  },[full,query,group,sub,visit]);
+  function apply(term,specialty,category=''){
+    setFull(false);setScan(null);setFailed(false);
+    setQuery(term);setGroup(specialty);setSub(category);setLimit(40);
+    if(directory.current.getBoundingClientRect().top<0)directory.current.scrollIntoView({block:'start'});
+  }
   const browsing=!query.trim()&&!group;
-  return <div className="ib-directory">
-    <div className="ib-intro">
-      <h3>Internet Book of Critical Care</h3>
-      <p>Josh Farkas · EMCrit · © Farkas Medical LLC</p>
-      <p translate="no">{label(chapterCount+' trang nguồn · '+topicCount+' mục tra cứu',chapterCount+' source pages · '+topicCount+' topics')}</p>
-      <p className="ib-warning">{label('Bản dịch máy chưa được thẩm định lâm sàng. Chỉ dùng để học.','Unreviewed machine translation for study only.')}</p>
-    </div>
+  return <div ref={directory} className="ib-directory">
+    {browsing&&<div className="ib-intro ib-title">
+      <LibraryBig size={18}/><p>{label(topicCount+' mục · '+chapterCount+' trang nguồn',topicCount+' topics · '+chapterCount+' source pages')} · Josh Farkas</p>
+    </div>}
     <div className="ib-filters">
-      <SearchBox value={query} onChange={s=>{setFull(false);setQuery(s);setLimit(40)}} placeholder={label('Tìm bệnh, thuốc, viết tắt…','Topics, drugs, abbreviations…')}/>
-      {!browsing&&<div className="ib-choice">
-        <select aria-label={label('Chuyên khoa','Specialty')} value={group} onChange={e=>{setFull(false);setGroup(e.target.value);setLimit(40)}}>
-          <option value="">{label('Tất cả chuyên khoa','All specialties')}</option>
-          {groups.map(g=><option translate="no" key={g}>{g}</option>)}
-        </select><ChevronDown size={17}/>
+      <SearchBox value={query} onChange={s=>apply(s,group,sub)} placeholder={label('Tìm bệnh, thuốc, viết tắt…','Topics, drugs, abbreviations…')}/>
+      {!browsing&&<div className="ib-scope">
+        <div className="ib-choice">
+          <select aria-label={label('Chuyên khoa','Specialty')} value={group} onChange={e=>apply(query,e.target.value)}>
+            <option value="">{label('Tất cả chuyên khoa','All specialties')}</option>
+            {groups.map(g=><option translate="no" key={g}>{g}</option>)}
+          </select><ChevronDown size={16}/>
+        </div>
+        {choices.length>1&&<div className="ib-choice">
+          <select aria-label={label('Nhóm chủ đề','Topic group')} value={sub} onChange={e=>apply(query,group,e.target.value)}>
+            <option value="">{label('Tất cả chủ đề','All topics')}</option>
+            {choices.map(name=><option key={name}>{name}</option>)}
+          </select><ChevronDown size={16}/>
+        </div>}
       </div>}
     </div>
-    {!!query.trim()&&<div className="ib-switch">
-      <button type="button" aria-pressed={!full} onClick={()=>setFull(false)}>{label('Chủ đề','Topics')}</button>
+    {browsing&&<div className="ib-suggestions" role="group" aria-label={label('Tra nhanh','Quick search')}>
+      {suggestions.map(term=><button type="button" key={term} onClick={()=>apply(term,'')}>{term}</button>)}
+    </div>}
+    {!!query.trim()&&!portableMissing&&<div className="ib-switch">
+      <button type="button" aria-pressed={!full} onClick={()=>setFull(false)}>{label('Tên và đề mục','Topics & headings')}</button>
       <button type="button" aria-pressed={full} onClick={()=>{setLimit(40);setFull(true)}}>{label('Tìm toàn văn','Full text')}</button>
     </div>}
+    <p className="ib-disclaimer">{label('Bản dịch máy chỉ để học. Kiểm tra liều và đơn vị ở bản gốc.','Machine translation for study only. Check doses and units in the original.')}</p>
+    {browsing&&<div className="ib-head"><h3>{label('Chuyên khoa','Specialties')}</h3><Source>{label('Mục lục gốc','Original')}</Source></div>}
     {browsing?<div className="ib-groups">
-      {groups.map(g=><button key={g} type="button" onClick={()=>setGroup(g)}>
-        <span translate="no">{g}</span><small>{results.filter(x=>x.topic.group===g).length}</small><ChevronRight size={17}/>
-      </button>)}
+      {groups.map(g=>{
+        const Icon=icons[g]||BookOpen;
+        return <button key={g} type="button" onClick={()=>apply('',g)}>
+          <span className="ib-number" aria-hidden="true"><Icon size={19}/></span><span translate="no">{g}</span>
+          <small>{results.filter(x=>x.topic.group===g).length}</small><ChevronRight size={17}/>
+        </button>;
+      })}
     </div>:<>
       <div className="ib-caption"><span role="status">{pending?label('Đang tìm… ','Searching… ')+(scan?scan.done+'/'+scan.total:''):results.length+' '+label('kết quả','results')}</span>
-        <button type="button" onClick={()=>{setFull(false);setGroup('');setQuery('')}}>{label('Xem mục lục','View contents')}</button>
+        <button type="button" onClick={()=>apply('','')}>{label('Xem mục lục','View contents')}</button>
       </div>
       <div className="ib-results">
+        {full&&failed&&<p role="alert">Chưa mở được toàn văn. Kiểm tra mạng rồi chọn lại chế độ tìm.</p>}
         {full&&scan?.failed>0&&<p role="alert">{label('Số chương không mở được','Unavailable chapters')} · {scan.failed}</p>}
-        {results.slice(0,limit).map(({topic,anchor,title,en,excerpt,matches,resume})=><button type="button" key={topic.id+'-'+anchor}
-          data-topic={topic.id} onClick={()=>open(topic,anchor,resume)}>
-          <span translate="no">
-            <small>{topic.group}{topic.sub&&' · '+topic.sub} · {sectionCount(topic.chapter)} {label('phần','sections')}</small>
-            <strong>{excerpt&&title&&title!==topic.title?topic.title+' · '+title:title||topic.title}</strong>
-            {excerpt?<span>{matches} {label('đoạn phù hợp','matching passages')} · {excerpt}</span>:
-              <span>{title?topic.en+' · '+en:topic.en}</span>}
-          </span><ChevronRight size={17}/>
-        </button>)}
+        {results.slice(0,limit).map(({topic,anchor,title,en,excerpt,matches,resume},index)=>{
+          const category=topic.sub||label('Tổng quan','Overview');
+          const prev=results[index-1]?.topic;
+          const header=!query.trim()&&!sub&&(!prev||topic.sub!==prev.sub);
+          return <div className="ib-match" key={topic.id+'-'+anchor}>
+            {header&&<h3>{category}</h3>}
+            <button type="button" data-topic={topic.id} data-tool={'ibcc-'+topic.id} onClick={()=>open(topic,anchor,resume,query)}>
+              <ToolBadge id={'ibcc-'+topic.id}/>
+              <span className="ib-match-copy" translate="no">
+                {!!query.trim()&&<small>{title&&title!==topic.title?topic.title:topic.group+(topic.sub?' · '+topic.sub:'')}</small>}
+                <strong className={!title||title===topic.title?'flight-title':undefined}><Highlight text={title||topic.title} query={query}/></strong>
+                {excerpt?<span>{matches} {label('đoạn phù hợp','matching passages')} · <Highlight text={excerpt} query={query}/></span>:
+                  <span lang="en"><Highlight text={en||topic.en} query={query}/></span>}
+              </span><ChevronRight size={16}/>
+            </button>
+          </div>;
+        })}
         {results.length>limit&&<button className="ib-more" type="button" onClick={()=>setLimit(n=>n+40)}>{label('Xem thêm','Show more')} <ChevronDown size={17}/></button>}
-        {!pending&&!results.length&&<p>{label('Không có kết quả. Thử tên tiếng Anh hoặc chữ viết tắt.','No matches. Try another name or abbreviation.')}</p>}
+        {!pending&&!failed&&!results.length&&<div className="ib-empty">
+          <p>{label('Không có kết quả trong phạm vi này.','No matches in this scope.')}</p>
+          {group&&<button type="button" onClick={()=>apply(query,'')}>{label('Tìm ở tất cả chuyên khoa','Search all specialties')}</button>}
+          {!full&&!portableMissing&&<button type="button" onClick={()=>setFull(true)}>{label('Thử tìm toàn văn','Try full text')}</button>}
+        </div>}
       </div>
     </>}
-    <p className="ib-credit">
-      <Source>{label('Mục lục gốc','Source contents')}</Source>
-    </p>
+    <OfflineStatus scanned={!!scan?.done}/>
+    <p className="ib-credit">Josh Farkas · EMCrit · © Farkas Medical LLC {!browsing&&<Source>{label('Mục lục gốc','Source contents')}</Source>}</p>
   </div>;
 }
 
@@ -117,54 +189,58 @@ function Media({item,section}){
   </figure>;
 }
 function Resources({item,section}){
+  const links=readingResources(item.resources);
   return <>
-    {(item.resources||item.pmids)&&<div className="ib-resources" translate="no">
-      {item.pmids?.map(id=><ResourceLink key={id} href={'https://pubmed.ncbi.nlm.nih.gov/'+id+'/'}>PMID {id}</ResourceLink>)}
-      {item.resources?.map(([name,href],i)=><ResourceLink key={'r'+i} href={href}>{name}</ResourceLink>)}
+    {!!links?.length&&<div className="ib-resources" translate="no">
+      {links.map(([name,href],i)=><ResourceLink key={'r'+i} href={href}>{name}</ResourceLink>)}
     </div>}
     {item.media?.map((media,i)=><Media key={i} item={media} section={section}/>)}
   </>;
 }
+function relatedTool(key,id){
+  const target=relatedTopic(key,id);
+  return target?'ibcc-'+target.id:undefined;
+}
 function Related({item,follow,index,row,skipFirst=false}){
   return item.links?.slice(skipFirst?1:0).map(([key,id])=>
-    <button key={key+'#'+id} type="button" translate="no" className="ib-related" onClick={()=>follow(key,id,index,row)}>
+    <button key={key+'#'+id} type="button" translate="no" className="ib-related" data-tool={relatedTool(key,id)} onClick={()=>follow(key,id,index,row)}>
       <BookOpen size={14}/>{relatedTitle(key,id)}<ChevronRight size={14}/>
     </button>);
 }
-function Section({chapter,section,go,index,count,focusRow,follow}){
+function Section({chapter,section,go,index,count,focusRow,follow,term}){
   const {title,en,anchor,rows}=section;
   return <section className="ib-section" data-section={index}>
     <div className="ib-section-head">
       <p className="ib-index">{label('Phần','Section')} {index+1} / {count}</p>
       <Source chapter={chapter} anchor={anchor}>{label('Bản gốc','Original')}</Source>
     </div>
-    <h3 translate="no">{title}</h3>
-    {title!==en&&<p className="ib-en" lang="en" translate="no">{en}</p>}
+    <h3 translate="no"><Highlight text={title} query={focusRow===-1?term:''}/></h3>
+    {title!==en&&<p className="ib-en" lang="en" translate="no"><Highlight text={en} query={focusRow===-1?term:''}/></p>}
     <Resources item={section} section={title}/>
     <Related item={section} index={index} row={-1} follow={follow}/>
     <div className="ib-prose" lang="vi">
       {rows.map((row,i)=>{
-        const {kind,text,depth,links,compare,caution}=row;
+        const {kind,depth,links,caution}=row;
+        const text=readingText(row);
+        if(!text&&!caution&&!links&&!row.media&&!row.resources&&!row.anchor)return null;
         const Tag=kind==='s'?'h4':'p';
         const drug=chapter==='drugs'&&!!links?.length;
+        const passage=focusRow===i?<Highlight text={text} query={term}/>:text;
         return <div key={i} data-row={i} className={focusRow===i?'ib-highlight':''}>
           {caution&&<p className="ib-warning" translate="no"><strong>Lưu ý về nguồn. </strong>{caution}</p>}
           {row.fromFigure&&<small className="ib-flag" translate="no">Nội dung dịch từ hình</small>}
-          <Tag className={kind==='li'?'ib-bullet':''} style={{'--depth':Math.min(depth||0,4)}} translate="no">
-            {drug?<button className="ib-related" type="button" translate="no" onClick={()=>follow(...links[0],index,i)}>{text}<ChevronRight size={15}/></button>:text}
-          </Tag>
-          {compare&&<details className="ib-compare">
-            <summary>{label('Đối chiếu câu gốc','Compare with the original')}</summary>
-            <p translate="no" lang="en">{compare}</p>
-          </details>}
+          {text&&<Tag className={kind==='li'?'ib-bullet':''} style={{'--depth':Math.min(depth||0,4)}} translate="no">
+            {drug?<button className="ib-related" type="button" translate="no" data-tool={relatedTool(...links[0])} onClick={()=>follow(...links[0],index,i)}><span>{passage}</span><ChevronRight size={15}/></button>:passage}
+          </Tag>}
           {links&&<Related item={row} index={index} row={i} follow={follow} skipFirst={drug}/>}
-          {(row.media||row.pmids||row.resources)&&<Resources item={row} section={title}/>}
+          {(row.media||row.resources)&&<Resources item={row} section={title}/>}
         </div>;
       })}
     </div>
     <div className="ib-pages">
-      <button type="button" onClick={()=>go(-1)}>{label('Đầu chương','Chapter start')}</button>
-      {index+1<count&&<button type="button" onClick={()=>go(index+1)}>{label('Phần sau','Next')}<ChevronRight size={17}/></button>}
+      <button type="button" onClick={()=>go(index-1)}><ChevronLeft size={17}/>{index?label('Phần trước','Previous'):label('Đầu chương','Chapter start')}</button>
+      {index+1<count?<button type="button" onClick={()=>go(index+1)}>{label('Phần sau','Next')}<ChevronRight size={17}/></button>:
+        count>1&&<button type="button" onClick={()=>go(-1)}>{label('Đầu chương','Chapter start')}</button>}
     </div>
   </section>;
 }
@@ -182,29 +258,37 @@ function Bibliography({references}){
     </li>)}</ol>
   </div>;
 }
-function Chapter({topic,anchor,scroll,navigate,resume}){
+function Chapter({topic,anchor,navigate,resume,restoreScroll,term}){
   const {chapter}=topic;
   const [book,setBook]=useState(null);
   const [pos,setPos]=useState({section:0,row:-1});
   const [query,setQuery]=useState('');
   const [error,setError]=useState(false);
-  const panel=useRef(null),selector=useRef(null),toolbar=useRef(null),returnTo=useRef(0);
-  const searching=!!query.trim();
+  const [retry,setRetry]=useState(0);
+  const panel=useRef(null),toolbar=useRef(null),returnTo=useRef(0);
+  const [outline,setOutline]=useState(false);
+  const [hitLimit,setHitLimit]=useState(40);
+  const [visible,setVisible]=useState(0);
+  const searching=outline||!!query.trim();
   useEffect(()=>{
     let active=true;
-    load(chapter).then(data=>{
+    setError(false);
+    loadChapter(chapter).then(data=>{
       if(!active)return;
       const section=locateSection(data.sections,anchor);
       if(section<0)throw Error('Invalid anchor');
       const row=anchor?data.sections[section].rows.findIndex(r=>r.anchor===anchor):-1;
-      setPos(resume||{section,row,scroll:section>0||row>=0});
+      const target=resume||{section,row,scroll:section>0||row>=0};
+      setPos({...target,term,restoreVisit:restoreScroll!=null});
       setBook(data);
     }).catch(()=>{if(active)setError(true)});
     return ()=>{active=false};
-  },[chapter,anchor,resume]);
-  const hits=useMemo(()=>book&&findInChapter(book.sections,query),[book,query]);
-  const go=useCallback((section,row=-1)=>{
-    setQuery('');setPos({section,row,scroll:true});
+  },[chapter,anchor,resume,retry,restoreScroll,term]);
+  const hits=useMemo(()=>book&&!outline?findInChapter(book.sections,query):[],[book,query,outline]);
+  const headings=useMemo(()=>book&&outline?book.sections.map((s,i)=>({index:i,title:s.title,en:s.en}))
+    .filter(s=>matchesHeading(s.title+' '+s.en,query)):[],[book,outline,query]);
+  const go=useCallback((section,row=-1,term='')=>{
+    setOutline(false);setQuery('');setPos({section,row,term,scroll:true});
   },[]);
   const follow=useCallback((key,id,index,row)=>{
     if(key!==chapter){
@@ -214,31 +298,35 @@ function Chapter({topic,anchor,scroll,navigate,resume}){
     const section=locateSection(book.sections,id);
     if(section>=0)go(section,id?book.sections[section].rows.findIndex(r=>r.anchor===id):-1);
   },[book,chapter,navigate,go]);
-  // The chapter stays mounted while searching. Preserve open images, comparisons
+  // The chapter stays mounted while searching. Preserve open images
   // and the exact reading position when dismissing a search without choosing a hit.
   const content=useMemo(()=>book&&book.sections.map((section,index)=>
     <Section key={index} {...{section,index,chapter,go,follow}} count={book.sections.length}
-      focusRow={pos.section===index?pos.row:-1}/>),[book,pos,chapter,go,follow]);
-  function filter(value){
-    if(!searching&&value.trim())returnTo.current=scroll.current.scrollTop;
-    if(searching&&!value.trim())setPos(old=>({...old,restore:true}));
-    setQuery(value);
+      focusRow={pos.section===index?pos.row:null} term={pos.term}/>),[book,pos,chapter,go,follow]);
+  function filter(value,showOutline=outline){
+    const show=showOutline||!!value.trim();
+    if(!searching&&show)returnTo.current=window.scrollY;
+    if(searching&&!show)setPos(old=>({...old,restore:true}));
+    setQuery(value);setOutline(showOutline);setHitLimit(40);
   }
   useLayoutEffect(()=>{
     if(!book)return;
-    const box=scroll.current;
-    const targetTop=()=>box.getBoundingClientRect().top+toolbar.current.offsetHeight+8;
+    const targetTop=()=>{
+      const style=getComputedStyle(toolbar.current);
+      return style.position==='sticky'?toolbar.current.offsetHeight+(parseFloat(style.top)||0)+8:8;
+    };
     if(searching){
-      box.scrollTop+=panel.current.getBoundingClientRect().top-targetTop();
+      window.scrollBy(0,panel.current.getBoundingClientRect().top-targetTop());
       return;
     }
     const sections=Array.from(panel.current.querySelectorAll('[data-section]'));
-    if(pos.restore)box.scrollTop=returnTo.current;
-    else if(pos.section<0)box.scrollTop=0;
+    if(pos.restore)window.scrollTo(0,returnTo.current);
+    else if(pos.restoreVisit)window.scrollTo(0,restoreScroll);
+    else if(pos.section<0)window.scrollTo(0,0);
     else if(pos.scroll){
       const section=sections[pos.section];
-      const target=pos.row>=0?section.querySelector('[data-row="'+pos.row+'"]'):section;
-      if(target)box.scrollTop+=target.getBoundingClientRect().top-targetTop();
+      const target=pos.row>=0?section?.querySelector('[data-row="'+pos.row+'"]'):section;
+      if(target)window.scrollBy(0,target.getBoundingClientRect().top-targetTop());
     }
     // Track the visible section without rerendering thousands of rows on scroll.
     function track(){
@@ -249,17 +337,15 @@ function Chapter({topic,anchor,scroll,navigate,resume}){
         if(sections[m].getBoundingClientRect().top<=y)a=m;
         else b=m;
       }
-      selector.current.value=String(a);
+      setVisible(a);
     }
     track();
-    box.addEventListener('scroll',track,{passive:true});
-    return ()=>box.removeEventListener('scroll',track);
-  },[book,pos,scroll,searching]);
+    window.addEventListener('scroll',track,{passive:true});
+    return ()=>window.removeEventListener('scroll',track);
+  },[book,pos,restoreScroll,searching,outline,query]);
   const references=book?.references;
   return <article className="ib-chapter">
     <div className="ib-chapter-top">
-      <p translate="no">{topic.group}{topic.sub&&' · '+topic.sub}</p>
-      <h2 translate="no">{topic.title}</h2>
       <p className="ib-en" translate="no" lang="en">{book?.title||topic.en}</p>
       <p className="ib-credit">Josh Farkas · EMCrit {book&&'· '+book.date}{' '}
         <Source chapter={chapter}>{label('Bản gốc','Original article')}</Source>
@@ -267,97 +353,103 @@ function Chapter({topic,anchor,scroll,navigate,resume}){
       <p className="ib-warning">{label('Bản dịch máy chưa thẩm định. Chỉ dùng để học. Đối chiếu liều, đơn vị và chống chỉ định với nguồn gốc.',
         'Unreviewed machine translation for study only. Check doses, units and contraindications in the original.')}</p>
     </div>
-    {error?<p role="alert">{label('Không mở được chương. Hãy tải lại ứng dụng hoặc xem bản gốc.','Chapter unavailable. Reload or open the original.')}</p>:
-      !book?<p role="status">{label('Đang mở chương…','Opening chapter…')}</p>:<>
+    {error?<div role="alert" className="ib-warning">
+      {portableMissing?<a href={onlineGuide+'/'+topic.id} target="_blank" rel="noreferrer">Mở toàn văn trên PharmaCalc</a>:
+      <>{label('Chưa mở được chương. Kiểm tra mạng hoặc xem bản gốc.','Check your connection or open the original.')}
+        <button className="ib-related" type="button" onClick={()=>setRetry(n=>n+1)}>{label('Thử lại','Retry')}</button></>}
+    </div>:
+      !book?<p role="status">{label('Đang mở chương… Lần đầu cần tải '+packSizeMB+' MB văn bản.','Opening chapter… Initial download '+packSizeMB+' MB.')}</p>:<>
       <div className="ib-count">
         <strong>{label('Toàn chương','Full chapter')} · {book.sections.length} {label('phần','sections')}</strong>
-        {!!references?.length&&<button type="button" onClick={()=>go(book.sections.length)}>
-          {references.length} {label('tài liệu tham khảo','references')}
-        </button>}
       </div>
-      {!!book.related?.length&&<details className="ib-compare ib-also" open={resume?.showRelated}>
+      <details className="ib-notes" lang="vi">
+        <summary translate="no">Ghi nhớ nhanh · PharmaCalc</summary>
+        {topic.points.map(s=><p translate="no" key={s}>{s}</p>)}
+      </details>
+      {!!book.related?.length&&<details className="ib-also" open={resume?.showRelated}>
         <summary>{label('Đọc thêm từ mục lục gốc','Further reading from the original contents')} · {book.related.length}</summary>
         {book.related.map(([key,id,title])=>
-          <button className="ib-related" key={key+'#'+id} type="button" translate="no"
+          <button className="ib-related" key={key+'#'+id} type="button" translate="no" data-tool={relatedTool(key,id)}
             onClick={()=>navigate(relatedTopic(key,id),id,{section:-1,row:-1,showRelated:true})}>
             <BookOpen size={14}/>{title}<ChevronRight size={14}/>
           </button>)}
       </details>}
       <div ref={toolbar} className="ib-reader-tools">
-        <div className="ib-choice"><FileText size={17}/>
-          <select ref={selector} aria-label={label('Chọn phần trong chương','Section in chapter')} defaultValue={0} onChange={e=>go(+e.target.value)}>
-            <option value={-1}>{label('Đầu chương','Chapter start')}</option>
-            {book.sections.map((s,i)=><option translate="no" key={i} value={i}>{i+1}. {s.title}</option>)}
-            {!!references?.length&&<option value={book.sections.length}>{label('Tài liệu tham khảo','References')}</option>}
-          </select><ChevronDown size={16}/>
+        <div className="ib-strip">
+          <a href="#icu/ibcc" data-tool="ibcc"><LibraryBig size={15}/> {label('Thư viện IBCC','IBCC library')}</a>
+          <span>{label('Dịch máy · Chỉ để học','Machine translation · Study only')}</span>
         </div>
-        <SearchBox value={query} onChange={filter} placeholder={label('Tìm trong chương','Search chapter')}/>
+        <button type="button" className="ib-outline-trigger" aria-expanded={outline} aria-controls="ib-outline"
+          onClick={()=>filter('',!outline)}>
+          {outline?<X size={17}/>:<List size={17}/>}
+          <span>{outline?label('Đọc tiếp','Resume'):label('Mục lục','Outline')}</span>
+          {!outline&&<small>{Math.min(visible+1,book.sections.length)}/{book.sections.length}</small>}
+        </button>
+        <SearchBox value={query} onChange={filter} placeholder={outline?
+          label('Lọc tiêu đề…','Filter headings…'):label('Tìm trong chương','Search chapter')}/>
+        <div className="ib-progress" aria-hidden="true"><span style={{width:Math.min(100,100*(visible+1)/book.sections.length)+'%'}}/></div>
       </div>
       <div ref={panel}>
-        {searching&&<div className="ib-results">
+        {outline&&<div id="ib-outline" className="ib-outline">
+          <div className="ib-caption"><span role="status">{headings.length} {label('đề mục','headings')}</span>
+            <button type="button" onClick={()=>go(-1)}>{label('Đầu chương','Chapter start')}</button>
+          </div>
+          {headings.map(({title,en,index})=><button key={index} type="button"
+            aria-current={visible===index?'location':undefined} data-heading={index}
+            onClick={()=>go(index,-1,query)}>
+            <small>{index+1}</small>
+            <span><Highlight text={title} query={query}/>{query&&en!==title&&<small lang="en"><Highlight text={en} query={query}/></small>}</span>
+            <ChevronRight size={17}/>
+          </button>)}
+          {!headings.length&&<div className="ib-empty"><p>{label('Không có tiêu đề phù hợp.','No matching headings.')}</p>
+            <button type="button" onClick={()=>filter(query,false)}>{label('Tìm trong nội dung','Search chapter text')}</button>
+          </div>}
+          {!query&&!!references?.length&&<button type="button" onClick={()=>go(book.sections.length)}>
+            <BookOpen size={17}/><span>{label('Tài liệu tham khảo','References')} · {references.length}</span><ChevronRight size={16}/>
+          </button>}
+        </div>}
+        {!outline&&searching&&<div className="ib-results">
           <div className="ib-caption"><span role="status">{hits.length} {label('kết quả','results')}</span>
             <button type="button" onClick={()=>filter('')}>{label('Đọc tiếp','Resume')}</button>
           </div>
-          {hits.map(h=><button type="button" key={h.section+':'+h.row} onClick={()=>go(h.section,h.row)}>
-            <span translate="no"><small>{book.sections[h.section].title}</small>{h.text}</span><ChevronRight size={16}/>
-          </button>)}
+          {hits.slice(0,hitLimit).map(h=>{
+            const {title,en}=book.sections[h.section];
+            return <button type="button" className="ib-hit" key={h.section+':'+h.row} onClick={()=>go(h.section,h.row,query)}>
+              <span translate="no"><small>{h.section+1}. <Highlight text={title} query={h.row===-1?query:''}/></small>
+                {h.row!==-1?<span><Highlight text={h.text} query={query}/></span>:
+                  en!==title&&<span lang="en"><Highlight text={en} query={query}/></span>}
+              </span><ChevronRight size={16}/>
+            </button>;
+          })}
+          {hits.length>hitLimit&&<button className="ib-more" type="button" onClick={()=>setHitLimit(n=>n+40)}>{label('Xem thêm','Show more')} <ChevronDown size={17}/></button>}
+          {!hits.length&&<p>{label('Không tìm thấy trong chương này. Thử từ khóa ngắn hơn.','No results in this chapter. Try a shorter phrase.')}</p>}
         </div>}
         <div hidden={searching} className="ib-continuous">
           {content}
-          {!!references?.length&&<section data-section={book.sections.length} className="ib-section ib-end">
+          {!!references?.length&&pos.section===book.sections.length&&<section data-section={book.sections.length} className="ib-section ib-end">
             <Bibliography references={references}/>
             <button className="ib-related" type="button" onClick={()=>go(-1)}>{label('Đầu chương','Chapter start')}</button>
           </section>}
-          <details className="ib-notes" lang="vi">
-            <summary translate="no">Ghi nhớ nhanh · PharmaCalc</summary>
-            {topic.points.map(s=><p translate="no" key={s}>{s}</p>)}
-          </details>
         </div>
       </div>
     </>}
   </article>;
 }
 
-export function Reader({initialId,initialQuery,onExit,onClose,backRef}){
-  const [query,setQuery]=useState(initialQuery);
-  const [group,setGroup]=useState('');
-  const [current,setCurrent]=useState(()=>{
-    const topic=topicById(initialId);
-    return topic?{topic,anchor:topic.anchor}:null;
-  });
-  useEffect(()=>{
-    if(!location.hash.startsWith('#ibcc'))return;
-    const hash=current?'#ibcc/'+current.topic.id:'#ibcc';
-    if(location.hash!==hash)window.history.replaceState(null,'',hash);
-  },[current]);
-  function navigate(topic,anchor,resume){
-    setCurrent({topic,anchor,previous:{...current,resume}});
-  }
-  const scroll=useRef(null),top=useRef(null),previous=useRef(0);
-  function back(){
-    if(current)setCurrent(current.previous||null);
-    else if(group){setGroup('');previous.current=0}
-    else onExit();
-  }
-  useLayoutEffect(()=>{backRef.current=back;return ()=>{backRef.current=null}});
-  useLayoutEffect(()=>{
-    scroll.current.scrollTop=current?0:previous.current;
-    top.current.focus({preventScroll:true});
-  },[current,group]);
-  return <div className="drawer-in ib-reader">
-    <div className="drawer-top">
-      <button type="button" className="icon-btn" onClick={back} aria-label={label('Quay lại','Back')}><ArrowLeft size={21}/></button>
-      <h2 id="drawer-title" ref={top} tabIndex="-1"><LibraryBig size={19}/><span>{label('Tra cứu IBCC','IBCC reference')}
-        {current&&<small>{label('Bản dịch máy · Chỉ dùng để học','Machine translation · Study only')}</small>}</span></h2>
-      <button type="button" className="icon-btn" onClick={onClose} aria-label={label('Đóng sổ tay','Close ICU guide')}><X size={21}/></button>
-    </div>
-    <div ref={scroll} className="drawer-content ib-scroll">
-      <div hidden={!!current}>
-        <Directory {...{group,query,setQuery}} setGroup={g=>{previous.current=0;setGroup(g)}} open={(topic,anchor,resume)=>{
-          previous.current=scroll.current.scrollTop;setCurrent({topic,anchor,resume});
-        }}/>
-      </div>
-      {current&&<Chapter key={current.topic.chapter} {...current} navigate={navigate} scroll={scroll}/>}
-    </div>
+// Navigation stores public topic IDs in the fragment. Filters, section
+// anchors and the selected full-text match live only in the current tab.
+export function Reader({view}){
+  const visit=view.ibcc,topic=topicById(visit.id);
+  const open=useCallback((item,anchor,resume,term='')=>{
+    view.ibccTarget={id:item.id,anchor,resume,term};
+    location.hash='icu/ibcc/'+item.id;
+  },[view]);
+  const navigate=useCallback((item,anchor,resume)=>{
+    visit.resume=resume;
+    open(item,anchor);
+  },[visit,open]);
+  return <div className="ib-reader" lang="vi" translate="no">
+    {topic?<Chapter topic={topic} anchor={visit.anchor??topic.anchor} resume={visit.resume} term={visit.term}
+       restoreScroll={view.scroll} navigate={navigate}/>:<Directory visit={visit} open={open}/>}
   </div>;
 }

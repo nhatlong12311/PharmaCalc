@@ -1,0 +1,200 @@
+/* The open dialog owns the title and switcher. Scroll only the course pane. */
+#pharmacy {
+  flex:1 1 0%; min-height:0; min-width:0; width:100%;
+  overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain;
+  scroll-padding-block:16px 28px; -webkit-overflow-scrolling:touch;
+  background:#fff; scrollbar-width:thin; scrollbar-color:#bfd4ca transparent;
+}
+#pharmacy[hidden] {display:none}
+#pharmacy .study {
+  --ink:#10231e; --text:#263f38; --muted:#586b64; --teal:#186347; --dark:#174f3c;
+  --edge:#d5e0d9; --line:#e1eae4; --soft:#f4f8f5; --sea:var(--teal);
+  --card-pad:clamp(14px,3.5vw,22px);
+  width:100%; max-width:864px; margin-inline:auto;
+  padding:clamp(14px,3vw,26px) clamp(14px,5vw,42px) 34px;
+  font:450 1rem/1.62 "Inter Variable",Inter,system-ui,sans-serif;
+  font-optical-sizing:auto; font-variant-numeric:normal;
+  color:var(--text); background:#fff; text-align:left;
+  -webkit-text-size-adjust:100%; overflow-wrap:anywhere;
+}
+#pharmacy .study .study-body {max-width:100%;font-size:1rem;line-height:1.64}
+#pharmacy .study :where(button,input,a,summary,label) {
+  min-width:0;max-width:100%;font-family:inherit;touch-action:manipulation;
+  -webkit-tap-highlight-color:transparent;overflow-wrap:anywhere
+}
+#pharmacy .study :where(button,summary,label) {cursor:pointer}
+#pharmacy .study button {display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;letter-spacing:-.014em;white-space:normal}
+#pharmacy .study button:disabled {opacity:.52;cursor:default}
+#pharmacy .study svg {display:inline-block;flex:none;vertical-align:middle;padding:0;background:transparent;border-radius:0}
+#pharmacy .study :is(button,summary,a,input,.study-table):focus-visible {outline:3px solid #358361;outline-offset:2px}
+#pharmacy .study :is(h1,h2,h3,h4) {display:block;color:var(--ink);font-weight:720;line-height:1.28;letter-spacing:-.026em}
+#pharmacy .study h2 {font-size:clamp(1.47rem,4.8vw,2rem);letter-spacing:-.041em;line-height:1.2;margin:8px 0 12px;text-wrap:balance}
+#pharmacy .study h3 {font-size:clamp(1.14rem,3.8vw,1.28rem);margin:26px 0 10px}
+#pharmacy .study h4 {font-size:1.04rem;margin:18px 0 7px}
+#pharmacy .study p {margin:12px 0}
+#pharmacy .study :is(b,strong) {font-weight:680}
+#pharmacy .study i {display:inline}
+#pharmacy .study :is(.st-muted,small) {font-size:.89rem;line-height:1.5;color:var(--muted)}
+#pharmacy .study .st-kicker {font-size:.74rem;color:var(--teal);letter-spacing:.065em;font-weight:690}
+#pharmacy .study .st-between {gap:8px}
+#pharmacy .study :is(.st-primary,.st-outline) {border-radius:26px;padding:10px 15px;font-size:.92rem;line-height:1.34;font-weight:650}
+#pharmacy .study .st-primary {background:var(--ink);border-color:var(--ink);color:#fff}
+#pharmacy .study .st-outline {background:#fff;border-color:var(--edge);color:var(--dark)}
+#pharmacy .study-body {
+  --paper:#bde999;--light:#d5f5b7;--shade:#325629;
+}
+#pharmacy .study-body:is([data-page=lesson],[data-page=chapter]) {
+  --paper:#b4d8ff;--light:#d5ebff;--shade:#254e76;
+}
+#pharmacy .study-body:is([data-page=round],[data-page=check]) {
+  --paper:#ffc3a7;--light:#ffdfcc;--shade:#743e2e;
+}
+#pharmacy .study-body[data-page=study] {--paper:#d4c3ff;--light:#ebe4ff;--shade:#4f3c76}
+#pharmacy .study .study-body:not([data-page=index]) {max-width:720px}
+#pharmacy .study :is(.study-welcome,.study-body>.study-heading) {
+  background:linear-gradient(120deg,var(--light),var(--paper) 95%);
+  border:0;border-radius:24px;padding:var(--card-pad);color:var(--ink)
+}
+#pharmacy .study .study-heading {display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px 16px;margin-bottom:16px}
+#pharmacy .study .study-heading .st-art {
+  width:clamp(70px,17vw,104px);height:auto;grid-area:1/3;
+  filter:drop-shadow(1px 3px 2px #17352213);pointer-events:none
+}
+#pharmacy .study .study-heading>div {min-width:0}
+#pharmacy .study .study-heading small {display:block;color:var(--shade);font-size:.88rem;font-weight:560;line-height:1.36}
+#pharmacy .study .study-heading h1 {font-size:clamp(1.31rem,5vw,1.9rem);font-weight:760;line-height:1.16;letter-spacing:-.044em;margin:5px 0 0}
+#pharmacy .study .study-heading .st-outline {color:var(--ink);background:#ffffffcf;border:0;border-radius:23px;justify-self:start}
+#pharmacy .study .study-welcome {margin:0}
+#pharmacy .study .study-welcome .study-heading {grid-template-columns:minmax(0,1fr) auto;margin:0 0 11px}
+#pharmacy .study .study-welcome .st-art {grid-column:2}
+#pharmacy .study .study-welcome strong {font-size:1rem;line-height:1.3;letter-spacing:-.02em;font-weight:660}
+#pharmacy .study .study-welcome b {color:#234632;font-size:.9rem;font-variant-numeric:tabular-nums}
+#pharmacy .study .study-welcome .st-muted {color:#2c4937;font-size:.84rem;flex:1 1 110px}
+#pharmacy .study .study-welcome .st-primary {flex:0 0 auto;border-radius:24px}
+#pharmacy .study progress {height:7px;border-radius:10px;background:#ffffffb8;margin:9px 0 12px}
+#pharmacy .study progress::-webkit-progress-bar {background:transparent}
+#pharmacy .study .study-actions {margin:4px 0 7px}
+#pharmacy .study .study-actions button {font-size:.92rem;color:var(--teal);font-weight:635;gap:8px}
+#pharmacy .study .drawer-search {padding:0 14px;gap:10px;min-height:48px;background:var(--soft);border:0;border-radius:25px;color:#466856;margin:0 0 12px}
+#pharmacy .study .drawer-search:focus-within {outline:2px solid #38836b;outline-offset:0}
+#pharmacy .study .drawer-search input {min-width:0;width:auto;flex:1;font-size:16px;border:0;outline:0;padding:0;appearance:none}
+#pharmacy .study .drawer-search input::placeholder {font-size:.93rem;color:var(--muted);opacity:1}
+#pharmacy .study .drawer-search .st-clear {width:44px;height:44px;flex:none;margin-right:-10px}
+#pharmacy .study .study-tabs {display:flex;flex-wrap:wrap;gap:5px;margin:0 0 16px;padding:4px;background:var(--soft);border-radius:25px}
+#pharmacy .study .study-tabs button {flex:1 1 auto;background:none;border:0;color:#405e51;font-size:.89rem;font-weight:635;letter-spacing:-.016em;border-radius:23px;padding:8px 9px}
+#pharmacy .study .study-tabs button[aria-pressed=true] {background:#d7f3c2;color:var(--ink);font-weight:700}
+#pharmacy .study .study-weeks {gap:12px}
+#pharmacy .study .study-card {border:1px solid var(--line);border-radius:18px;background:white;box-shadow:0 3px 12px #17322604}
+#pharmacy .study .study-card:has(.study-week[aria-expanded=true]) {border-color:#c7decd}
+#pharmacy .study :is(.study-row,.study-week) {width:100%;text-align:left;justify-content:flex-start;gap:12px;line-height:1.42;padding:14px 17px;color:var(--ink);font-size:1rem;font-weight:580}
+#pharmacy .study .study-week {font-weight:690;font-size:1.06rem}
+#pharmacy .study .study-week[aria-expanded=true] {background:#eef8e9;color:var(--dark)}
+#pharmacy .study .study-week small {font-size:.86rem;font-weight:480}
+#pharmacy .study .study-row small {font-size:.81rem;font-weight:540;letter-spacing:0;color:#537062}
+#pharmacy .study .study-row svg[aria-label] {color:var(--teal);background:#e1f2d6;border-radius:50%;padding:3px;width:24px;height:24px}
+#pharmacy .study .study-num {background:#e1f2d6;color:var(--dark);font-weight:720}
+#pharmacy .study .study-weeks>.study-card:nth-child(3n+2) .study-num {background:#bfdefe;color:#184971}
+#pharmacy .study .study-weeks>.study-card:nth-child(3n+3) .study-num {background:#ffcfaf;color:#813c19}
+#pharmacy .study .study-links {margin:16px 0}
+#pharmacy .study article .st-goal {border:0;border-radius:16px;background:#e7f4dd;color:#194935;padding:14px var(--card-pad);line-height:1.57;font-weight:540}
+#pharmacy .study .study-answer {margin:10px 0;border-color:#dce6df;border-radius:15px;background:#fff}
+#pharmacy .study .study-answer>summary {
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px 16px;margin:0;min-height:48px;list-style:none;border-radius:14px;
+  font-size:.985rem;line-height:1.45;letter-spacing:-.016em;font-weight:640;color:var(--dark)
+}
+#pharmacy .study .study-answer>summary::-webkit-details-marker {display:none}
+#pharmacy .study .study-answer>summary::after {
+  content:"";flex:none;width:7px;height:7px;border-right:2px solid currentColor;
+  border-bottom:2px solid currentColor;transform:rotate(45deg);margin:-4px 3px 0 0
+}
+#pharmacy .study .study-answer[open]>summary {border-radius:14px 14px 0 0;background:#f1f7ef}
+#pharmacy .study .study-answer[open]>summary::after {transform:rotate(225deg);margin-top:5px}
+#pharmacy .study .study-answer>div {padding:2px 16px 4px}
+#pharmacy .study .study-answer p:not(.st-muted) {font-size:1rem}
+#pharmacy .study :is(.study-bridge,.study-case) {border-radius:20px;padding:var(--card-pad);border:0;margin:20px 0}
+#pharmacy .study .study-bridge {background:#e9f5e1}
+#pharmacy .study .study-case {background:#ecf5ff}
+#pharmacy .study .study-case .st-kicker {color:#315c83}
+#pharmacy .study :is(.study-bridge,.study-case)>h3:first-of-type {margin:5px 0 10px}
+#pharmacy .study :is(.study-bridge,.study-case)>:last-child {margin-bottom:0}
+#pharmacy .study .study-chapters {display:grid;gap:4px;grid-template-columns:minmax(0,1fr)}
+#pharmacy .study .study-chapters button {width:100%;justify-content:space-between;color:var(--dark);text-align:left;line-height:1.42;font-size:.94rem;padding-block:8px}
+#pharmacy .study .study-chapters button+button {border-top:1px solid #174f3c24}
+#pharmacy .study .study-choice {align-items:flex-start;justify-content:flex-start;font-size:.98rem;line-height:1.52;padding:13px;gap:10px;border:1px solid #d6e2ea;border-radius:17px;margin-top:9px}
+#pharmacy .study .study-choice>b {background:#eaf1f8;color:#275075;font-size:.9rem}
+#pharmacy .study .study-choice[aria-pressed=true] {background:#f2fbef;border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal);color:var(--ink)}
+#pharmacy .study .study-choice[aria-pressed=true]>b {background:var(--teal);color:white}
+#pharmacy .study :is(.st-warning,.st-formula,.st-template) {border-radius:15px;font-variant-numeric:tabular-nums;line-height:1.58;padding:14px 16px}
+#pharmacy .study .st-warning {background:#fff0e2;color:#773917}
+#pharmacy .study [role=status] .st-formula {background:#ddf1d9;color:#15432f}
+#pharmacy .study [role=status] p b {color:inherit}
+#pharmacy .study .st-check {font-size:.98rem;min-height:48px;line-height:1.5;gap:11px;padding:11px 0}
+#pharmacy .study .st-check input {width:20px;height:20px;accent-color:var(--teal);flex:none;margin:2px 0}
+#pharmacy .study .study-grid {max-width:100%;min-width:0}
+#pharmacy .study .study-table {overscroll-behavior-x:contain;max-width:100%;scrollbar-color:#9fbab0 white}
+#pharmacy .study .study-table :is(th,td) {overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+#pharmacy .study .study-table tr>:first-child {z-index:1;box-shadow:1px 0 var(--line)}
+#pharmacy .study .st-plot>div {grid-template-columns:minmax(65px,30%) minmax(0,1fr) minmax(46px,max-content);gap:7px}
+#pharmacy .study .st-plot i {display:block}
+#pharmacy .study .study-refs {padding:0;margin:10px 0;border-top:1px solid var(--line)}
+#pharmacy .study .study-refs li {list-style:none;margin:0;border-bottom:1px solid var(--line)}
+#pharmacy .study :is(.study-refs a,.st-doi,.study-related) {display:flex;align-items:center;gap:12px;color:var(--teal);min-height:44px;padding:10px 0;font-weight:580;font-size:.92rem;line-height:1.48}
+#pharmacy .study .study-refs a {justify-content:space-between;text-decoration:none}
+#pharmacy .study .study-related {padding:12px 14px}
+#pharmacy .study .study-end {background:var(--soft);border:0;border-radius:20px;padding:var(--card-pad);margin-bottom:10px}
+#pharmacy .study .study-end>.st-primary {min-height:50px;font-size:1rem}
+#pharmacy .study .study-end .st-between button {flex:1 1 auto}
+#pharmacy .study .st-page-back {margin:12px 0 0}
+@media (hover:hover) {
+  #pharmacy .study :is(.study-row,.study-week,.st-outline,.study-answer summary,.study-choice[aria-pressed=false],.study-tabs button[aria-pressed=false]):hover {background:#f1f8ec;color:var(--dark)}
+  #pharmacy .study .st-primary:hover {color:#fff;background:#0f392c}
+  #pharmacy .study .study-refs a:hover {text-decoration:underline}
+}
+@media (max-width:600px) {
+  #pharmacy .study {padding-inline:clamp(14px,5vw,22px)}
+  #pharmacy .study .study-heading {gap:9px;margin-bottom:14px}
+  #pharmacy .study .study-heading h1 {font-size:clamp(1.23rem,5.5vw,1.57rem)}
+  #pharmacy .study :is(.st-primary,.st-outline) {padding:9px 12px;font-size:.88rem}
+  #pharmacy .study .study-heading .st-outline {padding:9px 11px}
+  #pharmacy .study .study-tabs {gap:4px}
+  #pharmacy .study .study-tabs button {font-size:.84rem;padding-inline:6px}
+  #pharmacy .study :is(.study-row,.study-week) {gap:9px;padding:13px}
+  #pharmacy .study .study-week {font-size:1rem}
+  #pharmacy .study .study-num {width:36px;height:36px}
+  #pharmacy .study .study-answer>summary {padding:12px 13px;gap:10px}
+  #pharmacy .study .study-answer>div {padding-inline:13px}
+  #pharmacy .study :is(.st-warning,.st-formula,.st-template) {padding:12px}
+  #pharmacy .study .study-choice {padding:11px}
+  #pharmacy .study .study-end .st-between {gap:5px}
+  #pharmacy .study .study-end .st-between button {padding-inline:7px;gap:4px}
+}
+@media (max-width:470px) {
+  #pharmacy .study .study-body>.study-heading {grid-template-columns:minmax(0,1fr) auto;gap:9px}
+  #pharmacy .study .study-body>.study-heading .st-art {grid-area:1/2/3;width:clamp(74px,23vw,95px)}
+  #pharmacy .study .study-heading small {font-size:.82rem}
+}
+@media (min-width:360px) and (max-width:470px) {
+  #pharmacy .study .study-tabs {display:grid;grid-template-columns:1.06fr 1.54fr 1.14fr .9fr .9fr;gap:2px}
+  #pharmacy .study .study-tabs button {padding-inline:2px;letter-spacing:-.025em}
+}
+@media (max-width:359px) {
+  #pharmacy .study .study-tabs button {flex:1 1 calc(33.333% - 4px)}
+}
+@media (max-width:360px) {
+  #pharmacy .study {padding-inline:13px}
+  #pharmacy .study .study-heading .st-outline {font-size:.83rem;padding-inline:10px}
+  #pharmacy .study .study-welcome .st-muted {font-size:.8rem}
+  #pharmacy .study .study-tabs button {font-size:.81rem;padding-inline:3px}
+  #pharmacy .study .drawer-search input::placeholder {font-size:.84rem}
+  #pharmacy .study .study-choice {gap:8px}
+  #pharmacy .study .study-end .st-between button {font-size:.81rem}
+  #pharmacy .study .study-welcome .st-art {width:59px}
+  #pharmacy .study .study-welcome .st-primary {padding-inline:9px;gap:4px}
+}
+/* A single keyed surface enters on navigation. Reading, answering, typing
+   and progress updates keep the same surface and never restart it. */
+@media (prefers-reduced-motion:no-preference) {
+  #pharmacy .study-body:not([data-page=index]) {animation:st-read-in .18s var(--ease-page,ease-out)}
+}
+@keyframes st-read-in {from {opacity:.83}}
