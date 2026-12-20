@@ -28,10 +28,10 @@ jobs:
             const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true});
             try{
               for(const [slug,runs] of [
-                ['vent/vent-01',[['+',0,1],['+',2,2],['+',3,2],['VC',0,1]]],
-                ['rhc/rhc-01',[['Fluid bolus',0,1],['Transfuse PRBC',0,1],['All',0,1]]],
-                ['sim/ecmo-03',[['+',1,3],['+ RPM',0,3],['+',0,1]]],
-                ['impella/imp-01',[['UP',0,2],['UP',0,2],['Purge',0,1]]]
+                ['vent/vent-01',[['−',0,1],['+',1,1],['+',2,1],['+',3,1],['+',4,1],['+',5,1],['Insp. hold',0,1]]],
+                ['sim/ecmo-03',[['+',0,1],['+',1,3]]],
+                ['impella/imp-02',[['Purge',0,1],['DOWN',0,1]]],
+                ['rhc/rhc-06',[['PCWP',0,1],['Confirm wedge',0,1]]]
               ]){
                 const p=await browser.newPage({viewport:{width:1380,height:1080},deviceScaleFactor:.5});
                 p.setDefaultTimeout(6500);
@@ -40,10 +40,21 @@ jobs:
                   await p.waitForTimeout(900);await p.getByText('Free play',{exact:true}).first().click();
                   const collect=async(tag,cap=1250)=>{const body=await p.locator('body').innerText();out('response',[slug,tag,body.split('EVENT LOG')[0].slice(0,cap),body.split('EVENT LOG')[1]?.slice(0,180)])};
                   await p.waitForTimeout(1500);await collect('pre',2000);
-                  const snap=await p.screenshot({type:'jpeg',quality:64});
-                  for(let i=0;i<snap.length;i+=3240)out('screen',[slug,i,snap.subarray(i,i+3240).toString('base64')]);
+                  
                   for(const [label,index,count] of runs){
-                    const b=p.getByRole('button',{name:label,exact:true}).nth(index);
+                    const b=p.locator('button').filter({hasText:new RegExp('^'+(label==='+'?'\\+':label)+'
+                    if(!await b.count()){out('button-missing',[slug,label,index]);continue}
+                    for(let i=0;i<count;i++)await b.click({timeout:2000});
+                    const id=label+'['+index+']×'+count;
+                    await p.waitForTimeout(300);await collect(id+'@0');
+                    await p.waitForTimeout(2900);await collect(id+'@5');
+                  }
+                  out('buttons',[slug,await p.evaluate(()=>[...document.querySelectorAll('button')].map(x=>x.innerText.slice(0,45)).filter(Boolean))]);
+                }catch(e){out('err',[slug,e.message.slice(0,280)])}
+                await p.close();
+              }
+            }finally{await browser.close()}
+          })();,'i')}).nth(index);
                     if(!await b.count()){out('button-missing',[slug,label,index]);continue}
                     for(let i=0;i<count;i++)await b.click();
                     const id=label+'['+index+']×'+count;
