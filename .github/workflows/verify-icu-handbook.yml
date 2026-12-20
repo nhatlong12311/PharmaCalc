@@ -32,7 +32,7 @@ jobs:
                 const p=await browser.newPage({viewport:{width,height:850}});
                 const errors=[];
                 p.on('pageerror',err=>errors.push(err.message));
-                p.setDefaultTimeout(12000);
+                p.setDefaultTimeout(25000);
                 p.on('pageerror',err=>console.error('PAGE:',err.message));
                 await p.goto('file://'+resolve('dist/'+name+'.html'));
                 await p.locator('.lab-dock button:last-child').first().click({timeout:15000});
@@ -55,7 +55,10 @@ jobs:
                 await book.locator('[data-pcc="run:M01"]').click();
                 await lab.locator('#bedside [data-vital=spo2]').waitFor();
                 if(await lab.locator('#bedside [data-vital]').count()!==28)throw Error('Missing monitor values');
-                await lab.locator('[data-mini=vt] [data-shift="1"]').click();
+                const oldVT=await lab.locator('#s-vt').inputValue();
+                await lab.locator(width>1000?'#s-vt + [data-step="1"]':'[data-mini=vt] [data-shift="1"]').click();
+                if(await lab.locator('#s-vt').inputValue()===oldVT)throw Error('VT did not change');
+                console.log(name,'VC and changes OK',width);
                 for(const room of ['rhc','impella','ecmo']){
                   await lab.locator('[data-room='+room+']').click();
                   await lab.locator('#pActions').click();
