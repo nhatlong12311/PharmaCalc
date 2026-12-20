@@ -25,24 +25,36 @@ jobs:
           const urls=[...new Set([...h.matchAll(/href="(https:\/\/www.pulmcritcare.com\/topics\/[^"]+)"/g)].map(m=>m[1]).filter(u=>!u.endsWith('/questions')))];
           const out=(type,x)=>console.log('public-'+type,JSON.stringify(x).slice(0,5500));
           (async()=>{
-            for(const host of ['https://www.pulmcritcare.com','https://pulmcritcare-simulation.vercel.app']){
-              try{const res=await fetch(host+'/robots.txt');out('rules',[host,res.status,(await res.text()).slice(0,500)])}catch(e){out('err',e.message)}
-            }
+            const token='PharmaCalcStudy/1.0 (https://github.com/nhatlong12311/PharmaCalc)';
+            const names=[...new Set([...h.matchAll(/https:\/\/commons\.wikimedia\.org\/wiki\/(File:[^"]+)/g)].map(m=>m[1]))];
+            try{
+              const req=new URL('https://commons.wikimedia.org/w/api.php');
+              req.search=new URLSearchParams({action:'query',format:'json',titles:names.join('|'),prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'640'});
+              const r=await fetch(req,{headers:{'User-Agent':token}});
+              out('commons-status',r.status);
+              for(const v of Object.values((await r.json()).query.pages)){
+                let m=v.imageinfo?.[0]||{},z=m.extmetadata||{};
+                out('asset',[v.title,m.url,m.thumburl,z.LicenseShortName?.value,z.LicenseUrl?.value,z.Artist?.value?.replace(/<[^>]+>/g,'').slice(0,250)]);
+              }
+            }catch(e){out('media-error',e.message)}
             const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true});
             try{
               const page=await browser.newPage();
-              page.setDefaultTimeout(16000);
-              await page.route('**/*',r=>['video','media','font','image'].includes(r.request().resourceType())?r.abort():r.continue());
-              for(const url of ['https://www.pulmcritcare.com/','https://www.pulmcritcare.com/topics/simulators',...['vent/vent-01','ecmo/ecmo-01','impella/imp-01','rhc/rhc-01'].map(q=>'https://pulmcritcare-simulation.vercel.app/'+q),...urls.filter(q=>q.includes('pocus/')&&/efast|physics|aorta|lung-ultrasound|deep-vein/.test(q)).slice(0,6)]){
+              page.setDefaultTimeout(9000);
+              const base='https://pulmcritcare-simulation.vercel.app/';
+              for(const rel of ['vent','rhc','ecmo','impella','vent/vent-01','rhc/rhc-01','sim/ecmo-01','impella/imp-01']){
                 try{
-                  const res=await page.goto(url,{waitUntil:'domcontentloaded'});
-                  await page.waitForTimeout(1200);
-                  const data=await page.evaluate(()=>[document.title,[...document.querySelectorAll('button')].map(x=>x.innerText.trim()).filter(Boolean).slice(0,100),[...document.querySelectorAll('img,video,iframe,source')].map(x=>[x.src?.slice(0,190),x.alt?.slice(0,50)]).slice(0,25),[...document.querySelectorAll('nav a')].map(a=>a.href).slice(0,15),document.body.innerText.slice(0,420)]);
-                  out('audit',[url,res.status(),...data]);
-                }catch(e){out('err',[url,e.message.slice(0,130)])}
+                  await page.goto(base+rel,{waitUntil:'domcontentloaded'});
+                  await page.waitForTimeout(800);
+                  if(!rel.includes('/')){
+                    out('caseindex',[rel,await page.evaluate(()=>[...document.querySelectorAll('a[href]')].filter(a=>/\d{2}$/.test(a.href)).map(a=>[a.getAttribute('href'),a.innerText.match(/(\d+)\s*min/i)?.[1]]))]);continue;
+                  }
+                  await page.getByText('Free play',{exact:true}).first().click();
+                  await page.waitForTimeout(750);
+                  out('console',[rel,await page.evaluate(()=>[document.body.innerText.slice(0,2600),[...document.querySelectorAll('button')].map(x=>x.textContent.trim()).filter(Boolean).join('|').slice(0,1950)])]);
+                }catch(e){out('err',[rel,e.message.slice(0,100)])}
               }
             }finally{await browser.close()}
-          })();
-          NODE
+          })();          NODE
           node "$RUNNER_TEMP/icu/study.cjs"
           which ffmpeg || true
