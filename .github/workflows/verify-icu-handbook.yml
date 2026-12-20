@@ -40,28 +40,30 @@ jobs:
           cat > "$RUNNER_TEMP/icu/smoke.cjs" <<'NODE'
           const {chromium}=require('playwright-core');
           const {resolve}=require('node:path');
+          const watchdog=setTimeout(()=>{console.error('Chrome check exceeded 185s');process.exit(1)},185000);watchdog.unref();
           (async()=>{
             const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true});
             try{
               const testPage=await browser.newPage({viewport:{width:1230,height:860}});
               const errs=[];
               testPage.on('pageerror',e=>{errs.push(e.message);console.error('PAGE:',e.message)});
+              testPage.on('console',msg=>{if(msg.text().startsWith('Check:'))console.log(msg.text())});
               await testPage.goto('file://'+resolve('docs/icu-lab/ICU-Lab-Viet.html'));
               const result=await testPage.evaluate(async()=>{
                 let movies=0,pictures=0;
                 for(const [name,src] of Object.entries(OFFLINE_MEDIA)){
                   if(name.endsWith('.mp4')){
-                    const v=document.createElement('video');v.muted=true;v.src=src;
-                    await v.play();v.pause();
+                    console.log('Check:',name);const v=document.createElement('video');v.muted=true;document.body.append(v);v.src=src;
+                    await Promise.race([v.play(),new Promise((_,reject)=>setTimeout(()=>reject(Error('video timeout '+name)),8000))]);v.pause();
                     if(v.videoWidth<100||!v.duration||v.error)throw Error('bad video '+name);
-                    movies++;v.removeAttribute('src');v.load();
+                    movies++;v.removeAttribute('src');v.load();v.remove();
                   }else{
                     const img=new Image();img.src=src;await img.decode();pictures++;
                   }
                 }
                 let checked=0;
                 for(const k of Object.keys(CASES)){
-                  for(const d of CASES[k]){
+                  console.log('Check:',k);for(const d of CASES[k]){
                     const state=setup(k,d.n);state.paused=true;enter(state);
                     tick(state,.15);updateUI();
                     if(!document.querySelector('#instrument svg')||!caseMinutes(d))throw Error('Missing panel '+d.code);
@@ -80,12 +82,12 @@ jobs:
                 p.on('pageerror',err=>errors.push(err.message));
                 p.setDefaultTimeout(25000);
                 p.on('pageerror',err=>console.error('PAGE:',err.message));
-                await p.goto('file://'+resolve('dist/'+name+'.html'));
+                console.log('Opening',name);await p.goto('file://'+resolve('dist/'+name+'.html'));
                 await p.locator('.lab-dock button:last-child').first().click({timeout:15000});
                 await p.locator('.shortcut-pcc').click();
                 const lab=p.frameLocator('.icu-learning-frame');
                 const book=lab.frameLocator('#pages');
-                await book.locator('.pNav [data-med=plates]').click();
+                console.log('Start media',name);await book.locator('.pNav [data-med=plates]').click();
                 await book.locator('#icuMedia [data-med="plate:0"]').click();
                 await book.locator('#icuMedia .mViewport svg').waitFor();
                 await book.locator('#icuMedia [data-med=pics]').click();
@@ -93,7 +95,7 @@ jobs:
                 await book.locator('#icuMedia .mViewport img').evaluate(el=>el.decode());
                 await book.locator('#icuMedia [data-med=films]').click();
                 await book.locator('#icuMedia [data-med="scan:0"]').click();
-                await lab.locator('#caseFilm').evaluate(async v=>{v.muted=true;await v.play();v.pause();if(!v.videoWidth)throw Error('blank film')});
+                await lab.locator('#caseFilm').evaluate(async v=>{v.muted=true;await Promise.race([v.play(),new Promise((_,reject)=>setTimeout(()=>reject(Error('video timeout')),8000))]);v.pause();if(!v.videoWidth)throw Error('blank film')});
                 await lab.locator('#x').click();
                 await lab.locator('#openbook').click();
                 console.log('Media gallery OK',width);
@@ -129,7 +131,7 @@ jobs:
                 await lab.locator('#roll').click();
                 await lab.locator('#reelEvents button').last().click();
                 await lab.locator('#showFilm').click();
-                await lab.locator('#caseFilm').evaluate(async v=>{v.muted=true;await v.play();v.pause();if(v.duration<19.8)throw Error('truncated clip')});
+                await lab.locator('#caseFilm').evaluate(async v=>{v.muted=true;await Promise.race([v.play(),new Promise((_,reject)=>setTimeout(()=>reject(Error('video timeout')),8000))]);v.pause();if(v.duration<19.8)throw Error('truncated clip')});
                 await lab.locator('#stayHere').click();
                 console.log('Vent controls and replay OK',width);
                 for(const room of ['rhc','impella','ecmo']){
@@ -197,6 +199,7 @@ jobs:
           path: .
       - name: Stage the verified application files on the ICU branch only
         run: |
+          if [ "$(git ls-remote origin refs/heads/codex/icu-media-vi | cut -f1)" != "$(git rev-parse HEAD)" ]; then echo "Reviewed branch has changed. Nothing to publish."; exit 0; fi
           git add -- docs/icu-lab/media docs/icu-lab/ICU-Lab-Viet.html dist/index.html dist/PharmaDesk.html dist/sw.js
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Nhúng ảnh và 15 phim vào Sổ tay ICU, cập nhật hai bản PharmaCalc ngoại tuyến"
           git push origin HEAD:refs/heads/codex/icu-media-vi
