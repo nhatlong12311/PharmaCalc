@@ -1,3 +1,4 @@
+import {lessonIndex,validateStudy} from '../src/icu/study.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -144,4 +145,57 @@ test('All 86 step-by-step demonstrations reach their targets and match their num
       assert.ok(Math.abs(v.pint-v.part-v.dp)<1e-7);
     }
   }
+});
+
+test('Reader index and saved progress agree with handbook and simulations',()=>{
+  const rows=lessonIndex(source);
+  const codes=new Set(rows.map(row=>row.code));
+  assert.equal(codes.size,369);
+  assert.equal(rows.filter(x=>x.code.startsWith('21.')).length,48);
+  assert.equal(rows.filter(x=>x.code.startsWith('K')).length,21);
+  const questions=rows.flatMap(({code})=>/^[MTEI]/.test(code)?[0,1,2].map(i=>code+':'+i):code);
+  assert.equal(questions.length,541);
+  const state={marks:[...codes],last:'K01',completed:Object.values(CASES).flat().map(c=>c.code),missed:[],passed:questions};
+  assert.ok(validateStudy(state,codes));
+  for(const bad of [{marks:['xx']},{completed:['K01']},{last:'xxx'},{missed:['M01:3']},{passed:['K01:0']}]){
+    assert.ok(!validateStudy({...state,...bad},codes));
+  }
+  for(const {code} of rows)assert.ok(HANDBOOK.includes('id="b'+code+'"'),code);
+  for(const tool of ['window.gasWorkshop','window.sonoLab','reader:visit','reader:launch','reader:study'])
+    assert.ok(HANDBOOK.includes(tool),tool);
+});
+
+test('Free practice events keep finite readouts and waveforms across four devices',()=>{
+  const options=[['vent',{},11],['rhc',{},21],['ecmo',{},9],
+    ...['CP','5.5','RP','ecmella'].map(mode=>['impella',{mode},2])];
+  for(const [room,seed,minimum] of options){
+    const practice=LABS[room](0,{...seed});
+    assert.ok(practice.faults.length>=minimum,room);
+    assert.equal(new Set(practice.faults.map(f=>f.id)).size,practice.faults.length);
+    for(const {id} of practice.faults){
+      const m=LABS[room](0,{...seed});
+      m.step(0);
+      const fault=m.faults.find(f=>f.id===id);
+      assert.ok(fault.label&&typeof fault.run()==='string',room+' '+id);
+      for(let i=0;i<40;i++){
+        const state=m.step(.05);
+        for(const {key} of m.metrics)assert.ok(Number.isFinite(state.v[key]),room+' '+id+' '+key);
+        const wave=m.sample(i*.05,state.v);
+        for(const {key} of m.waves)assert.ok(Number.isFinite(wave[key]),room+' '+id+' '+key);
+      }
+    }
+  }
+});
+
+test('Practice engine reveals loss of compliance and ECMO air alarms',()=>{
+  const v=LABS.vent(0,{});
+  const start=v.step(0).v;
+  v.settings.ptC=25;
+  const stiff=v.step(0).v;
+  assert.ok(stiff.crs<start.crs&&stiff.plat>start.plat);
+  const circuit=LABS.ecmo(0,{});
+  circuit.step(0);
+  circuit.faults.find(x=>x.id==='air').run();
+  const alarm=circuit.step(.1);
+  assert.ok(alarm.circuit.bubble&&alarm.alarms.length>0);
 });

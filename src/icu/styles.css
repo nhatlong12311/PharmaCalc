@@ -284,3 +284,8 @@
 .icu-learning-frame{flex:1;width:100%;min-height:0;border:0;background:#f0f5f6}
 .shortcut-learning{background:#f1faf5;border-color:#beded0}
 .shortcut-learning .tile{background:#d7f2e3;color:#126552}
+
+.pcc-entry{display:grid;gap:8px;min-width:0}
+.shortcut-pcc{background:#f1f8ff;border-color:#c6dcee;color:#194572}
+.shortcut-pcc .tile{background:#dbeeff;color:#1e538c}
+.shortcut-pcc small{color:#426382;overflow-wrap:anywhere}

@@ -98,7 +98,7 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
       }}
       onClick={e=>{if(e.target===ref.current)onClose()}}>
     {reading&&<Reader initialId={reading&&location.hash.startsWith('#ibcc/')?Number(location.hash.slice(6)):0} backRef={readerBack} initialQuery={learning?'':ibQuery} onExit={()=>setReading(false)} onClose={onClose}/>}
-    {learning?<LearningLab frame={labFrame} reading={reading} onRead={()=>setReading(true)} onReturn={()=>setLearning(false)} onClose={onClose}/>:!reading&&<div className="drawer-in">
+    {learning?<LearningLab destination={learning} query={query} frame={labFrame} reading={reading} onRead={()=>setReading(true)} onReturn={()=>setLearning(false)} onClose={onClose}/>:!reading&&<div className="drawer-in">
       <div className="drawer-top">
         {!studying&&<>
         {tool||scores?<button className="icon-btn" aria-label={tool&&scores?'Trở lại danh sách thang điểm':'Trở lại sổ tay'} onClick={back}><ArrowLeft size={21}/></button>:<span className="tile"><BookOpen size={21}/></span>}
@@ -114,9 +114,9 @@ export function Drawer({onClose,tool,choose,category,pins,...props}){
         {scores&&!searching&&<p className="drawer-count">Chọn nhóm để chấm điểm hoặc tra cứu. Cần đối chiếu phiếu gốc trước khi dùng tại khoa.</p>}
         {searching&&<p className="drawer-count" role="status">{filtered.reduce((n,g)=>n+g.items.length,Number(showLab)+Number(showIBCC))} kết quả</p>}
         <div className="categories">
-          {showLab&&<LearningLink onOpen={()=>{
+          {showLab&&<LearningLink query={query} onOpen={destination=>{
             lastPosition.current=body.current.scrollTop;
-            setLearning(true);
+            setLearning(destination);
           }}/>}
           {showIBCC&&<IBCCLink hits={hits} onOpen={()=>{
             lastPosition.current=body.current.scrollTop;

@@ -1,8 +1,18 @@
 # Bộ công cụ học ICU
 
-Trong PharmaCalc, mở **Sổ tay ICU → Bộ công cụ học ICU**. Trên giao diện tiếng Anh, chọn **ICU guide → ICU learning toolkit**. Bài học, ca bệnh và màn hình mô phỏng dùng tiếng Việt.
+Trong PharmaCalc, mở **Sổ tay ICU → PulmCritCare · Tiếng Việt** để đọc bài hoặc **Sổ tay ICU → Bộ công cụ học ICU** để vào thẳng máy mô phỏng. Gõ mã như `M01` hoặc `E03` vào ô tìm kiếm của Sổ tay để đi thẳng đến bài tương ứng. Trên giao diện tiếng Anh, chọn **ICU guide → ICU learning toolkit**. Bài học, ca bệnh và màn hình mô phỏng dùng tiếng Việt.
 
 Muốn dùng riêng, tải [ICU-Lab-Viet.html](ICU-Lab-Viet.html) rồi mở trong trình duyệt có JavaScript. Tệp đã chứa các bài học, câu hỏi, phông chữ và mô hình. Hai bản in đi kèm là [Giáo trình ICU](ICU-tieng-Viet.pdf) và [86 ca mô phỏng](86-ca-mo-phong-ICU.pdf). Các liên kết tới tài liệu gốc cần mạng.
+
+## Đi từ bài đọc đến thực hành
+
+- Chọn **Mục lục** để xem số mục đã học từng chương. Chọn **Đọc 4 tuần** để xem 20 bài theo tuần. **Lưu bài** đánh dấu các bài cần đọc lại.
+- Chọn **Ôn tập** để luyện câu hỏi theo chương, ca, bài đã lưu, câu chưa làm hoặc câu sai. Câu trả lời mới nhất quyết định nhóm ôn. Các câu hỏi trong bài và ở chế độ **Có hướng dẫn** cũng cập nhật nhóm này.
+- Trong **Khí máu**, thử thay đổi pH, PaCO₂, HCO₃⁻, điện giải và độ thẩm thấu. Đọc cảnh báo khi bộ ba khí máu không phù hợp. Một số đề cố ý chứa dữ kiện mâu thuẫn. Cần kiểm tra trước khi diễn giải.
+- Trong **POCUS**, chọn một trong 48 bài, chuyển giữa hai hình và xác định mốc trên sơ đồ. Hình vẽ minh họa để học nhận diện. Phim siêu âm thật cần xem ở nguồn tham khảo.
+- Có thể vào ca ngay trong bài, trả lời câu hỏi trước ca hoặc làm theo mẫu. Khi người học đã thao tác và giữ các mục tiêu đủ 5 giây mô phỏng, bảng tổng kết tự mở một lần. Người học vẫn có thể tiếp tục ca. Xem tổng kết sớm không đồng nghĩa với đạt mục tiêu.
+- Trong **Thực hành tự do → Can thiệp**, chọn biến cố rồi bấm **Áp dụng**. Thử thay đổi sức cản đường thở, theo dõi báo khí trong dây ECMO, xác định dạng sốc qua thông tim phải hoặc kiểm tra đường dịch bảo vệ Impella. Nạp tình huống mới có thể thay cài đặt và tình trạng người bệnh. Đặt lại phiên để xóa nhật ký và thiết lập lại mốc so sánh.
+- Các liên kết HTTPS của **Tài nguyên** được lấy từ bài đọc. Khi đóng gói Android, chỉ địa chỉ cụ thể có trong học liệu được bổ sung vào danh mục cho phép mở bằng trình duyệt ngoài.
 
 ## Tự học
 
@@ -61,7 +71,7 @@ Dữ liệu tiếng Việt được dịch máy cục bộ bằng [VinAI Transla
 
 ## Dữ liệu và giới hạn
 
-- Khi ra khỏi bộ công cụ, phiên đang chạy và nhật ký sẽ kết thúc. Chỉ mã bài đã học và mã ca đã xem tổng kết được lưu trên thiết bị nếu trình duyệt cho phép. Tiến độ này độc lập với đồng bộ ghim và lịch sử tính của PharmaCalc.
+- Khi ra khỏi bộ công cụ, phiên đang chạy và nhật ký sẽ kết thúc. Nếu trình duyệt cho phép, thiết bị lưu mã bài đã học, bài đã đánh dấu, bài vừa đọc, câu đã trả lời đúng hoặc sai, ca đã xem tổng kết và ca đã đạt mục tiêu. Điểm chọn mốc POCUS chỉ giữ trong phiên. Tiến độ này độc lập với đồng bộ ghim và lịch sử tính của PharmaCalc.
 - Bản web và bản HTML nhúng toàn bộ bộ công cụ. Các PDF dùng để đọc riêng. Android lấy nội dung từ bản HTML trong quy trình đóng gói hiện có. Việc mở liên kết ngoài và tải CSV phụ thuộc trình duyệt hoặc WebView.
 - Bản biên soạn độc lập theo tài liệu học tập và [các phòng mô phỏng của PulmCritCare](https://www.pulmcritcare.com/topics/simulators). Nội dung tiếng Việt gồm phần tổng quan, phân tích và bài tập biên soạn theo các trang công khai. Hình ảnh, video, câu hỏi gốc và toàn văn các bài báo bên ngoài có thể cần mở qua liên kết nguồn. Các thao tác khả dụng phụ thuộc từng ca. Các mô hình, dạng sóng và thời gian đáp ứng là minh họa và có thể khác trang gốc.
 - Công cụ chưa được thẩm định lâm sàng. Chỉ dùng tình huống giả lập. Không dựa vào kết quả để cài thiết bị, kê đơn hoặc điều trị người bệnh thật.
