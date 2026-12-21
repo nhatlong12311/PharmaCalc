@@ -48,11 +48,11 @@ Muốn dùng riêng, tải [ICU-Lab-Viet.html](ICU-Lab-Viet.html) rồi mở tro
 
 ## Theo dõi tại giường
 
-[Đối chiếu từng ca với PulmCritCare](doi-chieu-mo-phong.md) ghi số đo, các thao tác đã kiểm tra và những khác biệt còn lại.
+[Đối chiếu 86 ca với PulmCritCare](doi-chieu-mo-phong.md) ghi số đo và thao tác của đợt đầu. Xem [kết quả cập nhật cho 17 ca ngắn và 30 ca ECMO](doi-chieu-ecmo.md) để kiểm tra thời điểm dừng ca, sai số khí máu, áp lực và đáp ứng khi ngừng dòng.
 
 Sau khi chỉnh máy, chạm vào một chỉ số để xem giá trị trước và ngay sau thao tác. Bảng sẽ bổ sung số đo ở các mốc 1, 2, 5, 9, 10, 30 và 60 giây mô phỏng khi thời gian trôi qua. Đóng bảng để đồng hồ tiếp tục chạy. Nếu bấm cùng một nút liên tiếp, ô **Trước** giữ giá trị đầu chuỗi. Các mốc tính từ lần bấm cuối.
 
-Ở ECMO, chạm **PaO₂ → So sánh với mô phỏng PulmCritCare** để đối chiếu hai cách ước tính. Chú ý phân biệt SpO₂ tay phải với SpO₂ chân. Ở T06 và T16, kiểm tra lại phép đo khi thấy ký hiệu ⚠. Ở I16, đọc hai ô **CO tim + CP** và **CPO tim + CP** để tách riêng phần hỗ trợ của VA-ECMO.
+Ở E01–E30, số lớn theo mô hình Sổ tay. Dòng **PCC** ước tính số trên trang gốc và chỉ dùng để đối chiếu. Chạm **PaO₂**, **PaCO₂**, **pH**, **HCO₃⁻**, **Pint**, **Part** hoặc **ΔP** để so sánh diễn biến. Khi ca thất bại, đồng hồ dừng. Chọn **Xem lại màn hình** hoặc **Thử lại từ đầu**. Chú ý phân biệt SpO₂ tay phải với SpO₂ chân. Ở T06 và T16, kiểm tra lại phép đo khi thấy ký hiệu ⚠. Ở I16, đọc hai ô **CO tim + CP** và **CPO tim + CP** để tách riêng phần hỗ trợ của VA-ECMO.
 
 **Bedside Monitor** mở sẵn dưới mặt máy. Trên điện thoại, nhấn **Tại giường** để đến bảng. Bấm từng ô để xem ý nghĩa, đơn vị và mức thay đổi từ đầu ca. Ba biểu đồ nhỏ dùng thang tự điều chỉnh và hiển thị tối đa 60 giây gần nhất. Chạm biểu đồ để mở màn hình xu hướng. Chuông tắt mặc định, chọn **Bật âm** nếu cần. Cảnh báo trên màn hình luôn hoạt động.
 

@@ -194,6 +194,40 @@ def consoles(page):
         print(f'{width} px, 90 sessions and four consoles passed.', flush=True)
 
 
+def comparisons_and_retry(page):
+    page.set_viewport_size({'width': 320, 'height': 812})
+    load(page, 'ecmo', 0)
+    expect(page.locator('.pccValue, [data-ec-pcc]')).to_have_count(0)
+    load(page, 'ecmo', 3)
+    expect(page.locator('.pccValue')).to_have_count(7)
+    expect(page.locator('[data-ec-pcc]')).to_have_count(4)
+    page.fill('#ecNum-rpm', '0')
+    page.press('#ecNum-rpm', 'Enter')
+    expect(page.locator('#pccState')).to_contain_text('Ngừng dòng máu')
+    assert page.evaluate('S.snap.v.flow===0 && S.snap.v.dp===0')
+    assert page.evaluate("""S.comparisons.every(([el,m])=>
+        el.textContent==='PCC '+num(S.snap.v[m.key],m.digits))""")
+    assert page.locator('[data-ec-pcc]').evaluate_all("""els=>els.every(el=>
+        el.textContent===num(S.snap.v[el.dataset.ecPcc],0))""")
+    page.tap('[data-ec-step=sweep][data-by="1"]')
+    page.evaluate('tick(S,5);updateUI()')
+    page.tap('[data-vital=paco2]')
+    expect(page.locator('.responseReadings em')).to_have_count(5)
+    page.tap('#x')
+
+    # Let the animation loop observe the endpoint and bring up the review.
+    page.evaluate("enter(setup('vent',10));tick(S,14)")
+    expect(page.locator('#retryCase')).to_be_visible()
+    assert page.evaluate('!!S.failure && S.paused && pendingFrame===null && !saved.M10')
+    page.tap('#inspectEnd')
+    page.tap('#pause')
+    page.tap('#retryCase')
+    assert page.evaluate('!S.failure && !S.paused && pendingFrame!==null && S.time<10')
+    page.tap('#leaveRoom')
+    assert page.evaluate('!S && pendingFrame===null')
+    print('ECMO reference readings, stopped case, retry and exit passed.', flush=True)
+
+
 if __name__ == '__main__':
     with sync_playwright() as pw:
         browser = pw.chromium.launch(executable_path=which('chromium'))
@@ -210,6 +244,8 @@ if __name__ == '__main__':
             reading(page)
             assert not errors, errors
             consoles(page)
+            assert not errors, errors
+            comparisons_and_retry(page)
             assert not errors, errors
         finally:
             browser.close()

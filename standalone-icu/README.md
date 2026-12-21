@@ -1,6 +1,6 @@
 # Sổ tay ICU
 
-Ứng dụng học hồi sức tích cực bằng tiếng Việt. Bản độc lập dùng học liệu, máy mô phỏng và tệp đa phương tiện của [PharmaCalc tại d1d293a](https://github.com/nhatlong12311/PharmaCalc/tree/d1d293a0ff9003cd63b62a78342b25f150281403/docs/icu-lab), gồm các PR #1 đến #5. Xem [đối chiếu thời gian đáp ứng của 86 ca](../docs/icu-lab/doi-chieu-mo-phong.md). Chọn Bài đọc, Thư viện ca hoặc một phòng thực hành. Mô phỏng chỉ chạy sau khi bắt đầu ca hoặc chọn phòng. Nội dung phục vụ học tập và chưa được thẩm định lâm sàng.
+Ứng dụng học hồi sức tích cực bằng tiếng Việt. Bản độc lập dùng học liệu, máy mô phỏng và tệp đa phương tiện của [PharmaCalc](../docs/icu-lab/). Xem [đối chiếu thời gian đáp ứng của 86 ca](../docs/icu-lab/doi-chieu-mo-phong.md) và [kết quả cập nhật cho 17 ca ngắn và 30 ca ECMO](../docs/icu-lab/doi-chieu-ecmo.md). Chọn Bài đọc, Thư viện ca hoặc một phòng thực hành. Mô phỏng chỉ chạy sau khi bắt đầu ca hoặc chọn phòng. Nội dung phục vụ học tập và chưa được thẩm định lâm sàng.
 
 **Hồi sức** có lộ trình đọc 4 tuần, 541 câu ôn tập, 21 tình huống khí máu, 48 bài POCUS, sơ đồ cho 30 chương, 5 ảnh và 15 phim. Trong bốn phòng mô phỏng, chọn **Mặt máy** để điều chỉnh thiết bị, **Tại giường** để xem các chỉ số, **Phân tích sóng** để xem đồ thị. Mỗi ca có bàn giao, hướng dẫn, thực hành, phát lại và tổng kết. [Nguồn và giấy phép hình, phim](https://github.com/nhatlong12311/PharmaCalc/blob/d1d293a0ff9003cd63b62a78342b25f150281403/docs/icu-lab/media/README.md) được giữ kèm học liệu.
 
