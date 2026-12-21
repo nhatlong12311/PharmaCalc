@@ -1,0 +1,19 @@
+[
+  ["E04","sweep",5,36,"Case failed",{"hr":109,"spo2":84,"map":60,"paco2":36,"pao2":123,"pfhb":80,"flow":2.49,"pint":80,"part":93,"dp":13,"temp":36.6},["volup"],36,"Case failed",{"hr":102,"spo2":87,"map":62,"paco2":36,"pao2":147,"pfhb":80,"flow":3.44,"pint":102,"part":117,"dp":15,"temp":36.6}],
+  ["E06","sweep",5,44,"Case failed",{"hr":0,"spo2":91,"map":22,"paco2":36,"pao2":121,"pfhb":9,"flow":0.15,"pint":2,"part":3,"dp":1,"temp":27.3},["air"],4,"Stabilized",{"hr":81,"spo2":94,"map":69,"paco2":37,"pao2":189,"pfhb":11,"flow":3.78,"pint":111,"part":126,"dp":15,"temp":35.4}],
+  ["E14","sweep",5,43,"Case failed",{"hr":0,"spo2":90,"map":22,"paco2":36,"pao2":118,"pfhb":8,"flow":0,"pint":2,"part":3,"dp":1,"temp":27.4},["drive"],4,"Stabilized",{"hr":75,"spo2":95,"map":65,"paco2":37,"pao2":181,"pfhb":10,"flow":3.3,"pint":99,"part":114,"dp":15,"temp":35.4}],
+  ["E19","sweep",5,38,"Case failed",{"hr":0,"spo2":86,"map":22,"paco2":36,"pao2":115,"pfhb":8,"flow":0,"pint":2,"part":3,"dp":1,"temp":28},["air","blood"],44,"Case failed",{"hr":0,"spo2":86,"map":28,"paco2":36,"pao2":115,"pfhb":8,"flow":0,"pint":2,"part":3,"dp":1,"temp":27.3}],
+  ["I02","p",7,44,"Case failed",{"map":50,"hr":124,"pfhb":91,"flow":0.7,"co":1.7},["fluid"],6,"Stabilized",{"map":66,"hr":123,"pfhb":30,"flow":2.4,"co":3.4}],
+  ["I05","p",7,32,"Case failed",{"map":54,"hr":123,"pfhb":111,"flow":1,"co":2.2},["fluid"],62,"still running",{"map":68,"hr":124,"pfhb":16,"flow":2.5,"co":3.7}],
+  ["I07","p",6,57,"Case failed",{"map":58,"hr":124,"pfhb":103,"flow":1,"co":1.9},["rv"],62,"still running",{"map":68,"hr":124,"pfhb":10,"flow":2,"co":2.9}],
+  ["I10","p",7,62,"still running",{"map":62,"hr":89,"pfhb":8,"flow":3.4,"co":4.8},["hold","blood"],62,"still running",{"map":67,"hr":89,"pfhb":8,"flow":3.1,"co":4.5}],
+  ["I14","p",6,62,"still running",{"map":55,"hr":124,"pfhb":116,"flow":1.2,"co":2.5},["fluid"],62,"still running",{"map":73,"hr":90,"pfhb":11,"flow":3.3,"co":4.6}],
+  ["M10","vt",370,15,"Case failed",{"spo2":100,"hr":126,"map":63,"temp":37,"paco2":36,"pao2":333},["needle"],4,"Aligned",{"spo2":98,"hr":129,"map":65,"temp":37,"paco2":34,"pao2":354}],
+  ["M19","vt",370,13,"Case failed",{"spo2":100,"hr":148,"map":78,"temp":41.4,"paco2":80,"pao2":266},["dant"],62,"still running",{"spo2":100,"hr":89,"map":78,"temp":37.2,"paco2":31,"pao2":432}],
+  ["M20","vt",350,11,"Case failed",{"spo2":99,"hr":147,"map":78,"temp":41.5,"paco2":103,"pao2":218},["dant"],62,"still running",{"spo2":100,"hr":89,"map":78,"temp":37.2,"paco2":39,"pao2":425}],
+  ["T04","volume",1,21,"Case failed",{"map":40,"hr":128,"co":2,"spo2":96},["pe"],4,"Stabilized",{"map":67,"hr":128,"co":3.4,"spo2":96}],
+  ["T05","volume",1,28,"Case failed",{"map":39,"hr":127,"co":2.2,"spo2":96},["drain"],4,"Stabilized",{"map":78,"hr":124,"co":4.1,"spo2":96}],
+  ["T11","volume",1,20,"Case failed",{"map":39,"hr":118,"co":1.9,"spo2":96},["mcs"],6,"Stabilized",{"map":71,"hr":118,"co":3.8,"spo2":96}],
+  ["T19","volume",1,19,"Case failed",{"map":39,"hr":131,"co":2,"spo2":75},["seal"],19,"Case failed",{"map":39,"hr":131,"co":2,"spo2":75}],
+  ["T20","volume",1,16,"Case failed",{"map":39,"hr":132,"co":2,"spo2":74},["seal"],16,"Case failed",{"map":39,"hr":132,"co":2,"spo2":74}]
+]

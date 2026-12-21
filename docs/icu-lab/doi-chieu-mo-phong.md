@@ -1,5 +1,7 @@
 # Đối chiếu 86 ca mô phỏng ICU
 
+> Báo cáo này lưu số liệu của đợt trước. Xem [kết quả cập nhật cho 17 ca ngắn và 30 ca ECMO](doi-chieu-ecmo.md) về thời gian dừng ca, khí máu, áp lực và đáp ứng khi ngừng dòng.
+
 Đợt đầu ghi 3.792 lần hiển thị từ [các phòng mô phỏng của PulmCritCare](https://pulmcritcare-simulation.vercel.app/) trong 86 lượt theo dõi tự nhiên và 278 lượt chỉnh một thông số hoặc thực hiện một can thiệp. Đợt sau theo dõi thêm một thao tác cho mỗi ca đến 60 giây hoặc đến khi website dừng cập nhật. Mã ca trong bảng thao tác liên kết tới ca gốc.
 
 **Cách xem trong Sổ tay ICU** — Mở ca, chỉnh một thông số, chờ vài giây rồi chạm một ô ở bảng **Theo dõi tại giường**. Bảng chi tiết ghi giá trị trước và ngay sau thao tác, tiếp theo là các mốc 1, 2, 5, 9, 10, 30 và 60 giây đã trôi qua. Khi bấm nhanh nhiều lần cùng nút, giá trị trước là đầu chuỗi và thời gian tính từ lần chỉnh cuối. Đồng hồ tạm dừng khi xem bảng.

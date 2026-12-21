@@ -63,7 +63,7 @@ APK chạy ngoại tuyến. Chọn **Đồng bộ qua trình duyệt** rồi ch�
 
 [Mở Sổ tay ICU](https://so-tay-icu.kh-ng-gian-l-8982.chatgpt.site/) · [Mã nguồn và hướng dẫn](standalone-icu/README.md) · [Theo dõi tại giường](docs/icu-lab/README.md#theo-dõi-tại-giường)
 
-PharmaCalc v33 mở Sổ tay ICU bằng liên kết. Ứng dụng riêng trong `standalone-icu/` dùng giao diện v6 và tích hợp các cập nhật từ PR #1–5. Hai ứng dụng có bản dựng và bộ nhớ đệm riêng. Đẩy lên GitHub cập nhật quy trình portfolio của PharmaCalc. Hai trang trên ChatGPT Sites được phát hành riêng.
+PharmaCalc v33 mở Sổ tay ICU bằng liên kết. Ứng dụng riêng trong `standalone-icu/` dùng giao diện v6 và đã cập nhật [17 ca ngắn cùng 30 ca ECMO](docs/icu-lab/doi-chieu-ecmo.md). Hai ứng dụng có bản dựng và bộ nhớ đệm riêng. Đẩy lên GitHub cập nhật quy trình portfolio của PharmaCalc. Hai trang trên ChatGPT Sites được phát hành riêng.
 
 Mở **Bài đọc ICU** để chọn **Hồi sức** hoặc **Dược lâm sàng**. Hồi sức gồm 369 mục, 541 câu hỏi, 21 tình huống khí máu và 48 bài POCUS. **Thư viện ca** có 86 tình huống ở bốn phòng mô phỏng. Xem [đối chiếu số đo và thời gian đáp ứng](docs/icu-lab/doi-chieu-mo-phong.md). Các ca được giản lược để tự học. Không dùng giá trị mô phỏng để cài thiết bị, kê đơn hoặc điều trị.
 

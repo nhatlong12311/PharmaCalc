@@ -1,5 +1,5 @@
 // Rebuild the cache version with node build-pwa.mjs whenever dist changes.
-const version='a7fa6438caedcd8f3642';
+const version='64717da3f9ad3dd6321f';
 const scope=self.registration.scope;
 const prefix='so-tay-icu:'+scope+':';
 const cacheName=prefix+version;

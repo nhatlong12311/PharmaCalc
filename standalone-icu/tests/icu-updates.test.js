@@ -1,5 +1,5 @@
 // Exercises the simulation engine shipped on the standalone site. The reference
-// cases and media match PharmaCalc PRs #2–5 (ICU lab revision 93fe1e6).
+// model is docs/icu-lab/ICU-Lab-Viet.html in the same PharmaCalc release.
 import {createHash} from 'node:crypto';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -13,12 +13,12 @@ const end=source.indexOf('const $=id=>document.getElementById',start);
 assert.ok(start>0&&end>start);
 const {HANDBOOK,CASES,LABS,BEDS}=runInNewContext(source.slice(start,end)+'\n;({HANDBOOK,CASES,LABS,BEDS})',{}, {timeout:3000});
 
-test('Case data and models match the merged ICU source on GitHub',()=>{
-  // docs/icu-lab/ICU-Lab-Viet.html @ d1d293a0ff9003cd63b62a78342b25f150281403.
+test('Case data and models match the ICU Lab reference in this release',()=>{
+  // Hash the reference from const CASES= up to the first UI declaration.
   // Check the original reference again before advancing the expected digest.
   const data=source.slice(source.indexOf('const CASES='),end);
   assert.equal(createHash('sha256').update(data).digest('hex'),
-    '335e1d9940c36275c1bbbb559c0e75f0ba57f0c290c3e966a759d8edcf131d44');
+    'c90fe4e5615b09e71dec9204c2e87b25de6fbab45b7f78dd162f287e657d04aa');
 });
 
 test('Each ICU learning entry includes its own extended section or debrief and a quiz',()=>{
